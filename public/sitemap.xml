@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://apexiawb.pages.dev/</loc></url>
 <url><loc>https://apexiawb.pages.dev/about</loc></url>
 <url><loc>https://apexiawb.pages.dev/admin</loc></url>
 <url><loc>https://apexiawb.pages.dev/calendar</loc></url>
@@ -30,6 +31,7 @@
 <url><loc>https://apexiawb.pages.dev/exams/judicial-service</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/kolkata-police-constable</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/kp-si-sergeant</loc></url>
+<url><loc>https://apexiawb.pages.dev/exams/live</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/madrasah-slst</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/medical-technologist</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/miscellaneous</loc></url>
@@ -52,7 +54,6 @@
 <url><loc>https://apexiawb.pages.dev/exams/wbpsc-clerkship</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/wbsedcl-office-executive</loc></url>
 <url><loc>https://apexiawb.pages.dev/exams/wireless-operator</loc></url>
-<url><loc>https://apexiawb.pages.dev/index</loc></url>
 <url><loc>https://apexiawb.pages.dev/learn</loc></url>
 <url><loc>https://apexiawb.pages.dev/learn/bengali</loc></url>
 <url><loc>https://apexiawb.pages.dev/learn/bengali/bengali-chapter-1/sandhi-samas-basics</loc></url>
@@ -118,9 +119,13 @@
 <url><loc>https://apexiawb.pages.dev/privacy</loc></url>
 <url><loc>https://apexiawb.pages.dev/pyq</loc></url>
 <url><loc>https://apexiawb.pages.dev/refund</loc></url>
+<url><loc>https://apexiawb.pages.dev/resources</loc></url>
 <url><loc>https://apexiawb.pages.dev/terms</loc></url>
 <url><loc>https://apexiawb.pages.dev/tests</loc></url>
+<url><loc>https://apexiawb.pages.dev/tests/auto</loc></url>
 <url><loc>https://apexiawb.pages.dev/tests/clerkship-free-mock-1</loc></url>
+<url><loc>https://apexiawb.pages.dev/tests/live</loc></url>
+<url><loc>https://apexiawb.pages.dev/tests/series</loc></url>
 <url><loc>https://apexiawb.pages.dev/tests/wb-police-free-mock-1</loc></url>
 <url><loc>https://apexiawb.pages.dev/tests/wb-police-free-mock-2</loc></url>
 </urlset>

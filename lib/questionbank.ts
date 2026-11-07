@@ -18,6 +18,8 @@ import { batch3Questions } from "./bankbatch3";
 questionBank.push(...batch3Questions); // Step 20 batch 4 (+96 original explained questions, 12 subjects)
 import { batch4Questions } from "./bankbatch4";
 questionBank.push(...batch4Questions); // Step 21 batch 5 (+96 deeper exam-grade questions, 12 subjects)
+import { batch5Questions } from "./bankbatch5";
+questionBank.push(...batch5Questions); // Step 24 batch 6 (+104 questions, new topic areas)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
