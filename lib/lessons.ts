@@ -195,4 +195,102 @@ inject("polity", "constitution", {
   ],
 });
 
+
+// ---- STEP 11 content batch ----
+inject("mathematics", "ratio", {
+  slug: "ratio-basics", title: "Ratio & Proportion — Sharing Made Easy", free: true, mins: 11,
+  inShort: "A ratio compares two quantities like slices of a cake. 2:3 means 5 total parts — first gets 2 parts, second gets 3. Nearly every ratio question is this one idea.",
+  learn: [
+    { h: "1. Parts & Total", body: "If A:B = 2:3 and total money is ₹500, total parts = 5. One part = 500÷5 = ₹100. A gets 2×100 = ₹200, B gets 3×100 = ₹300. Always: value of one part = total ÷ sum of ratio parts.", example: "📌 Divide ₹840 in 3:4. Parts=7, one part=120. Shares: ₹360 and ₹480." },
+    { h: "2. Combining Ratios", body: "If A:B = 2:3 and B:C = 4:5, make B equal: LCM of 3 and 4 is 12. A:B = 8:12, B:C = 12:15 → A:B:C = 8:12:15.", trick: "💡 Trick: make the middle number (B) the same in both ratios — then simply join them." },
+    { h: "3. Proportion & Mean Proportional", body: "a:b = c:d means a×d = b×c (cross-multiplication). Mean proportional between a and b is √(a×b). Between 4 and 9: √36 = 6.", example: "📌 2:5 = x:20 → 5x = 40 → x = 8." },
+  ],
+  practice: [
+    { q: "Divide ₹600 in the ratio 1:2.", options: ["₹200, ₹400", "₹300, ₹300", "₹150, ₹450", "₹250, ₹350"], answer: 0, why: "Total parts 3, one part ₹200. Shares ₹200 and ₹400." },
+    { q: "If A:B = 3:5 and A = 45, B is:", options: ["60", "65", "75", "90"], answer: 2, why: "One part = 45÷3 = 15. B = 5×15 = 75." },
+    { q: "Ratio of 50 paise to ₹2 (in simplest form) is:", options: ["1:4", "1:2", "2:1", "4:1"], answer: 0, why: "₹2 = 200 paise. 50:200 = 1:4. Same units first!" },
+    { q: "A:B = 2:3, B:C = 3:4, then A:C is:", options: ["2:4", "1:2", "3:2", "2:3"], answer: 1, why: "A:B:C = 2:3:4, so A:C = 2:4 = 1:2." },
+    { q: "Mean proportional between 9 and 16 is:", options: ["12", "12.5", "14", "144"], answer: 0, why: "√(9×16) = √144 = 12." },
+    { q: "Two numbers are in ratio 5:7. Their sum is 96. The larger number is:", options: ["40", "48", "56", "64"], answer: 2, why: "12 parts = 96, one part 8. Larger = 7×8 = 56." },
+    { q: "If x:4 = 9:12, x is:", options: ["3", "6", "8", "27"], answer: 0, why: "12x = 36 → x = 3." },
+    { q: "Ratio of ages 24 years and 30 years in simplest form:", options: ["4:5", "5:4", "6:5", "12:15"], answer: 0, why: "24:30 divide by 6 → 4:5." },
+  ],
+});
+inject("mathematics", "profit", {
+  slug: "profit-loss-basics", title: "Profit & Loss — Shopkeeper's Maths", free: true, mins: 11,
+  inShort: "Profit % and Loss % are ALWAYS calculated on Cost Price (CP) — the price the seller paid. Remember 'CP is the boss' and this whole chapter obeys you.",
+  learn: [
+    { h: "1. The Core Formulas", body: "Profit = SP − CP. Loss = CP − SP. Profit% = Profit/CP × 100. Loss% = Loss/CP × 100. SP when profit p%: CP × (100+p)/100. SP when loss l%: CP × (100−l)/100.", example: "📌 CP ₹500, SP ₹575. Profit 75. Profit% = 75/500 × 100 = 15%." },
+    { h: "2. Finding CP from SP", body: "CP = SP × 100/(100+p) for profit; CP = SP × 100/(100−l) for loss. Sold at ₹880 with 10% loss → CP = 880 × 100/90 = ₹977.78 — always more than SP in a loss, sanity check!", trick: "💡 Trick: In profit, CP < SP. In loss, CP > SP. If your CP breaks this rule, you divided the wrong way." },
+    { h: "3. Discount (Marked Price)", body: "Discount is always on Marked Price (MP): SP = MP − Discount. Discount% = Discount/MP × 100. MP ₹1,000, 20% off → SP ₹800. Successive discounts multiply: 20% then 10% = pay 0.8 × 0.9 = 0.72 → 28% total off.", example: "📌 Two discounts 50% + 50% is NOT free! Pay 0.5×0.5 = 25% of price." },
+  ],
+  practice: [
+    { q: "CP = ₹400, SP = ₹460. Profit % is:", options: ["10%", "12%", "15%", "20%"], answer: 2, why: "Profit 60. 60/400 × 100 = 15%." },
+    { q: "An article bought for ₹250 is sold at 20% loss. SP is:", options: ["₹180", "₹190", "₹200", "₹210"], answer: 2, why: "SP = 250 × 80/100 = ₹200." },
+    { q: "Sold at ₹720 with 10% profit. CP is (approx):", options: ["₹648", "₹655", "₹660", "₹792"], answer: 1, why: "CP = 720 × 100/110 = ₹654.5 ≈ ₹655." },
+    { q: "MP = ₹1,500, discount 30%. SP is:", options: ["₹1,000", "₹1,050", "₹1,100", "₹1,170"], answer: 1, why: "SP = 1500 × 70/100 = ₹1,050." },
+    { q: "CP ₹800 sold at ₹800 after marking ₹1,000. Discount % given is:", options: ["20%", "25%", "10%", "0%"], answer: 0, why: "Discount = 200 on MP 1000 = 20%. (Profit is 0.)" },
+    { q: "Successive discounts of 20% and 20% equal single discount of:", options: ["40%", "36%", "32%", "44%"], answer: 1, why: "Pay 0.8×0.8 = 0.64 → 36% off." },
+    { q: "A watch sold at ₹990 causes 10% loss. CP was:", options: ["₹891", "₹1,089", "₹1,100", "₹1,000"], answer: 2, why: "CP = 990 × 100/90 = ₹1,100." },
+    { q: "If CP of 10 pens = SP of 8 pens, profit % is:", options: ["20%", "25%", "10%", "15%"], answer: 1, why: "Let CP of 1 pen = ₹1. CP of 8 = 8, SP of 8 = 10. Profit 2/8 = 25%." },
+  ],
+});
+inject("mathematics", "time-work", {
+  slug: "time-work-basics", title: "Time & Work — Together We Finish Faster", free: true, mins: 11,
+  inShort: "Think in 'work per day'. If A finishes in 10 days, A does 1/10 of the job daily. Add the daily parts of everyone working together — that's the whole chapter.",
+  learn: [
+    { h: "1. Daily Work Method", body: "A in 12 days → 1/12 per day. B in 15 days → 1/15 per day. Together: 1/12 + 1/15 = 9/60 = 3/20 per day → finish in 20/3 ≈ 6.67 days.", example: "📌 Shortcut for two workers: days together = (a×b)/(a+b). 12 & 15 → 180/27 = 6.67 days." },
+    { h: "2. LCM Method (student favourite)", body: "Take total work = LCM of days. A 10 days, B 15 days → total 30 units. A does 3/day, B does 2/day. Together 5/day → 30/5 = 6 days. No fractions, no fear.", trick: "💡 Trick: LCM method keeps every number whole. Use it whenever days are given." },
+    { h: "3. Man-Days Rule (M1D1 = M2D2)", body: "Men × Days stays constant for the same job. 10 men finish in 20 days → 200 man-days. 25 men need 200/25 = 8 days. If hours/day change too: M1×D1×H1 = M2×D2×H2.", example: "📌 5 men, 12 days → 60 man-days. 6 men → 60/6 = 10 days." },
+  ],
+  practice: [
+    { q: "A alone finishes work in 20 days. A's one-day work is:", options: ["1/10", "1/20", "20", "1/2"], answer: 1, why: "Daily work = 1 ÷ total days = 1/20." },
+    { q: "A in 10 days, B in 15 days. Together they finish in:", options: ["5 days", "6 days", "7 days", "8 days"], answer: 1, why: "LCM 30: A 3/day + B 2/day = 5/day. 30/5 = 6 days." },
+    { q: "12 men complete a job in 15 days. 20 men will take:", options: ["9 days", "10 days", "12 days", "25 days"], answer: 0, why: "Man-days = 180. 180/20 = 9 days." },
+    { q: "A and B together finish in 12 days. A alone in 20 days. B alone takes:", options: ["25 days", "30 days", "40 days", "45 days", ], answer: 1, why: "B daily = 1/12 − 1/20 = 2/60 = 1/30 → 30 days." },
+    { q: "If 6 workers build a wall in 10 days working 8 hrs/day, total work-hours needed:", options: ["480 hrs", "420 hrs", "560 hrs", "380 hrs"], answer: 0, why: "6 × 10 × 8 = 480 worker-hours." },
+    { q: "A does a job in 25 days. In 5 days, fraction done is:", options: ["1/4", "1/5", "1/6", "2/5"], answer: 1, why: "5 × 1/25 = 1/5 of the job." },
+    { q: "Two pipes fill a tank in 6 and 12 hours. Together:", options: ["3 hrs", "4 hrs", "5 hrs", "8 hrs"], answer: 1, why: "(6×12)/(6+12) = 72/18 = 4 hours." },
+    { q: "8 men or 12 women finish a job in 20 days. Man-days equivalent total:", options: ["160", "240", "96", "200"], answer: 0, why: "8 × 20 = 160 man-days (or 240 woman-days)." },
+  ],
+});
+inject("reasoning", "coding", {
+  slug: "coding-basics", title: "Coding-Decoding — Secret Language, Simple Rules", free: true, mins: 10,
+  inShort: "Coding questions hide letters that jumped forward, backward, or turned into numbers (A=1…Z=26). First ask: numbers or letters? Then find how far each letter moved.",
+  learn: [
+    { h: "1. Letter Positions (EJOTY trick)", body: "Memorise anchors: E=5, J=10, O=15, T=20, Y=25. From anchors, neighbours are easy. Opposite letters add to 27: A↔Z, B↔Y, M↔N (13↔14).", example: "📌 Opposite of D (4) is W (23). 4+23 = 27 always." },
+    { h: "2. Forward/Backward Shifts", body: "CAT → FDW: each letter +3. Apply the same shift to the new word. Shifts can grow: +1, +2, +3 (A→B, B→D, C→F). Always compare the FIRST letters to guess the rule.", trick: "💡 Trick: Write the alphabet in a line on rough paper in the exam. 10 seconds spent, every coding question safe." },
+    { h: "3. Word & Number Codes", body: "Some questions give sentence codes: 'tea is hot' = 'ka mi su'. The common word between two sentences reveals its code. Match commons first.", example: "📌 'I am happy' = '1 2 3', 'I am sad' = '1 2 4' → happy=3, sad=4, I/am = 1/2." },
+  ],
+  practice: [
+    { q: "If DOG is coded as GRJ (+3 shift), CAT is coded as:", options: ["FDW", "ECV", "FDV", "GEW"], answer: 0, why: "C+3=F, A+3=D, T+3=W → FDW." },
+    { q: "In A=1…Z=26, the value of 'J' is:", options: ["9", "10", "11", "12"], answer: 1, why: "J = 10 (EJOTY anchor)." },
+    { q: "Opposite letter of 'M' is:", options: ["N", "O", "Z", "A"], answer: 0, why: "M=13, opposite = 27−13 = 14 = N." },
+    { q: "If PEN is coded as ODM (each −1), BOOK is coded as:", options: ["ANNJ", "BNNJ", "ANNL", "CPPK"], answer: 0, why: "B−1=A, O−1=N, O−1=N, K−1=J → ANNJ." },
+    { q: "'sun rises east' = 'ra ka ta'; 'sun sets west' = 'ra ma pa'. Code of 'sun' is:", options: ["ka", "ta", "ra", "ma"], answer: 2, why: "'sun' is common to both sentences; 'ra' is the common code." },
+    { q: "If A=Z, B=Y, C=X (reverse alphabet), D is coded as:", options: ["W", "X", "V", "U"], answer: 0, why: "Reverse pairs add to 27: D=4 → 23 = W." },
+    { q: "Series coding: B, E, H, K, ? (letters)", options: ["M", "N", "O", "L"], answer: 1, why: "+3 pattern: B(2), E(5), H(8), K(11) → 14 = N." },
+    { q: "If CAT = 3120 by letter places joined, DOG is:", options: ["4157", "4158", "5147", "467"], answer: 0, why: "D=4, O=15, G=7 → 4-15-7 → 4157." },
+  ],
+});
+inject("reasoning", "blood", {
+  slug: "blood-relation-basics", title: "Blood Relation — Family Tree Method", free: true, mins: 10,
+  inShort: "Never solve blood relations in your head. Draw a tiny family tree: □ for male, ○ for female, = for married, lines down for children. The answer draws itself.",
+  learn: [
+    { h: "1. Symbols & Generations", body: "Father/Mother = one level up. Son/Daughter = one level down. Brother/Sister = same level. Uncle/Aunt = parent's sibling level. Always break long sentences into small pairs.", example: "📌 'A is B's father's son' → B's father, then his son = B's brother (or B himself — check options!)." },
+    { h: "2. Key Relations Table", body: "Father's father = Grandfather (Paternal). Mother's mother = Maternal Grandmother (Dida/Didima in Bengali). Father's brother = Uncle (Kaka/Jetha). Mother's brother = Mama (Maternal Uncle). Wife's father = Father-in-law.", trick: "💡 Trick: Mother-side relations often carry 'Maternal' (Mama, Mami, Didima). Father-side = 'Paternal'." },
+    { h: "3. Pointing Questions", body: "'Pointing to a photo, Ravi said: She is my mother's only daughter.' Mother's only daughter = Ravi's sister (if Ravi is male, the photo is his sister — unless speaker is female, then it's herself). Always fix the speaker's gender from the name/context first.", example: "📌 A woman says 'He is my father's only son's son' → father's only son = her brother → his son = her nephew." },
+  ],
+  practice: [
+    { q: "A is B's sister. B is C's mother. A is C's:", options: ["Aunt (Maternal)", "Grandmother", "Sister", "Mother"], answer: 0, why: "Mother's sister = Maternal Aunt (Masi)." },
+    { q: "'He is my father's only son,' said Anil, pointing to a photo of himself. The photo is of Anil's:", options: ["Brother", "Father", "Self (himself)", "Uncle"], answer: 2, why: "Father's only son = Anil himself. So the photo is of himself." },
+    { q: "Pointing to a man, a woman said: 'His mother is my mother's only daughter.' The woman is the man's:", options: ["Sister", "Mother", "Aunt", "Grandmother"], answer: 1, why: "My mother's only daughter = the woman herself. So she is his mother." },
+    { q: "P is Q's father. Q is R's sister. P is R's:", options: ["Uncle", "Father", "Brother", "Grandfather"], answer: 1, why: "Q and R are siblings; their father P is father to both." },
+    { q: "Mother's brother is called:", options: ["Paternal Uncle", "Maternal Uncle", "Cousin", "Nephew"], answer: 1, why: "Mother's brother = Maternal Uncle (Mama)." },
+    { q: "A man introduces a woman: 'She is my wife's daughter's sister.' She is his:", options: ["Niece", "Daughter", "Sister-in-law", "Cousin"], answer: 1, why: "Wife's daughter's sister is also his (step)daughter in exam logic — Daughter." },
+    { q: "B is the son of A. A is the daughter of C. B is C's:", options: ["Son", "Grandson", "Nephew", "Brother"], answer: 1, why: "Daughter's son = Grandson (maternal)." },
+    { q: "If X is Y's husband and Z is Y's daughter, X is Z's:", options: ["Uncle", "Father", "Brother", "Grandfather"], answer: 1, why: "Husband of the mother = Father (exam logic)." },
+  ],
+});
+
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);

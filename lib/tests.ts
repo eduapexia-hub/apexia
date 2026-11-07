@@ -51,4 +51,33 @@ export const mockTests: MockTest[] = [
     ],
   },
 ];
+
+export const policeMock2: MockTest = {
+  slug: "wb-police-free-mock-2", title: "WB Police Constable — Free Mock 2", exam: "WB Police Constable",
+  free: true, minutes: 20, marksPerQ: 1, negative: 0.25,
+  questions: [
+    Q("The capital of West Bengal before Kolkata was:", ["Murshidabad", "Hooghly", "Nadia", "Bardhaman"], 0, "Murshidabad was the earlier capital of Bengal under the Nawabs.", "GK & WB Special", "WB History"),
+    Q("Which district is famous for Darjeeling tea region?", ["Jalpaiguri", "Darjeeling", "Alipurduar", "Cooch Behar"], 1, "Darjeeling district gives the world-famous tea its name.", "GK & WB Special", "WB Geography"),
+    Q("State tree of West Bengal is:", ["Peepal", "Chatim", "Sal", "Neem"], 1, "Chatim (Devil's tree) is the state tree.", "GK & WB Special", "State Symbols"),
+    Q("The Ganga in West Bengal flows past Kolkata as:", ["Padma", "Hooghly", "Jamuna", "Ichamati"], 1, "The Bhagirathi-Hooghly branch flows past Kolkata.", "GK & WB Special", "Rivers"),
+    Q("First War of Independence (Revolt) year:", ["1757", "1764", "1857", "1947"], 2, "The Revolt of 1857 is called the First War of Independence.", "GK & WB Special", "Indian History"),
+    Q("What is 35% of 200?", ["60", "65", "70", "75"], 2, "35% of 200 = 70.", "Mathematics", "Percentage"),
+    Q("Average of first 5 even numbers (2,4,6,8,10) is:", ["5", "6", "7", "8"], 1, "Sum 30 ÷ 5 = 6 (the middle number).", "Mathematics", "Average"),
+    Q("A cycle bought for ₹3,000 sold at ₹3,450. Profit %:", ["10%", "12%", "15%", "18%"], 2, "Profit 450. 450/3000 ×100 = 15%.", "Mathematics", "Profit & Loss"),
+    Q("LCM of 12 and 18 is:", ["24", "36", "54", "72"], 1, "Multiples: 12→36 (×3), 18→36 (×2). LCM = 36.", "Mathematics", "Number System"),
+    Q("A man walks 5 km/h for 2 hours, distance:", ["8 km", "9 km", "10 km", "12 km"], 2, "Distance = speed × time = 10 km.", "Mathematics", "Time & Speed"),
+    Q("Next: 4, 7, 11, 16, 22, ?", ["27", "28", "29", "30"], 2, "Differences 3,4,5,6 → next 7. 22+7 = 29.", "Reasoning", "Number Series"),
+    Q("If A=1 and CAT=24 (sum), then BAT =", ["24", "23", "25", "22"], 1, "B2+A1+T20 = 23.", "Reasoning", "Coding"),
+    Q("Odd one out: 121, 144, 169, 190", ["121", "144", "169", "190"], 3, "121=11², 144=12², 169=13². 190 is not a perfect square.", "Reasoning", "Odd One Out"),
+    Q("Rita is the daughter of Sunita. Sunita is Meena's sister. Rita is Meena's:", ["Daughter", "Niece", "Sister", "Cousin"], 1, "Aunt's (mother's sister's) daughter relation: Rita is Meena's niece.", "Reasoning", "Blood Relation"),
+    Q("Statement: All pens are books. All books are chairs. Conclusion: All pens are chairs.", ["True", "False", "Cannot say", "Partially"], 0, "Pens ⊂ Books ⊂ Chairs, so all pens are chairs — True.", "Reasoning", "Syllogism"),
+    Q("Choose correct: 'One of the boys ___ absent today.'", ["are", "were", "is", "have"], 2, "'One of the boys' is singular → is.", "English", "Grammar"),
+    Q("Synonym of 'Brave':", ["Coward", "Fearful", "Courageous", "Weak"], 2, "Brave = courageous.", "English", "Vocabulary"),
+    Q("Fill in: He is good ___ mathematics.", ["in", "at", "on", "for"], 1, "Fixed phrase: good at a subject/skill.", "English", "Preposition"),
+    Q("Past tense of 'write' is:", ["writed", "wrote", "written", "writing"], 1, "Write → wrote (past) → written (past participle).", "English", "Grammar"),
+    Q("One word: 'A place where birds are kept'", ["Apiary", "Aviary", "Stable", "Aquarium"], 1, "Aviary = birds. Apiary = bees, Aquarium = fish.", "English", "One Word"),
+  ],
+};
+mockTests.push(policeMock2);
+
 export const testBySlug = (s: string) => mockTests.find((t) => t.slug === s);
