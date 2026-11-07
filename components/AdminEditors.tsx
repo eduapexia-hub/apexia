@@ -411,7 +411,7 @@ function CaEditor() {
 }
 
 /* ============ RESOURCES (STEP 28: secure owner file uploads) ============ */
-function ResourcesEditor() {
+export function ResourcesEditor() {
   const [rows, setRows] = useState<DbRow[]>([]);
   const [f, setF] = useState<F>({ status: "published", is_premium: "false" });
   const [file, setFile] = useState<File | null>(null);
@@ -456,11 +456,15 @@ function ResourcesEditor() {
 }
 
 /* ============ HUB ============ */
-const EDITORS = [["exams", "🏛️ Exams"], ["lessons", "📚 Lessons"], ["questions", "❓ Questions"], ["tests", "🏆 Tests"], ["notices", "📢 Notices"], ["ca", "📰 Current Affairs"], ["resources", "📥 Resources"]] as const;
+const EDITORS = [["exams", "🏛️ Exams"], ["resources", "📥 Resources — Upload PDF/Notes"], ["lessons", "📚 Lessons"], ["questions", "❓ Questions"], ["tests", "🏆 Tests"], ["notices", "📢 Notices"], ["ca", "📰 Current Affairs"]] as const;
 type EdKey = (typeof EDITORS)[number][0];
 
 export default function AdminEditors() {
   const [ed, setEd] = useState<EdKey>("exams");
+  /* STEP 32 speed: once an editor is opened it STAYS mounted (hidden) — tab
+     switches are instant and never re-fetch lists from the database. */
+  const [visited, setVisited] = useState<EdKey[]>(["exams"]);
+  const openEd = (k: EdKey) => { setEd(k); setVisited((v) => (v.includes(k) ? v : [...v, k])); };
   const [sess, setSess] = useState<{ email: string | null; role: string | null }>({ email: null, role: null });
   useEffect(() => { void getOwnerSession().then(setSess); }, []);
   const isOwner = sess.role === "owner" || sess.role === "admin";
@@ -472,14 +476,14 @@ export default function AdminEditors() {
           <p className="mt-1 text-[.9rem] font-medium text-[#78350F]">You can browse every editor, but the database only accepts writes from the signed-in owner account (RLS). Go to the 🌉 Live Bridge tab → 👑 Owner Account, sign in with the owner email, then return here. {sess.email ? `Currently signed in as ${sess.email} (role: ${sess.role ?? "student"}).` : "Not signed in."}</p>
         </div>
       )}
-      <div className="mt-5 flex flex-wrap gap-2">{EDITORS.map(([k, l]) => <button key={k} onClick={() => setEd(k)} className={ed === k ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{l}</button>)}</div>
-      {ed === "exams" && <ExamsEditor />}
-      {ed === "lessons" && <LessonsEditor />}
-      {ed === "questions" && <QuestionsEditor />}
-      {ed === "tests" && <TestsEditor />}
-      {ed === "notices" && <NoticesEditor />}
-      {ed === "ca" && <CaEditor />}
-      {ed === "resources" && <ResourcesEditor />}
+      <div className="mt-5 flex flex-wrap gap-2">{EDITORS.map(([k, l]) => <button key={k} onClick={() => openEd(k)} className={ed === k ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{l}</button>)}</div>
+      {visited.includes("exams") && <div className={ed === "exams" ? "" : "hidden"}><ExamsEditor /></div>}
+      {visited.includes("resources") && <div className={ed === "resources" ? "" : "hidden"}><ResourcesEditor /></div>}
+      {visited.includes("lessons") && <div className={ed === "lessons" ? "" : "hidden"}><LessonsEditor /></div>}
+      {visited.includes("questions") && <div className={ed === "questions" ? "" : "hidden"}><QuestionsEditor /></div>}
+      {visited.includes("tests") && <div className={ed === "tests" ? "" : "hidden"}><TestsEditor /></div>}
+      {visited.includes("notices") && <div className={ed === "notices" ? "" : "hidden"}><NoticesEditor /></div>}
+      {visited.includes("ca") && <div className={ed === "ca" ? "" : "hidden"}><CaEditor /></div>}
     </div>
   );
 }

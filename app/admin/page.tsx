@@ -9,17 +9,23 @@ import { subjectsFull } from "@/lib/lessons";
 import { mockTests } from "@/lib/tests";
 import { bankUnique } from "@/lib/questionbank";
 import { examFamilies } from "@/lib/data";
-import AdminBridge from "@/components/AdminBridge";
-import AdminEditors from "@/components/AdminEditors";
+import dynamic from "next/dynamic";
+/* STEP 32 speed: heavy panels load ONLY when first opened, then stay mounted
+   (hidden) — Admin opens instantly and tab switches never re-fetch. */
+const AdminBridge = dynamic(() => import("@/components/AdminBridge"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Live Bridge…</p> });
+const AdminEditors = dynamic(() => import("@/components/AdminEditors"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Content Editors…</p> });
+const ResourcesEditorLazy = dynamic(() => import("@/components/AdminEditors").then((m) => m.ResourcesEditor), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Resources…</p> });
 
 const PIN_KEY = "apexia-v1-admin-pin";
-type Tab = "overview" | "bridge" | "editors" | "site" | "exams" | "content" | "plans";
+type Tab = "overview" | "bridge" | "editors" | "resources" | "site" | "exams" | "content" | "plans";
 
 export default function AdminPage() {
   const [pinSet, setPinSet] = useState<boolean | null>(null);
   const [unlocked, setUnlocked] = useState(false);
   const [pin, setPin] = useState(""); const [pin2, setPin2] = useState(""); const [err, setErr] = useState("");
   const [tab, setTab] = useState<Tab>("overview");
+  /* STEP 32: keep visited tabs mounted (hidden) so switching is instant. */
+  const [visitedTabs, setVisitedTabs] = useState<Tab[]>(["overview"]);
   const [s, setS] = useState<SiteSettings | null>(null);
   const [saved, setSaved] = useState("");
 
@@ -52,7 +58,8 @@ export default function AdminPage() {
     </main><BottomNav /></>
   );
 
-  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["editors", "✏️ Content Editors"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
+  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["editors", "✏️ Content Editors"], ["resources", "📥 Resources"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
+  const openTab = (t: Tab) => { setTab(t); setVisitedTabs((v) => (v.includes(t) ? v : [...v, t])); };
 
   return (
     <><Header />
@@ -62,7 +69,7 @@ export default function AdminPage() {
         <span className="chip">Owner: apexiawb</span>
         <button onClick={lock} className="btn-cream ml-auto !min-h-[40px] !px-4 !text-[.82rem]">🔒 Lock Desk</button>
       </div>
-      <div className="mt-4 flex flex-wrap gap-2">{tabs.map(([t, l]) => <button key={t} onClick={() => setTab(t)} className={tab === t ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{l}</button>)}</div>
+      <div className="mt-4 flex flex-wrap gap-2">{tabs.map(([t, l]) => <button key={t} onClick={() => openTab(t)} className={tab === t ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{l}</button>)}</div>
       {saved && <p className="mt-4 rounded-xl bg-[#F7FEE7] px-4 py-2.5 font-bold text-[#3F6212]">{saved}</p>}
 
       {tab === "overview" && (
@@ -81,15 +88,18 @@ export default function AdminPage() {
               <li>Current Affairs items require a source link before publish.</li>
             </ul>
           </div>
-          <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <button onClick={() => openTab("resources")} className="btn-gold mt-5 w-full !min-h-[54px]">📥 Upload Notes / PDF — Open Resources</button>
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
             {[["/", "🌐 View Homepage"], ["/dashboard", "📊 Student Dashboard"], ["/exams", "🏛️ Exam Listing"]].map(([href, l]) => <Link key={href} href={href} className="btn-cream !min-h-[50px]">{l}</Link>)}
           </div>
         </div>
       )}
 
-      {tab === "bridge" && <AdminBridge s={s} onApplyLive={(v) => { setS(v); saveSettings(v); }} />}
+      {visitedTabs.includes("bridge") && <div className={tab === "bridge" ? "" : "hidden"}><AdminBridge s={s} onApplyLive={(v) => { setS(v); saveSettings(v); }} /></div>}
 
-      {tab === "editors" && <AdminEditors />}
+      {visitedTabs.includes("editors") && <div className={tab === "editors" ? "" : "hidden"}><AdminEditors /></div>}
+
+      {visitedTabs.includes("resources") && <div className={tab === "resources" ? "" : "hidden"}><ResourcesEditorLazy /></div>}
 
       {tab === "site" && (
         <div className="card-gold mt-6 space-y-5 p-6">
@@ -104,13 +114,13 @@ export default function AdminPage() {
           <div><label className="font-black text-[var(--color-cocoa)]">Golden theme (all yellow-family, never black/blue)</label>
             <div className="mt-2 flex flex-wrap gap-2">{themePresets.map((p) => <button key={p.id} onClick={() => setS({ ...s, themeId: p.id })} className={s.themeId === p.id ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}><span className="mr-1 inline-block h-3.5 w-3.5 rounded-full align-middle" style={{ background: `linear-gradient(180deg, ${p.sunshine}, ${p.gold})` }} />{p.name}</button>)}</div></div>
           <button onClick={save} className="btn-gold">💾 Save & Apply</button>
-          <p className="text-[.88rem] font-medium">💡 “Save & Apply” updates <strong>this device instantly</strong>. To send it to <strong>every visitor</strong>, open the <button type="button" onClick={() => setTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Publish</button>.</p>
+          <p className="text-[.88rem] font-medium">💡 “Save & Apply” updates <strong>this device instantly</strong>. To send it to <strong>every visitor</strong>, open the <button type="button" onClick={() => openTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Publish</button>.</p>
         </div>
       )}
 
       {tab === "exams" && (
         <div className="mt-6 space-y-5">
-          <p className="card-gold p-4 font-medium">🏛️ <strong className="font-black text-[var(--color-cocoa)]">{exams.length} exams</strong> across {examFamilies.length} families are live. The catalogue now syncs to the database from the <button type="button" onClick={() => setTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Sync Exam Catalogue</button> (tables + RLS are live since Step 14). Per-exam add/edit forms with the source-block rule build on the same bridge next — no data will need re-entry.</p>
+          <p className="card-gold p-4 font-medium">🏛️ <strong className="font-black text-[var(--color-cocoa)]">{exams.length} exams</strong> across {examFamilies.length} families are live. The catalogue now syncs to the database from the <button type="button" onClick={() => openTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Sync Exam Catalogue</button> (tables + RLS are live since Step 14). Per-exam add/edit forms with the source-block rule build on the same bridge next — no data will need re-entry.</p>
           {examFamilies.map((f) => (
             <section key={f.slug}><h3 className="font-black text-[var(--color-cocoa)]">{f.icon} {f.title} <span className="text-[.8rem] text-[var(--color-toffee)]">({exams.filter((e) => e.family === f.slug).length})</span></h3>
             <div className="mt-2 space-y-1.5">{exams.filter((e) => e.family === f.slug).map((e) => (
