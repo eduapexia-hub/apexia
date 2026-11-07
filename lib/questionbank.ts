@@ -16,6 +16,8 @@ questionBank.push(...batchQuestions); // Step 18 scale-up batch (+135 across all
 questionBank.push(...batch2Questions); // Step 19 trilingual batch (+30 Hindi subject launch, +15 Bengali)
 import { batch3Questions } from "./bankbatch3";
 questionBank.push(...batch3Questions); // Step 20 batch 4 (+96 original explained questions, 12 subjects)
+import { batch4Questions } from "./bankbatch4";
+questionBank.push(...batch4Questions); // Step 21 batch 5 (+96 deeper exam-grade questions, 12 subjects)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
