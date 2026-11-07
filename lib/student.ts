@@ -39,6 +39,30 @@ export function getTestHistory(): TestRecord[] {
     return [...v1, ...legacy].slice(0, 30);
   } catch { return []; }
 }
+/* STEP 23 — Mistake Notebook: every wrong lesson-practice answer is saved so
+   the student can revise exactly what went wrong (the highest-yield revision). */
+export type Mistake = { q: string; correct: string; lessonKey: string; date: string };
+const MK = "apexia-v1-mistakes";
+export function logMistake(q: string, correct: string, lessonKey: string) {
+  try {
+    const list: Mistake[] = JSON.parse(localStorage.getItem(MK) ?? "[]");
+    if (list.some((m) => m.q === q)) return;
+    list.unshift({ q, correct, lessonKey, date: new Date().toISOString() });
+    localStorage.setItem(MK, JSON.stringify(list.slice(0, 100)));
+  } catch {}
+}
+export function getMistakes(): Mistake[] { try { return JSON.parse(localStorage.getItem(MK) ?? "[]"); } catch { return []; } }
+export function clearMistake(q: string) {
+  try { localStorage.setItem(MK, JSON.stringify(getMistakes().filter((m) => m.q !== q))); } catch {}
+}
+/* STEP 23 — Smart revision plan: weakest topics first, with one clear action. */
+export function revisionPlan(history: TestRecord[]): { topic: string; pct: number; t: number; action: string }[] {
+  return weakAreas(history).filter((w) => w.pct < 75).slice(0, 5).map((w) => ({
+    ...w,
+    action: w.pct < 35 ? "Re-study the lesson, then practise 10 questions" : w.pct < 60 ? "Practise 10 questions on this topic today" : "One quick revision set will push this above 75%",
+  }));
+}
+
 export function weakAreas(history: TestRecord[]): { topic: string; pct: number; t: number }[] {
   const agg: Record<string, { t: number; c: number }> = {};
   history.forEach((h) => Object.entries(h.topics ?? {}).forEach(([t, v]) => { agg[t] ??= { t: 0, c: 0 }; agg[t].t += v.t; agg[t].c += v.c; }));

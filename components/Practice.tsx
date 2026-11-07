@@ -30,7 +30,7 @@ export default function Practice({ questions, lessonKey }: { questions: Practice
                   let cls = "btn-cream !min-h-[46px] !justify-start !text-[.9rem]";
                   if (revealed && oi === q.answer) cls = "btn-gold !min-h-[46px] !justify-start !text-[.9rem]";
                   else if (revealed && oi === p) cls = "!flex !min-h-[46px] items-center rounded-full border border-[#EA580C] bg-[#FFF1E6] px-5 text-left text-[.9rem] font-bold text-[#9A3412] shadow";
-                  return <button key={oi} disabled={revealed} onClick={() => setPicked(picked.map((x, xi) => xi === i ? oi : x))} className={cls}>{String.fromCharCode(65 + oi)}. {o}</button>;
+                  return <button key={oi} disabled={revealed} onClick={() => { setPicked(picked.map((x, xi) => xi === i ? oi : x)); if (oi !== q.answer) import("@/lib/student").then((m) => m.logMistake(q.q, q.options[q.answer], lessonKey)); }} className={cls}>{String.fromCharCode(65 + oi)}. {o}</button>;
                 })}
               </div>
               {revealed && (

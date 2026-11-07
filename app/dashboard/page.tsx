@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
-import { getProfile, getStreak, getLessonProgress, getTestHistory, weakAreas, getFollows, saveFollows, logStudyDay, type Profile, type TestRecord } from "@/lib/student";
+import { getProfile, getStreak, getLessonProgress, getTestHistory, weakAreas, getFollows, saveFollows, logStudyDay, getMistakes, clearMistake, revisionPlan, type Profile, type TestRecord, type Mistake } from "@/lib/student";
 import { examBySlug, exams } from "@/lib/exams";
 import { mockTests } from "@/lib/tests";
 
@@ -14,12 +14,14 @@ export default function DashboardPage() {
   const [lessons, setLessons] = useState(0);
   const [streak, setStreak] = useState({ streak: 0, totalDays: 0, studiedToday: false });
   const [follows, setFollows] = useState<string[]>([]);
+  const [mistakes, setMistakes] = useState<Mistake[]>([]);
 
   useEffect(() => {
     logStudyDay();
     const prof = getProfile(); setProfile(prof); setHistory(getTestHistory());
     setLessons(getLessonProgress().length); setStreak(getStreak());
     const saved = getFollows(); setFollows(saved.length ? saved : (prof ? [prof.targetExam] : []));
+    setMistakes(getMistakes());
     setLoaded(true);
   }, []);
 
@@ -95,6 +97,30 @@ export default function DashboardPage() {
             : <><p className="mt-2 font-medium">No tests yet. Your first mock takes 20 minutes — and instantly shows your level.</p><Link href="/tests" className="btn-gold mt-4 w-full !min-h-[46px]">▶ Start First Free Mock</Link></>}
           </section>
         </div>
+
+        <section className="card-gold mt-6 p-5 md:p-6">
+          <h2 className="text-lg font-black text-[var(--color-cocoa)]">🔁 My Smart Revision Plan</h2>
+          {revisionPlan(history).length ? <div className="mt-3 space-y-2">{revisionPlan(history).map((r) => (
+            <div key={r.topic} className="flex flex-wrap items-center gap-3 rounded-xl bg-[#FEF3C7]/70 px-4 py-3">
+              <span className="font-black text-[var(--color-cocoa)]">{r.pct < 35 ? "🔴" : r.pct < 60 ? "🟡" : "🟢"} {r.topic}</span>
+              <span className="chip !text-[.7rem]">{r.pct}% · {r.t} attempted</span>
+              <span className="flex-1 font-medium">{r.action}</span>
+              <Link href="/practice" className="btn-gold !min-h-[38px] !px-3 !text-[.78rem]">Practise →</Link>
+            </div>))}
+            <p className="text-[.85rem] font-medium">Weakest first — that is the fastest way marks rise. Clear the 🔴 topics this week!</p></div>
+          : <p className="mt-2 font-medium">Give a mock test and Apexia will build your personal revision plan automatically — weakest topics first, one clear action each.</p>}
+        </section>
+
+        <section className="card-gold mt-6 p-5 md:p-6">
+          <h2 className="text-lg font-black text-[var(--color-cocoa)]">📕 My Mistake Notebook <span className="text-[.8rem] font-bold text-[var(--color-toffee)]">({mistakes.length} saved — revise these first, they are your hidden marks)</span></h2>
+          {mistakes.length ? <div className="mt-3 space-y-2">{mistakes.slice(0, 10).map((m) => (
+            <div key={m.q} className="flex flex-wrap items-center gap-3 rounded-xl bg-[#FFF7ED] px-4 py-3">
+              <span className="flex-1"><span className="block text-[.9rem] font-bold text-[var(--color-cocoa)]">{m.q}</span><span className="text-[.8rem] font-black text-[#3F6212]">✔ Correct answer: {m.correct}</span></span>
+              <button onClick={() => { clearMistake(m.q); setMistakes(getMistakes()); }} className="btn-cream !min-h-[38px] !px-3 !text-[.78rem]">✅ I know this now</button>
+            </div>))}
+            {mistakes.length > 10 && <p className="text-[.85rem] font-medium">+ {mistakes.length - 10} more saved. Re-attempt lessons in <Link href="/learn" className="font-black text-[var(--color-bronze)] underline">Learn</Link> to clear them all.</p>}</div>
+          : <p className="mt-2 font-medium">No mistakes saved yet — wonderful, or you haven&apos;t practised lessons yet! Any wrong answer in a lesson practice is saved here automatically for revision.</p>}
+        </section>
 
         <section className="mt-6">
           <h2 className="text-lg font-black text-[var(--color-cocoa)]">🔔 My Followed Exams <span className="text-[.8rem] font-bold text-[var(--color-toffee)]">(countdowns activate with verified official dates)</span></h2>

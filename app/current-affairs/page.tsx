@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
-import { caCategories, caSamples } from "@/lib/updates";
+import { caCategories, caSamples, wbCaPacks } from "@/lib/updates";
 import { DbCurrentAffairs } from "@/components/DbPublic";
 
 import type { Metadata } from "next";
@@ -44,6 +44,21 @@ export default function CurrentAffairsPage() {
             <div key={t} className="card-gold p-5 text-center"><span className="text-3xl">{i}</span><h3 className="mt-2 font-black text-[var(--color-cocoa)]">{t}</h3><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>
           ))}
         </div>
+
+        <section className="mt-10">
+          <span className="chip">🟡 West Bengal Special · CA-Ready Packs</span>
+          <h2 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Evergreen Bengal Facts That Exams Turn Into <span className="gold-text">Current Affairs</span></h2>
+          <p className="mt-2 max-w-2xl font-medium">These are not daily news — they are permanent, verified West Bengal facts that WBCS, WB Police, Clerkship, TET and Food SI papers repeatedly ask as GK/CA questions. Master these six packs and a whole slice of every paper is yours.</p>
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {wbCaPacks.map((pack) => (
+              <article key={pack.title} className="card-gold p-5 md:p-6">
+                <div className="flex items-center gap-2"><span className="text-2xl">{pack.icon}</span><h3 className="font-black text-[var(--color-cocoa)]">{pack.title}</h3><span className="chip ml-auto !text-[.65rem]">VERIFIED · EVERGREEN</span></div>
+                <ul className="mt-3 list-disc space-y-1.5 pl-5 font-medium">{pack.points.map((pt) => <li key={pt}>{pt}</li>)}</ul>
+                <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.9rem] font-bold text-[var(--color-copper)]">🎯 {pack.why}</p>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <DbCurrentAffairs />
       </main>
