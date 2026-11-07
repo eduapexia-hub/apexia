@@ -23,6 +23,7 @@ export default function Header() {
           <a className="hover:text-[var(--color-bronze)]" href="/calendar">Calendar</a>
           <a className="hover:text-[var(--color-bronze)]" href="/pyq">PYQ</a>
           <a className="hover:text-[var(--color-bronze)]" href="/practice">Practice</a>
+          <a className="hover:text-[var(--color-bronze)]" href="/daily-quiz">Daily Quiz</a>
           <a className="hover:text-[var(--color-bronze)]" href="#why">Why Apexia</a>
         </nav>
         <div className="ml-auto flex items-center gap-2">

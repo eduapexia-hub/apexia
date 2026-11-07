@@ -93,7 +93,7 @@ export default function Home() {
                 <h3 className="mt-3 font-black text-[var(--color-cocoa)]">{s.title}</h3>
                 <p className="mt-1 text-[.88rem] font-medium leading-relaxed">{s.desc}</p>
                 <p className="mt-3"><span className="chip">⏱ {s.mins}</span></p>
-                <a href="/learn" className="btn-gold mt-4 w-full !min-h-[46px] !text-[.92rem]">Start Now ▶</a>
+                <a href="/daily-quiz" className="btn-gold mt-4 w-full !min-h-[46px] !text-[.92rem]">Start Now ▶</a>
               </article>
             ))}
           </div>

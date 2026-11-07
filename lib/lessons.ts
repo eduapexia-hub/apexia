@@ -293,4 +293,102 @@ inject("reasoning", "blood", {
   ],
 });
 
+
+// ---- STEP 12 content batch ----
+inject("bengali", "", {
+  slug: "sandhi-samas-basics", title: "সন্ধি ও সমাস — সহজ পরিচয় (Sandhi & Samas)", free: true, mins: 12,
+  inShort: "সন্ধি মানে দুটি শব্দের শেষ ও শুরুর ধ্বনির মিলন (বিদ্যা + আলয় = বিদ্যালয়)। সমাস মানে একাধিক পদ মিলে একটি নতুন পদ (রাজপুত্র = রাজার পুত্র)। পরীক্ষায় চেনার কৌশলই আসল।",
+  learn: [
+    { h: "১. স্বরসন্ধি চেনার উপায়", body: "শেষে স্বরধ্বনি + শুরুতে স্বরধ্বনি মিললে স্বরসন্ধি। উদাহরণ: বিদ্যা + আলয় = বিদ্যালয় (R + আ = আ), দেব + ইন্দ্র = দেবেন্দ্র (অ + ই = এ), নব + উদয় = নবোদয় (অ + উ = ও)। নিয়ম: অ/আ + ই/ঈ = এ, অ/আ + উ/ঊ = ও, অ/আ + ঋ = অর্।", example: "📌 সূর্য + উদয় = সূর্যোদয় (অ + উ = ও)। মহা + ঋষি = মহর্ষি (আ + ঋ = অর্)।" },
+    { h: "২. ব্যঞ্জনসন্ধি ও বিসর্গসন্ধি", body: "প্রথম শব্দের শেষে ব্যঞ্জন থাকলে ব্যঞ্জনসন্ধি: দিক্ + অন্ত = দিগন্ত, বাক্ + ঈশ = বাগীশ। বিসর্গের সঙ্গে মিলন বিসর্গসন্ধি: নিঃ + চয় = নিশ্চয়, দুঃ + খ = দুঃখ (বিসর্গ থেকে থাকে)।", trick: "💡 কৌশল: সন্ধি বিচ্ছেদে দুটি অর্থপূর্ণ শব্দ পেলেই উত্তর সঠিক পথে। শব্দ ভাঙলে অর্থ না মিললে সেটি সন্ধি নয়, অন্য কিছু।" },
+    { h: "৩. সমাসের প্রধান প্রকার", body: "দ্বন্দ্ব: দুই পদেরই প্রাধান্য (মা-বাবা, দিন-রাত) — মাঝে 'ও/এবং' ভাব। তৎপুরুষ: পরপদের প্রাধান্য, বিভক্তি লোপ (রাজপুত্র = রাজার পুত্র)। কর্মধারয়: বিশেষণ + বিশেষ্য (নীলকণ্ঠ-ধাঁচের নয় — যেমন মহাপুরুষ = মহান যে পুরুষ)। বহুব্রীহি: অন্য পদের অর্থ প্রধান (পীতাম্বর = পীত অম্বর যার, অর্থাৎ কৃষ্ণ)। দ্বিগু: সংখ্যা পূর্বে (ত্রিভুবন = তিন ভুবনের সমাহার)।", example: "📌 চেনার ছক: 'যার/যিনি' দিয়ে অর্থ মিললে বহুব্রীহি। সংখ্যা দিয়ে শুরু হলে দ্বিগু। দুই দিকে সমান গুরুত্ব হলে দ্বন্দ্ব।" },
+  ],
+  practice: [
+    { q: "'বিদ্যালয়' শব্দের সন্ধি বিচ্ছেদ কোনটি?", options: ["বিদ্যা + লয়", "বিদ্যা + আলয়", "বিদ্য + আলয়", "বিদ্যা + অলয়"], answer: 1, why: "বিদ্যা + আলয় = বিদ্যালয় (R + আ = আ, স্বরসন্ধি)।" },
+    { q: "'দেবেন্দ্র' = দেব + ___ ?", options: ["এন্দ্র", "ইন্দ্র", "ঈন্দ্র", "অন্দ্র"], answer: 1, why: "দেব + ইন্দ্র = দেবেন্দ্র (অ + ই = এ)।" },
+    { q: "'মহর্ষি' শব্দে কোন সন্ধি?", options: ["ব্যঞ্জনসন্ধি", "স্বরসন্ধি", "বিসর্গসন্ধি", "নিপাতন"], answer: 1, why: "মহা + ঋষি = মহর্ষি (আ + ঋ = অর্) — স্বরসন্ধি।" },
+    { q: "'রাজপুত্র' কোন সমাস?", options: ["দ্বন্দ্ব", "তৎপুরুষ", "দ্বিগু", "বহুব্রীহি"], answer: 1, why: "রাজার পুত্র — বিভক্তি (র) লোপ, পরপদ প্রধান = তৎপুরুষ।" },
+    { q: "'মা-বাবা' কোন সমাসের উদাহরণ?", options: ["কর্মধারয়", "দ্বন্দ্ব", "তৎপুরুষ", "দ্বিগু"], answer: 1, why: "মা ও বাবা — দুই পদের সমান প্রাধান্য = দ্বন্দ্ব সমাস।" },
+    { q: "'পীতাম্বর' (অর্থ: কৃষ্ণ) কোন সমাস?", options: ["বহুব্রীহি", "দ্বিগু", "দ্বন্দ্ব", "তৎপুরুষ"], answer: 0, why: "পীত অম্বর যার — তৃতীয় পদের অর্থ প্রধান = বহুব্রীহি।" },
+    { q: "'ত্রিভুবন' কোন সমাস?", options: ["দ্বন্দ্ব", "দ্বিগু", "কর্মধারয়", "বহুব্রীহি"], answer: 1, why: "সংখ্যাবাচক (ত্রি) পূর্বপদ = দ্বিগু সমাস।" },
+    { q: "'নিশ্চয়' শব্দের বিচ্ছেদ:", options: ["নিশ + চয়", "নিঃ + চয়", "নি + শ্চয়", "নিস্ + চয়"], answer: 1, why: "নিঃ + চয় = নিশ্চয় — বিসর্গসন্ধি।" },
+  ],
+});
+inject("geography", "rivers", {
+  slug: "rivers-india-wb", title: "Rivers of India & West Bengal — Map in Your Mind", free: true, mins: 12,
+  inShort: "ভারতের নদী দুই দল: হিমালয় থেকে আসা বারোমাসি নদী (গঙ্গা, ব্রহ্মপুত্র, সিন্ধু) আর উপদ্বীপের বর্ষানির্ভর নদী (গোদাবরী, কৃষ্ণা, কাবেরী)। পশ্চিমবঙ্গে গঙ্গাই রাজা — ভাগীরথী-হুগলি আর পদ্মা তার দুই রূপ।",
+  learn: [
+    { h: "1. Himalayan Rivers (perennial)", body: "Ganga: from Gangotri (Bhagirathi) + Alaknanda meet at Devprayag; longest river flowing through India (~2,525 km). Brahmaputra: from Tibet (Tsangpo), enters via Arunachal, joins Ganga system in Bangladesh. Indus: flows to Pakistan, Arabian Sea. These are snow+rain fed — water all year.", example: "📌 Kolkata stands on the Hooghly, the westernmost distributary channel of the Ganga delta system." },
+    { h: "2. Peninsular Rivers", body: "Godavari = longest peninsular river ('Dakshin Ganga'), from Nashik (Maharashtra) to Bay of Bengal. Krishna from Mahabaleshwar, Kaveri from Karnataka (Talakaveri) — Karnataka-Tamil Nadu water dispute fame. Narmada & Tapi are special: they flow WEST into the Arabian Sea through rift valleys (most Indian rivers flow east). Mahanadi builds a big delta in Odisha (Hirakud Dam).", trick: "💡 Trick: 'Narmada-Tapi go west for a TAP of Arabian tea' — only major west-flowing pair. All others among the big ones flow east to the Bay of Bengal." },
+    { h: "3. West Bengal's Own Rivers", body: "Ganga splits near Farakka: Bhagirathi-Hooghly southward, Padma into Bangladesh. Damodar ('Sorrow of Bengal', DVC dams), Teesta & Torsa & Jaldhaka in the north (from Himalaya/Sikkim), Subarnarekha in the west, and the Sundari-mangrove tidal channels of Sundarbans in the south.", example: "📌 Farakka Barrage (on Ganga, Murshidabad side) diverts water into Bhagirathi-Hooghly to flush Kolkata port silt." },
+  ],
+  practice: [
+    { q: "Longest river flowing through India is:", options: ["Brahmaputra", "Ganga", "Godavari", "Yamuna"], answer: 1, why: "Ganga ~2,525 km within its course — longest through India." },
+    { q: "Godavari is called:", options: ["Dakshin Ganga", "Sorrow of Bengal", "Lifeline of Odisha", "Tsangpo"], answer: 0, why: "Godavari, longest peninsular river, is called Dakshin Ganga." },
+    { q: "Which river flows WEST into the Arabian Sea?", options: ["Krishna", "Kaveri", "Narmada", "Mahanadi"], answer: 2, why: "Narmada (and Tapi) flow west through rift valleys." },
+    { q: "Hirakud Dam is built on:", options: ["Godavari", "Mahanadi", "Damodar", "Teesta"], answer: 1, why: "Hirakud is on the Mahanadi in Odisha." },
+    { q: "Bhagirathi and Alaknanda meet at:", options: ["Haridwar", "Devprayag", "Prayagraj", "Farakka"], answer: 1, why: "They join at Devprayag to form the Ganga proper." },
+    { q: "Farakka Barrage is on which river?", options: ["Teesta", "Hooghly", "Ganga", "Damodar"], answer: 2, why: "Farakka Barrage is built across the Ganga." },
+    { q: "Kaveri river rises in:", options: ["Kerala", "Karnataka (Talakaveri)", "Tamil Nadu", "Andhra Pradesh"], answer: 1, why: "Kaveri originates at Talakaveri in the Western Ghats of Karnataka." },
+    { q: "Which is a north Bengal river?", options: ["Subarnarekha", "Teesta", "Damodar", "Rupnarayan"], answer: 1, why: "Teesta flows through north Bengal (Sikkim–Jalpaiguri region)." },
+  ],
+});
+inject("science", "biology", {
+  slug: "human-body-basics", title: "The Human Body — Systems in Simple Words", free: true, mins: 12,
+  inShort: "Your body is 9 machine-teams: bones give shape, muscles move, heart-blood carries, lungs breathe, brain controls. Exam questions love numbers: 206 bones, heart beats ~72/min, normal temperature 37°C.",
+  learn: [
+    { h: "1. Bones, Muscles & Blood", body: "Adult skeleton: 206 bones (babies ~300, many fuse). Longest bone: femur (thigh). Smallest: stapes (ear). Heart: 4 chambers, beats ~72/minute, pumps blood; normal BP 120/80 mmHg. Blood: RBC carries oxygen (haemoglobin, red), WBC fights germs (soldiers), Platelets clot wounds. Blood groups: O− is universal donor, AB+ universal receiver.", example: "📌 RBC lifespan ~120 days; made in bone marrow. Total blood in adult ≈ 5 litres." },
+    { h: "2. Organs & Their Jobs (one-line map)", body: "Liver = largest internal organ, makes bile, stores glucose (glycogen), cleans blood. Kidneys = filter blood → urine (functional unit: nephron). Lungs = exchange O₂/CO₂ (units: alveoli). Brain = control centre (largest part: cerebrum). Small intestine = digestion completes + absorption (villi increase surface). Skin = largest organ overall.", trick: "💡 Trick: 'L-L' — Liver is Largest inside; skin is Largest overall. Examiners twist exactly this." },
+    { h: "3. Vitamins & Deficiency (high-yield table)", body: "A → night blindness (carrot, papaya). B1 → beri-beri. C → scurvy (amla, lemon — C for Citrus). D → rickets (sunlight vitamin). K → blood clotting help. Iron lack → anaemia. Iodine lack → goitre (thyroid). Protein lack in children → kwashiorkor/marasmus.", example: "📌 'A-C-D-K' fat-soluble vitamins — they store in fat; B & C are water-soluble." },
+  ],
+  practice: [
+    { q: "Number of bones in an adult human:", options: ["196", "206", "216", "306"], answer: 1, why: "206 bones in the adult skeleton." },
+    { q: "Normal human body temperature is about:", options: ["35°C", "36°C", "37°C", "40°C"], answer: 2, why: "Normal body temperature ≈ 37°C (98.6°F)." },
+    { q: "Universal blood donor group is:", options: ["AB+", "O−", "O+", "B−"], answer: 1, why: "O negative can donate to all groups." },
+    { q: "Functional unit of the kidney is:", options: ["Neuron", "Nephron", "Alveoli", "Villi"], answer: 1, why: "Nephrons filter blood in kidneys. Neuron=nerves, alveoli=lungs." },
+    { q: "Night blindness is caused by lack of Vitamin:", options: ["C", "D", "A", "K"], answer: 2, why: "Vitamin A deficiency causes night blindness." },
+    { q: "Largest internal organ of the body:", options: ["Heart", "Liver", "Lung", "Kidney"], answer: 1, why: "Liver is the largest internal organ/gland." },
+    { q: "Haemoglobin carries which gas mainly?", options: ["CO2 out only", "Oxygen", "Nitrogen", "Hydrogen"], answer: 1, why: "Haemoglobin in RBC carries oxygen to body cells." },
+    { q: "Goitre is caused by deficiency of:", options: ["Iron", "Iodine", "Calcium", "Vitamin C"], answer: 1, why: "Iodine deficiency enlarges the thyroid gland — goitre." },
+  ],
+});
+inject("computer", "computer", {
+  slug: "computer-fundamentals", title: "Computer Fundamentals — Zero to Confident", free: true, mins: 11,
+  inShort: "A computer = Input → Process (CPU) → Output + Storage. Hardware you can touch, software you cannot. Learn the units (bit→byte→KB→MB→GB) and full forms; Clerkship & office exams live here.",
+  learn: [
+    { h: "1. Parts & Units", body: "CPU = brain (ALU calculates, Control Unit directs). RAM = temporary fast memory (clears on power off — volatile). ROM = permanent start-up memory. Storage: HDD/SSD keep data. Units: 8 bits = 1 Byte, 1024 Bytes = 1 KB, 1024 KB = 1 MB, 1024 MB = 1 GB, 1024 GB = 1 TB.", example: "📌 Monitor/Printer = Output. Keyboard/Mouse/Scanner = Input. Printer prints = output you can hold ('hard copy')." },
+    { h: "2. Software & Internet Words", body: "Operating System (Windows/Linux/Android) manages everything. MS Word = documents, Excel = spreadsheets (rows/columns, formulas start with =), PowerPoint = slides. Internet: WWW (World Wide Web), Email, URL = website address, Browser (Chrome/Edge) opens websites; Search Engine (Google) finds them — browser ≠ search engine!", trick: "💡 Trick: Chrome is the 'bus', Google is the 'guide'. Exams ask this difference directly." },
+    { h: "3. Safety & Daily Skills", body: "Strong password = long + mixed (letters+numbers+symbols); never share OTP. Virus = harmful program; Antivirus removes it. Phishing = fake message stealing data. Important keys: Ctrl+C copy, Ctrl+V paste, Ctrl+X cut, Ctrl+Z undo, Ctrl+S save, Ctrl+P print.", example: "📌 Files deleted go to Recycle Bin (Windows) — Shift+Delete removes permanently." },
+  ],
+  practice: [
+    { q: "The 'brain' of the computer is:", options: ["Monitor", "CPU", "Keyboard", "Printer"], answer: 1, why: "CPU (Central Processing Unit) processes everything." },
+    { q: "1 KB equals:", options: ["1000 Bytes", "1024 Bytes", "8 Bits", "1024 Bits"], answer: 1, why: "1 KB = 1024 Bytes. 8 bits = 1 byte." },
+    { q: "RAM is called volatile because data:", options: ["Stays forever", "Erases when power is off", "Prints slowly", "Is very costly"], answer: 1, why: "RAM loses its contents without power — volatile memory." },
+    { q: "Which is an OUTPUT device?", options: ["Mouse", "Scanner", "Printer", "Keyboard"], answer: 2, why: "Printer gives output (hard copy). Rest are input devices here." },
+    { q: "In MS Excel, a formula begins with:", options: ["#", "=", "@", "%"], answer: 1, why: "Excel formulas start with = sign, e.g. =SUM(A1:A5)." },
+    { q: "Ctrl + Z is used for:", options: ["Copy", "Paste", "Undo", "Save"], answer: 2, why: "Ctrl+Z undoes the last action." },
+    { q: "Google is a:", options: ["Browser", "Search Engine", "Operating System", "Antivirus"], answer: 1, why: "Google is a search engine; Chrome is the browser." },
+    { q: "A fake message that steals your bank details is called:", options: ["Spam art", "Phishing", "Blogging", "Surfing"], answer: 1, why: "Phishing = fraudulent messages imitating trusted sources. Never share OTP." },
+  ],
+});
+inject("pedagogy", "child", {
+  slug: "child-development-basics", title: "Child Development — How Children Grow & Learn (TET)", free: true, mins: 12,
+  inShort: "Pedagogy = the science of teaching children. Development = growth in body, mind, language, emotion & social skills together. TET loves Piaget (thinking stages) and the rule: teach from known to unknown, concrete to abstract.",
+  learn: [
+    { h: "1. Growth vs Development", body: "Growth = physical increase (height/weight), stops after a stage, measurable. Development = overall change (skills, thinking, behaviour), continues lifelong, qualitative. Principles: development follows a pattern (head-to-toe: baby controls head before walking), proceeds from general to specific, and every child has individual differences — no two children learn identically.", example: "📌 Heredity (born traits) × Environment (surroundings) together shape the child — both matter, always." },
+    { h: "2. Piaget's 4 Stages of Thinking", body: "1) Sensorimotor (0–2 yrs): learns through senses & actions; object permanence appears. 2) Pre-operational (2–7): language grows, thinking is self-centred (egocentric), cannot conserve quantity yet. 3) Concrete Operational (7–11): logical thinking with real objects, understands conservation (same water, tall glass). 4) Formal Operational (11+): abstract & hypothetical reasoning.", trick: "💡 Trick: Ages '2-7-11' are the stage gates — S(0-2) P(2-7) C(7-11) F(11+). Most TET questions are solved by matching the child's age." },
+    { h: "3. How Good Teaching Works", body: "Child-centred education: start from what the child knows (known→unknown), use real objects before symbols (concrete→abstract), learning by doing (activity-based), continuous assessment without fear (CCE idea), inclusive classroom: children with special needs learn WITH others (RPWD Act spirit, RTE 2009: free & compulsory education for 6–14 years).", example: "📌 RTE Act 2009: no detention policy context, pupil-teacher ratio norms, 25% EWS seats in private schools (Section 12)." },
+  ],
+  practice: [
+    { q: "Development differs from growth because development:", options: ["Only increases height", "Continues throughout life", "Stops at 18", "Is only physical"], answer: 1, why: "Development is lifelong and multi-dimensional; growth is physical & limited." },
+    { q: "Piaget's Concrete Operational stage age is:", options: ["0–2 years", "2–7 years", "7–11 years", "11+ years"], answer: 2, why: "Concrete Operational = 7–11 years; logic with real objects." },
+    { q: "A 5-year-old who thinks the moon follows him shows:", options: ["Conservation", "Egocentrism", "Abstract thinking", "Formal logic"], answer: 1, why: "Pre-operational children are egocentric — world revolves around their view." },
+    { q: "RTE Act (2009) guarantees free & compulsory education for ages:", options: ["3–6", "6–14", "6–18", "5–15"], answer: 1, why: "RTE covers children aged 6–14 years." },
+    { q: "Teaching should proceed from:", options: ["Abstract to concrete", "Unknown to known", "Known to unknown & concrete to abstract", "Symbols to objects"], answer: 2, why: "Maxims of teaching: known→unknown, concrete→abstract, simple→complex." },
+    { q: "Object permanence develops in which stage?", options: ["Sensorimotor", "Pre-operational", "Concrete", "Formal"], answer: 0, why: "Sensorimotor stage (0–2): babies learn hidden objects still exist." },
+    { q: "Inclusive education means children with special needs:", options: ["Learn separately always", "Learn together with all children", "Skip school", "Only home study"], answer: 1, why: "Inclusion = learning together in the common classroom with support." },
+    { q: "Which factor shapes a child's development?", options: ["Only heredity", "Only environment", "Both heredity and environment", "Neither"], answer: 2, why: "Development is the product of heredity × environment interaction." },
+  ],
+});
+
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);
