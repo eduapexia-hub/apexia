@@ -9,6 +9,7 @@ import { subjectsFull } from "@/lib/lessons";
 import { mockTests } from "@/lib/tests";
 import { bankUnique } from "@/lib/questionbank";
 import { examFamilies } from "@/lib/data";
+import AdminBridge from "@/components/AdminBridge";
 
 const PIN_KEY = "apexia-v1-admin-pin";
 type Tab = "overview" | "bridge" | "site" | "exams" | "content" | "plans";
@@ -84,6 +85,8 @@ export default function AdminPage() {
           </div>
         </div>
       )}
+
+      {tab === "bridge" && <AdminBridge s={s} onApplyLive={(v) => { setS(v); saveSettings(v); }} />}
 
       {tab === "site" && (
         <div className="card-gold mt-6 space-y-5 p-6">
