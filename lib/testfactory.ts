@@ -64,6 +64,11 @@ export const EXAM_BLUEPRINTS: Record<string, { label: string; examSlug: string; 
   "wbcs": { label: "WBCS Prelims Mega Mock", examSlug: "wbcs", parts: [["History", 5], ["Indian Polity", 5], ["Geography", 4], ["GK & WB Special", 4], ["General Science", 4], ["Indian Economy", 3]] },
   "primary-tet": { label: "Primary TET Mega Mock", examSlug: "primary-tet", parts: [["Child Pedagogy (TET)", 8], ["Bengali / বাংলা", 6], ["English", 5], ["Mathematics", 6]] },
   "food-si": { label: "Food SI Mega Mock", examSlug: "food-si", parts: [["GK & WB Special", 8], ["Mathematics", 7], ["General Science", 5], ["Reasoning", 5]] },
+  "slst": { label: "SLST (School Teacher) Mega Mock", examSlug: "slst-ix-x", parts: [["Child Pedagogy (TET)", 7], ["English", 6], ["Bengali / বাংলা", 6], ["GK & WB Special", 6]] },
+  "staff-nurse": { label: "Health (Staff Nurse / ANM-GNM) Mega Mock", examSlug: "anm-gnm", parts: [["General Science", 10], ["GK & WB Special", 6], ["English", 4], ["Mathematics", 5]] },
+  "panchayat": { label: "Panchayat & Rural Posts Mega Mock", examSlug: "gram-panchayat-karmee", parts: [["GK & WB Special", 7], ["Indian Polity", 6], ["Mathematics", 6], ["Bengali / বাংলা", 6]] },
+  "district-court": { label: "District Court (LDC) Mega Mock", examSlug: "district-court-ldc", parts: [["English", 8], ["GK & WB Special", 7], ["Computer Basics", 5], ["Mathematics", 5]] },
+  "mscwb": { label: "WBMSC Municipal Mega Mock", examSlug: "mscwb-clerk", parts: [["GK & WB Special", 7], ["English", 6], ["Mathematics", 6], ["Computer Basics", 6]] },
 };
 export function makeExamMock(examKey: string, n: number, pool: Pool = bankUnique): MockTest | null {
   const bp = EXAM_BLUEPRINTS[examKey]; if (!bp || pool.length < 15) return null;
