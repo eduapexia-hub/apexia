@@ -4,6 +4,7 @@ import BottomNav from "@/components/BottomNav";
 import { mockTests } from "@/lib/tests";
 import { DbTestsSection } from "@/components/DbPublic";
 import AutoSeries from "@/components/AutoSeries";
+import ExamMocks from "@/components/ExamMocks";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Free Mock Tests — Real Exam Hall Experience", description: "Timed mock tests with palette, negative marking, result analysis and weak-topic mapping for WB Police, Clerkship and more." };
@@ -40,6 +41,7 @@ export default function TestsPage() {
 
         <DbTestsSection />
 
+        <ExamMocks />
         <AutoSeries />
 
         <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">

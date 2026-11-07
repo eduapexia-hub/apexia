@@ -54,6 +54,34 @@ export function makeSubjectTest(subject: string, n: number, pool: Pool = bankUni
   };
 }
 
+/* STEP 30 — Exam-wise mega mocks. Blueprints are Apexia PRACTICE mixes in the
+   spirit of each exam's general syllabus areas — NOT claimed as official
+   patterns (official patterns live on each exam hub, verified with sources). */
+export const EXAM_BLUEPRINTS: Record<string, { label: string; examSlug: string; parts: [string, number][] }> = {
+  "wb-police-constable": { label: "WB Police Constable Mega Mock", examSlug: "wb-police-constable", parts: [["GK & WB Special", 8], ["Mathematics", 6], ["Reasoning", 6], ["English", 5]] },
+  "wb-police-si": { label: "WB Police SI Mega Mock", examSlug: "wb-police-si", parts: [["GK & WB Special", 7], ["Indian Polity", 5], ["Mathematics", 6], ["Reasoning", 7]] },
+  "wbpsc-clerkship": { label: "WBPSC Clerkship Mega Mock", examSlug: "wbpsc-clerkship", parts: [["English", 7], ["GK & WB Special", 6], ["Mathematics", 6], ["Reasoning", 6]] },
+  "wbcs": { label: "WBCS Prelims Mega Mock", examSlug: "wbcs", parts: [["History", 5], ["Indian Polity", 5], ["Geography", 4], ["GK & WB Special", 4], ["General Science", 4], ["Indian Economy", 3]] },
+  "primary-tet": { label: "Primary TET Mega Mock", examSlug: "primary-tet", parts: [["Child Pedagogy (TET)", 8], ["Bengali / বাংলা", 6], ["English", 5], ["Mathematics", 6]] },
+  "food-si": { label: "Food SI Mega Mock", examSlug: "food-si", parts: [["GK & WB Special", 8], ["Mathematics", 7], ["General Science", 5], ["Reasoning", 5]] },
+};
+export function makeExamMock(examKey: string, n: number, pool: Pool = bankUnique): MockTest | null {
+  const bp = EXAM_BLUEPRINTS[examKey]; if (!bp || pool.length < 15) return null;
+  const seedBase = hashStr(`exam:${examKey}`) + n * 15485863;
+  const picked: BankQ[] = []; const used = new Set<string>();
+  bp.parts.forEach(([subject, count], pi) => {
+    const qs = pool.filter((q) => q.subject === subject && !used.has(q.q));
+    shuffled(qs, seedBase + pi * 977).slice(0, count).forEach((q) => { picked.push(q); used.add(q.q); });
+  });
+  if (picked.length < 15) shuffled(pool.filter((q) => !used.has(q.q)), seedBase + 31).slice(0, 25 - picked.length).forEach((q) => picked.push(q));
+  const finalQs = shuffled(picked, seedBase + 77);
+  return {
+    slug: `exam-${examKey}-${n}`, title: `${bp.label} #${n}`, exam: `${bp.label} · Apexia practice blueprint`,
+    free: true, minutes: finalQs.length, marksPerQ: 1, negative: 0.25,
+    questions: finalQs.map((q, i) => toTestQ(q, seedBase + i * 149)),
+  };
+}
+
 export function makeFullMock(n: number, pool: Pool = bankUnique): MockTest | null {
   if (pool.length < 10) return null;
   const seed = hashStr("full-mock") + n * 104729;

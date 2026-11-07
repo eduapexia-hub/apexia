@@ -26,6 +26,8 @@ import { batch7Questions } from "./bankbatch7";
 questionBank.push(...batch7Questions); // Step 26 batch 8 (+104 questions, probability/emergency/learning-disabilities)
 import { batch8Questions } from "./bankbatch8";
 questionBank.push(...batch8Questions); // Step 29 batch 9 (+104 questions, oceanography/tax/UPSC-tenure depth)
+import { batch9Questions } from "./bankbatch9";
+questionBank.push(...batch9Questions); // Step 30 batch 10 (+104 questions — crosses 1,000-question milestone)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];

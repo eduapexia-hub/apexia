@@ -1,0 +1,40 @@
+"use client";
+/* Apexia · Exam-wise mega mock player (STEP 30). Regenerates the exact
+   deterministic blueprint paper for (exam, series #) into TestPlayer. */
+import { Suspense, useMemo } from "react";
+import { useSearchParams } from "next/navigation";
+import Link from "next/link";
+import Header from "@/components/Header";
+import BottomNav from "@/components/BottomNav";
+import TestPlayer from "@/components/TestPlayer";
+import { useMergedPool } from "@/components/AutoSeries";
+import { makeExamMock } from "@/lib/testfactory";
+
+function ExamInner() {
+  const sp = useSearchParams();
+  const exam = sp.get("exam") ?? "";
+  const n = Math.max(1, Number(sp.get("n") ?? 1) || 1);
+  const pool = useMergedPool();
+  const test = useMemo(() => makeExamMock(exam, n, pool), [exam, n, pool]);
+  if (!test) return (
+    <main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center">
+      <p className="text-4xl">🌱</p>
+      <h1 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">This exam paper is not ready yet</h1>
+      <p className="mt-2 font-medium">The question pool is still growing for this blueprint. Try a ready mock:</p>
+      <Link href="/tests" className="btn-gold mt-5">🏆 See All Mock Tests</Link>
+    </main>
+  );
+  return <TestPlayer test={test} />;
+}
+
+export default function ExamMockPage() {
+  return (
+    <>
+      <Header />
+      <Suspense fallback={<main className="mx-auto max-w-xl px-4 pt-16 pb-16 text-center font-black text-[var(--color-cocoa)]">Generating your exam paper…</main>}>
+        <ExamInner />
+      </Suspense>
+      <BottomNav />
+    </>
+  );
+}
