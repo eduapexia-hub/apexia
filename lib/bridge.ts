@@ -144,3 +144,56 @@ export async function logAudit(action: string, entity: string, entityId: string,
     await sb.from("audit_logs").insert({ actor: data.session?.user.id ?? null, action, entity, entity_id: entityId, detail: detail ?? null });
   } catch { /* audit is best-effort; never blocks the owner's work */ }
 }
+
+/* ---------------- Content CRUD (STEP 15 — Admin Content Editors) ----------------
+   Every write goes through the owner's signed-in session; Postgres RLS
+   (owner-write policies, Step 14) is the real gatekeeper. These helpers only
+   transport + report honestly. Public site reads published rows only. */
+export type DbRow = Record<string, unknown> & { id?: string };
+
+export async function dbList(table: string, opts: { select?: string; eq?: [string, unknown]; order?: string; limit?: number } = {}): Promise<BridgeResult<DbRow[]>> {
+  try {
+    const sb = getSupabase(); if (!sb) return { ok: false, error: "Supabase client unavailable." };
+    let q = sb.from(table).select(opts.select ?? "*");
+    if (opts.eq) q = q.eq(opts.eq[0], opts.eq[1] as never);
+    if (opts.order) q = q.order(opts.order);
+    if (opts.limit) q = q.limit(opts.limit);
+    const { data, error } = await q;
+    if (error) return { ok: false, error: errMsg(error) };
+    return { ok: true, data: (data ?? []) as unknown as DbRow[] };
+  } catch (e) { return { ok: false, error: errMsg(e) }; }
+}
+export async function dbInsert(table: string, row: DbRow): Promise<BridgeResult<DbRow>> {
+  try {
+    const sb = getSupabase(); if (!sb) return { ok: false, error: "Supabase client unavailable." };
+    const clean = Object.fromEntries(Object.entries(row).filter(([k, v]) => k !== "id" && v !== undefined));
+    const { data, error } = await sb.from(table).insert(clean).select().single();
+    if (error) return { ok: false, error: errMsg(error) };
+    void logAudit("insert", table, String((data as DbRow)?.id ?? ""), {});
+    return { ok: true, data: data as DbRow };
+  } catch (e) { return { ok: false, error: errMsg(e) }; }
+}
+export async function dbUpdate(table: string, id: string, row: DbRow): Promise<BridgeResult<DbRow>> {
+  try {
+    const sb = getSupabase(); if (!sb) return { ok: false, error: "Supabase client unavailable." };
+    const clean = Object.fromEntries(Object.entries(row).filter(([k, v]) => k !== "id" && v !== undefined));
+    const { data, error } = await sb.from(table).update(clean).eq("id", id).select().single();
+    if (error) return { ok: false, error: errMsg(error) };
+    void logAudit("update", table, id, {});
+    return { ok: true, data: data as DbRow };
+  } catch (e) { return { ok: false, error: errMsg(e) }; }
+}
+export async function dbDelete(table: string, id: string): Promise<BridgeResult> {
+  try {
+    const sb = getSupabase(); if (!sb) return { ok: false, error: "Supabase client unavailable." };
+    const { error } = await sb.from(table).delete().eq("id", id);
+    if (error) return { ok: false, error: errMsg(error) };
+    void logAudit("delete", table, id, {});
+    return { ok: true };
+  } catch (e) { return { ok: false, error: errMsg(e) }; }
+}
+/** Public (signed-out safe) read of published rows — used by the live site strips. */
+export async function dbPublished(table: string, opts: { order?: string; limit?: number } = {}): Promise<DbRow[]> {
+  const r = await dbList(table, { eq: ["status", "published"], order: opts.order, limit: opts.limit ?? 50 });
+  return r.ok ? (r.data ?? []) : [];
+}

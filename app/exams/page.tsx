@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { examFamilies } from "@/lib/data";
 import { exams } from "@/lib/exams";
+import { DbPublishedExams } from "@/components/LiveStrips";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "All West Bengal Govt Exams A–Z", description: "WBCS, WB Police, Kolkata Police, Primary TET, SLST, WBPSC Clerkship, Health, Panchayat, Courts, contractual & voluntary posts — every exam hub in one place." };
@@ -17,6 +18,8 @@ export default function ExamsPage() {
         <span className="chip">🏛️ West Bengal Govt Exams · A to Z</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">All Exams, <span className="gold-text">One Place</span></h1>
         <p className="mt-2 max-w-2xl font-medium">Permanent, contractual, scheme and voluntary posts — every West Bengal government recruitment. Tap any exam to open its complete Exam Hub.</p>
+
+        <DbPublishedExams />
 
         {examFamilies.map((f) => {
           const list = exams.filter((e) => e.family === f.slug);

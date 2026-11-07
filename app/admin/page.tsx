@@ -10,9 +10,10 @@ import { mockTests } from "@/lib/tests";
 import { bankUnique } from "@/lib/questionbank";
 import { examFamilies } from "@/lib/data";
 import AdminBridge from "@/components/AdminBridge";
+import AdminEditors from "@/components/AdminEditors";
 
 const PIN_KEY = "apexia-v1-admin-pin";
-type Tab = "overview" | "bridge" | "site" | "exams" | "content" | "plans";
+type Tab = "overview" | "bridge" | "editors" | "site" | "exams" | "content" | "plans";
 
 export default function AdminPage() {
   const [pinSet, setPinSet] = useState<boolean | null>(null);
@@ -51,7 +52,7 @@ export default function AdminPage() {
     </main><BottomNav /></>
   );
 
-  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
+  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["editors", "✏️ Content Editors"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
 
   return (
     <><Header />
@@ -87,6 +88,8 @@ export default function AdminPage() {
       )}
 
       {tab === "bridge" && <AdminBridge s={s} onApplyLive={(v) => { setS(v); saveSettings(v); }} />}
+
+      {tab === "editors" && <AdminEditors />}
 
       {tab === "site" && (
         <div className="card-gold mt-6 space-y-5 p-6">

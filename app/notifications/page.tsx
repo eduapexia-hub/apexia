@@ -4,6 +4,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { noticeBoards, noticeTypes, type NoticeType } from "@/lib/updates";
+import { DbPublishedNotices } from "@/components/LiveStrips";
 
 export default function NotificationsPage() {
   const [type, setType] = useState<NoticeType | "All">("All");
@@ -26,6 +27,8 @@ export default function NotificationsPage() {
             {(["All", ...noticeTypes] as const).map((t) => <button key={t} onClick={() => setType(t)} className={type === t ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{t === "All" ? "All Updates" : t + "s"}</button>)}
           </div>
         </div>
+
+        <DbPublishedNotices />
 
         <div className="card-gold mt-6 p-5 text-center">
           <span className="text-4xl">🛡️</span>

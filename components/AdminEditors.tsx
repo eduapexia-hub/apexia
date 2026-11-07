@@ -1,0 +1,337 @@
+"use client";
+/* Apexia Admin · Content Editors (STEP 15).
+   Full add / edit / delete for Exams, Subjects→Chapters→Lessons, Questions,
+   Tests (+question attach), Notifications (source-blocked) and Current Affairs.
+   All writes travel through lib/bridge with the owner's session; Postgres RLS
+   owner-write policies are the real gate. Every result is reported honestly. */
+import { useCallback, useEffect, useState } from "react";
+import { dbList, dbInsert, dbUpdate, dbDelete, getOwnerSession, type DbRow } from "@/lib/bridge";
+import { getSupabase } from "@/lib/supabase";
+
+type F = Record<string, string>;
+const INP = "mt-1 w-full rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3.5 py-2.5 font-medium outline-none";
+const LBL = "font-black text-[var(--color-cocoa)] text-[.88rem]";
+
+function Txt({ label, f, k, set, type = "text", ph }: { label: string; f: F; k: string; set: (f: F) => void; type?: string; ph?: string }) {
+  return <div><label className={LBL}>{label}</label><input type={type} value={f[k] ?? ""} placeholder={ph} onChange={(e) => set({ ...f, [k]: e.target.value })} className={INP} /></div>;
+}
+function Area({ label, f, k, set, rows = 3, ph }: { label: string; f: F; k: string; set: (f: F) => void; rows?: number; ph?: string }) {
+  return <div><label className={LBL}>{label}</label><textarea value={f[k] ?? ""} rows={rows} placeholder={ph} onChange={(e) => set({ ...f, [k]: e.target.value })} className={INP} /></div>;
+}
+function Sel({ label, v, set, options }: { label: string; v: string; set: (v: string) => void; options: [string, string][] }) {
+  return <div><label className={LBL}>{label}</label><select value={v} onChange={(e) => set(e.target.value)} className={INP}>{options.map(([val, lab]) => <option key={val} value={val}>{lab}</option>)}</select></div>;
+}
+function StatusSel({ f, set }: { f: F; set: (f: F) => void }) {
+  return <Sel label="Status (draft = hidden, published = live)" v={f.status ?? "draft"} set={(v) => set({ ...f, status: v })} options={[["draft", "📝 Draft"], ["published", "🟢 Published"], ["archived", "🗄️ Archived"]]} />;
+}
+function Msg({ m }: { m: string }) {
+  if (!m) return null;
+  return <p className={`mt-3 rounded-xl px-4 py-2.5 font-bold ${m.startsWith("❌") || m.startsWith("⚠️") ? "bg-[#FFF1E6] text-[#9A3412]" : "bg-[#F7FEE7] text-[#3F6212]"}`}>{m}</p>;
+}
+function ListHead({ title, n, onNew }: { title: string; n: number; onNew: () => void }) {
+  return <div className="flex flex-wrap items-center gap-3"><h3 className="font-black text-[var(--color-cocoa)]">{title} <span className="text-[.8rem] text-[var(--color-toffee)]">({n})</span></h3><button onClick={onNew} className="btn-gold ml-auto !min-h-[40px] !px-4 !text-[.82rem]">➕ New</button></div>;
+}
+function RowItem({ title, sub, status, onEdit, onDel }: { title: string; sub?: string; status?: string; onEdit: () => void; onDel: () => void }) {
+  return (
+    <div className="flex flex-wrap items-center gap-2 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3.5 py-2.5">
+      <span className="min-w-[180px] flex-1"><span className="block text-[.9rem] font-bold text-[var(--color-cocoasoft)]">{title}</span>{sub && <span className="block text-[.75rem] font-medium text-[var(--color-toffee)]">{sub}</span>}</span>
+      {status && <span className="chip !text-[.65rem]">{status === "published" ? "🟢 Published" : status === "archived" ? "🗄️ Archived" : "📝 Draft"}</span>}
+      <button onClick={onEdit} className="btn-cream !min-h-[36px] !px-3 !text-[.78rem]">✏️ Edit</button>
+      <button onClick={() => { if (window.confirm(`Delete "${title}" permanently from the database?`)) onDel(); }} className="btn-cream !min-h-[36px] !px-3 !text-[.78rem]">🗑️</button>
+    </div>
+  );
+}
+const nil = (v: string) => (v === "" ? null : v);
+const today = () => new Date().toISOString().slice(0, 10);
+
+/* ============ EXAMS ============ */
+function ExamsEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]); const [fams, setFams] = useState<DbRow[]>([]);
+  const [f, setF] = useState<F>({ status: "draft" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("exams", { order: "name_en" }), dbList("exam_families", { order: "sort" })]); if (a.ok) setRows(a.data ?? []); if (b.ok) setFams(b.data ?? []); }, []);
+  useEffect(() => { void load(); }, [load]);
+  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), name_en: String(r.name_en ?? ""), name_bn: String(r.name_bn ?? ""), family_id: String(r.family_id ?? ""), body: String(r.body ?? ""), qualification: String(r.qualification ?? ""), exam_type: String(r.exam_type ?? "FULL_PREP"), in_short_en: String(r.in_short_en ?? ""), status: String(r.status ?? "draft"), source_url: String(r.source_url ?? ""), notification_no: String(r.notification_no ?? ""), published_date: String(r.published_date ?? ""), last_verified_at: String(r.last_verified_at ?? "") }); };
+  const save = async () => {
+    if (!f.slug || !f.name_en) { setMsg("❌ Slug and Exam name are required."); return; }
+    const row: DbRow = { slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: f.name_en, name_bn: nil(f.name_bn ?? ""), family_id: nil(f.family_id ?? ""), body: nil(f.body ?? ""), qualification: nil(f.qualification ?? ""), exam_type: f.exam_type || "FULL_PREP", in_short_en: nil(f.in_short_en ?? ""), status: f.status || "draft", source_url: nil(f.source_url ?? ""), notification_no: nil(f.notification_no ?? ""), published_date: nil(f.published_date ?? ""), last_verified_at: nil(f.last_verified_at ?? "") };
+    const r = id ? await dbUpdate("exams", id, row) : await dbInsert("exams", row);
+    setMsg(r.ok ? `✅ Exam ${id ? "updated" : "added"} in the live database.` : `❌ Database rejected it: ${r.error}`);
+    if (r.ok) { setId(null); setF({ status: "draft" }); void load(); }
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="🏛️ Exams in Database" n={rows.length} onNew={() => { setId(null); setF({ status: "draft" }); }} />
+      <div className="mt-3 space-y-1.5 max-h-[300px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.name_en)} sub={String(r.slug)} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("exams", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5 grid gap-3 md:grid-cols-2">
+        <Txt label="Slug (auto web address)" f={f} k="slug" set={setF} ph="wb-police-constable" />
+        <Txt label="Exam name (English) *" f={f} k="name_en" set={setF} />
+        <Txt label="নাম (Bengali)" f={f} k="name_bn" set={setF} />
+        <Sel label="Family" v={f.family_id ?? ""} set={(v) => setF({ ...f, family_id: v })} options={[["", "— choose family —"], ...fams.map((x) => [String(x.id), String(x.title_en)] as [string, string])]} />
+        <Txt label="Recruiting body" f={f} k="body" set={setF} ph="West Bengal Police Recruitment Board" />
+        <Txt label="Qualification" f={f} k="qualification" set={setF} />
+        <Sel label="Preparation type" v={f.exam_type ?? "FULL_PREP"} set={(v) => setF({ ...f, exam_type: v })} options={[["FULL_PREP", "🎓 Full Preparation"], ["SCREENING_PREP", "📋 Screening + Guidance"], ["INFO_ONLY", "ℹ️ Info Only"]]} />
+        <StatusSel f={f} set={setF} />
+      </div>
+      <div className="mt-3"><Area label="IN-SHORT (simple summary students read first)" f={f} k="in_short_en" set={setF} rows={2} /></div>
+      <div className="mt-3 grid gap-3 md:grid-cols-3">
+        <Txt label="Official source URL" f={f} k="source_url" set={setF} ph="https://…" />
+        <Txt label="Notification no." f={f} k="notification_no" set={setF} />
+        <Txt label="Last verified" f={f} k="last_verified_at" set={setF} type="date" />
+      </div>
+      <p className="mt-2 text-[.82rem] font-medium text-[var(--color-toffee)]">Honesty rule: only mark Published when the official facts above are verified from the source. Directory exams may stay Published with source fields empty — never invent dates or vacancies.</p>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Exam" : "➕ Add Exam to Database"}</button>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ LESSONS (subjects → chapters → lessons) ============ */
+function LessonsEditor() {
+  const [subs, setSubs] = useState<DbRow[]>([]); const [chas, setChas] = useState<DbRow[]>([]); const [less, setLess] = useState<DbRow[]>([]);
+  const [subId, setSubId] = useState(""); const [chaId, setChaId] = useState("");
+  const [sf, setSf] = useState<F>({}); const [cf, setCf] = useState<F>({});
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const loadSubs = useCallback(async () => { const r = await dbList("subjects", { order: "sort" }); if (r.ok) setSubs(r.data ?? []); }, []);
+  useEffect(() => { void loadSubs(); }, [loadSubs]);
+  useEffect(() => { setChaId(""); setLess([]); if (!subId) { setChas([]); return; } void dbList("chapters", { eq: ["subject_id", subId], order: "sort" }).then((r) => { if (r.ok) setChas(r.data ?? []); }); }, [subId]);
+  useEffect(() => { if (!chaId) { setLess([]); return; } void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => { if (r.ok) setLess(r.data ?? []); }); }, [chaId]);
+  const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
+  const addChapter = async () => { if (!subId || !cf.slug || !cf.title_en) { setMsg("❌ Pick a subject; chapter needs slug + title."); return; } const r = await dbInsert("chapters", { subject_id: subId, slug: cf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: cf.title_en }); setMsg(r.ok ? "✅ Chapter added." : `❌ ${r.error}`); if (r.ok) { setCf({}); setChaId(""); } };
+  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), title_bn: String(r.title_bn ?? ""), title_hi: String(r.title_hi ?? ""), in_short_en: String(r.in_short_en ?? ""), body_en: String(r.body_en ?? ""), is_free: r.is_free === false ? "no" : "yes", mins: String(r.mins ?? 10), status: String(r.status ?? "draft") }); };
+  const save = async () => {
+    if (!chaId || !f.slug || !f.title_en) { setMsg("❌ Pick subject + chapter; lesson needs slug + title."); return; }
+    const row: DbRow = { chapter_id: chaId, slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: f.title_en, title_bn: nil(f.title_bn ?? ""), title_hi: nil(f.title_hi ?? ""), in_short_en: nil(f.in_short_en ?? ""), body_en: nil(f.body_en ?? ""), is_free: f.is_free !== "no", mins: Number(f.mins || 10), status: f.status || "draft" };
+    const r = id ? await dbUpdate("lessons", id, row) : await dbInsert("lessons", row);
+    setMsg(r.ok ? `✅ Lesson ${id ? "updated" : "added"}.` : `❌ ${r.error}`);
+    if (r.ok) { setId(null); setF({ status: "draft", is_free: "yes" }); const l = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (l.ok) setLess(l.data ?? []); }
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <h3 className="font-black text-[var(--color-cocoa)]">📚 Subjects → Chapters → Lessons</h3>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        <Sel label="1 · Subject" v={subId} set={setSubId} options={[["", "— choose subject —"], ...subs.map((x) => [String(x.id), `${String(x.icon ?? "📘")} ${String(x.name_en)}`] as [string, string])]} />
+        <Sel label="2 · Chapter" v={chaId} set={setChaId} options={[["", subId ? "— choose chapter —" : "pick a subject first"], ...chas.map((x) => [String(x.id), String(x.title_en)] as [string, string])]} />
+      </div>
+      <div className="mt-3 grid gap-3 rounded-2xl bg-[#FEF3C7]/60 p-4 md:grid-cols-4">
+        <Txt label="New subject slug" f={sf} k="slug" set={setSf} ph="mathematics" /><Txt label="New subject name" f={sf} k="name_en" set={setSf} /><Txt label="Icon" f={sf} k="icon" set={setSf} ph="🔢" /><div className="flex items-end"><button onClick={addSubject} className="btn-cream !min-h-[44px] w-full">➕ Add Subject</button></div>
+        <Txt label="New chapter slug" f={cf} k="slug" set={setCf} ph="percentage" /><Txt label="New chapter title" f={cf} k="title_en" set={setCf} /><div className="flex items-end md:col-span-2"><button onClick={addChapter} className="btn-cream !min-h-[44px] w-full">➕ Add Chapter to selected Subject</button></div>
+      </div>
+      <div className="mt-4 space-y-1.5 max-h-[260px] overflow-auto pr-1">{less.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${r.is_free === false ? "🔒 Premium" : "FREE"} · ${String(r.mins ?? 10)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("lessons", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); const l = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (l.ok) setLess(l.data ?? []); }} />)}</div>
+      <div className="mt-5 grid gap-3 md:grid-cols-2">
+        <Txt label="Lesson slug *" f={f} k="slug" set={setF} /><Txt label="Title (English) *" f={f} k="title_en" set={setF} />
+        <Txt label="শিরোনাম (Bengali)" f={f} k="title_bn" set={setF} /><Txt label="शीर्षक (Hindi)" f={f} k="title_hi" set={setF} />
+        <Sel label="Access" v={f.is_free ?? "yes"} set={(v) => setF({ ...f, is_free: v })} options={[["yes", "🆓 Free for everyone"], ["no", "🔒 Premium"]]} />
+        <div className="grid grid-cols-2 gap-3"><Txt label="Minutes" f={f} k="mins" set={setF} type="number" /><div><StatusSel f={f} set={setF} /></div></div>
+      </div>
+      <div className="mt-3"><Area label="IN-SHORT — the 30-second summary (simplest words)" f={f} k="in_short_en" set={setF} rows={2} /></div>
+      <div className="mt-3"><Area label="Lesson body (sections, tricks, examples — plain text or JSON)" f={f} k="body_en" set={setF} rows={6} ph={"Write like a friend teaching. Short lines win."} /></div>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Lesson" : "➕ Add Lesson to Database"}</button>
+      <p className="mt-2 text-[.82rem] font-medium text-[var(--color-toffee)]">Lessons saved here live in the database library now; the public lesson player switches to database reading in the next wiring step — seed lessons on the site are untouched.</p>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ QUESTIONS ============ */
+function QuestionsEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]); const [subs, setSubs] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]);
+  const [f, setF] = useState<F>({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("questions", { order: "created_at", limit: 200 }), dbList("subjects", { order: "sort" }), dbList("exams", { order: "name_en" })]); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setSubs(b.data ?? []); if (c.ok) setExamsDb(c.data ?? []); }, []);
+  useEffect(() => { void load(); }, [load]);
+  const edit = (r: DbRow) => { const o = Array.isArray(r.options_en) ? (r.options_en as string[]) : ["", "", "", ""]; setId(String(r.id)); setF({ q_en: String(r.q_en ?? ""), o0: String(o[0] ?? ""), o1: String(o[1] ?? ""), o2: String(o[2] ?? ""), o3: String(o[3] ?? ""), answer_idx: String(r.answer_idx ?? 0), why_en: String(r.why_en ?? ""), topic: String(r.topic ?? ""), difficulty: String(r.difficulty ?? 1), source_type: String(r.source_type ?? "ORIGINAL"), pyq_exam_id: String(r.pyq_exam_id ?? ""), pyq_year: String(r.pyq_year ?? ""), subject_id: String(r.subject_id ?? ""), status: String(r.status ?? "draft") }); };
+  const save = async () => {
+    const opts = [f.o0, f.o1, f.o2, f.o3].map((x) => (x ?? "").trim());
+    if (!f.q_en?.trim() || opts.some((x) => !x) || !f.why_en?.trim()) { setMsg("❌ Question, all 4 options and the explanation are required — Apexia never publishes unexplained questions."); return; }
+    if (f.source_type === "PYQ" && (!f.pyq_exam_id || !f.pyq_year)) { setMsg("❌ PYQ honesty rule: a PYQ must name its exam + year (the database enforces this too)."); return; }
+    const row: DbRow = { q_en: f.q_en, options_en: opts, answer_idx: Number(f.answer_idx || 0), why_en: f.why_en, topic: nil(f.topic ?? ""), difficulty: Number(f.difficulty || 1), source_type: f.source_type || "ORIGINAL", pyq_exam_id: f.source_type === "PYQ" ? nil(f.pyq_exam_id ?? "") : null, pyq_year: f.source_type === "PYQ" ? Number(f.pyq_year) : null, subject_id: nil(f.subject_id ?? ""), status: f.status || "draft" };
+    const r = id ? await dbUpdate("questions", id, row) : await dbInsert("questions", row);
+    setMsg(r.ok ? `✅ Question ${id ? "updated" : "added"} to the bank.` : `❌ ${r.error}`);
+    if (r.ok) { setId(null); setF({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); void load(); }
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="❓ Question Bank (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); }} />
+      <div className="mt-3 space-y-1.5 max-h-[300px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.q_en).slice(0, 90)} sub={`${String(r.topic ?? "General")} · ${String(r.source_type)}${r.source_type === "PYQ" ? ` ${String(r.pyq_year ?? "")}` : ""} · L${String(r.difficulty ?? 1)}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("questions", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5"><Area label="Question (English) *" f={f} k="q_en" set={setF} rows={2} /></div>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="flex items-center gap-2">
+            <input type="radio" name="ans" checked={String(f.answer_idx ?? "0") === String(i)} onChange={() => setF({ ...f, answer_idx: String(i) })} className="h-5 w-5 shrink-0 accent-[#F59E0B]" aria-label={`Mark option ${i + 1} correct`} />
+            <div className="flex-1"><Txt label={`Option ${i + 1}${String(f.answer_idx) === String(i) ? " ✅ (correct)" : ""}`} f={f} k={`o${i}`} set={setF} /></div>
+          </div>
+        ))}
+      </div>
+      <div className="mt-3"><Area label="Why is it correct? (explanation — compulsory) *" f={f} k="why_en" set={setF} rows={2} /></div>
+      <div className="mt-3 grid gap-3 md:grid-cols-3">
+        <Txt label="Topic" f={f} k="topic" set={setF} ph="Percentage" />
+        <Sel label="Subject" v={f.subject_id ?? ""} set={(v) => setF({ ...f, subject_id: v })} options={[["", "— none / general —"], ...subs.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
+        <Sel label="Difficulty" v={f.difficulty ?? "1"} set={(v) => setF({ ...f, difficulty: v })} options={[["1", "😊 Easy"], ["2", "😐 Medium"], ["3", "😤 Hard"]]} />
+        <Sel label="Source type" v={f.source_type ?? "ORIGINAL"} set={(v) => setF({ ...f, source_type: v })} options={[["ORIGINAL", "✍️ Original (Apexia)"], ["PYQ", "📜 PYQ (verified paper only)"]]} />
+        <Sel label="PYQ exam (if PYQ)" v={f.pyq_exam_id ?? ""} set={(v) => setF({ ...f, pyq_exam_id: v })} options={[["", "—"], ...examsDb.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
+        <Txt label="PYQ year (if PYQ)" f={f} k="pyq_year" set={setF} type="number" ph="2023" />
+      </div>
+      <div className="mt-3 max-w-xs"><StatusSel f={f} set={setF} /></div>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Question" : "➕ Add Question to Bank"}</button>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ TESTS ============ */
+function TestsEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]); const [qs, setQs] = useState<DbRow[]>([]); const [linked, setLinked] = useState<Set<string>>(new Set());
+  const [f, setF] = useState<F>({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("tests", { order: "created_at" }), dbList("exams", { order: "name_en" }), dbList("questions", { eq: ["status", "published"], limit: 500 })]); if (a.ok) setRows(a.data ?? []); if (b.ok) setExamsDb(b.data ?? []); if (c.ok) setQs(c.data ?? []); }, []);
+  useEffect(() => { void load(); }, [load]);
+  useEffect(() => { if (!id) { setLinked(new Set()); return; } const sb = getSupabase(); if (!sb) return; void sb.from("test_questions").select("question_id").eq("test_id", id).then(({ data }) => setLinked(new Set((data ?? []).map((x) => String((x as DbRow).question_id))))); }, [id]);
+  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), exam_id: String(r.exam_id ?? ""), minutes: String(r.minutes ?? 20), negative: String(r.negative ?? 0.25), is_free: r.is_free === false ? "no" : "yes", status: String(r.status ?? "draft") }); };
+  const save = async () => {
+    if (!f.slug || !f.title_en) { setMsg("❌ Test needs slug + title."); return; }
+    const row: DbRow = { slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: f.title_en, exam_id: nil(f.exam_id ?? ""), minutes: Number(f.minutes || 20), negative: Number(f.negative ?? 0.25), marks_per_q: 1, is_free: f.is_free !== "no", status: f.status || "draft" };
+    const r = id ? await dbUpdate("tests", id, row) : await dbInsert("tests", row);
+    setMsg(r.ok ? `✅ Test ${id ? "updated" : "created"}. Now tick questions below to attach them.` : `❌ ${r.error}`);
+    if (r.ok && !id && r.data?.id) setId(String(r.data.id));
+    if (r.ok) void load();
+  };
+  const toggleQ = async (qid: string, on: boolean) => {
+    const sb = getSupabase(); if (!sb || !id) return;
+    const r = on ? await sb.from("test_questions").insert({ test_id: id, question_id: qid, sort: linked.size + 1 }) : await sb.from("test_questions").delete().eq("test_id", id).eq("question_id", qid);
+    if (r.error) { setMsg(`❌ ${r.error.message}`); return; }
+    setLinked((prev) => { const n = new Set(prev); if (on) n.add(qid); else n.delete(qid); return n; });
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="🏆 Mock Tests (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", is_free: "yes", minutes: "20", negative: "0.25" }); }} />
+      <div className="mt-3 space-y-1.5 max-h-[240px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.slug)} · ${String(r.minutes)} min`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("tests", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5 grid gap-3 md:grid-cols-2">
+        <Txt label="Test slug *" f={f} k="slug" set={setF} /><Txt label="Test title *" f={f} k="title_en" set={setF} />
+        <Sel label="For exam" v={f.exam_id ?? ""} set={(v) => setF({ ...f, exam_id: v })} options={[["", "— general —"], ...examsDb.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
+        <div className="grid grid-cols-3 gap-3"><Txt label="Minutes" f={f} k="minutes" set={setF} type="number" /><Txt label="Negative / wrong" f={f} k="negative" set={setF} type="number" /><Sel label="Access" v={f.is_free ?? "yes"} set={(v) => setF({ ...f, is_free: v })} options={[["yes", "🆓 Free"], ["no", "🔒 Premium"]]} /></div>
+      </div>
+      <div className="mt-3 max-w-xs"><StatusSel f={f} set={setF} /></div>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Test" : "➕ Create Test"}</button>
+      {id && (
+        <div className="mt-5">
+          <h4 className="font-black text-[var(--color-cocoa)]">🧩 Attach Published Questions ({linked.size} attached · {qs.length} available)</h4>
+          {qs.length === 0 && <p className="mt-1 text-[.88rem] font-medium">No published questions yet — add some in the ❓ Questions editor and mark them Published.</p>}
+          <div className="mt-2 space-y-1.5 max-h-[260px] overflow-auto pr-1">{qs.map((q) => (
+            <label key={String(q.id)} className="flex cursor-pointer items-center gap-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3.5 py-2">
+              <input type="checkbox" checked={linked.has(String(q.id))} onChange={(e) => void toggleQ(String(q.id), e.target.checked)} className="h-5 w-5 accent-[#F59E0B]" />
+              <span className="text-[.88rem] font-medium">{String(q.q_en).slice(0, 100)} <span className="text-[var(--color-toffee)]">· {String(q.topic ?? "General")}</span></span>
+            </label>
+          ))}</div>
+        </div>
+      )}
+      <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">Tests built here enter the database library; the public Test Player switches to database tests in the next wiring step. Roadmap noted: 100+ tests per subject is the scale target — this editor + bulk import is how we get there.</p>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ NOTICES ============ */
+function NoticesEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]);
+  const [f, setF] = useState<F>({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const [a, b] = await Promise.all([dbList("notifications_posts", { order: "created_at" }), dbList("exams", { order: "name_en" })]); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setExamsDb(b.data ?? []); }, []);
+  useEffect(() => { void load(); }, [load]);
+  const edit = (r: DbRow) => { setId(String(r.id)); setF(Object.fromEntries(["slug", "post_type", "title_en", "title_bn", "body_en", "source_url", "notification_no", "status"].map((k) => [k, String(r[k] ?? "")])) as F); setF((p) => ({ ...p, exam_id: String(r.exam_id ?? ""), vacancy: String(r.vacancy ?? ""), fee_text: String(r.fee_text ?? ""), apply_start: String(r.apply_start ?? ""), apply_last: String(r.apply_last ?? ""), exam_date: String(r.exam_date ?? ""), published_date: String(r.published_date ?? ""), last_verified_at: String(r.last_verified_at ?? "") })); };
+  const save = async () => {
+    if (!f.slug || !f.title_en) { setMsg("❌ Slug + title required."); return; }
+    if (f.status === "published" && (!f.source_url?.trim() || !f.notification_no?.trim() || !f.published_date)) { setMsg("🛡️ SOURCE-BLOCK: a notice can only go Published with official source URL + notification number + published date. Save as Draft instead, or complete the source block."); return; }
+    const row: DbRow = { slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), exam_id: nil(f.exam_id ?? ""), post_type: f.post_type || "Notification", title_en: f.title_en, title_bn: nil(f.title_bn ?? ""), body_en: nil(f.body_en ?? ""), vacancy: f.vacancy ? Number(f.vacancy) : null, fee_text: nil(f.fee_text ?? ""), apply_start: nil(f.apply_start ?? ""), apply_last: nil(f.apply_last ?? ""), exam_date: nil(f.exam_date ?? ""), source_url: f.source_url?.trim() || "DRAFT-NO-SOURCE", notification_no: nil(f.notification_no ?? ""), published_date: f.published_date || today(), last_verified_at: f.last_verified_at || today(), status: f.status || "draft" };
+    const r = id ? await dbUpdate("notifications_posts", id, row) : await dbInsert("notifications_posts", row);
+    setMsg(r.ok ? `✅ Notice ${id ? "updated" : "saved"}${f.status === "published" ? " — it is LIVE on /notifications now" : " as draft"}.` : `❌ ${r.error}`);
+    if (r.ok) { setId(null); setF({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); void load(); }
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="📢 Notifications / Admit / Results (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", post_type: "Notification", last_verified_at: today(), published_date: today() }); }} />
+      <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.post_type)} · ${String(r.published_date ?? "")}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("notifications_posts", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5 grid gap-3 md:grid-cols-2">
+        <Txt label="Slug *" f={f} k="slug" set={setF} /><Sel label="Exam" v={f.exam_id ?? ""} set={(v) => setF({ ...f, exam_id: v })} options={[["", "— choose —"], ...examsDb.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />
+        <Txt label="Title (English) *" f={f} k="title_en" set={setF} /><Sel label="Type" v={f.post_type ?? "Notification"} set={(v) => setF({ ...f, post_type: v })} options={[["Notification", "📢 Notification"], ["Admit Card", "🎫 Admit Card"], ["Answer Key", "🔑 Answer Key"], ["Result", "🏆 Result"]]} />
+        <Txt label="শিরোনাম (Bengali)" f={f} k="title_bn" set={setF} /><Txt label="Vacancies (number only)" f={f} k="vacancy" set={setF} type="number" />
+        <Txt label="Fee (e.g. Gen ₹200 · SC/ST ₹50)" f={f} k="fee_text" set={setF} /><Txt label="Exam date (if announced)" f={f} k="exam_date" set={setF} type="date" />
+        <Txt label="Apply starts" f={f} k="apply_start" set={setF} type="date" /><Txt label="Last date to apply" f={f} k="apply_last" set={setF} type="date" />
+      </div>
+      <div className="mt-3"><Area label="Details (simple words)" f={f} k="body_en" set={setF} rows={3} /></div>
+      <div className="mt-3 rounded-2xl border-2 border-[#F59E0B] bg-[#FFF7E0] p-4">
+        <p className="font-black text-[#92400E]">🛡️ Source Block — compulsory before publishing</p>
+        <div className="mt-2 grid gap-3 md:grid-cols-3">
+          <Txt label="Official source URL *" f={f} k="source_url" set={setF} ph="https://wbpolice.gov.in/…" />
+          <Txt label="Notification no. *" f={f} k="notification_no" set={setF} />
+          <Txt label="Published date *" f={f} k="published_date" set={setF} type="date" />
+        </div>
+        <div className="mt-3 grid gap-3 md:grid-cols-2"><Txt label="Last verified" f={f} k="last_verified_at" set={setF} type="date" /><div><StatusSel f={f} set={setF} /></div></div>
+      </div>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Notice" : "➕ Save Notice"}</button>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ CURRENT AFFAIRS ============ */
+function CaEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]);
+  const [f, setF] = useState<F>({ status: "draft", ca_date: today(), category: "West Bengal" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const r = await dbList("current_affairs", { order: "ca_date" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); }, []);
+  useEffect(() => { void load(); }, [load]);
+  const edit = (r: DbRow) => { setId(String(r.id)); setF({ ca_date: String(r.ca_date ?? ""), category: String(r.category ?? ""), title_en: String(r.title_en ?? ""), title_bn: String(r.title_bn ?? ""), points: Array.isArray(r.points_en) ? (r.points_en as string[]).join("\n") : "", why_en: String(r.why_en ?? ""), source_url: String(r.source_url ?? ""), source_name: String(r.source_name ?? ""), status: String(r.status ?? "draft") }); };
+  const save = async () => {
+    if (!f.title_en?.trim() || !f.ca_date) { setMsg("❌ Date + headline required."); return; }
+    if (f.status === "published" && !f.source_url?.trim()) { setMsg("🛡️ SOURCE-BLOCK: Current Affairs can only publish with a source link."); return; }
+    const row: DbRow = { ca_date: f.ca_date, category: f.category || "West Bengal", title_en: f.title_en, title_bn: nil(f.title_bn ?? ""), points_en: (f.points ?? "").split("\n").map((x) => x.trim()).filter(Boolean), why_en: nil(f.why_en ?? ""), source_url: f.source_url?.trim() || "DRAFT-NO-SOURCE", source_name: nil(f.source_name ?? ""), status: f.status || "draft" };
+    const r = id ? await dbUpdate("current_affairs", id, row) : await dbInsert("current_affairs", row);
+    setMsg(r.ok ? `✅ Current Affairs ${id ? "updated" : "saved"}${f.status === "published" ? " — LIVE now" : " as draft"}.` : `❌ ${r.error}`);
+    if (r.ok) { setId(null); setF({ status: "draft", ca_date: today(), category: "West Bengal" }); void load(); }
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="📰 Current Affairs (Database)" n={rows.length} onNew={() => { setId(null); setF({ status: "draft", ca_date: today(), category: "West Bengal" }); }} />
+      <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title_en)} sub={`${String(r.ca_date)} · ${String(r.category)}`} status={String(r.status)} onEdit={() => edit(r)} onDel={async () => { const d = await dbDelete("current_affairs", String(r.id)); setMsg(d.ok ? "🗑️ Deleted." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5 grid gap-3 md:grid-cols-3">
+        <Txt label="Date *" f={f} k="ca_date" set={setF} type="date" />
+        <Sel label="Category" v={f.category ?? "West Bengal"} set={(v) => setF({ ...f, category: v })} options={["West Bengal", "India", "Sports", "Awards", "Schemes", "Science", "Economy"].map((c) => [c, c] as [string, string])} />
+        <div><StatusSel f={f} set={setF} /></div>
+      </div>
+      <div className="mt-3"><Txt label="Headline (English) *" f={f} k="title_en" set={setF} /></div>
+      <div className="mt-3"><Txt label="শিরোনাম (Bengali)" f={f} k="title_bn" set={setF} /></div>
+      <div className="mt-3"><Area label="Key points — one point per line (simple words)" f={f} k="points" set={setF} rows={4} /></div>
+      <div className="mt-3"><Area label="Why it matters for your exam" f={f} k="why_en" set={setF} rows={2} /></div>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        <Txt label="Source URL * (before publish)" f={f} k="source_url" set={setF} ph="https://…" />
+        <Txt label="Source name (e.g. PIB, WB Govt)" f={f} k="source_name" set={setF} />
+      </div>
+      <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Item" : "➕ Save Item"}</button>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
+/* ============ HUB ============ */
+const EDITORS = [["exams", "🏛️ Exams"], ["lessons", "📚 Lessons"], ["questions", "❓ Questions"], ["tests", "🏆 Tests"], ["notices", "📢 Notices"], ["ca", "📰 Current Affairs"]] as const;
+type EdKey = (typeof EDITORS)[number][0];
+
+export default function AdminEditors() {
+  const [ed, setEd] = useState<EdKey>("exams");
+  const [sess, setSess] = useState<{ email: string | null; role: string | null }>({ email: null, role: null });
+  useEffect(() => { void getOwnerSession().then(setSess); }, []);
+  const isOwner = sess.role === "owner" || sess.role === "admin";
+  return (
+    <div>
+      {!isOwner && (
+        <div className="mt-6 rounded-3xl border-2 border-[#F59E0B] bg-[#FFF7E0] p-5">
+          <p className="font-black text-[#92400E]">👑 Owner sign-in needed for saving</p>
+          <p className="mt-1 text-[.9rem] font-medium text-[#78350F]">You can browse every editor, but the database only accepts writes from the signed-in owner account (RLS). Go to the 🌉 Live Bridge tab → 👑 Owner Account, sign in with the owner email, then return here. {sess.email ? `Currently signed in as ${sess.email} (role: ${sess.role ?? "student"}).` : "Not signed in."}</p>
+        </div>
+      )}
+      <div className="mt-5 flex flex-wrap gap-2">{EDITORS.map(([k, l]) => <button key={k} onClick={() => setEd(k)} className={ed === k ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}>{l}</button>)}</div>
+      {ed === "exams" && <ExamsEditor />}
+      {ed === "lessons" && <LessonsEditor />}
+      {ed === "questions" && <QuestionsEditor />}
+      {ed === "tests" && <TestsEditor />}
+      {ed === "notices" && <NoticesEditor />}
+      {ed === "ca" && <CaEditor />}
+    </div>
+  );
+}
