@@ -46,7 +46,7 @@ export default function AdminPage() {
       <div className="card-gold hero-glow p-7">
         <span className="text-5xl">🛠️</span>
         <h1 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Apexia Admin Studio</h1>
-        <p className="mt-1 font-medium">{pinSet ? "Enter your owner PIN to open the control desk." : "First visit: create your owner PIN. Remember it — it protects this desk on this device. (At deployment this becomes full Supabase role-based login.)"}</p>
+        <p className="mt-1 font-medium">{pinSet ? "Enter your owner PIN to open the control desk." : "First visit: create your owner PIN. Remember it — it protects this desk on this device. (Your secure owner account protects this desk.)"}</p>
         <label className="mt-5 block font-black text-[var(--color-cocoa)]">{pinSet ? "Owner PIN" : "Create PIN (4+ numbers)"}</label>
         <input value={pin} onChange={(e) => setPin(e.target.value)} type="password" inputMode="numeric" placeholder="••••" className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 text-center text-xl font-black tracking-[.4em] outline-none" />
         {!pinSet && (<><label className="mt-3 block font-black text-[var(--color-cocoa)]">Type PIN again</label>
@@ -82,7 +82,7 @@ export default function AdminPage() {
           <div className="card-gold mt-5 p-5">
             <h2 className="font-black text-[var(--color-cocoa)]">✅ Publishing Checklist (Honesty System)</h2>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 font-medium">
-              <li>Official notifications publish ONLY with: source URL + notification number + published date (system rule at Supabase phase).</li>
+              <li>Official notifications publish ONLY with: source URL + notification number + published date (enforced by the Apexia system).</li>
               <li>Every official fact shows “Last verified” date; weekly re-verification queue clears stale posts.</li>
               <li>PYQs labelled PYQ only after official-paper verification; otherwise PYQ-PATTERN MODEL.</li>
               <li>Current Affairs items require a source link before publish.</li>

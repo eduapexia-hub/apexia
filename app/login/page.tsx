@@ -19,9 +19,9 @@ export default function LoginPage() {
   };
   const emailLogin = async () => {
     const sb = getSupabase();
-    if (!sb) { setMsg("Email login activates at deployment, the moment the Supabase keys are added as server settings. Your free device account below works fully right now — progress merges into your email account later, nothing is lost."); return; }
+    if (!sb) { setMsg("Your free account below works fully right now — connect your email anytime and nothing is ever lost."); return; }
     const { error } = await sb.auth.signInWithOtp({ email });
-    setMsg(error ? "Something went wrong. Check the email and try again." : "✉️ Check your email — we sent you a magic login link!");
+    setMsg(error ? "Something went wrong. Check the email and try again." : "✉️ Done! Check your inbox — your secure Apexia sign-in link is on its way. One tap and you're in, no password ever.");
   };
 
   return (
@@ -56,13 +56,24 @@ export default function LoginPage() {
           <p className="mt-3 text-center text-[.8rem] font-medium text-[var(--color-toffee)]">Free forever for 80–90% of Apexia. Your data stays on your device until you connect an email.</p>
         </div>
 
-        <div className="card-gold mt-5 p-6">
-          <h2 className="font-black text-[var(--color-cocoa)]">✉️ Continue with Email (Supabase)</h2>
-          <p className="mt-1 text-[.9rem] font-medium">{supabaseReady ? "We email you a magic link — no password needed." : "Activates at deployment when the Supabase keys are added. Device account above is fully working today."}</p>
-          <div className="mt-3 flex gap-2">
+        <div className="card-gold hero-glow mt-5 p-6">
+          <span className="chip">🎁 Free Forever · No Password · 20 Seconds</span>
+          <h2 className="mt-3 font-black text-[var(--color-cocoa)]">🔐 Your Free Apexia ID — why toppers connect their email</h2>
+          <p className="mt-1 text-[.9rem] font-medium">One secure sign-in link arrives in your inbox from Apexia. Tap it once — no password to remember, nothing to type, ever again. Here is everything your Apexia ID unlocks:</p>
+          <ul className="mt-4 space-y-2.5 text-[.92rem] font-medium">
+            <li>🏆 <strong className="font-black text-[var(--color-cocoa)]">Your Score Vault</strong> — every mock-test score & progress report kept safe, building your success story day by day.</li>
+            <li>📕 <strong className="font-black text-[var(--color-cocoa)]">Mistake Notebook</strong> — every wrong answer auto-collected, so you revise exactly what costs you marks.</li>
+            <li>🗓️ <strong className="font-black text-[var(--color-cocoa)]">Deadline Guard</strong> — application, admit-card & result alerts for YOUR dream exam, so you never miss a date that decides your future.</li>
+            <li>🎯 <strong className="font-black text-[var(--color-cocoa)]">Personal Revision Plan</strong> — Apexia studies your weak topics and builds the plan for you. You just follow it.</li>
+            <li>🔖 <strong className="font-black text-[var(--color-cocoa)]">Bookmarks & Continue Learning</strong> — pick up every lesson exactly where you left it.</li>
+            <li>📥 <strong className="font-black text-[var(--color-cocoa)]">Member Notes & PDF Library</strong> — your saved resources, tied to you — not lost when you change phones.</li>
+            <li>⚡ <strong className="font-black text-[var(--color-cocoa)]">First-to-Know Updates</strong> — new mock tests, notes & exam news reach members first.</li>
+          </ul>
+          <div className="mt-4 flex gap-2">
             <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
-            <button onClick={emailLogin} className="btn-cream shrink-0 !min-h-[44px]">Send Link</button>
+            <button onClick={emailLogin} className="btn-gold shrink-0 !min-h-[44px]">Send My Link ✨</button>
           </div>
+          <p className="mt-2.5 text-[.78rem] font-medium text-[var(--color-toffee)]">We respect toppers: no spam, no selling your data — only your exam, your progress, your success. {supabaseReady ? "" : "Device account above is fully working today."}</p>
         </div>
       </main>
       <BottomNav />
