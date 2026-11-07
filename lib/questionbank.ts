@@ -34,6 +34,10 @@ import { batch11Questions } from "./bankbatch11";
 questionBank.push(...batch11Questions); // Step 36 batch 12 (+104 questions, monetary policy/nutrition/WB schemes)
 import { batch12Questions } from "./bankbatch12";
 questionBank.push(...batch12Questions); // Step 38 batch 13 (+104 questions, rivers-dams/cyber-safety/GDP-inflation)
+import { batch13Questions } from "./bankbatch13";
+questionBank.push(...batch13Questions); // Step 39 batch 14 (+104 questions, relative speed/soils/chemistry-basics)
+import { batch14Questions } from "./bankbatch14";
+questionBank.push(...batch14Questions); // Step 40 batch 15 (+104 questions, geometry/Panchayat/electricity/Bloom)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
