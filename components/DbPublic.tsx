@@ -6,7 +6,14 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { dbPublished, type DbRow } from "@/lib/bridge";
-import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, type DbSubject } from "@/lib/livepool";
+import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, type DbSubject, type DbLesson } from "@/lib/livepool";
+import { useLang, type Lang } from "@/lib/lang";
+
+const pickLesson = (l: DbLesson, lang: Lang) => {
+  if (lang === "bn" && (l.titleBn || l.inShortBn || l.bodyBn)) return { title: l.titleBn || l.title, inShort: l.inShortBn || l.inShort, body: l.bodyBn || l.body, translated: true };
+  if (lang === "hi" && (l.titleHi || l.inShortHi || l.bodyHi)) return { title: l.titleHi || l.title, inShort: l.inShortHi || l.inShort, body: l.bodyHi || l.body, translated: true };
+  return { title: l.title, inShort: l.inShort, body: l.body, translated: lang === "en" };
+};
 import type { BankQ } from "@/lib/questionbank";
 import type { MockTest } from "@/lib/tests";
 
@@ -17,6 +24,7 @@ const S = (v: unknown, d = "") => (v === null || v === undefined ? d : String(v)
 export function DbLearnLibrary() {
   const [tree, setTree] = useState<DbSubject[]>([]);
   const [open, setOpen] = useState<string | null>(null);
+  const lang = useLang();
   useEffect(() => { let on = true; fetchDbLearnTree().then((t) => { if (on) setTree(t); }).catch(() => {}); return () => { on = false; }; }, []);
   if (!tree.length) return null;
   return (
@@ -34,24 +42,25 @@ export function DbLearnLibrary() {
               <div key={c.id} className="mt-3">
                 <p className="font-black text-[.9rem] text-[var(--color-cocoasoft)]">📖 {c.title}</p>
                 <div className="mt-2 space-y-2">
-                  {c.lessons.map((l) => (
+                  {c.lessons.map((l) => { const v = pickLesson(l, lang); return (
                     <div key={l.id} className="rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5]">
                       <button onClick={() => setOpen(open === l.id ? null : l.id)} className="flex w-full items-center gap-2 px-3.5 py-2.5 text-left">
-                        <span className="flex-1 font-bold text-[var(--color-cocoasoft)]">{l.title}</span>
+                        <span className="flex-1 font-bold text-[var(--color-cocoasoft)]">{v.title}</span>
+                        {!v.translated && <span className="chip !text-[.62rem]">English</span>}
                         <span className="chip !text-[.62rem]">{l.free ? "FREE" : "🔒 Premium"}</span>
                         <span className="chip !text-[.62rem]">{l.mins} min</span>
                         <span>{open === l.id ? "▲" : "▼"}</span>
                       </button>
                       {open === l.id && (
                         <div className="border-t border-[var(--color-champagne)] px-4 py-3">
-                          {l.titleBn && <p className="font-bold text-[var(--color-toffee)]">{l.titleBn}</p>}
-                          {l.inShort && <div className="mt-2 rounded-xl bg-[#FEF3C7]/80 p-3"><p className="text-[.78rem] font-black text-[var(--color-bronze)]">⚡ IN-SHORT</p><p className="mt-1 font-medium">{l.inShort}</p></div>}
-                          {l.body ? <div className="mt-3 space-y-2 font-medium leading-relaxed">{l.body.split(/\n+/).filter(Boolean).map((p, i) => <p key={i}>{p}</p>)}</div>
+                          {!v.translated && <p className="text-[.8rem] font-bold text-[var(--color-toffee)]">This lesson is currently available in English; the {lang === "bn" ? "বাংলা" : "हिन्दी"} version is being prepared.</p>}
+                          {v.inShort && <div className="mt-2 rounded-xl bg-[#FEF3C7]/80 p-3"><p className="text-[.78rem] font-black text-[var(--color-bronze)]">⚡ IN-SHORT</p><p className="mt-1 font-medium">{v.inShort}</p></div>}
+                          {v.body ? <div className="mt-3 space-y-2 font-medium leading-relaxed">{v.body.split(/\n+/).filter(Boolean).map((p, i) => <p key={i}>{p}</p>)}</div>
                             : <p className="mt-2 font-medium">Full lesson text is being prepared by Admin. The summary above covers the key idea.</p>}
                         </div>
                       )}
                     </div>
-                  ))}
+                  ); })}
                 </div>
               </div>
             ))}

@@ -25,11 +25,14 @@ export function subjectNameMap(): Promise<Map<string, string>> {
 export async function fetchDbQuestions(): Promise<BankQ[]> {
   try {
     const [rows, names] = await Promise.all([dbPublished("questions", { limit: 1000 }), subjectNameMap()]);
+    const arr = (v: unknown) => (Array.isArray(v) && (v as unknown[]).length >= 2 ? (v as unknown[]).map((o) => str(o)) : undefined);
     return rows.filter((r) => Array.isArray(r.options_en) && (r.options_en as unknown[]).length >= 2).map((r) => ({
       q: str(r.q_en), options: (r.options_en as unknown[]).map((o) => str(o)), answer: num(r.answer_idx),
       why: str(r.why_en), subject: names.get(str(r.subject_id)) || str(r.topic, "General"), topic: str(r.topic, "General"),
       source: r.source_type === "PYQ" ? `PYQ ${str(r.pyq_year)}` : "Admin Question Bank",
       sourceType: r.source_type === "PYQ" ? "PYQ" as const : "ORIGINAL" as const, difficulty: clampDiff(r.difficulty),
+      qBn: str(r.q_bn) || undefined, optionsBn: arr(r.options_bn), whyBn: str(r.why_bn) || undefined,
+      qHi: str(r.q_hi) || undefined, optionsHi: arr(r.options_hi), whyHi: str(r.why_hi) || undefined,
     })).filter((q) => q.q && q.why);
   } catch { return []; }
 }
@@ -63,7 +66,7 @@ export async function fetchDbTests(): Promise<MockTest[]> {
   } catch { return []; }
 }
 
-export type DbLesson = { id: string; slug: string; title: string; titleBn: string; inShort: string; body: string; free: boolean; mins: number };
+export type DbLesson = { id: string; slug: string; title: string; titleBn: string; titleHi: string; inShort: string; inShortBn: string; inShortHi: string; body: string; bodyBn: string; bodyHi: string; free: boolean; mins: number };
 export type DbChapter = { id: string; slug: string; title: string; lessons: DbLesson[] };
 export type DbSubject = { id: string; slug: string; name: string; icon: string; tagline: string; chapters: DbChapter[] };
 
@@ -77,7 +80,7 @@ export async function fetchDbLearnTree(): Promise<DbSubject[]> {
     const lessByChapter = new Map<string, DbLesson[]>();
     for (const l of less) {
       const arr = lessByChapter.get(str(l.chapter_id)) ?? [];
-      arr.push({ id: str(l.id), slug: str(l.slug), title: str(l.title_en), titleBn: str(l.title_bn), inShort: str(l.in_short_en), body: str(l.body_en), free: l.is_free !== false, mins: num(l.mins, 10) });
+      arr.push({ id: str(l.id), slug: str(l.slug), title: str(l.title_en), titleBn: str(l.title_bn), titleHi: str(l.title_hi), inShort: str(l.in_short_en), inShortBn: str(l.in_short_bn), inShortHi: str(l.in_short_hi), body: str(l.body_en), bodyBn: str(l.body_bn), bodyHi: str(l.body_hi), free: l.is_free !== false, mins: num(l.mins, 10) });
       lessByChapter.set(str(l.chapter_id), arr);
     }
     const chBySubject = new Map<string, DbChapter[]>();

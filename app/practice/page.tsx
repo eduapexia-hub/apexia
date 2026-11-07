@@ -6,6 +6,7 @@ import BottomNav from "@/components/BottomNav";
 import Practice from "@/components/Practice";
 import { bankUnique } from "@/lib/questionbank";
 import { fetchDbQuestions } from "@/lib/livepool";
+import { useLang } from "@/lib/lang";
 
 export default function PracticePage() {
   const [subject, setSubject] = useState("All");
@@ -28,7 +29,17 @@ export default function PracticePage() {
   ), [subject, topic, diff, q, pyqOnly, pool]);
 
   const topicsForSubject = useMemo(() => [...new Set(pool.filter((x) => subject === "All" || x.subject === subject).map((x) => x.topic))], [subject, pool]);
-  const practiceQs = filtered.slice(0, 15).map((x) => ({ q: x.q, options: x.options, answer: x.answer, why: `${x.why}  ·  (${x.subject} · ${x.topic} · ${x.sourceType === "PYQ" ? "PYQ" : "Apexia Original"})` }));
+  const lang = useLang();
+  const practiceQs = filtered.slice(0, 15).map((x) => {
+    const bn = lang === "bn" && !!x.qBn && x.optionsBn?.length === x.options.length;
+    const hi = lang === "hi" && !!x.qHi && x.optionsHi?.length === x.options.length;
+    return {
+      q: bn ? x.qBn! : hi ? x.qHi! : x.q,
+      options: bn ? x.optionsBn! : hi ? x.optionsHi! : x.options,
+      answer: x.answer,
+      why: `${(bn && x.whyBn) || (hi && x.whyHi) || x.why}  ·  (${x.subject} · ${x.topic} · ${x.sourceType === "PYQ" ? "PYQ" : "Apexia Original"}${bn ? " · বাংলা" : hi ? " · हिन्दी" : ""})`,
+    };
+  });
 
   return (
     <>

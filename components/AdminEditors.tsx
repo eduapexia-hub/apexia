@@ -111,10 +111,10 @@ function LessonsEditor() {
   useEffect(() => { if (!chaId) { setLess([]); return; } void dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }).then((r) => { if (r.ok) setLess(r.data ?? []); }); }, [chaId]);
   const addSubject = async () => { if (!sf.slug || !sf.name_en) { setMsg("❌ Subject needs slug + name."); return; } const r = await dbInsert("subjects", { slug: sf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), name_en: sf.name_en, name_bn: nil(sf.name_bn ?? ""), icon: nil(sf.icon ?? ""), tagline_en: nil(sf.tagline_en ?? "") }); setMsg(r.ok ? "✅ Subject added." : `❌ ${r.error}`); if (r.ok) { setSf({}); void loadSubs(); } };
   const addChapter = async () => { if (!subId || !cf.slug || !cf.title_en) { setMsg("❌ Pick a subject; chapter needs slug + title."); return; } const r = await dbInsert("chapters", { subject_id: subId, slug: cf.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: cf.title_en }); setMsg(r.ok ? "✅ Chapter added." : `❌ ${r.error}`); if (r.ok) { setCf({}); setChaId(""); } };
-  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), title_bn: String(r.title_bn ?? ""), title_hi: String(r.title_hi ?? ""), in_short_en: String(r.in_short_en ?? ""), body_en: String(r.body_en ?? ""), is_free: r.is_free === false ? "no" : "yes", mins: String(r.mins ?? 10), status: String(r.status ?? "draft") }); };
+  const edit = (r: DbRow) => { setId(String(r.id)); setF({ slug: String(r.slug ?? ""), title_en: String(r.title_en ?? ""), title_bn: String(r.title_bn ?? ""), title_hi: String(r.title_hi ?? ""), in_short_en: String(r.in_short_en ?? ""), in_short_bn: String(r.in_short_bn ?? ""), in_short_hi: String(r.in_short_hi ?? ""), body_en: String(r.body_en ?? ""), body_bn: String(r.body_bn ?? ""), body_hi: String(r.body_hi ?? ""), is_free: r.is_free === false ? "no" : "yes", mins: String(r.mins ?? 10), status: String(r.status ?? "draft") }); };
   const save = async () => {
     if (!chaId || !f.slug || !f.title_en) { setMsg("❌ Pick subject + chapter; lesson needs slug + title."); return; }
-    const row: DbRow = { chapter_id: chaId, slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: f.title_en, title_bn: nil(f.title_bn ?? ""), title_hi: nil(f.title_hi ?? ""), in_short_en: nil(f.in_short_en ?? ""), body_en: nil(f.body_en ?? ""), is_free: f.is_free !== "no", mins: Number(f.mins || 10), status: f.status || "draft" };
+    const row: DbRow = { chapter_id: chaId, slug: f.slug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-"), title_en: f.title_en, title_bn: nil(f.title_bn ?? ""), title_hi: nil(f.title_hi ?? ""), in_short_en: nil(f.in_short_en ?? ""), in_short_bn: nil(f.in_short_bn ?? ""), in_short_hi: nil(f.in_short_hi ?? ""), body_en: nil(f.body_en ?? ""), body_bn: nil(f.body_bn ?? ""), body_hi: nil(f.body_hi ?? ""), is_free: f.is_free !== "no", mins: Number(f.mins || 10), status: f.status || "draft" };
     const r = id ? await dbUpdate("lessons", id, row) : await dbInsert("lessons", row);
     setMsg(r.ok ? `✅ Lesson ${id ? "updated" : "added"}.` : `❌ ${r.error}`);
     if (r.ok) { setId(null); setF({ status: "draft", is_free: "yes" }); const l = await dbList("lessons", { eq: ["chapter_id", chaId], order: "sort" }); if (l.ok) setLess(l.data ?? []); }
@@ -139,6 +139,16 @@ function LessonsEditor() {
       </div>
       <div className="mt-3"><Area label="IN-SHORT — the 30-second summary (simplest words)" f={f} k="in_short_en" set={setF} rows={2} /></div>
       <div className="mt-3"><Area label="Lesson body (sections, tricks, examples — plain text or JSON)" f={f} k="body_en" set={setF} rows={6} ph={"Write like a friend teaching. Short lines win."} /></div>
+      <details className="mt-3 rounded-2xl bg-[#FEF3C7]/60 p-4">
+        <summary className="cursor-pointer font-black text-[var(--color-cocoa)]">✍️ বাংলা সংস্করণ (IN-SHORT + full lesson in Bengali)</summary>
+        <div className="mt-3"><Area label="IN-SHORT (বাংলা)" f={f} k="in_short_bn" set={setF} rows={2} /></div>
+        <div className="mt-3"><Area label="পাঠ (Bengali body)" f={f} k="body_bn" set={setF} rows={5} /></div>
+      </details>
+      <details className="mt-3 rounded-2xl bg-[#FEF3C7]/60 p-4">
+        <summary className="cursor-pointer font-black text-[var(--color-cocoa)]">✍️ हिन्दी संस्करण (IN-SHORT + full lesson in Hindi)</summary>
+        <div className="mt-3"><Area label="IN-SHORT (हिन्दी)" f={f} k="in_short_hi" set={setF} rows={2} /></div>
+        <div className="mt-3"><Area label="पाठ (Hindi body)" f={f} k="body_hi" set={setF} rows={5} /></div>
+      </details>
       <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Lesson" : "➕ Add Lesson to Database"}</button>
       <p className="mt-2 text-[.82rem] font-medium text-[var(--color-toffee)]">Lessons saved here live in the database library now; the public lesson player switches to database reading in the next wiring step — seed lessons on the site are untouched.</p>
       <Msg m={msg} />
@@ -170,12 +180,14 @@ function QuestionsEditor() {
   };
   const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("questions", { order: "created_at", limit: 200 }), dbList("subjects", { order: "sort" }), dbList("exams", { order: "name_en" })]); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setSubs(b.data ?? []); if (c.ok) setExamsDb(c.data ?? []); }, []);
   useEffect(() => { void load(); }, [load]);
-  const edit = (r: DbRow) => { const o = Array.isArray(r.options_en) ? (r.options_en as string[]) : ["", "", "", ""]; setId(String(r.id)); setF({ q_en: String(r.q_en ?? ""), o0: String(o[0] ?? ""), o1: String(o[1] ?? ""), o2: String(o[2] ?? ""), o3: String(o[3] ?? ""), answer_idx: String(r.answer_idx ?? 0), why_en: String(r.why_en ?? ""), topic: String(r.topic ?? ""), difficulty: String(r.difficulty ?? 1), source_type: String(r.source_type ?? "ORIGINAL"), pyq_exam_id: String(r.pyq_exam_id ?? ""), pyq_year: String(r.pyq_year ?? ""), subject_id: String(r.subject_id ?? ""), status: String(r.status ?? "draft") }); };
+  const edit = (r: DbRow) => { const o = Array.isArray(r.options_en) ? (r.options_en as string[]) : ["", "", "", ""]; const ob = Array.isArray(r.options_bn) ? (r.options_bn as string[]) : []; const oh = Array.isArray(r.options_hi) ? (r.options_hi as string[]) : []; setId(String(r.id)); setF({ q_en: String(r.q_en ?? ""), o0: String(o[0] ?? ""), o1: String(o[1] ?? ""), o2: String(o[2] ?? ""), o3: String(o[3] ?? ""), answer_idx: String(r.answer_idx ?? 0), why_en: String(r.why_en ?? ""), topic: String(r.topic ?? ""), difficulty: String(r.difficulty ?? 1), source_type: String(r.source_type ?? "ORIGINAL"), pyq_exam_id: String(r.pyq_exam_id ?? ""), pyq_year: String(r.pyq_year ?? ""), subject_id: String(r.subject_id ?? ""), status: String(r.status ?? "draft"), q_bn: String(r.q_bn ?? ""), b0: String(ob[0] ?? ""), b1: String(ob[1] ?? ""), b2: String(ob[2] ?? ""), b3: String(ob[3] ?? ""), why_bn: String(r.why_bn ?? ""), q_hi: String(r.q_hi ?? ""), h0: String(oh[0] ?? ""), h1: String(oh[1] ?? ""), h2: String(oh[2] ?? ""), h3: String(oh[3] ?? ""), why_hi: String(r.why_hi ?? "") }); };
   const save = async () => {
     const opts = [f.o0, f.o1, f.o2, f.o3].map((x) => (x ?? "").trim());
     if (!f.q_en?.trim() || opts.some((x) => !x) || !f.why_en?.trim()) { setMsg("❌ Question, all 4 options and the explanation are required — Apexia never publishes unexplained questions."); return; }
     if (f.source_type === "PYQ" && (!f.pyq_exam_id || !f.pyq_year)) { setMsg("❌ PYQ honesty rule: a PYQ must name its exam + year (the database enforces this too)."); return; }
-    const row: DbRow = { q_en: f.q_en, options_en: opts, answer_idx: Number(f.answer_idx || 0), why_en: f.why_en, topic: nil(f.topic ?? ""), difficulty: Number(f.difficulty || 1), source_type: f.source_type || "ORIGINAL", pyq_exam_id: f.source_type === "PYQ" ? nil(f.pyq_exam_id ?? "") : null, pyq_year: f.source_type === "PYQ" ? Number(f.pyq_year) : null, subject_id: nil(f.subject_id ?? ""), status: f.status || "draft" };
+    const ob = [f.b0, f.b1, f.b2, f.b3].map((x) => (x ?? "").trim()); const oh = [f.h0, f.h1, f.h2, f.h3].map((x) => (x ?? "").trim());
+    const row: DbRow = { q_en: f.q_en, options_en: opts, answer_idx: Number(f.answer_idx || 0), why_en: f.why_en, topic: nil(f.topic ?? ""), difficulty: Number(f.difficulty || 1), source_type: f.source_type || "ORIGINAL", pyq_exam_id: f.source_type === "PYQ" ? nil(f.pyq_exam_id ?? "") : null, pyq_year: f.source_type === "PYQ" ? Number(f.pyq_year) : null, subject_id: nil(f.subject_id ?? ""), status: f.status || "draft",
+      q_bn: nil(f.q_bn ?? ""), options_bn: ob.every(Boolean) ? ob : null, why_bn: nil(f.why_bn ?? ""), q_hi: nil(f.q_hi ?? ""), options_hi: oh.every(Boolean) ? oh : null, why_hi: nil(f.why_hi ?? "") };
     const r = id ? await dbUpdate("questions", id, row) : await dbInsert("questions", row);
     setMsg(r.ok ? `✅ Question ${id ? "updated" : "added"} to the bank.` : `❌ ${r.error}`);
     if (r.ok) { setId(null); setF({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); void load(); }
@@ -194,6 +206,18 @@ function QuestionsEditor() {
         ))}
       </div>
       <div className="mt-3"><Area label="Why is it correct? (explanation — compulsory) *" f={f} k="why_en" set={setF} rows={2} /></div>
+      <details className="mt-3 rounded-2xl bg-[#FEF3C7]/60 p-4">
+        <summary className="cursor-pointer font-black text-[var(--color-cocoa)]">✍️ বাংলা অনুবাদ (optional — students who pick বাংলা see this)</summary>
+        <div className="mt-3"><Area label="প্রশ্ন (Bengali)" f={f} k="q_bn" set={setF} rows={2} /></div>
+        <div className="mt-3 grid gap-3 md:grid-cols-2">{[0, 1, 2, 3].map((i) => <Txt key={i} label={`বিকল্প ${i + 1}`} f={f} k={`b${i}`} set={setF} />)}</div>
+        <div className="mt-3"><Area label="ব্যাখ্যা (Bengali explanation)" f={f} k="why_bn" set={setF} rows={2} /></div>
+      </details>
+      <details className="mt-3 rounded-2xl bg-[#FEF3C7]/60 p-4">
+        <summary className="cursor-pointer font-black text-[var(--color-cocoa)]">✍️ हिन्दी अनुवाद (optional — students who pick हिन्दी see this)</summary>
+        <div className="mt-3"><Area label="प्रश्न (Hindi)" f={f} k="q_hi" set={setF} rows={2} /></div>
+        <div className="mt-3 grid gap-3 md:grid-cols-2">{[0, 1, 2, 3].map((i) => <Txt key={i} label={`विकल्प ${i + 1}`} f={f} k={`h${i}`} set={setF} />)}</div>
+        <div className="mt-3"><Area label="व्याख्या (Hindi explanation)" f={f} k="why_hi" set={setF} rows={2} /></div>
+      </details>
       <div className="mt-3 grid gap-3 md:grid-cols-3">
         <Txt label="Topic" f={f} k="topic" set={setF} ph="Percentage" />
         <Sel label="Subject" v={f.subject_id ?? ""} set={(v) => setF({ ...f, subject_id: v })} options={[["", "— none / general —"], ...subs.map((x) => [String(x.id), String(x.name_en)] as [string, string])]} />

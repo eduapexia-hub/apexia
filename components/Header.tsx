@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { AnnouncementBar } from "@/components/SiteChrome";
+import LangSwitch from "@/components/LangSwitch";
 
 export default function Header() {
   return (
@@ -27,7 +28,7 @@ export default function Header() {
           <a className="hover:text-[var(--color-bronze)]" href="#why">Why Apexia</a>
         </nav>
         <div className="ml-auto flex items-center gap-2">
-          <span className="chip hidden sm:inline-flex">EN · বাংলা · हिन्दी</span>
+          <LangSwitch />
           <a href="/login" className="btn-gold !min-h-[44px] !px-5 !text-[.95rem]">Start Free ▶</a>
         </div>
       </div>
