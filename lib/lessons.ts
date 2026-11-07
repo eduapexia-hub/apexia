@@ -391,4 +391,8 @@ inject("pedagogy", "child", {
   ],
 });
 
+
+// Slug hygiene: any chapter slug that is not clean latin (e.g. Bengali titles) gets a stable readable slug.
+for (const s of subjectsFull) s.chapters.forEach((c, i) => { if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.slug) || c.slug === "-") c.slug = `${s.slug}-chapter-${i + 1}`; });
+
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);

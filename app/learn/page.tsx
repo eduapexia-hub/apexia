@@ -3,6 +3,9 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { subjectsFull } from "@/lib/lessons";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Learn Every Subject — Easy Lessons", description: "Subject-wise easy lessons with tricks, examples and explained practice: Maths, Reasoning, GK, English, Bengali, History, Geography, Polity, Science, Computer, Pedagogy." };
+
 export default function LearnPage() {
   return (
     <>

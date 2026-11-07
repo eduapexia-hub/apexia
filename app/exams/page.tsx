@@ -4,6 +4,9 @@ import BottomNav from "@/components/BottomNav";
 import { examFamilies } from "@/lib/data";
 import { exams } from "@/lib/exams";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "All West Bengal Govt Exams A–Z", description: "WBCS, WB Police, Kolkata Police, Primary TET, SLST, WBPSC Clerkship, Health, Panchayat, Courts, contractual & voluntary posts — every exam hub in one place." };
+
 const typeBadge: Record<string, string> = { FULL_PREP: "🎓 Full Preparation", SCREENING_PREP: "📋 Screening + Guidance", INFO_ONLY: "ℹ️ Full Info + How to Join" };
 
 export default function ExamsPage() {

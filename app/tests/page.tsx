@@ -3,6 +3,9 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { mockTests } from "@/lib/tests";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Free Mock Tests — Real Exam Hall Experience", description: "Timed mock tests with palette, negative marking, result analysis and weak-topic mapping for WB Police, Clerkship and more." };
+
 export default function TestsPage() {
   return (
     <>

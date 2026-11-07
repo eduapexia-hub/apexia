@@ -3,6 +3,9 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { pyqExams } from "@/lib/questionbank";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Previous Year Papers (PYQ) with Explained Solutions", description: "Year-wise previous papers with exam+year attribution and explained answers. PYQ-pattern model papers honestly labelled." };
+
 export default function PyqPage() {
   return (
     <>

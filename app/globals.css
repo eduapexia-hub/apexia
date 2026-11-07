@@ -77,5 +77,6 @@ body { background: var(--color-ivory); color: var(--color-cocoasoft); font-famil
 }
 .ticker-track { display: flex; gap: .75rem; width: max-content; animation: ticker 36s linear infinite; }
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } * { scroll-behavior: auto !important; } }
+:focus-visible { outline: 3px solid var(--color-bronze); outline-offset: 2px; border-radius: 6px; }
 ::selection { background: #FFC400; color: #451A03; }

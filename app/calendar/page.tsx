@@ -2,6 +2,9 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Exam Calendar & Countdowns", description: "Verified West Bengal exam dates, application deadlines and countdowns. No rumour dates — official sources only." };
+
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 // November 2026: Nov 1, 2026 is a Sunday. Calendar rendered from real date math — no fake exam dates.
 const year = 2026, month = 10; // 0-based November
