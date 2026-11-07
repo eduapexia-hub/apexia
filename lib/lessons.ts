@@ -123,4 +123,76 @@ const extra: [string, string, string, string, string[]][] = [
 for (const [slug, name, icon, tagline, chs] of extra) {
   subjectsFull.push({ slug, name, icon, tagline, chapters: chs.map((c) => ({ slug: c.toLowerCase().replace(/[^a-z0-9]+/g, "-"), title: c, lessons: [soon(c + " — Full Lesson")] })) });
 }
+
+// ---- STEP 10 content injection: full original lessons for English, History, Polity ----
+function inject(subjectSlug: string, chapterSlugPart: string, lesson: Lesson) {
+  const s = subjectsFull.find((x) => x.slug === subjectSlug); if (!s) return;
+  const c = s.chapters.find((x) => x.slug.includes(chapterSlugPart)) ?? s.chapters[0]; if (!c) return;
+  c.lessons = [lesson, ...c.lessons.filter((l) => l.slug !== "coming-soon")];
+}
+inject("english", "grammar", {
+  slug: "tenses-made-easy", title: "Tenses Made Easy — Present, Past, Future", free: true, mins: 12,
+  inShort: "Tense only tells WHEN work happened: now (present), before (past), later (future). Learn the 'helping verb' signal and every tense question becomes a 5-second answer.",
+  learn: [
+    { h: "1. The 3 Big Families", body: "Present = habit/now (He plays. He is playing. He has played.). Past = finished time (He played yesterday.). Future = later (He will play tomorrow.). First find the time word — yesterday, daily, tomorrow — half the answer hides there.", example: "📌 'She goes to school daily' — daily = habit = Present Simple. 'She went yesterday' — Past Simple." },
+    { h: "2. The Helping-Verb Signals (memorise!)", body: "is/am/are + verb-ing = happening now (continuous). has/have + verb-3rd-form = just completed link to present (perfect). will/shall + verb = future. did + verb-1st-form = past question/negative (Did he go? — never 'Did he went').", trick: "💡 Trick: After did/do/does, verb returns to base form. Does he plays ❌ → Does he play ✔. This single rule answers a huge share of Clerkship/SSC errors." },
+    { h: "3. Since vs For (the examiner's favourite trap)", body: "Since + point of time (since Monday, since 2020, since morning). For + period of time (for 2 hours, for 5 years). Both pair with has/have been + verb-ing: She has been reading since morning / for 3 hours.", example: "📌 He has been ill ___ Sunday. Answer: since (Sunday is a point). He has been ill ___ 3 days. Answer: for (3 days is a period)." },
+  ],
+  practice: [
+    { q: "She ___ to school every day.", options: ["go", "goes", "going", "gone"], answer: 1, why: "She (third-person singular) + daily habit = goes." },
+    { q: "Did he ___ the letter?", options: ["wrote", "write", "written", "writes"], answer: 1, why: "After Did, verb is base form: write." },
+    { q: "They ___ cricket now. Don't disturb them.", options: ["play", "plays", "are playing", "played"], answer: 2, why: "'Now' + action in progress = are playing (present continuous)." },
+    { q: "He has been suffering from fever ___ Monday.", options: ["for", "since", "from", "by"], answer: 1, why: "Monday is a point of time → since." },
+    { q: "We ___ in this town for ten years.", options: ["live", "are live", "have been living", "lives"], answer: 2, why: "Period 'for ten years' + continuing action = have been living." },
+    { q: "The train ___ before we reached the station.", options: ["left", "has left", "had left", "leaves"], answer: 2, why: "Two past actions: the earlier one (train leaving) takes Past Perfect — had left." },
+    { q: "Tomorrow, we ___ the results.", options: ["will declare", "declare yesterday", "had declared", "declares last week"], answer: 0, why: "Tomorrow = future → will + base verb." },
+    { q: "Choose the correct sentence:", options: ["Does he plays football?", "Does he play football?", "Do he play football?", "Does he playing football?"], answer: 1, why: "Does + he + base verb (play). Does already carries the 's'." },
+    { q: "I ___ my homework just now.", options: ["finish", "have finished", "finishes", "finishing yesterday"], answer: 1, why: "Just now + result present = have finished (present perfect)." },
+    { q: "In 1947, India ___ independent.", options: ["becomes", "became", "has become", "is becoming"], answer: 1, why: "Finished past time (1947) = Past Simple: became." },
+  ],
+});
+inject("history", "modern", {
+  slug: "modern-india-timeline", title: "Modern India Timeline — 1757 to 1947", free: true, mins: 14,
+  inShort: "Modern India is one story in 8 dates: 1757 Plassey → 1857 Revolt → 1885 Congress → 1905 Bengal Partition → 1919 Jallianwala → 1930 Dandi → 1942 Quit India → 1947 Freedom. Nail these in order and hundreds of MCQs fall.",
+  learn: [
+    { h: "1. How British Rule Began (1757–1857)", body: "Battle of Plassey (1757): Robert Clive defeated Nawab Siraj-ud-Daulah — political power in Bengal began changing hands. Battle of Buxar (1764) confirmed it. In 1857 came the First War of Independence (Sepoy Revolt), starting at Meerut; heroes include Mangal Pandey, Rani Lakshmibai, Tantia Tope. India then passed from Company to British Crown (1858).", example: "📌 Order trick: Plassey 57, Buxar 64, Revolt 57 — '57-64-57' sandwich of the 1700s/1800s." },
+    { h: "2. Congress & Bengal Partition (1885–1911)", body: "Indian National Congress founded 1885 (A.O. Hume; first session Bombay, president W.C. Banerjee). In 1905 Lord Curzon partitioned Bengal — the Swadeshi Movement answered with boycott of foreign goods. Partition was annulled in 1911 and the capital shifted from Calcutta to Delhi.", trick: "💡 Trick: 1905 = Bengal cut, 1911 = Bengal rejoined + capital to Delhi. Examiners pair these two forever." },
+    { h: "3. The Freedom Struggle Peaks (1919–1947)", body: "Jallianwala Bagh massacre 1919 (General Dyer, Amritsar). Non-Cooperation Movement 1920 (Gandhi) — withdrawn after Chauri Chaura (1922). Dandi March / Salt Satyagraha 1930. Quit India Movement 1942 ('Do or Die'). Independence + Partition: 15 August 1947; first PM Jawaharlal Nehru, first President (1950) Dr. Rajendra Prasad, first Governor-General of India Lord Mountbatten; C. Rajagopalachari was the first Indian Governor-General.", example: "📌 Date ladder: 19 (massacre) → 20 (non-cooperation) → 30 (Dandi) → 42 (quit) → 47 (free). Gaps: 1, 10, 12, 5." },
+  ],
+  practice: [
+    { q: "The Battle of Plassey was fought in:", options: ["1757", "1764", "1772", "1782"], answer: 0, why: "Plassey 1757 — Clive defeated Siraj-ud-Daulah." },
+    { q: "The Revolt of 1857 began at:", options: ["Delhi", "Meerut", "Kanpur", "Lucknow"], answer: 1, why: "The revolt sparked at Meerut on 10 May 1857." },
+    { q: "The Indian National Congress was founded in:", options: ["1885", "1905", "1919", "1920"], answer: 0, why: "INC founded 1885; first session in Bombay under W.C. Banerjee." },
+    { q: "Bengal was partitioned in 1905 by:", options: ["Lord Dalhousie", "Lord Curzon", "Lord Ripon", "Lord Mountbatten"], answer: 1, why: "Lord Curzon partitioned Bengal in 1905; annulled in 1911." },
+    { q: "The Jallianwala Bagh massacre took place in:", options: ["1917", "1919", "1921", "1930"], answer: 1, why: "13 April 1919, Amritsar, under General Dyer." },
+    { q: "The Dandi March (1930) protested against:", options: ["Land tax", "Salt tax", "Income tax", "Textile tax"], answer: 1, why: "Gandhi broke the salt law at Dandi — Salt Satyagraha 1930." },
+    { q: "Quit India Movement was launched in:", options: ["1939", "1940", "1942", "1945"], answer: 2, why: "August 1942 — 'Do or Die'." },
+    { q: "The capital of India shifted from Calcutta to Delhi in:", options: ["1905", "1911", "1919", "1947"], answer: 1, why: "Announced 1911 (Delhi Durbar), with Bengal partition annulment." },
+    { q: "First President of independent India (from 1950):", options: ["S. Radhakrishnan", "Rajendra Prasad", "Zakir Husain", "V.V. Giri"], answer: 1, why: "Dr. Rajendra Prasad became first President on 26 Jan 1950." },
+    { q: "Non-Cooperation Movement was withdrawn after:", options: ["Chauri Chaura incident", "Chauri Chaura incident", "Jallianwala Bagh", "Partition of Bengal"], answer: 0, why: "After the Chauri Chaura incident (1922), Gandhi withdrew the movement." },
+  ],
+});
+inject("polity", "constitution", {
+  slug: "constitution-basics", title: "Indian Constitution — The Basics Everyone Must Know", free: true, mins: 12,
+  inShort: "The Constitution is India's rulebook: adopted 26 Nov 1949, started 26 Jan 1950. Chairman of the Drafting Committee: Dr. B.R. Ambedkar. Learn its skeleton — Parts, Articles count story, and your 6 Fundamental Rights.",
+  learn: [
+    { h: "1. Birth of the Constitution", body: "Constituent Assembly framed it (President: Dr. Rajendra Prasad; Drafting Committee Chairman: Dr. B.R. Ambedkar, called the Father of the Constitution). Adopted: 26 November 1949 (celebrated as Constitution Day). Enforced: 26 January 1950 (Republic Day). Originally: 395 Articles, 22 Parts, 8 Schedules. It is the world's longest written constitution.", example: "📌 Two dates pair: Adopted 26 Nov, Started 26 Jan — 'Nov adopts, Jan starts'." },
+    { h: "2. The Preamble — India's Identity Card", body: "WE, THE PEOPLE OF INDIA… India is a SOVEREIGN, SOCIALIST, SECULAR, DEMOCRATIC REPUBLIC promising JUSTICE, LIBERTY, EQUALITY, FRATERNITY. (Socialist & Secular were added by the 42nd Amendment, 1976 — a very favourite MCQ.)", trick: "💡 Trick: 'S-S-S-D-R' — Sovereign Socialist Secular Democratic Republic, in Preamble order." },
+    { h: "3. Your 6 Fundamental Rights (Part III, Articles 12–35)", body: "1) Equality (14–18) 2) Freedom (19–22) 3) Against Exploitation (23–24) 4) Religion (25–28) 5) Cultural & Educational (29–30) 6) Constitutional Remedies (32) — Dr. Ambedkar called Article 32 the 'heart and soul'. Originally 7 rights; Right to Property (31) was removed by the 44th Amendment (1978) and made a legal right (Article 300A).", example: "📌 Count check: 7 − 1 (property) = today's 6. Article 32 = courts can be approached directly via writs." },
+    { h: "4. Duties & Directive Principles", body: "Fundamental Duties (Part IV-A, Article 51A): 10 added in 1976 (42nd Amendment), 11th added in 2002 (education of child 6–14). Directive Principles (Part IV, 36–51) guide governments (e.g., free legal aid, village panchayats) but cannot be enforced by courts — unlike Fundamental Rights.", trick: "💡 Trick: Rights = enforceable (court), Duties = our promise, Directives = government's homework." },
+  ],
+  practice: [
+    { q: "The Indian Constitution came into force on:", options: ["26 Nov 1949", "26 Jan 1950", "15 Aug 1947", "26 Jan 1949"], answer: 1, why: "Adopted 26 Nov 1949, enforced 26 Jan 1950." },
+    { q: "Chairman of the Drafting Committee was:", options: ["Jawaharlal Nehru", "Rajendra Prasad", "B. R. Ambedkar", "Sardar Patel"], answer: 2, why: "Dr. B.R. Ambedkar chaired the Drafting Committee." },
+    { q: "Originally, the Constitution had how many Articles?", options: ["365", "395", "448", "250"], answer: 1, why: "Originally 395 Articles, 22 Parts, 8 Schedules." },
+    { q: "Which words were added to the Preamble by the 42nd Amendment (1976)?", options: ["Sovereign & Democratic", "Socialist & Secular", "Justice & Liberty", "Equality & Fraternity"], answer: 1, why: "Socialist and Secular were inserted in 1976." },
+    { q: "Fundamental Rights are in which Part?", options: ["Part II", "Part III", "Part IV", "Part IV-A"], answer: 1, why: "Part III, Articles 12–35." },
+    { q: "Article 32 is called the 'heart and soul' of the Constitution by:", options: ["Gandhi", "Nehru", "Ambedkar", "Rajendra Prasad"], answer: 2, why: "Dr. Ambedkar called Article 32 (Constitutional Remedies) its heart and soul." },
+    { q: "Right to Property was removed from Fundamental Rights by:", options: ["42nd Amendment", "44th Amendment", "52nd Amendment", "73rd Amendment"], answer: 1, why: "44th Amendment (1978) made it a legal right under Article 300A." },
+    { q: "How many Fundamental Duties are there today?", options: ["10", "11", "12", "7"], answer: 1, why: "10 added in 1976 + 1 in 2002 = 11 duties." },
+    { q: "Directive Principles of State Policy are:", options: ["Enforceable by courts", "Not enforceable by courts", "Same as Fundamental Rights", "Part of Preamble only"], answer: 1, why: "DPSPs (Part IV) guide the state but are non-justiciable." },
+    { q: "Constitution Day is celebrated on:", options: ["26 November", "26 January", "15 August", "2 October"], answer: 0, why: "26 November — the day the Constitution was adopted in 1949." },
+  ],
+});
+
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);

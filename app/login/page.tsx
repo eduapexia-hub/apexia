@@ -11,7 +11,7 @@ export default function LoginPage() {
   const router = useRouter();
   const [form, setForm] = useState<Profile>({ name: "", targetExam: "wb-police-constable", qualification: "Madhyamik", lang: "en" });
   const [email, setEmail] = useState(""); const [msg, setMsg] = useState("");
-  const supabaseReady = !!process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const supabaseReady = true; // Supabase project is live; publishable key ships in the client bundle by design (RLS secures data)
 
   const start = () => {
     if (!form.name.trim()) { setMsg("Please write your name — we will greet you by it every day 😊"); return; }

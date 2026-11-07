@@ -35,7 +35,7 @@ export const mockTests: MockTest[] = [
     ],
   },
   {
-    slug: "clerkship-free-mock-1", title: "WBPSC Clerkship — Free Mock 1 (Mini)", exam: "WBPSC Clerkship",
+    slug: "clerkship-free-mock-1", title: "WBPSC Clerkship — Free Mock 1", exam: "WBPSC Clerkship",
     free: true, minutes: 10, marksPerQ: 1, negative: 0.25,
     questions: [
       Q("60% of 450 is:", ["240", "260", "270", "280"], 2, "60% of 450 = 450 × 60/100 = 270.", "Mathematics", "Percentage"),
@@ -43,6 +43,11 @@ export const mockTests: MockTest[] = [
       Q("Plural of 'Criterion' is:", ["Criterions", "Criteria", "Criterias", "Criterion"], 1, "Criterion (singular) → Criteria (plural), Greek origin word.", "English", "Vocabulary"),
       Q("The Damodar Valley Corporation was established in:", ["1947", "1948", "1950", "1956"], 1, "DVC was established in 1948, among India's first multipurpose river valley projects.", "GK & WB Special", "WB Basics"),
       Q("If 5 workers finish a job in 12 days, 10 workers will finish it in:", ["4 days", "5 days", "6 days", "8 days"], 2, "Double workers = half time: 12 ÷ 2 = 6 days.", "Mathematics", "Time & Work"),
+      Q("The Battle of Plassey took place in:", ["1757", "1764", "1857", "1776"], 0, "Plassey was fought in 1757.", "GK & WB Special", "Indian History"),
+      Q("Choose the correct sentence:", ["She do not like tea.", "She does not like tea.", "She not like tea.", "She does like not tea."], 1, "She takes 'does not' + base verb.", "English", "Grammar"),
+      Q("A 240-metre train crosses a pole in 12 seconds. Speed in km/h?", ["54", "60", "72", "80"], 2, "Speed = 240/12 = 20 m/s = 20×18/5 = 72 km/h.", "Mathematics", "Time & Speed"),
+      Q("Using A=1, B=2, C=3… the code value of DOG (sum of letter places) is:", ["26", "24", "28", "30"], 0, "D=4, O=15, G=7. Sum = 4+15+7 = 26.", "Reasoning", "Coding"),
+      Q("Fundamental Rights are contained in:", ["Part II", "Part III", "Part IV", "Part IX"], 1, "Part III, Articles 12–35.", "GK & WB Special", "Polity"),
     ],
   },
 ];

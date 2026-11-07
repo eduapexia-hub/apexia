@@ -1,17 +1,18 @@
-/* Apexia × Supabase — wiring scaffold (Step 6).
-   Activates automatically when these env vars exist (owner-held keys, see Vault):
-     NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY  (browser-safe)
-     SUPABASE_SECRET_KEY (server-only, NEVER in browser code)
-   Without env vars the app runs in full "device mode": all progress/history is stored
-   in localStorage and merges into the account after first login. Nothing ever breaks. */
+/* Apexia × Supabase client.
+   NEXT_PUBLIC_* values are browser-safe BY DESIGN (Supabase Publishable key);
+   all real security is enforced by Postgres Row-Level Security (schema.sql).
+   The SECRET key is NEVER present in this file or any browser code. */
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+
+const URL_FALLBACK = "https://grpljrehqhauydoxvgwx.supabase.co";
+const KEY_FALLBACK = "sb_publishable_EG0F5204d1wKZrw-hka1DA_u6Qf0p1T"; // publishable (anon) — safe to ship in browser
 
 let client: SupabaseClient | null = null;
 export function getSupabase(): SupabaseClient | null {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL || URL_FALLBACK;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || KEY_FALLBACK;
   if (!url || !key) return null;
   if (!client) client = createClient(url, key);
   return client;
 }
-export const supabaseConfigured = () => getSupabase() !== null;
+export const supabaseConfigured = () => true;
