@@ -115,7 +115,7 @@ export const batch6Questions: BankQ[] = [
   Q("Which sector contributes the largest share to India's GDP today?", ["Agriculture", "Industry", "Services", "Mining"], 2, "Services contribute the largest share of GDP; agriculture employs the largest workforce.", "Indian Economy", "Basics", 2),
   Q("Devaluation of currency mainly aims to:", ["Make exports cheaper & imports costlier", "Reduce exports", "Increase imports", "Stop trade"], 0, "Devaluation makes exports competitive abroad and discourages imports.", "Indian Economy", "Trade", 3),
   Q("'Balance of Payments' records:", ["Only exports", "All economic transactions of a country with the rest of the world", "Only government budget", "Only bank loans"], 1, "BoP = complete record of a country's international economic transactions.", "Indian Economy", "Trade", 3),
-  Q("The cooperative dairy movement 'Amul' began in:", ["Punjab", "Gujarat (Anand)", "Haryana", "Maharashtra"], 1, "Amul grew from the Kaira co-operative in Anand, Gujarat ( Verghese Kurien).", "Indian Economy", "Agriculture", 2),
+  Q("The cooperative dairy movement 'Amul' began in:", ["Punjab", "Gujarat (Anand)", "Haryana", "Maharashtra"], 1, "Amul grew from the Kaira co-operative in Anand, Gujarat (Verghese Kurien).", "Indian Economy", "Agriculture", 2),
   Q("Minimum Wages in India are fixed by:", ["Only central government", "Appropriate governments (Centre/States) under the Code on Wages framework", "Private companies", "Trade unions alone"], 1, "Wage floors are set by appropriate governments; states notify occupation-wise rates.", "Indian Economy", "Labour", 3),
 
   /* ---------- Bengali / বাংলা (+8) ---------- */
