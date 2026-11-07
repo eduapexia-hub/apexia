@@ -30,6 +30,8 @@ import { batch9Questions } from "./bankbatch9";
 questionBank.push(...batch9Questions); // Step 30 batch 10 (+104 questions — crosses 1,000-question milestone)
 import { batch10Questions } from "./bankbatch10";
 questionBank.push(...batch10Questions); // Step 33 batch 11 (+104 questions, amendments/hormones/NEP depth)
+import { batch11Questions } from "./bankbatch11";
+questionBank.push(...batch11Questions); // Step 36 batch 12 (+104 questions, monetary policy/nutrition/WB schemes)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];

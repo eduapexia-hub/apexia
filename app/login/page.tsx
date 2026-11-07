@@ -60,15 +60,24 @@ export default function LoginPage() {
           <span className="chip">🎁 Free Forever · No Password · 20 Seconds</span>
           <h2 className="mt-3 font-black text-[var(--color-cocoa)]">🔐 Your Free Apexia ID — why toppers connect their email</h2>
           <p className="mt-1 text-[.9rem] font-medium">One secure sign-in link arrives in your inbox from Apexia. Tap it once — no password to remember, nothing to type, ever again. Here is everything your Apexia ID unlocks:</p>
-          <ul className="mt-4 space-y-2.5 text-[.92rem] font-medium">
-            <li>🏆 <strong className="font-black text-[var(--color-cocoa)]">Your Score Vault</strong> — every mock-test score & progress report kept safe, building your success story day by day.</li>
-            <li>📕 <strong className="font-black text-[var(--color-cocoa)]">Mistake Notebook</strong> — every wrong answer auto-collected, so you revise exactly what costs you marks.</li>
-            <li>🗓️ <strong className="font-black text-[var(--color-cocoa)]">Deadline Guard</strong> — application, admit-card & result alerts for YOUR dream exam, so you never miss a date that decides your future.</li>
-            <li>🎯 <strong className="font-black text-[var(--color-cocoa)]">Personal Revision Plan</strong> — Apexia studies your weak topics and builds the plan for you. You just follow it.</li>
-            <li>🔖 <strong className="font-black text-[var(--color-cocoa)]">Bookmarks & Continue Learning</strong> — pick up every lesson exactly where you left it.</li>
-            <li>📥 <strong className="font-black text-[var(--color-cocoa)]">Member Notes & PDF Library</strong> — your saved resources, tied to you — not lost when you change phones.</li>
-            <li>⚡ <strong className="font-black text-[var(--color-cocoa)]">First-to-Know Updates</strong> — new mock tests, notes & exam news reach members first.</li>
-          </ul>
+          <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {[
+              ["🏆", "Your Score Vault", "Every mock score & progress report, kept safe — watch your success story grow."],
+              ["📕", "Mistake Notebook", "Wrong answers auto-collected. Revise exactly what costs you marks."],
+              ["🗓️", "Deadline Guard", "Application, admit-card & result dates for YOUR dream exam — never miss one."],
+              ["🎯", "Personal Revision Plan", "We find your weak topics and build the plan. You just follow it."],
+              ["🔖", "Continue Learning", "Every lesson picks up exactly where you left it."],
+              ["📥", "Member PDF Library", "Notes & resources tied to you — safe even if you change phones."],
+              ["⚡", "First-to-Know", "New mocks, notes & exam news reach members first."],
+              ["🎓", "Made for WB Aspirants", "Every West Bengal Govt job — one golden home, in EN · বাংলা · हिन्दी."],
+            ].map(([icon, title, desc]) => (
+              <div key={title} className="flex gap-2.5 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-b from-[#FFE066] to-[#FFC400] text-[1.05rem] shadow-[inset_0_1px_1px_#fff,0_3px_8px_rgba(146,64,14,.25)]">{icon}</span>
+                <span><strong className="block text-[.88rem] font-black text-[var(--color-cocoa)]">{title}</strong><span className="text-[.8rem] font-medium leading-snug text-[var(--color-cocoasoft)]">{desc}</span></span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-3.5 rounded-xl bg-[#FEF3C7] px-3.5 py-2 text-center text-[.84rem] font-black text-[var(--color-copper)]">Serious aspirants keep their Apexia ID on — one link, lifetime of preparation. 🌟</p>
           <div className="mt-4 flex gap-2">
             <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="your@email.com" type="email" className="w-full rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-medium outline-none placeholder:text-[var(--color-toffee)]" />
             <button onClick={emailLogin} className="btn-gold shrink-0 !min-h-[44px]">Send My Link ✨</button>
