@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { examBySlug, exams } from "@/lib/exams";
+import { DbExamExtras } from "@/components/DbPublic";
 
 export function generateStaticParams() { return exams.map((e) => ({ slug: e.slug })); }
 
@@ -103,21 +104,23 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
           </div>
         </section>
 
-        {/* PYQ / Mocks placeholders */}
+        {/* Live preparation links (PYQ + mocks shipped in Steps 4/7; DB extras below are Step 20) */}
         <section className="mt-8 grid grid-cols-1 gap-3 md:grid-cols-2">
           <div className="card-gold p-5 text-center">
             <span className="text-4xl">📄</span>
             <h3 className="mt-2 font-black text-[var(--color-cocoa)]">Previous Year Papers</h3>
-            <p className="mt-1 text-[.9rem] font-medium">Real papers with explained answers arrive in the PYQ step — each with exam, year &amp; official source.</p>
-            <button className="btn-cream mt-3 !min-h-[44px]">Coming in PYQ Step</button>
+            <p className="mt-1 text-[.9rem] font-medium">Verified papers with explained answers — each tagged with exam, year &amp; official source.</p>
+            <Link href="/pyq" className="btn-cream mt-3 !min-h-[44px]">Open PYQ Library</Link>
           </div>
           <div className="card-gold p-5 text-center">
             <span className="text-4xl">🏆</span>
-            <h3 className="mt-2 font-black text-[var(--color-cocoa)]">Free Mock Test</h3>
-            <p className="mt-1 text-[.9rem] font-medium">Full exam-hall experience — timer, palette, negative marking, result analysis — arrives in the Test Engine step.</p>
-            <button className="btn-gold mt-3 !min-h-[44px]">Coming in Test Step</button>
+            <h3 className="mt-2 font-black text-[var(--color-cocoa)]">Free Mock Tests</h3>
+            <p className="mt-1 text-[.9rem] font-medium">Full exam-hall experience — timer, palette, negative marking, result analysis.</p>
+            <Link href="/tests" className="btn-gold mt-3 !min-h-[44px]">Give a Free Mock</Link>
           </div>
         </section>
+
+        <DbExamExtras slug={exam.slug} />
 
         <p className="mt-8 text-center text-[.8rem] font-medium text-[var(--color-toffee)]">Source: Conducting body — {exam.body}. Final dates/vacancy/fees only from the official notification. Apexia is not an official government website.</p>
       </main>

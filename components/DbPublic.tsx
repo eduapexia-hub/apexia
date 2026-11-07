@@ -6,7 +6,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { dbPublished, type DbRow } from "@/lib/bridge";
-import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, type DbSubject, type DbLesson } from "@/lib/livepool";
+import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, fetchExamHubData, type DbSubject, type DbLesson, type ExamHubData } from "@/lib/livepool";
 import { useLang, type Lang } from "@/lib/lang";
 
 const pickLesson = (l: DbLesson, lang: Lang) => {
@@ -139,5 +139,66 @@ export function DbCurrentAffairs() {
         ))}
       </div>
     </section>
+  );
+}
+
+/* ---------- Exam Hub extras (STEP 20): live notices, tests & PYQs of one exam.
+   Used by BOTH the seed Exam Hubs and the full database Exam Hub — renders
+   only the sections that actually have published database content. ---------- */
+export function DbExamExtras({ slug }: { slug: string }) {
+  const [hub, setHub] = useState<ExamHubData | null>(null);
+  useEffect(() => { let on = true; fetchExamHubData(slug).then((h) => { if (on) setHub(h); }).catch(() => {}); return () => { on = false; }; }, [slug]);
+  if (!hub || (!hub.notices.length && !hub.tests.length && !hub.pyqs.length)) return null;
+  return (
+    <>
+      {hub.notices.length > 0 && (
+        <section className="mt-8">
+          <h2 className="text-xl font-black text-[var(--color-cocoa)]">📢 Official Updates for This Exam <span className="chip ml-1 !text-[.65rem]">VERIFIED · LIVE</span></h2>
+          <div className="mt-4 space-y-3">
+            {hub.notices.map((r) => (
+              <article key={S(r.id)} className="card-gold p-5">
+                <div className="flex flex-wrap items-center gap-2"><span className="chip !text-[.68rem]">{S(r.post_type, "Notification")}</span>{r.published_date ? <span className="text-[.75rem] font-bold text-[var(--color-toffee)]">Published {fmt(r.published_date)}</span> : null}{r.last_verified_at ? <span className="text-[.75rem] font-bold text-[var(--color-toffee)]">· Verified {fmt(r.last_verified_at)}</span> : null}</div>
+                <h3 className="mt-2 font-black leading-snug text-[var(--color-cocoa)]">{S(r.title_en)}</h3>
+                {r.body_en ? <p className="mt-1 font-medium">{S(r.body_en)}</p> : null}
+                <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[.85rem] font-medium">
+                  {r.vacancy ? <span>👥 {S(r.vacancy)} vacancies</span> : null}
+                  {r.apply_last ? <span>🔴 Apply by <strong className="text-[var(--color-cocoa)]">{fmt(r.apply_last)}</strong></span> : null}
+                  {r.exam_date ? <span>📝 Exam {fmt(r.exam_date)}</span> : null}
+                  {r.source_url && S(r.source_url) !== "DRAFT-NO-SOURCE" ? <a href={S(r.source_url)} target="_blank" rel="noopener noreferrer" className="font-black text-[var(--color-bronze)] underline">🔗 Official source</a> : null}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+      {hub.tests.length > 0 && (
+        <section className="mt-8">
+          <h2 className="text-xl font-black text-[var(--color-cocoa)]">🏆 Mock Tests for This Exam <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {hub.tests.map((t) => (
+              <article key={t.slug} className="card-gold flex flex-col p-5">
+                <div className="flex gap-2"><span className="chip">{t.free ? "🎁 FREE" : "🔒 Premium"}</span><span className="chip">{t.count} Qs · {t.minutes} min</span></div>
+                <h3 className="mt-2 font-black leading-snug text-[var(--color-cocoa)]">{t.title}</h3>
+                <Link href={`/tests/live?slug=${encodeURIComponent(t.slug)}`} className="btn-gold mt-4 !min-h-[46px]">▶ Start Test</Link>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+      {hub.pyqs.length > 0 && (
+        <section className="mt-8">
+          <h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified Previous-Year Questions <span className="chip ml-1 !text-[.65rem]">{hub.pyqs.length} LIVE</span></h2>
+          <div className="mt-4 space-y-3">
+            {hub.pyqs.map((q, i) => (
+              <details key={i} className="card-gold p-5">
+                <summary className="cursor-pointer font-bold text-[var(--color-cocoasoft)]">{q.q} <span className="chip ml-1 !text-[.62rem]">{q.source}</span></summary>
+                <ul className="mt-3 space-y-1.5 font-medium">{q.options.map((o, j) => <li key={j} className={j === q.answer ? "font-black text-[#3F6212]" : ""}>{String.fromCharCode(65 + j)}. {o}{j === q.answer ? " ✅" : ""}</li>)}</ul>
+                <p className="mt-3 rounded-xl bg-[#FEF3C7]/80 p-3 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Why:</strong> {q.why}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+    </>
   );
 }

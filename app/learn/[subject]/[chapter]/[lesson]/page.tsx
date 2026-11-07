@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import Practice from "@/components/Practice";
 import { subjectBySlug, subjectsFull } from "@/lib/lessons";
+import LessonReader from "@/components/LessonReader";
 
 export function generateStaticParams() {
   const out: { subject: string; chapter: string; lesson: string }[] = [];
@@ -22,24 +23,9 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
       <Header />
       <main className="mx-auto max-w-3xl px-4 pt-6 pb-16">
         <Link href={`/learn/${s.slug}`} className="chip">← {s.name} · {c.title}</Link>
-        <h1 className="mt-4 text-3xl font-black leading-tight text-[var(--color-cocoa)]">{l.title}</h1>
         <div className="mt-3 flex flex-wrap gap-2"><span className="chip">⏱ {l.mins} minutes</span><span className="chip">{l.free ? "🎁 FREE Lesson" : "🔒 Premium"}</span><span className="chip">📝 {l.practice.length} Practice Questions</span></div>
 
-        <div className="mt-5 rounded-2xl border border-[var(--color-gold)] bg-[#FFFDF5] p-5 shadow-[0_12px_28px_rgba(146,64,14,.15)]">
-          <p className="text-[.8rem] font-black tracking-wide text-[var(--color-bronze)]">✨ IN SHORT — THE WHOLE LESSON IN 20 SECONDS</p>
-          <p className="mt-1.5 font-medium leading-relaxed">{l.inShort}</p>
-        </div>
-
-        <div className="mt-6 space-y-5">
-          {l.learn.map((sec) => (
-            <section key={sec.h} className="card-gold p-5 md:p-6">
-              <h2 className="text-lg font-black text-[var(--color-cocoa)]">{sec.h}</h2>
-              <p className="mt-2 font-medium leading-[1.75]">{sec.body}</p>
-              {sec.example && <p className="mt-3 rounded-xl bg-[#FEF3C7] px-4 py-3 font-bold text-[var(--color-copper)]">{sec.example}</p>}
-              {sec.trick && <p className="mt-3 rounded-xl border border-dashed border-[var(--color-gold)] bg-[#FFFDF5] px-4 py-3 font-bold text-[var(--color-bronze)]">{sec.trick}</p>}
-            </section>
-          ))}
-        </div>
+        <LessonReader lesson={l} />
 
         <section id="practice" className="mt-10 scroll-mt-32">
           <h2 className="text-2xl font-black text-[var(--color-cocoa)]">⚡ Now Practise — {l.practice.length} Questions</h2>

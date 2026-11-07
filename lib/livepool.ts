@@ -104,3 +104,42 @@ export async function fetchDbExam(slug: string): Promise<DbRow | null> {
     return error || !data ? null : (data as DbRow);
   } catch { return null; }
 }
+
+export type ExamHubData = {
+  exam: DbRow;
+  notices: DbRow[];
+  tests: { slug: string; title: string; minutes: number; free: boolean; count: number }[];
+  pyqs: BankQ[];
+};
+
+/** STEP 20: everything a full Exam Hub needs for a database exam —
+    its verified notices, its playable tests and its verified PYQs. */
+export async function fetchExamHubData(slug: string): Promise<ExamHubData | null> {
+  try {
+    const sb = getSupabase(); if (!sb) return null;
+    const exam = await fetchDbExam(slug);
+    if (!exam) return null;
+    const examId = str(exam.id);
+    const [noticesRes, testsRes, pyqRes, names] = await Promise.all([
+      sb.from("notifications_posts").select("*").eq("exam_id", examId).eq("status", "published").order("published_date", { ascending: false }),
+      sb.from("tests").select("*").eq("exam_id", examId).eq("status", "published").order("created_at"),
+      sb.from("questions").select("*").eq("pyq_exam_id", examId).eq("source_type", "PYQ").eq("status", "published"),
+      subjectNameMap(),
+    ]);
+    const tests: ExamHubData["tests"] = [];
+    for (const t of testsRes.data ?? []) {
+      const cnt = await sb.from("test_questions").select("*", { count: "exact", head: true }).eq("test_id", str((t as DbRow).id));
+      tests.push({ slug: str((t as DbRow).slug), title: str((t as DbRow).title_en), minutes: num((t as DbRow).minutes, 20), free: (t as DbRow).is_free !== false, count: cnt.count ?? 0 });
+    }
+    const pyqs: BankQ[] = (pyqRes.data ?? []).map((r) => {
+      const row = r as DbRow;
+      return {
+        q: str(row.q_en), options: ((row.options_en as unknown[]) ?? []).map((o) => str(o)), answer: num(row.answer_idx),
+        why: str(row.why_en), subject: names.get(str(row.subject_id)) || str(row.topic, "General"), topic: str(row.topic, "General"),
+        source: `PYQ ${str(row.pyq_year)}`, sourceType: "PYQ" as const, difficulty: clampDiff(row.difficulty),
+        qBn: str(row.q_bn) || undefined, whyBn: str(row.why_bn) || undefined, qHi: str(row.q_hi) || undefined, whyHi: str(row.why_hi) || undefined,
+      };
+    }).filter((q) => q.q && q.options.length >= 2);
+    return { exam, notices: (noticesRes.data ?? []) as DbRow[], tests: tests.filter((t) => t.count > 0), pyqs };
+  } catch { return null; }
+}

@@ -3,10 +3,14 @@
    official exam facts remain source-verified separately. */
 
 export type PracticeQ = { q: string; options: string[]; answer: number; why: string; trick?: string };
+export type LessonSection = { h: string; body: string; trick?: string; example?: string };
 export type Lesson = {
   slug: string; title: string; free: boolean; mins: number;
-  inShort: string; learn: { h: string; body: string; trick?: string; example?: string }[];
+  inShort: string; learn: LessonSection[];
   practice: PracticeQ[];
+  /* Step 20 trilingual editions (optional; reader falls back to English honestly) */
+  titleBn?: string; inShortBn?: string; learnBn?: LessonSection[];
+  titleHi?: string; inShortHi?: string; learnHi?: LessonSection[];
 };
 export type Chapter = { slug: string; title: string; lessons: Lesson[] };
 export type SubjectFull = { slug: string; name: string; icon: string; tagline: string; chapters: Chapter[] };
@@ -394,5 +398,9 @@ inject("pedagogy", "child", {
 
 // Slug hygiene: any chapter slug that is not clean latin (e.g. Bengali titles) gets a stable readable slug.
 for (const s of subjectsFull) s.chapters.forEach((c, i) => { if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.slug) || c.slug === "-") c.slug = `${s.slug}-chapter-${i + 1}`; });
+
+// Step 20: attach flagship BN/HI editions (lib/lessonI18n.ts).
+import { lessonI18n } from "@/lib/lessonI18n";
+for (const s of subjectsFull) for (const c of s.chapters) for (const l of c.lessons) { const t = lessonI18n[l.slug]; if (t) Object.assign(l, t); }
 
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);
