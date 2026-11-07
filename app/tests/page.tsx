@@ -2,6 +2,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { mockTests } from "@/lib/tests";
+import { DbTestsSection } from "@/components/DbPublic";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Free Mock Tests — Real Exam Hall Experience", description: "Timed mock tests with palette, negative marking, result analysis and weak-topic mapping for WB Police, Clerkship and more." };
@@ -35,6 +36,8 @@ export default function TestsPage() {
             </article>
           ))}
         </div>
+
+        <DbTestsSection />
 
         <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
           {[["📅", "Daily Quiz", "10 mixed questions every day — coming with Current Affairs step"], ["🧩", "Sectional Tests", "Only Maths, only Reasoning — target one subject at a time"], ["🔴", "Live Tests", "Fixed-time tests with rank & leaderboard — coming soon"]].map(([i, t, d]) => (

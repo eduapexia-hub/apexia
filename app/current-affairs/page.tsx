@@ -2,6 +2,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { caCategories, caSamples } from "@/lib/updates";
+import { DbCurrentAffairs } from "@/components/DbPublic";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Daily Current Affairs — West Bengal Special", description: "Daily current affairs in simple words with 'why it matters for your exam', weekly revision and monthly compilations." };
@@ -43,6 +44,8 @@ export default function CurrentAffairsPage() {
             <div key={t} className="card-gold p-5 text-center"><span className="text-3xl">{i}</span><h3 className="mt-2 font-black text-[var(--color-cocoa)]">{t}</h3><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>
           ))}
         </div>
+
+        <DbCurrentAffairs />
       </main>
       <BottomNav />
     </>

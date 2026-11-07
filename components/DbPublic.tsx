@@ -1,0 +1,134 @@
+"use client";
+/* Apexia · Public live-database sections (STEP 16).
+   Everything here renders ONLY when the owner has published matching rows in
+   the Admin Content Editors; otherwise it renders nothing and the seed pages
+   stand as before. This is the read-bridge: Admin → Database → Student. */
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { dbPublished, type DbRow } from "@/lib/bridge";
+import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, type DbSubject } from "@/lib/livepool";
+import type { BankQ } from "@/lib/questionbank";
+import type { MockTest } from "@/lib/tests";
+
+const fmt = (v: unknown) => { if (!v) return ""; const d = new Date(String(v)); return Number.isNaN(d.getTime()) ? String(v) : d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }); };
+const S = (v: unknown, d = "") => (v === null || v === undefined ? d : String(v));
+
+/* ---------- Learn: database subjects → chapters → lessons ---------- */
+export function DbLearnLibrary() {
+  const [tree, setTree] = useState<DbSubject[]>([]);
+  const [open, setOpen] = useState<string | null>(null);
+  useEffect(() => { let on = true; fetchDbLearnTree().then((t) => { if (on) setTree(t); }).catch(() => {}); return () => { on = false; }; }, []);
+  if (!tree.length) return null;
+  return (
+    <section className="mt-12">
+      <div className="flex items-center gap-3">
+        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-b from-[#FFE066] to-[#F59E0B] text-xl shadow-[inset_0_1px_1px_#fff,inset_0_-2px_0_#B45309,0_6px_14px_rgba(146,64,14,.25)]">🆕</span>
+        <div><h2 className="text-xl font-black text-[var(--color-cocoa)]">Fresh Lessons from Admin</h2><p className="text-[.8rem] font-bold text-[var(--color-toffee)]">Published live from the database — tap a lesson to read it here</p></div>
+      </div>
+      <div className="mt-4 space-y-3">
+        {tree.map((s) => (
+          <div key={s.id} className="card-gold p-5">
+            <h3 className="font-black text-[var(--color-cocoa)]">{s.icon} {s.name}</h3>
+            {s.tagline && <p className="text-[.82rem] font-medium text-[var(--color-toffee)]">{s.tagline}</p>}
+            {s.chapters.map((c) => (
+              <div key={c.id} className="mt-3">
+                <p className="font-black text-[.9rem] text-[var(--color-cocoasoft)]">📖 {c.title}</p>
+                <div className="mt-2 space-y-2">
+                  {c.lessons.map((l) => (
+                    <div key={l.id} className="rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5]">
+                      <button onClick={() => setOpen(open === l.id ? null : l.id)} className="flex w-full items-center gap-2 px-3.5 py-2.5 text-left">
+                        <span className="flex-1 font-bold text-[var(--color-cocoasoft)]">{l.title}</span>
+                        <span className="chip !text-[.62rem]">{l.free ? "FREE" : "🔒 Premium"}</span>
+                        <span className="chip !text-[.62rem]">{l.mins} min</span>
+                        <span>{open === l.id ? "▲" : "▼"}</span>
+                      </button>
+                      {open === l.id && (
+                        <div className="border-t border-[var(--color-champagne)] px-4 py-3">
+                          {l.titleBn && <p className="font-bold text-[var(--color-toffee)]">{l.titleBn}</p>}
+                          {l.inShort && <div className="mt-2 rounded-xl bg-[#FEF3C7]/80 p-3"><p className="text-[.78rem] font-black text-[var(--color-bronze)]">⚡ IN-SHORT</p><p className="mt-1 font-medium">{l.inShort}</p></div>}
+                          {l.body ? <div className="mt-3 space-y-2 font-medium leading-relaxed">{l.body.split(/\n+/).filter(Boolean).map((p, i) => <p key={i}>{p}</p>)}</div>
+                            : <p className="mt-2 font-medium">Full lesson text is being prepared by Admin. The summary above covers the key idea.</p>}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- PYQ: verified database PYQs ---------- */
+export function DbPyqList() {
+  const [rows, setRows] = useState<BankQ[]>([]);
+  useEffect(() => { let on = true; fetchDbQuestions().then((qs) => { if (on) setRows(qs.filter((q) => q.sourceType === "PYQ")); }).catch(() => {}); return () => { on = false; }; }, []);
+  if (!rows.length) return null;
+  return (
+    <section className="mt-10">
+      <h2 className="text-xl font-black text-[var(--color-cocoa)]">📜 Verified PYQs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      <div className="mt-4 space-y-3">
+        {rows.map((q, i) => (
+          <details key={i} className="card-gold p-5">
+            <summary className="cursor-pointer font-bold text-[var(--color-cocoasoft)]">{q.q} <span className="chip ml-1 !text-[.62rem]">{q.source}</span></summary>
+            <ul className="mt-3 space-y-1.5 font-medium">{q.options.map((o, j) => <li key={j} className={j === q.answer ? "font-black text-[#3F6212]" : ""}>{String.fromCharCode(65 + j)}. {o}{j === q.answer ? " ✅" : ""}</li>)}</ul>
+            <p className="mt-3 rounded-xl bg-[#FEF3C7]/80 p-3 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Why:</strong> {q.why}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Tests: playable database mocks ---------- */
+export function DbTestsSection() {
+  const [tests, setTests] = useState<MockTest[]>([]);
+  useEffect(() => { let on = true; fetchDbTests().then((t) => { if (on) setTests(t); }).catch(() => {}); return () => { on = false; }; }, []);
+  if (!tests.length) return null;
+  return (
+    <section className="mt-10">
+      <h2 className="text-xl font-black text-[var(--color-cocoa)]">🆕 Admin Mock Tests <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+        {tests.map((t) => (
+          <article key={t.slug} className="card-gold flex flex-col p-6">
+            <div className="flex items-center gap-2"><span className="chip">{t.free ? "🎁 FREE" : "🔒 Premium"}</span><span className="chip">{t.exam}</span></div>
+            <h3 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">{t.title}</h3>
+            <div className="mt-4 grid grid-cols-4 gap-2 text-center">
+              {[["❓", t.questions.length + " Qs"], ["⏱", t.minutes + " min"], ["🏅", t.questions.length * t.marksPerQ + " marks"], ["➖", "−" + t.negative]].map(([i, v]) => (
+                <div key={v} className="rounded-xl bg-[#FEF3C7]/80 p-2"><p>{i}</p><p className="text-[.82rem] font-black text-[var(--color-cocoa)]">{v}</p></div>
+              ))}
+            </div>
+            <Link href={`/tests/live?slug=${encodeURIComponent(t.slug.replace(/^db-/, ""))}`} className="btn-gold mt-4 w-full">▶ Start This Test</Link>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- Current Affairs: published database items ---------- */
+export function DbCurrentAffairs() {
+  const [rows, setRows] = useState<DbRow[]>([]);
+  useEffect(() => { let on = true; dbPublished("current_affairs", { order: "ca_date", limit: 60 }).then((r) => { if (on) setRows(r.slice().reverse()); }).catch(() => {}); return () => { on = false; }; }, []);
+  if (!rows.length) return null;
+  return (
+    <section className="mt-8">
+      <h2 className="text-xl font-black text-[var(--color-cocoa)]">📰 Latest Current Affairs <span className="chip ml-1 !text-[.65rem]">LIVE FROM DATABASE</span></h2>
+      <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
+        {rows.map((r) => (
+          <article key={S(r.id)} className="card-gold p-5">
+            <div className="flex flex-wrap items-center gap-2"><span className="chip !text-[.68rem]">{S(r.category)}</span><span className="text-[.75rem] font-bold text-[var(--color-toffee)]">{fmt(r.ca_date)}</span></div>
+            <h3 className="mt-2 font-black leading-snug text-[var(--color-cocoa)]">{S(r.title_en)}</h3>
+            {r.title_bn ? <p className="text-[.85rem] font-bold text-[var(--color-toffee)]">{S(r.title_bn)}</p> : null}
+            {Array.isArray(r.points_en) && (r.points_en as unknown[]).length > 0 && <ul className="mt-2 list-disc space-y-1.5 pl-5 font-medium">{(r.points_en as unknown[]).map((p, i) => <li key={i}>{S(p)}</li>)}</ul>}
+            {r.why_en ? <p className="mt-3 rounded-xl bg-[#FEF3C7]/80 p-3 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Why it matters:</strong> {S(r.why_en)}</p> : null}
+            {r.source_url && S(r.source_url) !== "DRAFT-NO-SOURCE" ? <p className="mt-3 text-[.8rem] font-bold">🔗 <a href={S(r.source_url)} target="_blank" rel="noopener noreferrer" className="underline">{S(r.source_name, "Official source")}</a></p> : null}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

@@ -4,6 +4,7 @@
    instantly — no redeploy. Seed content below/above is untouched; if the
    database is empty or unreachable these strips simply render nothing. */
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { dbPublished, type DbRow } from "@/lib/bridge";
 import { exams as seedExams } from "@/lib/exams";
 
@@ -76,6 +77,7 @@ export function DbPublishedExams() {
             {r.qualification ? <p className="text-[.85rem] font-medium">🎓 {String(r.qualification)}</p> : null}
             {r.in_short_en ? <p className="mt-2 text-[.85rem] font-medium">{String(r.in_short_en)}</p> : null}
             <span className="mt-3"><span className="chip !text-[.72rem]">🆕 New — details being built</span></span>
+            <Link href={`/exams/live?slug=${encodeURIComponent(String(r.slug))}`} className="btn-cream mt-4 !min-h-[44px] !text-[.88rem]">Open Exam →</Link>
           </article>
         ))}
       </div>

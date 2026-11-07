@@ -1,10 +1,11 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import Practice from "@/components/Practice";
-import { bankUnique, bankSubjects } from "@/lib/questionbank";
+import { bankUnique } from "@/lib/questionbank";
+import { fetchDbQuestions } from "@/lib/livepool";
 
 export default function PracticePage() {
   const [subject, setSubject] = useState("All");
@@ -13,16 +14,20 @@ export default function PracticePage() {
   const [q, setQ] = useState("");
   const [pyqOnly, setPyqOnly] = useState(false);
   const [session, setSession] = useState(0);
+  /* Step 16: seed bank + owner's published DB questions, merged & de-duplicated. */
+  const [pool, setPool] = useState(bankUnique);
+  useEffect(() => { let on = true; fetchDbQuestions().then((db) => { if (!on || !db.length) return; setPool((prev) => { const seen = new Set(prev.map((x) => x.q)); return [...prev, ...db.filter((d) => !seen.has(d.q))]; }); }).catch(() => {}); return () => { on = false; }; }, []);
+  const subjects = useMemo(() => [...new Set(pool.map((x) => x.subject))], [pool]);
 
-  const filtered = useMemo(() => bankUnique.filter((x) =>
+  const filtered = useMemo(() => pool.filter((x) =>
     (subject === "All" || x.subject === subject) &&
     (topic === "All" || x.topic === topic) &&
     (diff === "All" || x.difficulty === Number(diff)) &&
     (!pyqOnly || x.sourceType === "PYQ") &&
     (x.q + x.subject + x.topic).toLowerCase().includes(q.toLowerCase())
-  ), [subject, topic, diff, q, pyqOnly]);
+  ), [subject, topic, diff, q, pyqOnly, pool]);
 
-  const topicsForSubject = useMemo(() => [...new Set(bankUnique.filter((x) => subject === "All" || x.subject === subject).map((x) => x.topic))], [subject]);
+  const topicsForSubject = useMemo(() => [...new Set(pool.filter((x) => subject === "All" || x.subject === subject).map((x) => x.topic))], [subject, pool]);
   const practiceQs = filtered.slice(0, 15).map((x) => ({ q: x.q, options: x.options, answer: x.answer, why: `${x.why}  ·  (${x.subject} · ${x.topic} · ${x.sourceType === "PYQ" ? "PYQ" : "Apexia Original"})` }));
 
   return (
@@ -31,7 +36,7 @@ export default function PracticePage() {
       <main className="mx-auto max-w-4xl px-4 pt-8 pb-16">
         <span className="chip">⚡ Question Bank · Practise Anytime</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">Practise <span className="gold-text">Question by Question</span></h1>
-        <p className="mt-2 font-medium">{bankUnique.length} explained questions ready now — every one original with a reason. Filter by subject, topic, difficulty. Real PYQs join this same bank with exam+year tags after verification.</p>
+        <p className="mt-2 font-medium">{pool.length} explained questions ready now — every one with a reason. Filter by subject, topic, difficulty. Real PYQs join this same bank with exam+year tags after verification.{pool.length > bankUnique.length && <> <span className="chip !text-[.68rem]">🆕 {pool.length - bankUnique.length} live from Admin</span></>}</p>
 
         <div className="card-gold mt-6 space-y-3 p-5">
           <div className="flex items-center gap-2 rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5">
@@ -39,7 +44,7 @@ export default function PracticePage() {
           </div>
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
             <select value={subject} onChange={(e) => { setSubject(e.target.value); setTopic("All"); }} className="rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-bold text-[var(--color-cocoasoft)] outline-none" aria-label="Subject">
-              <option>All</option>{bankSubjects.map((s) => <option key={s}>{s}</option>)}
+              <option>All</option>{subjects.map((s) => <option key={s}>{s}</option>)}
             </select>
             <select value={topic} onChange={(e) => setTopic(e.target.value)} className="rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-bold text-[var(--color-cocoasoft)] outline-none" aria-label="Topic">
               <option>All</option>{topicsForSubject.map((s) => <option key={s}>{s}</option>)}
