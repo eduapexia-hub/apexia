@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
+import { DbResources } from "@/components/DbPublic";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Books & Free Resources — Official Sources | Apexia", description: "Curated directory of official and free study resources for West Bengal government exams: board textbooks, NCERT, official portals and reference books." };
@@ -52,6 +53,7 @@ export default function ResourcesPage() {
             </div>
           </section>
         ))}
+        <DbResources />
         <div className="card-gold mt-10 p-5 text-center">
           <p className="font-medium"><strong className="font-black text-[var(--color-cocoa)]">Remember:</strong> if any website (including ours) ever disagrees with an official portal, the official portal wins. Then come back and <Link href="/learn" className="font-black text-[var(--color-bronze)] underline">study the lesson</Link> — that's the Apexia way. 🎯</p>
         </div>

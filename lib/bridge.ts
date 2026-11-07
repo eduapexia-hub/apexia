@@ -192,6 +192,30 @@ export async function dbDelete(table: string, id: string): Promise<BridgeResult>
     return { ok: true };
   } catch (e) { return { ok: false, error: errMsg(e) }; }
 }
+/* STEP 28 — Secure resource uploads. Files go to Supabase Storage bucket
+   'resources' using the OWNER'S signed-in session only (RLS on storage.objects
+   rejects everyone else). The browser never sees any secret key — the public
+   publishable key + owner session + Postgres/Storage RLS is the whole design. */
+export type ResourceRow = { id?: string; title: string; description?: string | null; file_url: string; storage_path?: string | null; file_kind: string; subject?: string | null; exam_slug?: string | null; is_premium: boolean; status: string; created_at?: string };
+export async function uploadResourceFile(file: File): Promise<BridgeResult<{ path: string; url: string }>> {
+  try {
+    const sb = getSupabase(); if (!sb) return { ok: false, error: "Supabase client unavailable." };
+    const safe = file.name.toLowerCase().replace(/[^a-z0-9._-]+/g, "-").slice(-80);
+    const path = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}-${safe}`;
+    const { error } = await sb.storage.from("resources").upload(path, file, { contentType: file.type, upsert: false });
+    if (error) return { ok: false, error: errMsg(error) };
+    const { data } = sb.storage.from("resources").getPublicUrl(path);
+    return { ok: true, data: { path, url: data.publicUrl } };
+  } catch (e) { return { ok: false, error: errMsg(e) }; }
+}
+export async function deleteResourceFile(path: string): Promise<void> {
+  try { await getSupabase()?.storage.from("resources").remove([path]); } catch {}
+}
+export async function fetchPublishedResources(): Promise<ResourceRow[]> {
+  const rows = await dbPublished("resources", { order: "created_at", limit: 60 });
+  return (rows as unknown as ResourceRow[]).slice().reverse();
+}
+
 /** Public (signed-out safe) read of published rows — used by the live site strips. */
 export async function dbPublished(table: string, opts: { order?: string; limit?: number } = {}): Promise<DbRow[]> {
   const r = await dbList(table, { eq: ["status", "published"], order: opts.order, limit: opts.limit ?? 50 });

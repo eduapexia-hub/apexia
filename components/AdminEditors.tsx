@@ -5,7 +5,7 @@
    All writes travel through lib/bridge with the owner's session; Postgres RLS
    owner-write policies are the real gate. Every result is reported honestly. */
 import { useCallback, useEffect, useState } from "react";
-import { dbList, dbInsert, dbUpdate, dbDelete, getOwnerSession, type DbRow } from "@/lib/bridge";
+import { dbList, dbInsert, dbUpdate, dbDelete, getOwnerSession, uploadResourceFile, deleteResourceFile, type DbRow } from "@/lib/bridge";
 import { getSupabase } from "@/lib/supabase";
 
 type F = Record<string, string>;
@@ -410,8 +410,53 @@ function CaEditor() {
   );
 }
 
+/* ============ RESOURCES (STEP 28: secure owner file uploads) ============ */
+function ResourcesEditor() {
+  const [rows, setRows] = useState<DbRow[]>([]);
+  const [f, setF] = useState<F>({ status: "published", is_premium: "false" });
+  const [file, setFile] = useState<File | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState("");
+  const load = useCallback(async () => { const r = await dbList("resources", { order: "created_at" }); if (r.ok) setRows((r.data ?? []).slice().reverse()); }, []);
+  useEffect(() => { void load(); }, [load]);
+  const save = async () => {
+    if (!f.title?.trim()) { setMsg("❌ Title required."); return; }
+    if (!file) { setMsg("❌ Choose a PDF or image file first."); return; }
+    if (file.size > 20 * 1024 * 1024) { setMsg("❌ File too large — maximum 20 MB."); return; }
+    setBusy(true);
+    const up = await uploadResourceFile(file);
+    if (!up.ok || !up.data) { setBusy(false); setMsg(`❌ Upload failed: ${up.error} (Are you signed in as owner?)`); return; }
+    const kind = file.type === "application/pdf" ? "PDF" : "Image";
+    const r = await dbInsert("resources", { title: f.title.trim(), description: nil(f.description ?? ""), file_url: up.data.url, storage_path: up.data.path, file_kind: kind, subject: nil(f.subject ?? ""), exam_slug: nil(f.exam_slug ?? ""), is_premium: f.is_premium === "true", status: f.status || "published" });
+    setBusy(false);
+    if (!r.ok) { void deleteResourceFile(up.data.path); setMsg(`❌ Could not save record: ${r.error}`); return; }
+    setMsg(`✅ "${f.title}" is LIVE on /resources for students.`); setF({ status: "published", is_premium: "false" }); setFile(null); void load();
+  };
+  return (
+    <div className="card-gold mt-5 p-6">
+      <ListHead title="📥 Resources — Upload Notes & Files (Database)" n={rows.length} onNew={() => { setF({ status: "published", is_premium: "false" }); setFile(null); }} />
+      <p className="mt-2 text-[.9rem] font-medium">Upload a PDF or image (max 20 MB). The file is stored securely — only the signed-in owner can upload or delete (database-locked). Published files appear instantly on the student <strong>Resources</strong> page.</p>
+      <div className="mt-3 space-y-1.5 max-h-[260px] overflow-auto pr-1">{rows.map((r) => <RowItem key={String(r.id)} title={String(r.title)} sub={`${String(r.file_kind)} · ${r.is_premium ? "👑 Premium" : "FREE"}${r.subject ? " · " + String(r.subject) : ""}`} status={String(r.status)} onEdit={() => setMsg("ℹ️ To change a file, delete it and upload again — safer for students' saved links.")} onDel={async () => { const d = await dbDelete("resources", String(r.id)); if (d.ok && r.storage_path) void deleteResourceFile(String(r.storage_path)); setMsg(d.ok ? "🗑️ Resource deleted (file + record)." : `❌ ${d.error}`); void load(); }} />)}</div>
+      <div className="mt-5"><Txt label="Title *" f={f} k="title" set={setF} ph="e.g. WB Police Maths Formula Notes" /></div>
+      <div className="mt-3"><Area label="Short description (what will the student get?)" f={f} k="description" set={setF} rows={2} /></div>
+      <div className="mt-3 grid gap-3 md:grid-cols-3">
+        <Txt label="Subject (optional)" f={f} k="subject" set={setF} ph="Mathematics" />
+        <Txt label="Exam slug (optional)" f={f} k="exam_slug" set={setF} ph="wb-police-constable" />
+        <Sel label="Access" v={f.is_premium ?? "false"} set={(v) => setF({ ...f, is_premium: v })} options={[["false", "FREE for all"], ["true", "👑 Premium"]]} />
+      </div>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        <div><label className={LBL}>File (PDF / PNG / JPG / WEBP, max 20 MB) *</label><input type="file" accept="application/pdf,image/png,image/jpeg,image/webp" onChange={(e) => setFile(e.target.files?.[0] ?? null)} className={INP} /></div>
+        <div><StatusSel f={f} set={setF} /></div>
+      </div>
+      {file && <p className="mt-2 text-[.85rem] font-bold">📄 Ready: {file.name} ({(file.size / 1024).toFixed(0)} KB)</p>}
+      <button onClick={save} disabled={busy} className="btn-gold mt-4">{busy ? "⏳ Uploading securely…" : "⬆ Upload & Publish Resource"}</button>
+      <Msg m={msg} />
+    </div>
+  );
+}
+
 /* ============ HUB ============ */
-const EDITORS = [["exams", "🏛️ Exams"], ["lessons", "📚 Lessons"], ["questions", "❓ Questions"], ["tests", "🏆 Tests"], ["notices", "📢 Notices"], ["ca", "📰 Current Affairs"]] as const;
+const EDITORS = [["exams", "🏛️ Exams"], ["lessons", "📚 Lessons"], ["questions", "❓ Questions"], ["tests", "🏆 Tests"], ["notices", "📢 Notices"], ["ca", "📰 Current Affairs"], ["resources", "📥 Resources"]] as const;
 type EdKey = (typeof EDITORS)[number][0];
 
 export default function AdminEditors() {
@@ -434,6 +479,7 @@ export default function AdminEditors() {
       {ed === "tests" && <TestsEditor />}
       {ed === "notices" && <NoticesEditor />}
       {ed === "ca" && <CaEditor />}
+      {ed === "resources" && <ResourcesEditor />}
     </div>
   );
 }

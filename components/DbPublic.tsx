@@ -5,7 +5,7 @@
    stand as before. This is the read-bridge: Admin → Database → Student. */
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { dbPublished, type DbRow } from "@/lib/bridge";
+import { dbPublished, fetchPublishedResources, type DbRow, type ResourceRow } from "@/lib/bridge";
 import { fetchDbLearnTree, fetchDbQuestions, fetchDbTests, fetchExamHubData, type DbSubject, type DbLesson, type ExamHubData } from "@/lib/livepool";
 import { useLang, type Lang } from "@/lib/lang";
 
@@ -200,5 +200,30 @@ export function DbExamExtras({ slug }: { slug: string }) {
         </section>
       )}
     </>
+  );
+}
+
+/* ---------- STEP 28: Owner-uploaded resources (PDFs/images from Admin) ---------- */
+export function DbResources() {
+  const [rows, setRows] = useState<ResourceRow[]>([]);
+  useEffect(() => { void fetchPublishedResources().then(setRows); }, []);
+  if (!rows.length) return null;
+  return (
+    <section className="mt-10">
+      <span className="chip">📥 From Your Apexia Desk · Owner Uploads</span>
+      <h2 className="mt-3 text-2xl font-black text-[var(--color-cocoa)]">Notes & Files <span className="gold-text">Uploaded For You</span></h2>
+      <p className="mt-2 max-w-2xl font-medium">Fresh PDFs and images added directly by the Apexia team from the Admin Desk — download and study anywhere.</p>
+      <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {rows.map((r) => (
+          <a key={r.id ?? r.file_url} href={r.file_url} target="_blank" rel="noreferrer" className="card-gold block p-4">
+            <span className="chip !text-[.65rem]">{r.file_kind}{r.is_premium ? " · 👑 Premium" : " · FREE"}</span>
+            <span className="mt-2 block font-black leading-tight text-[var(--color-cocoa)]">{r.title}</span>
+            {r.description && <span className="mt-1 block text-[.85rem] font-medium">{r.description}</span>}
+            {r.subject && <span className="mt-1 block text-[.75rem] font-bold text-[var(--color-toffee)]">{r.subject}</span>}
+            <span className="mt-2 block text-[.85rem] font-black text-[var(--color-bronze)]">⬇ Open / Download</span>
+          </a>
+        ))}
+      </div>
+    </section>
   );
 }
