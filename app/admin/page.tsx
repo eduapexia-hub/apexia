@@ -11,7 +11,7 @@ import { bankUnique } from "@/lib/questionbank";
 import { examFamilies } from "@/lib/data";
 
 const PIN_KEY = "apexia-v1-admin-pin";
-type Tab = "overview" | "site" | "exams" | "content" | "plans";
+type Tab = "overview" | "bridge" | "site" | "exams" | "content" | "plans";
 
 export default function AdminPage() {
   const [pinSet, setPinSet] = useState<boolean | null>(null);
@@ -26,7 +26,7 @@ export default function AdminPage() {
   const createPin = () => { if (pin.length < 4) { setErr("PIN must be at least 4 numbers."); return; } if (pin !== pin2) { setErr("PINs do not match. Type both again."); return; } localStorage.setItem(PIN_KEY, pin); sessionStorage.setItem("apexia-admin", "1"); setPinSet(true); setUnlocked(true); };
   const unlock = () => { if (pin === localStorage.getItem(PIN_KEY)) { sessionStorage.setItem("apexia-admin", "1"); setUnlocked(true); } else setErr("Wrong PIN. Try again."); };
   const lock = () => { sessionStorage.removeItem("apexia-admin"); setUnlocked(false); };
-  const save = () => { if (s) { saveSettings(s); setSaved("✅ Saved! Open the homepage — your change is live on this device. (At deployment, this same desk publishes to all visitors via Supabase.)"); setTimeout(() => setSaved(""), 5000); } };
+  const save = () => { if (s) { saveSettings(s); setSaved("✅ Saved on this device! To send it to EVERY visitor, open 🌉 Live Bridge → 🚀 Publish Settings + Plans LIVE."); setTimeout(() => setSaved(""), 6000); } };
 
   const lessonCount = subjectsFull.reduce((n, x) => n + x.chapters.reduce((m, c) => m + c.lessons.length, 0), 0);
   const fullLessons = subjectsFull.reduce((n, x) => n + x.chapters.reduce((m, c) => m + c.lessons.filter((l) => l.practice.length > 0).length, 0), 0);
@@ -50,7 +50,7 @@ export default function AdminPage() {
     </main><BottomNav /></>
   );
 
-  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
+  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
 
   return (
     <><Header />
@@ -98,12 +98,13 @@ export default function AdminPage() {
           <div><label className="font-black text-[var(--color-cocoa)]">Golden theme (all yellow-family, never black/blue)</label>
             <div className="mt-2 flex flex-wrap gap-2">{themePresets.map((p) => <button key={p.id} onClick={() => setS({ ...s, themeId: p.id })} className={s.themeId === p.id ? "btn-gold !min-h-[42px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[42px] !px-4 !text-[.85rem]"}><span className="mr-1 inline-block h-3.5 w-3.5 rounded-full align-middle" style={{ background: `linear-gradient(180deg, ${p.sunshine}, ${p.gold})` }} />{p.name}</button>)}</div></div>
           <button onClick={save} className="btn-gold">💾 Save & Apply</button>
+          <p className="text-[.88rem] font-medium">💡 “Save & Apply” updates <strong>this device instantly</strong>. To send it to <strong>every visitor</strong>, open the <button type="button" onClick={() => setTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Publish</button>.</p>
         </div>
       )}
 
       {tab === "exams" && (
         <div className="mt-6 space-y-5">
-          <p className="card-gold p-4 font-medium">🏛️ <strong className="font-black text-[var(--color-cocoa)]">{exams.length} exams</strong> across {examFamilies.length} families are live. Full add/edit/publish (with the source-block rule) activates with the Supabase tables in the deployment phase — the data shape is already final, so nothing is rebuilt.</p>
+          <p className="card-gold p-4 font-medium">🏛️ <strong className="font-black text-[var(--color-cocoa)]">{exams.length} exams</strong> across {examFamilies.length} families are live. The catalogue now syncs to the database from the <button type="button" onClick={() => setTab("bridge")} className="font-black text-[var(--color-bronze)] underline">🌉 Live Bridge tab → Sync Exam Catalogue</button> (tables + RLS are live since Step 14). Per-exam add/edit forms with the source-block rule build on the same bridge next — no data will need re-entry.</p>
           {examFamilies.map((f) => (
             <section key={f.slug}><h3 className="font-black text-[var(--color-cocoa)]">{f.icon} {f.title} <span className="text-[.8rem] text-[var(--color-toffee)]">({exams.filter((e) => e.family === f.slug).length})</span></h3>
             <div className="mt-2 space-y-1.5">{exams.filter((e) => e.family === f.slug).map((e) => (
