@@ -1,0 +1,27 @@
+/* Apexia Question Bank — STEP 7. Unified pool aggregated from lessons + mock tests.
+   Every item is ORIGINAL Apexia writing with explanation. Real PYQ items join this pool
+   only after official-paper verification, tagged sourceType:"PYQ" + exam + year + shift. */
+import { subjectsFull } from "./lessons";
+import { mockTests } from "./tests";
+
+export type BankQ = { q: string; options: string[]; answer: number; why: string; subject: string; topic: string; source: string; sourceType: "ORIGINAL" | "PYQ"; difficulty: 1 | 2 | 3 };
+
+export const questionBank: BankQ[] = [];
+for (const s of subjectsFull) for (const c of s.chapters) for (const l of c.lessons)
+  l.practice.forEach((p, i) => questionBank.push({ q: p.q, options: p.options, answer: p.answer, why: p.why + (p.trick ? " " + p.trick : ""), subject: s.name, topic: c.title, source: `Lesson: ${l.title}`, sourceType: "ORIGINAL", difficulty: (i % 3 + 1) as 1 | 2 | 3 }));
+for (const t of mockTests) t.questions.forEach((p, i) => questionBank.push({ q: p.q, options: p.options, answer: p.answer, why: p.why, subject: p.subject, topic: p.topic, source: t.title, sourceType: "ORIGINAL", difficulty: (i % 3 + 1) as 1 | 2 | 3 }));
+
+// De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
+export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
+export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
+export const bankTopics = [...new Set(bankUnique.map((q) => q.topic))];
+
+export type PyqExam = { examSlug: string; examName: string; body: string; status: string; modelPaperSlug?: string };
+export const pyqExams: PyqExam[] = [
+  { examSlug: "wb-police-constable", examName: "WB Police Constable", body: "WBPRB", status: "Paper archive opens with official-paper verification. Till then, train with the PYQ-pattern model paper — questions written to the official syllabus & pattern style, honestly labelled ORIGINAL (not claimed as real PYQ).", modelPaperSlug: "wb-police-free-mock-1" },
+  { examSlug: "wbpsc-clerkship", examName: "WBPSC Clerkship", body: "WBPSC", status: "Paper archive opens with official-paper verification. Till then, train with the PYQ-pattern model paper — honestly labelled ORIGINAL.", modelPaperSlug: "clerkship-free-mock-1" },
+  { examSlug: "primary-tet", examName: "WB Primary TET", body: "WBBPE", status: "Archive in preparation — papers will be added year-wise with exam, year & official source on every question." },
+  { examSlug: "slst-ix-x", examName: "SLST IX–X", body: "WBSSC", status: "Archive in preparation — subject-wise papers with explained solutions." },
+  { examSlug: "wbcs", examName: "WBCS Preliminary", body: "WBPSC", status: "Archive in preparation — year-wise prelims papers with detailed explanations." },
+  { examSlug: "food-si", examName: "Food SI", body: "WBPSC", status: "Archive in preparation — papers added after official source verification." },
+];
