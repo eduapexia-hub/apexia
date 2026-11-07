@@ -43,6 +43,20 @@ function RowItem({ title, sub, status, onEdit, onDel }: { title: string; sub?: s
 }
 const nil = (v: string) => (v === "" ? null : v);
 const today = () => new Date().toISOString().slice(0, 10);
+/** Minimal CSV parser (quotes + commas) for bulk question import. */
+function parseCsv(text: string): string[][] {
+  const rows: string[][] = []; let row: string[] = []; let cell = ""; let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else quoted = false; } else cell += c; }
+    else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); cell = ""; if (row.some((x) => x.trim())) rows.push(row); row = []; }
+    else cell += c;
+  }
+  row.push(cell); if (row.some((x) => x.trim())) rows.push(row);
+  return rows;
+}
 
 /* ============ EXAMS ============ */
 function ExamsEditor() {
@@ -136,6 +150,24 @@ function LessonsEditor() {
 function QuestionsEditor() {
   const [rows, setRows] = useState<DbRow[]>([]); const [subs, setSubs] = useState<DbRow[]>([]); const [examsDb, setExamsDb] = useState<DbRow[]>([]);
   const [f, setF] = useState<F>({ status: "draft", source_type: "ORIGINAL", difficulty: "1", answer_idx: "0" }); const [id, setId] = useState<string | null>(null); const [msg, setMsg] = useState("");
+  const [csv, setCsv] = useState(""); const [csvStatus, setCsvStatus] = useState("draft");
+  const bulkImport = async () => {
+    const rows = parseCsv(csv);
+    if (rows.length < 2) { setMsg("❌ Paste CSV with a header row + at least one question row."); return; }
+    const head = rows[0].map((h) => h.trim().toLowerCase());
+    const gi = (name: string, fb: number) => { const i = head.indexOf(name); return i >= 0 ? i : fb; };
+    const iq = gi("question", 0), io1 = gi("option1", 1), io2 = gi("option2", 2), io3 = gi("option3", 3), io4 = gi("option4", 4), ia = gi("answer", 5), iw = gi("why", 6), it = gi("topic", 7), idf = gi("difficulty", 8);
+    let ok = 0; const errs: string[] = [];
+    for (let r = 1; r < rows.length; r++) {
+      const c = rows[r]; const q = (c[iq] ?? "").trim(); const opts = [c[io1], c[io2], c[io3], c[io4]].map((x) => (x ?? "").trim()); const why = (c[iw] ?? "").trim(); const ans = Number(c[ia] ?? 1);
+      if (!q || opts.some((x) => !x) || !why || !(ans >= 1 && ans <= 4)) { errs.push(`row ${r + 1}`); continue; }
+      const subj = subs.find((s) => String(s.name_en).toLowerCase() === (c[gi("subject", 9)] ?? "").trim().toLowerCase());
+      const res = await dbInsert("questions", { q_en: q, options_en: opts, answer_idx: ans - 1, why_en: why, topic: (c[it] ?? "").trim() || null, difficulty: Math.min(3, Math.max(1, Number(c[idf] ?? 1) || 1)), source_type: "ORIGINAL", subject_id: subj ? String(subj.id) : null, status: csvStatus });
+      if (res.ok) ok++; else errs.push(`row ${r + 1}: ${res.error}`);
+    }
+    setMsg(errs.length ? `⚠️ Imported ${ok} questions. Skipped/failed: ${errs.slice(0, 4).join(" · ")}${errs.length > 4 ? ` (+${errs.length - 4} more)` : ""}` : `✅ Bulk import complete: ${ok} questions added as ${csvStatus}. The Auto Series engine can use published ones immediately.`);
+    if (ok) { setCsv(""); void load(); }
+  };
   const load = useCallback(async () => { const [a, b, c] = await Promise.all([dbList("questions", { order: "created_at", limit: 200 }), dbList("subjects", { order: "sort" }), dbList("exams", { order: "name_en" })]); if (a.ok) setRows((a.data ?? []).slice().reverse()); if (b.ok) setSubs(b.data ?? []); if (c.ok) setExamsDb(c.data ?? []); }, []);
   useEffect(() => { void load(); }, [load]);
   const edit = (r: DbRow) => { const o = Array.isArray(r.options_en) ? (r.options_en as string[]) : ["", "", "", ""]; setId(String(r.id)); setF({ q_en: String(r.q_en ?? ""), o0: String(o[0] ?? ""), o1: String(o[1] ?? ""), o2: String(o[2] ?? ""), o3: String(o[3] ?? ""), answer_idx: String(r.answer_idx ?? 0), why_en: String(r.why_en ?? ""), topic: String(r.topic ?? ""), difficulty: String(r.difficulty ?? 1), source_type: String(r.source_type ?? "ORIGINAL"), pyq_exam_id: String(r.pyq_exam_id ?? ""), pyq_year: String(r.pyq_year ?? ""), subject_id: String(r.subject_id ?? ""), status: String(r.status ?? "draft") }); };
@@ -172,6 +204,15 @@ function QuestionsEditor() {
       </div>
       <div className="mt-3 max-w-xs"><StatusSel f={f} set={setF} /></div>
       <button onClick={save} className="btn-gold mt-4">{id ? "💾 Update Question" : "➕ Add Question to Bank"}</button>
+      <div className="mt-6 rounded-2xl border-2 border-[#F59E0B] bg-[#FFF7E0] p-4">
+        <p className="font-black text-[#92400E]">📥 Bulk Import — hundreds of questions in one paste (Step 17 engine fuel)</p>
+        <p className="mt-1 text-[.85rem] font-medium text-[#78350F]">CSV with header: <code>question,option1,option2,option3,option4,answer,why,topic,difficulty,subject</code> — answer is 1–4; subject must match a Subject name to link it. Rows missing an explanation are rejected (Apexia rule).</p>
+        <textarea value={csv} onChange={(e) => setCsv(e.target.value)} rows={5} placeholder={"question,option1,option2,option3,option4,answer,why,topic,difficulty,subject\n\"What is 20% of 250?\",40,50,60,75,2,\"10% of 250 = 25, double = 50.\",Percentage,1,Mathematics"} className="mt-2 w-full rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3.5 py-2.5 font-mono text-[.8rem] outline-none" />
+        <div className="mt-2 flex flex-wrap items-center gap-2">
+          <select value={csvStatus} onChange={(e) => setCsvStatus(e.target.value)} className="rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3 py-2.5 font-bold outline-none"><option value="draft">📝 Import as Draft</option><option value="published">🟢 Import as Published</option></select>
+          <button onClick={bulkImport} className="btn-gold !min-h-[44px]">📥 Import Questions</button>
+        </div>
+      </div>
       <Msg m={msg} />
     </div>
   );
@@ -192,6 +233,34 @@ function TestsEditor() {
     setMsg(r.ok ? `✅ Test ${id ? "updated" : "created"}. Now tick questions below to attach them.` : `❌ ${r.error}`);
     if (r.ok && !id && r.data?.id) setId(String(r.data.id));
     if (r.ok) void load();
+  };
+  const [genCount, setGenCount] = useState("10"); const [genPer, setGenPer] = useState("10");
+  const bulkGenerate = async () => {
+    const sb = getSupabase(); if (!sb) { setMsg("❌ Database unavailable."); return; }
+    const nTests = Math.min(50, Math.max(1, Number(genCount) || 10)); const per = Math.min(25, Math.max(5, Number(genPer) || 10));
+    const { data: qsAll, error } = await sb.from("questions").select("id, subject_id").eq("status", "published").limit(2000);
+    if (error || !qsAll?.length) { setMsg("❌ No published questions in the database yet — add/publish questions first (Questions editor or CSV import)."); return; }
+    const { data: subRows } = await sb.from("subjects").select("id, name_en");
+    const nameOf = new Map((subRows ?? []).map((s) => [String((s as DbRow).id), String((s as DbRow).name_en)]));
+    const bySubject = new Map<string, string[]>();
+    for (const q of qsAll) { const k = String((q as DbRow).subject_id ?? ""); const arr = bySubject.get(k) ?? []; arr.push(String((q as DbRow).id)); bySubject.set(k, arr); }
+    const batch = Date.now().toString(36); let made = 0; let skipped = 0;
+    for (const [sid, ids] of bySubject) {
+      if (ids.length < 5) { skipped++; continue; }
+      const name = nameOf.get(sid) || "General Mixed";
+      const slugBase = name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      for (let i = 1; i <= nTests; i++) {
+        const picked: string[] = []; const start = ((i - 1) * per) % ids.length;
+        for (let j = 0; j < Math.min(per, ids.length); j++) picked.push(ids[(start + j) % ids.length]);
+        const ins = await sb.from("tests").insert({ slug: `auto-${slugBase}-${batch}-${i}`, title_en: `${name} — Bulk Mock ${i} (${batch})`, minutes: picked.length, negative: 0.25, marks_per_q: 1, is_free: true, status: "published" }).select("id").single();
+        if (ins.error || !ins.data) continue;
+        const links = picked.map((qid, j) => ({ test_id: String((ins.data as DbRow).id), question_id: qid, sort: j + 1 }));
+        const lr = await sb.from("test_questions").insert(links);
+        if (!lr.error) made++;
+      }
+    }
+    setMsg(made ? `🏭 Bulk generation done: ${made} published mock tests created in the database${skipped ? ` (${skipped} subject pools too small — under 5 questions)` : ""}. They are playable right now in Tests → Admin Mock Tests.` : "❌ Nothing generated — check question pools (need 5+ published per subject).");
+    void load();
   };
   const toggleQ = async (qid: string, on: boolean) => {
     const sb = getSupabase(); if (!sb || !id) return;
@@ -222,7 +291,16 @@ function TestsEditor() {
           ))}</div>
         </div>
       )}
-      <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">Tests built here enter the database library; the public Test Player switches to database tests in the next wiring step. Roadmap noted: 100+ tests per subject is the scale target — this editor + bulk import is how we get there.</p>
+      <div className="mt-6 rounded-2xl border-2 border-[#F59E0B] bg-[#FFF7E0] p-4">
+        <p className="font-black text-[#92400E]">🏭 Bulk Test Generator (Step 17) — the 300-per-subject machine</p>
+        <p className="mt-1 text-[.85rem] font-medium text-[#78350F]">Creates published mock tests in the database from published questions, per subject, in rotating windows so every paper differs. Run it again after each CSV import — the library keeps growing toward 300+ per subject.</p>
+        <div className="mt-2 flex flex-wrap items-end gap-2">
+          <div><label className={LBL}>Tests per subject</label><input type="number" min={1} max={50} value={genCount} onChange={(e) => setGenCount(e.target.value)} className="mt-1 w-28 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3 py-2.5 font-bold outline-none" /></div>
+          <div><label className={LBL}>Questions per test</label><input type="number" min={5} max={25} value={genPer} onChange={(e) => setGenPer(e.target.value)} className="mt-1 w-28 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-3 py-2.5 font-bold outline-none" /></div>
+          <button onClick={bulkGenerate} className="btn-gold !min-h-[44px]">🏭 Generate Tests Now</button>
+        </div>
+      </div>
+      <p className="mt-3 text-[.82rem] font-medium text-[var(--color-toffee)]">Tests built here are live immediately (Tests → Admin Mock Tests) via the Step 16 read-bridge. Public Auto Series (generated on tap from the same bank) scale to 300 per subject without filling storage.</p>
       <Msg m={msg} />
     </div>
   );
