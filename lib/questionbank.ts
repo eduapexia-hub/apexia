@@ -309,6 +309,15 @@ questionBank.push(...batch147Questions); // Step 174 batch 148 (+104 questions, 
 import { batch148Questions } from "./bankbatch148";
 questionBank.push(...batch148Questions); // Step 175 batch 149 (+104 questions, algebra identities/direction-distance/one-word/Purba Medinipur/Bengal revolutionaries/Panchayat-Municipality/ecology/national awards/NEP 2020/digital payment safety/WB tourism/Nazrul/Rahim-Bihari)
 
+import { batch149Questions } from "./bankbatch149";
+questionBank.push(...batch149Questions); // Step 176 batch 150 (+104 questions, ages ratio/mixed series/voice-narration/Howrah district/Gupta empire/key amendments/electricity/Commonwealth/inclusive disabilities/networks/WB railways/Shankar/P Harishankar Parsai)
+import { batch150Questions } from "./bankbatch150";
+questionBank.push(...batch150Questions); // Step 177 batch 151 (+104 questions, percent-profit combined/letter shift coding/articles-prepositions/Nadia/Ashoka Maurya/Governor/metals/Asian Games/Maslow motivation/internet safety/bank accounts/Subhash Mukhopadhyay/Dushyant Kumar)
+import { batch151Questions } from "./bankbatch151";
+questionBank.push(...batch151Questions); // Step 178 batch 152 (+104 questions, trains speed/blood-direction/tenses master/Murshidabad/Delhi Sultanate/judiciary revision/pollution/Indian Railways/classroom management/office revision/irrigation/Sharadindu Byomkesh/Rajendra Yadav)
+import { batch152Questions } from "./bankbatch152";
+questionBank.push(...batch152Questions); // Step 179 batch 153 (+104 questions, mensuration 3D/seating combined/error spotting/Bankura district/freedom timeline/Parliament revision/plant physiology/first in India/RTE-NEP/Digital India capstone/Durgapur steel/Bengali literature ages/Hindi literature ages)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
