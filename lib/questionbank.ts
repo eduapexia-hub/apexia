@@ -106,6 +106,14 @@ import { batch47Questions } from "./bankbatch47";
 questionBank.push(...batch47Questions); // Step 74 batch 48 (+104 questions, ratio advanced/preposition pairs/WB sanctuaries/Indus/ECI/circuits/learning theories/Sarat Chandra-Bhakti poets)
 import { batch48Questions } from "./bankbatch48";
 questionBank.push(...batch48Questions); // Step 75 batch 49 (+104 questions, interest advanced/Bengal food culture/British Acts/Panchayat deep/sound/UN/RTE/MSP/Jibanananda-Gupt)
+import { batch49Questions } from "./bankbatch49";
+questionBank.push(...batch49Questions); // Step 76 batch 50 (+104 questions, averages advanced/clocks/WB fairs/1857 deep/SC collegium/human eye/Maslow-Gardner/AI basics/Tarashankar-Nagarjun)
+import { batch50Questions } from "./bankbatch50";
+questionBank.push(...batch50Questions); // Step 77 batch 51 (+104 questions, 2D mensuration/dice-cubes/WB tea-jute/Harsha-Palas/Governor/reactions/Maslow/OS/GST/Manik-Sandhi-Samas)
+import { batch51Questions } from "./bankbatch51";
+questionBank.push(...batch51Questions); // Step 78 batch 52 (+104 questions, HCF-LCM advanced/WB institutions/Vijayanagara/Article 19/periodic table/Indian cinema/networks/BoP/Ashapurna-Upasarg)
+import { batch52Questions } from "./bankbatch52";
+questionBank.push(...batch52Questions); // Step 79 batch 53 (+104 questions, trigonometry/assumptions/Bengal Renaissance/revolutionary Bengal/CAG-AG/ecology/lesson plans/Digital India/NITI/Mahasweta-Veergatha)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
