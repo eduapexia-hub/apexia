@@ -122,6 +122,14 @@ import { batch55Questions } from "./bankbatch55";
 questionBank.push(...batch55Questions); // Step 82 batch 56 (+104 questions, permutations/mirror-water/WB crafts/Mughal architecture/federal features/UDL/blockchain/UPI economics/Samaresh/prayojanmulak Hindi/Indian rivers)
 import { batch56Questions } from "./bankbatch56";
 questionBank.push(...batch56Questions); // Step 83 batch 57 (+104 questions, statistics/para jumbles/Kolkata transport/INA & Bose/anti-defection/vaccines/climate COPs/teacher ethics/open source/Bengal economy/Shankar/Karak)
+import { batch57Questions } from "./bankbatch57";
+questionBank.push(...batch57Questions); // Step 84 batch 58 (+104 questions, time-work advanced/modals/WB sports icons/Ashoka edicts/Rajya Sabha 249-312/bonding/firsts in India/test blueprint/Gitanjali/Tulsidas)
+import { batch58Questions } from "./bankbatch58";
+questionBank.push(...batch58Questions); // Step 85 batch 59 (+104 questions, partnership-ages/input-output/articles/WB schemes Lakshmir-Sabooj/Rajya Sabha/Nalanda-Gupta science/5E/data units/Nazrul-Mahadevi)
+import { batch59Questions } from "./bankbatch59";
+questionBank.push(...batch59Questions); // Step 86 batch 60 (+104 questions, circle theorems/syllogism only-few/Bengal press history/Ashtapradhan/landmark amendments/metals/guidance/AI classroom/MGNREGA/Sukumar Ray-Bachchan)
+import { batch60Questions } from "./bankbatch60";
+questionBank.push(...batch60Questions); // Step 87 batch 61 (+104 questions, EMI consumer maths/floor puzzles/reading comprehension/Darjeeling hills/Home Rule/scenario polity/waste/UNESCO India/Amul cooperatives/Leela Majumdar/Nai Kavita)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
