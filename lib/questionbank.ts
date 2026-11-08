@@ -162,6 +162,14 @@ import { batch75Questions } from "./bankbatch75";
 questionBank.push(...batch75Questions); // Step 102 batch 76 (+104 questions, ratio advanced/symbol relations/idioms/WB Book Fair-Gangasagar/Pala-Sena/district judiciary/light refraction/Nobel Indians/rubric design/privacy settings/microfinance/Mahasweta Devi/Surdas)
 import { batch76Questions } from "./bankbatch76";
 questionBank.push(...batch76Questions); // Step 103 batch 77 (+104 questions, percentage-DI/direction advanced/cloze/WB tea industry/Bhakti movement/Emergency scenarios/digestive system/world sports/remedial maths/professional email/cooperative marketing/Shirshendu/Hindi Bhakti poets)
+import { batch77Questions } from "./bankbatch77";
+questionBank.push(...batch77Questions); // Step 104 batch 78 (+104 questions, partnership advanced/only-a-few syllogism/punctuation/Jatra theatre/Indus Valley/Lok Sabha procedure/plant physiology/para sports/SQ3R study skills/fake-news check/SEBI scenarios/Tarashankar/Pragativad)
+import { batch78Questions } from "./bankbatch78";
+questionBank.push(...batch78Questions); // Step 105 batch 79 (+104 questions, work-wages/alphanumerics/Partition 1947 Bengal/Gandhian movements/citizenship scenarios/ecology/Khelo India/classroom diversity/DPDP Act/NABARD rural finance/Samaresh Majumdar/Makhanlal Chaturvedi/synonyms)
+import { batch79Questions } from "./bankbatch79";
+questionBank.push(...batch79Questions); // Step 106 batch 80 (+104 questions, circle geometry/degree transformation/error spotting/Baul music/Bengal Sultanate/Article 19 scenarios/chemical equations/WB railway zones/test blueprint/UPI limits/Permanent Settlement/Leela Majumdar/Bachchan)
+import { batch80Questions } from "./bankbatch80";
+questionBank.push(...batch80Questions); // Step 107 batch 81 (+104 questions, 3D mensuration/categorical syllogism/context vocabulary/WB tourism circuits/Quit India parallels/GST Council scenarios/sound-light/UNESCO India/peer tutoring/OMR-form skills/MSME Bengal/Upendrakishore/Subhadra Chauhan)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
