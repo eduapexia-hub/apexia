@@ -242,6 +242,14 @@ import { batch115Questions } from "./bankbatch115";
 questionBank.push(...batch115Questions); // Step 142 batch 116 (+104 questions, profit articles combined/dictionary order/narration imperatives/Howrah industry/Carnatic wars/Article 243T municipality/lever effort/Indian javelin beyond Neeraj/class rules/email attachment safety/Baluchari economy/Tarashankar/Shrilal Shukla)
 import { batch116Questions } from "./bankbatch116";
 questionBank.push(...batch116Questions); // Step 143 batch 117 (+104 questions, CI-SI difference advanced/letter analogy-opposite/voice interrogative/WB tea Dooars-Terai/Subsidiary Alliance-Lapse/Seventh Schedule lists/cell membrane transport/Indian kabaddi women/remedial teaching/browser extension safety/Cooch Behar palace/Bonoful/Mohan Rakesh)
+import { batch117Questions } from "./bankbatch117";
+questionBank.push(...batch117Questions); // Step 144 batch 118 (+104 questions, population growth-decline/century odd days/homophones advanced/Darjeeling toy train stations/Pala-Sena Bengal/Article 300A property/lens-mirror basics/Indian powerlifting/self-assessment rubric/location sharing safety/Bardhaman rice mills/Trailokyanath/Vishnu Prabhakar)
+import { batch118Questions } from "./bankbatch118";
+questionBank.push(...batch118Questions); // Step 145 batch 119 (+104 questions, stocks shares dividend/ranking two rows/sentence connectors/Teesta-Jaldhaka rivers/Sambhaji-Tarabai/Article 360 financial emergency/digestion acids/roller skating/portfolio assessment/phone storage cleaning/WB cement plants/Parashuram/Agyeya)
+import { batch119Questions } from "./bankbatch119";
+questionBank.push(...batch119Questions); // Step 146 batch 120 (+104 questions, calendar day advanced/course of action mixed/punctuation advanced/Raniganj-Damodar coal/Bahadur Shah Zafar 1857/Article 352 emergency approval/lens power-eye defects/Indian para sports/homework quality/game account safety/Bankura tasar sericulture/Annada Shankar Ray/Kedarnath Agrawal)
+import { batch120Questions } from "./bankbatch120";
+questionBank.push(...batch120Questions); // Step 147 batch 121 (+104 questions, SI instalment debt/alphametic-letter codes/negative prefixes/WB rail workshops/Rani Lakshmibai/Article 131-143 SC jurisdiction/plant reproduction/Indian golf/study group roles/digital signature safety/WB floriculture Khirai/Atul Prasad Sen/Kashinath Singh)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
