@@ -170,6 +170,22 @@ import { batch79Questions } from "./bankbatch79";
 questionBank.push(...batch79Questions); // Step 106 batch 80 (+104 questions, circle geometry/degree transformation/error spotting/Baul music/Bengal Sultanate/Article 19 scenarios/chemical equations/WB railway zones/test blueprint/UPI limits/Permanent Settlement/Leela Majumdar/Bachchan)
 import { batch80Questions } from "./bankbatch80";
 questionBank.push(...batch80Questions); // Step 107 batch 81 (+104 questions, 3D mensuration/categorical syllogism/context vocabulary/WB tourism circuits/Quit India parallels/GST Council scenarios/sound-light/UNESCO India/peer tutoring/OMR-form skills/MSME Bengal/Upendrakishore/Subhadra Chauhan)
+import { batch81Questions } from "./bankbatch81";
+questionBank.push(...batch81Questions); // Step 108 batch 82 (+104 questions, train-platform combos/blood relations/articles advanced/WB Patachitra folk art/Chola empire/equality scenarios/human heart/Olympic India/memory techniques/exam cyber safety/FEMA-forex/Atin Bandopadhyay/Kedarnath Singh)
+import { batch82Questions } from "./bankbatch82";
+questionBank.push(...batch82Questions); // Step 109 batch 83 (+104 questions, marks-average combos/word formation/WB musical legends/Ashoka/panchayat finance/plant reproduction/Asian para heroes/learning-styles myth-bust/screen health/WB land records/Shakti Chattopadhyay/Doordarshan era/idioms)
+import { batch83Questions } from "./bankbatch83";
+questionBank.push(...batch83Questions); // Step 110 batch 84 (+104 questions, probability intro/direction-position mix/connectives/WB board history/Gupta society-science/RTE scenarios/cells-tissues/chess India/metacognition diaries/smart-TV privacy/WB warehousing/Bibhutibhushan Aparajito/Maithilisharan Gupt)
+import { batch84Questions } from "./bankbatch84";
+questionBank.push(...batch84Questions); // Step 111 batch 85 (+104 questions, share-ratio/mirror-water images/narration-voice/Coffee House adda/Pala art/Finance Ministry bodies/solar energy WB/traditional games/goal-setting/phishing SMS/AYUSH economy/Sunil Gangopadhyay/Dinkar)
+import { batch85Questions } from "./bankbatch85";
+questionBank.push(...batch85Questions); // Step 112 batch 86 (+104 questions, HCF-LCM/coding positions/synonyms/WB river projects/Mauryan administration/Fundamental Duties/light-mirrors/ISRO/note-making/password managers/jute economy/Jibanananda/Premchand Godaan)
+import { batch86Questions } from "./bankbatch86";
+questionBank.push(...batch86Questions); // Step 113 batch 87 (+104 questions, profit-loss mix/number series/antonyms/Durga Puja UNESCO/Harappan trade/Governor scenarios/acids-bases/earth seasons/assessment-for-learning/online shopping safety/MSME clusters/Sarat Chandra/Jayashankar Prasad)
+import { batch87Questions } from "./bankbatch87";
+questionBank.push(...batch87Questions); // Step 114 batch 88 (+104 questions, SI-CI mix/only-few syllogism/prepositions/WB wildlife/Delhi Sultanate/judiciary scenarios/human brain/nutrition deficiency/inclusive education/UPI fraud refunds/handloom clusters/Tarashankar/Nirala)
+import { batch88Questions } from "./bankbatch88";
+questionBank.push(...batch88Questions); // Step 115 batch 89 (+104 questions, geometry angles/coded blood relations/voice advanced/Kolkata heritage/Mughal administration/Election Commission/periodic trends/Indian rivers/study timetable/cyberbullying help/food processing WB/Rabindra Sangeet/Mahadevi Verma)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
