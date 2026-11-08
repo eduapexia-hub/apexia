@@ -218,6 +218,14 @@ import { batch103Questions } from "./bankbatch103";
 questionBank.push(...batch103Questions); // Step 130 batch 104 (+104 questions, quadrilaterals-polygons/clock-mirror combined/exam voice-narration special/Maratha navy/election symbols/pH salts/badminton India/homework boundaries parents/crypto scams/muslin revival economy/Shankha Ghosh/Raghuvir Sahay)
 import { batch104Questions } from "./bankbatch104";
 questionBank.push(...batch104Questions); // Step 131 batch 105 (+104 questions, indices advanced/cube-analogy/spelling ly/Hooghly industry/Two Nation background/soil erosion/winter sports India/resilience growth mindset/cloud storage privacy/jute mills Hooghly/Mahadevi Varma/Kedarnath Singh)
+import { batch105Questions } from "./bankbatch105";
+questionBank.push(...batch105Questions); // Step 132 batch 106 (+104 questions, partnership advanced/course of action/para jumble/Jatra folk theatre/Gupta administration/Article 352 emergency/human heart/Indian archery/Cornell notes/browser cookies/Bengal sarees/Sukanta Bhattacharya/Bhisham Sahni)
+import { batch106Questions } from "./bankbatch106";
+questionBank.push(...batch106Questions); // Step 133 batch 107 (+104 questions, boats-streams advanced/statement assumption/cloze/WB Baul tradition/Chola administration/Article 368 amendment-basic structure/plant hormones/Indian swimming/peer tutoring/passkeys/terracotta craft WB/Bibhutibhushan/Jainendra Kumar)
+import { batch107Questions } from "./bankbatch107";
+questionBank.push(...batch107Questions); // Step 134 batch 108 (+104 questions, trains-platform advanced/inference/error spotting/WB mangrove ecology/Satavahana/Article 370 history/sound-echo/shooting India/questioning wait-time/smart TV privacy/Dokra craft/Sunil Gangopadhyay/Dinkar)
+import { batch108Questions } from "./bankbatch108";
+questionBank.push(...batch108Questions); // Step 135 batch 109 (+104 questions, percentage-election/matrix reasoning/question tags-narration/Kolkata Tram heritage/WBPSC-ECI machinery/vitamins deficiency/Indian boxing/SMART study goals/fake WiFi portal/Pattachitra economy/Atin Bandyopadhyay/Maithilisharan Gupt)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
