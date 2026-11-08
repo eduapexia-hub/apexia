@@ -318,6 +318,15 @@ questionBank.push(...batch151Questions); // Step 178 batch 152 (+104 questions, 
 import { batch152Questions } from "./bankbatch152";
 questionBank.push(...batch152Questions); // Step 179 batch 153 (+104 questions, mensuration 3D/seating combined/error spotting/Bankura district/freedom timeline/Parliament revision/plant physiology/first in India/RTE-NEP/Digital India capstone/Durgapur steel/Bengali literature ages/Hindi literature ages)
 
+import { batch153Questions } from "./bankbatch153";
+questionBank.push(...batch153Questions); // Step 180 batch 154 (+104 questions, BODMAS/synonyms-antonyms/Paschim Medinipur/Pala-Sena/duties-citizenship/heat/wrestling/Bloom revision/Excel revision/handloom MSME/Satyajit Ray/Krishna Sobti)
+import { batch154Questions } from "./bankbatch154";
+questionBank.push(...batch154Questions); // Step 181 batch 155 (+104 questions, LCM-HCF/syllogism/idioms/Jhargram/Bhakti/Election Commission/work-energy/ISRO/grading/file management/WB fisheries/Samaresh Basu/Amritlal Nagar)
+import { batch155Questions } from "./bankbatch155";
+questionBank.push(...batch155Questions); // Step 182 batch 156 (+104 questions, geometry angles/Venn/phrasal verbs/Cooch Behar/Mughal master/Panchayat master/human eye/Indian rivers/micro teaching/PowerPoint/planning NITI/Bimal Mitra/Yashpal)
+import { batch156Questions } from "./bankbatch156";
+questionBank.push(...batch156Questions); // Step 183 batch 157 (+104 questions, DI basics/inequality/cloze/Darjeeling master/freedom fighters/constitution master/health diseases/books-authors/child psychology/cyber capstone/budget-banking/Bengali Hindi literature master)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
