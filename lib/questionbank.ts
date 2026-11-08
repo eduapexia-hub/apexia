@@ -362,6 +362,14 @@ import { batch171Questions } from "./bankbatch171";
 questionBank.push(...batch171Questions); // Step 198 batch 172 (+104 questions, circles/direction/voice/Darjeeling/Mughal admin/Parliament/cell/Himalaya/teaching methods/Word/WB transport/Samaresh Basu/Yashpal)
 import { batch172Questions } from "./bankbatch172";
 questionBank.push(...batch172Questions); // Step 199 batch 173 GRAND REVISION 4 (+104 questions, grand4 all subjects/WB 30 districts/literature total)
+import { batch173Questions } from "./bankbatch173";
+questionBank.push(...batch173Questions); // Step 200 batch 174 (+104 questions, mensuration 3D/coding/articles/Howrah/Mauryan/Governor/heat/rail GK/pedagogy/PPT/bridges-ports/Leela Majumdar/Ashk)
+import { batch174Questions } from "./bankbatch174";
+questionBank.push(...batch174Questions); // Step 201 batch 175 (+104 questions, pipes/Venn/prepositions/Hooghly/Gupta/judiciary/diseases/world geography/motivation/cyber/education/Sarat/Pather Dabi/Dhumil)
+import { batch175Questions } from "./bankbatch175";
+questionBank.push(...batch175Questions); // Step 202 batch 176 (+104 questions, statistics/coding/narration/Kolkata/freedom/EC/climate/awards/rubrics/apps/health/Bonophul/Mohan Rakesh)
+import { batch176Questions } from "./bankbatch176";
+questionBank.push(...batch176Questions); // Step 203 batch 177 GRAND REVISION 5 (+104 questions, grand5 all subjects/WB exam families/PYQ pattern duo)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
