@@ -386,6 +386,14 @@ import { batch183Questions } from "./bankbatch183";
 questionBank.push(...batch183Questions); // Step 210 batch 184 (+104 questions, geometry/coding/antonyms/Birbhum/British Acts/MCC/sound/class management/cyber law/rice/Rabindrasangeet/Kabir)
 import { batch184Questions } from "./bankbatch184";
 questionBank.push(...batch184Questions); // Step 211 batch 185 GRAND REVISION 7 (+104 questions, grand7 all subjects/WB total/exam temperament duo)
+import { batch185Questions } from "./bankbatch185";
+questionBank.push(...batch185Questions); // Step 213 batch 186 (+104 questions, percentage/water image/improvement/Murshidabad/1857/Governor/nervous/folk/constructivism/e-learning/MSME/Subodh Ghosh/Nagarjun)
+import { batch186Questions } from "./bankbatch186";
+questionBank.push(...batch186Questions); // Step 214 batch 187 (+104 questions, mixture/input-output/passive/Malda/1857 leaders/judiciary/respiratory/instruments/Bandura/NPTEL/handicrafts/Satyajit literature/Dinkar)
+import { batch187Questions } from "./bankbatch187";
+questionBank.push(...batch187Questions); // Step 215 batch 188 (+104 questions, variation/syllogism/descriptive/Dinajpurs/annexations/courts contempt/photosynthesis/sports awards/Bloom/e-governance/poultry-dairy/Shirshendu/Agyeya)
+import { batch188Questions } from "./bankbatch188";
+questionBank.push(...batch188Questions); // Step 216 batch 189 GRAND REVISION 8 + PWA era (+104 questions, grand8 all subjects/WB total/PWA offline-install temperament)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
