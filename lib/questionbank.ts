@@ -258,6 +258,14 @@ import { batch123Questions } from "./bankbatch123";
 questionBank.push(...batch123Questions); // Step 150 batch 124 (+104 questions, decimal fractions/cube-dice nets/modals/Purulia Ajodhya hills/Vakataka-Prabhavati Gupta/Article 105 privileges/dispersion-rainbow/Indian cycling/learning styles myth/call-recording consent/bamboo craft/Shankar Chowringhee/Krishna Sobti)
 import { batch124Questions } from "./bankbatch124";
 questionBank.push(...batch124Questions); // Step 151 batch 125 (+104 questions, train-man-bridge/generation relations/phrases/Hooghly-Serampore industry/Badami Chalukya/Article 124 SC judges/work-power-energy/triathlon/exam presentation/smartwatch privacy/Murshidabad litchi/Bani Kumar-Birendra Krishna Bhadra/Giriraj Kishore)
+import { batch125Questions } from "./bankbatch125";
+questionBank.push(...batch125Questions); // Step 152 batch 126 (+104 questions, successive percent/dictionary order/active-passive/Bardhaman terracotta/Samudragupta/Article 245 lists/heat scales/Indian archery/dyslexia support/password manager/Tangail handloom/Madhusudan/Mahadevi Varma)
+import { batch126Questions } from "./bankbatch126";
+questionBank.push(...batch126Questions); // Step 153 batch 127 (+104 questions, partnership/statement assumption/narration/Sundarban mawali/Harsha/Article 263/acids-bases/Indian wrestling/remedial teaching/email phishing/Nadia fishery/Bankim/Premchand)
+import { batch127Questions } from "./bankbatch127";
+questionBank.push(...batch127Questions); // Step 154 batch 128 (+104 questions, pipes-cisterns/syllogism/articles/Darjeeling tea/early Sultanate/Article 280 Finance Commission/metals-nonmetals/Indian boxing/formative assessment/cloud safety/tea exports/Sarat Chandra/Nirala)
+import { batch128Questions } from "./bankbatch128";
+questionBank.push(...batch128Questions); // Step 155 batch 129 (+104 questions, cylinder mensuration/circular seating/one-word/Cooch Behar palace/Vijayanagara/Article 324 ECI/vitamins/Indian chess/lesson plan/digital footprint/Cooch Behar tourism/Sukumar Ray/Dinkar)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
