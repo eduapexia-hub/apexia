@@ -210,6 +210,14 @@ import { batch99Questions } from "./bankbatch99";
 questionBank.push(...batch99Questions); // Step 126 batch 100 (+104 questions, SI instalments/double-row seating/time prepositions/Pala folk forms/Sultanate architecture/Citizenship scenarios/light dispersion/para classification/mnemonics advanced/ransomware/CGTMSE credit/Dwijendralal Roy/Dwivedi era)
 import { batch100Questions } from "./bankbatch100";
 questionBank.push(...batch100Questions); // Step 127 batch 101 (+104 questions, circle chords-tangents/conclusions advanced/one-word govt-medical/Kolkata libraries-book fair/Gandhi in Bengal/Emergency-44th/kidney excretion/space telescopes India/confidence building/2FA backup codes/Bengal rice seeds/Tagore stories/Chhayavad comparison)
+import { batch101Questions } from "./bankbatch101";
+questionBank.push(...batch101Questions); // Step 128 batch 102 (+104 questions, dishonest-dealer profit/rank ordering/sentence ordering/WB wetlands-Ramsar/Vedic society/Articles 23-24/cell organelles/Indian weightlifting/forgetting curve/device fingerprinting/Bengal muslin history/Satinath Bhaduri/Jainendra Kumar)
+import { batch102Questions } from "./bankbatch102";
+questionBank.push(...batch102Questions); // Step 129 batch 103 (+104 questions, CI decay-population-instalments/coded inequalities/WB temple towns/Menander-Milinda/WB unicameral legislature/human ear/Khelo India-TOPS/classroom group work-Jigsaw/deepfake reporting/Darjeeling oranges-cinchona/Mahashweta Devi/Yashpal)
+import { batch103Questions } from "./bankbatch103";
+questionBank.push(...batch103Questions); // Step 130 batch 104 (+104 questions, quadrilaterals-polygons/clock-mirror combined/exam voice-narration special/Maratha navy/election symbols/pH salts/badminton India/homework boundaries parents/crypto scams/muslin revival economy/Shankha Ghosh/Raghuvir Sahay)
+import { batch104Questions } from "./bankbatch104";
+questionBank.push(...batch104Questions); // Step 131 batch 105 (+104 questions, indices advanced/cube-analogy/spelling ly/Hooghly industry/Two Nation background/soil erosion/winter sports India/resilience growth mindset/cloud storage privacy/jute mills Hooghly/Mahadevi Varma/Kedarnath Singh)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
