@@ -146,6 +146,14 @@ import { batch67Questions } from "./bankbatch67";
 questionBank.push(...batch67Questions); // Step 94 batch 68 (+104 questions, alligation/circular seating/relative clauses/Bengal cinema/colonial education/MCC scenarios/AQI/harvest festivals/ABCD objectives/phishing/sericulture/Kiriti/Dinkar)
 import { batch68Questions } from "./bankbatch68";
 questionBank.push(...batch68Questions); // Step 95 batch 69 (+104 questions, digit numbers/ordering/phrasal verbs/Sundarbans/Swadeshi Bengal/writ scenarios/light-sound apps/world blocs/homework/UPI fraud/GST practice/Sharadindu historical/ras theory)
+import { batch69Questions } from "./bankbatch69";
+questionBank.push(...batch69Questions); // Step 96 batch 70 (+104 questions, compound interest/ranking/synonyms/Bengal rivers/Gupta age/Panchayat scenarios/cell organelles/women freedom fighters/NEP classroom/cloud storage/employment schemes/Sarat Chandra/Premchand)
+import { batch70Questions } from "./bankbatch70";
+questionBank.push(...batch70Questions); // Step 97 batch 71 (+104 questions, boats-streams/dictionary order/antonyms/Kolkata transport/Delhi Sultanate/Fundamental Duties scenarios/household electricity/Indian space/assessment accommodations/password managers/RBI scenarios/Bankim/Jaishankar Prasad)
+import { batch71Questions } from "./bankbatch71";
+questionBank.push(...batch71Questions); // Step 98 batch 72 (+104 questions, pipes-cisterns/number codes/one-word substitution/WB sanctuaries/Mughal administration/Supreme Court scenarios/brain-senses/Asian Games/micro-teaching/e-commerce safety/inflation/Sukanta/Nirala)
+import { batch72Questions } from "./bankbatch72";
+questionBank.push(...batch72Questions); // Step 99 batch 73 (+104 questions, weighted averages/hybrid relations/spellings/Darjeeling culture/1857 in Bengal/EC scenarios/deficiency diseases/UN & India/feedback techniques/refund rights/Bengal cooperatives/Jibanananda/Agyeya)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
