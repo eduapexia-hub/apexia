@@ -154,6 +154,14 @@ import { batch71Questions } from "./bankbatch71";
 questionBank.push(...batch71Questions); // Step 98 batch 72 (+104 questions, pipes-cisterns/number codes/one-word substitution/WB sanctuaries/Mughal administration/Supreme Court scenarios/brain-senses/Asian Games/micro-teaching/e-commerce safety/inflation/Sukanta/Nirala)
 import { batch72Questions } from "./bankbatch72";
 questionBank.push(...batch72Questions); // Step 99 batch 73 (+104 questions, weighted averages/hybrid relations/spellings/Darjeeling culture/1857 in Bengal/EC scenarios/deficiency diseases/UN & India/feedback techniques/refund rights/Bengal cooperatives/Jibanananda/Agyeya)
+import { batch73Questions } from "./bankbatch73";
+questionBank.push(...batch73Questions); // Step 100 batch 74 (+104 questions, discount-profit combos/calendar/prepositions/WB festivals/Maratha history/Governor scenarios/acids-bases indicators/Indian awards/portfolio assessment/cyberbullying/bank accounts/Madhusudan/Chhayavad)
+import { batch74Questions } from "./bankbatch74";
+questionBank.push(...batch74Questions); // Step 101 batch 75 (+104 questions, simple interest advanced/linear seating/tense advanced/WB handloom/Vijayanagara/President scenarios/metals-nonmetals/Commonwealth Games/classroom questioning/mobile banking/GST rates/Muktibodh/Rahim)
+import { batch75Questions } from "./bankbatch75";
+questionBank.push(...batch75Questions); // Step 102 batch 76 (+104 questions, ratio advanced/symbol relations/idioms/WB Book Fair-Gangasagar/Pala-Sena/district judiciary/light refraction/Nobel Indians/rubric design/privacy settings/microfinance/Mahasweta Devi/Surdas)
+import { batch76Questions } from "./bankbatch76";
+questionBank.push(...batch76Questions); // Step 103 batch 77 (+104 questions, percentage-DI/direction advanced/cloze/WB tea industry/Bhakti movement/Emergency scenarios/digestive system/world sports/remedial maths/professional email/cooperative marketing/Shirshendu/Hindi Bhakti poets)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
