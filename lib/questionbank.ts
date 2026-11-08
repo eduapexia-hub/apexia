@@ -48,6 +48,8 @@ import { batch18Questions } from "./bankbatch18";
 questionBank.push(...batch18Questions); // Step 44 batch 19 (+104 questions, unitary method/President/passes/diseases)
 import { batch19Questions } from "./bankbatch19";
 questionBank.push(...batch19Questions); // Step 45 batch 20 (+104 questions, fractions/106th-amendment/lakes/genetics)
+import { batch20Questions } from "./bankbatch20";
+questionBank.push(...batch20Questions); // Step 46 batch 21 (+104 questions, trains-boats/Zero-Hour/monsoon-mechanics/fiscal)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
