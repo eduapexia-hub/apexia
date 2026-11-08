@@ -327,6 +327,15 @@ questionBank.push(...batch155Questions); // Step 182 batch 156 (+104 questions, 
 import { batch156Questions } from "./bankbatch156";
 questionBank.push(...batch156Questions); // Step 183 batch 157 (+104 questions, DI basics/inequality/cloze/Darjeeling master/freedom fighters/constitution master/health diseases/books-authors/child psychology/cyber capstone/budget-banking/Bengali Hindi literature master)
 
+import { batch157Questions } from "./bankbatch157";
+questionBank.push(...batch157Questions); // Step 184 batch 158 (+104 questions, probability/coding/homophones/Uttar Dinajpur/Indus/UTs/gravitation/world capitals/learning theories/Word/WB tea/Buddhadev Guha/Vishnu Prabhakar)
+import { batch158Questions } from "./bankbatch158";
+questionBank.push(...batch158Questions); // Step 185 batch 159 (+104 questions, statistics/blood/determiners/Dakshin Dinajpur/Buddhism-Jainism/State Legislature/optics/national symbols/inclusive/Excel/WB coal/Syed Mujtaba Ali/Mahadevi Verma)
+import { batch159Questions } from "./bankbatch159";
+questionBank.push(...batch159Questions); // Step 186 batch 160 (+104 questions, banking maths/direction/RC/Malda/Maratha/judiciary/periodic/sports/NEP-RTE/internet safety/WB dams/Swarnakumari Devi/Jainendra)
+import { batch160Questions } from "./bankbatch160";
+questionBank.push(...batch160Questions); // Step 187 batch 161 GRAND REVISION (+104 questions, grand arithmetic/reasoning/English/WB/timelines/constitution/science/GK/pedagogy/ICT/economy/Bengali grand/Hindi grand)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
