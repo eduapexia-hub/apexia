@@ -130,6 +130,14 @@ import { batch59Questions } from "./bankbatch59";
 questionBank.push(...batch59Questions); // Step 86 batch 60 (+104 questions, circle theorems/syllogism only-few/Bengal press history/Ashtapradhan/landmark amendments/metals/guidance/AI classroom/MGNREGA/Sukumar Ray-Bachchan)
 import { batch60Questions } from "./bankbatch60";
 questionBank.push(...batch60Questions); // Step 87 batch 61 (+104 questions, EMI consumer maths/floor puzzles/reading comprehension/Darjeeling hills/Home Rule/scenario polity/waste/UNESCO India/Amul cooperatives/Leela Majumdar/Nai Kavita)
+import { batch61Questions } from "./bankbatch61";
+questionBank.push(...batch61Questions); // Step 88 batch 62 (+104 questions, quadratics/statement-arguments/WB Census 2011/Chaitanya Bhakti/DPSP scenarios/solar system/formative tricks/spreadsheet functions/labour codes/Tagore novels)
+import { batch62Questions } from "./bankbatch62";
+questionBank.push(...batch62Questions); // Step 89 batch 63 (+104 questions, linear equations/cause-effect/question tags/Bhawaiya-Bhatiali/drain of wealth/FR-DPSP cases/respiration/demography/self-peer assessment/Preamble/Mohan Rakesh)
+import { batch63Questions } from "./bankbatch63";
+questionBank.push(...batch63Questions); // Step 90 batch 64 (+104 questions, quadrilaterals/set word problems/homophones/WB tourism/Quit India Bengal-Matangini/privileges/household salts/inventors/Kolb/RRB banks/Bhishm Sahni)
+import { batch64Questions } from "./bankbatch64";
+questionBank.push(...batch64Questions); // Step 91 batch 65 (+104 questions, combined DI/must-be-true fallacies/integrated grammar/Bengal communities/Partition-Radcliffe-Sylhet/women reservation scenarios/first aid/Bengal laureates/POCSO duties/IoT/Feluda-Shonku/Kabir dohas)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
