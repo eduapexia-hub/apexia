@@ -226,6 +226,14 @@ import { batch107Questions } from "./bankbatch107";
 questionBank.push(...batch107Questions); // Step 134 batch 108 (+104 questions, trains-platform advanced/inference/error spotting/WB mangrove ecology/Satavahana/Article 370 history/sound-echo/shooting India/questioning wait-time/smart TV privacy/Dokra craft/Sunil Gangopadhyay/Dinkar)
 import { batch108Questions } from "./bankbatch108";
 questionBank.push(...batch108Questions); // Step 135 batch 109 (+104 questions, percentage-election/matrix reasoning/question tags-narration/Kolkata Tram heritage/WBPSC-ECI machinery/vitamins deficiency/Indian boxing/SMART study goals/fake WiFi portal/Pattachitra economy/Atin Bandyopadhyay/Maithilisharan Gupt)
+import { batch109Questions } from "./bankbatch109";
+questionBank.push(...batch109Questions); // Step 136 batch 110 (+104 questions, pipes draining combined/input-output machine/one-word advanced/Charida mask economy Purulia/Bahmani-Vijayanagara/Article 263 Inter-State Council/friction/Indian table tennis/feedback methods/QR payment safety/WB potato cold storage/Samaresh Basu/Kamleshwar)
+import { batch110Questions } from "./bankbatch110";
+questionBank.push(...batch110Questions); // Step 137 batch 111 (+104 questions, discount successive chain/coded blood relations/articles advanced/Birbhum culture/Babur-Panipat/Article 280 Finance Commission/lever-pulley machines/Indian hockey women/focus study/video call privacy/lac craft WB/Ashapurna Devi/Amritlal Nagar)
+import { batch111Questions } from "./bankbatch111";
+questionBank.push(...batch111Questions); // Step 138 batch 112 (+104 questions, ratio income-expenditure/square seating/synonyms-context/Malda silk-mango/Sher Shah reforms/Article 312 All India Services/heat transfer/Indian wrestling women/exam routine/app permissions/Premendra Mitra/Bhagwati Charan Verma)
+import { batch112Questions } from "./bankbatch112";
+questionBank.push(...batch112Questions); // Step 139 batch 113 (+104 questions, meeting points-time distance/floor-flat puzzles/prepositions advanced/Hooghly Saraswati-Saptagram/Akbar Din-i-Ilahi debate/Article 338 NCSC-NCST/balanced diet/Indian judo/mistake notebook advanced/screenshot EXIF privacy/WB bheri fishery/Sharadindu Byomkesh/Shivani)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
