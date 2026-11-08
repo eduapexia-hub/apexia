@@ -202,6 +202,14 @@ import { batch95Questions } from "./bankbatch95";
 questionBank.push(...batch95Questions); // Step 122 batch 96 (+104 questions, trains relative/statement assumptions/idioms advanced/WB Nobel-scientists/Jain-Buddhist doctrines/municipalities/chemical bonding/earthquake-volcano/intrinsic motivation/AI safety/Raniganj coal/Leela Majumdar/Pant)
 import { batch96Questions } from "./bankbatch96";
 questionBank.push(...batch96Questions); // Step 123 batch 97 (+104 questions, work efficiency/data sufficiency/cloze test/Kolkata Metro/British land revenue/FR vs DPSP/human eye/Indian monsoon/OMR exam hall/SIM swap fraud/jute diversification/Sukumar Ray/Agyeya)
+import { batch97Questions } from "./bankbatch97";
+questionBank.push(...batch97Questions); // Step 124 batch 98 (+104 questions, fractions-decimals/mixed relation-direction/WB education history/Harsha empire/Article 32-226 remedies/balanced diet/Indian hockey/Bloom questioning/hotspot safety/Bengal sweets/Rammohun Roy/Nagarjun)
+import { batch98Questions } from "./bankbatch98";
+questionBank.push(...batch98Questions); // Step 125 batch 99 (+104 questions, table DI profit/word coding/antonyms advanced/Sundarban biosphere/Pallava architecture/voting process/metals periodic/sports awards/digital classroom/WhatsApp fake news/jute mill history/Vidyasagar/Renu)
+import { batch99Questions } from "./bankbatch99";
+questionBank.push(...batch99Questions); // Step 126 batch 100 (+104 questions, SI instalments/double-row seating/time prepositions/Pala folk forms/Sultanate architecture/Citizenship scenarios/light dispersion/para classification/mnemonics advanced/ransomware/CGTMSE credit/Dwijendralal Roy/Dwivedi era)
+import { batch100Questions } from "./bankbatch100";
+questionBank.push(...batch100Questions); // Step 127 batch 101 (+104 questions, circle chords-tangents/conclusions advanced/one-word govt-medical/Kolkata libraries-book fair/Gandhi in Bengal/Emergency-44th/kidney excretion/space telescopes India/confidence building/2FA backup codes/Bengal rice seeds/Tagore stories/Chhayavad comparison)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
