@@ -291,6 +291,15 @@ questionBank.push(...batch139Questions); // Step 166 batch 140 (+104 questions, 
 import { batch140Questions } from "./bankbatch140";
 questionBank.push(...batch140Questions); // Step 167 batch 141 (+104 questions, number system/coded blood relations/passive revision/Barrackpore-North 24/Bengal Nawabs-Murshidabad/GST finance/metals revision/shooting/remedial portfolios/UPI safety capstone/Barrackpore jute/Subodh Ghosh/Mannu Bhandari)
 
+import { batch141Questions } from "./bankbatch141";
+questionBank.push(...batch141Questions); // Step 168 batch 142 (+104 questions, percent-fraction revision/alphabet mixed series/continuous tenses/South 24 Sagar/Mughal painting/President election/solar system/hockey/constructivism/Excel references/Sundarban fisheries/Leela Majumdar/Harivansh Rai Bachchan)
+import { batch142Questions } from "./bankbatch142";
+questionBank.push(...batch142Questions); // Step 169 batch 143 (+104 questions, ratio revision/coding revision/future forms/Diamond Harbour/Bengal Sultanate/Vice President/seasons-badminton/assessment validity/PowerPoint masters/South 24 fish/Premendra Mitra Ghonada/Subhadra Kumari Chauhan)
+import { batch143Questions } from "./bankbatch143";
+questionBank.push(...batch143Questions); // Step 170 batch 144 (+104 questions, average revision/Fibonacci mixture/passive master/Kolkata district-Panipat/Maratha/Parliament sessions/Moon phases/cricket master/learning theories/internet safety/Kolkata port-metro/Narayan Gangopadhyay Tenida/Maithili Sharan Gupt)
+import { batch144Questions } from "./bankbatch144";
+questionBank.push(...batch144Questions); // Step 171 batch 145 (+104 questions, SI-CI master/blood relations master/articles master/Kolkata-Howrah/INA-Bose/Preamble/human brain/Olympics/child psychology/Digital India/Kolkata metro-Boimela/Banaphool/Amrita Pritam)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
