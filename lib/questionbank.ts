@@ -138,6 +138,14 @@ import { batch63Questions } from "./bankbatch63";
 questionBank.push(...batch63Questions); // Step 90 batch 64 (+104 questions, quadrilaterals/set word problems/homophones/WB tourism/Quit India Bengal-Matangini/privileges/household salts/inventors/Kolb/RRB banks/Bhishm Sahni)
 import { batch64Questions } from "./bankbatch64";
 questionBank.push(...batch64Questions); // Step 91 batch 65 (+104 questions, combined DI/must-be-true fallacies/integrated grammar/Bengal communities/Partition-Radcliffe-Sylhet/women reservation scenarios/first aid/Bengal laureates/POCSO duties/IoT/Feluda-Shonku/Kabir dohas)
+import { batch65Questions } from "./bankbatch65";
+questionBank.push(...batch65Questions); // Step 92 batch 66 (+104 questions, election percentages/letter-shift codes/irregular verbs/WB universities/temple architecture/Finance Commission/carbon fuels/flagship schemes/slow learners/CRAAP evaluation/stock basics/Rabindra Sangeet paryay/Hindi muhavare)
+import { batch66Questions } from "./bankbatch66";
+questionBank.push(...batch66Questions); // Step 93 batch 67 (+104 questions, trains advanced/coded relations/determiners/Kolkata culture/Indian painting/budget process/lifestyle diseases/classical dances/gifted learners/file compression/insurance/Abanindranath/Renu)
+import { batch67Questions } from "./bankbatch67";
+questionBank.push(...batch67Questions); // Step 94 batch 68 (+104 questions, alligation/circular seating/relative clauses/Bengal cinema/colonial education/MCC scenarios/AQI/harvest festivals/ABCD objectives/phishing/sericulture/Kiriti/Dinkar)
+import { batch68Questions } from "./bankbatch68";
+questionBank.push(...batch68Questions); // Step 95 batch 69 (+104 questions, digit numbers/ordering/phrasal verbs/Sundarbans/Swadeshi Bengal/writ scenarios/light-sound apps/world blocs/homework/UPI fraud/GST practice/Sharadindu historical/ras theory)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
