@@ -82,6 +82,14 @@ import { batch35Questions } from "./bankbatch35";
 questionBank.push(...batch35Questions); // Step 62 batch 36 (+104 questions, trigonometry/Constitution-sources/weather-instruments/GI-crafts/Renu-modern novel)
 import { batch36Questions } from "./bankbatch36";
 questionBank.push(...batch36Questions); // Step 63 batch 37 (+104 questions, DI-advanced/INA-trials/tribunals/biodiversity/forex/Hindi criticism)
+import { batch37Questions } from "./bankbatch37";
+questionBank.push(...batch37Questions); // Step 64 batch 38 (+104 questions, time-work/landmark-amendments/peninsular-rivers/NCF-curriculum/Tagore stories-Nayi Kahani)
+import { batch38Questions } from "./bankbatch38";
+questionBank.push(...batch38Questions); // Step 65 batch 39 (+104 questions, partnership/Marathas-Shivaji/emergency/GST-depth/Bengal cinema-folk)
+import { batch39Questions } from "./bankbatch39";
+questionBank.push(...batch39Questions); // Step 66 batch 40 (+104 questions, circles/Bengal scientists/schedules/Centre-State/Feluda-Byomkesh)
+import { batch40Questions } from "./bankbatch40";
+questionBank.push(...batch40Questions); // Step 67 batch 41 (+104 questions, statistics-data sufficiency/princely integration/disaster mgmt/Bengali theatre-Kavya Shastra)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
