@@ -274,6 +274,14 @@ import { batch131Questions } from "./bankbatch131";
 questionBank.push(...batch131Questions); // Step 158 batch 132 (+104 questions, probability basics/coded relations/tense errors/Birbhum Santiniketan/Buddhism-Jainism/Fundamental Duties/photosynthesis/Indian cricket/RTE Act/screen time/Birbhum agriculture/Ashapurna/Bhisham Sahni)
 import { batch132Questions } from "./bankbatch132";
 questionBank.push(...batch132Questions); // Step 159 batch 133 (+104 questions, bankers discount/direction sense/clauses/Howrah/1857-Gandhi/Directive Principles/friction/Indian tennis/learning outcomes/deepfake/Howrah engineering/Mahashweta Devi/Nagarjun)
+import { batch133Questions } from "./bankbatch133";
+questionBank.push(...batch133Questions); // Step 160 batch 134 (+104 questions, quadratic roots/classification/degrees/Raiganj-Uttar Dinajpur/Ashoka edicts/Article 19/Ohm law/Indian badminton/cooperative learning/formal email/potato belt/Tarashankar/Renu)
+import { batch134Questions } from "./bankbatch134";
+questionBank.push(...batch134Questions); // Step 161 batch 135 (+104 questions, trigonometry heights/embedded figures/reported questions/Balurghat-Dakshin Dinajpur/Indus valley/Article 21/magnetism/Indian weightlifting/Montessori/spreadsheet/Balurghat economy/Manik/Jainendra)
+import { batch135Questions } from "./bankbatch135";
+questionBank.push(...batch135Questions); // Step 162 batch 136 (+104 questions, mean-median-mode/Course of action/causatives/Malda mango/Chola administration/Basic Structure/human respiration/Indian swimming/Thorndike/presentation slides/Malda silk/Bibhutibhushan/Nirmal Verma)
+import { batch136Questions } from "./bankbatch136";
+questionBank.push(...batch136Questions); // Step 163 batch 137 (+104 questions, coordinate geometry/linear seating/correlatives/Jalpaiguri/Bhakti saints/Governor articles/Periodic table/Indian kabaddi/Pavlov-Skinner/cumulative cyber safety/Jalpaiguri tea/Samaresh/Kamleshwar)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
