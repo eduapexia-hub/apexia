@@ -114,6 +114,14 @@ import { batch51Questions } from "./bankbatch51";
 questionBank.push(...batch51Questions); // Step 78 batch 52 (+104 questions, HCF-LCM advanced/WB institutions/Vijayanagara/Article 19/periodic table/Indian cinema/networks/BoP/Ashapurna-Upasarg)
 import { batch52Questions } from "./bankbatch52";
 questionBank.push(...batch52Questions); // Step 79 batch 53 (+104 questions, trigonometry/assumptions/Bengal Renaissance/revolutionary Bengal/CAG-AG/ecology/lesson plans/Digital India/NITI/Mahasweta-Veergatha)
+import { batch53Questions } from "./bankbatch53";
+questionBank.push(...batch53Questions); // Step 80 batch 54 (+104 questions, data interpretation/paper folding/district formation/Mauryan admin/Article 14/nutrition/Bruner/IT Act/Jan Dhan/Bibhutibhushan/Hindi language)
+import { batch54Questions } from "./bankbatch54";
+questionBank.push(...batch54Questions); // Step 81 batch 55 (+104 questions, triangles/figure counting/WB folk dances/Cholas/judicial review/pressure-fluids/learning disabilities/app privacy/SHG/Sunil/Hindi boliyan)
+import { batch55Questions } from "./bankbatch55";
+questionBank.push(...batch55Questions); // Step 82 batch 56 (+104 questions, permutations/mirror-water/WB crafts/Mughal architecture/federal features/UDL/blockchain/UPI economics/Samaresh/prayojanmulak Hindi/Indian rivers)
+import { batch56Questions } from "./bankbatch56";
+questionBank.push(...batch56Questions); // Step 83 batch 57 (+104 questions, statistics/para jumbles/Kolkata transport/INA & Bose/anti-defection/vaccines/climate COPs/teacher ethics/open source/Bengal economy/Shankar/Karak)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
