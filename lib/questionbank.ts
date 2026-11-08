@@ -50,6 +50,10 @@ import { batch19Questions } from "./bankbatch19";
 questionBank.push(...batch19Questions); // Step 45 batch 20 (+104 questions, fractions/106th-amendment/lakes/genetics)
 import { batch20Questions } from "./bankbatch20";
 questionBank.push(...batch20Questions); // Step 46 batch 21 (+104 questions, trains-boats/Zero-Hour/monsoon-mechanics/fiscal)
+import { batch21Questions } from "./bankbatch21";
+questionBank.push(...batch21Questions); // Step 47 batch 22 (+104 questions, equations-ages/judicial-review/refraction/industries)
+import { batch22Questions } from "./bankbatch22";
+questionBank.push(...batch22Questions); // Step 48 batch 23 (+104 questions, percentage/state-legislature/coasts/sound/digital-India)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
