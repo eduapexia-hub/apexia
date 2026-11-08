@@ -250,6 +250,14 @@ import { batch119Questions } from "./bankbatch119";
 questionBank.push(...batch119Questions); // Step 146 batch 120 (+104 questions, calendar day advanced/course of action mixed/punctuation advanced/Raniganj-Damodar coal/Bahadur Shah Zafar 1857/Article 352 emergency approval/lens power-eye defects/Indian para sports/homework quality/game account safety/Bankura tasar sericulture/Annada Shankar Ray/Kedarnath Agrawal)
 import { batch120Questions } from "./bankbatch120";
 questionBank.push(...batch120Questions); // Step 147 batch 121 (+104 questions, SI instalment debt/alphametic-letter codes/negative prefixes/WB rail workshops/Rani Lakshmibai/Article 131-143 SC jurisdiction/plant reproduction/Indian golf/study group roles/digital signature safety/WB floriculture Khirai/Atul Prasad Sen/Kashinath Singh)
+import { batch121Questions } from "./bankbatch121";
+questionBank.push(...batch121Questions); // Step 148 batch 122 (+104 questions, HCF-LCM word problems/mirror-water letters/future perfect-continuous/Bakkhali-Namkhana/Kadamba/Article 217 HC judges/chemical effects of current/Indian rowing/slow-learner handwriting/eSIM-SIM safety/WB poultry/Prabhat Kumar/Rajendra Yadav)
+import { batch122Questions } from "./bankbatch122";
+questionBank.push(...batch122Questions); // Step 149 batch 123 (+104 questions, fraction comparison/day-month puzzles/phrasal verbs/Kolkata book fair/Rashtrakuta/Article 226 writs/sound-instruments/Indian rugby/multisensory reading/OTP-SIM safety/Serampore printing/Dakshinaranjan/Harishankar Parsai)
+import { batch123Questions } from "./bankbatch123";
+questionBank.push(...batch123Questions); // Step 150 batch 124 (+104 questions, decimal fractions/cube-dice nets/modals/Purulia Ajodhya hills/Vakataka-Prabhavati Gupta/Article 105 privileges/dispersion-rainbow/Indian cycling/learning styles myth/call-recording consent/bamboo craft/Shankar Chowringhee/Krishna Sobti)
+import { batch124Questions } from "./bankbatch124";
+questionBank.push(...batch124Questions); // Step 151 batch 125 (+104 questions, train-man-bridge/generation relations/phrases/Hooghly-Serampore industry/Badami Chalukya/Article 124 SC judges/work-power-energy/triathlon/exam presentation/smartwatch privacy/Murshidabad litchi/Bani Kumar-Birendra Krishna Bhadra/Giriraj Kishore)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
