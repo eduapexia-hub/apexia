@@ -70,6 +70,10 @@ import { batch29Questions } from "./bankbatch29";
 questionBank.push(...batch29Questions); // Step 56 batch 30 (+104 questions, interest/Kolkata-heritage/Bengal-revolutionaries/state-govt/Census-2011/Vidyasagar-Premchand)
 import { batch30Questions } from "./bankbatch30";
 questionBank.push(...batch30Questions); // Step 57 batch 31 (+104 questions, profit-loss finale/Panchayat-depth/ancient-Bengal/ecology/Chhayavad-Sarat Chandra)
+import { batch31Questions } from "./bankbatch31";
+questionBank.push(...batch31Questions); // Step 58 batch 32 (+104 questions, averages/ECI-elections/Mughals/inflation/Nazrul-Bhartendu)
+import { batch32Questions } from "./bankbatch32";
+questionBank.push(...batch32Questions); // Step 59 batch 33 (+104 questions, dice-cubes/DPSP-Duties/teaching-methods/welfare-schemes/Bibhutibhushan-Ritikal)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
