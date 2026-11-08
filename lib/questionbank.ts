@@ -300,6 +300,15 @@ questionBank.push(...batch143Questions); // Step 170 batch 144 (+104 questions, 
 import { batch144Questions } from "./bankbatch144";
 questionBank.push(...batch144Questions); // Step 171 batch 145 (+104 questions, SI-CI master/blood relations master/articles master/Kolkata-Howrah/INA-Bose/Preamble/human brain/Olympics/child psychology/Digital India/Kolkata metro-Boimela/Banaphool/Amrita Pritam)
 
+import { batch145Questions } from "./bankbatch145";
+questionBank.push(...batch145Questions); // Step 172 batch 146 (+104 questions, time & work/calendar-clock/narration/North 24/Gandhi movements/Fundamental Rights/light-sound/football/inclusive education/MS Word/WB agriculture/Sharatchandra/Premchand)
+import { batch146Questions } from "./bankbatch146";
+questionBank.push(...batch146Questions); // Step 173 batch 147 (+104 questions, profit-loss partnership/dice-cubes/prepositions/Darjeeling/1857/DPSP/acids-bases/Indian defence/CCE/internet-email/banking RBI/Rabindranath prose/Tulsidas)
+import { batch147Questions } from "./bankbatch147";
+questionBank.push(...batch147Questions); // Step 174 batch 148 (+104 questions, mensuration 2D/circular seating/subject-verb/Purulia/British Acts/judiciary/cell-tissues/Olympic medallists/Piaget-Vygotsky/computer hardware/budget taxes/Madhusudan Dutt/Surdas-Meera)
+import { batch148Questions } from "./bankbatch148";
+questionBank.push(...batch148Questions); // Step 175 batch 149 (+104 questions, algebra identities/direction-distance/one-word/Purba Medinipur/Bengal revolutionaries/Panchayat-Municipality/ecology/national awards/NEP 2020/digital payment safety/WB tourism/Nazrul/Rahim-Bihari)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
