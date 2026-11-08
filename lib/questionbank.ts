@@ -354,6 +354,15 @@ questionBank.push(...batch167Questions); // Step 194 batch 168 (+104 questions, 
 import { batch168Questions } from "./bankbatch168";
 questionBank.push(...batch168Questions); // Step 195 batch 169 GRAND REVISION 3 (+104 questions, grand3 all subjects/WB total/exam temperament)
 
+import { batch169Questions } from "./bankbatch169";
+questionBank.push(...batch169Questions); // Step 196 batch 170 (+104 questions, CI/coding/Paschim Medinipur/Pallava-Chalukya/amendments/measurement/defence/RTE-RPwD/Excel/WB forests/Manik/Parsai)
+import { batch170Questions } from "./bankbatch170";
+questionBank.push(...batch170Questions); // Step 197 batch 171 (+104 questions, profit-loss/blood/tenses/Jhargram/Rashtrakuta-Pratihara/President-PM/acids/Olympics/child psych/cyber/WB minerals/Ashapurna/Bachchan)
+import { batch171Questions } from "./bankbatch171";
+questionBank.push(...batch171Questions); // Step 198 batch 172 (+104 questions, circles/direction/voice/Darjeeling/Mughal admin/Parliament/cell/Himalaya/teaching methods/Word/WB transport/Samaresh Basu/Yashpal)
+import { batch172Questions } from "./bankbatch172";
+questionBank.push(...batch172Questions); // Step 199 batch 173 GRAND REVISION 4 (+104 questions, grand4 all subjects/WB 30 districts/literature total)
+
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
