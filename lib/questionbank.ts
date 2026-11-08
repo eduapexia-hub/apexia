@@ -282,6 +282,14 @@ import { batch135Questions } from "./bankbatch135";
 questionBank.push(...batch135Questions); // Step 162 batch 136 (+104 questions, mean-median-mode/Course of action/causatives/Malda mango/Chola administration/Basic Structure/human respiration/Indian swimming/Thorndike/presentation slides/Malda silk/Bibhutibhushan/Nirmal Verma)
 import { batch136Questions } from "./bankbatch136";
 questionBank.push(...batch136Questions); // Step 163 batch 137 (+104 questions, coordinate geometry/linear seating/correlatives/Jalpaiguri/Bhakti saints/Governor articles/Periodic table/Indian kabaddi/Pavlov-Skinner/cumulative cyber safety/Jalpaiguri tea/Samaresh/Kamleshwar)
+import { batch137Questions } from "./bankbatch137";
+questionBank.push(...batch137Questions); // Step 164 batch 138 (+104 questions, Venn sets/alphabet series/modals/Alipurduar/Mauryan administration/Union Territories/gravitation/athletics/effective feedback/search operators/Buxa tea/Sunil Gangopadhyay/Mohan Rakesh)
+import { batch138Questions } from "./bankbatch138";
+questionBank.push(...batch138Questions); // Step 165 batch 139 (+104 questions, surds indices/word analogy/get phrasals/Kalimpong/1857 regional leaders/State Legislature/ultrasound/table tennis/UDL inclusion/source evaluation/Kalimpong orange/Atin Bandyopadhyay/Uday Prakash)
+import { batch139Questions } from "./bankbatch139";
+questionBank.push(...batch139Questions); // Step 166 batch 140 (+104 questions, sphere mensuration/water images/past perfect/Siliguri subdivision/Sultanate administration/Municipality 243/nutrition revision/squash/rubric assessment/e-commerce safety/Siliguri corridor/Shirshendu/Geetanjali Shree)
+import { batch140Questions } from "./bankbatch140";
+questionBank.push(...batch140Questions); // Step 167 batch 141 (+104 questions, number system/coded blood relations/passive revision/Barrackpore-North 24/Bengal Nawabs-Murshidabad/GST finance/metals revision/shooting/remedial portfolios/UPI safety capstone/Barrackpore jute/Subodh Ghosh/Mannu Bhandari)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
