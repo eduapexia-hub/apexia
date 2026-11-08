@@ -194,6 +194,14 @@ import { batch91Questions } from "./bankbatch91";
 questionBank.push(...batch91Questions); // Step 118 batch 92 (+104 questions, pipes-cisterns/calendar-clocks/error spotting/WB universities/Maratha administration/Supreme Court scenarios/magnetism/digestive enzymes/homework design/teen social settings/poultry-dairy WB/Nazrul Islam)
 import { batch92Questions } from "./bankbatch92";
 questionBank.push(...batch92Questions); // Step 119 batch 93 (+104 questions, circle mensuration/circular seating/sentence improvement/WB districts/Bengal revolutionary movement/DPSP scenarios/sound waves/photosynthesis advanced/exam-month revision/phishing headers/WB tourism crafts/Madhusudan Dutt/Tulsidas)
+import { batch93Questions } from "./bankbatch93";
+questionBank.push(...batch93Questions); // Step 120 batch 94 (+104 questions, percentage DI/course of action/context vocabulary/WB science institutes/Kushan Kanishka/Articles 25-28/respiratory system/Asian Games/reading comprehension/screen-share fraud/Bengal silk/Byomkesh Bakshi/Kabir)
+import { batch94Questions } from "./bankbatch94";
+questionBank.push(...batch94Questions); // Step 121 batch 95 (+104 questions, replacement average/letter series/spellings/WB GI products/Sangam age/President election/plant minerals/yoga health/peer feedback/OTP fraud recovery/Darjeeling Himalayan Railway/Feluda/Bharatendu)
+import { batch95Questions } from "./bankbatch95";
+questionBank.push(...batch95Questions); // Step 122 batch 96 (+104 questions, trains relative/statement assumptions/idioms advanced/WB Nobel-scientists/Jain-Buddhist doctrines/municipalities/chemical bonding/earthquake-volcano/intrinsic motivation/AI safety/Raniganj coal/Leela Majumdar/Pant)
+import { batch96Questions } from "./bankbatch96";
+questionBank.push(...batch96Questions); // Step 123 batch 97 (+104 questions, work efficiency/data sufficiency/cloze test/Kolkata Metro/British land revenue/FR vs DPSP/human eye/Indian monsoon/OMR exam hall/SIM swap fraud/jute diversification/Sukumar Ray/Agyeya)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
