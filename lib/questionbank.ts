@@ -62,6 +62,10 @@ import { batch25Questions } from "./bankbatch25";
 questionBank.push(...batch25Questions); // Step 52 batch 26 (+104 questions, mensuration-revision/Preamble-basic-structure/guidance/Five-Year-Plans)
 import { batch26Questions } from "./bankbatch26";
 questionBank.push(...batch26Questions); // Step 53 batch 27 (+104 questions, algebra/1857/Fundamental-Rights/everyday-chemistry/banking-RBI)
+import { batch27Questions } from "./bankbatch27";
+questionBank.push(...batch27Questions); // Step 54 batch 28 (+104 questions, ratio-proportion/Gandhian-movements/Parliament/learning-theories/Bankim Chandra-Tulsidas)
+import { batch28Questions } from "./bankbatch28";
+questionBank.push(...batch28Questions); // Step 55 batch 29 (+104 questions, time-speed-distance finale/judiciary/WB-wildlife/Bengal-Nawabs/inclusive-education/Rabindranath-Kabir)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
