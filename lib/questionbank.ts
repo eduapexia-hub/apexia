@@ -234,6 +234,14 @@ import { batch111Questions } from "./bankbatch111";
 questionBank.push(...batch111Questions); // Step 138 batch 112 (+104 questions, ratio income-expenditure/square seating/synonyms-context/Malda silk-mango/Sher Shah reforms/Article 312 All India Services/heat transfer/Indian wrestling women/exam routine/app permissions/Premendra Mitra/Bhagwati Charan Verma)
 import { batch112Questions } from "./bankbatch112";
 questionBank.push(...batch112Questions); // Step 139 batch 113 (+104 questions, meeting points-time distance/floor-flat puzzles/prepositions advanced/Hooghly Saraswati-Saptagram/Akbar Din-i-Ilahi debate/Article 338 NCSC-NCST/balanced diet/Indian judo/mistake notebook advanced/screenshot EXIF privacy/WB bheri fishery/Sharadindu Byomkesh/Shivani)
+import { batch113Questions } from "./bankbatch113";
+questionBank.push(...batch113Questions); // Step 140 batch 114 (+104 questions, alligation mixture/only-few syllogism/idioms advanced/WB GI crafts/Tipu Sultan Mysore/Article 243 Panchayat/periodic properties/Indian squash/inclusive seating/family photo backup/Bardhaman handloom/Narayan Gangopadhyay/Mannu Bhandari)
+import { batch114Questions } from "./bankbatch114";
+questionBank.push(...batch114Questions); // Step 141 batch 115 (+104 questions, replacement mixture/data sufficiency/fillers mix/Victoria Memorial Kolkata/Maratha Sardars/Article 243K SEC local/magnets/Indian fencing/parents exam role/Linux open source/Balagarh boats/Manik Bandyopadhyay/Nirmal Verma)
+import { batch115Questions } from "./bankbatch115";
+questionBank.push(...batch115Questions); // Step 142 batch 116 (+104 questions, profit articles combined/dictionary order/narration imperatives/Howrah industry/Carnatic wars/Article 243T municipality/lever effort/Indian javelin beyond Neeraj/class rules/email attachment safety/Baluchari economy/Tarashankar/Shrilal Shukla)
+import { batch116Questions } from "./bankbatch116";
+questionBank.push(...batch116Questions); // Step 143 batch 117 (+104 questions, CI-SI difference advanced/letter analogy-opposite/voice interrogative/WB tea Dooars-Terai/Subsidiary Alliance-Lapse/Seventh Schedule lists/cell membrane transport/Indian kabaddi women/remedial teaching/browser extension safety/Cooch Behar palace/Bonoful/Mohan Rakesh)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
