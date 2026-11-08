@@ -186,6 +186,14 @@ import { batch87Questions } from "./bankbatch87";
 questionBank.push(...batch87Questions); // Step 114 batch 88 (+104 questions, SI-CI mix/only-few syllogism/prepositions/WB wildlife/Delhi Sultanate/judiciary scenarios/human brain/nutrition deficiency/inclusive education/UPI fraud refunds/handloom clusters/Tarashankar/Nirala)
 import { batch88Questions } from "./bankbatch88";
 questionBank.push(...batch88Questions); // Step 115 batch 89 (+104 questions, geometry angles/coded blood relations/voice advanced/Kolkata heritage/Mughal administration/Election Commission/periodic trends/Indian rivers/study timetable/cyberbullying help/food processing WB/Rabindra Sangeet/Mahadevi Verma)
+import { batch89Questions } from "./bankbatch89";
+questionBank.push(...batch89Questions); // Step 116 batch 90 (+104 questions, remainder tricks/alphabet ordering/one-word substitution/WB ports-industry/Vijayanagara/Article 21 scenarios/motion/microbes/exam stress care/cashback traps/Darjeeling tea/Bankim Anandamath)
+import { batch90Questions } from "./bankbatch90";
+questionBank.push(...batch90Questions); // Step 117 batch 91 (+104 questions, ratio advanced/dice-cubes/phrasal verbs/WB melas/Satavahana Deccan/Panchayat scenarios/electricity circuits/plant hormones/primary routines/fake job scams/Bengal fisheries/Tagore Gitanjali)
+import { batch91Questions } from "./bankbatch91";
+questionBank.push(...batch91Questions); // Step 118 batch 92 (+104 questions, pipes-cisterns/calendar-clocks/error spotting/WB universities/Maratha administration/Supreme Court scenarios/magnetism/digestive enzymes/homework design/teen social settings/poultry-dairy WB/Nazrul Islam)
+import { batch92Questions } from "./bankbatch92";
+questionBank.push(...batch92Questions); // Step 119 batch 93 (+104 questions, circle mensuration/circular seating/sentence improvement/WB districts/Bengal revolutionary movement/DPSP scenarios/sound waves/photosynthesis advanced/exam-month revision/phishing headers/WB tourism crafts/Madhusudan Dutt/Tulsidas)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
