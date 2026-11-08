@@ -266,6 +266,14 @@ import { batch127Questions } from "./bankbatch127";
 questionBank.push(...batch127Questions); // Step 154 batch 128 (+104 questions, pipes-cisterns/syllogism/articles/Darjeeling tea/early Sultanate/Article 280 Finance Commission/metals-nonmetals/Indian boxing/formative assessment/cloud safety/tea exports/Sarat Chandra/Nirala)
 import { batch128Questions } from "./bankbatch128";
 questionBank.push(...batch128Questions); // Step 155 batch 129 (+104 questions, cylinder mensuration/circular seating/one-word/Cooch Behar palace/Vijayanagara/Article 324 ECI/vitamins/Indian chess/lesson plan/digital footprint/Cooch Behar tourism/Sukumar Ray/Dinkar)
+import { batch129Questions } from "./bankbatch129";
+questionBank.push(...batch129Questions); // Step 156 batch 130 (+104 questions, arithmetic progression/number analogy/prepositions/Hooghly district/Shivaji/Council of Ministers/light reflection/Indian hockey/Bloom taxonomy/cyberbullying/WB MSME/Jibanananda/Prasad)
+import { batch130Questions } from "./bankbatch130";
+questionBank.push(...batch130Questions); // Step 157 batch 131 (+104 questions, compound interest/coding-decoding/synonyms/Paschim Medinipur/Akbar/Article 243 Panchayat/human digestion/Indian football/NCF 2005/netiquette/Sabang mat/Nazrul/Kabir)
+import { batch131Questions } from "./bankbatch131";
+questionBank.push(...batch131Questions); // Step 158 batch 132 (+104 questions, probability basics/coded relations/tense errors/Birbhum Santiniketan/Buddhism-Jainism/Fundamental Duties/photosynthesis/Indian cricket/RTE Act/screen time/Birbhum agriculture/Ashapurna/Bhisham Sahni)
+import { batch132Questions } from "./bankbatch132";
+questionBank.push(...batch132Questions); // Step 159 batch 133 (+104 questions, bankers discount/direction sense/clauses/Howrah/1857-Gandhi/Directive Principles/friction/Indian tennis/learning outcomes/deepfake/Howrah engineering/Mahashweta Devi/Nagarjun)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
