@@ -2,6 +2,7 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { examFamilies, dailySteps, subjects } from "@/lib/data";
+import { defaultSettings } from "@/lib/site";
 import HeroTitle from "@/components/HeroTitle";
 
 export default function Home() {
@@ -141,6 +142,28 @@ export default function Home() {
                 Apexia is a private education platform. It is <strong>not</strong> an official government website. Always confirm final details from the official notification — we link it on every exam page.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* ===== APEXIA PREMIER — launch polish (Step 50). Payments OFF by owner rule:
+            during launch EVERYTHING is open free; plans below are a preview only. ===== */}
+        <section className="mx-auto max-w-6xl px-4 pb-16">
+          <div className="card-gold p-6 text-center md:p-10">
+            <span className="chip">👑 Apexia Premier · Coming Soon</span>
+            <h2 className="mt-4 text-2xl font-black text-[var(--color-cocoa)] md:text-3xl">Almost Everything Free. <span className="gold-text">Forever.</span></h2>
+            <p className="mx-auto mt-2 max-w-2xl font-medium">Our promise: <strong className="font-black text-[var(--color-cocoa)]">80–90% of Apexia stays free for every student, always.</strong> Right now, during our launch, <strong className="font-black text-[var(--color-cocoa)]">100% is open</strong> — every lesson, every mock, every note. Enjoy it all.</p>
+            <div className="mx-auto mt-7 grid max-w-4xl grid-cols-2 gap-3 lg:grid-cols-4">
+              {defaultSettings.plans.map((p) => (
+                <div key={p.id} className="rounded-3xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-4">
+                  <p className="text-[.72rem] font-black tracking-wide text-[var(--color-toffee)]">{p.name.toUpperCase()}</p>
+                  <p className="mt-1 text-2xl font-black text-[var(--color-cocoa)]">₹{p.price}</p>
+                  <p className="text-[.75rem] font-bold text-[var(--color-toffee)]">{p.months} month{p.months > 1 ? "s" : ""}</p>
+                  <p className="mt-2 inline-block rounded-full bg-[#F7FEE7] px-2.5 py-1 text-[.68rem] font-black text-[#3F6212]">FREE IN LAUNCH 🎉</p>
+                </div>
+              ))}
+            </div>
+            <p className="mx-auto mt-5 max-w-xl text-[.8rem] font-medium text-[var(--color-toffee)]">When Premier opens, it will unlock only a few extra-special items (like personal mentorship batches). Your free learning will never shrink. No payment is taken today.</p>
+            <a href="/login" className="btn-gold mt-5">Claim My Free Account 🚀</a>
           </div>
         </section>
       </main>

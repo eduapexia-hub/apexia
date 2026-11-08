@@ -10,13 +10,27 @@ export const metadata: Metadata = {
   openGraph: { title: "Apexia — Our Efforts, Your Achievements", description: "Every West Bengal Govt Job. One Golden Home. Free lessons, mock tests, PYQs & current affairs in simple words.", url: "https://apexiawb.pages.dev", siteName: "Apexia", type: "website", images: [{ url: "/brand/icon-512.png", width: 512, height: 512, alt: "Apexia — two students over an open book" }] },
   twitter: { card: "summary", title: "Apexia — WB Govt Job Preparation", description: "Every West Bengal Govt Job. One Golden Home.", images: ["/brand/icon-512.png"] },
   robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
+  keywords: ["West Bengal govt jobs", "WBCS", "WB Police", "Primary TET", "SLST", "WBPSC", "mock test", "PYQ", "Apexia"],
+};
+
+/* STEP 50 launch polish: search-engine structured data */
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", name: "Apexia", url: "https://apexiawb.pages.dev", slogan: "Our efforts, your achievements", description: "Complete West Bengal government job preparation: exams, lessons, PYQs, mock tests & current affairs in English, Bengali and Hindi." },
+    { "@type": "WebSite", name: "Apexia", url: "https://apexiawb.pages.dev", inLanguage: ["en", "bn", "hi"] },
+  ],
 };
 export const viewport: Viewport = { themeColor: "#FFC400", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="antialiased pb-24 md:pb-0">{children}</body>
+      <body className="antialiased pb-24 md:pb-0">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        {children}
+      </body>
     </html>
   );
 }
