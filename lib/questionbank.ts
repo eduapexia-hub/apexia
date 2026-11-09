@@ -418,6 +418,14 @@ import { batch199Questions } from "./bankbatch199";
 questionBank.push(...batch199Questions); // Step 227 batch 200 (+104 questions, boats-streams/circular seating/synonyms/Cooch Behar/Haldighati-Rana/73rd Panchayat/vitamins-diseases/WHO-UNESCO/dyslexia/MS Word/MSME/Sunil/Kakababu/Mahadevi)
 import { batch200Questions } from "./bankbatch200";
 questionBank.push(...batch200Questions); // Step 228 batch 201 GRAND REVISION 11 + PWA-equal v6 (+104 questions, G11 closers all subjects/North Bengal belt/PWA v6 equal promise)
+import { batch201Questions } from "./bankbatch201";
+questionBank.push(...batch201Questions); // Step 229 batch 202 (+104 questions, partnership/letter coding/one-word/Malda-Gour/Krishnadevaraya/Equality 14-18/digestion/Asian Games/NEP 2020/browsers/budget deficits/Bonoful/Madhusudan/Kabir)
+import { batch202Questions } from "./bankbatch202";
+questionBank.push(...batch202Questions); // Step 230 batch 203 (+104 questions, averages/classification/idioms/Murshidabad-Hazarduari/Jahangir painting/Fundamental Duties/heart/world rivers/Montessori-Froebel/Excel formulas/fiscal-monetary/Sharatchandra/Tulsidas)
+import { batch203Questions } from "./bankbatch203";
+questionBank.push(...batch203Questions); // Step 231 batch 204 (+104 questions, mixture-alligation/dictionary order/spelling/Nadia-Krishnanagar-Plassey/Shivaji/Religion 25-28/skeleton/Constituent Assembly/Thorndike laws/PowerPoint/NITI Aayog/Jibanananda/Surdas)
+import { batch204Questions } from "./bankbatch204";
+questionBank.push(...batch204Questions); // Step 232 batch 205 GRAND REVISION 12 + PWA-equal v7 (+104 questions, G12 closers all subjects/central WB belt/PWA v7 equal promise)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
