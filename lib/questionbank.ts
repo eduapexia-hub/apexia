@@ -394,6 +394,14 @@ import { batch187Questions } from "./bankbatch187";
 questionBank.push(...batch187Questions); // Step 215 batch 188 (+104 questions, variation/syllogism/descriptive/Dinajpurs/annexations/courts contempt/photosynthesis/sports awards/Bloom/e-governance/poultry-dairy/Shirshendu/Agyeya)
 import { batch188Questions } from "./bankbatch188";
 questionBank.push(...batch188Questions); // Step 216 batch 189 GRAND REVISION 8 + PWA era (+104 questions, grand8 all subjects/WB total/PWA offline-install temperament)
+import { batch189Questions } from "./bankbatch189";
+questionBank.push(...batch189Questions); // Step 217 batch 190 (+104 questions, train speed/floor/conditionals/Cooch Behar/Mughal decline/land reforms/cell/space/Thorndike/digital classroom/Boro/Prafulla Roy/Vrindavan Verma)
+import { batch190Questions } from "./bankbatch190";
+questionBank.push(...batch190Questions); // Step 218 batch 191 (+104 questions, trains relative/box/third conditional/Alipurduar/Maratha panchayat/tissues/moon/Kohler/blended/sericulture/Bibhutibhushan deep/Jainendra)
+import { batch191Questions } from "./bankbatch191";
+questionBank.push(...batch191Questions); // Step 219 batch 192 (+104 questions, graphs/seating/unseen/Jalpaiguri/Panipat III/state services/circulation/ISRO/operant conditioning/offline classroom/tea auction/Ashapurna/Bhagwati Verma)
+import { batch192Questions } from "./bankbatch192";
+questionBank.push(...batch192Questions); // Step 220 batch 193 GRAND REVISION 9 + PWA-equal (+104 questions, grand9 all subjects/WB total/20k milestone/PWA equal updates)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
