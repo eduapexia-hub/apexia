@@ -426,6 +426,14 @@ import { batch203Questions } from "./bankbatch203";
 questionBank.push(...batch203Questions); // Step 231 batch 204 (+104 questions, mixture-alligation/dictionary order/spelling/Nadia-Krishnanagar-Plassey/Shivaji/Religion 25-28/skeleton/Constituent Assembly/Thorndike laws/PowerPoint/NITI Aayog/Jibanananda/Surdas)
 import { batch204Questions } from "./bankbatch204";
 questionBank.push(...batch204Questions); // Step 232 batch 205 GRAND REVISION 12 + PWA-equal v7 (+104 questions, G12 closers all subjects/central WB belt/PWA v7 equal promise)
+import { batch205Questions } from "./bankbatch205";
+questionBank.push(...batch205Questions); // Step 233 batch 206 (+104 questions, percentage-ratio/assumptions/SV agreement/Howrah-Shibpur-Belur/Partition 1905/Emergency 352/sound/Bharat Ratna firsts/Piaget/digital signature/CPI-WPI/Tarashankar/Agyeya)
+import { batch206Questions } from "./bankbatch206";
+questionBank.push(...batch206Questions); // Step 234 batch 207 (+104 questions, pipes-work/course of action/prepositions among-between/Hooghly European colonies/Wavell-Cabinet 1946/Governor/heat transfer/women firsts/Gardner intelligences/OS-files/cooperative banks-NPA/Manik/Nagarjun)
+import { batch207Questions } from "./bankbatch207";
+questionBank.push(...batch207Questions); // Step 235 batch 208 (+104 questions, triangle geometry/cause-effect/para jumbles/North 24 Parganas-Barrackpore/INA trials-Bose/President election/metals-nonmetals/states capitals/IEP-inclusion/cloud storage/unemployment types/Samaresh-Kalkut/Renu)
+import { batch208Questions } from "./bankbatch208";
+questionBank.push(...batch208Questions); // Step 236 batch 209 GRAND REVISION 13 + PWA-equal v8 (+104 questions, G13 closers all subjects/Kolkata ring/PWA v8 equal promise)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
