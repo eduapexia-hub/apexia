@@ -434,6 +434,14 @@ import { batch207Questions } from "./bankbatch207";
 questionBank.push(...batch207Questions); // Step 235 batch 208 (+104 questions, triangle geometry/cause-effect/para jumbles/North 24 Parganas-Barrackpore/INA trials-Bose/President election/metals-nonmetals/states capitals/IEP-inclusion/cloud storage/unemployment types/Samaresh-Kalkut/Renu)
 import { batch208Questions } from "./bankbatch208";
 questionBank.push(...batch208Questions); // Step 236 batch 209 GRAND REVISION 13 + PWA-equal v8 (+104 questions, G13 closers all subjects/Kolkata ring/PWA v8 equal promise)
+import { batch209Questions } from "./bankbatch209";
+questionBank.push(...batch209Questions); // Step 237 batch 210 (+104 questions, marked price chains/syllogism conclusions/reported speech/South 24 Parganas/Bhakti saints/Vice-President/plane mirror/Phalke cinema/Skinner/cookies/GDP/Bibhuti-Aranyak/Bhartendu)
+import { batch210Questions } from "./bankbatch210";
+questionBank.push(...batch210Questions); // Step 238 batch 211 (+104 questions, average speed harmonic/strong-weak arguments/articles clinic/Sundarbans-Gangasagar/Bhakti-Sufi/PM Council collective/refraction/Nobel Indians/Pavlov conditioning/search operators/GNP per-capita/Ashapurna/Maithilisharan Gupt)
+import { batch211Questions } from "./bankbatch211";
+questionBank.push(...batch211Questions); // Step 239 batch 212 (+104 questions, circle mensuration/data sufficiency/present perfect/Purba Medinipur-Digha/Peshwa-Panipat III/collective responsibility fall/Ohm law circuits/Padma-gallantry awards/Kohlberg moral/database tables/HDI-poverty/Mahashweta/Dinkar)
+import { batch212Questions } from "./bankbatch212";
+questionBank.push(...batch212Questions); // Step 240 batch 213 GRAND REVISION 14 + PWA-equal v9 (+104 questions, G14 closers all subjects/coastal WB belt/PWA v9 equal promise)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
