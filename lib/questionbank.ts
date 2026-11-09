@@ -474,6 +474,14 @@ import { batch227Questions } from "./bankbatch227";
 questionBank.push(...batch227Questions); // Step 255 batch 228 triangles/blood-cloze/Kalimpong/British Acts 1773-1858/panchayat finance/ohms/inventions/Kohlberg/cyber/land reforms/Sarat Chandra/Surdas (+104)
 import { batch228Questions } from "./bankbatch228";
 questionBank.push(...batch228Questions); // Step 256 batch 229 GRAND REVISION 18 closers + PWA v13-step256 (+104)
+import { batch229Questions } from "./bankbatch229";
+questionBank.push(...batch229Questions); // Step 257 batch 230 averages/permutation/synonyms/Cooch Behar/Maratha/five writs/heart/national parks/Erikson/Excel/WTO/Satyajit writer/Mahadevi (+104)
+import { batch230Questions } from "./bankbatch230";
+questionBank.push(...batch230Questions); // Step 258 batch 231 cylinder/ranking/one-word/Uttar Dinajpur/Gandhi movements/Governor ordinance/plants physiology/sports awards/Bruner modes/database/sector economy/Samaresh/Prasad (+104)
+import { batch231Questions } from "./bankbatch231";
+questionBank.push(...batch231Questions); // Step 259 batch 232 EMI-financial literacy/dice-cube/error spotting/Dakshin Dinajpur/INA-Bose/MCC-elections/acids-indicators/ISRO/special needs/IT Act/NABARD/Apu/Dinkar (+104)
+import { batch232Questions } from "./bankbatch232";
+questionBank.push(...batch232Questions); // Step 260 batch 233 GRAND REVISION 19 closers + PWA v14-step260 (+104)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
