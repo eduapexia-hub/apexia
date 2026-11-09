@@ -458,6 +458,14 @@ import { batch219Questions } from "./bankbatch219";
 questionBank.push(...batch219Questions); // Step 247 batch 220 percent/blood/antonyms/Nadia/Pala-Sena/Panchayat/sound/Olympic women/Montessori-Froebel/cyber/GST/Narayan/Ramvilas (+104)
 import { batch220Questions } from "./bankbatch220";
 questionBank.push(...batch220Questions); // Step 248 batch 221 GRAND REVISION 16 closers all subjects + PWA v11-step248 (+104)
+import { batch221Questions } from "./bankbatch221";
+questionBank.push(...batch221Questions); // Step 249 batch 222 trains/seating/voice/Bankura/Ashoka/Art19/nutrition/rivers/Dewey/internet/trade/Mahasweta/Amritlal Nagar (+104)
+import { batch222Questions } from "./bankbatch222";
+questionBank.push(...batch222Questions); // Step 250 batch 223 profit-loss/alphabet/spelling/Birbhum/Gupta/DPSP/diseases/continents/Herbart/spreadsheets/poverty/Tarashankar/Nagarjun (+104)
+import { batch223Questions } from "./bankbatch223";
+questionBank.push(...batch223Questions); // Step 251 batch 224 mixtures/direction/narration/Purulia/Akbar/judiciary/metals/awards/Gardner/databases/unemployment/Bibhutibhushan/Yashpal (+104)
+import { batch224Questions } from "./bankbatch224";
+questionBank.push(...batch224Questions); // Step 252 batch 225 GRAND REVISION 17 closers + PWA v12-step252 (+104)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
