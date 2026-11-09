@@ -450,6 +450,14 @@ import { batch215Questions } from "./bankbatch215";
 questionBank.push(...batch215Questions); // Step 243 batch 216 HCF-LCM/word formation/cloze/Purba Bardhaman/Chola/ECI/lens/Indian scientists/Bandura/malware/Green Revolution/Gopal Bhar/Mohan Rakesh (+104)
 import { batch216Questions } from "./bankbatch216";
 questionBank.push(...batch216Questions); // Step 244 batch 217 GRAND REVISION 15 closers all subjects + PWA v10-step244 (+104)
+import { batch217Questions } from "./bankbatch217";
+questionBank.push(...batch217Questions); // Step 245 batch 218 ratio/series/synonyms/Howrah/Sultanate/President/electricity/hockey/ZPD/Word/CPI/Sharadindu/Hazari Prasad Dwivedi (+104)
+import { batch218Questions } from "./bankbatch218";
+questionBank.push(...batch218Questions); // Step 246 batch 219 work-pipes/alphabet-Dict/Darjeeling/Vijayanagara/Governor/mirrors/Olympics/Bruner/Excel/budget deficits/Sunil/Bhisham (+104)
+import { batch219Questions } from "./bankbatch219";
+questionBank.push(...batch219Questions); // Step 247 batch 220 percent/blood/antonyms/Nadia/Pala-Sena/Panchayat/sound/Olympic women/Montessori-Froebel/cyber/GST/Narayan/Ramvilas (+104)
+import { batch220Questions } from "./bankbatch220";
+questionBank.push(...batch220Questions); // Step 248 batch 221 GRAND REVISION 16 closers all subjects + PWA v11-step248 (+104)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
