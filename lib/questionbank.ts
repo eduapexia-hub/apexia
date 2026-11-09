@@ -410,6 +410,14 @@ import { batch195Questions } from "./bankbatch195";
 questionBank.push(...batch195Questions); // Step 223 batch 196 (+104 questions, geometry/ranking+error spotting/Purulia-Charida/Non-cooperation/EC Art324/electricity/Discovery of India/Erikson-Freud/authenticator/Ayodhya+lac+Tasar/Amiya/Dharmveer Bharti)
 import { batch196Questions } from "./bankbatch196";
 questionBank.push(...batch196Questions); // Step 224 batch 197 GRAND REVISION 10 + PWA-equal v5 (+104 questions, G10 closers all subjects/WB west belt/PWA v5 equal promise)
+import { batch197Questions } from "./bankbatch197";
+questionBank.push(...batch197Questions); // Step 225 batch 198 (+104 questions, trains relative speed/blood relations/voice change/Uttar Dinajpur-Raiganj/Akbar/Art 19/respiration-photosynthesis/Olympics/RTE/email-RBI/Bonoful/Premchand)
+import { batch198Questions } from "./bankbatch198";
+questionBank.push(...batch198Questions); // Step 226 batch 199 (+104 questions, profit-loss discount/direction/narration/Dakshin Dinajpur-Balurghat/Sher Shah/DPSP/nutrition/UN/Bloom/cyber safety/NABARD-SEBI/Satyendranath/Nirala)
+import { batch199Questions } from "./bankbatch199";
+questionBank.push(...batch199Questions); // Step 227 batch 200 (+104 questions, boats-streams/circular seating/synonyms/Cooch Behar/Haldighati-Rana/73rd Panchayat/vitamins-diseases/WHO-UNESCO/dyslexia/MS Word/MSME/Sunil/Kakababu/Mahadevi)
+import { batch200Questions } from "./bankbatch200";
+questionBank.push(...batch200Questions); // Step 228 batch 201 GRAND REVISION 11 + PWA-equal v6 (+104 questions, G11 closers all subjects/North Bengal belt/PWA v6 equal promise)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
