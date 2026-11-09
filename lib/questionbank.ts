@@ -634,6 +634,14 @@ import { batch307Questions } from "./bankbatch307";
 questionBank.push(...batch307Questions); // Step 335 batch 308 (+104)
 import { batch308Questions } from "./bankbatch308";
 questionBank.push(...batch308Questions); // Step 336 batch 309 GRAND REVISION 38 + PWA v33-step336 (+104)
+import { batch309Questions } from "./bankbatch309";
+questionBank.push(...batch309Questions); // Step 337 batch 310 (+104)
+import { batch310Questions } from "./bankbatch310";
+questionBank.push(...batch310Questions); // Step 338 batch 311 (+104)
+import { batch311Questions } from "./bankbatch311";
+questionBank.push(...batch311Questions); // Step 339 batch 312 (+104)
+import { batch312Questions } from "./bankbatch312";
+questionBank.push(...batch312Questions); // Step 340 batch 313 GRAND REVISION 39 + PWA v34-step340 (+104)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
