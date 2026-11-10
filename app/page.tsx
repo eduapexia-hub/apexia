@@ -4,6 +4,7 @@ import BottomNav from "@/components/BottomNav";
 import { examFamilies, dailySteps, subjects } from "@/lib/data";
 import { defaultSettings } from "@/lib/site";
 import HeroTitle from "@/components/HeroTitle";
+import MegaAnnouncement from "@/components/MegaAnnouncement";
 
 export default function Home() {
   return (
@@ -33,14 +34,18 @@ export default function Home() {
             <div className="ticker-track px-4 text-[.85rem] font-bold text-[var(--color-copper)]">
               {[0, 1].map((n) => (
                 <span key={n} className="flex gap-8 pr-8">
-                  <a href="/notifications">📢 New exam notifications appear here — always with official source &amp; last date</a>
+                  <a href="/practice">🏆 50,000+ explained questions now LIVE in the Apexia bank — practise free!</a>
+                  <a href="/eligibility">🎂 WB age limit +5 YEARS (Group A 41 · B 44 · C &amp; D 45) — check YOUR eligibility ✅</a>
+                  <a href="/notifications">🚨 10,544+ Police &amp; Fire posts announced 7 Nov — official notice awaited, start preparing!</a>
                   <a href="/calendar">📅 Exam calendar &amp; countdowns — see your month</a>
-                  <span>🏆 Free mock of the day — every morning</span>
                 </span>
               ))}
             </div>
           </div>
         </section>
+
+        {/* ===== MEGA ANNOUNCEMENTS — 50,000+ bank + WB +5yr age relaxation (Steps 513+) ===== */}
+        <MegaAnnouncement />
 
         {/* ===== IN SHORT — the golden 4-line box (3–5 second rule) ===== */}
         <section className="mx-auto max-w-6xl px-4 pt-8">

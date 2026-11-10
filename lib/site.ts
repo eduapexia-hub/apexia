@@ -15,7 +15,7 @@ export type SiteSettings = {
 };
 export const defaultSettings: SiteSettings = {
   announcementOn: true,
-  announcement: "🟡 Apexia is in build phase — new lessons, tests & verified notifications are being added step by step.",
+  announcement: "🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours!",
   heroTitle1: "Every West Bengal Govt Job.",
   heroTitle2: "One Golden Home.",
   heroSub: "WBCS, Police, Primary TET, SLST, Health, Panchayat, Courts — even contractual & voluntary posts. Syllabus, easy lessons, previous papers & mock tests, explained like a friend.",

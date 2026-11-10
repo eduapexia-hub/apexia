@@ -25,6 +25,7 @@ export default function Header() {
           <Link className="hover:text-[var(--color-bronze)]" href="/calendar">Calendar</Link>
           <Link className="hover:text-[var(--color-bronze)]" href="/pyq">PYQ</Link>
           <Link className="hover:text-[var(--color-bronze)]" href="/practice">Practice</Link>
+          <Link className="hover:text-[var(--color-bronze)]" href="/eligibility">Eligibility ✅</Link>
           <Link className="hover:text-[var(--color-bronze)]" href="/daily-quiz">Daily Quiz</Link>
           <a className="hover:text-[var(--color-bronze)]" href="#why">Why Apexia</a>
         </nav>

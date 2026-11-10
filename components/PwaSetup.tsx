@@ -47,7 +47,7 @@ export default function PwaSetup() {
       )}
       {deferred && !dismissed && (
         <div style={{ position: "fixed", bottom: 92, left: "50%", transform: "translateX(-50%)", zIndex: 9998, display: "flex", gap: 8, alignItems: "center", background: "linear-gradient(135deg,#FFE082,#FFC400)", color: "#6D4C00", border: "2px solid #E8A100", borderRadius: 999, padding: "8px 10px 8px 16px", boxShadow: "0 8px 24px rgba(180,120,0,.45)", maxWidth: "92vw" }}>
-          <span style={{ fontSize: 13, fontWeight: 800, whiteSpace: "nowrap" }}>📲 Install Apexia App — free</span>
+          <span style={{ fontSize: 13, fontWeight: 800, whiteSpace: "nowrap" }}>📲 Install Apexia — 50,000+ questions free</span>
           <button onClick={install} style={{ background: "linear-gradient(180deg,#FFF8E1,#FFB300)", color: "#6D4C00", border: "2px solid #B28700", borderRadius: 999, padding: "6px 14px", fontWeight: 900, fontSize: 13, cursor: "pointer", boxShadow: "0 3px 0 #B28700" }}>Install</button>
           <button onClick={dismiss} aria-label="Dismiss" style={{ background: "transparent", border: "none", color: "#6D4C00", fontSize: 16, cursor: "pointer", padding: "2px 6px" }}>✕</button>
         </div>

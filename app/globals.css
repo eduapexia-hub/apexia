@@ -77,6 +77,42 @@ body { background: var(--color-ivory); color: var(--color-cocoasoft); font-famil
 }
 .ticker-track { display: flex; gap: .75rem; width: max-content; animation: ticker 36s linear infinite; }
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } * { scroll-behavior: auto !important; } }
+
+/* --- MEGA ANNOUNCEMENT: throbbing, pulsating golden celebration (Steps 513+) ---
+   Tasteful but impossible to miss: the number throbs like a heartbeat, golden
+   rings radiate outward, and a shine sweeps the card. Gold family only. */
+@keyframes megaThrob {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  12% { transform: scale(1.07); filter: brightness(1.13); }
+  24% { transform: scale(1.015); }
+  36% { transform: scale(1.055); filter: brightness(1.09); }
+  52% { transform: scale(1); }
+}
+@keyframes megaRing {
+  0% { box-shadow: 0 0 0 0 rgba(255,196,0,.55), 0 18px 40px rgba(146,64,14,.30); }
+  70% { box-shadow: 0 0 0 26px rgba(255,196,0,0), 0 18px 40px rgba(146,64,14,.30); }
+  100% { box-shadow: 0 0 0 0 rgba(255,196,0,0), 0 18px 40px rgba(146,64,14,.30); }
+}
+@keyframes megaShine {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  55%, 100% { transform: translateX(240%) skewX(-18deg); }
+}
+@keyframes megaFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes megaBlink { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .55; transform: scale(.82); } }
+.mega-throb { display: inline-block; animation: megaThrob 1.9s ease-in-out infinite; transform-origin: center; will-change: transform; }
+.mega-pulse-card { animation: megaRing 2.4s ease-out infinite; }
+.mega-shine { position: relative; overflow: hidden; }
+.mega-shine::after {
+  content: ""; position: absolute; top: -20%; bottom: -20%; width: 38%; pointer-events: none;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 100%);
+  animation: megaShine 3.4s ease-in-out infinite;
+}
+.mega-float { animation: megaFloat 3.2s ease-in-out infinite; }
+.mega-dot { animation: megaBlink 1.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track, .mega-throb, .mega-pulse-card, .mega-float, .mega-dot { animation: none; }
+  .mega-shine::after { display: none; }
+  * { scroll-behavior: auto !important; }
+}
 :focus-visible { outline: 3px solid var(--color-bronze); outline-offset: 2px; border-radius: 6px; }
 ::selection { background: #FFC400; color: #451A03; }

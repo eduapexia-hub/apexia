@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { noticeBoards, noticeTypes, type NoticeType } from "@/lib/updates";
 import { DbPublishedNotices } from "@/components/LiveStrips";
+import { AGE_GROUPS, AGE_REVISION, LATEST_REPORTED } from "@/lib/ageRules";
 
 export default function NotificationsPage() {
   const [type, setType] = useState<NoticeType | "All">("All");
@@ -29,6 +30,25 @@ export default function NotificationsPage() {
         </div>
 
         <DbPublishedNotices />
+
+        {/* Verified May-2026 age revision + latest reported recruitment (Steps 513+) */}
+        <section className="card-gold mt-6 p-5 md:p-6" aria-label="Verified government updates">
+          <span className="chip">✅ VERIFIED OFFICIAL UPDATE · {AGE_REVISION.notificationDate.toUpperCase()}</span>
+          <h2 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">🎂 Upper Age Limit Raised by +5 Years — All WB Govt Jobs</h2>
+          <p className="mt-1.5 font-medium leading-relaxed">
+            {AGE_REVISION.department} Notification <strong className="text-[var(--color-cocoa)]">{AGE_REVISION.notificationNo}</strong> ({AGE_REVISION.notificationDate}), amending the {AGE_REVISION.rule}, effective <strong className="text-[var(--color-cocoa)]">{AGE_REVISION.effectiveFrom}</strong>: Group A → <strong className="text-[var(--color-cocoa)]">41</strong>, Group B → <strong className="text-[var(--color-cocoa)]">44</strong>, Group C &amp; D → <strong className="text-[var(--color-cocoa)]">45</strong>; non-WBPSC statutory bodies, govt companies &amp; local authorities → uniform <strong className="text-[var(--color-cocoa)]">45</strong>. Higher existing limits continue; SC/ST (+5) &amp; OBC (+3) relaxations continue on top.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {AGE_GROUPS.map((g) => <span key={g.group} className="chip">{g.label}: {g.oldMaxAge} → {g.maxAge} yrs</span>)}
+          </div>
+          <Link href="/eligibility" className="btn-gold mt-4 !min-h-[48px]">Check My Eligibility ✅</Link>
+          <div className="mt-5 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-4">
+            <p className="text-[.72rem] font-black tracking-wide text-[#B45309]">LATEST REPORTED · {LATEST_REPORTED.date.toUpperCase()}</p>
+            <h3 className="mt-0.5 font-black text-[var(--color-cocoa)]">🚨 {LATEST_REPORTED.headline}</h3>
+            <p className="mt-1 text-[.88rem] font-medium leading-relaxed">{LATEST_REPORTED.detail}</p>
+            <p className="mt-1 text-[.8rem] font-bold text-[#92400E]">⚠️ {LATEST_REPORTED.status}</p>
+          </div>
+        </section>
 
         <div className="card-gold mt-6 p-5 text-center">
           <span className="text-4xl">🛡️</span>
