@@ -448,3 +448,13 @@ import { englishUniverseChapters } from "./englishUniverse";
     eng.chapters.push(...englishUniverseChapters());
   }
 }
+
+/* STEP 558 — GK & WB UNIVERSE: WB first, then India, then the world,
+   merged into the GK subject (gk- slugs). */
+import { gkUniverseChapters } from "./gkUniverse";
+{
+  const gk = subjectsFull.find((x) => x.slug === "gk-wb-special");
+  if (gk && !gk.chapters.some((c) => c.slug === "gk-wb-glance")) {
+    gk.chapters.push(...gkUniverseChapters());
+  }
+}

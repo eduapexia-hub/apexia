@@ -8,6 +8,7 @@ import ExamMathsPath from "@/components/ExamMathsPath";
 import ExamReasoningPath from "@/components/ExamReasoningPath";
 import ExamSciencePath from "@/components/ExamSciencePath";
 import ExamEnglishPath from "@/components/ExamEnglishPath";
+import ExamGkPath from "@/components/ExamGkPath";
 
 export function generateStaticParams() { return exams.map((e) => ({ slug: e.slug })); }
 
@@ -128,6 +129,7 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
         <ExamReasoningPath exam={exam} />
         <ExamSciencePath exam={exam} />
         <ExamEnglishPath exam={exam} />
+        <ExamGkPath exam={exam} />
 
         <DbExamExtras slug={exam.slug} />
 

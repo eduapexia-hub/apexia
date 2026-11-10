@@ -12,6 +12,7 @@ import { mathsUnits } from "./mathsUniverse";
 import { reasoningUnits } from "./reasoningUniverse";
 import { scienceUnits } from "./scienceUniverse";
 import { englishUnits } from "./englishUniverse";
+import { gkUnits } from "./gkUniverse";
 import type { Exam } from "./exams";
 
 export type Priority = "must" | "important" | "advanced";
@@ -292,7 +293,7 @@ export function sciencePathForExam(exam: Exam): { profileLabel: string; units: S
 /* STEP 551 — English path per exam profile (same priority law). */
 const ENGLISH_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
   foundation: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners", "eng-vocabulary-core", "eng-idioms-confusables", "eng-comprehension-lab", "eng-writing-skills"], important: ["eng-voice-narration", "eng-clause-sentence", "eng-context-spelling", "eng-exam-mastery"], advanced: ["eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-deep-vocab-grammar", "eng-writing-complete"] },
-  clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-comprehension-lab", "eng-exam-mastery"], important: ["eng-context-spelling", "eng-writing-skills"], advanced: ["eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-descriptive-lab", "eng-deep-vocab-grammar", "eng-writing-complete"] },
+  clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-comprehension-lab", "eng-exam-mastery"], important: ["eng-context-spelling", "eng-writing-skills"], advanced: ["eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-deep-vocab-grammar", "eng-writing-complete"] },
   wbcs: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-context-spelling", "eng-comprehension-lab", "eng-writing-skills", "eng-exam-mastery", "eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-closure-lab"], important: [], advanced: [] },
   tet: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-comprehension-lab", "eng-pedagogy-methods", "eng-tet-core"], important: ["eng-articles-determiners", "eng-clause-sentence", "eng-vocabulary-core", "eng-writing-skills"], advanced: ["eng-voice-narration", "eng-idioms-confusables", "eng-context-spelling", "eng-exam-mastery", "eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-closure-lab", "eng-deep-vocab-grammar", "eng-writing-complete", "eng-pedagogy-methods", "eng-tet-core"] },
   slst: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-context-spelling", "eng-comprehension-lab", "eng-writing-skills", "eng-exam-mastery", "eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-closure-lab"], important: [], advanced: [] },
@@ -306,6 +307,33 @@ export function englishPathForExam(exam: Exam): { profileLabel: string; units: E
   const map = ENGLISH_PATHS[profile.id] ?? ENGLISH_PATHS.clerkship;
   const units: EPathUnit[] = [];
   for (const u of englishUnits) {
+    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
+    if (!priority) continue;
+    units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
+  }
+  const order: Record<Priority, number> = { must: 0, important: 1, advanced: 2 };
+  units.sort((a, b) => order[a.priority] - order[b.priority]);
+  return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
+}
+
+/* STEP 558 — GK & WB path per exam profile (same priority law).
+   GK is tested by EVERY WB exam; WB-first units are 🔴 everywhere. */
+const GK_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+  foundation: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-india-glance"], important: ["gk-wb-people", "gk-world-static"], advanced: [] },
+  clerkship: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance"], important: ["gk-world-static"], advanced: [] },
+  wbcs: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static"], important: [], advanced: [] },
+  tet: { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-people", "gk-wb-geo-eco"], advanced: ["gk-world-static"] },
+  slst: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static"], important: [], advanced: [] },
+  "health-municipal": { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-geo-eco", "gk-world-static"], advanced: ["gk-wb-people"] },
+};
+
+export interface GkPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
+
+export function gkPathForExam(exam: Exam): { profileLabel: string; units: GkPathUnit[]; totalTopics: number } {
+  const profile = profileForExam(exam);
+  const map = GK_PATHS[profile.id] ?? GK_PATHS.clerkship;
+  const units: GkPathUnit[] = [];
+  for (const u of gkUnits) {
     const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
