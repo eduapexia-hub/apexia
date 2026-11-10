@@ -291,12 +291,12 @@ export function sciencePathForExam(exam: Exam): { profileLabel: string; units: S
 
 /* STEP 551 — English path per exam profile (same priority law). */
 const ENGLISH_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
-  foundation: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners"], important: ["eng-voice-narration", "eng-clause-sentence"], advanced: [] },
-  clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
-  wbcs: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
-  tet: { must: ["eng-parts-of-speech", "eng-tense-lab"], important: ["eng-articles-determiners", "eng-clause-sentence"], advanced: ["eng-voice-narration"] },
-  slst: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
-  "health-municipal": { must: ["eng-parts-of-speech", "eng-tense-lab"], important: ["eng-articles-determiners", "eng-clause-sentence"], advanced: ["eng-voice-narration"] },
+  foundation: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners", "eng-vocabulary-core", "eng-idioms-confusables"], important: ["eng-voice-narration", "eng-clause-sentence", "eng-context-spelling"], advanced: [] },
+  clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables"], important: ["eng-context-spelling"], advanced: [] },
+  wbcs: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-context-spelling"], important: [], advanced: [] },
+  tet: { must: ["eng-parts-of-speech", "eng-tense-lab"], important: ["eng-articles-determiners", "eng-clause-sentence", "eng-vocabulary-core"], advanced: ["eng-voice-narration", "eng-idioms-confusables", "eng-context-spelling"] },
+  slst: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-context-spelling"], important: [], advanced: [] },
+  "health-municipal": { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners", "eng-vocabulary-core"], important: ["eng-clause-sentence", "eng-idioms-confusables"], advanced: ["eng-voice-narration", "eng-context-spelling"] },
 };
 
 export interface EPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
