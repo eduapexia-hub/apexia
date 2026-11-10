@@ -147,6 +147,18 @@ const SCIENCE_PATHS: Record<string, { must: string[]; important: string[]; advan
   slst: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-electricity", "sci-chemistry-matter", "sci-everyday-chem", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology"], important: ["sci-physics-lab", "sci-chemistry-lab", "sci-biology-lab"], advanced: ["sci-tet-modern"] },
   "health-municipal": { must: ["sci-human-body", "sci-health-ecology", "sci-cell-nutrition"], important: ["sci-chemistry-matter", "sci-everyday-chem", "sci-biology-lab", "sci-measurement-motion"], advanced: ["sci-heat-light-sound", "sci-electricity", "sci-physics-lab", "sci-chemistry-lab", "sci-tet-modern"] },
 };
+{
+  const addS = (id: string, slug: string, pr: Priority) => {
+    const map = SCIENCE_PATHS[id]; if (!map) return;
+    if (map.must.includes(slug) || map.important.includes(slug) || map.advanced.includes(slug)) return;
+    map[pr].push(slug);
+  };
+  addS("health-municipal", "sci-human-deep", "must");
+  addS("tet", "sci-life-deep", "important");
+  const DEEP = ["sci-thermal-optics", "sci-electricity-2", "sci-chemistry-2", "sci-human-deep", "sci-life-deep"];
+  for (const u of DEEP) { addS("wbcs", u, "must"); addS("clerkship", u, "important"); addS("slst", u, "important"); addS("foundation", u, "advanced"); addS("health-municipal", u, "advanced"); addS("tet", u, "advanced"); }
+}
+
 export interface SPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
 export function sciencePathForExam(exam: Exam): { profileLabel: string; units: SPathUnit[]; totalTopics: number } {
   const profile = profileForExam(exam);
