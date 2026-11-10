@@ -10,6 +10,7 @@
 
 import { mathsUnits } from "./mathsUniverse";
 import { reasoningUnits } from "./reasoningUniverse";
+import { scienceUnits } from "./scienceUniverse";
 import type { Exam } from "./exams";
 
 export type Priority = "must" | "important" | "advanced";
@@ -78,7 +79,7 @@ export const PROFILES: Profile[] = [
 /* Step 538 expansion: the 10 Reasoning split-lab units join every profile's
    path (highest-priority-wins, applied only where not already claimed). */
 const R_LABS_CORE = ["rx-series-lab", "rx-coding-lab", "rx-blood-lab", "rx-direction-lab", "rx-seating-lab", "rx-verbal-lab"];
-const R_LABS_DEEP = ["rx-logic-lab", "rx-syllogism-lab", "rx-nonverbal-lab", "rx-judgement-lab"];
+const R_LABS_DEEP = ["rx-logic-lab", "rx-syllogism-lab", "rx-nonverbal-lab", "rx-judgement-lab", "rx-critical-lab"];
 {
   const add = (id: string, list: string[], pr: Priority) => {
     const prof = PROFILES.find((x) => x.id === id); if (!prof) return;
@@ -89,6 +90,11 @@ const R_LABS_DEEP = ["rx-logic-lab", "rx-syllogism-lab", "rx-nonverbal-lab", "rx
   add("wbcs", R_LABS_CORE, "must"); add("wbcs", R_LABS_DEEP, "must");
   add("tet", ["rx-nonverbal-lab", "rx-verbal-lab", "rx-series-lab"], "important");
   add("tet", ["rx-coding-lab", "rx-blood-lab", "rx-direction-lab", "rx-seating-lab", "rx-logic-lab", "rx-syllogism-lab", "rx-judgement-lab"], "advanced");
+}
+
+{
+  const addM = (ids: string[], pr: Priority) => { for (const id of ids) { const prof = PROFILES.find((x) => x.id === id); if (prof && !("commercial-maths-2" in prof.maths)) prof.maths["commercial-maths-2"] = pr; } };
+  addM(["clerkship", "slst", "wbcs"], "important"); addM(["foundation", "health-municipal"], "advanced");
 }
 
 export function profileForExam(exam: Exam): Profile {
@@ -123,6 +129,31 @@ export function reasoningPathForExam(exam: Exam): { profileLabel: string; units:
   const units: RPathUnit[] = [];
   for (const u of reasoningUnits) {
     const priority = profile.reasoning[u.slug];
+    if (!priority) continue;
+    units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
+  }
+  const order: Record<Priority, number> = { must: 0, important: 1, advanced: 2 };
+  units.sort((a, b) => order[a.priority] - order[b.priority]);
+  return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
+}
+
+/* STEP 540 — Science path per exam profile (same 🔴🟡🟢 law). Units not
+   listed are not in that exam's Science path; library stays open. */
+const SCIENCE_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+  foundation: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology", "sci-everyday-chem"], important: ["sci-electricity", "sci-chemistry-matter", "sci-biology-lab"], advanced: ["sci-physics-lab", "sci-chemistry-lab", "sci-tet-modern"] },
+  clerkship: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-electricity", "sci-chemistry-matter", "sci-everyday-chem", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology"], important: ["sci-physics-lab", "sci-chemistry-lab", "sci-biology-lab"], advanced: ["sci-tet-modern"] },
+  wbcs: { must: ["sci-measurement-motion", "sci-electricity", "sci-chemistry-matter", "sci-chemistry-lab", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology", "sci-biology-lab"], important: ["sci-heat-light-sound", "sci-everyday-chem", "sci-physics-lab"], advanced: ["sci-tet-modern"] },
+  tet: { must: ["sci-tet-modern", "sci-cell-nutrition", "sci-health-ecology", "sci-everyday-chem"], important: ["sci-measurement-motion", "sci-heat-light-sound", "sci-human-body"], advanced: ["sci-electricity", "sci-chemistry-matter", "sci-physics-lab", "sci-chemistry-lab", "sci-biology-lab"] },
+  slst: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-electricity", "sci-chemistry-matter", "sci-everyday-chem", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology"], important: ["sci-physics-lab", "sci-chemistry-lab", "sci-biology-lab"], advanced: ["sci-tet-modern"] },
+  "health-municipal": { must: ["sci-human-body", "sci-health-ecology", "sci-cell-nutrition"], important: ["sci-chemistry-matter", "sci-everyday-chem", "sci-biology-lab", "sci-measurement-motion"], advanced: ["sci-heat-light-sound", "sci-electricity", "sci-physics-lab", "sci-chemistry-lab", "sci-tet-modern"] },
+};
+export interface SPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
+export function sciencePathForExam(exam: Exam): { profileLabel: string; units: SPathUnit[]; totalTopics: number } {
+  const profile = profileForExam(exam);
+  const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
+  const units: SPathUnit[] = [];
+  for (const u of scienceUnits) {
+    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
   }

@@ -419,6 +419,16 @@ import { mathsUniverseChapters } from "./mathsUniverse";
   }
 }
 
+/* STEP 540 — SCIENCE UNIVERSE: Physics, Chemistry, Biology, Environment and
+   TET-EVS merged into the Science subject (sci- slugs). */
+import { scienceUniverseChapters } from "./scienceUniverse";
+{
+  const sci = subjectsFull.find((x) => x.slug === "science");
+  if (sci && !sci.chapters.some((c) => c.slug === "sci-measurement-motion")) {
+    sci.chapters.push(...scienceUniverseChapters());
+  }
+}
+
 /* STEP 538 — REASONING UNIVERSE: complete verbal + non-verbal ladder merged
    into the Reasoning subject (rx- slugs never collide with legacy chapters). */
 import { reasoningUniverseChapters } from "./reasoningUniverse";
