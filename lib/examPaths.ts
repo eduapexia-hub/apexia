@@ -11,6 +11,7 @@
 import { mathsUnits } from "./mathsUniverse";
 import { reasoningUnits } from "./reasoningUniverse";
 import { scienceUnits } from "./scienceUniverse";
+import { englishUnits } from "./englishUniverse";
 import type { Exam } from "./exams";
 
 export type Priority = "must" | "important" | "advanced";
@@ -279,6 +280,32 @@ export function sciencePathForExam(exam: Exam): { profileLabel: string; units: S
   const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
   const units: SPathUnit[] = [];
   for (const u of scienceUnits) {
+    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
+    if (!priority) continue;
+    units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
+  }
+  const order: Record<Priority, number> = { must: 0, important: 1, advanced: 2 };
+  units.sort((a, b) => order[a.priority] - order[b.priority]);
+  return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
+}
+
+/* STEP 551 — English path per exam profile (same priority law). */
+const ENGLISH_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+  foundation: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners"], important: ["eng-voice-narration", "eng-clause-sentence"], advanced: [] },
+  clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
+  wbcs: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
+  tet: { must: ["eng-parts-of-speech", "eng-tense-lab"], important: ["eng-articles-determiners", "eng-clause-sentence"], advanced: ["eng-voice-narration"] },
+  slst: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence"], important: [], advanced: [] },
+  "health-municipal": { must: ["eng-parts-of-speech", "eng-tense-lab"], important: ["eng-articles-determiners", "eng-clause-sentence"], advanced: ["eng-voice-narration"] },
+};
+
+export interface EPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
+
+export function englishPathForExam(exam: Exam): { profileLabel: string; units: EPathUnit[]; totalTopics: number } {
+  const profile = profileForExam(exam);
+  const map = ENGLISH_PATHS[profile.id] ?? ENGLISH_PATHS.clerkship;
+  const units: EPathUnit[] = [];
+  for (const u of englishUnits) {
     const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });

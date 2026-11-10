@@ -438,3 +438,13 @@ import { reasoningUniverseChapters } from "./reasoningUniverse";
     reasoning.chapters.push(...reasoningUniverseChapters());
   }
 }
+
+/* STEP 551 — ENGLISH UNIVERSE: grammar/vocabulary/writing ladder merged
+   into the English subject (eng- slugs). */
+import { englishUniverseChapters } from "./englishUniverse";
+{
+  const eng = subjectsFull.find((x) => x.slug === "english");
+  if (eng && !eng.chapters.some((c) => c.slug === "eng-parts-of-speech")) {
+    eng.chapters.push(...englishUniverseChapters());
+  }
+}
