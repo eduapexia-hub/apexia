@@ -263,6 +263,17 @@ export interface SPathUnit { slug: string; title: string; icon: string; level: s
   }
 }
 
+{
+  const addSC = (id: string, slug: string, pr: Priority) => {
+    const map = SCIENCE_PATHS[id]; if (!map) return;
+    if (map.must.includes(slug) || map.important.includes(slug) || map.advanced.includes(slug)) return;
+    map[pr].push(slug);
+  };
+  addSC("wbcs", "sci-closure-lab", "must"); addSC("slst", "sci-closure-lab", "must");
+  addSC("clerkship", "sci-closure-lab", "important"); addSC("foundation", "sci-closure-lab", "advanced");
+  addSC("health-municipal", "sci-closure-lab", "advanced"); addSC("tet", "sci-closure-lab", "advanced");
+}
+
 export function sciencePathForExam(exam: Exam): { profileLabel: string; units: SPathUnit[]; totalTopics: number } {
   const profile = profileForExam(exam);
   const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
