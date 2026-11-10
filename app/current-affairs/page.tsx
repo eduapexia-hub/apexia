@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { caCategories, caSamples, wbCaPacks } from "@/lib/updates";
 import { DbCurrentAffairs } from "@/components/DbPublic";
+import CaTop15 from "@/components/CaTop15";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Daily Current Affairs — West Bengal Special", description: "Daily current affairs in simple words with 'why it matters for your exam', weekly revision and monthly compilations." };
@@ -18,6 +19,8 @@ export default function CurrentAffairsPage() {
         <p className="mt-2 max-w-2xl font-medium">West Bengal first, then India and the world. Every fact shows its source and a one-line <em>"why it matters for your exam"</em>. Read daily, revise weekly, top the GK section.</p>
 
         <div className="mt-5 flex flex-wrap gap-2">{caCategories.map((c, i) => <span key={c} className={`chip ${i === 0 ? "!border-[var(--color-gold)] font-black" : ""}`}>{c}</span>)}</div>
+
+        <CaTop15 />
 
         <div className="card-gold mt-6 p-5">
           <p className="font-medium"><strong className="font-black text-[var(--color-cocoa)]">🟡 How Apexia Current Affairs works:</strong> Our team publishes verified items every morning from official &amp; trusted sources (each item below shows the exact format). Items marked <span className="chip !text-[.65rem]">FORMAT SAMPLE</span> demonstrate the layout — real daily editions begin when the Admin Studio publishing desk opens. We never invent news.</p>

@@ -55,11 +55,21 @@ Deno.serve(async (req) => {
       const html = (await res.text()).slice(0, 350000);
       const hash = await sha(html);
       if (hash === src.last_hash) { await sb.from("sources").update({ last_checked_at: new Date().toISOString(), last_status: "ok-unchanged" }).eq("id", src.id); continue; }
-      // Extract candidate links (notices usually live in <a> tags with pdf/notice text)
-      const links = [...html.matchAll(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]{0,200}?)<\/a>/gi)]
-        .map((m) => ({ href: new URL(m[1], src.url).toString(), text: m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() }))
-        .filter((l) => l.text.length > 18 && /notif|advt|advert|recruit|vacan|result|admit|answer|exam|syllabus|age|tender of appointment/i.test(l.text + l.href))
-        .slice(0, 12);
+      // Extract candidate links (notices usually live in <a> tags with pdf/notice text).
+      // RSS/Atom feeds (news wires) are parsed from <item> blocks instead.
+      let links: { href: string; text: string }[] = [];
+      if (html.includes("<item>") || html.includes("<entry>")) {
+        links = [...html.matchAll(/<item>[\s\S]{0,1500}?<\/item>/gi)].map((m) => {
+          const t = (m[0].match(/<title>(?:<!\[CDATA\[)?([\s\S]{0,240}?)(?:\]\]>)?<\/title>/i)?.[1] ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+          const h = m[0].match(/<link>(?:<!\[CDATA\[)?(https?:[^\]<"]+)/i)?.[1] ?? m[0].match(/<link[^>]+href=["']([^"']+)/i)?.[1] ?? src.url;
+          return { href: h, text: t };
+        }).filter((l) => l.text.length > 18).slice(0, 10);
+      } else {
+        links = [...html.matchAll(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]{0,200}?)<\/a>/gi)]
+          .map((m) => ({ href: new URL(m[1], src.url).toString(), text: m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() }))
+          .filter((l) => l.text.length > 18 && /notif|advt|advert|recruit|vacan|result|admit|answer|exam|syllabus|age|tender of appointment/i.test(l.text + l.href))
+          .slice(0, 12);
+      }
       for (const l of links) {
         const dedup = await sha(src.id + "|" + l.href + "|" + l.text.slice(0, 120));
         const { data: exists } = await sb.from("feed_items").select("id").eq("dedup_key", dedup).maybeSingle();

@@ -31,7 +31,7 @@ export default function Header() {
         </nav>
         <div className="ml-auto flex items-center gap-2">
           <LangSwitch />
-          <Link href="/login" className="btn-gold !min-h-[44px] !px-5 !text-[.95rem]">Start Free ▶</Link>
+          <Link href="/login" className="btn-gold !min-h-[42px] shrink-0 whitespace-nowrap !px-4 !text-[.88rem]">Start Free ▶</Link>
         </div>
       </div>
     </header></>

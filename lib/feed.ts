@@ -64,6 +64,9 @@ export function scoreItem(o: { type: FeedType; applyLast?: string; examDate?: st
   if (/\bwbcs\b|police|constable|primary|tet|slst|ssc|group [abcd]\b/i.test(o.title)) s += 15; // reach
   if (/\b\d{3,}\s*(posts|vacancies|vacancy)/i.test(o.title)) s += 8;
   if (o.official) s += 15;
+  const yr = o.title.match(/\bof (20\d{2})\b/);
+  if (yr && Number(yr[1]) < new Date().getFullYear() - 1) s -= 15; // stale old-cycle lists sink
+  if (o.type === "Result") s += 5; // results matter, but less than open registrations
   return Math.max(0, Math.min(100, s));
 }
 

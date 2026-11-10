@@ -42,6 +42,17 @@ export default function FeedQueue() {
           <span className="chip">✅ Auto-published: {published.length}</span>
         </div>
         {msg && <p className="mt-3 rounded-xl bg-[#F7FEE7] px-4 py-2.5 font-bold text-[#3F6212]">{msg}</p>}
+        <div className="mt-4 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-4">
+          <h3 className="font-black text-[var(--color-cocoa)]">⭐ Priority Score — Owner&apos;s Publishing Guideline</h3>
+          <ul className="mt-2 space-y-1.5 font-medium">
+            <li><strong className="text-[#3F6212]">80–100 · PUBLISH IMMEDIATELY</strong> — registration open/closing soon, rule change, result day for a big exam. These also auto-highlight (mega).</li>
+            <li><strong className="text-[var(--color-cocoa)]">60–79 · PUBLISH TODAY</strong> — important official items; check the source link once, then publish.</li>
+            <li><strong className="text-[var(--color-cocoa)]">40–59 · CHECK, THEN PUBLISH IF GENUINE</strong> — most real portal items land here (like the KMC lists at 45). Open the source; if it is a real notice/result for WB students, publish it.</li>
+            <li><strong className="text-[#9A3412]">25–39 · LOW</strong> — publish only if clearly useful; otherwise Ignore.</li>
+            <li><strong className="text-[#9A3412]">Below 25 · IGNORE</strong> — stale, duplicate or low-value; the engine already auto-ignores under 15.</li>
+          </ul>
+          <p className="mt-2 text-[.82rem] font-semibold text-[var(--color-toffee)]">Rule of thumb: <strong>when in doubt at 40+, open the official source — if it helps even one WB student, publish.</strong> The score sorts your queue; it never replaces your eyes.</p>
+        </div>
       </div>
 
       {sources && sources.length > 0 && (

@@ -9,11 +9,18 @@ import { dbPublished, type DbRow } from "@/lib/bridge";
 import { feedPublished } from "@/lib/feed";
 import { SYSTEM_ITEMS, daysUntil, fmtDate, sortLive, type LiveItem } from "@/lib/liveboard";
 
+function kindFromTitle(title: string, fallback: LiveItem["kind"]): LiveItem["kind"] {
+  if (/admit card|hall ticket/i.test(title)) return "Admit Card";
+  if (/result|merit|recommended|selected candidates|answer key/i.test(title)) return "Result";
+  return fallback;
+}
+
 function fromDb(r: DbRow): LiveItem | null {
   const title = String(r.title_en ?? "").trim();
   if (!title) return null;
   const type = String(r.post_type ?? "Notification");
-  const kind: LiveItem["kind"] = type === "Admit Card" ? "Admit Card" : type === "Result" ? "Result" : r.exam_date && !r.apply_last ? "Exam Date" : "Registration";
+  let kind: LiveItem["kind"] = type === "Admit Card" ? "Admit Card" : type === "Result" ? "Result" : r.apply_last ? "Registration" : r.exam_date ? "Exam Date" : "Announced";
+  kind = kindFromTitle(title, kind);
   let hl = String(r.highlight_level ?? "normal");
   // Mega auto-expires (docs/07 §2.3): after highlight_until it demotes to big — nothing stale ever shouts.
   if (hl === "mega" && r.highlight_until && String(r.highlight_until).slice(0, 10) < new Date().toISOString().slice(0, 10)) hl = "big";
@@ -89,7 +96,7 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
         if (!on) return;
         const feedItems: LiveItem[] = feed.map((r) => ({
           id: "feed-" + String(r.id),
-          kind: (String(r.item_type) === "Result" ? "Result" : String(r.item_type) === "Admit Card" ? "Admit Card" : String(r.item_type) === "Rule Change" ? "Rule Change" : r.exam_date && !r.apply_last ? "Exam Date" : "Registration") as LiveItem["kind"],
+          kind: kindFromTitle(String(r.title ?? ""), (String(r.item_type) === "Result" ? "Result" : String(r.item_type) === "Admit Card" ? "Admit Card" : String(r.item_type) === "Rule Change" ? "Rule Change" : r.apply_last ? "Registration" : r.exam_date ? "Exam Date" : "Announced") as LiveItem["kind"]),
           title: String(r.title ?? ""),
           detail: "Auto-verified by the Apexia engine from the official portal.",
           applyLast: r.apply_last ? String(r.apply_last).slice(0, 10) : undefined,
