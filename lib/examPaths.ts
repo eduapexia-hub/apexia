@@ -9,6 +9,7 @@
    official dates/vacancies — those stay source-verified as always. */
 
 import { mathsUnits } from "./mathsUniverse";
+import { reasoningUnits } from "./reasoningUniverse";
 import type { Exam } from "./exams";
 
 export type Priority = "must" | "important" | "advanced";
@@ -18,15 +19,23 @@ export const PRIORITY_META: Record<Priority, { chip: string; label: string }> = 
   advanced: { chip: "🟢 IF TIME PERMITS", label: "If Time Permits — merit boosters" },
 };
 
-type Profile = { id: string; label: string; maths: Partial<Record<string, Priority>> };
+type Profile = { id: string; label: string; maths: Partial<Record<string, Priority>>; reasoning: Partial<Record<string, Priority>> };
 
-const M = (units: string[], p: Priority, into: Partial<Record<string, Priority>>) => units.forEach((u) => { into[u] = p; });
+/* Highest priority always wins: buildProfile applies must → important →
+   advanced, and a unit already claimed by a higher tier is never downgraded
+   (flaw-sweep Step 538: duplicates previously demoted 🔴 units to 🟡). */
+const M = (units: string[], p: Priority, into: Partial<Record<string, Priority>>) => units.forEach((u) => { if (!(u in into)) into[u] = p; });
 
-function buildProfile(id: string, label: string, must: string[], important: string[], advanced: string[]): Profile {
+function buildProfile(id: string, label: string, must: string[], important: string[], advanced: string[], rMust: string[] = [], rImportant: string[] = [], rAdvanced: string[] = []): Profile {
   const maths: Partial<Record<string, Priority>> = {};
   M(must, "must", maths); M(important, "important", maths); M(advanced, "advanced", maths);
-  return { id, label, maths };
+  const reasoning: Partial<Record<string, Priority>> = {};
+  M(rMust, "must", reasoning); M(rImportant, "important", reasoning); M(rAdvanced, "advanced", reasoning);
+  return { id, label, maths, reasoning };
 }
+
+const R_CORE = ["rx-number-series", "rx-letter-series", "rx-coding", "rx-blood-direction", "rx-order-seating", "rx-analogy-class"];
+const R_PLUS = ["rx-alpha-series", "rx-syllogism", "rx-nonverbal", "rx-verbal-misc", "rx-arith-reason", "rx-clock-calendar-r"];
 
 const ARITH_CORE = ["number-system", "fractions-deep", "hcf-lcm", "percentage-world", "split-percentage", "ratio-mixture", "profit-world", "interest-world", "time-work-speed", "average-data", "split-arith"];
 const ARITH_PLUS = ["vedic-speed", "arith-drills", "age-clock-calendar", "word-vault", "di-vault", "arith-vault-2"];
@@ -36,29 +45,51 @@ const ALGEBRA_CORE = ["algebra", "split-algebra"];
 export const PROFILES: Profile[] = [
   buildProfile("foundation", "Foundation Exams (Group D · Constable · Fire · Ward/Attendant level)",
     [...ARITH_CORE],
-    [...ARITH_PLUS, "mensuration-2d", "data", "average-data"],
-    ["mensuration-3d", "algebra"]),
+    [...ARITH_PLUS, "mensuration-2d"],
+    ["mensuration-3d", "algebra"],
+    [...R_CORE, "rx-alpha-series", "rx-arith-reason"], [...R_PLUS], ["rx-inequalities", "rx-input-output", "rx-venn-eligibility"]),
   buildProfile("clerkship", "PSC Clerkship / Miscellaneous / Food & Office Exams",
     [...ARITH_CORE, ...SHAPES_CORE, ...ALGEBRA_CORE],
     [...ARITH_PLUS, "geometry", "stats-adv", "advanced-arith", "marathon-arith", "algebra-drills"],
-    ["geometry-drills", "number-theory-adv", "geo-proof", "wbcs-final-maths", "tax-banking-maths"]),
+    ["geometry-drills", "number-theory-adv", "geo-proof", "wbcs-final-maths", "tax-banking-maths"],
+    [...R_CORE, ...R_PLUS], ["rx-inequalities", "rx-venn-eligibility"], ["rx-input-output"]),
   buildProfile("wbcs", "WBCS (Executive) & Top PSC Exams",
     [...ARITH_CORE, ...SHAPES_CORE, ...ALGEBRA_CORE, "geometry", "algebra-drills", "geometry-drills", "advanced-arith", "stats-adv", "number-theory-adv", "num-adv-2"],
     [...ARITH_PLUS, "marathon-arith", "marathon-geo", "geo-proof", "algebra-3", "algebra-vault-2", "geo-vault-2", "tax-banking-maths", "split-geo-trig"],
-    ["wbcs-final-maths", "formula-vault"]),
+    ["wbcs-final-maths", "formula-vault"],
+    [...R_CORE, ...R_PLUS, "rx-inequalities", "rx-venn-eligibility"], ["rx-input-output"], []),
   buildProfile("tet", "Primary / Upper-Primary TET",
     ["tet-maths", "number-system", "fractions-deep", "hcf-lcm", "percentage-world", "split-percentage"],
     ["ratio-mixture", "average-data", "mensuration-2d", "split-arith", "word-vault", "age-clock-calendar"],
-    ["profit-world", "interest-world", "time-work-speed", "vedic-speed"]),
+    ["profit-world", "interest-world", "time-work-speed", "vedic-speed"],
+    ["rx-number-series", "rx-letter-series", "rx-analogy-class", "rx-order-seating", "rx-blood-direction"], ["rx-coding", "rx-alpha-series", "rx-nonverbal", "rx-arith-reason"], ["rx-syllogism", "rx-clock-calendar-r", "rx-inequalities", "rx-input-output", "rx-venn-eligibility", "rx-verbal-misc"]),
   buildProfile("slst", "SSC / SLST & School Service Exams",
     [...ARITH_CORE, ...SHAPES_CORE, ...ALGEBRA_CORE, "geometry", "algebra-drills", "geometry-drills"],
     [...ARITH_PLUS, "advanced-arith", "stats-adv", "marathon-arith", "marathon-geo", "algebra-3"],
-    ["number-theory-adv", "geo-proof", "wbcs-final-maths", "formula-vault"]),
+    ["number-theory-adv", "geo-proof", "wbcs-final-maths", "formula-vault"],
+    [...R_CORE, ...R_PLUS], ["rx-inequalities", "rx-venn-eligibility"], ["rx-input-output"]),
   buildProfile("health-municipal", "Health / Municipal / Technical-Support Exams",
     [...ARITH_CORE],
     [...ARITH_PLUS, "mensuration-2d", "stats-adv", "di-vault"],
-    ["mensuration-3d", "algebra", "tax-banking-maths"]),
+    ["mensuration-3d", "algebra", "tax-banking-maths"],
+    [...R_CORE], [...R_PLUS], ["rx-inequalities", "rx-input-output", "rx-venn-eligibility"]),
 ];
+
+/* Step 538 expansion: the 10 Reasoning split-lab units join every profile's
+   path (highest-priority-wins, applied only where not already claimed). */
+const R_LABS_CORE = ["rx-series-lab", "rx-coding-lab", "rx-blood-lab", "rx-direction-lab", "rx-seating-lab", "rx-verbal-lab"];
+const R_LABS_DEEP = ["rx-logic-lab", "rx-syllogism-lab", "rx-nonverbal-lab", "rx-judgement-lab"];
+{
+  const add = (id: string, list: string[], pr: Priority) => {
+    const prof = PROFILES.find((x) => x.id === id); if (!prof) return;
+    for (const u of list) if (!(u in prof.reasoning)) prof.reasoning[u] = pr;
+  };
+  for (const id of ["foundation", "health-municipal"]) { add(id, R_LABS_CORE, "important"); add(id, R_LABS_DEEP, "advanced"); }
+  for (const id of ["clerkship", "slst"]) { add(id, R_LABS_CORE, "must"); add(id, R_LABS_DEEP, "important"); }
+  add("wbcs", R_LABS_CORE, "must"); add("wbcs", R_LABS_DEEP, "must");
+  add("tet", ["rx-nonverbal-lab", "rx-verbal-lab", "rx-series-lab"], "important");
+  add("tet", ["rx-coding-lab", "rx-blood-lab", "rx-direction-lab", "rx-seating-lab", "rx-logic-lab", "rx-syllogism-lab", "rx-judgement-lab"], "advanced");
+}
 
 export function profileForExam(exam: Exam): Profile {
   const s = `${exam.slug} ${exam.family} ${exam.name}`.toLowerCase();
@@ -85,4 +116,17 @@ export function mathsPathForExam(exam: Exam): { profileLabel: string; units: Pat
   return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
 }
 
-/* Deployed as part of Step 537 (50-question sets + exam paths). */
+export interface RPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
+
+export function reasoningPathForExam(exam: Exam): { profileLabel: string; units: RPathUnit[]; totalTopics: number } {
+  const profile = profileForExam(exam);
+  const units: RPathUnit[] = [];
+  for (const u of reasoningUnits) {
+    const priority = profile.reasoning[u.slug];
+    if (!priority) continue;
+    units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
+  }
+  const order: Record<Priority, number> = { must: 0, important: 1, advanced: 2 };
+  units.sort((a, b) => order[a.priority] - order[b.priority]);
+  return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
+}

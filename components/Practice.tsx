@@ -5,6 +5,11 @@ import type { PracticeQ } from "@/lib/lessons";
 export default function Practice({ questions, lessonKey }: { questions: PracticeQ[]; lessonKey: string }) {
   const [picked, setPicked] = useState<(number | null)[]>(Array(questions.length).fill(null));
   const [done, setDone] = useState(false);
+  /* Step 538 flaw-sweep: if the question set itself changes under the same
+     lessonKey (e.g. /practice pool grows when Admin questions load), reset
+     picks so answers can never misalign with new questions. */
+  const sig = `${questions.length}|${questions[0]?.q ?? ""}|${questions[questions.length - 1]?.q ?? ""}`;
+  useEffect(() => { setPicked(Array(questions.length).fill(null)); }, [sig, questions.length]);
   useEffect(() => { setDone(localStorage.getItem("apexia-done-" + lessonKey) === "1"); }, [lessonKey]);
   if (!questions.length) return <p className="font-medium">Practice questions arrive with the full lesson. Check back soon!</p>;
   const score = picked.reduce((acc: number, p, i) => acc + (p === questions[i].answer ? 1 : 0), 0);

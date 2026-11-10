@@ -5,6 +5,7 @@ import BottomNav from "@/components/BottomNav";
 import { examBySlug, exams } from "@/lib/exams";
 import { DbExamExtras } from "@/components/DbPublic";
 import ExamMathsPath from "@/components/ExamMathsPath";
+import ExamReasoningPath from "@/components/ExamReasoningPath";
 
 export function generateStaticParams() { return exams.map((e) => ({ slug: e.slug })); }
 
@@ -122,6 +123,7 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
         </section>
 
         <ExamMathsPath exam={exam} />
+        <ExamReasoningPath exam={exam} />
 
         <DbExamExtras slug={exam.slug} />
 

@@ -418,3 +418,13 @@ import { mathsUniverseChapters } from "./mathsUniverse";
     maths.chapters.push(...mathsUniverseChapters());
   }
 }
+
+/* STEP 538 — REASONING UNIVERSE: complete verbal + non-verbal ladder merged
+   into the Reasoning subject (rx- slugs never collide with legacy chapters). */
+import { reasoningUniverseChapters } from "./reasoningUniverse";
+{
+  const reasoning = subjectsFull.find((s) => s.slug === "reasoning");
+  if (reasoning && !reasoning.chapters.some((c) => c.slug === "rx-number-series")) {
+    reasoning.chapters.push(...reasoningUniverseChapters());
+  }
+}
