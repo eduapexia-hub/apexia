@@ -84,3 +84,5 @@ export function mathsPathForExam(exam: Exam): { profileLabel: string; units: Pat
   units.sort((a, b) => order[a.priority] - order[b.priority]);
   return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
 }
+
+/* Deployed as part of Step 537 (50-question sets + exam paths). */
