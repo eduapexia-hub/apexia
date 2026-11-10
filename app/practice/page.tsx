@@ -32,6 +32,7 @@ export default function PracticePage() {
   const topicQs = useMemo(() => {
     if (!topicSet) return null;
     let matched = pool.filter((x) => { const hay = `${x.topic} ${x.subject} ${x.q}`.toLowerCase(); return topicSet.kws.some((k) => hay.includes(k)); });
+    matched = [...matched].sort((a, b) => (a.topic === topicSet.title ? 0 : 1) - (b.topic === topicSet.title ? 0 : 1)); // Bank 2.0 dedicated set first
     if (matched.length < 50 && topicSet.subject) {
       const subj = pool.filter((x) => x.subject.toLowerCase().includes(topicSet.subject.toLowerCase().replace("mathematics", "math")));
       const seen = new Set(matched.map((x) => x.q));

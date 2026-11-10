@@ -19,7 +19,7 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
   const c = s.chapters.find((x) => x.slug === chapter); if (!c) notFound();
   const l = c.lessons.find((x) => x.slug === lesson); if (!l) notFound();
   // Step 535: universe lessons draw explained practice from the bank by topic.
-  const practiceQs = l.practice.length ? l.practice : bankPractice(l.bankKw ?? [], `${subject}-${chapter}-${lesson}`, 8, s.slug);
+  const practiceQs = l.practice.length ? l.practice : bankPractice(l.bankKw ?? [], `${subject}-${chapter}-${lesson}`, 8, s.slug, l.title);
 
   return (
     <>

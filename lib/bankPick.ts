@@ -4,8 +4,21 @@
 import { bankUnique, type BankQ } from "./questionbank";
 import type { PracticeQ } from "./lessons";
 
-export function bankPractice(keywords: string[], seedText: string, count = 8, subjectHint = ""): PracticeQ[] {
+export function bankPractice(keywords: string[], seedText: string, count = 8, subjectHint = "", topicTitle = ""): PracticeQ[] {
   const kws = (keywords.length ? keywords : ["maths"]).map((k) => k.toLowerCase());
+  // Bank 2.0 (Step 563): dedicated topic-verified set for this exact lesson wins first.
+  if (topicTitle) {
+    const exact = bankUnique.filter((q: BankQ) => q.topic === topicTitle);
+    if (exact.length) {
+      let h = 2166136261 >>> 0;
+      for (const c of seedText) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+      let state = (h || 2654435769) >>> 0;
+      const rnd = () => { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; return state / 4294967296; };
+      const idx = exact.map((_, i) => i);
+      for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+      return idx.slice(0, Math.min(count, exact.length)).map((i) => { const q = exact[i]; return { q: q.q, options: [...q.options], answer: q.answer, why: q.why }; });
+    }
+  }
   let pool = bankUnique.filter((q: BankQ) => {
     const hay = `${q.topic} ${q.subject}`.toLowerCase();
     return kws.some((k) => hay.includes(k));

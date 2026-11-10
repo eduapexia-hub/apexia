@@ -988,6 +988,8 @@ import { batch484Questions } from "./bankbatch484";
 questionBank.push(...batch484Questions); // Step 512 batch 485 GRAND REVISION 82 + PWA v77-step512 (+104)
 
 // De-duplicate by question text (mock questions are unique, lesson pools unique, but be safe)
+import { topicBankQuestions } from "./topicBank";
+questionBank.push(...topicBankQuestions); // Bank 2.0 dedicated topic sets (Step 563)
 export const bankUnique: BankQ[] = [...new Map(questionBank.map((q) => [q.q, q])).values()];
 export const bankSubjects = [...new Set(bankUnique.map((q) => q.subject))];
 export const bankTopics = [...new Set(bankUnique.map((q) => q.topic))];
