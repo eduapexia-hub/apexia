@@ -77,9 +77,9 @@ Deno.serve(async (req) => {
 
   if (mode === "news") {
     // Items auto-published in the last 40 min (cron runs 5 min after the fetcher).
-    const { data: items } = await sb.from("feed_items").select("id,title,item_type,updated_at")
-      .eq("status", "published").gte("updated_at", new Date(Date.now() - 40 * 6e4).toISOString())
-      .order("updated_at", { ascending: false }).limit(10);
+    const { data: items } = await sb.from("feed_items").select("id,title,item_type,created_at")
+      .eq("status", "published").gte("created_at", new Date(Date.now() - 40 * 6e4).toISOString())
+      .order("created_at", { ascending: false }).limit(10);
     const { data: subs } = await sb.from("push_subscriptions").select("endpoint,subscription,targets,last_notified_at").eq("alerts", true).limit(3000);
     let total = 0;
     for (const it of items ?? []) {

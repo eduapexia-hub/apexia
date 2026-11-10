@@ -85,9 +85,9 @@ Deno.serve(async (req) => {
   if (mode === "instant") {
     // Items published in the last 2 days on the official Live layer.
     const { data: items } = await sb.from("feed_items")
-      .select("id,title,item_type,apply_last,exam_date,source_url,updated_at")
-      .eq("status", "published").gte("updated_at", new Date(Date.now() - 2 * 864e5).toISOString())
-      .order("updated_at", { ascending: false }).limit(40);
+      .select("id,title,item_type,apply_last,exam_date,source_url,created_at")
+      .eq("status", "published").gte("created_at", new Date(Date.now() - 2 * 864e5).toISOString())
+      .order("created_at", { ascending: false }).limit(40);
     for (const it of items ?? []) {
       const title = String(it.title ?? "");
       for (const p of profs) {
@@ -109,7 +109,7 @@ Deno.serve(async (req) => {
   if (mode === "digest") {
     const today = new Date().toISOString().slice(0, 10);
     const { data: fresh } = await sb.from("feed_items").select("title,item_type,apply_last")
-      .eq("status", "published").gte("updated_at", new Date(Date.now() - 864e5).toISOString()).limit(15);
+      .eq("status", "published").gte("created_at", new Date(Date.now() - 864e5).toISOString()).limit(15);
     const { data: closing } = await sb.from("feed_items").select("title,apply_last")
       .eq("status", "published").not("apply_last", "is", null)
       .gte("apply_last", today).lte("apply_last", new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10)).limit(10);
