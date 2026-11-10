@@ -5,6 +5,7 @@ import { examFamilies, dailySteps, subjects } from "@/lib/data";
 import { defaultSettings } from "@/lib/site";
 import HeroTitle from "@/components/HeroTitle";
 import MegaAnnouncement from "@/components/MegaAnnouncement";
+import LiveBoard from "@/components/LiveBoard";
 
 export default function Home() {
   return (
@@ -43,6 +44,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* ===== LIVE NOW BOARD — registrations, dates, rules (Sprint S1, Steps 515+) ===== */}
+        <LiveBoard />
 
         {/* ===== MEGA ANNOUNCEMENTS — 50,000+ bank + WB +5yr age relaxation (Steps 513+) ===== */}
         <MegaAnnouncement />

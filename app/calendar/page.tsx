@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
+import LiveBoard from "@/components/LiveBoard";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Exam Calendar & Countdowns", description: "Verified West Bengal exam dates, application deadlines and countdowns. No rumour dates — official sources only." };
@@ -23,6 +24,7 @@ export default function CalendarPage() {
         <span className="chip">📅 Exam Calendar · Countdowns</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">November 2026 — <span className="gold-text">Your Exam Month</span></h1>
         <p className="mt-2 font-medium">Exam dates, application deadlines &amp; admit-card days appear on this calendar <strong>only</strong> after official verification — each with a live countdown chip. No rumour dates, ever.</p>
+        <LiveBoard limit={6} heading={false} />
 
         <div className="card-gold mt-6 p-4 md:p-6">
           <div className="grid grid-cols-7 gap-1.5 text-center">
