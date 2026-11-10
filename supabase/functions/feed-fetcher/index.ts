@@ -46,12 +46,13 @@ function score(o: any): number {
 Deno.serve(async (req) => {
   if ((Deno.env.get("APEXIA_FEED_KEY") ?? "") !== (req.headers.get("x-apexia-key") ?? "")) return new Response("forbidden", { status: 403 });
   const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
-  const { data: sources } = await sb.from("sources").select("*").eq("enabled", true);
+  // Free-tier compute guard: rotate at most 4 portals per run (30-min cron covers all).
+  const { data: sources } = await sb.from("sources").select("*").eq("enabled", true).order("last_checked_at", { ascending: true, nullsFirst: true }).limit(4);
   let created = 0, auto = 0, ignored = 0;
   for (const src of sources ?? []) {
     try {
-      const res = await fetch(src.url, { headers: { "User-Agent": "ApexiaFeed/1.0 (+https://apexiawb.pages.dev)" } });
-      const html = await res.text();
+      const res = await fetch(src.url, { headers: { "User-Agent": "ApexiaFeed/1.0 (+https://apexiawb.pages.dev)" }, signal: AbortSignal.timeout(9000) });
+      const html = (await res.text()).slice(0, 350000);
       const hash = await sha(html);
       if (hash === src.last_hash) { await sb.from("sources").update({ last_checked_at: new Date().toISOString(), last_status: "ok-unchanged" }).eq("id", src.id); continue; }
       // Extract candidate links (notices usually live in <a> tags with pdf/notice text)
