@@ -6,6 +6,7 @@ import { defaultSettings } from "@/lib/site";
 import HeroTitle from "@/components/HeroTitle";
 import MegaAnnouncement from "@/components/MegaAnnouncement";
 import LiveBoard from "@/components/LiveBoard";
+import SinceVisit from "@/components/SinceVisit";
 
 export default function Home() {
   return (
@@ -45,7 +46,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ===== LIVE NOW BOARD — registrations, dates, rules (Sprint S1, Steps 515+) ===== */}
+        {/* ===== SINCE-LAST-VISIT RECAP (Sprint S3) + LIVE NOW BOARD (Sprint S1) ===== */}
+        <SinceVisit />
         <LiveBoard />
 
         {/* ===== MEGA ANNOUNCEMENTS — 50,000+ bank + WB +5yr age relaxation (Steps 513+) ===== */}

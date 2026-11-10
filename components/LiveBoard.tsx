@@ -14,7 +14,9 @@ function fromDb(r: DbRow): LiveItem | null {
   if (!title) return null;
   const type = String(r.post_type ?? "Notification");
   const kind: LiveItem["kind"] = type === "Admit Card" ? "Admit Card" : type === "Result" ? "Result" : r.exam_date && !r.apply_last ? "Exam Date" : "Registration";
-  const hl = String(r.highlight_level ?? "normal");
+  let hl = String(r.highlight_level ?? "normal");
+  // Mega auto-expires (docs/07 §2.3): after highlight_until it demotes to big — nothing stale ever shouts.
+  if (hl === "mega" && r.highlight_until && String(r.highlight_until).slice(0, 10) < new Date().toISOString().slice(0, 10)) hl = "big";
   return {
     id: "db-" + String(r.id ?? r.slug ?? title),
     kind,
@@ -117,6 +119,9 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
 
   const open = items.filter((i) => i.kind === "Registration" && (daysUntil(i.applyLast) ?? -1) >= 0).length;
   const closing = items.filter((i) => { const d = daysUntil(i.applyLast); return i.kind === "Registration" && d !== null && d >= 0 && d <= 7; }).length;
+  const monthPrefix = new Date().toISOString().slice(0, 7);
+  const thisMonth = items.filter((i) => (i.published ?? "").startsWith(monthPrefix)).length;
+  const todayStr = new Date().toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
 
   return (
     <section aria-label="Live updates" className="mx-auto max-w-6xl px-4 pt-8">
@@ -128,9 +133,11 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
             </h2>
             <p className="mt-1 font-medium">Registrations, dates, results &amp; rule changes — watched for you, so you miss nothing. 🗞️</p>
           </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
+            <span className="chip">🗓️ {todayStr}</span>
             {open > 0 && <span className="chip">🟢 {open} registration{open === 1 ? "" : "s"} open</span>}
             {closing > 0 && <span className="chip">⏰ {closing} closing ≤7 days</span>}
+            {thisMonth > 0 && <span className="chip">📢 {thisMonth} update{thisMonth === 1 ? "" : "s"} this month</span>}
             <Link href="/daily" className="chip hover:brightness-105">🗞️ Daily Lifeline →</Link>
           </div>
         </div>
