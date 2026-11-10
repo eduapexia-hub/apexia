@@ -160,6 +160,18 @@ const SCIENCE_PATHS: Record<string, { must: string[]; important: string[]; advan
 }
 
 export interface SPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
+{
+  const addS2 = (id: string, slug: string, pr: Priority) => {
+    const map = SCIENCE_PATHS[id]; if (!map) return;
+    if (map.must.includes(slug) || map.important.includes(slug) || map.advanced.includes(slug)) return;
+    map[pr].push(slug);
+  };
+  for (const u of ["sci-physics-numlab", "sci-env-deep"]) { addS2("wbcs", u, "must"); addS2("clerkship", u, "important"); addS2("slst", u, "important"); addS2("foundation", u, "important"); addS2("health-municipal", u, "important"); addS2("tet", u, "important"); }
+  for (const u of ["sci-wb-gk", "sci-space-defence"]) { addS2("wbcs", u, "important"); addS2("clerkship", u, "important"); addS2("slst", u, "important"); addS2("foundation", u, "advanced"); addS2("health-municipal", u, "advanced"); addS2("tet", u, "advanced"); }
+  addS2("tet", "sci-pedagogy", "must"); addS2("slst", "sci-pedagogy", "important");
+  for (const id of ["wbcs", "clerkship", "foundation", "health-municipal"]) addS2(id, "sci-pedagogy", "advanced");
+}
+
 export function sciencePathForExam(exam: Exam): { profileLabel: string; units: SPathUnit[]; totalTopics: number } {
   const profile = profileForExam(exam);
   const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
