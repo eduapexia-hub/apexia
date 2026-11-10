@@ -1,6 +1,6 @@
 /* Apexia Service Worker — offline-first for static assets, network-first for pages.
    Gold rule: never cache Supabase/API or admin/auth responses. */
-const CACHE = "apexia-v57-2026-11-08-step432";
+const CACHE = "apexia-v58-2026-11-08-step436";
 const CORE = [
   "/",
   "/practice",
