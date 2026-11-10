@@ -6,6 +6,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { dbPublished, type DbRow } from "@/lib/bridge";
+import { feedPublished } from "@/lib/feed";
 import { SYSTEM_ITEMS, daysUntil, fmtDate, sortLive, type LiveItem } from "@/lib/liveboard";
 
 function fromDb(r: DbRow): LiveItem | null {
@@ -78,10 +79,28 @@ export default function LiveBoard({ limit = 6, heading = true }: { limit?: numbe
     let on = true;
     const cached = (() => { try { const c = sessionStorage.getItem("apexia-liveboard"); if (!c) return null; const j = JSON.parse(c); return Date.now() - j.t < 60000 ? (j.items as LiveItem[]) : null; } catch { return null; } })();
     if (cached) { setDbItems(cached); return; }
-    dbPublished("notifications_posts", { order: "published_date", limit: 30 })
-      .then((rows) => {
+    Promise.all([
+      dbPublished("notifications_posts", { order: "published_date", limit: 30 }),
+      feedPublished(30),
+    ])
+      .then(([rows, feed]) => {
         if (!on) return;
-        const items = rows.map(fromDb).filter(Boolean) as LiveItem[];
+        const feedItems: LiveItem[] = feed.map((r) => ({
+          id: "feed-" + String(r.id),
+          kind: (String(r.item_type) === "Result" ? "Result" : String(r.item_type) === "Admit Card" ? "Admit Card" : String(r.item_type) === "Rule Change" ? "Rule Change" : r.exam_date && !r.apply_last ? "Exam Date" : "Registration") as LiveItem["kind"],
+          title: String(r.title ?? ""),
+          detail: "Auto-verified by the Apexia engine from the official portal.",
+          applyLast: r.apply_last ? String(r.apply_last).slice(0, 10) : undefined,
+          examDate: r.exam_date ? String(r.exam_date).slice(0, 10) : undefined,
+          highlight: (Number(r.priority_score ?? 0) >= 80 ? "mega" : Number(r.priority_score ?? 0) >= 60 ? "big" : "normal") as LiveItem["highlight"],
+          feedStatus: "official" as const,
+          sourceLabel: String(r.notification_no ?? "Official portal (engine-verified)"),
+          sourceUrl: String(r.source_url ?? ""),
+          published: r.published_date ? String(r.published_date).slice(0, 10) : undefined,
+          ctaHref: "/notifications",
+          ctaLabel: "See Details →",
+        })).filter((x) => x.title);
+        const items = [...feedItems, ...(rows.map(fromDb).filter(Boolean) as LiveItem[])];
         setDbItems(items);
         try { sessionStorage.setItem("apexia-liveboard", JSON.stringify({ t: Date.now(), items })); } catch {}
       })

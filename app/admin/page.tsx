@@ -15,9 +15,10 @@ import dynamic from "next/dynamic";
 const AdminBridge = dynamic(() => import("@/components/AdminBridge"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Live Bridge…</p> });
 const AdminEditors = dynamic(() => import("@/components/AdminEditors"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Content Editors…</p> });
 const ResourcesEditorLazy = dynamic(() => import("@/components/AdminEditors").then((m) => m.ResourcesEditor), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Resources…</p> });
+const FeedQueueLazy = dynamic(() => import("@/components/FeedQueue"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Auto-Intelligence…</p> });
 
 const PIN_KEY = "apexia-v1-admin-pin";
-type Tab = "overview" | "bridge" | "editors" | "resources" | "site" | "exams" | "content" | "plans";
+type Tab = "overview" | "bridge" | "editors" | "resources" | "site" | "exams" | "content" | "plans" | "engine";
 
 export default function AdminPage() {
   const [pinSet, setPinSet] = useState<boolean | null>(null);
@@ -58,7 +59,7 @@ export default function AdminPage() {
     </main><BottomNav /></>
   );
 
-  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["editors", "✏️ Content Editors"], ["resources", "📥 Resources"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
+  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["engine", "🤖 Auto Engine"], ["editors", "✏️ Content Editors"], ["resources", "📥 Resources"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"]];
   const openTab = (t: Tab) => { setTab(t); setVisitedTabs((v) => (v.includes(t) ? v : [...v, t])); };
 
   return (
@@ -96,6 +97,8 @@ export default function AdminPage() {
       )}
 
       {visitedTabs.includes("bridge") && <div className={tab === "bridge" ? "" : "hidden"}><AdminBridge s={s} onApplyLive={(v) => { setS(v); saveSettings(v); }} /></div>}
+
+      {visitedTabs.includes("engine") && <div className={tab === "engine" ? "" : "hidden"}><FeedQueueLazy /></div>}
 
       {visitedTabs.includes("editors") && <div className={tab === "editors" ? "" : "hidden"}><AdminEditors /></div>}
 
