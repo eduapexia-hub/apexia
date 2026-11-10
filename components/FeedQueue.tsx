@@ -10,7 +10,7 @@ import { feedPublished, feedQueue, feedAct, feedSources } from "@/lib/feed";
 
 const fmt = (v: unknown) => (v ? String(v).slice(0, 10) : "—");
 
-/* 📬 Email Lifeline counter (S6): Brevo free cap is 300/day; engine self-caps at 250. */
+/* 📬 Email Lifeline counter (S6): Brevo free cap is 300/day; engine self-caps at 275 (owner law). */
 function MailToday() {
   const [n, setN] = useState<number | null>(null);
   useEffect(() => {
@@ -69,13 +69,11 @@ export default function FeedQueue() {
         <div className="mt-4 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-4">
           <h3 className="font-black text-[var(--color-cocoa)]">⭐ Priority Score — Owner&apos;s Publishing Guideline</h3>
           <ul className="mt-2 space-y-1.5 font-medium">
-            <li><strong className="text-[#3F6212]">80–100 · PUBLISH IMMEDIATELY</strong> — registration open/closing soon, rule change, result day for a big exam. These also auto-highlight (mega).</li>
-            <li><strong className="text-[var(--color-cocoa)]">60–79 · PUBLISH TODAY</strong> — important official items; check the source link once, then publish.</li>
-            <li><strong className="text-[var(--color-cocoa)]">40–59 · CHECK, THEN PUBLISH IF GENUINE</strong> — most real portal items land here (like the KMC lists at 45). Open the source; if it is a real notice/result for WB students, publish it.</li>
-            <li><strong className="text-[#9A3412]">25–39 · LOW</strong> — publish only if clearly useful; otherwise Ignore.</li>
-            <li><strong className="text-[#9A3412]">Below 25 · IGNORE</strong> — stale, duplicate or low-value; the engine already auto-ignores under 15.</li>
+            <li><strong className="text-[#3F6212]">Above 40 · ⚡ AUTO-PUBLISHED INSTANTLY</strong> (owner law, Step 530) — official portals go live as ✅ OFFICIAL, wires/media as 📰 REPORTED until an official twin confirms. Your drafts queue now holds only the 15–40 band. Anything wrong? One tap below unpublishes it.</li>
+            <li><strong className="text-[var(--color-cocoa)]">15–40 · YOUR REVIEW QUEUE</strong> — check the source; publish if genuine for WB students.</li>
+            <li><strong className="text-[#9A3412]">Below 15 · AUTO-IGNORED</strong> — stale, duplicate or low-value.</li>
           </ul>
-          <p className="mt-2 text-[.82rem] font-semibold text-[var(--color-toffee)]">Rule of thumb: <strong>when in doubt at 40+, open the official source — if it helps even one WB student, publish.</strong> The score sorts your queue; it never replaces your eyes.</p>
+          <p className="mt-2 text-[.82rem] font-semibold text-[var(--color-toffee)]">⚡ Lightning-first: the moment a portal or wire posts it, Apexia shows it — that is the edge no classroom can match. The score still sorts everything so your eyes go to the biggest news first.</p>
         </div>
       </div>
 

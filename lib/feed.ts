@@ -71,8 +71,12 @@ export function scoreItem(o: { type: FeedType; applyLast?: string; examDate?: st
 }
 
 export function routeTier(o: { official: boolean; notifNo?: string; hasDate: boolean; score: number }): 0 | 1 | 2 {
+  // OWNER LAW (Step 530): lightning-first. Score > 40 auto-publishes the moment
+  // the engine catches it — official portals as ✅ OFFICIAL, wires/media as
+  // 📰 REPORTED (upgraded when the official twin lands). Owner can unpublish
+  // anything in one tap (rollback in the Auto Engine tab).
   if (o.score < 15) return 0;
-  if (o.official && o.notifNo && o.hasDate && o.score >= 55) return 1;
+  if (o.score > 40) return 1;
   return 2;
 }
 

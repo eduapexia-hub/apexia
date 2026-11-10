@@ -77,9 +77,12 @@ Deno.serve(async (req) => {
         const d = dates(l.text), nn = notifNo(l.text), official = isOfficial(l.href);
         const base: any = { source_id: src.id, source_url: l.href, title: l.text.slice(0, 240), item_type: classify(l.text), notification_no: nn, ...d, official };
         base.priority_score = score(base);
-        const tier = base.priority_score < 15 ? 0 : official && nn && (d.apply_last || d.exam_date) && base.priority_score >= 55 ? 1 : 2;
+        // OWNER LAW (Step 530): score > 40 auto-publishes instantly. Official
+        // portals publish as OFFICIAL; wires/media publish as REPORTED until an
+        // official twin confirms them. <15 ignored, 15-40 = owner draft queue.
+        const tier = base.priority_score < 15 ? 0 : base.priority_score > 40 ? 1 : 2;
         const status = tier === 1 ? "published" : tier === 0 ? "ignored" : "draft";
-        const { error } = await sb.from("feed_items").insert({ source_id: src.id, source_url: l.href, title: base.title, item_type: base.item_type, notification_no: nn, apply_last: d.apply_last, exam_date: d.exam_date, priority_score: base.priority_score, tier, status, dedup_key: dedup, last_verified_at: new Date().toISOString().slice(0, 10) });
+        const { error } = await sb.from("feed_items").insert({ source_id: src.id, source_url: l.href, title: base.title, item_type: base.item_type, notification_no: nn, apply_last: d.apply_last, exam_date: d.exam_date, priority_score: base.priority_score, tier, status, is_reported: !official, dedup_key: dedup, last_verified_at: new Date().toISOString().slice(0, 10) });
         if (!error) { created++; if (tier === 1) auto++; if (tier === 0) ignored++; }
       }
       await sb.from("sources").update({ last_checked_at: new Date().toISOString(), last_hash: hash, last_status: `ok-${links.length} candidates` }).eq("id", src.id);

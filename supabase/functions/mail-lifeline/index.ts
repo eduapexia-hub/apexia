@@ -10,7 +10,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const BREVO = Deno.env.get("BREVO_API_KEY") ?? "";
 const sb = createClient(Deno.env.get("SUPABASE_URL") ?? "", Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "");
-const DAILY_CAP = 250;
+const DAILY_CAP = 275; // OWNER LAW (Step 530): Brevo free = 300/day; Apexia never sends more than 275.
 const SITE = "https://apexiawb.pages.dev";
 
 function slugWords(slug: string): string[] {

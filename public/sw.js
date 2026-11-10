@@ -1,6 +1,6 @@
 /* Apexia Service Worker — offline-first for static assets, network-first for pages.
    Gold rule: never cache Supabase/API or admin/auth responses. */
-const CACHE = "apexia-v86-2026-11-10-step529";
+const CACHE = "apexia-v87-2026-11-10-step533";
 const CORE = [
   "/",
   "/practice",
@@ -60,5 +60,26 @@ self.addEventListener("fetch", (e) => {
       caches.open(CACHE).then((c) => c.put(req, copy));
       return res;
     }).catch(() => caches.match(req).then((hit) => hit || caches.match("/")))
+  );
+});
+
+/* 🔔 Lightning Push (Step 531): show the notification; a tap lands on the
+   EXACT screen it was about (deep link in data.url), never just the homepage. */
+self.addEventListener("push", (e) => {
+  let d = { title: "Apexia", body: "New update for you", url: "/daily", tag: "apexia" };
+  try { d = { ...d, ...e.data.json() }; } catch { /* keep defaults */ }
+  e.waitUntil(self.registration.showNotification(d.title, {
+    body: d.body, tag: d.tag, icon: "/brand/icon-192.png", badge: "/brand/icon-192.png",
+    data: { url: d.url },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = (e.notification.data && e.notification.data.url) || "/daily";
+  e.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+      for (const c of list) { if ("focus" in c) { c.navigate(url); return c.focus(); } }
+      return self.clients.openWindow(url);
+    })
   );
 });

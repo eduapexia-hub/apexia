@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import PwaSetup from "../components/PwaSetup";
+import PushSetup from "../components/PushSetup";
 
 export const metadata: Metadata = {
   title: { default: "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation", template: "%s | Apexia" },
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
         <PwaSetup />
+        <PushSetup />
       </body>
     </html>
   );

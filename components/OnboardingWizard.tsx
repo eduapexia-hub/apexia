@@ -13,6 +13,7 @@ import { getSupabase } from "@/lib/supabase";
 
 const CATEGORIES = ["General", "SC", "ST", "OBC-A", "OBC-B", "EWS", "PwD"];
 const QUALS = ["Class 8", "Madhyamik", "Higher Secondary", "Graduate", "Post Graduate"];
+const DISTRICTS = ["Alipurduar", "Bankura", "Birbhum", "Cooch Behar", "Dakshin Dinajpur", "Darjeeling", "Hooghly", "Howrah", "Jalpaiguri", "Jhargram", "Kalimpong", "Kolkata", "Malda", "Murshidabad", "Nadia", "North 24 Parganas", "Paschim Bardhaman", "Paschim Medinipur", "Purba Bardhaman", "Purba Medinipur", "Purulia", "South 24 Parganas", "Uttar Dinajpur", "Outside West Bengal"];
 
 export default function OnboardingWizard() {
   const router = useRouter();
@@ -21,6 +22,7 @@ export default function OnboardingWizard() {
   const [name, setName] = useState(existing?.name ?? "");
   const [targets, setTargets] = useState<string[]>(existing?.targets?.length ? existing.targets : existing?.targetExam ? [existing.targetExam] : []);
   const [category, setCategory] = useState(existing?.category ?? "General");
+  const [district, setDistrict] = useState("");
   const [qualification, setQualification] = useState(existing?.qualification ?? "Madhyamik");
   const [lang, setLang] = useState<"en" | "bn" | "hi">(existing?.lang ?? "en");
   const [email, setEmail] = useState(existing?.email ?? "");
@@ -46,10 +48,20 @@ export default function OnboardingWizard() {
       const sb = getSupabase();
       const user = (await sb?.auth.getUser())?.data.user;
       if (sb && user) {
+        // Approximate signup area from IP (city/region only — never GPS, never
+        // exact location). Best-effort: any failure simply skips it.
+        let geo: { city?: string; region?: string } = {};
+        try {
+          const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 2500);
+          const g = await (await fetch("https://ipapi.co/json/", { signal: ctl.signal })).json();
+          clearTimeout(t); geo = { city: g?.city, region: g?.region };
+        } catch { /* offline/blocked — fine */ }
         await sb.from("profiles").upsert({
           id: user.id, name: profile.name, target_exam: profile.targetExam, target_exams: chosen,
           qualification, lang, applicant_category: category, alert_email: email.trim() || null,
           email_alerts: alerts, email_digest: digest, onboarded_at: new Date().toISOString(),
+          district: district || null, signup_city: geo.city ?? null, signup_region: geo.region ?? null,
+          last_seen_at: new Date().toISOString(),
         });
       }
     } catch { /* local profile still saved — nothing is lost */ }
@@ -101,6 +113,11 @@ export default function OnboardingWizard() {
           <div className="mt-1.5 flex flex-wrap gap-2">
             {QUALS.map((x) => <button key={x} onClick={() => setQualification(x)} className={qualification === x ? "btn-gold !min-h-[40px] !px-3.5 !text-[.82rem]" : "btn-cream !min-h-[40px] !px-3.5 !text-[.82rem]"}>{x}</button>)}
           </div>
+          <label className="mt-4 block font-black text-[var(--color-cocoa)]">My district <span className="text-[.78rem] font-bold text-[var(--color-toffee)]">(optional — unlocks district-level job news for your area)</span></label>
+          <select value={district} onChange={(e) => setDistrict(e.target.value)} className="mt-1.5 w-full rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-3 font-medium text-[var(--color-cocoa)] outline-none">
+            <option value="">Choose district (optional)</option>
+            {DISTRICTS.map((d) => <option key={d} value={d}>{d}</option>)}
+          </select>
           <label className="mt-4 block font-black text-[var(--color-cocoa)]">I learn best in</label>
           <div className="mt-1.5 flex gap-2">
             {([["en", "English"], ["bn", "বাংলা"], ["hi", "हिन्दी"]] as const).map(([v, l]) => <button key={v} onClick={() => setLang(v)} className={lang === v ? "btn-gold !min-h-[40px] !px-4 !text-[.85rem]" : "btn-cream !min-h-[40px] !px-4 !text-[.85rem]"}>{l}</button>)}
