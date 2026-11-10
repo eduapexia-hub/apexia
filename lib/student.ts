@@ -1,6 +1,13 @@
 /* Student device store — single source for profile, progress, history, streak.
    Keys are versioned (apexia-v1-*) and merge into Supabase after login (Step: Auth sync). */
-export type Profile = { name: string; targetExam: string; qualification: string; lang: "en" | "bn" | "hi" };
+export type Profile = {
+  name: string; targetExam: string; qualification: string; lang: "en" | "bn" | "hi";
+  // Sprint S5 onboarding (all optional — older profiles keep working):
+  targets?: string[]; category?: string; email?: string;
+  emailAlerts?: boolean; emailDigest?: boolean; onboarded?: boolean;
+};
+export const profileTargets = (p: Profile | null): string[] =>
+  p?.targets?.length ? p.targets : p?.targetExam ? [p.targetExam] : [];
 export type TestRecord = { slug: string; title: string; score: number; max: number; date: string; subjects?: Record<string, { t: number; c: number }>; topics?: Record<string, { t: number; c: number }> };
 
 const K = { profile: "apexia-v1-profile", days: "apexia-v1-study-days", follows: "apexia-v1-follows" };

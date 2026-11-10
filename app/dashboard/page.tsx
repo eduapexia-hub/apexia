@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
-import { getProfile, getStreak, getLessonProgress, getTestHistory, weakAreas, getFollows, saveFollows, logStudyDay, getMistakes, clearMistake, revisionPlan, type Profile, type TestRecord, type Mistake } from "@/lib/student";
+import { getProfile, getStreak, getLessonProgress, getTestHistory, weakAreas, getFollows, saveFollows, logStudyDay, getMistakes, clearMistake, revisionPlan, profileTargets, type Profile, type TestRecord, type Mistake } from "@/lib/student";
+import TargetShelf from "@/components/TargetShelf";
 import { examBySlug, exams } from "@/lib/exams";
 import { mockTests } from "@/lib/tests";
 
@@ -60,6 +61,16 @@ export default function DashboardPage() {
           </div>
           <p className="mt-4 rounded-xl bg-[#FFFDF5]/85 px-4 py-2.5 font-bold text-[var(--color-copper)]">{streak.studiedToday ? "✅ You studied today. Streak protected! Come back tomorrow to keep the fire burning 🔥" : "⏰ You haven't studied today yet. Even 5 minutes protects your streak!"}</p>
         </section>
+
+        {!profile.onboarded && (
+          <Link href="/onboarding" className="card-gold hero-glow mt-6 flex items-center gap-4 p-5">
+            <span className="text-4xl">🎯</span>
+            <span className="flex-1"><span className="block font-black text-[var(--color-cocoa)]">Personalise Apexia in 20 seconds</span><span className="text-[.88rem] font-medium">Choose your target exams — deadlines, dashboard and email alerts will follow only YOUR exams.</span></span>
+            <span className="btn-gold !min-h-[44px] shrink-0 !px-4 !text-[.85rem]">Start →</span>
+          </Link>
+        )}
+
+        <TargetShelf targets={profileTargets(profile)} />
 
         <section className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {[["📚 Lessons Done", lessons, "/learn"], ["🏆 Tests Given", history.length, "/tests"], ["🥇 Best Score", history.length ? best + "%" : "—", "/tests"], ["🎯 Weak Topics", weak.filter((w) => w.pct < 60).length, "#weak"]].map(([t, v, href]) => (

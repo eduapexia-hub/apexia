@@ -15,7 +15,7 @@ export default function LoginPage() {
 
   const start = () => {
     if (!form.name.trim()) { setMsg("Please write your name — we will greet you by it every day 😊"); return; }
-    saveProfile(form); router.push("/dashboard");
+    saveProfile(form); router.push("/onboarding");
   };
   const emailLogin = async () => {
     const sb = getSupabase();
