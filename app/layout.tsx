@@ -28,6 +28,11 @@ export const viewport: Viewport = { themeColor: "#FFC400", width: "device-width"
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        {/* Speed Fortress (Step 529): warm the Supabase connection before the Live Board asks for data */}
+        <link rel="preconnect" href="https://grpljrehqhauydoxvgwx.supabase.co" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://grpljrehqhauydoxvgwx.supabase.co" />
+      </head>
       <body className="antialiased pb-24 md:pb-0">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}

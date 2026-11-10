@@ -1,0 +1,23 @@
+# Apexia Speed Fortress (Step 529) — Cloudflare Pages cache law.
+# Hashed Next.js assets never change -> cache for a year, immutable.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+
+/brand/*
+  Cache-Control: public, max-age=2592000
+  X-Content-Type-Options: nosniff
+
+/icons/*
+  Cache-Control: public, max-age=2592000
+
+# The service worker itself must never be cached by the CDN (version law).
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/manifest.json
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
