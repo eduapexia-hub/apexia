@@ -319,12 +319,12 @@ export function englishPathForExam(exam: Exam): { profileLabel: string; units: E
 /* STEP 558 — GK & WB path per exam profile (same priority law).
    GK is tested by EVERY WB exam; WB-first units are 🔴 everywhere. */
 const GK_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
-  foundation: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-india-glance"], important: ["gk-wb-people", "gk-world-static"], advanced: [] },
-  clerkship: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance"], important: ["gk-world-static"], advanced: [] },
-  wbcs: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static"], important: [], advanced: [] },
-  tet: { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-people", "gk-wb-geo-eco"], advanced: ["gk-world-static"] },
-  slst: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static"], important: [], advanced: [] },
-  "health-municipal": { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-geo-eco", "gk-world-static"], advanced: ["gk-wb-people"] },
+  foundation: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-india-glance", "gk-wb-districts"], important: ["gk-wb-people", "gk-world-static", "gk-wb-history"], advanced: ["gk-india-depth", "gk-world-depth"] },
+  clerkship: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-wb-districts"], important: ["gk-world-static", "gk-wb-history", "gk-india-depth"], advanced: ["gk-world-depth"] },
+  wbcs: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static", "gk-wb-districts", "gk-wb-history", "gk-india-depth"], important: ["gk-world-depth"], advanced: [] },
+  tet: { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-people", "gk-wb-geo-eco", "gk-wb-districts"], advanced: ["gk-world-static", "gk-wb-history", "gk-india-depth", "gk-world-depth"] },
+  slst: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static", "gk-wb-districts", "gk-wb-history", "gk-india-depth"], important: ["gk-world-depth"], advanced: [] },
+  "health-municipal": { must: ["gk-wb-glance", "gk-india-glance"], important: ["gk-wb-geo-eco", "gk-world-static", "gk-wb-districts"], advanced: ["gk-wb-people", "gk-wb-history", "gk-india-depth", "gk-world-depth"] },
 };
 
 export interface GkPathUnit { slug: string; title: string; icon: string; level: string; topics: number; priority: Priority }
