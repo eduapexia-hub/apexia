@@ -225,6 +225,19 @@ export interface SPathUnit { slug: string; title: string; icon: string; level: s
   }
 }
 
+{
+  const addS7 = (id: string, slug: string, pr: Priority) => {
+    const map = SCIENCE_PATHS[id]; if (!map) return;
+    if (map.must.includes(slug) || map.important.includes(slug) || map.advanced.includes(slug)) return;
+    map[pr].push(slug);
+  };
+  for (const u of ["sci-chem-electro-lab", "sci-chem-equilibrium-lab", "sci-chem-organic2-lab", "sci-chem-materials-lab", "sci-chem-numerical-lab"]) {
+    addS7("wbcs", u, "must"); addS7("slst", u, "must"); addS7("clerkship", u, "important");
+    addS7("foundation", u, "advanced"); addS7("health-municipal", u, "advanced"); addS7("tet", u, "advanced");
+  }
+  addS7("health-municipal", "sci-chem-equilibrium-lab", "important");
+}
+
 export function sciencePathForExam(exam: Exam): { profileLabel: string; units: SPathUnit[]; totalTopics: number } {
   const profile = profileForExam(exam);
   const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
