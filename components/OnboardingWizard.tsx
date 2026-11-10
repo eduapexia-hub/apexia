@@ -48,7 +48,7 @@ export default function OnboardingWizard() {
       if (sb && user) {
         await sb.from("profiles").upsert({
           id: user.id, name: profile.name, target_exam: profile.targetExam, target_exams: chosen,
-          qualification, lang, applicant_category: category,
+          qualification, lang, applicant_category: category, alert_email: email.trim() || null,
           email_alerts: alerts, email_digest: digest, onboarded_at: new Date().toISOString(),
         });
       }

@@ -10,6 +10,29 @@ import { feedPublished, feedQueue, feedAct, feedSources } from "@/lib/feed";
 
 const fmt = (v: unknown) => (v ? String(v).slice(0, 10) : "—");
 
+/* 📬 Email Lifeline counter (S6): Brevo free cap is 300/day; engine self-caps at 250. */
+function MailToday() {
+  const [n, setN] = useState<number | null>(null);
+  useEffect(() => {
+    let on = true;
+    (async () => {
+      try {
+        const { getSupabase } = await import("@/lib/supabase");
+        const sb = getSupabase();
+        const { data } = await (sb as unknown as { rpc: (f: string) => Promise<{ data: unknown }> }).rpc("mail_sent_today");
+        if (on && typeof data === "number") setN(data);
+      } catch { /* counter hides silently if RPC not live yet */ }
+    })();
+    return () => { on = false; };
+  }, []);
+  if (n === null) return null;
+  return (
+    <p className="mt-3 rounded-xl border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-bold text-[var(--color-cocoa)]">
+      📬 Email Lifeline: <strong>{n}</strong> emails sent today · free-plan headroom {Math.max(0, 300 - n)}/300 · instant alerts run every 30 min, morning digest 8:00 AM IST.
+    </p>
+  );
+}
+
 export default function FeedQueue() {
   const [drafts, setDrafts] = useState<DbRow[] | null>(null);
   const [published, setPublished] = useState<DbRow[]>([]);
@@ -42,6 +65,7 @@ export default function FeedQueue() {
           <span className="chip">✅ Auto-published: {published.length}</span>
         </div>
         {msg && <p className="mt-3 rounded-xl bg-[#F7FEE7] px-4 py-2.5 font-bold text-[#3F6212]">{msg}</p>}
+        <MailToday />
         <div className="mt-4 rounded-2xl border border-[var(--color-champagne)] bg-[#FFFDF5] p-4">
           <h3 className="font-black text-[var(--color-cocoa)]">⭐ Priority Score — Owner&apos;s Publishing Guideline</h3>
           <ul className="mt-2 space-y-1.5 font-medium">
