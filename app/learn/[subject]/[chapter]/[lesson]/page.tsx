@@ -5,6 +5,7 @@ import BottomNav from "@/components/BottomNav";
 import Practice from "@/components/Practice";
 import { subjectBySlug, subjectsFull } from "@/lib/lessons";
 import LessonReader from "@/components/LessonReader";
+import { bankPractice } from "@/lib/bankPick";
 
 export function generateStaticParams() {
   const out: { subject: string; chapter: string; lesson: string }[] = [];
@@ -17,20 +18,22 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
   const s = subjectBySlug(subject); if (!s) notFound();
   const c = s.chapters.find((x) => x.slug === chapter); if (!c) notFound();
   const l = c.lessons.find((x) => x.slug === lesson); if (!l) notFound();
+  // Step 535: universe lessons draw explained practice from the bank by topic.
+  const practiceQs = l.practice.length ? l.practice : bankPractice(l.bankKw ?? [], `${subject}-${chapter}-${lesson}`, 8);
 
   return (
     <>
       <Header />
       <main className="mx-auto max-w-3xl px-4 pt-6 pb-16">
         <Link href={`/learn/${s.slug}`} className="chip">← {s.name} · {c.title}</Link>
-        <div className="mt-3 flex flex-wrap gap-2"><span className="chip">⏱ {l.mins} minutes</span><span className="chip">{l.free ? "🎁 FREE Lesson" : "🔒 Premium"}</span><span className="chip">📝 {l.practice.length} Practice Questions</span></div>
+        <div className="mt-3 flex flex-wrap gap-2"><span className="chip">⏱ {l.mins} minutes</span><span className="chip">{l.free ? "🎁 FREE Lesson" : "🔒 Premium"}</span><span className="chip">📝 {practiceQs.length} Practice Questions</span></div>
 
         <LessonReader lesson={l} />
 
         <section id="practice" className="mt-10 scroll-mt-32">
-          <h2 className="text-2xl font-black text-[var(--color-cocoa)]">⚡ Now Practise — {l.practice.length} Questions</h2>
+          <h2 className="text-2xl font-black text-[var(--color-cocoa)]">⚡ Now Practise — {practiceQs.length} Questions</h2>
           <p className="mt-1 font-medium">Tap an answer. Right or wrong, we explain <strong>why</strong> instantly. Learn from every tap!</p>
-          <div className="mt-5"><Practice questions={l.practice} lessonKey={`${s.slug}-${c.slug}-${l.slug}`} /></div>
+          <div className="mt-5"><Practice questions={practiceQs} lessonKey={`${s.slug}-${c.slug}-${l.slug}`} /></div>
         </section>
 
         <div className="card-gold mt-8 flex flex-col items-center gap-3 p-5 text-center md:flex-row md:text-left">

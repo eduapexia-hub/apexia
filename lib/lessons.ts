@@ -8,6 +8,9 @@ export type Lesson = {
   slug: string; title: string; free: boolean; mins: number;
   inShort: string; learn: LessonSection[];
   practice: PracticeQ[];
+  /* Step 535: topic keywords — the lesson page fills practice from the
+     50,000-question bank by topic when no authored set is present. */
+  bankKw?: string[];
   /* Step 20 trilingual editions (optional; reader falls back to English honestly) */
   titleBn?: string; inShortBn?: string; learnBn?: LessonSection[];
   titleHi?: string; inShortHi?: string; learnHi?: LessonSection[];
@@ -404,3 +407,14 @@ import { lessonI18n } from "@/lib/lessonI18n";
 for (const s of subjectsFull) for (const c of s.chapters) for (const l of c.lessons) { const t = lessonI18n[l.slug]; if (t) Object.assign(l, t); }
 
 export const subjectBySlug = (s: string) => subjectsFull.find((x) => x.slug === s);
+
+/* STEP 535 — MATHEMATICS UNIVERSE (docs/08): the complete level-ladder
+   (Group-D foundation → WBCS) merged into the Mathematics subject.
+   ~198 micro-lessons; practice is bank-filled by topic on the lesson page. */
+import { mathsUniverseChapters } from "./mathsUniverse";
+{
+  const maths = subjectsFull.find((s) => s.slug === "mathematics");
+  if (maths && !maths.chapters.some((c) => c.slug === "number-system")) {
+    maths.chapters.push(...mathsUniverseChapters());
+  }
+}
