@@ -25,7 +25,12 @@ export default function PushSetup() {
         if (ep) void fetch(PUSH_FN, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mode: "heartbeat", endpoint: ep }) }).catch(() => {});
         return;
       }
-      if (Notification.permission === "denied" || localStorage.getItem(DISMISS)) return;
+      if (Notification.permission === "denied") return;
+      // Owner's 10-day respect rule: a dismissed ask may return once per 10
+      // days (never sooner, never nagging) — the only lawful way to win back
+      // a visitor who has not subscribed yet.
+      const dismissedAt = Number(localStorage.getItem(DISMISS) ?? 0);
+      if (dismissedAt && Date.now() - dismissedAt < 10 * 864e5) return;
       t = setTimeout(() => setShow(true), 25000); // ask only after they have seen real value
     } catch { /* unsupported device — silent */ }
     return () => clearTimeout(t);
@@ -55,7 +60,7 @@ export default function PushSetup() {
 
   if (!show) return null;
   return (
-    <div className="fixed right-4 bottom-24 z-40 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)] md:bottom-6" role="dialog" aria-label="Turn on exam alerts">
+    <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts">
       {done ? (
         <p className="font-black text-[var(--color-cocoa)]">🎉 You&apos;re in! Exam alerts will now reach your phone — first, always.</p>
       ) : (
@@ -64,7 +69,7 @@ export default function PushSetup() {
           <p className="mt-1 text-[.85rem] font-medium">Free phone alerts the moment your exam publishes anything — even before email. Tap one and you land exactly on that update.</p>
           <div className="mt-3 flex gap-2">
             <button onClick={enable} disabled={busy} className="btn-gold flex-1 !min-h-[44px] !px-3 !text-[.85rem]">{busy ? "Turning on…" : "⚡ Turn On — Free"}</button>
-            <button onClick={() => { try { localStorage.setItem(DISMISS, "1"); } catch {} setShow(false); }} className="btn-cream !min-h-[44px] !px-3 !text-[.85rem]">Later</button>
+            <button onClick={() => { try { localStorage.setItem(DISMISS, String(Date.now())); } catch {} setShow(false); }} className="btn-cream !min-h-[44px] !px-3 !text-[.85rem]">Later</button>
           </div>
         </>
       )}

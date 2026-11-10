@@ -100,16 +100,38 @@ Deno.serve(async (req) => {
   }
 
   if (mode === "reengage") {
-    // The 5-day win-back: subscribers not seen/notified for 5+ days.
-    const due = new Date(Date.now() - 5 * 864e5).toISOString();
+    // Owner's win-back ladder: ENGAGED subscribers (chose target exams) are
+    // touched every 5 days; CASUAL subscribers (visited once, no targets yet)
+    // every 10 days — present, never irritating. The message is built from the
+    // single most valuable live fact right now (real deadline > fresh news >
+    // exam-probable CA > free-bank hook), so it always earns its buzz.
+    const now = Date.now();
     const { data: subs } = await sb.from("push_subscriptions").select("endpoint,subscription,targets,last_notified_at")
-      .eq("alerts", true).or(`last_notified_at.is.null,last_notified_at.lt.${due}`).limit(2000);
-    const sent = await sendTo((subs ?? []) as Sub[], {
-      title: "🟡 Apexia — 5 days of WB exam news, in 2 minutes",
-      body: "New notifications, deadlines and today's Exam-Probable CA are waiting. One tap catches you up — nothing missed.",
-      url: SITE + "/daily", tag: "apexia-reengage",
+      .eq("alerts", true).limit(3000);
+    const dueSubs = ((subs ?? []) as Sub[]).filter((s) => {
+      if (!s.last_notified_at) return true;
+      const silentDays = (now - new Date(s.last_notified_at).getTime()) / 864e5;
+      return s.targets?.length ? silentDays >= 5 : silentDays >= 10;
     });
-    return Response.json({ ok: true, mode, sent });
+    const today = new Date().toISOString().slice(0, 10);
+    const soon = new Date(now + 14 * 864e5).toISOString().slice(0, 10);
+    const { data: deadline } = await sb.from("feed_items").select("title,apply_last")
+      .eq("status", "published").not("apply_last", "is", null)
+      .gte("apply_last", today).lte("apply_last", soon).order("apply_last").limit(1);
+    const { data: fresh } = await sb.from("feed_items").select("title")
+      .eq("status", "published").order("created_at", { ascending: false }).limit(1);
+    let title = "🟡 Apexia — WB exam news in 2 minutes";
+    let body = "Today's Exam-Probable current affairs + every open deadline, in one golden board. One tap catches you up.";
+    let url = SITE + "/daily";
+    if (deadline?.length) {
+      title = "🚨 A deadline is closing — don't be the one who missed it";
+      body = `${String(deadline[0].title).slice(0, 90)} — last date ${String(deadline[0].apply_last).slice(0, 10)}. Apexia spotted it first.`;
+    } else if (fresh?.length) {
+      title = "⚡ Just published for WB aspirants";
+      body = `${String(fresh[0].title).slice(0, 110)} — see it before the coaching crowds do.`;
+    }
+    const sent = await sendTo(dueSubs, { title, body, url, tag: "apexia-reengage" });
+    return Response.json({ ok: true, mode, sent, due: dueSubs.length });
   }
 
   return new Response("unknown mode", { status: 400 });
