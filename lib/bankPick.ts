@@ -5,12 +5,24 @@ import { bankUnique, type BankQ } from "./questionbank";
 import type { PracticeQ } from "./lessons";
 
 export function bankPractice(keywords: string[], seedText: string, count = 8): PracticeQ[] {
-  if (!keywords.length) return [];
-  const kws = keywords.map((k) => k.toLowerCase());
-  const pool = bankUnique.filter((q: BankQ) => {
+  const kws = (keywords.length ? keywords : ["maths"]).map((k) => k.toLowerCase());
+  let pool = bankUnique.filter((q: BankQ) => {
     const hay = `${q.topic} ${q.subject}`.toLowerCase();
     return kws.some((k) => hay.includes(k));
   });
+  // Fallback ladder: single strong word from any keyword, then the whole
+  // Maths subject pool — a lesson must never open with an empty practice set.
+  if (pool.length < count) {
+    const words = kws.flatMap((k) => k.split(/[^a-z]+/)).filter((w) => w.length > 4);
+    const wide = bankUnique.filter((q: BankQ) => {
+      const hay = `${q.topic} ${q.subject}`.toLowerCase();
+      return words.some((w) => hay.includes(w));
+    });
+    if (wide.length > pool.length) pool = wide;
+  }
+  if (pool.length < count) {
+    pool = bankUnique.filter((q: BankQ) => /maths|mathematics|arithmetic|quant/i.test(q.subject));
+  }
   if (!pool.length) return [];
   let h = 0;
   for (const c of seedText) h = (h * 31 + c.charCodeAt(0)) >>> 0;
