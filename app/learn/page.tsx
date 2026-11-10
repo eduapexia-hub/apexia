@@ -15,6 +15,17 @@ export default function LearnPage() {
         <span className="chip">📚 Learn · Subject by Subject</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">Learn, <span className="gold-text">The Easy Way</span></h1>
         <p className="mt-2 max-w-2xl font-medium">Pick a subject → pick a chapter → learn one small lesson → answer practice questions. Hard topics, explained like a friend.</p>
+
+        <div className="card-gold hero-glow mt-6 p-5 md:p-6">
+          <span className="chip">🧭 New Here? Start With Your Exam — Not With the Whole Library</span>
+          <h2 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">Confused about what to study? <span className="gold-text">Your exam decides.</span></h2>
+          <p className="mt-1.5 max-w-3xl font-medium">This library holds everything — 260+ Maths topics alone. You do <strong>not</strong> need all of it. Open your target exam and Apexia shows you <strong>only your chapters</strong>, in priority order: 🔴 Must Do → 🟡 Important → 🟢 If Time Permits, each topic ending in a full 50-question practice set. Already know your topics? Browse freely here — the library never locks a door.</p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <Link href="/exams" className="btn-gold !min-h-[50px]">🏛️ Choose My Exam → See My Path</Link>
+            <Link href="/onboarding" className="btn-cream !min-h-[50px]">🎯 Set My Target Exams</Link>
+          </div>
+          <p className="mt-3 text-[.85rem] font-semibold text-[var(--color-toffee)]">The golden rule: <strong>Exam → Syllabus Path → Lesson → 50-Question Set → Mock.</strong> Follow that loop and nothing is left to confusion.</p>
+        </div>
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {subjectsFull.map((s) => {
             const lessons = s.chapters.reduce((n, c) => n + c.lessons.length, 0);

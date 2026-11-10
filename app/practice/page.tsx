@@ -18,6 +18,30 @@ export default function PracticePage() {
   /* Step 16: seed bank + owner's published DB questions, merged & de-duplicated. */
   const [pool, setPool] = useState(bankUnique);
   useEffect(() => { let on = true; fetchDbQuestions().then((db) => { if (!on || !db.length) return; setPool((prev) => { const seen = new Set(prev.map((x) => x.q)); return [...prev, ...db.filter((d) => !seen.has(d.q))]; }); }).catch(() => {}); return () => { on = false; }; }, []);
+  /* Step 537: TOPIC SET MODE — /practice?kw=a,b&title=X&subject=Mathematics
+     builds a full 50-question set for one lesson topic (keyword-focused,
+     subject-pool reinforced). "New set" rotates to the next 50. */
+  const [topicSet, setTopicSet] = useState<{ title: string; kws: string[]; subject: string } | null>(null);
+  useEffect(() => {
+    try {
+      const p = new URLSearchParams(window.location.search);
+      const kw = p.get("kw");
+      if (kw) setTopicSet({ title: p.get("title") ?? "Topic Practice", kws: kw.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean), subject: p.get("subject") ?? "" });
+    } catch { /* plain practice mode */ }
+  }, []);
+  const topicQs = useMemo(() => {
+    if (!topicSet) return null;
+    let matched = pool.filter((x) => { const hay = `${x.topic} ${x.subject} ${x.q}`.toLowerCase(); return topicSet.kws.some((k) => hay.includes(k)); });
+    if (matched.length < 50 && topicSet.subject) {
+      const subj = pool.filter((x) => x.subject.toLowerCase().includes(topicSet.subject.toLowerCase().replace("mathematics", "math")));
+      const seen = new Set(matched.map((x) => x.q));
+      matched = [...matched, ...subj.filter((x) => !seen.has(x.q))];
+    }
+    if (!matched.length) matched = pool;
+    const off = (session * 50) % Math.max(1, matched.length);
+    const rotated = [...matched.slice(off), ...matched.slice(0, off)];
+    return rotated.slice(0, 50);
+  }, [topicSet, pool, session]);
   const subjects = useMemo(() => [...new Set(pool.map((x) => x.subject))], [pool]);
 
   const filtered = useMemo(() => pool.filter((x) =>
@@ -30,7 +54,7 @@ export default function PracticePage() {
 
   const topicsForSubject = useMemo(() => [...new Set(pool.filter((x) => subject === "All" || x.subject === subject).map((x) => x.topic))], [subject, pool]);
   const lang = useLang();
-  const practiceQs = filtered.slice(0, 15).map((x) => {
+  const practiceQs = (topicQs ?? filtered.slice(0, 15)).map((x) => {
     const bn = lang === "bn" && !!x.qBn && x.optionsBn?.length === x.options.length;
     const hi = lang === "hi" && !!x.qHi && x.optionsHi?.length === x.options.length;
     return {
@@ -48,6 +72,18 @@ export default function PracticePage() {
         <span className="chip">⚡ Question Bank · Practise Anytime</span>
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">Practise <span className="gold-text">Question by Question</span></h1>
         <p className="mt-2 font-medium">{pool.length} explained questions ready now — every one with a reason. Filter by subject, topic, difficulty. Real PYQs join this same bank with exam+year tags after verification.{pool.length > bankUnique.length && <> <span className="chip !text-[.68rem]">🆕 {pool.length - bankUnique.length} live from Admin</span></>}</p>
+
+        {topicSet && (
+          <div className="card-gold hero-glow mt-6 p-5">
+            <span className="chip">🏋️ Topic Practice Set · 50 Questions</span>
+            <h2 className="mt-2 text-xl font-black text-[var(--color-cocoa)]">{topicSet.title}</h2>
+            <p className="mt-1 font-medium">A full 50-question set on this topic — topic-focused questions first, reinforced by the wider {topicSet.subject || "subject"} bank. Finish it, then spin a fresh set. (Dedicated per-topic depth grows to 25+ per topic in the Bank 2.0 marathon — docs/09.)</p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button onClick={() => setSession((s) => s + 1)} className="btn-gold !min-h-[46px]">🔀 New Set of 50</button>
+              <button onClick={() => setTopicSet(null)} className="btn-cream !min-h-[46px]">Open Full Question Bank</button>
+            </div>
+          </div>
+        )}
 
         <div className="card-gold mt-6 space-y-3 p-5">
           <div className="flex items-center gap-2 rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5">

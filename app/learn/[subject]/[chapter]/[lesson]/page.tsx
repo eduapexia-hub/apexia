@@ -34,6 +34,13 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
           <h2 className="text-2xl font-black text-[var(--color-cocoa)]">⚡ Now Practise — {practiceQs.length} Questions</h2>
           <p className="mt-1 font-medium">Tap an answer. Right or wrong, we explain <strong>why</strong> instantly. Learn from every tap!</p>
           <div className="mt-5"><Practice questions={practiceQs} lessonKey={`${s.slug}-${c.slug}-${l.slug}`} /></div>
+          {l.bankKw?.length ? (
+            <div className="card-gold hero-glow mt-6 p-5 text-center md:text-left">
+              <span className="chip">🏋️ Ready for the Full Set?</span>
+              <p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">This was your warm-up ({practiceQs.length} questions).</strong> Now take the complete <strong>50-question topic set</strong> on {l.title} — and spin a fresh 50 whenever you finish.</p>
+              <Link href={`/practice?kw=${encodeURIComponent(l.bankKw.join(","))}&title=${encodeURIComponent(l.title)}&subject=${encodeURIComponent(s.name)}`} className="btn-gold mt-3 !min-h-[50px]">🏋️ Open Full 50-Question Topic Set →</Link>
+            </div>
+          ) : null}
         </section>
 
         <div className="card-gold mt-8 flex flex-col items-center gap-3 p-5 text-center md:flex-row md:text-left">

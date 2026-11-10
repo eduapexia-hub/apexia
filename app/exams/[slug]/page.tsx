@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { examBySlug, exams } from "@/lib/exams";
 import { DbExamExtras } from "@/components/DbPublic";
+import ExamMathsPath from "@/components/ExamMathsPath";
 
 export function generateStaticParams() { return exams.map((e) => ({ slug: e.slug })); }
 
@@ -119,6 +120,8 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
             <Link href="/tests" className="btn-gold mt-3 !min-h-[44px]">Give a Free Mock</Link>
           </div>
         </section>
+
+        <ExamMathsPath exam={exam} />
 
         <DbExamExtras slug={exam.slug} />
 
