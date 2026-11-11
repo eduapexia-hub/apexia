@@ -87,14 +87,14 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
 
         {/* Syllabus */}
         <section id="syllabus" className="mt-8 scroll-mt-24">
-          <h2 className="text-xl font-black text-[var(--color-cocoa)]">📚 Syllabus — Subject by Subject</h2>
-          <p className="mt-1 font-medium">Tap a subject in the Learn step (coming next) to study chapter by chapter. 🔒 = Premium lesson · ▶ = Free</p>
+          <h2 className="text-xl font-black text-[var(--color-cocoa)]">📚 Suggested study subjects — provisional</h2>
+          <p className="mt-1 font-medium">This general study outline is not a verified exam syllabus and may omit or include topics incorrectly. Check your examination’s official notice and syllabus for the applicable cycle. Browse the Learn library for lessons.</p>
           <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
             {exam.syllabus.map((s) => (
               <div key={s.subject} className="card-gold p-5">
                 <h3 className="flex items-center gap-2 font-black text-[var(--color-cocoa)]"><span className="text-2xl">{s.icon}</span>{s.subject}</h3>
                 <ul className="mt-3 space-y-1.5">
-                  {s.chapters.map((c, i) => <li key={c} className="flex items-center justify-between gap-2 rounded-lg bg-[#FEF3C7]/70 px-3 py-2 text-[.88rem] font-bold text-[var(--color-cocoasoft)]"><span>{c}</span><span>{i === 0 ? "▶ Free" : "🔒"}</span></li>)}
+                  {s.chapters.map((c) => <li key={c} className="rounded-lg bg-[#FEF3C7]/70 px-3 py-2 text-[.88rem] font-bold text-[var(--color-cocoasoft)]">{c}</li>)}
                 </ul>
               </div>
             ))}

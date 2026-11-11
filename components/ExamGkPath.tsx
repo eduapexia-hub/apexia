@@ -3,6 +3,7 @@
    count and a door into the first lesson. The full library stays one tap
    away for students who want more than their exam demands. */
 import Link from "next/link";
+import { syllabusExportMeta } from "@/lib/syllabusExport";
 import { gkPathForExam, PRIORITY_META, type GkPathUnit as PathUnit } from "@/lib/examPaths";
 import { subjectBySlug } from "@/lib/lessons";
 import type { Exam } from "@/lib/exams";
@@ -14,6 +15,9 @@ function firstLessonSlug(unitSlug: string): string | null {
 }
 
 export default function ExamGkPath({ exam }: { exam: Exam }) {
+  if (syllabusExportMeta.source === "examPaths-fallback") {
+    return <section className="card-gold mt-8 p-5"><h2 className="text-xl font-black text-[var(--color-cocoa)]">🧭 GK & WB Special learning library</h2><p className="mt-2 font-medium">An exam-specific topic path has not yet been verified and published. Check the official syllabus for your examination and cycle; an unlisted topic cannot be assumed unnecessary.</p><Link href="/learn/gk-wb-special" className="btn-cream mt-3 !min-h-[44px]">Browse GK & WB Special lessons →</Link></section>;
+  }
   const { profileLabel, units, totalTopics } = gkPathForExam(exam);
   if (!units.length) return null;
   const groups = (["must", "important", "advanced"] as const)
