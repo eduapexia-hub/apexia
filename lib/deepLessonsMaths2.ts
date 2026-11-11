@@ -56,12 +56,12 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
   "mathematics/number-system/bodmas-the-rule-of-order-6": {
     key: "mathematics/number-system/bodmas-the-rule-of-order-6",
     objectives: [
-      "Evaluate any mixed expression in the correct order, every time.",
+      "Evaluate clearly grouped mixed expressions in the stated order.",
       "Handle 'of', brackets within brackets, and division–multiplication left-to-right correctly.",
       "Spot the standard BODMAS traps that examiners plant in options.",
     ],
     whyItMatters: "A shared order of operations helps people read a calculation consistently. Writing intermediate steps makes mistakes easier to spot.",
-    foundation: "You need the four operations and one idea: an expression is a recipe, and the order of cooking matters. 3 + 4 × 2 is not '7 × 2'. The recipe order is fixed worldwide so that everyone gets one answer.",
+    foundation: "You need the four operations and one idea: an expression is a recipe, and the order of cooking matters. 3 + 4 × 2 is not '7 × 2'. Use the stated notation and grouping; conventions for ambiguous expressions can differ, so make the intended grouping explicit.",
     steps: [
       { h: "Step 1 — The order", body: "Resolve the innermost brackets first, regardless of bracket shape. Next evaluate powers. Then perform multiplication and division from left to right, followed by addition and subtraction from left to right. 'Of' can mean multiplication; its intended grouping may be ambiguous in an expression such as 16 ÷ 4 of 2. Avoid guessing: write 16 ÷ (4 × 2) = 2 or (16 ÷ 4) × 2 = 8 according to the intended grouping." },
       { h: "Step 2 — Division and multiplication are EQUAL partners", body: "D and M have the same rank — go LEFT TO RIGHT. 6 ÷ 2 × 3 = 3 × 3 = 9 (not 6 ÷ 6 = 1). Same for addition and subtraction: 10 − 4 + 2 = 8 (left to right), not 4. This single rule kills the most common trap." },
