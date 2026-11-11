@@ -4,6 +4,7 @@
    Every number in every example and check below is hand-verified. */
 import type { PracticeQ } from "./lessons";
 import { DEEP_MATHS_NS } from "./deepLessonsMaths1";
+import { DEEP_MATHS_NS2 } from "./deepLessonsMaths2";
 
 export interface DeepLesson {
   key: string;
@@ -74,7 +75,7 @@ export const DEEP_LESSONS: Record<string, DeepLesson> = {
   },
 };
 
-Object.assign(DEEP_LESSONS, DEEP_MATHS_NS);
+Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2);
 
 export function deepLessonFor(key: string): DeepLesson | undefined {
   return DEEP_LESSONS[key];
