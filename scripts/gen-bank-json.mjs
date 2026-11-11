@@ -54,7 +54,22 @@ const outDir = path.join(root, "public/bank");
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
-const subjects = [...new Set(bankUnique.map((q) => q.subject))].sort();
+/* Step 582: controlled subject normalisation (owner-approved). Variant
+   labels map to canonical subjects in the SHARD OUTPUT ONLY; the record
+   keeps its original label in `subjectRaw` for provenance, and source
+   bank files are untouched, so this is fully reversible. */
+const aliasDoc = JSON.parse(fs.readFileSync(path.join(root, "scripts/subject-aliases.json"), "utf8"));
+const variantToCanonical = new Map();
+for (const [canon, variants] of Object.entries(aliasDoc.canonical)) for (const v of variants) variantToCanonical.set(v, canon);
+export const canonicalOf = (subject) => {
+  if (variantToCanonical.has(subject)) return variantToCanonical.get(subject);
+  if (subject.startsWith("Pedagogy (") && subject !== "Pedagogy (Child Dev & Teaching)") return "Pedagogy";
+  if (subject.startsWith("West Bengal (")) return "West Bengal GK";
+  if (subject.startsWith("History (")) return "History";
+  return subject;
+};
+const normalised = bankUnique.map((q, i) => { const c = canonicalOf(q.subject); const id = "q" + String(i + 1).padStart(6, "0"); return c === q.subject ? { id, ...q } : { id, ...q, subject: c, subjectRaw: q.subject }; });
+const subjects = [...new Set(normalised.map((q) => q.subject))].sort();
 const manifest = { v: 1, total: bankUnique.length, subjects: [] };
 const integrity = {
   generatedBy: "scripts/gen-bank-json.mjs (Step 578)",
@@ -62,13 +77,13 @@ const integrity = {
   uniqueByText: bankUnique.length,
   duplicatesRemovedByText: questionBank.length - bankUnique.length,
   bank2TopicBank: topicBankQuestions.length,
+  normalisation: { beforeSubjects: [...new Set(bankUnique.map((q) => q.subject))].length, afterSubjects: subjects.length, remappedQuestions: normalised.filter((q) => q.subjectRaw).length },
   subjects: {},
 };
 const hash = crypto.createHash("sha256");
 
-const idOf = new Map(bankUnique.map((q, i) => [q, "q" + String(i + 1).padStart(6, "0")]));
 subjects.forEach((subject, i) => {
-  const rows = bankUnique.filter((q) => q.subject === subject).map((q) => ({ id: idOf.get(q), ...q }));
+  const rows = normalised.filter((q) => q.subject === subject);
   const file = `s${i}.json`;
   fs.writeFileSync(path.join(outDir, file), JSON.stringify(rows));
   const topics = {};
@@ -84,7 +99,7 @@ let seed = 578578;
 const rnd = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
 const sampler = [];
 for (const subject of subjects) {
-  const rows = bankUnique.filter((q) => q.subject === subject);
+  const rows = normalised.filter((q) => q.subject === subject);
   const idx = rows.map((_, i) => i);
   for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
   for (const k of idx.slice(0, 12)) sampler.push(rows[k]);

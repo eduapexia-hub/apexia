@@ -93,6 +93,12 @@ export default function SyllabusMapEditor() {
       <div className="card-gold p-5">
         <h2 className="text-xl font-black text-[var(--color-cocoa)]">🧭 Syllabus Map — Exam → Subjects → Units</h2>
         <p className="mt-1 text-[.88rem] font-medium">The authoritative mapping layer (Supabase <code>syllabus_map</code>). One shared unit serves many exams — never duplicate a lesson. Edit priorities, verify against official syllabi, then publish. <strong>Published rows flow into the public website on the next deployment</strong> via the build-time static export; until then the current export keeps serving, so the site is never left stale or broken.</p>
+        <div className="mt-3 flex flex-wrap gap-2 text-[.78rem] font-bold">
+          <span className="chip">📝 Draft — saved in database only, students cannot see it</span>
+          <span className="chip">🚀 Published — pending next deployment (goes live when the site next deploys; the current site keeps showing the previous export until then)</span>
+          <span className="chip">✅ Live — published AND included in a completed deployment</span>
+        </div>
+        <p className="mt-2 rounded-xl bg-[#FEF3C7] px-4 py-2.5 text-[.82rem] font-bold text-[var(--color-cocoa)]">⚠️ Publishing does NOT change the live website instantly. There is deliberately no automatic deployment hook and no deployment secret in this page. To make published mappings live, deploy the site as usual (any normal deployment rebuilds the export from the database). Never publish a mapping you have not checked against the official syllabus.</p>
         <p className="mt-2 text-[.82rem] font-bold text-[var(--color-toffee)]">Session role: {role ?? "…"} {canWrite ? "· writing enabled" : "· sign in as owner/admin (Live Bridge) to write — RLS blocks all other writes"}</p>
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <select value={exam} onChange={(e) => setExam(e.target.value)} className="rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5 font-bold outline-none" aria-label="Exam">
