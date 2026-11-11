@@ -16,6 +16,14 @@ const SUBJECT_KEY: Record<string, string> = {
 export default function ExamBridge({ subjectSlug, unitSlug }: { subjectSlug: string; unitSlug: string }) {
   const key = SUBJECT_KEY[subjectSlug];
   if (!key) return null;
+  if ((syllabusExport as { source?: string }).source === "examPaths-fallback") {
+    return (
+      <section className="card-gold mt-6 p-5">
+        <span className="chip">🌉 Exam connection</span>
+        <p className="mt-2 font-medium">Exam-specific requirements for this topic have not yet been verified and published here. Check the official syllabus for your examination and cycle; a provisional profile does not establish that this topic is required or determine eligibility.</p>
+      </section>
+    );
+  }
   const profiles = (syllabusExport as { profiles: Record<string, Record<string, Record<string, string>>> }).profiles ?? {};
   const hits: { profile: string; priority: Priority; examNames: string[] }[] = [];
   for (const [profileId, subjects] of Object.entries(profiles)) {
