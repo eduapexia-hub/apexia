@@ -8,6 +8,7 @@ import { DEEP_MATHS_NS2 } from "./deepLessonsMaths2";
 import { DEEP_MATHS_NS3 } from "./deepLessonsMaths3";
 import { DEEP_MATHS_HCFLCM } from "./deepLessonsMaths4";
 import { DEEP_MATHS_PCT } from "./deepLessonsMaths5";
+import { DEEP_MATHS_RATIO } from "./deepLessonsMaths6";
 
 export interface DeepLesson {
   key: string;
@@ -78,7 +79,7 @@ export const DEEP_LESSONS: Record<string, DeepLesson> = {
   },
 };
 
-Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3, DEEP_MATHS_HCFLCM, DEEP_MATHS_PCT);
+Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3, DEEP_MATHS_HCFLCM, DEEP_MATHS_PCT, DEEP_MATHS_RATIO);
 
 export function deepLessonFor(key: string): DeepLesson | undefined {
   return DEEP_LESSONS[key];
