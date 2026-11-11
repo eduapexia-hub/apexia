@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3000",
-    "build": "next build",
-    "start": "next start -H 0.0.0.0 -p 3000"
+    "build": "node scripts/gen-bank-json.mjs && next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "check:bundle": "node scripts/check-bundle.mjs",
+    "check:routes": "node scripts/check-routes.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",

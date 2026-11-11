@@ -7,7 +7,7 @@ import { loadSettings, saveSettings, themePresets, type SiteSettings } from "@/l
 import { exams } from "@/lib/exams";
 import { subjectsFull } from "@/lib/lessons";
 import { mockTests } from "@/lib/tests";
-import { bankUnique } from "@/lib/questionbank";
+import { fetchBankManifest } from "@/lib/bankClient";
 import { examFamilies } from "@/lib/data";
 import dynamic from "next/dynamic";
 /* STEP 32 speed: heavy panels load ONLY when first opened, then stay mounted
@@ -30,6 +30,8 @@ export default function AdminPage() {
   const [visitedTabs, setVisitedTabs] = useState<Tab[]>(["overview"]);
   const [s, setS] = useState<SiteSettings | null>(null);
   const [saved, setSaved] = useState("");
+  const [bankCount, setBankCount] = useState<number | null>(null);
+  useEffect(() => { fetchBankManifest().then((m) => setBankCount(m.total)).catch(() => {}); }, []);
 
   useEffect(() => { setPinSet(!!localStorage.getItem(PIN_KEY)); setUnlocked(sessionStorage.getItem("apexia-admin") === "1"); setS(loadSettings()); }, []);
 
@@ -77,7 +79,7 @@ export default function AdminPage() {
       {tab === "overview" && (
         <div className="mt-6">
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-            {[["🏛️ Exams live", exams.length], ["📚 Lessons", `${fullLessons} full / ${lessonCount} listed`], ["❓ Questions", bankUnique.length], ["🏆 Mock Tests", mockTests.length]].map(([k, v]) => (
+            {[["🏛️ Exams live", exams.length], ["📚 Lessons", `${fullLessons} full / ${lessonCount} listed`], ["❓ Questions", bankCount ?? "…"], ["🏆 Mock Tests", mockTests.length]].map(([k, v]) => (
               <div key={k as string} className="card-gold p-5 text-center"><p className="text-[.75rem] font-black text-[var(--color-toffee)]">{k}</p><p className="mt-1 text-2xl font-black text-[var(--color-cocoa)]">{v}</p></div>
             ))}
           </div>
@@ -140,7 +142,7 @@ export default function AdminPage() {
         <div className="card-gold mt-6 p-6">
           <h2 className="font-black text-[var(--color-cocoa)]">📚 Content Desk</h2>
           <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
-            {[["📖 Subjects", `${subjectsFull.length} subjects · ${lessonCount} lessons (${fullLessons} full with practice)`], ["❓ Question Bank", `${bankUnique.length} explained questions (auto-pooled)`], ["🏆 Tests", `${mockTests.length} mock tests live`]].map(([t, d]) => <div key={t} className="rounded-2xl bg-[#FEF3C7]/70 p-4"><p className="font-black text-[var(--color-cocoa)]">{t}</p><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>)}
+            {[["📖 Subjects", `${subjectsFull.length} subjects · ${lessonCount} lessons (${fullLessons} full with practice)`], ["❓ Question Bank", `${bankCount ?? "…"} explained questions (auto-pooled, shard-delivered)`], ["🏆 Tests", `${mockTests.length} mock tests live`]].map(([t, d]) => <div key={t} className="rounded-2xl bg-[#FEF3C7]/70 p-4"><p className="font-black text-[var(--color-cocoa)]">{t}</p><p className="mt-1 text-[.88rem] font-medium">{d}</p></div>)}
           </div>
           <ul className="mt-4 list-disc space-y-1.5 pl-5 font-medium">
             <li>Rich lesson editor (EN/বাংলা/हिन्दी tabs), question bulk-import (CSV) and PYQ manager arrive with Supabase tables — no content will need re-entry.</li>

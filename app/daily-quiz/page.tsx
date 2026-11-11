@@ -1,12 +1,12 @@
 "use client";
-import { useMemo } from "react";
+import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import Practice from "@/components/Practice";
-import { bankUnique } from "@/lib/questionbank";
+import { fetchSampler, type ShardQ } from "@/lib/bankClient";
 
 /* Date-seeded deterministic shuffle: same 10 questions for every student that day (IST). */
-function seededPick(dayKey: string, n: number) {
+function seededPick(dayKey: string, n: number, bankUnique: ShardQ[]) {
   let seed = 0; for (const c of dayKey) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
   const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
   const arr = [...bankUnique];
@@ -22,7 +22,11 @@ export default function DailyQuizPage() {
   const ist = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
   const dayKey = ist.toISOString().slice(0, 10);
   const label = ist.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  const picks = useMemo(() => seededPick(dayKey, 10), [dayKey]);
+  /* Step 578: daily set is drawn from the light sampler shard, not the
+     whole bank bundle. Same date-seed => same 10 for every student. */
+  const [sampler, setSampler] = useState<ShardQ[] | null>(null);
+  useEffect(() => { let on = true; fetchSampler().then((rows) => { if (on) setSampler(rows); }).catch(() => { if (on) setSampler([]); }); return () => { on = false; }; }, []);
+  const picks = sampler ? seededPick(dayKey, 10, sampler) : [];
   const qs = picks.map((x) => ({ q: x.q, options: x.options, answer: x.answer, why: `${x.why} · (${x.subject} · ${x.topic})` }));
   const subjects = [...new Set(picks.map((p) => p.subject))];
 
@@ -40,7 +44,7 @@ export default function DailyQuizPage() {
           <span className="chip">⏱ ~7 min</span>
         </div>
 
-        <div className="mt-6"><Practice questions={qs} lessonKey={`daily-${dayKey}`} /></div>
+        <div className="mt-6">{sampler === null ? <p className="card-gold p-5 text-center font-medium">⏳ Loading today&apos;s questions…</p> : <Practice questions={qs} lessonKey={`daily-${dayKey}`} />}</div>
 
         <div className="card-gold mt-6 p-5 text-center">
           <p className="font-medium">🔥 Finished? Today&apos;s study day is logged when you complete it. Come back tomorrow for a brand-new set — consistency beats intensity.</p>

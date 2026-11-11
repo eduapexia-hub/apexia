@@ -1,6 +1,6 @@
 /* Apexia Service Worker — offline-first for static assets, network-first for pages.
    Gold rule: never cache Supabase/API or admin/auth responses. */
-const CACHE = "apexia-v126-2026-11-10-step574";
+const CACHE = "apexia-v127-2026-11-11-step578";
 const CORE = [
   "/",
   "/practice",
@@ -40,6 +40,20 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   // Never touch API / auth / supabase traffic
   if (url.origin !== self.location.origin || url.pathname.startsWith("/api")) return;
+
+  // Question-bank shards (Step 578): cache-first, versioned by CACHE name on
+  // every release; only slices a student actually opens are ever cached —
+  // the bank is NEVER precached whole.
+  if (url.pathname.startsWith("/bank/")) {
+    e.respondWith(
+      caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy));
+        return res;
+      }))
+    );
+    return;
+  }
 
   // Static build assets & brand files: cache-first (they are content-hashed)
   if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/brand/") || url.pathname === "/manifest.json") {

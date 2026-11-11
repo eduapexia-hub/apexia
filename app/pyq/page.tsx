@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
-import { pyqExams } from "@/lib/questionbank";
+import { pyqExams } from "@/lib/pyqData";
 import { DbPyqList } from "@/components/DbPublic";
 
 import type { Metadata } from "next";

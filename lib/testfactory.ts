@@ -6,7 +6,10 @@
    is always the same paper for every student, yet no two series repeat the
    same mix. As the bank grows (Admin editors + CSV bulk import), the same
    engine yields ever-richer papers. Nothing here invents questions. */
-import { bankUnique, type BankQ } from "@/lib/questionbank";
+import type { BankQ } from "@/lib/questionbank";
+/* Step 578: NO runtime bank import — pools are passed in by callers, loaded
+   on demand from static JSON shards (lib/bankClient). Keeps the whole bank
+   out of every client JS bundle. */
 import type { MockTest, TestQ } from "@/lib/tests";
 
 export const SERIES_TARGET = 300; // per-subject series ceiling (owner roadmap)
@@ -24,8 +27,7 @@ function toTestQ(q: BankQ, seed: number): TestQ {
 }
 
 export type Pool = BankQ[];
-export const seedPool: Pool = bankUnique;
-export function mergePool(extra: BankQ[], base: Pool = bankUnique): Pool {
+export function mergePool(extra: BankQ[], base: Pool): Pool {
   const seen = new Set(base.map((x) => x.q));
   return [...base, ...extra.filter((x) => !seen.has(x.q))];
 }
@@ -41,7 +43,7 @@ export function seriesAvailable(poolSize: number, perTest = PER_TEST): number {
   return SERIES_TARGET;
 }
 
-export function makeSubjectTest(subject: string, n: number, pool: Pool = bankUnique): MockTest | null {
+export function makeSubjectTest(subject: string, n: number, pool: Pool): MockTest | null {
   const qs = pool.filter((q) => q.subject === subject);
   if (qs.length < 5) return null;
   const seed = hashStr(`subject:${subject}`) + n * 7919;
@@ -70,7 +72,7 @@ export const EXAM_BLUEPRINTS: Record<string, { label: string; examSlug: string; 
   "district-court": { label: "District Court (LDC) Mega Mock", examSlug: "district-court-ldc", parts: [["English", 8], ["GK & WB Special", 7], ["Computer Basics", 5], ["Mathematics", 5]] },
   "mscwb": { label: "WBMSC Municipal Mega Mock", examSlug: "mscwb-clerk", parts: [["GK & WB Special", 7], ["English", 6], ["Mathematics", 6], ["Computer Basics", 6]] },
 };
-export function makeExamMock(examKey: string, n: number, pool: Pool = bankUnique): MockTest | null {
+export function makeExamMock(examKey: string, n: number, pool: Pool): MockTest | null {
   const bp = EXAM_BLUEPRINTS[examKey]; if (!bp || pool.length < 15) return null;
   const seedBase = hashStr(`exam:${examKey}`) + n * 15485863;
   const picked: BankQ[] = []; const used = new Set<string>();
@@ -87,7 +89,7 @@ export function makeExamMock(examKey: string, n: number, pool: Pool = bankUnique
   };
 }
 
-export function makeFullMock(n: number, pool: Pool = bankUnique): MockTest | null {
+export function makeFullMock(n: number, pool: Pool): MockTest | null {
   if (pool.length < 10) return null;
   const seed = hashStr("full-mock") + n * 104729;
   const picked = shuffled(pool, seed).slice(0, Math.min(FULL_PER_TEST, pool.length));
