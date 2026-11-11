@@ -28,8 +28,12 @@ function read(k: string): LessonProgress | null {
 }
 function write(k: string, p: LessonProgress, rememberLast: boolean) {
   try {
-    localStorage.setItem(KEY(canonical(k)), JSON.stringify(p));
-    if (rememberLast) localStorage.setItem(LAST, canonical(k));
+    const base = canonical(k);
+    const previous = localStorage.getItem(KEY(base));
+    const backupKey = "apexia-progress-legacy-backup-" + base;
+    if (previous !== null && localStorage.getItem(backupKey) === null) localStorage.setItem(backupKey, previous);
+    localStorage.setItem(KEY(base), JSON.stringify(p));
+    if (rememberLast) localStorage.setItem(LAST, base);
   } catch { /* browser storage can be unavailable */ }
 }
 

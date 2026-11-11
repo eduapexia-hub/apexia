@@ -16,5 +16,6 @@ const old={openedAt:now-1000,lastAt:now-500,finishedAt:now-500,best:100,lastScor
 m.set('apexia-learn-oldlesson-deepcheck',JSON.stringify(old));m.set('apexia-learn-oldlesson',JSON.stringify({openedAt:now-1000,lastAt:now-1000,best:-1,lastScore:-1,total:0,attempts:0}));
 assert.equal(p.getState('oldlesson'),'understood');assert.equal(p.allProgress().filter(x=>x.key==='oldlesson').length,1);const snapshot=m.get('apexia-learn-oldlesson-deepcheck');
 p.recordResult('bank-maths-any',1,1);p.recordResult('daily-2026-11-06',1,1);assert.equal(p.allProgress().length,2);assert.equal(p.lastOpenedKey(),'lesson');
-now+=100;p.recordResult('oldlesson',0,3);assert.equal(p.getState('oldlesson'),'needs-reinforcement');assert.equal(m.get('apexia-learn-oldlesson-deepcheck'),snapshot);
+const priorCanonical=m.get('apexia-learn-oldlesson');
+now+=100;p.recordResult('oldlesson',0,3);assert.equal(p.getState('oldlesson'),'needs-reinforcement');assert.equal(m.get('apexia-learn-oldlesson-deepcheck'),snapshot);assert.equal(m.get('apexia-progress-legacy-backup-oldlesson'),priorCanonical);
 console.log('PASS: started, canonical deep result, latest-score reinforcement, no repeat-only mastery, revision, input validation, legacy preservation and deduplication');
