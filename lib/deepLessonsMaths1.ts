@@ -10,14 +10,15 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Explain why 1 is neither prime nor composite, and why 2 is the only even prime.",
       "Count primes in a range quickly and spot twin primes and co-primes.",
     ],
-    whyItMatters: "Every arithmetic chapter assumes you can recognise number types instantly. Divisibility, HCF–LCM, fractions and simplification all become slow and error-prone if 'prime', 'factor' and 'multiple' are fuzzy. WB papers test this directly at the foundation level and silently inside bigger problems at higher levels.",
+    whyItMatters: "Knowing number families makes fractions, divisibility and factorisation easier to understand. We will build the definitions before using shortcuts.",
     foundation: "You need only counting numbers to start: 1, 2, 3, 4 … Build the families one ring at a time, like circles inside circles. Every bigger family contains the smaller ones.",
     steps: [
-      { h: "Step 1 — The two big families", body: "Natural numbers (N) = counting numbers: 1, 2, 3, 4 … Whole numbers (W) = naturals plus 0: 0, 1, 2, 3 … Integers add the negatives: … −2, −1, 0, 1, 2 … For WB arithmetic papers, almost everything lives inside natural and whole numbers." },
+      { h: "Step 1 — The two big families", body: "In this lesson natural numbers mean 1, 2, 3, …; some textbooks include 0, so check the definition used. Whole numbers here are 0, 1, 2, … . Integers include negatives as well: … −2, −1, 0, 1, 2, … ." },
       { h: "Step 2 — Even and odd", body: "Even numbers end in 0, 2, 4, 6, 8 (exactly divisible by 2). Odd numbers end in 1, 3, 5, 7, 9. Two habits that pay forever: even + even = even, odd + odd = even, even × anything = even. Examiners hide these inside unit-digit and divisibility questions." },
-      { h: "Step 3 — Prime and composite (the heart)", body: "A prime has EXACTLY two factors: 1 and itself. 7 is prime (1, 7). A composite has MORE than two factors: 6 is composite (1, 2, 3, 6). And 1? It has only ONE factor — so 1 is neither prime nor composite. This is the single most repeated trap in the whole topic. Primes up to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 — ten of them. Note 2 is the only even prime; every other even number has 2 as a factor, so it is composite." },
+      { h: "Step 3 — Prime and composite (the heart)", body: "A prime is an integer greater than 1 with exactly two positive factors: 1 and itself. 7 is prime (1, 7). A composite is an integer greater than 1 with more than two positive factors: 6 has 1, 2, 3, 6. The numbers 1 and 0 are neither prime nor composite. Primes up to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 — ten in total. Every positive even integer above 2 has 2 as a proper factor, so 2 is the only even prime." },
       { h: "Step 4 — Special pairs examiners love", body: "Twin primes differ by 2: (3, 5), (5, 7), (11, 13), (17, 19). Co-prime (relatively prime) pairs share no factor except 1 — they need not be prime themselves: 8 and 9 are co-prime, both composite! Co-primes matter because fractions in lowest form and HCF = 1 questions depend on them." },
-      { h: "Step 5 — How to test 'is it prime?' in seconds", body: "To test a number n, check divisibility only by primes up to √n. For 91: √91 ≈ 9.5, so test 2, 3, 5, 7. 91 ÷ 7 = 13 — divisible! So 91 is composite (a famous trap; it 'looks' prime). For 97: test 2, 3, 5, 7 — none divide it, so 97 is prime." },
+      { h: "Step 5 — How to test 'is it prime?'", body: "To test an integer n greater than 1, check divisibility only by primes up to √n. For 91: √91 ≈ 9.5, so test 2, 3, 5, 7. 91 ÷ 7 = 13 — divisible! So 91 is composite (a famous trap; it 'looks' prime). For 97: test 2, 3, 5, 7 — none divide it, so 97 is prime." },
+      { h: "Step 6 — Fractions and the real-number family", body: "A rational number can be written as p/q, where p and q are integers and q ≠ 0: 3/4, 0.5 = 1/2 and −2 = −2/1 are rational. An irrational number cannot be written as such a fraction; √2 and π are examples. Together, rational and irrational numbers form the real numbers. Natural numbers are included in whole numbers, then integers, then rational numbers, then real numbers. Not every real number is rational." },
     ],
     visual: {
       title: "📊 See it: the number families as nesting boxes",
@@ -37,7 +38,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       { title: "Example 3 (exam level) — The 91 trap + co-primes", steps: ["Is 91 prime? √91 ≈ 9.5, test primes 2, 3, 5, 7.", "91 ÷ 7 = 13 exactly → 91 = 7 × 13, composite.", "Are 14 and 15 co-prime? Factors of 14: 1, 2, 7, 14. Factors of 15: 1, 3, 5, 15. Common = only 1 → yes, co-prime, though both are composite."], answer: "91 is composite; 14 & 15 are co-prime" },
     ],
     checks: [
-      { q: "Which number is neither prime nor composite?", options: ["0 only", "1", "2", "Every odd number"], answer: 1, why: "1 has exactly one factor (itself), so it fails the prime test (needs exactly two) and the composite test (needs more than two)." },
+      { q: "Which positive integer is neither prime nor composite?", options: ["0", "1", "2", "3"], answer: 1, why: "1 has exactly one factor (itself), so it fails the prime test (needs exactly two) and the composite test (needs more than two)." },
       { q: "How many prime numbers are there between 1 and 10?", options: ["3", "4", "5", "10"], answer: 1, why: "2, 3, 5, 7 — four primes. 1 is neither, and 4, 6, 8, 9, 10 are composite." },
       { q: "Which statement is true?", options: ["All odd numbers are prime", "9 is prime", "2 is the only even prime", "91 is prime"], answer: 2, why: "Every even number above 2 has 2 as a factor, so only 2 is an even prime. 9 = 3×3 and 91 = 7×13 are composite." },
     ],
@@ -47,7 +48,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "'Co-prime numbers must themselves be prime.' 8 and 9 are both composite, yet co-prime (common factor only 1).",
     ],
     memory: "🧠 Memory hook: 'One is alone, Two is the only even prime.' And for primality, test primes only up to the square root — never divide by everything.",
-    examLens: "Number System is the Level-0 foundation unit in Apexia's mapping: 🔴 MUST-DO at Foundation level and the silent base under every higher profile. Expect direct classification questions in Group-D/Constable-type papers and embedded use (prime factors, co-primes in fractions) in Clerkship/WBCS arithmetic. These are Apexia's own exam-style checks, not claimed previous-year questions.",
+    examLens: "These are original comprehension checks, not past questions. Number classification is a useful prerequisite for divisibility and fractions; check the relevant official syllabus before treating it as a requirement for a particular examination.",
     recap: [
       "Prime = exactly 2 factors; composite = more than 2; 1 = neither.",
       "2 is the only even prime; primes to 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
@@ -63,12 +64,12 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "State the face value and place value of any digit instantly.",
       "Find the difference or sum of place values — the actual exam question form.",
     ],
-    whyItMatters: "Large-number questions appear in every foundation paper, and they are pure gift marks — if place value is automatic. It is also the hidden base of decimals, approximation and data tables: a student who misreads 4,73,582 will misread every DI chart built on such numbers.",
+    whyItMatters: "Place value helps us read numbers accurately and understand decimals, approximation and tables. The same digit can represent different amounts in different positions.",
     foundation: "A digit's worth depends on WHERE it sits. The same '7' can mean 7, 70 or 7 lakh. Face value never changes (the digit itself); place value = digit × the value of its position.",
     steps: [
       { h: "Step 1 — Positions in the Indian system", body: "From the right: Ones, Tens, Hundreds, Thousands, Ten-Thousands, Lakhs, Ten-Lakhs, Crores. Commas in Indian writing come after 3 digits, then every 2: 4,73,582 is read 'four lakh seventy-three thousand five hundred eighty-two'. The International system groups by 3 (473,582 = four hundred seventy-three thousand…), but Indian exams use the Indian system — practise in it." },
       { h: "Step 2 — Face value vs place value", body: "In 4,73,582: the digit 7 sits in the ten-thousands place. Face value of 7 = 7 (always itself). Place value of 7 = 7 × 10,000 = 70,000. Place value of 4 (lakhs place) = 4,00,000. Place value of 8 (tens) = 80. Zero is special: its place value is always 0, wherever it sits — but it holds the positions of others." },
-      { h: "Step 3 — The exam's favourite forms", body: "Form A: 'Difference between the place values of 5 and 3 in 53,218.' 5 is at ten-thousands → 50,000; 3 is at hundreds → 300; difference = 49,700. Form B: 'Place value of 7 minus face value of 7 in 7,25,409' = 7,00,000 − 7 = 6,99,993. Form C: same digit twice — 'sum of place values of 6 in 6,46,210' = 6,00,000 + 6,000 = 6,06,000. Method is always: locate, multiply, then add/subtract." },
+      { h: "Step 3 — The exam's favourite forms", body: "Form A: 'Difference between the place values of 5 and 3 in 53,218.' 5 is at ten-thousands → 50,000; 3 is at thousands → 3,000; difference = 47,000. Form B: 'Place value of 7 minus face value of 7 in 7,25,409' = 7,00,000 − 7 = 6,99,993. Form C: same digit twice — 'sum of place values of 6 in 6,46,210' = 6,00,000 + 6,000 = 6,06,000. Method is always: locate, multiply, then add/subtract." },
       { h: "Step 4 — Expanded form (the bridge to algebra)", body: "4,73,582 = 4,00,000 + 70,000 + 3,000 + 500 + 80 + 2. Writing numbers this way is exactly how addition carrying, subtraction borrowing and later polynomial ideas work. If expanded form is easy, column arithmetic stops being magic." },
     ],
     visual: {
@@ -91,7 +92,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
     ],
     checks: [
       { q: "In 4,73,582, the place value of 7 is:", options: ["7", "700", "70,000", "7,00,000"], answer: 2, why: "7 is in the ten-thousands place: 7 × 10,000 = 70,000." },
-      { q: "The difference between the place values of 5 and 3 in 53,218 is:", options: ["2", "49,700", "50,300", "47,000"], answer: 1, why: "5 → 50,000 (ten-thousands), 3 → 300 (hundreds). 50,000 − 300 = 49,700." },
+      { q: "The difference between the place values of 5 and 3 in 53,218 is:", options: ["2", "49,700", "50,300", "47,000"], answer: 3, why: "5 → 50,000 (ten-thousands), 3 → 3,000 (thousands). 50,000 − 3,000 = 47,000." },
       { q: "The face value of 9 in 9,84,210 is:", options: ["9,00,000", "90,000", "9", "900"], answer: 2, why: "Face value is the digit itself — always 9, wherever it sits. (9,00,000 would be its place value.)" },
     ],
     misconceptions: [
@@ -100,7 +101,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Treating 0 as 'nothing to write': 0 holds places. 406 is not 46.",
     ],
     memory: "🧠 Memory hook: 'Face is fixed, Place has power.' Face = the digit; Place = digit × position power (1, 10, 100, 1,000, 10,000, lakh…).",
-    examLens: "A foundation-level direct-mark topic in Group-D/Clerkship-type papers, and the reading skill under every large-number DI table in Apexia's mapping. Questions are short; the only way to lose the mark is mixing up face and place value. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "These are original comprehension checks, not past questions. Place value supports arithmetic and reading data; check the applicable official syllabus before claiming it as a separately named examination requirement.",
     recap: [
       "Indian places: ones, tens, hundreds, thousands, ten-thousands, lakhs, ten-lakhs, crores.",
       "Face value = digit itself; place value = digit × place worth.",
@@ -116,7 +117,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Combine rules correctly (6 = 2 and 3; 12 = 3 and 4) and avoid false combinations.",
       "Use the rules inside bigger problems: factors, HCF–LCM and simplification.",
     ],
-    whyItMatters: "Divisibility is the speed gearbox of arithmetic. Simplifying a fraction, finding HCF/LCM, or checking a factor — all begin with 'what divides this?' Students who long-divide lose minutes; students with these rules answer in seconds, in every WB paper.",
+    whyItMatters: "Divisibility rules help check factors, simplify fractions and find HCF or LCM without always performing long division.",
     foundation: "You need addition of digits and the idea of 'divides exactly' (no remainder). Each rule below replaces a long division with a 5-second look at the digits.",
     steps: [
       { h: "Step 1 — Rules that look at the end", body: "By 2: last digit even. By 5: last digit 0 or 5. By 10: last digit 0. By 4: last TWO digits form a number divisible by 4 (47,316 → 16 ÷ 4 = 4 ✔, so yes). By 8: last THREE digits divisible by 8 (5,240 → 240 ÷ 8 = 30 ✔). Why last digits? Because 100 is divisible by 4 and 1,000 by 8 — the rest of the number is automatically divisible, so only the tail matters." },
@@ -153,7 +154,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Stopping the digit-sum too early on huge numbers — keep adding until a single digit remains if unsure.",
     ],
     memory: "🧠 Memory hook: 'End, Sum, Alternate.' End digits for 2, 4, 5, 8, 10 · digit Sum for 3 and 9 · Alternate sum for 11. And combine only co-prime pairs.",
-    examLens: "Direct 10-second questions in foundation papers, and the entry step of HCF–LCM, factorisation and fraction simplification everywhere else in Apexia's mapping. At WBCS level the rules appear inside missing-digit and simplification problems like Example 3. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "WBPSC Clerkship 2023 Part I explicitly lists divisibility in its arithmetic syllabus. This is historical evidence for that paper, not a claim about every examination or current cycle. These checks are original, not past questions.",
     recap: [
       "2/5/10: last digit · 4: last two digits · 8: last three digits.",
       "3/9: digit sum divisible by 3 / by 9.",
@@ -169,8 +170,8 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Use the 4-cycle of unit digits for bases ending in 2, 3, 7, 8 — and the instant bases 0, 1, 4, 5, 6, 9.",
       "Find the unit digit of products by multiplying only last digits, step by step.",
     ],
-    whyItMatters: "Unit-digit questions are the purest speed marks in WB papers: terrifying to look at (7⁸³!), ten seconds with the cycle method. They also train cyclicity — the same idea returns in remainders and calendar problems.",
-    foundation: "Only one fact is needed: the unit digit of a product depends only on the unit digits of its parts. 37 × 43: unit digit = unit digit of 7 × 3 = 21 → 1. We never need the full numbers.",
+    whyItMatters: "Patterns in the last digits of powers make large calculations easier to manage. The idea of a repeating cycle also helps with other arithmetic problems.",
+    foundation: "We consider nonnegative integer bases and positive integer exponents here. The unit digit of a product depends only on the unit digits of its parts. 37 × 43: unit digit = unit digit of 7 × 3 = 21 → 1. We never need the full numbers.",
     steps: [
       { h: "Step 1 — Instant bases (no cycle needed)", body: "Powers of numbers ending in 0, 1, 5, 6 always end in that same digit: 5⁹⁹ ends in 5, 16⁴⁰ ends in 6. Ending 4: alternates 4, 6 (odd power → 4, even → 6). Ending 9: alternates 9, 1 (odd → 9, even → 1). Half the exam options die right here." },
       { h: "Step 2 — The 4-cycle for 2, 3, 7, 8", body: "Ending 7: 7¹=7, 7²=…9, 7³=…3, 7⁴=…1, then it repeats: cycle (7, 9, 3, 1), length 4. Ending 3: (3, 9, 7, 1). Ending 2: (2, 4, 8, 6). Ending 8: (8, 4, 2, 6). Every fourth power returns to a unit digit of 1 (for 3, 7) or 6 (for 2, 8) and the wheel turns again." },
@@ -204,7 +205,7 @@ export const DEEP_MATHS_NS: Record<string, DeepLesson> = {
       "Computing full products for unit-digit-of-product questions — shrink to unit digits at every step.",
     ],
     memory: "🧠 Memory hook: 'Divide by 4, walk the cycle.' And sing the instant bases: 0-1-5-6 never change; 4 and 9 flip-flop.",
-    examLens: "A direct speed topic in Clerkship/WBCS-style arithmetic and a foundation favourite in Apexia's mapping (Number System, MUST-DO base unit). Powers with 2-digit exponents are standard; products of powers (Example 3) are the merit-level costume. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "These are original comprehension checks, not past questions. Verify the applicable official syllabus before treating unit-digit patterns as a requirement for a particular examination.",
     recap: [
       "Unit digit of a product depends only on unit digits of the parts.",
       "Bases 2, 3, 7, 8 cycle every 4 powers; exponent mod 4 picks the member (0 → 4th).",
