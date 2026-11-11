@@ -56,7 +56,7 @@ export default function LearnJourney({ items }: { items: JourneyItem[] }) {
       </div>
       {finished > 0 && (
         <p className="mt-3 text-[.88rem] font-medium">
-          Your honest progress on this device: <strong>{counts["mastery"] ?? 0} mastered</strong> · <strong>{counts["understood"] ?? 0} understood</strong> · <strong>{counts["completed"] ?? 0} completed</strong> · <strong>{counts["needs-reinforcement"] ?? 0} need reinforcement</strong>. Opening a lesson never counts — only finished checks do.
+          Latest check states on this device: <strong>{counts["understood"] ?? 0} passed</strong> · <strong>{counts["completed"] ?? 0} completed, more practice recommended</strong> · <strong>{counts["needs-reinforcement"] ?? 0} need reinforcement</strong> · <strong>{counts["revision-due"] ?? 0} due for revision</strong>. Opening a lesson does not count as a completed check; these results do not by themselves prove mastery.
         </p>
       )}
       {revision.length > 0 && (

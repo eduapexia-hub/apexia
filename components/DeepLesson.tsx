@@ -61,8 +61,8 @@ export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: s
 
       <section className="mt-8">
         <h2 className="text-2xl font-black text-[var(--color-cocoa)]">🧠 Check Yourself — 3 Quick Questions</h2>
-        <p className="mt-1 font-medium">Answer honestly without scrolling up. Your result sets your real learning state for this lesson — finishing is not the same as understanding, and Apexia will tell you the difference kindly.</p>
-        <div className="mt-5"><Practice questions={deep.checks} lessonKey={lessonKey + "-deepcheck"} /></div>
+        <p className="mt-1 font-medium">Try these without looking at the answers. Your latest result can help you decide what to revisit; a short check alone cannot prove mastery.</p>
+        <div className="mt-5"><Practice questions={deep.checks} lessonKey={lessonKey + "-deepcheck"} progressKey={lessonKey} /></div>
       </section>
 
       <section className="card-gold mt-6 p-5 md:p-6">

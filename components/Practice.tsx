@@ -1,31 +1,43 @@
 "use client";
 import { useEffect, useState } from "react";
 import type { PracticeQ } from "@/lib/lessons";
-import { recordResult, getState, STATE_META } from "@/lib/learnProgress";
+import { recordResult, getProgress, getState, STATE_META } from "@/lib/learnProgress";
 
-export default function Practice({ questions, lessonKey }: { questions: PracticeQ[]; lessonKey: string }) {
+/* lessonKey identifies this exercise for mistake logging; progressKey identifies
+   the underlying lesson shared by its embedded and follow-on checks. */
+export default function Practice({ questions, lessonKey, progressKey }: { questions: PracticeQ[]; lessonKey: string; progressKey?: string }) {
+  const key = progressKey ?? lessonKey;
   const [picked, setPicked] = useState<(number | null)[]>(Array(questions.length).fill(null));
-  const [done, setDone] = useState(false);
-  /* Step 538 flaw-sweep: if the question set itself changes under the same
-     lessonKey (e.g. /practice pool grows when Admin questions load), reset
-     picks so answers can never misalign with new questions. */
+  const [submitted, setSubmitted] = useState(false);
+  const [stateLabel, setStateLabel] = useState("");
+  const [hadPrevious, setHadPrevious] = useState(false);
   const sig = `${questions.length}|${questions[0]?.q ?? ""}|${questions[questions.length - 1]?.q ?? ""}`;
-  useEffect(() => { setPicked(Array(questions.length).fill(null)); }, [sig, questions.length]);
-  useEffect(() => { const d = localStorage.getItem("apexia-done-" + lessonKey) === "1"; setDone(d); if (d) setStateLabel(STATE_META[getState(lessonKey)].label); }, [lessonKey]);
+  useEffect(() => { setPicked(Array(questions.length).fill(null)); setSubmitted(false); }, [sig, questions.length, lessonKey]);
+  useEffect(() => {
+    setHadPrevious(Boolean(getProgress(key)?.finishedAt));
+    setStateLabel(STATE_META[getState(key)].label);
+  }, [key]);
   if (!questions.length) return <p className="font-medium">Practice questions arrive with the full lesson. Check back soon!</p>;
   const score = picked.reduce((acc: number, p, i) => acc + (p === questions[i].answer ? 1 : 0), 0);
   const answered = picked.filter((p) => p !== null).length;
-
-  const [stateLabel, setStateLabel] = useState("");
-  const finish = () => { recordResult(lessonKey, score, questions.length); setStateLabel(STATE_META[getState(lessonKey)].label); import("@/lib/student").then(m => m.logStudyDay()); setDone(true); window.scrollTo({ top: document.getElementById("practice")?.offsetTop ?? 0, behavior: "smooth" }); };
+  const finish = () => {
+    if (answered !== questions.length || submitted) return;
+    recordResult(key, score, questions.length);
+    setStateLabel(STATE_META[getState(key)].label);
+    setHadPrevious(true);
+    setSubmitted(true);
+    import("@/lib/student").then(m => m.logStudyDay()).catch(() => {});
+  };
+  const retry = () => { setPicked(Array(questions.length).fill(null)); setSubmitted(false); };
 
   return (
     <div>
       <div className="sticky top-[4.5rem] z-30 mb-4 flex items-center justify-between rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5]/95 px-4 py-2 shadow-[0_10px_24px_rgba(146,64,14,.18)] backdrop-blur">
         <span className="text-[.88rem] font-black text-[var(--color-cocoa)]">✅ Answered {answered}/{questions.length}</span>
-        <span className="chip !text-[.75rem]">🏆 Score so far: {score}</span>
-        {done && <span className="chip !text-[.75rem]">✔ Lesson Completed</span>}
+        <span className="chip !text-[.75rem]">Score this attempt: {score}</span>
+        {submitted && <span className="chip !text-[.75rem]">✔ Check submitted</span>}
       </div>
+      {hadPrevious && !submitted && <p className="mb-4 text-[.88rem] font-medium">You have a previous result for this lesson on this device. This is a new attempt; its score starts at zero.</p>}
       <div className="space-y-4">
         {questions.map((q, i) => {
           const p = picked[i]; const revealed = p !== null;
@@ -37,7 +49,7 @@ export default function Practice({ questions, lessonKey }: { questions: Practice
                   let cls = "btn-cream !min-h-[46px] !justify-start !text-[.9rem]";
                   if (revealed && oi === q.answer) cls = "btn-gold !min-h-[46px] !justify-start !text-[.9rem]";
                   else if (revealed && oi === p) cls = "!flex !min-h-[46px] items-center rounded-full border border-[#EA580C] bg-[#FFF1E6] px-5 text-left text-[.9rem] font-bold text-[#9A3412] shadow";
-                  return <button key={oi} disabled={revealed} onClick={() => { setPicked(picked.map((x, xi) => xi === i ? oi : x)); if (oi !== q.answer) import("@/lib/student").then((m) => m.logMistake(q.q, q.options[q.answer], lessonKey)); }} className={cls}>{String.fromCharCode(65 + oi)}. {o}</button>;
+                  return <button key={oi} disabled={revealed} onClick={() => { setPicked(picked.map((x, xi) => xi === i ? oi : x)); if (oi !== q.answer) import("@/lib/student").then((m) => m.logMistake(q.q, q.options[q.answer], lessonKey)).catch(() => {}); }} className={cls}>{String.fromCharCode(65 + oi)}. {o}</button>;
                 })}
               </div>
               {revealed && (
@@ -49,8 +61,8 @@ export default function Practice({ questions, lessonKey }: { questions: Practice
           );
         })}
       </div>
-      {answered === questions.length && !done && <button onClick={finish} className="btn-gold mt-5 w-full">🎉 Finish Lesson — I scored {score}/{questions.length}</button>}
-      {done && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">🏆 Lesson Completed! Score: {score}/{questions.length}</p><p className="mt-1 font-medium">Your learning state: <strong>{stateLabel || "recorded"}</strong> (saved on this device). Scoring 70%+ demonstrates understanding; 90%+ on a repeat try demonstrates mastery — finishing alone never does.</p></div>}
+      {answered === questions.length && !submitted && <button onClick={finish} className="btn-gold mt-5 w-full">Finish this check — {score}/{questions.length}</button>}
+      {submitted && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">Check submitted: {score}/{questions.length}</p><p className="mt-1 font-medium">Latest lesson state: <strong>{stateLabel}</strong>. A short check can guide revision; repeating the same questions does not by itself prove mastery.</p><button onClick={retry} className="btn-cream mt-3">Try this check again</button></div>}
     </div>
   );
 }
