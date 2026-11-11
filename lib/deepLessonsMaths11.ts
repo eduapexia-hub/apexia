@@ -10,7 +10,7 @@ export const DEEP_MATHS_TWS2: Record<string, DeepLesson> = {
       "Convert km/h to m/s before any length calculation.",
       "Combine speeds correctly: add for opposite directions, subtract for same direction.",
     ],
-    whyItMatters: "Train questions are speed questions where the distance hides inside lengths. Students who ask 'what distance is really being covered?' before computing find these mechanical; everyone else wrestles ghosts. WB papers return to trains every cycle.",
+    whyItMatters: "Train questions are speed questions where the distance hides inside lengths. Students who ask 'what distance is really being covered?' before computing find these mechanical; everyone else wrestles ghosts. Use this method whenever your verified syllabus includes train problems.",
     foundation: "You need Speed Basics: D = S × T and the 5/18 conversion. One new idea: a train has length, so 'crossing' a point ends only when the TAIL passes. Crossing a pole = covering its own length. Crossing a platform = its length + the platform's. The event defines the distance.",
     steps: [
       { h: "Step 1 — Pole = own length", body: "A train crossing a pole (or a standing man, or a signal post — all points) must travel exactly its own length for the tail to clear. 180 m train at 72 km/h = 20 m/s: time = 180 ÷ 20 = 9 seconds. Convert speed FIRST: lengths live in metres, so speed must live in m/s before dividing." },
@@ -42,10 +42,10 @@ export const DEEP_MATHS_TWS2: Record<string, DeepLesson> = {
     misconceptions: [
       "Using only the train's length for a platform. The tail must clear the far end: always add extended objects.",
       "Dividing metres by km/h without converting. Lengths in metres demand speed in m/s (×5/18) — convert first, every time.",
-      "Adding speeds for a same-direction overtake. Chasing subtracts; meeting adds. A slower overtake answer than a meeting answer signals a wrong sign.",
+      "Adding speeds for a same-direction overtake. Chasing subtracts; meeting adds. For the same lengths and speeds, overtaking takes longer than meeting; a quicker overtake indicates an error.",
     ],
     memory: "🧠 Memory hook: 'Tail must clear.' Point = own length; platform = add; meeting adds speeds, chasing subtracts.",
-    examLens: "Trains sit inside the MUST-DO Time–Work–Speed unit in Apexia's mapping. Pole and platform forms are universal; two-train crossings are the standard step-up. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "These are original practice questions, not past questions. Check your examination's official syllabus for applicability; existing profile mappings are provisional.",
     recap: [
       "Name the event first: pole (own length), platform (+its length), two trains (both lengths).",
       "Convert km/h → m/s (×5/18) before dividing lengths.",
@@ -96,7 +96,7 @@ export const DEEP_MATHS_TWS2: Record<string, DeepLesson> = {
       "Reading 'beats by 40 m' as a time margin. Metres beaten = distance uncovered when the winner finishes — a speed ratio in disguise.",
     ],
     memory: "🧠 Memory hook: 'Boat is the midpoint, stream is half the gap.' Downstream rides the river; upstream fights it.",
-    examLens: "Boats & Streams complete the MUST-DO Time–Work–Speed unit in Apexia's mapping; the recover-the-pair form is the standard shape, races the lighter costume. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "These are original practice questions, not past questions. Check your examination's official syllabus for applicability; existing profile mappings are provisional.",
     recap: [
       "Downstream = boat + stream; upstream = boat − stream.",
       "Boat = average of the pair; stream = half the difference.",
