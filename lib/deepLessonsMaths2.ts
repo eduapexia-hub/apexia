@@ -46,7 +46,7 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
     memory: "🧠 Memory hook: 'Bricks first, then add-one-and-multiply.' Factorise into primes; factor count = product of (exponent + 1).",
     examLens: "WBPSC Clerkship 2023 Part I lists HCF and LCM in its arithmetic syllabus; prime factorisation is one way to calculate them. Factor-count relevance varies by exam and cycle. These are original examples and checks, not past questions.",
     recap: [
-      "Every composite = a unique product of primes (its bricks).",
+      "Every integer greater than 1 has a unique prime factorisation, apart from order; 1 has no prime factors.",
       "Factorisation: split until every branch is prime; collect as powers.",
       "Number of factors = (a+1)(b+1)(c+1)…; perfect squares have an odd count.",
       "HCF = lowest powers of common primes; LCM = highest powers of all primes.",
@@ -58,12 +58,13 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
     objectives: [
       "Evaluate clearly grouped mixed expressions in the stated order.",
       "Handle 'of', brackets within brackets, and division–multiplication left-to-right correctly.",
-      "Spot the standard BODMAS traps that examiners plant in options.",
+      "Distinguish an exponent applied to a positive number from one applied to a bracketed negative number.",
     ],
     whyItMatters: "A shared order of operations helps people read a calculation consistently. Writing intermediate steps makes mistakes easier to spot.",
     foundation: "You need the four operations and one idea: an expression is a recipe, and the order of cooking matters. 3 + 4 × 2 is not '7 × 2'. Use the stated notation and grouping; conventions for ambiguous expressions can differ, so make the intended grouping explicit.",
     steps: [
       { h: "Step 1 — The order", body: "Resolve the innermost brackets first, regardless of bracket shape. Next evaluate powers. Then perform multiplication and division from left to right, followed by addition and subtraction from left to right. 'Of' can mean multiplication; its intended grouping may be ambiguous in an expression such as 16 ÷ 4 of 2. Avoid guessing: write 16 ÷ (4 × 2) = 2 or (16 ÷ 4) × 2 = 8 according to the intended grouping." },
+      { h: "Powers and negative signs", body: "In standard mathematical notation, −3² means −(3²) = −9: the exponent applies to 3 before the leading minus. Brackets make the negative number the base: (−3)² = (−3) × (−3) = 9. Likewise, −2³ = −8 and (−2)³ = −8, but this agreement for an odd exponent does not make the groupings identical. Write the brackets when the base is negative." },
       { h: "Step 2 — Division and multiplication are EQUAL partners", body: "D and M have the same rank — go LEFT TO RIGHT. 6 ÷ 2 × 3 = 3 × 3 = 9 (not 6 ÷ 6 = 1). Same for addition and subtraction: 10 − 4 + 2 = 8 (left to right), not 4. This single rule kills the most common trap." },
       { h: "Step 3 — Worked discipline", body: "Rewrite the expression after each step, circling what you will do next. 12 + 6 ÷ 2 × 3 − 4: division first → 12 + 3 × 3 − 4; multiply → 12 + 9 − 4; left-to-right add/subtract → 17. Never do two steps in your head on paper-based exams — the options are built from skipped-step answers." },
       { h: "Step 4 — Brackets change everything", body: "4 × (6 − 2) + 10 ÷ 5: bracket first → 4 × 4 + 10 ÷ 5; then × and ÷ → 16 + 2 = 18. Compare 5 + 5 × 5 = 30 (multiply first) with (5 + 5) × 5 = 50 (bracket first). The bracket is the examiner's steering wheel." },
@@ -88,6 +89,8 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
       { q: "5 + 5 × 5 = ?", options: ["50", "30", "55", "25"], answer: 1, why: "Multiplication before addition: 5 + 25 = 30. (50 is the add-first trap.)" },
       { q: "6 ÷ 2 × 3 = ?", options: ["1", "4", "9", "12"], answer: 2, why: "Division and multiplication are equal rank — go left to right: 3 × 3 = 9." },
       { q: "4 × (6 − 2) + 10 ÷ 5 = ?", options: ["10.4", "18", "20", "14"], answer: 1, why: "Bracket: 4 × 4 + 10 ÷ 5 → 16 + 2 = 18." },
+      { q: "Using standard exponent notation, what is −3²?", options: ["9", "−9", "−6", "6"], answer: 1, why: "The power applies to 3 before the leading minus: −(3²) = −9. Compare (−3)² = 9." },
+      { q: "What is (−4)²?", options: ["−16", "8", "16", "−8"], answer: 2, why: "The brackets make −4 the base, so (−4)×(−4) = 16." },
     ],
     misconceptions: [
       "Doing multiplication strictly before division (the letters D and M mislead). They are equal — left to right.",
@@ -95,7 +98,7 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
       "Assuming addition must be done before subtraction. They have equal priority, so read left to right.",
     ],
     memory: "🧠 Memory hook: 'Brackets and powers; multiply-divide left to right; add-subtract left to right.' Make ambiguous grouping explicit.",
-    examLens: "WBPSC Clerkship 2023 Part I explicitly lists simplification in arithmetic. That confirms only the historical paper, not every exam or current cycle. These examples and checks are original.",
+    examLens: "WBPSC Clerkship 2023 Part I lists simplification: https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement (scheme appendix). Historical evidence only; it does not establish later-cycle applicability or question frequency. Examples and checks are original, not past questions.",
     recap: [
       "Order: innermost brackets → powers → (÷, ×) left-to-right → (+, −) left-to-right.",
       "÷ and × are equal partners; + and − are equal partners.",
@@ -109,14 +112,15 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
     objectives: [
       "Recall squares to 30 and cubes to 12 on sight, and produce near squares mentally.",
       "Find square roots and cube roots of perfect powers by factorisation and by last-digit logic.",
-      "Use (a ± b)² to square two-digit numbers in seconds.",
+      "Use (a ± b)² to square two-digit numbers, and distinguish a principal root from the solutions of a square equation.",
     ],
     whyItMatters: "Squares and roots help with right triangles, mensuration and simplification. Understanding their meaning matters more than memorising a long list.",
     foundation: "A square is a number times itself (7² = 49). The symbol √49 denotes the nonnegative principal square root, 7; the equation x² = 49 has two real solutions, 7 and −7. Cubes and cube roots use three copies (5³ = 125, ∛125 = 5).",
     steps: [
+      { h: "Foundation — Principal roots and equations", body: "For any real x, √(x²) = |x|, the distance of x from zero: √((-5)²) = √25 = 5, not −5. But solving x² = 25 asks for every number whose square is 25, so x = 5 or x = −5. For a positive real a, x² = a has two real solutions ±√a; for a = 0 there is one, x = 0; for a < 0 there is no real solution." },
       { h: "Step 1 — The must-know table", body: "Squares: 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400, 25²=625, 30²=900. Cubes: 2³=8, 3³=27, 4³=64, 5³=125, 6³=216, 7³=343, 8³=512, 9³=729, 10³=1000, 11³=1331, 12³=1728. Learn in pairs (13² = 169 and 14² = 196 are digit-reversals — a gift for memory)." },
-      { h: "Step 2 — Squaring near a round number", body: "(a − b)² = a² − 2ab + b². 19² = (20 − 1)² = 400 − 40 + 1 = 361. (a + b)² = a² + 2ab + b²: 27² = (30 − 3)² = 900 − 180 + 9 = 729. Numbers ending in 5: 45² — take tens digit 4, compute 4 × 5 = 20, append 25 → 2,025. Works for nonnegative integers ending in 5." },
-      { h: "Step 3 — Square roots by factorisation", body: "√2,025: factorise 2025 = 3⁴ × 5², halve each exponent → 3² × 5 = 45. The unit digit helps too: squares end only in 0, 1, 4, 5, 6, 9 — never 2, 3, 7, 8. The number 1,444 ends in 4, so its integer square root must end in 2 or 8; 35² = 1,225 and 40² = 1,600 bracket it, and 38² = 1,444 ✔." },
+      { h: "Step 2 — Squaring near a round number", body: "(a − b)² = a² − 2ab + b². 19² = (20 − 1)² = 400 − 40 + 1 = 361. For 27², use the minus form again: (30 − 3)² = 900 − 180 + 9 = 729. The plus form is (a + b)² = a² + 2ab + b²; for example 21² = (20 + 1)² = 400 + 40 + 1 = 441. Numbers ending in 5: 45² — take tens digit 4, compute 4 × 5 = 20, append 25 → 2,025. Works for nonnegative integers ending in 5." },
+      { h: "Step 3 — Square roots by factorisation", body: "√2,025: factorise 2025 = 3⁴ × 5², halve each exponent → 3² × 5 = 45. The unit digit helps too: integer squares have units digits only 0, 1, 4, 5, 6, 9 — never 2, 3, 7, 8. The number 1,444 ends in 4, so its integer square root must end in 2 or 8; 35² = 1,225 and 40² = 1,600 bracket it, and 38² = 1,444 ✔." },
       { h: "Step 4 — Cube roots by last digit", body: "For positive perfect cubes, unit digits pair uniquely — a cube ending in 7 has root ending in 3 (3³ = 27), ending in 8 → root ends 2, ending in 9 → root ends 9, ending in 1 → root ends 1. ∛1,728: ends in 8 → root ends in 2; magnitude between 10³ = 1,000 and 20³ = 8,000 → root is 12 ✔ (12³ = 1,728)." },
     ],
     visual: {
@@ -139,19 +143,23 @@ export const DEEP_MATHS_NS2: Record<string, DeepLesson> = {
       { q: "45² = ?", options: ["2,025", "1,925", "2,125", "2,525"], answer: 0, why: "Ends-in-5 trick: 4 × 5 = 20, append 25 → 2,025." },
       { q: "√1,225 = ?", options: ["25", "35", "45", "55"], answer: 1, why: "Root ends in 5; 30² = 900, 40² = 1,600, and 35² = 1,225." },
       { q: "Which of these is a perfect cube?", options: ["1,331", "1,225", "1,444", "1,024"], answer: 0, why: "1,331 = 11³. (1,225 = 35², 1,444 = 38², 1,024 = 32².)" },
+      { q: "What is √((−5)²)?", options: ["−5", "5", "25", "±5"], answer: 1, why: "(−5)² = 25, and √25 denotes its nonnegative principal root, 5. In general √(x²) = |x| for real x." },
+      { q: "What are all real solutions of x² = 25?", options: ["5 only", "−5 only", "5 and −5", "25 and −25"], answer: 2, why: "Both 5² and (−5)² are 25; the equation has two solutions although √25 itself denotes 5." },
+      { q: "How many real solutions does x² = 0 have?", options: ["None", "One", "Two", "Infinitely many"], answer: 1, why: "Only x = 0 works; +0 and −0 are the same number." },
     ],
     misconceptions: [
-      "Expecting a square to end in 2, 3, 7 or 8 — impossible; use this to kill options instantly.",
+      "Expecting an integer square to have units digit 2, 3, 7 or 8 — impossible. This units-digit rule concerns integers, not arbitrary decimal squares.",
       "Confusing 27² (729) with 2.7² or (2×7)² — the square applies to the whole number.",
       "Thinking √a + √b = √(a+b). √9 + √16 = 3 + 4 = 7, but √25 = 5. Roots do not split over addition.",
     ],
-    memory: "🧠 Memory hook: 'Squares end 0-1-4-5-6-9; cube roots read the last digit backwards.' Plus the …5 trick: multiply the tens by its successor and stick 25 behind.",
+    memory: "🧠 Memory hook: 'Integer squares have units digits 0-1-4-5-6-9; positive perfect cube roots read the last digit backwards.' Plus the …5 trick: multiply the tens by its successor and stick 25 behind.",
     examLens: "These are original examples and checks. Square and cube roots support several mathematics topics; verify the applicable official syllabus before assigning them to a particular exam.",
     recap: [
       "Know squares to 30, cubes to 12 — recognition is speed.",
       "Square near-round numbers with (a ± b)² = a² ± 2ab + b².",
       "Roots: last digit narrows, size decides; factorisation always verifies.",
-      "Squares never end in 2, 3, 7, 8.",
+      "Integer squares never have units digit 2, 3, 7 or 8.",
+      "√(x²) = |x| for real x; an equation x² = a may have two, one or no real solutions.",
     ],
   },
 
