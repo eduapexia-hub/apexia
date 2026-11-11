@@ -6,6 +6,7 @@ import type { PracticeQ } from "./lessons";
 import { DEEP_MATHS_NS } from "./deepLessonsMaths1";
 import { DEEP_MATHS_NS2 } from "./deepLessonsMaths2";
 import { DEEP_MATHS_NS3 } from "./deepLessonsMaths3";
+import { DEEP_MATHS_HCFLCM } from "./deepLessonsMaths4";
 
 export interface DeepLesson {
   key: string;
@@ -76,7 +77,7 @@ export const DEEP_LESSONS: Record<string, DeepLesson> = {
   },
 };
 
-Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3);
+Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3, DEEP_MATHS_HCFLCM);
 
 export function deepLessonFor(key: string): DeepLesson | undefined {
   return DEEP_LESSONS[key];
