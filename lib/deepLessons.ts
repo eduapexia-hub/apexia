@@ -3,6 +3,7 @@
    lessons keep the standard reader until deepened in Phase 3 batches.
    Every number in every example and check below is hand-verified. */
 import type { PracticeQ } from "./lessons";
+import { DEEP_MATHS_NS } from "./deepLessonsMaths1";
 
 export interface DeepLesson {
   key: string;
@@ -72,6 +73,8 @@ export const DEEP_LESSONS: Record<string, DeepLesson> = {
     ],
   },
 };
+
+Object.assign(DEEP_LESSONS, DEEP_MATHS_NS);
 
 export function deepLessonFor(key: string): DeepLesson | undefined {
   return DEEP_LESSONS[key];
