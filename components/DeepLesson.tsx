@@ -60,7 +60,7 @@ export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: s
       </section>
 
       <section className="mt-8">
-        <h2 className="text-2xl font-black text-[var(--color-cocoa)]">🧠 Check Yourself — 3 Quick Questions</h2>
+        <h2 className="text-2xl font-black text-[var(--color-cocoa)]">🧠 Check Yourself — {deep.checks.length} Quick Questions</h2>
         <p className="mt-1 font-medium">Try these without looking at the answers. Your latest result can help you decide what to revisit; a short check alone cannot prove mastery.</p>
         <div className="mt-5"><Practice questions={deep.checks} lessonKey={lessonKey + "-deepcheck"} progressKey={lessonKey} /></div>
       </section>
