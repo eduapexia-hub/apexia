@@ -16,6 +16,7 @@ import { DEEP_MATHS_TWS } from "./deepLessonsMaths10";
 import { DEEP_MATHS_TWS2 } from "./deepLessonsMaths11";
 import { DEEP_MATHS_AVG } from "./deepLessonsMaths12";
 import { DEEP_MATHS_PROBABILITY } from "./deepLessonsMaths13";
+import { DEEP_MATHS_MENSURATION } from "./deepLessonsMaths14";
 
 export interface DeepLesson {
   key: string;
@@ -86,7 +87,7 @@ export const DEEP_LESSONS: Record<string, DeepLesson> = {
   },
 };
 
-Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3, DEEP_MATHS_HCFLCM, DEEP_MATHS_PCT, DEEP_MATHS_RATIO, DEEP_MATHS_MIX, DEEP_MATHS_PL, DEEP_MATHS_INT, DEEP_MATHS_TWS, DEEP_MATHS_TWS2, DEEP_MATHS_AVG, DEEP_MATHS_PROBABILITY);
+Object.assign(DEEP_LESSONS, DEEP_MATHS_NS, DEEP_MATHS_NS2, DEEP_MATHS_NS3, DEEP_MATHS_HCFLCM, DEEP_MATHS_PCT, DEEP_MATHS_RATIO, DEEP_MATHS_MIX, DEEP_MATHS_PL, DEEP_MATHS_INT, DEEP_MATHS_TWS, DEEP_MATHS_TWS2, DEEP_MATHS_AVG, DEEP_MATHS_PROBABILITY, DEEP_MATHS_MENSURATION);
 
 export function deepLessonFor(key: string): DeepLesson | undefined {
   return DEEP_LESSONS[key];
