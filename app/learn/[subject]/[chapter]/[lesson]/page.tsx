@@ -40,6 +40,13 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
         <LessonTracker lessonKey={lessonKey} />
         {deep ? <DeepLesson deep={deep} lessonKey={lessonKey} /> : <LessonReader lesson={l} />}
 
+        {subject === "mathematics" && chapter === "average-data" && lesson === "data-interpretation-tables-bars-pies-3" && (
+          <section className="card-gold mt-6 p-5">
+            <h2 className="font-black text-[var(--color-cocoa)]">Continue: data sufficiency</h2>
+            <p className="mt-1 font-medium">For the historical WBCS 2025 GS-II data-interpretation syllabus, practise deciding whether the information is enough in our shared Reasoning lesson.</p>
+            <Link href="/learn/reasoning/rx-syllogism/data-sufficiency-enough-or-not-r5" className="btn-cream mt-3 !min-h-[46px]">Open Data Sufficiency →</Link>
+          </section>
+        )}
         <ExamBridge subjectSlug={s.slug} unitSlug={c.slug} />
 
         <section id="practice" className="mt-10 scroll-mt-32">
@@ -49,8 +56,8 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
           {l.bankKw?.length ? (
             <div className="card-gold hero-glow mt-6 p-5 text-center md:text-left">
               <span className="chip">🏋️ Ready for the Full Set?</span>
-              <p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">This was your warm-up ({practiceQs.length} questions).</strong> Now take the complete <strong>50-question topic set</strong> on {l.title} — and spin a fresh 50 whenever you finish.</p>
-              <Link href={`/practice?kw=${encodeURIComponent(l.bankKw.join(","))}&title=${encodeURIComponent(l.title)}&subject=${encodeURIComponent(s.name)}`} className="btn-gold mt-3 !min-h-[50px]">🏋️ Open Full 50-Question Topic Set →</Link>
+              <p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">You have {practiceQs.length} warm-up questions here.</strong> Explore up to 50 available questions selected by keywords. Matches can include related topics; when none match, the wider available pool is offered.</p>
+              <Link href={`/practice?kw=${encodeURIComponent(l.bankKw.join(","))}&title=${encodeURIComponent(l.title)}&subject=${encodeURIComponent(s.name)}`} className="btn-gold mt-3 !min-h-[50px]">🏋️ Explore More Practice →</Link>
             </div>
           ) : null}
         </section>

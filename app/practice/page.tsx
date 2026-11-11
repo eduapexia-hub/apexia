@@ -21,6 +21,7 @@ export default function PracticePage() {
   const [manifest, setManifest] = useState<BankManifest | null>(null);
   const [pool, setPool] = useState<ShardQ[]>([]);
   const [dbExtra, setDbExtra] = useState(0);
+  const [samplerFallback, setSamplerFallback] = useState(false);
   const [retry, setRetry] = useState(0);
   const [loading, setLoading] = useState(true);
   const [loadErr, setLoadErr] = useState(false);
@@ -39,7 +40,7 @@ export default function PracticePage() {
      first, then the chosen subject shard. DB-published questions merge in. */
   useEffect(() => {
     let on = true;
-    setLoading(true); setLoadErr(false);
+    setLoading(true); setLoadErr(false); setSamplerFallback(false); setDbExtra(0);
     (async () => {
       try {
         const m = await fetchBankManifest();
@@ -51,7 +52,7 @@ export default function PracticePage() {
           const names = m.subjects.map((s) => s.name).filter((n) => !needle || n.toLowerCase().includes(needle));
           const parts = await Promise.all(names.map((n) => fetchSubjectShard(n).catch(() => [] as ShardQ[])));
           rows = parts.flat();
-          if (!rows.length) rows = await fetchSampler();
+          if (!rows.length) { rows = await fetchSampler(); if (on) setSamplerFallback(true); }
         } else if (subject === "Mixed") {
           rows = await fetchSampler();
         } else {
@@ -71,16 +72,17 @@ export default function PracticePage() {
       } catch { if (on) { setLoadErr(true); setLoading(false); } }
     })();
     return () => { on = false; };
-  }, [topicSet, subject]);
+  }, [topicSet, subject, retry]);
 
   const topicQs = useMemo(() => {
     if (!topicSet) return null;
     let matched = pool.filter((x) => { const hay = `${x.topic} ${x.subject} ${x.q}`.toLowerCase(); return topicSet.kws.some((k) => hay.includes(k)); });
     matched = [...matched].sort((a, b) => (a.topic === topicSet.title ? 0 : 1) - (b.topic === topicSet.title ? 0 : 1)); // Bank 2.0 dedicated set first
-    if (!matched.length) matched = pool;
+    const usedFallback = matched.length === 0 && pool.length > 0;
+    if (usedFallback) matched = pool;
     const off = (session * 50) % Math.max(1, matched.length);
     const rotated = [...matched.slice(off), ...matched.slice(0, off)];
-    return rotated.slice(0, 50);
+    return { questions: rotated.slice(0, 50), usedFallback, available: matched.length };
   }, [topicSet, pool, session]);
   const subjects = useMemo(() => manifest?.subjects.map((s) => s.name) ?? [], [manifest]);
 
@@ -93,7 +95,7 @@ export default function PracticePage() {
 
   const topicsForSubject = useMemo(() => [...new Set(pool.map((x) => x.topic))].sort(), [pool]);
   const lang = useLang();
-  const practiceQs = (topicQs ?? filtered.slice(0, 15)).map((x) => {
+  const practiceQs = (topicQs?.questions ?? filtered.slice(0, 15)).map((x) => {
     const bn = lang === "bn" && !!x.qBn && x.optionsBn?.length === x.options.length;
     const hi = lang === "hi" && !!x.qHi && x.optionsHi?.length === x.options.length;
     return {
@@ -114,17 +116,18 @@ export default function PracticePage() {
 
         {topicSet && (
           <div className="card-gold hero-glow mt-6 p-5">
-            <span className="chip">🏋️ Topic Practice Set · 50 Questions</span>
+            <span className="chip">🏋️ {loading ? "Loading practice…" : `${topicQs?.questions.length ?? 0} ${(topicQs?.questions.length ?? 0) === 1 ? "question" : "questions"} in this set`}</span>
             <h2 className="mt-2 text-xl font-black text-[var(--color-cocoa)]">{topicSet.title}</h2>
-            <p className="mt-1 font-medium">A full 50-question set on this topic — dedicated topic questions first, reinforced by the wider {topicSet.subject || "subject"} bank. Finish it, then spin a fresh set.</p>
+            <p className="mt-1 font-medium">{loading ? "Finding available questions…" : !topicQs?.available ? "No questions are available in the loaded pool." : topicQs.usedFallback ? "No keyword matches were found. Showing questions from the available wider pool instead; these may be from other topics or subjects." : "Questions are selected by keyword and may include related topics. A set has up to 50 questions; rotating may repeat questions when fewer are available."}</p>
+            {!loading && samplerFallback && <p className="mt-2 font-medium">The requested subject pool was unavailable or empty; the general sampler is being used and can include other subjects.</p>}
             <div className="mt-3 flex flex-wrap gap-2">
-              <button onClick={() => setSession((s) => s + 1)} className="btn-gold !min-h-[46px]">🔀 New Set of 50</button>
+              <button onClick={() => setSession((s) => s + 1)} className="btn-gold !min-h-[46px]">🔀 Rotate Questions</button>
               <button onClick={() => setTopicSet(null)} className="btn-cream !min-h-[46px]">Open Full Question Bank</button>
             </div>
           </div>
         )}
 
-        <div className="card-gold mt-6 space-y-3 p-5">
+        {!topicSet && <div className="card-gold mt-6 space-y-3 p-5">
           <div className="flex items-center gap-2 rounded-full border border-[var(--color-champagne)] bg-[#FFFDF5] px-4 py-2.5">
             <span>🔍</span><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions in this subject…" className="w-full bg-transparent font-medium outline-none placeholder:text-[var(--color-toffee)]" aria-label="Search questions" />
           </div>
@@ -145,20 +148,20 @@ export default function PracticePage() {
             <button onClick={() => setSession(session + 1)} className="btn-cream !min-h-[40px] !px-4 !text-[.82rem]">🔀 New Set</button>
             <Link href="/tests" className="chip">🏆 Timed mode? Give a Mock →</Link>
           </div>
-        </div>
+        </div>}
 
         {loadErr && (
-          <div className="card-gold mt-5 p-5 text-center"><span className="text-4xl">📶</span><p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Questions could not load.</strong> Check your connection and try again — previously opened subjects keep working offline.</p><button onClick={() => setSession((s) => s + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry</button></div>
+          <div className="card-gold mt-5 p-5 text-center"><span className="text-4xl">📶</span><p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">Questions could not load.</strong> Check your connection and try again. Offline availability depends on what your device has cached.</p><button onClick={() => setRetry((n) => n + 1)} className="btn-gold mt-3 !min-h-[44px]">↻ Retry</button></div>
         )}
 
-        {pyqOnly && !loading && filtered.length === 0 && (
+        {!topicSet && pyqOnly && !loading && filtered.length === 0 && (
           <div className="card-gold mt-5 p-5 text-center"><span className="text-4xl">🛡️</span><p className="mt-2 font-medium"><strong className="font-black text-[var(--color-cocoa)]">No verified PYQs in this slice yet — by design.</strong> Real PYQs appear only with official exam+year attribution (see <Link href="/pyq" className="font-black text-[var(--color-bronze)] underline">PYQ Library</Link>). Till then, untick PYQ Only and practise the explained originals.</p></div>
         )}
 
         <div className="mt-6" key={session + subject + topic + diff + String(pyqOnly)}>
           {loading ? <p className="card-gold p-5 text-center font-medium">⏳ Loading your questions — just this subject, nothing extra…</p>
           : practiceQs.length ? <Practice questions={session % 2 === 0 ? practiceQs : [...practiceQs].reverse()} lessonKey={`bank-${subject}-${topic}-${diff}-${session}`} />
-          : !pyqOnly && !loadErr && <p className="card-gold p-5 text-center font-medium">No questions match. Try clearing the search or choosing “All”.</p>}
+          : (!pyqOnly || !!topicSet) && !loadErr && <p className="card-gold p-5 text-center font-medium">{topicSet ? "No questions are available in this set." : "No questions match. Try clearing the search or choosing ‘All’."}</p>}
         </div>
       </main>
       <BottomNav />
