@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import type { PracticeQ } from "@/lib/lessons";
+import { recordResult, getState, STATE_META } from "@/lib/learnProgress";
 
 export default function Practice({ questions, lessonKey }: { questions: PracticeQ[]; lessonKey: string }) {
   const [picked, setPicked] = useState<(number | null)[]>(Array(questions.length).fill(null));
@@ -10,12 +11,13 @@ export default function Practice({ questions, lessonKey }: { questions: Practice
      picks so answers can never misalign with new questions. */
   const sig = `${questions.length}|${questions[0]?.q ?? ""}|${questions[questions.length - 1]?.q ?? ""}`;
   useEffect(() => { setPicked(Array(questions.length).fill(null)); }, [sig, questions.length]);
-  useEffect(() => { setDone(localStorage.getItem("apexia-done-" + lessonKey) === "1"); }, [lessonKey]);
+  useEffect(() => { const d = localStorage.getItem("apexia-done-" + lessonKey) === "1"; setDone(d); if (d) setStateLabel(STATE_META[getState(lessonKey)].label); }, [lessonKey]);
   if (!questions.length) return <p className="font-medium">Practice questions arrive with the full lesson. Check back soon!</p>;
   const score = picked.reduce((acc: number, p, i) => acc + (p === questions[i].answer ? 1 : 0), 0);
   const answered = picked.filter((p) => p !== null).length;
 
-  const finish = () => { localStorage.setItem("apexia-done-" + lessonKey, "1"); import("@/lib/student").then(m => m.logStudyDay()); setDone(true); window.scrollTo({ top: document.getElementById("practice")?.offsetTop ?? 0, behavior: "smooth" }); };
+  const [stateLabel, setStateLabel] = useState("");
+  const finish = () => { recordResult(lessonKey, score, questions.length); setStateLabel(STATE_META[getState(lessonKey)].label); import("@/lib/student").then(m => m.logStudyDay()); setDone(true); window.scrollTo({ top: document.getElementById("practice")?.offsetTop ?? 0, behavior: "smooth" }); };
 
   return (
     <div>
@@ -48,7 +50,7 @@ export default function Practice({ questions, lessonKey }: { questions: Practice
         })}
       </div>
       {answered === questions.length && !done && <button onClick={finish} className="btn-gold mt-5 w-full">🎉 Finish Lesson — I scored {score}/{questions.length}</button>}
-      {done && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">🏆 Lesson Completed! Score: {score}/{questions.length}</p><p className="mt-1 font-medium">This chapter is ticked in your progress (saved on this device). In the Student Dashboard step, progress syncs to your account everywhere.</p></div>}
+      {done && <div className="card-gold mt-5 p-5 text-center"><p className="font-black text-[var(--color-cocoa)]">🏆 Lesson Completed! Score: {score}/{questions.length}</p><p className="mt-1 font-medium">Your learning state: <strong>{stateLabel || "recorded"}</strong> (saved on this device). Scoring 70%+ demonstrates understanding; 90%+ on a repeat try demonstrates mastery — finishing alone never does.</p></div>}
     </div>
   );
 }

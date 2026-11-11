@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
 import { subjectsFull } from "@/lib/lessons";
 import { DbLearnLibrary } from "@/components/DbPublic";
+import LearnJourney, { type JourneyItem } from "@/components/LearnJourney";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = { title: "Learn Every Subject — Easy Lessons", description: "Subject-wise easy lessons with tricks, examples and explained practice: Maths, Reasoning, GK, English, Bengali, History, Geography, Polity, Science, Computer, Pedagogy." };
@@ -26,6 +27,19 @@ export default function LearnPage() {
           </div>
           <p className="mt-3 text-[.85rem] font-semibold text-[var(--color-toffee)]">The golden rule: <strong>Exam → Syllabus Path → Lesson → 50-Question Set → Mock.</strong> Follow that loop and nothing is left to confusion.</p>
         </div>
+        {(() => {
+          const items: JourneyItem[] = [];
+          for (const s of subjectsFull) {
+            let n = 0;
+            for (const c of s.chapters) for (const l of c.lessons) {
+              if (n >= 6) break;
+              items.push({ key: `${s.slug}-${c.slug}-${l.slug}`, href: `/learn/${s.slug}/${c.slug}/${l.slug}`, title: l.title, subject: s.name, reason: `it is next in your ${s.name} foundation path — later lessons build on it.` });
+              n++;
+            }
+          }
+          return <LearnJourney items={items} />;
+        })()}
+
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {subjectsFull.map((s) => {
             const lessons = s.chapters.reduce((n, c) => n + c.lessons.length, 0);

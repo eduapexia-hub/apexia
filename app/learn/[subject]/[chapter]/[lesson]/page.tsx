@@ -6,6 +6,10 @@ import Practice from "@/components/Practice";
 import { subjectBySlug, subjectsFull } from "@/lib/lessons";
 import LessonReader from "@/components/LessonReader";
 import { bankPractice } from "@/lib/bankPick";
+import { deepLessonFor } from "@/lib/deepLessons";
+import DeepLesson from "@/components/DeepLesson";
+import ExamBridge from "@/components/ExamBridge";
+import LessonTracker from "@/components/LessonTracker";
 
 export function generateStaticParams() {
   const out: { subject: string; chapter: string; lesson: string }[] = [];
@@ -20,6 +24,11 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
   const l = c.lessons.find((x) => x.slug === lesson); if (!l) notFound();
   // Step 535: universe lessons draw explained practice from the bank by topic.
   const practiceQs = l.practice.length ? l.practice : bankPractice(l.bankKw ?? [], `${subject}-${chapter}-${lesson}`, 8, s.slug, l.title);
+  const deep = deepLessonFor(`${subject}/${chapter}/${lesson}`);
+  const lessonKey = `${s.slug}-${c.slug}-${l.slug}`;
+  const idx = c.lessons.findIndex((x) => x.slug === l.slug);
+  const prev = idx > 0 ? c.lessons[idx - 1] : null;
+  const next = idx >= 0 && idx < c.lessons.length - 1 ? c.lessons[idx + 1] : null;
 
   return (
     <>
@@ -28,7 +37,10 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
         <Link href={`/learn/${s.slug}`} className="chip">← {s.name} · {c.title}</Link>
         <div className="mt-3 flex flex-wrap gap-2"><span className="chip">⏱ {l.mins} minutes</span><span className="chip">{l.free ? "🎁 FREE Lesson" : "🔒 Premium"}</span><span className="chip">📝 {practiceQs.length} Practice Questions</span></div>
 
-        <LessonReader lesson={l} />
+        <LessonTracker lessonKey={lessonKey} />
+        {deep ? <DeepLesson deep={deep} lessonKey={lessonKey} /> : <LessonReader lesson={l} />}
+
+        <ExamBridge subjectSlug={s.slug} unitSlug={c.slug} />
 
         <section id="practice" className="mt-10 scroll-mt-32">
           <h2 className="text-2xl font-black text-[var(--color-cocoa)]">⚡ Now Practise — {practiceQs.length} Questions</h2>
@@ -42,6 +54,13 @@ export default async function LessonPage({ params }: { params: Promise<{ subject
             </div>
           ) : null}
         </section>
+
+        {(prev || next) && (
+          <div className="mt-8 flex flex-wrap gap-2">
+            {prev && <Link href={`/learn/${s.slug}/${c.slug}/${prev.slug}`} className="btn-cream !min-h-[46px]">← Previous: {prev.title}</Link>}
+            {next && <Link href={`/learn/${s.slug}/${c.slug}/${next.slug}`} className="btn-gold !min-h-[46px]">Next Lesson: {next.title} →</Link>}
+          </div>
+        )}
 
         <div className="card-gold mt-8 flex flex-col items-center gap-3 p-5 text-center md:flex-row md:text-left">
           <span className="text-4xl">📚</span>
