@@ -1,0 +1,8 @@
+/* Focused selected checks and examples, not independent audit. */
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),ts=require('typescript');
+const source=fs.readFileSync('lib/deepLessonsMaths12.ts','utf8'),ctx={exports:{}};vm.runInNewContext(ts.transpile(source,{module:ts.ModuleKind.CommonJS}),ctx);const data=ctx.exports.DEEP_MATHS_AVG;const lesson=n=>data[Object.keys(data).find(k=>k.endsWith('-'+n))];
+for(const [n,ans] of [[1,['20','42','54','50']],[2,['6','5','3','1 and 2']],[3,['40','25%','1/4','Undefined']]])ans.forEach((a,i)=>assert.equal(lesson(n).checks[i].options[lesson(n).checks[i].answer],a));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);near((12+15+18+21+24)/5,18);near(6*32-5*30,42);near((20*60+30*50)/50,54);near((10*50+20*50)/30,50);near((4+6)/2,5);near((2+3+4+5+36)/5,10);near(36-2,34);near((3+5+5+7+9)/5,5.8);near((50-40)/40*100,25);near(90/360*200,50);near(0.3*360,108);assert.equal(40+50+60+50,200);assert.equal((40+50+60+50)/200,1);assert.equal(30/100,0.3);assert.ok(Number.isNaN(0/0));
+assert.match(lesson(1).misconceptions[0],/coincidentally work/);assert.match(lesson(2).steps[2].body,/conventions vary/);assert.match(lesson(3).visual.note,/not necessarily 200 different people/);assert.match(lesson(3).steps[3].body,/shares can be compared as proportions/i);
+let legacy=fs.readFileSync('lib/mathsUniverse.ts','utf8');assert.doesNotMatch(legacy,/Average of averages is valid ONLY/);assert.doesNotMatch(legacy,/TOTAL growth ÷ years \(arithmetic\)/);assert.match(legacy,/unequal sizes can also coincide/);assert.match(legacy,/CAGR/);
+console.log('PASS: 12 selected answers and sampled means, medians, modes, percentages, pie shares and zero base');

@@ -1,4 +1,4 @@
-/* Learn Phase 3: Average & Data, lessons 1–3. Examples are original. */
+/* Learn Phase 3: Average & Data, lessons 1–3. Original examples; builder-led Step 619 review. */
 import type { DeepLesson } from "./deepLessons";
 
 export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
@@ -6,11 +6,11 @@ export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
     key: "mathematics/average-data/average-the-balance-point-1",
     objectives: ["Explain the mean as an equal share.", "Find a missing value using total = mean × count.", "Combine groups using their sizes and solve a replacement problem."],
     whyItMatters: "A class average or an average price summarises several numbers in one. Understanding the total behind it helps you check whether that summary makes sense.",
-    foundation: "You need addition, division and the idea of a ratio. The arithmetic mean is what each value would be if the total were shared equally. Here 'average' means arithmetic mean unless another kind is named.",
+    foundation: "You need addition, division and the idea of a ratio. For a nonempty set of numerical values, the arithmetic mean is what each value would be if the total were shared equally. The count must be positive: an empty set has no arithmetic mean. Here 'average' means arithmetic mean unless another kind is named.",
     steps: [
       {h:"1 · Share the total equally",body:"For 12, 15 and 18, the total is 45. Sharing it equally among three positions gives 45 ÷ 3 = 15. Mean = sum of values ÷ number of values. A mean need not be one of the original values."},
       {h:"2 · Recover the hidden total",body:"If five people average 30, their total is 5 × 30 = 150. A sixth joins and the new mean is 32, so the new total is 6 × 32 = 192. The newcomer contributes 192 − 150 = 42. Write old total and new total before subtracting."},
-      {h:"3 · Combine groups by their actual sizes",body:"Twenty students average 60, so their total is 1,200. Thirty students average 50, giving 1,500. Together the mean is (1,200 + 1,500) ÷ (20 + 30) = 54. The simple mean of 60 and 50 is 55, but it ignores the larger second group."},
+      {h:"3 · Combine groups by their actual sizes",body:"Twenty students average 60, so their total is 1,200. Thirty students average 50, giving 1,500. Together the mean is (1,200 + 1,500) ÷ (20 + 30) = 54. The simple mean of 60 and 50 is 55, but it ignores the larger second group. Equal-sized groups do allow the simple mean of group means. Unequal-sized groups can also happen to give the same result, for example if their means are equal; use the weights to be sure."},
       {h:"4 · Replacement changes the total",body:"If one value is removed and another added, the count stays the same. For 8 values, an increase in mean by 2 means the total increases by 8 × 2 = 16. Thus the incoming value is 16 greater than the outgoing one. This assumes no other values change."}
     ],
     visual: {title:"Equal sharing makes the mean visible",head:["Values","Total","Count","Mean"],rows:[["12, 15, 18","45","3","15"],["20 students, mean 60","1,200","20","60"],["30 students, mean 50","1,500","30","50"],["Both groups","2,700","50","54"]],note:"Rebuild each group's total before combining; unequal group sizes matter."},
@@ -22,22 +22,23 @@ export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
     checks:[
       {q:"What is the mean of 10, 20 and 30?",options:["10","20","30","60"],answer:1,why:"Their sum is 60 and the count is 3, so 60 ÷ 3 = 20."},
       {q:"Five values average 30. A sixth makes the mean 32. What is the sixth value?",options:["32","40","42","12"],answer:2,why:"New total 6 × 32 = 192; old total 5 × 30 = 150. Difference = 42."},
-      {q:"20 students average 60 and 30 students average 50. What is their combined mean?",options:["55","54","56","110"],answer:1,why:"(20 × 60 + 30 × 50) ÷ 50 = 54. The larger group has more weight."}
+      {q:"20 students average 60 and 30 students average 50. What is their combined mean?",options:["55","54","56","110"],answer:1,why:"(20 × 60 + 30 × 50) ÷ 50 = 54. The larger group has more weight."},
+      {q:"Two groups of 10 and 20 students each have mean 50. What is the combined mean?",options:["25","50","75","Cannot be found"],answer:1,why:"Their total is 10×50 + 20×50 = 1,500; divide by 30 to get 50. Unequal group sizes can still give the same mean when both group means are equal."}
     ],
-    misconceptions:["The mean of group means is only the combined mean when the groups have equal sizes.","A new mean is not the new person's value; subtract the old total from the new total.","Average speed for equal-distance journeys is not generally the simple mean of the two speeds."],
+    misconceptions:["Assuming the simple mean of group means always gives the combined mean. Equal group sizes guarantee it; unequal sizes can coincidentally work, such as when the group means are equal.","A new mean is not the new person's value; subtract the old total from the new total.","Average speed for equal-distance journeys is not generally the simple mean of the two speeds."],
     memory:"Mean × count restores the total. Combine totals, then divide by the combined count.",
-    examLens:"These are original practice questions. Check the official syllabus for your chosen examination; the lesson does not claim a verified exam-specific requirement or past question.",
+    examLens:"Historical WBPSC Clerkship 2023 Part I lists average. These examples are original, not past questions; check the official syllabus for your particular exam and cycle.",
     recap:["Mean = total ÷ count; total = mean × count.","For a new member, subtract the old total from the new total.","Weight group means by their group sizes.","Next: compare the mean with median and mode."]
   },
   "mathematics/average-data/median-mode-basic-statistics-2": {
     key:"mathematics/average-data/median-mode-basic-statistics-2",
     objectives:["Find the median after sorting odd or even numbers of values.","Identify the mode and recognise ties.","Compare mean, median and mode, and calculate the range."],
     whyItMatters:"A single unusually large value can pull a mean upward. Median and mode offer different views of the same information, useful when reading a set of marks or prices.",
-    foundation:"Start with the preceding lesson's mean. A data set is a collection of values; frequency is how many times a value appears. Sort means arrange values from smallest to largest.",
+    foundation:"Start with the preceding lesson's mean. A data set is a collection of values; frequency is how many times a value appears. For the numerical summaries here, the set must contain at least one value. Sort means arrange values from smallest to largest.",
     steps:[
       {h:"1 · Put values in order",body:"For 9, 3, 7, 5, 5, sort to 3, 5, 5, 7, 9. The median is the middle value, 5. Sorting is essential: the middle of the original list may be different."},
       {h:"2 · Even number of values",body:"For 2, 4, 6, 10, the two middle values are 4 and 6. Their mean is (4 + 6) ÷ 2 = 5, the median. An even-sized set has two central positions, not one."},
-      {h:"3 · Most frequent and spread",body:"The mode is the value occurring most often: 3, 5, 5, 7, 9 has mode 5. If two values tie for highest frequency, both are modes; if all values occur equally often, there is no unique mode. Range = largest − smallest = 9 − 3 = 6."},
+      {h:"3 · Most frequent and spread",body:"The mode is the value occurring most often: 3, 5, 5, 7, 9 has mode 5. If two values tie for the highest frequency, both can be called modes. If distinct values all occur equally often, conventions vary: some say no mode, others list all tied values. There is no unique mode; state the convention if needed. Range = largest − smallest = 9 − 3 = 6."},
       {h:"4 · Compare summaries",body:"For 2, 3, 4, 5, 36, the median is 4 but the mean is 50 ÷ 5 = 10. The large value pulls the mean upward. Neither measure is automatically wrong: they describe different features. Inspect the data before choosing a summary."}
     ],
     visual:{title:"One set, four descriptions: 3, 5, 5, 7, 9",head:["Measure","Question","Result"],rows:[["Mean","Equal share of 29 among 5","5.8"],["Median","Middle of sorted values","5"],["Mode","Most frequent value","5"],["Range","Largest minus smallest","6"]],note:"Mean uses every value; median uses position; mode uses frequency."},
@@ -49,11 +50,12 @@ export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
     checks:[
       {q:"What is the median of 8, 2, 6?",options:["2","6","8","16"],answer:1,why:"Sort to 2, 6, 8; the middle value is 6."},
       {q:"What is the median of 2, 4, 6, 10?",options:["4","5","6","5.5"],answer:1,why:"The middle pair is 4 and 6; their mean is 5."},
-      {q:"What is the mode of 1, 2, 2, 3, 3, 3?",options:["1","2","3","No mode"],answer:2,why:"3 occurs three times, more often than any other value."}
+      {q:"What is the mode of 1, 2, 2, 3, 3, 3?",options:["1","2","3","No mode"],answer:2,why:"3 occurs three times, more often than any other value."},
+      {q:"In 1, 1, 2, 2, 3, which values tie for the highest frequency?",options:["1 only","2 only","1 and 2","3 only"],answer:2,why:"Both 1 and 2 occur twice, while 3 occurs once; 1 and 2 are tied modes."}
     ],
     misconceptions:["Do not take the middle before sorting.","For an even count, average the two middle values, not the two endpoints.","Mode is the most frequent value, not its frequency; a set can have multiple modes."],
     memory:"Mean shares; median is middle; mode is most frequent; range is the gap from smallest to largest.",
-    examLens:"Original practice only. Exam-specific coverage remains subject to official syllabus verification.",
+    examLens:"Original practice only. Historical WBPSC Clerkship 2023 names average, not median, mode or range separately. Verify the official syllabus for your exam and cycle.",
     recap:["Sort first to locate the median.","Even count: average the middle pair.","Mode depends on frequency; range is maximum minus minimum.","Return to average for the mean; use all three summaries when interpreting data."]
   },
   "mathematics/average-data/data-interpretation-tables-bars-pies-3": {
@@ -63,11 +65,11 @@ export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
     foundation:"You need fractions, percentage and average. A pie chart represents a whole as 360 degrees; its sectors show portions of the same whole. A bar's height or length is read using the labelled scale.",
     steps:[
       {h:"1 · Read the question and units",body:"Before calculating, identify the row or bar, the unit and the period. If a bar scale says each division is 10 students, a height of 4 divisions means 40 students, not 4. A truncated axis can exaggerate visual differences; use the labelled values."},
-      {h:"2 · Difference is not percentage change",body:"A count rising from 40 to 50 increases by 10. Percentage increase uses the original 40 as base: 10 ÷ 40 × 100 = 25%. The percentage share of 50 in a total of 200 is instead 50 ÷ 200 × 100 = 25%. Same numerical answer here, different bases and questions."},
+      {h:"2 · Difference is not percentage change",body:"A count rising from 40 to 50 increases by 10. Percentage increase uses the original 40 as base: 10 ÷ 40 × 100 = 25%. A zero original value makes this ordinary percentage-change calculation undefined; do not divide by zero. The percentage share of 50 in a total of 200 is instead 50 ÷ 200 × 100 = 25%. Same numerical answer here, different bases and questions."},
       {h:"3 · From pie angle to share",body:"A 90° sector is 90/360 = 1/4 of the whole. If the entire chart represents 200 people, the sector represents 200 × 1/4 = 50 people. Conversely, a 30% share has angle 30/100 × 360° = 108°. This assumes the full pie represents the stated total."},
-      {h:"4 · Check what can be concluded",body:"A table of numbers can give totals and differences; a pie gives proportions of its own total. Do not compare sector quantities across two pies unless their totals are known. Check that your calculated parts add to the stated whole where appropriate."}
+      {h:"4 · Check what can be concluded",body:"A table of numbers can give totals and differences; a pie gives proportions of its own total. Sector shares can be compared as proportions even if the totals differ; compare actual sector quantities across two pies only when their totals are known. Check that your calculated parts add to the stated whole where appropriate."}
     ],
-    visual:{title:"A small attendance table",head:["Day","Students","Share of 200"],rows:[["Monday","40","20%"],["Tuesday","50","25%"],["Wednesday","60","30%"],["Thursday","50","25%"],["Total","200","100%"]],note:"Tuesday exceeds Monday by 10 students, or 25% of Monday's 40. Tuesday's share of the whole is also 25%, by coincidence."},
+    visual:{title:"A small attendance table",head:["Day","Attendance count","Share of 200 attendance entries"],rows:[["Monday","40","20%"],["Tuesday","50","25%"],["Wednesday","60","30%"],["Thursday","50","25%"],["Total","200","100%"]],note:"The 200 is a sum of daily attendance entries, not necessarily 200 different people: the same student can attend on multiple days. Tuesday exceeds Monday by 10, or 25% of Monday’s 40; its share of all entries is also 25%, by coincidence."},
     examples:[
       {title:"Easy · Difference",steps:["Monday has 40 students and Tuesday 50.","Subtract 40 from 50.","Difference = 10 students."],answer:"10 students"},
       {title:"Medium · Percentage increase",steps:["Attendance rises from 40 to 50.","Increase = 50 − 40 = 10. Base = original 40.","Increase percentage = 10 ÷ 40 × 100 = 25%."],answer:"25% increase"},
@@ -76,11 +78,12 @@ export const DEEP_MATHS_AVG: Record<string, DeepLesson> = {
     checks:[
       {q:"A bar spans 4 divisions, each representing 10 students. What value does it show?",options:["4","10","40","400"],answer:2,why:"4 divisions × 10 students per division = 40 students."},
       {q:"A count rises from 40 to 50. What is its percentage increase?",options:["10%","20%","25%","50%"],answer:2,why:"Increase 10 ÷ original 40 × 100 = 25%."},
-      {q:"What fraction of a full pie is a 90° sector?",options:["1/2","1/3","1/4","1/5"],answer:2,why:"90 ÷ 360 = 1/4 of the whole."}
+      {q:"What fraction of a full pie is a 90° sector?",options:["1/2","1/3","1/4","1/5"],answer:2,why:"90 ÷ 360 = 1/4 of the whole."},
+      {q:"A count rises from 0 to 10. What is the ordinary percentage increase from the original count?",options:["10%","100%","1,000%","Undefined"],answer:3,why:"The original base is zero, so (10 − 0) ÷ 0 is undefined. The absolute increase is 10."}
     ],
-    misconceptions:["Using the new value as the base for a percentage increase instead of the original value.","Treating bar-chart divisions as units without checking the scale.","Comparing pie-sector counts from charts with unknown or different totals."],
+    misconceptions:["Using the new value as the base for a percentage increase instead of the original value.","Treating bar-chart divisions as units without checking the scale.","Assuming a larger pie-sector share implies a larger count when chart totals are unknown or different. Shares themselves can be compared."],
     memory:"Labels → units → base → calculation → sanity check. For a pie, angle ÷ 360° = share.",
     examLens:"Original illustrative data and questions, not official statistics or past questions. Verify the syllabus for your particular exam.",
-    recap:["Read the title, units, scale and time period.","Difference is a count; percentage change uses the starting value as its base.","A sector's share is its angle divided by 360°.","Next: probability uses fractions to describe chance."]
+    recap:["Read the title, units, scale and time period.","Difference is an absolute change; ordinary percentage change uses a nonzero starting value as its base.","A sector's share is its angle divided by 360°.","Next: probability uses fractions to describe chance."]
   }
 };
