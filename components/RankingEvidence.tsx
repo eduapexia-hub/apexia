@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import RankingTransfer from "@/components/RankingTransfer";
 import { FIRST, REVISION, KEY, WAIT_MS, compare, readEvidence, score, type Attempt, type Evidence, type EvidenceQuestion } from "@/lib/rankingEvidence";
 
 /* A separate opt-in activity. Never writes to canonical lesson progress. */
@@ -54,6 +55,9 @@ export default function RankingEvidence() {
       {questions.map((q, i) => <fieldset key={q.tier} className="mt-4 rounded-xl border border-[var(--color-champagne)] p-4"><legend className="font-bold">{q.tier} · Question {i + 1}</legend><p className="font-medium">{q.q}</p>{q.options.map((o, j) => <label key={o} className="mt-2 flex min-h-[44px] items-center gap-2"><input type="radio" name={`ranking-pilot-${i}`} checked={picked[i] === j} onChange={() => setPicked(old => old.map((v, k) => k === i ? j : v))} />{o}</label>)}</fieldset>)}
       <button className="btn-gold mt-4 w-full" disabled={picked.some(n => n === null)} onClick={submit}>Submit and save {evidence ? "revision" : "first attempt"}</button>
     </div>}
-    {loaded && evidence && <p className="mt-4 text-sm">Suggested next step: {score((evidence.revision ?? evidence.first).answers, evidence.revision ? REVISION : FIRST) < 3 ? "revisit the worked steps and the explanation for any missed question before trying another problem." : "explain the method without the guide, then try a different problem; a perfect short score alone is not mastery."}</p>}
+    {loaded && evidence && <div className="mt-4 text-sm"><p className="font-bold">Suggested next steps, based on your latest set:</p>
+      {(() => { const a = (evidence.revision ?? evidence.first).answers; const qs = evidence.revision ? REVISION : FIRST; const advice = ["Foundation: draw a short row and count the person once when combining ranks.", "Application: review total − left rank + 1, then check that the two ranks add to total + 1.", "More demanding: mark the positions of the two people and count the gap before combining B’s ranks."]; const missed = advice.filter((_, i) => a[i] !== qs[i].answer); return missed.length ? <ul className="mt-1 list-disc pl-5">{missed.map(v => <li key={v}>{v}</li>)}</ul> : <p>Explain the method without the guide, then try a different problem; a perfect short score alone is not mastery.</p>; })()}
+    </div>}
+    <RankingTransfer />
   </section>;
 }
