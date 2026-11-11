@@ -14,6 +14,7 @@ import { scienceUnits } from "./scienceUniverse";
 import { englishUnits } from "./englishUniverse";
 import { gkUnits } from "./gkUniverse";
 import type { Exam } from "./exams";
+import { exportedPriority } from "./syllabusExport";
 
 export type Priority = "must" | "important" | "advanced";
 export const PRIORITY_META: Record<Priority, { chip: string; label: string }> = {
@@ -113,9 +114,10 @@ export interface PathUnit { slug: string; title: string; icon: string; level: st
 
 export function mathsPathForExam(exam: Exam): { profileLabel: string; units: PathUnit[]; totalTopics: number } {
   const profile = profileForExam(exam);
+  const overlay = (slug: string): Priority | undefined => exportedPriority(profile.id, "mathematics", slug) ?? profile.maths[slug];
   const units: PathUnit[] = [];
   for (const u of mathsUnits) {
-    const priority = profile.maths[u.slug];
+    const priority = overlay(u.slug);
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority, firstLesson: "" });
   }
@@ -130,7 +132,7 @@ export function reasoningPathForExam(exam: Exam): { profileLabel: string; units:
   const profile = profileForExam(exam);
   const units: RPathUnit[] = [];
   for (const u of reasoningUnits) {
-    const priority = profile.reasoning[u.slug];
+    const priority = exportedPriority(profile.id, "reasoning", u.slug) ?? profile.reasoning[u.slug];
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
   }
@@ -141,7 +143,7 @@ export function reasoningPathForExam(exam: Exam): { profileLabel: string; units:
 
 /* STEP 540 — Science path per exam profile (same 🔴🟡🟢 law). Units not
    listed are not in that exam's Science path; library stays open. */
-const SCIENCE_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+export const SCIENCE_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
   foundation: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology", "sci-everyday-chem"], important: ["sci-electricity", "sci-chemistry-matter", "sci-biology-lab"], advanced: ["sci-physics-lab", "sci-chemistry-lab", "sci-tet-modern"] },
   clerkship: { must: ["sci-measurement-motion", "sci-heat-light-sound", "sci-electricity", "sci-chemistry-matter", "sci-everyday-chem", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology"], important: ["sci-physics-lab", "sci-chemistry-lab", "sci-biology-lab"], advanced: ["sci-tet-modern"] },
   wbcs: { must: ["sci-measurement-motion", "sci-electricity", "sci-chemistry-matter", "sci-chemistry-lab", "sci-cell-nutrition", "sci-human-body", "sci-health-ecology", "sci-biology-lab"], important: ["sci-heat-light-sound", "sci-everyday-chem", "sci-physics-lab"], advanced: ["sci-tet-modern"] },
@@ -281,7 +283,7 @@ export function sciencePathForExam(exam: Exam): { profileLabel: string; units: S
   const map = SCIENCE_PATHS[profile.id] ?? SCIENCE_PATHS.clerkship;
   const units: SPathUnit[] = [];
   for (const u of scienceUnits) {
-    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
+    const priority: Priority | undefined = exportedPriority(profile.id, "science", u.slug) ?? (map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined);
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
   }
@@ -291,7 +293,7 @@ export function sciencePathForExam(exam: Exam): { profileLabel: string; units: S
 }
 
 /* STEP 551 — English path per exam profile (same priority law). */
-const ENGLISH_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+export const ENGLISH_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
   foundation: { must: ["eng-parts-of-speech", "eng-tense-lab", "eng-articles-determiners", "eng-vocabulary-core", "eng-idioms-confusables", "eng-comprehension-lab", "eng-writing-skills"], important: ["eng-voice-narration", "eng-clause-sentence", "eng-context-spelling", "eng-exam-mastery"], advanced: ["eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-deep-vocab-grammar", "eng-writing-complete"] },
   clerkship: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-comprehension-lab", "eng-exam-mastery"], important: ["eng-context-spelling", "eng-writing-skills"], advanced: ["eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-deep-vocab-grammar", "eng-writing-complete"] },
   wbcs: { must: ["eng-parts-of-speech", "eng-articles-determiners", "eng-tense-lab", "eng-voice-narration", "eng-clause-sentence", "eng-vocabulary-core", "eng-idioms-confusables", "eng-context-spelling", "eng-comprehension-lab", "eng-writing-skills", "eng-exam-mastery", "eng-advanced-grammar", "eng-vocabulary-advanced", "eng-descriptive-lab", "eng-closure-lab"], important: [], advanced: [] },
@@ -307,7 +309,7 @@ export function englishPathForExam(exam: Exam): { profileLabel: string; units: E
   const map = ENGLISH_PATHS[profile.id] ?? ENGLISH_PATHS.clerkship;
   const units: EPathUnit[] = [];
   for (const u of englishUnits) {
-    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
+    const priority: Priority | undefined = exportedPriority(profile.id, "english", u.slug) ?? (map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined);
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
   }
@@ -318,7 +320,7 @@ export function englishPathForExam(exam: Exam): { profileLabel: string; units: E
 
 /* STEP 558 — GK & WB path per exam profile (same priority law).
    GK is tested by EVERY WB exam; WB-first units are 🔴 everywhere. */
-const GK_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
+export const GK_PATHS: Record<string, { must: string[]; important: string[]; advanced: string[] }> = {
   foundation: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-india-glance", "gk-wb-districts", "gk-schemes-governance"], important: ["gk-wb-people", "gk-world-static", "gk-wb-history", "gk-static-depth", "gk-static-master"], advanced: ["gk-india-depth", "gk-world-depth"] },
   clerkship: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-wb-districts", "gk-schemes-governance"], important: ["gk-world-static", "gk-wb-history", "gk-india-depth", "gk-static-depth", "gk-static-master"], advanced: ["gk-world-depth"] },
   wbcs: { must: ["gk-wb-glance", "gk-wb-geo-eco", "gk-wb-people", "gk-india-glance", "gk-world-static", "gk-wb-districts", "gk-wb-history", "gk-india-depth", "gk-schemes-governance", "gk-static-depth", "gk-static-master"], important: ["gk-world-depth"], advanced: [] },
@@ -334,11 +336,28 @@ export function gkPathForExam(exam: Exam): { profileLabel: string; units: GkPath
   const map = GK_PATHS[profile.id] ?? GK_PATHS.clerkship;
   const units: GkPathUnit[] = [];
   for (const u of gkUnits) {
-    const priority: Priority | undefined = map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined;
+    const priority: Priority | undefined = exportedPriority(profile.id, "gk", u.slug) ?? (map.must.includes(u.slug) ? "must" : map.important.includes(u.slug) ? "important" : map.advanced.includes(u.slug) ? "advanced" : undefined);
     if (!priority) continue;
     units.push({ slug: u.slug, title: u.title, icon: u.icon, level: u.level, topics: u.lessons.length, priority });
   }
   const order: Record<Priority, number> = { must: 0, important: 1, advanced: 2 };
   units.sort((a, b) => order[a.priority] - order[b.priority]);
   return { profileLabel: profile.label, units, totalTopics: units.reduce((n, u) => n + u.topics, 0) };
+}
+
+/* Step 579: flattened profile assignments (profile -> subject -> unit slug
+   -> priority) — the reconciliation surface for the syllabus_map export.
+   Highest tier wins, mirroring the path functions above. */
+export function profileAssignments(profileId: string): Record<string, Record<string, Priority>> {
+  const out: Record<string, Record<string, Priority>> = { mathematics: {}, reasoning: {}, science: {}, english: {}, gk: {} };
+  const prof = PROFILES.find((x) => x.id === profileId);
+  if (prof) { out.mathematics = { ...(prof.maths as Record<string, Priority>) }; out.reasoning = { ...(prof.reasoning as Record<string, Priority>) }; }
+  const lift = (map: { must: string[]; important: string[]; advanced: string[] } | undefined, key: string) => {
+    if (!map) return;
+    for (const slug of map.advanced) out[key][slug] = "advanced";
+    for (const slug of map.important) out[key][slug] = "important";
+    for (const slug of map.must) out[key][slug] = "must";
+  };
+  lift(SCIENCE_PATHS[profileId], "science"); lift(ENGLISH_PATHS[profileId], "english"); lift(GK_PATHS[profileId], "gk");
+  return out;
 }
