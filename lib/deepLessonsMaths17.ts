@@ -1,4 +1,4 @@
-/* Learn Phase 3: AP/GP and sets. Original checks; builder-led AP/GP review in Step 624. */
+/* Learn Phase 3: AP/GP and sets. Original checks; builder-led AP/GP Step 624 and sets Step 625 reviews. */
 import type { DeepLesson } from "./deepLessons";
 
 export const DEEP_MATHS_SERIES_SETS: Record<string, DeepLesson> = {
@@ -39,13 +39,13 @@ export const DEEP_MATHS_SERIES_SETS: Record<string, DeepLesson> = {
     key:"mathematics/algebra/sets-venn-basic-logic-5",
     objectives:["Identify membership, subsets, the empty set and the universal set.","Find union, intersection and complement using elements or counts.","Avoid double-counting in two- and three-set Venn problems."],
     whyItMatters:"In a class survey, some students may choose both subjects. Sets and Venn diagrams let us count people without counting the same student twice.",
-    foundation:"A set is a collection of distinct objects called elements. The symbol ∈ means 'is an element of'. We write n(A) for the number of elements of a finite set A. A universal set U describes the full group under discussion.",
+    foundation:"A set is a well-defined collection of distinct objects called elements: {1, 1, 2} is the same set as {1, 2}. The symbol ∈ means “is an element of”; ⊆ compares two sets. We write n(A) for the number of elements of a finite set A. A universal set U describes the full group under discussion, and A and B are subsets of U here.",
     steps:[
-      {h:"1 · Membership and subsets",body:"Let U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4}. Then 2 ∈ A but 4 ∉ A. A subset contains only elements of its parent set: {1, 2} ⊆ A. The empty set ∅ has no elements and is a subset of every set. The power set of {1, 2} is {∅, {1}, {2}, {1, 2}}: the set of all its subsets."},
+      {h:"1 · Membership and subsets",body:"Let U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4}. Then 2 ∈ A but 4 ∉ A. A subset contains only elements of its parent set: {1, 2} ⊆ A. The empty set ∅ has no elements and is a subset of every set; a set is also a subset of itself. Do not confuse 1 ∈ A with {1} ⊆ A. The power set of {1, 2} is {∅, {1}, {2}, {1, 2}}: the set of all its subsets. For n distinct elements, each element is either included or excluded, yielding 2ⁿ subsets. Even ∅ has one subset, itself: 2⁰ = 1."},
       {h:"2 · Union, intersection and complement",body:"A ∪ B means elements in A or B or both: {1, 2, 3, 4}. A ∩ B means elements in both: {3}. The complement A′ means elements in U but not A: {4, 5}. A − B means elements in A but not B: {1, 2}. Complement always depends on the chosen U."},
-      {h:"3 · Two-set count",body:"Among 100 students, 60 study maths, 45 English and 25 both. Adding 60 + 45 counts the 25 twice. At least one = 60 + 45 − 25 = 80; neither = 100 − 80 = 20. Only maths = 60 − 25 = 35, only English = 45 − 25 = 20. Check all regions: 35 + 25 + 20 + 20 = 100."},
-      {h:"4 · Three sets: add the centre back",body:"For finite sets, n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C). An element in all three was added three times then subtracted three times, so add it back once. Pairwise intersections in this formula include any elements in all three."},
-      {h:"5 · Logic and set laws",body:"OR in a union is inclusive: either or both. AND in an intersection requires both. De Morgan's laws are (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′, always relative to U. Read the first as 'not in either set' = 'not in A and not in B'."}
+      {h:"3 · Two-set count",body:"Among 100 students, 60 study maths, 45 English and 25 both. Adding 60 + 45 counts the 25 twice. At least one = 60 + 45 − 25 = 80; neither = 100 − 80 = 20. Only maths = 60 − 25 = 35, only English = 45 − 25 = 20. Check all regions: 35 + 25 + 20 + 20 = 100. The overlap cannot exceed either group and each region must be nonnegative; inconsistent survey numbers cannot describe valid sets."},
+      {h:"4 · Three sets: add the centre back",body:"For finite sets, n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C). An element in all three was added three times then subtracted three times, so add it back once. Pairwise intersections in this formula include any elements in all three. Example: n(A), n(B), n(C) are 10, 9, 8; n(A∩B), n(B∩C), n(C∩A) are 3, 2, 2; and n(A∩B∩C) is 1. Centre = 1; pair-only regions are 2, 1, 1. Then A-only = 10 − 2 − 1 − 1 = 6; B-only = 5; C-only = 5. Adding all seven disjoint regions gives 6 + 5 + 5 + 2 + 1 + 1 + 1 = 21. Exactly one = 6 + 5 + 5 = 16, not 21."},
+      {h:"5 · Logic and set laws",body:"OR in a union is inclusive: either or both. AND in an intersection requires both. De Morgan's laws are (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′, always relative to U. Read the first as “not in either set” = “not in A and not in B”. With U = {1, 2, 3, 4, 5}, A = {1, 2, 3} and B = {3, 4}, (A ∪ B)′ = {5}; A′ ∩ B′ = {4, 5} ∩ {1, 2, 5} = {5} as well."}
     ],
     visual:{title:"Two-set survey: 100 students",head:["Region","Count","Why"],rows:[["Only maths","35","60 − 25"],["Both","25","Given"],["Only English","20","45 − 25"],["Neither","20","100 − 80"],["Total","100","35 + 25 + 20 + 20"]],note:"The two 'only' groups and the overlap do not overlap with one another; each person is counted once."},
     examples:[
@@ -56,11 +56,15 @@ export const DEEP_MATHS_SERIES_SETS: Record<string, DeepLesson> = {
     checks:[
       {q:"If A = {1, 2, 3} and B = {3, 4}, what is A ∩ B?",options:["{1, 2, 3, 4}","{3}","{1, 2}","∅"],answer:1,why:"3 is the only element present in both sets."},
       {q:"Of 100 people, 60 are in A, 45 in B and 25 in both. How many are in neither?",options:["20","25","45","80"],answer:0,why:"At least one = 60 + 45 − 25 = 80; neither = 100 − 80 = 20."},
-      {q:"How many subsets does {1, 2} have?",options:["2","3","4","5"],answer:2,why:"Its subsets are ∅, {1}, {2}, and {1, 2}: four in total."}
+      {q:"How many subsets does {1, 2} have?",options:["2","3","4","5"],answer:2,why:"Its subsets are ∅, {1}, {2}, and {1, 2}: four in total."},
+      {q:"How many subsets does the empty set ∅ have?",options:["0","1","2","Infinitely many"],answer:1,why:"The empty set has one subset: ∅ itself. The power set of ∅ is {∅}, containing one element."},
+      {q:"For the three-set example n(A)=10, n(B)=9, n(C)=8; pairwise counts AB=3, BC=2, CA=2 and triple count 1, how many are in exactly one set?",options:["16","21","20","7"],answer:0,why:"A-only = 6, B-only = 5, C-only = 5; exactly one = 16. The pairwise counts include the triple intersection."},
+      {q:"U = {1, 2, 3, 4, 5}, A = {1, 2, 3}, B = {3, 4}. What is (A ∪ B)′?",options:["{3}","{4, 5}","{5}","∅"],answer:2,why:"A ∪ B = {1, 2, 3, 4}; only 5 lies in U outside that union."},
+      {q:"A survey has 10 people in A, 8 in B and 11 in both. What can be concluded?",options:["The union has 7 people","The numbers are inconsistent","The overlap is valid","Exactly one person is in neither"],answer:1,why:"The overlap cannot exceed either group; 11 is greater than both 10 and 8, so these counts cannot describe sets."}
     ],
     misconceptions:["Union's OR includes the overlap unless 'only one' is specified.","Adding group totals double-counts their overlap; subtract it once.","Pairwise intersections in the three-set formula include the triple intersection.","A complement depends on the stated universal set."],
     memory:"Union joins; intersection is shared; complement is outside the set but inside U. Add groups, subtract overlap.",
     examLens:"WBPSC's official Audit and Accounts Service 2022 main compulsory Paper D names types of sets, power sets, set operations and set laws. This is historical cycle-specific evidence, not a blanket requirement for other exams. Examples are original.",
-    recap:["A subset's elements all lie in the parent set; the power set contains all subsets.","Union means either or both; intersection means both; complement is relative to U.","Two-set union count = n(A) + n(B) − n(A ∩ B).", "Three-set inclusion–exclusion adds the triple intersection back."]
+    recap:["A subset’s elements all lie in the parent set; the power set contains all subsets, with 2ⁿ subsets for n distinct elements.","Union means either or both; intersection means both; complement is relative to U.","Two-set union count = n(A) + n(B) − n(A ∩ B).", "Three-set inclusion–exclusion adds the triple intersection back."]
   }
 };
