@@ -20,12 +20,12 @@ export default function LearnPage() {
         <div className="card-gold hero-glow mt-6 p-5 md:p-6">
           <span className="chip">🧭 New Here? Start With Your Exam — Not With the Whole Library</span>
           <h2 className="mt-3 text-xl font-black text-[var(--color-cocoa)]">Confused about what to study? <span className="gold-text">Your exam decides.</span></h2>
-          <p className="mt-1.5 max-w-3xl font-medium">This library holds everything — 260+ Maths topics alone. You do <strong>not</strong> need all of it. Open your target exam and Apexia shows you <strong>only your chapters</strong>, in priority order: 🔴 Must Do → 🟡 Important → 🟢 If Time Permits, each topic ending in a full 50-question practice set. Already know your topics? Browse freely here — the library never locks a door.</p>
+          <p className="mt-1.5 max-w-3xl font-medium">Explore the full subject library, or choose an exam to see its available study path. Exam pathways and priorities are provisional until checked against the applicable official syllabus; they may not include every requirement.</p>
           <div className="mt-4 flex flex-wrap gap-2">
             <Link href="/exams" className="btn-gold !min-h-[50px]">🏛️ Choose My Exam → See My Path</Link>
             <Link href="/onboarding" className="btn-cream !min-h-[50px]">🎯 Set My Target Exams</Link>
           </div>
-          <p className="mt-3 text-[.85rem] font-semibold text-[var(--color-toffee)]">The golden rule: <strong>Exam → Syllabus Path → Lesson → 50-Question Set → Mock.</strong> Follow that loop and nothing is left to confusion.</p>
+          <p className="mt-3 text-[.85rem] font-semibold text-[var(--color-toffee)]">Use the exam path as a starting guide, then check the official notice for your recruitment cycle. Lesson depth and practice availability vary.</p>
         </div>
         {(() => {
           const items: JourneyItem[] = [];
@@ -33,7 +33,8 @@ export default function LearnPage() {
             let n = 0;
             for (const c of s.chapters) for (const l of c.lessons) {
               if (n >= 6) break;
-              items.push({ key: `${s.slug}-${c.slug}-${l.slug}`, href: `/learn/${s.slug}/${c.slug}/${l.slug}`, title: l.title, subject: s.name, reason: `it is next in your ${s.name} foundation path — later lessons build on it.` });
+              if (l.slug === "coming-soon") continue;
+              items.push({ key: `${s.slug}-${c.slug}-${l.slug}`, href: `/learn/${s.slug}/${c.slug}/${l.slug}`, title: l.title, subject: s.name, reason: `it is an early lesson in the ${s.name} library, not an individual syllabus or prerequisite assessment.` });
               n++;
             }
           }

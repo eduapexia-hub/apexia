@@ -1,37 +1,48 @@
 "use client";
-/* Step 585 (Learn Directive §7): the Learn-home journey strip.
-   Server passes a small ordered candidate list (first lessons of the path);
-   this client strip reads honest learning states on this device and shows:
-   Continue (last opened) · Next recommended WITH its reason · state summary
-   · revision-due lessons. Nothing here counts opening a page as learning. */
+/* Small initial candidate list; retrieve the static full-library lookup only when
+   this device has progress. The lookup does not certify syllabus relevance. */
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { allProgress, lastOpenedKey, STATE_META, type LearnState } from "@/lib/learnProgress";
 
 export interface JourneyItem { key: string; href: string; title: string; subject: string; reason: string }
+type LookupItem = Omit<JourneyItem, "reason">;
 
 export default function LearnJourney({ items }: { items: JourneyItem[] }) {
   const [ready, setReady] = useState(false);
   const [states, setStates] = useState<Record<string, LearnState>>({});
   const [last, setLast] = useState<string | null>(null);
-  const [revision, setRevision] = useState<JourneyItem[]>([]);
+  const [lookup, setLookup] = useState<LookupItem[]>([]);
+  const [lookupError, setLookupError] = useState(false);
   const [counts, setCounts] = useState<Record<string, number>>({});
 
   useEffect(() => {
+    let active = true;
     const all = allProgress();
+    const recent = lastOpenedKey();
     const map: Record<string, LearnState> = {};
     const c: Record<string, number> = {};
     for (const a of all) { map[a.key] = a.state; c[a.state] = (c[a.state] ?? 0) + 1; }
-    setStates(map); setCounts(c); setLast(lastOpenedKey());
-    setRevision(items.filter((i) => map[i.key] === "revision-due" || map[i.key] === "needs-reinforcement").slice(0, 3));
-    setReady(true);
+    setStates(map); setCounts(c); setLast(recent); setReady(true);
+    if (all.length || recent) {
+      fetch("/learn-journey-index.json")
+        .then((r) => { if (!r.ok) throw new Error("Lookup unavailable"); return r.json(); })
+        .then((data: unknown) => {
+          if (!Array.isArray(data) || !data.every((i) => i && typeof i.key === "string" && typeof i.href === "string" && i.href.startsWith("/learn/") && typeof i.title === "string" && typeof i.subject === "string")) throw new Error("Invalid lookup");
+          if (active) setLookup(data as LookupItem[]);
+        })
+        .catch(() => { if (active) setLookupError(true); });
+    }
+    return () => { active = false; };
   }, [items]);
 
   if (!ready) return null;
-  const lastItem = items.find((i) => i.key === last);
+  const available: LookupItem[] = lookup.length ? lookup : items;
+  const lastItem = available.find((i) => i.key === last);
+  const revision = available.filter((i) => states[i.key] === "revision-due" || states[i.key] === "needs-reinforcement").slice(0, 3);
   const next = items.find((i) => !states[i.key] || states[i.key] === "not-started" || states[i.key] === "started");
-  const finished = (counts["understood"] ?? 0) + (counts["mastery"] ?? 0) + (counts["completed"] ?? 0);
-  if (!lastItem && !next && !finished) return null;
+  const checked = (counts["understood"] ?? 0) + (counts["completed"] ?? 0) + (counts["needs-reinforcement"] ?? 0) + (counts["revision-due"] ?? 0) + (counts["mastery"] ?? 0);
+  if (!lastItem && !next && !checked && !lookupError) return null;
 
   return (
     <section className="card-gold hero-glow mt-6 p-5 md:p-6">
@@ -47,26 +58,27 @@ export default function LearnJourney({ items }: { items: JourneyItem[] }) {
         )}
         {next && (
           <div className="rounded-2xl bg-[#FEF3C7]/70 p-4">
-            <p className="text-[.75rem] font-black tracking-wide text-[var(--color-bronze)]">⭐ NEXT RECOMMENDED FOR YOU</p>
+            <p className="text-[.75rem] font-black tracking-wide text-[var(--color-bronze)]">⭐ SUGGESTED STARTING POINT</p>
             <p className="mt-1 font-black text-[var(--color-cocoa)]">{next.title}</p>
             <p className="text-[.85rem] font-medium">{next.subject} · Why this one? {next.reason}</p>
-            <Link href={next.href} className="btn-gold mt-3 !min-h-[44px]">Start This Lesson →</Link>
+            <Link href={next.href} className="btn-gold mt-3 !min-h-[44px]">Open This Lesson →</Link>
           </div>
         )}
       </div>
-      {finished > 0 && (
+      {checked > 0 && (
         <p className="mt-3 text-[.88rem] font-medium">
           Latest check states on this device: <strong>{counts["understood"] ?? 0} passed</strong> · <strong>{counts["completed"] ?? 0} completed, more practice recommended</strong> · <strong>{counts["needs-reinforcement"] ?? 0} need reinforcement</strong> · <strong>{counts["revision-due"] ?? 0} due for revision</strong>. Opening a lesson does not count as a completed check; these results do not by themselves prove mastery.
         </p>
       )}
       {revision.length > 0 && (
         <div className="mt-3">
-          <p className="text-[.8rem] font-black tracking-wide text-[var(--color-bronze)]">🔁 REVISION DUE — revisit these before they fade</p>
+          <p className="text-[.8rem] font-black tracking-wide text-[var(--color-bronze)]">🔁 REVISION AND REINFORCEMENT</p>
           <div className="mt-2 flex flex-wrap gap-2">
             {revision.map((i) => <Link key={i.key} href={i.href} className="btn-cream !min-h-[40px] !px-4 !text-[.82rem]">{i.title}</Link>)}
           </div>
         </div>
       )}
+      {lookupError && <p className="mt-3 text-[.85rem] font-medium" role="status">The full lesson lookup is unavailable right now, so some continue or revision links may be missing. Your saved progress has not been removed. Try again when connected.</p>}
     </section>
   );
 }
