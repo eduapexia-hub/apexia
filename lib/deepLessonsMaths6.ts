@@ -113,6 +113,7 @@ export const DEEP_MATHS_RATIO: Record<string, DeepLesson> = {
       "Apply capital × time when a problem states or assumes profit is shared in proportion to the time-weighted investments.",
       "Handle partners who join late or leave early by counting only active months.",
       "Recover a missing capital or duration from a given profit share.",
+      "Calculate changing-capital weights and a working-partner salary only when the agreement specifies it.",
     ],
     whyItMatters: "Partnership examples use ratios to divide a stated profit. The agreement determines the actual sharing rule; textbook questions often explicitly use time-weighted capital.",
     foundation: "Review Ratio Basics and sharing by total parts. In the textbook model used here, partners agree that profit is proportional to invested capital multiplied by the time invested. Under that assumption, the same capital for 12 months has three times the weight of that capital for 4 months. Actual agreements can specify different arrangements.",
@@ -122,6 +123,7 @@ export const DEEP_MATHS_RATIO: Record<string, DeepLesson> = {
       { h: "Step 3 — Reverse questions", body: "Given shares, work backwards: equal durations mean shares ARE the capital ratio; equal capitals mean shares are the time ratio. If A and B invest equally but A stays 12 months and B stays 9, profits split 12:9 = 4:3. A profit ratio alone gives relative weights, not absolute capital. For example, if A:B profit is 3:2, A invested ₹6,000 for 12 months and B invested for 6 months, A's weight is 72,000; B's weight is (2/3) × 72,000 = 48,000; B's capital is 48,000 ÷ 6 = ₹8,000. Without a known weight or capital, the absolute capital cannot be determined." },
       { h: "Step 4 — The checking habit", body: "When all profit is shared in the assumed model, shares must add to total profit, and a partner with greater capital-months has the greater share. If a salary is separately specified, include it in the total according to the stated agreement. Two-second sanity check, every time — it catches the capital-alone trap before the examiner does." },
       { h: "Step 5 — Changing capital during the year", body: "If capital changes, split the timeline into periods and add the weights. Suppose A invests ₹4,000 for 6 months, then ₹6,000 for the next 6: A's weight is 4,000 × 6 + 6,000 × 6 = 60,000 capital-months. B invests ₹5,000 for all 12 months: 5,000 × 12 = 60,000. If profit is shared by time-weighted capital, they share equally. This works because each period contributes its own capital × time to the total weight." },
+      { h: "Step 6 — A salary only when specified", body: "Suppose the stated profit is ₹6,000, and the agreement explicitly gives A a ₹1,000 salary from this profit before the remaining profit is divided 3:2 between A and B. First set aside ₹1,000. The remaining ₹5,000 gives A ₹3,000 and B ₹2,000. Including salary, A receives ₹4,000 and B ₹2,000; together they receive ₹6,000. A different agreement may use a different rule: do not invent a salary, and do not deduct it twice." },
     ],
     visual: {
       title: "📊 See it: why time beats headline capital",
@@ -137,11 +139,16 @@ export const DEEP_MATHS_RATIO: Record<string, DeepLesson> = {
       { title: "Example 1 (easy) — Same duration", steps: ["A invests ₹5,000 and B ₹3,000 for the same full year. Profit ₹4,000.", "Equal time, so profit ratio = capital ratio = 5:3.", "A: 5/8 × 4,000 = ₹2,500; B: ₹1,500. Sum 4,000 ✔."], answer: "A ₹2,500, B ₹1,500" },
       { title: "Example 2 (medium) — Different durations", steps: ["A: ₹6,000 for 12 months. B: ₹8,000 for 6 months. Profit ₹5,000.", "Capital-months: A 72,000; B 48,000 → ratio 3:2.", "A: 3/5 × 5,000 = ₹3,000; B: ₹2,000."], answer: "A ₹3,000, B ₹2,000" },
       { title: "Example 3 (exam level) — Late joiner", steps: ["A starts with ₹12,000. After 4 months B joins with ₹16,000. Year-end profit ₹3,400; find the shares.", "A: 12,000 × 12 = 144,000. B: 16,000 × 8 = 128,000. Ratio = 9:8 (17 parts).", "One part = 3,400 ÷ 17 = ₹200. A: ₹1,800; B: ₹1,600. Sum 3,400 ✔."], answer: "A ₹1,800, B ₹1,600" },
+      { title: "Example 4 — Changing capital", steps: ["A invests ₹4,000 for 6 months, then ₹6,000 for 6 months; B invests ₹5,000 for 12 months.","A's capital-months = 24,000 + 36,000 = 60,000; B's = 60,000.","Under the stated capital × time agreement, a ₹4,000 profit is split equally."], answer: "A ₹2,000, B ₹2,000" },
     ],
     checks: [
       { q: "If the partnership agreement states that profit is proportional to time-weighted capital, the sharing ratio is:", options: ["Capital only", "Time only", "Capital × time", "Always equally"], answer: 2, why: "Under the stated textbook model, the weight for profit-sharing is capital × time (capital-months). An actual agreement can specify a different rule." },
       { q: "Under a capital × time agreement, A invests ₹6,000 for 12 months and B invests ₹8,000 for 6 months. Their profit ratio is:", options: ["2:3", "3:2", "1:1", "4:3"], answer: 1, why: "72,000 : 48,000 = 3:2. B's bigger capital worked only half the year." },
       { q: "A profit of ₹5,000 is shared in the ratio 3:2. A's share is:", options: ["₹2,000", "₹2,500", "₹3,000", "₹3,500"], answer: 2, why: "A gets 3 of 5 parts: 3/5 × 5,000 = ₹3,000." },
+      { q: "Under a capital × time agreement, A invests ₹4,000 for 6 months then ₹6,000 for 6; B invests ₹5,000 for 12 months. What is the profit ratio A:B?", options: ["1:1", "4:5", "6:5", "2:1"], answer: 0, why: "A's weight is 4,000 × 6 + 6,000 × 6 = 60,000; B's is 5,000 × 12 = 60,000. The ratio is 1:1." },
+      { q: "Under a capital × time agreement, A invests ₹6,000 for 12 months; B invests for 6 months. If their profit ratio A:B is 3:2, what was B's capital?", options: ["₹4,000", "₹6,000", "₹8,000", "₹12,000"], answer: 2, why: "A's weight is 72,000. B's weight is 2/3 of that, 48,000; divide by 6 months to get ₹8,000." },
+      { q: "Only the profit ratio 3:2 is given under a capital × time agreement. Can the absolute capitals be uniquely determined?", options: ["Yes, ₹3 and ₹2", "Yes, ₹3,000 and ₹2,000", "No, the absolute amounts are not fixed", "Yes, both are ₹5,000"], answer: 2, why: "The ratio determines relative weights, not their absolute scale; many capital and duration combinations can fit." },
+      { q: "Profit is ₹6,000. An agreement gives A ₹1,000 salary from it first, then splits the remainder 3:2 between A and B. What total does A receive?", options: ["₹3,000", "₹3,600", "₹4,000", "₹4,600"], answer: 2, why: "After salary, ₹5,000 remains. A gets 3/5 × ₹5,000 = ₹3,000, plus the specified ₹1,000 salary, totalling ₹4,000." },
     ],
     misconceptions: [
       "Using capital alone when durations differ under a capital × time agreement. First calculate capital-month weights, unless the question specifies another rule.",
@@ -149,7 +156,7 @@ export const DEEP_MATHS_RATIO: Record<string, DeepLesson> = {
       "Forgetting the add-back check. Shares that do not total the profit are wrong, however elegant the ratio looked.",
     ],
     memory: "🧠 Memory hook: 'Money × months earns the money.' Convert everyone to capital-months, then share by total parts.",
-    examLens: "WBPSC Clerkship 2023 Part I lists partnership in arithmetic. This supports that historical cycle, not question frequency or every other exam. Examples and checks are original.",
+    examLens: "WBPSC Clerkship 2023 Part I lists partnership in arithmetic: https://psc.wb.gov.in/Download?param1=An_20231204154303_Clerkship.pdf&param2=advertisement (scheme appendix). This historical source does not establish later-cycle applicability, question frequency, or each application. Examples and checks are original, not past questions.",
     recap: [
       "Under the stated model, profit ratio = capital × time for each partner (capital-months).",
       "Late joiners count only active months; leavers stop at exit.",
