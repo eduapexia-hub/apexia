@@ -10,7 +10,7 @@ for(const i of [0,0.01,0.05,0.1,0.25]) for(let n=1;n<=12;n++){
  near(fv,i?R*(q**n-1)/i:n*R);near(pv,i?R*(1-q**-n)/i:n*R);near(fvDue,fv*q);near(pvDue,pv*q);near(pv*q**n,fv);cases++;
 }
 near(121/1.1+121/1.21,210);near(3310*1.1,3641);near((1.01**12-1)*100,12.682503013196972);
-const old=load('../backups/step628-pre/mathsUniverse.ts').mathsUniverseChapters().find(c=>c.slug==='interest-world'), now=load('lib/mathsUniverse.ts').mathsUniverseChapters().find(c=>c.slug==='interest-world');
-assert.equal(old.lessons.length,3);assert.equal(now.lessons.length,4);assert.equal(JSON.stringify(now.lessons.slice(0,3)),JSON.stringify(old.lessons));assert.equal(now.lessons[3].slug,'annuities-regular-payments-and-time-value-4');
+const now=load('lib/mathsUniverse.ts').mathsUniverseChapters().find(c=>c.slug==='interest-world');
+const hash=require('crypto').createHash('sha256').update(JSON.stringify(now.lessons.slice(0,3))).digest('hex');assert.equal(hash,'cbdc2517a40dbbd83c8f8b624fee0e34d6f85480684d186896676d96785669c6');assert.equal(now.lessons[3].slug,'annuities-regular-payments-and-time-value-4');
 assert.match(l.examLens,/not the whole item/);assert.match(l.steps[6].body,/Continuous compounding/);assert.match(l.steps[2].body,/i = 0/);
 console.log(`PASS: 7 answer keys, ${cases} rate/count cases independently summed vs PV/FV formulas including due and zero, loan/rate examples and unchanged three existing lesson objects`);
