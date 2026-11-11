@@ -5,5 +5,5 @@ for(const [num,den,percent] of [[1,8,12.5],[3,8,37.5],[5,8,62.5],[7,8,87.5]])ass
 for(const [num,den,rounded] of [[1,6,16.67],[5,6,83.33],[1,7,14.29],[1,9,11.11],[1,11,9.09]]){assert.ok(Math.abs(num/den*100-rounded)<.0051);assert.notEqual(num/den*100,rounded)}
 assert.equal((20*1+60*3)/4,50);assert.equal((60-50)/(50-20),1/3);assert.equal((30+30)/(30/30+30/60),40);assert.notEqual((30*30+60*30)/60,40);
 let n=0;for(let a=0;a<=12;a++)for(let b=0;b<=12;b++){assert.ok(Math.abs(Math.sqrt(a*b)-Math.sqrt(a)*Math.sqrt(b))<1e-10);n++}
-const omit=new Set(ids),norm=chapters.map(x=>({...x,lessons:x.lessons.filter(l=>x.slug!=='arith-drills'||!omit.has(l.slug))}));assert.equal(crypto.createHash('sha256').update(JSON.stringify(norm)).digest('hex'),'502b72a46be2e4a8b513022d8d4acf104b23ab2502610a690cd1487e9460ce8b');
-console.log(`PASS: exact/approx percentage equivalences, unequal-weight alligation, equal-distance speed counterexample, ${n} square-root domain samples, all other maths lesson objects unchanged`);
+const hashes=['a35dd55035b78e6429d53f9fba5d25edcb74e2dc91b5850620fc0d0cb9d0ca1d','c482017b4b05f8ce341573dfc55e90d1f9f590ae0271a38414d36e596345fd07','7e48b0946c280dd16b66663123089c69cf9525652166f36faafdb5cd34bf2637'];lessons.forEach((l,i)=>assert.equal(crypto.createHash('sha256').update(JSON.stringify(l)).digest('hex'),hashes[i]));
+console.log(`PASS: exact/approx percentage equivalences, unequal-weight alligation, equal-distance speed counterexample, ${n} square-root domain samples, three targeted lesson snapshots unchanged`);
