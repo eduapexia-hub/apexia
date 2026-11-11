@@ -3,6 +3,7 @@
    Teaching sections in order, with the knowledge checks embedded as a real
    Practice block — finishing them records an honest learning state. */
 import Practice from "@/components/Practice";
+import RankingEvidence from "@/components/RankingEvidence";
 import type { DeepLesson as DL } from "@/lib/deepLessons";
 
 export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: string }) {
@@ -64,6 +65,8 @@ export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: s
         <p className="mt-1 font-medium">Try these without looking at the answers. Your latest result can help you decide what to revisit; a short check alone cannot prove mastery.</p>
         <div className="mt-5"><Practice questions={deep.checks} lessonKey={lessonKey + "-deepcheck"} progressKey={lessonKey} /></div>
       </section>
+
+      {deep.key === "reasoning/rx-order-seating/rank-from-top-bottom-both-ends-r1" && <RankingEvidence />}
 
       <section className="card-gold mt-6 p-5 md:p-6">
         <h2 className="text-lg font-black text-[var(--color-cocoa)]">🎓 The Exam Lens</h2>
