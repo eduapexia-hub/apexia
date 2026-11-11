@@ -1,5 +1,5 @@
 /* Step 588 (Learn Phase 3, Maths Batch 3): DEEP lessons — Number System 9–12.
-   Closes the Number System unit. Full Master Lesson Standard (§8). Verified. */
+   Number System lessons 9–12; subsequent builder-led corrections in Step 609. */
 import type { DeepLesson } from "./deepLessons";
 
 export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
@@ -13,9 +13,9 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
     whyItMatters: "Money, marks, measurements and every DI table speak decimals. Decimal slips are silent mark-killers: the method is right, the point is wrong, the answer is gone. This lesson makes the point behave.",
     foundation: "A decimal is a fraction wearing a point: 0.7 = 7/10, 0.07 = 7/100, 0.375 = 375/1000. Places after the point are tenths, hundredths, thousandths — place value again, extended to the right.",
     steps: [
-      { h: "Step 1 — Add and subtract: line up the points", body: "Write numbers point-under-point, pad with zeros, add as whole numbers. 15.06 + 8.94: align → 15.06 + 08.94 = 24.00. Subtraction identical: 10 − 6.75 = 3.25 (write 10.00 first). Misaligned points are the number-one decimal error in exams." },
+      { h: "Step 1 — Add and subtract: line up the points", body: "Write numbers point-under-point, pad with zeros, add as whole numbers. 15.06 + 8.94: align → 15.06 + 08.94 = 24.00. Subtraction identical: 10 − 6.75 = 3.25 (write 10.00 first). Keep each place in its own column." },
       { h: "Step 2 — Multiply: count the decimal places", body: "Multiply ignoring points, then place the point: total decimal places in the question = decimal places in the answer. 12.5 × 0.8: 125 × 8 = 1000; places = 1 + 1 = 2 → 10.00. And 0.03 × 0.2: 3 × 2 = 6, places = 3 → 0.006." },
-      { h: "Step 3 — Divide: make the divisor whole", body: "Shift BOTH points right until the divisor is a whole number. 7.2 ÷ 0.09 → multiply both by 100 → 720 ÷ 9 = 80. 2.5 ÷ 0.05 → 250 ÷ 5 = 50. Dividing by 10, 100, 1000 just moves the point left; multiplying moves it right." },
+      { h: "Step 3 — Divide: make the divisor whole", body: "For a nonzero divisor, multiply BOTH dividend and divisor by the same power of 10 until the divisor is a whole number. 7.2 ÷ 0.09 → multiply both by 100 → 720 ÷ 9 = 80. 2.5 ÷ 0.05 → 250 ÷ 5 = 50. Dividing by 10, 100, 1000 just moves the point left; multiplying moves it right." },
       { h: "Step 4 — Fractions ↔ decimals and comparing", body: "Fraction → decimal: divide numerator by denominator (3/8 = 0.375). Memorise the golden set: 1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2, 1/8 = 0.125, 1/3 = 0.333… Comparing: equalise places first — 0.305 vs 0.350 (= 0.35): 305 thousandths < 350 thousandths, so 0.305 is SMALLER. More digits never means bigger." },
     ],
     visual: {
@@ -27,7 +27,7 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
         ["0.705", "705/1000", "1st (largest)"],
         ["0.699", "699/1000", "3rd"],
       ],
-      note: "Pad every decimal to the same number of places, then compare as whole numbers. The 'longer decimal is bigger' instinct (0.69 > 0.7?) is exactly wrong.",
+      note: "For nonnegative decimals, pad to the same number of decimal places and compare corresponding place values. A longer decimal is not automatically bigger: 0.69 < 0.7. For negative decimals, the number farther below zero is smaller: −0.7 < −0.69.",
     },
     examples: [
       { title: "Example 1 (easy) — Aligned addition", steps: ["15.06 + 8.94.", "Align points, pad: 15.06 + 08.94.", "Add: 24.00."], answer: "24.00 (i.e. 24)" },
@@ -45,29 +45,29 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
       "Forgetting to count total decimal places in multiplication, landing 10× or 100× off.",
     ],
     memory: "🧠 Memory hook: 'Points in a line to add; count the places to multiply; shift both to divide.'",
-    examLens: "Direct decimal computation opens foundation papers, and decimal fluency is assumed inside DI, mensuration (units!) and approximation questions across Apexia's mapping. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "WBPSC Clerkship 2023 Part I lists decimals in its historical arithmetic syllabus. The examples and checks here are original, not past questions; verify the applicable cycle before assuming relevance.",
     recap: [
       "Add/subtract: align decimal points, pad zeros.",
       "Multiply: ignore points, then give the answer (sum of decimal places) places.",
       "Divide: shift both points until the divisor is whole.",
-      "Compare only after equalising decimal places.",
+      "Compare place values; padding zeros helps, and negative values need their direction considered.",
     ],
   },
 
   "mathematics/number-system/vulgar-fractions-parts-of-a-whole-10": {
     key: "mathematics/number-system/vulgar-fractions-parts-of-a-whole-10",
     objectives: [
-      "Add, subtract, multiply and divide any two fractions cleanly.",
+      "Add, subtract and multiply fractions, and divide when the divisor is nonzero.",
       "Compare fractions by cross-multiplication in seconds.",
       "Convert between improper fractions and mixed numbers, and find a fraction 'of' a quantity.",
     ],
-    whyItMatters: "Half of arithmetic is fractions in disguise — percentages, ratios, mixtures, time-and-work rates all simplify through fraction skill. WB papers assume this fluency from the first section onward.",
-    foundation: "A fraction a/b means a parts of a whole cut into b equal parts. The denominator names the size of the pieces; the numerator counts them. You can only add pieces of the SAME size — that one sentence explains every fraction rule.",
+    whyItMatters: "Fraction skills support percentages, ratios, mixtures and work-rate calculations.",
+    foundation: "For integers a and b with b ≠ 0, a/b means a divided by b. For positive denominators and nonnegative numerators, it can describe a parts of a whole cut into b equal pieces. Equivalent fractions have the same value; a common denominator makes addition easier.",
     steps: [
-      { h: "Step 1 — Equivalent fractions and lowest form", body: "Multiply or divide top and bottom by the same number — the value never changes: 6/8 = 3/4. Lowest form = divide by the HCF. Every final answer in an exam should be in lowest form; options are printed that way." },
+      { h: "Step 1 — Equivalent fractions and lowest form", body: "Multiply or divide top and bottom by the same nonzero number — the value does not change: 6/8 = 3/4. Lowest form is obtained by dividing numerator and denominator by their HCF. Equivalent forms have the same value, though questions may request lowest terms." },
       { h: "Step 2 — Add and subtract: the LCM floor", body: "Make denominators equal using their LCM. 2/3 + 3/4: LCM of 3, 4 is 12 → 8/12 + 9/12 = 17/12 = 1 5/12. Subtraction: 5/6 − 1/4 = 10/12 − 3/12 = 7/12. Never add denominators — 1/2 + 1/3 is 5/6, not 2/5." },
-      { h: "Step 3 — Multiply and divide", body: "Multiply: tops × tops, bottoms × bottoms, cancelling early where possible: 4/9 × 3/8 = (4×3)/(9×8) = 12/72 = 1/6. Divide: flip the second fraction and multiply: 5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4. 'Of' means multiply: 3/5 of 40 = 24." },
-      { h: "Step 4 — Comparing: cross-multiply", body: "To compare a/b and c/d, compare a×d with c×b. 3/5 vs 5/8: 3×8 = 24 vs 5×5 = 25 → 5/8 is bigger. For a list, cross-compare neighbours, or convert the closest ones. Benchmarks help: everything vs 1/2 (double the numerator vs the denominator: 4/9 → 8 < 9, so less than half)." },
+      { h: "Step 3 — Multiply and divide", body: "Multiply: tops × tops, bottoms × bottoms, cancelling early where possible: 4/9 × 3/8 = (4×3)/(9×8) = 12/72 = 1/6. Divide by a nonzero fraction: flip the second fraction and multiply: 5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4. 'Of' means multiply: 3/5 of 40 = 24." },
+      { h: "Step 4 — Comparing: cross-multiply", body: "For positive denominators b and d, compare a/b and c/d by comparing a×d with c×b. If a denominator is negative, move its minus sign to the numerator first. 3/5 vs 5/8: 3×8 = 24 vs 5×5 = 25 → 5/8 is bigger. For a list, cross-compare neighbours, or convert the closest ones. Benchmarks help: everything vs 1/2 (double the numerator vs the denominator: 4/9 → 8 < 9, so less than half)." },
     ],
     visual: {
       title: "📊 See it: why denominators must match (1/2 + 1/3)",
@@ -90,15 +90,15 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
       { q: "2 1/3 written as an improper fraction is:", options: ["5/3", "7/3", "6/3", "2/3"], answer: 1, why: "(2 × 3 + 1)/3 = 7/3." },
     ],
     misconceptions: [
-      "Adding numerators AND denominators (1/2 + 1/3 = 2/5) — the most common fraction error in every exam hall.",
+      "Adding numerators AND denominators (1/2 + 1/3 = 2/5) — first use a common denominator.",
       "Flipping the FIRST fraction when dividing. Flip the divisor (the second) only.",
       "Comparing fractions by numerator alone ('5/8 vs 3/5: 5 > 3 so 5/8' — accidentally right here, wrong method; always cross-multiply).",
     ],
     memory: "🧠 Memory hook: 'Same floor to add (LCM), flip the second to divide, cross to compare.'",
-    examLens: "Fraction operations underpin Percentage, Ratio, Mixture and Time–Work rates across every profile in Apexia's mapping. Comparison questions are a Clerkship/WBCS staple. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "WBPSC Clerkship 2023 Part I explicitly lists fractions, decimals and recurring decimals. This is evidence for that historical cycle only; these examples and checks are original.",
     recap: [
       "Add/subtract only over a common (LCM) denominator.",
-      "Multiply straight across; divide by flipping the second fraction.",
+      "Multiply straight across; divide by a nonzero second fraction by multiplying by its reciprocal.",
       "'Of' means multiply; answers land in lowest form.",
       "Compare by cross-multiplication or the 1/2 benchmark.",
     ],
@@ -111,13 +111,13 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
       "Convert mixed recurring decimals (0.1666…) by the 9s-and-0s rule.",
       "Recognise rational vs irrational numbers and where decimals terminate.",
     ],
-    whyItMatters: "Recurring-decimal conversion is a small, guaranteed-mark topic in Clerkship/WBCS-style papers — two rules answer every question. It also completes the number-system story: which fractions terminate, which repeat, and why.",
-    foundation: "A rational number is any number writable as p/q (q ≠ 0): 3, −2, 0.5, 0.777… are all rational. Irrationals (√2, π) cannot be written as p/q and their decimals never repeat. A fraction in lowest form terminates exactly when its denominator's prime factors are only 2s and 5s.",
+    whyItMatters: "Recurring decimals connect division and fractions. The examples below show why conversion works and how to predict whether a rational decimal terminates or repeats.",
+    foundation: "A rational number can be written as p/q for integers p and q with q ≠ 0: 3, −2, 0.5 and 0.777… are rational. Irrational numbers such as √2 and π cannot be written as a ratio of integers; their decimal expansions never terminate or eventually repeat. A reduced fraction with a positive denominator terminates exactly when the denominator has no prime factors other than 2 and 5; denominator 1 also qualifies.",
     steps: [
       { h: "Step 1 — Pure recurring: count the repeating block", body: "0.777… = 7/9. 0.272727… = 27/99 = 3/11. Rule: write the repeating block over the same count of 9s, then simplify. Why it works: let x = 0.777…; 10x = 7.777…; subtract: 9x = 7, so x = 7/9. The subtraction kills the infinite tail — beautiful and worth understanding once." },
       { h: "Step 2 — Mixed recurring: 9s then 0s", body: "0.1666…: the non-repeating part is '1' (one digit), the repeating part is '6' (one digit). Numerator = (whole decimal part without the point, 16) − (non-repeating part, 1) = 15. Denominator = one 9 for the repeating digit, one 0 for the non-repeating: 90. So 0.1666… = 15/90 = 1/6 ✔ (matches 1 ÷ 6)." },
       { h: "Step 3 — Numbers with a whole part", body: "Split and rejoin: 2.4545… = 2 + 0.4545… = 2 + 45/99 = 2 + 5/11 = 27/11. And 1.666… = 1 + 6/9 = 1 + 2/3 = 5/3. Never let the whole part enter the 9s rule." },
-      { h: "Step 4 — Terminating test", body: "Reduce the fraction first, then inspect the denominator: only 2s and 5s → terminates (3/8: 8 = 2³ → 0.375). Any other prime factor → recurs (5/12: 12 = 2² × 3 → 0.41666…). This predicts the decimal's behaviour before dividing." },
+      { h: "Step 4 — Terminating test", body: "Reduce the fraction first and make its denominator positive. Denominator 1 or a product of only 2s and 5s → terminates (3/8: 8 = 2³ → 0.375). Any other prime factor → a nonterminating recurring expansion (5/12: 12 = 2² × 3 → 0.41666…). This predicts the decimal's behaviour before dividing." },
     ],
     visual: {
       title: "📊 See it: the two conversion rules side by side",
@@ -146,29 +146,31 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
       "Calling √2 or π rational because you can 'approximately' write them as fractions. Approximation is not equality.",
     ],
     memory: "🧠 Memory hook: '9 for every repeater, 0 for every waiter.' Digits that repeat earn 9s; digits that wait (non-repeating) earn 0s — and get subtracted on top.",
-    examLens: "A compact direct-mark topic in Clerkship/WBCS-style arithmetic within Apexia's mapping, usually one or two questions. The mixed-recurring form (Example 3) is the merit separator. Apexia's own exam-style checks — no PYQ claimed.",
+    examLens: "WBPSC Clerkship 2023 Part I explicitly lists recurring decimals. This confirms the historical syllabus, not question counts or other exams. These are original examples and checks, not past questions.",
     recap: [
       "Pure recurring: repeating block over as many 9s, then simplify.",
       "Mixed recurring: (all digits − non-repeating) over 9s-then-0s.",
       "Keep whole parts outside the rule, then add back.",
-      "Lowest-form denominators with only 2s and 5s terminate; anything else recurs.",
+      "A reduced positive denominator of 1 or with only 2 and 5 as prime factors terminates; any other prime factor gives a nonterminating recurring decimal.",
     ],
   },
 
   "mathematics/number-system/number-system-exam-level-drill-patterns-12": {
     key: "mathematics/number-system/number-system-exam-level-drill-patterns-12",
     objectives: [
-      "Recognise the five Number System costumes examiners actually rotate.",
+      "Recognise several ways earlier Number System skills can appear in mixed questions.",
       "Combine skills: divisibility + largest/smallest number construction.",
       "Work mixed drills at exam speed with a name-the-pattern-first habit.",
     ],
-    whyItMatters: "Real papers never announce 'this is a divisibility question'. They wrap the same five ideas in new sentences. This closing lesson trains recognition — the skill that converts everything in this unit into marks.",
-    foundation: "You now own the whole toolkit: number families, place value, divisibility, unit digits, factorisation, BODMAS, powers and fractions. This lesson is target practice: read, name the skeleton, then compute.",
+    whyItMatters: "Mixed problems can combine skills without naming the method. Identify the quantities and conditions before choosing a tool.",
+    foundation: "Review number families, place value, divisibility, unit digits, factorisation, operation order, powers and fractions. This lesson brings several tools together; revisit earlier lessons whenever you need to.",
     steps: [
-      { h: "Pattern 1 — 'Largest/smallest number divisible by…'", body: "Largest 4-digit number divisible by 6: start at 9,999 and step down until even AND digit-sum divisible by 3. 9,999 is odd; 9,998 even but sum 35 (not ÷3); 9,996: even, sum 33 ✔ → 9,996. Method: begin from the boundary, test the combined rule, walk down (or up for smallest)." },
+      { h: "Pattern 1 — 'Largest/smallest number divisible by…'", body: "Largest 4-digit number divisible by 6: start at 9,999 and step down until even AND digit-sum divisible by 3. 9,999 is odd; 9,998 even but sum 35 (not ÷3); 9,997 is odd; 9,996: even, sum 33 ✔ → 9,996. Method: begin from the boundary, test the combined rule, walk down (or up for smallest)." },
       { h: "Pattern 2 — 'Missing digit' constructions", body: "Already mastered in the Divisibility lesson: impose the rules one at a time, usually digit-sum first (3/9), then the end rule (2/4/5/8), and pick smallest/largest digit as asked. Write the digit-sum equation (14 + x) before trying values." },
-      { h: "Pattern 3 — Unit digit of combined operations", body: "Unit digit of 7³ × 3² − 4: cycles give 3 (7³ ends 3) × 9 = 27 → 7; 7 − 4 = 3. Shrink every piece to its unit digit FIRST, then combine — and if a subtraction would go negative, add 10 to the unit digit before subtracting (…7 − …9 → 17 − 9 = 8)." },
+      { h: "Pattern 3 — Unit digit of combined operations", body: "For nonnegative integer results, use place-value remainders modulo 10. Unit digit of 7³ × 3² − 4: cycles give 3 (7³ ends 3) × 9 = 27 → 7; 7 − 4 = 3. Shrink every piece to its unit digit FIRST, then combine — and if a subtraction would go negative, add 10 to the unit digit before subtracting (…7 − …9 → 17 − 9 = 8)." },
       { h: "Pattern 4 — Factorisation inside word clothes", body: "'Bells toll at 12, 18 and 24 minutes; together after?' — that is LCM (next unit) wearing a story. 'Largest square that divides 720?' — factorise 720 = 2⁴ × 3² × 5, take even powers only: 2⁴ × 3² = 144. Naming the skeleton is the whole battle; the arithmetic is Step-1 work from earlier lessons." },
+      { h: "Pattern 5 — Remainders and reversed digits", body: "Division algorithm: for integer n and positive divisor d, n = kd + r with 0 ≤ r < d. For example, 17 = 3 × 5 + 2, so its remainder on division by 5 is 2. If a positive number leaves remainder 2 on division by both 3 and 5, n − 2 is a common multiple of 3 and 5; n = 15k + 2. Choose k to meet the question's bounds; the remainder must be smaller than each divisor. Different remainders need their own compatibility check, not a blanket LCM shortcut. A two-digit number with tens digit x and units digit y is 10x + y; its reversal is 10y + x (a leading zero may make the reversal one digit). Their sum is 11(x + y) and difference is 9(x − y). For digit sum 9 and original minus reverse 27, x + y = 9 and x − y = 3, so x = 6, y = 3 and the number is 63." },
+      { h: "Pattern 6 — Consecutive sums and distribution", body: "For equally spaced numbers, sum = (first + last) × count ÷ 2: 1 + 2 + 3 + 4 + 5 = (1 + 5) × 5 ÷ 2 = 15. Distribution can simplify a×b + a = a×(b + 1), e.g. 7×9 + 7 = 7×10 = 70." },
     ],
     visual: {
       title: "📊 See it: the five costumes and their skeletons",
@@ -178,12 +180,12 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
         ["Find x so 52x34 is divisible by 6", "Digit-sum equation", "14 + x ≡ 0 (mod 3)"],
         ["Unit digit of 7³ × 3² − 4", "Unit-digit cycles", "Shrink each piece first"],
         ["Remainder-style factor counts", "Prime factorisation", "Bricks, then (a+1)(b+1)"],
-        ["Anything with 'of', brackets, mixed ops", "BODMAS", "Brackets → of → pairs L-to-R"],
+        ["Mixed operations with brackets", "Order of operations", "Brackets and powers → pairs left to right"],
       ],
-      note: "Five costumes, five first moves. In the exam hall, spend the first five seconds naming the row — the rest is routine.",
+      note: "These are illustrations, not an exhaustive list of question types. Specify grouping when an expression is ambiguous.",
     },
     examples: [
-      { title: "Example 1 (easy) — Boundary hunt", steps: ["Largest 4-digit number divisible by 6.", "9,999 odd ✗; 9,998 sum 35 ✗; 9,996 even, sum 33 ✔."], answer: "9,996" },
+      { title: "Example 1 (easy) — Boundary hunt", steps: ["Largest 4-digit number divisible by 6.", "9,999 odd ✗; 9,998 sum 35 ✗; 9,997 odd ✗; 9,996 even, sum 33 ✔."], answer: "9,996" },
       { title: "Example 2 (medium) — Unit-digit combination", steps: ["Unit digit of 7³ × 3² − 4.", "7³ ends in 3; 3² = 9. 3 × 9 = 27 → unit 7.", "7 − 4 = 3."], answer: "3" },
       { title: "Example 3 (exam level) — Largest square divisor", steps: ["Largest perfect square dividing 720.", "720 = 2⁴ × 3² × 5.", "Keep only even exponents: 2⁴ × 3² = 16 × 9 = 144.", "Check: 720 ÷ 144 = 5 ✔ whole."], answer: "144" },
     ],
@@ -197,13 +199,14 @@ export const DEEP_MATHS_NS3: Record<string, DeepLesson> = {
       "Computing full powers for unit-digit questions — cycles make the full value irrelevant.",
       "Forgetting that square divisors need EVEN exponents on every prime.",
     ],
-    memory: "🧠 Memory hook: 'Name it before you solve it.' Five seconds of pattern-naming saves fifty seconds of wandering.",
-    examLens: "This is the closest lesson in the unit to a real paper section: mixed, unlabelled, speed-rewarding. In Apexia's mapping it closes the 🔴 MUST-DO Number System foundation that every profile builds on; the same five skeletons reappear inside HCF–LCM, Percentage and Simplification units. Apexia's own exam-style checks — no PYQ claimed.",
+    memory: "🧠 Memory hook: 'Name the tool before you solve it; check the conditions afterwards.'",
+    examLens: "These mixed drills are original, not past questions. WBPSC Clerkship 2023 Part I lists divisibility, HCF and LCM and simplification; the exact scope and question format must be checked for each exam and cycle.",
     recap: [
       "Boundary + combined divisibility rule solves largest/smallest constructions.",
       "Missing digits: digit-sum equation first, end rule second.",
       "Unit digits: shrink every piece, then combine (borrow 10 when subtracting).",
-      "Word clothes still mean factorisation: bricks first, questions second.",
+      "Remainder: n = kd + r with 0 ≤ r < d. Reversed two-digit numbers differ by 9(x − y).",
+      "Use factorisation for square divisors; check the result against the original conditions.",
     ],
   },
 };
