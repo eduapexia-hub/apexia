@@ -1490,5 +1490,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A partial order can allow multiple solutions.",
   "Contradictory before clues have no valid linear order."
  ]
+},
+"reasoning/rx-verbal-lab/letter-pairs-in-words-alphabet-gap-words-r2": {
+ "key": "reasoning/rx-verbal-lab/letter-pairs-in-words-alphabet-gap-words-r2",
+ "objectives": [
+  "Compute word and alphabet gaps excluding endpoints.",
+  "Count position pairs systematically under a stated directional convention.",
+  "Distinguish letter positions from distinct letter identities."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "Use uppercase A=1 through Z=26, no wrap. Select positions i<j in the word. Their word gap is j−i−1. For different letters, the alphabet gap is the absolute difference of alphabet positions minus one. Here a pair qualifies when those gaps match. Unless a question explicitly says otherwise, state whether both forward and backward alphabet directions are allowed.",
+ "steps": [
+  {
+   "h": "1 · Count between, not endpoints",
+   "body": "In the word ACE, A and C occupy adjacent positions, so the word gap is 0; A and C have B between them in the alphabet, so the alphabet gap is 1. That pair does not qualify."
+  },
+  {
+   "h": "2 · Compare distances",
+   "body": "Because both gaps subtract one, for different letters the gaps match exactly when j−i equals the absolute difference of alphabet positions. This shortcut is equivalent only under the same no-wrap convention."
+  },
+  {
+   "h": "3 · Scan every position pair",
+   "body": "For ABC, A–B and B–C each have zero letters between in both places. A–C has one between in the word and one in the alphabet. All three position pairs qualify."
+  },
+  {
+   "h": "4 · Fix direction",
+   "body": "For CBA, if forward and backward alphabet directions are allowed, C–B, B–A and C–A all qualify. If only forward alphabet order is permitted, none qualifies. The instruction decides; neither convention is assumed universal."
+  },
+  {
+   "h": "5 · Explain repeated letters",
+   "body": "Count position pairs, not just different letter names. For equal letters, the stated definition of “between” is ambiguous without an additional convention; ask for clarification or follow the question’s rule. Explain each qualifying pair and verify no pair was skipped."
+  }
+ ],
+ "visual": {
+  "title": "Compare two gaps",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "ABC, positions 1 and 2",
+    "A–B: 0 and 0",
+    "qualifies"
+   ],
+   [
+    "ABC, positions 1 and 3",
+    "A–C: 1 and 1",
+    "qualifies"
+   ],
+   [
+    "ACE, positions 1 and 2",
+    "A–C: 0 and 1",
+    "does not qualify"
+   ],
+   [
+    "CBA, positions 1 and 3",
+    "C–A: 1 and 1",
+    "qualifies only if reverse allowed"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "All pairs in ABC",
+   "steps": [
+    "There are three position pairs: 1–2, 1–3, 2–3.",
+    "Their word and alphabet gaps match."
+   ],
+   "answer": "3 pairs"
+  },
+  {
+   "title": "Direction in CBA",
+   "steps": [
+    "The same three distances match.",
+    "All pairs move backward alphabetically."
+   ],
+   "answer": "3 if both directions allowed; 0 if forward only"
+  },
+  {
+   "title": "Unequal gap",
+   "steps": [
+    "In ACE, A–C are adjacent in the word.",
+    "B lies between A and C in the alphabet."
+   ],
+   "answer": "0 versus 1: not a match"
+  }
+ ],
+ "checks": [
+  {
+   "q": "In ABC, how many letters lie between A and C in the word?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "why": "B lies between the two endpoints."
+  },
+  {
+   "q": "In the alphabet how many letters lie between A and C?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "why": "Only B lies between A and C."
+  },
+  {
+   "q": "How many position pairs qualify in ABC under both-directions convention?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "why": "A–B, A–C and B–C all match."
+  },
+  {
+   "q": "How many pairs qualify in CBA if both alphabet directions count?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "why": "All three pairs have matching distances in reverse alphabetical order."
+  },
+  {
+   "q": "How many pairs qualify in CBA if only forward alphabet order counts?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "Every pair is in backward alphabetical order."
+  },
+  {
+   "q": "What should you do when the treatment of equal letters is not defined?",
+   "options": [
+    "Invent a universal rule",
+    "State the ambiguity or use the specified convention",
+    "Automatically count every repeated letter",
+    "Wrap from Z to A"
+   ],
+   "answer": 1,
+   "why": "The definition must establish what alphabet gap means for identical endpoints."
+  }
+ ],
+ "misconceptions": [
+  "Including endpoints in a “between” gap.",
+  "Omitting non-adjacent position pairs.",
+  "Assuming a single directional convention for every exam.",
+  "Inventing a gap convention for equal letters."
+ ],
+ "memory": "Choose convention → list position pairs → compare gaps → explain the count.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Word gap is j−i−1.",
+  "For different letters, equal gaps mean equal position distances.",
+  "State direction and equal-letter conventions."
+ ]
+},
+"reasoning/rx-verbal-lab/alphabet-position-puzzles-r3": {
+ "key": "reasoning/rx-verbal-lab/alphabet-position-puzzles-r3",
+ "objectives": [
+  "Convert left and right ranks using 1-based positions.",
+  "Count letters between endpoints.",
+  "Find a single midpoint or recognise a midpoint between positions."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "The English alphabet has 26 letters, A=1 and Z=26. A right rank counts from Z as 1. The alphabet is a fixed line here; wraparound is not assumed.",
+ "steps": [
+  {
+   "h": "1 · Left and right ranks",
+   "body": "For the same letter, left rank L and right rank R satisfy L+R=27. A is 1st from left and 26th from right; T is 20th from left and 7th from right."
+  },
+  {
+   "h": "2 · Move by positions",
+   "body": "Starting at the 5th letter E, moving 12 places right lands at position 5+12=17, Q. Check 1≤position≤26; do not wrap around unless the question states a cyclic rule."
+  },
+  {
+   "h": "3 · Count between",
+   "body": "From H=8 to P=16 there are 16−8−1=7 letters strictly between: I,J,K,L,M,N,O. Excluding both endpoints prevents an off-by-one error."
+  },
+  {
+   "h": "4 · Midpoint",
+   "body": "The midpoint of H=8 and P=16 is (8+16)/2=12, L. Between H=8 and O=15, the midpoint is 11.5, between K=11 and L=12; there is no single letter at the exact midpoint."
+  },
+  {
+   "h": "5 · Explain and check",
+   "body": "Explain whether the question asks for a rank, a move, a number between, or a midpoint. Convert to positions, calculate with the correct endpoints, check the result is in range and translate back to a letter."
+  }
+ ],
+ "visual": {
+  "title": "Map alphabet positions",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "T is 20th from left",
+    "27−20",
+    "7th from right"
+   ],
+   [
+    "H=8, P=16",
+    "16−8−1",
+    "7 between"
+   ],
+   [
+    "H=8, P=16",
+    "(8+16)/2",
+    "L at 12"
+   ],
+   [
+    "H=8, O=15",
+    "(8+15)/2",
+    "11.5: between K and L"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Right rank",
+   "steps": [
+    "T is position 20 from the left.",
+    "27−20=7."
+   ],
+   "answer": "7th from right"
+  },
+  {
+   "title": "Endpoint count",
+   "steps": [
+    "H=8 and P=16.",
+    "16−8−1=7."
+   ],
+   "answer": "7 letters strictly between"
+  },
+  {
+   "title": "No single midpoint",
+   "steps": [
+    "H=8 and O=15.",
+    "The average is 11.5."
+   ],
+   "answer": "Between K and L, no single exact middle letter"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which letter is 7th from the right?",
+   "options": [
+    "S",
+    "T",
+    "U",
+    "V"
+   ],
+   "answer": 1,
+   "why": "27−7=20; T is position 20 from the left."
+  },
+  {
+   "q": "Starting at E, move 12 positions right. Where do you land?",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "answer": 1,
+   "why": "E is 5; 5+12=17, Q."
+  },
+  {
+   "q": "How many letters are strictly between H and P?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "why": "16−8−1=7."
+  },
+  {
+   "q": "Which letter lies exactly midway between H and P?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "answer": 1,
+   "why": "(8+16)/2=12, which is L."
+  },
+  {
+   "q": "Where is the exact midpoint between H and O?",
+   "options": [
+    "K",
+    "L",
+    "Between K and L",
+    "M"
+   ],
+   "answer": 2,
+   "why": "(8+15)/2=11.5, between positions 11 and 12."
+  },
+  {
+   "q": "On a non-cyclic alphabet line, what happens if a move gives position 28?",
+   "options": [
+    "Wrap to B",
+    "It is outside the stated alphabet",
+    "It is Z",
+    "It is A"
+   ],
+   "answer": 1,
+   "why": "A non-cyclic 26-letter line has no position 28."
+  }
+ ],
+ "misconceptions": [
+  "Counting endpoints as letters between.",
+  "Confusing starting position with number of moves.",
+  "Assuming an integer midpoint for every pair.",
+  "Wrapping without an explicit cyclic rule."
+ ],
+ "memory": "Map to 1–26 → calculate ranks, gaps or midpoint → check bounds → map back.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Left rank plus right rank is 27.",
+  "Between count excludes endpoints.",
+  "A half-integer midpoint lies between two letters."
+ ]
 }
 };
