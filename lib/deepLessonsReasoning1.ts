@@ -3885,5 +3885,350 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Direction from start comes from net components.",
   "Zero displacement has no unique compass direction."
  ]
+},
+"reasoning/rx-direction-lab/shortest-distance-pythagoras-in-disguise-r1": {
+ "key": "reasoning/rx-direction-lab/shortest-distance-pythagoras-in-disguise-r1",
+ "objectives": [
+  "Combine opposite movements along each axis.",
+  "Use Pythagoras to find straight-line distance under a flat-grid assumption.",
+  "Distinguish exact answers, approximations and zero displacement."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "All movements are on a flat grid, with east and north positive and distances in the same unit. The shortest distance here means a straight line on that plane, with no obstacles. The walked path and straight-line displacement are different quantities.",
+ "steps": [
+  {
+   "h": "1 · Cancel opposite movements",
+   "body": "For 6 km east, 8 km north, 2 km west, net eastward movement is 6−2=4 km and net northward movement is 8 km. Endpoint relative to start is (4,8)."
+  },
+  {
+   "h": "2 · Draw a right triangle",
+   "body": "The perpendicular legs are 4 and 8. Pythagoras gives distance √(4²+8²)=√80=4√5 km. Its approximate decimal is 8.94 km, not exactly 9 km."
+  },
+  {
+   "h": "3 · Separate route and displacement",
+   "body": "Path length is 6+8+2=16 km. The straight line from start to endpoint is √80 km. When returning from endpoint to start, the distance is the same, while direction is opposite."
+  },
+  {
+   "h": "4 · Check an axis or the start",
+   "body": "Walking 5 east and 5 west returns to the start. The displacement distance is 0, even though the path length is 10. A zero displacement has no unique compass direction."
+  },
+  {
+   "h": "5 · Explain and verify",
+   "body": "Explain each signed sum and the triangle. Check units, distinguish exact and approximate forms, and avoid using the formula as a real-world route distance when roads, obstacles or surface geometry change the assumptions."
+  }
+ ],
+ "visual": {
+  "title": "Use net displacement, not path length",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "6 E, 8 N, 2 W",
+    "net (4,8)",
+    "√80 km NE"
+   ],
+   [
+    "3 E, 4 N",
+    "net (3,4)",
+    "5 km NE"
+   ],
+   [
+    "5 E, 5 W",
+    "net (0,0)",
+    "0 km displacement"
+   ],
+   [
+    "same example",
+    "path 6+8+2",
+    "16 km walked"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Three legs",
+   "steps": [
+    "6−2=4 east; 8 north.",
+    "Distance √(16+64)=√80=4√5."
+   ],
+   "answer": "√80 km"
+  },
+  {
+   "title": "Three-four-five",
+   "steps": [
+    "3 east and 4 north are perpendicular.",
+    "√(3²+4²)=√25."
+   ],
+   "answer": "5 km"
+  },
+  {
+   "title": "Return",
+   "steps": [
+    "5 east and 5 west cancel.",
+    "The endpoint is the start."
+   ],
+   "answer": "0 km displacement, 10 km path"
+  }
+ ],
+ "checks": [
+  {
+   "q": "6 east, 8 north, 2 west: net eastward distance?",
+   "options": [
+    "2 km",
+    "4 km",
+    "6 km",
+    "8 km"
+   ],
+   "answer": 1,
+   "why": "6−2=4 km east."
+  },
+  {
+   "q": "What is the exact displacement distance for that walk?",
+   "options": [
+    "16 km",
+    "√80 km",
+    "9 km",
+    "12 km"
+   ],
+   "answer": 1,
+   "why": "The right-triangle legs are 4 and 8, giving √80."
+  },
+  {
+   "q": "What is the path length of that walk?",
+   "options": [
+    "16 km",
+    "√80 km",
+    "8 km",
+    "4 km"
+   ],
+   "answer": 0,
+   "why": "Add the three walked legs: 6+8+2."
+  },
+  {
+   "q": "3 km east, 4 km north: shortest flat-grid distance?",
+   "options": [
+    "3 km",
+    "4 km",
+    "5 km",
+    "7 km"
+   ],
+   "answer": 2,
+   "why": "√(9+16)=5."
+  },
+  {
+   "q": "5 km east then 5 km west: displacement distance?",
+   "options": [
+    "0 km",
+    "5 km",
+    "10 km",
+    "25 km"
+   ],
+   "answer": 0,
+   "why": "The endpoint is the start."
+  },
+  {
+   "q": "Which statement about √80 km is correct?",
+   "options": [
+    "Exactly 9 km",
+    "About 8.94 km",
+    "Exactly 8 km",
+    "Exactly 80 km"
+   ],
+   "answer": 1,
+   "why": "4√5 is approximately 8.94; it is not exactly 9."
+  }
+ ],
+ "misconceptions": [
+  "Adding path length instead of net components.",
+  "Rounding an approximation as if exact.",
+  "Using the formula for obstructed routes without a flat-grid assumption.",
+  "Assigning a direction to zero displacement."
+ ],
+ "memory": "Cancel opposite legs → form perpendicular components → apply Pythagoras → identify exact question.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Net movement, not total walking, determines displacement.",
+  "√80=4√5≈8.94.",
+  "Return to start gives zero displacement."
+ ]
+},
+"reasoning/rx-direction-lab/shadow-sun-advanced-sets-r3": {
+ "key": "reasoning/rx-direction-lab/shadow-sun-advanced-sets-r3",
+ "objectives": [
+  "Infer a shadow direction opposite a specified horizontal light source.",
+  "Map a person’s left or right to a compass direction.",
+  "Recognise when time alone does not supply the necessary direction."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "These are idealised compass puzzles: a vertical object casts a horizontal shadow opposite the specified horizontal direction to the light source. “Right” and “left” are relative to the person facing a stated direction. Ignore shadows if the source has no horizontal component; actual sun direction depends on location, date and time.",
+ "steps": [
+  {
+   "h": "1 · Opposite the source",
+   "body": "If the question explicitly says the sun is due east, the horizontal shadow points west. If the sun is due west, the shadow points east. These are stated assumptions, not universal exact positions for every morning or evening."
+  },
+  {
+   "h": "2 · Map the person’s sides",
+   "body": "Facing north: right east, left west. Facing east: right south, left north. Facing south: right west, left east. Facing west: right north, left south."
+  },
+  {
+   "h": "3 · Work backwards from a side",
+   "body": "Suppose the sun is explicitly due east and the shadow lies to a person’s left. The shadow is west, so the person’s left is west. Facing north has left west; the person faces north."
+  },
+  {
+   "h": "4 · Try another case",
+   "body": "If the sun is explicitly due west and the shadow is on the person’s right, shadow is east. Right east corresponds to facing north. Verify using the side table, not an intuition about the page."
+  },
+  {
+   "h": "5 · Explain the limits",
+   "body": "Explain the stated source direction, opposite shadow direction and which facing makes the side fit. “Morning” alone does not establish exact due east without a simplifying convention; if the necessary compass direction is unstated, a unique answer may not follow."
+  }
+ ],
+ "visual": {
+  "title": "Use the stated light direction",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "Facing N",
+    "left W / right E",
+    "relative to person"
+   ],
+   [
+    "Facing E",
+    "left N / right S",
+    "relative to person"
+   ],
+   [
+    "Facing S",
+    "left E / right W",
+    "relative to person"
+   ],
+   [
+    "Facing W",
+    "left S / right N",
+    "relative to person"
+   ],
+   [
+    "Source E",
+    "shadow W",
+    "idealised horizontal opposite"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Left shadow",
+   "steps": [
+    "Sun is explicitly due east, so shadow is west.",
+    "The left of a north-facing person is west."
+   ],
+   "answer": "Facing north"
+  },
+  {
+   "title": "Right shadow",
+   "steps": [
+    "Sun is explicitly due west, so shadow is east.",
+    "The right of a north-facing person is east."
+   ],
+   "answer": "Facing north"
+  },
+  {
+   "title": "Missing assumption",
+   "steps": [
+    "The prompt says only “morning” but gives no compass convention.",
+    "Exact sun direction cannot be inferred from that word alone."
+   ],
+   "answer": "Do not claim an exact unique answer without further information"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Under the stated idealised model, source due east gives shadow in which direction?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "answer": 1,
+   "why": "The horizontal shadow points opposite the source."
+  },
+  {
+   "q": "Facing south, which way is the person’s right?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "answer": 1,
+   "why": "Right of south is west."
+  },
+  {
+   "q": "Sun due east; shadow on the person’s left. Which way does the person face?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "answer": 0,
+   "why": "Shadow is west; left of north is west."
+  },
+  {
+   "q": "Sun due west; shadow on the person’s right. Which way does the person face?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "answer": 0,
+   "why": "Shadow is east; right of north is east."
+  },
+  {
+   "q": "Facing east, which way is the person’s left?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "answer": 0,
+   "why": "Left from east is north."
+  },
+  {
+   "q": "Does “morning” alone establish that the sun is exactly due east everywhere?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if the person faces north",
+    "Only if the shadow points north"
+   ],
+   "answer": 1,
+   "why": "Actual direction depends on location, date and time; use any stated idealisation."
+  }
+ ],
+ "misconceptions": [
+  "Treating an idealised due-east sun as an exact fact for every morning.",
+  "Using page-relative left/right.",
+  "Forgetting that a shadow is opposite the source.",
+  "Assigning a compass direction without sufficient information."
+ ],
+ "memory": "Read the stated light direction → reverse it → match the person’s side → check assumptions.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Use specified, not assumed, source direction.",
+  "Left and right depend on facing.",
+  "Real sun direction varies with place, date and time."
+ ]
 }
 };
