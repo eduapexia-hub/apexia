@@ -2175,5 +2175,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Repeated symbols can shorten a cycle.",
   "A cycle may start after a non-repeating prefix."
  ]
+},
+"reasoning/rx-input-output/word-number-rearrangement-machines-r1": {
+ "key": "reasoning/rx-input-output/word-number-rearrangement-machines-r1",
+ "objectives": [
+  "Separate settled left, unsettled middle and settled right.",
+  "Apply an explicitly defined one-number/one-word rule step by step.",
+  "Check tie, stopping and already-positioned-item conventions."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "The following is one invented machine, not a universal rule. Each step takes the smallest remaining number and appends it to a left block; it takes the alphabetically first remaining word and appends it to a right block. Remaining items keep their relative order. Display left block, then middle, then right block. Process one of each type if available and stop when neither remains.",
+ "steps": [
+  {
+   "h": "1 · Separate the blocks",
+   "body": "For input 42 cat 15 dog 63 ant, all six items start in the middle. The left and right blocks start empty. Compare numbers numerically and words alphabetically."
+  },
+  {
+   "h": "2 · First step",
+   "body": "Choose 15 and ant. Left block is [15], middle is [42, cat, dog, 63], right block is [ant]. Output: 15 42 cat dog 63 ant. The unchosen items keep their original relative order."
+  },
+  {
+   "h": "3 · Next steps",
+   "body": "Step 2 selects 42 and cat: left [15,42], middle [dog,63], right [ant,cat], output 15 42 dog 63 ant cat. Step 3 selects 63 and dog: output 15 42 63 ant cat dog."
+  },
+  {
+   "h": "4 · Count under this rule",
+   "body": "There are three numbers and three words, so this explicitly stated machine finishes after three steps. With three numbers and one word it finishes after three steps: once words run out, continue with one number per step. In general the count is the larger of the two initial counts under this rule."
+  },
+  {
+   "h": "5 · Explain rule boundaries",
+   "body": "Explain which item each block receives and why. This machine processes an item even if it already appears in its final position; another machine may use a different rule. With duplicate equal items or unspecified tie, stopping or reinsertion rules, clarify the question rather than inventing a unique trace."
+  }
+ ],
+ "visual": {
+  "title": "Trace both settled ends",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "Input",
+    "42 cat 15 dog 63 ant",
+    "no settled blocks"
+   ],
+   [
+    "Step 1",
+    "15 | 42 cat dog 63 | ant",
+    "smallest number and first word"
+   ],
+   [
+    "Step 2",
+    "15 42 | dog 63 | ant cat",
+    "unselected order preserved"
+   ],
+   [
+    "Step 3",
+    "15 42 63 | empty | ant cat dog",
+    "both categories exhausted"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Step 1",
+   "steps": [
+    "Choose smallest number 15 and alphabetical first word ant.",
+    "Append to their blocks and preserve remaining order."
+   ],
+   "answer": "15 42 cat dog 63 ant"
+  },
+  {
+   "title": "Step 2",
+   "steps": [
+    "From remaining numbers 42,63 and words cat,dog choose 42 and cat.",
+    "Append to their respective blocks."
+   ],
+   "answer": "15 42 dog 63 ant cat"
+  },
+  {
+   "title": "Unequal counts",
+   "steps": [
+    "Three numbers and one word are available.",
+    "After the first step, continue removing one number per step."
+   ],
+   "answer": "3 steps"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which number is selected first from 42,15,63?",
+   "options": [
+    "42",
+    "15",
+    "63",
+    "All three"
+   ],
+   "answer": 1,
+   "why": "15 is the smallest."
+  },
+  {
+   "q": "Which word is selected first from cat, dog, ant?",
+   "options": [
+    "cat",
+    "dog",
+    "ant",
+    "All three"
+   ],
+   "answer": 2,
+   "why": "Ant comes first alphabetically."
+  },
+  {
+   "q": "What is step 1 output for the stated input?",
+   "options": [
+    "15 42 cat dog 63 ant",
+    "15 ant 42 cat dog 63",
+    "42 cat 15 dog 63 ant",
+    "63 42 cat 15 dog ant"
+   ],
+   "answer": 0,
+   "why": "The blocks are 15 | 42 cat dog 63 | ant."
+  },
+  {
+   "q": "What is step 2 output?",
+   "options": [
+    "15 42 dog 63 ant cat",
+    "15 42 63 dog cat ant",
+    "42 15 dog 63 cat ant",
+    "15 42 cat dog 63 ant"
+   ],
+   "answer": 0,
+   "why": "The blocks are 15 42 | dog 63 | ant cat."
+  },
+  {
+   "q": "How many steps for three numbers and one word under this rule?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "why": "One number is selected each step until all three are processed."
+  },
+  {
+   "q": "What if another question does not state how a tie is resolved and different tie choices change the output?",
+   "options": [
+    "Assume the rule of this lesson",
+    "Claim a unique answer",
+    "Report the ambiguity or follow a supplied tie rule",
+    "Always pick the last item"
+   ],
+   "answer": 2,
+   "why": "A different problem needs its own tie convention."
+  }
+ ],
+ "misconceptions": [
+  "Removing a selected item without preserving the middle order.",
+  "Prepending rather than appending to the stated right block.",
+  "Stopping when just one category runs out.",
+  "Assuming the same machine rule in a new problem."
+ ],
+ "memory": "Read both selection rules → mark blocks → trace each step → check stopping and ties.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The displayed output is left block, then middle, then right block.",
+  "The middle retains its relative order here.",
+  "Step counts depend on the stated machine."
+ ]
+},
+"reasoning/rx-judgement-lab/input-output-advanced-machine-families-r3": {
+ "key": "reasoning/rx-judgement-lab/input-output-advanced-machine-families-r3",
+ "objectives": [
+  "Trace numeric and word tracks with different ordering keys.",
+  "Apply an explicit tie-breaker before moving items.",
+  "Compute completion time when tracks have unequal lengths."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "This is a separate invented machine. Each step appends the largest remaining number to the left block and appends the longest remaining word to the right block. Equal-length words are selected in alphabetical order. The unselected middle retains its order; display left, middle, right. Process one from each nonempty category until both are empty.",
+ "steps": [
+  {
+   "h": "1 · Determine the two keys",
+   "body": "For 2 ox 9 pear 5 fig, number priority is largest first: 9,5,2. Word priority is length descending: pear (4), fig (3), ox (2). The two tracks use different rules."
+  },
+  {
+   "h": "2 · Trace each block",
+   "body": "Step 1 selects 9 and pear: 9 | 2 ox 5 fig | pear, output 9 2 ox 5 fig pear. Step 2 selects 5 and fig: 9 5 | 2 ox | pear fig, output 9 5 2 ox pear fig. Step 3 outputs 9 5 2 pear fig ox."
+  },
+  {
+   "h": "3 · Break equal-length ties",
+   "body": "If words are ant and cat, both have three letters. The stated tie-break chooses ant before cat, regardless of their original order. If no tie-break is given and a tie can affect the asked output, the answer may be ambiguous."
+  },
+  {
+   "h": "4 · Unequal track lengths",
+   "body": "With four numbers and two words, one of each is processed in each of the first two steps, then only numbers on steps 3 and 4. Under this rule completion takes max(4,2)=4 steps, not 6. If a machine processes a different number of items per step, recompute."
+  },
+  {
+   "h": "5 · Explain and verify",
+   "body": "Explain both keys and the tie-break. Check that every selected item occurs once, the middle retains relative order and both tracks are exhausted. Observing a few example outputs can suggest a rule, but may not uniquely determine it; do not assert uniqueness without checking competing rules."
+  }
+ ],
+ "visual": {
+  "title": "Two keys and tie handling",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "2 ox 9 pear 5 fig",
+    "largest number / longest word",
+    "9 and pear first"
+   ],
+   [
+    "step 1",
+    "9 | 2 ox 5 fig | pear",
+    "9 2 ox 5 fig pear"
+   ],
+   [
+    "step 2",
+    "9 5 | 2 ox | pear fig",
+    "9 5 2 ox pear fig"
+   ],
+   [
+    "ant / cat",
+    "equal length; alphabet tie-break",
+    "ant before cat"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "First step",
+   "steps": [
+    "9 is the largest number; pear has four letters.",
+    "Remove both and append to the corresponding blocks."
+   ],
+   "answer": "9 2 ox 5 fig pear"
+  },
+  {
+   "title": "Second step",
+   "steps": [
+    "Of remaining numbers 2 and 5 choose 5.",
+    "Of remaining words ox and fig choose fig."
+   ],
+   "answer": "9 5 2 ox pear fig"
+  },
+  {
+   "title": "Unequal tracks",
+   "steps": [
+    "Four numbers and two words, one of each while available.",
+    "Numbers need four parallel steps."
+   ],
+   "answer": "4 steps"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which number is selected first from 2,9,5?",
+   "options": [
+    "2",
+    "5",
+    "9",
+    "All"
+   ],
+   "answer": 2,
+   "why": "The number key is descending."
+  },
+  {
+   "q": "Which word is selected first from ox, pear, fig?",
+   "options": [
+    "ox",
+    "pear",
+    "fig",
+    "All"
+   ],
+   "answer": 1,
+   "why": "Pear has four letters, the greatest length."
+  },
+  {
+   "q": "What is step 1 output of the stated example?",
+   "options": [
+    "9 2 ox 5 fig pear",
+    "9 pear 2 ox 5 fig",
+    "2 ox 9 pear 5 fig",
+    "5 2 ox 9 fig pear"
+   ],
+   "answer": 0,
+   "why": "The blocks are 9 | 2 ox 5 fig | pear."
+  },
+  {
+   "q": "What is step 2 output?",
+   "options": [
+    "9 5 2 ox pear fig",
+    "9 5 2 ox fig pear",
+    "9 2 ox 5 fig pear",
+    "9 5 pear fig 2 ox"
+   ],
+   "answer": 0,
+   "why": "Append 5 and fig to the respective settled blocks."
+  },
+  {
+   "q": "Which of ant and cat is chosen first under the stated tie-break?",
+   "options": [
+    "cat",
+    "ant",
+    "Both at once",
+    "Cannot know"
+   ],
+   "answer": 1,
+   "why": "They tie on length, so alphabetical order selects ant."
+  },
+  {
+   "q": "How many steps for four numbers and two words under this parallel rule?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "why": "The number track requires four steps; both tracks operate together while nonempty."
+  }
+ ],
+ "misconceptions": [
+  "Using alphabetical order as the primary word key rather than the tie-break.",
+  "Reversing the right block despite an append rule.",
+  "Adding track lengths when selections occur in parallel.",
+  "Treating one sample as proof that a rule is unique."
+ ],
+ "memory": "Separate keys → apply tie-break → trace blocks → check parallel completion and alternative rules.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Number and word tracks may use different keys.",
+  "A tie-break must be stated when it changes the answer.",
+  "Under this one-per-track rule, steps equal the larger track length."
+ ]
 }
 };
