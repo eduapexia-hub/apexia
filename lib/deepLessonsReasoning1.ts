@@ -3205,5 +3205,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A single known failure may settle every possible completion.",
   "For ambiguous missing data, exhibit two different outcomes."
  ]
+},
+"reasoning/rx-blood-lab/coded-blood-relations-a-b-means-r1": {
+ "key": "reasoning/rx-blood-lab/coded-blood-relations-a-b-means-r1",
+ "objectives": [
+  "Apply the current question’s relation legend in the stated direction.",
+  "Draw a small family chain before naming the asked relationship.",
+  "Recognise when a reverse relationship or gender is undetermined."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "For the first examples only, “X + Y” means X is the father of Y and “X × Y” means X is the mother of Y. Every new question may define different symbols. A parent link is directional: X being Y’s parent does not make Y X’s parent.",
+ "steps": [
+  {
+   "h": "1 · Copy the current legend",
+   "body": "A + B means A is B’s father. A × B means A is B’s mother. The person left of the symbol has the named relation to the person on the right."
+  },
+  {
+   "h": "2 · Decode each adjacent link",
+   "body": "A + B × C gives A father of B and B mother of C. First draw A → B → C using parent-to-child arrows; label A father and B mother. A is C’s maternal grandfather because A is the father of C’s mother."
+  },
+  {
+   "h": "3 · Ask the direction carefully",
+   "body": "In that chain C is A’s grandchild. The clues do not specify whether C is male or female, so “grandson” and “granddaughter” are not forced."
+  },
+  {
+   "h": "4 · Reset the legend",
+   "body": "In another problem, + may mean sister rather than father. For X + Y under that new legend, X is Y’s sister. Never import the previous legend into the new problem."
+  },
+  {
+   "h": "5 · Explain limitations",
+   "body": "Explain each decoded link and the asked relationship. A symbol that is not defined cannot be guessed. Avoid assuming gender from a name or a generic “parent” or “sibling” link; use only explicitly stated facts."
+  }
+ ],
+ "visual": {
+  "title": "Decode family links one at a time",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "A + B",
+    "+ means father of",
+    "A is father of B"
+   ],
+   [
+    "B × C",
+    "× means mother of",
+    "B is mother of C"
+   ],
+   [
+    "A + B × C",
+    "A → B → C",
+    "A is C’s maternal grandfather"
+   ],
+   [
+    "reverse question",
+    "C relative to A",
+    "grandchild; gender unstated"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Two links",
+   "steps": [
+    "A + B means A father of B; B × C means B mother of C.",
+    "A is father of C’s mother."
+   ],
+   "answer": "Maternal grandfather"
+  },
+  {
+   "title": "Reverse",
+   "steps": [
+    "The chain establishes C as A’s grandchild.",
+    "No clue specifies C’s gender."
+   ],
+   "answer": "Grandchild, not necessarily grandson or granddaughter"
+  },
+  {
+   "title": "New legend",
+   "steps": [
+    "In a separate question + means sister of.",
+    "X + Y identifies X as Y’s sister."
+   ],
+   "answer": "X is Y’s sister"
+  }
+ ],
+ "checks": [
+  {
+   "q": "With + meaning father of, A + B says what?",
+   "options": [
+    "A is B’s father",
+    "B is A’s father",
+    "A is B’s mother",
+    "A is B’s child"
+   ],
+   "answer": 0,
+   "why": "The left person is father of the right person."
+  },
+  {
+   "q": "With × meaning mother of, B × C says what?",
+   "options": [
+    "C is B’s mother",
+    "B is C’s mother",
+    "B is C’s father",
+    "B is C’s sister"
+   ],
+   "answer": 1,
+   "why": "The legend fixes B as the mother of C."
+  },
+  {
+   "q": "A + B × C under the first legend: how is A related to C?",
+   "options": [
+    "Maternal grandfather",
+    "Paternal grandfather",
+    "Brother",
+    "Father"
+   ],
+   "answer": 0,
+   "why": "A is the father of C’s mother B."
+  },
+  {
+   "q": "In that chain, what must C be to A?",
+   "options": [
+    "Grandson",
+    "Granddaughter",
+    "Grandchild",
+    "Son"
+   ],
+   "answer": 2,
+   "why": "C is a grandchild; C’s gender is not stated."
+  },
+  {
+   "q": "In a new question + means sister of. What does X + Y mean?",
+   "options": [
+    "X is Y’s father",
+    "X is Y’s sister",
+    "Y is X’s sister",
+    "X is Y’s mother"
+   ],
+   "answer": 1,
+   "why": "Use the new question’s legend and preserve its direction."
+  },
+  {
+   "q": "What if a required symbol has no meaning defined by the question?",
+   "options": [
+    "Reuse the previous legend",
+    "Guess from its shape",
+    "Its meaning is not determined from the given information",
+    "Assume father"
+   ],
+   "answer": 2,
+   "why": "An undefined symbol cannot be decoded without additional information."
+  }
+ ],
+ "misconceptions": [
+  "Reversing the person order in the legend.",
+  "Assigning gender from a name.",
+  "Reusing a previous question’s symbols.",
+  "Calling an unspecified grandchild a grandson or granddaughter."
+ ],
+ "memory": "Copy legend → decode links → draw arrows → answer in the requested direction → check missing facts.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Each symbol’s meaning is question-specific.",
+  "Relation direction matters.",
+  "Do not infer unstated gender."
+ ]
+},
+"reasoning/rx-blood-lab/pointing-photo-advanced-folds-r3": {
+ "key": "reasoning/rx-blood-lab/pointing-photo-advanced-folds-r3",
+ "objectives": [
+  "Unpack nested possessive phrases from the named anchor.",
+  "Compare paternal and maternal branches without assuming one.",
+  "Show distinct family trees when the clues do not force a unique relation."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "Use ordinary parent-child relationships explicitly stated in the examples. “Only son” means exactly one son, not the only child: daughters can also exist. The word “grandfather” alone does not specify whether he is paternal or maternal.",
+ "steps": [
+  {
+   "h": "1 · Find the anchor",
+   "body": "A speaker says “my grandfather’s only son”. Start at the speaker’s grandfather G; identify his only son S. Nothing yet says which of G’s children is the speaker’s parent."
+  },
+  {
+   "h": "2 · First possible branch",
+   "body": "If the speaker is a child of S, then S is the speaker’s father. If S has a daughter D distinct from the speaker, D is the speaker’s sister."
+  },
+  {
+   "h": "3 · A second possible branch",
+   "body": "If the speaker is a child of G’s daughter M, then S is the speaker’s maternal uncle. S’s daughter D is the speaker’s cousin. G still has only one son; having a daughter M does not contradict that."
+  },
+  {
+   "h": "4 · Do not let options create facts",
+   "body": "The phrase “daughter of my grandfather’s only son” can therefore describe a sister or a cousin under these two models. If the speaker might be that daughter, self is another possibility unless the problem excludes it. A multiple-choice list cannot by itself establish a missing branch."
+  },
+  {
+   "h": "5 · Explain a determined version",
+   "body": "If the question explicitly says G’s only son is the speaker’s father, and his daughter D is not the speaker, D is the speaker’s sister. Explain the added premise and show a countermodel whenever the original clues allow another relation."
+  }
+ ],
+ "visual": {
+  "title": "Unfold the family chain without guessing",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "G has only son S",
+    "speaker is S’s child",
+    "S is father"
+   ],
+   [
+    "G has son S and daughter M",
+    "speaker is M’s child",
+    "S is maternal uncle"
+   ],
+   [
+    "D is daughter of S",
+    "speaker is M’s child",
+    "D is cousin"
+   ],
+   [
+    "D is daughter of S",
+    "speaker is S’s child, D distinct",
+    "D is sister"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Father branch",
+   "steps": [
+    "G’s only son S is the speaker’s father.",
+    "D is S’s daughter, distinct from the speaker."
+   ],
+   "answer": "D is the speaker’s sister"
+  },
+  {
+   "title": "Uncle branch",
+   "steps": [
+    "G has daughter M and only son S; speaker is M’s child.",
+    "D is S’s daughter."
+   ],
+   "answer": "D is the speaker’s cousin"
+  },
+  {
+   "title": "No unique branch",
+   "steps": [
+    "Both trees satisfy G having exactly one son.",
+    "They give different relations for D."
+   ],
+   "answer": "The relation is not uniquely determined"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What does “grandfather’s only son” exclude?",
+   "options": [
+    "All daughters of the grandfather",
+    "A second son of the grandfather",
+    "A daughter of the son",
+    "A maternal grandfather"
+   ],
+   "answer": 1,
+   "why": "It says exactly one son, not exactly one child."
+  },
+  {
+   "q": "If S is the speaker’s father and D is S’s other daughter, how is D related?",
+   "options": [
+    "Sister",
+    "Cousin",
+    "Aunt",
+    "Mother"
+   ],
+   "answer": 0,
+   "why": "D and the speaker share father S and are distinct."
+  },
+  {
+   "q": "If the speaker is G’s daughter M’s child and S is G’s son, how is S related to the speaker?",
+   "options": [
+    "Father",
+    "Maternal uncle",
+    "Brother",
+    "Grandfather"
+   ],
+   "answer": 1,
+   "why": "S is the brother of the speaker’s mother M."
+  },
+  {
+   "q": "In that maternal-uncle branch, S’s daughter D is the speaker’s what?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Cousin",
+    "Grandmother"
+   ],
+   "answer": 2,
+   "why": "D and the speaker are children of siblings S and M."
+  },
+  {
+   "q": "With no branch specified, is D uniquely identified as sister?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if G has a daughter",
+    "Only if D has a child"
+   ],
+   "answer": 1,
+   "why": "Father and maternal-uncle branches produce different valid relationships."
+  },
+  {
+   "q": "If D is not stated distinct from the speaker, what additional possibility can matter?",
+   "options": [
+    "D may be the speaker",
+    "D must be male",
+    "G has no daughters",
+    "S must be the mother"
+   ],
+   "answer": 0,
+   "why": "A daughter of S could be the speaker unless excluded."
+  }
+ ],
+ "misconceptions": [
+  "Treating only son as only child.",
+  "Assuming a grandfather is paternal without a clue.",
+  "Using answer options as a substitute for missing facts.",
+  "Forgetting that the person described may be the speaker."
+ ],
+ "memory": "Anchor → unfold each link → test paternal and maternal branches → answer only what is forced.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Only son does not exclude daughters.",
+  "A grandfather’s only son may be father or maternal uncle.",
+  "Distinct satisfying trees disprove a unique relation."
+ ]
 }
 };
