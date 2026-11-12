@@ -1830,5 +1830,350 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Between count excludes endpoints.",
   "A half-integer midpoint lies between two letters."
  ]
+},
+"reasoning/rx-verbal-misc/mathematical-operations-symbol-substitution-r2": {
+ "key": "reasoning/rx-verbal-misc/mathematical-operations-symbol-substitution-r2",
+ "objectives": [
+  "Translate each printed operator once using the current legend.",
+  "Apply standard precedence after simultaneous substitution when instructed.",
+  "Test each proposed interchange and detect division by zero."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "An operator legend is specific to its question. Here substitution is simultaneous: translate each printed operator once, without recursively decoding the new symbols. Unless a different evaluation order is stated, use parentheses, multiplication/division left to right, then addition/subtraction left to right.",
+ "steps": [
+  {
+   "h": "1 · Read the current legend",
+   "body": "For one question let printed + mean × and printed × mean −. The printed expression 5 + 3 × 2 translates to 5 × 3 − 2. The numbers stay in place."
+  },
+  {
+   "h": "2 · Evaluate the translated expression",
+   "body": "Evaluate 5 × 3 − 2 as 15−2=13. Do not apply normal precedence to the original printed symbols before decoding them."
+  },
+  {
+   "h": "3 · Simultaneous, not recursive",
+   "body": "Printed + becomes × and printed × becomes − in a single pass. Do not replace the newly written × again. If each printed symbol is to change differently, the question must give that separate rule."
+  },
+  {
+   "h": "4 · Test an interchange",
+   "body": "Swap printed + and − in 8 + 3 − 2: the translated expression is 8 − 3 + 2 = 7, evaluating addition and subtraction left to right. This swap makes the equality with 7 true; test other options separately if the question asks for uniqueness."
+  },
+  {
+   "h": "5 · Explain and check the domain",
+   "body": "Explain the legend, decoded expression and order of calculation. For division, a translated zero divisor is undefined: 6 ÷ (3−3) has no real value. Check parentheses and do not silently assume integer-only division or a different convention."
+  }
+ ],
+ "visual": {
+  "title": "Decode operations before evaluating",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "5 + 3 × 2",
+    "+ means ×; × means −",
+    "5 × 3 − 2 = 13"
+   ],
+   [
+    "8 + 3 − 2",
+    "interchange + and −",
+    "8 − 3 + 2 = 7"
+   ],
+   [
+    "12 ÷ 3 × 2",
+    "normal precedence",
+    "4 × 2 = 8"
+   ],
+   [
+    "6 ÷ (3−3)",
+    "normal operations",
+    "undefined: divisor is zero"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Decode then calculate",
+   "steps": [
+    "Printed + means ×; printed × means −.",
+    "5 + 3 × 2 becomes 5 × 3 − 2."
+   ],
+   "answer": "13"
+  },
+  {
+   "title": "Left-to-right tie",
+   "steps": [
+    "12 ÷ 3 × 2 has division and multiplication at equal priority.",
+    "12 ÷ 3 = 4; 4 × 2 = 8."
+   ],
+   "answer": "8"
+  },
+  {
+   "title": "Undefined operation",
+   "steps": [
+    "6 ÷ (3−3) has zero as divisor.",
+    "Division by zero is undefined."
+   ],
+   "answer": "No real value"
+  }
+ ],
+ "checks": [
+  {
+   "q": "If printed + means × and printed × means −, what does 5 + 3 × 2 become?",
+   "options": [
+    "5 × 3 − 2",
+    "5 − 3 × 2",
+    "5 + 3 − 2",
+    "5 × 3 × 2"
+   ],
+   "answer": 0,
+   "why": "Translate the printed signs once; leave numbers in place."
+  },
+  {
+   "q": "Under that legend, what is 5 + 3 × 2?",
+   "options": [
+    "13",
+    "10",
+    "16",
+    "4"
+   ],
+   "answer": 0,
+   "why": "The translated expression 5 × 3 − 2 equals 13."
+  },
+  {
+   "q": "After interchanging + and −, what is 8 + 3 − 2?",
+   "options": [
+    "7",
+    "9",
+    "3",
+    "13"
+   ],
+   "answer": 0,
+   "why": "Translate to 8−3+2 and evaluate left to right."
+  },
+  {
+   "q": "What is 12 ÷ 3 × 2 under the stated standard convention?",
+   "options": [
+    "2",
+    "8",
+    "18",
+    "24"
+   ],
+   "answer": 1,
+   "why": "Division and multiplication have equal precedence, so calculate left to right."
+  },
+  {
+   "q": "What is 6 ÷ (3−3)?",
+   "options": [
+    "0",
+    "1",
+    "Undefined",
+    "6"
+   ],
+   "answer": 2,
+   "why": "The divisor is zero."
+  },
+  {
+   "q": "If two proposed swaps both make an equation true, what can be concluded without a selection rule?",
+   "options": [
+    "The first is uniquely correct",
+    "Both swaps work, so uniqueness is not established",
+    "The second must be wrong",
+    "The equation must be false"
+   ],
+   "answer": 1,
+   "why": "Check all options; multiple working swaps do not justify a unique answer."
+  }
+ ],
+ "misconceptions": [
+  "Recursively substituting a newly written sign.",
+  "Applying the original sign meanings before decoding.",
+  "Giving multiplication priority over division when they share precedence.",
+  "Treating division by zero as a number."
+ ],
+ "memory": "Copy legend → translate once → apply stated precedence → check all options and domain.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Decode printed signs simultaneously.",
+  "Equal-precedence multiplication and division go left to right.",
+  "Division by zero is undefined."
+ ]
+},
+"reasoning/rx-input-output/sequential-output-tracing-operations-r2": {
+ "key": "reasoning/rx-input-output/sequential-output-tracing-operations-r2",
+ "objectives": [
+  "Trace a stated operation from the input without skipping steps.",
+  "Identify cycle start and length from repeated full states.",
+  "Use the cycle to locate a later output without assuming a short period."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "A state is the entire ordered string. Step 0 is the original input. In this lesson one operation rotates a four-letter string left by one position: ABCD becomes BCDA. The rule, indexing and state length must be specified in each question.",
+ "steps": [
+  {
+   "h": "1 · Trace the first steps",
+   "body": "From ABCD, left-rotate once to BCDA, twice to CDAB, three times to DABC and four times to ABCD. Each step takes the previous output as its input."
+  },
+  {
+   "h": "2 · Find the cycle",
+   "body": "The full original state returns after four steps. For this input the four states ABCD, BCDA, CDAB and DABC are distinct, so its cycle length is 4. Do not assume all inputs or operations have that period."
+  },
+  {
+   "h": "3 · Reduce a later step",
+   "body": "For step 10, 10 = 2×4 + 2. After two complete cycles the state is back at ABCD; two more steps produce CDAB. A zero remainder corresponds to step 0 in this cycle."
+  },
+  {
+   "h": "4 · Beware repeating characters",
+   "body": "For input ABAB, the same left rotation gives BABA and then ABAB: its state cycle is 2, even though the string has four positions. Find the first repeated full state, not just the number of letters."
+  },
+  {
+   "h": "5 · Explain a non-returning prefix",
+   "body": "Some deterministic operations first enter a cycle without returning to the starting state. For 0→1→2→1, step 0 is a one-state prefix and steps 1 and 2 cycle. Step 10 is 2. Explain where the cycle starts before using remainders."
+  }
+ ],
+ "visual": {
+  "title": "Trace a repeating operation",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "ABCD at step 0",
+    "left rotate",
+    "ABCD"
+   ],
+   [
+    "step 1",
+    "left rotate once",
+    "BCDA"
+   ],
+   [
+    "step 2",
+    "left rotate again",
+    "CDAB"
+   ],
+   [
+    "step 4",
+    "return to input",
+    "ABCD"
+   ],
+   [
+    "ABAB step 2",
+    "left rotate twice",
+    "ABAB: period 2"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Step 10",
+   "steps": [
+    "ABCD has period 4 under the stated operation.",
+    "10 mod 4 = 2."
+   ],
+   "answer": "CDAB"
+  },
+  {
+   "title": "Repeated symbols",
+   "steps": [
+    "ABAB → BABA → ABAB.",
+    "The full state first repeats after 2 steps."
+   ],
+   "answer": "Period 2"
+  },
+  {
+   "title": "Prefix before cycle",
+   "steps": [
+    "0→1→2→1→2…",
+    "From step 1, 1 and 2 alternate; step 10 is even."
+   ],
+   "answer": "2"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What is step 1 from ABCD using the stated left rotation?",
+   "options": [
+    "DABC",
+    "BCDA",
+    "CDAB",
+    "ABCD"
+   ],
+   "answer": 1,
+   "why": "Move the first letter to the end."
+  },
+  {
+   "q": "What is step 2 from ABCD?",
+   "options": [
+    "BCDA",
+    "ABCD",
+    "CDAB",
+    "DABC"
+   ],
+   "answer": 2,
+   "why": "BCDA rotates left to CDAB."
+  },
+  {
+   "q": "What is the cycle length of ABCD under this operation?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "why": "Four distinct states occur before ABCD returns."
+  },
+  {
+   "q": "What is step 10 from ABCD?",
+   "options": [
+    "ABCD",
+    "BCDA",
+    "CDAB",
+    "DABC"
+   ],
+   "answer": 2,
+   "why": "10 leaves remainder 2 modulo 4."
+  },
+  {
+   "q": "What is the cycle length of ABAB under the same rotation?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "why": "ABAB → BABA → ABAB."
+  },
+  {
+   "q": "For 0→1→2→1→2…, what is step 10?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "Undefined"
+   ],
+   "answer": 2,
+   "why": "After step 0, the alternating cycle has 1 at odd steps and 2 at even steps."
+  }
+ ],
+ "misconceptions": [
+  "Counting the input as step 1 without the question saying so.",
+  "Using a cycle length before verifying full-state repetition.",
+  "Assuming four positions always give period four.",
+  "Ignoring a non-repeating prefix."
+ ],
+ "memory": "Record step 0 → trace full states → locate cycle start and length → reduce the later index.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A state is the entire ordered output.",
+  "Repeated symbols can shorten a cycle.",
+  "A cycle may start after a non-repeating prefix."
+ ]
 }
 };
