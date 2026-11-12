@@ -2855,5 +2855,355 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Neither = population−union.",
   "Check feasibility and whether the overlap is supplied."
  ]
+},
+"reasoning/rx-venn-eligibility/eligibility-tests-condition-checking-r2": {
+ "key": "reasoning/rx-venn-eligibility/eligibility-tests-condition-checking-r2",
+ "objectives": [
+  "Check every condition against stated inclusive thresholds.",
+  "Distinguish selection, referral and rejection under an explicit hypothetical policy.",
+  "Handle unknown information without automatically treating it as failure."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "This invented exercise is not a real recruitment rule. Ages are completed years; scores are percentages from 0 to 100; degree is yes/no. Select if age≥21, degree=yes and score≥50. Otherwise, refer if age=20, degree=yes and score≥60. Otherwise reject. Selection takes precedence over referral.",
+ "steps": [
+  {
+   "h": "1 · Check the main rule",
+   "body": "A candidate aged 21, with a degree and score 50 satisfies all three conditions and is selected. The symbols ≥ include the boundary values 21 and 50."
+  },
+  {
+   "h": "2 · Check the exception separately",
+   "body": "A candidate aged 20, with a degree and score 60 fails the main age requirement but satisfies the referral rule. The outcome is refer, not select. The exception does not apply if its degree or score condition fails."
+  },
+  {
+   "h": "3 · Reject when both rules fail",
+   "body": "A 20-year-old degree holder scoring 59 fails selection by age and referral by score, so is rejected. A 21-year-old without a degree is also rejected because both rules require a degree."
+  },
+  {
+   "h": "4 · Missing is not automatically failure",
+   "body": "If age=21 and degree=yes but score is missing, score 49 gives reject and 50 gives select: the decision is data inadequate. But if degree=no, both rules fail regardless of a missing score, so reject is already determined."
+  },
+  {
+   "h": "5 · Explain the decision",
+   "body": "Explain the main-rule checks, the exception checks and the decision. If information is missing, compare all possible completions allowed by the given domain. Use “data inadequate” only if different completions change the outcome, unless the actual question explicitly specifies another procedure."
+  }
+ ],
+ "visual": {
+  "title": "Apply each condition and exception",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "21, degree yes, 50",
+    "main all true",
+    "select"
+   ],
+   [
+    "20, degree yes, 60",
+    "referral all true",
+    "refer"
+   ],
+   [
+    "20, degree yes, 59",
+    "both rules fail",
+    "reject"
+   ],
+   [
+    "21, degree yes, score unknown",
+    "49 rejects; 50 selects",
+    "data inadequate"
+   ],
+   [
+    "21, degree no, score unknown",
+    "degree fails both",
+    "reject"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Inclusive threshold",
+   "steps": [
+    "Age 21, degree yes, score 50.",
+    "All main thresholds are met."
+   ],
+   "answer": "Select"
+  },
+  {
+   "title": "Referral",
+   "steps": [
+    "Age 20, degree yes, score 60.",
+    "Main rule fails but referral conditions hold."
+   ],
+   "answer": "Refer"
+  },
+  {
+   "title": "Unknown score",
+   "steps": [
+    "Age 21, degree yes, score unknown.",
+    "49 rejects but 50 selects."
+   ],
+   "answer": "Data inadequate"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Age 21, degree yes, score 50: what is the outcome?",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 0,
+   "why": "Both inclusive thresholds and the degree condition are met."
+  },
+  {
+   "q": "Age 20, degree yes, score 60: what is the outcome?",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 1,
+   "why": "The referral rule applies exactly at both its boundaries."
+  },
+  {
+   "q": "Age 20, degree yes, score 59: what is the outcome?",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 2,
+   "why": "Age fails selection and score fails referral."
+  },
+  {
+   "q": "Age 21, degree no, score unknown: what is the outcome?",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 2,
+   "why": "Both rules require a degree, regardless of score."
+  },
+  {
+   "q": "Age 21, degree yes, score unknown: what is the outcome?",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 3,
+   "why": "Scores 49 and 50 lead to different outcomes."
+  },
+  {
+   "q": "What does a referral mean in this example?",
+   "options": [
+    "Automatic selection",
+    "Automatic rejection",
+    "A separate outcome for further consideration",
+    "The same as unknown data"
+   ],
+   "answer": 2,
+   "why": "The hypothetical policy distinguishes referral from selection and rejection."
+  }
+ ],
+ "misconceptions": [
+  "Using > instead of ≥ at a threshold.",
+  "Treating referral as automatic selection.",
+  "Assuming missing data fails a condition.",
+  "Declaring data inadequate when a known failure already fixes the outcome."
+ ],
+ "memory": "Check main rule → check exception → compare possible completions → explain verdict.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Thresholds are inclusive as stated.",
+  "Referral is a separate outcome.",
+  "Unknown data matters only if it can change the outcome under this policy."
+ ]
+},
+"reasoning/rx-judgement-lab/eligibility-decision-making-marathon-r5": {
+ "key": "reasoning/rx-judgement-lab/eligibility-decision-making-marathon-r5",
+ "objectives": [
+  "Apply a multi-condition hypothetical decision policy to several cases.",
+  "Distinguish fail, pass and unknown conditions.",
+  "Explain a definite verdict or a genuine missing-data ambiguity."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "This exercise uses a fictional policy, not real recruitment criteria. Ages are completed years, scores are percentages 0–100, and degree is yes/no. Select when age≥21, degree=yes and score≥50. Otherwise refer to the review panel when age=20, degree=yes and score≥60. Otherwise reject. Selection is tested before referral.",
+ "steps": [
+  {
+   "h": "1 · Make a row for each candidate",
+   "body": "Use columns age, degree, score, main rule, referral and outcome. Case A: age 21, degree yes, score 50 → select. Case B: age 20, degree yes, score 60 → refer to review panel."
+  },
+  {
+   "h": "2 · Check all conditions",
+   "body": "Case C: age 20, degree yes, score 59 → reject. Case D: age 22, degree no, score 90 → reject: a high score does not replace the required degree."
+  },
+  {
+   "h": "3 · Compare unknown completions",
+   "body": "Case E: age 20, degree yes, score unknown. A score of 59 gives reject and 60 gives refer, so data inadequate. Case F: age 19, degree yes, score unknown is rejected for every score: neither age condition can be met."
+  },
+  {
+   "h": "4 · Interpret the named outcome",
+   "body": "Referral is to the specified review panel and is not selection. Apply the exact policy priority rather than making assumptions about the panel’s eventual decision."
+  },
+  {
+   "h": "5 · Explain and audit the grid",
+   "body": "Explain the failing and passing conditions for each row, and for an unknown give two permitted completions when outcomes differ. Recheck boundaries, domain and the named recipient. Other questions may define exceptions and unknown-data handling differently."
+  }
+ ],
+ "visual": {
+  "title": "Case table: compare every outcome",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "A: 21 / yes / 50",
+    "main satisfied",
+    "select"
+   ],
+   [
+    "B: 20 / yes / 60",
+    "referral satisfied",
+    "refer to review panel"
+   ],
+   [
+    "C: 20 / yes / 59",
+    "neither rule satisfied",
+    "reject"
+   ],
+   [
+    "E: 20 / yes / unknown",
+    "59 rejects, 60 refers",
+    "data inadequate"
+   ],
+   [
+    "F: 19 / yes / unknown",
+    "both ages fail",
+    "reject"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Case A",
+   "steps": [
+    "21≥21, degree yes, 50≥50.",
+    "All main requirements hold."
+   ],
+   "answer": "Select"
+  },
+  {
+   "title": "Case E",
+   "steps": [
+    "Score 59 rejects; score 60 refers.",
+    "Both scores are allowed by the domain."
+   ],
+   "answer": "Data inadequate"
+  },
+  {
+   "title": "Case F",
+   "steps": [
+    "Age 19 meets neither age condition.",
+    "Changing the score cannot change that."
+   ],
+   "answer": "Reject"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Case A: age 21, degree yes, score 50.",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 0,
+   "why": "The main rule includes both boundary values."
+  },
+  {
+   "q": "Case B: age 20, degree yes, score 60.",
+   "options": [
+    "Select",
+    "Refer to review panel",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 1,
+   "why": "All referral conditions are met."
+  },
+  {
+   "q": "Case C: age 20, degree yes, score 59.",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 2,
+   "why": "Selection fails by age and referral by score."
+  },
+  {
+   "q": "Case D: age 22, degree no, score 90.",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 2,
+   "why": "Both rules require a degree."
+  },
+  {
+   "q": "Case E: age 20, degree yes, score unknown.",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 3,
+   "why": "A score of 59 rejects while 60 refers."
+  },
+  {
+   "q": "Case F: age 19, degree yes, score unknown.",
+   "options": [
+    "Select",
+    "Refer",
+    "Reject",
+    "Data inadequate"
+   ],
+   "answer": 2,
+   "why": "Age 19 satisfies neither age condition, whatever the score."
+  }
+ ],
+ "misconceptions": [
+  "Treating a referral as a selection.",
+  "Ignoring one failed requirement because another is strong.",
+  "Assuming all missing fields make the verdict unknown.",
+  "Importing these invented thresholds into real recruitment."
+ ],
+ "memory": "Evaluate each row → compare main and exception → test unknown completions → justify the outcome.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The policy is hypothetical.",
+  "A single known failure may settle every possible completion.",
+  "For ambiguous missing data, exhibit two different outcomes."
+ ]
 }
 };
