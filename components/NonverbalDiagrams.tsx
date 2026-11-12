@@ -126,5 +126,29 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       <figcaption className="mt-1 text-sm font-medium">The question mark is bottom-middle. A half-turn pairs it with the filled top-middle cell, so the missing cell must be filled.</figcaption>
     </figure>
   );
+  if (lessonKey === "reasoning/rx-nonverbal/embedded-figures-counting-dice-r4") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 300 165" className="w-full max-w-md" role="img" aria-labelledby="basic-grid-title">
+        <title id="basic-grid-title">Target L on the left: A to B to C, right then down. A two-by-two square grid on the right has A at the top left, B at the top middle and C at the centre. The L is present along the grid lines; the grid has four small squares and one large square.</title>
+        <text x="46" y="18" textAnchor="middle" fill="#703808" fontSize="13">target L</text><text x="205" y="18" textAnchor="middle" fill="#703808" fontSize="13">host grid</text>
+        <polyline points="20,36 65,36 65,81" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <text x="7" y="34" fill="#703808" fontSize="13">A</text><text x="68" y="34" fill="#703808" fontSize="13">B</text><text x="68" y="96" fill="#703808" fontSize="13">C</text>
+        <rect x="160" y="30" width="90" height="90" fill="none" stroke="#9A580C" strokeWidth="3" /><line x1="205" y1="30" x2="205" y2="120" stroke="#9A580C" strokeWidth="3" /><line x1="160" y1="75" x2="250" y2="75" stroke="#9A580C" strokeWidth="3" />
+        <text x="145" y="28" fill="#703808" fontSize="13">A</text><text x="207" y="27" fill="#703808" fontSize="13">B</text><text x="208" y="73" fill="#703808" fontSize="13">C</text>
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">Trace A→B→C in the host. The same grid contains four unit squares and one larger square; count the outside square too.</figcaption>
+    </figure>
+  );
+  if (lessonKey === "reasoning/rx-nonverbal/figure-matrix-completion-r5") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 265 180" className="w-full max-w-md" role="img" aria-labelledby="figure-matrix-title">
+        <title id="figure-matrix-title">Two-row, three-column matrix. First row has one, two and three dots; second row has two, three and an unknown number. The stated rule adds one dot moving right and adds one dot moving down, so the unknown number is four.</title>
+        {[0,1].map(r=>[0,1,2].map(c=><rect key={`${r}-${c}`} x={30+c*65} y={20+r*65} width="65" height="65" fill="#FFFDF5" stroke="#9A580C" strokeWidth="2"/>))}
+        {[[0,0,1],[0,1,2],[0,2,3],[1,0,2],[1,1,3]].map(([r,c,n])=><g key={`${r}-${c}`}>{Array.from({length:n},(_,i)=><circle key={i} cx={42+c*65+i*15} cy={52+r*65} r="4" fill="#703808"/>)}</g>)}
+        <text x="192" y="126" textAnchor="middle" fill="#703808" fontSize="24">?</text>
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">The given rule adds one dot moving right and one moving down. Both paths give four dots for the missing bottom-right cell.</figcaption>
+    </figure>
+  );
   return null;
 }

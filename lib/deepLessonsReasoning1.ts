@@ -6255,5 +6255,355 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "The missing bottom-middle cell is filled in the illustrated pattern.",
   "Rotational symmetry does not automatically imply mirror symmetry."
  ]
+},
+"reasoning/rx-nonverbal/embedded-figures-counting-dice-r4": {
+ "key": "reasoning/rx-nonverbal/embedded-figures-counting-dice-r4",
+ "objectives": [
+  "Trace an L-shaped target within a larger grid.",
+  "Count axis-aligned squares by size without omissions.",
+  "Tell apart a known neighbour and an unknown opposite face on a cube."
+ ],
+ "whyItMatters": "Using stated rules, labelled lines and a record of what is known makes visual answers easier to explain and check.",
+ "foundation": "The host is a square divided into a 2×2 grid. The target is an L made of two equal segments A→B→C: first right, then down. Count only squares whose sides follow the grid lines. For cube examples, all six face labels are distinct.",
+ "steps": [
+  {
+   "h": "1 · Trace the target",
+   "body": "In the picture A is the upper-left corner, B the midpoint of the top edge, and C the centre. AB and BC are drawn straight grid segments of equal length, meeting at a right angle. Together they reproduce the target in the shown orientation."
+  },
+  {
+   "h": "2 · Allow extra host lines",
+   "body": "The target can be part of a larger figure. Other grid lines are present, but they do not erase AB or BC. Use only transformations explicitly permitted; a rotation or resizing is not automatically allowed."
+  },
+  {
+   "h": "3 · Count by size",
+   "body": "The grid contains four unit squares, one in each position, and one larger square around all four. These are distinct: 4 + 1 = 5 axis-aligned squares. Do not count the same square again in a different direction."
+  },
+  {
+   "h": "4 · Read the cube clues",
+   "body": "A cube face has four adjacent faces and one opposite. If A is known to touch B and C, B and C cannot be opposite A; the opposite is not fixed without further clues. If A is known to touch four distinct faces B, C, D and E, the only remaining face F is opposite A."
+  },
+  {
+   "h": "5 · Explain the limits",
+   "body": "Name each target edge or each square size class. For dice, distinguish faces shown adjacent from faces merely unseen: an unseen face is not automatically opposite. The grid count is specific to this drawing and the stated axis-aligned convention."
+  }
+ ],
+ "visual": {
+  "title": "Three checks for this example",
+  "head": [
+   "Task",
+   "Stated evidence",
+   "Conclusion"
+  ],
+  "rows": [
+   [
+    "Embedded L",
+    "AB right; BC down; equal grid segments",
+    "A→B→C matches the target"
+   ],
+   [
+    "Squares",
+    "Four unit squares and one large square",
+    "5 axis-aligned squares"
+   ],
+   [
+    "Cube, incomplete",
+    "A touches B and C",
+    "Opposite A not fixed"
+   ],
+   [
+    "Cube, complete neighbours",
+    "A touches B, C, D and E",
+    "F opposite A"
+   ]
+  ],
+  "note": "The picture illustrates the grid tasks; the cube cases are separate labelled examples and require the stated distinct-face assumptions."
+ },
+ "examples": [
+  {
+   "title": "Embedded target",
+   "steps": [
+    "Find the top-left corner A and top midpoint B.",
+    "Trace AB, then down the central vertical line to C."
+   ],
+   "answer": "A→B→C is the target L"
+  },
+  {
+   "title": "Square count",
+   "steps": [
+    "Count the four unit grid squares.",
+    "Add the large square formed by the outside boundary."
+   ],
+   "answer": "5 axis-aligned squares"
+  },
+  {
+   "title": "Incomplete cube view",
+   "steps": [
+    "A touches B and C on a cube with distinct faces A–F.",
+    "There is not enough information to choose which of D, E or F is opposite."
+   ],
+   "answer": "A’s opposite is undetermined"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which path reproduces the target L in the shown host?",
+   "options": [
+    "A→B→C",
+    "A→C directly",
+    "B→A→B",
+    "A→B only"
+   ],
+   "answer": 0,
+   "why": "AB goes right and BC goes down along drawn grid lines."
+  },
+  {
+   "q": "How many unit squares are in the shown 2×2 grid?",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "why": "There are four one-cell squares."
+  },
+  {
+   "q": "How many axis-aligned squares of all sizes are in the shown grid?",
+   "options": [
+    "5",
+    "4",
+    "8",
+    "9"
+   ],
+   "answer": 0,
+   "why": "Four unit squares plus the large outside square make five."
+  },
+  {
+   "q": "Do extra host lines automatically invalidate an embedded L?",
+   "options": [
+    "No",
+    "Yes",
+    "Only when B is labelled",
+    "Only for a triangle"
+   ],
+   "answer": 0,
+   "why": "The target edges can remain present within a larger figure."
+  },
+  {
+   "q": "A touches B and C. Must D be opposite A?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if A is a letter",
+    "Only on a square grid"
+   ],
+   "answer": 0,
+   "why": "The other face placements are not specified."
+  },
+  {
+   "q": "If A touches four distinct faces B, C, D and E on a cube labelled A–F, what is opposite A?",
+   "options": [
+    "F",
+    "B",
+    "C",
+    "E"
+   ],
+   "answer": 0,
+   "why": "A has four adjacent faces; F is the only remaining face."
+  }
+ ],
+ "misconceptions": [
+  "Forgetting the larger square enclosing four units.",
+  "Counting the same square twice.",
+  "Treating extra host lines as missing target edges.",
+  "Assuming an unseen die face is opposite without four established neighbours."
+ ],
+ "memory": "Trace edges → count each size → record cube neighbours → check whether the opposite is forced.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A→B→C appears in the grid.",
+  "The stated grid contains five axis-aligned squares.",
+  "An incomplete cube view need not determine an opposite face."
+ ]
+},
+"reasoning/rx-nonverbal/figure-matrix-completion-r5": {
+ "key": "reasoning/rx-nonverbal/figure-matrix-completion-r5",
+ "objectives": [
+  "Read rows and columns of a small visual matrix.",
+  "Apply stated rightward and downward dot-count rules independently.",
+  "Explain why an unstated rule may allow different completions."
+ ],
+ "whyItMatters": "Using stated rules, labelled lines and a record of what is known makes visual answers easier to explain and check.",
+ "foundation": "The figure matrix has two rows and three columns. Each cell shows a number of dots. In this example the question explicitly says: moving one cell right adds one dot, and moving one cell down adds one dot. Dot positions within a cell do not matter; only the count does.",
+ "steps": [
+  {
+   "h": "1 · Read the known row",
+   "body": "The top row has 1, 2 and 3 dots from left to right. Each step matches the stated rightward rule: add one."
+  },
+  {
+   "h": "2 · Read the second row",
+   "body": "The bottom row begins with 2 then 3 dots. Applying the same stated rightward rule to 3 gives 4 dots in the missing cell."
+  },
+  {
+   "h": "3 · Cross-check the column",
+   "body": "The top-right cell has 3 dots. The stated downward rule adds one, so the bottom-right cell has 4. The row and column paths agree."
+  },
+  {
+   "h": "4 · Check all given cells",
+   "body": "The first column goes 1→2 down, and the second 2→3 down. Every visible step fits the rules. A candidate with the right shape but the wrong count does not fit the stated model."
+  },
+  {
+   "h": "5 · Explain the scope",
+   "body": "This example specifies both rules; another matrix may specify only a row rule, a different column rule or no rule at all. If the rule is absent, different explicit completions can fit the same visible cells, so do not claim uniqueness without enough constraints."
+  }
+ ],
+ "visual": {
+  "title": "Dot-count matrix: work along both paths",
+  "head": [
+   "Cell",
+   "Known count or rule",
+   "Count"
+  ],
+  "rows": [
+   [
+    "Top-left",
+    "Given",
+    "1"
+   ],
+   [
+    "Top-middle",
+    "Given",
+    "2"
+   ],
+   [
+    "Top-right",
+    "Given",
+    "3"
+   ],
+   [
+    "Bottom-left",
+    "Given",
+    "2"
+   ],
+   [
+    "Bottom-middle",
+    "Given",
+    "3"
+   ],
+   [
+    "Bottom-right",
+    "3 + 1 from left or above",
+    "4"
+   ]
+  ],
+  "note": "Both paths are required only because this example explicitly states a rightward and a downward rule."
+ },
+ "examples": [
+  {
+   "title": "Use the row",
+   "steps": [
+    "Bottom-middle has 3 dots.",
+    "Move right and add one."
+   ],
+   "answer": "Bottom-right has 4 dots"
+  },
+  {
+   "title": "Use the column",
+   "steps": [
+    "Top-right has 3 dots.",
+    "Move down and add one."
+   ],
+   "answer": "Bottom-right has 4 dots"
+  },
+  {
+   "title": "No stated rule",
+   "steps": [
+    "The visible bottom row starts 2, 3.",
+    "A rule that says its next value is 4 and a different rule that says it is 5 both fit those two values."
+   ],
+   "answer": "The missing count need not be unique without more constraints"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What count is in the top-right cell?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "The top row is shown as 1, 2, 3."
+  },
+  {
+   "q": "Moving right adds one. What follows 3 in the bottom row?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "why": "Three plus one is four."
+  },
+  {
+   "q": "Moving down adds one. What goes below top-right with 3 dots?",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "Three plus one is four."
+  },
+  {
+   "q": "Does a candidate of 5 dots satisfy the stated row rule?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if the dots are round",
+    "Only if the first row is hidden"
+   ],
+   "answer": 0,
+   "why": "The bottom-middle has 3 dots, so the required next count is 4."
+  },
+  {
+   "q": "Must every matrix have both the same row and column rules?",
+   "options": [
+    "No",
+    "Yes",
+    "Only when dots are used",
+    "Only in a 2×3 grid"
+   ],
+   "answer": 0,
+   "why": "The rules depend on the question; this example explicitly gives two."
+  },
+  {
+   "q": "If no rule is specified and different rules fit the visible cells, is the missing count necessarily unique?",
+   "options": [
+    "No",
+    "Yes",
+    "Always 4",
+    "Always 5"
+   ],
+   "answer": 0,
+   "why": "Different stated rules can fit the observations but give different completions."
+  }
+ ],
+ "misconceptions": [
+  "Using a familiar rule without checking the stated one.",
+  "Checking only one constraint when two are specified.",
+  "Assuming every matrix must have both row and column rules.",
+  "Treating a short unstated pattern as necessarily unique."
+ ],
+ "memory": "Read the rule → work along each stated direction → check all cells → explain ambiguity.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The stated row and column paths both give 4 dots.",
+  "Other matrices may use different or fewer rules.",
+  "Unstated patterns need not have a unique completion."
+ ]
 }
 };
