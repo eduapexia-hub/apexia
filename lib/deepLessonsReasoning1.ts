@@ -5580,5 +5580,335 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "AOC and BOD are collinear, not triangles.",
   "The method must be rechecked for each different figure."
  ]
+},
+"reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4": {
+ "key": "reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4",
+ "objectives": [
+  "Fold the specified labelled cube net mentally and identify opposite face pairs.",
+  "Distinguish a known adjacent face from an unknown opposite face.",
+  "Explain why incomplete views may permit more than one opposite."
+ ],
+ "whyItMatters": "A diagram is evidence: tracing its stated edges and checking what remains unknown helps avoid a plausible but unsupported answer.",
+ "foundation": "A cube has six faces. Each face has one opposite face and four adjacent faces sharing an edge. A net is a flat arrangement that must fold into six distinct cube faces without overlap. The example uses six different labels A–F and the exact net in the picture.",
+ "steps": [
+  {
+   "h": "1 · Read the actual net",
+   "body": "A, B, C and D form a horizontal strip. E is above B and F is below B. They are joined along the displayed edges; do not assume a different net has the same placements."
+  },
+  {
+   "h": "2 · Fold the strip",
+   "body": "Take B as the front face. Fold A to the left and C to the right. Fold D around to the back. Thus A and C are opposite, and B and D are opposite."
+  },
+  {
+   "h": "3 · Close the two remaining faces",
+   "body": "Fold E and F to the top and bottom. They are opposite. The three pairs in this particular net are A–C, B–D and E–F. The diagrams are not a universal shortcut for arbitrary arrangements."
+  },
+  {
+   "h": "4 · Check a dice view carefully",
+   "body": "If a labelled cube view establishes that A touches B and C along edges, neither B nor C can be opposite A. A has four neighbours, but seeing only two does not tell us which of D, E or F is opposite."
+  },
+  {
+   "h": "5 · Explain what the evidence forces",
+   "body": "For example, a cube may have opposite pairs A–D, B–E, C–F, or A–E, B–D, C–F. In both assignments A, B and C are pairwise adjacent and can meet at a corner, but A has a different opposite. If four different neighbours of A are established and labels are distinct, the remaining sixth face must be opposite A. Do not assume opposite numbers sum to seven unless the question states the numbering."
+  }
+ ],
+ "visual": {
+  "title": "Fold this particular net",
+  "head": [
+   "After folding",
+   "Opposite pair",
+   "Reason"
+  ],
+  "rows": [
+   [
+    "Left and right",
+    "A–C",
+    "A and C fold to opposite sides"
+   ],
+   [
+    "Front and back",
+    "B–D",
+    "B is front, D closes the back"
+   ],
+   [
+    "Top and bottom",
+    "E–F",
+    "E and F close opposite faces"
+   ]
+  ],
+  "note": "The letters and locations belong to the pictured net. A different net or incomplete view must be analysed from its own clues."
+ },
+ "examples": [
+  {
+   "title": "Opposite A",
+   "steps": [
+    "Put B at the front.",
+    "A folds left and C folds right."
+   ],
+   "answer": "C is opposite A"
+  },
+  {
+   "title": "Insufficient view",
+   "steps": [
+    "A is adjacent to B and C.",
+    "The opposite can be D in one valid cube or E in another."
+   ],
+   "answer": "A’s opposite is not uniquely determined"
+  },
+  {
+   "title": "Four known neighbours",
+   "steps": [
+    "Six distinct labels A–F; A is adjacent to B, C, D and E.",
+    "A has exactly one opposite face."
+   ],
+   "answer": "F is opposite A"
+  }
+ ],
+ "checks": [
+  {
+   "q": "In the pictured net, which face is opposite A?",
+   "options": [
+    "C",
+    "B",
+    "D",
+    "E"
+   ],
+   "answer": 0,
+   "why": "Folding A and C to left and right makes them opposite."
+  },
+  {
+   "q": "In the pictured net, which face is opposite B?",
+   "options": [
+    "D",
+    "A",
+    "C",
+    "E"
+   ],
+   "answer": 0,
+   "why": "B is front and D folds around to the back."
+  },
+  {
+   "q": "In the pictured net, what is opposite E?",
+   "options": [
+    "F",
+    "A",
+    "B",
+    "C"
+   ],
+   "answer": 0,
+   "why": "E and F close the top and bottom."
+  },
+  {
+   "q": "A touches B and C. Must D be opposite A?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if A is above B",
+    "Only if labels are letters"
+   ],
+   "answer": 0,
+   "why": "D, E or F may be opposite depending on the other face placements."
+  },
+  {
+   "q": "A has four known distinct neighbours B, C, D and E on a six-label cube. What is opposite A?",
+   "options": [
+    "F",
+    "B",
+    "C",
+    "E"
+   ],
+   "answer": 0,
+   "why": "A’s four neighbours are used; F is the only remaining face."
+  },
+  {
+   "q": "Can opposite sums of seven be assumed for every numbered die?",
+   "options": [
+    "No",
+    "Yes",
+    "Only when one face is visible",
+    "Only for all six-label cubes"
+   ],
+   "answer": 0,
+   "why": "The numbering convention must be stated; labels can be arranged differently."
+  }
+ ],
+ "misconceptions": [
+  "Treating an unseen face as certainly opposite after an incomplete view.",
+  "Using a rule for a different net without checking its layout.",
+  "Assuming a numbered die uses an unstated sum-of-seven convention.",
+  "Confusing face adjacency with opposite faces."
+ ],
+ "memory": "Read the exact net → fold faces → mark pairs → check whether missing information allows alternatives.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The pictured net has pairs A–C, B–D and E–F.",
+  "A face has four adjacent faces and one opposite.",
+  "Incomplete views do not always force a unique opposite."
+ ]
+},
+"reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6": {
+ "key": "reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6",
+ "objectives": [
+  "Trace all sides of a target figure in a larger host.",
+  "Distinguish extra host lines from missing target edges.",
+  "Apply a rotation only when the question permits it."
+ ],
+ "whyItMatters": "A diagram is evidence: tracing its stated edges and checking what remains unknown helps avoid a plausible but unsupported answer.",
+ "foundation": "The target is a triangle whose top side joins A to B and whose lower point is O. The host is square ABCD with both diagonals drawn and intersecting at O. In this worked example the target and host use the same orientation and scale; extra host lines are allowed.",
+ "steps": [
+  {
+   "h": "1 · Locate the distinctive junction",
+   "body": "Find the crossing O of the two diagonals in the host, then find the top corners A and B. These three points have the same arrangement as the target."
+  },
+  {
+   "h": "2 · Trace every target edge",
+   "body": "AB is the upper square edge. BO is part of diagonal BD; OA is part of diagonal AC. Each target side lies on a drawn straight segment, so A–B–O–A is present."
+  },
+  {
+   "h": "3 · Handle extra lines",
+   "body": "The host also contains the other square edges and diagonal halves. They do not erase the target: the search asks whether the target is present, not whether it is the only shape in the host."
+  },
+  {
+   "h": "4 · Respect transformation rules",
+   "body": "If a question allows a 90° turn, the small triangle AOB can be turned around O to the corresponding right-side triangle BOC in this square. If the question demands the shown orientation, do not rotate. A reflection or resizing requires its own permission; neither follows automatically from rotation."
+  },
+  {
+   "h": "5 · Explain and verify",
+   "body": "Name the matching vertices and trace all three sides. AOC is not a triangle: A, O and C are collinear. A point or suggestive outline alone is not enough if an edge is absent or a required angle is wrong."
+  }
+ ],
+ "visual": {
+  "title": "Trace the target in the host",
+  "head": [
+   "Target side",
+   "Where it appears",
+   "Check"
+  ],
+  "rows": [
+   [
+    "AB",
+    "Upper edge of square",
+    "Drawn and straight"
+   ],
+   [
+    "BO",
+    "Part of diagonal BD",
+    "Drawn and straight"
+   ],
+   [
+    "OA",
+    "Part of diagonal AC",
+    "Drawn and straight"
+   ]
+  ],
+  "note": "The host contains extra lines. In this example AOB has the displayed target orientation and size; other allowed transformations must be stated."
+ },
+ "examples": [
+  {
+   "title": "Trace the target",
+   "steps": [
+    "Start at A and follow the top edge to B.",
+    "Follow diagonal to O, then the other diagonal to A."
+   ],
+   "answer": "Triangle AOB is present"
+  },
+  {
+   "title": "Check a false candidate",
+   "steps": [
+    "A, O and C all lie on diagonal AC.",
+    "They do not enclose area."
+   ],
+   "answer": "AOC is not a triangle"
+  },
+  {
+   "title": "Permitted rotation",
+   "steps": [
+    "If a 90° rotation around O is allowed, rotate triangle AOB clockwise.",
+    "A moves to B, B to C, and O stays fixed."
+   ],
+   "answer": "Triangle BOC corresponds"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which host triangle matches the target without rotation?",
+   "options": [
+    "AOB",
+    "AOC",
+    "BOD",
+    "ABCD"
+   ],
+   "answer": 0,
+   "why": "AB, BO and OA are all drawn and form the target."
+  },
+  {
+   "q": "Where is target side AB in the host?",
+   "options": [
+    "The top square edge",
+    "An undrawn curve",
+    "The bottom square edge",
+    "Outside the square"
+   ],
+   "answer": 0,
+   "why": "A and B are the top corners of the host square."
+  },
+  {
+   "q": "Do extra host lines automatically invalidate a target made from drawn edges?",
+   "options": [
+    "No",
+    "Yes",
+    "Only when O is labelled",
+    "Only if there are two diagonals"
+   ],
+   "answer": 0,
+   "why": "Extra lines may overlap or extend beyond a valid embedded target."
+  },
+  {
+   "q": "Why is AOC not a triangle?",
+   "options": [
+    "The three points are collinear",
+    "AC is missing",
+    "O is outside",
+    "A and C are the same point"
+   ],
+   "answer": 0,
+   "why": "A, O and C lie on the same straight diagonal."
+  },
+  {
+   "q": "What must be established before using a rotated version as a match?",
+   "options": [
+    "Rotation is permitted by the question",
+    "The figure has a circle",
+    "All host lines are erased",
+    "The target has no edges"
+   ],
+   "answer": 0,
+   "why": "The question must allow the transformation used."
+  },
+  {
+   "q": "If 90° clockwise rotation about O is allowed, AOB maps to which triangle?",
+   "options": [
+    "BOC",
+    "AOC",
+    "BOD",
+    "ABCD"
+   ],
+   "answer": 0,
+   "why": "A rotates to B, B to C, and O remains fixed."
+  }
+ ],
+ "misconceptions": [
+  "Assuming extra host lines make a valid embedded target disappear.",
+  "Accepting a collinear triple as a triangle.",
+  "Rotating, reflecting or resizing without the question allowing it.",
+  "Checking only one side of the target."
+ ],
+ "memory": "Locate junctions → trace every edge → apply only permitted transformations → explain.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The target AOB is present within the host.",
+  "AOC is collinear, not a triangle.",
+  "Rotation, reflection and scaling are separate permissions."
+ ]
 }
 };

@@ -81,5 +81,27 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       <figcaption className="mt-1 text-sm font-medium">The four small triangles meet at O. Each diagonal also forms two larger half-square triangles; each has three corner vertices.</figcaption>
     </figure>
   );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 250 180" className="w-full max-w-xs" role="img" aria-labelledby="cube-net-title">
+        <title id="cube-net-title">Cube net: squares A B C D in one horizontal row, with E above B and F below B. Opposite pairs after folding are A and C, B and D, E and F.</title>
+        {[["A",20,65],["B",65,65],["C",110,65],["D",155,65],["E",65,20],["F",65,110]].map(([label,x,y])=><g key={String(label)}><rect x={Number(x)} y={Number(y)} width="45" height="45" fill="#FFFDF5" stroke="#9A580C" strokeWidth="2" /><text x={Number(x)+22.5} y={Number(y)+29} textAnchor="middle" fill="#703808" fontSize="18">{label}</text></g>)}
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">This is one specific net. Fold the four-square strip around the sides; E and F close the remaining opposite faces.</figcaption>
+    </figure>
+  );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 320 165" className="w-full max-w-md" role="img" aria-labelledby="embedded-title">
+        <title id="embedded-title">Target triangle on the left: its base joins A to B and its apex is O. Host on the right: square ABCD with both diagonals meeting at O. The target is the triangle A B O in the host.</title>
+        <text x="63" y="14" fill="#703808" textAnchor="middle" fontSize="13">target</text><text x="230" y="14" fill="#703808" textAnchor="middle" fontSize="13">host</text>
+        <polygon points="20,30 120,30 70,80" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <rect x="180" y="30" width="100" height="100" fill="none" stroke="#9A580C" strokeWidth="3" /><line x1="180" y1="30" x2="280" y2="130" stroke="#9A580C" strokeWidth="3" /><line x1="280" y1="30" x2="180" y2="130" stroke="#9A580C" strokeWidth="3" />
+        <text x="6" y="28" fill="#703808" fontSize="13">A</text><text x="122" y="28" fill="#703808" fontSize="13">B</text><text x="72" y="96" fill="#703808" fontSize="13">O</text>
+        <text x="165" y="28" fill="#703808" fontSize="13">A</text><text x="283" y="28" fill="#703808" fontSize="13">B</text><text x="283" y="147" fill="#703808" fontSize="13">C</text><text x="165" y="147" fill="#703808" fontSize="13">D</text><text x="234" y="77" fill="#703808" fontSize="13">O</text>
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">Trace A→B→O→A in the host. Extra host lines do not erase the target. This example uses the same orientation and size; rotate only if the question permits it.</figcaption>
+    </figure>
+  );
   return null;
 }
