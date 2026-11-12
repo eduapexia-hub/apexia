@@ -3545,5 +3545,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A grandfather’s only son may be father or maternal uncle.",
   "Distinct satisfying trees disprove a unique relation."
  ]
+},
+"reasoning/rx-direction-lab/turn-tracking-facing-after-many-turns-r2": {
+ "key": "reasoning/rx-direction-lab/turn-tracking-facing-after-many-turns-r2",
+ "objectives": [
+  "Track clockwise and anticlockwise turns from the current direction.",
+  "Handle 45°, 90° and 180° turns under a stated compass convention.",
+  "Distinguish facing from movement and final location."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "Use an eight-point compass ordered clockwise N, NE, E, SE, S, SW, W, NW. A right turn is clockwise and a left turn is anticlockwise. Unless otherwise stated, a right or left turn means 90°; turning in place alone does not change location.",
+ "steps": [
+  {
+   "h": "1 · Start from current facing",
+   "body": "Facing north, a 90° right turn gives east. Facing south, a 90° right turn gives west. Left and right belong to the person’s current facing, not the page."
+  },
+  {
+   "h": "2 · Follow every turn",
+   "body": "Start SE. Right 90° → SW; left 90° → SE; turn 180° → NW. Record each new facing before applying the next instruction."
+  },
+  {
+   "h": "3 · Use eight compass points",
+   "body": "A 45° right turn from north gives NE; 45° left from north gives NW. A 90° turn moves two positions on the eight-point list, a 180° turn four."
+  },
+  {
+   "h": "4 · Full turns and location",
+   "body": "Four 90° right turns restore the initial facing. Turning alone leaves position unchanged; walking after a turn changes position. A final facing direction does not by itself reveal the final location."
+  },
+  {
+   "h": "5 · Explain and check",
+   "body": "Explain the starting facing, turn angle and clockwise direction at each step. If an angle or turning convention is absent and matters, state the assumption instead of inventing a uniquely determined answer."
+  }
+ ],
+ "visual": {
+  "title": "Turn from the current facing",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "Facing N, right 90°",
+    "clockwise two positions",
+    "E"
+   ],
+   [
+    "Facing S, right 90°",
+    "clockwise two positions",
+    "W"
+   ],
+   [
+    "Facing N, left 45°",
+    "anticlockwise one position",
+    "NW"
+   ],
+   [
+    "SE → right 90° → left 90° → 180°",
+    "SW → SE → NW",
+    "NW"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Right from south",
+   "steps": [
+    "On the clockwise compass S → SW → W.",
+    "A right 90° turn is two 45° steps."
+   ],
+   "answer": "West"
+  },
+  {
+   "title": "Three turns",
+   "steps": [
+    "SE → SW after right 90°.",
+    "SW → SE after left 90°, then SE → NW after 180°."
+   ],
+   "answer": "North-west"
+  },
+  {
+   "title": "No walking",
+   "steps": [
+    "A person turns in place.",
+    "No movement is specified."
+   ],
+   "answer": "Position stays unchanged"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Facing north, turn right 90°. Which way now?",
+   "options": [
+    "E",
+    "W",
+    "S",
+    "N"
+   ],
+   "answer": 0,
+   "why": "Clockwise 90° from north is east."
+  },
+  {
+   "q": "Facing south, turn right 90°.",
+   "options": [
+    "E",
+    "W",
+    "N",
+    "S"
+   ],
+   "answer": 1,
+   "why": "Clockwise 90° from south is west."
+  },
+  {
+   "q": "Facing north, turn left 45°.",
+   "options": [
+    "NE",
+    "NW",
+    "SE",
+    "SW"
+   ],
+   "answer": 1,
+   "why": "One 45° step anticlockwise from north is north-west."
+  },
+  {
+   "q": "Start SE; right 90°, left 90°, then 180°.",
+   "options": [
+    "NE",
+    "NW",
+    "SE",
+    "SW"
+   ],
+   "answer": 1,
+   "why": "SE→SW→SE→NW."
+  },
+  {
+   "q": "What do four right turns of 90° do to facing?",
+   "options": [
+    "Reverse it",
+    "Restore it",
+    "Turn it left 90°",
+    "Determine position"
+   ],
+   "answer": 1,
+   "why": "Four quarter-turns complete a full rotation."
+  },
+  {
+   "q": "A person turns in place but does not walk. What changes?",
+   "options": [
+    "Position only",
+    "Facing may change but position does not",
+    "Position and distance from start necessarily change",
+    "Neither facing nor position can change"
+   ],
+   "answer": 1,
+   "why": "Turning in place changes orientation, not location."
+  }
+ ],
+ "misconceptions": [
+  "Using page-relative right instead of the person’s right.",
+  "Assuming a 45° turn is a quarter-turn.",
+  "Updating the starting facing instead of the current facing.",
+  "Confusing facing with position."
+ ],
+ "memory": "Start facing → apply angle and turn direction → update facing → track movement separately.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Right is clockwise under the stated convention.",
+  "Record every turn from the current facing.",
+  "A turn in place does not move the person."
+ ]
+},
+"reasoning/rx-direction-lab/combined-distance-direction-sets-r4": {
+ "key": "reasoning/rx-direction-lab/combined-distance-direction-sets-r4",
+ "objectives": [
+  "Convert movements into signed east–west and north–south components.",
+  "Calculate displacement distance and direction from the starting point.",
+  "Distinguish the last movement and facing from net displacement."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "Use east as +x and north as +y, with all distances in the same unit. Start at (0,0). A direction from the start describes the endpoint relative to the start. Straight-line displacement assumes a flat grid and no obstacles; path length adds the distances actually walked.",
+ "steps": [
+  {
+   "h": "1 · Add components",
+   "body": "Walk 6 km east, 8 km north and 2 km west. The final x-coordinate is 6−2=4 km; y=8 km. The endpoint is north-east of the start."
+  },
+  {
+   "h": "2 · Distance versus path",
+   "body": "Straight-line displacement is √(4²+8²)=√80=4√5 km, approximately 8.94 km. The path walked is 6+8+2=16 km. These are different questions."
+  },
+  {
+   "h": "3 · Trace turns and movement",
+   "body": "Start facing north. Walk 4 km, turn right 90° and walk 3 km. Endpoint is (3,4), facing east. Distance from start is 5 km by the 3–4–5 triangle; direction from start is north-east, not east."
+  },
+  {
+   "h": "4 · Handle axes and zero",
+   "body": "If net x=0 and y=−7, the endpoint is 7 km due south. If both components are zero, the endpoint is the starting point and there is no unique direction from start."
+  },
+  {
+   "h": "5 · Explain and verify",
+   "body": "Explain how each leg contributes to x or y, then use √(x²+y²). Check whether the question asks for path length, current facing, direction from start or direction back to start; the last is opposite to the nonzero displacement direction."
+  }
+ ],
+ "visual": {
+  "title": "Net movement and final facing",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "6 E, 8 N, 2 W",
+    "(4,8)",
+    "√80 km, NE"
+   ],
+   [
+    "4 N, then 3 E",
+    "(3,4)",
+    "5 km, NE; facing E"
+   ],
+   [
+    "net (0,−7)",
+    "south axis",
+    "7 km, S"
+   ],
+   [
+    "net (0,0)",
+    "same point",
+    "0 km; no unique direction"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Path and displacement",
+   "steps": [
+    "6 east, 8 north, 2 west gives (4,8).",
+    "Path=16; displacement=√80."
+   ],
+   "answer": "√80 km north-east"
+  },
+  {
+   "title": "Turn and walk",
+   "steps": [
+    "4 north then turn right and walk 3 east.",
+    "Position (3,4), distance √25=5."
+   ],
+   "answer": "5 km NE; facing east"
+  },
+  {
+   "title": "Return to start",
+   "steps": [
+    "Net east–west and north–south are both zero.",
+    "The endpoint is the starting point."
+   ],
+   "answer": "0 km, direction from start not unique"
+  }
+ ],
+ "checks": [
+  {
+   "q": "6 east, 8 north, 2 west: what is the final coordinate?",
+   "options": [
+    "(4,8)",
+    "(8,4)",
+    "(6,10)",
+    "(4,−8)"
+   ],
+   "answer": 0,
+   "why": "East–west 6−2=4; north–south 8."
+  },
+  {
+   "q": "For that walk, what is the straight-line distance?",
+   "options": [
+    "16",
+    "√80",
+    "12",
+    "8"
+   ],
+   "answer": 1,
+   "why": "The legs of the displacement triangle are 4 and 8."
+  },
+  {
+   "q": "What is the path length of that walk?",
+   "options": [
+    "√80",
+    "10",
+    "16",
+    "4"
+   ],
+   "answer": 2,
+   "why": "Add all three walked legs: 6+8+2=16."
+  },
+  {
+   "q": "Start north, walk 4, turn right, walk 3. Direction from start?",
+   "options": [
+    "East",
+    "North",
+    "North-east",
+    "South-west"
+   ],
+   "answer": 2,
+   "why": "The endpoint is 3 east and 4 north of start."
+  },
+  {
+   "q": "For that last walk, what is the final facing?",
+   "options": [
+    "North",
+    "East",
+    "North-east",
+    "West"
+   ],
+   "answer": 1,
+   "why": "A right 90° turn from north faces east."
+  },
+  {
+   "q": "If net x=0 and y=0, what direction is the endpoint from the start?",
+   "options": [
+    "North",
+    "East",
+    "South-west",
+    "No unique direction"
+   ],
+   "answer": 3,
+   "why": "The endpoint coincides with the starting point."
+  }
+ ],
+ "misconceptions": [
+  "Adding path length when asked for straight-line displacement.",
+  "Using final facing as direction from the start.",
+  "Forgetting to subtract opposite movements.",
+  "Assigning a unique compass direction to zero displacement."
+ ],
+ "memory": "Track facing → translate each leg to components → sum → identify the exact requested quantity.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Path length and displacement are different.",
+  "Direction from start comes from net components.",
+  "Zero displacement has no unique compass direction."
+ ]
 }
 };
