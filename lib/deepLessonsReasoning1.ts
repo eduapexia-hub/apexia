@@ -4570,5 +4570,335 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "P→Q→R with Q as mother identifies P as maternal grandfather.",
   "An extra clue may be needed to establish the other grandparent."
  ]
+},
+"reasoning/rx-nonverbal/mirror-water-images-r2": {
+ "key": "reasoning/rx-nonverbal/mirror-water-images-r2",
+ "objectives": [
+  "Describe reflection across a stated vertical or horizontal line.",
+  "Track positions and directions without confusing reflection with rotation.",
+  "Check a shape and its details rather than relying on a letter’s font."
+ ],
+ "whyItMatters": "Visual reasoning becomes manageable when you track one stated transformation at a time and explain how each feature moves.",
+ "foundation": "A reflection makes a mirror copy at the same perpendicular distance on the other side of a line. In these examples x increases to the right and y increases upward. A vertical mirror line x=0 changes (x,y) to (−x,y); a horizontal line y=0 changes it to (x,−y). The rules describe a flat drawing viewed face-on.",
+ "steps": [
+  {
+   "h": "1 · Begin with a point",
+   "body": "Mark point (2,1): two units right of the vertical line and one unit above the horizontal reference. Reflect across x=0 to (−2,1): two units left, same height."
+  },
+  {
+   "h": "2 · Compare the horizontal line",
+   "body": "Reflect the same point (2,1) across y=0. It becomes (2,−1): same left-right position, equal distance below the line."
+  },
+  {
+   "h": "3 · Track a direction",
+   "body": "For a vertical reflection, a right-pointing arrow becomes left-pointing; an up-pointing arrow still points up. For a horizontal reflection, the up arrow points down while a right arrow remains right."
+  },
+  {
+   "h": "4 · Do not swap reflection with a half-turn",
+   "body": "A 180° rotation about the origin takes (2,1) to (−2,−1). Neither a single vertical reflection nor a single horizontal reflection gives that point. Two perpendicular reflections through the origin together do."
+  },
+  {
+   "h": "5 · Explain using the actual figure",
+   "body": "Trace asymmetrical details as well as the outline. A letter can look unchanged only if its drawn shape has the required symmetry; fonts and decorations can alter this. For a word, reflect the whole layout, including letter order and each letter’s shape."
+  }
+ ],
+ "visual": {
+  "title": "Follow the same point across each line",
+  "head": [
+   "Operation",
+   "Point (2,1) becomes",
+   "What stays the same"
+  ],
+  "rows": [
+   [
+    "Vertical line x=0",
+    "(−2,1)",
+    "Height y"
+   ],
+   [
+    "Horizontal line y=0",
+    "(2,−1)",
+    "Horizontal position x"
+   ],
+   [
+    "Half-turn about origin",
+    "(−2,−1)",
+    "Neither coordinate in this example"
+   ]
+  ],
+  "note": "The diagram above shows positions and arrows; the table gives a numerical cross-check. A water-image problem needs the horizontal reflection line specified."
+ },
+ "examples": [
+  {
+   "title": "Vertical mirror",
+   "steps": [
+    "Start at (3,2).",
+    "Flip the x sign and keep y."
+   ],
+   "answer": "(−3,2)"
+  },
+  {
+   "title": "Horizontal mirror",
+   "steps": [
+    "Start at (3,2).",
+    "Keep x and flip the y sign."
+   ],
+   "answer": "(3,−2)"
+  },
+  {
+   "title": "Arrow and rotation",
+   "steps": [
+    "A right arrow reflects across a vertical line to a left arrow.",
+    "A point off both axes distinguishes a half-turn from either single reflection."
+   ],
+   "answer": "Reflection and rotation are different operations"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Reflect (2,1) across x=0.",
+   "options": [
+    "(−2,1)",
+    "(2,−1)",
+    "(−2,−1)",
+    "(1,2)"
+   ],
+   "answer": 0,
+   "why": "A vertical reflection changes the x sign and keeps y."
+  },
+  {
+   "q": "Reflect (2,1) across y=0.",
+   "options": [
+    "(−2,1)",
+    "(2,−1)",
+    "(−2,−1)",
+    "(1,2)"
+   ],
+   "answer": 1,
+   "why": "A horizontal reflection changes the y sign and keeps x."
+  },
+  {
+   "q": "A right-pointing arrow is reflected across a vertical line. It points…",
+   "options": [
+    "Right",
+    "Left",
+    "Up",
+    "Down"
+   ],
+   "answer": 1,
+   "why": "The horizontal direction reverses across a vertical mirror."
+  },
+  {
+   "q": "A point lies on x=0. Where is its reflection across x=0?",
+   "options": [
+    "At the same point",
+    "One unit right",
+    "One unit left",
+    "Always at the origin"
+   ],
+   "answer": 0,
+   "why": "A point on the mirror line has zero distance from it and stays fixed."
+  },
+  {
+   "q": "A half-turn about the origin sends (2,1) where?",
+   "options": [
+    "(2,−1)",
+    "(−2,1)",
+    "(−2,−1)",
+    "(1,2)"
+   ],
+   "answer": 2,
+   "why": "The 180° rotation changes both signs."
+  },
+  {
+   "q": "What is safest when reflecting a stylised letter?",
+   "options": [
+    "Assume every font is symmetric",
+    "Reflect the actual outline and details",
+    "Ignore any decorations",
+    "Reverse the word but not its letters"
+   ],
+   "answer": 1,
+   "why": "The exact drawn shape determines symmetry; reflect every relevant detail."
+  }
+ ],
+ "misconceptions": [
+  "Confusing a single reflection with a 180° rotation.",
+  "Changing both coordinates for a single axis reflection.",
+  "Assuming a letter is symmetric in every font.",
+  "Reversing the word order without reflecting its letter shapes."
+ ],
+ "memory": "Mark the line → copy each feature the same distance across → check orientation.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A vertical line reverses the horizontal coordinate.",
+  "A horizontal line reverses the vertical coordinate.",
+  "A point on the mirror line stays fixed."
+ ]
+},
+"reasoning/rx-nonverbal/paper-folding-cutting-r3": {
+ "key": "reasoning/rx-nonverbal/paper-folding-cutting-r3",
+ "objectives": [
+  "Unfold equal half-folds in reverse order.",
+  "Reflect an idealised punch point and count distinct positions.",
+  "Explain why a point on a fold does not create a second distinct point at that unfolding."
+ ],
+ "whyItMatters": "Visual reasoning becomes manageable when you track one stated transformation at a time and explain how each feature moves.",
+ "foundation": "Imagine a thin square sheet with corners (0,0), (4,0), (4,4), (0,4). Fold exactly along x=2 and y=2 so four equal layers overlap. A punch is modelled as a point through all layers. A real finite punch touching a folded edge can make a connected opening or notch; count the actual shapes shown, not point centres alone.",
+ "steps": [
+  {
+   "h": "1 · Begin with one fold",
+   "body": "Fold the left half onto the right along x=2. A point at (3,3) on the folded sheet has an image at (1,3) when opened. They are equally far from x=2."
+  },
+  {
+   "h": "2 · Undo the most recent fold first",
+   "body": "Now also fold the bottom half onto the top along y=2. A point at (3,3) first yields (3,3) and (3,1). Opening x=2 then yields (1,3) and (1,1), for four distinct points."
+  },
+  {
+   "h": "3 · Test a point on a crease",
+   "body": "For a single x=2 fold, a point at (2,3) reflects onto itself. It remains one distinct point, not two. With both folds, (2,3) yields (2,3) and (2,1): two points, not four."
+  },
+  {
+   "h": "4 · Count positions, not copies",
+   "body": "For the two perpendicular half-folds, a point at their intersection (2,2) stays fixed under both reflections: one distinct point. The usual four-point result requires a point away from both creases, a punch through all four layers, and no overlap with another punch."
+  },
+  {
+   "h": "5 · Explain the result",
+   "body": "Show each reflection and remove duplicate positions before counting. Multiple punches or overlapping cuts may merge. For real holes, take account of hole size, folded edges and the actual diagram; do not assume an unqualified formula."
+  }
+ ],
+ "visual": {
+  "title": "Unfold the square — compare punch positions",
+  "head": [
+   "Point on folded quarter",
+   "Distinct points when opened",
+   "Why"
+  ],
+  "rows": [
+   [
+    "(3,3)",
+    "(3,3), (3,1), (1,3), (1,1)",
+    "Away from both creases: 4"
+   ],
+   [
+    "(2,3)",
+    "(2,3), (2,1)",
+    "On x=2: 2"
+   ],
+   [
+    "(2,2)",
+    "(2,2)",
+    "On both creases: 1"
+   ]
+  ],
+  "note": "The figure above uses the same 0–4 square and dashed crease lines. Coordinates mark idealised point centres, not the shape of a physical cut."
+ },
+ "examples": [
+  {
+   "title": "Four positions",
+   "steps": [
+    "Fold on x=2 then y=2, overlap equal quarters, and punch (3,3).",
+    "Reflect in y=2, then reflect both points in x=2."
+   ],
+   "answer": "Four distinct points: (3,3), (3,1), (1,3), (1,1)"
+  },
+  {
+   "title": "One crease",
+   "steps": [
+    "With the same two folds, punch at (2,3).",
+    "Reflection across y=2 gives (2,1); across x=2 both stay where they are."
+   ],
+   "answer": "Two distinct points"
+  },
+  {
+   "title": "Crease intersection",
+   "steps": [
+    "Punch at (2,2).",
+    "Both reflections leave that point fixed."
+   ],
+   "answer": "One distinct point"
+  }
+ ],
+ "checks": [
+  {
+   "q": "After one fold on x=2, the reflection of (3,3) is…",
+   "options": [
+    "(1,3)",
+    "(3,1)",
+    "(2,3)",
+    "(1,1)"
+   ],
+   "answer": 0,
+   "why": "The point is one unit right of x=2, so its copy is one unit left."
+  },
+  {
+   "q": "After folds on x=2 and y=2, how many distinct point positions come from (3,3)?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "why": "Both reflections give distinct copies, making four positions."
+  },
+  {
+   "q": "A point at (2,3) is on the x=2 crease. What happens when just that fold is opened?",
+   "options": [
+    "It stays at (2,3)",
+    "It becomes (1,3)",
+    "It becomes (3,3)",
+    "It disappears"
+   ],
+   "answer": 0,
+   "why": "A point on the reflection line is fixed."
+  },
+  {
+   "q": "With both stated folds, how many distinct points result from (2,3)?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "why": "The x-fold does not add a distinct copy; y reflection makes (2,1)."
+  },
+  {
+   "q": "With both folds, where does the intersection point (2,2) go?",
+   "options": [
+    "Four corners",
+    "Two points",
+    "One point at (2,2)",
+    "No point"
+   ],
+   "answer": 2,
+   "why": "Both crease reflections leave their intersection fixed."
+  },
+  {
+   "q": "Why might a real cut on a folded edge not make separate round holes?",
+   "options": [
+    "The cut can join into an opening or notch",
+    "Folds erase all cuts",
+    "Every cut always creates four holes",
+    "Paper has no thickness"
+   ],
+   "answer": 0,
+   "why": "Finite cuts crossing a fold can connect when unfolded; inspect the actual shape."
+  }
+ ],
+ "misconceptions": [
+  "Applying 2 to the number of folds without checking crease positions.",
+  "Counting the same point twice when a reflection fixes it.",
+  "Treating real finite cuts as dimensionless points.",
+  "Assuming unequal folds always double the layers everywhere."
+ ],
+ "memory": "Reverse the folds → reflect the points → remove duplicates → inspect real cut shapes.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "For the stated equal folds, an off-crease point produces four distinct positions.",
+  "A point on a crease is fixed by that crease’s reflection.",
+  "Real cuts can merge or form notches; inspect the figure."
+ ]
 }
 };

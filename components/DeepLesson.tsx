@@ -4,6 +4,7 @@
    Practice block — finishing them records an honest learning state. */
 import Practice from "@/components/Practice";
 import RankingEvidence from "@/components/RankingEvidence";
+import NonverbalDiagrams from "@/components/NonverbalDiagrams";
 import type { DeepLesson as DL } from "@/lib/deepLessons";
 
 export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: string }) {
@@ -31,6 +32,7 @@ export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: s
 
       <section className="card-gold mt-6 p-5 md:p-6">
         <h2 className="text-lg font-black text-[var(--color-cocoa)]">{deep.visual.title}</h2>
+        <NonverbalDiagrams lessonKey={deep.key} />
         <div className="mt-3 overflow-x-auto">
           <table className="w-full border-collapse text-[.9rem]">
             <thead><tr>{deep.visual.head.map((h) => <th key={h} className="border border-[var(--color-champagne)] bg-[#FEF3C7] px-3 py-2 text-left font-black text-[var(--color-cocoa)]">{h}</th>)}</tr></thead>
