@@ -7815,5 +7815,339 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Four marked points yield six segments under the endpoint-pair convention.",
   "The same drawing has one maximal continuous straight stroke."
  ]
+},
+"reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1": {
+ "key": "reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1",
+ "objectives": [
+  "Explain the difference between possible and certain.",
+  "Build a model that satisfies all premises.",
+  "Recognise when a proposed possibility conflicts with a premise."
+ ],
+ "whyItMatters": "A plan may be possible without being guaranteed. Separating these ideas helps you avoid claiming more than the clues establish.",
+ "foundation": "A group is a collection of objects. “Some A are B” means at least one object belongs to both groups; “no A are B” means their overlap is empty. A model is one imagined arrangement satisfying every premise. Here “possible” means at least one model exists; “certain” means every model satisfies the conclusion. Use these conventions only when they match the question.",
+ "steps": [
+  {
+   "h": "1 · Try an everyday starting point",
+   "body": "Suppose some library cards are red. At least one card is both a library card and red. The premise does not tell us that another library card exists."
+  },
+  {
+   "h": "2 · Build one possible arrangement",
+   "body": "Imagine exactly one library card, and it is red. The premise is satisfied and every library card is red. Thus “all library cards are red” is possible under this premise."
+  },
+  {
+   "h": "3 · Test whether it is certain",
+   "body": "Now imagine two library cards: one red and one green. The same premise is still satisfied, but not all library cards are red. Therefore “all are red” is not certain."
+  },
+  {
+   "h": "4 · Check all premises together",
+   "body": "If a new premise says some library cards are not red, no arrangement can make all library cards red while satisfying both premises. The claimed possibility is then impossible."
+  },
+  {
+   "h": "5 · Explain with a witness or conflict",
+   "body": "To show possibility, describe one complete arrangement satisfying every premise and the proposed outcome. To show that an outcome is not certain, give a premise-satisfying arrangement where it fails. Do not mistake an inconsistent set of premises for a valid witness."
+  }
+ ],
+ "visual": {
+  "title": "Two arrangements, one premise",
+  "head": [
+   "Arrangement",
+   "Some cards red?",
+   "All cards red?"
+  ],
+  "rows": [
+   [
+    "One card: red",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "Two cards: red and green",
+    "Yes",
+    "No"
+   ]
+  ],
+  "note": "Both arrangements satisfy the same premise. The first witnesses possibility; the second disproves certainty."
+ },
+ "examples": [
+  {
+   "title": "Witness",
+   "steps": [
+    "One card is red; it is the only library card.",
+    "Both the premise and the proposed outcome hold."
+   ],
+   "answer": "All are red is possible"
+  },
+  {
+   "title": "Counterexample",
+   "steps": [
+    "One card is red, one is green.",
+    "Some are red but not all are red."
+   ],
+   "answer": "All are red is not certain"
+  },
+  {
+   "title": "Conflict",
+   "steps": [
+    "Some cards are not red.",
+    "All cards red would leave no non-red card."
+   ],
+   "answer": "The two claims cannot both hold"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What does “some cards are red” guarantee?",
+   "options": [
+    "At least one card is red",
+    "Every card is red",
+    "No card is red",
+    "Exactly two cards are red"
+   ],
+   "answer": 0,
+   "why": "“Some” means at least one, not all or exactly two."
+  },
+  {
+   "q": "Some cards are red. Is it possible that all cards are red?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if no card exists",
+    "Only if exactly two cards exist"
+   ],
+   "answer": 0,
+   "why": "One red card and no other cards satisfies both statements."
+  },
+  {
+   "q": "Some cards are red. Must all cards be red?",
+   "options": [
+    "No",
+    "Yes",
+    "Only on weekends",
+    "Only when there are no cards"
+   ],
+   "answer": 0,
+   "why": "One red and one green card satisfies the premise but makes “all red” false."
+  },
+  {
+   "q": "Some cards are red and some are not red. Can all cards be red?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if there are three",
+    "Only if every red card is green"
+   ],
+   "answer": 0,
+   "why": "The non-red card required by the second premise conflicts with all cards being red."
+  },
+  {
+   "q": "What proves an outcome is possible under consistent premises?",
+   "options": [
+    "One complete model satisfying premises and outcome",
+    "An outcome that sounds familiar",
+    "A model that breaks a premise",
+    "A claim that the outcome is certain"
+   ],
+   "answer": 0,
+   "why": "A valid witness must satisfy every premise and the proposed outcome."
+  },
+  {
+   "q": "What disproves a must-follow conclusion?",
+   "options": [
+    "A premise-satisfying model where it fails",
+    "A model that violates a premise",
+    "Repeating the conclusion",
+    "A model where it holds"
+   ],
+   "answer": 0,
+   "why": "One valid counterexample is enough to show that it is not forced."
+  }
+ ],
+ "misconceptions": [
+  "Confusing one possible model with a conclusion true in every model.",
+  "Ignoring one of the stated premises.",
+  "Using a model that contradicts a premise.",
+  "Adding objects not required and treating them as compulsory."
+ ],
+ "memory": "Possible: build one witness. Certain: check every allowed case or find a counterexample.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1). These syllogism exercises are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A witness shows possibility, not certainty.",
+  "A valid counterexample disproves a must-follow claim.",
+  "All premises must be satisfied at once."
+ ]
+},
+"reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3": {
+ "key": "reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3",
+ "objectives": [
+  "Interpret all, no and some using a clear existence convention.",
+  "Convert no and some safely, and recognise an invalid reversal of all.",
+  "Use a counterexample rather than assuming a group exists."
+ ],
+ "whyItMatters": "Words like “all” and “some” look small, but changing one can change the whole conclusion.",
+ "foundation": "Use A and B for groups of objects. “All A are B” means every A, if any, is B; it does not by itself say that an A exists. “No A are B” means there is no shared object. “Some A are B” means at least one shared object. “Some A are not B” means at least one A lies outside B. This is the standard set convention for this lesson; follow a different explicit exam convention if supplied.",
+ "steps": [
+  {
+   "h": "1 · Start with a shared object",
+   "body": "Suppose some pens are blue. One object is both a pen and blue. The same object proves that some blue things are pens. This reversal works for “some”."
+  },
+  {
+   "h": "2 · Test no by exchanging groups",
+   "body": "No pens are books says the pen-book overlap is empty. The same empty overlap means no books are pens. It does not say that a pen or a book exists."
+  },
+  {
+   "h": "3 · Do not invent an object",
+   "body": "All pens are objects can be true even when there are no pens. So this statement alone does not prove some pens exist or that some objects are pens."
+  },
+  {
+   "h": "4 · Check the direction of all",
+   "body": "Even when pens exist, all pens being objects does not mean all objects are pens. A book can be an object without being a pen. “All” does not generally reverse."
+  },
+  {
+   "h": "5 · Some outside does not reverse",
+   "body": "Some pens are not books does not guarantee some books are not pens. A model with one pen, no books, and that pen outside the empty book group satisfies the premise but makes the proposed reverse false."
+  },
+  {
+   "h": "6 · Explain with a concrete model",
+   "body": "For every proposed conversion, name the object if existence is stated; otherwise allow an empty group. To reject a forced conclusion, describe a model that keeps the premise true and makes the conclusion false."
+  }
+ ],
+ "visual": {
+  "title": "Safe conversions under this convention",
+  "head": [
+   "Premise",
+   "Safe conclusion",
+   "Existence?"
+  ],
+  "rows": [
+   [
+    "Some A are B",
+    "Some B are A",
+    "Yes: at least one shared object"
+   ],
+   [
+    "No A are B",
+    "No B are A",
+    "Not guaranteed"
+   ],
+   [
+    "All A are B",
+    "All B are A is not guaranteed",
+    "A existence not guaranteed"
+   ],
+   [
+    "Some A are not B",
+    "Some B are not A is not guaranteed",
+    "An A outside B exists"
+   ]
+  ],
+  "note": "A nonempty A group is an extra premise, not an automatic consequence of “all A are B”."
+ },
+ "examples": [
+  {
+   "title": "Some converts",
+   "steps": [
+    "The same blue pen belongs to both groups.",
+    "Name it from either group first."
+   ],
+   "answer": "Some blue things are pens"
+  },
+  {
+   "title": "No does not create a pen",
+   "steps": [
+    "Take an empty pen group and an empty book group.",
+    "No pens are books is true; no pen exists."
+   ],
+   "answer": "Some pens are not books is not forced"
+  },
+  {
+   "title": "All does not reverse",
+   "steps": [
+    "All pens may be objects.",
+    "A book can also be an object without being a pen."
+   ],
+   "answer": "Not all objects need be pens"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Some pens are blue. Which follows?",
+   "options": [
+    "Some blue things are pens",
+    "All blue things are pens",
+    "No blue things are pens",
+    "All pens are blue"
+   ],
+   "answer": 0,
+   "why": "The same shared object is both blue and a pen."
+  },
+  {
+   "q": "No pens are books. Which follows?",
+   "options": [
+    "No books are pens",
+    "Some pens exist",
+    "Some books exist",
+    "All books are pens"
+   ],
+   "answer": 0,
+   "why": "An empty overlap remains empty when group names are exchanged."
+  },
+  {
+   "q": "No pens are books. Must some pen exist?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if books exist",
+    "Only if all pens are blue"
+   ],
+   "answer": 0,
+   "why": "An empty pen group satisfies the premise, so existence is not forced."
+  },
+  {
+   "q": "All A are B. Must some A exist under this lesson’s convention?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if B is empty",
+    "Only if A equals B"
+   ],
+   "answer": 0,
+   "why": "The universal statement allows an empty A group."
+  },
+  {
+   "q": "All pens are objects. Must all objects be pens?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if some pen exists",
+    "Only if a pen is blue"
+   ],
+   "answer": 0,
+   "why": "An object such as a book can be outside the pen group."
+  },
+  {
+   "q": "Some A are not B. Must some B be not A?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if A is nonempty",
+    "Always if A is a pen"
+   ],
+   "answer": 0,
+   "why": "One A and an empty B satisfy the premise but leave no B outside A."
+  }
+ ],
+ "misconceptions": [
+  "Assuming every named group contains an object.",
+  "Reversing an all statement without support.",
+  "Converting “some A are not B” as if it were symmetric.",
+  "Treating a possible model as a necessary conclusion."
+ ],
+ "memory": "All does not create; some supplies a witness; no is symmetric.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1). These syllogism exercises are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Some and no reverse safely as stated.",
+  "A universal alone need not establish existence.",
+  "Some-not does not generally reverse."
+ ]
 }
 };

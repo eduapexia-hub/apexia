@@ -62,6 +62,14 @@ export default function DeepLesson({ deep, lessonKey }: { deep: DL; lessonKey: s
         <p className="mt-3 rounded-xl border border-dashed border-[var(--color-gold)] bg-[#FFFDF5] px-4 py-3 font-bold text-[var(--color-bronze)]">{deep.memory}</p>
       </section>
 
+      {(deep.key === "reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1" || deep.key === "reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3") && (
+        <section className="card-gold mt-6 p-5 md:p-6" aria-label="Think before revealing">
+          <h2 className="text-lg font-black text-[var(--color-cocoa)]">💭 Your turn: think first</h2>
+          <p className="mt-2 font-medium leading-relaxed">{deep.key.includes("possibility-conclusions") ? "Some cups are clean. Imagine a case where all cups are clean and another where not all are clean. Can both fit the premise? Explain aloud or in your mind before opening the guide." : "No cups are plates. Can you imagine a case with no cups at all? Does the premise still hold? Explain aloud or in your mind before opening the guide."}</p>
+          <details className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFFDF5] p-3"><summary className="cursor-pointer font-bold">Show a possible explanation</summary><p className="mt-2 font-medium">{deep.key.includes("possibility-conclusions") ? "Yes. One clean cup and no others fits both some and all. One clean cup plus one dirty cup fits some but not all. Both models satisfy the stated premise." : "Yes. An empty cup group has no object in common with plates, so the no statement holds even if some plates exist. It does not prove a cup exists."} This is a private self-check, not a scored or saved response.</p></details>
+        </section>
+      )}
+
       <section className="mt-8">
         <h2 className="text-2xl font-black text-[var(--color-cocoa)]">🧠 Check Yourself — {deep.checks.length} Quick Questions</h2>
         <p className="mt-1 font-medium">Try these without looking at the answers. Your latest result can help you decide what to revisit; a short check alone cannot prove mastery.</p>

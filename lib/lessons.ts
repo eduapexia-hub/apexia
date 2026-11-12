@@ -61,10 +61,10 @@ export const subjectsFull: SubjectFull[] = [
     chapters: [
       { slug: "number-series", title: "Number Series", lessons: [{
         slug: "number-series-basics", title: "Number Series — Crack the Pattern", free: true, mins: 10,
-        inShort: "A number series is just a hidden rule. First check differences, then multiplication, then squares/cubes. 90% of exam series use only these three ideas.",
+        inShort: "A number series may follow different rules. Try differences, multiplication or squares, then check your candidate against every given term.",
         learn: [
           { h: "1. Step One — See the Difference", body: "Subtract each pair: 2, 5, 8, 11, ? Differences are 3, 3, 3 — so next is 11+3 = 14. If differences themselves grow in a pattern (2, 4, 6, 8…), follow that second pattern.", example: "📌 3, 7, 13, 21, ? Differences: 4, 6, 8 → next difference 10 → 31." },
-          { h: "2. Step Two — Multiplication Pattern", body: "If numbers grow fast, think ×. 3, 6, 12, 24 → ×2 each time. Mixed patterns like ×2+1 are very common: 2, 5, 11, 23 (×2+1) → next 47.", trick: "💡 Trick: Growth slow = add. Growth fast = multiply. Numbers exploding = squares/cubes. Decide in 3 seconds!" },
+          { h: "2. Step Two — Multiplication Pattern", body: "If numbers grow fast, think ×. 3, 6, 12, 24 → ×2 each time. One possible mixed pattern is ×2+1: 2, 5, 11, 23 (×2+1) → next 47.", trick: "💡 Try differences, multiplication or powers as candidates. Growth alone does not prove a rule; check every term and take the time you need." },
           { h: "3. Step Three — Squares & Cubes", body: "Memorise squares to 20 (1,4,9…400) and cubes to 10 (1,8,27…1000). Series often hide ±1: 2, 10, 30, 68 = 1³+1, 2³+2… watch carefully: 1+1=2, 8+2=10, 27+3=30, 64+4=68.", example: "📌 0, 3, 8, 15, 24 → these are 1²−1, 2²−1, 3²−1, 4²−1, 5²−1 → next 6²−1 = 35." },
         ],
         practice: [
