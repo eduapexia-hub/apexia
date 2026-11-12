@@ -811,5 +811,344 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
  memory:"Translate → mark existence → test every premise → try a counterexample → match the printed options.",
  examLens:"The historical WBPSC WBCS 2025 Preliminary GS-II scheme names logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). Syllogisms are an editorial reasoning application, not a separately named topic in that broad official line. These questions are original, not PYQs; current-cycle applicability and frequency are unverified.",
  recap:["All and no are universal constraints; some requires an existing object.","A conclusion follows only if every interpretation satisfying the premises makes it true.","Negation pairs are all/some-not and some/no; follow any stated examination convention."]
+},
+"reasoning/rx-inequalities/either-or-conclusions-r3": {
+ "key": "reasoning/rx-inequalities/either-or-conclusions-r3",
+ "objectives": [
+  "List all comparisons consistent with given premises.",
+  "Distinguish a guaranteed disjunction from individually forced conclusions.",
+  "Check whether alternatives cover the cases without overlap."
+ ],
+ "whyItMatters": "A careful distinction between what is possible, individually necessary and jointly guaranteed prevents overclaiming from incomplete comparisons.",
+ "foundation": "Variables are real numbers and a statement follows only if true for every assignment satisfying all premises. First check that at least one assignment satisfies the premises. This lesson uses “exactly one” to mean one true and the other false.",
+ "steps": [
+  {
+   "h": "1 · List outcomes",
+   "body": "For two real numbers A and B exactly one of A<B, A=B, A>B is true. Start with these three cases and remove those excluded by the premises."
+  },
+  {
+   "h": "2 · Split a non-strict relation",
+   "body": "Given A≥B, the possible outcomes are A>B and A=B. Both occur: (A,B)=(2,1) and (1,1). Neither candidate is individually forced, but exactly one holds in every satisfying assignment."
+  },
+  {
+   "h": "3 · Test coverage and overlap",
+   "body": "Given no relation between A and B, A>B and A<B omit equality: A=B=1 makes both false. A≥B and A≤B cover all three cases but overlap when A=B; thus “at least one” is guaranteed, while “exactly one” is not."
+  },
+  {
+   "h": "4 · Understand conventions",
+   "body": "A>B and A≤B are exact logical complements. Even when A>B is already forced, their disjunction is true; however, some examination answer keys reserve the label “either I or II” for neither individually following. Use the question’s stated option convention; mathematical truth and answer-label rules are different."
+  },
+  {
+   "h": "5 · Explain and check consistency",
+   "body": "Explain which outcomes remain and show a valid assignment for each. If premises say A>B and B>A, no real-number assignment satisfies both. Report inconsistent premises instead of treating the empty set as an ordinary either-or puzzle."
+  }
+ ],
+ "visual": {
+  "title": "Split possible cases",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "A≥B",
+    "A>B / A=B",
+    "exactly one; neither individually forced"
+   ],
+   [
+    "No relation",
+    "A>B / A<B",
+    "equality is missing"
+   ],
+   [
+    "No relation",
+    "A≥B / A≤B",
+    "both true at equality"
+   ],
+   [
+    "A>B",
+    "A>B / A≤B",
+    "one is already forced"
+   ]
+  ],
+  "note": "Real-number variables; only satisfying assignments count. Exam answer labels may use a stated convention."
+ },
+ "examples": [
+  {
+   "title": "Partition",
+   "steps": [
+    "A≥B permits > and = only.",
+    "Both have satisfying numerical examples."
+   ],
+   "answer": "Exactly one of A>B and A=B is true"
+  },
+  {
+   "title": "Missing equality",
+   "steps": [
+    "No premise orders A and B.",
+    "A=B=1 makes both strict candidates false."
+   ],
+   "answer": "A>B or A<B is not guaranteed"
+  },
+  {
+   "title": "Overlap",
+   "steps": [
+    "A=B=1 makes both A≥B and A≤B true."
+   ],
+   "answer": "They are not exactly-one alternatives"
+  }
+ ],
+ "checks": [
+  {
+   "q": "A≥B. Which cases remain possible?",
+   "options": [
+    "Only A>B",
+    "Only A=B",
+    "A>B or A=B",
+    "Only A<B"
+   ],
+   "answer": 2,
+   "why": "Non-strict greater includes both strict greater and equality."
+  },
+  {
+   "q": "Given A≥B, is either A>B or A=B individually forced?",
+   "options": [
+    "Both",
+    "A>B only",
+    "A=B only",
+    "Neither"
+   ],
+   "answer": 3,
+   "why": "The assignments (2,1) and (1,1) witness the two alternatives."
+  },
+  {
+   "q": "With no ordering given, which case makes both A>B and A<B false?",
+   "options": [
+    "A=B",
+    "A>B",
+    "A<B",
+    "No case"
+   ],
+   "answer": 0,
+   "why": "Equality satisfies neither strict comparison."
+  },
+  {
+   "q": "With no ordering given, can A≥B and A≤B both be true?",
+   "options": [
+    "No",
+    "Yes, when A=B",
+    "Only when A>B",
+    "Only when A<B"
+   ],
+   "answer": 1,
+   "why": "Both non-strict relations hold at equality."
+  },
+  {
+   "q": "Given A>B, what is true of A>B or A≤B?",
+   "options": [
+    "The disjunction is true and the first is individually forced",
+    "Neither is true",
+    "Both are true",
+    "The disjunction is false"
+   ],
+   "answer": 0,
+   "why": "A>B is forced; logical disjunction is true even if an exam label uses a narrower convention."
+  },
+  {
+   "q": "What is the first action when premises say A>B and B>A?",
+   "options": [
+    "Assume equality",
+    "Report they have no satisfying real-number assignment",
+    "Choose either conclusion",
+    "Ignore one premise"
+   ],
+   "answer": 1,
+   "why": "Strict greater in both directions is impossible for real numbers."
+  }
+ ],
+ "misconceptions": [
+  "Assuming two alternatives are exhaustive without testing equality.",
+  "Confusing at-least-one with exactly-one.",
+  "Equating logical disjunction with an exam-specific answer label.",
+  "Ignoring inconsistent premises."
+ ],
+ "memory": "Check consistency → list <, =, > → test coverage and overlap → match the stated answer convention.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "≥ allows > and =.",
+  "Exclusive and exhaustive are different tests.",
+  "Inconsistent premises need explicit treatment."
+ ]
+},
+"reasoning/rx-judgement-lab/coded-inequalities-reverse-either-or-advanced-r2": {
+ "key": "reasoning/rx-judgement-lab/coded-inequalities-reverse-either-or-advanced-r2",
+ "objectives": [
+  "Decode both premises and target using the current legend.",
+  "Test each reverse-format option against every required conclusion.",
+  "Use valid counterexamples and detect contradictory options."
+ ],
+ "whyItMatters": "A careful distinction between what is possible, individually necessary and jointly guaranteed prevents overclaiming from incomplete comparisons.",
+ "foundation": "All variables are real numbers. In this lesson only, @ means >, # means ≥ and % means =. A reverse question supplies target conclusions and asks which premises force them. Each option must have a satisfying assignment; otherwise flag inconsistency rather than using it to claim an intended answer.",
+ "steps": [
+  {
+   "h": "1 · Decode the target",
+   "body": "Suppose the target is A @ D, meaning A>D. Translate the current question’s legend everywhere before comparing options; do not assume another question uses the same code."
+  },
+  {
+   "h": "2 · Follow letters, not appearance",
+   "body": "A @ B, B % C, C @ D means A>B, B=C and C>D; hence A>D. Equivalently, D<B means B>D, so A>B and D<B also force A>D. Reverse each sign when swapping its operands."
+  },
+  {
+   "h": "3 · Find the strict link",
+   "body": "A # B, B @ C, C # D means A≥B>C≥D. The middle strict link forces A>D. A # B # C # D permits all four values equal, so it forces A≥D but not A>D."
+  },
+  {
+   "h": "4 · Test every target",
+   "body": "If the target requires both A>D and B>C, a premise option must force both. A>B>C>D does. A>B=C>D forces A>D but fails B>C because B=C. Check each target, not just the first."
+  },
+  {
+   "h": "5 · Explain failure or ambiguity",
+   "body": "Explain a chain that proves each target, or give one assignment satisfying the option but falsifying a target. If several options work, the prompt needs a multiple-choice convention or more information; do not invent uniqueness. Flag an option such as A>B and B>A as inconsistent."
+  }
+ ],
+ "visual": {
+  "title": "Reverse a comparison safely",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "A>B, B=C, C>D",
+    "A>D",
+    "forced"
+   ],
+   [
+    "A≥B≥C≥D",
+    "A>D",
+    "not forced: all may equal"
+   ],
+   [
+    "A>B=C>D",
+    "A>D and B>C",
+    "second target fails"
+   ],
+   [
+    "A>B and D<B",
+    "A>D",
+    "D<B means B>D"
+   ]
+  ],
+  "note": "Real-number variables; only satisfying assignments count. Exam answer labels may use a stated convention."
+ },
+ "examples": [
+  {
+   "title": "Reversed operand",
+   "steps": [
+    "D<B is the same as B>D.",
+    "Combine A>B and B>D."
+   ],
+   "answer": "A>D follows"
+  },
+  {
+   "title": "Two targets",
+   "steps": [
+    "A>B=C>D makes A>D.",
+    "But B=C contradicts B>C."
+   ],
+   "answer": "The option fails the second target"
+  },
+  {
+   "title": "Counterexample",
+   "steps": [
+    "A≥B≥C≥D allows A=B=C=D=2.",
+    "This makes A>D false."
+   ],
+   "answer": "Strict target is not forced"
+  }
+ ],
+ "checks": [
+  {
+   "q": "With @ meaning >, what does A @ D mean?",
+   "options": [
+    "A<D",
+    "A>D",
+    "A=D",
+    "A≥D only"
+   ],
+   "answer": 1,
+   "why": "Decode the current legend: @ means strictly greater."
+  },
+  {
+   "q": "A>B and D<B. What follows?",
+   "options": [
+    "A>D",
+    "D>A",
+    "A=D",
+    "A and D cannot be compared"
+   ],
+   "answer": 0,
+   "why": "D<B is B>D, giving A>B>D."
+  },
+  {
+   "q": "A≥B>C≥D. What follows?",
+   "options": [
+    "A=D",
+    "A<D",
+    "A>D",
+    "A≤D"
+   ],
+   "answer": 2,
+   "why": "The strict middle link forces A>D."
+  },
+  {
+   "q": "A≥B≥C≥D. Does A>D necessarily follow?",
+   "options": [
+    "Yes",
+    "No; all four can be equal",
+    "Only if B=C",
+    "Only if D=0"
+   ],
+   "answer": 1,
+   "why": "All values equal satisfy the premises but falsify A>D."
+  },
+  {
+   "q": "A>B=C>D. For targets A>D and B>C, which is correct?",
+   "options": [
+    "Both follow",
+    "Only A>D follows",
+    "Only B>C follows",
+    "Neither follows"
+   ],
+   "answer": 1,
+   "why": "The first follows by chaining; the second is false because B=C."
+  },
+  {
+   "q": "If two consistent answer options both force every target, what should you conclude?",
+   "options": [
+    "The first must be unique",
+    "The second must be unique",
+    "The question needs a multiple-answer rule or further information",
+    "Both options must be inconsistent"
+   ],
+   "answer": 2,
+   "why": "Without a uniqueness rule or more information, multiple valid options remain possible."
+  }
+ ],
+ "misconceptions": [
+  "Forgetting to reverse the sign when reversing operands.",
+  "Treating a non-strict chain as strict.",
+  "Testing only one of several targets.",
+  "Treating an inconsistent option or multiple valid options as a unique intended answer."
+ ],
+ "memory": "Decode → check consistency → chain each target → seek counterexamples → inspect all options.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A>B and D<B imply A>D.",
+  "A strict link in a compatible chain yields strict overall comparison.",
+  "Multiple valid options require an explicit selection convention."
+ ]
 }
 };
