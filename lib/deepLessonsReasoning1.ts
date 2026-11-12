@@ -1314,7 +1314,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assuming letter reuse when it is not permitted."
  ],
  "memory": "Compare first difference or prefix → count each required letter → explain the deciding feature.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "A prefix precedes its extension in the stated alphabetic order.",
   "A candidate cannot need more copies of a letter than are available.",
@@ -1484,7 +1484,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Forcing a unique order when two satisfy the clues."
  ],
  "memory": "Identify the rule → translate clues → build possible orders → check all conditions and uniqueness.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Different sequence rules can produce different orders.",
   "A partial order can allow multiple solutions.",
@@ -1654,7 +1654,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Inventing a gap convention for equal letters."
  ],
  "memory": "Choose convention → list position pairs → compare gaps → explain the count.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Word gap is j−i−1.",
   "For different letters, equal gaps mean equal position distances.",
@@ -1824,7 +1824,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Wrapping without an explicit cyclic rule."
  ],
  "memory": "Map to 1–26 → calculate ranks, gaps or midpoint → check bounds → map back.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Left rank plus right rank is 27.",
   "Between count excludes endpoints.",
@@ -1994,7 +1994,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Treating division by zero as a number."
  ],
  "memory": "Copy legend → translate once → apply stated precedence → check all options and domain.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Decode printed signs simultaneously.",
   "Equal-precedence multiplication and division go left to right.",
@@ -2169,7 +2169,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Ignoring a non-repeating prefix."
  ],
  "memory": "Record step 0 → trace full states → locate cycle start and length → reduce the later index.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "A state is the entire ordered output.",
   "Repeated symbols can shorten a cycle.",
@@ -2339,7 +2339,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assuming the same machine rule in a new problem."
  ],
  "memory": "Read both selection rules → mark blocks → trace each step → check stopping and ties.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "The displayed output is left block, then middle, then right block.",
   "The middle retains its relative order here.",
@@ -2509,7 +2509,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Treating one sample as proof that a rule is unique."
  ],
  "memory": "Separate keys → apply tie-break → trace blocks → check parallel completion and alternative rules.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Number and word tracks may use different keys.",
   "A tie-break must be stated when it changes the answer.",
@@ -2679,7 +2679,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Using a counterexample that violates the premises."
  ],
  "memory": "Translate → mark forbidden regions and witnesses → test all models → explain a counterexample.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "All does not assert existence under the stated convention.",
   "Some requires a witness.",
@@ -2849,7 +2849,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assuming an unspecified overlap."
  ],
  "memory": "Fill both → subtract for only regions → calculate union and neither → verify totals.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Union = A+B−both.",
   "Neither = population−union.",
@@ -3024,7 +3024,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Declaring data inadequate when a known failure already fixes the outcome."
  ],
  "memory": "Check main rule → check exception → compare possible completions → explain verdict.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Thresholds are inclusive as stated.",
   "Referral is a separate outcome.",
@@ -3199,7 +3199,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Importing these invented thresholds into real recruitment."
  ],
  "memory": "Evaluate each row → compare main and exception → test unknown completions → justify the outcome.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "The policy is hypothetical.",
   "A single known failure may settle every possible completion.",
@@ -3369,7 +3369,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Calling an unspecified grandchild a grandson or granddaughter."
  ],
  "memory": "Copy legend → decode links → draw arrows → answer in the requested direction → check missing facts.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Each symbol’s meaning is question-specific.",
   "Relation direction matters.",
@@ -3539,7 +3539,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Forgetting that the person described may be the speaker."
  ],
  "memory": "Anchor → unfold each link → test paternal and maternal branches → answer only what is forced.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Only son does not exclude daughters.",
   "A grandfather’s only son may be father or maternal uncle.",
@@ -3709,7 +3709,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Confusing facing with position."
  ],
  "memory": "Start facing → apply angle and turn direction → update facing → track movement separately.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Right is clockwise under the stated convention.",
   "Record every turn from the current facing.",
@@ -3879,7 +3879,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assigning a unique compass direction to zero displacement."
  ],
  "memory": "Track facing → translate each leg to components → sum → identify the exact requested quantity.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Path length and displacement are different.",
   "Direction from start comes from net components.",
@@ -4049,7 +4049,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assigning a direction to zero displacement."
  ],
  "memory": "Cancel opposite legs → form perpendicular components → apply Pythagoras → identify exact question.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Net movement, not total walking, determines displacement.",
   "√80=4√5≈8.94.",
@@ -4224,7 +4224,7 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Assigning a compass direction without sufficient information."
  ],
  "memory": "Read the stated light direction → reverse it → match the person’s side → check assumptions.",
- "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
  "recap": [
   "Use specified, not assumed, source direction.",
   "Left and right depend on facing.",
