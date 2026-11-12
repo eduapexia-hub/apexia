@@ -81,6 +81,27 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       <figcaption className="mt-1 text-sm font-medium">The four small triangles meet at O. Each diagonal also forms two larger half-square triangles; each has three corner vertices.</figcaption>
     </figure>
   );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/counting-squares-and-line-segments-r8") return (
+    <div className="mt-3 space-y-4">
+      <figure className="rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+        <svg viewBox="0 0 240 220" className="w-full max-w-xs" role="img" aria-labelledby="square-count-title">
+          <title id="square-count-title">Outer square with vertical and horizontal midlines, making four cells; diamond P Q R S joins the top, right, bottom and left midpoints. All four diamond sides and all grid lines are drawn.</title>
+          <rect x="40" y="20" width="160" height="160" fill="#FFFDF5" stroke="#9A580C" strokeWidth="3" />
+          <path d="M120 20 V180 M40 100 H200 M120 20 L200 100 L120 180 L40 100 Z" fill="none" stroke="#9A580C" strokeWidth="3" />
+          <text x="115" y="15" fill="#703808" fontSize="15">P</text><text x="206" y="105" fill="#703808" fontSize="15">Q</text><text x="115" y="201" fill="#703808" fontSize="15">R</text><text x="24" y="105" fill="#703808" fontSize="15">S</text>
+        </svg>
+        <figcaption className="font-medium">Four unit squares, the outer square, and the tilted midpoint square PQRS.</figcaption>
+      </figure>
+      <figure className="rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+        <svg viewBox="0 0 240 70" className="w-full max-w-xs" role="img" aria-labelledby="segment-count-title">
+          <title id="segment-count-title">One continuous horizontal stroke with four marked points A, B, C, D from left to right.</title>
+          <line x1="25" y1="30" x2="215" y2="30" stroke="#9A580C" strokeWidth="3" />
+          {[['A',25],['B',85],['C',155],['D',215]].map(([name,x])=><g key={String(name)}><circle cx={Number(x)} cy="30" r="4" fill="#9A580C"/><text x={Number(x)} y="53" textAnchor="middle" fontSize="15" fill="#703808">{name}</text></g>)}
+        </svg>
+        <figcaption className="font-medium">One continuous stroke. Count endpoint pairs when the question asks for segments.</figcaption>
+      </figure>
+    </div>
+  );
   if (lessonKey === "reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4") return (
     <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
       <svg viewBox="0 0 250 180" className="w-full max-w-xs" role="img" aria-labelledby="cube-net-title">

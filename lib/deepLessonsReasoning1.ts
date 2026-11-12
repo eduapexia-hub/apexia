@@ -7641,5 +7641,179 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Swapping only its ends gives EBCDA.",
   "Both operations keep the middle C in this odd-length example."
  ]
+},
+"reasoning/rx-nonverbal-lab/counting-squares-and-line-segments-r8": {
+ "key": "reasoning/rx-nonverbal-lab/counting-squares-and-line-segments-r8",
+ "objectives": [
+  "Count square boundaries of different orientations in a specified drawing.",
+  "Distinguish a maximal drawn straight line from a segment between marked points.",
+  "Explain a complete count without double counting."
+ ],
+ "whyItMatters": "The word “line” can mean different things. A stated counting convention and a record of each boundary make an answer checkable.",
+ "foundation": "First diagram: a square has a complete vertical and horizontal midline, making a 2×2 grid. A diamond joins the four midpoints of the outer square: top P, right Q, bottom R, left S. All grid and diamond edges shown are drawn. Second diagram: A, B, C, D are four distinct marked points in order on one continuous straight stroke. Count only what the stated task asks.",
+ "steps": [
+  {
+   "h": "1 · Count grid-aligned squares",
+   "body": "There are four unit squares, one in each cell, plus the whole outside square. Each boundary lies on horizontal or vertical grid lines. Total: 4 + 1 = 5."
+  },
+  {
+   "h": "2 · Check the tilted boundary",
+   "body": "P, Q, R and S are midpoints of equal sides. The four drawn diamond edges have equal length and adjacent edges meet at right angles, so PQRS is one tilted square. It is different from the five grid-aligned squares."
+  },
+  {
+   "h": "3 · Confirm the illustrated square total",
+   "body": "This drawing has five grid-aligned squares and the one tilted square: 6. The only slanted drawn lines are the four diamond sides; no smaller tilted square has four complete drawn sides. Do not assume this answer for a different figure."
+  },
+  {
+   "h": "4 · Count marked-point segments",
+   "body": "In the second diagram, a segment is the part of the stroke between two distinct marked endpoints. Starting at A gives AB, AC and AD; starting at B gives BC and BD; starting at C gives CD. Six distinct segments include the longer composite segments AC, AD and BD."
+  },
+  {
+   "h": "5 · Compare the line convention",
+   "body": "If the question instead counts maximal continuous straight strokes in this second drawing, all four points lie on one such stroke: 1. Six segments and one maximal stroke answer different questions. If the convention is not clear, say so rather than guessing."
+  },
+  {
+   "h": "6 · Explain and transfer",
+   "body": "Try five marked points on one continuous stroke: four choices from the first point, three from the second, two from the third and one from the fourth, for 4+3+2+1=10 segments. Explain why reversing endpoints does not make a new segment."
+  }
+ ],
+ "visual": {
+  "title": "Two diagrams, two counting conventions",
+  "head": [
+   "Task",
+   "What counts",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Grid-aligned squares",
+    "four cells and the outer boundary",
+    "5"
+   ],
+   [
+    "Tilted squares",
+    "the midpoint diamond PQRS",
+    "1"
+   ],
+   [
+    "Segments on A–D",
+    "AB, AC, AD, BC, BD, CD",
+    "6"
+   ],
+   [
+    "Maximal straight stroke A–D",
+    "one continuous drawn stroke",
+    "1"
+   ]
+  ],
+  "note": "These totals are for the pictures shown. A segment is identified by its marked endpoints; the stroke count uses the explicitly stated maximal-continuous-stroke convention."
+ },
+ "examples": [
+  {
+   "title": "The diamond is a square",
+   "steps": [
+    "P, Q, R and S are side midpoints of the outer square.",
+    "Its four drawn edges have equal length and adjacent edges are perpendicular."
+   ],
+   "answer": "PQRS is one tilted square"
+  },
+  {
+   "title": "All segments beginning at A",
+   "steps": [
+    "Pair A with each later marked point B, C and D.",
+    "Do not count BA again: it is the same boundary as AB."
+   ],
+   "answer": "AB, AC and AD: three segments"
+  },
+  {
+   "title": "A new five-point stroke",
+   "steps": [
+    "Count endpoint pairs by first point: 4, then 3, then 2, then 1.",
+    "The continuous stroke itself remains one maximal stroke."
+   ],
+   "answer": "10 segments, or 1 maximal stroke under the stated conventions"
+  }
+ ],
+ "checks": [
+  {
+   "q": "How many grid-aligned squares are in the first diagram?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "why": "There are four cell squares and the whole outer square."
+  },
+  {
+   "q": "How many tilted squares are drawn in the first diagram?",
+   "options": [
+    "1",
+    "0",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "why": "Only the midpoint diamond has four complete slanted sides."
+  },
+  {
+   "q": "How many total squares are in this particular first diagram?",
+   "options": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "answer": 0,
+   "why": "The five grid-aligned squares and one tilted square make six."
+  },
+  {
+   "q": "How many marked-point segments are on the A–D stroke?",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "why": "The six unordered endpoint pairs are AB, AC, AD, BC, BD and CD."
+  },
+  {
+   "q": "How many maximal continuous straight strokes are in the second diagram?",
+   "options": [
+    "1",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "why": "A, B, C and D all lie on one continuous straight stroke."
+  },
+  {
+   "q": "Five marked points on one continuous stroke give how many segments between marked points?",
+   "options": [
+    "10",
+    "5",
+    "4",
+    "20"
+   ],
+   "answer": 0,
+   "why": "Choose two different endpoints: 4 + 3 + 2 + 1 = 10; reversed endpoints do not create new segments."
+  }
+ ],
+ "misconceptions": [
+  "Ignoring a tilted square whose complete sides are drawn.",
+  "Counting the same square boundary or segment twice.",
+  "Treating an intersection as an extra maximal stroke.",
+  "Using a count from one picture on another without checking its drawn edges."
+ ],
+ "memory": "State the picture and convention → list distinct boundaries or endpoint pairs → check larger and tilted shapes.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The shown grid and diamond have 5 + 1 = 6 squares.",
+  "Four marked points yield six segments under the endpoint-pair convention.",
+  "The same drawing has one maximal continuous straight stroke."
+ ]
 }
 };
