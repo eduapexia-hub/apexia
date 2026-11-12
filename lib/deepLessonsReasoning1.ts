@@ -4230,5 +4230,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Left and right depend on facing.",
   "Real sun direction varies with place, date and time."
  ]
+},
+"reasoning/rx-blood-lab/generations-in-laws-bengali-relation-words-r2": {
+ "key": "reasoning/rx-blood-lab/generations-in-laws-bengali-relation-words-r2",
+ "objectives": [
+  "Trace specified parent, sibling and marriage links in order.",
+  "Use a supplied relation-word glossary rather than guessing.",
+  "Distinguish a spouse’s parent from a biological parent."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "For these examples, relationships are as explicitly stated; a parent arrow runs from parent to child. A marriage link is separate from a parent arrow. In the supplied glossary only, “mama” means mother’s brother and “masi” means mother’s sister; language usage can vary and the question’s definition governs.",
+ "steps": [
+  {
+   "h": "1 · Follow the mother branch",
+   "body": "M is P’s mother. U is M’s brother. U is P’s maternal uncle; under the lesson’s supplied glossary, U is P’s mama. The path is P → mother M → brother U."
+  },
+  {
+   "h": "2 · Follow the father branch",
+   "body": "F is P’s father and T is F’s sister. T is P’s paternal aunt. A sibling of the mother and a sibling of the father belong to different branches."
+  },
+  {
+   "h": "3 · Trace an in-law",
+   "body": "A is married to B. C is B’s father. C is A’s father-in-law under this relationship convention. The path crosses a marriage link A—B, then a parent link C→B; C is not thereby A’s biological father."
+  },
+  {
+   "h": "4 · Do not infer a parent from marriage",
+   "body": "F is P’s father and S is F’s spouse. These two facts alone do not establish that S is P’s mother or parent. S might be P’s other parent, or might have married F after P was born; more information is needed."
+  },
+  {
+   "h": "5 · Explain direction and terms",
+   "body": "Explain the path from the person asked about to the named relative. Do not infer a spouse’s gender or a child’s parentage from a name or an unstated social convention. If a glossary or cultural term is not specified and has multiple meanings, ask for context."
+  }
+ ],
+ "visual": {
+  "title": "Separate parent links from marriage links",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "P → mother M → M’s brother U",
+    "maternal branch",
+    "U is maternal uncle"
+   ],
+   [
+    "P → father F → F’s sister T",
+    "paternal branch",
+    "T is paternal aunt"
+   ],
+   [
+    "A—B; C→B",
+    "spouse’s father",
+    "C is A’s father-in-law"
+   ],
+   [
+    "F→P; F—S",
+    "parent plus marriage",
+    "S’s parenthood unstated"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Maternal uncle",
+   "steps": [
+    "M is P’s mother, U is M’s brother.",
+    "The path goes through P’s mother."
+   ],
+   "answer": "U is P’s maternal uncle"
+  },
+  {
+   "title": "In-law",
+   "steps": [
+    "A is married to B; C is B’s father.",
+    "C is the father of A’s spouse."
+   ],
+   "answer": "C is A’s father-in-law"
+  },
+  {
+   "title": "Missing parent link",
+   "steps": [
+    "F is P’s father; S is F’s spouse.",
+    "The clues do not say S is P’s parent."
+   ],
+   "answer": "S’s parenthood is not determined"
+  }
+ ],
+ "checks": [
+  {
+   "q": "M is P’s mother, U is M’s brother. U is P’s what?",
+   "options": [
+    "Maternal uncle",
+    "Paternal uncle",
+    "Father",
+    "Son"
+   ],
+   "answer": 0,
+   "why": "U is the brother of P’s mother."
+  },
+  {
+   "q": "F is P’s father, T is F’s sister. T is P’s what?",
+   "options": [
+    "Maternal aunt",
+    "Paternal aunt",
+    "Mother",
+    "Sister"
+   ],
+   "answer": 1,
+   "why": "T is the sister of P’s father."
+  },
+  {
+   "q": "Under the supplied glossary, “mama” means what?",
+   "options": [
+    "Mother’s brother",
+    "Father’s sister",
+    "Mother’s mother",
+    "Spouse’s father"
+   ],
+   "answer": 0,
+   "why": "The lesson explicitly defines mama as mother’s brother."
+  },
+  {
+   "q": "A is married to B; C is B’s father. C is A’s what under the stated convention?",
+   "options": [
+    "Father-in-law",
+    "Biological father necessarily",
+    "Son",
+    "Brother"
+   ],
+   "answer": 0,
+   "why": "C is the father of A’s spouse."
+  },
+  {
+   "q": "F is P’s father, S is F’s spouse. Must S be P’s parent?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if P is male",
+    "Only if F is male"
+   ],
+   "answer": 1,
+   "why": "Marriage to a parent alone does not establish another parent-child link."
+  },
+  {
+   "q": "What should you do if a relation term is undefined and context allows several meanings?",
+   "options": [
+    "Invent its meaning",
+    "Ask for context or state ambiguity",
+    "Use a previous question’s meaning",
+    "Assume a parent link"
+   ],
+   "answer": 1,
+   "why": "A term needs a supplied or contextually established meaning."
+  }
+ ],
+ "misconceptions": [
+  "Treating marriage as proof of biological parenthood.",
+  "Switching maternal and paternal branches.",
+  "Inferring a gender from a name.",
+  "Using a relation word without checking its meaning."
+ ],
+ "memory": "Anchor → trace labelled links → separate marriage and parenthood → check the required relation.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These family-relation examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A maternal uncle is the mother’s brother under the stated definitions.",
+  "A spouse’s father is an in-law, not automatically a biological father.",
+  "Marriage alone does not create an unstated parent link."
+ ]
+},
+"reasoning/rx-blood-lab/family-puzzle-sets-multi-person-webs-r4": {
+ "key": "reasoning/rx-blood-lab/family-puzzle-sets-multi-person-webs-r4",
+ "objectives": [
+  "Represent parent, spouse and sibling links separately.",
+  "Test whether a relationship follows in every family model.",
+  "Identify the extra premise needed to force a grandparent relation."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "The worked examples specify only the relationships written. An arrow X→Y means X is a parent of Y; X—Y means they are spouses. Different links should not be merged unless a clue says they refer to the same relationship. Assume the people named by different letters are distinct in these examples.",
+ "steps": [
+  {
+   "h": "1 · Record the known chain",
+   "body": "P is Q’s father and Q is R’s mother. Draw P→Q→R. P is the father of R’s mother, so P is R’s maternal grandfather."
+  },
+  {
+   "h": "2 · Add a marriage link",
+   "body": "S is P’s wife. Draw P—S separately. The clues do not state that S is Q’s mother: S could be Q’s mother or P’s later spouse. Therefore S is not necessarily R’s maternal grandmother."
+  },
+  {
+   "h": "3 · Add a missing parent clue",
+   "body": "If a further clue says S is Q’s mother, then S→Q→R and S is R’s maternal grandmother. This conclusion uses the extra clue, not marriage alone."
+  },
+  {
+   "h": "4 · Compare two models",
+   "body": "Model 1: S is Q’s mother. Model 2: another person T is Q’s mother and S is P’s later spouse. Both satisfy P father of Q, Q mother of R and S wife of P; the S–R biological relationship differs."
+  },
+  {
+   "h": "5 · Explain and check",
+   "body": "Explain each edge used, check all given facts and look for another model. A profession or name alone does not fix family links or gender. Multiple surviving models mean the requested relation is not uniquely established."
+  }
+ ],
+ "visual": {
+  "title": "Build the family web from clues",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "P father of Q",
+    "P→Q",
+    "parent link"
+   ],
+   [
+    "Q mother of R",
+    "Q→R",
+    "parent link"
+   ],
+   [
+    "S wife of P",
+    "P—S",
+    "marriage link only"
+   ],
+   [
+    "S mother of Q, if added",
+    "S→Q→R",
+    "maternal grandmother of R"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Forced grandparent",
+   "steps": [
+    "P father of Q and Q mother of R.",
+    "P is father of R’s mother."
+   ],
+   "answer": "P is R’s maternal grandfather"
+  },
+  {
+   "title": "Unforced link",
+   "steps": [
+    "S is P’s wife; P is Q’s father.",
+    "No clue says S is Q’s mother."
+   ],
+   "answer": "S’s parenthood is not fixed"
+  },
+  {
+   "title": "Extra clue",
+   "steps": [
+    "Add S is Q’s mother.",
+    "Q is R’s mother."
+   ],
+   "answer": "S is R’s maternal grandmother"
+  }
+ ],
+ "checks": [
+  {
+   "q": "P is Q’s father; Q is R’s mother. P is R’s what?",
+   "options": [
+    "Maternal grandfather",
+    "Paternal grandfather",
+    "Father",
+    "Brother"
+   ],
+   "answer": 0,
+   "why": "P is the father of R’s mother."
+  },
+  {
+   "q": "S is P’s wife. Must S be Q’s mother given only P is Q’s father?",
+   "options": [
+    "Yes",
+    "No",
+    "Only when R is male",
+    "Only when Q is male"
+   ],
+   "answer": 1,
+   "why": "The marriage link does not establish S→Q."
+  },
+  {
+   "q": "What extra clue forces S to be R’s maternal grandmother?",
+   "options": [
+    "S is Q’s mother",
+    "S is P’s wife",
+    "R is Q’s child",
+    "P is Q’s father"
+   ],
+   "answer": 0,
+   "why": "S must be explicitly established as mother of R’s mother Q."
+  },
+  {
+   "q": "Which two models fit P father of Q and S wife of P?",
+   "options": [
+    "S is Q’s mother or S is not Q’s mother",
+    "Only S is Q’s mother",
+    "Only S is not Q’s mother",
+    "No model"
+   ],
+   "answer": 0,
+   "why": "Both models can satisfy the stated facts."
+  },
+  {
+   "q": "What does P→Q mean in this lesson?",
+   "options": [
+    "P is a parent of Q",
+    "Q is a parent of P",
+    "P and Q are spouses",
+    "P is Q’s sibling"
+   ],
+   "answer": 0,
+   "why": "The arrow is defined as parent to child."
+  },
+  {
+   "q": "If two valid family models give different answers, what follows?",
+   "options": [
+    "Choose the first model",
+    "The relation is not uniquely determined",
+    "Both models are invalid",
+    "Use the names to decide gender"
+   ],
+   "answer": 1,
+   "why": "A unique relationship is not forced by the clues."
+  }
+ ],
+ "misconceptions": [
+  "Inferring a parent link from marriage alone.",
+  "Using a profession or name to fix gender.",
+  "Failing to check whether all clues hold in a countermodel.",
+  "Assuming the first valid family tree is the only one."
+ ],
+ "memory": "Label people → draw stated links → trace the asked relation → test another model.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These family-relation examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Parent and marriage links are distinct.",
+  "P→Q→R with Q as mother identifies P as maternal grandfather.",
+  "An extra clue may be needed to establish the other grandparent."
+ ]
 }
 };
