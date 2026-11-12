@@ -103,5 +103,28 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       <figcaption className="mt-1 text-sm font-medium">Trace A→B→O→A in the host. Extra host lines do not erase the target. This example uses the same orientation and size; rotate only if the question permits it.</figcaption>
     </figure>
   );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 260 175" className="w-full max-w-md" role="img" aria-labelledby="region-title">
+        <title id="region-title">Two overlapping circles A and B within a box. P is inside only A, Q inside both, R inside only B and S outside both. None is on a boundary.</title>
+        <rect x="8" y="15" width="244" height="150" fill="#FFFDF5" stroke="#B67714" strokeWidth="2" />
+        <circle cx="95" cy="85" r="55" fill="none" stroke="#9A580C" strokeWidth="3" /><circle cx="155" cy="85" r="55" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <text x="60" y="37" fill="#703808" fontSize="15">A</text><text x="180" y="37" fill="#703808" fontSize="15">B</text>
+        {[["P",65,85],["Q",125,85],["R",185,85],["S",225,145]].map(([name,x,y])=><g key={String(name)}><circle cx={Number(x)} cy={Number(y)} r="4" fill="#703808"/><text x={Number(x)+6} y={Number(y)-6} fill="#703808" fontSize="14">{name}</text></g>)}
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">P is inside A only; Q is inside both; R is inside B only; S is outside both. Membership, not dot colour, is the clue.</figcaption>
+    </figure>
+  );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 240 195" className="w-full max-w-xs" role="img" aria-labelledby="symmetry-title">
+        <title id="symmetry-title">Three by three grid. Top row filled filled empty; middle row empty empty empty; bottom row empty unknown filled. Under 180-degree rotation the unknown bottom-middle cell must be filled.</title>
+        {[[0,0,true],[0,1,true],[0,2,false],[1,0,false],[1,1,false],[1,2,false],[2,0,false],[2,1,false],[2,2,true]].map(([row,col,filled])=><rect key={`${row}-${col}`} x={30+Number(col)*45} y={20+Number(row)*45} width="45" height="45" fill={filled?'#B67714':'#FFFDF5'} stroke="#703808" strokeWidth="2"/>)}
+        <text x="97.5" y="142" textAnchor="middle" fill="#703808" fontSize="24">?</text>
+        <text x="180" y="60" fill="#703808" fontSize="13">180°</text><text x="180" y="80" fill="#703808" fontSize="13">about</text><text x="180" y="100" fill="#703808" fontSize="13">centre</text>
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">The question mark is bottom-middle. A half-turn pairs it with the filled top-middle cell, so the missing cell must be filled.</figcaption>
+    </figure>
+  );
   return null;
 }

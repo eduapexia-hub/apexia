@@ -5910,5 +5910,350 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "AOC is collinear, not a triangle.",
   "Rotation, reflection and scaling are separate permissions."
  ]
+},
+"reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5": {
+ "key": "reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5",
+ "objectives": [
+  "Describe whether a point is inside or outside each specified shape.",
+  "Match a dot’s complete membership profile in a new diagram.",
+  "Distinguish a relevant shape boundary from an unrelated mark."
+ ],
+ "whyItMatters": "A visual decision is easier to check when each condition is stated and the corresponding parts of the figure are traced.",
+ "foundation": "The picture has two overlapping circles A and B. Each example point is strictly inside or outside each circle, never on a boundary. A membership profile records a yes or no for each named shape. A point in both A and B belongs to their overlap.",
+ "steps": [
+  {
+   "h": "1 · Read each circle separately",
+   "body": "P is inside A and outside B. Q is inside both A and B. R is outside A and inside B. S is outside both circles. The box only frames the drawing and is not a third membership condition."
+  },
+  {
+   "h": "2 · Write a full profile",
+   "body": "Use the order (inside A?, inside B?): P is (yes, no), Q is (yes, yes), R is (no, yes), and S is (no, no). The order matters: (yes, no) is not the same as (no, yes)."
+  },
+  {
+   "h": "3 · Search an answer figure",
+   "body": "If a question asks for a point inside both A and B, find a place inside both named shapes. A diagram with no overlapping interior cannot host that profile, even if the shapes touch at an edge."
+  },
+  {
+   "h": "4 · Check all stated conditions",
+   "body": "If a third named shape C is relevant, also record whether the point must be inside or outside C. An unrelated decorative line need not change membership of A or B; do not silently add or ignore a stated condition."
+  },
+  {
+   "h": "5 · Explain boundary and existence",
+   "body": "Our examples avoid boundaries. If a dot lies on a boundary, follow the question’s inside/outside convention; without one, state the ambiguity. A region being possible is different from a point being shown there; do not invent a dot."
+  }
+ ],
+ "visual": {
+  "title": "Membership profiles for the labelled points",
+  "head": [
+   "Point",
+   "Inside A?",
+   "Inside B?"
+  ],
+  "rows": [
+   [
+    "P",
+    "Yes",
+    "No"
+   ],
+   [
+    "Q",
+    "Yes",
+    "Yes"
+   ],
+   [
+    "R",
+    "No",
+    "Yes"
+   ],
+   [
+    "S",
+    "No",
+    "No"
+   ]
+  ],
+  "note": "Each point is strictly away from the circles’ edges. The frame is not a third set."
+ },
+ "examples": [
+  {
+   "title": "Find the overlap",
+   "steps": [
+    "Check Q against circle A: inside.",
+    "Check Q against circle B: inside."
+   ],
+   "answer": "Q has profile (yes, yes)"
+  },
+  {
+   "title": "Find A only",
+   "steps": [
+    "Check P against A and B independently.",
+    "P is inside A but outside B."
+   ],
+   "answer": "P has profile (yes, no)"
+  },
+  {
+   "title": "Check a candidate",
+   "steps": [
+    "A target requires inside both A and B.",
+    "The candidate shapes have no overlapping interior."
+   ],
+   "answer": "That candidate cannot contain the required off-boundary point"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which point is inside both A and B?",
+   "options": [
+    "Q",
+    "P",
+    "R",
+    "S"
+   ],
+   "answer": 0,
+   "why": "Q lies in the overlapping interior of the two circles."
+  },
+  {
+   "q": "What is P’s profile in the order (A, B)?",
+   "options": [
+    "(yes, no)",
+    "(no, yes)",
+    "(yes, yes)",
+    "(no, no)"
+   ],
+   "answer": 0,
+   "why": "P is inside A and outside B."
+  },
+  {
+   "q": "Which point is inside B but outside A?",
+   "options": [
+    "R",
+    "P",
+    "Q",
+    "S"
+   ],
+   "answer": 0,
+   "why": "R is in the B-only region."
+  },
+  {
+   "q": "Which point is outside both circles?",
+   "options": [
+    "S",
+    "P",
+    "Q",
+    "R"
+   ],
+   "answer": 0,
+   "why": "S is outside A and B."
+  },
+  {
+   "q": "Can a dot strictly inside both shapes be placed when their interiors do not overlap?",
+   "options": [
+    "No",
+    "Yes",
+    "Only outside both",
+    "Only if the dot is named Q"
+   ],
+   "answer": 0,
+   "why": "The required intersection of the two interiors is empty."
+  },
+  {
+   "q": "If a point is exactly on a boundary and no convention is stated, what should you do?",
+   "options": [
+    "State the ambiguity",
+    "Assume it is always inside",
+    "Ignore the boundary",
+    "Always count it outside"
+   ],
+   "answer": 0,
+   "why": "Boundary membership depends on the problem’s stated convention."
+  }
+ ],
+ "misconceptions": [
+  "Checking only one named shape.",
+  "Swapping the order of yes/no profiles.",
+  "Confusing a possible region with an actually shown dot.",
+  "Assuming an unstated boundary convention."
+ ],
+ "memory": "Name shapes → record every inside/outside condition → find a matching region → check the boundary.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Q is inside both circles; P is inside only A.",
+  "A complete profile includes all named relevant shapes.",
+  "Boundary points require a convention."
+ ]
+},
+"reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7": {
+ "key": "reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7",
+ "objectives": [
+  "Identify paired cells under a stated 180° rotation.",
+  "Complete a missing cell while checking the rest of the pattern.",
+  "Distinguish half-turn symmetry from vertical reflection."
+ ],
+ "whyItMatters": "A visual decision is easier to check when each condition is stated and the corresponding parts of the figure are traced.",
+ "foundation": "In the pictured 3×3 grid, rows run from top to bottom 1–3 and columns from left to right 1–3. A 180° rotation is a half-turn about the grid centre. A cell (row, column) moves to (4−row, 4−column); its fill must match its partner when the pattern has this symmetry.",
+ "steps": [
+  {
+   "h": "1 · Record the known cells",
+   "body": "Top row: filled, filled, empty. Middle row: empty, empty, empty. Bottom row: empty, unknown, filled. The question explicitly requires 180° rotational symmetry."
+  },
+  {
+   "h": "2 · Pair opposite positions",
+   "body": "A half-turn pairs top-left with bottom-right, top-middle with bottom-middle, and top-right with bottom-left. Middle-left pairs with middle-right; the centre maps to itself."
+  },
+  {
+   "h": "3 · Fill the missing cell",
+   "body": "Bottom-middle is paired with top-middle, which is filled. The missing cell must be filled. Check the other pairs: top-left/bottom-right are filled, top-right/bottom-left empty, and middle-left/middle-right empty."
+  },
+  {
+   "h": "4 · Compare a vertical mirror",
+   "body": "A vertical reflection would pair top-left with top-right. In the completed figure the first is filled and the second is empty, so this pattern is not vertically mirror-symmetric even though it has 180° rotational symmetry."
+  },
+  {
+   "h": "5 · Explain the rule before applying it",
+   "body": "The same picture can support different operations only when their constraints actually hold. If no symmetry or continuation rule is supplied and several completions fit the visible cells, do not infer a unique answer solely from appearance."
+  }
+ ],
+ "visual": {
+  "title": "Pair the cells for a 180° turn",
+  "head": [
+   "Position",
+   "Partner",
+   "Status in this example"
+  ],
+  "rows": [
+   [
+    "Top-left",
+    "Bottom-right",
+    "Both filled"
+   ],
+   [
+    "Top-middle",
+    "Bottom-middle",
+    "Filled → missing is filled"
+   ],
+   [
+    "Top-right",
+    "Bottom-left",
+    "Both empty"
+   ],
+   [
+    "Middle-left",
+    "Middle-right",
+    "Both empty"
+   ],
+   [
+    "Centre",
+    "Centre",
+    "Maps to itself"
+   ]
+  ],
+  "note": "These pairs use a 180° turn about the centre, not a vertical mirror. The centre cell is empty in the illustrated example."
+ },
+ "examples": [
+  {
+   "title": "Missing cell",
+   "steps": [
+    "Rotate the top-middle position through 180° about the centre.",
+    "It lands at bottom-middle and its fill is retained."
+   ],
+   "answer": "Bottom-middle is filled"
+  },
+  {
+   "title": "Mirror comparison",
+   "steps": [
+    "Top-left is filled and top-right is empty.",
+    "A vertical mirror would exchange these cells."
+   ],
+   "answer": "The completed figure is not vertically symmetric"
+  },
+  {
+   "title": "Centre position",
+   "steps": [
+    "A half-turn around the centre leaves the centre cell in place.",
+    "A centre cell need not match a different cell."
+   ],
+   "answer": "The centre maps to itself"
+  }
+ ],
+ "checks": [
+  {
+   "q": "In the shown 180° pattern, what fills bottom-middle?",
+   "options": [
+    "Filled",
+    "Empty",
+    "Both filled and empty",
+    "No cell exists"
+   ],
+   "answer": 0,
+   "why": "It pairs with the filled top-middle cell."
+  },
+  {
+   "q": "Under a 180° turn, where does top-left go?",
+   "options": [
+    "Bottom-right",
+    "Top-right",
+    "Bottom-left",
+    "Centre"
+   ],
+   "answer": 0,
+   "why": "A half-turn exchanges both row and column ends."
+  },
+  {
+   "q": "Under a 180° turn, where does the centre go?",
+   "options": [
+    "Centre",
+    "Top-left",
+    "Bottom-right",
+    "Middle-right"
+   ],
+   "answer": 0,
+   "why": "The rotation centre stays fixed."
+  },
+  {
+   "q": "Is the completed pattern vertically mirror-symmetric?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if the centre is empty",
+    "Only if the bottom-middle is filled"
+   ],
+   "answer": 0,
+   "why": "Top-left is filled while its vertical mirror partner top-right is empty."
+  },
+  {
+   "q": "Which position is paired with middle-left under the half-turn?",
+   "options": [
+    "Middle-right",
+    "Top-left",
+    "Bottom-left",
+    "Centre"
+   ],
+   "answer": 0,
+   "why": "Row 2 stays row 2 and column 1 becomes column 3."
+  },
+  {
+   "q": "If no rule is given and different completions fit the visible cells, what follows?",
+   "options": [
+    "The missing cell is not uniquely determined",
+    "Always choose a filled cell",
+    "Always choose an empty cell",
+    "Assume vertical symmetry"
+   ],
+   "answer": 0,
+   "why": "Multiple valid completions mean more information is needed."
+  }
+ ],
+ "misconceptions": [
+  "Confusing a 180° rotation with a vertical mirror.",
+  "Pairing top-middle with bottom-right.",
+  "Forgetting to check the other known pairs.",
+  "Assuming an unstated symmetry or unique completion."
+ ],
+ "memory": "State the symmetry → pair positions → fill the gap → check every known pair.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A half-turn pairs (r,c) with (4−r,4−c) in a 3×3 grid.",
+  "The missing bottom-middle cell is filled in the illustrated pattern.",
+  "Rotational symmetry does not automatically imply mirror symmetry."
+ ]
 }
 };
