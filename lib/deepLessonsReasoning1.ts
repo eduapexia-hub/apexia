@@ -6968,5 +6968,350 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Under the given rules P16 must be O16.",
   "A wrong-term conclusion is conditional on the rule."
  ]
+},
+"reasoning/rx-alpha-series/symbol-letter-number-mixed-series-r2": {
+ "key": "reasoning/rx-alpha-series/symbol-letter-number-mixed-series-r2",
+ "objectives": [
+  "Identify the role of each item under a stated repeating type order.",
+  "Follow separate letter, number and symbol tracks without confusing the next item with the next symbol.",
+  "Check all given items and state when an unstated rule is ambiguous."
+ ],
+ "whyItMatters": "A written track and a check on every given term help you explain an answer rather than guess from a fragment.",
+ "foundation": "An item may be a letter, a number or a symbol. In the worked series each group is explicitly ordered letter, number, symbol. The letter positions increase by 2 without wrapping, the numbers increase by 3, and symbols alternate # then @. A=1 through Z=26.",
+ "steps": [
+  {
+   "h": "1 · Group the items",
+   "body": "Read A, 3, #, C, 6, @, E, 9, # as (A,3,#), (C,6,@), (E,9,#). Each group follows the stated letter–number–symbol order."
+  },
+  {
+   "h": "2 · Trace each stated track",
+   "body": "Letters A, C, E have positions 1, 3, 5; add 2 to get position 7, G. Numbers 3, 6, 9 increase by 3, so the next number is 12. The symbols #, @, # alternate, so the next symbol is @."
+  },
+  {
+   "h": "3 · Answer the actual question",
+   "body": "The last item shown is a symbol. Because the stated type order repeats, the very next item is the next letter G. The next symbol is @, but it occurs after G and 12; it is not the next item overall."
+  },
+  {
+   "h": "4 · Verify the given data",
+   "body": "Check that each complete group has the correct type order and every visible track follows its rule. If a track reaches beyond Z and no wrapping is stated, do not silently cycle to A."
+  },
+  {
+   "h": "5 · Explain the limits",
+   "body": "Separating tracks is useful when the question defines or supports those tracks; it is not the only possible approach to every mixed sequence. Without the stated type order or rules, different continuations may fit a short list."
+  }
+ ],
+ "visual": {
+  "title": "Separate the stated repeating groups",
+  "head": [
+   "Group",
+   "Letter (position)",
+   "Number",
+   "Symbol"
+  ],
+  "rows": [
+   [
+    "1",
+    "A (1)",
+    "3",
+    "#"
+   ],
+   [
+    "2",
+    "C (3)",
+    "6",
+    "@"
+   ],
+   [
+    "3",
+    "E (5)",
+    "9",
+    "#"
+   ],
+   [
+    "4 under stated rules",
+    "G (7)",
+    "12",
+    "@"
+   ]
+  ],
+  "note": "The next item overall after group 3 is G; the next symbol @ is the third item of group 4."
+ },
+ "examples": [
+  {
+   "title": "Next item",
+   "steps": [
+    "The displayed series ends with the third group’s symbol #.",
+    "The next group begins with a letter; E + 2 alphabet positions is G."
+   ],
+   "answer": "G"
+  },
+  {
+   "title": "Next symbol",
+   "steps": [
+    "The symbol track is #, @, #, … under the stated alternation.",
+    "The next symbol is reached after the next letter and number."
+   ],
+   "answer": "@"
+  },
+  {
+   "title": "Complete the group",
+   "steps": [
+    "G is followed by the next number 12.",
+    "Then use the next symbol @."
+   ],
+   "answer": "G, 12, @"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What item comes immediately after the final # under the stated type order?",
+   "options": [
+    "G",
+    "@",
+    "12",
+    "F"
+   ],
+   "answer": 0,
+   "why": "A new letter–number–symbol group begins; the next letter is G."
+  },
+  {
+   "q": "What is the next number after 3, 6, 9 under the stated rule?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "15"
+   ],
+   "answer": 0,
+   "why": "The number track adds 3."
+  },
+  {
+   "q": "What is the next symbol after #, @, # under the stated alternation?",
+   "options": [
+    "@",
+    "#",
+    "G",
+    "12"
+   ],
+   "answer": 0,
+   "why": "The alternating track goes #, @, #, @."
+  },
+  {
+   "q": "What are the next three items after the shown series?",
+   "options": [
+    "G, 12, @",
+    "@, G, 12",
+    "G, 12, #",
+    "F, 12, @"
+   ],
+   "answer": 0,
+   "why": "The next group is letter G, number 12 and symbol @."
+  },
+  {
+   "q": "Is the next symbol necessarily the next item overall in this example?",
+   "options": [
+    "No",
+    "Yes",
+    "Only when the number is 12",
+    "Only when the letter is G"
+   ],
+   "answer": 0,
+   "why": "A letter and number occur before the next symbol."
+  },
+  {
+   "q": "If neither type order nor track rules are supplied and different continuations fit, is a next item necessarily unique?",
+   "options": [
+    "No",
+    "Yes",
+    "Always G",
+    "Always @"
+   ],
+   "answer": 0,
+   "why": "A short mixed list can fit more than one rule."
+  }
+ ],
+ "misconceptions": [
+  "Answering the next symbol when asked for the next item.",
+  "Changing the stated order of letter, number and symbol.",
+  "Assuming a track repeats or wraps without a rule.",
+  "Treating one method as the only method for every mixed series."
+ ],
+ "memory": "Group by the stated order → trace each track → identify what is asked → verify.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These alphanumeric reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "After the final #, the next item is G.",
+  "The next symbol is @, after G and 12.",
+  "Unstated rules can leave multiple possible continuations."
+ ]
+},
+"reasoning/rx-alpha-series/series-completion-find-the-blank-in-the-middle-r3": {
+ "key": "reasoning/rx-alpha-series/series-completion-find-the-blank-in-the-middle-r3",
+ "objectives": [
+  "Use both sides of a blank when applying a stated difference rule.",
+  "Check every transition after filling a missing term.",
+  "Compare two different rules that fit the same visible numbers."
+ ],
+ "whyItMatters": "A written track and a check on every given term help you explain an answer rather than guess from a fragment.",
+ "foundation": "The visible series is 5, 9, __, 29, 45. In the first worked question the consecutive increases are explicitly +4, +8, +12 and +16, in that order. A blank represents one missing term, so two adjacent differences meet at it.",
+ "steps": [
+  {
+   "h": "1 · Move forward from the left",
+   "body": "Start with 5 and add the stated +4 to obtain 9. The next stated increase is +8, so the blank is 9 + 8 = 17."
+  },
+  {
+   "h": "2 · Check the right side",
+   "body": "From 17 add +12 to obtain 29, then add +16 to obtain 45. The full completed sequence 5, 9, 17, 29, 45 fits all four stated steps."
+  },
+  {
+   "h": "3 · Check a competing value",
+   "body": "A blank of 13 makes 9→13 equal +4, not the stated +8. It fails the first question’s rules, even though later terms can be fitted under a different rule."
+  },
+  {
+   "h": "4 · Compare an alternative stated rule",
+   "body": "With a different stated sequence of increases +4, +4, +16, +16, the same visible values 5, 9, __, 29, 45 give a blank of 13. Both 13 and 17 are compatible with the visible numbers under their respective explicit rules."
+  },
+  {
+   "h": "5 · Explain what is forced",
+   "body": "Given the first four-step rule, 17 is forced. If no rule is specified, the visible values alone do not force a unique blank. Check the supplied convention and both sides of the blank instead of using only the left side."
+  }
+ ],
+ "visual": {
+  "title": "Trace both sides of the blank",
+  "head": [
+   "Transition",
+   "Stated increase",
+   "Result"
+  ],
+  "rows": [
+   [
+    "5 → 9",
+    "+4",
+    "9"
+   ],
+   [
+    "9 → blank",
+    "+8",
+    "17"
+   ],
+   [
+    "17 → 29",
+    "+12",
+    "29"
+   ],
+   [
+    "29 → 45",
+    "+16",
+    "45"
+   ]
+  ],
+  "note": "This table uses the first stated rule. The alternative +4, +4, +16, +16 rule fits the same visible values with a different blank."
+ },
+ "examples": [
+  {
+   "title": "Forward and backward check",
+   "steps": [
+    "The stated step from 9 is +8, giving 17.",
+    "The next stated step +12 gives 29."
+   ],
+   "answer": "The blank is 17"
+  },
+  {
+   "title": "Alternative explicit rule",
+   "steps": [
+    "Start 5, add +4 then +4 to reach 13.",
+    "Add +16 and +16 to reach 29 and 45."
+   ],
+   "answer": "The blank is 13 under that different rule"
+  },
+  {
+   "title": "Reject a partial fit",
+   "steps": [
+    "A proposed 13 follows 9 by +4.",
+    "The first question specifically requires +8 at this transition."
+   ],
+   "answer": "13 fails the first stated rule"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Under +4, +8, +12, +16, what is the blank in 5, 9, __, 29, 45?",
+   "options": [
+    "17",
+    "13",
+    "15",
+    "21"
+   ],
+   "answer": 0,
+   "why": "The stated second increase is 9 + 8 = 17."
+  },
+  {
+   "q": "How does 17 reach 29 in the first rule?",
+   "options": [
+    "Add 12",
+    "Add 8",
+    "Add 16",
+    "Subtract 12"
+   ],
+   "answer": 0,
+   "why": "17 + 12 = 29."
+  },
+  {
+   "q": "Does a blank of 13 satisfy the stated +8 step after 9?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if the next step is +16",
+    "Only when 45 is removed"
+   ],
+   "answer": 0,
+   "why": "9 + 8 is 17, not 13."
+  },
+  {
+   "q": "Under the alternative steps +4, +4, +16, +16, what is the blank?",
+   "options": [
+    "13",
+    "17",
+    "21",
+    "25"
+   ],
+   "answer": 0,
+   "why": "9 + 4 = 13, then 13 + 16 = 29."
+  },
+  {
+   "q": "Why inspect terms after the blank?",
+   "options": [
+    "They test whether the full rule fits",
+    "They never affect the answer",
+    "Only the first two terms matter",
+    "They prove every pattern is unique"
+   ],
+   "answer": 0,
+   "why": "A proposed missing value must satisfy the rule on both sides."
+  },
+  {
+   "q": "Without a specified rule, do the visible numbers alone force 17?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if 13 is ignored",
+    "Only for even numbers"
+   ],
+   "answer": 0,
+   "why": "Both explicit step rules fit the visible values but give different blanks."
+  }
+ ],
+ "misconceptions": [
+  "Checking only terms before the gap.",
+  "Assuming one candidate rule is the only possible rule.",
+  "Using the next difference at the wrong transition.",
+  "Forgetting that the blank has a step on each side."
+ ],
+ "memory": "State the rule → fill from one side → check the other side → compare alternatives.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These alphanumeric reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The first stated rule gives 17.",
+  "A different explicit rule gives 13 for the same visible terms.",
+  "An unstated rule can leave the blank undetermined."
+ ]
 }
 };
