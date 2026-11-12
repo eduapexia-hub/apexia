@@ -2515,5 +2515,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A tie-break must be stated when it changes the answer.",
   "Under this one-per-track rule, steps equal the larger track length."
  ]
+},
+"reasoning/rx-venn-eligibility/logical-venn-diagrams-category-sets-r1": {
+ "key": "reasoning/rx-venn-eligibility/logical-venn-diagrams-category-sets-r1",
+ "objectives": [
+  "Distinguish all, none, some and unspecified relationships.",
+  "Use regions and witnesses to test a conclusion.",
+  "Explain why a possible overlap is not necessarily forced."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "A set contains the objects described by a category. In this lesson “all A are B” means no A lies outside B, without asserting that A exists; “some” requires at least one object. Diagrams illustrate models; a conclusion must hold in every model satisfying the premises.",
+ "steps": [
+  {
+   "h": "1 · Read the claims",
+   "body": "All A are B means A is a subset of B. No A are B means their intersection is empty. Some A are B means at least one object belongs to both. Some A are not B means at least one A lies outside B."
+  },
+  {
+   "h": "2 · Mark what is forced",
+   "body": "For all A are B, the A-outside-B region must be empty; A itself could also be empty. For some A are B, mark a witness inside the intersection. Do not treat an unmarked region as definitely occupied."
+  },
+  {
+   "h": "3 · A possible overlap is not a fact",
+   "body": "All mothers are women, and doctors are a separate category name. Without further premises, whether any doctor is a mother is not fixed. One model has no doctors among mothers; another has one person who belongs to both. Each can satisfy the stated inclusion."
+  },
+  {
+   "h": "4 · Check the direction",
+   "body": "All A are B does not imply all B are A. For A={1}, B={1,2}, every A is B, but 2 is a B outside A. The reverse inclusion needs its own evidence."
+  },
+  {
+   "h": "5 · Explain with models",
+   "body": "Explain which regions are forbidden and where existence is required. To refute a must-follow conclusion, give a model that satisfies every premise but makes the conclusion false. For real categories, use only relations actually given or established by definitions in the problem."
+  }
+ ],
+ "visual": {
+  "title": "What a set diagram actually says",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "All A are B",
+    "A outside B empty",
+    "A may itself be empty"
+   ],
+   [
+    "No A are B",
+    "A∩B empty",
+    "neither set must exist"
+   ],
+   [
+    "Some A are B",
+    "A∩B has a witness",
+    "at least one object exists"
+   ],
+   [
+    "All A are B",
+    "All B are A",
+    "not forced"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Universal without existence",
+   "steps": [
+    "All A are B.",
+    "A={} and B={} satisfy it."
+   ],
+   "answer": "Some A are B does not necessarily follow"
+  },
+  {
+   "title": "Reverse inclusion",
+   "steps": [
+    "A={1}, B={1,2}.",
+    "Every A is B; 2 is B but not A."
+   ],
+   "answer": "All B are A is not forced"
+  },
+  {
+   "title": "Overlap",
+   "steps": [
+    "Mothers are within women.",
+    "Doctors may overlap mothers or be disjoint, absent more premises."
+   ],
+   "answer": "Overlap is possible, not forced"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What does “all A are B” forbid?",
+   "options": [
+    "Any A outside B",
+    "Any B outside A",
+    "An empty A",
+    "Any object in both"
+   ],
+   "answer": 0,
+   "why": "The premise requires each A to belong to B."
+  },
+  {
+   "q": "Does “all A are B” alone guarantee an A exists under this convention?",
+   "options": [
+    "Yes",
+    "No",
+    "Only when B is empty",
+    "Only when A is empty"
+   ],
+   "answer": 1,
+   "why": "The empty set A satisfies the universal statement."
+  },
+  {
+   "q": "What does “some A are B” require?",
+   "options": [
+    "A witness in both A and B",
+    "All B to be A",
+    "No A in B",
+    "A and B to be empty"
+   ],
+   "answer": 0,
+   "why": "Some means at least one shared object."
+  },
+  {
+   "q": "All A are B. Does all B are A necessarily follow?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if B is empty",
+    "Always if A is empty"
+   ],
+   "answer": 1,
+   "why": "A={1}, B={1,2} is a counterexample."
+  },
+  {
+   "q": "Mothers are women; no further premises are given. Must some doctor be a mother?",
+   "options": [
+    "Yes",
+    "No",
+    "All doctors must be mothers",
+    "No women can be doctors"
+   ],
+   "answer": 1,
+   "why": "A model with no doctor-mother overlap satisfies the given inclusion."
+  },
+  {
+   "q": "What refutes a proposed must-follow conclusion?",
+   "options": [
+    "A model satisfying all premises where it is false",
+    "A diagram violating a premise",
+    "A single model where it is true",
+    "An unrelated claim"
+   ],
+   "answer": 0,
+   "why": "One satisfying counterexample suffices to show a conclusion is not necessary."
+  }
+ ],
+ "misconceptions": [
+  "Treating a merely possible overlap as a required witness.",
+  "Assuming universal statements create members.",
+  "Reversing a subset relation.",
+  "Using a counterexample that violates the premises."
+ ],
+ "memory": "Translate → mark forbidden regions and witnesses → test all models → explain a counterexample.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "All does not assert existence under the stated convention.",
+  "Some requires a witness.",
+  "Possibility is not necessity."
+ ]
+},
+"reasoning/rx-judgement-lab/venn-arithmetic-sets-with-numbers-r4": {
+ "key": "reasoning/rx-judgement-lab/venn-arithmetic-sets-with-numbers-r4",
+ "objectives": [
+  "Compute only-A, only-B, both and neither for a finite population.",
+  "Apply inclusion–exclusion without double counting.",
+  "Check whether given counts can describe a valid population."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "A and B are sets within a finite population U. Counts for A and B include anyone in both. “A or B” here means inclusive union: one or both. Counts are whole numbers and no region can be negative.",
+ "steps": [
+  {
+   "h": "1 · Start with the overlap",
+   "body": "In a hypothetical population of 100, 60 are in A, 45 are in B and 25 are in both. Put 25 in the overlap first."
+  },
+  {
+   "h": "2 · Subtract the overlap",
+   "body": "Only A = 60−25=35; only B = 45−25=20. The 25 overlapping members are already included in each original set total."
+  },
+  {
+   "h": "3 · Find union and neither",
+   "body": "A or B = 35+25+20=80, equivalently 60+45−25=80. Neither = 100−80=20. Check all four disjoint regions sum to 100."
+  },
+  {
+   "h": "4 · Detect impossible counts",
+   "body": "The overlap cannot exceed either set size. For example A=20, B=30, both=25 is impossible because 25>20. Likewise, a union larger than the population is inconsistent; do not turn a negative region into a valid answer."
+  },
+  {
+   "h": "5 · Explain missing information",
+   "body": "Explain the meaning of each region and whether “or” is inclusive. If only population and two set totals are known, overlap may vary within feasible bounds; do not guess a unique union. Example U=10, A=4, B=4 permits overlap 0 or 4, giving unions 8 or 4."
+  }
+ ],
+ "visual": {
+  "title": "Count the four regions",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "Only A",
+    "60−25",
+    "35"
+   ],
+   [
+    "Both",
+    "given",
+    "25"
+   ],
+   [
+    "Only B",
+    "45−25",
+    "20"
+   ],
+   [
+    "Neither",
+    "100−(60+45−25)",
+    "20"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Inclusive union",
+   "steps": [
+    "60+45 counts the 25 shared members twice.",
+    "Subtract 25 once."
+   ],
+   "answer": "80"
+  },
+  {
+   "title": "Neither",
+   "steps": [
+    "The union contains 80 of the 100 people.",
+    "100−80=20."
+   ],
+   "answer": "20"
+  },
+  {
+   "title": "Missing overlap",
+   "steps": [
+    "In U=10, A=4 and B=4, overlap may be 0 or 4.",
+    "The union is then 8 or 4."
+   ],
+   "answer": "Union is not uniquely determined"
+  }
+ ],
+ "checks": [
+  {
+   "q": "For A=60, B=45 and both=25, how many are only A?",
+   "options": [
+    "25",
+    "35",
+    "45",
+    "60"
+   ],
+   "answer": 1,
+   "why": "Subtract the overlap: 60−25=35."
+  },
+  {
+   "q": "How many are only B?",
+   "options": [
+    "20",
+    "25",
+    "35",
+    "45"
+   ],
+   "answer": 0,
+   "why": "45−25=20."
+  },
+  {
+   "q": "How many are in A or B, inclusive?",
+   "options": [
+    "80",
+    "105",
+    "130",
+    "55"
+   ],
+   "answer": 0,
+   "why": "60+45−25=80."
+  },
+  {
+   "q": "In a population of 100, how many are in neither?",
+   "options": [
+    "15",
+    "20",
+    "25",
+    "80"
+   ],
+   "answer": 1,
+   "why": "100−80=20."
+  },
+  {
+   "q": "A=20, B=30, both=25. What is true?",
+   "options": [
+    "Valid",
+    "Impossible: overlap exceeds A",
+    "Only B is negative",
+    "Union is 5"
+   ],
+   "answer": 1,
+   "why": "Every member of the overlap must belong to A; 25 cannot exceed 20."
+  },
+  {
+   "q": "U=10, A=4, B=4, overlap unspecified. Is the union uniquely determined?",
+   "options": [
+    "Yes, always 8",
+    "Yes, always 4",
+    "No",
+    "Yes, always 10"
+   ],
+   "answer": 2,
+   "why": "Overlap 0 and 4 are both feasible and give unions 8 and 4."
+  }
+ ],
+ "misconceptions": [
+  "Adding A and B without subtracting double-counted overlap.",
+  "Confusing inclusive “or” with exactly one.",
+  "Accepting negative or impossible regions.",
+  "Assuming an unspecified overlap."
+ ],
+ "memory": "Fill both → subtract for only regions → calculate union and neither → verify totals.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Union = A+B−both.",
+  "Neither = population−union.",
+  "Check feasibility and whether the overlap is supplied."
+ ]
 }
 };
