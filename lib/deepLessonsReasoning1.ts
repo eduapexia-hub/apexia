@@ -5240,5 +5240,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Apply both parts to C; check all features.",
   "A single example pair can admit more than one rule."
  ]
+},
+"reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2": {
+ "key": "reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2",
+ "objectives": [
+  "Describe shape outlines and count details separately.",
+  "Apply an explicitly stated three-versus-one classification rule.",
+  "Explain why a different stated property can identify a different odd figure."
+ ],
+ "whyItMatters": "Labelled figures and an explicit rule make it possible to explain an answer and check it for missing cases.",
+ "foundation": "In the illustration A is a square with one dot; B is a triangle with one dot; C is a circle with one dot; D is a square with two dots. Here a polygon is a closed figure made of straight line segments; a circle is not a polygon.",
+ "steps": [
+  {
+   "h": "1 · List what is actually shown",
+   "body": "Record the outline and dot count independently. A and D have square outlines, B has a triangular outline, and C has a circular outline. A, B and C each have one dot; D has two."
+  },
+  {
+   "h": "2 · Apply the stated dot rule",
+   "body": "If the task says “three figures have exactly one dot”, A, B and C meet it and D does not. D is the odd figure under that rule."
+  },
+  {
+   "h": "3 · Try a different stated rule",
+   "body": "If the task instead says “three outlines are polygons”, A, B and D meet it: their outlines are closed and straight-sided. C has a circular outline, so C is odd under this rule."
+  },
+  {
+   "h": "4 · Check all four figures",
+   "body": "A rule must cover the stated group and exclude the proposed odd figure. Do not discard a perfectly valid shape property merely because a count property is also available."
+  },
+  {
+   "h": "5 · Explain ambiguity",
+   "body": "If the question gives no criterion or convention for choosing between these rules, the two defensible answers show that this set alone need not identify a unique odd figure. Explain the property and check every member, rather than invent a preferred rule."
+  }
+ ],
+ "visual": {
+  "title": "Classify the same four figures in two ways",
+  "head": [
+   "Item or class",
+   "Feature",
+   "Result"
+  ],
+  "rows": [
+   [
+    "A",
+    "Square; one dot",
+    "Polygon and one dot"
+   ],
+   [
+    "B",
+    "Triangle; one dot",
+    "Polygon and one dot"
+   ],
+   [
+    "C",
+    "Circle; one dot",
+    "Not a polygon; one dot"
+   ],
+   [
+    "D",
+    "Square; two dots",
+    "Polygon; two dots"
+   ]
+  ],
+  "note": "Both stated rules work, but give different odd figures. Outline and dot count are independent features."
+ },
+ "examples": [
+  {
+   "title": "Rule: exactly one dot",
+   "steps": [
+    "A, B and C each have one dot.",
+    "D has two."
+   ],
+   "answer": "D is odd under the dot rule"
+  },
+  {
+   "title": "Rule: polygon outline",
+   "steps": [
+    "A, B and D have closed straight-sided outlines.",
+    "C is a circle, not a polygon."
+   ],
+   "answer": "C is odd under the polygon rule"
+  },
+  {
+   "title": "No specified property",
+   "steps": [
+    "Both rules classify three figures together.",
+    "They select different odd figures."
+   ],
+   "answer": "The given set alone need not determine one answer"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Under “three figures have exactly one dot”, which is odd?",
+   "options": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "answer": 0,
+   "why": "A, B and C have one dot; D has two."
+  },
+  {
+   "q": "Under “three have polygon outlines”, which is odd?",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "answer": 0,
+   "why": "The circle is not a polygon, while the triangle and squares are."
+  },
+  {
+   "q": "How many dots are in D?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "why": "The diagram specifies two dots in D."
+  },
+  {
+   "q": "Which figures have square outlines?",
+   "options": [
+    "A and D",
+    "A and C",
+    "B and D",
+    "B and C"
+   ],
+   "answer": 0,
+   "why": "The diagram shows squares for A and D."
+  },
+  {
+   "q": "Without a specified criterion, is an odd figure necessarily unique in this set?",
+   "options": [
+    "No",
+    "Yes",
+    "Only D can be odd",
+    "Only C can be odd"
+   ],
+   "answer": 0,
+   "why": "The dot and polygon criteria select different odd figures."
+  },
+  {
+   "q": "What makes a stated three-versus-one rule valid here?",
+   "options": [
+    "It fits three figures and excludes the fourth",
+    "It fits just the proposed odd figure",
+    "It ignores one figure",
+    "It relies on an unstated intended rule"
+   ],
+   "answer": 0,
+   "why": "Check the property for all four figures."
+  }
+ ],
+ "misconceptions": [
+  "Treating the first plausible property as the only possible one.",
+  "Counting dots without inspecting outlines, or vice versa.",
+  "Rejecting an outline property solely because it is simple.",
+  "Choosing an odd figure without testing all four."
+ ],
+ "memory": "List features → apply the stated criterion → check every figure → explain ambiguity.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "D is odd under the one-dot criterion.",
+  "C is odd under the polygon criterion.",
+  "An unstated criterion may leave multiple valid answers."
+ ]
+},
+"reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3": {
+ "key": "reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3",
+ "objectives": [
+  "Label vertices and recognize a triangle made of drawn straight segments.",
+  "Count the small and large triangles in a square with both diagonals.",
+  "Check for collinear points and avoid duplicate counts."
+ ],
+ "whyItMatters": "Labelled figures and an explicit rule make it possible to explain an answer and check it for missing cases.",
+ "foundation": "A triangle has three distinct, non-collinear vertices, joined by straight sides that lie on drawn lines. In the diagram ABCD is a square, A at top left, B top right, C bottom right, D bottom left. Its diagonals AC and BD meet at O. Count triangles of any size made by the drawn square edges and diagonals.",
+ "steps": [
+  {
+   "h": "1 · Find the four small triangles",
+   "body": "The centre O joins neighbouring corners. The small triangles are AOB, BOC, COD and DOA. Each uses O and one side of the square."
+  },
+  {
+   "h": "2 · Find the four larger triangles",
+   "body": "Each diagonal divides the square into two half-square triangles. The four large triangles are ABC, BCD, CDA and DAB. Each uses three corners and one diagonal."
+  },
+  {
+   "h": "3 · Add distinct groups",
+   "body": "The small triangles each include O; the large triangles use three corners and do not include O as a vertex. These groups do not overlap. Four plus four gives eight triangles."
+  },
+  {
+   "h": "4 · Exclude a straight line",
+   "body": "A, O and C lie on one diagonal, so AOC is a straight line, not a triangle. Similarly BOD is not a triangle. Points alone are not enough: all sides must lie on drawn segments."
+  },
+  {
+   "h": "5 · Explain a complete count",
+   "body": "Choose three vertices from A, B, C, D, O: there are ten triples. In this particular diagram each pair is joined along a drawn straight line; exclude the two collinear triples AOC and BOD. The remaining eight agree with the size-class count. Do not transfer that shortcut to a different drawing without checking sides."
+  }
+ ],
+ "visual": {
+  "title": "Count by vertex class",
+  "head": [
+   "Item or class",
+   "Feature",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Small triangles",
+    "AOB, BOC, COD, DOA",
+    "4"
+   ],
+   [
+    "Large half-square triangles",
+    "ABC, BCD, CDA, DAB",
+    "4"
+   ],
+   [
+    "Collinear triples",
+    "AOC and BOD",
+    "0 triangles"
+   ],
+   [
+    "Total",
+    "4 small + 4 large",
+    "8"
+   ]
+  ],
+  "note": "The figure is specifically a square with both complete diagonals. For other figures, enumerate and check each side rather than assuming eight."
+ },
+ "examples": [
+  {
+   "title": "A small triangle",
+   "steps": [
+    "A, O and B are non-collinear.",
+    "AO and OB lie on diagonals; AB is a square edge."
+   ],
+   "answer": "AOB is one small triangle"
+  },
+  {
+   "title": "A larger triangle",
+   "steps": [
+    "A, B and C are corners.",
+    "AB and BC are edges; AC is a diagonal."
+   ],
+   "answer": "ABC is one large triangle"
+  },
+  {
+   "title": "Avoid a false triangle",
+   "steps": [
+    "A, O and C lie along diagonal AC.",
+    "Three collinear points enclose no area."
+   ],
+   "answer": "AOC is not a triangle"
+  }
+ ],
+ "checks": [
+  {
+   "q": "How many small triangles have O as a vertex?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "why": "AOB, BOC, COD and DOA are the four small triangles."
+  },
+  {
+   "q": "How many large half-square triangles are formed?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "0"
+   ],
+   "answer": 0,
+   "why": "ABC, BCD, CDA and DAB are the four large ones."
+  },
+  {
+   "q": "How many triangles in the full square with both diagonals?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "why": "Four small plus four large equals eight."
+  },
+  {
+   "q": "Why is AOC not a triangle?",
+   "options": [
+    "A, O and C are collinear",
+    "O is outside the square",
+    "AC is not drawn",
+    "It has four corners"
+   ],
+   "answer": 0,
+   "why": "A, O and C lie on the same diagonal."
+  },
+  {
+   "q": "Which is one of the large triangles?",
+   "options": [
+    "ABC",
+    "AOC",
+    "BOD",
+    "ABO"
+   ],
+   "answer": 0,
+   "why": "ABC uses three corners and its sides are drawn."
+  },
+  {
+   "q": "Before applying the three-vertex shortcut to another diagram, what must you check?",
+   "options": [
+    "Whether every required side lies on a drawn straight line",
+    "Only the number of colours",
+    "Whether the paper is square",
+    "Whether labels are alphabetical"
+   ],
+   "answer": 0,
+   "why": "A vertex triple is a triangle only when its three drawn straight sides exist and the points are non-collinear."
+  }
+ ],
+ "misconceptions": [
+  "Counting only the four small triangles.",
+  "Counting AOC or BOD despite collinearity.",
+  "Counting the same triangle twice in a different vertex order.",
+  "Applying the eight-triangle answer to a different diagram."
+ ],
+ "memory": "Label → count small and large → exclude collinear triples → check drawn sides.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Four small plus four large triangles make eight in this diagram.",
+  "AOC and BOD are collinear, not triangles.",
+  "The method must be rechecked for each different figure."
+ ]
 }
 };

@@ -54,5 +54,32 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       </figure>
     );
   }
+  if (lessonKey === "reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 320 115" className="w-full max-w-md" role="img" aria-labelledby="classification-title">
+        <title id="classification-title">Four figures: A is a square with one dot, B a triangle with one dot, C a circle with one dot, D a square with two dots.</title>
+        {["A", "B", "C", "D"].map((label,i)=><text key={label} x={40+80*i} y="17" textAnchor="middle" fill="#703808" fontSize="14">{label}</text>)}
+        <rect x="20" y="35" width="40" height="40" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <polygon points="120,32 99,75 141,75" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <circle cx="200" cy="55" r="20" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <rect x="260" y="35" width="40" height="40" fill="none" stroke="#9A580C" strokeWidth="3" />
+        <circle cx="40" cy="56" r="4" fill="#9A580C" /><circle cx="120" cy="59" r="4" fill="#9A580C" /><circle cx="200" cy="56" r="4" fill="#9A580C" />
+        <circle cx="272" cy="56" r="4" fill="#9A580C" /><circle cx="288" cy="56" r="4" fill="#9A580C" />
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">With the rule “three have exactly one dot”, D is odd. With the different rule “three have polygon outlines”, C is odd. State which rule the task supplies.</figcaption>
+    </figure>
+  );
+  if (lessonKey === "reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3") return (
+    <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+      <svg viewBox="0 0 240 220" className="w-full max-w-xs" role="img" aria-labelledby="triangles-title">
+        <title id="triangles-title">Square ABCD with A top left, B top right, C bottom right, D bottom left; diagonals AC and BD cross at O.</title>
+        <rect x="35" y="25" width="160" height="160" fill="#FFFDF5" stroke="#9A580C" strokeWidth="3" />
+        <line x1="35" y1="25" x2="195" y2="185" stroke="#9A580C" strokeWidth="3" /><line x1="195" y1="25" x2="35" y2="185" stroke="#9A580C" strokeWidth="3" />
+        <circle cx="115" cy="105" r="4" fill="#9A580C" />
+        <text x="15" y="21" fill="#703808" fontSize="15">A</text><text x="201" y="21" fill="#703808" fontSize="15">B</text><text x="201" y="203" fill="#703808" fontSize="15">C</text><text x="15" y="203" fill="#703808" fontSize="15">D</text><text x="122" y="104" fill="#703808" fontSize="15">O</text>
+      </svg>
+      <figcaption className="mt-1 text-sm font-medium">The four small triangles meet at O. Each diagonal also forms two larger half-square triangles; each has three corner vertices.</figcaption>
+    </figure>
+  );
   return null;
 }
