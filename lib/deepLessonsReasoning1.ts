@@ -1150,5 +1150,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A strict link in a compatible chain yields strict overall comparison.",
   "Multiple valid options require an explicit selection convention."
  ]
+},
+"reasoning/rx-verbal-misc/alphabet-order-dictionary-word-formation-r1": {
+ "key": "reasoning/rx-verbal-misc/alphabet-order-dictionary-word-formation-r1",
+ "objectives": [
+  "Order simple English words by the first differing letter and handle prefixes.",
+  "Count available letters to decide whether a word can be formed.",
+  "Explain a missing or overused letter."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "Use uppercase English A–Z order in these exercises. Treat each source letter as usable once; ignore spaces and punctuation only when explicitly stated. A word may use fewer than all source letters.",
+ "steps": [
+  {
+   "h": "1 · Compare left to right",
+   "body": "For CAT and CAR, C and A match. At the third position R comes before T, so CAR precedes CAT. Compare only until the first difference."
+  },
+  {
+   "h": "2 · A prefix comes first",
+   "body": "CAR is a complete prefix of CARD, so CAR comes first. For CAR, CARD, CARE, CART, after the prefix compare D, E and T: CAR, CARD, CARE, CART."
+  },
+  {
+   "h": "3 · Count the letters",
+   "body": "TEACHER contains A:1, C:1, E:2, H:1, R:1, T:1. CHEAT needs C,H,E,A,T once each, so it can be formed. CHEER needs C,H,R and E twice, so it also fits."
+  },
+  {
+   "h": "4 · Test shortages",
+   "body": "TEETH needs three E letters, but TEACHER contains only two; it cannot be formed under the one-use rule. CHARGE needs G, which is absent. Count repeated letters rather than checking presence alone."
+  },
+  {
+   "h": "5 · Explain and verify",
+   "body": "Explain the first position where two words differ or the exact letter shortage. The printed spelling and any special rules for spaces, accents, hyphens or reuse take priority; do not assume a dictionary convention not specified by the question."
+  }
+ ],
+ "visual": {
+  "title": "First difference and letter inventory",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "CAR / CARD",
+    "prefix",
+    "CAR comes first"
+   ],
+   [
+    "CARD / CARE",
+    "fourth letter D / E",
+    "CARD comes first"
+   ],
+   [
+    "TEACHER → CHEER",
+    "two E available; two needed",
+    "can form"
+   ],
+   [
+    "TEACHER → TEETH",
+    "two E available; three needed",
+    "cannot form"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Order words",
+   "steps": [
+    "Compare CAR, CARD, CARE, CART.",
+    "CAR is a prefix; D precedes E precedes T."
+   ],
+   "answer": "CAR, CARD, CARE, CART"
+  },
+  {
+   "title": "Letter tally",
+   "steps": [
+    "TEACHER has two E letters and one each of T,A,C,H,R.",
+    "CHEER needs exactly two E and one C,H,R."
+   ],
+   "answer": "CHEER can be formed"
+  },
+  {
+   "title": "Shortage",
+   "steps": [
+    "TEETH needs three E letters.",
+    "TEACHER supplies only two."
+   ],
+   "answer": "TEETH cannot be formed"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Which comes first in A–Z order: CAR or CAT?",
+   "options": [
+    "CAT",
+    "CAR",
+    "They are equal",
+    "Cannot decide"
+   ],
+   "answer": 1,
+   "why": "C and A match; R precedes T."
+  },
+  {
+   "q": "Which comes first when a word is a prefix of another?",
+   "options": [
+    "The longer word",
+    "The shorter word",
+    "Neither",
+    "Always the word with more vowels"
+   ],
+   "answer": 1,
+   "why": "The shorter complete prefix precedes its extension in the stated order."
+  },
+  {
+   "q": "Choose the correct order.",
+   "options": [
+    "CARD, CAR, CARE, CART",
+    "CAR, CARD, CARE, CART",
+    "CAR, CART, CARD, CARE",
+    "CARE, CAR, CARD, CART"
+   ],
+   "answer": 1,
+   "why": "CAR is a prefix; D, E, T are ordered alphabetically."
+  },
+  {
+   "q": "How many E letters are available in TEACHER?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "why": "T E A C H E R contains two E letters."
+  },
+  {
+   "q": "Using each letter of TEACHER at most once, which can be formed?",
+   "options": [
+    "CHEER",
+    "TEETH",
+    "CHARGE",
+    "THREEE"
+   ],
+   "answer": 0,
+   "why": "CHEER needs two E and one each of C, H and R, all available."
+  },
+  {
+   "q": "Why can TEETH not be made from TEACHER under the one-use rule?",
+   "options": [
+    "T is absent",
+    "It needs three E but only two are available",
+    "H is absent",
+    "It needs three T letters"
+   ],
+   "answer": 1,
+   "why": "TEETH has three E letters; TEACHER has only two."
+  }
+ ],
+ "misconceptions": [
+  "Comparing word length before the first differing letter.",
+  "Ignoring the prefix rule.",
+  "Checking letter presence without checking quantities.",
+  "Assuming letter reuse when it is not permitted."
+ ],
+ "memory": "Compare first difference or prefix → count each required letter → explain the deciding feature.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A prefix precedes its extension in the stated alphabetic order.",
+  "A candidate cannot need more copies of a letter than are available.",
+  "Follow the question’s printed conventions."
+ ]
+},
+"reasoning/rx-verbal-lab/logical-sequence-of-words-r1": {
+ "key": "reasoning/rx-verbal-lab/logical-sequence-of-words-r1",
+ "objectives": [
+  "Distinguish time, containment and dictionary-order rules.",
+  "Translate stated before/after clues into a partial order.",
+  "Recognise when more than one sequence satisfies the clues."
+ ],
+ "whyItMatters": "A stated rule and a careful, checkable method help prevent plausible-looking but unsupported answers.",
+ "foundation": "A sequence rule must be supplied or made clear by the question. Here “before” is earlier in the sequence, not necessarily immediately adjacent. A partial order leaves some pairs unranked.",
+ "steps": [
+  {
+   "h": "1 · Choose the relation",
+   "body": "A question may ask for chronological stages, a stated process, size/containment, or alphabetical order. These are different rules: do not replace the stated rule with another plausible one."
+  },
+  {
+   "h": "2 · Use given process clues",
+   "body": "Suppose the question defines seed before sprout, sprout before plant, and plant before flower. Then seed → sprout → plant → flower follows from those explicit clues; do not assume this describes every species or life cycle."
+  },
+  {
+   "h": "3 · Work from partial clues",
+   "body": "If A must occur before B and A before C, both A,B,C and A,C,B satisfy the clues. A is fixed first in this three-item example, but B and C are not ordered relative to each other."
+  },
+  {
+   "h": "4 · Check adjacency and consistency",
+   "body": "A before B does not mean immediately before B. If A before B and B before A are both required, no linear sequence satisfies the clues. A unique first and last are not guaranteed in every puzzle."
+  },
+  {
+   "h": "5 · Explain and validate",
+   "body": "Explain which clue justifies each ordering and check every condition against the final sequence. If two sequences fit, give both rather than selecting an unsupported unique order. In a real question, use the defined categories, not assumptions about the world."
+  }
+ ],
+ "visual": {
+  "title": "Sequence by the stated relation",
+  "head": [
+   "Given",
+   "Candidates",
+   "What the cases show"
+  ],
+  "rows": [
+   [
+    "A before B, A before C",
+    "A,B,C and A,C,B",
+    "both fit"
+   ],
+   [
+    "A before B",
+    "A,C,B",
+    "valid: no adjacency required"
+   ],
+   [
+    "A before B and B before A",
+    "no linear order",
+    "inconsistent"
+   ],
+   [
+    "seed → sprout → plant → flower",
+    "given process",
+    "check each link"
+   ]
+  ],
+  "note": "Examples use the explicitly stated rule; other conventions may produce different results."
+ },
+ "examples": [
+  {
+   "title": "Defined process",
+   "steps": [
+    "The supplied clues say seed before sprout, sprout before plant, plant before flower.",
+    "Chain the before relations."
+   ],
+   "answer": "seed, sprout, plant, flower"
+  },
+  {
+   "title": "Two orders",
+   "steps": [
+    "A before B and A before C.",
+    "Swap B and C while keeping A first."
+   ],
+   "answer": "A,B,C and A,C,B both work"
+  },
+  {
+   "title": "Inconsistency",
+   "steps": [
+    "A must be before B and B must be before A.",
+    "A linear sequence cannot satisfy both."
+   ],
+   "answer": "No valid order"
+  }
+ ],
+ "checks": [
+  {
+   "q": "If A is before B, must A be immediately before B?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if C exists",
+    "Only in alphabetical order"
+   ],
+   "answer": 1,
+   "why": "Before permits items between unless adjacency is stated."
+  },
+  {
+   "q": "A before B and A before C. Which orders fit?",
+   "options": [
+    "Only A,B,C",
+    "Only A,C,B",
+    "Both A,B,C and A,C,B",
+    "Neither"
+   ],
+   "answer": 2,
+   "why": "The clues do not compare B with C."
+  },
+  {
+   "q": "A before B, B before C. What follows?",
+   "options": [
+    "C before A",
+    "A before C",
+    "B before A",
+    "C before B"
+   ],
+   "answer": 1,
+   "why": "The before relation is transitive for a linear sequence."
+  },
+  {
+   "q": "A before B and B before A in a linear sequence. What is true?",
+   "options": [
+    "A and B are tied",
+    "One valid order exists",
+    "No valid order exists",
+    "Both orders work"
+   ],
+   "answer": 2,
+   "why": "Both strict before requirements cannot hold simultaneously."
+  },
+  {
+   "q": "A question explicitly asks for alphabetical order. What is the primary rule?",
+   "options": [
+    "Alphabetical comparison",
+    "Assumed life cycle",
+    "Largest item first",
+    "Most familiar story"
+   ],
+   "answer": 0,
+   "why": "Follow the requested ordering relation."
+  },
+  {
+   "q": "Two different sequences satisfy every clue. What is justified?",
+   "options": [
+    "The first is necessarily intended",
+    "The second is necessarily intended",
+    "A unique order is not determined",
+    "The clues are contradictory"
+   ],
+   "answer": 2,
+   "why": "Two valid sequences demonstrate that the clues alone do not give uniqueness."
+  }
+ ],
+ "misconceptions": [
+  "Assuming before means immediately before.",
+  "Claiming every question has unique first and last anchors.",
+  "Choosing a plausible process not specified by the clues.",
+  "Forcing a unique order when two satisfy the clues."
+ ],
+ "memory": "Identify the rule → translate clues → build possible orders → check all conditions and uniqueness.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These inequalities are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Different sequence rules can produce different orders.",
+  "A partial order can allow multiple solutions.",
+  "Contradictory before clues have no valid linear order."
+ ]
 }
 };
