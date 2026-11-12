@@ -31,5 +31,28 @@ export default function NonverbalDiagrams({ lessonKey }: { lessonKey: string }) 
       <figcaption className="mt-1 text-sm font-medium">Two separate punch cases are shown on the opened square: circles for a point away from both creases; squares for a point on the vertical crease. These are idealised points, not finite cut shapes.</figcaption>
     </figure>
   );
+  const series = lessonKey === "reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1";
+  const analogy = lessonKey === "reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1";
+  if (series || analogy) {
+    const angles = series ? [0, 90, 180, 270] : [0, 90, 180, 270];
+    const dots = series ? [1, 2, 3, 4] : [1, 2, 2, 3];
+    const labels = series ? ["1", "2", "3", "next"] : ["A", "B", "C", "D"];
+    return (
+      <figure className="mt-3 rounded-xl border border-[var(--color-gold)] bg-[#FFF9E6] p-3">
+        <svg viewBox="0 0 320 120" className="w-full max-w-md" role="img" aria-labelledby="figure-pattern-title">
+          <title id="figure-pattern-title">{series ? "Figure series: arrows point up, right, down, then left while dot counts are one, two, three, then four." : "Analogy: A has an up arrow and one dot, B has a right arrow and two dots; C has a down arrow and two dots, D has a left arrow and three dots."}</title>
+          {angles.map((angle, i) => <g key={i} transform={`translate(${i * 80},0)`}>
+            <text x="34" y="16" textAnchor="middle" fill="#703808" fontSize="13">{labels[i]}</text>
+            <rect x="5" y="23" width="65" height="82" rx="6" fill="#FFFDF5" stroke="#9A580C" strokeWidth="2" />
+            <g transform={`translate(37.5,55) rotate(${angle})`} stroke="#9A580C" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none">
+              <line x1="0" y1="14" x2="0" y2="-13" /><polyline points="-7,-6 0,-13 7,-6" />
+            </g>
+            {Array.from({length:dots[i]},(_,j)=><circle key={j} cx={17+j*13} cy="91" r="4" fill="#9A580C" />)}
+          </g>)}
+        </svg>
+        <figcaption className="mt-1 text-sm font-medium">{series ? "The shown rule turns the arrow 90° clockwise and adds one dot at each step; the last frame is the resulting next figure. Other unstated rules may also fit a short series." : "A to B: turn the arrow 90° clockwise and add one dot. Apply both instructions to C to obtain D. Dot positions simply show the count."}</figcaption>
+      </figure>
+    );
+  }
   return null;
 }

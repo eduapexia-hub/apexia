@@ -4900,5 +4900,345 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A point on a crease is fixed by that crease’s reflection.",
   "Real cuts can merge or form notches; inspect the figure."
  ]
+},
+"reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1": {
+ "key": "reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1",
+ "objectives": [
+  "Track an arrow direction and a dot count separately.",
+  "Apply a stated step rule to construct and check a next figure.",
+  "Explain why a short unstated series can permit alternative rules."
+ ],
+ "whyItMatters": "A figure can change in more than one way. Separating those changes lets you test a proposed rule rather than guess from appearance.",
+ "foundation": "Each frame has one arrow and a number of separate dots. In our illustrations the arrow turns about its own centre; the dots show count only and do not rotate with it. On a page, clockwise from up goes right, down, left, then up. A right angle is 90°.",
+ "steps": [
+  {
+   "h": "1 · Observe one feature",
+   "body": "In the first three frames the arrow points up, right and down. The stated rule is a 90° clockwise turn each step. Follow the arrowhead; do not mistake a reflection for a turn."
+  },
+  {
+   "h": "2 · Observe another feature",
+   "body": "The dot counts are 1, 2 and 3. Under the stated rule add one dot at every step. Their positions in these drawings represent only how many there are."
+  },
+  {
+   "h": "3 · Combine the rules",
+   "body": "From frame 3, turn the down arrow clockwise to left, and change 3 dots to 4. Both changes belong in frame 4. Check the diagram and table below."
+  },
+  {
+   "h": "4 · Test beyond the first change",
+   "body": "A candidate must fit every visible transition and any supplied rule. If just the first transition matches, it may fail later. A figure that has the right arrow but the wrong dot count is not the stated result."
+  },
+  {
+   "h": "5 · Explain what is and is not forced",
+   "body": "With the given rule, the next figure is fixed. Without a rule, a short list can fit more than one continuation: counts 1, 2, 3 could continue as 4 under “add one”, or as 10 under the explicitly different rule “use 1, 2, 3, then 10”. Do not claim a unique answer without enough constraints."
+  }
+ ],
+ "visual": {
+  "title": "Figure series: separate the two tracks",
+  "head": [
+   "Frame",
+   "Arrow points",
+   "Number of dots"
+  ],
+  "rows": [
+   [
+    "1",
+    "Up",
+    "1"
+   ],
+   [
+    "2",
+    "Right",
+    "2"
+   ],
+   [
+    "3",
+    "Down",
+    "3"
+   ],
+   [
+    "4, next under stated rule",
+    "Left",
+    "4"
+   ]
+  ],
+  "note": "All frames show the arrow and dot count; the last is the worked answer under the stated rule. Other rules may fit a short list if the rule is not given."
+ },
+ "examples": [
+  {
+   "title": "Next from frame 2",
+   "steps": [
+    "Frame 2 has a right arrow and 2 dots.",
+    "Turn the arrow 90° clockwise and add one dot."
+   ],
+   "answer": "Down arrow and 3 dots"
+  },
+  {
+   "title": "Continue a full turn",
+   "steps": [
+    "Frame 4 has a left arrow and 4 dots.",
+    "Turn the arrow clockwise to up; add one dot."
+   ],
+   "answer": "Up arrow and 5 dots"
+  },
+  {
+   "title": "Alternative count rule",
+   "steps": [
+    "The visible counts are 1, 2, 3.",
+    "Both add-one and the explicit sequence 1, 2, 3, 10 fit these three counts."
+   ],
+   "answer": "Without further information, the fourth count need not be unique"
+  }
+ ],
+ "checks": [
+  {
+   "q": "Under a 90° clockwise turn, an up arrow points where next?",
+   "options": [
+    "Right",
+    "Left",
+    "Down",
+    "Up"
+   ],
+   "answer": 0,
+   "why": "Clockwise from up goes right."
+  },
+  {
+   "q": "The rule adds one dot each step. What follows 3 dots?",
+   "options": [
+    "4 dots",
+    "2 dots",
+    "6 dots",
+    "3 dots"
+   ],
+   "answer": 0,
+   "why": "Three plus one is four."
+  },
+  {
+   "q": "Apply both stated rules to down with 3 dots.",
+   "options": [
+    "Left with 4 dots",
+    "Right with 4 dots",
+    "Left with 3 dots",
+    "Up with 4 dots"
+   ],
+   "answer": 0,
+   "why": "Down turns clockwise to left and the count increases to four."
+  },
+  {
+   "q": "Apply both rules to left with 4 dots.",
+   "options": [
+    "Up with 5 dots",
+    "Down with 5 dots",
+    "Up with 4 dots",
+    "Right with 5 dots"
+   ],
+   "answer": 0,
+   "why": "Left turns clockwise to up; add one dot."
+  },
+  {
+   "q": "A candidate has the correct arrow but 3 dots where the rule requires 4. Is it valid?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if the arrow is large",
+    "Only if it is shaded"
+   ],
+   "answer": 0,
+   "why": "The dot-count rule must also hold."
+  },
+  {
+   "q": "Can an unstated sequence with counts 1, 2, 3 have more than one possible next count?",
+   "options": [
+    "Yes",
+    "No",
+    "Only with a mirror",
+    "Only when all arrows point up"
+   ],
+   "answer": 0,
+   "why": "Different explicit rules can fit the same first three values but differ next."
+  }
+ ],
+ "misconceptions": [
+  "Tracking only the arrow and forgetting the dot count.",
+  "Confusing clockwise with anticlockwise.",
+  "Assuming a short pattern has one possible rule without a stated convention.",
+  "Treating the displayed dot positions as moving parts when only their count was defined."
+ ],
+ "memory": "Describe each track → test each transition → combine → check whether the rule is stated.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "A clockwise quarter-turn moves up → right → down → left.",
+  "Apply the count rule as well as the direction rule.",
+  "An unstated short pattern can be underdetermined."
+ ]
+},
+"reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1": {
+ "key": "reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1",
+ "objectives": [
+  "Describe a stated A-to-B transformation precisely.",
+  "Apply all parts of that same transformation to C.",
+  "Distinguish a supplied rule from a guess based on one example pair."
+ ],
+ "whyItMatters": "A figure can change in more than one way. Separating those changes lets you test a proposed rule rather than guess from appearance.",
+ "foundation": "In these frames, the arrow turns about its centre and dots represent a count only. A figure analogy asks you to use the relationship between A and B to transform C. A single pair can suggest a rule, but it does not always determine one uniquely.",
+ "steps": [
+  {
+   "h": "1 · Read the example pair",
+   "body": "A has an up arrow and 1 dot. B has a right arrow and 2 dots. The stated operation is turn the arrow 90° clockwise and add one dot."
+  },
+  {
+   "h": "2 · Apply to a new starting figure",
+   "body": "C has a down arrow and 2 dots. Turn down clockwise to left, then add one dot to make 3 dots. This gives D: left arrow, 3 dots."
+  },
+  {
+   "h": "3 · Check every feature",
+   "body": "The arrow and dot count are independent tracks. Left with 2 dots applies the turn but omits the addition; down with 3 dots adds a dot but omits the turn."
+  },
+  {
+   "h": "4 · Keep direction and order explicit",
+   "body": "For this operation dot addition and arrow turning act on separate features. For other questions order may matter, so follow the stated sequence. A reflection is not automatically the same as a turn."
+  },
+  {
+   "h": "5 · Explain ambiguity",
+   "body": "From A up/1 to B right/2, the given clockwise-plus-one rule works. A different conditional rule also fits A→B: turn clockwise when the arrow is up, otherwise turn anticlockwise; always add one dot. It sends C down/2 to right/3, not left/3. Without the stated rule or more constraints, the one pair alone does not force D."
+  }
+ ],
+ "visual": {
+  "title": "Analogy: apply the stated two-part operation",
+  "head": [
+   "Frame",
+   "Arrow points",
+   "Number of dots"
+  ],
+  "rows": [
+   [
+    "A",
+    "Up",
+    "1"
+   ],
+   [
+    "B",
+    "Right",
+    "2"
+   ],
+   [
+    "C",
+    "Down",
+    "2"
+   ],
+   [
+    "D under stated rule",
+    "Left",
+    "3"
+   ]
+  ],
+  "note": "The diagram shows A→B and C→D. The dot locations display count only. A single A→B pair need not identify a unique rule."
+ },
+ "examples": [
+  {
+   "title": "Apply to C",
+   "steps": [
+    "A up/1 becomes B right/2 under clockwise 90° and add one.",
+    "C down/2 becomes left/3 under both parts."
+   ],
+   "answer": "D is left with 3 dots"
+  },
+  {
+   "title": "Try a new starting arrow",
+   "steps": [
+    "Start with left and 4 dots.",
+    "Turn clockwise to up and add one."
+   ],
+   "answer": "Up with 5 dots"
+  },
+  {
+   "title": "One pair is not proof",
+   "steps": [
+    "Both the stated rule and a conditional turning rule map A up/1 to B right/2.",
+    "For C down/2, the conditional rule gives right/3 instead of left/3."
+   ],
+   "answer": "The A→B pair alone leaves the answer underdetermined"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What arrow results when up turns 90° clockwise?",
+   "options": [
+    "Right",
+    "Left",
+    "Down",
+    "Up"
+   ],
+   "answer": 0,
+   "why": "Clockwise from up is right."
+  },
+  {
+   "q": "What is C down/2 after 90° clockwise and add one dot?",
+   "options": [
+    "Left/3",
+    "Right/3",
+    "Left/2",
+    "Down/3"
+   ],
+   "answer": 0,
+   "why": "Down turns clockwise to left; two dots become three."
+  },
+  {
+   "q": "A candidate left/2 from C down/2 omits what?",
+   "options": [
+    "Adding one dot",
+    "The clockwise turn",
+    "Both changes",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "The arrow turned correctly but the count stayed at two."
+  },
+  {
+   "q": "Apply the rule to right/5.",
+   "options": [
+    "Down/6",
+    "Up/6",
+    "Down/5",
+    "Left/6"
+   ],
+   "answer": 0,
+   "why": "Right turns clockwise to down; five becomes six."
+  },
+  {
+   "q": "Does A up/1 → B right/2 alone establish only one possible rule?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if dots are round",
+    "Only when C points down"
+   ],
+   "answer": 0,
+   "why": "A conditional rule and the simple clockwise rule can agree on A yet disagree on C."
+  },
+  {
+   "q": "When a transformation includes two changes, what should you check?",
+   "options": [
+    "Both changes",
+    "Only the arrow",
+    "Only the dot count",
+    "The largest shape"
+   ],
+   "answer": 0,
+   "why": "An answer must satisfy every specified part of the operation."
+  }
+ ],
+ "misconceptions": [
+  "Applying only one of two stated changes.",
+  "Reading a quarter-turn backwards.",
+  "Treating a single example pair as proof of a unique underlying rule.",
+  "Ignoring operation order when the operations can interact."
+ ],
+ "memory": "State the operation → apply every part to C → verify → test ambiguity.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These non-verbal reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "The stated A→B operation is a clockwise quarter-turn plus one dot.",
+  "Apply both parts to C; check all features.",
+  "A single example pair can admit more than one rule."
+ ]
 }
 };
