@@ -7313,5 +7313,333 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "A different explicit rule gives 13 for the same visible terms.",
   "An unstated rule can leave the blank undetermined."
  ]
+},
+"reasoning/rx-coding-lab/position-arithmetic-codes-r1": {
+ "key": "reasoning/rx-coding-lab/position-arithmetic-codes-r1",
+ "objectives": [
+  "Convert letters to A=1 through Z=26.",
+  "Apply and check a stated position-sum code.",
+  "Show why a single coded example may not identify a unique rule."
+ ],
+ "whyItMatters": "A code is a stated transformation. Writing each position or source letter makes a calculation and its assumptions checkable.",
+ "foundation": "A position-sum code assigns each English letter its alphabetical position and adds those values. This is one explicitly defined code, not a universal coding convention. For these examples use A=1, B=2, C=3, …, Z=26.",
+ "steps": [
+  {
+   "h": "1 · Find each letter’s position",
+   "body": "For CAT: C=3, A=1 and T=20. Write these values before adding; the written order is a useful way to check that no letter is omitted."
+  },
+  {
+   "h": "2 · Apply the stated operation",
+   "body": "Add 3 + 1 + 20 to get 24. Under the stated position-sum rule, CAT is coded 24. Repeated letters must each be counted."
+  },
+  {
+   "h": "3 · Test a second word",
+   "body": "BAD has B=2, A=1, D=4; 2 + 1 + 4 = 7. Both BAD→7 and CAT→24 fit the stated position-sum rule."
+  },
+  {
+   "h": "4 · Compare another rule",
+   "body": "Consider a different fictional rule: add positions, then add 1 if the word contains C. BAD has no C and still codes to 7, but CAT contains C and codes to 25. The one example BAD→7 is compatible with both rules."
+  },
+  {
+   "h": "5 · Explain what the evidence proves",
+   "body": "If the position-sum rule is supplied, CAT→24 is fixed. If only BAD→7 is given without a rule, the two examples of possible rules show that CAT’s code need not be unique. More examples may narrow choices but do not automatically prove a unique rule."
+  }
+ ],
+ "visual": {
+  "title": "Position-sum working",
+  "head": [
+   "Word",
+   "Letter values",
+   "Sum"
+  ],
+  "rows": [
+   [
+    "CAT",
+    "3 + 1 + 20",
+    "24"
+   ],
+   [
+    "BAD",
+    "2 + 1 + 4",
+    "7"
+   ],
+   [
+    "BEE",
+    "2 + 5 + 5",
+    "12"
+   ]
+  ],
+  "note": "The table uses the stated sum rule. The separate conditional rule in the lesson is a counterexample, not a claim about actual exam conventions."
+ },
+ "examples": [
+  {
+   "title": "CAT under sum",
+   "steps": [
+    "C=3, A=1, T=20.",
+    "Add the three values."
+   ],
+   "answer": "24"
+  },
+  {
+   "title": "Count repeated letters",
+   "steps": [
+    "B=2 and each E=5.",
+    "Add both copies of E: 2 + 5 + 5."
+   ],
+   "answer": "BEE codes to 12"
+  },
+  {
+   "title": "One example is insufficient",
+   "steps": [
+    "Both the sum rule and sum-plus-one-if-C give BAD→7.",
+    "For CAT they give 24 and 25 respectively."
+   ],
+   "answer": "BAD→7 alone does not force CAT’s code"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What is C’s alphabet position?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "20"
+   ],
+   "answer": 0,
+   "why": "C is the third letter."
+  },
+  {
+   "q": "Under the stated position-sum rule, what is CAT?",
+   "options": [
+    "24",
+    "23",
+    "25",
+    "26"
+   ],
+   "answer": 0,
+   "why": "C=3, A=1 and T=20; their sum is 24."
+  },
+  {
+   "q": "Under the same sum rule, what is BAD?",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "14"
+   ],
+   "answer": 0,
+   "why": "B=2, A=1 and D=4; their sum is 7."
+  },
+  {
+   "q": "Under the sum rule, what is BEE?",
+   "options": [
+    "12",
+    "7",
+    "10",
+    "15"
+   ],
+   "answer": 0,
+   "why": "Both E letters count: 2 + 5 + 5 = 12."
+  },
+  {
+   "q": "Under the alternative sum-plus-one-if-C rule, what is CAT?",
+   "options": [
+    "25",
+    "24",
+    "7",
+    "26"
+   ],
+   "answer": 0,
+   "why": "CAT sums to 24 and contains C, so add one."
+  },
+  {
+   "q": "Does BAD→7 alone prove CAT must code to 24?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if BAD has three letters",
+    "Only if C=3"
+   ],
+   "answer": 0,
+   "why": "Two explicit rules fit BAD→7 but give CAT different codes."
+  }
+ ],
+ "misconceptions": [
+  "Forgetting repeated letters.",
+  "Mistaking an observed example for a uniquely proven rule.",
+  "Adding the conditional extra point to a word that does not contain C.",
+  "Assuming an unstated rule is official or universal."
+ ],
+ "memory": "Convert letters → apply the stated operation → check all examples → test alternatives.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These coding examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "Under the sum rule CAT=24 and BAD=7.",
+  "BEE counts both E letters.",
+  "One example need not determine a unique code."
+ ]
+},
+"reasoning/rx-coding-lab/letter-coding-by-word-structure-r2": {
+ "key": "reasoning/rx-coding-lab/letter-coding-by-word-structure-r2",
+ "objectives": [
+  "Trace where each output letter comes from.",
+  "Distinguish complete reversal from exchanging only the two ends.",
+  "Use additional examples or a stated operation when one pair is ambiguous."
+ ],
+ "whyItMatters": "A code is a stated transformation. Writing each position or source letter makes a calculation and its assumptions checkable.",
+ "foundation": "These examples use positions within a word or letter string. Reversal reads every letter from last to first. An end-swap exchanges only the first and last letters while leaving all middle positions unchanged. The two operations can agree on some short or symmetric strings.",
+ "steps": [
+  {
+   "h": "1 · Label five positions",
+   "body": "For ABCDE, write positions 1=A, 2=B, 3=C, 4=D, 5=E. This artificial string makes the movement of each position easy to follow."
+  },
+  {
+   "h": "2 · Reverse all positions",
+   "body": "Reversal takes positions 5,4,3,2,1, giving EDCBA. The middle C remains in position 3 because the length is odd."
+  },
+  {
+   "h": "3 · Swap only the ends",
+   "body": "End-swap takes positions 5,2,3,4,1, giving EBCDA. The middle C also remains in position 3. So the middle letter alone cannot distinguish these two operations on this string."
+  },
+  {
+   "h": "4 · Compare another word",
+   "body": "For LIGHT, reversal gives THGIL; swapping only the ends gives TIGHL. Both start with T, end with L and keep middle G; the second and fourth positions distinguish them."
+  },
+  {
+   "h": "5 · Explain the evidence",
+   "body": "If the operation is explicitly reversal, use it on every letter. If only one example is shown, test whether another operation also fits it; for a three-letter string ABC, reversal and end-swap both yield CBA, so that one pair alone cannot tell them apart."
+  }
+ ],
+ "visual": {
+  "title": "Trace the output positions",
+  "head": [
+   "Operation",
+   "Source positions",
+   "ABCDE becomes"
+  ],
+  "rows": [
+   [
+    "Reverse",
+    "5, 4, 3, 2, 1",
+    "EDCBA"
+   ],
+   [
+    "Swap first and last only",
+    "5, 2, 3, 4, 1",
+    "EBCDA"
+   ],
+   [
+    "Middle position",
+    "3 stays 3 in both",
+    "C in both"
+   ]
+  ],
+  "note": "The table is for five positions. Check all positions rather than relying on a shared middle letter."
+ },
+ "examples": [
+  {
+   "title": "Reverse ABCDE",
+   "steps": [
+    "Read positions 5 through 1."
+   ],
+   "answer": "EDCBA"
+  },
+  {
+   "title": "Swap the ends",
+   "steps": [
+    "Take position 5, then keep positions 2,3,4, then position 1."
+   ],
+   "answer": "EBCDA"
+  },
+  {
+   "title": "Ambiguous short example",
+   "steps": [
+    "ABC reversed is CBA.",
+    "Swapping only the ends of ABC also gives CBA."
+   ],
+   "answer": "ABC→CBA alone does not distinguish the two rules"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What is the reversal of ABCDE?",
+   "options": [
+    "EDCBA",
+    "EBCDA",
+    "ABCDE",
+    "DCBAE"
+   ],
+   "answer": 0,
+   "why": "Reversal reads every position 5,4,3,2,1."
+  },
+  {
+   "q": "What results from swapping only the ends of ABCDE?",
+   "options": [
+    "EBCDA",
+    "EDCBA",
+    "ABCDE",
+    "EBDCA"
+   ],
+   "answer": 0,
+   "why": "Middle positions B,C,D stay in order while A and E exchange."
+  },
+  {
+   "q": "Which letter stays in the middle of ABCDE under both operations?",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "E"
+   ],
+   "answer": 0,
+   "why": "The third position remains C for both operations."
+  },
+  {
+   "q": "What is the reversal of LIGHT?",
+   "options": [
+    "THGIL",
+    "TIGHL",
+    "LIGHT",
+    "THIGL"
+   ],
+   "answer": 0,
+   "why": "Reading L,I,G,H,T backwards gives T,H,G,I,L."
+  },
+  {
+   "q": "What is LIGHT after swapping only the first and last letters?",
+   "options": [
+    "TIGHL",
+    "THGIL",
+    "LIGHT",
+    "TGHIL"
+   ],
+   "answer": 0,
+   "why": "The middle I,G,H stays in order while L and T exchange."
+  },
+  {
+   "q": "Does ABC→CBA alone distinguish reversal from end-swap?",
+   "options": [
+    "No",
+    "Yes",
+    "Only if A=1",
+    "Only if the alphabet wraps"
+   ],
+   "answer": 0,
+   "why": "Both operations produce CBA from a three-letter ABC."
+  }
+ ],
+ "misconceptions": [
+  "Checking only the unchanged middle letter.",
+  "Treating reversal as merely exchanging ends.",
+  "Forgetting repeated letters when tracing a word.",
+  "Assuming one example always proves a unique transformation."
+ ],
+ "memory": "Label positions → trace every output → compare candidate operations → explain ambiguity.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These coding examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "ABCDE reverses to EDCBA.",
+  "Swapping only its ends gives EBCDA.",
+  "Both operations keep the middle C in this odd-length example."
+ ]
 }
 };
