@@ -6605,5 +6605,368 @@ export const DEEP_REASONING_LOGIC: Record<string, DeepLesson> = {
   "Other matrices may use different or fewer rules.",
   "Unstated patterns need not have a unique completion."
  ]
+},
+"reasoning/rx-alpha-series/letter-number-pairs-a1-c3-f6-r1": {
+ "key": "reasoning/rx-alpha-series/letter-number-pairs-a1-c3-f6-r1",
+ "objectives": [
+  "Convert letters to positions A=1 through Z=26.",
+  "Follow explicitly stated letter and number tracks.",
+  "Recognize that wrap-around and an unstated pattern require separate assumptions."
+ ],
+ "whyItMatters": "Separating letter positions from number values lets you check an entire rule and explain an answer without guessing.",
+ "foundation": "Use the English alphabet A=1, B=2, …, Z=26. Each term has a letter and a number; they may be linked or may follow separate rules. A short series may fit more than one rule unless the question supplies enough constraints.",
+ "steps": [
+  {
+   "h": "1 · Convert letters to positions",
+   "body": "For A1, C3, F6, J10, the letter positions are 1, 3, 6, 10. Their consecutive increases are +2, +3, +4. Under the stated rule the next increase is +5."
+  },
+  {
+   "h": "2 · Convert back and check the number",
+   "body": "10 + 5 = 15, which is O. If the number in each pair is explicitly the letter position, the next term is O15. Verify each given pair against that relationship."
+  },
+  {
+   "h": "3 · Use a different number rule",
+   "body": "If the numbers are defined as one more than the letter positions, the same letter positions 1, 3, 6, 10, 15 give A2, C4, F7, J11, O16. Do not transfer the old number rule without checking."
+  },
+  {
+   "h": "4 · Check alphabet limits",
+   "body": "The non-cyclic position rule does not assign a letter to 27 or beyond. Wrap from Z to A only when the question defines a cyclic alphabet; decide separately whether the number represents the wrapped position or an unbounded count."
+  },
+  {
+   "h": "5 · Explain the rule and uncertainty",
+   "body": "For the given +2, +3, +4, then +5 rule, O is forced. If only a few terms are printed and no rule is specified, alternative continuations can fit them. State the rule being applied and check every pair."
+  }
+ ],
+ "visual": {
+  "title": "Convert and trace both tracks",
+  "head": [
+   "Term",
+   "Letter position",
+   "Increase from previous",
+   "Number"
+  ],
+  "rows": [
+   [
+    "A1",
+    "1",
+    "—",
+    "1"
+   ],
+   [
+    "C3",
+    "3",
+    "+2",
+    "3"
+   ],
+   [
+    "F6",
+    "6",
+    "+3",
+    "6"
+   ],
+   [
+    "J10",
+    "10",
+    "+4",
+    "10"
+   ],
+   [
+    "O15",
+    "15",
+    "+5",
+    "15"
+   ]
+  ],
+  "note": "This table uses the explicitly stated increasing-step rule and number = position; other examples can use different number tracks."
+ },
+ "examples": [
+  {
+   "title": "Next with matching position",
+   "steps": [
+    "J is position 10.",
+    "Add the stated +5 to get 15; O is 15.",
+    "The number equals the position."
+   ],
+   "answer": "O15"
+  },
+  {
+   "title": "Number one greater",
+   "steps": [
+    "Use the same position 15 for O.",
+    "The defined number is position + 1."
+   ],
+   "answer": "O16"
+  },
+  {
+   "title": "At the boundary",
+   "steps": [
+    "The alphabet here has only positions 1–26.",
+    "The question does not state a wrap rule."
+   ],
+   "answer": "Do not silently wrap a position above 26"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What is the alphabetical position of F?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "why": "With A=1, F is the sixth letter."
+  },
+  {
+   "q": "Under +2, +3, +4, then +5, what follows J at position 10?",
+   "options": [
+    "O",
+    "N",
+    "P",
+    "U"
+   ],
+   "answer": 0,
+   "why": "10 + 5 = 15, and O is the fifteenth letter."
+  },
+  {
+   "q": "If the number equals the position, what is the pair for O?",
+   "options": [
+    "O15",
+    "O16",
+    "P15",
+    "O14"
+   ],
+   "answer": 0,
+   "why": "O has position 15."
+  },
+  {
+   "q": "If the number equals position + 1, what is the pair for O?",
+   "options": [
+    "O16",
+    "O15",
+    "P16",
+    "N16"
+   ],
+   "answer": 0,
+   "why": "O is 15 and 15 + 1 = 16."
+  },
+  {
+   "q": "Can a non-cyclic 1–26 alphabet assign a letter to position 27 without another convention?",
+   "options": [
+    "No",
+    "Yes, automatically A",
+    "Yes, automatically Z",
+    "Only if the number is 27"
+   ],
+   "answer": 0,
+   "why": "Wrapping requires an explicitly stated cyclic convention."
+  },
+  {
+   "q": "If the printed terms have no stated rule and several rules fit, must the next term be unique?",
+   "options": [
+    "No",
+    "Yes",
+    "Always O15",
+    "Always O16"
+   ],
+   "answer": 0,
+   "why": "Different rules can fit a short list and have different continuations."
+  }
+ ],
+ "misconceptions": [
+  "Confusing a letter’s position with the separate number track.",
+  "Using +5 on the letter name without converting positions.",
+  "Wrapping beyond Z without a stated rule.",
+  "Assuming a short unstated pattern determines a unique answer."
+ ],
+ "memory": "Convert → track increments → check the number rule → state the limit.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These alphanumeric reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "O is position 15.",
+  "Under the example’s rules the next pair is O15.",
+  "A different number rule may give O16."
+ ]
+},
+"reasoning/rx-alpha-series/wrong-term-in-mixed-series-r4": {
+ "key": "reasoning/rx-alpha-series/wrong-term-in-mixed-series-r4",
+ "objectives": [
+  "Check letter and number components against stated rules.",
+  "Identify the incorrect component of a term under those rules.",
+  "Explain why a wrong-term answer depends on the question’s assumptions."
+ ],
+ "whyItMatters": "Separating letter positions from number values lets you check an entire rule and explain an answer without guessing.",
+ "foundation": "Consider A2, C4, F7, J11, P16 with A=1 through Z=26. For this worked question the letter positions must start at 1 and increase by +2, +3, +4, +5; the number in each pair must equal the correct letter position plus 1. Both rules and the five given terms are part of the question.",
+ "steps": [
+  {
+   "h": "1 · Check the first four positions",
+   "body": "A, C, F, J have positions 1, 3, 6, 10. Their steps are +2, +3 and +4, matching the specified rule."
+  },
+  {
+   "h": "2 · Calculate the fifth letter",
+   "body": "The next required step is +5: 10 + 5 = 15. Position 15 is O, not P. P is 16, so the given fifth letter breaks the stated position rule."
+  },
+  {
+   "h": "3 · Check the number independently",
+   "body": "The required positions 1, 3, 6, 10, 15 plus one give 2, 4, 7, 11, 16. The fifth number 16 fits this number rule. The correction is therefore O16, not P16."
+  },
+  {
+   "h": "4 · Verify the full corrected sequence",
+   "body": "A2, C4, F7, J11, O16 has the specified letter steps and numbers one greater than each letter position. A wrong tuple could contain a wrong letter, a wrong number or both; check each component."
+  },
+  {
+   "h": "5 · Explain the assumptions",
+   "body": "The answer P16 is wrong under the explicitly supplied rules. Without those rules, a different rule could fit the printed list; one cannot assume every puzzle has exactly one wrong term or only one wrong component."
+  }
+ ],
+ "visual": {
+  "title": "Compare the stated rule with each given term",
+  "head": [
+   "Given",
+   "Expected letter position",
+   "Expected pair",
+   "Result"
+  ],
+  "rows": [
+   [
+    "A2",
+    "1",
+    "A2",
+    "Fits"
+   ],
+   [
+    "C4",
+    "3",
+    "C4",
+    "Fits"
+   ],
+   [
+    "F7",
+    "6",
+    "F7",
+    "Fits"
+   ],
+   [
+    "J11",
+    "10",
+    "J11",
+    "Fits"
+   ],
+   [
+    "P16",
+    "15",
+    "O16",
+    "Letter differs; number fits"
+   ]
+  ],
+  "note": "The number is checked against the position required by the stated track. P itself is position 16; it is not the expected fifteenth letter."
+ },
+ "examples": [
+  {
+   "title": "Find the wrong letter",
+   "steps": [
+    "J=10; the stated next step is +5.",
+    "Position 15 is O, while P is 16."
+   ],
+   "answer": "P is the wrong letter in P16"
+  },
+  {
+   "title": "Check the number",
+   "steps": [
+    "The required letter position is 15.",
+    "The stated number is one more, so it is 16."
+   ],
+   "answer": "16 fits; O16 corrects the tuple"
+  },
+  {
+   "title": "Wrong number only",
+   "steps": [
+    "With the same rule, replace O16 by O15.",
+    "O is correct but position + 1 is 16."
+   ],
+   "answer": "The number is wrong; correct it to 16"
+  }
+ ],
+ "checks": [
+  {
+   "q": "What is the required fifth letter position after J=10 and +5?",
+   "options": [
+    "15",
+    "16",
+    "14",
+    "21"
+   ],
+   "answer": 0,
+   "why": "10 + 5 is 15."
+  },
+  {
+   "q": "Which letter has position 15?",
+   "options": [
+    "O",
+    "P",
+    "N",
+    "J"
+   ],
+   "answer": 0,
+   "why": "O is the fifteenth letter."
+  },
+  {
+   "q": "Under the given rules, what corrects P16?",
+   "options": [
+    "O16",
+    "P15",
+    "O15",
+    "P17"
+   ],
+   "answer": 0,
+   "why": "The letter must be O and the number must be 15 + 1 = 16."
+  },
+  {
+   "q": "Which part of P16 fails the stated progression?",
+   "options": [
+    "The letter",
+    "The number only",
+    "Neither part",
+    "Both parts necessarily"
+   ],
+   "answer": 0,
+   "why": "P is 16 but the required letter position is 15; the number 16 fits the stated rule."
+  },
+  {
+   "q": "For O15 under the same rules, which component is wrong?",
+   "options": [
+    "The number",
+    "The letter",
+    "Both components",
+    "Neither component"
+   ],
+   "answer": 0,
+   "why": "O is position 15, but the required number is 16."
+  },
+  {
+   "q": "Without a specified rule, can a different rule fit the printed sequence?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if the first term is removed",
+    "Only if P is assigned position 15"
+   ],
+   "answer": 0,
+   "why": "Finite printed terms can be consistent with more than one rule."
+  }
+ ],
+ "misconceptions": [
+  "Claiming P is the fifteenth letter.",
+  "Changing 16 even though the stated number rule requires it.",
+  "Assuming only one component can ever be wrong.",
+  "Treating the intended rule as proven from a short list."
+ ],
+ "memory": "Convert letters → check each stated track → correct only what fails → verify all terms.",
+ "examLens": "Historical WBPSC WBCS 2025 Preliminary GS-II lists logical reasoning and analytical ability: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement (page 1, checked 6 November 2026). These alphanumeric reasoning examples are editorial applications, not separately enumerated; examples and checks are original, not PYQs. Current applicability and frequency are unverified.",
+ "recap": [
+  "J=10 and +5 gives O=15.",
+  "Under the given rules P16 must be O16.",
+  "A wrong-term conclusion is conditional on the rule."
+ ]
 }
 };
