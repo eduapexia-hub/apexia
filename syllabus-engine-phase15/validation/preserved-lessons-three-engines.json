@@ -1,0 +1,39 @@
+{
+  "scope": "Local 360px emulation; direct and client navigation, not production or physical Android",
+  "engines": {
+    "chromium": {
+      "checks": {
+        "directPreservedText": true,
+        "practiceResponds": true,
+        "clientNavigationPreservedText": true,
+        "noHorizontalOverflow": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    },
+    "firefox": {
+      "checks": {
+        "directPreservedText": true,
+        "practiceResponds": true,
+        "clientNavigationPreservedText": true,
+        "noHorizontalOverflow": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    },
+    "webkit": {
+      "checks": {
+        "directPreservedText": true,
+        "practiceResponds": true,
+        "clientNavigationPreservedText": true,
+        "noHorizontalOverflow": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    }
+  },
+  "pass": true
+}

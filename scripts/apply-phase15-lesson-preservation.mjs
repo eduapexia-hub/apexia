@@ -15,5 +15,8 @@ for(const [url,info] of Object.entries(m.files)){
  if(url.startsWith('/_next/static/')&&fs.existsSync(dst)&&digest(fs.readFileSync(dst))!==info.sha256)throw Error(`Static asset collision ${url}`);
  plan.push({url,dst,data,expected:info.sha256});
 }
-for(const x of plan){fs.mkdirSync(path.dirname(x.dst),{recursive:true});fs.writeFileSync(x.dst,x.data);if(digest(fs.readFileSync(x.dst))!==x.expected)throw Error(`Output verification failed ${x.url}`)}
+// Fix the pre-existing narrow-screen header overflow without changing lesson text,
+// RSC payloads, immutable source artifacts, or hashed JS/CSS assets.
+const narrowFix='<style data-apexia-preserved-header>@media(max-width:480px){header > div.mx-auto.flex.h-16.max-w-6xl{height:auto;min-height:4rem;flex-wrap:wrap;row-gap:.25rem;padding-top:.375rem;padding-bottom:.375rem}}</style>';
+for(const x of plan){let data=x.data;if(x.url.endsWith('.html')){const html=data.toString('utf8');if(html.split('</head>').length!==2)throw Error(`Unexpected head in ${x.url}`);data=Buffer.from(html.replace('</head>',narrowFix+'</head>'),'utf8')}fs.mkdirSync(path.dirname(x.dst),{recursive:true});fs.writeFileSync(x.dst,data);if(digest(fs.readFileSync(x.dst))!==digest(data))throw Error(`Output verification failed ${x.url}`)}
 console.log(`Preserved ${m.lessonHtmlCount} deployed lesson HTML files and ${plan.length} verified total artifacts; source deployment ${m.sourceDeployment}. Not a source-level lesson migration.`);
