@@ -1,0 +1,15 @@
+{
+  "scope": "Local Chromium mobile emulation only; no physical Android or production test",
+  "checks": {
+    "preservedContent": true,
+    "reasoningHeader": true,
+    "mobileWidth": true,
+    "practiceResponds": true,
+    "fifty": true,
+    "clientNavigationContent": true,
+    "noRuntimeErrors": true
+  },
+  "linkCount": 1,
+  "errors": [],
+  "pass": true
+}

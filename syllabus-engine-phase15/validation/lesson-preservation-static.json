@@ -1,0 +1,7 @@
+{
+  "scope": "Local static file equality only; does not prove React navigation, runtime behavior, offline or source editability",
+  "files": 243,
+  "verified": 243,
+  "errors": [],
+  "bankProductionByteMatch": true
+}
