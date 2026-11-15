@@ -2,6 +2,7 @@
 // Retains exact previously deployed lesson HTML, RSC sidecars and static chunks.
 // This is a temporary versioned artifact overlay, NOT editable lesson source.
 // Apply only after a static build; fail closed on corrupt files or static collisions.
+import './assert-preserved-lesson-source.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
 const root=process.cwd(),source=path.join(root,'preserved-production'),out=path.resolve(root,'out');
 const m=JSON.parse(fs.readFileSync(path.join(source,'manifest.json'),'utf8'));
