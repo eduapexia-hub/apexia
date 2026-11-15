@@ -44,7 +44,8 @@ function score(o: any): number {
 }
 
 Deno.serve(async (req) => {
-  if ((Deno.env.get("APEXIA_FEED_KEY") ?? "") !== (req.headers.get("x-apexia-key") ?? "")) return new Response("forbidden", { status: 403 });
+  const feedKey = Deno.env.get("APEXIA_FEED_KEY") ?? "";
+  if (!feedKey || req.headers.get("x-apexia-key") !== feedKey) return new Response("forbidden", { status: 403 });
   const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   // Free-tier compute guard: rotate at most 4 portals per run (30-min cron covers all).
   const { data: sources } = await sb.from("sources").select("*").eq("enabled", true).order("last_checked_at", { ascending: true, nullsFirst: true }).limit(4);

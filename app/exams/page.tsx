@@ -19,6 +19,11 @@ export default function ExamsPage() {
         <h1 className="mt-4 text-3xl font-black text-[var(--color-cocoa)] md:text-4xl">All Exams, <span className="gold-text">One Place</span></h1>
         <p className="mt-2 max-w-2xl font-medium">Permanent, contractual, scheme and voluntary posts — every West Bengal government recruitment. Tap any exam to open its complete Exam Hub.</p>
 
+        <section className="card-gold mt-6 p-5" aria-labelledby="syllabus-explorer-heading">
+          <h2 id="syllabus-explorer-heading" className="text-xl font-bold text-[var(--color-cocoa)]">Syllabus &amp; Overlap Intelligence Explorer</h2>
+          <p className="mt-2 font-medium">Explore 50 priority-ordered editorial study portfolios, compare overlap and browse bilingual topics. This is an indicative study aid, not an official syllabus.</p>
+          <Link href="/syllabus-prototype" className="btn-cream mt-4 inline-flex">Explore portfolios and overlap →</Link>
+        </section>
         <DbPublishedExams />
 
         {examFamilies.map((f) => {

@@ -10,6 +10,8 @@ import { mockTests } from "@/lib/tests";
 import { fetchBankManifest } from "@/lib/bankClient";
 import { examFamilies } from "@/lib/data";
 import dynamic from "next/dynamic";
+import OwnerGate from "@/components/OwnerGate";
+const BlueprintInspector = dynamic(() => import("@/components/BlueprintInspector"), { ssr: false });
 /* STEP 32 speed: heavy panels load ONLY when first opened, then stay mounted
    (hidden) — Admin opens instantly and tab switches never re-fetch. */
 const AdminBridge = dynamic(() => import("@/components/AdminBridge"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Live Bridge…</p> });
@@ -20,9 +22,11 @@ const AdminStudentsLazy = dynamic(() => import("@/components/AdminStudents"), { 
 const SyllabusMapLazy = dynamic(() => import("@/components/SyllabusMapEditor"), { ssr: false, loading: () => <p className="mt-6 font-black text-[var(--color-cocoa)]">Opening Syllabus Map…</p> });
 
 const PIN_KEY = "apexia-v1-admin-pin";
-type Tab = "overview" | "bridge" | "editors" | "resources" | "site" | "exams" | "content" | "plans" | "engine" | "students" | "syllabus";
+type Tab = "overview" | "bridge" | "editors" | "resources" | "site" | "exams" | "content" | "plans" | "engine" | "students" | "syllabus" | "blueprint";
 
-export default function AdminPage() {
+export default function AdminPage() { return <OwnerGate><AdminStudio /></OwnerGate>; }
+
+function AdminStudio() {
   const [pinSet, setPinSet] = useState<boolean | null>(null);
   const [unlocked, setUnlocked] = useState(false);
   const [pin, setPin] = useState(""); const [pin2, setPin2] = useState(""); const [err, setErr] = useState("");
@@ -63,7 +67,7 @@ export default function AdminPage() {
     </main><BottomNav /></>
   );
 
-  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["engine", "🤖 Auto Engine"], ["students", "👥 Students"], ["editors", "✏️ Content Editors"], ["resources", "📥 Resources"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"], ["syllabus", "🧭 Syllabus Map"]];
+  const tabs: [Tab, string][] = [["overview", "📊 Overview"], ["bridge", "🌉 Live Bridge"], ["engine", "🤖 Auto Engine"], ["students", "👥 Students"], ["editors", "✏️ Content Editors"], ["resources", "📥 Resources"], ["site", "🎨 Site Studio"], ["exams", "🏛️ Exams"], ["content", "📚 Content"], ["plans", "👑 Plans & Premium"], ["syllabus", "🧭 Syllabus Map"], ["blueprint", "📚 Blueprint Inspector"]];
   const openTab = (t: Tab) => { setTab(t); setVisitedTabs((v) => (v.includes(t) ? v : [...v, t])); };
 
   return (
@@ -105,6 +109,7 @@ export default function AdminPage() {
       {visitedTabs.includes("engine") && <div className={tab === "engine" ? "" : "hidden"}><FeedQueueLazy /></div>}
 
       {visitedTabs.includes("students") && <div className={tab === "students" ? "" : "hidden"}><AdminStudentsLazy /></div>}
+      {visitedTabs.includes("blueprint") && <div className={tab === "blueprint" ? "" : "hidden"}><BlueprintInspector /></div>}
       {visitedTabs.includes("syllabus") && <div className={tab === "syllabus" ? "" : "hidden"}><SyllabusMapLazy /></div>}
 
       {visitedTabs.includes("editors") && <div className={tab === "editors" ? "" : "hidden"}><AdminEditors /></div>}
