@@ -1,0 +1,8 @@
+{
+  "status": "CHUNKS_ONLY_NOT_PUBLISHED",
+  "sha256": "ce2b5ad09f49f844ab42cb064381c4c205b0b4aaf2efaf454355da4519e63f6f",
+  "chunks": 67,
+  "database_assembled_sha256": "ce2b5ad09f49f844ab42cb064381c4c205b0b4aaf2efaf454355da4519e63f6f",
+  "officialVerification": false,
+  "note": "No new version row; no syllabus_map mutation."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://5d44f469.apexiawb.pages.dev/",
+    "status": 200,
+    "bytes": 115606,
+    "sha256": "d78aa32ed74b12eb2f45fdeecc0802e3ac1d6adb79d67bc95a90c70937b91386"
+  },
+  {
+    "url": "https://5d44f469.apexiawb.pages.dev/exams/",
+    "status": 200,
+    "bytes": 107456,
+    "sha256": "b315dd82956f71d65ffd45b0c6a50741d64647e36a265d950bc8bea7b7ef6020"
+  },
+  {
+    "url": "https://5d44f469.apexiawb.pages.dev/syllabus-prototype/",
+    "status": 200,
+    "bytes": 16567,
+    "sha256": "28ce739507417e733817b86ddf8b58986827e30cd6037dabc1434ea0caec9ab7"
+  },
+  {
+    "url": "https://5d44f469.apexiawb.pages.dev/sw.js",
+    "status": 200,
+    "bytes": 4062,
+    "sha256": "037dc27eee934787b1ac4484355358eff8ef29bb679dc55d477146d03b0d93a6"
+  },
+  {
+    "url": "https://5d44f469.apexiawb.pages.dev/data/syllabus-intelligence-blueprint-v1.json",
+    "status": 200,
+    "bytes": 5442266,
+    "sha256": "ce2b5ad09f49f844ab42cb064381c4c205b0b4aaf2efaf454355da4519e63f6f"
+  }
+]
