@@ -1,0 +1,31 @@
+{
+  "P15-DRAFT-ENG-DESCRIPTIVE": [
+    ["Choosing a suitable heading and organising paragraphs", "উপযুক্ত শিরোনাম নির্বাচন ও অনুচ্ছেদ বিন্যাস"],
+    ["Checking tense, agreement and punctuation in a draft", "খসড়ায় কাল, কর্তা-ক্রিয়ার সামঞ্জস্য ও বিরামচিহ্ন যাচাই"],
+    ["Revising a draft for clarity and the prescribed word limit", "স্পষ্টতা ও নির্দিষ্ট শব্দসীমার জন্য খসড়া সংশোধন"]
+  ],
+  "P15-DRAFT-BENGALI-DESCRIPTIVE": [
+    ["Report headings and paragraph organisation", "প্রতিবেদনের শিরোনাম ও অনুচ্ছেদ বিন্যাস"],
+    ["Finding a passage's central idea and summarising in one's own words", "অনুচ্ছেদের মূল ভাব নির্ণয় ও নিজস্ব ভাষায় সংক্ষেপণ"],
+    ["Checking spelling, punctuation and sentence coherence", "বানান, বিরামচিহ্ন ও বাক্যসংগতি যাচাই"],
+    ["Revising a draft within the specified word limit", "নির্দিষ্ট শব্দসীমা মেনে খসড়া সংশোধন"]
+  ],
+  "P15-DRAFT-WB-PANCHAYAT": [
+    ["Panchayat meetings and documented decisions", "পঞ্চায়েতের সভা ও নথিভুক্ত সিদ্ধান্ত"],
+    ["Local planning and budgeting: consult applicable rules", "স্থানীয় পরিকল্পনা ও বাজেট: প্রযোজ্য নিয়ম অনুসরণ"],
+    ["Public records, transparency and citizen participation", "সরকারি নথি, স্বচ্ছতা ও নাগরিক অংশগ্রহণ"]
+  ],
+  "P15-DRAFT-HEALTH-ICDS": [
+    ["Growth monitoring and referral for concerns", "বৃদ্ধি পর্যবেক্ষণ ও সমস্যা দেখা দিলে রেফারাল"],
+    ["Age-appropriate infant and young child feeding", "বয়সোপযোগী শিশু ও অল্পবয়সি শিশুর খাদ্যদান"]
+  ],
+  "P15-DRAFT-WB-GEOGRAPHY": [],
+  "P15-DRAFT-PEDAGOGY": [
+    ["Formative assessment and constructive feedback", "গঠনমূলক মূল্যায়ন ও সহায়ক প্রতিক্রিয়া"]
+  ],
+  "P15-DRAFT-POLICING": [
+    ["Preserving records and evidence without altering them", "নথি ও প্রমাণ অপরিবর্তিত রেখে সংরক্ষণ"],
+    ["Respectful communication and safeguarding vulnerable people", "সম্মানজনক যোগাযোগ ও ঝুঁকিপূর্ণ ব্যক্তির সুরক্ষা"],
+    ["Checking current law and procedures against authoritative sources", "প্রামাণ্য উৎসে বর্তমান আইন ও পদ্ধতি যাচাই"]
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "version": "owner-post-cycle102-v2",
+  "source": "Owner & Principal Architect Master Override Directive (Post-Cycle 102).md",
+  "canonicalRegistry": "lib/syllabus-intelligence/registry.json",
+  "previousQueue": "lib/syllabus-intelligence/archive-priority-queue-v1.json",
+  "snapshotDate": "2026-11-06",
+  "caution": "Links can be partial or broad. Null and empty do not imply missing real-world recruitment. Do not publish as verified syllabus.",
+  "entries": [
+    {
+      "rank": 1,
+      "priorityRank": 1,
+      "priorityEntryId": "owner-priority-01",
+      "segment": 1,
+      "name": "WBCS (Executive) Etc. Examination (Group A, B, C & D) — *WBPSC* (Prelims + Mains Compulsory & Optional Overview + Personality Test)",
+      "underlyingRouteIds": [
+        "route-wbcs"
+      ],
+      "routeId": "route-wbcs",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-01-01"
+      ]
+    },
+    {
+      "rank": 2,
+      "priorityRank": 2,
+      "priorityEntryId": "owner-priority-02",
+      "segment": 1,
+      "name": "WBPSC Clerkship Examination (Part I Objective + Part II Descriptive + Typing) — *WBPSC*",
+      "underlyingRouteIds": [
+        "route-wbpsc-clerkship"
+      ],
+      "routeId": "route-wbpsc-clerkship",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-02-01"
+      ]
+    },
+    {
+      "rank": 3,
+      "priorityRank": 3,
+      "priorityEntryId": "owner-priority-03",
+      "segment": 1,
+      "name": "WBPSC Miscellaneous Services Recruitment Exam (Prelims + Mains + Interview) — *WBPSC*",
+      "underlyingRouteIds": [
+        "route-c28-misc"
+      ],
+      "routeId": "route-c28-misc",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-03-01"
+      ]
+    },
+    {
+      "rank": 4,
+      "priorityRank": 4,
+      "priorityEntryId": "owner-priority-04",
+      "segment": 1,
+      "name": "WBPSC Food & Supplies Sub-Inspector (Food SI - Grade III) — *WBPSC*",
+      "underlyingRouteIds": [
+        "route-food-si"
+      ],
+      "routeId": "route-food-si",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-04-01"
+      ]
+    },
+    {
+      "rank": 5,
+      "priorityRank": 5,
+      "priorityEntryId": "owner-priority-05",
+      "segment": 1,
+      "name": "WBSSC School Group-C (Clerical Staff in Govt-Aided/Sponsored Schools - 1st SLST NTS) — *WBSSC* *(Preserve all existing Cycle 10–36 SHA-256 evidence & 30 exact items!)*",
+      "underlyingRouteIds": [
+        "route-wbssc-nts-clerk"
+      ],
+      "routeId": "route-wbssc-nts-clerk",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-05-01"
+      ]
+    },
+    {
+      "rank": 6,
+      "priorityRank": 6,
+      "priorityEntryId": "owner-priority-06",
+      "segment": 1,
+      "name": "WBSSC School Group-D (Staff in Govt-Aided/Sponsored Schools - 1st SLST NTS) — *WBSSC* *(Preserve all existing Cycle 10–36 SHA-256 evidence & 15 exact items!)*",
+      "underlyingRouteIds": [
+        "route-wbssc-nts-groupd"
+      ],
+      "routeId": "route-wbssc-nts-groupd",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-06-01"
+      ]
+    },
+    {
+      "rank": 7,
+      "priorityRank": 7,
+      "priorityEntryId": "owner-priority-07",
+      "segment": 1,
+      "name": "West Bengal Centralized State Group-D Recruitment (Secretariat & Regional Offices) — *WBPSC / State Board*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-07-01"
+      ]
+    },
+    {
+      "rank": 8,
+      "priorityRank": 8,
+      "priorityEntryId": "owner-priority-08",
+      "segment": 1,
+      "name": "WBPSC ICDS Supervisor (Female Only - WCD & SW Dept) — *WBPSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-08-01"
+      ]
+    },
+    {
+      "rank": 9,
+      "priorityRank": 9,
+      "priorityEntryId": "owner-priority-09",
+      "segment": 1,
+      "name": "WBPSC Audit & Accounts Service Recruitment — *WBPSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-09-01"
+      ]
+    },
+    {
+      "rank": 10,
+      "priorityRank": 10,
+      "priorityEntryId": "owner-priority-10",
+      "segment": 1,
+      "name": "WBPSC Krishi Prayukti Sahayak (KPS) & Industrial Development Officer (IDO) — *WBPSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbpsc-kps",
+        "route-wbpsc-ido"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-10-01",
+        "route-scope-priority-10-02"
+      ]
+    },
+    {
+      "rank": 11,
+      "priorityRank": 11,
+      "priorityEntryId": "owner-priority-11",
+      "segment": 2,
+      "name": "WBP Constable & Lady Constable — *WBPRB* (Written + PMT + PET + Interview)",
+      "underlyingRouteIds": [
+        "route-c28-wbp-constable"
+      ],
+      "routeId": "route-c28-wbp-constable",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbprb-wbp-constable"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-11-01",
+        "route-scope-priority-11-02"
+      ]
+    },
+    {
+      "rank": 12,
+      "priorityRank": 12,
+      "priorityEntryId": "owner-priority-12",
+      "segment": 2,
+      "name": "WBP Sub-Inspector (Unarmed Branch & Armed Branch) / Lady SI — *WBPRB* (Prelims + PMT/PET + Final Combined Competitive Exam + Personality Test)",
+      "underlyingRouteIds": [
+        "route-c28-wbp-si"
+      ],
+      "routeId": "route-c28-wbp-si",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbprb-wbp-si"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-12-01",
+        "route-scope-priority-12-02",
+        "route-scope-priority-12-03"
+      ]
+    },
+    {
+      "rank": 13,
+      "priorityRank": 13,
+      "priorityEntryId": "owner-priority-13",
+      "segment": 2,
+      "name": "Kolkata Police (KP) Constable & Lady Constable — *WBPRB*",
+      "underlyingRouteIds": [
+        "route-c28-kp-constable"
+      ],
+      "routeId": "route-c28-kp-constable",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbprb-kp-constable"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-13-01",
+        "route-scope-priority-13-02"
+      ]
+    },
+    {
+      "rank": 14,
+      "priorityRank": 14,
+      "priorityEntryId": "owner-priority-14",
+      "segment": 2,
+      "name": "Kolkata Police (KP) Sub-Inspector & Sergeant — *WBPRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbprb-kp-si"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-14-01",
+        "route-scope-priority-14-02"
+      ]
+    },
+    {
+      "rank": 15,
+      "priorityRank": 15,
+      "priorityEntryId": "owner-priority-15",
+      "segment": 2,
+      "name": "WBP Excise Constable (Abgari Police) & Excise ASI — *WBPRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-15-01",
+        "route-scope-priority-15-02",
+        "route-scope-priority-15-03"
+      ]
+    },
+    {
+      "rank": 16,
+      "priorityRank": 16,
+      "priorityEntryId": "owner-priority-16",
+      "segment": 2,
+      "name": "WBP Warder & Female Warder (Correctional Services / Jail Police) — *WBPRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-16-01",
+        "route-scope-priority-16-02"
+      ]
+    },
+    {
+      "rank": 17,
+      "priorityRank": 17,
+      "priorityEntryId": "owner-priority-17",
+      "segment": 2,
+      "name": "WBP Wireless Operator & Wireless Supervisor (Technical) — *WBPRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-17-01",
+        "route-scope-priority-17-02"
+      ]
+    },
+    {
+      "rank": 18,
+      "priorityRank": 18,
+      "priorityEntryId": "owner-priority-18",
+      "segment": 2,
+      "name": "Forest Guard, Bana Sahayak & WBP Agragami (Civil Defence / WBNVF / Fire Operator) — *WBPRB / WBFES / Forest Board*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-forest-guard",
+        "route-bana-sahayak",
+        "route-wbprb-agragami",
+        "route-wbfes-fire-operator"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-18-01",
+        "route-scope-priority-18-02",
+        "route-scope-priority-18-03",
+        "route-scope-priority-18-04"
+      ]
+    },
+    {
+      "rank": 19,
+      "priorityRank": 19,
+      "priorityEntryId": "owner-priority-19",
+      "segment": 3,
+      "name": "WBBPE Primary TET (Classes I–V Eligibility) & Primary Teacher Recruitment — *WBBPE* *(Preserve Cycle 61/85–89 TET records + complete all 5 sections: Child Development & Pedagogy, Language I BN, Language II EN, Mathematics, Environmental Studies)*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbbpe-primary-tet",
+        "route-wbbpe-primary-teacher-recruitment"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-19-01",
+        "route-scope-priority-19-02"
+      ]
+    },
+    {
+      "rank": 20,
+      "priorityRank": 20,
+      "priorityEntryId": "owner-priority-20",
+      "segment": 3,
+      "name": "WBSSC Upper Primary TET (Classes VI–VIII) — *WBSSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-20-01"
+      ]
+    },
+    {
+      "rank": 21,
+      "priorityRank": 21,
+      "priorityEntryId": "owner-priority-21",
+      "segment": 3,
+      "name": "WBSSC SLST Assistant Teacher (Classes IX–X Secondary - Core Selection Rules + Common PT + Major Grad Subjects: English, Bengali, History, Geography, Mathematics, Physical Science, Life Science; keep Nepali/Urdu/Hindi/Telugu in Specialist Annex) — *WBSSC*",
+      "underlyingRouteIds": [
+        "route-ssc-teacher"
+      ],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbssc-slst-ix-x"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-21-01"
+      ]
+    },
+    {
+      "rank": 22,
+      "priorityRank": 22,
+      "priorityEntryId": "owner-priority-22",
+      "segment": 3,
+      "name": "WBSSC SLST Assistant Teacher (Classes XI–XII Higher Secondary - Core Selection Rules + PG Subject Framework) — *WBSSC*",
+      "underlyingRouteIds": [
+        "route-ssc-teacher"
+      ],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "candidateRouteIds": [
+        "route-wbssc-slst-xi-xii"
+      ],
+      "atomicRouteIds": [
+        "route-scope-priority-22-01"
+      ]
+    },
+    {
+      "rank": 23,
+      "priorityRank": 23,
+      "priorityEntryId": "owner-priority-23",
+      "segment": 3,
+      "name": "WBSSC Special Education Teacher (Aided/Sponsored Schools) — *WBSSC* *(Preserve Cycle 13 SHA-256 evidence)*",
+      "underlyingRouteIds": [
+        "route-wbssc-special-teacher"
+      ],
+      "routeId": "route-wbssc-special-teacher",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-23-01"
+      ]
+    },
+    {
+      "rank": 24,
+      "priorityRank": 24,
+      "priorityEntryId": "owner-priority-24",
+      "segment": 3,
+      "name": "WBMSC (Madrasah Service Commission) TET & SLST Assistant Teacher — *WBMSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-24-01",
+        "route-scope-priority-24-02"
+      ]
+    },
+    {
+      "rank": 25,
+      "priorityRank": 25,
+      "priorityEntryId": "owner-priority-25",
+      "segment": 3,
+      "name": "WBCSC State Eligibility Test (WB SET) & Aided-College Assistant Professor — *WBCSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-25-01",
+        "route-scope-priority-25-02"
+      ]
+    },
+    {
+      "rank": 26,
+      "priorityRank": 26,
+      "priorityEntryId": "owner-priority-26",
+      "segment": 3,
+      "name": "WBCSC State-Aided College Librarian & District Rural/School Librarian — *WBCSC / WBSSC / District* *(Preserve Cycle 9 2019/2024 SHA-256 evidence)*",
+      "underlyingRouteIds": [
+        "route-wbcsc-librarian",
+        "route-hooghly-rural-librarian"
+      ],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-26-01",
+        "route-scope-priority-26-02",
+        "route-scope-priority-26-03"
+      ]
+    },
+    {
+      "rank": 27,
+      "priorityRank": 27,
+      "priorityEntryId": "owner-priority-27",
+      "segment": 4,
+      "name": "Gram Panchayat Executive Assistant — *WBPRD / DLSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-27-01"
+      ]
+    },
+    {
+      "rank": 28,
+      "priorityRank": 28,
+      "priorityEntryId": "owner-priority-28",
+      "segment": 4,
+      "name": "Gram Panchayat Secretary & Sahayak — *WBPRD / DLSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-28-01",
+        "route-scope-priority-28-02"
+      ]
+    },
+    {
+      "rank": 29,
+      "priorityRank": 29,
+      "priorityEntryId": "owner-priority-29",
+      "segment": 4,
+      "name": "Gram Panchayat Karmee (Group-D) — *WBPRD / DLSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-29-01"
+      ]
+    },
+    {
+      "rank": 30,
+      "priorityRank": 30,
+      "priorityEntryId": "owner-priority-30",
+      "segment": 4,
+      "name": "Gram Panchayat Nirman Sahayak (Civil Engg Diploma) — *WBPRD / DLSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-30-01"
+      ]
+    },
+    {
+      "rank": 31,
+      "priorityRank": 31,
+      "priorityEntryId": "owner-priority-31",
+      "segment": 4,
+      "name": "Panchayat Samiti Clerk-cum-Typist, Accounts Clerk, Data Entry Operator & BIO — *WBPRD*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-31-01",
+        "route-scope-priority-31-02",
+        "route-scope-priority-31-03",
+        "route-scope-priority-31-04"
+      ]
+    },
+    {
+      "rank": 32,
+      "priorityRank": 32,
+      "priorityEntryId": "owner-priority-32",
+      "segment": 4,
+      "name": "Zilla Parishad Lower Division Assistant (LDA), Samiti Education Officer (SEO) & Parishad Group-D — *WBPRD*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-32-01",
+        "route-scope-priority-32-02",
+        "route-scope-priority-32-03"
+      ]
+    },
+    {
+      "rank": 33,
+      "priorityRank": 33,
+      "priorityEntryId": "owner-priority-33",
+      "segment": 4,
+      "name": "WBMSC / KMC Lower Division Assistant (LDA), Sub-Overseer & Conservancy Mazdoor — *WBMSC / KMC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-33-01",
+        "route-scope-priority-33-02",
+        "route-scope-priority-33-03"
+      ]
+    },
+    {
+      "rank": 34,
+      "priorityRank": 34,
+      "priorityEntryId": "owner-priority-34",
+      "segment": 4,
+      "name": "WBMSC Sanitary Inspector, Food Safety Officer & Urban Health/Planning Staff — *WBMSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-34-01",
+        "route-scope-priority-34-02",
+        "route-scope-priority-34-03",
+        "route-scope-priority-34-04"
+      ]
+    },
+    {
+      "rank": 35,
+      "priorityRank": 35,
+      "priorityEntryId": "owner-priority-35",
+      "segment": 5,
+      "name": "WBHRB Staff Nurse Grade-II (GNM / B.Sc) & ANM(R)/GNM Entrance/Recruitment — *WBHRB / WBJEEB*",
+      "underlyingRouteIds": [
+        "route-c28-wbhrb-staff-nurse"
+      ],
+      "routeId": "route-c28-wbhrb-staff-nurse",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-35-01",
+        "route-scope-priority-35-02",
+        "route-scope-priority-35-03",
+        "route-scope-priority-35-04",
+        "route-scope-priority-35-05"
+      ]
+    },
+    {
+      "rank": 36,
+      "priorityRank": 36,
+      "priorityEntryId": "owner-priority-36",
+      "segment": 5,
+      "name": "NHM Community Health Officer (CHO), ASHA Karmee & District DHFWS Posts — *WB Health / NHM / DHFWS* *(Preserve Cycle 25 Hooghly DHFWS 21-page SHA-256 evidence)*",
+      "underlyingRouteIds": [
+        "route-hooghly-art",
+        "route-c28-purba-nuhm-nurse"
+      ],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-36-01",
+        "route-scope-priority-36-02",
+        "route-scope-priority-36-03"
+      ]
+    },
+    {
+      "rank": 37,
+      "priorityRank": 37,
+      "priorityEntryId": "owner-priority-37",
+      "segment": 5,
+      "name": "ICDS Anganwadi Worker (AWW) & Anganwadi Helper (AWH) — *District WCD & SW*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-37-01",
+        "route-scope-priority-37-02"
+      ]
+    },
+    {
+      "rank": 38,
+      "priorityRank": 38,
+      "priorityEntryId": "owner-priority-38",
+      "segment": 5,
+      "name": "WBHRB Pharmacist Grade-III & Medical Technologist (Lab / X-Ray / ECG / OT) — *WBHRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-38-01",
+        "route-scope-priority-38-02",
+        "route-scope-priority-38-03",
+        "route-scope-priority-38-04",
+        "route-scope-priority-38-05"
+      ]
+    },
+    {
+      "rank": 39,
+      "priorityRank": 39,
+      "priorityEntryId": "owner-priority-39",
+      "segment": 5,
+      "name": "WBHRB Facility Manager (Ward Master) & Medical Officer (GDMO / AYUSH) — *WBHRB*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-39-01",
+        "route-scope-priority-39-02",
+        "route-scope-priority-39-03"
+      ]
+    },
+    {
+      "rank": 40,
+      "priorityRank": 40,
+      "priorityEntryId": "owner-priority-40",
+      "segment": 5,
+      "name": "District Contractual Data Manager / Block Health Statistical & Programme Staff — *District / DHFWS* *(Preserve Cycle 25 Purba 2022 SHA-256 evidence)*",
+      "underlyingRouteIds": [
+        "route-purba-data"
+      ],
+      "routeId": "route-purba-data",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-40-01",
+        "route-scope-priority-40-02",
+        "route-scope-priority-40-03"
+      ]
+    },
+    {
+      "rank": 41,
+      "priorityRank": 41,
+      "priorityEntryId": "owner-priority-41",
+      "segment": 6,
+      "name": "WBSEDCL Office Executive & Junior Executive (Finance / HR / Store) — *WBSEDCL*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-41-01",
+        "route-scope-priority-41-02",
+        "route-scope-priority-41-03",
+        "route-scope-priority-41-04"
+      ]
+    },
+    {
+      "rank": 42,
+      "priorityRank": 42,
+      "priorityEntryId": "owner-priority-42",
+      "segment": 6,
+      "name": "WBSEDCL / WBSETCL Junior Engineer (Electrical & Civil) Grade-II — *WBSEDCL / WBSETCL*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-42-01",
+        "route-scope-priority-42-02",
+        "route-scope-priority-42-03",
+        "route-scope-priority-42-04"
+      ]
+    },
+    {
+      "rank": 43,
+      "priorityRank": 43,
+      "priorityEntryId": "owner-priority-43",
+      "segment": 6,
+      "name": "WBSEDCL / WBSETCL Technician Grade-III (ITI Electrician/Fitter/Wireman) — *WBSEDCL*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-43-01",
+        "route-scope-priority-43-02",
+        "route-scope-priority-43-03",
+        "route-scope-priority-43-04",
+        "route-scope-priority-43-05",
+        "route-scope-priority-43-06"
+      ]
+    },
+    {
+      "rank": 44,
+      "priorityRank": 44,
+      "priorityEntryId": "owner-priority-44",
+      "segment": 6,
+      "name": "WBPDCL Operator, Technician & Assistant Manager — *WBPDCL*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-44-01",
+        "route-scope-priority-44-02",
+        "route-scope-priority-44-03"
+      ]
+    },
+    {
+      "rank": 45,
+      "priorityRank": 45,
+      "priorityEntryId": "owner-priority-45",
+      "segment": 6,
+      "name": "WBPSC Junior Engineer (Sub-Assistant Engineer - Civil/Electrical/Mechanical in PWD, Irrigation, PHED) & Assistant Engineer — *WBPSC*",
+      "underlyingRouteIds": [
+        "route-c28-ae-civil"
+      ],
+      "routeId": "route-c28-ae-civil",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-45-01",
+        "route-scope-priority-45-02",
+        "route-scope-priority-45-03",
+        "route-scope-priority-45-04",
+        "route-scope-priority-45-05",
+        "route-scope-priority-45-06"
+      ]
+    },
+    {
+      "rank": 46,
+      "priorityRank": 46,
+      "priorityEntryId": "owner-priority-46",
+      "segment": 7,
+      "name": "District Judgeship Court Lower Division Clerk (LDC), Upper Division Clerk, Stenographer & Typist — *District Courts*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-46-01",
+        "route-scope-priority-46-02",
+        "route-scope-priority-46-03",
+        "route-scope-priority-46-04"
+      ]
+    },
+    {
+      "rank": 47,
+      "priorityRank": 47,
+      "priorityEntryId": "owner-priority-47",
+      "segment": 7,
+      "name": "District Court Group-D (Peon, Night Guard, Farash) & Process Server (Bailiff) — *District Courts*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-47-01",
+        "route-scope-priority-47-02",
+        "route-scope-priority-47-03",
+        "route-scope-priority-47-04"
+      ]
+    },
+    {
+      "rank": 48,
+      "priorityRank": 48,
+      "priorityEntryId": "owner-priority-48",
+      "segment": 7,
+      "name": "Calcutta High Court Assistant, LDC, Data Entry Operator & Group-D + WBPSC Judicial Service (Civil Judge) — *Calcutta High Court / WBPSC*",
+      "underlyingRouteIds": [
+        "route-c28-judicial"
+      ],
+      "routeId": "route-c28-judicial",
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-48-01",
+        "route-scope-priority-48-02",
+        "route-scope-priority-48-03",
+        "route-scope-priority-48-04",
+        "route-scope-priority-48-05"
+      ]
+    },
+    {
+      "rank": 49,
+      "priorityRank": 49,
+      "priorityEntryId": "owner-priority-49",
+      "segment": 7,
+      "name": "WBCSC (West Bengal Co-operative Service Commission) Bank Assistant, Clerk, Field Supervisor & Manager — *WBCSC*",
+      "underlyingRouteIds": [],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "UNRESOLVED",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-49-01",
+        "route-scope-priority-49-02",
+        "route-scope-priority-49-03",
+        "route-scope-priority-49-04"
+      ]
+    },
+    {
+      "rank": 50,
+      "priorityRank": 50,
+      "priorityEntryId": "owner-priority-50",
+      "segment": 7,
+      "name": "Bangla Sahayata Kendra (BSK) Data Entry Operator (DEO), Webel IT Staff, WB Transport (MVI / Conductor) & WBPSC Specialized Officers (Forest Service WBFS, Fishery, Sericulture, Legal Metrology, Labour Welfare) — *State Agencies / WBPSC*",
+      "underlyingRouteIds": [
+        "route-c28-fishery-field",
+        "route-c28-vocational-district-officer"
+      ],
+      "routeId": null,
+      "scopeClass": "OWNER_PRIORITY_PORTFOLIO",
+      "demandStatus": "UNKNOWN",
+      "demandEvidence": [],
+      "linkStatus": "PARTIAL_PROVISIONAL",
+      "caution": "Portfolio label may combine routes and eligibility pathways. Links are candidates only; incomplete decomposition and exact scope remain unresolved.",
+      "atomicRouteIds": [
+        "route-scope-priority-50-01",
+        "route-scope-priority-50-02",
+        "route-scope-priority-50-03",
+        "route-scope-priority-50-04",
+        "route-scope-priority-50-05",
+        "route-scope-priority-50-06",
+        "route-scope-priority-50-07",
+        "route-scope-priority-50-08",
+        "route-scope-priority-50-09"
+      ]
+    }
+  ]
+}
