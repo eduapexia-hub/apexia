@@ -1,0 +1,34 @@
+{
+  "scope": "Cloudflare preview candidate, desktop-hosted browser engines at 360px; not physical Android",
+  "origin": "https://b27fa760.apexiawb.pages.dev",
+  "engines": {
+    "chromium": {
+      "homeHttp": 200,
+      "serviceWorker": true,
+      "coldOfflinePortfolios": 50,
+      "noHorizontalOverflow": true,
+      "disclaimer": true,
+      "errors": [],
+      "pass": true
+    },
+    "firefox": {
+      "homeHttp": 200,
+      "serviceWorker": true,
+      "coldOfflinePortfolios": 50,
+      "noHorizontalOverflow": true,
+      "disclaimer": true,
+      "errors": [],
+      "pass": true
+    },
+    "webkit": {
+      "homeHttp": 200,
+      "serviceWorker": true,
+      "coldOfflinePortfolios": 50,
+      "noHorizontalOverflow": true,
+      "disclaimer": true,
+      "errors": [],
+      "pass": true
+    }
+  },
+  "pass": true
+}
