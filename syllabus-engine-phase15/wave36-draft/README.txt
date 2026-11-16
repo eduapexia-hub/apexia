@@ -1,0 +1,1 @@
+INCOMPLETE DRAFT: DO NOT MERGE OR DEPLOY. Tier assignments are rule-based suggestions, not verified class standards. Translation and text polish, route accuracy, and UI cleanup remain incomplete. Public bundle and topic index are intentionally not synchronized. No official or independent review is claimed.

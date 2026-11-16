@@ -13515,13 +13515,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-001-SC01",
-            "SUB_MATH_ARITH-001-SC02"
+            "SUB_MATH_ARITH-001-SC02",
+            "SUB_MATH_ARITH-001-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-001-SC01",
             "SUB_MATH_ARITH-001-SC02",
             "SUB_MATH_ARITH-001-SC03",
-            "SUB_MATH_ARITH-001-SC04"
+            "SUB_MATH_ARITH-001-SC04",
+            "SUB_MATH_ARITH-001-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-001-SC01",
@@ -13529,7 +13531,8 @@
             "SUB_MATH_ARITH-001-SC03",
             "SUB_MATH_ARITH-001-SC04",
             "SUB_MATH_ARITH-001-SC05",
-            "SUB_MATH_ARITH-001-SC06"
+            "SUB_MATH_ARITH-001-SC06",
+            "SUB_MATH_ARITH-001-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-001-SC01",
@@ -13838,13 +13841,19 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-003-SC01",
-            "SUB_MATH_ARITH-003-SC02"
+            "SUB_MATH_ARITH-003-SC02",
+            "SUB_MATH_ARITH-003-SC09",
+            "SUB_MATH_ARITH-003-SC10",
+            "SUB_MATH_ARITH-003-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-003-SC01",
             "SUB_MATH_ARITH-003-SC02",
             "SUB_MATH_ARITH-003-SC03",
-            "SUB_MATH_ARITH-003-SC04"
+            "SUB_MATH_ARITH-003-SC04",
+            "SUB_MATH_ARITH-003-SC09",
+            "SUB_MATH_ARITH-003-SC10",
+            "SUB_MATH_ARITH-003-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-003-SC01",
@@ -13852,7 +13861,10 @@
             "SUB_MATH_ARITH-003-SC03",
             "SUB_MATH_ARITH-003-SC04",
             "SUB_MATH_ARITH-003-SC05",
-            "SUB_MATH_ARITH-003-SC06"
+            "SUB_MATH_ARITH-003-SC06",
+            "SUB_MATH_ARITH-003-SC09",
+            "SUB_MATH_ARITH-003-SC10",
+            "SUB_MATH_ARITH-003-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-003-SC01",
@@ -14811,7 +14823,7 @@
             "Compound versus simple interest",
             "Varying rates across periods",
             "Depreciation using repeated factors",
-            "Compound Interest: overview and key examples"
+            "Compound Interest: principal, amount and compounding intervals"
           ],
           "bn": [
             "আসল ও মোট অর্থ",
@@ -14822,7 +14834,7 @@
             "চক্রবৃদ্ধি ও সরল সুদের তুলনা",
             "বিভিন্ন সময়ে বিভিন্ন সুদের হার",
             "পুনরাবৃত্ত গুণকে অবচয়",
-            "চক্রবৃদ্ধি সুদ: মূল ধারণা ও উদাহরণ"
+            "চক্রবৃদ্ধি সুদ: আসল, মিশ্রধন ও সুদ গণনার নির্দিষ্ট সময়কাল"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -14892,8 +14904,8 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-010-SC09",
-            "en": "Compound Interest: overview and key examples",
-            "bn": "চক্রবৃদ্ধি সুদ: মূল ধারণা ও উদাহরণ"
+            "en": "Compound Interest: principal, amount and compounding intervals",
+            "bn": "চক্রবৃদ্ধি সুদ: আসল, মিশ্রধন ও সুদ গণনার নির্দিষ্ট সময়কাল"
           }
         ],
         "levelSubConceptSets": {
@@ -14905,7 +14917,8 @@
             "SUB_MATH_ARITH-010-SC01",
             "SUB_MATH_ARITH-010-SC02",
             "SUB_MATH_ARITH-010-SC03",
-            "SUB_MATH_ARITH-010-SC04"
+            "SUB_MATH_ARITH-010-SC04",
+            "SUB_MATH_ARITH-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-010-SC01",
@@ -14913,7 +14926,8 @@
             "SUB_MATH_ARITH-010-SC03",
             "SUB_MATH_ARITH-010-SC04",
             "SUB_MATH_ARITH-010-SC05",
-            "SUB_MATH_ARITH-010-SC06"
+            "SUB_MATH_ARITH-010-SC06",
+            "SUB_MATH_ARITH-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-010-SC01",
@@ -14970,7 +14984,7 @@
             "Efficiency and time relationship",
             "Alternating work schedules",
             "Variable work rates and constraints",
-            "Time and Work: overview and key examples"
+            "Time and Work: individual work rates and combined completion time"
           ],
           "bn": [
             "মোট কাজের ধারণা",
@@ -14981,7 +14995,7 @@
             "দক্ষতা ও সময়ের সম্পর্ক",
             "পর্যায়ক্রমে কাজের সময়সূচি",
             "পরিবর্তনশীল কাজের হার ও শর্ত",
-            "সময় ও কাজ: মূল ধারণা ও উদাহরণ"
+            "সময় ও কাজ: একক কাজের হার এবং যৌথভাবে কাজ শেষ করার সময়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15051,20 +15065,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-011-SC09",
-            "en": "Time and Work: overview and key examples",
-            "bn": "সময় ও কাজ: মূল ধারণা ও উদাহরণ"
+            "en": "Time and Work: individual work rates and combined completion time",
+            "bn": "সময় ও কাজ: একক কাজের হার এবং যৌথভাবে কাজ শেষ করার সময়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-011-SC01",
-            "SUB_MATH_ARITH-011-SC02"
+            "SUB_MATH_ARITH-011-SC02",
+            "SUB_MATH_ARITH-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-011-SC01",
             "SUB_MATH_ARITH-011-SC02",
             "SUB_MATH_ARITH-011-SC03",
-            "SUB_MATH_ARITH-011-SC04"
+            "SUB_MATH_ARITH-011-SC04",
+            "SUB_MATH_ARITH-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-011-SC01",
@@ -15072,7 +15088,8 @@
             "SUB_MATH_ARITH-011-SC03",
             "SUB_MATH_ARITH-011-SC04",
             "SUB_MATH_ARITH-011-SC05",
-            "SUB_MATH_ARITH-011-SC06"
+            "SUB_MATH_ARITH-011-SC06",
+            "SUB_MATH_ARITH-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-011-SC01",
@@ -15129,7 +15146,7 @@
             "Partially filled cisterns",
             "Alternating inlet and outlet",
             "Checking net rate and feasibility",
-            "Pipes and Cisterns: overview and key examples"
+            "Pipes and Cisterns: filling and emptying rates and net filling time"
           ],
           "bn": [
             "নলের জলভর্তি করার হার",
@@ -15140,7 +15157,7 @@
             "আংশিক ভরা চৌবাচ্চা",
             "পর্যায়ক্রমে প্রবেশ ও নির্গমন",
             "মোট হার ও সম্ভাব্যতা যাচাই",
-            "নল ও চৌবাচ্চা: মূল ধারণা ও উদাহরণ"
+            "নল ও চৌবাচ্চা: জল ভর্তি ও খালি হওয়ার হার এবং চৌবাচ্চা পূরণের মোট সময়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15210,20 +15227,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-012-SC09",
-            "en": "Pipes and Cisterns: overview and key examples",
-            "bn": "নল ও চৌবাচ্চা: মূল ধারণা ও উদাহরণ"
+            "en": "Pipes and Cisterns: filling and emptying rates and net filling time",
+            "bn": "নল ও চৌবাচ্চা: জল ভর্তি ও খালি হওয়ার হার এবং চৌবাচ্চা পূরণের মোট সময়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-012-SC01",
-            "SUB_MATH_ARITH-012-SC02"
+            "SUB_MATH_ARITH-012-SC02",
+            "SUB_MATH_ARITH-012-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-012-SC01",
             "SUB_MATH_ARITH-012-SC02",
             "SUB_MATH_ARITH-012-SC03",
-            "SUB_MATH_ARITH-012-SC04"
+            "SUB_MATH_ARITH-012-SC04",
+            "SUB_MATH_ARITH-012-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-012-SC01",
@@ -15231,7 +15250,8 @@
             "SUB_MATH_ARITH-012-SC03",
             "SUB_MATH_ARITH-012-SC04",
             "SUB_MATH_ARITH-012-SC05",
-            "SUB_MATH_ARITH-012-SC06"
+            "SUB_MATH_ARITH-012-SC06",
+            "SUB_MATH_ARITH-012-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-012-SC01",
@@ -15288,7 +15308,7 @@
             "Relative speed in same and opposite directions",
             "Meeting and overtaking problems",
             "Multiple legs with changing speed",
-            "Time Speed and Distance: overview and key examples"
+            "Time Speed and Distance: the relationship between speed, distance and travel time"
           ],
           "bn": [
             "দূরত্ব, গতি ও সময়",
@@ -15299,7 +15319,7 @@
             "একই ও বিপরীত দিকে আপেক্ষিক গতি",
             "মিলন ও অতিক্রমের অঙ্ক",
             "বিভিন্ন গতিতে যাত্রার একাধিক অংশ",
-            "সময়, গতিবেগ ও দূরত্ব: মূল ধারণা ও উদাহরণ"
+            "সময়, গতিবেগ ও দূরত্ব: গতি, দূরত্ব ও যাত্রার সময়ের পারস্পরিক সম্পর্ক"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15369,20 +15389,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-013-SC09",
-            "en": "Time Speed and Distance: overview and key examples",
-            "bn": "সময়, গতিবেগ ও দূরত্ব: মূল ধারণা ও উদাহরণ"
+            "en": "Time Speed and Distance: the relationship between speed, distance and travel time",
+            "bn": "সময়, গতিবেগ ও দূরত্ব: গতি, দূরত্ব ও যাত্রার সময়ের পারস্পরিক সম্পর্ক"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-013-SC01",
-            "SUB_MATH_ARITH-013-SC02"
+            "SUB_MATH_ARITH-013-SC02",
+            "SUB_MATH_ARITH-013-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-013-SC01",
             "SUB_MATH_ARITH-013-SC02",
             "SUB_MATH_ARITH-013-SC03",
-            "SUB_MATH_ARITH-013-SC04"
+            "SUB_MATH_ARITH-013-SC04",
+            "SUB_MATH_ARITH-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-013-SC01",
@@ -15390,7 +15412,8 @@
             "SUB_MATH_ARITH-013-SC03",
             "SUB_MATH_ARITH-013-SC04",
             "SUB_MATH_ARITH-013-SC05",
-            "SUB_MATH_ARITH-013-SC06"
+            "SUB_MATH_ARITH-013-SC06",
+            "SUB_MATH_ARITH-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-013-SC01",
@@ -15447,7 +15470,7 @@
             "Crossing a moving person",
             "Relative speed and combined lengths",
             "Multi-stage train crossing problems",
-            "Problems on Trains: overview and key examples"
+            "Problems on Trains: passing a person, platform or another train"
           ],
           "bn": [
             "ট্রেনের দৈর্ঘ্য ও গতি",
@@ -15458,7 +15481,7 @@
             "চলন্ত ব্যক্তিকে অতিক্রম",
             "আপেক্ষিক গতি ও মোট দৈর্ঘ্য",
             "একাধিক পর্যায়ের ট্রেন অতিক্রম সমস্যা",
-            "ট্রেন সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ"
+            "ট্রেন সংক্রান্ত সমস্যা: ব্যক্তি, প্ল্যাটফর্ম বা অন্য ট্রেন অতিক্রমের সময়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15528,20 +15551,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-014-SC09",
-            "en": "Problems on Trains: overview and key examples",
-            "bn": "ট্রেন সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ"
+            "en": "Problems on Trains: passing a person, platform or another train",
+            "bn": "ট্রেন সংক্রান্ত সমস্যা: ব্যক্তি, প্ল্যাটফর্ম বা অন্য ট্রেন অতিক্রমের সময়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-014-SC01",
-            "SUB_MATH_ARITH-014-SC02"
+            "SUB_MATH_ARITH-014-SC02",
+            "SUB_MATH_ARITH-014-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-014-SC01",
             "SUB_MATH_ARITH-014-SC02",
             "SUB_MATH_ARITH-014-SC03",
-            "SUB_MATH_ARITH-014-SC04"
+            "SUB_MATH_ARITH-014-SC04",
+            "SUB_MATH_ARITH-014-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-014-SC01",
@@ -15549,7 +15574,8 @@
             "SUB_MATH_ARITH-014-SC03",
             "SUB_MATH_ARITH-014-SC04",
             "SUB_MATH_ARITH-014-SC05",
-            "SUB_MATH_ARITH-014-SC06"
+            "SUB_MATH_ARITH-014-SC06",
+            "SUB_MATH_ARITH-014-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-014-SC01",
@@ -15606,7 +15632,7 @@
             "Upstream and downstream travel time",
             "Round-trip average speed",
             "Feasibility of upstream travel",
-            "Boats and Streams: overview and key examples"
+            "Boats and Streams: upstream and downstream speeds and travel time"
           ],
           "bn": [
             "স্থির জলে নৌকার গতি",
@@ -15617,7 +15643,7 @@
             "উজান ও ভাটিতে যাত্রার সময়",
             "যাওয়া-আসার গড় গতি",
             "উজানে যাত্রার সম্ভাব্যতা",
-            "নৌকা ও স্রোত: মূল ধারণা ও উদাহরণ"
+            "নৌকা ও স্রোত: অনুকূল ও প্রতিকূল স্রোতে গতি এবং যাত্রার সময়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15687,20 +15713,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-015-SC09",
-            "en": "Boats and Streams: overview and key examples",
-            "bn": "নৌকা ও স্রোত: মূল ধারণা ও উদাহরণ"
+            "en": "Boats and Streams: upstream and downstream speeds and travel time",
+            "bn": "নৌকা ও স্রোত: অনুকূল ও প্রতিকূল স্রোতে গতি এবং যাত্রার সময়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-015-SC01",
-            "SUB_MATH_ARITH-015-SC02"
+            "SUB_MATH_ARITH-015-SC02",
+            "SUB_MATH_ARITH-015-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-015-SC01",
             "SUB_MATH_ARITH-015-SC02",
             "SUB_MATH_ARITH-015-SC03",
-            "SUB_MATH_ARITH-015-SC04"
+            "SUB_MATH_ARITH-015-SC04",
+            "SUB_MATH_ARITH-015-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-015-SC01",
@@ -15708,7 +15736,8 @@
             "SUB_MATH_ARITH-015-SC03",
             "SUB_MATH_ARITH-015-SC04",
             "SUB_MATH_ARITH-015-SC05",
-            "SUB_MATH_ARITH-015-SC06"
+            "SUB_MATH_ARITH-015-SC06",
+            "SUB_MATH_ARITH-015-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-015-SC01",
@@ -15853,13 +15882,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-016-SC01",
-            "SUB_MATH_ARITH-016-SC02"
+            "SUB_MATH_ARITH-016-SC02",
+            "SUB_MATH_ARITH-016-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-016-SC01",
             "SUB_MATH_ARITH-016-SC02",
             "SUB_MATH_ARITH-016-SC03",
-            "SUB_MATH_ARITH-016-SC04"
+            "SUB_MATH_ARITH-016-SC04",
+            "SUB_MATH_ARITH-016-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-016-SC01",
@@ -15867,7 +15898,8 @@
             "SUB_MATH_ARITH-016-SC03",
             "SUB_MATH_ARITH-016-SC04",
             "SUB_MATH_ARITH-016-SC05",
-            "SUB_MATH_ARITH-016-SC06"
+            "SUB_MATH_ARITH-016-SC06",
+            "SUB_MATH_ARITH-016-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-016-SC01",
@@ -16224,7 +16256,7 @@
             "Forming age equations",
             "Simultaneous age conditions",
             "Checking feasibility of age solutions",
-            "Problems on Ages: overview and key examples"
+            "Problems on Ages: translating present, past and future age relationships into equations"
           ],
           "bn": [
             "বর্তমান বয়স",
@@ -16235,7 +16267,7 @@
             "বয়স নিয়ে সমীকরণ গঠন",
             "বয়স সম্পর্কিত একাধিক শর্ত",
             "বয়সের সমাধান সম্ভব কি না যাচাই",
-            "বয়স সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ"
+            "বয়স সংক্রান্ত সমস্যা: বর্তমান, অতীত ও ভবিষ্যৎ বয়সের সম্পর্ক থেকে সমীকরণ গঠন"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -16305,20 +16337,22 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-019-SC09",
-            "en": "Problems on Ages: overview and key examples",
-            "bn": "বয়স সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ"
+            "en": "Problems on Ages: translating present, past and future age relationships into equations",
+            "bn": "বয়স সংক্রান্ত সমস্যা: বর্তমান, অতীত ও ভবিষ্যৎ বয়সের সম্পর্ক থেকে সমীকরণ গঠন"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-019-SC01",
-            "SUB_MATH_ARITH-019-SC02"
+            "SUB_MATH_ARITH-019-SC02",
+            "SUB_MATH_ARITH-019-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-019-SC01",
             "SUB_MATH_ARITH-019-SC02",
             "SUB_MATH_ARITH-019-SC03",
-            "SUB_MATH_ARITH-019-SC04"
+            "SUB_MATH_ARITH-019-SC04",
+            "SUB_MATH_ARITH-019-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-019-SC01",
@@ -16326,7 +16360,8 @@
             "SUB_MATH_ARITH-019-SC03",
             "SUB_MATH_ARITH-019-SC04",
             "SUB_MATH_ARITH-019-SC05",
-            "SUB_MATH_ARITH-019-SC06"
+            "SUB_MATH_ARITH-019-SC06",
+            "SUB_MATH_ARITH-019-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-019-SC01",
@@ -16642,13 +16677,18 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-021-SC01",
-            "SUB_MATH_ARITH-021-SC02"
+            "SUB_MATH_ARITH-021-SC02",
+            "SUB_MATH_ARITH-021-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-021-SC01",
             "SUB_MATH_ARITH-021-SC02",
             "SUB_MATH_ARITH-021-SC03",
-            "SUB_MATH_ARITH-021-SC04"
+            "SUB_MATH_ARITH-021-SC04",
+            "SUB_MATH_ARITH-021-SC09",
+            "SUB_MATH_ARITH-021-SC10",
+            "SUB_MATH_ARITH-021-SC11",
+            "SUB_MATH_ARITH-021-SC12"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-021-SC01",
@@ -16656,7 +16696,11 @@
             "SUB_MATH_ARITH-021-SC03",
             "SUB_MATH_ARITH-021-SC04",
             "SUB_MATH_ARITH-021-SC05",
-            "SUB_MATH_ARITH-021-SC06"
+            "SUB_MATH_ARITH-021-SC06",
+            "SUB_MATH_ARITH-021-SC09",
+            "SUB_MATH_ARITH-021-SC10",
+            "SUB_MATH_ARITH-021-SC11",
+            "SUB_MATH_ARITH-021-SC12"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-021-SC01",
@@ -16810,7 +16854,8 @@
             "SUB_MATH_ARITH-022-SC01",
             "SUB_MATH_ARITH-022-SC02",
             "SUB_MATH_ARITH-022-SC03",
-            "SUB_MATH_ARITH-022-SC04"
+            "SUB_MATH_ARITH-022-SC04",
+            "SUB_MATH_ARITH-022-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-022-SC01",
@@ -16818,7 +16863,8 @@
             "SUB_MATH_ARITH-022-SC03",
             "SUB_MATH_ARITH-022-SC04",
             "SUB_MATH_ARITH-022-SC05",
-            "SUB_MATH_ARITH-022-SC06"
+            "SUB_MATH_ARITH-022-SC06",
+            "SUB_MATH_ARITH-022-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-022-SC01",
@@ -16878,7 +16924,7 @@
             "Square: properties, perimeter and area using side or diagonal",
             "Rhombus: side and diagonal properties, perimeter and area",
             "Polygon: sides, vertices, interior angles and regular polygon properties",
-            "Circles: overview and key examples"
+            "Circles: radius, diameter, circumference and area"
           ],
           "bn": [
             "রেখা ও কোণ",
@@ -16892,7 +16938,7 @@
             "বর্গক্ষেত্র: বৈশিষ্ট্য, বাহু বা কর্ণ থেকে পরিসীমা ও ক্ষেত্রফল",
             "রম্বস: বাহু ও কর্ণের বৈশিষ্ট্য, পরিসীমা ও ক্ষেত্রফল",
             "বহুভুজ: বাহু, শীর্ষবিন্দু, অন্তঃকোণ ও সুষম বহুভুজের বৈশিষ্ট্য",
-            "বৃত্ত: মূল ধারণা ও উদাহরণ"
+            "বৃত্ত: ব্যাসার্ধ, ব্যাস, পরিধি ও ক্ষেত্রফল"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -16977,20 +17023,26 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-023-SC12",
-            "en": "Circles: overview and key examples",
-            "bn": "বৃত্ত: মূল ধারণা ও উদাহরণ"
+            "en": "Circles: radius, diameter, circumference and area",
+            "bn": "বৃত্ত: ব্যাসার্ধ, ব্যাস, পরিধি ও ক্ষেত্রফল"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-023-SC01",
-            "SUB_MATH_ARITH-023-SC02"
+            "SUB_MATH_ARITH-023-SC02",
+            "SUB_MATH_ARITH-023-SC09",
+            "SUB_MATH_ARITH-023-SC12"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-023-SC01",
             "SUB_MATH_ARITH-023-SC02",
             "SUB_MATH_ARITH-023-SC03",
-            "SUB_MATH_ARITH-023-SC04"
+            "SUB_MATH_ARITH-023-SC04",
+            "SUB_MATH_ARITH-023-SC09",
+            "SUB_MATH_ARITH-023-SC10",
+            "SUB_MATH_ARITH-023-SC11",
+            "SUB_MATH_ARITH-023-SC12"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-023-SC01",
@@ -16998,7 +17050,11 @@
             "SUB_MATH_ARITH-023-SC03",
             "SUB_MATH_ARITH-023-SC04",
             "SUB_MATH_ARITH-023-SC05",
-            "SUB_MATH_ARITH-023-SC06"
+            "SUB_MATH_ARITH-023-SC06",
+            "SUB_MATH_ARITH-023-SC09",
+            "SUB_MATH_ARITH-023-SC10",
+            "SUB_MATH_ARITH-023-SC11",
+            "SUB_MATH_ARITH-023-SC12"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-023-SC01",
@@ -17058,7 +17114,7 @@
             "Heights and distances",
             "Signs of ratios in quadrants",
             "Solving elementary trigonometric equations",
-            "Trigonometry: overview and key examples"
+            "Trigonometry: sine, cosine and tangent in right-angled triangles"
           ],
           "bn": [
             "সমকোণী ত্রিভুজের বাহু",
@@ -17069,7 +17125,7 @@
             "উচ্চতা ও দূরত্ব",
             "বিভিন্ন চতুর্ভাগে অনুপাতের চিহ্ন",
             "প্রাথমিক ত্রিকোণমিতিক সমীকরণের সমাধান",
-            "ত্রিকোণমিতি: মূল ধারণা ও উদাহরণ"
+            "ত্রিকোণমিতি: সমকোণী ত্রিভুজে সাইন, কোসাইন ও ট্যানজেন্ট"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17139,8 +17195,8 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-024-SC09",
-            "en": "Trigonometry: overview and key examples",
-            "bn": "ত্রিকোণমিতি: মূল ধারণা ও উদাহরণ"
+            "en": "Trigonometry: sine, cosine and tangent in right-angled triangles",
+            "bn": "ত্রিকোণমিতি: সমকোণী ত্রিভুজে সাইন, কোসাইন ও ট্যানজেন্ট"
           }
         ],
         "levelSubConceptSets": {
@@ -17152,7 +17208,8 @@
             "SUB_MATH_ARITH-024-SC01",
             "SUB_MATH_ARITH-024-SC02",
             "SUB_MATH_ARITH-024-SC03",
-            "SUB_MATH_ARITH-024-SC04"
+            "SUB_MATH_ARITH-024-SC04",
+            "SUB_MATH_ARITH-024-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-024-SC01",
@@ -17160,7 +17217,8 @@
             "SUB_MATH_ARITH-024-SC03",
             "SUB_MATH_ARITH-024-SC04",
             "SUB_MATH_ARITH-024-SC05",
-            "SUB_MATH_ARITH-024-SC06"
+            "SUB_MATH_ARITH-024-SC06",
+            "SUB_MATH_ARITH-024-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-024-SC01",
@@ -17217,9 +17275,9 @@
             "Averages from tabulated data",
             "Choosing suitable denominators",
             "Limitations and misleading scales",
-            "Data Interpretation: overview and key examples",
-            "Bar Graphs: overview and key examples",
-            "Pie Graphs: overview and key examples"
+            "Data Interpretation: read tables and charts and compare numerical information",
+            "Bar Graphs: read scales, compare bars and calculate differences",
+            "Pie Graphs: interpret sectors as fractions or percentages of a whole"
           ],
           "bn": [
             "তথ্য সারণি পড়া",
@@ -17230,9 +17288,9 @@
             "সারণিবদ্ধ তথ্য থেকে গড়",
             "উপযুক্ত হর নির্বাচন",
             "তথ্যের সীমা ও বিভ্রান্তিকর স্কেল",
-            "ডেটা ব্যাখ্যা: মূল ধারণা ও উদাহরণ",
-            "বার গ্রাফ: মূল ধারণা ও উদাহরণ",
-            "পাই গ্রাফ: মূল ধারণা ও উদাহরণ"
+            "তথ্য বিশ্লেষণ: সারণি ও লেখচিত্র থেকে সংখ্যাগত তথ্য পাঠ ও তুলনা",
+            "স্তম্ভলেখ: স্কেল পাঠ, স্তম্ভের তুলনা ও পার্থক্য নির্ণয়",
+            "বৃত্তলেখ: বৃত্তখণ্ডকে সমগ্রের ভগ্নাংশ বা শতাংশ হিসেবে ব্যাখ্যা"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17302,30 +17360,36 @@
           },
           {
             "subConceptId": "SUB_MATH_ARITH-025-SC09",
-            "en": "Data Interpretation: overview and key examples",
-            "bn": "ডেটা ব্যাখ্যা: মূল ধারণা ও উদাহরণ"
+            "en": "Data Interpretation: read tables and charts and compare numerical information",
+            "bn": "তথ্য বিশ্লেষণ: সারণি ও লেখচিত্র থেকে সংখ্যাগত তথ্য পাঠ ও তুলনা"
           },
           {
             "subConceptId": "SUB_MATH_ARITH-025-SC10",
-            "en": "Bar Graphs: overview and key examples",
-            "bn": "বার গ্রাফ: মূল ধারণা ও উদাহরণ"
+            "en": "Bar Graphs: read scales, compare bars and calculate differences",
+            "bn": "স্তম্ভলেখ: স্কেল পাঠ, স্তম্ভের তুলনা ও পার্থক্য নির্ণয়"
           },
           {
             "subConceptId": "SUB_MATH_ARITH-025-SC11",
-            "en": "Pie Graphs: overview and key examples",
-            "bn": "পাই গ্রাফ: মূল ধারণা ও উদাহরণ"
+            "en": "Pie Graphs: interpret sectors as fractions or percentages of a whole",
+            "bn": "বৃত্তলেখ: বৃত্তখণ্ডকে সমগ্রের ভগ্নাংশ বা শতাংশ হিসেবে ব্যাখ্যা"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-025-SC01",
-            "SUB_MATH_ARITH-025-SC02"
+            "SUB_MATH_ARITH-025-SC02",
+            "SUB_MATH_ARITH-025-SC09",
+            "SUB_MATH_ARITH-025-SC10",
+            "SUB_MATH_ARITH-025-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-025-SC01",
             "SUB_MATH_ARITH-025-SC02",
             "SUB_MATH_ARITH-025-SC03",
-            "SUB_MATH_ARITH-025-SC04"
+            "SUB_MATH_ARITH-025-SC04",
+            "SUB_MATH_ARITH-025-SC09",
+            "SUB_MATH_ARITH-025-SC10",
+            "SUB_MATH_ARITH-025-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-025-SC01",
@@ -17333,7 +17397,10 @@
             "SUB_MATH_ARITH-025-SC03",
             "SUB_MATH_ARITH-025-SC04",
             "SUB_MATH_ARITH-025-SC05",
-            "SUB_MATH_ARITH-025-SC06"
+            "SUB_MATH_ARITH-025-SC06",
+            "SUB_MATH_ARITH-025-SC09",
+            "SUB_MATH_ARITH-025-SC10",
+            "SUB_MATH_ARITH-025-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-025-SC01",
@@ -17542,7 +17609,7 @@
             "Hierarchical category rules",
             "Test alternative classifications",
             "Identify ambiguous category boundaries",
-            "Odd One Out: overview and key examples"
+            "Odd One Out: identify the item that does not share the common rule"
           ],
           "bn": [
             "সাধারণ বৈশিষ্ট্য শনাক্ত করা",
@@ -17553,7 +17620,7 @@
             "স্তরভিত্তিক শ্রেণির নিয়ম",
             "বিকল্প শ্রেণিবিন্যাস যাচাই",
             "অস্পষ্ট শ্রেণিসীমা শনাক্ত",
-            "বেমানানটি নির্বাচন: মূল ধারণা ও উদাহরণ"
+            "বেমানানটি নির্বাচন: সাধারণ নিয়মের সঙ্গে মেলে না এমন উপাদান শনাক্ত"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17623,20 +17690,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-002-SC09",
-            "en": "Odd One Out: overview and key examples",
-            "bn": "বেমানানটি নির্বাচন: মূল ধারণা ও উদাহরণ"
+            "en": "Odd One Out: identify the item that does not share the common rule",
+            "bn": "বেমানানটি নির্বাচন: সাধারণ নিয়মের সঙ্গে মেলে না এমন উপাদান শনাক্ত"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-002-SC01",
-            "SUB_GI_REASONING-002-SC02"
+            "SUB_GI_REASONING-002-SC02",
+            "SUB_GI_REASONING-002-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-002-SC01",
             "SUB_GI_REASONING-002-SC02",
             "SUB_GI_REASONING-002-SC03",
-            "SUB_GI_REASONING-002-SC04"
+            "SUB_GI_REASONING-002-SC04",
+            "SUB_GI_REASONING-002-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-002-SC01",
@@ -17644,7 +17713,8 @@
             "SUB_GI_REASONING-002-SC03",
             "SUB_GI_REASONING-002-SC04",
             "SUB_GI_REASONING-002-SC05",
-            "SUB_GI_REASONING-002-SC06"
+            "SUB_GI_REASONING-002-SC06",
+            "SUB_GI_REASONING-002-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-002-SC01",
@@ -17701,7 +17771,7 @@
             "Differences of successive terms",
             "Mixed-operation sequences",
             "Multiple possible sequence rules",
-            "Number Series: overview and key examples"
+            "Number Series: identify the rule and determine the missing or next number"
           ],
           "bn": [
             "ধারার অনুপস্থিত পদ",
@@ -17712,7 +17782,7 @@
             "পরপর পদের অন্তর",
             "মিশ্র গণনার ধারা",
             "ধারার একাধিক সম্ভাব্য নিয়ম",
-            "সংখ্যা সিরিজ: মূল ধারণা ও উদাহরণ"
+            "সংখ্যার ধারা: নিয়ম শনাক্ত করে অনুপস্থিত বা পরবর্তী সংখ্যা নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17782,20 +17852,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-003-SC09",
-            "en": "Number Series: overview and key examples",
-            "bn": "সংখ্যা সিরিজ: মূল ধারণা ও উদাহরণ"
+            "en": "Number Series: identify the rule and determine the missing or next number",
+            "bn": "সংখ্যার ধারা: নিয়ম শনাক্ত করে অনুপস্থিত বা পরবর্তী সংখ্যা নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-003-SC01",
-            "SUB_GI_REASONING-003-SC02"
+            "SUB_GI_REASONING-003-SC02",
+            "SUB_GI_REASONING-003-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-003-SC01",
             "SUB_GI_REASONING-003-SC02",
             "SUB_GI_REASONING-003-SC03",
-            "SUB_GI_REASONING-003-SC04"
+            "SUB_GI_REASONING-003-SC04",
+            "SUB_GI_REASONING-003-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-003-SC01",
@@ -17803,7 +17875,8 @@
             "SUB_GI_REASONING-003-SC03",
             "SUB_GI_REASONING-003-SC04",
             "SUB_GI_REASONING-003-SC05",
-            "SUB_GI_REASONING-003-SC06"
+            "SUB_GI_REASONING-003-SC06",
+            "SUB_GI_REASONING-003-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-003-SC01",
@@ -17860,7 +17933,7 @@
             "Paired letter sequences",
             "Wraparound and stated conventions",
             "Ambiguous alternative patterns",
-            "Letter Series: overview and key examples"
+            "Letter Series: identify alphabetical patterns and missing letters"
           ],
           "bn": [
             "বর্ণমালায় অক্ষরের স্থান",
@@ -17871,7 +17944,7 @@
             "জোড়া অক্ষরের ধারা",
             "শেষ থেকে শুরুতে ফেরা ও নির্দিষ্ট নিয়ম",
             "একাধিক সম্ভাব্য অক্ষর ধারা",
-            "বর্ণের ধারা: মূল ধারণা ও উদাহরণ"
+            "বর্ণের ধারা: বর্ণমালার ক্রমের নিয়ম এবং অনুপস্থিত বর্ণ নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17941,20 +18014,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-004-SC09",
-            "en": "Letter Series: overview and key examples",
-            "bn": "বর্ণের ধারা: মূল ধারণা ও উদাহরণ"
+            "en": "Letter Series: identify alphabetical patterns and missing letters",
+            "bn": "বর্ণের ধারা: বর্ণমালার ক্রমের নিয়ম এবং অনুপস্থিত বর্ণ নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-004-SC01",
-            "SUB_GI_REASONING-004-SC02"
+            "SUB_GI_REASONING-004-SC02",
+            "SUB_GI_REASONING-004-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-004-SC01",
             "SUB_GI_REASONING-004-SC02",
             "SUB_GI_REASONING-004-SC03",
-            "SUB_GI_REASONING-004-SC04"
+            "SUB_GI_REASONING-004-SC04",
+            "SUB_GI_REASONING-004-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-004-SC01",
@@ -17962,7 +18037,8 @@
             "SUB_GI_REASONING-004-SC03",
             "SUB_GI_REASONING-004-SC04",
             "SUB_GI_REASONING-004-SC05",
-            "SUB_GI_REASONING-004-SC06"
+            "SUB_GI_REASONING-004-SC06",
+            "SUB_GI_REASONING-004-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-004-SC01",
@@ -18019,7 +18095,7 @@
             "Common word and code matching",
             "Multi-step transformations",
             "Underdetermined codes",
-            "Coding Decoding: overview and key examples"
+            "Coding Decoding: infer and apply symbol, letter or number substitution rules"
           ],
           "bn": [
             "অক্ষর প্রতিস্থাপন",
@@ -18030,7 +18106,7 @@
             "সাধারণ শব্দ ও সংকেত মেলানো",
             "একাধিক ধাপে রূপান্তর",
             "অপর্যাপ্ত তথ্যের সংকেত",
-            "কোডিং ডিকোডিং: মূল ধারণা ও উদাহরণ"
+            "কোডিং ও ডিকোডিং: প্রতীক, বর্ণ বা সংখ্যার প্রতিস্থাপনের নিয়ম নির্ণয় ও প্রয়োগ"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -18100,20 +18176,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-005-SC09",
-            "en": "Coding Decoding: overview and key examples",
-            "bn": "কোডিং ডিকোডিং: মূল ধারণা ও উদাহরণ"
+            "en": "Coding Decoding: infer and apply symbol, letter or number substitution rules",
+            "bn": "কোডিং ও ডিকোডিং: প্রতীক, বর্ণ বা সংখ্যার প্রতিস্থাপনের নিয়ম নির্ণয় ও প্রয়োগ"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-005-SC01",
-            "SUB_GI_REASONING-005-SC02"
+            "SUB_GI_REASONING-005-SC02",
+            "SUB_GI_REASONING-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-005-SC01",
             "SUB_GI_REASONING-005-SC02",
             "SUB_GI_REASONING-005-SC03",
-            "SUB_GI_REASONING-005-SC04"
+            "SUB_GI_REASONING-005-SC04",
+            "SUB_GI_REASONING-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-005-SC01",
@@ -18121,7 +18199,8 @@
             "SUB_GI_REASONING-005-SC03",
             "SUB_GI_REASONING-005-SC04",
             "SUB_GI_REASONING-005-SC05",
-            "SUB_GI_REASONING-005-SC06"
+            "SUB_GI_REASONING-005-SC06",
+            "SUB_GI_REASONING-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-005-SC01",
@@ -18178,7 +18257,7 @@
             "Relations by marriage",
             "Symbol-based relationship statements",
             "Insufficient relationship information",
-            "Blood Relations: overview and key examples"
+            "Blood Relations: infer family relationships from given statements"
           ],
           "bn": [
             "পিতা-মাতা ও সন্তানের সম্পর্ক",
@@ -18189,7 +18268,7 @@
             "বিবাহসূত্রে সম্পর্ক",
             "চিহ্নভিত্তিক সম্পর্কের বিবৃতি",
             "সম্পর্ক নির্ণয়ে অপর্যাপ্ত তথ্য",
-            "রক্তের সম্পর্ক: মূল ধারণা ও উদাহরণ"
+            "রক্তের সম্পর্ক: প্রদত্ত বিবৃতি থেকে পারিবারিক সম্পর্ক নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -18259,20 +18338,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-006-SC09",
-            "en": "Blood Relations: overview and key examples",
-            "bn": "রক্তের সম্পর্ক: মূল ধারণা ও উদাহরণ"
+            "en": "Blood Relations: infer family relationships from given statements",
+            "bn": "রক্তের সম্পর্ক: প্রদত্ত বিবৃতি থেকে পারিবারিক সম্পর্ক নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-006-SC01",
-            "SUB_GI_REASONING-006-SC02"
+            "SUB_GI_REASONING-006-SC02",
+            "SUB_GI_REASONING-006-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-006-SC01",
             "SUB_GI_REASONING-006-SC02",
             "SUB_GI_REASONING-006-SC03",
-            "SUB_GI_REASONING-006-SC04"
+            "SUB_GI_REASONING-006-SC04",
+            "SUB_GI_REASONING-006-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-006-SC01",
@@ -18280,7 +18361,8 @@
             "SUB_GI_REASONING-006-SC03",
             "SUB_GI_REASONING-006-SC04",
             "SUB_GI_REASONING-006-SC05",
-            "SUB_GI_REASONING-006-SC06"
+            "SUB_GI_REASONING-006-SC06",
+            "SUB_GI_REASONING-006-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-006-SC01",
@@ -18487,7 +18569,7 @@
             "Rank changes after insertion",
             "Overlapping rank constraints",
             "Underdetermined rankings",
-            "Ranking: overview and key examples"
+            "Ranking: determine positions and counts from either end of an ordered group"
           ],
           "bn": [
             "এক প্রান্ত থেকে স্থান",
@@ -18498,7 +18580,7 @@
             "নতুন ব্যক্তি যোগে স্থানের পরিবর্তন",
             "একাধিক স্থান সংক্রান্ত শর্ত",
             "অপর্যাপ্ত তথ্যের ক্রম",
-            "র‍্যাঙ্কিং: মূল ধারণা ও উদাহরণ"
+            "ক্রম নির্ণয়: সাজানো সারির উভয় দিক থেকে অবস্থান ও সংখ্যা নির্ধারণ"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -18568,20 +18650,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-008-SC09",
-            "en": "Ranking: overview and key examples",
-            "bn": "র‍্যাঙ্কিং: মূল ধারণা ও উদাহরণ"
+            "en": "Ranking: determine positions and counts from either end of an ordered group",
+            "bn": "ক্রম নির্ণয়: সাজানো সারির উভয় দিক থেকে অবস্থান ও সংখ্যা নির্ধারণ"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-008-SC01",
-            "SUB_GI_REASONING-008-SC02"
+            "SUB_GI_REASONING-008-SC02",
+            "SUB_GI_REASONING-008-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-008-SC01",
             "SUB_GI_REASONING-008-SC02",
             "SUB_GI_REASONING-008-SC03",
-            "SUB_GI_REASONING-008-SC04"
+            "SUB_GI_REASONING-008-SC04",
+            "SUB_GI_REASONING-008-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-008-SC01",
@@ -18589,7 +18673,8 @@
             "SUB_GI_REASONING-008-SC03",
             "SUB_GI_REASONING-008-SC04",
             "SUB_GI_REASONING-008-SC05",
-            "SUB_GI_REASONING-008-SC06"
+            "SUB_GI_REASONING-008-SC06",
+            "SUB_GI_REASONING-008-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-008-SC01",
@@ -18796,7 +18881,7 @@
             "Possibility versus certainty",
             "Existence assumptions for empty groups",
             "Valid conversion and its limits",
-            "Syllogism: overview and key examples"
+            "Syllogism: test whether conclusions necessarily follow from given statements"
           ],
           "bn": [
             "সার্বিক ও বিশেষ বিবৃতি",
@@ -18807,7 +18892,7 @@
             "সম্ভাবনা ও নিশ্চিততার পার্থক্য",
             "শূন্য গোষ্ঠীতে অস্তিত্বের শর্ত",
             "বৈধ রূপান্তর ও তার সীমা",
-            "সিলোজিজম: মূল ধারণা ও উদাহরণ"
+            "ন্যায়বাক্য বা সিলোজিজম: প্রদত্ত বিবৃতি থেকে সিদ্ধান্ত অবশ্যই অনুসরণ করে কি না যাচাই"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -18877,20 +18962,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-010-SC09",
-            "en": "Syllogism: overview and key examples",
-            "bn": "সিলোজিজম: মূল ধারণা ও উদাহরণ"
+            "en": "Syllogism: test whether conclusions necessarily follow from given statements",
+            "bn": "ন্যায়বাক্য বা সিলোজিজম: প্রদত্ত বিবৃতি থেকে সিদ্ধান্ত অবশ্যই অনুসরণ করে কি না যাচাই"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-010-SC01",
-            "SUB_GI_REASONING-010-SC02"
+            "SUB_GI_REASONING-010-SC02",
+            "SUB_GI_REASONING-010-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-010-SC01",
             "SUB_GI_REASONING-010-SC02",
             "SUB_GI_REASONING-010-SC03",
-            "SUB_GI_REASONING-010-SC04"
+            "SUB_GI_REASONING-010-SC04",
+            "SUB_GI_REASONING-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-010-SC01",
@@ -18898,7 +18985,8 @@
             "SUB_GI_REASONING-010-SC03",
             "SUB_GI_REASONING-010-SC04",
             "SUB_GI_REASONING-010-SC05",
-            "SUB_GI_REASONING-010-SC06"
+            "SUB_GI_REASONING-010-SC06",
+            "SUB_GI_REASONING-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-010-SC01",
@@ -18955,7 +19043,7 @@
             "Counting using inclusion and exclusion",
             "Complements relative to a universe",
             "Distinguishing possible and necessary overlap",
-            "Venn Diagrams: overview and key examples"
+            "Venn Diagrams: represent subsets, overlapping sets and disjoint sets"
           ],
           "bn": [
             "সেট ও সদস্যপদ",
@@ -18966,7 +19054,7 @@
             "যোগ-বিয়োগ নীতিতে গণনা",
             "সার্বিক সেটের সাপেক্ষে পূরক",
             "সম্ভাব্য ও নিশ্চিত ছেদের পার্থক্য",
-            "ভেন ডায়াগ্রাম: মূল ধারণা ও উদাহরণ"
+            "ভেন চিত্র: উপসেট, পরস্পরছেদী ও বিচ্ছিন্ন সেটের চিত্রায়ন"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19036,20 +19124,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-011-SC09",
-            "en": "Venn Diagrams: overview and key examples",
-            "bn": "ভেন ডায়াগ্রাম: মূল ধারণা ও উদাহরণ"
+            "en": "Venn Diagrams: represent subsets, overlapping sets and disjoint sets",
+            "bn": "ভেন চিত্র: উপসেট, পরস্পরছেদী ও বিচ্ছিন্ন সেটের চিত্রায়ন"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-011-SC01",
-            "SUB_GI_REASONING-011-SC02"
+            "SUB_GI_REASONING-011-SC02",
+            "SUB_GI_REASONING-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-011-SC01",
             "SUB_GI_REASONING-011-SC02",
             "SUB_GI_REASONING-011-SC03",
-            "SUB_GI_REASONING-011-SC04"
+            "SUB_GI_REASONING-011-SC04",
+            "SUB_GI_REASONING-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-011-SC01",
@@ -19057,7 +19147,8 @@
             "SUB_GI_REASONING-011-SC03",
             "SUB_GI_REASONING-011-SC04",
             "SUB_GI_REASONING-011-SC05",
-            "SUB_GI_REASONING-011-SC06"
+            "SUB_GI_REASONING-011-SC06",
+            "SUB_GI_REASONING-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-011-SC01",
@@ -19114,7 +19205,7 @@
             "Hands at right angles",
             "Fast and slow clocks",
             "Boundary and repeated-time checks",
-            "Clocks: overview and key examples"
+            "Clocks: read clock faces and determine angles between the hands"
           ],
           "bn": [
             "ঘড়ির কাঁটা ও সময়",
@@ -19125,7 +19216,7 @@
             "কাঁটার সমকোণ",
             "দ্রুত ও ধীর ঘড়ি",
             "সময়সীমা ও পুনরাবৃত্তি যাচাই",
-            "ঘড়ি: মূল ধারণা ও উদাহরণ"
+            "ঘড়ি: সময় পাঠ ও কাঁটার মধ্যবর্তী কোণ নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19195,20 +19286,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-012-SC09",
-            "en": "Clocks: overview and key examples",
-            "bn": "ঘড়ি: মূল ধারণা ও উদাহরণ"
+            "en": "Clocks: read clock faces and determine angles between the hands",
+            "bn": "ঘড়ি: সময় পাঠ ও কাঁটার মধ্যবর্তী কোণ নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-012-SC01",
-            "SUB_GI_REASONING-012-SC02"
+            "SUB_GI_REASONING-012-SC02",
+            "SUB_GI_REASONING-012-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-012-SC01",
             "SUB_GI_REASONING-012-SC02",
             "SUB_GI_REASONING-012-SC03",
-            "SUB_GI_REASONING-012-SC04"
+            "SUB_GI_REASONING-012-SC04",
+            "SUB_GI_REASONING-012-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-012-SC01",
@@ -19216,7 +19309,8 @@
             "SUB_GI_REASONING-012-SC03",
             "SUB_GI_REASONING-012-SC04",
             "SUB_GI_REASONING-012-SC05",
-            "SUB_GI_REASONING-012-SC06"
+            "SUB_GI_REASONING-012-SC06",
+            "SUB_GI_REASONING-012-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-012-SC01",
@@ -19273,7 +19367,7 @@
             "Weekday before an interval",
             "Month transitions",
             "Century and Gregorian calendar rules",
-            "Calendar: overview and key examples"
+            "Calendar: calculate weekdays using leap years and elapsed days"
           ],
           "bn": [
             "দিন ও সপ্তাহ",
@@ -19284,7 +19378,7 @@
             "নির্দিষ্ট ব্যবধানের আগের বার",
             "মাস পরিবর্তনের হিসাব",
             "শতাব্দী ও গ্রেগরীয় পঞ্জিকার নিয়ম",
-            "ক্যালেন্ডার: মূল ধারণা ও উদাহরণ"
+            "ক্যালেন্ডার: লিপ ইয়ার ও অতিবাহিত দিনের সাহায্যে বার নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19354,20 +19448,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-013-SC09",
-            "en": "Calendar: overview and key examples",
-            "bn": "ক্যালেন্ডার: মূল ধারণা ও উদাহরণ"
+            "en": "Calendar: calculate weekdays using leap years and elapsed days",
+            "bn": "ক্যালেন্ডার: লিপ ইয়ার ও অতিবাহিত দিনের সাহায্যে বার নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-013-SC01",
-            "SUB_GI_REASONING-013-SC02"
+            "SUB_GI_REASONING-013-SC02",
+            "SUB_GI_REASONING-013-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-013-SC01",
             "SUB_GI_REASONING-013-SC02",
             "SUB_GI_REASONING-013-SC03",
-            "SUB_GI_REASONING-013-SC04"
+            "SUB_GI_REASONING-013-SC04",
+            "SUB_GI_REASONING-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-013-SC01",
@@ -19375,7 +19471,8 @@
             "SUB_GI_REASONING-013-SC03",
             "SUB_GI_REASONING-013-SC04",
             "SUB_GI_REASONING-013-SC05",
-            "SUB_GI_REASONING-013-SC06"
+            "SUB_GI_REASONING-013-SC06",
+            "SUB_GI_REASONING-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-013-SC01",
@@ -19432,7 +19529,7 @@
             "Patterns and orientation",
             "Multiple symbols in a mirror",
             "Asymmetric figure checks",
-            "Mirror Image: overview and key examples"
+            "Mirror Image: identify lateral reversal in reflected figures"
           ],
           "bn": [
             "দর্পণ রেখা",
@@ -19443,7 +19540,7 @@
             "নকশা ও অভিমুখ",
             "একাধিক চিহ্নের দর্পণ প্রতিবিম্ব",
             "অসমমিত চিত্র যাচাই",
-            "মিরর ইমেজ: মূল ধারণা ও উদাহরণ"
+            "দর্পণ প্রতিবিম্ব: প্রতিবিম্বিত চিত্রে ডান-বাম উলট নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19513,20 +19610,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-014-SC09",
-            "en": "Mirror Image: overview and key examples",
-            "bn": "মিরর ইমেজ: মূল ধারণা ও উদাহরণ"
+            "en": "Mirror Image: identify lateral reversal in reflected figures",
+            "bn": "দর্পণ প্রতিবিম্ব: প্রতিবিম্বিত চিত্রে ডান-বাম উলট নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-014-SC01",
-            "SUB_GI_REASONING-014-SC02"
+            "SUB_GI_REASONING-014-SC02",
+            "SUB_GI_REASONING-014-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-014-SC01",
             "SUB_GI_REASONING-014-SC02",
             "SUB_GI_REASONING-014-SC03",
-            "SUB_GI_REASONING-014-SC04"
+            "SUB_GI_REASONING-014-SC04",
+            "SUB_GI_REASONING-014-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-014-SC01",
@@ -19534,7 +19633,8 @@
             "SUB_GI_REASONING-014-SC03",
             "SUB_GI_REASONING-014-SC04",
             "SUB_GI_REASONING-014-SC05",
-            "SUB_GI_REASONING-014-SC06"
+            "SUB_GI_REASONING-014-SC06",
+            "SUB_GI_REASONING-014-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-014-SC01",
@@ -19591,7 +19691,7 @@
             "Relative positions after reflection",
             "Distinguishing mirror and water images",
             "Asymmetrical pattern verification",
-            "Water Image: overview and key examples"
+            "Water Image: identify vertical reversal in water-reflected figures"
           ],
           "bn": [
             "অনুভূমিক জলতল",
@@ -19602,7 +19702,7 @@
             "প্রতিবিম্বের পরে আপেক্ষিক অবস্থান",
             "দর্পণ ও জল প্রতিবিম্বের পার্থক্য",
             "অসমমিত নকশা যাচাই",
-            "জলে প্রতিবিম্ব: মূল ধারণা ও উদাহরণ"
+            "জল প্রতিবিম্ব: জলে প্রতিফলিত চিত্রে উপর-নিচ উলট নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19672,20 +19772,22 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-015-SC09",
-            "en": "Water Image: overview and key examples",
-            "bn": "জলে প্রতিবিম্ব: মূল ধারণা ও উদাহরণ"
+            "en": "Water Image: identify vertical reversal in water-reflected figures",
+            "bn": "জল প্রতিবিম্ব: জলে প্রতিফলিত চিত্রে উপর-নিচ উলট নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-015-SC01",
-            "SUB_GI_REASONING-015-SC02"
+            "SUB_GI_REASONING-015-SC02",
+            "SUB_GI_REASONING-015-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-015-SC01",
             "SUB_GI_REASONING-015-SC02",
             "SUB_GI_REASONING-015-SC03",
-            "SUB_GI_REASONING-015-SC04"
+            "SUB_GI_REASONING-015-SC04",
+            "SUB_GI_REASONING-015-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-015-SC01",
@@ -19693,7 +19795,8 @@
             "SUB_GI_REASONING-015-SC03",
             "SUB_GI_REASONING-015-SC04",
             "SUB_GI_REASONING-015-SC05",
-            "SUB_GI_REASONING-015-SC06"
+            "SUB_GI_REASONING-015-SC06",
+            "SUB_GI_REASONING-015-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-015-SC01",
@@ -19750,8 +19853,8 @@
             "Symmetry across fold lines",
             "Noncentral cuts and punches",
             "Checking overlapping holes",
-            "Paper Folding: overview and key examples",
-            "Paper Cutting: overview and key examples"
+            "Paper Folding: infer the resulting shape after sequential folds",
+            "Paper Cutting: infer the pattern after folded paper is cut and unfolded"
           ],
           "bn": [
             "ভাঁজের রেখা",
@@ -19762,8 +19865,8 @@
             "ভাঁজ রেখায় প্রতিসাম্য",
             "কেন্দ্রবহির্ভূত কাটা ও ছিদ্র",
             "মিলে যাওয়া ছিদ্র যাচাই",
-            "কাগজ ভাঁজ: মূল ধারণা ও উদাহরণ",
-            "পেপার কাটিং: মূল ধারণা ও উদাহরণ"
+            "কাগজ ভাঁজ: ধারাবাহিক ভাঁজের পর প্রাপ্ত আকৃতি নির্ণয়",
+            "কাগজ কাটা: ভাঁজ করা কাগজ কেটে খুললে যে নকশা হয় তা নির্ণয়"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19833,25 +19936,29 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-016-SC09",
-            "en": "Paper Folding: overview and key examples",
-            "bn": "কাগজ ভাঁজ: মূল ধারণা ও উদাহরণ"
+            "en": "Paper Folding: infer the resulting shape after sequential folds",
+            "bn": "কাগজ ভাঁজ: ধারাবাহিক ভাঁজের পর প্রাপ্ত আকৃতি নির্ণয়"
           },
           {
             "subConceptId": "SUB_GI_REASONING-016-SC10",
-            "en": "Paper Cutting: overview and key examples",
-            "bn": "পেপার কাটিং: মূল ধারণা ও উদাহরণ"
+            "en": "Paper Cutting: infer the pattern after folded paper is cut and unfolded",
+            "bn": "কাগজ কাটা: ভাঁজ করা কাগজ কেটে খুললে যে নকশা হয় তা নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-016-SC01",
-            "SUB_GI_REASONING-016-SC02"
+            "SUB_GI_REASONING-016-SC02",
+            "SUB_GI_REASONING-016-SC09",
+            "SUB_GI_REASONING-016-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-016-SC01",
             "SUB_GI_REASONING-016-SC02",
             "SUB_GI_REASONING-016-SC03",
-            "SUB_GI_REASONING-016-SC04"
+            "SUB_GI_REASONING-016-SC04",
+            "SUB_GI_REASONING-016-SC09",
+            "SUB_GI_REASONING-016-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-016-SC01",
@@ -19859,7 +19966,9 @@
             "SUB_GI_REASONING-016-SC03",
             "SUB_GI_REASONING-016-SC04",
             "SUB_GI_REASONING-016-SC05",
-            "SUB_GI_REASONING-016-SC06"
+            "SUB_GI_REASONING-016-SC06",
+            "SUB_GI_REASONING-016-SC09",
+            "SUB_GI_REASONING-016-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-016-SC01",
@@ -19921,7 +20030,7 @@
             "Dice: rotations and valid orientations with fixed face labels",
             "Cubes: nets, folding and opposite faces",
             "Painted cubes: counting small cubes with specified numbers of painted faces",
-            "Figure Counting: overview and key examples"
+            "Figure Counting: count specified shapes within a composite figure without duplication"
           ],
           "bn": [
             "দৃশ্যমান নকশা শনাক্ত",
@@ -19936,7 +20045,7 @@
             "পাশা: নির্দিষ্ট তলচিহ্ন বজায় রেখে ঘূর্ণন ও সম্ভাব্য অবস্থান নির্ণয়",
             "ঘনক: জাল, ভাঁজ ও বিপরীত তল নির্ণয়",
             "রং করা ঘনক: নির্দিষ্ট সংখ্যক রং করা তলযুক্ত ছোট ঘনকের সংখ্যা নির্ণয়",
-            "ফিগার কাউন্টিং: মূল ধারণা ও উদাহরণ"
+            "চিত্র গণনা: যৌগিক চিত্রে নির্দিষ্ট আকৃতি পুনরাবৃত্তি ছাড়া গণনা"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -20026,20 +20135,30 @@
           },
           {
             "subConceptId": "SUB_GI_REASONING-017-SC13",
-            "en": "Figure Counting: overview and key examples",
-            "bn": "ফিগার কাউন্টিং: মূল ধারণা ও উদাহরণ"
+            "en": "Figure Counting: count specified shapes within a composite figure without duplication",
+            "bn": "চিত্র গণনা: যৌগিক চিত্রে নির্দিষ্ট আকৃতি পুনরাবৃত্তি ছাড়া গণনা"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-017-SC01",
-            "SUB_GI_REASONING-017-SC02"
+            "SUB_GI_REASONING-017-SC02",
+            "SUB_GI_REASONING-017-SC09",
+            "SUB_GI_REASONING-017-SC10",
+            "SUB_GI_REASONING-017-SC11",
+            "SUB_GI_REASONING-017-SC12",
+            "SUB_GI_REASONING-017-SC13"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-017-SC01",
             "SUB_GI_REASONING-017-SC02",
             "SUB_GI_REASONING-017-SC03",
-            "SUB_GI_REASONING-017-SC04"
+            "SUB_GI_REASONING-017-SC04",
+            "SUB_GI_REASONING-017-SC09",
+            "SUB_GI_REASONING-017-SC10",
+            "SUB_GI_REASONING-017-SC11",
+            "SUB_GI_REASONING-017-SC12",
+            "SUB_GI_REASONING-017-SC13"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-017-SC01",
@@ -20047,7 +20166,12 @@
             "SUB_GI_REASONING-017-SC03",
             "SUB_GI_REASONING-017-SC04",
             "SUB_GI_REASONING-017-SC05",
-            "SUB_GI_REASONING-017-SC06"
+            "SUB_GI_REASONING-017-SC06",
+            "SUB_GI_REASONING-017-SC09",
+            "SUB_GI_REASONING-017-SC10",
+            "SUB_GI_REASONING-017-SC11",
+            "SUB_GI_REASONING-017-SC12",
+            "SUB_GI_REASONING-017-SC13"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-017-SC01",
@@ -20258,9 +20382,9 @@
             "Prepositions and conjunctions",
             "Determiners and interjections",
             "Function of words in context",
-            "Noun: overview and key examples",
-            "Adverb: overview and key examples",
-            "Conjunction: overview and key examples"
+            "Noun: identify nouns and their functions in sentences",
+            "Adverb: identify words modifying verbs, adjectives or other adverbs",
+            "Conjunction: connect words, phrases or clauses appropriately"
           ],
           "bn": [
             "বিশেষ্য",
@@ -20271,9 +20395,9 @@
             "পদান্বয়ী ও সংযোজক অব্যয়",
             "নির্দেশক ও আবেগসূচক শব্দ",
             "প্রসঙ্গ অনুযায়ী শব্দের ভূমিকা",
-            "বিশেষ্য: মূল ধারণা ও উদাহরণ",
-            "ক্রিয়া বিশেষণ: মূল ধারণা ও উদাহরণ",
-            "সংযোজক অব্যয়: মূল ধারণা ও উদাহরণ"
+            "বিশেষ্য: বাক্যে বিশেষ্য পদ ও তার ভূমিকা শনাক্ত",
+            "ক্রিয়াবিশেষণ: ক্রিয়া, বিশেষণ বা অন্য ক্রিয়াবিশেষণকে বিশেষিত করে এমন পদ শনাক্ত",
+            "সংযোজক অব্যয়: শব্দ, পদগুচ্ছ বা উপবাক্য যথাযথভাবে সংযুক্ত করা"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -20343,30 +20467,36 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-001-SC09",
-            "en": "Noun: overview and key examples",
-            "bn": "বিশেষ্য: মূল ধারণা ও উদাহরণ"
+            "en": "Noun: identify nouns and their functions in sentences",
+            "bn": "বিশেষ্য: বাক্যে বিশেষ্য পদ ও তার ভূমিকা শনাক্ত"
           },
           {
             "subConceptId": "SUB_ENG_LANG-001-SC10",
-            "en": "Adverb: overview and key examples",
-            "bn": "ক্রিয়া বিশেষণ: মূল ধারণা ও উদাহরণ"
+            "en": "Adverb: identify words modifying verbs, adjectives or other adverbs",
+            "bn": "ক্রিয়াবিশেষণ: ক্রিয়া, বিশেষণ বা অন্য ক্রিয়াবিশেষণকে বিশেষিত করে এমন পদ শনাক্ত"
           },
           {
             "subConceptId": "SUB_ENG_LANG-001-SC11",
-            "en": "Conjunction: overview and key examples",
-            "bn": "সংযোজক অব্যয়: মূল ধারণা ও উদাহরণ"
+            "en": "Conjunction: connect words, phrases or clauses appropriately",
+            "bn": "সংযোজক অব্যয়: শব্দ, পদগুচ্ছ বা উপবাক্য যথাযথভাবে সংযুক্ত করা"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-001-SC01",
-            "SUB_ENG_LANG-001-SC02"
+            "SUB_ENG_LANG-001-SC02",
+            "SUB_ENG_LANG-001-SC09",
+            "SUB_ENG_LANG-001-SC10",
+            "SUB_ENG_LANG-001-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-001-SC01",
             "SUB_ENG_LANG-001-SC02",
             "SUB_ENG_LANG-001-SC03",
-            "SUB_ENG_LANG-001-SC04"
+            "SUB_ENG_LANG-001-SC04",
+            "SUB_ENG_LANG-001-SC09",
+            "SUB_ENG_LANG-001-SC10",
+            "SUB_ENG_LANG-001-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-001-SC01",
@@ -20374,7 +20504,10 @@
             "SUB_ENG_LANG-001-SC03",
             "SUB_ENG_LANG-001-SC04",
             "SUB_ENG_LANG-001-SC05",
-            "SUB_ENG_LANG-001-SC06"
+            "SUB_ENG_LANG-001-SC06",
+            "SUB_ENG_LANG-001-SC09",
+            "SUB_ENG_LANG-001-SC10",
+            "SUB_ENG_LANG-001-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-001-SC01",
@@ -20883,7 +21016,7 @@
             "Zero article",
             "Countable and uncountable nouns",
             "Contextual article choices",
-            "Articles: overview and key examples"
+            "Articles: select a, an or the according to grammatical context"
           ],
           "bn": [
             "অনির্দিষ্ট আর্টিকেল a",
@@ -20894,7 +21027,7 @@
             "আর্টিকেল অনুপস্থিতি",
             "গণনীয় ও অগণনীয় বিশেষ্য",
             "প্রসঙ্গ অনুযায়ী আর্টিকেল নির্বাচন",
-            "ইংরেজি ব্যাকরণের আর্টিকল: মূল ধারণা ও উদাহরণ"
+            "আর্টিকল: ব্যাকরণগত প্রসঙ্গ অনুযায়ী a, an বা the নির্বাচন"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -20964,20 +21097,22 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-005-SC09",
-            "en": "Articles: overview and key examples",
-            "bn": "ইংরেজি ব্যাকরণের আর্টিকল: মূল ধারণা ও উদাহরণ"
+            "en": "Articles: select a, an or the according to grammatical context",
+            "bn": "আর্টিকল: ব্যাকরণগত প্রসঙ্গ অনুযায়ী a, an বা the নির্বাচন"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-005-SC01",
-            "SUB_ENG_LANG-005-SC02"
+            "SUB_ENG_LANG-005-SC02",
+            "SUB_ENG_LANG-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-005-SC01",
             "SUB_ENG_LANG-005-SC02",
             "SUB_ENG_LANG-005-SC03",
-            "SUB_ENG_LANG-005-SC04"
+            "SUB_ENG_LANG-005-SC04",
+            "SUB_ENG_LANG-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-005-SC01",
@@ -20985,7 +21120,8 @@
             "SUB_ENG_LANG-005-SC03",
             "SUB_ENG_LANG-005-SC04",
             "SUB_ENG_LANG-005-SC05",
-            "SUB_ENG_LANG-005-SC06"
+            "SUB_ENG_LANG-005-SC06",
+            "SUB_ENG_LANG-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-005-SC01",
@@ -21192,7 +21328,7 @@
             "Indefinite pronouns",
             "Collective nouns",
             "Agreement with quantity expressions",
-            "Subject Verb Agreement: overview and key examples"
+            "Subject Verb Agreement: choose a verb matching the subject in number and person"
           ],
           "bn": [
             "একবচন কর্তা ও ক্রিয়া",
@@ -21203,7 +21339,7 @@
             "অনির্দিষ্ট সর্বনাম",
             "সমষ্টিবাচক বিশেষ্য",
             "পরিমাণবাচক পদে ক্রিয়ার সামঞ্জস্য",
-            "কর্তা ও ক্রিয়ার সঙ্গতি: মূল ধারণা ও উদাহরণ"
+            "কর্তা ও ক্রিয়ার সঙ্গতি: কর্তার বচন ও পুরুষ অনুযায়ী ক্রিয়া নির্বাচন"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21273,20 +21409,22 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-007-SC09",
-            "en": "Subject Verb Agreement: overview and key examples",
-            "bn": "কর্তা ও ক্রিয়ার সঙ্গতি: মূল ধারণা ও উদাহরণ"
+            "en": "Subject Verb Agreement: choose a verb matching the subject in number and person",
+            "bn": "কর্তা ও ক্রিয়ার সঙ্গতি: কর্তার বচন ও পুরুষ অনুযায়ী ক্রিয়া নির্বাচন"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-007-SC01",
-            "SUB_ENG_LANG-007-SC02"
+            "SUB_ENG_LANG-007-SC02",
+            "SUB_ENG_LANG-007-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-007-SC01",
             "SUB_ENG_LANG-007-SC02",
             "SUB_ENG_LANG-007-SC03",
-            "SUB_ENG_LANG-007-SC04"
+            "SUB_ENG_LANG-007-SC04",
+            "SUB_ENG_LANG-007-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-007-SC01",
@@ -21294,7 +21432,8 @@
             "SUB_ENG_LANG-007-SC03",
             "SUB_ENG_LANG-007-SC04",
             "SUB_ENG_LANG-007-SC05",
-            "SUB_ENG_LANG-007-SC06"
+            "SUB_ENG_LANG-007-SC06",
+            "SUB_ENG_LANG-007-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-007-SC01",
@@ -21354,7 +21493,7 @@
             "Fill in the blanks: choose grammatically appropriate words in a sentence",
             "Fill in the blanks: use meaning, collocation and surrounding context to choose among options",
             "Sentence improvement: replace an underlined phrase to correct grammar and retain meaning",
-            "Error Spotting: overview and key examples"
+            "Error Spotting: identify grammatical errors in a sentence"
           ],
           "bn": [
             "বাক্যের অংশ শনাক্ত",
@@ -21368,7 +21507,7 @@
             "শূন্যস্থান পূরণ: বাক্যে ব্যাকরণসম্মত উপযুক্ত শব্দ নির্বাচন",
             "শূন্যস্থান পূরণ: অর্থ, প্রচলিত শব্দযুগল ও পারিপার্শ্বিক প্রসঙ্গের ভিত্তিতে বিকল্প নির্বাচন",
             "বাক্য সংশোধন: অর্থ বজায় রেখে ব্যাকরণগত ভুল ঠিক করতে চিহ্নিত অংশের উপযুক্ত বিকল্প নির্বাচন",
-            "ত্রুটি চিহ্নিত করা: মূল ধারণা ও উদাহরণ"
+            "ভুল শনাক্তকরণ: বাক্যের ব্যাকরণগত ভুল চিহ্নিত করা"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21453,20 +21592,28 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-008-SC12",
-            "en": "Error Spotting: overview and key examples",
-            "bn": "ত্রুটি চিহ্নিত করা: মূল ধারণা ও উদাহরণ"
+            "en": "Error Spotting: identify grammatical errors in a sentence",
+            "bn": "ভুল শনাক্তকরণ: বাক্যের ব্যাকরণগত ভুল চিহ্নিত করা"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-008-SC01",
-            "SUB_ENG_LANG-008-SC02"
+            "SUB_ENG_LANG-008-SC02",
+            "SUB_ENG_LANG-008-SC09",
+            "SUB_ENG_LANG-008-SC10",
+            "SUB_ENG_LANG-008-SC11",
+            "SUB_ENG_LANG-008-SC12"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-008-SC01",
             "SUB_ENG_LANG-008-SC02",
             "SUB_ENG_LANG-008-SC03",
-            "SUB_ENG_LANG-008-SC04"
+            "SUB_ENG_LANG-008-SC04",
+            "SUB_ENG_LANG-008-SC09",
+            "SUB_ENG_LANG-008-SC10",
+            "SUB_ENG_LANG-008-SC11",
+            "SUB_ENG_LANG-008-SC12"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-008-SC01",
@@ -21474,7 +21621,11 @@
             "SUB_ENG_LANG-008-SC03",
             "SUB_ENG_LANG-008-SC04",
             "SUB_ENG_LANG-008-SC05",
-            "SUB_ENG_LANG-008-SC06"
+            "SUB_ENG_LANG-008-SC06",
+            "SUB_ENG_LANG-008-SC09",
+            "SUB_ENG_LANG-008-SC10",
+            "SUB_ENG_LANG-008-SC11",
+            "SUB_ENG_LANG-008-SC12"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-008-SC01",
@@ -21684,7 +21835,7 @@
             "Actions and qualities",
             "Context and grammatical category",
             "Similar words with distinct meanings",
-            "One Word Substitution: overview and key examples"
+            "One Word Substitution: choose one word expressing the meaning of a phrase"
           ],
           "bn": [
             "বর্ণনামূলক শব্দগুচ্ছের বিকল্প",
@@ -21695,7 +21846,7 @@
             "কাজ ও গুণের শব্দ",
             "প্রসঙ্গ ও ব্যাকরণগত শ্রেণি",
             "কাছাকাছি শব্দের অর্থের পার্থক্য",
-            "এক শব্দ প্রতিস্থাপন: মূল ধারণা ও উদাহরণ"
+            "এক কথায় প্রকাশ: বাক্যাংশের অর্থ প্রকাশ করে এমন একটি শব্দ নির্বাচন"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21765,20 +21916,22 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-010-SC09",
-            "en": "One Word Substitution: overview and key examples",
-            "bn": "এক শব্দ প্রতিস্থাপন: মূল ধারণা ও উদাহরণ"
+            "en": "One Word Substitution: choose one word expressing the meaning of a phrase",
+            "bn": "এক কথায় প্রকাশ: বাক্যাংশের অর্থ প্রকাশ করে এমন একটি শব্দ নির্বাচন"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-010-SC01",
-            "SUB_ENG_LANG-010-SC02"
+            "SUB_ENG_LANG-010-SC02",
+            "SUB_ENG_LANG-010-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-010-SC01",
             "SUB_ENG_LANG-010-SC02",
             "SUB_ENG_LANG-010-SC03",
-            "SUB_ENG_LANG-010-SC04"
+            "SUB_ENG_LANG-010-SC04",
+            "SUB_ENG_LANG-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-010-SC01",
@@ -21786,7 +21939,8 @@
             "SUB_ENG_LANG-010-SC03",
             "SUB_ENG_LANG-010-SC04",
             "SUB_ENG_LANG-010-SC05",
-            "SUB_ENG_LANG-010-SC06"
+            "SUB_ENG_LANG-010-SC06",
+            "SUB_ENG_LANG-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-010-SC01",
@@ -22293,7 +22447,7 @@
             "Cause and effect order",
             "Paragraph coherence",
             "Testing alternative orders",
-            "Sentence Rearrangement: overview and key examples"
+            "Sentence Rearrangement: arrange sentences using reference and logical sequence"
           ],
           "bn": [
             "বাক্যের সীমানা",
@@ -22304,7 +22458,7 @@
             "কারণ ও ফলের ক্রম",
             "অনুচ্ছেদের সংহতি",
             "বিকল্প ক্রম যাচাই",
-            "বাক্য পুনর্বিন্যাস: মূল ধারণা ও উদাহরণ"
+            "বাক্য পুনর্বিন্যাস: নির্দেশক শব্দ ও যুক্তিসংগত ক্রম ব্যবহার করে বাক্য সাজানো"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -22374,20 +22528,22 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-014-SC09",
-            "en": "Sentence Rearrangement: overview and key examples",
-            "bn": "বাক্য পুনর্বিন্যাস: মূল ধারণা ও উদাহরণ"
+            "en": "Sentence Rearrangement: arrange sentences using reference and logical sequence",
+            "bn": "বাক্য পুনর্বিন্যাস: নির্দেশক শব্দ ও যুক্তিসংগত ক্রম ব্যবহার করে বাক্য সাজানো"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-014-SC01",
-            "SUB_ENG_LANG-014-SC02"
+            "SUB_ENG_LANG-014-SC02",
+            "SUB_ENG_LANG-014-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-014-SC01",
             "SUB_ENG_LANG-014-SC02",
             "SUB_ENG_LANG-014-SC03",
-            "SUB_ENG_LANG-014-SC04"
+            "SUB_ENG_LANG-014-SC04",
+            "SUB_ENG_LANG-014-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-014-SC01",
@@ -22395,7 +22551,8 @@
             "SUB_ENG_LANG-014-SC03",
             "SUB_ENG_LANG-014-SC04",
             "SUB_ENG_LANG-014-SC05",
-            "SUB_ENG_LANG-014-SC06"
+            "SUB_ENG_LANG-014-SC06",
+            "SUB_ENG_LANG-014-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-014-SC01",
@@ -22454,7 +22611,7 @@
             "Avoiding unsupported inference",
             "Cloze test: fill passage gaps using grammar and overall context",
             "Cloze test: assess collocation, reference and coherence across adjacent sentences",
-            "Reading Comprehension: overview and key examples"
+            "Reading Comprehension: identify main ideas, explicit details and justified inferences"
           ],
           "bn": [
             "মূল ভাব",
@@ -22467,7 +22624,7 @@
             "প্রমাণহীন অনুমান এড়ানো",
             "ক্লোজ টেস্ট: ব্যাকরণ ও অনুচ্ছেদের সামগ্রিক প্রসঙ্গ অনুযায়ী শূন্যস্থান পূরণ",
             "ক্লোজ টেস্ট: সংলগ্ন বাক্যে প্রচলিত শব্দযুগল, নির্দেশিত বিষয় ও ভাবসংগতি বিচার",
-            "পড়া বোঝা: মূল ধারণা ও উদাহরণ"
+            "পাঠবোধ: মূল ভাব, সরাসরি তথ্য ও যুক্তিসঙ্গত অনুমান শনাক্ত"
           ]
         },
         "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -22547,20 +22704,24 @@
           },
           {
             "subConceptId": "SUB_ENG_LANG-015-SC11",
-            "en": "Reading Comprehension: overview and key examples",
-            "bn": "পড়া বোঝা: মূল ধারণা ও উদাহরণ"
+            "en": "Reading Comprehension: identify main ideas, explicit details and justified inferences",
+            "bn": "পাঠবোধ: মূল ভাব, সরাসরি তথ্য ও যুক্তিসঙ্গত অনুমান শনাক্ত"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_ENG_LANG-015-SC01",
-            "SUB_ENG_LANG-015-SC02"
+            "SUB_ENG_LANG-015-SC02",
+            "SUB_ENG_LANG-015-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_ENG_LANG-015-SC01",
             "SUB_ENG_LANG-015-SC02",
             "SUB_ENG_LANG-015-SC03",
-            "SUB_ENG_LANG-015-SC04"
+            "SUB_ENG_LANG-015-SC04",
+            "SUB_ENG_LANG-015-SC09",
+            "SUB_ENG_LANG-015-SC10",
+            "SUB_ENG_LANG-015-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ENG_LANG-015-SC01",
@@ -22568,7 +22729,10 @@
             "SUB_ENG_LANG-015-SC03",
             "SUB_ENG_LANG-015-SC04",
             "SUB_ENG_LANG-015-SC05",
-            "SUB_ENG_LANG-015-SC06"
+            "SUB_ENG_LANG-015-SC06",
+            "SUB_ENG_LANG-015-SC09",
+            "SUB_ENG_LANG-015-SC10",
+            "SUB_ENG_LANG-015-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-015-SC01",
@@ -23915,13 +24079,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-005-SC01",
-            "SUB_BENG_LANG-005-SC02"
+            "SUB_BENG_LANG-005-SC02",
+            "SUB_BENG_LANG-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-005-SC01",
             "SUB_BENG_LANG-005-SC02",
             "SUB_BENG_LANG-005-SC03",
-            "SUB_BENG_LANG-005-SC04"
+            "SUB_BENG_LANG-005-SC04",
+            "SUB_BENG_LANG-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-005-SC01",
@@ -23929,7 +24095,8 @@
             "SUB_BENG_LANG-005-SC03",
             "SUB_BENG_LANG-005-SC04",
             "SUB_BENG_LANG-005-SC05",
-            "SUB_BENG_LANG-005-SC06"
+            "SUB_BENG_LANG-005-SC06",
+            "SUB_BENG_LANG-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-005-SC01",
@@ -24374,13 +24541,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-008-SC01",
-            "SUB_BENG_LANG-008-SC02"
+            "SUB_BENG_LANG-008-SC02",
+            "SUB_BENG_LANG-008-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-008-SC01",
             "SUB_BENG_LANG-008-SC02",
             "SUB_BENG_LANG-008-SC03",
-            "SUB_BENG_LANG-008-SC04"
+            "SUB_BENG_LANG-008-SC04",
+            "SUB_BENG_LANG-008-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-008-SC01",
@@ -24388,7 +24557,8 @@
             "SUB_BENG_LANG-008-SC03",
             "SUB_BENG_LANG-008-SC04",
             "SUB_BENG_LANG-008-SC05",
-            "SUB_BENG_LANG-008-SC06"
+            "SUB_BENG_LANG-008-SC06",
+            "SUB_BENG_LANG-008-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-008-SC01",
@@ -24533,13 +24703,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-009-SC01",
-            "SUB_BENG_LANG-009-SC02"
+            "SUB_BENG_LANG-009-SC02",
+            "SUB_BENG_LANG-009-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-009-SC01",
             "SUB_BENG_LANG-009-SC02",
             "SUB_BENG_LANG-009-SC03",
-            "SUB_BENG_LANG-009-SC04"
+            "SUB_BENG_LANG-009-SC04",
+            "SUB_BENG_LANG-009-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-009-SC01",
@@ -24547,7 +24719,8 @@
             "SUB_BENG_LANG-009-SC03",
             "SUB_BENG_LANG-009-SC04",
             "SUB_BENG_LANG-009-SC05",
-            "SUB_BENG_LANG-009-SC06"
+            "SUB_BENG_LANG-009-SC06",
+            "SUB_BENG_LANG-009-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-009-SC01",
@@ -24692,13 +24865,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-010-SC01",
-            "SUB_BENG_LANG-010-SC02"
+            "SUB_BENG_LANG-010-SC02",
+            "SUB_BENG_LANG-010-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-010-SC01",
             "SUB_BENG_LANG-010-SC02",
             "SUB_BENG_LANG-010-SC03",
-            "SUB_BENG_LANG-010-SC04"
+            "SUB_BENG_LANG-010-SC04",
+            "SUB_BENG_LANG-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-010-SC01",
@@ -24706,7 +24881,8 @@
             "SUB_BENG_LANG-010-SC03",
             "SUB_BENG_LANG-010-SC04",
             "SUB_BENG_LANG-010-SC05",
-            "SUB_BENG_LANG-010-SC06"
+            "SUB_BENG_LANG-010-SC06",
+            "SUB_BENG_LANG-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-010-SC01",
@@ -24851,13 +25027,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-011-SC01",
-            "SUB_BENG_LANG-011-SC02"
+            "SUB_BENG_LANG-011-SC02",
+            "SUB_BENG_LANG-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-011-SC01",
             "SUB_BENG_LANG-011-SC02",
             "SUB_BENG_LANG-011-SC03",
-            "SUB_BENG_LANG-011-SC04"
+            "SUB_BENG_LANG-011-SC04",
+            "SUB_BENG_LANG-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-011-SC01",
@@ -24865,7 +25043,8 @@
             "SUB_BENG_LANG-011-SC03",
             "SUB_BENG_LANG-011-SC04",
             "SUB_BENG_LANG-011-SC05",
-            "SUB_BENG_LANG-011-SC06"
+            "SUB_BENG_LANG-011-SC06",
+            "SUB_BENG_LANG-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-011-SC01",
@@ -25160,13 +25339,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-013-SC01",
-            "SUB_BENG_LANG-013-SC02"
+            "SUB_BENG_LANG-013-SC02",
+            "SUB_BENG_LANG-013-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-013-SC01",
             "SUB_BENG_LANG-013-SC02",
             "SUB_BENG_LANG-013-SC03",
-            "SUB_BENG_LANG-013-SC04"
+            "SUB_BENG_LANG-013-SC04",
+            "SUB_BENG_LANG-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-013-SC01",
@@ -25174,7 +25355,8 @@
             "SUB_BENG_LANG-013-SC03",
             "SUB_BENG_LANG-013-SC04",
             "SUB_BENG_LANG-013-SC05",
-            "SUB_BENG_LANG-013-SC06"
+            "SUB_BENG_LANG-013-SC06",
+            "SUB_BENG_LANG-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-013-SC01",
@@ -25469,13 +25651,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-015-SC01",
-            "SUB_BENG_LANG-015-SC02"
+            "SUB_BENG_LANG-015-SC02",
+            "SUB_BENG_LANG-015-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-015-SC01",
             "SUB_BENG_LANG-015-SC02",
             "SUB_BENG_LANG-015-SC03",
-            "SUB_BENG_LANG-015-SC04"
+            "SUB_BENG_LANG-015-SC04",
+            "SUB_BENG_LANG-015-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-015-SC01",
@@ -25483,7 +25667,8 @@
             "SUB_BENG_LANG-015-SC03",
             "SUB_BENG_LANG-015-SC04",
             "SUB_BENG_LANG-015-SC05",
-            "SUB_BENG_LANG-015-SC06"
+            "SUB_BENG_LANG-015-SC06",
+            "SUB_BENG_LANG-015-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-015-SC01",
@@ -25928,13 +26113,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-018-SC01",
-            "SUB_BENG_LANG-018-SC02"
+            "SUB_BENG_LANG-018-SC02",
+            "SUB_BENG_LANG-018-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-018-SC01",
             "SUB_BENG_LANG-018-SC02",
             "SUB_BENG_LANG-018-SC03",
-            "SUB_BENG_LANG-018-SC04"
+            "SUB_BENG_LANG-018-SC04",
+            "SUB_BENG_LANG-018-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-018-SC01",
@@ -25942,7 +26129,8 @@
             "SUB_BENG_LANG-018-SC03",
             "SUB_BENG_LANG-018-SC04",
             "SUB_BENG_LANG-018-SC05",
-            "SUB_BENG_LANG-018-SC06"
+            "SUB_BENG_LANG-018-SC06",
+            "SUB_BENG_LANG-018-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-018-SC01",
@@ -26544,13 +26732,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-003-SC01",
-            "SUB_GK_STATIC_CA-003-SC02"
+            "SUB_GK_STATIC_CA-003-SC02",
+            "SUB_GK_STATIC_CA-003-SC09",
+            "SUB_GK_STATIC_CA-003-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-003-SC01",
             "SUB_GK_STATIC_CA-003-SC02",
             "SUB_GK_STATIC_CA-003-SC03",
-            "SUB_GK_STATIC_CA-003-SC04"
+            "SUB_GK_STATIC_CA-003-SC04",
+            "SUB_GK_STATIC_CA-003-SC09",
+            "SUB_GK_STATIC_CA-003-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-003-SC01",
@@ -26558,7 +26750,9 @@
             "SUB_GK_STATIC_CA-003-SC03",
             "SUB_GK_STATIC_CA-003-SC04",
             "SUB_GK_STATIC_CA-003-SC05",
-            "SUB_GK_STATIC_CA-003-SC06"
+            "SUB_GK_STATIC_CA-003-SC06",
+            "SUB_GK_STATIC_CA-003-SC09",
+            "SUB_GK_STATIC_CA-003-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-003-SC01",
@@ -26718,13 +26912,19 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-004-SC01",
-            "SUB_GK_STATIC_CA-004-SC02"
+            "SUB_GK_STATIC_CA-004-SC02",
+            "SUB_GK_STATIC_CA-004-SC09",
+            "SUB_GK_STATIC_CA-004-SC10",
+            "SUB_GK_STATIC_CA-004-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-004-SC01",
             "SUB_GK_STATIC_CA-004-SC02",
             "SUB_GK_STATIC_CA-004-SC03",
-            "SUB_GK_STATIC_CA-004-SC04"
+            "SUB_GK_STATIC_CA-004-SC04",
+            "SUB_GK_STATIC_CA-004-SC09",
+            "SUB_GK_STATIC_CA-004-SC10",
+            "SUB_GK_STATIC_CA-004-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-004-SC01",
@@ -26732,7 +26932,10 @@
             "SUB_GK_STATIC_CA-004-SC03",
             "SUB_GK_STATIC_CA-004-SC04",
             "SUB_GK_STATIC_CA-004-SC05",
-            "SUB_GK_STATIC_CA-004-SC06"
+            "SUB_GK_STATIC_CA-004-SC06",
+            "SUB_GK_STATIC_CA-004-SC09",
+            "SUB_GK_STATIC_CA-004-SC10",
+            "SUB_GK_STATIC_CA-004-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-004-SC01",
@@ -26879,13 +27082,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-005-SC01",
-            "SUB_GK_STATIC_CA-005-SC02"
+            "SUB_GK_STATIC_CA-005-SC02",
+            "SUB_GK_STATIC_CA-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-005-SC01",
             "SUB_GK_STATIC_CA-005-SC02",
             "SUB_GK_STATIC_CA-005-SC03",
-            "SUB_GK_STATIC_CA-005-SC04"
+            "SUB_GK_STATIC_CA-005-SC04",
+            "SUB_GK_STATIC_CA-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-005-SC01",
@@ -26893,7 +27098,8 @@
             "SUB_GK_STATIC_CA-005-SC03",
             "SUB_GK_STATIC_CA-005-SC04",
             "SUB_GK_STATIC_CA-005-SC05",
-            "SUB_GK_STATIC_CA-005-SC06"
+            "SUB_GK_STATIC_CA-005-SC06",
+            "SUB_GK_STATIC_CA-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-005-SC01",
@@ -27038,13 +27244,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-006-SC01",
-            "SUB_GK_STATIC_CA-006-SC02"
+            "SUB_GK_STATIC_CA-006-SC02",
+            "SUB_GK_STATIC_CA-006-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-006-SC01",
             "SUB_GK_STATIC_CA-006-SC02",
             "SUB_GK_STATIC_CA-006-SC03",
-            "SUB_GK_STATIC_CA-006-SC04"
+            "SUB_GK_STATIC_CA-006-SC04",
+            "SUB_GK_STATIC_CA-006-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-006-SC01",
@@ -27052,7 +27260,8 @@
             "SUB_GK_STATIC_CA-006-SC03",
             "SUB_GK_STATIC_CA-006-SC04",
             "SUB_GK_STATIC_CA-006-SC05",
-            "SUB_GK_STATIC_CA-006-SC06"
+            "SUB_GK_STATIC_CA-006-SC06",
+            "SUB_GK_STATIC_CA-006-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-006-SC01",
@@ -27197,13 +27406,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-007-SC01",
-            "SUB_GK_STATIC_CA-007-SC02"
+            "SUB_GK_STATIC_CA-007-SC02",
+            "SUB_GK_STATIC_CA-007-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-007-SC01",
             "SUB_GK_STATIC_CA-007-SC02",
             "SUB_GK_STATIC_CA-007-SC03",
-            "SUB_GK_STATIC_CA-007-SC04"
+            "SUB_GK_STATIC_CA-007-SC04",
+            "SUB_GK_STATIC_CA-007-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-007-SC01",
@@ -27211,7 +27422,8 @@
             "SUB_GK_STATIC_CA-007-SC03",
             "SUB_GK_STATIC_CA-007-SC04",
             "SUB_GK_STATIC_CA-007-SC05",
-            "SUB_GK_STATIC_CA-007-SC06"
+            "SUB_GK_STATIC_CA-007-SC06",
+            "SUB_GK_STATIC_CA-007-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-007-SC01",
@@ -27363,13 +27575,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-008-SC01",
-            "SUB_GK_STATIC_CA-008-SC02"
+            "SUB_GK_STATIC_CA-008-SC02",
+            "SUB_GK_STATIC_CA-008-SC09",
+            "SUB_GK_STATIC_CA-008-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-008-SC01",
             "SUB_GK_STATIC_CA-008-SC02",
             "SUB_GK_STATIC_CA-008-SC03",
-            "SUB_GK_STATIC_CA-008-SC04"
+            "SUB_GK_STATIC_CA-008-SC04",
+            "SUB_GK_STATIC_CA-008-SC09",
+            "SUB_GK_STATIC_CA-008-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-008-SC01",
@@ -27377,7 +27593,9 @@
             "SUB_GK_STATIC_CA-008-SC03",
             "SUB_GK_STATIC_CA-008-SC04",
             "SUB_GK_STATIC_CA-008-SC05",
-            "SUB_GK_STATIC_CA-008-SC06"
+            "SUB_GK_STATIC_CA-008-SC06",
+            "SUB_GK_STATIC_CA-008-SC09",
+            "SUB_GK_STATIC_CA-008-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-008-SC01",
@@ -27829,7 +28047,8 @@
             "SUB_HIST_INDIA_WB-001-SC01",
             "SUB_HIST_INDIA_WB-001-SC02",
             "SUB_HIST_INDIA_WB-001-SC03",
-            "SUB_HIST_INDIA_WB-001-SC04"
+            "SUB_HIST_INDIA_WB-001-SC04",
+            "SUB_HIST_INDIA_WB-001-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-001-SC01",
@@ -27837,7 +28056,8 @@
             "SUB_HIST_INDIA_WB-001-SC03",
             "SUB_HIST_INDIA_WB-001-SC04",
             "SUB_HIST_INDIA_WB-001-SC05",
-            "SUB_HIST_INDIA_WB-001-SC06"
+            "SUB_HIST_INDIA_WB-001-SC06",
+            "SUB_HIST_INDIA_WB-001-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-001-SC01",
@@ -27988,7 +28208,8 @@
             "SUB_HIST_INDIA_WB-002-SC01",
             "SUB_HIST_INDIA_WB-002-SC02",
             "SUB_HIST_INDIA_WB-002-SC03",
-            "SUB_HIST_INDIA_WB-002-SC04"
+            "SUB_HIST_INDIA_WB-002-SC04",
+            "SUB_HIST_INDIA_WB-002-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-002-SC01",
@@ -27996,7 +28217,8 @@
             "SUB_HIST_INDIA_WB-002-SC03",
             "SUB_HIST_INDIA_WB-002-SC04",
             "SUB_HIST_INDIA_WB-002-SC05",
-            "SUB_HIST_INDIA_WB-002-SC06"
+            "SUB_HIST_INDIA_WB-002-SC06",
+            "SUB_HIST_INDIA_WB-002-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-002-SC01",
@@ -28447,7 +28669,8 @@
             "SUB_HIST_INDIA_WB-005-SC01",
             "SUB_HIST_INDIA_WB-005-SC02",
             "SUB_HIST_INDIA_WB-005-SC03",
-            "SUB_HIST_INDIA_WB-005-SC04"
+            "SUB_HIST_INDIA_WB-005-SC04",
+            "SUB_HIST_INDIA_WB-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-005-SC01",
@@ -28455,7 +28678,8 @@
             "SUB_HIST_INDIA_WB-005-SC03",
             "SUB_HIST_INDIA_WB-005-SC04",
             "SUB_HIST_INDIA_WB-005-SC05",
-            "SUB_HIST_INDIA_WB-005-SC06"
+            "SUB_HIST_INDIA_WB-005-SC06",
+            "SUB_HIST_INDIA_WB-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-005-SC01",
@@ -28770,7 +28994,10 @@
             "SUB_HIST_INDIA_WB-007-SC01",
             "SUB_HIST_INDIA_WB-007-SC02",
             "SUB_HIST_INDIA_WB-007-SC03",
-            "SUB_HIST_INDIA_WB-007-SC04"
+            "SUB_HIST_INDIA_WB-007-SC04",
+            "SUB_HIST_INDIA_WB-007-SC09",
+            "SUB_HIST_INDIA_WB-007-SC10",
+            "SUB_HIST_INDIA_WB-007-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-007-SC01",
@@ -28778,7 +29005,10 @@
             "SUB_HIST_INDIA_WB-007-SC03",
             "SUB_HIST_INDIA_WB-007-SC04",
             "SUB_HIST_INDIA_WB-007-SC05",
-            "SUB_HIST_INDIA_WB-007-SC06"
+            "SUB_HIST_INDIA_WB-007-SC06",
+            "SUB_HIST_INDIA_WB-007-SC09",
+            "SUB_HIST_INDIA_WB-007-SC10",
+            "SUB_HIST_INDIA_WB-007-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-007-SC01",
@@ -28931,7 +29161,8 @@
             "SUB_HIST_INDIA_WB-008-SC01",
             "SUB_HIST_INDIA_WB-008-SC02",
             "SUB_HIST_INDIA_WB-008-SC03",
-            "SUB_HIST_INDIA_WB-008-SC04"
+            "SUB_HIST_INDIA_WB-008-SC04",
+            "SUB_HIST_INDIA_WB-008-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-008-SC01",
@@ -28939,7 +29170,8 @@
             "SUB_HIST_INDIA_WB-008-SC03",
             "SUB_HIST_INDIA_WB-008-SC04",
             "SUB_HIST_INDIA_WB-008-SC05",
-            "SUB_HIST_INDIA_WB-008-SC06"
+            "SUB_HIST_INDIA_WB-008-SC06",
+            "SUB_HIST_INDIA_WB-008-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-008-SC01",
@@ -29090,7 +29322,8 @@
             "SUB_HIST_INDIA_WB-009-SC01",
             "SUB_HIST_INDIA_WB-009-SC02",
             "SUB_HIST_INDIA_WB-009-SC03",
-            "SUB_HIST_INDIA_WB-009-SC04"
+            "SUB_HIST_INDIA_WB-009-SC04",
+            "SUB_HIST_INDIA_WB-009-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-009-SC01",
@@ -29098,7 +29331,8 @@
             "SUB_HIST_INDIA_WB-009-SC03",
             "SUB_HIST_INDIA_WB-009-SC04",
             "SUB_HIST_INDIA_WB-009-SC05",
-            "SUB_HIST_INDIA_WB-009-SC06"
+            "SUB_HIST_INDIA_WB-009-SC06",
+            "SUB_HIST_INDIA_WB-009-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-009-SC01",
@@ -29249,7 +29483,8 @@
             "SUB_HIST_INDIA_WB-010-SC01",
             "SUB_HIST_INDIA_WB-010-SC02",
             "SUB_HIST_INDIA_WB-010-SC03",
-            "SUB_HIST_INDIA_WB-010-SC04"
+            "SUB_HIST_INDIA_WB-010-SC04",
+            "SUB_HIST_INDIA_WB-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-010-SC01",
@@ -29257,7 +29492,8 @@
             "SUB_HIST_INDIA_WB-010-SC03",
             "SUB_HIST_INDIA_WB-010-SC04",
             "SUB_HIST_INDIA_WB-010-SC05",
-            "SUB_HIST_INDIA_WB-010-SC06"
+            "SUB_HIST_INDIA_WB-010-SC06",
+            "SUB_HIST_INDIA_WB-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-010-SC01",
@@ -29408,7 +29644,8 @@
             "SUB_HIST_INDIA_WB-011-SC01",
             "SUB_HIST_INDIA_WB-011-SC02",
             "SUB_HIST_INDIA_WB-011-SC03",
-            "SUB_HIST_INDIA_WB-011-SC04"
+            "SUB_HIST_INDIA_WB-011-SC04",
+            "SUB_HIST_INDIA_WB-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-011-SC01",
@@ -29416,7 +29653,8 @@
             "SUB_HIST_INDIA_WB-011-SC03",
             "SUB_HIST_INDIA_WB-011-SC04",
             "SUB_HIST_INDIA_WB-011-SC05",
-            "SUB_HIST_INDIA_WB-011-SC06"
+            "SUB_HIST_INDIA_WB-011-SC06",
+            "SUB_HIST_INDIA_WB-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-011-SC01",
@@ -29717,7 +29955,8 @@
             "SUB_HIST_INDIA_WB-013-SC01",
             "SUB_HIST_INDIA_WB-013-SC02",
             "SUB_HIST_INDIA_WB-013-SC03",
-            "SUB_HIST_INDIA_WB-013-SC04"
+            "SUB_HIST_INDIA_WB-013-SC04",
+            "SUB_HIST_INDIA_WB-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-013-SC01",
@@ -29725,7 +29964,8 @@
             "SUB_HIST_INDIA_WB-013-SC03",
             "SUB_HIST_INDIA_WB-013-SC04",
             "SUB_HIST_INDIA_WB-013-SC05",
-            "SUB_HIST_INDIA_WB-013-SC06"
+            "SUB_HIST_INDIA_WB-013-SC06",
+            "SUB_HIST_INDIA_WB-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-013-SC01",
@@ -29883,7 +30123,9 @@
             "SUB_HIST_INDIA_WB-014-SC01",
             "SUB_HIST_INDIA_WB-014-SC02",
             "SUB_HIST_INDIA_WB-014-SC03",
-            "SUB_HIST_INDIA_WB-014-SC04"
+            "SUB_HIST_INDIA_WB-014-SC04",
+            "SUB_HIST_INDIA_WB-014-SC09",
+            "SUB_HIST_INDIA_WB-014-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-014-SC01",
@@ -29891,7 +30133,9 @@
             "SUB_HIST_INDIA_WB-014-SC03",
             "SUB_HIST_INDIA_WB-014-SC04",
             "SUB_HIST_INDIA_WB-014-SC05",
-            "SUB_HIST_INDIA_WB-014-SC06"
+            "SUB_HIST_INDIA_WB-014-SC06",
+            "SUB_HIST_INDIA_WB-014-SC09",
+            "SUB_HIST_INDIA_WB-014-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-014-SC01",
@@ -30215,13 +30459,23 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-001-SC01",
-            "SUB_GEO_INDIA_WB-001-SC02"
+            "SUB_GEO_INDIA_WB-001-SC02",
+            "SUB_GEO_INDIA_WB-001-SC09",
+            "SUB_GEO_INDIA_WB-001-SC10",
+            "SUB_GEO_INDIA_WB-001-SC11",
+            "SUB_GEO_INDIA_WB-001-SC12",
+            "SUB_GEO_INDIA_WB-001-SC13"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-001-SC01",
             "SUB_GEO_INDIA_WB-001-SC02",
             "SUB_GEO_INDIA_WB-001-SC03",
-            "SUB_GEO_INDIA_WB-001-SC04"
+            "SUB_GEO_INDIA_WB-001-SC04",
+            "SUB_GEO_INDIA_WB-001-SC09",
+            "SUB_GEO_INDIA_WB-001-SC10",
+            "SUB_GEO_INDIA_WB-001-SC11",
+            "SUB_GEO_INDIA_WB-001-SC12",
+            "SUB_GEO_INDIA_WB-001-SC13"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-001-SC01",
@@ -30229,7 +30483,12 @@
             "SUB_GEO_INDIA_WB-001-SC03",
             "SUB_GEO_INDIA_WB-001-SC04",
             "SUB_GEO_INDIA_WB-001-SC05",
-            "SUB_GEO_INDIA_WB-001-SC06"
+            "SUB_GEO_INDIA_WB-001-SC06",
+            "SUB_GEO_INDIA_WB-001-SC09",
+            "SUB_GEO_INDIA_WB-001-SC10",
+            "SUB_GEO_INDIA_WB-001-SC11",
+            "SUB_GEO_INDIA_WB-001-SC12",
+            "SUB_GEO_INDIA_WB-001-SC13"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-001-SC01",
@@ -30378,13 +30637,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-002-SC01",
-            "SUB_GEO_INDIA_WB-002-SC02"
+            "SUB_GEO_INDIA_WB-002-SC02",
+            "SUB_GEO_INDIA_WB-002-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-002-SC01",
             "SUB_GEO_INDIA_WB-002-SC02",
             "SUB_GEO_INDIA_WB-002-SC03",
-            "SUB_GEO_INDIA_WB-002-SC04"
+            "SUB_GEO_INDIA_WB-002-SC04",
+            "SUB_GEO_INDIA_WB-002-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-002-SC01",
@@ -30392,7 +30653,8 @@
             "SUB_GEO_INDIA_WB-002-SC03",
             "SUB_GEO_INDIA_WB-002-SC04",
             "SUB_GEO_INDIA_WB-002-SC05",
-            "SUB_GEO_INDIA_WB-002-SC06"
+            "SUB_GEO_INDIA_WB-002-SC06",
+            "SUB_GEO_INDIA_WB-002-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-002-SC01",
@@ -30537,13 +30799,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-003-SC01",
-            "SUB_GEO_INDIA_WB-003-SC02"
+            "SUB_GEO_INDIA_WB-003-SC02",
+            "SUB_GEO_INDIA_WB-003-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-003-SC01",
             "SUB_GEO_INDIA_WB-003-SC02",
             "SUB_GEO_INDIA_WB-003-SC03",
-            "SUB_GEO_INDIA_WB-003-SC04"
+            "SUB_GEO_INDIA_WB-003-SC04",
+            "SUB_GEO_INDIA_WB-003-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-003-SC01",
@@ -30551,7 +30815,8 @@
             "SUB_GEO_INDIA_WB-003-SC03",
             "SUB_GEO_INDIA_WB-003-SC04",
             "SUB_GEO_INDIA_WB-003-SC05",
-            "SUB_GEO_INDIA_WB-003-SC06"
+            "SUB_GEO_INDIA_WB-003-SC06",
+            "SUB_GEO_INDIA_WB-003-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-003-SC01",
@@ -30696,13 +30961,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-004-SC01",
-            "SUB_GEO_INDIA_WB-004-SC02"
+            "SUB_GEO_INDIA_WB-004-SC02",
+            "SUB_GEO_INDIA_WB-004-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-004-SC01",
             "SUB_GEO_INDIA_WB-004-SC02",
             "SUB_GEO_INDIA_WB-004-SC03",
-            "SUB_GEO_INDIA_WB-004-SC04"
+            "SUB_GEO_INDIA_WB-004-SC04",
+            "SUB_GEO_INDIA_WB-004-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-004-SC01",
@@ -30710,7 +30977,8 @@
             "SUB_GEO_INDIA_WB-004-SC03",
             "SUB_GEO_INDIA_WB-004-SC04",
             "SUB_GEO_INDIA_WB-004-SC05",
-            "SUB_GEO_INDIA_WB-004-SC06"
+            "SUB_GEO_INDIA_WB-004-SC06",
+            "SUB_GEO_INDIA_WB-004-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-004-SC01",
@@ -30855,13 +31123,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-005-SC01",
-            "SUB_GEO_INDIA_WB-005-SC02"
+            "SUB_GEO_INDIA_WB-005-SC02",
+            "SUB_GEO_INDIA_WB-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-005-SC01",
             "SUB_GEO_INDIA_WB-005-SC02",
             "SUB_GEO_INDIA_WB-005-SC03",
-            "SUB_GEO_INDIA_WB-005-SC04"
+            "SUB_GEO_INDIA_WB-005-SC04",
+            "SUB_GEO_INDIA_WB-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-005-SC01",
@@ -30869,7 +31139,8 @@
             "SUB_GEO_INDIA_WB-005-SC03",
             "SUB_GEO_INDIA_WB-005-SC04",
             "SUB_GEO_INDIA_WB-005-SC05",
-            "SUB_GEO_INDIA_WB-005-SC06"
+            "SUB_GEO_INDIA_WB-005-SC06",
+            "SUB_GEO_INDIA_WB-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-005-SC01",
@@ -31021,13 +31292,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-006-SC01",
-            "SUB_GEO_INDIA_WB-006-SC02"
+            "SUB_GEO_INDIA_WB-006-SC02",
+            "SUB_GEO_INDIA_WB-006-SC09",
+            "SUB_GEO_INDIA_WB-006-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-006-SC01",
             "SUB_GEO_INDIA_WB-006-SC02",
             "SUB_GEO_INDIA_WB-006-SC03",
-            "SUB_GEO_INDIA_WB-006-SC04"
+            "SUB_GEO_INDIA_WB-006-SC04",
+            "SUB_GEO_INDIA_WB-006-SC09",
+            "SUB_GEO_INDIA_WB-006-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-006-SC01",
@@ -31035,7 +31310,9 @@
             "SUB_GEO_INDIA_WB-006-SC03",
             "SUB_GEO_INDIA_WB-006-SC04",
             "SUB_GEO_INDIA_WB-006-SC05",
-            "SUB_GEO_INDIA_WB-006-SC06"
+            "SUB_GEO_INDIA_WB-006-SC06",
+            "SUB_GEO_INDIA_WB-006-SC09",
+            "SUB_GEO_INDIA_WB-006-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-006-SC01",
@@ -31338,13 +31615,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-008-SC01",
-            "SUB_GEO_INDIA_WB-008-SC02"
+            "SUB_GEO_INDIA_WB-008-SC02",
+            "SUB_GEO_INDIA_WB-008-SC09",
+            "SUB_GEO_INDIA_WB-008-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-008-SC01",
             "SUB_GEO_INDIA_WB-008-SC02",
             "SUB_GEO_INDIA_WB-008-SC03",
-            "SUB_GEO_INDIA_WB-008-SC04"
+            "SUB_GEO_INDIA_WB-008-SC04",
+            "SUB_GEO_INDIA_WB-008-SC09",
+            "SUB_GEO_INDIA_WB-008-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-008-SC01",
@@ -31352,7 +31633,9 @@
             "SUB_GEO_INDIA_WB-008-SC03",
             "SUB_GEO_INDIA_WB-008-SC04",
             "SUB_GEO_INDIA_WB-008-SC05",
-            "SUB_GEO_INDIA_WB-008-SC06"
+            "SUB_GEO_INDIA_WB-008-SC06",
+            "SUB_GEO_INDIA_WB-008-SC09",
+            "SUB_GEO_INDIA_WB-008-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-008-SC01",
@@ -31505,13 +31788,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-009-SC01",
-            "SUB_GEO_INDIA_WB-009-SC02"
+            "SUB_GEO_INDIA_WB-009-SC02",
+            "SUB_GEO_INDIA_WB-009-SC09",
+            "SUB_GEO_INDIA_WB-009-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-009-SC01",
             "SUB_GEO_INDIA_WB-009-SC02",
             "SUB_GEO_INDIA_WB-009-SC03",
-            "SUB_GEO_INDIA_WB-009-SC04"
+            "SUB_GEO_INDIA_WB-009-SC04",
+            "SUB_GEO_INDIA_WB-009-SC09",
+            "SUB_GEO_INDIA_WB-009-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-009-SC01",
@@ -31519,7 +31806,9 @@
             "SUB_GEO_INDIA_WB-009-SC03",
             "SUB_GEO_INDIA_WB-009-SC04",
             "SUB_GEO_INDIA_WB-009-SC05",
-            "SUB_GEO_INDIA_WB-009-SC06"
+            "SUB_GEO_INDIA_WB-009-SC06",
+            "SUB_GEO_INDIA_WB-009-SC09",
+            "SUB_GEO_INDIA_WB-009-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-009-SC01",
@@ -31665,13 +31954,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-010-SC01",
-            "SUB_GEO_INDIA_WB-010-SC02"
+            "SUB_GEO_INDIA_WB-010-SC02",
+            "SUB_GEO_INDIA_WB-010-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-010-SC01",
             "SUB_GEO_INDIA_WB-010-SC02",
             "SUB_GEO_INDIA_WB-010-SC03",
-            "SUB_GEO_INDIA_WB-010-SC04"
+            "SUB_GEO_INDIA_WB-010-SC04",
+            "SUB_GEO_INDIA_WB-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-010-SC01",
@@ -31679,7 +31970,8 @@
             "SUB_GEO_INDIA_WB-010-SC03",
             "SUB_GEO_INDIA_WB-010-SC04",
             "SUB_GEO_INDIA_WB-010-SC05",
-            "SUB_GEO_INDIA_WB-010-SC06"
+            "SUB_GEO_INDIA_WB-010-SC06",
+            "SUB_GEO_INDIA_WB-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-010-SC01",
@@ -31824,13 +32116,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-011-SC01",
-            "SUB_GEO_INDIA_WB-011-SC02"
+            "SUB_GEO_INDIA_WB-011-SC02",
+            "SUB_GEO_INDIA_WB-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-011-SC01",
             "SUB_GEO_INDIA_WB-011-SC02",
             "SUB_GEO_INDIA_WB-011-SC03",
-            "SUB_GEO_INDIA_WB-011-SC04"
+            "SUB_GEO_INDIA_WB-011-SC04",
+            "SUB_GEO_INDIA_WB-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-011-SC01",
@@ -31838,7 +32132,8 @@
             "SUB_GEO_INDIA_WB-011-SC03",
             "SUB_GEO_INDIA_WB-011-SC04",
             "SUB_GEO_INDIA_WB-011-SC05",
-            "SUB_GEO_INDIA_WB-011-SC06"
+            "SUB_GEO_INDIA_WB-011-SC06",
+            "SUB_GEO_INDIA_WB-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-011-SC01",
@@ -31983,13 +32278,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-012-SC01",
-            "SUB_GEO_INDIA_WB-012-SC02"
+            "SUB_GEO_INDIA_WB-012-SC02",
+            "SUB_GEO_INDIA_WB-012-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-012-SC01",
             "SUB_GEO_INDIA_WB-012-SC02",
             "SUB_GEO_INDIA_WB-012-SC03",
-            "SUB_GEO_INDIA_WB-012-SC04"
+            "SUB_GEO_INDIA_WB-012-SC04",
+            "SUB_GEO_INDIA_WB-012-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-012-SC01",
@@ -31997,7 +32294,8 @@
             "SUB_GEO_INDIA_WB-012-SC03",
             "SUB_GEO_INDIA_WB-012-SC04",
             "SUB_GEO_INDIA_WB-012-SC05",
-            "SUB_GEO_INDIA_WB-012-SC06"
+            "SUB_GEO_INDIA_WB-012-SC06",
+            "SUB_GEO_INDIA_WB-012-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-012-SC01",
@@ -32142,13 +32440,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-013-SC01",
-            "SUB_GEO_INDIA_WB-013-SC02"
+            "SUB_GEO_INDIA_WB-013-SC02",
+            "SUB_GEO_INDIA_WB-013-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-013-SC01",
             "SUB_GEO_INDIA_WB-013-SC02",
             "SUB_GEO_INDIA_WB-013-SC03",
-            "SUB_GEO_INDIA_WB-013-SC04"
+            "SUB_GEO_INDIA_WB-013-SC04",
+            "SUB_GEO_INDIA_WB-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-013-SC01",
@@ -32156,7 +32456,8 @@
             "SUB_GEO_INDIA_WB-013-SC03",
             "SUB_GEO_INDIA_WB-013-SC04",
             "SUB_GEO_INDIA_WB-013-SC05",
-            "SUB_GEO_INDIA_WB-013-SC06"
+            "SUB_GEO_INDIA_WB-013-SC06",
+            "SUB_GEO_INDIA_WB-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-013-SC01",
@@ -32301,13 +32602,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-014-SC01",
-            "SUB_GEO_INDIA_WB-014-SC02"
+            "SUB_GEO_INDIA_WB-014-SC02",
+            "SUB_GEO_INDIA_WB-014-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-014-SC01",
             "SUB_GEO_INDIA_WB-014-SC02",
             "SUB_GEO_INDIA_WB-014-SC03",
-            "SUB_GEO_INDIA_WB-014-SC04"
+            "SUB_GEO_INDIA_WB-014-SC04",
+            "SUB_GEO_INDIA_WB-014-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-014-SC01",
@@ -32315,7 +32618,8 @@
             "SUB_GEO_INDIA_WB-014-SC03",
             "SUB_GEO_INDIA_WB-014-SC04",
             "SUB_GEO_INDIA_WB-014-SC05",
-            "SUB_GEO_INDIA_WB-014-SC06"
+            "SUB_GEO_INDIA_WB-014-SC06",
+            "SUB_GEO_INDIA_WB-014-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-014-SC01",
@@ -32480,7 +32784,10 @@
             "SUB_POLITY_CONST-001-SC01",
             "SUB_POLITY_CONST-001-SC02",
             "SUB_POLITY_CONST-001-SC03",
-            "SUB_POLITY_CONST-001-SC04"
+            "SUB_POLITY_CONST-001-SC04",
+            "SUB_POLITY_CONST-001-SC09",
+            "SUB_POLITY_CONST-001-SC10",
+            "SUB_POLITY_CONST-001-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-001-SC01",
@@ -32488,7 +32795,10 @@
             "SUB_POLITY_CONST-001-SC03",
             "SUB_POLITY_CONST-001-SC04",
             "SUB_POLITY_CONST-001-SC05",
-            "SUB_POLITY_CONST-001-SC06"
+            "SUB_POLITY_CONST-001-SC06",
+            "SUB_POLITY_CONST-001-SC09",
+            "SUB_POLITY_CONST-001-SC10",
+            "SUB_POLITY_CONST-001-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-001-SC01",
@@ -32791,7 +33101,8 @@
             "SUB_POLITY_CONST-003-SC01",
             "SUB_POLITY_CONST-003-SC02",
             "SUB_POLITY_CONST-003-SC03",
-            "SUB_POLITY_CONST-003-SC04"
+            "SUB_POLITY_CONST-003-SC04",
+            "SUB_POLITY_CONST-003-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-003-SC01",
@@ -32799,7 +33110,8 @@
             "SUB_POLITY_CONST-003-SC03",
             "SUB_POLITY_CONST-003-SC04",
             "SUB_POLITY_CONST-003-SC05",
-            "SUB_POLITY_CONST-003-SC06"
+            "SUB_POLITY_CONST-003-SC06",
+            "SUB_POLITY_CONST-003-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-003-SC01",
@@ -32950,7 +33262,8 @@
             "SUB_POLITY_CONST-004-SC01",
             "SUB_POLITY_CONST-004-SC02",
             "SUB_POLITY_CONST-004-SC03",
-            "SUB_POLITY_CONST-004-SC04"
+            "SUB_POLITY_CONST-004-SC04",
+            "SUB_POLITY_CONST-004-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-004-SC01",
@@ -32958,7 +33271,8 @@
             "SUB_POLITY_CONST-004-SC03",
             "SUB_POLITY_CONST-004-SC04",
             "SUB_POLITY_CONST-004-SC05",
-            "SUB_POLITY_CONST-004-SC06"
+            "SUB_POLITY_CONST-004-SC06",
+            "SUB_POLITY_CONST-004-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-004-SC01",
@@ -33273,7 +33587,10 @@
             "SUB_POLITY_CONST-006-SC01",
             "SUB_POLITY_CONST-006-SC02",
             "SUB_POLITY_CONST-006-SC03",
-            "SUB_POLITY_CONST-006-SC04"
+            "SUB_POLITY_CONST-006-SC04",
+            "SUB_POLITY_CONST-006-SC09",
+            "SUB_POLITY_CONST-006-SC10",
+            "SUB_POLITY_CONST-006-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-006-SC01",
@@ -33281,7 +33598,10 @@
             "SUB_POLITY_CONST-006-SC03",
             "SUB_POLITY_CONST-006-SC04",
             "SUB_POLITY_CONST-006-SC05",
-            "SUB_POLITY_CONST-006-SC06"
+            "SUB_POLITY_CONST-006-SC06",
+            "SUB_POLITY_CONST-006-SC09",
+            "SUB_POLITY_CONST-006-SC10",
+            "SUB_POLITY_CONST-006-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-006-SC01",
@@ -33584,7 +33904,8 @@
             "SUB_POLITY_CONST-008-SC01",
             "SUB_POLITY_CONST-008-SC02",
             "SUB_POLITY_CONST-008-SC03",
-            "SUB_POLITY_CONST-008-SC04"
+            "SUB_POLITY_CONST-008-SC04",
+            "SUB_POLITY_CONST-008-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-008-SC01",
@@ -33592,7 +33913,8 @@
             "SUB_POLITY_CONST-008-SC03",
             "SUB_POLITY_CONST-008-SC04",
             "SUB_POLITY_CONST-008-SC05",
-            "SUB_POLITY_CONST-008-SC06"
+            "SUB_POLITY_CONST-008-SC06",
+            "SUB_POLITY_CONST-008-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-008-SC01",
@@ -33893,7 +34215,8 @@
             "SUB_POLITY_CONST-010-SC01",
             "SUB_POLITY_CONST-010-SC02",
             "SUB_POLITY_CONST-010-SC03",
-            "SUB_POLITY_CONST-010-SC04"
+            "SUB_POLITY_CONST-010-SC04",
+            "SUB_POLITY_CONST-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-010-SC01",
@@ -33901,7 +34224,8 @@
             "SUB_POLITY_CONST-010-SC03",
             "SUB_POLITY_CONST-010-SC04",
             "SUB_POLITY_CONST-010-SC05",
-            "SUB_POLITY_CONST-010-SC06"
+            "SUB_POLITY_CONST-010-SC06",
+            "SUB_POLITY_CONST-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-010-SC01",
@@ -34059,7 +34383,9 @@
             "SUB_POLITY_CONST-011-SC01",
             "SUB_POLITY_CONST-011-SC02",
             "SUB_POLITY_CONST-011-SC03",
-            "SUB_POLITY_CONST-011-SC04"
+            "SUB_POLITY_CONST-011-SC04",
+            "SUB_POLITY_CONST-011-SC09",
+            "SUB_POLITY_CONST-011-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-011-SC01",
@@ -34067,7 +34393,9 @@
             "SUB_POLITY_CONST-011-SC03",
             "SUB_POLITY_CONST-011-SC04",
             "SUB_POLITY_CONST-011-SC05",
-            "SUB_POLITY_CONST-011-SC06"
+            "SUB_POLITY_CONST-011-SC06",
+            "SUB_POLITY_CONST-011-SC09",
+            "SUB_POLITY_CONST-011-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-011-SC01",
@@ -34226,7 +34554,9 @@
             "SUB_POLITY_CONST-012-SC01",
             "SUB_POLITY_CONST-012-SC02",
             "SUB_POLITY_CONST-012-SC03",
-            "SUB_POLITY_CONST-012-SC04"
+            "SUB_POLITY_CONST-012-SC04",
+            "SUB_POLITY_CONST-012-SC09",
+            "SUB_POLITY_CONST-012-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-012-SC01",
@@ -34234,7 +34564,9 @@
             "SUB_POLITY_CONST-012-SC03",
             "SUB_POLITY_CONST-012-SC04",
             "SUB_POLITY_CONST-012-SC05",
-            "SUB_POLITY_CONST-012-SC06"
+            "SUB_POLITY_CONST-012-SC06",
+            "SUB_POLITY_CONST-012-SC09",
+            "SUB_POLITY_CONST-012-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-012-SC01",
@@ -34543,7 +34875,9 @@
             "SUB_POLITY_CONST-014-SC01",
             "SUB_POLITY_CONST-014-SC02",
             "SUB_POLITY_CONST-014-SC03",
-            "SUB_POLITY_CONST-014-SC04"
+            "SUB_POLITY_CONST-014-SC04",
+            "SUB_POLITY_CONST-014-SC09",
+            "SUB_POLITY_CONST-014-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_POLITY_CONST-014-SC01",
@@ -34551,7 +34885,9 @@
             "SUB_POLITY_CONST-014-SC03",
             "SUB_POLITY_CONST-014-SC04",
             "SUB_POLITY_CONST-014-SC05",
-            "SUB_POLITY_CONST-014-SC06"
+            "SUB_POLITY_CONST-014-SC06",
+            "SUB_POLITY_CONST-014-SC09",
+            "SUB_POLITY_CONST-014-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_POLITY_CONST-014-SC01",
@@ -34860,7 +35196,9 @@
             "SUB_ECON_PLANNING-001-SC01",
             "SUB_ECON_PLANNING-001-SC02",
             "SUB_ECON_PLANNING-001-SC03",
-            "SUB_ECON_PLANNING-001-SC04"
+            "SUB_ECON_PLANNING-001-SC04",
+            "SUB_ECON_PLANNING-001-SC09",
+            "SUB_ECON_PLANNING-001-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ECON_PLANNING-001-SC01",
@@ -34868,7 +35206,9 @@
             "SUB_ECON_PLANNING-001-SC03",
             "SUB_ECON_PLANNING-001-SC04",
             "SUB_ECON_PLANNING-001-SC05",
-            "SUB_ECON_PLANNING-001-SC06"
+            "SUB_ECON_PLANNING-001-SC06",
+            "SUB_ECON_PLANNING-001-SC09",
+            "SUB_ECON_PLANNING-001-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ECON_PLANNING-001-SC01",
@@ -35320,7 +35660,8 @@
             "SUB_ECON_PLANNING-004-SC01",
             "SUB_ECON_PLANNING-004-SC02",
             "SUB_ECON_PLANNING-004-SC03",
-            "SUB_ECON_PLANNING-004-SC04"
+            "SUB_ECON_PLANNING-004-SC04",
+            "SUB_ECON_PLANNING-004-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ECON_PLANNING-004-SC01",
@@ -35328,7 +35669,8 @@
             "SUB_ECON_PLANNING-004-SC03",
             "SUB_ECON_PLANNING-004-SC04",
             "SUB_ECON_PLANNING-004-SC05",
-            "SUB_ECON_PLANNING-004-SC06"
+            "SUB_ECON_PLANNING-004-SC06",
+            "SUB_ECON_PLANNING-004-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ECON_PLANNING-004-SC01",
@@ -35486,7 +35828,9 @@
             "SUB_ECON_PLANNING-005-SC01",
             "SUB_ECON_PLANNING-005-SC02",
             "SUB_ECON_PLANNING-005-SC03",
-            "SUB_ECON_PLANNING-005-SC04"
+            "SUB_ECON_PLANNING-005-SC04",
+            "SUB_ECON_PLANNING-005-SC09",
+            "SUB_ECON_PLANNING-005-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ECON_PLANNING-005-SC01",
@@ -35494,7 +35838,9 @@
             "SUB_ECON_PLANNING-005-SC03",
             "SUB_ECON_PLANNING-005-SC04",
             "SUB_ECON_PLANNING-005-SC05",
-            "SUB_ECON_PLANNING-005-SC06"
+            "SUB_ECON_PLANNING-005-SC06",
+            "SUB_ECON_PLANNING-005-SC09",
+            "SUB_ECON_PLANNING-005-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ECON_PLANNING-005-SC01",
@@ -36990,13 +37336,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-001-SC01",
-            "SUB_SCI_EVS-001-SC02"
+            "SUB_SCI_EVS-001-SC02",
+            "SUB_SCI_EVS-001-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-001-SC01",
             "SUB_SCI_EVS-001-SC02",
             "SUB_SCI_EVS-001-SC03",
-            "SUB_SCI_EVS-001-SC04"
+            "SUB_SCI_EVS-001-SC04",
+            "SUB_SCI_EVS-001-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-001-SC01",
@@ -37004,7 +37352,8 @@
             "SUB_SCI_EVS-001-SC03",
             "SUB_SCI_EVS-001-SC04",
             "SUB_SCI_EVS-001-SC05",
-            "SUB_SCI_EVS-001-SC06"
+            "SUB_SCI_EVS-001-SC06",
+            "SUB_SCI_EVS-001-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-001-SC01",
@@ -37306,13 +37655,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-003-SC01",
-            "SUB_SCI_EVS-003-SC02"
+            "SUB_SCI_EVS-003-SC02",
+            "SUB_SCI_EVS-003-SC09",
+            "SUB_SCI_EVS-003-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-003-SC01",
             "SUB_SCI_EVS-003-SC02",
             "SUB_SCI_EVS-003-SC03",
-            "SUB_SCI_EVS-003-SC04"
+            "SUB_SCI_EVS-003-SC04",
+            "SUB_SCI_EVS-003-SC09",
+            "SUB_SCI_EVS-003-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-003-SC01",
@@ -37320,7 +37673,9 @@
             "SUB_SCI_EVS-003-SC03",
             "SUB_SCI_EVS-003-SC04",
             "SUB_SCI_EVS-003-SC05",
-            "SUB_SCI_EVS-003-SC06"
+            "SUB_SCI_EVS-003-SC06",
+            "SUB_SCI_EVS-003-SC09",
+            "SUB_SCI_EVS-003-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-003-SC01",
@@ -37616,13 +37971,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-005-SC01",
-            "SUB_SCI_EVS-005-SC02"
+            "SUB_SCI_EVS-005-SC02",
+            "SUB_SCI_EVS-005-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-005-SC01",
             "SUB_SCI_EVS-005-SC02",
             "SUB_SCI_EVS-005-SC03",
-            "SUB_SCI_EVS-005-SC04"
+            "SUB_SCI_EVS-005-SC04",
+            "SUB_SCI_EVS-005-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-005-SC01",
@@ -37630,7 +37987,8 @@
             "SUB_SCI_EVS-005-SC03",
             "SUB_SCI_EVS-005-SC04",
             "SUB_SCI_EVS-005-SC05",
-            "SUB_SCI_EVS-005-SC06"
+            "SUB_SCI_EVS-005-SC06",
+            "SUB_SCI_EVS-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-005-SC01",
@@ -37932,13 +38290,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-007-SC01",
-            "SUB_SCI_EVS-007-SC02"
+            "SUB_SCI_EVS-007-SC02",
+            "SUB_SCI_EVS-007-SC09",
+            "SUB_SCI_EVS-007-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-007-SC01",
             "SUB_SCI_EVS-007-SC02",
             "SUB_SCI_EVS-007-SC03",
-            "SUB_SCI_EVS-007-SC04"
+            "SUB_SCI_EVS-007-SC04",
+            "SUB_SCI_EVS-007-SC09",
+            "SUB_SCI_EVS-007-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-007-SC01",
@@ -37946,7 +38308,9 @@
             "SUB_SCI_EVS-007-SC03",
             "SUB_SCI_EVS-007-SC04",
             "SUB_SCI_EVS-007-SC05",
-            "SUB_SCI_EVS-007-SC06"
+            "SUB_SCI_EVS-007-SC06",
+            "SUB_SCI_EVS-007-SC09",
+            "SUB_SCI_EVS-007-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-007-SC01",
@@ -38141,13 +38505,25 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-008-SC01",
-            "SUB_SCI_EVS-008-SC02"
+            "SUB_SCI_EVS-008-SC02",
+            "SUB_SCI_EVS-008-SC09",
+            "SUB_SCI_EVS-008-SC11",
+            "SUB_SCI_EVS-008-SC13",
+            "SUB_SCI_EVS-008-SC14",
+            "SUB_SCI_EVS-008-SC15",
+            "SUB_SCI_EVS-008-SC16"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-008-SC01",
             "SUB_SCI_EVS-008-SC02",
             "SUB_SCI_EVS-008-SC03",
-            "SUB_SCI_EVS-008-SC04"
+            "SUB_SCI_EVS-008-SC04",
+            "SUB_SCI_EVS-008-SC09",
+            "SUB_SCI_EVS-008-SC11",
+            "SUB_SCI_EVS-008-SC13",
+            "SUB_SCI_EVS-008-SC14",
+            "SUB_SCI_EVS-008-SC15",
+            "SUB_SCI_EVS-008-SC16"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-008-SC01",
@@ -38155,7 +38531,15 @@
             "SUB_SCI_EVS-008-SC03",
             "SUB_SCI_EVS-008-SC04",
             "SUB_SCI_EVS-008-SC05",
-            "SUB_SCI_EVS-008-SC06"
+            "SUB_SCI_EVS-008-SC06",
+            "SUB_SCI_EVS-008-SC09",
+            "SUB_SCI_EVS-008-SC10",
+            "SUB_SCI_EVS-008-SC11",
+            "SUB_SCI_EVS-008-SC12",
+            "SUB_SCI_EVS-008-SC13",
+            "SUB_SCI_EVS-008-SC14",
+            "SUB_SCI_EVS-008-SC15",
+            "SUB_SCI_EVS-008-SC16"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-008-SC01",
@@ -38321,13 +38705,19 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-009-SC01",
-            "SUB_SCI_EVS-009-SC02"
+            "SUB_SCI_EVS-009-SC02",
+            "SUB_SCI_EVS-009-SC09",
+            "SUB_SCI_EVS-009-SC10",
+            "SUB_SCI_EVS-009-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-009-SC01",
             "SUB_SCI_EVS-009-SC02",
             "SUB_SCI_EVS-009-SC03",
-            "SUB_SCI_EVS-009-SC04"
+            "SUB_SCI_EVS-009-SC04",
+            "SUB_SCI_EVS-009-SC09",
+            "SUB_SCI_EVS-009-SC10",
+            "SUB_SCI_EVS-009-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-009-SC01",
@@ -38335,7 +38725,10 @@
             "SUB_SCI_EVS-009-SC03",
             "SUB_SCI_EVS-009-SC04",
             "SUB_SCI_EVS-009-SC05",
-            "SUB_SCI_EVS-009-SC06"
+            "SUB_SCI_EVS-009-SC06",
+            "SUB_SCI_EVS-009-SC09",
+            "SUB_SCI_EVS-009-SC10",
+            "SUB_SCI_EVS-009-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-009-SC01",
@@ -38482,13 +38875,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-010-SC01",
-            "SUB_SCI_EVS-010-SC02"
+            "SUB_SCI_EVS-010-SC02",
+            "SUB_SCI_EVS-010-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-010-SC01",
             "SUB_SCI_EVS-010-SC02",
             "SUB_SCI_EVS-010-SC03",
-            "SUB_SCI_EVS-010-SC04"
+            "SUB_SCI_EVS-010-SC04",
+            "SUB_SCI_EVS-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-010-SC01",
@@ -38496,7 +38891,8 @@
             "SUB_SCI_EVS-010-SC03",
             "SUB_SCI_EVS-010-SC04",
             "SUB_SCI_EVS-010-SC05",
-            "SUB_SCI_EVS-010-SC06"
+            "SUB_SCI_EVS-010-SC06",
+            "SUB_SCI_EVS-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-010-SC01",
@@ -38641,13 +39037,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-011-SC01",
-            "SUB_SCI_EVS-011-SC02"
+            "SUB_SCI_EVS-011-SC02",
+            "SUB_SCI_EVS-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-011-SC01",
             "SUB_SCI_EVS-011-SC02",
             "SUB_SCI_EVS-011-SC03",
-            "SUB_SCI_EVS-011-SC04"
+            "SUB_SCI_EVS-011-SC04",
+            "SUB_SCI_EVS-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-011-SC01",
@@ -38655,7 +39053,8 @@
             "SUB_SCI_EVS-011-SC03",
             "SUB_SCI_EVS-011-SC04",
             "SUB_SCI_EVS-011-SC05",
-            "SUB_SCI_EVS-011-SC06"
+            "SUB_SCI_EVS-011-SC06",
+            "SUB_SCI_EVS-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-011-SC01",
@@ -38814,13 +39213,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-012-SC01",
-            "SUB_SCI_EVS-012-SC02"
+            "SUB_SCI_EVS-012-SC02",
+            "SUB_SCI_EVS-012-SC09",
+            "SUB_SCI_EVS-012-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-012-SC01",
             "SUB_SCI_EVS-012-SC02",
             "SUB_SCI_EVS-012-SC03",
-            "SUB_SCI_EVS-012-SC04"
+            "SUB_SCI_EVS-012-SC04",
+            "SUB_SCI_EVS-012-SC09",
+            "SUB_SCI_EVS-012-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-012-SC01",
@@ -38828,7 +39231,10 @@
             "SUB_SCI_EVS-012-SC03",
             "SUB_SCI_EVS-012-SC04",
             "SUB_SCI_EVS-012-SC05",
-            "SUB_SCI_EVS-012-SC06"
+            "SUB_SCI_EVS-012-SC06",
+            "SUB_SCI_EVS-012-SC09",
+            "SUB_SCI_EVS-012-SC10",
+            "SUB_SCI_EVS-012-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-012-SC01",
@@ -39275,13 +39681,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-015-SC01",
-            "SUB_SCI_EVS-015-SC02"
+            "SUB_SCI_EVS-015-SC02",
+            "SUB_SCI_EVS-015-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-015-SC01",
             "SUB_SCI_EVS-015-SC02",
             "SUB_SCI_EVS-015-SC03",
-            "SUB_SCI_EVS-015-SC04"
+            "SUB_SCI_EVS-015-SC04",
+            "SUB_SCI_EVS-015-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-015-SC01",
@@ -39289,7 +39697,8 @@
             "SUB_SCI_EVS-015-SC03",
             "SUB_SCI_EVS-015-SC04",
             "SUB_SCI_EVS-015-SC05",
-            "SUB_SCI_EVS-015-SC06"
+            "SUB_SCI_EVS-015-SC06",
+            "SUB_SCI_EVS-015-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-015-SC01",
@@ -39448,13 +39857,19 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-016-SC01",
-            "SUB_SCI_EVS-016-SC02"
+            "SUB_SCI_EVS-016-SC02",
+            "SUB_SCI_EVS-016-SC09",
+            "SUB_SCI_EVS-016-SC10",
+            "SUB_SCI_EVS-016-SC11"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-016-SC01",
             "SUB_SCI_EVS-016-SC02",
             "SUB_SCI_EVS-016-SC03",
-            "SUB_SCI_EVS-016-SC04"
+            "SUB_SCI_EVS-016-SC04",
+            "SUB_SCI_EVS-016-SC09",
+            "SUB_SCI_EVS-016-SC10",
+            "SUB_SCI_EVS-016-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-016-SC01",
@@ -39462,7 +39877,10 @@
             "SUB_SCI_EVS-016-SC03",
             "SUB_SCI_EVS-016-SC04",
             "SUB_SCI_EVS-016-SC05",
-            "SUB_SCI_EVS-016-SC06"
+            "SUB_SCI_EVS-016-SC06",
+            "SUB_SCI_EVS-016-SC09",
+            "SUB_SCI_EVS-016-SC10",
+            "SUB_SCI_EVS-016-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-016-SC01",
@@ -39616,13 +40034,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-017-SC01",
-            "SUB_SCI_EVS-017-SC02"
+            "SUB_SCI_EVS-017-SC02",
+            "SUB_SCI_EVS-017-SC09",
+            "SUB_SCI_EVS-017-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-017-SC01",
             "SUB_SCI_EVS-017-SC02",
             "SUB_SCI_EVS-017-SC03",
-            "SUB_SCI_EVS-017-SC04"
+            "SUB_SCI_EVS-017-SC04",
+            "SUB_SCI_EVS-017-SC09",
+            "SUB_SCI_EVS-017-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-017-SC01",
@@ -39630,7 +40052,9 @@
             "SUB_SCI_EVS-017-SC03",
             "SUB_SCI_EVS-017-SC04",
             "SUB_SCI_EVS-017-SC05",
-            "SUB_SCI_EVS-017-SC06"
+            "SUB_SCI_EVS-017-SC06",
+            "SUB_SCI_EVS-017-SC09",
+            "SUB_SCI_EVS-017-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-017-SC01",
@@ -39825,13 +40249,29 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-018-SC01",
-            "SUB_SCI_EVS-018-SC02"
+            "SUB_SCI_EVS-018-SC02",
+            "SUB_SCI_EVS-018-SC09",
+            "SUB_SCI_EVS-018-SC10",
+            "SUB_SCI_EVS-018-SC11",
+            "SUB_SCI_EVS-018-SC12",
+            "SUB_SCI_EVS-018-SC13",
+            "SUB_SCI_EVS-018-SC14",
+            "SUB_SCI_EVS-018-SC15",
+            "SUB_SCI_EVS-018-SC16"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-018-SC01",
             "SUB_SCI_EVS-018-SC02",
             "SUB_SCI_EVS-018-SC03",
-            "SUB_SCI_EVS-018-SC04"
+            "SUB_SCI_EVS-018-SC04",
+            "SUB_SCI_EVS-018-SC09",
+            "SUB_SCI_EVS-018-SC10",
+            "SUB_SCI_EVS-018-SC11",
+            "SUB_SCI_EVS-018-SC12",
+            "SUB_SCI_EVS-018-SC13",
+            "SUB_SCI_EVS-018-SC14",
+            "SUB_SCI_EVS-018-SC15",
+            "SUB_SCI_EVS-018-SC16"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-018-SC01",
@@ -39839,7 +40279,15 @@
             "SUB_SCI_EVS-018-SC03",
             "SUB_SCI_EVS-018-SC04",
             "SUB_SCI_EVS-018-SC05",
-            "SUB_SCI_EVS-018-SC06"
+            "SUB_SCI_EVS-018-SC06",
+            "SUB_SCI_EVS-018-SC09",
+            "SUB_SCI_EVS-018-SC10",
+            "SUB_SCI_EVS-018-SC11",
+            "SUB_SCI_EVS-018-SC12",
+            "SUB_SCI_EVS-018-SC13",
+            "SUB_SCI_EVS-018-SC14",
+            "SUB_SCI_EVS-018-SC15",
+            "SUB_SCI_EVS-018-SC16"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-018-SC01",
@@ -40141,13 +40589,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_SCI_EVS-020-SC01",
-            "SUB_SCI_EVS-020-SC02"
+            "SUB_SCI_EVS-020-SC02",
+            "SUB_SCI_EVS-020-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_SCI_EVS-020-SC01",
             "SUB_SCI_EVS-020-SC02",
             "SUB_SCI_EVS-020-SC03",
-            "SUB_SCI_EVS-020-SC04"
+            "SUB_SCI_EVS-020-SC04",
+            "SUB_SCI_EVS-020-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-020-SC01",
@@ -40155,7 +40605,8 @@
             "SUB_SCI_EVS-020-SC03",
             "SUB_SCI_EVS-020-SC04",
             "SUB_SCI_EVS-020-SC05",
-            "SUB_SCI_EVS-020-SC06"
+            "SUB_SCI_EVS-020-SC06",
+            "SUB_SCI_EVS-020-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-020-SC01",
@@ -40320,7 +40771,10 @@
             "SUB_COMP_IT-001-SC01",
             "SUB_COMP_IT-001-SC02",
             "SUB_COMP_IT-001-SC03",
-            "SUB_COMP_IT-001-SC04"
+            "SUB_COMP_IT-001-SC04",
+            "SUB_COMP_IT-001-SC09",
+            "SUB_COMP_IT-001-SC10",
+            "SUB_COMP_IT-001-SC11"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-001-SC01",
@@ -40328,7 +40782,10 @@
             "SUB_COMP_IT-001-SC03",
             "SUB_COMP_IT-001-SC04",
             "SUB_COMP_IT-001-SC05",
-            "SUB_COMP_IT-001-SC06"
+            "SUB_COMP_IT-001-SC06",
+            "SUB_COMP_IT-001-SC09",
+            "SUB_COMP_IT-001-SC10",
+            "SUB_COMP_IT-001-SC11"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-001-SC01",
@@ -40788,7 +41245,9 @@
             "SUB_COMP_IT-004-SC01",
             "SUB_COMP_IT-004-SC02",
             "SUB_COMP_IT-004-SC03",
-            "SUB_COMP_IT-004-SC04"
+            "SUB_COMP_IT-004-SC04",
+            "SUB_COMP_IT-004-SC09",
+            "SUB_COMP_IT-004-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-004-SC01",
@@ -40796,7 +41255,9 @@
             "SUB_COMP_IT-004-SC03",
             "SUB_COMP_IT-004-SC04",
             "SUB_COMP_IT-004-SC05",
-            "SUB_COMP_IT-004-SC06"
+            "SUB_COMP_IT-004-SC06",
+            "SUB_COMP_IT-004-SC09",
+            "SUB_COMP_IT-004-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-004-SC01",
@@ -41098,7 +41559,8 @@
             "SUB_COMP_IT-006-SC01",
             "SUB_COMP_IT-006-SC02",
             "SUB_COMP_IT-006-SC03",
-            "SUB_COMP_IT-006-SC04"
+            "SUB_COMP_IT-006-SC04",
+            "SUB_COMP_IT-006-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-006-SC01",
@@ -41106,7 +41568,8 @@
             "SUB_COMP_IT-006-SC03",
             "SUB_COMP_IT-006-SC04",
             "SUB_COMP_IT-006-SC05",
-            "SUB_COMP_IT-006-SC06"
+            "SUB_COMP_IT-006-SC06",
+            "SUB_COMP_IT-006-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-006-SC01",
@@ -41407,7 +41870,8 @@
             "SUB_COMP_IT-008-SC01",
             "SUB_COMP_IT-008-SC02",
             "SUB_COMP_IT-008-SC03",
-            "SUB_COMP_IT-008-SC04"
+            "SUB_COMP_IT-008-SC04",
+            "SUB_COMP_IT-008-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-008-SC01",
@@ -41415,7 +41879,8 @@
             "SUB_COMP_IT-008-SC03",
             "SUB_COMP_IT-008-SC04",
             "SUB_COMP_IT-008-SC05",
-            "SUB_COMP_IT-008-SC06"
+            "SUB_COMP_IT-008-SC06",
+            "SUB_COMP_IT-008-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-008-SC01",
@@ -41566,7 +42031,8 @@
             "SUB_COMP_IT-009-SC01",
             "SUB_COMP_IT-009-SC02",
             "SUB_COMP_IT-009-SC03",
-            "SUB_COMP_IT-009-SC04"
+            "SUB_COMP_IT-009-SC04",
+            "SUB_COMP_IT-009-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-009-SC01",
@@ -41574,7 +42040,8 @@
             "SUB_COMP_IT-009-SC03",
             "SUB_COMP_IT-009-SC04",
             "SUB_COMP_IT-009-SC05",
-            "SUB_COMP_IT-009-SC06"
+            "SUB_COMP_IT-009-SC06",
+            "SUB_COMP_IT-009-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-009-SC01",
@@ -41725,7 +42192,8 @@
             "SUB_COMP_IT-010-SC01",
             "SUB_COMP_IT-010-SC02",
             "SUB_COMP_IT-010-SC03",
-            "SUB_COMP_IT-010-SC04"
+            "SUB_COMP_IT-010-SC04",
+            "SUB_COMP_IT-010-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-010-SC01",
@@ -41733,7 +42201,8 @@
             "SUB_COMP_IT-010-SC03",
             "SUB_COMP_IT-010-SC04",
             "SUB_COMP_IT-010-SC05",
-            "SUB_COMP_IT-010-SC06"
+            "SUB_COMP_IT-010-SC06",
+            "SUB_COMP_IT-010-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-010-SC01",
@@ -41884,7 +42353,8 @@
             "SUB_COMP_IT-011-SC01",
             "SUB_COMP_IT-011-SC02",
             "SUB_COMP_IT-011-SC03",
-            "SUB_COMP_IT-011-SC04"
+            "SUB_COMP_IT-011-SC04",
+            "SUB_COMP_IT-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-011-SC01",
@@ -41892,7 +42362,8 @@
             "SUB_COMP_IT-011-SC03",
             "SUB_COMP_IT-011-SC04",
             "SUB_COMP_IT-011-SC05",
-            "SUB_COMP_IT-011-SC06"
+            "SUB_COMP_IT-011-SC06",
+            "SUB_COMP_IT-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-011-SC01",
@@ -42972,7 +43443,11 @@
             "SUB_CDP_PEDAGOGY-006-SC03",
             "SUB_CDP_PEDAGOGY-006-SC04",
             "SUB_CDP_PEDAGOGY-006-SC05",
-            "SUB_CDP_PEDAGOGY-006-SC06"
+            "SUB_CDP_PEDAGOGY-006-SC06",
+            "SUB_CDP_PEDAGOGY-006-SC09",
+            "SUB_CDP_PEDAGOGY-006-SC10",
+            "SUB_CDP_PEDAGOGY-006-SC11",
+            "SUB_CDP_PEDAGOGY-006-SC12"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_CDP_PEDAGOGY-006-SC01",
@@ -43134,7 +43609,8 @@
             "SUB_CDP_PEDAGOGY-007-SC03",
             "SUB_CDP_PEDAGOGY-007-SC04",
             "SUB_CDP_PEDAGOGY-007-SC05",
-            "SUB_CDP_PEDAGOGY-007-SC06"
+            "SUB_CDP_PEDAGOGY-007-SC06",
+            "SUB_CDP_PEDAGOGY-007-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_CDP_PEDAGOGY-007-SC01",
@@ -43300,7 +43776,9 @@
             "SUB_CDP_PEDAGOGY-008-SC03",
             "SUB_CDP_PEDAGOGY-008-SC04",
             "SUB_CDP_PEDAGOGY-008-SC05",
-            "SUB_CDP_PEDAGOGY-008-SC06"
+            "SUB_CDP_PEDAGOGY-008-SC06",
+            "SUB_CDP_PEDAGOGY-008-SC09",
+            "SUB_CDP_PEDAGOGY-008-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_CDP_PEDAGOGY-008-SC01",
@@ -43617,7 +44095,9 @@
             "SUB_CDP_PEDAGOGY-010-SC03",
             "SUB_CDP_PEDAGOGY-010-SC04",
             "SUB_CDP_PEDAGOGY-010-SC05",
-            "SUB_CDP_PEDAGOGY-010-SC06"
+            "SUB_CDP_PEDAGOGY-010-SC06",
+            "SUB_CDP_PEDAGOGY-010-SC09",
+            "SUB_CDP_PEDAGOGY-010-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_CDP_PEDAGOGY-010-SC01",
@@ -45277,7 +45757,8 @@
             "SUB_LAW_POLICE_CRIME-001-SC03",
             "SUB_LAW_POLICE_CRIME-001-SC04",
             "SUB_LAW_POLICE_CRIME-001-SC05",
-            "SUB_LAW_POLICE_CRIME-001-SC06"
+            "SUB_LAW_POLICE_CRIME-001-SC06",
+            "SUB_LAW_POLICE_CRIME-001-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_LAW_POLICE_CRIME-001-SC01",
@@ -46643,7 +47124,9 @@
             "SUB_LAW_POLICE_CRIME-010-SC03",
             "SUB_LAW_POLICE_CRIME-010-SC04",
             "SUB_LAW_POLICE_CRIME-010-SC05",
-            "SUB_LAW_POLICE_CRIME-010-SC06"
+            "SUB_LAW_POLICE_CRIME-010-SC06",
+            "SUB_LAW_POLICE_CRIME-010-SC09",
+            "SUB_LAW_POLICE_CRIME-010-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_LAW_POLICE_CRIME-010-SC01",
@@ -47103,7 +47586,8 @@
             "SUB_HEALTH_NURSING_ICDS-003-SC03",
             "SUB_HEALTH_NURSING_ICDS-003-SC04",
             "SUB_HEALTH_NURSING_ICDS-003-SC05",
-            "SUB_HEALTH_NURSING_ICDS-003-SC06"
+            "SUB_HEALTH_NURSING_ICDS-003-SC06",
+            "SUB_HEALTH_NURSING_ICDS-003-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HEALTH_NURSING_ICDS-003-SC01",
@@ -47412,7 +47896,8 @@
             "SUB_HEALTH_NURSING_ICDS-005-SC03",
             "SUB_HEALTH_NURSING_ICDS-005-SC04",
             "SUB_HEALTH_NURSING_ICDS-005-SC05",
-            "SUB_HEALTH_NURSING_ICDS-005-SC06"
+            "SUB_HEALTH_NURSING_ICDS-005-SC06",
+            "SUB_HEALTH_NURSING_ICDS-005-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HEALTH_NURSING_ICDS-005-SC01",
@@ -49819,7 +50304,11 @@
             "SUB_ENG_LANG-020-SC03",
             "SUB_ENG_LANG-020-SC04",
             "SUB_ENG_LANG-020-SC05",
-            "SUB_ENG_LANG-020-SC06"
+            "SUB_ENG_LANG-020-SC06",
+            "SUB_ENG_LANG-020-SC09",
+            "SUB_ENG_LANG-020-SC10",
+            "SUB_ENG_LANG-020-SC11",
+            "SUB_ENG_LANG-020-SC12"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ENG_LANG-020-SC01",
@@ -49978,13 +50467,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-020-SC01",
-            "SUB_BENG_LANG-020-SC02"
+            "SUB_BENG_LANG-020-SC02",
+            "SUB_BENG_LANG-020-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-020-SC01",
             "SUB_BENG_LANG-020-SC02",
             "SUB_BENG_LANG-020-SC03",
-            "SUB_BENG_LANG-020-SC04"
+            "SUB_BENG_LANG-020-SC04",
+            "SUB_BENG_LANG-020-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-020-SC01",
@@ -49992,7 +50483,8 @@
             "SUB_BENG_LANG-020-SC03",
             "SUB_BENG_LANG-020-SC04",
             "SUB_BENG_LANG-020-SC05",
-            "SUB_BENG_LANG-020-SC06"
+            "SUB_BENG_LANG-020-SC06",
+            "SUB_BENG_LANG-020-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-020-SC01",
@@ -50653,7 +51145,8 @@
             "SUB_CDP_PEDAGOGY-011-SC03",
             "SUB_CDP_PEDAGOGY-011-SC04",
             "SUB_CDP_PEDAGOGY-011-SC05",
-            "SUB_CDP_PEDAGOGY-011-SC06"
+            "SUB_CDP_PEDAGOGY-011-SC06",
+            "SUB_CDP_PEDAGOGY-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_CDP_PEDAGOGY-011-SC01",
@@ -50816,13 +51309,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_LAW_POLICE_CRIME-011-SC01",
-            "SUB_LAW_POLICE_CRIME-011-SC02"
+            "SUB_LAW_POLICE_CRIME-011-SC02",
+            "SUB_LAW_POLICE_CRIME-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_LAW_POLICE_CRIME-011-SC01",
             "SUB_LAW_POLICE_CRIME-011-SC02",
             "SUB_LAW_POLICE_CRIME-011-SC03",
-            "SUB_LAW_POLICE_CRIME-011-SC04"
+            "SUB_LAW_POLICE_CRIME-011-SC04",
+            "SUB_LAW_POLICE_CRIME-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_LAW_POLICE_CRIME-011-SC01",
@@ -50830,7 +51325,9 @@
             "SUB_LAW_POLICE_CRIME-011-SC03",
             "SUB_LAW_POLICE_CRIME-011-SC04",
             "SUB_LAW_POLICE_CRIME-011-SC05",
-            "SUB_LAW_POLICE_CRIME-011-SC06"
+            "SUB_LAW_POLICE_CRIME-011-SC06",
+            "SUB_LAW_POLICE_CRIME-011-SC09",
+            "SUB_LAW_POLICE_CRIME-011-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_LAW_POLICE_CRIME-011-SC01",
@@ -50921,7 +51418,9 @@
             "Divisibility, prime-factor and multiple-check option filtering",
             "Percentage-to-fraction and reciprocal speed conversion tables",
             "Approximation and bounding techniques in data-heavy problems",
-            "Zero-algebra unitary and ratio-scaling verification in word problems"
+            "Zero-algebra unitary and ratio-scaling verification in word problems",
+            "Clocks: angle between hour and minute hands, coincidence, opposite hands, and time gain or loss in faulty clocks",
+            "Calendar: odd-day calculation, leap-year rules and determination of the day of the week"
           ],
           "bn": [
             "দ্রুত মানসিক যোগ, বিয়োগ ও পরিপূরক বিভাজন",
@@ -50931,7 +51430,9 @@
             "বিভাজ্যতা ও মৌলিক উৎপাদক দিয়ে অপশন বাছাই",
             "শতকরা থেকে ভগ্নাংশে দ্রুত রূপান্তর সারণি",
             "জটিল তথ্যের অঙ্কে আসন্নমান ও সীমা নির্ধারণ কৌশল",
-            "কথার অঙ্কে বীজগণিত ছাড়া ঐকিক ও অনুপাত স্কেলিং যাচাই"
+            "কথার অঙ্কে বীজগণিত ছাড়া ঐকিক ও অনুপাত স্কেলিং যাচাই",
+            "ঘড়ি সংক্রান্ত অঙ্ক: ঘণ্টা ও মিনিটের কাঁটার কোণ, সমাপতন, বিপরীত অবস্থান এবং ভুল ঘড়িতে সময় লাভ ও ক্ষতি",
+            "ক্যালেন্ডার ও দিন গণনার অঙ্ক: অতিরিক্ত দিন পদ্ধতি, লিপ ইয়ারের নিয়ম এবং বার নির্ণয়"
           ]
         },
         "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -50975,18 +51476,32 @@
             "subConceptId": "SUB_MATH_ARITH-026-SC08",
             "en": "Zero-algebra unitary and ratio-scaling verification in word problems",
             "bn": "কথার অঙ্কে বীজগণিত ছাড়া ঐকিক ও অনুপাত স্কেলিং যাচাই"
+          },
+          {
+            "subConceptId": "SUB_MATH_ARITH-026-SC09",
+            "en": "Clocks: angle between hour and minute hands, coincidence, opposite hands, and time gain or loss in faulty clocks",
+            "bn": "ঘড়ি সংক্রান্ত অঙ্ক: ঘণ্টা ও মিনিটের কাঁটার কোণ, সমাপতন, বিপরীত অবস্থান এবং ভুল ঘড়িতে সময় লাভ ও ক্ষতি"
+          },
+          {
+            "subConceptId": "SUB_MATH_ARITH-026-SC10",
+            "en": "Calendar: odd-day calculation, leap-year rules and determination of the day of the week",
+            "bn": "ক্যালেন্ডার ও দিন গণনার অঙ্ক: অতিরিক্ত দিন পদ্ধতি, লিপ ইয়ারের নিয়ম এবং বার নির্ণয়"
           }
         ],
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_MATH_ARITH-026-SC01",
-            "SUB_MATH_ARITH-026-SC02"
+            "SUB_MATH_ARITH-026-SC02",
+            "SUB_MATH_ARITH-026-SC09",
+            "SUB_MATH_ARITH-026-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_MATH_ARITH-026-SC01",
             "SUB_MATH_ARITH-026-SC02",
             "SUB_MATH_ARITH-026-SC03",
-            "SUB_MATH_ARITH-026-SC04"
+            "SUB_MATH_ARITH-026-SC04",
+            "SUB_MATH_ARITH-026-SC09",
+            "SUB_MATH_ARITH-026-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_MATH_ARITH-026-SC01",
@@ -50994,7 +51509,9 @@
             "SUB_MATH_ARITH-026-SC03",
             "SUB_MATH_ARITH-026-SC04",
             "SUB_MATH_ARITH-026-SC05",
-            "SUB_MATH_ARITH-026-SC06"
+            "SUB_MATH_ARITH-026-SC06",
+            "SUB_MATH_ARITH-026-SC09",
+            "SUB_MATH_ARITH-026-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_MATH_ARITH-026-SC01",
@@ -51004,7 +51521,9 @@
             "SUB_MATH_ARITH-026-SC05",
             "SUB_MATH_ARITH-026-SC06",
             "SUB_MATH_ARITH-026-SC07",
-            "SUB_MATH_ARITH-026-SC08"
+            "SUB_MATH_ARITH-026-SC08",
+            "SUB_MATH_ARITH-026-SC09",
+            "SUB_MATH_ARITH-026-SC10"
           ]
         },
         "depthSubsumptionProof": [
@@ -51347,13 +51866,25 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GI_REASONING-019-SC01",
-            "SUB_GI_REASONING-019-SC02"
+            "SUB_GI_REASONING-019-SC02",
+            "SUB_GI_REASONING-019-SC11",
+            "SUB_GI_REASONING-019-SC12",
+            "SUB_GI_REASONING-019-SC13",
+            "SUB_GI_REASONING-019-SC14",
+            "SUB_GI_REASONING-019-SC15"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GI_REASONING-019-SC01",
             "SUB_GI_REASONING-019-SC02",
             "SUB_GI_REASONING-019-SC03",
-            "SUB_GI_REASONING-019-SC04"
+            "SUB_GI_REASONING-019-SC04",
+            "SUB_GI_REASONING-019-SC09",
+            "SUB_GI_REASONING-019-SC10",
+            "SUB_GI_REASONING-019-SC11",
+            "SUB_GI_REASONING-019-SC12",
+            "SUB_GI_REASONING-019-SC13",
+            "SUB_GI_REASONING-019-SC14",
+            "SUB_GI_REASONING-019-SC15"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GI_REASONING-019-SC01",
@@ -51361,7 +51892,14 @@
             "SUB_GI_REASONING-019-SC03",
             "SUB_GI_REASONING-019-SC04",
             "SUB_GI_REASONING-019-SC05",
-            "SUB_GI_REASONING-019-SC06"
+            "SUB_GI_REASONING-019-SC06",
+            "SUB_GI_REASONING-019-SC09",
+            "SUB_GI_REASONING-019-SC10",
+            "SUB_GI_REASONING-019-SC11",
+            "SUB_GI_REASONING-019-SC12",
+            "SUB_GI_REASONING-019-SC13",
+            "SUB_GI_REASONING-019-SC14",
+            "SUB_GI_REASONING-019-SC15"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GI_REASONING-019-SC01",
@@ -52033,13 +52571,25 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_BENG_LANG-022-SC01",
-            "SUB_BENG_LANG-022-SC02"
+            "SUB_BENG_LANG-022-SC02",
+            "SUB_BENG_LANG-022-SC09",
+            "SUB_BENG_LANG-022-SC10",
+            "SUB_BENG_LANG-022-SC11",
+            "SUB_BENG_LANG-022-SC12",
+            "SUB_BENG_LANG-022-SC13",
+            "SUB_BENG_LANG-022-SC14"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_BENG_LANG-022-SC01",
             "SUB_BENG_LANG-022-SC02",
             "SUB_BENG_LANG-022-SC03",
-            "SUB_BENG_LANG-022-SC04"
+            "SUB_BENG_LANG-022-SC04",
+            "SUB_BENG_LANG-022-SC09",
+            "SUB_BENG_LANG-022-SC10",
+            "SUB_BENG_LANG-022-SC11",
+            "SUB_BENG_LANG-022-SC12",
+            "SUB_BENG_LANG-022-SC13",
+            "SUB_BENG_LANG-022-SC14"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_BENG_LANG-022-SC01",
@@ -52047,7 +52597,13 @@
             "SUB_BENG_LANG-022-SC03",
             "SUB_BENG_LANG-022-SC04",
             "SUB_BENG_LANG-022-SC05",
-            "SUB_BENG_LANG-022-SC06"
+            "SUB_BENG_LANG-022-SC06",
+            "SUB_BENG_LANG-022-SC09",
+            "SUB_BENG_LANG-022-SC10",
+            "SUB_BENG_LANG-022-SC11",
+            "SUB_BENG_LANG-022-SC12",
+            "SUB_BENG_LANG-022-SC13",
+            "SUB_BENG_LANG-022-SC14"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_BENG_LANG-022-SC01",
@@ -52206,13 +52762,15 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GK_STATIC_CA-011-SC01",
-            "SUB_GK_STATIC_CA-011-SC02"
+            "SUB_GK_STATIC_CA-011-SC02",
+            "SUB_GK_STATIC_CA-011-SC09"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GK_STATIC_CA-011-SC01",
             "SUB_GK_STATIC_CA-011-SC02",
             "SUB_GK_STATIC_CA-011-SC03",
-            "SUB_GK_STATIC_CA-011-SC04"
+            "SUB_GK_STATIC_CA-011-SC04",
+            "SUB_GK_STATIC_CA-011-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GK_STATIC_CA-011-SC01",
@@ -52220,7 +52778,8 @@
             "SUB_GK_STATIC_CA-011-SC03",
             "SUB_GK_STATIC_CA-011-SC04",
             "SUB_GK_STATIC_CA-011-SC05",
-            "SUB_GK_STATIC_CA-011-SC06"
+            "SUB_GK_STATIC_CA-011-SC06",
+            "SUB_GK_STATIC_CA-011-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GK_STATIC_CA-011-SC01",
@@ -52567,7 +53126,12 @@
             "SUB_HIST_INDIA_WB-016-SC01",
             "SUB_HIST_INDIA_WB-016-SC02",
             "SUB_HIST_INDIA_WB-016-SC03",
-            "SUB_HIST_INDIA_WB-016-SC04"
+            "SUB_HIST_INDIA_WB-016-SC04",
+            "SUB_HIST_INDIA_WB-016-SC09",
+            "SUB_HIST_INDIA_WB-016-SC10",
+            "SUB_HIST_INDIA_WB-016-SC11",
+            "SUB_HIST_INDIA_WB-016-SC12",
+            "SUB_HIST_INDIA_WB-016-SC13"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_HIST_INDIA_WB-016-SC01",
@@ -52575,7 +53139,12 @@
             "SUB_HIST_INDIA_WB-016-SC03",
             "SUB_HIST_INDIA_WB-016-SC04",
             "SUB_HIST_INDIA_WB-016-SC05",
-            "SUB_HIST_INDIA_WB-016-SC06"
+            "SUB_HIST_INDIA_WB-016-SC06",
+            "SUB_HIST_INDIA_WB-016-SC09",
+            "SUB_HIST_INDIA_WB-016-SC10",
+            "SUB_HIST_INDIA_WB-016-SC11",
+            "SUB_HIST_INDIA_WB-016-SC12",
+            "SUB_HIST_INDIA_WB-016-SC13"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_HIST_INDIA_WB-016-SC01",
@@ -52740,13 +53309,17 @@
         "levelSubConceptSets": {
           "LEVEL_1_CLASS_VIII": [
             "SUB_GEO_INDIA_WB-016-SC01",
-            "SUB_GEO_INDIA_WB-016-SC02"
+            "SUB_GEO_INDIA_WB-016-SC02",
+            "SUB_GEO_INDIA_WB-016-SC09",
+            "SUB_GEO_INDIA_WB-016-SC10"
           ],
           "LEVEL_2_CLASS_X": [
             "SUB_GEO_INDIA_WB-016-SC01",
             "SUB_GEO_INDIA_WB-016-SC02",
             "SUB_GEO_INDIA_WB-016-SC03",
-            "SUB_GEO_INDIA_WB-016-SC04"
+            "SUB_GEO_INDIA_WB-016-SC04",
+            "SUB_GEO_INDIA_WB-016-SC09",
+            "SUB_GEO_INDIA_WB-016-SC10"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_GEO_INDIA_WB-016-SC01",
@@ -52754,7 +53327,9 @@
             "SUB_GEO_INDIA_WB-016-SC03",
             "SUB_GEO_INDIA_WB-016-SC04",
             "SUB_GEO_INDIA_WB-016-SC05",
-            "SUB_GEO_INDIA_WB-016-SC06"
+            "SUB_GEO_INDIA_WB-016-SC06",
+            "SUB_GEO_INDIA_WB-016-SC09",
+            "SUB_GEO_INDIA_WB-016-SC10"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_GEO_INDIA_WB-016-SC01",
@@ -53074,7 +53649,8 @@
             "SUB_ECON_PLANNING-015-SC01",
             "SUB_ECON_PLANNING-015-SC02",
             "SUB_ECON_PLANNING-015-SC03",
-            "SUB_ECON_PLANNING-015-SC04"
+            "SUB_ECON_PLANNING-015-SC04",
+            "SUB_ECON_PLANNING-015-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_ECON_PLANNING-015-SC01",
@@ -53082,7 +53658,8 @@
             "SUB_ECON_PLANNING-015-SC03",
             "SUB_ECON_PLANNING-015-SC04",
             "SUB_ECON_PLANNING-015-SC05",
-            "SUB_ECON_PLANNING-015-SC06"
+            "SUB_ECON_PLANNING-015-SC06",
+            "SUB_ECON_PLANNING-015-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_ECON_PLANNING-015-SC01",
@@ -53409,7 +53986,8 @@
             "SUB_SCI_EVS-022-SC03",
             "SUB_SCI_EVS-022-SC04",
             "SUB_SCI_EVS-022-SC05",
-            "SUB_SCI_EVS-022-SC06"
+            "SUB_SCI_EVS-022-SC06",
+            "SUB_SCI_EVS-022-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-022-SC01",
@@ -53569,7 +54147,8 @@
             "SUB_COMP_IT-013-SC01",
             "SUB_COMP_IT-013-SC02",
             "SUB_COMP_IT-013-SC03",
-            "SUB_COMP_IT-013-SC04"
+            "SUB_COMP_IT-013-SC04",
+            "SUB_COMP_IT-013-SC09"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_COMP_IT-013-SC01",
@@ -53577,7 +54156,8 @@
             "SUB_COMP_IT-013-SC03",
             "SUB_COMP_IT-013-SC04",
             "SUB_COMP_IT-013-SC05",
-            "SUB_COMP_IT-013-SC06"
+            "SUB_COMP_IT-013-SC06",
+            "SUB_COMP_IT-013-SC09"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_COMP_IT-013-SC01",
