@@ -1,0 +1,1109 @@
+{
+  "scope": "All 120 earlier subject-restricted zero-hit labels; machine-generated label suggestions only, not substantive instruction or verified mapping",
+  "requested": 120,
+  "translated": 120,
+  "failed": 0,
+  "independentReview": false,
+  "officialVerified": false,
+  "rows": [
+    {
+      "section": "Reasoning",
+      "original": "Dice",
+      "en": "Dice",
+      "bn": "পাশা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Reasoning",
+      "original": "Mathematical Operations",
+      "en": "Mathematical Operations",
+      "bn": "গাণিতিক অপারেশন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Reasoning",
+      "original": "Inequalities",
+      "en": "Inequalities",
+      "bn": "অসমতা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "English",
+      "original": "Sentence Improvement",
+      "en": "Sentence Improvement",
+      "bn": "বাক্যের উন্নতি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "English",
+      "original": "Fill in the Blanks",
+      "en": "Fill in the Blanks",
+      "bn": "শূন্যস্থান পূরণ করুন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "English",
+      "original": "Cloze Test",
+      "en": "Cloze Test",
+      "bn": "ক্লোজ টেস্ট",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Bengali",
+      "original": "তৎসম",
+      "en": "the same",
+      "bn": "তৎসম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Bengali",
+      "original": "তদ্ভব",
+      "en": "therefore",
+      "bn": "তদ্ভব",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Bengali",
+      "original": "দেশি",
+      "en": "native",
+      "bn": "দেশি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Bengali",
+      "original": "বিদেশি",
+      "en": "a foreigner",
+      "bn": "বিদেশি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Indus Valley",
+      "en": "Indus Valley",
+      "bn": "সিন্ধু উপত্যকা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Vedic Age",
+      "en": "Vedic Age",
+      "bn": "বৈদিক যুগ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Buddhism",
+      "en": "Buddhism",
+      "bn": "বৌদ্ধধর্ম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Jainism",
+      "en": "Jainism",
+      "bn": "জৈন ধর্ম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Chola",
+      "en": "Chola",
+      "bn": "চোল রাজবংশ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "ছোলা"
+    },
+    {
+      "section": "History",
+      "original": "Vijayanagara",
+      "en": "Vijayanagara",
+      "bn": "বিজয়নগর",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Marathas",
+      "en": "Marathas",
+      "bn": "মারাঠারা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Europeans",
+      "en": "Europeans",
+      "bn": "ইউরোপীয়রা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Raja Ram Mohan Roy",
+      "en": "Raja Ram Mohan Roy",
+      "bn": "রাজা রাম মোহন রায়",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Anushilan Samiti",
+      "en": "Anushilan Samiti",
+      "bn": "অনুশীলন সমিতি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Surya Sen",
+      "en": "Surya Sen",
+      "bn": "সূর্য সেন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Indian National Army",
+      "en": "Indian National Army",
+      "bn": "আজাদ হিন্দ ফৌজ (ইন্ডিয়ান ন্যাশনাল আর্মি)",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "ভারতীয় জাতীয় সেনাবাহিনী"
+    },
+    {
+      "section": "History",
+      "original": "Governor General",
+      "en": "Governor General",
+      "bn": "গভর্নর জেনারেল",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "History",
+      "original": "Viceroy",
+      "en": "Viceroy",
+      "bn": "ভাইসরয়",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal neighbouring states",
+      "en": "West Bengal neighbouring states",
+      "bn": "পশ্চিমবঙ্গের প্রতিবেশী রাজ্যসমূহ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "প্রতিবেশী রাজ্য পশ্চিমবঙ্গ"
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal districts",
+      "en": "West Bengal districts",
+      "bn": "পশ্চিমবঙ্গের জেলাগুলি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "Tidal Rivers",
+      "en": "Tidal Rivers",
+      "bn": "জোয়ার-ভাটার প্রভাবে প্রবাহিত নদী",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "জোয়ারের নদী"
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal soil",
+      "en": "West Bengal soil",
+      "bn": "পশ্চিমবঙ্গের মাটি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal wildlife sanctuaries",
+      "en": "West Bengal wildlife sanctuaries",
+      "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal national parks",
+      "en": "West Bengal national parks",
+      "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal agriculture",
+      "en": "West Bengal agriculture",
+      "bn": "পশ্চিমবঙ্গের কৃষি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal irrigation",
+      "en": "West Bengal irrigation",
+      "bn": "পশ্চিমবঙ্গের সেচ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal minerals",
+      "en": "West Bengal minerals",
+      "bn": "পশ্চিমবঙ্গের খনিজ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal power",
+      "en": "West Bengal power",
+      "bn": "পশ্চিমবঙ্গের বিদ্যুৎ উৎপাদন ও শক্তি সম্পদ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "পশ্চিমবঙ্গের শক্তি"
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal industries",
+      "en": "West Bengal industries",
+      "bn": "পশ্চিমবঙ্গের শিল্প",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal transport",
+      "en": "West Bengal transport",
+      "bn": "পশ্চিমবঙ্গ পরিবহন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "West Bengal ports",
+      "en": "West Bengal ports",
+      "bn": "পশ্চিমবঙ্গের বন্দর",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "Census 2011",
+      "en": "Census 2011",
+      "bn": "২০১১ সালের জনগণনা",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "আদমশুমারি 2011"
+    },
+    {
+      "section": "Geography",
+      "original": "physiography of India",
+      "en": "physiography of India",
+      "bn": "ভারতের প্রাকৃতিক ভূপ্রকৃতি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "ভারতের ফিজিওগ্রাফি"
+    },
+    {
+      "section": "Geography",
+      "original": "river systems",
+      "en": "river systems",
+      "bn": "নদী ব্যবস্থা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "solar system",
+      "en": "solar system",
+      "bn": "সৌরজগত",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "atmosphere",
+      "en": "atmosphere",
+      "bn": "বায়ুমণ্ডল",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "latitude",
+      "en": "latitude",
+      "bn": "অক্ষাংশ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "longitude",
+      "en": "longitude",
+      "bn": "দ্রাঘিমাংশ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Geography",
+      "original": "geomorphology",
+      "en": "geomorphology",
+      "bn": "ভূ-আকৃতিবিদ্যা",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "geomorphology"
+    },
+    {
+      "section": "Polity",
+      "original": "Citizenship",
+      "en": "Citizenship",
+      "bn": "নাগরিকত্ব",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "Vice President",
+      "en": "Vice President",
+      "bn": "ভারতের উপরাষ্ট্রপতি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "সহ-সভাপতি"
+    },
+    {
+      "section": "Polity",
+      "original": "Prime Minister",
+      "en": "Prime Minister",
+      "bn": "প্রধানমন্ত্রী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "Calcutta High Court",
+      "en": "Calcutta High Court",
+      "bn": "কলকাতা হাইকোর্ট",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "Chief Minister",
+      "en": "Chief Minister",
+      "bn": "মুখ্যমন্ত্রী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "73rd Amendment",
+      "en": "73rd Amendment",
+      "bn": "73 তম সংশোধনী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "74th Amendment",
+      "en": "74th Amendment",
+      "bn": "74 তম সংশোধনী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "UPSC",
+      "en": "UPSC",
+      "bn": "UPSC",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "WBPSC",
+      "en": "WBPSC",
+      "bn": "ডব্লিউবিপিএসসি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Polity",
+      "original": "Articles",
+      "en": "Articles",
+      "bn": "সংবিধানের অনুচ্ছেদসমূহ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "প্রবন্ধ"
+    },
+    {
+      "section": "Polity",
+      "original": "Schedules",
+      "en": "Schedules",
+      "bn": "সংবিধানের তফসিলসমূহ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "সময়সূচী"
+    },
+    {
+      "section": "Economy and schemes",
+      "original": "GNP",
+      "en": "GNP",
+      "bn": "জিএনপি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Economy and schemes",
+      "original": "RBI",
+      "en": "RBI",
+      "bn": "আরবিআই",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Economy and schemes",
+      "original": "Green Revolution",
+      "en": "Green Revolution",
+      "bn": "সবুজ বিপ্লব",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Economy and schemes",
+      "original": "Shikshashree",
+      "en": "Shikshashree",
+      "bn": "শিক্ষাশ্রী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Measurements",
+      "en": "Measurements",
+      "bn": "পরিমাপ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Laws of Motion",
+      "en": "Laws of Motion",
+      "bn": "গতির আইন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Gravitation",
+      "en": "Gravitation",
+      "bn": "মহাকর্ষ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Properties of Matter",
+      "en": "Properties of Matter",
+      "bn": "পদার্থের বৈশিষ্ট্য",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Thermodynamics",
+      "en": "Thermodynamics",
+      "bn": "তাপগতিবিদ্যা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Optics",
+      "en": "Optics",
+      "bn": "অপটিক্স",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Magnetism",
+      "en": "Magnetism",
+      "bn": "চুম্বকত্ব",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Nuclear Physics",
+      "en": "Nuclear Physics",
+      "bn": "নিউক্লিয়ার ফিজিক্স",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Periodic Table",
+      "en": "Periodic Table",
+      "bn": "পর্যায় সারণী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Chemical Bonding",
+      "en": "Chemical Bonding",
+      "bn": "রাসায়নিক বন্ধন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Chemical Reactions",
+      "en": "Chemical Reactions",
+      "bn": "রাসায়নিক বিক্রিয়া",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Non Metals",
+      "en": "Non Metals",
+      "bn": "অ ধাতু",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Carbon",
+      "en": "Carbon",
+      "bn": "কার্বন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Organic Chemistry",
+      "en": "Organic Chemistry",
+      "bn": "জৈব রসায়ন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Soaps",
+      "en": "Soaps",
+      "bn": "সাবান",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Polymers",
+      "en": "Polymers",
+      "bn": "পলিমার",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Fuels",
+      "en": "Fuels",
+      "bn": "জ্বালানী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Fertilizers",
+      "en": "Fertilizers",
+      "bn": "সার",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Cell Biology",
+      "en": "Cell Biology",
+      "bn": "কোষ জীববিজ্ঞান",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Plant Kingdom",
+      "en": "Plant Kingdom",
+      "bn": "উদ্ভিদ জগৎ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "উদ্ভিদ রাজ্য"
+    },
+    {
+      "section": "Science and health",
+      "original": "Immunization Schedule",
+      "en": "Immunization Schedule",
+      "bn": "টিকাদানের সময়সূচী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Viral Diseases",
+      "en": "Viral Diseases",
+      "bn": "ভাইরাল রোগ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Bacterial Diseases",
+      "en": "Bacterial Diseases",
+      "bn": "ব্যাকটেরিয়াজনিত রোগ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Protozoan Diseases",
+      "en": "Protozoan Diseases",
+      "bn": "প্রোটোজোয়ান রোগ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Deficiency Diseases",
+      "en": "Deficiency Diseases",
+      "bn": "অভাবজনিত রোগ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Genetics",
+      "en": "Genetics",
+      "bn": "জেনেটিক্স",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Evolution",
+      "en": "Evolution",
+      "bn": "বিবর্তন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Ecosystems",
+      "en": "Ecosystems",
+      "bn": "বাস্তুতন্ত্র",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Pollution",
+      "en": "Pollution",
+      "bn": "দূষণ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Environmental Laws",
+      "en": "Environmental Laws",
+      "bn": "পরিবেশগত আইন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Chipko",
+      "en": "Chipko",
+      "bn": "চিপকো",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Narmada Bachao",
+      "en": "Narmada Bachao",
+      "bn": "নর্মদা বাঁচাও",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "Silent Valley",
+      "en": "Silent Valley",
+      "bn": "সাইলেন্ট ভ্যালি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "নীরব উপত্যকা"
+    },
+    {
+      "section": "Science and health",
+      "original": "Ramsar",
+      "en": "Ramsar",
+      "bn": "রামসার",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Science and health",
+      "original": "East Kolkata Wetlands",
+      "en": "East Kolkata Wetlands",
+      "bn": "পূর্ব কলকাতা জলাভূমি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "Nobel",
+      "en": "Nobel",
+      "bn": "নোবেল",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "Bharat Ratna",
+      "en": "Bharat Ratna",
+      "bn": "ভারতরত্ন",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "Sahitya Akademi",
+      "en": "Sahitya Akademi",
+      "bn": "সাহিত্য একাডেমি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "Trophies",
+      "en": "Trophies",
+      "bn": "ট্রফি",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "International Organizations",
+      "en": "International Organizations",
+      "bn": "আন্তর্জাতিক সংস্থা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "First in India",
+      "en": "First in India",
+      "bn": "ভারতে প্রথম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Static GK",
+      "original": "First in Bengal",
+      "en": "First in Bengal",
+      "bn": "বাংলায় প্রথম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "Computer Generations",
+      "en": "Computer Generations",
+      "bn": "কম্পিউটার প্রজন্ম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "Windows",
+      "en": "Windows",
+      "bn": "উইন্ডোজ",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "Linux",
+      "en": "Linux",
+      "bn": "লিনাক্স",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "Excel Formulas",
+      "en": "Excel Formulas",
+      "bn": "এক্সেল সূত্র",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "DBMS",
+      "en": "DBMS",
+      "bn": "ডিবিএমএস",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Computer",
+      "original": "Full Forms",
+      "en": "Full Forms",
+      "bn": "সংক্ষিপ্ত রূপের পূর্ণরূপ",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "সম্পূর্ণ ফর্ম"
+    },
+    {
+      "section": "Computer",
+      "original": "Shortcut Keys",
+      "en": "Shortcut Keys",
+      "bn": "শর্টকাট কী",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "Child Centered",
+      "en": "Child Centered",
+      "bn": "শিশু কেন্দ্রিক",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "Progressive Education",
+      "en": "Progressive Education",
+      "bn": "প্রগতিশীল শিক্ষা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "Gardner",
+      "en": "Gardner",
+      "bn": "গার্ডনার",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "Multiple Intelligence",
+      "en": "Multiple Intelligence",
+      "bn": "একাধিক বুদ্ধিমত্তা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "CCE",
+      "en": "CCE",
+      "bn": "সিসিই",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Pedagogy",
+      "original": "Bengali Pedagogy",
+      "en": "Bengali Pedagogy",
+      "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "বাংলা শিক্ষাবিদ্যা"
+    },
+    {
+      "section": "Pedagogy",
+      "original": "English Pedagogy",
+      "en": "English Pedagogy",
+      "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "ইংরেজি শিক্ষাবিদ্যা"
+    },
+    {
+      "section": "Pedagogy",
+      "original": "EVS Pedagogy",
+      "en": "EVS Pedagogy",
+      "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি",
+      "translationMethod": "ASSISTANT_CORRECTED_MACHINE_TRANSLATION_REVIEW_REQUIRED",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false,
+      "machineBnOriginal": "ইভিএস শিক্ষাবিদ্যা"
+    },
+    {
+      "section": "Domain modules",
+      "original": "Legal Awareness",
+      "en": "Legal Awareness",
+      "bn": "আইনি সচেতনতা",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Domain modules",
+      "original": "Cyber Crime",
+      "en": "Cyber Crime",
+      "bn": "সাইবার ক্রাইম",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    },
+    {
+      "section": "Domain modules",
+      "original": "Civic Sense",
+      "en": "Civic Sense",
+      "bn": "সিভিক সেন্স",
+      "translationMethod": "UNREVIEWED_MACHINE_TRANSLATION",
+      "needsSemanticAndBilingualReview": true,
+      "officialVerified": false
+    }
+  ],
+  "assistantCorrectedCount": 17,
+  "warning": "Labels only; still need independent semantic and bilingual review. Not instructional coverage or official verification."
+}
