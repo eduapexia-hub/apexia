@@ -10698,7 +10698,7 @@
           "Identifying suffix in a word",
           "Meaning change through suffix",
           "Similar forms and exceptions",
-          "Bengali grammatical suffixes: overview and key examples"
+          "Bengali grammatical suffixes: identify roots and suffixes in derived words"
         ],
         "bn": [
           "প্রত্যয়ের ধারণা",
@@ -10709,7 +10709,7 @@
           "শব্দে প্রত্যয় নির্ণয়",
           "প্রত্যয়ে অর্থ পরিবর্তন",
           "কাছাকাছি রূপ ও ব্যতিক্রম",
-          "প্রত্যয়: মূল ধারণা ও উদাহরণ"
+          "প্রত্যয়: সাধিত শব্দে ধাতু বা শব্দমূল ও প্রত্যয় শনাক্ত"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -10779,8 +10779,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-005-SC09",
-          "en": "Bengali grammatical suffixes: overview and key examples",
-          "bn": "প্রত্যয়: মূল ধারণা ও উদাহরণ"
+          "en": "Bengali grammatical suffixes: identify roots and suffixes in derived words",
+          "bn": "প্রত্যয়: সাধিত শব্দে ধাতু বা শব্দমূল ও প্রত্যয় শনাক্ত"
         }
       ],
       "levelSubConceptSets": {
@@ -11160,7 +11160,7 @@
           "Adverbial transformation",
           "Sentence meaning preservation",
           "Grammatical changes in context",
-          "Transformation of parts of speech: overview and key examples"
+          "Transformation of parts of speech: change word class while preserving meaning"
         ],
         "bn": [
           "বিশেষ্য ও বিশেষণ",
@@ -11171,7 +11171,7 @@
           "ক্রিয়া বিশেষণে রূপান্তর",
           "বাক্যের অর্থ অক্ষুণ্ণ রাখা",
           "প্রসঙ্গ অনুযায়ী ব্যাকরণগত পরিবর্তন",
-          "পদ পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "পদ পরিবর্তন: অর্থ বজায় রেখে একটি পদের শ্রেণি পরিবর্তন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -11241,8 +11241,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-008-SC09",
-          "en": "Transformation of parts of speech: overview and key examples",
-          "bn": "পদ পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "en": "Transformation of parts of speech: change word class while preserving meaning",
+          "bn": "পদ পরিবর্তন: অর্থ বজায় রেখে একটি পদের শ্রেণি পরিবর্তন"
         }
       ],
       "levelSubConceptSets": {
@@ -11322,7 +11322,7 @@
           "Agent expression",
           "Tense and meaning preservation",
           "Cases where transformation is unsuitable",
-          "Change of grammatical voice: overview and key examples"
+          "Change of grammatical voice: transform active and passive constructions"
         ],
         "bn": [
           "কর্তৃবাচ্য",
@@ -11333,7 +11333,7 @@
           "কর্তার উল্লেখ",
           "কাল ও অর্থ বজায় রাখা",
           "যেখানে রূপান্তর অনুপযুক্ত",
-          "বাচ্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "বাচ্য পরিবর্তন: কর্তৃবাচ্য ও কর্মবাচ্যের রূপান্তর"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -11403,8 +11403,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-009-SC09",
-          "en": "Change of grammatical voice: overview and key examples",
-          "bn": "বাচ্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "en": "Change of grammatical voice: transform active and passive constructions",
+          "bn": "বাচ্য পরিবর্তন: কর্তৃবাচ্য ও কর্মবাচ্যের রূপান্তর"
         }
       ],
       "levelSubConceptSets": {
@@ -11484,7 +11484,7 @@
           "Statements and questions",
           "Commands and requests",
           "Meaning and punctuation",
-          "Transformation of direct and indirect speech: overview and key examples"
+          "Transformation of direct and indirect speech: change reporting without altering meaning"
         ],
         "bn": [
           "প্রত্যক্ষ উক্তি",
@@ -11495,7 +11495,7 @@
           "বিবৃতি ও প্রশ্ন",
           "আদেশ ও অনুরোধ",
           "অর্থ ও যতিচিহ্ন",
-          "উক্তি পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "উক্তি পরিবর্তন: অর্থ অক্ষুণ্ণ রেখে প্রত্যক্ষ ও পরোক্ষ উক্তির রূপান্তর"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -11565,8 +11565,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-010-SC09",
-          "en": "Transformation of direct and indirect speech: overview and key examples",
-          "bn": "উক্তি পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "en": "Transformation of direct and indirect speech: change reporting without altering meaning",
+          "bn": "উক্তি পরিবর্তন: অর্থ অক্ষুণ্ণ রেখে প্রত্যক্ষ ও পরোক্ষ উক্তির রূপান্তর"
         }
       ],
       "levelSubConceptSets": {
@@ -11646,7 +11646,7 @@
           "Clause relationships",
           "Connectors",
           "Preserving meaning",
-          "Change of sentence: overview and key examples"
+          "Change of sentence: transform sentence structure without changing meaning"
         ],
         "bn": [
           "সরল বাক্য",
@@ -11657,7 +11657,7 @@
           "খণ্ডবাক্যের সম্পর্ক",
           "সংযোজক শব্দ",
           "অর্থ বজায় রাখা",
-          "বাক্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "বাক্য পরিবর্তন: অর্থ অপরিবর্তিত রেখে বাক্যের গঠন বদল"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -11727,8 +11727,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-011-SC09",
-          "en": "Change of sentence: overview and key examples",
-          "bn": "বাক্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "en": "Change of sentence: transform sentence structure without changing meaning",
+          "bn": "বাক্য পরিবর্তন: অর্থ অপরিবর্তিত রেখে বাক্যের গঠন বদল"
         }
       ],
       "levelSubConceptSets": {
@@ -11958,7 +11958,7 @@
           "Matching meaning precisely",
           "Context and grammar",
           "Similar-word distinctions",
-          "Express in one word: overview and key examples"
+          "Express in one word: replace a phrase with a precise single word"
         ],
         "bn": [
           "বাক্যাংশের এক কথায় প্রকাশ",
@@ -11969,7 +11969,7 @@
           "অর্থের যথাযথ মিল",
           "প্রসঙ্গ ও ব্যাকরণ",
           "কাছাকাছি শব্দের পার্থক্য",
-          "এক কথায় প্রকাশ: মূল ধারণা ও উদাহরণ"
+          "এক কথায় প্রকাশ: শব্দগুচ্ছের যথার্থ অর্থ প্রকাশে একটি শব্দ ব্যবহার"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -12039,8 +12039,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-013-SC09",
-          "en": "Express in one word: overview and key examples",
-          "bn": "এক কথায় প্রকাশ: মূল ধারণা ও উদাহরণ"
+          "en": "Express in one word: replace a phrase with a precise single word",
+          "bn": "এক কথায় প্রকাশ: শব্দগুচ্ছের যথার্থ অর্থ প্রকাশে একটি শব্দ ব্যবহার"
         }
       ],
       "levelSubConceptSets": {
@@ -13344,8 +13344,8 @@
           "Autobiography and biography",
           "Publication details",
           "Verifying editions and attribution",
-          "Books: overview and key examples",
-          "Authors: overview and key examples"
+          "Books: identify notable works and their authors",
+          "Authors: associate writers with their notable works"
         ],
         "bn": [
           "বই ও লেখক মেলানো",
@@ -13356,8 +13356,8 @@
           "আত্মজীবনী ও জীবনী",
           "প্রকাশনার তথ্য",
           "সংস্করণ ও লেখকত্ব যাচাই",
-          "বই: মূল ধারণা ও উদাহরণ",
-          "লেখক: মূল ধারণা ও উদাহরণ"
+          "গ্রন্থ: উল্লেখযোগ্য রচনা ও তার রচয়িতা শনাক্ত",
+          "লেখক: লেখকের সঙ্গে তাঁর উল্লেখযোগ্য রচনার সম্পর্ক নির্ণয়"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -13427,13 +13427,13 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-003-SC09",
-          "en": "Books: overview and key examples",
-          "bn": "বই: মূল ধারণা ও উদাহরণ"
+          "en": "Books: identify notable works and their authors",
+          "bn": "গ্রন্থ: উল্লেখযোগ্য রচনা ও তার রচয়িতা শনাক্ত"
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-003-SC10",
-          "en": "Authors: overview and key examples",
-          "bn": "লেখক: মূল ধারণা ও উদাহরণ"
+          "en": "Authors: associate writers with their notable works",
+          "bn": "লেখক: লেখকের সঙ্গে তাঁর উল্লেখযোগ্য রচনার সম্পর্ক নির্ণয়"
         }
       ],
       "levelSubConceptSets": {
@@ -13517,9 +13517,9 @@
           "Award category",
           "Recipient and year",
           "Current award verification",
-          "Nobel: core concepts, main features and examples",
-          "Bharat Ratna: core concepts, main features and examples",
-          "Sahitya Akademi: core concepts, main features and examples"
+          "Nobel: award categories and the distinction between awards and recipients",
+          "Bharat Ratna: the nature of the civilian honour and its recipients",
+          "Sahitya Akademi: the literary institution and its awards"
         ],
         "bn": [
           "বেসামরিক পুরস্কার",
@@ -13530,9 +13530,9 @@
           "পুরস্কারের বিভাগ",
           "প্রাপক ও বছর",
           "সাম্প্রতিক পুরস্কার যাচাই",
-          "নোবেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "ভারতরত্ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সাহিত্য একাডেমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "নোবেল পুরস্কার: পুরস্কারের বিভাগ ও পুরস্কারপ্রাপকদের পরিচয়",
+          "ভারতরত্ন: অসামরিক সম্মানের প্রকৃতি ও সম্মানপ্রাপকদের পরিচয়",
+          "সাহিত্য আকাদেমি: সাহিত্য প্রতিষ্ঠান ও তার পুরস্কারসমূহ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -13602,18 +13602,18 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-004-SC09",
-          "en": "Nobel: core concepts, main features and examples",
-          "bn": "নোবেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Nobel: award categories and the distinction between awards and recipients",
+          "bn": "নোবেল পুরস্কার: পুরস্কারের বিভাগ ও পুরস্কারপ্রাপকদের পরিচয়"
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-004-SC10",
-          "en": "Bharat Ratna: core concepts, main features and examples",
-          "bn": "ভারতরত্ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Bharat Ratna: the nature of the civilian honour and its recipients",
+          "bn": "ভারতরত্ন: অসামরিক সম্মানের প্রকৃতি ও সম্মানপ্রাপকদের পরিচয়"
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-004-SC11",
-          "en": "Sahitya Akademi: core concepts, main features and examples",
-          "bn": "সাহিত্য একাডেমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Sahitya Akademi: the literary institution and its awards",
+          "bn": "সাহিত্য আকাদেমি: সাহিত্য প্রতিষ্ঠান ও তার পুরস্কারসমূহ"
         }
       ],
       "levelSubConceptSets": {
@@ -13701,7 +13701,7 @@
           "Venue and host",
           "Athlete and team records",
           "Verify current results",
-          "Trophies: core concepts, main features and examples"
+          "Trophies: match sporting trophies with their associated competitions"
         ],
         "bn": [
           "প্রধান খেলা ও নিয়ম",
@@ -13712,7 +13712,7 @@
           "স্থান ও আয়োজক",
           "ক্রীড়াবিদ ও দলের রেকর্ড",
           "সাম্প্রতিক ফলাফল যাচাই",
-          "ট্রফি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "ক্রীড়া ট্রফি: ট্রফির সঙ্গে সংশ্লিষ্ট প্রতিযোগিতার মিল নির্ণয়"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -13782,8 +13782,8 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-005-SC09",
-          "en": "Trophies: core concepts, main features and examples",
-          "bn": "ট্রফি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Trophies: match sporting trophies with their associated competitions",
+          "bn": "ক্রীড়া ট্রফি: ট্রফির সঙ্গে সংশ্লিষ্ট প্রতিযোগিতার মিল নির্ণয়"
         }
       ],
       "levelSubConceptSets": {
@@ -13863,7 +13863,7 @@
           "Purpose of observance",
           "Similar observance names",
           "Verify current-year theme",
-          "Important Days: overview and key examples"
+          "Important Days: associate observance days with their themes and dates"
         ],
         "bn": [
           "জাতীয় পালন দিবস",
@@ -13874,7 +13874,7 @@
           "পালনের উদ্দেশ্য",
           "কাছাকাছি দিবসের নাম",
           "চলতি বছরের প্রতিপাদ্য যাচাই",
-          "গুরুত্বপূর্ণ দিন: মূল ধারণা ও উদাহরণ"
+          "গুরুত্বপূর্ণ দিবস: পালনের দিন, তারিখ ও বিষয়বস্তুর সম্পর্ক"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -13944,8 +13944,8 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-006-SC09",
-          "en": "Important Days: overview and key examples",
-          "bn": "গুরুত্বপূর্ণ দিন: মূল ধারণা ও উদাহরণ"
+          "en": "Important Days: associate observance days with their themes and dates",
+          "bn": "গুরুত্বপূর্ণ দিবস: পালনের দিন, তারিখ ও বিষয়বস্তুর সম্পর্ক"
         }
       ],
       "levelSubConceptSets": {
@@ -14025,7 +14025,7 @@
           "Multilateral development institutions",
           "Regional organisations",
           "Verify changes to membership",
-          "International Organizations: core concepts, main features and examples"
+          "International Organizations: objectives, membership and functions of major bodies"
         ],
         "bn": [
           "রাষ্ট্রসংঘ ব্যবস্থা",
@@ -14036,7 +14036,7 @@
           "বহুপাক্ষিক উন্নয়ন সংস্থা",
           "আঞ্চলিক সংস্থা",
           "সদস্যপদের পরিবর্তন যাচাই",
-          "আন্তর্জাতিক সংস্থা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "আন্তর্জাতিক সংস্থা: প্রধান সংস্থাগুলির উদ্দেশ্য, সদস্যপদ ও কাজ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -14106,8 +14106,8 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-007-SC09",
-          "en": "International Organizations: core concepts, main features and examples",
-          "bn": "আন্তর্জাতিক সংস্থা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "International Organizations: objectives, membership and functions of major bodies",
+          "bn": "আন্তর্জাতিক সংস্থা: প্রধান সংস্থাগুলির উদ্দেশ্য, সদস্যপদ ও কাজ"
         }
       ],
       "levelSubConceptSets": {
@@ -14187,8 +14187,8 @@
           "Headquarters and jurisdiction",
           "Ministries and attached bodies",
           "Verify current organisation details",
-          "First in India: core concepts, main features and examples",
-          "First in Bengal: core concepts, main features and examples"
+          "First in India: identify notable first achievements with their historical context",
+          "First in Bengal: identify notable first achievements with their historical context"
         ],
         "bn": [
           "জাতীয় সরকারি প্রতিষ্ঠান",
@@ -14199,8 +14199,8 @@
           "সদর দপ্তর ও অধিক্ষেত্র",
           "মন্ত্রক ও সংযুক্ত সংস্থা",
           "বর্তমান সংস্থাগত তথ্য যাচাই",
-          "ভারতে প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "বাংলায় প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "ভারতে প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট",
+          "বাংলায় প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -14270,13 +14270,13 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-008-SC09",
-          "en": "First in India: core concepts, main features and examples",
-          "bn": "ভারতে প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "First in India: identify notable first achievements with their historical context",
+          "bn": "ভারতে প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট"
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-008-SC10",
-          "en": "First in Bengal: core concepts, main features and examples",
-          "bn": "বাংলায় প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "First in Bengal: identify notable first achievements with their historical context",
+          "bn": "বাংলায় প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট"
         }
       ],
       "levelSubConceptSets": {
@@ -15282,7 +15282,7 @@
           "Architecture",
           "Regional kingdoms",
           "Contemporary sources",
-          "Delhi Sultanate: overview and key examples"
+          "Delhi Sultanate: major dynasties, administration and historical sources"
         ],
         "bn": [
           "সালতানাতের রাজবংশ",
@@ -15293,7 +15293,7 @@
           "স্থাপত্য",
           "আঞ্চলিক রাজ্য",
           "সমসাময়িক উৎস",
-          "দিল্লি সালতানাত: মূল ধারণা ও উদাহরণ"
+          "দিল্লি সালতানাত: প্রধান বংশ, প্রশাসন ও ঐতিহাসিক উৎস"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15363,8 +15363,8 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-005-SC09",
-          "en": "Delhi Sultanate: overview and key examples",
-          "bn": "দিল্লি সালতানাত: মূল ধারণা ও উদাহরণ"
+          "en": "Delhi Sultanate: major dynasties, administration and historical sources",
+          "bn": "দিল্লি সালতানাত: প্রধান বংশ, প্রশাসন ও ঐতিহাসিক উৎস"
         }
       ],
       "levelSubConceptSets": {
@@ -15593,9 +15593,9 @@
           "Administrative changes",
           "Economic effects",
           "Resistance to colonial rule",
-          "Europeans: core concepts, main features and examples",
-          "Governor General: core concepts, main features and examples",
-          "Viceroy: core concepts, main features and examples"
+          "Europeans: trading companies and the expansion of European influence in India",
+          "Governor General: office and administrative role during colonial rule",
+          "Viceroy: office and relation to British Crown rule in India"
         ],
         "bn": [
           "ইস্ট ইন্ডিয়া কোম্পানির বাণিজ্য",
@@ -15606,9 +15606,9 @@
           "প্রশাসনিক পরিবর্তন",
           "অর্থনৈতিক প্রভাব",
           "ঔপনিবেশিক শাসনের প্রতিরোধ",
-          "ইউরোপীয়রা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "গভর্নর জেনারেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "ভাইসরয়: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "ইউরোপীয়রা: বাণিজ্যিক কোম্পানি ও ভারতে ইউরোপীয় প্রভাবের বিস্তার",
+          "গভর্নর জেনারেল: ঔপনিবেশিক শাসনে পদ ও প্রশাসনিক ভূমিকা",
+          "ভাইসরয়: পদ এবং ভারতে ব্রিটিশ রাজমুকুটের শাসনের সঙ্গে সম্পর্ক"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15678,18 +15678,18 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-007-SC09",
-          "en": "Europeans: core concepts, main features and examples",
-          "bn": "ইউরোপীয়রা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Europeans: trading companies and the expansion of European influence in India",
+          "bn": "ইউরোপীয়রা: বাণিজ্যিক কোম্পানি ও ভারতে ইউরোপীয় প্রভাবের বিস্তার"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-007-SC10",
-          "en": "Governor General: core concepts, main features and examples",
-          "bn": "গভর্নর জেনারেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Governor General: office and administrative role during colonial rule",
+          "bn": "গভর্নর জেনারেল: ঔপনিবেশিক শাসনে পদ ও প্রশাসনিক ভূমিকা"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-007-SC11",
-          "en": "Viceroy: core concepts, main features and examples",
-          "bn": "ভাইসরয়: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Viceroy: office and relation to British Crown rule in India",
+          "bn": "ভাইসরয়: পদ এবং ভারতে ব্রিটিশ রাজমুকুটের শাসনের সঙ্গে সম্পর্ক"
         }
       ],
       "levelSubConceptSets": {
@@ -15774,7 +15774,7 @@
           "Regional variations",
           "Consequences for colonial governance",
           "Historical interpretations",
-          "Revolt of 1857: overview and key examples"
+          "Revolt of 1857: causes, centres, participants and consequences"
         ],
         "bn": [
           "বিদ্রোহের পূর্বপরিস্থিতি",
@@ -15785,7 +15785,7 @@
           "আঞ্চলিক পার্থক্য",
           "ঔপনিবেশিক প্রশাসনে ফলাফল",
           "ঐতিহাসিক ব্যাখ্যা",
-          "1857 সালের বিদ্রোহ: মূল ধারণা ও উদাহরণ"
+          "১৮৫৭ সালের বিদ্রোহ: কারণ, কেন্দ্র, অংশগ্রহণকারী ও পরিণতি"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -15855,8 +15855,8 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-008-SC09",
-          "en": "Revolt of 1857: overview and key examples",
-          "bn": "1857 সালের বিদ্রোহ: মূল ধারণা ও উদাহরণ"
+          "en": "Revolt of 1857: causes, centres, participants and consequences",
+          "bn": "১৮৫৭ সালের বিদ্রোহ: কারণ, কেন্দ্র, অংশগ্রহণকারী ও পরিণতি"
         }
       ],
       "levelSubConceptSets": {
@@ -16096,7 +16096,7 @@
           "Mass mobilisation",
           "Internal debates",
           "Chronology and historical sources",
-          "Indian National Congress: overview and key examples"
+          "Indian National Congress: formation and role in the national movement"
         ],
         "bn": [
           "কংগ্রেস গঠন",
@@ -16107,7 +16107,7 @@
           "গণসমাবেশ ও আন্দোলন",
           "অভ্যন্তরীণ বিতর্ক",
           "কালক্রম ও ঐতিহাসিক উৎস",
-          "ভারতীয় জাতীয় কংগ্রেস: মূল ধারণা ও উদাহরণ"
+          "ভারতীয় জাতীয় কংগ্রেস: প্রতিষ্ঠা ও জাতীয় আন্দোলনে ভূমিকা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -16177,8 +16177,8 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-010-SC09",
-          "en": "Indian National Congress: overview and key examples",
-          "bn": "ভারতীয় জাতীয় কংগ্রেস: মূল ধারণা ও উদাহরণ"
+          "en": "Indian National Congress: formation and role in the national movement",
+          "bn": "ভারতীয় জাতীয় কংগ্রেস: প্রতিষ্ঠা ও জাতীয় আন্দোলনে ভূমিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -16257,7 +16257,7 @@
           "Participation and organisations",
           "Reversal of partition",
           "Regional perspectives",
-          "Partition of Bengal: overview and key examples"
+          "Partition of Bengal: the 1905 partition and the Swadeshi movement"
         ],
         "bn": [
           "বঙ্গভঙ্গের ঘোষণা",
@@ -16268,7 +16268,7 @@
           "অংশগ্রহণ ও সংগঠন",
           "বঙ্গভঙ্গ রদ",
           "আঞ্চলিক দৃষ্টিভঙ্গি",
-          "বঙ্গভঙ্গ: মূল ধারণা ও উদাহরণ"
+          "বঙ্গভঙ্গ: ১৯০৫ সালের বিভাজন ও স্বদেশি আন্দোলন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -16338,8 +16338,8 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-011-SC09",
-          "en": "Partition of Bengal: overview and key examples",
-          "bn": "বঙ্গভঙ্গ: মূল ধারণা ও উদাহরণ"
+          "en": "Partition of Bengal: the 1905 partition and the Swadeshi movement",
+          "bn": "বঙ্গভঙ্গ: ১৯০৫ সালের বিভাজন ও স্বদেশি আন্দোলন"
         }
       ],
       "levelSubConceptSets": {
@@ -16729,8 +16729,8 @@
           "Women participants",
           "Regional networks",
           "Historical sources and interpretation",
-          "Anushilan Samiti: core concepts, main features and examples",
-          "Surya Sen: core concepts, main features and examples"
+          "Anushilan Samiti: revolutionary organisation and its historical context",
+          "Surya Sen: role in the Chittagong revolutionary movement"
         ],
         "bn": [
           "বিপ্লবী সংগঠন",
@@ -16741,8 +16741,8 @@
           "নারী অংশগ্রহণকারী",
           "আঞ্চলিক যোগাযোগ",
           "ঐতিহাসিক উৎস ও ব্যাখ্যা",
-          "অনুশীলন সমিতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সূর্য সেন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "অনুশীলন সমিতি: বিপ্লবী সংগঠন ও ঐতিহাসিক প্রেক্ষাপট",
+          "সূর্য সেন: চট্টগ্রামের বিপ্লবী আন্দোলনে ভূমিকা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -16812,13 +16812,13 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-014-SC09",
-          "en": "Anushilan Samiti: core concepts, main features and examples",
-          "bn": "অনুশীলন সমিতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Anushilan Samiti: revolutionary organisation and its historical context",
+          "bn": "অনুশীলন সমিতি: বিপ্লবী সংগঠন ও ঐতিহাসিক প্রেক্ষাপট"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-014-SC10",
-          "en": "Surya Sen: core concepts, main features and examples",
-          "bn": "সূর্য সেন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Surya Sen: role in the Chittagong revolutionary movement",
+          "bn": "সূর্য সেন: চট্টগ্রামের বিপ্লবী আন্দোলনে ভূমিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -17052,9 +17052,9 @@
           "Map interpretation",
           "Physiography of India: major landform regions and their characteristic features",
           "Geomorphology: landforms shaped by weathering, erosion and deposition",
-          "solar system: core concepts, main features and examples",
-          "latitude: core concepts, main features and examples",
-          "longitude: core concepts, main features and examples"
+          "Solar system: the Sun, planets and their relative motions",
+          "Latitude: angular position north or south of the equator",
+          "Longitude: angular position east or west of the prime meridian"
         ],
         "bn": [
           "উত্তরের পর্বতমালা",
@@ -17067,9 +17067,9 @@
           "মানচিত্রের ব্যাখ্যা",
           "ভারতের প্রাকৃতিক ভূপ্রকৃতি: প্রধান ভূরূপ অঞ্চল ও তাদের বৈশিষ্ট্য",
           "ভূ-আকৃতিবিদ্যা: আবহবিকার, ক্ষয় ও সঞ্চয়ের ফলে গঠিত ভূরূপ",
-          "সৌরজগত: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "অক্ষাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "দ্রাঘিমাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "সৌরজগৎ: সূর্য, গ্রহসমূহ ও তাদের আপেক্ষিক গতি",
+          "অক্ষাংশ: নিরক্ষরেখার উত্তর বা দক্ষিণে কৌণিক অবস্থান",
+          "দ্রাঘিমাংশ: মূল মধ্যরেখার পূর্ব বা পশ্চিমে কৌণিক অবস্থান"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17149,18 +17149,18 @@
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-001-SC11",
-          "en": "solar system: core concepts, main features and examples",
-          "bn": "সৌরজগত: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Solar system: the Sun, planets and their relative motions",
+          "bn": "সৌরজগৎ: সূর্য, গ্রহসমূহ ও তাদের আপেক্ষিক গতি"
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-001-SC12",
-          "en": "latitude: core concepts, main features and examples",
-          "bn": "অক্ষাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Latitude: angular position north or south of the equator",
+          "bn": "অক্ষাংশ: নিরক্ষরেখার উত্তর বা দক্ষিণে কৌণিক অবস্থান"
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-001-SC13",
-          "en": "longitude: core concepts, main features and examples",
-          "bn": "দ্রাঘিমাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Longitude: angular position east or west of the prime meridian",
+          "bn": "দ্রাঘিমাংশ: মূল মধ্যরেখার পূর্ব বা পশ্চিমে কৌণিক অবস্থান"
         }
       ],
       "levelSubConceptSets": {
@@ -17905,7 +17905,7 @@
           "Erosion and conservation",
           "Regional soil distribution",
           "West Bengal soils: distribution, characteristics and relationship with land use",
-          "West Bengal soil: overview and key examples"
+          "West Bengal soil: identify soil types, distribution and agricultural use"
         ],
         "bn": [
           "মৃত্তিকা গঠন",
@@ -17917,7 +17917,7 @@
           "ক্ষয় ও সংরক্ষণ",
           "মাটির আঞ্চলিক বণ্টন",
           "পশ্চিমবঙ্গের মৃত্তিকা: বণ্টন, বৈশিষ্ট্য ও ভূমি ব্যবহারের সম্পর্ক",
-          "পশ্চিমবঙ্গের মাটি: মূল ধারণা ও উদাহরণ"
+          "পশ্চিমবঙ্গের মৃত্তিকা: মাটির ধরন, বণ্টন ও কৃষিতে ব্যবহার"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -17992,8 +17992,8 @@
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-006-SC10",
-          "en": "West Bengal soil: overview and key examples",
-          "bn": "পশ্চিমবঙ্গের মাটি: মূল ধারণা ও উদাহরণ"
+          "en": "West Bengal soil: identify soil types, distribution and agricultural use",
+          "bn": "পশ্চিমবঙ্গের মৃত্তিকা: মাটির ধরন, বণ্টন ও কৃষিতে ব্যবহার"
         }
       ],
       "levelSubConceptSets": {
@@ -18227,8 +18227,8 @@
           "Deforestation",
           "Afforestation and restoration",
           "Official classification and data",
-          "West Bengal wildlife sanctuaries: core concepts, main features and examples",
-          "West Bengal national parks: core concepts, main features and examples"
+          "West Bengal wildlife sanctuaries: protected habitats and conservation",
+          "West Bengal national parks: locations and conservation of habitats"
         ],
         "bn": [
           "বন বাস্তুতন্ত্র",
@@ -18239,8 +18239,8 @@
           "বন উজাড়",
           "বনসৃজন ও পুনরুদ্ধার",
           "সরকারি শ্রেণিবিন্যাস ও তথ্য",
-          "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পশ্চিমবঙ্গের জাতীয় উদ্যান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: সংরক্ষিত আবাসস্থল ও জীবসংরক্ষণ",
+          "পশ্চিমবঙ্গের জাতীয় উদ্যান: অবস্থান ও আবাসস্থল সংরক্ষণ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -18310,13 +18310,13 @@
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-008-SC09",
-          "en": "West Bengal wildlife sanctuaries: core concepts, main features and examples",
-          "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "West Bengal wildlife sanctuaries: protected habitats and conservation",
+          "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: সংরক্ষিত আবাসস্থল ও জীবসংরক্ষণ"
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-008-SC10",
-          "en": "West Bengal national parks: core concepts, main features and examples",
-          "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "West Bengal national parks: locations and conservation of habitats",
+          "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান: অবস্থান ও আবাসস্থল সংরক্ষণ"
         }
       ],
       "levelSubConceptSets": {
@@ -19382,10 +19382,10 @@
           "Commencement",
           "Sources of provisions",
           "Federal and parliamentary choices",
-          "Amendment process overview",
+          "Constitutional amendment: procedure and requirements for changing the Constitution",
           "Citizenship: constitutional provisions and the distinction between citizenship and residence",
-          "Articles: core concepts, main features and examples",
-          "Schedules: core concepts, main features and examples"
+          "Articles: the arrangement of constitutional provisions into numbered articles",
+          "Schedules: the role of schedules accompanying constitutional provisions"
         ],
         "bn": [
           "গণপরিষদ",
@@ -19395,10 +19395,10 @@
           "সংবিধান কার্যকর হওয়া",
           "সংবিধানের বিধানের উৎস",
           "যুক্তরাষ্ট্রীয় ও সংসদীয় কাঠামো",
-          "সংশোধন পদ্ধতির পরিচয়",
+          "সংবিধান সংশোধন: সংবিধান পরিবর্তনের পদ্ধতি ও শর্ত",
           "নাগরিকত্ব: সাংবিধানিক বিধান এবং নাগরিকত্ব ও বসবাসের পার্থক্য",
-          "সংবিধানের অনুচ্ছেদসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সংবিধানের তফসিলসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "সংবিধানের অনুচ্ছেদ: বিধানগুলির ক্রমিক অনুচ্ছেদে বিন্যাস",
+          "সংবিধানের তফসিল: সাংবিধানিক বিধানের সঙ্গে যুক্ত তফসিলের ভূমিকা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19463,8 +19463,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-001-SC08",
-          "en": "Amendment process overview",
-          "bn": "সংশোধন পদ্ধতির পরিচয়"
+          "en": "Constitutional amendment: procedure and requirements for changing the Constitution",
+          "bn": "সংবিধান সংশোধন: সংবিধান পরিবর্তনের পদ্ধতি ও শর্ত"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-001-SC09",
@@ -19473,13 +19473,13 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-001-SC10",
-          "en": "Articles: core concepts, main features and examples",
-          "bn": "সংবিধানের অনুচ্ছেদসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Articles: the arrangement of constitutional provisions into numbered articles",
+          "bn": "সংবিধানের অনুচ্ছেদ: বিধানগুলির ক্রমিক অনুচ্ছেদে বিন্যাস"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-001-SC11",
-          "en": "Schedules: core concepts, main features and examples",
-          "bn": "সংবিধানের তফসিলসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Schedules: the role of schedules accompanying constitutional provisions",
+          "bn": "সংবিধানের তফসিল: সাংবিধানিক বিধানের সঙ্গে যুক্ত তফসিলের ভূমিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -19714,7 +19714,7 @@
           "Constitutional remedies",
           "Reasonable restrictions",
           "Rights and judicial interpretation",
-          "Fundamental Rights: overview and key examples"
+          "Fundamental Rights: categories, constitutional protections and remedies"
         ],
         "bn": [
           "সাম্যের অধিকার",
@@ -19725,7 +19725,7 @@
           "সাংবিধানিক প্রতিকার",
           "যুক্তিসংগত বিধিনিষেধ",
           "অধিকার ও বিচারিক ব্যাখ্যা",
-          "মৌলিক অধিকার: মূল ধারণা ও উদাহরণ"
+          "মৌলিক অধিকার: শ্রেণিবিভাগ, সাংবিধানিক সুরক্ষা ও প্রতিকার"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19795,8 +19795,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-003-SC09",
-          "en": "Fundamental Rights: overview and key examples",
-          "bn": "মৌলিক অধিকার: মূল ধারণা ও উদাহরণ"
+          "en": "Fundamental Rights: categories, constitutional protections and remedies",
+          "bn": "মৌলিক অধিকার: শ্রেণিবিভাগ, সাংবিধানিক সুরক্ষা ও প্রতিকার"
         }
       ],
       "levelSubConceptSets": {
@@ -19875,7 +19875,7 @@
           "Scientific temper",
           "Public property",
           "Duties and enforceability",
-          "Fundamental Duties: overview and key examples"
+          "Fundamental Duties: constitutional duties and their civic significance"
         ],
         "bn": [
           "সাংবিধানিক কর্তব্য",
@@ -19886,7 +19886,7 @@
           "বৈজ্ঞানিক মনোভাব",
           "সরকারি সম্পদ",
           "কর্তব্য ও প্রয়োগযোগ্যতা",
-          "মৌলিক কর্তব্য: মূল ধারণা ও উদাহরণ"
+          "মৌলিক কর্তব্য: সাংবিধানিক কর্তব্য ও নাগরিক জীবনে তার গুরুত্ব"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -19956,8 +19956,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-004-SC09",
-          "en": "Fundamental Duties: overview and key examples",
-          "bn": "মৌলিক কর্তব্য: মূল ধারণা ও উদাহরণ"
+          "en": "Fundamental Duties: constitutional duties and their civic significance",
+          "bn": "মৌলিক কর্তব্য: সাংবিধানিক কর্তব্য ও নাগরিক জীবনে তার গুরুত্ব"
         }
       ],
       "levelSubConceptSets": {
@@ -20028,7 +20028,7 @@
       },
       "subConcepts": {
         "en": [
-          "Directive principles overview",
+          "Directive Principles: purpose and constitutional position of state policy principles",
           "Social justice principles",
           "Economic welfare principles",
           "Local self-government",
@@ -20038,7 +20038,7 @@
           "Policy implementation"
         ],
         "bn": [
-          "নির্দেশমূলক নীতির পরিচয়",
+          "রাষ্ট্র পরিচালনার নির্দেশমূলক নীতি: উদ্দেশ্য ও সাংবিধানিক অবস্থান",
           "সামাজিক ন্যায়ের নীতি",
           "অর্থনৈতিক কল্যাণের নীতি",
           "স্থানীয় স্বশাসন",
@@ -20075,8 +20075,8 @@
       "subConceptRecords": [
         {
           "subConceptId": "SUB_POLITY_CONST-005-SC01",
-          "en": "Directive principles overview",
-          "bn": "নির্দেশমূলক নীতির পরিচয়"
+          "en": "Directive Principles: purpose and constitutional position of state policy principles",
+          "bn": "রাষ্ট্র পরিচালনার নির্দেশমূলক নীতি: উদ্দেশ্য ও সাংবিধানিক অবস্থান"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-005-SC02",
@@ -20188,7 +20188,7 @@
           "Constitutional limits and context",
           "Vice President: election, constitutional office and role as ex officio chairperson of the Rajya Sabha",
           "Prime Minister: leadership of the Union Council of Ministers and collective responsibility",
-          "Chief Minister: core concepts, main features and examples"
+          "Chief Minister: leadership of the state council of ministers"
         ],
         "bn": [
           "রাষ্ট্রপতির সাংবিধানিক অবস্থান",
@@ -20201,7 +20201,7 @@
           "সাংবিধানিক সীমা ও প্রসঙ্গ",
           "উপরাষ্ট্রপতি: নির্বাচন, সাংবিধানিক পদ ও রাজ্যসভার পদাধিকারবলে সভাপতির ভূমিকা",
           "প্রধানমন্ত্রী: কেন্দ্রীয় মন্ত্রিপরিষদের নেতৃত্ব ও যৌথ দায়বদ্ধতা",
-          "মুখ্যমন্ত্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "মুখ্যমন্ত্রী: রাজ্য মন্ত্রিপরিষদের নেতৃত্ব"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -20281,8 +20281,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-006-SC11",
-          "en": "Chief Minister: core concepts, main features and examples",
-          "bn": "মুখ্যমন্ত্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Chief Minister: leadership of the state council of ministers",
+          "bn": "মুখ্যমন্ত্রী: রাজ্য মন্ত্রিপরিষদের নেতৃত্ব"
         }
       ],
       "levelSubConceptSets": {
@@ -20517,7 +20517,7 @@
           "Legislative questions",
           "Committee functions",
           "Governor's legislative role",
-          "State Legislature: overview and key examples"
+          "State Legislature: composition, law-making and legislative functions"
         ],
         "bn": [
           "বিধানসভা",
@@ -20528,7 +20528,7 @@
           "আইনসভার প্রশ্ন",
           "কমিটির কাজ",
           "আইনসভায় রাজ্যপালের ভূমিকা",
-          "রাজ্য আইনসভা: মূল ধারণা ও উদাহরণ"
+          "রাজ্য আইনসভা: গঠন, আইন প্রণয়ন ও বিধানিক কাজ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -20598,8 +20598,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-008-SC09",
-          "en": "State Legislature: overview and key examples",
-          "bn": "রাজ্য আইনসভা: মূল ধারণা ও উদাহরণ"
+          "en": "State Legislature: composition, law-making and legislative functions",
+          "bn": "রাজ্য আইনসভা: গঠন, আইন প্রণয়ন ও বিধানিক কাজ"
         }
       ],
       "levelSubConceptSets": {
@@ -20990,7 +20990,7 @@
           "Constitutional amendment",
           "State-specific legislation",
           "73rd constitutional amendment: framework for panchayats, local elections and reserved representation",
-          "73rd Amendment: overview and key examples"
+          "73rd Amendment: constitutional framework for rural local self-government"
         ],
         "bn": [
           "স্থানীয় স্বশাসন",
@@ -21002,7 +21002,7 @@
           "সাংবিধানিক সংশোধন",
           "রাজ্যভিত্তিক আইন",
           "৭৩তম সংবিধান সংশোধন: পঞ্চায়েত, স্থানীয় নির্বাচন ও সংরক্ষিত প্রতিনিধিত্বের কাঠামো",
-          "সংবিধানের ৭৩তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+          "৭৩তম সংবিধান সংশোধন: গ্রামীণ স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21077,8 +21077,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-011-SC10",
-          "en": "73rd Amendment: overview and key examples",
-          "bn": "সংবিধানের ৭৩তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+          "en": "73rd Amendment: constitutional framework for rural local self-government",
+          "bn": "৭৩তম সংবিধান সংশোধন: গ্রামীণ স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
         }
       ],
       "levelSubConceptSets": {
@@ -21161,7 +21161,7 @@
           "Constitutional framework",
           "State-specific municipal law",
           "74th constitutional amendment: framework for municipalities, urban local bodies and elections",
-          "74th Amendment: overview and key examples"
+          "74th Amendment: constitutional framework for urban local self-government"
         ],
         "bn": [
           "শহুরে স্থানীয় সরকার",
@@ -21173,7 +21173,7 @@
           "সাংবিধানিক কাঠামো",
           "রাজ্যভিত্তিক পৌর আইন",
           "৭৪তম সংবিধান সংশোধন: পৌরসভা, নগর স্থানীয় সংস্থা ও নির্বাচনের কাঠামো",
-          "সংবিধানের ৭৪তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+          "৭৪তম সংবিধান সংশোধন: নগর স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21248,8 +21248,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-012-SC10",
-          "en": "74th Amendment: overview and key examples",
-          "bn": "সংবিধানের ৭৪তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+          "en": "74th Amendment: constitutional framework for urban local self-government",
+          "bn": "৭৪তম সংবিধান সংশোধন: নগর স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
         }
       ],
       "levelSubConceptSets": {
@@ -21328,7 +21328,7 @@
           "Election administration",
           "Constitutional framework",
           "Election schedule",
-          "Model code overview",
+          "Election Model Code of Conduct: purpose and application during elections",
           "Commission and state bodies",
           "Verify current electoral rules"
         ],
@@ -21338,7 +21338,7 @@
           "নির্বাচন পরিচালনা",
           "সাংবিধানিক কাঠামো",
           "নির্বাচনের সময়সূচি",
-          "আদর্শ আচরণবিধির পরিচয়",
+          "নির্বাচনী আদর্শ আচরণবিধি: নির্বাচনের সময়ে উদ্দেশ্য ও প্রয়োগ",
           "কমিশন ও রাজ্য সংস্থার পার্থক্য",
           "বর্তমান নির্বাচনী নিয়ম যাচাই"
         ]
@@ -21395,8 +21395,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-013-SC06",
-          "en": "Model code overview",
-          "bn": "আদর্শ আচরণবিধির পরিচয়"
+          "en": "Election Model Code of Conduct: purpose and application during elections",
+          "bn": "নির্বাচনী আদর্শ আচরণবিধি: নির্বাচনের সময়ে উদ্দেশ্য ও প্রয়োগ"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-013-SC07",
@@ -21481,8 +21481,8 @@
           "Appointments and tenure",
           "Independence safeguards",
           "Authority-specific notifications",
-          "UPSC: core concepts, main features and examples",
-          "WBPSC: core concepts, main features and examples"
+          "UPSC: the constitutional public service commission and its functions",
+          "WBPSC: the state public service commission and its functions"
         ],
         "bn": [
           "কেন্দ্রীয় লোকসেবা কমিশন",
@@ -21493,8 +21493,8 @@
           "নিয়োগ ও মেয়াদ",
           "স্বাধীনতার সুরক্ষা",
           "নির্দিষ্ট কর্তৃপক্ষের বিজ্ঞপ্তি",
-          "UPSC: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "ডব্লিউবিপিএসসি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "কেন্দ্রীয় লোকসেবা আয়োগ: সাংবিধানিক লোকসেবা আয়োগ ও তার কাজ",
+          "পশ্চিমবঙ্গ লোকসেবা আয়োগ: রাজ্যের লোকসেবা আয়োগ ও তার কাজ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21564,13 +21564,13 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-014-SC09",
-          "en": "UPSC: core concepts, main features and examples",
-          "bn": "UPSC: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "UPSC: the constitutional public service commission and its functions",
+          "bn": "কেন্দ্রীয় লোকসেবা আয়োগ: সাংবিধানিক লোকসেবা আয়োগ ও তার কাজ"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-014-SC10",
-          "en": "WBPSC: core concepts, main features and examples",
-          "bn": "ডব্লিউবিপিএসসি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "WBPSC: the state public service commission and its functions",
+          "bn": "পশ্চিমবঙ্গ লোকসেবা আয়োগ: রাজ্যের লোকসেবা আয়োগ ও তার কাজ"
         }
       ],
       "levelSubConceptSets": {
@@ -21803,7 +21803,7 @@
           "Per capita income",
           "Measurement limitations",
           "Gross national product: distinguish domestic output from national output and factor income from abroad",
-          "GNP: overview and key examples"
+          "GNP: national output and the role of net factor income from abroad"
         ],
         "bn": [
           "আয় ও উৎপাদন",
@@ -21815,7 +21815,7 @@
           "মাথাপিছু আয়",
           "পরিমাপের সীমাবদ্ধতা",
           "মোট জাতীয় উৎপাদন: দেশীয় ও জাতীয় উৎপাদনের পার্থক্য এবং বিদেশ থেকে উপাদান আয়ের ভূমিকা",
-          "মোট জাতীয় উৎপাদন: মূল ধারণা ও উদাহরণ"
+          "মোট জাতীয় উৎপাদন: জাতীয় উৎপাদন ও বিদেশ থেকে নিট উপাদান আয়ের ভূমিকা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -21890,8 +21890,8 @@
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-001-SC10",
-          "en": "GNP: overview and key examples",
-          "bn": "মোট জাতীয় উৎপাদন: মূল ধারণা ও উদাহরণ"
+          "en": "GNP: national output and the role of net factor income from abroad",
+          "bn": "মোট জাতীয় উৎপাদন: জাতীয় উৎপাদন ও বিদেশ থেকে নিট উপাদান আয়ের ভূমিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -22273,7 +22273,7 @@
           "Plan periods",
           "Achievements and limitations",
           "Transition to later institutions",
-          "Five Year Plans: overview and key examples"
+          "Five Year Plans: objectives, planning priorities and historical context"
         ],
         "bn": [
           "পরিকল্পনার উদ্দেশ্য",
@@ -22284,7 +22284,7 @@
           "পরিকল্পনার সময়কাল",
           "সাফল্য ও সীমাবদ্ধতা",
           "পরবর্তী প্রতিষ্ঠানে রূপান্তর",
-          "পঞ্চবার্ষিক পরিকল্পনা: মূল ধারণা ও উদাহরণ"
+          "পঞ্চবার্ষিক পরিকল্পনা: লক্ষ্য, পরিকল্পনার অগ্রাধিকার ও ঐতিহাসিক প্রেক্ষাপট"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -22354,8 +22354,8 @@
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-004-SC09",
-          "en": "Five Year Plans: overview and key examples",
-          "bn": "পঞ্চবার্ষিক পরিকল্পনা: মূল ধারণা ও উদাহরণ"
+          "en": "Five Year Plans: objectives, planning priorities and historical context",
+          "bn": "পঞ্চবার্ষিক পরিকল্পনা: লক্ষ্য, পরিকল্পনার অগ্রাধিকার ও ঐতিহাসিক প্রেক্ষাপট"
         }
       ],
       "levelSubConceptSets": {
@@ -22435,7 +22435,7 @@
           "Foreign exchange management",
           "Verify current policy announcements",
           "Reserve Bank of India: central banking functions, currency and monetary-policy roles",
-          "RBI: overview and key examples"
+          "RBI: central banking functions, currency and monetary policy"
         ],
         "bn": [
           "কেন্দ্রীয় ব্যাংকের ভূমিকা",
@@ -22447,7 +22447,7 @@
           "বৈদেশিক মুদ্রা ব্যবস্থাপনা",
           "বর্তমান নীতি ঘোষণা যাচাই",
           "ভারতীয় রিজার্ভ ব্যাঙ্ক: কেন্দ্রীয় ব্যাঙ্কিং, মুদ্রা ও মুদ্রানীতির ভূমিকা",
-          "ভারতীয় রিজার্ভ ব্যাঙ্ক: মূল ধারণা ও উদাহরণ"
+          "ভারতীয় রিজার্ভ ব্যাঙ্ক: কেন্দ্রীয় ব্যাঙ্কের কাজ, মুদ্রা ও মুদ্রানীতি"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -22522,8 +22522,8 @@
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-005-SC10",
-          "en": "RBI: overview and key examples",
-          "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: মূল ধারণা ও উদাহরণ"
+          "en": "RBI: central banking functions, currency and monetary policy",
+          "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: কেন্দ্রীয় ব্যাঙ্কের কাজ, মুদ্রা ও মুদ্রানীতি"
         }
       ],
       "levelSubConceptSets": {
@@ -23349,7 +23349,7 @@
         "en": [
           "Direct taxes",
           "Indirect taxes",
-          "GST overview",
+          "Goods and Services Tax: structure and basic purpose of indirect taxation",
           "Tax base",
           "Input tax credit",
           "Central and state roles",
@@ -23359,7 +23359,7 @@
         "bn": [
           "প্রত্যক্ষ কর",
           "পরোক্ষ কর",
-          "জিএসটির পরিচয়",
+          "পণ্য ও পরিষেবা কর: পরোক্ষ করের কাঠামো ও মৌলিক উদ্দেশ্য",
           "করের ভিত্তি",
           "ইনপুট কর ছাড়",
           "কেন্দ্র ও রাজ্যের ভূমিকা",
@@ -23404,8 +23404,8 @@
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-011-SC03",
-          "en": "GST overview",
-          "bn": "জিএসটির পরিচয়"
+          "en": "Goods and Services Tax: structure and basic purpose of indirect taxation",
+          "bn": "পণ্য ও পরিষেবা কর: পরোক্ষ করের কাঠামো ও মৌলিক উদ্দেশ্য"
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-011-SC04",
@@ -24590,7 +24590,7 @@
           "Lenses",
           "Dispersion",
           "Ray diagrams and limitations",
-          "Optics: core concepts, main features and examples"
+          "Optics: reflection and refraction of light by mirrors and lenses"
         ],
         "bn": [
           "আলোর উৎস",
@@ -24601,7 +24601,7 @@
           "লেন্স",
           "বিচ্ছুরণ",
           "রশ্মিচিত্র ও সীমাবদ্ধতা",
-          "অপটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "আলোকবিজ্ঞান: দর্পণ ও লেন্সে আলোর প্রতিফলন ও প্রতিসরণ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -24671,8 +24671,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-005-SC09",
-          "en": "Optics: core concepts, main features and examples",
-          "bn": "অপটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Optics: reflection and refraction of light by mirrors and lenses",
+          "bn": "আলোকবিজ্ঞান: দর্পণ ও লেন্সে আলোর প্রতিফলন ও প্রতিসরণ"
         }
       ],
       "levelSubConceptSets": {
@@ -24902,8 +24902,8 @@
           "Series and parallel circuits",
           "Electric power",
           "Electrical safety",
-          "Magnetism: core concepts, main features and examples",
-          "Electricity: overview and key examples"
+          "Magnetism: magnetic poles, fields and attraction or repulsion",
+          "Electricity: electric current, potential difference and simple circuits"
         ],
         "bn": [
           "তড়িৎ আধান",
@@ -24914,8 +24914,8 @@
           "শ্রেণি ও সমান্তরাল বর্তনী",
           "তড়িৎ ক্ষমতা",
           "বৈদ্যুতিক নিরাপত্তা",
-          "চুম্বকত্ব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "বিদ্যুৎ: মূল ধারণা ও উদাহরণ"
+          "চুম্বকত্ব: চৌম্বক মেরু, ক্ষেত্র এবং আকর্ষণ ও বিকর্ষণ",
+          "বিদ্যুৎ: তড়িৎ প্রবাহ, বিভব পার্থক্য ও সরল বর্তনী"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -24985,13 +24985,13 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-007-SC09",
-          "en": "Magnetism: core concepts, main features and examples",
-          "bn": "চুম্বকত্ব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Magnetism: magnetic poles, fields and attraction or repulsion",
+          "bn": "চুম্বকত্ব: চৌম্বক মেরু, ক্ষেত্র এবং আকর্ষণ ও বিকর্ষণ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-007-SC10",
-          "en": "Electricity: overview and key examples",
-          "bn": "বিদ্যুৎ: মূল ধারণা ও উদাহরণ"
+          "en": "Electricity: electric current, potential difference and simple circuits",
+          "bn": "বিদ্যুৎ: তড়িৎ প্রবাহ, বিভব পার্থক্য ও সরল বর্তনী"
         }
       ],
       "levelSubConceptSets": {
@@ -25075,14 +25075,14 @@
           "Separation methods",
           "Particle model",
           "Conservation of mass",
-          "Properties of Matter: core concepts, main features and examples",
-          "Thermodynamics: core concepts, main features and examples",
-          "Carbon: core concepts, main features and examples",
-          "Organic Chemistry: core concepts, main features and examples",
-          "Soaps: core concepts, main features and examples",
-          "Polymers: core concepts, main features and examples",
-          "Fuels: core concepts, main features and examples",
-          "Fertilizers: core concepts, main features and examples"
+          "Properties of Matter: mass, volume, states and changes of state",
+          "Thermodynamics: heat, work and energy transfer in physical systems",
+          "Carbon: bonding, allotropes and common compounds",
+          "Organic Chemistry: carbon compounds and basic functional groups",
+          "Soaps: cleansing action and differences in hard and soft water",
+          "Polymers: repeating units and examples of natural and synthetic polymers",
+          "Fuels: fuel types, combustion and environmental effects",
+          "Fertilizers: plant nutrients and responsible use"
         ],
         "bn": [
           "পদার্থের অবস্থা",
@@ -25093,14 +25093,14 @@
           "পৃথকীকরণ পদ্ধতি",
           "কণা মডেল",
           "ভরের সংরক্ষণ",
-          "পদার্থের বৈশিষ্ট্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "তাপগতিবিদ্যা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "কার্বন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "জৈব রসায়ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সাবান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পলিমার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "জ্বালানী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "পদার্থের বৈশিষ্ট্য: ভর, আয়তন, অবস্থা ও অবস্থার পরিবর্তন",
+          "তাপগতিবিদ্যা: ভৌত ব্যবস্থায় তাপ, কাজ ও শক্তির আদানপ্রদান",
+          "কার্বন: বন্ধন, রূপভেদ ও সাধারণ যৌগ",
+          "জৈব রসায়ন: কার্বন যৌগ ও মৌলিক কার্যকরী মূলক",
+          "সাবান: পরিষ্কার করার ক্রিয়া এবং খর ও মৃদু জলে আচরণের পার্থক্য",
+          "পলিমার: পুনরাবৃত্ত একক এবং প্রাকৃতিক ও কৃত্রিম পলিমারের উদাহরণ",
+          "জ্বালানি: প্রকারভেদ, দহন ও পরিবেশগত প্রভাব",
+          "সার: উদ্ভিদের পুষ্টি উপাদান ও দায়িত্বশীল ব্যবহার"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -25170,43 +25170,43 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC09",
-          "en": "Properties of Matter: core concepts, main features and examples",
-          "bn": "পদার্থের বৈশিষ্ট্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Properties of Matter: mass, volume, states and changes of state",
+          "bn": "পদার্থের বৈশিষ্ট্য: ভর, আয়তন, অবস্থা ও অবস্থার পরিবর্তন"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC10",
-          "en": "Thermodynamics: core concepts, main features and examples",
-          "bn": "তাপগতিবিদ্যা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Thermodynamics: heat, work and energy transfer in physical systems",
+          "bn": "তাপগতিবিদ্যা: ভৌত ব্যবস্থায় তাপ, কাজ ও শক্তির আদানপ্রদান"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC11",
-          "en": "Carbon: core concepts, main features and examples",
-          "bn": "কার্বন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Carbon: bonding, allotropes and common compounds",
+          "bn": "কার্বন: বন্ধন, রূপভেদ ও সাধারণ যৌগ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC12",
-          "en": "Organic Chemistry: core concepts, main features and examples",
-          "bn": "জৈব রসায়ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Organic Chemistry: carbon compounds and basic functional groups",
+          "bn": "জৈব রসায়ন: কার্বন যৌগ ও মৌলিক কার্যকরী মূলক"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC13",
-          "en": "Soaps: core concepts, main features and examples",
-          "bn": "সাবান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Soaps: cleansing action and differences in hard and soft water",
+          "bn": "সাবান: পরিষ্কার করার ক্রিয়া এবং খর ও মৃদু জলে আচরণের পার্থক্য"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC14",
-          "en": "Polymers: core concepts, main features and examples",
-          "bn": "পলিমার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Polymers: repeating units and examples of natural and synthetic polymers",
+          "bn": "পলিমার: পুনরাবৃত্ত একক এবং প্রাকৃতিক ও কৃত্রিম পলিমারের উদাহরণ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC15",
-          "en": "Fuels: core concepts, main features and examples",
-          "bn": "জ্বালানী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Fuels: fuel types, combustion and environmental effects",
+          "bn": "জ্বালানি: প্রকারভেদ, দহন ও পরিবেশগত প্রভাব"
         },
         {
           "subConceptId": "SUB_SCI_EVS-008-SC16",
-          "en": "Fertilizers: core concepts, main features and examples",
-          "bn": "সার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Fertilizers: plant nutrients and responsible use",
+          "bn": "সার: উদ্ভিদের পুষ্টি উপাদান ও দায়িত্বশীল ব্যবহার"
         }
       ],
       "levelSubConceptSets": {
@@ -25312,7 +25312,7 @@
           "Atomic models and limitations",
           "Periodic table: arrangement by atomic number, groups, periods and broad trends",
           "Chemical bonding: electron transfer and sharing in ionic and covalent bonds",
-          "Atomic Structure: overview and key examples"
+          "Atomic Structure: electrons, protons, neutrons and atomic number"
         ],
         "bn": [
           "পরমাণু ও অণু",
@@ -25325,7 +25325,7 @@
           "পরমাণু মডেল ও সীমা",
           "পর্যায় সারণি: পারমাণবিক সংখ্যা অনুযায়ী বিন্যাস, গোষ্ঠী, পর্যায় ও সাধারণ প্রবণতা",
           "রাসায়নিক বন্ধন: আয়নিক ও সমযোজী বন্ধনে ইলেকট্রনের স্থানান্তর ও ভাগাভাগি",
-          "পারমাণবিক গঠন: মূল ধারণা ও উদাহরণ"
+          "পরমাণুর গঠন: ইলেকট্রন, প্রোটন, নিউট্রন ও পারমাণবিক সংখ্যা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -25405,8 +25405,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-009-SC11",
-          "en": "Atomic Structure: overview and key examples",
-          "bn": "পারমাণবিক গঠন: মূল ধারণা ও উদাহরণ"
+          "en": "Atomic Structure: electrons, protons, neutrons and atomic number",
+          "bn": "পরমাণুর গঠন: ইলেকট্রন, প্রোটন, নিউট্রন ও পারমাণবিক সংখ্যা"
         }
       ],
       "levelSubConceptSets": {
@@ -25494,7 +25494,7 @@
           "PH scale",
           "Everyday applications",
           "Safe handling concepts",
-          "Chemical Reactions: core concepts, main features and examples"
+          "Chemical Reactions: reactants, products and balancing simple equations"
         ],
         "bn": [
           "অম্ল",
@@ -25505,7 +25505,7 @@
           "পিএইচ স্কেল",
           "দৈনন্দিন প্রয়োগ",
           "নিরাপদ ব্যবহারের ধারণা",
-          "রাসায়নিক বিক্রিয়া: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "রাসায়নিক বিক্রিয়া: বিক্রিয়ক, উৎপাদ এবং সরল সমীকরণের সমতা বিধান"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -25575,8 +25575,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-010-SC09",
-          "en": "Chemical Reactions: core concepts, main features and examples",
-          "bn": "রাসায়নিক বিক্রিয়া: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Chemical Reactions: reactants, products and balancing simple equations",
+          "bn": "রাসায়নিক বিক্রিয়া: বিক্রিয়ক, উৎপাদ এবং সরল সমীকরণের সমতা বিধান"
         }
       ],
       "levelSubConceptSets": {
@@ -25656,7 +25656,7 @@
           "Corrosion",
           "Alloys",
           "Common exceptions",
-          "Non Metals: core concepts, main features and examples"
+          "Non Metals: physical properties and differences from metals"
         ],
         "bn": [
           "ধাতুর বৈশিষ্ট্য",
@@ -25667,7 +25667,7 @@
           "ক্ষয়",
           "সংকর ধাতু",
           "সাধারণ ব্যতিক্রম",
-          "অ ধাতু: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "অধাতু: ভৌত বৈশিষ্ট্য ও ধাতুর সঙ্গে পার্থক্য"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -25737,8 +25737,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-011-SC09",
-          "en": "Non Metals: core concepts, main features and examples",
-          "bn": "অ ধাতু: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Non Metals: physical properties and differences from metals",
+          "bn": "অধাতু: ভৌত বৈশিষ্ট্য ও ধাতুর সঙ্গে পার্থক্য"
         }
       ],
       "levelSubConceptSets": {
@@ -25819,8 +25819,8 @@
           "Cell division basics",
           "Microscopy and observation",
           "Cell biology: cell membrane, nucleus and organelles and their basic functions",
-          "Genetics: core concepts, main features and examples",
-          "Evolution: core concepts, main features and examples"
+          "Genetics: inheritance, genes and observable traits",
+          "Evolution: variation and changes in populations over generations"
         ],
         "bn": [
           "জীবনের একক কোষ",
@@ -25832,8 +25832,8 @@
           "কোষ বিভাজনের ধারণা",
           "অণুবীক্ষণ ও পর্যবেক্ষণ",
           "কোষজীববিদ্যা: কোষঝিল্লি, নিউক্লিয়াস ও অঙ্গাণু এবং তাদের মৌলিক কাজ",
-          "জেনেটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "বিবর্তন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "বংশগতিবিদ্যা: বংশানুক্রম, জিন ও পর্যবেক্ষণযোগ্য বৈশিষ্ট্য",
+          "বিবর্তন: বৈচিত্র্য ও প্রজন্মের পর প্রজন্মে জীবগোষ্ঠীর পরিবর্তন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -25908,13 +25908,13 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-012-SC10",
-          "en": "Genetics: core concepts, main features and examples",
-          "bn": "জেনেটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Genetics: inheritance, genes and observable traits",
+          "bn": "বংশগতিবিদ্যা: বংশানুক্রম, জিন ও পর্যবেক্ষণযোগ্য বৈশিষ্ট্য"
         },
         {
           "subConceptId": "SUB_SCI_EVS-012-SC11",
-          "en": "Evolution: core concepts, main features and examples",
-          "bn": "বিবর্তন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Evolution: variation and changes in populations over generations",
+          "bn": "বিবর্তন: বৈচিত্র্য ও প্রজন্মের পর প্রজন্মে জীবগোষ্ঠীর পরিবর্তন"
         }
       ],
       "levelSubConceptSets": {
@@ -26300,7 +26300,7 @@
           "Mineral deficiency",
           "Prevention through diet",
           "Clinical assessment and sources",
-          "Deficiency Diseases: core concepts, main features and examples"
+          "Deficiency Diseases: diseases linked to inadequate nutrient intake"
         ],
         "bn": [
           "ভিটামিনের কাজ",
@@ -26311,7 +26311,7 @@
           "খনিজের অভাব",
           "খাদ্যের মাধ্যমে প্রতিরোধ",
           "চিকিৎসাগত মূল্যায়ন ও নির্ভরযোগ্য উৎস",
-          "অভাবজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "অভাবজনিত রোগ: প্রয়োজনীয় পুষ্টির ঘাটতির সঙ্গে সম্পর্কিত রোগ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -26381,8 +26381,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-015-SC09",
-          "en": "Deficiency Diseases: core concepts, main features and examples",
-          "bn": "অভাবজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Deficiency Diseases: diseases linked to inadequate nutrient intake",
+          "bn": "অভাবজনিত রোগ: প্রয়োজনীয় পুষ্টির ঘাটতির সঙ্গে সম্পর্কিত রোগ"
         }
       ],
       "levelSubConceptSets": {
@@ -26462,9 +26462,9 @@
           "Disease transmission",
           "Hygiene and prevention",
           "Antimicrobial resistance basics",
-          "Viral Diseases: core concepts, main features and examples",
-          "Bacterial Diseases: core concepts, main features and examples",
-          "Protozoan Diseases: core concepts, main features and examples"
+          "Viral Diseases: transmission, prevention and examples",
+          "Bacterial Diseases: transmission, prevention and examples",
+          "Protozoan Diseases: transmission, prevention and examples"
         ],
         "bn": [
           "ব্যাকটেরিয়া",
@@ -26475,9 +26475,9 @@
           "রোগ সংক্রমণ",
           "পরিচ্ছন্নতা ও প্রতিরোধ",
           "জীবাণুরোধী ওষুধের প্রতিরোধের ধারণা",
-          "ভাইরাল রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "ব্যাকটেরিয়াজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "প্রোটোজোয়ান রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "ভাইরাসঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ",
+          "ব্যাকটেরিয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ",
+          "প্রোটোজোয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -26547,18 +26547,18 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-016-SC09",
-          "en": "Viral Diseases: core concepts, main features and examples",
-          "bn": "ভাইরাল রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Viral Diseases: transmission, prevention and examples",
+          "bn": "ভাইরাসঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-016-SC10",
-          "en": "Bacterial Diseases: core concepts, main features and examples",
-          "bn": "ব্যাকটেরিয়াজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Bacterial Diseases: transmission, prevention and examples",
+          "bn": "ব্যাকটেরিয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-016-SC11",
-          "en": "Protozoan Diseases: core concepts, main features and examples",
-          "bn": "প্রোটোজোয়ান রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Protozoan Diseases: transmission, prevention and examples",
+          "bn": "প্রোটোজোয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
         }
       ],
       "levelSubConceptSets": {
@@ -26646,8 +26646,8 @@
           "Mineral nutrition",
           "Plant growth",
           "Environmental factors",
-          "Plant Kingdom: core concepts, main features and examples",
-          "Plant Physiology: overview and key examples"
+          "Plant Kingdom: major groups and distinguishing features of plants",
+          "Plant Physiology: photosynthesis, transport and respiration in plants"
         ],
         "bn": [
           "সালোকসংশ্লেষ",
@@ -26658,8 +26658,8 @@
           "খনিজ পুষ্টি",
           "উদ্ভিদের বৃদ্ধি",
           "পরিবেশগত প্রভাব",
-          "উদ্ভিদ জগৎ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "উদ্ভিদ দেহতত্ত্ব: মূল ধারণা ও উদাহরণ"
+          "উদ্ভিদ জগৎ: উদ্ভিদের প্রধান গোষ্ঠী ও স্বতন্ত্র বৈশিষ্ট্য",
+          "উদ্ভিদ দেহতত্ত্ব: উদ্ভিদের সালোকসংশ্লেষ, পরিবহণ ও শ্বসন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -26729,13 +26729,13 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-017-SC09",
-          "en": "Plant Kingdom: core concepts, main features and examples",
-          "bn": "উদ্ভিদ জগৎ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Plant Kingdom: major groups and distinguishing features of plants",
+          "bn": "উদ্ভিদ জগৎ: উদ্ভিদের প্রধান গোষ্ঠী ও স্বতন্ত্র বৈশিষ্ট্য"
         },
         {
           "subConceptId": "SUB_SCI_EVS-017-SC10",
-          "en": "Plant Physiology: overview and key examples",
-          "bn": "উদ্ভিদ দেহতত্ত্ব: মূল ধারণা ও উদাহরণ"
+          "en": "Plant Physiology: photosynthesis, transport and respiration in plants",
+          "bn": "উদ্ভিদ দেহতত্ত্ব: উদ্ভিদের সালোকসংশ্লেষ, পরিবহণ ও শ্বসন"
         }
       ],
       "levelSubConceptSets": {
@@ -26820,13 +26820,13 @@
           "Habitat and niche",
           "Ecosystem disturbance",
           "Ecosystems: interactions among organisms and physical environment, food chains and energy flow",
-          "Pollution: core concepts, main features and examples",
-          "Environmental Laws: core concepts, main features and examples",
-          "Chipko: core concepts, main features and examples",
-          "Narmada Bachao: core concepts, main features and examples",
-          "Silent Valley: core concepts, main features and examples",
-          "Ramsar: core concepts, main features and examples",
-          "East Kolkata Wetlands: core concepts, main features and examples"
+          "Pollution: sources, effects and prevention of air, water and soil pollution",
+          "Environmental Laws: purpose of environmental protection laws and institutions",
+          "Chipko: forest conservation and community participation",
+          "Narmada Bachao: movement over dams, displacement and environmental concerns",
+          "Silent Valley: conservation movement and protection of tropical forests",
+          "Ramsar: international cooperation for the conservation and wise use of wetlands",
+          "East Kolkata Wetlands: wastewater treatment and ecological livelihoods"
         ],
         "bn": [
           "জীব ও পরিবেশ",
@@ -26838,13 +26838,13 @@
           "বাসস্থান ও জীবের ভূমিকা",
           "বাস্তুতন্ত্রের বিঘ্ন",
           "বাস্তুতন্ত্র: জীব ও ভৌত পরিবেশের পারস্পরিক সম্পর্ক, খাদ্যশৃঙ্খল ও শক্তির প্রবাহ",
-          "দূষণ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পরিবেশগত আইন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "চিপকো: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "নর্মদা বাঁচাও: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "সাইলেন্ট ভ্যালি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "রামসার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পূর্ব কলকাতা জলাভূমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "দূষণ: বায়ু, জল ও মাটিদূষণের উৎস, প্রভাব ও প্রতিরোধ",
+          "পরিবেশ আইন: পরিবেশ সংরক্ষণে আইন ও প্রতিষ্ঠানের উদ্দেশ্য",
+          "চিপকো আন্দোলন: বন সংরক্ষণ ও স্থানীয় মানুষের অংশগ্রহণ",
+          "নর্মদা বাঁচাও আন্দোলন: বাঁধ, বাস্তুচ্যুতি ও পরিবেশ সংক্রান্ত প্রশ্ন",
+          "সাইলেন্ট ভ্যালি: সংরক্ষণ আন্দোলন ও ক্রান্তীয় বন রক্ষা",
+          "রামসার: জলাভূমি সংরক্ষণ ও বিচক্ষণ ব্যবহারে আন্তর্জাতিক সহযোগিতা",
+          "পূর্ব কলকাতা জলাভূমি: বর্জ্যজল পরিশোধন ও পরিবেশনির্ভর জীবিকা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -26919,38 +26919,38 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC10",
-          "en": "Pollution: core concepts, main features and examples",
-          "bn": "দূষণ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Pollution: sources, effects and prevention of air, water and soil pollution",
+          "bn": "দূষণ: বায়ু, জল ও মাটিদূষণের উৎস, প্রভাব ও প্রতিরোধ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC11",
-          "en": "Environmental Laws: core concepts, main features and examples",
-          "bn": "পরিবেশগত আইন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Environmental Laws: purpose of environmental protection laws and institutions",
+          "bn": "পরিবেশ আইন: পরিবেশ সংরক্ষণে আইন ও প্রতিষ্ঠানের উদ্দেশ্য"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC12",
-          "en": "Chipko: core concepts, main features and examples",
-          "bn": "চিপকো: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Chipko: forest conservation and community participation",
+          "bn": "চিপকো আন্দোলন: বন সংরক্ষণ ও স্থানীয় মানুষের অংশগ্রহণ"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC13",
-          "en": "Narmada Bachao: core concepts, main features and examples",
-          "bn": "নর্মদা বাঁচাও: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Narmada Bachao: movement over dams, displacement and environmental concerns",
+          "bn": "নর্মদা বাঁচাও আন্দোলন: বাঁধ, বাস্তুচ্যুতি ও পরিবেশ সংক্রান্ত প্রশ্ন"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC14",
-          "en": "Silent Valley: core concepts, main features and examples",
-          "bn": "সাইলেন্ট ভ্যালি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Silent Valley: conservation movement and protection of tropical forests",
+          "bn": "সাইলেন্ট ভ্যালি: সংরক্ষণ আন্দোলন ও ক্রান্তীয় বন রক্ষা"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC15",
-          "en": "Ramsar: core concepts, main features and examples",
-          "bn": "রামসার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Ramsar: international cooperation for the conservation and wise use of wetlands",
+          "bn": "রামসার: জলাভূমি সংরক্ষণ ও বিচক্ষণ ব্যবহারে আন্তর্জাতিক সহযোগিতা"
         },
         {
           "subConceptId": "SUB_SCI_EVS-018-SC16",
-          "en": "East Kolkata Wetlands: core concepts, main features and examples",
-          "bn": "পূর্ব কলকাতা জলাভূমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "East Kolkata Wetlands: wastewater treatment and ecological livelihoods",
+          "bn": "পূর্ব কলকাতা জলাভূমি: বর্জ্যজল পরিশোধন ও পরিবেশনির্ভর জীবিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -27208,7 +27208,7 @@
           "Mitigation",
           "Adaptation",
           "Evidence and uncertainty",
-          "Climate Change: overview and key examples"
+          "Climate Change: drivers, effects and ways to reduce risks"
         ],
         "bn": [
           "আবহাওয়া ও জলবায়ুর পার্থক্য",
@@ -27219,7 +27219,7 @@
           "প্রশমন",
           "অভিযোজন",
           "প্রমাণ ও অনিশ্চয়তা",
-          "জলবায়ু পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "জলবায়ু পরিবর্তন: কারণ, প্রভাব ও ঝুঁকি কমানোর উপায়"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -27289,8 +27289,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-020-SC09",
-          "en": "Climate Change: overview and key examples",
-          "bn": "জলবায়ু পরিবর্তন: মূল ধারণা ও উদাহরণ"
+          "en": "Climate Change: drivers, effects and ways to reduce risks",
+          "bn": "জলবায়ু পরিবর্তন: কারণ, প্রভাব ও ঝুঁকি কমানোর উপায়"
         }
       ],
       "levelSubConceptSets": {
@@ -27371,8 +27371,8 @@
           "Instruction cycle",
           "Architecture and performance",
           "Computer generations: compare major hardware technologies and representative features",
-          "Full Forms: core concepts, main features and examples",
-          "Computer Architecture: overview and key examples"
+          "Full Forms: expand common computer and information technology abbreviations",
+          "Computer Architecture: processor, memory and input-output components"
         ],
         "bn": [
           "কেন্দ্রীয় প্রক্রিয়াকরণ একক",
@@ -27384,8 +27384,8 @@
           "নির্দেশ প্রক্রিয়ার চক্র",
           "স্থাপত্য ও কর্মক্ষমতা",
           "কম্পিউটারের প্রজন্ম: প্রধান হার্ডওয়্যার প্রযুক্তি ও বৈশিষ্ট্যের তুলনা",
-          "সংক্ষিপ্ত রূপের পূর্ণরূপ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "কম্পিউটার আর্কিটেকচার: মূল ধারণা ও উদাহরণ"
+          "পূর্ণরূপ: কম্পিউটার ও তথ্যপ্রযুক্তির প্রচলিত সংক্ষিপ্ত রূপের বিস্তৃত রূপ",
+          "কম্পিউটার স্থাপত্য: প্রসেসর, স্মৃতি এবং ইনপুট-আউটপুট উপাদান"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -27460,13 +27460,13 @@
         },
         {
           "subConceptId": "SUB_COMP_IT-001-SC10",
-          "en": "Full Forms: core concepts, main features and examples",
-          "bn": "সংক্ষিপ্ত রূপের পূর্ণরূপ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Full Forms: expand common computer and information technology abbreviations",
+          "bn": "পূর্ণরূপ: কম্পিউটার ও তথ্যপ্রযুক্তির প্রচলিত সংক্ষিপ্ত রূপের বিস্তৃত রূপ"
         },
         {
           "subConceptId": "SUB_COMP_IT-001-SC11",
-          "en": "Computer Architecture: overview and key examples",
-          "bn": "কম্পিউটার আর্কিটেকচার: মূল ধারণা ও উদাহরণ"
+          "en": "Computer Architecture: processor, memory and input-output components",
+          "bn": "কম্পিউটার স্থাপত্য: প্রসেসর, স্মৃতি এবং ইনপুট-আউটপুট উপাদান"
         }
       ],
       "levelSubConceptSets": {
@@ -28483,7 +28483,7 @@
           "Secure web connections",
           "Evaluating web sources",
           "Privacy and data sharing",
-          "Internet: overview and key examples"
+          "Internet: web addresses, browsers and safe access to online information"
         ],
         "bn": [
           "ওয়েব ব্রাউজারের ধারণা",
@@ -28494,7 +28494,7 @@
           "নিরাপদ ওয়েব সংযোগ",
           "ওয়েব সূত্র যাচাই",
           "গোপনীয়তা ও তথ্য ভাগ",
-          "ইন্টারনেট: মূল ধারণা ও উদাহরণ"
+          "ইন্টারনেট: ওয়েব ঠিকানা, ব্রাউজার ও অনলাইন তথ্য ব্যবহারে সতর্কতা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -28564,8 +28564,8 @@
         },
         {
           "subConceptId": "SUB_COMP_IT-008-SC09",
-          "en": "Internet: overview and key examples",
-          "bn": "ইন্টারনেট: মূল ধারণা ও উদাহরণ"
+          "en": "Internet: web addresses, browsers and safe access to online information",
+          "bn": "ইন্টারনেট: ওয়েব ঠিকানা, ব্রাউজার ও অনলাইন তথ্য ব্যবহারে সতর্কতা"
         }
       ],
       "levelSubConceptSets": {
@@ -28644,7 +28644,7 @@
           "Wired and wireless links",
           "Routers and switches",
           "Basic connection troubleshooting",
-          "Networking: overview and key examples"
+          "Networking: devices, connections and data exchange in computer networks"
         ],
         "bn": [
           "নেটওয়ার্ক যন্ত্র",
@@ -28655,7 +28655,7 @@
           "তারযুক্ত ও বেতার সংযোগ",
           "রাউটার ও সুইচ",
           "সংযোগ সমস্যার প্রাথমিক সমাধান",
-          "নেটওয়ার্কিং: মূল ধারণা ও উদাহরণ"
+          "নেটওয়ার্কিং: কম্পিউটার নেটওয়ার্কে যন্ত্র, সংযোগ ও তথ্য আদানপ্রদান"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -28725,8 +28725,8 @@
         },
         {
           "subConceptId": "SUB_COMP_IT-009-SC09",
-          "en": "Networking: overview and key examples",
-          "bn": "নেটওয়ার্কিং: মূল ধারণা ও উদাহরণ"
+          "en": "Networking: devices, connections and data exchange in computer networks",
+          "bn": "নেটওয়ার্কিং: কম্পিউটার নেটওয়ার্কে যন্ত্র, সংযোগ ও তথ্য আদানপ্রদান"
         }
       ],
       "levelSubConceptSets": {
@@ -28805,7 +28805,7 @@
           "Safe browsing",
           "Data protection",
           "Incident reporting",
-          "Cyber Security: overview and key examples"
+          "Cyber Security: passwords, phishing awareness and protection of personal data"
         ],
         "bn": [
           "শক্তিশালী পাসওয়ার্ড",
@@ -28816,7 +28816,7 @@
           "নিরাপদ ব্রাউজিং",
           "তথ্য সুরক্ষা",
           "নিরাপত্তা ঘটনার প্রতিবেদন",
-          "সাইবার নিরাপত্তা: মূল ধারণা ও উদাহরণ"
+          "সাইবার নিরাপত্তা: পাসওয়ার্ড, ফিশিং সম্পর্কে সচেতনতা ও ব্যক্তিগত তথ্যের সুরক্ষা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -28886,8 +28886,8 @@
         },
         {
           "subConceptId": "SUB_COMP_IT-010-SC09",
-          "en": "Cyber Security: overview and key examples",
-          "bn": "সাইবার নিরাপত্তা: মূল ধারণা ও উদাহরণ"
+          "en": "Cyber Security: passwords, phishing awareness and protection of personal data",
+          "bn": "সাইবার নিরাপত্তা: পাসওয়ার্ড, ফিশিং সম্পর্কে সচেতনতা ও ব্যক্তিগত তথ্যের সুরক্ষা"
         }
       ],
       "levelSubConceptSets": {
@@ -30027,10 +30027,10 @@
           "Prior knowledge",
           "Feedback and reflection",
           "Comparing learning theories",
-          "Child Centered: core concepts, main features and examples",
-          "Progressive Education: core concepts, main features and examples",
-          "Gardner: core concepts, main features and examples",
-          "Multiple Intelligence: core concepts, main features and examples"
+          "Child Centered: teaching that considers learners' needs and participation",
+          "Progressive Education: learning through experience, inquiry and participation",
+          "Gardner: the theory of multiple intelligences and its educational implications",
+          "Multiple Intelligence: recognise different kinds of abilities in learners"
         ],
         "bn": [
           "আচরণবাদ",
@@ -30041,10 +30041,10 @@
           "পূর্বজ্ঞান",
           "প্রতিক্রিয়া ও প্রতিফলন",
           "শেখার তত্ত্বগুলির তুলনা",
-          "শিশু কেন্দ্রিক: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "প্রগতিশীল শিক্ষা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "গার্ডনার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "একাধিক বুদ্ধিমত্তা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "শিশুকেন্দ্রিক শিক্ষা: শিক্ষার্থীর চাহিদা ও অংশগ্রহণকে গুরুত্ব দেওয়া শিক্ষণ",
+          "প্রগতিশীল শিক্ষা: অভিজ্ঞতা, অনুসন্ধান ও অংশগ্রহণের মাধ্যমে শিখন",
+          "গার্ডনার: বহুমুখী বুদ্ধিমত্তার তত্ত্ব ও শিক্ষাগত তাৎপর্য",
+          "বহুমুখী বুদ্ধিমত্তা: শিক্ষার্থীর বিভিন্ন ধরনের সক্ষমতা সম্পর্কে ধারণা"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -30114,23 +30114,23 @@
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-006-SC09",
-          "en": "Child Centered: core concepts, main features and examples",
-          "bn": "শিশু কেন্দ্রিক: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Child Centered: teaching that considers learners' needs and participation",
+          "bn": "শিশুকেন্দ্রিক শিক্ষা: শিক্ষার্থীর চাহিদা ও অংশগ্রহণকে গুরুত্ব দেওয়া শিক্ষণ"
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-006-SC10",
-          "en": "Progressive Education: core concepts, main features and examples",
-          "bn": "প্রগতিশীল শিক্ষা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Progressive Education: learning through experience, inquiry and participation",
+          "bn": "প্রগতিশীল শিক্ষা: অভিজ্ঞতা, অনুসন্ধান ও অংশগ্রহণের মাধ্যমে শিখন"
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-006-SC11",
-          "en": "Gardner: core concepts, main features and examples",
-          "bn": "গার্ডনার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Gardner: the theory of multiple intelligences and its educational implications",
+          "bn": "গার্ডনার: বহুমুখী বুদ্ধিমত্তার তত্ত্ব ও শিক্ষাগত তাৎপর্য"
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-006-SC12",
-          "en": "Multiple Intelligence: core concepts, main features and examples",
-          "bn": "একাধিক বুদ্ধিমত্তা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Multiple Intelligence: recognise different kinds of abilities in learners",
+          "bn": "বহুমুখী বুদ্ধিমত্তা: শিক্ষার্থীর বিভিন্ন ধরনের সক্ষমতা সম্পর্কে ধারণা"
         }
       ],
       "levelSubConceptSets": {
@@ -30214,7 +30214,7 @@
           "Assessment accommodations",
           "Validity and reliability",
           "Using evidence to adjust teaching",
-          "CCE: core concepts, main features and examples"
+          "CCE: continuous and comprehensive assessment of learning"
         ],
         "bn": [
           "গঠনমূলক মূল্যায়ন",
@@ -30225,7 +30225,7 @@
           "মূল্যায়নে সহায়ক ব্যবস্থা",
           "যথার্থতা ও নির্ভরযোগ্যতা",
           "প্রমাণ দিয়ে পাঠদান সংশোধন",
-          "সিসিই: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "ধারাবাহিক ও সামগ্রিক মূল্যায়ন: শিখনের নিয়মিত ও বহুমাত্রিক মূল্যায়ন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -30295,8 +30295,8 @@
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-007-SC09",
-          "en": "CCE: core concepts, main features and examples",
-          "bn": "সিসিই: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "CCE: continuous and comprehensive assessment of learning",
+          "bn": "ধারাবাহিক ও সামগ্রিক মূল্যায়ন: শিখনের নিয়মিত ও বহুমাত্রিক মূল্যায়ন"
         }
       ],
       "levelSubConceptSets": {
@@ -30374,8 +30374,8 @@
           "Multilingual learners",
           "Constructive error feedback",
           "Assessing language use",
-          "Bengali Pedagogy: core concepts, main features and examples",
-          "English Pedagogy: core concepts, main features and examples"
+          "Bengali Pedagogy: activities for listening, speaking, reading and writing Bengali",
+          "English Pedagogy: activities for listening, speaking, reading and writing English"
         ],
         "bn": [
           "শোনা ও বলা",
@@ -30386,8 +30386,8 @@
           "বহুভাষিক শিক্ষার্থী",
           "ভুলে গঠনমূলক প্রতিক্রিয়া",
           "ভাষা ব্যবহারের মূল্যায়ন",
-          "বাংলা ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "বাংলা ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ",
+          "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -30457,13 +30457,13 @@
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-008-SC09",
-          "en": "Bengali Pedagogy: core concepts, main features and examples",
-          "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Bengali Pedagogy: activities for listening, speaking, reading and writing Bengali",
+          "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ"
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-008-SC10",
-          "en": "English Pedagogy: core concepts, main features and examples",
-          "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "English Pedagogy: activities for listening, speaking, reading and writing English",
+          "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ"
         }
       ],
       "levelSubConceptSets": {
@@ -30694,7 +30694,7 @@
           "Safety and inclusion",
           "Assessment of understanding",
           "Environmental studies pedagogy: observation, local surroundings and activity-based learning",
-          "EVS Pedagogy: overview and key examples"
+          "EVS Pedagogy: observation, local environment and activity-based learning"
         ],
         "bn": [
           "স্থানীয় পরিবেশ",
@@ -30706,7 +30706,7 @@
           "নিরাপত্তা ও অন্তর্ভুক্তি",
           "বোঝাপড়ার মূল্যায়ন",
           "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: পর্যবেক্ষণ, স্থানীয় পরিবেশ ও কার্যকলাপভিত্তিক শিখন",
-          "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: মূল ধারণা ও উদাহরণ"
+          "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: পর্যবেক্ষণ, স্থানীয় পরিবেশ ও কাজের মাধ্যমে শিখন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -30781,8 +30781,8 @@
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-010-SC10",
-          "en": "EVS Pedagogy: overview and key examples",
-          "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: মূল ধারণা ও উদাহরণ"
+          "en": "EVS Pedagogy: observation, local environment and activity-based learning",
+          "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: পর্যবেক্ষণ, স্থানীয় পরিবেশ ও কাজের মাধ্যমে শিখন"
         }
       ],
       "levelSubConceptSets": {
@@ -32357,23 +32357,23 @@
           "Offence and liability",
           "Substantive and procedural law",
           "Rights of persons",
-          "Investigation overview",
-          "Trial overview",
+          "Investigation: collection of information and preservation of evidence",
+          "Trial: basic stages of proceedings before a court",
           "Evidence and proof",
           "Jurisdiction",
           "Applicable law by date",
-          "Legal Awareness: core concepts, main features and examples"
+          "Legal Awareness: basic rights, duties and access to legal help"
         ],
         "bn": [
           "অপরাধ ও দায়",
           "মূল আইন ও পদ্ধতিগত আইন",
           "ব্যক্তির অধিকার",
-          "তদন্তের পরিচয়",
-          "বিচারের পরিচয়",
+          "তদন্ত: তথ্য সংগ্রহ ও প্রমাণ সংরক্ষণ",
+          "বিচার: আদালতে বিচারপ্রক্রিয়ার মৌলিক ধাপ",
           "সাক্ষ্য ও প্রমাণ",
           "অধিক্ষেত্র",
           "সময় অনুযায়ী প্রযোজ্য আইন",
-          "আইনি সচেতনতা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "আইনি সচেতনতা: মৌলিক অধিকার, কর্তব্য ও আইনি সহায়তার পথ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -32418,13 +32418,13 @@
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC04",
-          "en": "Investigation overview",
-          "bn": "তদন্তের পরিচয়"
+          "en": "Investigation: collection of information and preservation of evidence",
+          "bn": "তদন্ত: তথ্য সংগ্রহ ও প্রমাণ সংরক্ষণ"
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC05",
-          "en": "Trial overview",
-          "bn": "বিচারের পরিচয়"
+          "en": "Trial: basic stages of proceedings before a court",
+          "bn": "বিচার: আদালতে বিচারপ্রক্রিয়ার মৌলিক ধাপ"
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC06",
@@ -32443,8 +32443,8 @@
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC09",
-          "en": "Legal Awareness: core concepts, main features and examples",
-          "bn": "আইনি সচেতনতা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Legal Awareness: basic rights, duties and access to legal help",
+          "bn": "আইনি সচেতনতা: মৌলিক অধিকার, কর্তব্য ও আইনি সহায়তার পথ"
         }
       ],
       "levelSubConceptSets": {
@@ -32818,7 +32818,7 @@
           "Information and complaints",
           "Investigation",
           "Arrest and safeguards",
-          "Bail overview",
+          "Bail: the concept of release subject to conditions under applicable law",
           "Court proceedings",
           "BNSS and CrPC distinction",
           "Date-specific applicability"
@@ -32828,7 +32828,7 @@
           "তথ্য ও অভিযোগ",
           "তদন্ত",
           "গ্রেপ্তার ও সুরক্ষা",
-          "জামিনের পরিচয়",
+          "জামিন: প্রযোজ্য আইন অনুযায়ী শর্তসাপেক্ষে মুক্তির ধারণা",
           "আদালতের কার্যক্রম",
           "বিএনএসএস ও সিআরপিসির পার্থক্য",
           "সময়ভিত্তিক প্রযোজ্যতা"
@@ -32881,8 +32881,8 @@
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-004-SC05",
-          "en": "Bail overview",
-          "bn": "জামিনের পরিচয়"
+          "en": "Bail: the concept of release subject to conditions under applicable law",
+          "bn": "জামিন: প্রযোজ্য আইন অনুযায়ী শর্তসাপেক্ষে মুক্তির ধারণা"
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-004-SC06",
@@ -33723,7 +33723,7 @@
           "Privacy and rights",
           "Official response procedures",
           "Cybercrime awareness: phishing, identity misuse, evidence preservation and reporting through appropriate channels",
-          "Cyber Crime: overview and key examples"
+          "Cyber Crime: recognise phishing and identity misuse and preserve evidence"
         ],
         "bn": [
           "জননিরাপত্তার ধারণা",
@@ -33735,7 +33735,7 @@
           "গোপনীয়তা ও অধিকার",
           "সরকারি সাড়া দেওয়ার পদ্ধতি",
           "সাইবার অপরাধ সচেতনতা: ফিশিং, পরিচয়ের অপব্যবহার, প্রমাণ সংরক্ষণ ও উপযুক্ত মাধ্যমে অভিযোগ জানানো",
-          "সাইবার অপরাধ: মূল ধারণা ও উদাহরণ"
+          "সাইবার অপরাধ: ফিশিং ও পরিচয়ের অপব্যবহার শনাক্ত এবং প্রমাণ সংরক্ষণ"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -33810,8 +33810,8 @@
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-010-SC10",
-          "en": "Cyber Crime: overview and key examples",
-          "bn": "সাইবার অপরাধ: মূল ধারণা ও উদাহরণ"
+          "en": "Cyber Crime: recognise phishing and identity misuse and preserve evidence",
+          "bn": "সাইবার অপরাধ: ফিশিং ও পরিচয়ের অপব্যবহার শনাক্ত এবং প্রমাণ সংরক্ষণ"
         }
       ],
       "levelSubConceptSets": {
@@ -34191,7 +34191,7 @@
           "Timely referral",
           "Respectful maternity care",
           "Current clinical guidance",
-          "Maternal Health: overview and key examples"
+          "Maternal Health: antenatal care, nutrition and access to qualified care"
         ],
         "bn": [
           "প্রসবপূর্ব যত্ন",
@@ -34202,7 +34202,7 @@
           "সময়মতো রেফারেল",
           "সম্মানজনক মাতৃসেবা",
           "বর্তমান চিকিৎসা নির্দেশিকা",
-          "মাতৃস্বাস্থ্য: মূল ধারণা ও উদাহরণ"
+          "মাতৃস্বাস্থ্য: গর্ভকালীন পরিচর্যা, পুষ্টি ও যোগ্য স্বাস্থ্যসেবার প্রাপ্তি"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -34272,8 +34272,8 @@
         },
         {
           "subConceptId": "SUB_HEALTH_NURSING_ICDS-003-SC09",
-          "en": "Maternal Health: overview and key examples",
-          "bn": "মাতৃস্বাস্থ্য: মূল ধারণা ও উদাহরণ"
+          "en": "Maternal Health: antenatal care, nutrition and access to qualified care",
+          "bn": "মাতৃস্বাস্থ্য: গর্ভকালীন পরিচর্যা, পুষ্টি ও যোগ্য স্বাস্থ্যসেবার প্রাপ্তি"
         }
       ],
       "levelSubConceptSets": {
@@ -34501,7 +34501,7 @@
           "Adverse event reporting",
           "Counselling caregivers",
           "Verify current official schedule",
-          "Immunization Schedule: core concepts, main features and examples"
+          "Immunization Schedule: vaccine timing and the need to consult current health guidance"
         ],
         "bn": [
           "টিকাদানের ধারণা",
@@ -34512,7 +34512,7 @@
           "পার্শ্বপ্রতিক্রিয়ার ঘটনার প্রতিবেদন",
           "পরিচর্যাকারীকে পরামর্শ",
           "বর্তমান সরকারি সময়সূচি যাচাই",
-          "টিকাদানের সময়সূচী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "টিকাদানের সময়সূচি: টিকার সময় ও বর্তমান স্বাস্থ্য নির্দেশিকা যাচাইয়ের প্রয়োজন"
         ]
       },
       "status": "EDITORIAL_SUBCONCEPT_DRAFT_NOT_EDUCATOR_REVIEWED",
@@ -34582,8 +34582,8 @@
         },
         {
           "subConceptId": "SUB_HEALTH_NURSING_ICDS-005-SC09",
-          "en": "Immunization Schedule: core concepts, main features and examples",
-          "bn": "টিকাদানের সময়সূচী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Immunization Schedule: vaccine timing and the need to consult current health guidance",
+          "bn": "টিকাদানের সময়সূচি: টিকার সময় ও বর্তমান স্বাস্থ্য নির্দেশিকা যাচাইয়ের প্রয়োজন"
         }
       ],
       "levelSubConceptSets": {
@@ -36911,10 +36911,10 @@
           "Choosing a suitable heading and organising paragraphs",
           "Checking tense, agreement and punctuation in a draft",
           "Revising a draft for clarity and the prescribed word limit",
-          "Formal Report Writing: overview and key examples",
-          "Precis Writing: overview and key examples",
-          "Letter Writing: overview and key examples",
-          "Application Writing: overview and key examples"
+          "Formal Report Writing: organise a factual report with a heading and clear sequence",
+          "Precis Writing: condense a passage while preserving its central meaning",
+          "Letter Writing: organise formal and informal letters using suitable register",
+          "Application Writing: state the request, relevant details and appropriate closing"
         ],
         "bn": [
           "আনুষ্ঠানিক প্রতিবেদনের কাঠামো ও তথ্যের ক্রমবিন্যাস",
@@ -36925,10 +36925,10 @@
           "উপযুক্ত শিরোনাম নির্বাচন ও অনুচ্ছেদ বিন্যাস",
           "খসড়ায় কাল, কর্তা-ক্রিয়ার সামঞ্জস্য ও বিরামচিহ্ন যাচাই",
           "স্পষ্টতা ও নির্দিষ্ট শব্দসীমার জন্য খসড়া সংশোধন",
-          "আনুষ্ঠানিক প্রতিবেদন লেখা: মূল ধারণা ও উদাহরণ",
-          "সারসংক্ষেপ রচনা: মূল ধারণা ও উদাহরণ",
-          "চিঠি লেখা: মূল ধারণা ও উদাহরণ",
-          "আবেদনপত্র লেখা: মূল ধারণা ও উদাহরণ"
+          "আনুষ্ঠানিক প্রতিবেদন রচনা: শিরোনাম ও সুস্পষ্ট ক্রমে তথ্যভিত্তিক প্রতিবেদন সাজানো",
+          "সারসংক্ষেপ রচনা: মূল ভাব অক্ষুণ্ণ রেখে অনুচ্ছেদ সংক্ষিপ্ত করা",
+          "পত্ররচনা: যথাযথ ভাষারীতি ব্যবহার করে আনুষ্ঠানিক ও অনানুষ্ঠানিক চিঠি সাজানো",
+          "আবেদনপত্র রচনা: অনুরোধ, প্রয়োজনীয় তথ্য ও যথাযথ সমাপ্তি লেখা"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -36975,23 +36975,23 @@
         },
         {
           "subConceptId": "SUB_ENG_LANG-020-SC09",
-          "en": "Formal Report Writing: overview and key examples",
-          "bn": "আনুষ্ঠানিক প্রতিবেদন লেখা: মূল ধারণা ও উদাহরণ"
+          "en": "Formal Report Writing: organise a factual report with a heading and clear sequence",
+          "bn": "আনুষ্ঠানিক প্রতিবেদন রচনা: শিরোনাম ও সুস্পষ্ট ক্রমে তথ্যভিত্তিক প্রতিবেদন সাজানো"
         },
         {
           "subConceptId": "SUB_ENG_LANG-020-SC10",
-          "en": "Precis Writing: overview and key examples",
-          "bn": "সারসংক্ষেপ রচনা: মূল ধারণা ও উদাহরণ"
+          "en": "Precis Writing: condense a passage while preserving its central meaning",
+          "bn": "সারসংক্ষেপ রচনা: মূল ভাব অক্ষুণ্ণ রেখে অনুচ্ছেদ সংক্ষিপ্ত করা"
         },
         {
           "subConceptId": "SUB_ENG_LANG-020-SC11",
-          "en": "Letter Writing: overview and key examples",
-          "bn": "চিঠি লেখা: মূল ধারণা ও উদাহরণ"
+          "en": "Letter Writing: organise formal and informal letters using suitable register",
+          "bn": "পত্ররচনা: যথাযথ ভাষারীতি ব্যবহার করে আনুষ্ঠানিক ও অনানুষ্ঠানিক চিঠি সাজানো"
         },
         {
           "subConceptId": "SUB_ENG_LANG-020-SC12",
-          "en": "Application Writing: overview and key examples",
-          "bn": "আবেদনপত্র লেখা: মূল ধারণা ও উদাহরণ"
+          "en": "Application Writing: state the request, relevant details and appropriate closing",
+          "bn": "আবেদনপত্র রচনা: অনুরোধ, প্রয়োজনীয় তথ্য ও যথাযথ সমাপ্তি লেখা"
         }
       ],
       "levelSubConceptSets": {
@@ -37109,7 +37109,7 @@
           "Finding a passage's central idea and summarising in one's own words",
           "Checking spelling, punctuation and sentence coherence",
           "Revising a draft within the specified word limit",
-          "Bengali translation: overview and key examples"
+          "Bengali translation: translate into Bengali while preserving meaning and register"
         ],
         "bn": [
           "প্রতিবেদন রচনা: কাঠামো, তথ্য ও সুসংবদ্ধ ক্রম",
@@ -37120,7 +37120,7 @@
           "অনুচ্ছেদের মূল ভাব নির্ণয় ও নিজস্ব ভাষায় সংক্ষেপণ",
           "বানান, বিরামচিহ্ন ও বাক্যসংগতি যাচাই",
           "নির্দিষ্ট শব্দসীমা মেনে খসড়া সংশোধন",
-          "বঙ্গানুবাদ: মূল ধারণা ও উদাহরণ"
+          "বঙ্গানুবাদ: অর্থ ও ভাষারীতি বজায় রেখে বাংলায় অনুবাদ"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -37167,8 +37167,8 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-020-SC09",
-          "en": "Bengali translation: overview and key examples",
-          "bn": "বঙ্গানুবাদ: মূল ধারণা ও উদাহরণ"
+          "en": "Bengali translation: translate into Bengali while preserving meaning and register",
+          "bn": "বঙ্গানুবাদ: অর্থ ও ভাষারীতি বজায় রেখে বাংলায় অনুবাদ"
         }
       ],
       "levelSubConceptSets": {
@@ -37773,7 +37773,7 @@
           "Inclusive education and children with special needs",
           "Learning, motivation and subject-specific pedagogical questions",
           "Formative assessment and constructive feedback",
-          "Child Development: overview and key examples"
+          "Child Development: physical, cognitive, social and emotional development"
         ],
         "bn": [
           "বিকাশের নীতি, বংশগতি, পরিবেশ ও সামাজিকীকরণ",
@@ -37784,7 +37784,7 @@
           "অন্তর্ভুক্তিমূলক শিক্ষা ও বিশেষ চাহিদাসম্পন্ন শিশু",
           "শেখা, প্রেরণা ও বিষয়ভিত্তিক শিক্ষণসংক্রান্ত প্রশ্ন",
           "গঠনমূলক মূল্যায়ন ও সহায়ক প্রতিক্রিয়া",
-          "শিশু বিকাশ: মূল ধারণা ও উদাহরণ"
+          "শিশুবিকাশ: শারীরিক, জ্ঞানীয়, সামাজিক ও আবেগীয় বিকাশ"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -37831,8 +37831,8 @@
         },
         {
           "subConceptId": "SUB_CDP_PEDAGOGY-011-SC09",
-          "en": "Child Development: overview and key examples",
-          "bn": "শিশু বিকাশ: মূল ধারণা ও উদাহরণ"
+          "en": "Child Development: physical, cognitive, social and emotional development",
+          "bn": "শিশুবিকাশ: শারীরিক, জ্ঞানীয়, সামাজিক ও আবেগীয় বিকাশ"
         }
       ],
       "levelSubConceptSets": {
@@ -37944,8 +37944,8 @@
           "Preserving records and evidence without altering them",
           "Respectful communication and safeguarding vulnerable people",
           "Checking current law and procedures against authoritative sources",
-          "Civic Sense: core concepts, main features and examples",
-          "Policing Awareness: overview and key examples"
+          "Civic Sense: public cleanliness, shared spaces and responsible conduct",
+          "Policing Awareness: public safety, police functions and community cooperation"
         ],
         "bn": [
           "নাগরিক কর্তব্য ও জনসেবার নৈতিকতা",
@@ -37956,8 +37956,8 @@
           "নথি ও প্রমাণ অপরিবর্তিত রেখে সংরক্ষণ",
           "সম্মানজনক যোগাযোগ ও ঝুঁকিপূর্ণ ব্যক্তির সুরক্ষা",
           "প্রামাণ্য উৎসে বর্তমান আইন ও পদ্ধতি যাচাই",
-          "সিভিক সেন্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পুলিশিং সচেতনতা: মূল ধারণা ও উদাহরণ"
+          "নাগরিক সচেতনতা: জনপরিসরের পরিচ্ছন্নতা, যৌথ ব্যবহার ও দায়িত্বশীল আচরণ",
+          "পুলিশ সম্পর্কে সচেতনতা: জননিরাপত্তা, পুলিশের কাজ ও সমাজের সহযোগিতা"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -38004,13 +38004,13 @@
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC09",
-          "en": "Civic Sense: core concepts, main features and examples",
-          "bn": "সিভিক সেন্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Civic Sense: public cleanliness, shared spaces and responsible conduct",
+          "bn": "নাগরিক সচেতনতা: জনপরিসরের পরিচ্ছন্নতা, যৌথ ব্যবহার ও দায়িত্বশীল আচরণ"
         },
         {
           "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC10",
-          "en": "Policing Awareness: overview and key examples",
-          "bn": "পুলিশিং সচেতনতা: মূল ধারণা ও উদাহরণ"
+          "en": "Policing Awareness: public safety, police functions and community cooperation",
+          "bn": "পুলিশ সম্পর্কে সচেতনতা: জননিরাপত্তা, পুলিশের কাজ ও সমাজের সহযোগিতা"
         }
       ],
       "levelSubConceptSets": {
@@ -38470,9 +38470,9 @@
           "Coded inequalities: decode comparison symbols and test conclusions",
           "Mathematical operations: substitute coded operators before applying BODMAS",
           "Interchanging operation signs or numbers and checking a resulting equation",
-          "Linear Sitting Arrangement: overview and key examples",
-          "Circular Sitting Arrangement: overview and key examples",
-          "Square Sitting Arrangement: overview and key examples"
+          "Linear Sitting Arrangement: infer positions and facing directions in a row",
+          "Circular Sitting Arrangement: infer positions and inward or outward facing directions",
+          "Square Sitting Arrangement: infer positions at corners and sides of a square"
         ],
         "bn": [
           "রৈখিক আসন বিন্যাস: একক ও দ্বৈত সারির মুখোমুখি নিয়ম",
@@ -38487,9 +38487,9 @@
           "সাংকেতিক অসমতা: তুলনাচিহ্নের সংকেত ব্যাখ্যা করে সিদ্ধান্ত যাচাই",
           "গাণিতিক ক্রিয়া: সাংকেতিক ক্রিয়াচিহ্ন প্রতিস্থাপন করে BODMAS অনুযায়ী হিসাব",
           "গাণিতিক ক্রিয়াচিহ্ন বা সংখ্যা অদলবদল করে প্রাপ্ত সমীকরণ যাচাই",
-          "সরলরেখায় বসার বিন্যাস: মূল ধারণা ও উদাহরণ",
-          "বৃত্তাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ",
-          "বর্গাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+          "সরলরেখায় বসার বিন্যাস: সারিতে অবস্থান ও মুখের দিক নির্ণয়",
+          "বৃত্তাকারে বসার বিন্যাস: অবস্থান এবং ভিতরমুখী বা বাইরমুখী দিক নির্ণয়",
+          "বর্গাকারে বসার বিন্যাস: বর্গের কোণ ও বাহু বরাবর অবস্থান নির্ণয়"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -38556,18 +38556,18 @@
         },
         {
           "subConceptId": "SUB_GI_REASONING-019-SC13",
-          "en": "Linear Sitting Arrangement: overview and key examples",
-          "bn": "সরলরেখায় বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+          "en": "Linear Sitting Arrangement: infer positions and facing directions in a row",
+          "bn": "সরলরেখায় বসার বিন্যাস: সারিতে অবস্থান ও মুখের দিক নির্ণয়"
         },
         {
           "subConceptId": "SUB_GI_REASONING-019-SC14",
-          "en": "Circular Sitting Arrangement: overview and key examples",
-          "bn": "বৃত্তাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+          "en": "Circular Sitting Arrangement: infer positions and inward or outward facing directions",
+          "bn": "বৃত্তাকারে বসার বিন্যাস: অবস্থান এবং ভিতরমুখী বা বাইরমুখী দিক নির্ণয়"
         },
         {
           "subConceptId": "SUB_GI_REASONING-019-SC15",
-          "en": "Square Sitting Arrangement: overview and key examples",
-          "bn": "বর্গাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+          "en": "Square Sitting Arrangement: infer positions at corners and sides of a square",
+          "bn": "বর্গাকারে বসার বিন্যাস: বর্গের কোণ ও বাহু বরাবর অবস্থান নির্ণয়"
         }
       ],
       "levelSubConceptSets": {
@@ -39182,8 +39182,8 @@
           "Tadbhava vocabulary: identifying Bengali words evolved from Sanskrit through intermediate forms",
           "Deshi vocabulary: identifying Bengali words traced to indigenous non-Sanskrit sources",
           "Foreign loanwords: identifying Bengali words borrowed from other languages",
-          "History of Bengali literature: overview and key examples",
-          "Major authors of Bengali literature: overview and key examples"
+          "History of Bengali literature: major periods and representative literary works",
+          "Major authors of Bengali literature: authors, works and literary periods"
         ],
         "bn": [
           "বাংলা ভাষার উদ্ভব ও ক্রমবিকাশ এবং উপভাষা (রাঢ়ী, বঙ্গালী, বরেন্দ্রী, কামরূপী, ঝাড়খণ্ডী)",
@@ -39198,8 +39198,8 @@
           "তদ্ভব শব্দ: মধ্যবর্তী রূপের মাধ্যমে সংস্কৃত থেকে বিবর্তিত বাংলা শব্দ শনাক্তকরণ",
           "দেশি শব্দ: দেশীয় অ-সংস্কৃত উৎসজাত বাংলা শব্দ শনাক্তকরণ",
           "বিদেশি শব্দ: অন্যান্য ভাষা থেকে বাংলায় গৃহীত শব্দ শনাক্তকরণ",
-          "বাংলা সাহিত্যের ইতিহাস: মূল ধারণা ও উদাহরণ",
-          "প্রধান লেখক: মূল ধারণা ও উদাহরণ"
+          "বাংলা সাহিত্যের ইতিহাস: প্রধান যুগ ও প্রতিনিধিত্বমূলক সাহিত্যকর্ম",
+          "বাংলা সাহিত্যের প্রধান লেখক: লেখক, রচনা ও সাহিত্যযুগ"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -39266,13 +39266,13 @@
         },
         {
           "subConceptId": "SUB_BENG_LANG-022-SC13",
-          "en": "History of Bengali literature: overview and key examples",
-          "bn": "বাংলা সাহিত্যের ইতিহাস: মূল ধারণা ও উদাহরণ"
+          "en": "History of Bengali literature: major periods and representative literary works",
+          "bn": "বাংলা সাহিত্যের ইতিহাস: প্রধান যুগ ও প্রতিনিধিত্বমূলক সাহিত্যকর্ম"
         },
         {
           "subConceptId": "SUB_BENG_LANG-022-SC14",
-          "en": "Major authors of Bengali literature: overview and key examples",
-          "bn": "প্রধান লেখক: মূল ধারণা ও উদাহরণ"
+          "en": "Major authors of Bengali literature: authors, works and literary periods",
+          "bn": "বাংলা সাহিত্যের প্রধান লেখক: লেখক, রচনা ও সাহিত্যযুগ"
         }
       ],
       "levelSubConceptSets": {
@@ -39404,7 +39404,7 @@
           "Youth, skill and employment: Yuvashree, Utkarsh Bangla, Karma Sathi and Bhabishyat Credit Card",
           "Citizen outreach: Duare Sarkar, Paray Samadhan and Sorasori Mukhyamantri",
           "Digital service delivery: Bangla Sahayata Kendra (BSK), e-District, Silpasathi and Banglarbhumi",
-          "Shikshashree: core concepts, main features and examples"
+          "Shikshashree: educational assistance and verification of current scheme conditions"
         ],
         "bn": [
           "নারী ও কন্যাশিশু ক্ষমতায়ন: কন্যাশ্রী, রূপশ্রী ও লক্ষ্মীর ভাণ্ডার",
@@ -39415,7 +39415,7 @@
           "যুব, দক্ষতা ও কর্মসংস্থান: যুবশ্রী, উৎকর্ষ বাংলা, কর্মসাথী ও ভবিষ্যৎ ক্রেডিট কার্ড",
           "নাগরিক পরিষেবা: দুয়ারে সরকার, পাড়ায় সমাধান ও সরাসরি মুখ্যমন্ত্রী",
           "ডিজিটাল জনপরিষেবা: বাংলা সহায়তা কেন্দ্র (BSK), ই-ডিস্ট্রিক্ট, শিল্পসাথী ও বাংলারভূমি",
-          "শিক্ষাশ্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "শিক্ষাশ্রী: শিক্ষাসহায়তা ও প্রকল্পের বর্তমান শর্ত যাচাই"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -39462,8 +39462,8 @@
         },
         {
           "subConceptId": "SUB_GK_STATIC_CA-011-SC09",
-          "en": "Shikshashree: core concepts, main features and examples",
-          "bn": "শিক্ষাশ্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Shikshashree: educational assistance and verification of current scheme conditions",
+          "bn": "শিক্ষাশ্রী: শিক্ষাসহায়তা ও প্রকল্পের বর্তমান শর্ত যাচাই"
         }
       ],
       "levelSubConceptSets": {
@@ -39734,11 +39734,11 @@
           "Bengal Renaissance: Rammohun Roy, Vidyasagar, Young Bengal, Ramakrishna-Vivekananda and Tagore",
           "Peasant/tribal revolts (Sannyasi-Fakir, Chuar, Santhal, Indigo, Pabna, Tebhaga) and revolutionary societies (Anushilan, Jugantar, Chittagong Raid, Matangini Hazra, Tamralipta Jatiya Sarkar)",
           "1947 Partition, refugee rehabilitation, merger of Cooch Behar (1950) and integration of Chandannagar (1954)",
-          "Buddhism: core concepts, main features and examples",
-          "Jainism: core concepts, main features and examples",
-          "Chola: core concepts, main features and examples",
-          "Vijayanagara: core concepts, main features and examples",
-          "Marathas: core concepts, main features and examples"
+          "Buddhism: origins, principal teachings and historical spread",
+          "Jainism: origins, principal teachings and historical spread",
+          "Chola: administration, maritime links and temple architecture",
+          "Vijayanagara: state, economy and cultural patronage",
+          "Marathas: political expansion and administration"
         ],
         "bn": [
           "প্রাচীন বাংলার জনপদ: বঙ্গ, রাঢ়, পুণ্ড্রবর্ধন, গৌড়, সমতট ও হরিকেল",
@@ -39749,11 +39749,11 @@
           "বাংলার নবজাগরণ",
           "কৃষক-উপজাতি বিদ্রোহ ও বিপ্লবী আন্দোলন",
           "১৯৪৭-এর দেশভাগ, কোচবিহার (১৯৫০) ও চন্দননগরের একীকরণ (১৯৫৪)",
-          "বৌদ্ধধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "জৈন ধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "চোল রাজবংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "বিজয়নগর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "মারাঠারা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "বৌদ্ধধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার",
+          "জৈনধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার",
+          "চোল রাজবংশ: প্রশাসন, সামুদ্রিক যোগাযোগ ও মন্দির স্থাপত্য",
+          "বিজয়নগর: রাষ্ট্র, অর্থনীতি ও সংস্কৃতির পৃষ্ঠপোষকতা",
+          "মারাঠা শক্তি: রাজনৈতিক বিস্তার ও প্রশাসন"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -39800,28 +39800,28 @@
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-016-SC09",
-          "en": "Buddhism: core concepts, main features and examples",
-          "bn": "বৌদ্ধধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Buddhism: origins, principal teachings and historical spread",
+          "bn": "বৌদ্ধধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-016-SC10",
-          "en": "Jainism: core concepts, main features and examples",
-          "bn": "জৈন ধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Jainism: origins, principal teachings and historical spread",
+          "bn": "জৈনধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-016-SC11",
-          "en": "Chola: core concepts, main features and examples",
-          "bn": "চোল রাজবংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Chola: administration, maritime links and temple architecture",
+          "bn": "চোল রাজবংশ: প্রশাসন, সামুদ্রিক যোগাযোগ ও মন্দির স্থাপত্য"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-016-SC12",
-          "en": "Vijayanagara: core concepts, main features and examples",
-          "bn": "বিজয়নগর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Vijayanagara: state, economy and cultural patronage",
+          "bn": "বিজয়নগর: রাষ্ট্র, অর্থনীতি ও সংস্কৃতির পৃষ্ঠপোষকতা"
         },
         {
           "subConceptId": "SUB_HIST_INDIA_WB-016-SC13",
-          "en": "Marathas: core concepts, main features and examples",
-          "bn": "মারাঠারা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Marathas: political expansion and administration",
+          "bn": "মারাঠা শক্তি: রাজনৈতিক বিস্তার ও প্রশাসন"
         }
       ],
       "levelSubConceptSets": {
@@ -39944,8 +39944,8 @@
           "Census & demography of WB: density, literacy rate, sex ratio, urbanization and SC/ST distribution",
           "National/State Highways, Eastern/SE/NFR railway zones, Kolkata Metro and airports (CCU, Bagdogra, Andal)",
           "Major ports (Kolkata, Haldia), inland waterways (NW-1) and land border posts (Petrapole, Ghojadanga, Hili, Changrabandha, Panitanki, Mahadipur)",
-          "West Bengal transport: core concepts, main features and examples",
-          "West Bengal ports: core concepts, main features and examples"
+          "West Bengal transport: roads, railways and regional connectivity",
+          "West Bengal ports: port locations and their role in trade"
         ],
         "bn": [
           "৫টি প্রশাসনিক বিভাগ ও জেলা গঠনের কালানুক্রম",
@@ -39956,8 +39956,8 @@
           "পশ্চিমবঙ্গের জনগণনা ও জনসংখ্যাগত বৈশিষ্ট্য",
           "জাতীয় ও রাজ্য সড়ক, রেলওয়ে জোন, মেট্রো ও বিমানবন্দর",
           "বন্দর, জলপথ ও আন্তর্জাতিক স্থলবন্দর",
-          "পশ্চিমবঙ্গ পরিবহন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
-          "পশ্চিমবঙ্গের বন্দর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "পশ্চিমবঙ্গের পরিবহণ: সড়ক, রেলপথ ও আঞ্চলিক সংযোগ",
+          "পশ্চিমবঙ্গের বন্দর: অবস্থান ও বাণিজ্যে তাদের ভূমিকা"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -40004,13 +40004,13 @@
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-016-SC09",
-          "en": "West Bengal transport: core concepts, main features and examples",
-          "bn": "পশ্চিমবঙ্গ পরিবহন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "West Bengal transport: roads, railways and regional connectivity",
+          "bn": "পশ্চিমবঙ্গের পরিবহণ: সড়ক, রেলপথ ও আঞ্চলিক সংযোগ"
         },
         {
           "subConceptId": "SUB_GEO_INDIA_WB-016-SC10",
-          "en": "West Bengal ports: core concepts, main features and examples",
-          "bn": "পশ্চিমবঙ্গের বন্দর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "West Bengal ports: port locations and their role in trade",
+          "bn": "পশ্চিমবঙ্গের বন্দর: অবস্থান ও বাণিজ্যে তাদের ভূমিকা"
         }
       ],
       "levelSubConceptSets": {
@@ -40285,7 +40285,7 @@
           "Industrial parks (WBIDC), IT hubs (Sector V, New Town, Silicon Valley Hub), freight corridors and logistics",
           "West Bengal State Budget fundamentals: own-tax revenue, SGST, FRBM targets and capital outlay",
           "Self-Help Groups (Anandadhara), three-tier cooperative credit structure (WBSCB, DCCBs, PACS) and micro-finance",
-          "Green Revolution: core concepts, main features and examples"
+          "Green Revolution: changes in agricultural production, inputs and regional effects"
         ],
         "bn": [
           "পশ্চিমবঙ্গের রাজ্য অভ্যন্তরীণ উৎপাদনের (GSDP) কাঠামো",
@@ -40296,7 +40296,7 @@
           "শিল্প পার্ক, আইটি হাব ও লজিস্টিকস করিডোর",
           "পশ্চিমবঙ্গ রাজ্য বাজেটের মূল ধারণা: রাজস্ব, SGST ও মূলধনী ব্যয়",
           "স্বনির্ভর গোষ্ঠী (আনন্দধারা) ও ত্রি-স্তরীয় সমবায় কৃষি ঋণ ব্যবস্থা",
-          "সবুজ বিপ্লব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "সবুজ বিপ্লব: কৃষি উৎপাদন, উপকরণ ও আঞ্চলিক প্রভাবের পরিবর্তন"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -40343,8 +40343,8 @@
         },
         {
           "subConceptId": "SUB_ECON_PLANNING-015-SC09",
-          "en": "Green Revolution: core concepts, main features and examples",
-          "bn": "সবুজ বিপ্লব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Green Revolution: changes in agricultural production, inputs and regional effects",
+          "bn": "সবুজ বিপ্লব: কৃষি উৎপাদন, উপকরণ ও আঞ্চলিক প্রভাবের পরিবর্তন"
         }
       ],
       "levelSubConceptSets": {
@@ -40614,7 +40614,7 @@
           "Renewable & clean energy: solar photovoltaic, wind, small hydro, biomass and National Green Hydrogen Mission",
           "Nanotechnology, superconductors, lasers, optical fibres and semi-conductor fabrication basics",
           "Emerging digital technologies: Artificial Intelligence (AI), Machine Learning, Robotics, IoT, 5G/6G and Quantum Computing",
-          "Nuclear Physics: core concepts, main features and examples"
+          "Nuclear Physics: atomic nuclei, radiation and basic nuclear processes"
         ],
         "bn": [
           "ইসরোর রকেট যান, কক্ষপথের প্রকারভেদ ও উপগ্রহ প্রযুক্তি",
@@ -40625,7 +40625,7 @@
           "পুনর্নবীকরণযোগ্য শক্তি ও গ্রিন হাইড্রোজেন মিশন",
           "ন্যানোটেকনোলজি, অতিপরিবাহী, লেজার, অপটিক্যাল ফাইবার ও সেমিকন্ডাক্টর",
           "কৃত্রিম বুদ্ধিমত্তা (AI), রোবোটিক্স, IoT, 5G ও কোয়ান্টাম কম্পিউটিং",
-          "নিউক্লিয়ার ফিজিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "নিউক্লীয় পদার্থবিদ্যা: পরমাণুর নিউক্লিয়াস, বিকিরণ ও মৌলিক নিউক্লীয় প্রক্রিয়া"
         ]
       },
       "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
@@ -40672,8 +40672,8 @@
         },
         {
           "subConceptId": "SUB_SCI_EVS-022-SC09",
-          "en": "Nuclear Physics: core concepts, main features and examples",
-          "bn": "নিউক্লিয়ার ফিজিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+          "en": "Nuclear Physics: atomic nuclei, radiation and basic nuclear processes",
+          "bn": "নিউক্লীয় পদার্থবিদ্যা: পরমাণুর নিউক্লিয়াস, বিকিরণ ও মৌলিক নিউক্লীয় প্রক্রিয়া"
         }
       ],
       "levelSubConceptSets": {
@@ -41587,7 +41587,7 @@
           "Personality Test & Viva-Voce fundamentals: formal dress code, board etiquette, body language and bilingual clarity",
           "Answering home-district, graduation-subject, hobby, situational ethics and WB administrative questions in interviews",
           "Teaching Classroom Demonstration & Viva: blackboard work, TLM usage, lesson introduction and child-centric questioning",
-          "Document Verification (DV) checklist: Madhyamik Admit, mark sheets, SC/ST/OBC-A/OBC-B/EWS/PwD certificates, NCL and NOC",
+          "Document preparation: organise identity, education and category documents when relevant",
           "OMR sheet filling accuracy, negative-marking risk management and multi-stage tie-breaking rules"
         ],
         "bn": [
@@ -41597,7 +41597,7 @@
           "পার্সোনালিটি টেস্ট ও ইন্টারভিউয়ের মূলনীতি: পোশাকবিধি, বোর্ড শিষ্টাচার ও স্পষ্ট কথোপকথন",
           "ইন্টারভিউয়ে নিজ জেলা, স্নাতক বিষয়, পরিস্থিতিগত নৈতিকতা ও রাজ্য প্রশাসন সংক্রান্ত প্রশ্নের উত্তর কৌশল",
           "শিক্ষক নিয়োগের ক্লাসরুম ডেমোনস্ট্রেশন ও ভাইভা প্রস্তুতি",
-          "নথি যাচাই (Document Verification) চেকলিস্ট",
+          "নথি প্রস্তুতি: প্রয়োজনমতো পরিচয়, শিক্ষাগত ও সংরক্ষণ-সংক্রান্ত নথি সাজানো",
           "OMR শিট নির্ভুলভাবে পূরণ, নেগেটিভ মার্কিং নিয়ন্ত্রণ ও টাই-ব্রেকিং নিয়মাবলি"
         ]
       },
@@ -41635,8 +41635,8 @@
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-011-SC07",
-          "en": "Document Verification (DV) checklist: Madhyamik Admit, mark sheets, SC/ST/OBC-A/OBC-B/EWS/PwD certificates, NCL and NOC",
-          "bn": "নথি যাচাই (Document Verification) চেকলিস্ট"
+          "en": "Document preparation: organise identity, education and category documents when relevant",
+          "bn": "নথি প্রস্তুতি: প্রয়োজনমতো পরিচয়, শিক্ষাগত ও সংরক্ষণ-সংক্রান্ত নথি সাজানো"
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-011-SC08",
@@ -41740,20 +41740,20 @@
       },
       "subConcepts": {
         "en": [
-          "WBCS Group A & B Optional Paper I & II selection strategy, scoring trends and syllabus structure overview",
-          "Humanities & Social Science Optional/SLST PG overview: History, Geography, Political Science, Sociology, Psychology, Philosophy & Economics",
-          "Literature Optional/SLST & Specialist Language overview: Bengali, English, Sanskrit, Santali (Ol Chiki), Nepali, Urdu, Hindi, Odia & Telugu",
-          "Science & Mathematics Optional/SLST Honours-PG overview: Mathematics, Physics, Chemistry, Botany, Zoology, Physiology & Statistics",
+          "WBCS optional papers: study planning and examination of the applicable syllabus",
+          "Humanities and social science subjects: history, geography, political science and related disciplines",
+          "Literature and specialist languages: language, literary history and subject-specific study",
+          "Science and mathematics subjects: mathematical, physical and life-science disciplines",
           "Library & Information Science (for Rank 26 Librarian): Five Laws of Ranganathan, DDC, Colon Classification, MARC21, KOHA and INFLIBNET",
           "Agriculture, Fishery, Sericulture & Forestry (for Rank 10 KPS & Rank 50 Officers): agronomy, soil science, aquaculture, moriculture and silviculture",
           "Legal Metrology, Labour Welfare, Motor Vehicles (MVI) & Industrial Development (IDO): Weights & Measures, Labour laws, transport rules and MSME promotion",
           "WB SET Paper-I (Teaching & Research Aptitude) and Descriptive answer-writing architecture for 10/15/20/40-mark conventional papers"
         ],
         "bn": [
-          "WBCS গ্রুপ A ও B-এর ঐচ্ছিক পত্র (Paper I ও II) নির্বাচন কৌশল ও সিলেবাস কাঠামো",
-          "মানবিক ও সমাজবিজ্ঞান ঐচ্ছিক ও SLST PG রূপরেখা",
-          "সাহিত্য ঐচ্ছিক, SLST ও বিশেষ ভাষা (সাঁওতালি/অল চিকি, নেপালি, উর্দু, হিন্দি) কাঠামো",
-          "বিজ্ঞান ও গণিত ঐচ্ছিক ও SLST রূপরেখা",
+          "WBCS ঐচ্ছিক পত্র: পাঠ পরিকল্পনা ও প্রযোজ্য সিলেবাস পর্যালোচনা",
+          "মানবিক ও সমাজবিজ্ঞান বিষয়: ইতিহাস, ভূগোল, রাষ্ট্রবিজ্ঞান ও সংশ্লিষ্ট শাখা",
+          "সাহিত্য ও বিশেষ ভাষা: ভাষা, সাহিত্যের ইতিহাস ও বিষয়ভিত্তিক অধ্যয়ন",
+          "বিজ্ঞান ও গণিত বিষয়: গণিত, ভৌতবিজ্ঞান ও জীববিজ্ঞানের শাখা",
           "গ্রন্থাগার ও তথ্যবিজ্ঞান: রঙ্গনাথনের পঞ্চসূত্র, DDC, ক্যাটালগিং ও KOHA",
           "কৃষিপ্রযুক্তি (KPS), মৎস্য, রেশম শিল্প ও বনবিজ্ঞান",
           "লিগ্যাল মেট্রোলজি, শ্রম কল্যাণ, মোটর ভেহিকেলস (MVI) ও শিল্প উন্নয়ন (IDO)",
@@ -41764,23 +41764,23 @@
       "subConceptRecords": [
         {
           "subConceptId": "SUB_TECH_DOMAIN-012-SC01",
-          "en": "WBCS Group A & B Optional Paper I & II selection strategy, scoring trends and syllabus structure overview",
-          "bn": "WBCS গ্রুপ A ও B-এর ঐচ্ছিক পত্র (Paper I ও II) নির্বাচন কৌশল ও সিলেবাস কাঠামো"
+          "en": "WBCS optional papers: study planning and examination of the applicable syllabus",
+          "bn": "WBCS ঐচ্ছিক পত্র: পাঠ পরিকল্পনা ও প্রযোজ্য সিলেবাস পর্যালোচনা"
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-012-SC02",
-          "en": "Humanities & Social Science Optional/SLST PG overview: History, Geography, Political Science, Sociology, Psychology, Philosophy & Economics",
-          "bn": "মানবিক ও সমাজবিজ্ঞান ঐচ্ছিক ও SLST PG রূপরেখা"
+          "en": "Humanities and social science subjects: history, geography, political science and related disciplines",
+          "bn": "মানবিক ও সমাজবিজ্ঞান বিষয়: ইতিহাস, ভূগোল, রাষ্ট্রবিজ্ঞান ও সংশ্লিষ্ট শাখা"
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-012-SC03",
-          "en": "Literature Optional/SLST & Specialist Language overview: Bengali, English, Sanskrit, Santali (Ol Chiki), Nepali, Urdu, Hindi, Odia & Telugu",
-          "bn": "সাহিত্য ঐচ্ছিক, SLST ও বিশেষ ভাষা (সাঁওতালি/অল চিকি, নেপালি, উর্দু, হিন্দি) কাঠামো"
+          "en": "Literature and specialist languages: language, literary history and subject-specific study",
+          "bn": "সাহিত্য ও বিশেষ ভাষা: ভাষা, সাহিত্যের ইতিহাস ও বিষয়ভিত্তিক অধ্যয়ন"
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-012-SC04",
-          "en": "Science & Mathematics Optional/SLST Honours-PG overview: Mathematics, Physics, Chemistry, Botany, Zoology, Physiology & Statistics",
-          "bn": "বিজ্ঞান ও গণিত ঐচ্ছিক ও SLST রূপরেখা"
+          "en": "Science and mathematics subjects: mathematical, physical and life-science disciplines",
+          "bn": "বিজ্ঞান ও গণিত বিষয়: গণিত, ভৌতবিজ্ঞান ও জীববিজ্ঞানের শাখা"
         },
         {
           "subConceptId": "SUB_TECH_DOMAIN-012-SC05",

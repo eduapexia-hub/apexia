@@ -1,0 +1,636 @@
+{
+  "scope": "57 manually written editorial replacements; not independently reviewed textbook certification",
+  "count": 57,
+  "remainingMetaWordMatches": 0,
+  "independentReview": false,
+  "officialVerified": false,
+  "records": [
+    {
+      "subConceptId": "SUB_BENG_LANG-005-SC09",
+      "old": {
+        "en": "Bengali grammatical suffixes: overview and key examples",
+        "bn": "প্রত্যয়: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Bengali grammatical suffixes: identify roots and suffixes in derived words",
+        "bn": "প্রত্যয়: সাধিত শব্দে ধাতু বা শব্দমূল ও প্রত্যয় শনাক্ত"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-008-SC09",
+      "old": {
+        "en": "Transformation of parts of speech: overview and key examples",
+        "bn": "পদ পরিবর্তন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Transformation of parts of speech: change word class while preserving meaning",
+        "bn": "পদ পরিবর্তন: অর্থ বজায় রেখে একটি পদের শ্রেণি পরিবর্তন"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-009-SC09",
+      "old": {
+        "en": "Change of grammatical voice: overview and key examples",
+        "bn": "বাচ্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Change of grammatical voice: transform active and passive constructions",
+        "bn": "বাচ্য পরিবর্তন: কর্তৃবাচ্য ও কর্মবাচ্যের রূপান্তর"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-010-SC09",
+      "old": {
+        "en": "Transformation of direct and indirect speech: overview and key examples",
+        "bn": "উক্তি পরিবর্তন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Transformation of direct and indirect speech: change reporting without altering meaning",
+        "bn": "উক্তি পরিবর্তন: অর্থ অক্ষুণ্ণ রেখে প্রত্যক্ষ ও পরোক্ষ উক্তির রূপান্তর"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-011-SC09",
+      "old": {
+        "en": "Change of sentence: overview and key examples",
+        "bn": "বাক্য পরিবর্তন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Change of sentence: transform sentence structure without changing meaning",
+        "bn": "বাক্য পরিবর্তন: অর্থ অপরিবর্তিত রেখে বাক্যের গঠন বদল"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-013-SC09",
+      "old": {
+        "en": "Express in one word: overview and key examples",
+        "bn": "এক কথায় প্রকাশ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Express in one word: replace a phrase with a precise single word",
+        "bn": "এক কথায় প্রকাশ: শব্দগুচ্ছের যথার্থ অর্থ প্রকাশে একটি শব্দ ব্যবহার"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-003-SC09",
+      "old": {
+        "en": "Books: overview and key examples",
+        "bn": "বই: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Books: identify notable works and their authors",
+        "bn": "গ্রন্থ: উল্লেখযোগ্য রচনা ও তার রচয়িতা শনাক্ত"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-003-SC10",
+      "old": {
+        "en": "Authors: overview and key examples",
+        "bn": "লেখক: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Authors: associate writers with their notable works",
+        "bn": "লেখক: লেখকের সঙ্গে তাঁর উল্লেখযোগ্য রচনার সম্পর্ক নির্ণয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-006-SC09",
+      "old": {
+        "en": "Important Days: overview and key examples",
+        "bn": "গুরুত্বপূর্ণ দিন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Important Days: associate observance days with their themes and dates",
+        "bn": "গুরুত্বপূর্ণ দিবস: পালনের দিন, তারিখ ও বিষয়বস্তুর সম্পর্ক"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-005-SC09",
+      "old": {
+        "en": "Delhi Sultanate: overview and key examples",
+        "bn": "দিল্লি সালতানাত: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Delhi Sultanate: major dynasties, administration and historical sources",
+        "bn": "দিল্লি সালতানাত: প্রধান বংশ, প্রশাসন ও ঐতিহাসিক উৎস"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-008-SC09",
+      "old": {
+        "en": "Revolt of 1857: overview and key examples",
+        "bn": "1857 সালের বিদ্রোহ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Revolt of 1857: causes, centres, participants and consequences",
+        "bn": "১৮৫৭ সালের বিদ্রোহ: কারণ, কেন্দ্র, অংশগ্রহণকারী ও পরিণতি"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-010-SC09",
+      "old": {
+        "en": "Indian National Congress: overview and key examples",
+        "bn": "ভারতীয় জাতীয় কংগ্রেস: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Indian National Congress: formation and role in the national movement",
+        "bn": "ভারতীয় জাতীয় কংগ্রেস: প্রতিষ্ঠা ও জাতীয় আন্দোলনে ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-011-SC09",
+      "old": {
+        "en": "Partition of Bengal: overview and key examples",
+        "bn": "বঙ্গভঙ্গ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Partition of Bengal: the 1905 partition and the Swadeshi movement",
+        "bn": "বঙ্গভঙ্গ: ১৯০৫ সালের বিভাজন ও স্বদেশি আন্দোলন"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-006-SC10",
+      "old": {
+        "en": "West Bengal soil: overview and key examples",
+        "bn": "পশ্চিমবঙ্গের মাটি: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "West Bengal soil: identify soil types, distribution and agricultural use",
+        "bn": "পশ্চিমবঙ্গের মৃত্তিকা: মাটির ধরন, বণ্টন ও কৃষিতে ব্যবহার"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC08",
+      "old": {
+        "en": "Amendment process overview",
+        "bn": "সংশোধন পদ্ধতির পরিচয়"
+      },
+      "new": {
+        "en": "Constitutional amendment: procedure and requirements for changing the Constitution",
+        "bn": "সংবিধান সংশোধন: সংবিধান পরিবর্তনের পদ্ধতি ও শর্ত"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-003-SC09",
+      "old": {
+        "en": "Fundamental Rights: overview and key examples",
+        "bn": "মৌলিক অধিকার: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Fundamental Rights: categories, constitutional protections and remedies",
+        "bn": "মৌলিক অধিকার: শ্রেণিবিভাগ, সাংবিধানিক সুরক্ষা ও প্রতিকার"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-004-SC09",
+      "old": {
+        "en": "Fundamental Duties: overview and key examples",
+        "bn": "মৌলিক কর্তব্য: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Fundamental Duties: constitutional duties and their civic significance",
+        "bn": "মৌলিক কর্তব্য: সাংবিধানিক কর্তব্য ও নাগরিক জীবনে তার গুরুত্ব"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-005-SC01",
+      "old": {
+        "en": "Directive principles overview",
+        "bn": "নির্দেশমূলক নীতির পরিচয়"
+      },
+      "new": {
+        "en": "Directive Principles: purpose and constitutional position of state policy principles",
+        "bn": "রাষ্ট্র পরিচালনার নির্দেশমূলক নীতি: উদ্দেশ্য ও সাংবিধানিক অবস্থান"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-008-SC09",
+      "old": {
+        "en": "State Legislature: overview and key examples",
+        "bn": "রাজ্য আইনসভা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "State Legislature: composition, law-making and legislative functions",
+        "bn": "রাজ্য আইনসভা: গঠন, আইন প্রণয়ন ও বিধানিক কাজ"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-011-SC10",
+      "old": {
+        "en": "73rd Amendment: overview and key examples",
+        "bn": "সংবিধানের ৭৩তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "73rd Amendment: constitutional framework for rural local self-government",
+        "bn": "৭৩তম সংবিধান সংশোধন: গ্রামীণ স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-012-SC10",
+      "old": {
+        "en": "74th Amendment: overview and key examples",
+        "bn": "সংবিধানের ৭৪তম সংশোধনী: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "74th Amendment: constitutional framework for urban local self-government",
+        "bn": "৭৪তম সংবিধান সংশোধন: নগর স্থানীয় স্বশাসনের সাংবিধানিক কাঠামো"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-013-SC06",
+      "old": {
+        "en": "Model code overview",
+        "bn": "আদর্শ আচরণবিধির পরিচয়"
+      },
+      "new": {
+        "en": "Election Model Code of Conduct: purpose and application during elections",
+        "bn": "নির্বাচনী আদর্শ আচরণবিধি: নির্বাচনের সময়ে উদ্দেশ্য ও প্রয়োগ"
+      }
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-001-SC10",
+      "old": {
+        "en": "GNP: overview and key examples",
+        "bn": "মোট জাতীয় উৎপাদন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "GNP: national output and the role of net factor income from abroad",
+        "bn": "মোট জাতীয় উৎপাদন: জাতীয় উৎপাদন ও বিদেশ থেকে নিট উপাদান আয়ের ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-004-SC09",
+      "old": {
+        "en": "Five Year Plans: overview and key examples",
+        "bn": "পঞ্চবার্ষিক পরিকল্পনা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Five Year Plans: objectives, planning priorities and historical context",
+        "bn": "পঞ্চবার্ষিক পরিকল্পনা: লক্ষ্য, পরিকল্পনার অগ্রাধিকার ও ঐতিহাসিক প্রেক্ষাপট"
+      }
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-005-SC10",
+      "old": {
+        "en": "RBI: overview and key examples",
+        "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "RBI: central banking functions, currency and monetary policy",
+        "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: কেন্দ্রীয় ব্যাঙ্কের কাজ, মুদ্রা ও মুদ্রানীতি"
+      }
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-011-SC03",
+      "old": {
+        "en": "GST overview",
+        "bn": "জিএসটির পরিচয়"
+      },
+      "new": {
+        "en": "Goods and Services Tax: structure and basic purpose of indirect taxation",
+        "bn": "পণ্য ও পরিষেবা কর: পরোক্ষ করের কাঠামো ও মৌলিক উদ্দেশ্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-007-SC10",
+      "old": {
+        "en": "Electricity: overview and key examples",
+        "bn": "বিদ্যুৎ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Electricity: electric current, potential difference and simple circuits",
+        "bn": "বিদ্যুৎ: তড়িৎ প্রবাহ, বিভব পার্থক্য ও সরল বর্তনী"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-009-SC11",
+      "old": {
+        "en": "Atomic Structure: overview and key examples",
+        "bn": "পারমাণবিক গঠন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Atomic Structure: electrons, protons, neutrons and atomic number",
+        "bn": "পরমাণুর গঠন: ইলেকট্রন, প্রোটন, নিউট্রন ও পারমাণবিক সংখ্যা"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-017-SC10",
+      "old": {
+        "en": "Plant Physiology: overview and key examples",
+        "bn": "উদ্ভিদ দেহতত্ত্ব: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Plant Physiology: photosynthesis, transport and respiration in plants",
+        "bn": "উদ্ভিদ দেহতত্ত্ব: উদ্ভিদের সালোকসংশ্লেষ, পরিবহণ ও শ্বসন"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-020-SC09",
+      "old": {
+        "en": "Climate Change: overview and key examples",
+        "bn": "জলবায়ু পরিবর্তন: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Climate Change: drivers, effects and ways to reduce risks",
+        "bn": "জলবায়ু পরিবর্তন: কারণ, প্রভাব ও ঝুঁকি কমানোর উপায়"
+      }
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-001-SC11",
+      "old": {
+        "en": "Computer Architecture: overview and key examples",
+        "bn": "কম্পিউটার আর্কিটেকচার: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Computer Architecture: processor, memory and input-output components",
+        "bn": "কম্পিউটার স্থাপত্য: প্রসেসর, স্মৃতি এবং ইনপুট-আউটপুট উপাদান"
+      }
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-008-SC09",
+      "old": {
+        "en": "Internet: overview and key examples",
+        "bn": "ইন্টারনেট: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Internet: web addresses, browsers and safe access to online information",
+        "bn": "ইন্টারনেট: ওয়েব ঠিকানা, ব্রাউজার ও অনলাইন তথ্য ব্যবহারে সতর্কতা"
+      }
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-009-SC09",
+      "old": {
+        "en": "Networking: overview and key examples",
+        "bn": "নেটওয়ার্কিং: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Networking: devices, connections and data exchange in computer networks",
+        "bn": "নেটওয়ার্কিং: কম্পিউটার নেটওয়ার্কে যন্ত্র, সংযোগ ও তথ্য আদানপ্রদান"
+      }
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-010-SC09",
+      "old": {
+        "en": "Cyber Security: overview and key examples",
+        "bn": "সাইবার নিরাপত্তা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Cyber Security: passwords, phishing awareness and protection of personal data",
+        "bn": "সাইবার নিরাপত্তা: পাসওয়ার্ড, ফিশিং সম্পর্কে সচেতনতা ও ব্যক্তিগত তথ্যের সুরক্ষা"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-010-SC10",
+      "old": {
+        "en": "EVS Pedagogy: overview and key examples",
+        "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "EVS Pedagogy: observation, local environment and activity-based learning",
+        "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: পর্যবেক্ষণ, স্থানীয় পরিবেশ ও কাজের মাধ্যমে শিখন"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC04",
+      "old": {
+        "en": "Investigation overview",
+        "bn": "তদন্তের পরিচয়"
+      },
+      "new": {
+        "en": "Investigation: collection of information and preservation of evidence",
+        "bn": "তদন্ত: তথ্য সংগ্রহ ও প্রমাণ সংরক্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC05",
+      "old": {
+        "en": "Trial overview",
+        "bn": "বিচারের পরিচয়"
+      },
+      "new": {
+        "en": "Trial: basic stages of proceedings before a court",
+        "bn": "বিচার: আদালতে বিচারপ্রক্রিয়ার মৌলিক ধাপ"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-004-SC05",
+      "old": {
+        "en": "Bail overview",
+        "bn": "জামিনের পরিচয়"
+      },
+      "new": {
+        "en": "Bail: the concept of release subject to conditions under applicable law",
+        "bn": "জামিন: প্রযোজ্য আইন অনুযায়ী শর্তসাপেক্ষে মুক্তির ধারণা"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-010-SC10",
+      "old": {
+        "en": "Cyber Crime: overview and key examples",
+        "bn": "সাইবার অপরাধ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Cyber Crime: recognise phishing and identity misuse and preserve evidence",
+        "bn": "সাইবার অপরাধ: ফিশিং ও পরিচয়ের অপব্যবহার শনাক্ত এবং প্রমাণ সংরক্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_HEALTH_NURSING_ICDS-003-SC09",
+      "old": {
+        "en": "Maternal Health: overview and key examples",
+        "bn": "মাতৃস্বাস্থ্য: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Maternal Health: antenatal care, nutrition and access to qualified care",
+        "bn": "মাতৃস্বাস্থ্য: গর্ভকালীন পরিচর্যা, পুষ্টি ও যোগ্য স্বাস্থ্যসেবার প্রাপ্তি"
+      }
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC09",
+      "old": {
+        "en": "Formal Report Writing: overview and key examples",
+        "bn": "আনুষ্ঠানিক প্রতিবেদন লেখা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Formal Report Writing: organise a factual report with a heading and clear sequence",
+        "bn": "আনুষ্ঠানিক প্রতিবেদন রচনা: শিরোনাম ও সুস্পষ্ট ক্রমে তথ্যভিত্তিক প্রতিবেদন সাজানো"
+      }
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC10",
+      "old": {
+        "en": "Precis Writing: overview and key examples",
+        "bn": "সারসংক্ষেপ রচনা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Precis Writing: condense a passage while preserving its central meaning",
+        "bn": "সারসংক্ষেপ রচনা: মূল ভাব অক্ষুণ্ণ রেখে অনুচ্ছেদ সংক্ষিপ্ত করা"
+      }
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC11",
+      "old": {
+        "en": "Letter Writing: overview and key examples",
+        "bn": "চিঠি লেখা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Letter Writing: organise formal and informal letters using suitable register",
+        "bn": "পত্ররচনা: যথাযথ ভাষারীতি ব্যবহার করে আনুষ্ঠানিক ও অনানুষ্ঠানিক চিঠি সাজানো"
+      }
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC12",
+      "old": {
+        "en": "Application Writing: overview and key examples",
+        "bn": "আবেদনপত্র লেখা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Application Writing: state the request, relevant details and appropriate closing",
+        "bn": "আবেদনপত্র রচনা: অনুরোধ, প্রয়োজনীয় তথ্য ও যথাযথ সমাপ্তি লেখা"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-020-SC09",
+      "old": {
+        "en": "Bengali translation: overview and key examples",
+        "bn": "বঙ্গানুবাদ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Bengali translation: translate into Bengali while preserving meaning and register",
+        "bn": "বঙ্গানুবাদ: অর্থ ও ভাষারীতি বজায় রেখে বাংলায় অনুবাদ"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-011-SC09",
+      "old": {
+        "en": "Child Development: overview and key examples",
+        "bn": "শিশু বিকাশ: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Child Development: physical, cognitive, social and emotional development",
+        "bn": "শিশুবিকাশ: শারীরিক, জ্ঞানীয়, সামাজিক ও আবেগীয় বিকাশ"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC10",
+      "old": {
+        "en": "Policing Awareness: overview and key examples",
+        "bn": "পুলিশিং সচেতনতা: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Policing Awareness: public safety, police functions and community cooperation",
+        "bn": "পুলিশ সম্পর্কে সচেতনতা: জননিরাপত্তা, পুলিশের কাজ ও সমাজের সহযোগিতা"
+      }
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC13",
+      "old": {
+        "en": "Linear Sitting Arrangement: overview and key examples",
+        "bn": "সরলরেখায় বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Linear Sitting Arrangement: infer positions and facing directions in a row",
+        "bn": "সরলরেখায় বসার বিন্যাস: সারিতে অবস্থান ও মুখের দিক নির্ণয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC14",
+      "old": {
+        "en": "Circular Sitting Arrangement: overview and key examples",
+        "bn": "বৃত্তাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Circular Sitting Arrangement: infer positions and inward or outward facing directions",
+        "bn": "বৃত্তাকারে বসার বিন্যাস: অবস্থান এবং ভিতরমুখী বা বাইরমুখী দিক নির্ণয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC15",
+      "old": {
+        "en": "Square Sitting Arrangement: overview and key examples",
+        "bn": "বর্গাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Square Sitting Arrangement: infer positions at corners and sides of a square",
+        "bn": "বর্গাকারে বসার বিন্যাস: বর্গের কোণ ও বাহু বরাবর অবস্থান নির্ণয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC13",
+      "old": {
+        "en": "History of Bengali literature: overview and key examples",
+        "bn": "বাংলা সাহিত্যের ইতিহাস: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "History of Bengali literature: major periods and representative literary works",
+        "bn": "বাংলা সাহিত্যের ইতিহাস: প্রধান যুগ ও প্রতিনিধিত্বমূলক সাহিত্যকর্ম"
+      }
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC14",
+      "old": {
+        "en": "Major authors of Bengali literature: overview and key examples",
+        "bn": "প্রধান লেখক: মূল ধারণা ও উদাহরণ"
+      },
+      "new": {
+        "en": "Major authors of Bengali literature: authors, works and literary periods",
+        "bn": "বাংলা সাহিত্যের প্রধান লেখক: লেখক, রচনা ও সাহিত্যযুগ"
+      }
+    },
+    {
+      "subConceptId": "SUB_TECH_DOMAIN-011-SC07",
+      "old": {
+        "en": "Document Verification (DV) checklist: Madhyamik Admit, mark sheets, SC/ST/OBC-A/OBC-B/EWS/PwD certificates, NCL and NOC",
+        "bn": "নথি যাচাই (Document Verification) চেকলিস্ট"
+      },
+      "new": {
+        "en": "Document preparation: organise identity, education and category documents when relevant",
+        "bn": "নথি প্রস্তুতি: প্রয়োজনমতো পরিচয়, শিক্ষাগত ও সংরক্ষণ-সংক্রান্ত নথি সাজানো"
+      }
+    },
+    {
+      "subConceptId": "SUB_TECH_DOMAIN-012-SC01",
+      "old": {
+        "en": "WBCS Group A & B Optional Paper I & II selection strategy, scoring trends and syllabus structure overview",
+        "bn": "WBCS গ্রুপ A ও B-এর ঐচ্ছিক পত্র (Paper I ও II) নির্বাচন কৌশল ও সিলেবাস কাঠামো"
+      },
+      "new": {
+        "en": "WBCS optional papers: study planning and examination of the applicable syllabus",
+        "bn": "WBCS ঐচ্ছিক পত্র: পাঠ পরিকল্পনা ও প্রযোজ্য সিলেবাস পর্যালোচনা"
+      }
+    },
+    {
+      "subConceptId": "SUB_TECH_DOMAIN-012-SC02",
+      "old": {
+        "en": "Humanities & Social Science Optional/SLST PG overview: History, Geography, Political Science, Sociology, Psychology, Philosophy & Economics",
+        "bn": "মানবিক ও সমাজবিজ্ঞান ঐচ্ছিক ও SLST PG রূপরেখা"
+      },
+      "new": {
+        "en": "Humanities and social science subjects: history, geography, political science and related disciplines",
+        "bn": "মানবিক ও সমাজবিজ্ঞান বিষয়: ইতিহাস, ভূগোল, রাষ্ট্রবিজ্ঞান ও সংশ্লিষ্ট শাখা"
+      }
+    },
+    {
+      "subConceptId": "SUB_TECH_DOMAIN-012-SC03",
+      "old": {
+        "en": "Literature Optional/SLST & Specialist Language overview: Bengali, English, Sanskrit, Santali (Ol Chiki), Nepali, Urdu, Hindi, Odia & Telugu",
+        "bn": "সাহিত্য ঐচ্ছিক, SLST ও বিশেষ ভাষা (সাঁওতালি/অল চিকি, নেপালি, উর্দু, হিন্দি) কাঠামো"
+      },
+      "new": {
+        "en": "Literature and specialist languages: language, literary history and subject-specific study",
+        "bn": "সাহিত্য ও বিশেষ ভাষা: ভাষা, সাহিত্যের ইতিহাস ও বিষয়ভিত্তিক অধ্যয়ন"
+      }
+    },
+    {
+      "subConceptId": "SUB_TECH_DOMAIN-012-SC04",
+      "old": {
+        "en": "Science & Mathematics Optional/SLST Honours-PG overview: Mathematics, Physics, Chemistry, Botany, Zoology, Physiology & Statistics",
+        "bn": "বিজ্ঞান ও গণিত ঐচ্ছিক ও SLST রূপরেখা"
+      },
+      "new": {
+        "en": "Science and mathematics subjects: mathematical, physical and life-science disciplines",
+        "bn": "বিজ্ঞান ও গণিত বিষয়: গণিত, ভৌতবিজ্ঞান ও জীববিজ্ঞানের শাখা"
+      }
+    }
+  ]
+}

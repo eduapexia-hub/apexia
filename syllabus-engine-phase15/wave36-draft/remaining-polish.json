@@ -1,0 +1,768 @@
+{
+  "count": 69,
+  "remainingGenericTemplates": 0,
+  "independentReview": false,
+  "officialVerified": false,
+  "scope": "Manually drafted editorial replacements; not independent or textbook-grade certification",
+  "records": [
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC09",
+      "old": {
+        "en": "Nobel: core concepts, main features and examples",
+        "bn": "নোবেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Nobel: award categories and the distinction between awards and recipients",
+        "bn": "নোবেল পুরস্কার: পুরস্কারের বিভাগ ও পুরস্কারপ্রাপকদের পরিচয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC10",
+      "old": {
+        "en": "Bharat Ratna: core concepts, main features and examples",
+        "bn": "ভারতরত্ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Bharat Ratna: the nature of the civilian honour and its recipients",
+        "bn": "ভারতরত্ন: অসামরিক সম্মানের প্রকৃতি ও সম্মানপ্রাপকদের পরিচয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC11",
+      "old": {
+        "en": "Sahitya Akademi: core concepts, main features and examples",
+        "bn": "সাহিত্য একাডেমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Sahitya Akademi: the literary institution and its awards",
+        "bn": "সাহিত্য আকাদেমি: সাহিত্য প্রতিষ্ঠান ও তার পুরস্কারসমূহ"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-005-SC09",
+      "old": {
+        "en": "Trophies: core concepts, main features and examples",
+        "bn": "ট্রফি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Trophies: match sporting trophies with their associated competitions",
+        "bn": "ক্রীড়া ট্রফি: ট্রফির সঙ্গে সংশ্লিষ্ট প্রতিযোগিতার মিল নির্ণয়"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-007-SC09",
+      "old": {
+        "en": "International Organizations: core concepts, main features and examples",
+        "bn": "আন্তর্জাতিক সংস্থা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "International Organizations: objectives, membership and functions of major bodies",
+        "bn": "আন্তর্জাতিক সংস্থা: প্রধান সংস্থাগুলির উদ্দেশ্য, সদস্যপদ ও কাজ"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-008-SC09",
+      "old": {
+        "en": "First in India: core concepts, main features and examples",
+        "bn": "ভারতে প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "First in India: identify notable first achievements with their historical context",
+        "bn": "ভারতে প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-008-SC10",
+      "old": {
+        "en": "First in Bengal: core concepts, main features and examples",
+        "bn": "বাংলায় প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "First in Bengal: identify notable first achievements with their historical context",
+        "bn": "বাংলায় প্রথম: উল্লেখযোগ্য প্রথম অর্জন ও তার ঐতিহাসিক প্রেক্ষাপট"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC09",
+      "old": {
+        "en": "Europeans: core concepts, main features and examples",
+        "bn": "ইউরোপীয়রা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Europeans: trading companies and the expansion of European influence in India",
+        "bn": "ইউরোপীয়রা: বাণিজ্যিক কোম্পানি ও ভারতে ইউরোপীয় প্রভাবের বিস্তার"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC10",
+      "old": {
+        "en": "Governor General: core concepts, main features and examples",
+        "bn": "গভর্নর জেনারেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Governor General: office and administrative role during colonial rule",
+        "bn": "গভর্নর জেনারেল: ঔপনিবেশিক শাসনে পদ ও প্রশাসনিক ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC11",
+      "old": {
+        "en": "Viceroy: core concepts, main features and examples",
+        "bn": "ভাইসরয়: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Viceroy: office and relation to British Crown rule in India",
+        "bn": "ভাইসরয়: পদ এবং ভারতে ব্রিটিশ রাজমুকুটের শাসনের সঙ্গে সম্পর্ক"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-014-SC09",
+      "old": {
+        "en": "Anushilan Samiti: core concepts, main features and examples",
+        "bn": "অনুশীলন সমিতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Anushilan Samiti: revolutionary organisation and its historical context",
+        "bn": "অনুশীলন সমিতি: বিপ্লবী সংগঠন ও ঐতিহাসিক প্রেক্ষাপট"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-014-SC10",
+      "old": {
+        "en": "Surya Sen: core concepts, main features and examples",
+        "bn": "সূর্য সেন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Surya Sen: role in the Chittagong revolutionary movement",
+        "bn": "সূর্য সেন: চট্টগ্রামের বিপ্লবী আন্দোলনে ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC11",
+      "old": {
+        "en": "solar system: core concepts, main features and examples",
+        "bn": "সৌরজগত: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Solar system: the Sun, planets and their relative motions",
+        "bn": "সৌরজগৎ: সূর্য, গ্রহসমূহ ও তাদের আপেক্ষিক গতি"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC12",
+      "old": {
+        "en": "latitude: core concepts, main features and examples",
+        "bn": "অক্ষাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Latitude: angular position north or south of the equator",
+        "bn": "অক্ষাংশ: নিরক্ষরেখার উত্তর বা দক্ষিণে কৌণিক অবস্থান"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC13",
+      "old": {
+        "en": "longitude: core concepts, main features and examples",
+        "bn": "দ্রাঘিমাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Longitude: angular position east or west of the prime meridian",
+        "bn": "দ্রাঘিমাংশ: মূল মধ্যরেখার পূর্ব বা পশ্চিমে কৌণিক অবস্থান"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-008-SC09",
+      "old": {
+        "en": "West Bengal wildlife sanctuaries: core concepts, main features and examples",
+        "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "West Bengal wildlife sanctuaries: protected habitats and conservation",
+        "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: সংরক্ষিত আবাসস্থল ও জীবসংরক্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-008-SC10",
+      "old": {
+        "en": "West Bengal national parks: core concepts, main features and examples",
+        "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "West Bengal national parks: locations and conservation of habitats",
+        "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান: অবস্থান ও আবাসস্থল সংরক্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC10",
+      "old": {
+        "en": "Articles: core concepts, main features and examples",
+        "bn": "সংবিধানের অনুচ্ছেদসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Articles: the arrangement of constitutional provisions into numbered articles",
+        "bn": "সংবিধানের অনুচ্ছেদ: বিধানগুলির ক্রমিক অনুচ্ছেদে বিন্যাস"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC11",
+      "old": {
+        "en": "Schedules: core concepts, main features and examples",
+        "bn": "সংবিধানের তফসিলসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Schedules: the role of schedules accompanying constitutional provisions",
+        "bn": "সংবিধানের তফসিল: সাংবিধানিক বিধানের সঙ্গে যুক্ত তফসিলের ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-006-SC11",
+      "old": {
+        "en": "Chief Minister: core concepts, main features and examples",
+        "bn": "মুখ্যমন্ত্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Chief Minister: leadership of the state council of ministers",
+        "bn": "মুখ্যমন্ত্রী: রাজ্য মন্ত্রিপরিষদের নেতৃত্ব"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-014-SC09",
+      "old": {
+        "en": "UPSC: core concepts, main features and examples",
+        "bn": "UPSC: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "UPSC: the constitutional public service commission and its functions",
+        "bn": "কেন্দ্রীয় লোকসেবা আয়োগ: সাংবিধানিক লোকসেবা আয়োগ ও তার কাজ"
+      }
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-014-SC10",
+      "old": {
+        "en": "WBPSC: core concepts, main features and examples",
+        "bn": "ডব্লিউবিপিএসসি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "WBPSC: the state public service commission and its functions",
+        "bn": "পশ্চিমবঙ্গ লোকসেবা আয়োগ: রাজ্যের লোকসেবা আয়োগ ও তার কাজ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-005-SC09",
+      "old": {
+        "en": "Optics: core concepts, main features and examples",
+        "bn": "অপটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Optics: reflection and refraction of light by mirrors and lenses",
+        "bn": "আলোকবিজ্ঞান: দর্পণ ও লেন্সে আলোর প্রতিফলন ও প্রতিসরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-007-SC09",
+      "old": {
+        "en": "Magnetism: core concepts, main features and examples",
+        "bn": "চুম্বকত্ব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Magnetism: magnetic poles, fields and attraction or repulsion",
+        "bn": "চুম্বকত্ব: চৌম্বক মেরু, ক্ষেত্র এবং আকর্ষণ ও বিকর্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC09",
+      "old": {
+        "en": "Properties of Matter: core concepts, main features and examples",
+        "bn": "পদার্থের বৈশিষ্ট্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Properties of Matter: mass, volume, states and changes of state",
+        "bn": "পদার্থের বৈশিষ্ট্য: ভর, আয়তন, অবস্থা ও অবস্থার পরিবর্তন"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC10",
+      "old": {
+        "en": "Thermodynamics: core concepts, main features and examples",
+        "bn": "তাপগতিবিদ্যা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Thermodynamics: heat, work and energy transfer in physical systems",
+        "bn": "তাপগতিবিদ্যা: ভৌত ব্যবস্থায় তাপ, কাজ ও শক্তির আদানপ্রদান"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC11",
+      "old": {
+        "en": "Carbon: core concepts, main features and examples",
+        "bn": "কার্বন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Carbon: bonding, allotropes and common compounds",
+        "bn": "কার্বন: বন্ধন, রূপভেদ ও সাধারণ যৌগ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC12",
+      "old": {
+        "en": "Organic Chemistry: core concepts, main features and examples",
+        "bn": "জৈব রসায়ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Organic Chemistry: carbon compounds and basic functional groups",
+        "bn": "জৈব রসায়ন: কার্বন যৌগ ও মৌলিক কার্যকরী মূলক"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC13",
+      "old": {
+        "en": "Soaps: core concepts, main features and examples",
+        "bn": "সাবান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Soaps: cleansing action and differences in hard and soft water",
+        "bn": "সাবান: পরিষ্কার করার ক্রিয়া এবং খর ও মৃদু জলে আচরণের পার্থক্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC14",
+      "old": {
+        "en": "Polymers: core concepts, main features and examples",
+        "bn": "পলিমার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Polymers: repeating units and examples of natural and synthetic polymers",
+        "bn": "পলিমার: পুনরাবৃত্ত একক এবং প্রাকৃতিক ও কৃত্রিম পলিমারের উদাহরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC15",
+      "old": {
+        "en": "Fuels: core concepts, main features and examples",
+        "bn": "জ্বালানী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Fuels: fuel types, combustion and environmental effects",
+        "bn": "জ্বালানি: প্রকারভেদ, দহন ও পরিবেশগত প্রভাব"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC16",
+      "old": {
+        "en": "Fertilizers: core concepts, main features and examples",
+        "bn": "সার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Fertilizers: plant nutrients and responsible use",
+        "bn": "সার: উদ্ভিদের পুষ্টি উপাদান ও দায়িত্বশীল ব্যবহার"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-010-SC09",
+      "old": {
+        "en": "Chemical Reactions: core concepts, main features and examples",
+        "bn": "রাসায়নিক বিক্রিয়া: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Chemical Reactions: reactants, products and balancing simple equations",
+        "bn": "রাসায়নিক বিক্রিয়া: বিক্রিয়ক, উৎপাদ এবং সরল সমীকরণের সমতা বিধান"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-011-SC09",
+      "old": {
+        "en": "Non Metals: core concepts, main features and examples",
+        "bn": "অ ধাতু: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Non Metals: physical properties and differences from metals",
+        "bn": "অধাতু: ভৌত বৈশিষ্ট্য ও ধাতুর সঙ্গে পার্থক্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-012-SC10",
+      "old": {
+        "en": "Genetics: core concepts, main features and examples",
+        "bn": "জেনেটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Genetics: inheritance, genes and observable traits",
+        "bn": "বংশগতিবিদ্যা: বংশানুক্রম, জিন ও পর্যবেক্ষণযোগ্য বৈশিষ্ট্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-012-SC11",
+      "old": {
+        "en": "Evolution: core concepts, main features and examples",
+        "bn": "বিবর্তন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Evolution: variation and changes in populations over generations",
+        "bn": "বিবর্তন: বৈচিত্র্য ও প্রজন্মের পর প্রজন্মে জীবগোষ্ঠীর পরিবর্তন"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-015-SC09",
+      "old": {
+        "en": "Deficiency Diseases: core concepts, main features and examples",
+        "bn": "অভাবজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Deficiency Diseases: diseases linked to inadequate nutrient intake",
+        "bn": "অভাবজনিত রোগ: প্রয়োজনীয় পুষ্টির ঘাটতির সঙ্গে সম্পর্কিত রোগ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC09",
+      "old": {
+        "en": "Viral Diseases: core concepts, main features and examples",
+        "bn": "ভাইরাল রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Viral Diseases: transmission, prevention and examples",
+        "bn": "ভাইরাসঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC10",
+      "old": {
+        "en": "Bacterial Diseases: core concepts, main features and examples",
+        "bn": "ব্যাকটেরিয়াজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Bacterial Diseases: transmission, prevention and examples",
+        "bn": "ব্যাকটেরিয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC11",
+      "old": {
+        "en": "Protozoan Diseases: core concepts, main features and examples",
+        "bn": "প্রোটোজোয়ান রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Protozoan Diseases: transmission, prevention and examples",
+        "bn": "প্রোটোজোয়াঘটিত রোগ: সংক্রমণ, প্রতিরোধ ও উদাহরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-017-SC09",
+      "old": {
+        "en": "Plant Kingdom: core concepts, main features and examples",
+        "bn": "উদ্ভিদ জগৎ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Plant Kingdom: major groups and distinguishing features of plants",
+        "bn": "উদ্ভিদ জগৎ: উদ্ভিদের প্রধান গোষ্ঠী ও স্বতন্ত্র বৈশিষ্ট্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC10",
+      "old": {
+        "en": "Pollution: core concepts, main features and examples",
+        "bn": "দূষণ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Pollution: sources, effects and prevention of air, water and soil pollution",
+        "bn": "দূষণ: বায়ু, জল ও মাটিদূষণের উৎস, প্রভাব ও প্রতিরোধ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC11",
+      "old": {
+        "en": "Environmental Laws: core concepts, main features and examples",
+        "bn": "পরিবেশগত আইন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Environmental Laws: purpose of environmental protection laws and institutions",
+        "bn": "পরিবেশ আইন: পরিবেশ সংরক্ষণে আইন ও প্রতিষ্ঠানের উদ্দেশ্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC12",
+      "old": {
+        "en": "Chipko: core concepts, main features and examples",
+        "bn": "চিপকো: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Chipko: forest conservation and community participation",
+        "bn": "চিপকো আন্দোলন: বন সংরক্ষণ ও স্থানীয় মানুষের অংশগ্রহণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC13",
+      "old": {
+        "en": "Narmada Bachao: core concepts, main features and examples",
+        "bn": "নর্মদা বাঁচাও: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Narmada Bachao: movement over dams, displacement and environmental concerns",
+        "bn": "নর্মদা বাঁচাও আন্দোলন: বাঁধ, বাস্তুচ্যুতি ও পরিবেশ সংক্রান্ত প্রশ্ন"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC14",
+      "old": {
+        "en": "Silent Valley: core concepts, main features and examples",
+        "bn": "সাইলেন্ট ভ্যালি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Silent Valley: conservation movement and protection of tropical forests",
+        "bn": "সাইলেন্ট ভ্যালি: সংরক্ষণ আন্দোলন ও ক্রান্তীয় বন রক্ষা"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC15",
+      "old": {
+        "en": "Ramsar: core concepts, main features and examples",
+        "bn": "রামসার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Ramsar: international cooperation for the conservation and wise use of wetlands",
+        "bn": "রামসার: জলাভূমি সংরক্ষণ ও বিচক্ষণ ব্যবহারে আন্তর্জাতিক সহযোগিতা"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC16",
+      "old": {
+        "en": "East Kolkata Wetlands: core concepts, main features and examples",
+        "bn": "পূর্ব কলকাতা জলাভূমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "East Kolkata Wetlands: wastewater treatment and ecological livelihoods",
+        "bn": "পূর্ব কলকাতা জলাভূমি: বর্জ্যজল পরিশোধন ও পরিবেশনির্ভর জীবিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-001-SC10",
+      "old": {
+        "en": "Full Forms: core concepts, main features and examples",
+        "bn": "সংক্ষিপ্ত রূপের পূর্ণরূপ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Full Forms: expand common computer and information technology abbreviations",
+        "bn": "পূর্ণরূপ: কম্পিউটার ও তথ্যপ্রযুক্তির প্রচলিত সংক্ষিপ্ত রূপের বিস্তৃত রূপ"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC09",
+      "old": {
+        "en": "Child Centered: core concepts, main features and examples",
+        "bn": "শিশু কেন্দ্রিক: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Child Centered: teaching that considers learners' needs and participation",
+        "bn": "শিশুকেন্দ্রিক শিক্ষা: শিক্ষার্থীর চাহিদা ও অংশগ্রহণকে গুরুত্ব দেওয়া শিক্ষণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC10",
+      "old": {
+        "en": "Progressive Education: core concepts, main features and examples",
+        "bn": "প্রগতিশীল শিক্ষা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Progressive Education: learning through experience, inquiry and participation",
+        "bn": "প্রগতিশীল শিক্ষা: অভিজ্ঞতা, অনুসন্ধান ও অংশগ্রহণের মাধ্যমে শিখন"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC11",
+      "old": {
+        "en": "Gardner: core concepts, main features and examples",
+        "bn": "গার্ডনার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Gardner: the theory of multiple intelligences and its educational implications",
+        "bn": "গার্ডনার: বহুমুখী বুদ্ধিমত্তার তত্ত্ব ও শিক্ষাগত তাৎপর্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC12",
+      "old": {
+        "en": "Multiple Intelligence: core concepts, main features and examples",
+        "bn": "একাধিক বুদ্ধিমত্তা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Multiple Intelligence: recognise different kinds of abilities in learners",
+        "bn": "বহুমুখী বুদ্ধিমত্তা: শিক্ষার্থীর বিভিন্ন ধরনের সক্ষমতা সম্পর্কে ধারণা"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-007-SC09",
+      "old": {
+        "en": "CCE: core concepts, main features and examples",
+        "bn": "সিসিই: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "CCE: continuous and comprehensive assessment of learning",
+        "bn": "ধারাবাহিক ও সামগ্রিক মূল্যায়ন: শিখনের নিয়মিত ও বহুমাত্রিক মূল্যায়ন"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-008-SC09",
+      "old": {
+        "en": "Bengali Pedagogy: core concepts, main features and examples",
+        "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Bengali Pedagogy: activities for listening, speaking, reading and writing Bengali",
+        "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ"
+      }
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-008-SC10",
+      "old": {
+        "en": "English Pedagogy: core concepts, main features and examples",
+        "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "English Pedagogy: activities for listening, speaking, reading and writing English",
+        "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: শোনা, বলা, পড়া ও লেখার কার্যকলাপ"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC09",
+      "old": {
+        "en": "Legal Awareness: core concepts, main features and examples",
+        "bn": "আইনি সচেতনতা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Legal Awareness: basic rights, duties and access to legal help",
+        "bn": "আইনি সচেতনতা: মৌলিক অধিকার, কর্তব্য ও আইনি সহায়তার পথ"
+      }
+    },
+    {
+      "subConceptId": "SUB_HEALTH_NURSING_ICDS-005-SC09",
+      "old": {
+        "en": "Immunization Schedule: core concepts, main features and examples",
+        "bn": "টিকাদানের সময়সূচী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Immunization Schedule: vaccine timing and the need to consult current health guidance",
+        "bn": "টিকাদানের সময়সূচি: টিকার সময় ও বর্তমান স্বাস্থ্য নির্দেশিকা যাচাইয়ের প্রয়োজন"
+      }
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC09",
+      "old": {
+        "en": "Civic Sense: core concepts, main features and examples",
+        "bn": "সিভিক সেন্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Civic Sense: public cleanliness, shared spaces and responsible conduct",
+        "bn": "নাগরিক সচেতনতা: জনপরিসরের পরিচ্ছন্নতা, যৌথ ব্যবহার ও দায়িত্বশীল আচরণ"
+      }
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-011-SC09",
+      "old": {
+        "en": "Shikshashree: core concepts, main features and examples",
+        "bn": "শিক্ষাশ্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Shikshashree: educational assistance and verification of current scheme conditions",
+        "bn": "শিক্ষাশ্রী: শিক্ষাসহায়তা ও প্রকল্পের বর্তমান শর্ত যাচাই"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC09",
+      "old": {
+        "en": "Buddhism: core concepts, main features and examples",
+        "bn": "বৌদ্ধধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Buddhism: origins, principal teachings and historical spread",
+        "bn": "বৌদ্ধধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC10",
+      "old": {
+        "en": "Jainism: core concepts, main features and examples",
+        "bn": "জৈন ধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Jainism: origins, principal teachings and historical spread",
+        "bn": "জৈনধর্ম: উৎপত্তি, প্রধান শিক্ষা ও ঐতিহাসিক বিস্তার"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC11",
+      "old": {
+        "en": "Chola: core concepts, main features and examples",
+        "bn": "চোল রাজবংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Chola: administration, maritime links and temple architecture",
+        "bn": "চোল রাজবংশ: প্রশাসন, সামুদ্রিক যোগাযোগ ও মন্দির স্থাপত্য"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC12",
+      "old": {
+        "en": "Vijayanagara: core concepts, main features and examples",
+        "bn": "বিজয়নগর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Vijayanagara: state, economy and cultural patronage",
+        "bn": "বিজয়নগর: রাষ্ট্র, অর্থনীতি ও সংস্কৃতির পৃষ্ঠপোষকতা"
+      }
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC13",
+      "old": {
+        "en": "Marathas: core concepts, main features and examples",
+        "bn": "মারাঠারা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Marathas: political expansion and administration",
+        "bn": "মারাঠা শক্তি: রাজনৈতিক বিস্তার ও প্রশাসন"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-016-SC09",
+      "old": {
+        "en": "West Bengal transport: core concepts, main features and examples",
+        "bn": "পশ্চিমবঙ্গ পরিবহন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "West Bengal transport: roads, railways and regional connectivity",
+        "bn": "পশ্চিমবঙ্গের পরিবহণ: সড়ক, রেলপথ ও আঞ্চলিক সংযোগ"
+      }
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-016-SC10",
+      "old": {
+        "en": "West Bengal ports: core concepts, main features and examples",
+        "bn": "পশ্চিমবঙ্গের বন্দর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "West Bengal ports: port locations and their role in trade",
+        "bn": "পশ্চিমবঙ্গের বন্দর: অবস্থান ও বাণিজ্যে তাদের ভূমিকা"
+      }
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-015-SC09",
+      "old": {
+        "en": "Green Revolution: core concepts, main features and examples",
+        "bn": "সবুজ বিপ্লব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Green Revolution: changes in agricultural production, inputs and regional effects",
+        "bn": "সবুজ বিপ্লব: কৃষি উৎপাদন, উপকরণ ও আঞ্চলিক প্রভাবের পরিবর্তন"
+      }
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-022-SC09",
+      "old": {
+        "en": "Nuclear Physics: core concepts, main features and examples",
+        "bn": "নিউক্লিয়ার ফিজিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ"
+      },
+      "new": {
+        "en": "Nuclear Physics: atomic nuclei, radiation and basic nuclear processes",
+        "bn": "নিউক্লীয় পদার্থবিদ্যা: পরমাণুর নিউক্লিয়াস, বিকিরণ ও মৌলিক নিউক্লীয় প্রক্রিয়া"
+      }
+    }
+  ]
+}
