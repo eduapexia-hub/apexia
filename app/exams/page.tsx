@@ -20,8 +20,9 @@ export default function ExamsPage() {
         <p className="mt-2 max-w-2xl font-medium">Permanent, contractual, scheme and voluntary posts — every West Bengal government recruitment. Tap any exam to open its complete Exam Hub.</p>
 
         <section className="card-gold mt-6 p-5" aria-labelledby="syllabus-explorer-heading">
-          <h2 id="syllabus-explorer-heading" className="text-xl font-bold text-[var(--color-cocoa)]">Syllabus &amp; Overlap Intelligence Explorer</h2>
-          <p className="mt-2 font-medium">Explore 50 priority-ordered editorial study portfolios, compare overlap and browse bilingual topics. This is an indicative study aid, not an official syllabus.</p>
+          <h2 id="syllabus-explorer-heading" className="text-xl font-bold text-[var(--color-cocoa)]">Editorial Syllabus &amp; Preparation Blueprint</h2>
+          <p className="mt-2 font-medium"><strong>This is not an official government website. Always verify from the official notification.</strong></p>
+          <p className="mt-2 font-medium">Explore 50 priority-ordered editorial study portfolios, compare overlap and browse bilingual topics. This is an indicative study aid, not an official syllabus. Translations, depth levels and conditional preparation stages require review.</p>
           <Link href="/syllabus-prototype" className="btn-cream mt-4 inline-flex">Explore portfolios and overlap →</Link>
           <p className="mt-2 text-sm">Open a topic or sub-concept in the explorer to start its visual lesson where authored; other lesson outlines are marked in preparation.</p>
         </section>
