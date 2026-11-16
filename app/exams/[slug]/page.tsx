@@ -89,6 +89,7 @@ export default async function ExamHub({ params }: { params: Promise<{ slug: stri
         <section id="syllabus" className="mt-8 scroll-mt-24">
           <h2 className="text-xl font-black text-[var(--color-cocoa)]">📚 Suggested study subjects — provisional</h2>
           <p className="mt-1 font-medium">This general study outline is not a verified exam syllabus and may omit or include topics incorrectly. Check your examination’s official notice and syllabus for the applicable cycle. Browse the Learn library for lessons.</p>
+          <p className="mt-3"><Link href="/syllabus-prototype" className="btn-cream inline-flex">Browse topic outlines and available visual lessons / শিখতে শুরু করুন →</Link></p><p className="mt-2 text-sm">Choose a portfolio in the explorer. A matching exam route is not automatically asserted.</p>
           <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
             {exam.syllabus.map((s) => (
               <div key={s.subject} className="card-gold p-5">
