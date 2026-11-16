@@ -38369,7 +38369,7 @@
             "Particle model",
             "Conservation of mass",
             "Properties of Matter: mass, volume, states and changes of state",
-            "Thermodynamics: heat, work and energy transfer in physical systems",
+            "Thermodynamics: graduate-level applications of thermodynamic potentials and equilibrium",
             "Carbon: bonding, allotropes and common compounds",
             "Organic Chemistry: carbon compounds and basic functional groups",
             "Soaps: cleansing action and differences in hard and soft water",
@@ -38387,7 +38387,7 @@
             "কণা মডেল",
             "ভরের সংরক্ষণ",
             "পদার্থের বৈশিষ্ট্য: ভর, আয়তন, অবস্থা ও অবস্থার পরিবর্তন",
-            "তাপগতিবিদ্যা: ভৌত ব্যবস্থায় তাপ, কাজ ও শক্তির আদানপ্রদান",
+            "তাপগতিবিদ্যা: তাপগতীয় বিভব ও সাম্যাবস্থার স্নাতক স্তরের প্রয়োগ",
             "কার্বন: বন্ধন, রূপভেদ ও সাধারণ যৌগ",
             "জৈব রসায়ন: কার্বন যৌগ ও মৌলিক কার্যকরী মূলক",
             "সাবান: পরিষ্কার করার ক্রিয়া এবং খর ও মৃদু জলে আচরণের পার্থক্য",
@@ -38468,8 +38468,8 @@
           },
           {
             "subConceptId": "SUB_SCI_EVS-008-SC10",
-            "en": "Thermodynamics: heat, work and energy transfer in physical systems",
-            "bn": "তাপগতিবিদ্যা: ভৌত ব্যবস্থায় তাপ, কাজ ও শক্তির আদানপ্রদান"
+            "en": "Thermodynamics: graduate-level applications of thermodynamic potentials and equilibrium",
+            "bn": "তাপগতিবিদ্যা: তাপগতীয় বিভব ও সাম্যাবস্থার স্নাতক স্তরের প্রয়োগ"
           },
           {
             "subConceptId": "SUB_SCI_EVS-008-SC11",
@@ -38523,7 +38523,9 @@
             "SUB_SCI_EVS-008-SC13",
             "SUB_SCI_EVS-008-SC14",
             "SUB_SCI_EVS-008-SC15",
-            "SUB_SCI_EVS-008-SC16"
+            "SUB_SCI_EVS-008-SC16",
+            "SUB_SCI_EVS-008-SC07",
+            "SUB_SCI_EVS-008-SC08"
           ],
           "LEVEL_3_CLASS_XII": [
             "SUB_SCI_EVS-008-SC01",
@@ -38533,13 +38535,14 @@
             "SUB_SCI_EVS-008-SC05",
             "SUB_SCI_EVS-008-SC06",
             "SUB_SCI_EVS-008-SC09",
-            "SUB_SCI_EVS-008-SC10",
             "SUB_SCI_EVS-008-SC11",
             "SUB_SCI_EVS-008-SC12",
             "SUB_SCI_EVS-008-SC13",
             "SUB_SCI_EVS-008-SC14",
             "SUB_SCI_EVS-008-SC15",
-            "SUB_SCI_EVS-008-SC16"
+            "SUB_SCI_EVS-008-SC16",
+            "SUB_SCI_EVS-008-SC07",
+            "SUB_SCI_EVS-008-SC08"
           ],
           "LEVEL_4_GRADUATE": [
             "SUB_SCI_EVS-008-SC01",
