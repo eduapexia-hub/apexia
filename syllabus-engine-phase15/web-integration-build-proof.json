@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "bundleSha256": "ef21776d39c20a3d1b2ba21b665a4d61b845e7eb58f6b8402de7aae0b2562a05",
+  "buildExit": 0,
+  "scope": "Local editorial build, not official; thread and CPU limited for memory",
+  "buildCommand": "RAYON_NUM_THREADS=1 UV_THREADPOOL_SIZE=1 MALLOC_ARENA_MAX=2 NEXT_TELEMETRY_DISABLED=1 NODE_OPTIONS=\"--max-old-space-size=640\" taskset -c 0 npm run build"
+}

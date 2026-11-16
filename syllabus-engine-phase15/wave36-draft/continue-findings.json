@@ -1,0 +1,12 @@
+{
+  "scope": "Release blockers discovered by inspection; not an exhaustive syllabus review",
+  "build": {"status":"PASS", "command":"RAYON_NUM_THREADS=1 UV_THREADPOOL_SIZE=1 MALLOC_ARENA_MAX=2 NEXT_TELEMETRY_DISABLED=1 NODE_OPTIONS=--max-old-space-size=640 taskset -c 0 npm run build", "preservedSourceFiles":595, "overlayArtifacts":243},
+  "strict": {"passed":12, "total":12, "scope":"local editorial structure; does not verify actual class standards, translation or official syllabuses"},
+  "levelFindings": [
+    {"id":"SUB_SCI_EVS-008-SC07", "title":"Particle model", "candidateStartingTier":"Graduate", "issue":"Broad foundational concept assigned graduate tier without demonstrated grade standard"},
+    {"id":"SUB_SCI_EVS-008-SC08", "title":"Conservation of mass", "candidateStartingTier":"Graduate", "issue":"Broad foundational concept assigned graduate tier without demonstrated grade standard"},
+    {"id":"SUB_ENG_LANG-020-SC11", "title":"Letter Writing", "candidateStartingTier":"Class XII", "issue":"Related formal letters and applications occur at Class X in the same topic; placement inconsistent"}
+  ],
+  "clusterFindings": {"audit":"448 literal matches under a multi-cluster allowlist", "examplesWithNoLiteralHitInPrimaryCluster":["Polity / Gram Panchayat — rural panchayat cluster only", "Economy and schemes / Kanyashree — static GK cluster only", "Science and health / Maternal Health — health and nursing cluster only"], "note":"Combined subject categories may legitimately span clusters, but this cannot establish zero cross-cluster matches under a strict one-cluster interpretation."},
+  "releaseStatus":"INCOMPLETE_DO_NOT_DEPLOY", "officialVerified":false, "independentReview":false
+}
