@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "scope": "Editorial structural verification; no semantic or official certification",
+  "sha256": "49ce2170b831159ccf0f7feb65bca6df362ea12bd2bd08b0d9bd86d360a07028",
+  "topics": 260,
+  "concepts": 2304,
+  "profiles": 50,
+  "directedPairs": 2500,
+  "officialOverlapNonNull": 0,
+  "routeConditionalOptions": 133,
+  "portfolioOptions": 50,
+  "oldMappingsAndRecordsRetained": true,
+  "fourTitlesExpandedWithoutRemovingOriginalText": true
+}
