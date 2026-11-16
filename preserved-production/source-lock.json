@@ -606,7 +606,8 @@
     "lib/topicBank.ts": "2c2461662e4f830bc3fb0af32396cded68f2cb625c298f78a2ae2531c469da53",
     "lib/updates.ts": "4240432c4259111952a0e3a0eb5da6c975a6757aaf7239aa6f9ae23309aedec3",
     "scripts/gen-bank-json.mjs": "d29ab868cc89870737c702df88ce97885fb08c19a6aacdb7f34e0cbc352a97e0",
-    "scripts/gen-syllabus-map.mjs": "edcadc848ace1f72d5a052330e4b3f0e302310d36ac233cd00ae506782aa5aa5"
+    "scripts/gen-syllabus-map.mjs": "edcadc848ace1f72d5a052330e4b3f0e302310d36ac233cd00ae506782aa5aa5",
+    "app/learn/[subject]/[chapter]/page.tsx": "dde523ebf10d53ea0dd791155fff412b6963b12db2474d705e99a4a11841c06c"
   },
   "roots": [
     "app/learn",
