@@ -1,0 +1,360 @@
+{
+  "status": "LOCAL_CANDIDATE_NOT_DEPLOYED",
+  "ranks": [
+    {
+      "rank": 1,
+      "topics": 236,
+      "fullConcepts": 1889,
+      "stageConcepts": 1889,
+      "addedTopics": 64
+    },
+    {
+      "rank": 2,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 856,
+      "addedTopics": 30
+    },
+    {
+      "rank": 3,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 54
+    },
+    {
+      "rank": 4,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 904,
+      "addedTopics": 94
+    },
+    {
+      "rank": 5,
+      "topics": 215,
+      "fullConcepts": 1721,
+      "stageConcepts": 860,
+      "addedTopics": 51
+    },
+    {
+      "rank": 6,
+      "topics": 215,
+      "fullConcepts": 1721,
+      "stageConcepts": 430,
+      "addedTopics": 31
+    },
+    {
+      "rank": 7,
+      "topics": 215,
+      "fullConcepts": 1721,
+      "stageConcepts": 430,
+      "addedTopics": 43
+    },
+    {
+      "rank": 8,
+      "topics": 238,
+      "fullConcepts": 1905,
+      "stageConcepts": 1905,
+      "addedTopics": 55
+    },
+    {
+      "rank": 9,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1793,
+      "addedTopics": 30
+    },
+    {
+      "rank": 10,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1344,
+      "addedTopics": 30
+    },
+    {
+      "rank": 11,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 864,
+      "addedTopics": 21
+    },
+    {
+      "rank": 12,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 1296,
+      "addedTopics": 21
+    },
+    {
+      "rank": 13,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 864,
+      "addedTopics": 21
+    },
+    {
+      "rank": 14,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 1296,
+      "addedTopics": 21
+    },
+    {
+      "rank": 15,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 864,
+      "addedTopics": 21
+    },
+    {
+      "rank": 16,
+      "topics": 216,
+      "fullConcepts": 1729,
+      "stageConcepts": 864,
+      "addedTopics": 32
+    },
+    {
+      "rank": 17,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1356,
+      "addedTopics": 32
+    },
+    {
+      "rank": 18,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 904,
+      "addedTopics": 31
+    },
+    {
+      "rank": 19,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1356,
+      "addedTopics": 43
+    },
+    {
+      "rank": 20,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1356,
+      "addedTopics": 43
+    },
+    {
+      "rank": 21,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 43
+    },
+    {
+      "rank": 22,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 43
+    },
+    {
+      "rank": 23,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 43
+    },
+    {
+      "rank": 24,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 43
+    },
+    {
+      "rank": 25,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 75
+    },
+    {
+      "rank": 26,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 56
+    },
+    {
+      "rank": 27,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1346,
+      "addedTopics": 29
+    },
+    {
+      "rank": 28,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 896,
+      "addedTopics": 29
+    },
+    {
+      "rank": 29,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 448,
+      "addedTopics": 41
+    },
+    {
+      "rank": 30,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1344,
+      "addedTopics": 51
+    },
+    {
+      "rank": 31,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1348,
+      "addedTopics": 29
+    },
+    {
+      "rank": 32,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1346,
+      "addedTopics": 29
+    },
+    {
+      "rank": 33,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 898,
+      "addedTopics": 29
+    },
+    {
+      "rank": 34,
+      "topics": 236,
+      "fullConcepts": 1889,
+      "stageConcepts": 1889,
+      "addedTopics": 42
+    },
+    {
+      "rank": 35,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 35
+    },
+    {
+      "rank": 36,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 35
+    },
+    {
+      "rank": 37,
+      "topics": 238,
+      "fullConcepts": 1905,
+      "stageConcepts": 952,
+      "addedTopics": 55
+    },
+    {
+      "rank": 38,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 36
+    },
+    {
+      "rank": 39,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 37
+    },
+    {
+      "rank": 40,
+      "topics": 236,
+      "fullConcepts": 1889,
+      "stageConcepts": 1416,
+      "addedTopics": 41
+    },
+    {
+      "rank": 41,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 1713,
+      "addedTopics": 20
+    },
+    {
+      "rank": 42,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 1713,
+      "addedTopics": 23
+    },
+    {
+      "rank": 43,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 856,
+      "addedTopics": 20
+    },
+    {
+      "rank": 44,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 1713,
+      "addedTopics": 23
+    },
+    {
+      "rank": 45,
+      "topics": 214,
+      "fullConcepts": 1713,
+      "stageConcepts": 1713,
+      "addedTopics": 20
+    },
+    {
+      "rank": 46,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 904,
+      "addedTopics": 42
+    },
+    {
+      "rank": 47,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 452,
+      "addedTopics": 42
+    },
+    {
+      "rank": 48,
+      "topics": 226,
+      "fullConcepts": 1809,
+      "stageConcepts": 1809,
+      "addedTopics": 31
+    },
+    {
+      "rank": 49,
+      "topics": 224,
+      "fullConcepts": 1793,
+      "stageConcepts": 1793,
+      "addedTopics": 30
+    },
+    {
+      "rank": 50,
+      "topics": 236,
+      "fullConcepts": 1889,
+      "stageConcepts": 1889,
+      "addedTopics": 42
+    }
+  ],
+  "priorMappedRecordsPreserved": true,
+  "officialEvidenceUnchanged": true,
+  "candidateSha256": "61cfdf9c6ccfac125d137daf515408c3121a6fa5551a861af2a5b59b54e2ff19",
+  "rank1CountConflict": "Exact specified set requires 236 topics / 1889 concepts, not 234 / 1873.",
+  "note": "Full-depth membership is not learner mastery."
+}

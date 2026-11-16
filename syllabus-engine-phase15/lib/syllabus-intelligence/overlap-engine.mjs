@@ -53,10 +53,12 @@ export function compareEditorialSets(primary,secondary,catalogue){
   }
   return out;
  }
+ function extractFull(p){const out=new Set();for(const m of p.curriculumBlueprintLayer.mappedCurriculumTopics){const topic=index.get(m.topicCode);if(!topic||!Array.isArray(m.stageWeightedSubConceptIds)||JSON.stringify(m.stageWeightedSubConceptIds)!==JSON.stringify(m.subConceptIds)||!Array.isArray(m.fullMasterySubConceptIds)||JSON.stringify(m.fullMasterySubConceptIds)!==JSON.stringify(topic.subConceptRecords.map(x=>x.subConceptId)))throw Error('Invalid full-depth/stage assignment: '+m.topicCode);for(const id of m.fullMasterySubConceptIds){if(out.has(id))throw Error('Duplicate full-depth concept '+id);out.add(id)}}return out;}
  const a=extract(primary),b=extract(secondary);
  if(!a||!b)return {officialEvidenceOverlapPct:null,editorialBlueprintOverlapPct:null,calculationStatus:'INCOMPLETE_EDITORIAL_BASELINE',sharedTopics:[],deltaWrittenTopics:[],deltaIndicativeStages:[],caution:'Unknown is not zero; incomplete profiles cannot be compared.'};
+ const af=extractFull(primary),bf=extractFull(secondary);const fullShared=[...bf].filter(id=>af.has(id)).length;
  const shared=[...b].filter(([id])=>a.has(id)).map(([,v])=>v),delta=[...b].filter(([id])=>!a.has(id)).map(([,v])=>v);
  const aStages=new Set((primary.indicativeStages||[]).map(s=>s.id));
  const deltaStages=(secondary.indicativeStages||[]).filter(s=>!aStages.has(s.id));
- return {officialEvidenceOverlapPct:null,editorialBlueprintOverlapPct:Math.round(1000*shared.length/b.size)/10,calculationStatus:'EDITORIAL_SET_COMPARISON_ONLY',sharedTopics:shared,deltaWrittenTopics:delta,deltaIndicativeStages:deltaStages,denominatorSubConcepts:b.size,caution:'Deterministic overlap of authored editorial IDs only; not official syllabus coverage, exam marks, learner mastery or verification of a class-standard claim. Indicative stage delta depends only on matching stage IDs.'};
+ return {officialEvidenceOverlapPct:null,editorialBlueprintOverlapPct:Math.round(1000*shared.length/b.size)/10,overlapPct:Math.round(1000*shared.length/b.size)/10,fullMasteryOverlapPct:Math.round(1000*fullShared/bf.size)/10,fullDepthSharedCount:fullShared,fullDepthTargetCount:bf.size,calculationStatus:'EDITORIAL_SET_COMPARISON_ONLY',sharedTopics:shared,deltaWrittenTopics:delta,deltaIndicativeStages:deltaStages,denominatorSubConcepts:b.size,caution:'Deterministic overlap of authored editorial IDs only; not official syllabus coverage, exam marks, learner mastery or verification of a class-standard claim. Indicative stage delta depends only on matching stage IDs.'};
 }

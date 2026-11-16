@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "bundleSha256": "ae57e910a83866dff8d1d9e93e93478153e3ac7d5b82b7bf14ae9e7ac6689f4f",
+  "buildExit": 0,
+  "scope": "Local Wave 3 Part 3 candidate build, not deployed or official",
+  "webRoot": "/home/user/APEXIA_WAVE3P3_WORK",
+  "topicRoutePairs": 260,
+  "preservedArtifacts": 243,
+  "preservedAssetMismatches": 0
+}
