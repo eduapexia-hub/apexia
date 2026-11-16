@@ -1,0 +1,29 @@
+{
+  "scope": "Editorial title expansion, not route evidence or independent translation review",
+  "officialVerified": false,
+  "independentReview": false,
+  "changes": [
+    {
+      "id": "SUB_POLITY_CONST-011-SC02",
+      "old": {
+        "en": "Three tiers of panchayats",
+        "bn": "পঞ্চায়েতের তিন স্তর"
+      },
+      "new": {
+        "en": "Three tiers of panchayats: Gram Panchayat, Panchayat Samiti and Zilla Parishad",
+        "bn": "পঞ্চায়েতের তিন স্তর: গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি ও জেলা পরিষদ"
+      }
+    },
+    {
+      "id": "SUB_POLITY_CONST-011-SC06",
+      "old": {
+        "en": "Finance and accounts",
+        "bn": "অর্থ ও হিসাব"
+      },
+      "new": {
+        "en": "Panchayat finance and accounts: role of the State Finance Commission",
+        "bn": "পঞ্চায়েতের অর্থ ও হিসাব: রাজ্য অর্থ কমিশনের ভূমিকা"
+      }
+    }
+  ]
+}

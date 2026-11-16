@@ -20982,11 +20982,11 @@
       "subConcepts": {
         "en": [
           "Local self-government",
-          "Three tiers of panchayats",
+          "Three tiers of panchayats: Gram Panchayat, Panchayat Samiti and Zilla Parishad",
           "Gram Sabha",
           "Elections and representation",
           "Functions and responsibilities",
-          "Finance and accounts",
+          "Panchayat finance and accounts: role of the State Finance Commission",
           "Constitutional amendment",
           "State-specific legislation",
           "73rd constitutional amendment: framework for panchayats, local elections and reserved representation",
@@ -20994,11 +20994,11 @@
         ],
         "bn": [
           "স্থানীয় স্বশাসন",
-          "পঞ্চায়েতের তিন স্তর",
+          "পঞ্চায়েতের তিন স্তর: গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি ও জেলা পরিষদ",
           "গ্রামসভা",
           "নির্বাচন ও প্রতিনিধিত্ব",
           "কার্য ও দায়িত্ব",
-          "অর্থ ও হিসাব",
+          "পঞ্চায়েতের অর্থ ও হিসাব: রাজ্য অর্থ কমিশনের ভূমিকা",
           "সাংবিধানিক সংশোধন",
           "রাজ্যভিত্তিক আইন",
           "৭৩তম সংবিধান সংশোধন: পঞ্চায়েত, স্থানীয় নির্বাচন ও সংরক্ষিত প্রতিনিধিত্বের কাঠামো",
@@ -21037,8 +21037,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-011-SC02",
-          "en": "Three tiers of panchayats",
-          "bn": "পঞ্চায়েতের তিন স্তর"
+          "en": "Three tiers of panchayats: Gram Panchayat, Panchayat Samiti and Zilla Parishad",
+          "bn": "পঞ্চায়েতের তিন স্তর: গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি ও জেলা পরিষদ"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-011-SC03",
@@ -21057,8 +21057,8 @@
         },
         {
           "subConceptId": "SUB_POLITY_CONST-011-SC06",
-          "en": "Finance and accounts",
-          "bn": "অর্থ ও হিসাব"
+          "en": "Panchayat finance and accounts: role of the State Finance Commission",
+          "bn": "পঞ্চায়েতের অর্থ ও হিসাব: রাজ্য অর্থ কমিশনের ভূমিকা"
         },
         {
           "subConceptId": "SUB_POLITY_CONST-011-SC07",
@@ -36997,13 +36997,19 @@
       "levelSubConceptSets": {
         "LEVEL_1_CLASS_VIII": [
           "SUB_ENG_LANG-020-SC01",
-          "SUB_ENG_LANG-020-SC02"
+          "SUB_ENG_LANG-020-SC02",
+          "SUB_ENG_LANG-020-SC09",
+          "SUB_ENG_LANG-020-SC10"
         ],
         "LEVEL_2_CLASS_X": [
           "SUB_ENG_LANG-020-SC01",
           "SUB_ENG_LANG-020-SC02",
           "SUB_ENG_LANG-020-SC03",
-          "SUB_ENG_LANG-020-SC04"
+          "SUB_ENG_LANG-020-SC04",
+          "SUB_ENG_LANG-020-SC09",
+          "SUB_ENG_LANG-020-SC10",
+          "SUB_ENG_LANG-020-SC11",
+          "SUB_ENG_LANG-020-SC12"
         ],
         "LEVEL_3_CLASS_XII": [
           "SUB_ENG_LANG-020-SC01",
@@ -54117,14 +54123,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -71935,14 +71949,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -75697,14 +75719,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -84421,12 +84451,16 @@
             "requiredDepthLevel": 1,
             "subConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -89702,12 +89736,16 @@
             "requiredDepthLevel": 1,
             "subConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -120347,14 +120385,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -134452,14 +134498,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -150098,14 +150152,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -156359,14 +156421,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -169607,14 +169677,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -251036,14 +251114,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -259083,12 +259169,16 @@
             "requiredDepthLevel": 1,
             "subConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -286584,14 +286674,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -319278,14 +319376,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -369890,14 +369996,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -391572,14 +391686,22 @@
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
               "SUB_ENG_LANG-020-SC02",
               "SUB_ENG_LANG-020-SC03",
-              "SUB_ENG_LANG-020-SC04"
+              "SUB_ENG_LANG-020-SC04",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10",
+              "SUB_ENG_LANG-020-SC11",
+              "SUB_ENG_LANG-020-SC12"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
@@ -400007,12 +400129,16 @@
             "requiredDepthLevel": 1,
             "subConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "weightageCategory": "EDITORIAL_NOT_EXAM_WEIGHT",
             "stageWeightedSubConceptIds": [
               "SUB_ENG_LANG-020-SC01",
-              "SUB_ENG_LANG-020-SC02"
+              "SUB_ENG_LANG-020-SC02",
+              "SUB_ENG_LANG-020-SC09",
+              "SUB_ENG_LANG-020-SC10"
             ],
             "fullMasterySubConceptIds": [
               "SUB_ENG_LANG-020-SC01",

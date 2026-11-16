@@ -1,0 +1,294 @@
+{
+  "status": "PARTIAL_EDITORIAL_CORRECTION_NOT_RELEASED",
+  "changes": [
+    {
+      "id": "SUB_ENG_LANG-020-SC09",
+      "old": "LEVEL_3_CLASS_XII",
+      "new": "LEVEL_1_CLASS_VIII",
+      "basis": "Align with existing comparable records SC01–SC03 in this topic; provisional editorial decision, not WBBSE certification"
+    },
+    {
+      "id": "SUB_ENG_LANG-020-SC10",
+      "old": "LEVEL_3_CLASS_XII",
+      "new": "LEVEL_1_CLASS_VIII",
+      "basis": "Align with existing comparable records SC01–SC03 in this topic; provisional editorial decision, not WBBSE certification"
+    },
+    {
+      "id": "SUB_ENG_LANG-020-SC11",
+      "old": "LEVEL_3_CLASS_XII",
+      "new": "LEVEL_2_CLASS_X",
+      "basis": "Align with existing comparable records SC01–SC03 in this topic; provisional editorial decision, not WBBSE certification"
+    },
+    {
+      "id": "SUB_ENG_LANG-020-SC12",
+      "old": "LEVEL_3_CLASS_XII",
+      "new": "LEVEL_2_CLASS_X",
+      "basis": "Align with existing comparable records SC01–SC03 in this topic; provisional editorial decision, not WBBSE certification"
+    }
+  ],
+  "counts": {
+    "LEVEL_1_CLASS_VIII": 660,
+    "LEVEL_2_CLASS_X": 1245,
+    "LEVEL_3_CLASS_XII": 1785,
+    "LEVEL_4_GRADUATE": 2306
+  },
+  "rankCounts": [
+    {
+      "rank": 1,
+      "before": 2102,
+      "after": 2102
+    },
+    {
+      "rank": 2,
+      "before": 1056,
+      "after": 1060
+    },
+    {
+      "rank": 3,
+      "before": 2022,
+      "after": 2022
+    },
+    {
+      "rank": 4,
+      "before": 1104,
+      "after": 1108
+    },
+    {
+      "rank": 5,
+      "before": 1060,
+      "after": 1064
+    },
+    {
+      "rank": 6,
+      "before": 567,
+      "after": 569
+    },
+    {
+      "rank": 7,
+      "before": 567,
+      "after": 569
+    },
+    {
+      "rank": 8,
+      "before": 2125,
+      "after": 2125
+    },
+    {
+      "rank": 9,
+      "before": 2001,
+      "after": 2001
+    },
+    {
+      "rank": 10,
+      "before": 1552,
+      "after": 1552
+    },
+    {
+      "rank": 11,
+      "before": 1065,
+      "after": 1069
+    },
+    {
+      "rank": 12,
+      "before": 1509,
+      "after": 1509
+    },
+    {
+      "rank": 13,
+      "before": 1065,
+      "after": 1069
+    },
+    {
+      "rank": 14,
+      "before": 1509,
+      "after": 1509
+    },
+    {
+      "rank": 15,
+      "before": 1065,
+      "after": 1069
+    },
+    {
+      "rank": 16,
+      "before": 1065,
+      "after": 1069
+    },
+    {
+      "rank": 17,
+      "before": 1569,
+      "after": 1569
+    },
+    {
+      "rank": 18,
+      "before": 1105,
+      "after": 1109
+    },
+    {
+      "rank": 19,
+      "before": 1574,
+      "after": 1574
+    },
+    {
+      "rank": 20,
+      "before": 1574,
+      "after": 1574
+    },
+    {
+      "rank": 21,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 22,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 23,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 24,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 25,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 26,
+      "before": 2027,
+      "after": 2027
+    },
+    {
+      "rank": 27,
+      "before": 1554,
+      "after": 1554
+    },
+    {
+      "rank": 28,
+      "before": 1096,
+      "after": 1100
+    },
+    {
+      "rank": 29,
+      "before": 585,
+      "after": 587
+    },
+    {
+      "rank": 30,
+      "before": 1552,
+      "after": 1552
+    },
+    {
+      "rank": 31,
+      "before": 1556,
+      "after": 1556
+    },
+    {
+      "rank": 32,
+      "before": 1554,
+      "after": 1554
+    },
+    {
+      "rank": 33,
+      "before": 1098,
+      "after": 1102
+    },
+    {
+      "rank": 34,
+      "before": 2099,
+      "after": 2099
+    },
+    {
+      "rank": 35,
+      "before": 2019,
+      "after": 2019
+    },
+    {
+      "rank": 36,
+      "before": 2019,
+      "after": 2019
+    },
+    {
+      "rank": 37,
+      "before": 1152,
+      "after": 1156
+    },
+    {
+      "rank": 38,
+      "before": 2019,
+      "after": 2019
+    },
+    {
+      "rank": 39,
+      "before": 2019,
+      "after": 2019
+    },
+    {
+      "rank": 40,
+      "before": 1626,
+      "after": 1626
+    },
+    {
+      "rank": 41,
+      "before": 1921,
+      "after": 1921
+    },
+    {
+      "rank": 42,
+      "before": 1921,
+      "after": 1921
+    },
+    {
+      "rank": 43,
+      "before": 1056,
+      "after": 1060
+    },
+    {
+      "rank": 44,
+      "before": 1921,
+      "after": 1921
+    },
+    {
+      "rank": 45,
+      "before": 1921,
+      "after": 1921
+    },
+    {
+      "rank": 46,
+      "before": 1105,
+      "after": 1109
+    },
+    {
+      "rank": 47,
+      "before": 590,
+      "after": 592
+    },
+    {
+      "rank": 48,
+      "before": 2022,
+      "after": 2022
+    },
+    {
+      "rank": 49,
+      "before": 2001,
+      "after": 2001
+    },
+    {
+      "rank": 50,
+      "before": 2102,
+      "after": 2102
+    }
+  ],
+  "officialVerified": false,
+  "independentReview": false,
+  "supportingSecondarySources": [
+    "https://www.vedantu.com/cbse/class-8-english-grammar-ncert-solutions-letter-writing",
+    "https://www.tiwariacademy.com/ncert-solutions/class-8/english/grammar/chapter-19/"
+  ],
+  "limitations": "Secondary sources support plausibility, not current WB board or route placement; the 2,306-record review is incomplete."
+}

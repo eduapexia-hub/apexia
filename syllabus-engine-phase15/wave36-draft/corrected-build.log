@@ -1,0 +1,93 @@
+
+> apexia-web@0.1.0 build
+> node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && next build && node scripts/apply-phase15-lesson-preservation.mjs
+
+Learning topic index verified: 260 topics, 2306 concepts; lesson authoring status is separate.
+syllabus export: source=examPaths-fallback exams=43 profiles=6 examAssignments=6015 hash=b80e940e71f89736 seedRows=6015
+bank shards: 31 subjects, 51027 unique questions (raw 51623), sampler 369, hash 636ca79abfb7fcaa
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 20.4s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/1300) ...
+   Generating static pages (325/1300) 
+   Generating static pages (650/1300) 
+   Generating static pages (975/1300) 
+ ✓ Generating static pages (1300/1300)
+   Finalizing page optimization ...
+   Collecting build traces ...
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                                 Size  First Load JS
+┌ ○ /                                                    1.22 kB         188 kB
+├ ○ /_not-found                                            135 B         103 kB
+├ ○ /about                                                 214 B         183 kB
+├ ○ /admin                                                773 kB         956 kB
+├ ○ /calendar                                              209 B         187 kB
+├ ○ /contact                                               214 B         183 kB
+├ ○ /current-affairs                                     3.19 kB         190 kB
+├ ○ /daily                                               4.35 kB         191 kB
+├ ○ /daily-quiz                                          4.88 kB         187 kB
+├ ○ /dashboard                                           7.71 kB         190 kB
+├ ○ /desk                                                  489 B         104 kB
+├ ○ /disclaimer                                            214 B         183 kB
+├ ○ /eligibility                                         5.21 kB         188 kB
+├ ○ /exams                                               1.83 kB         184 kB
+├ ● /exams/[slug]                                          208 B         188 kB
+├   ├ /exams/wb-police-constable
+├   ├ /exams/wbpsc-clerkship
+├   ├ /exams/kolkata-police-constable
+├   └ [+40 more paths]
+├ ○ /exams/live                                          4.03 kB         191 kB
+├ ○ /formulas                                              211 B         183 kB
+├ ○ /interview                                             211 B         183 kB
+├ ○ /learn                                               2.66 kB         190 kB
+├ ○ /learn-journey-index.json                              135 B         103 kB
+├ ● /learn/[subject]                                       211 B         183 kB
+├   ├ /learn/mathematics
+├   ├ /learn/reasoning
+├   ├ /learn/gk-wb-special
+├   └ [+9 more paths]
+├ ● /learn/[subject]/[chapter]                           9.72 kB         113 kB
+├   ├ /learn/SUB_MATH_ARITH/SUB_MATH_ARITH-001
+├   ├ /learn/SUB_MATH_ARITH/SUB_MATH_ARITH-002
+├   ├ /learn/SUB_MATH_ARITH/SUB_MATH_ARITH-003
+├   └ [+257 more paths]
+├ ● /learn/[subject]/[chapter]/[lesson]                  13.3 kB         196 kB
+├   ├ /learn/mathematics/percentage/percentage-basics
+├   ├ /learn/mathematics/ratio-proportion/ratio-basics
+├   ├ /learn/mathematics/profit-loss/profit-loss-basics
+├   └ [+943 more paths]
+├ ○ /login                                               4.82 kB         187 kB
+├ ○ /notifications                                       6.24 kB         189 kB
+├ ○ /onboarding                                          4.81 kB         187 kB
+├ ○ /practice                                            8.17 kB         191 kB
+├ ○ /privacy                                               214 B         183 kB
+├ ○ /pyq                                                   209 B         188 kB
+├ ○ /refund                                                214 B         183 kB
+├ ○ /resources                                             209 B         188 kB
+├ ○ /syllabus-prototype                                  4.35 kB         107 kB
+├ ○ /terms                                                 214 B         183 kB
+├ ○ /tests                                                 984 B         192 kB
+├ ● /tests/[slug]                                          208 B         187 kB
+├   ├ /tests/wb-police-free-mock-1
+├   ├ /tests/clerkship-free-mock-1
+├   └ /tests/wb-police-free-mock-2
+├ ○ /tests/auto                                          3.52 kB         194 kB
+├ ○ /tests/exam                                          3.54 kB         194 kB
+├ ○ /tests/live                                          3.58 kB         191 kB
+└ ○ /tests/series                                        3.97 kB         190 kB
++ First Load JS shared by all                             103 kB
+  ├ chunks/1255-caa42d4444371779.js                      46.7 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js                  54.2 kB
+  └ other shared chunks (total)                           2.1 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+Preserved-lesson source lock verified (595 files); source changes will fail the build instead of being silently overwritten.
+Preserved 88 deployed lesson HTML files and 243 verified total artifacts; source deployment 031dd75c-e4d4-4bc6-971f-f6989935cc4a. Not a source-level lesson migration.

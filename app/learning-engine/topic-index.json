@@ -11452,8 +11452,8 @@
       },
       {
         "subConceptId": "SUB_POLITY_CONST-011-SC02",
-        "en": "Three tiers of panchayats",
-        "bn": "পঞ্চায়েতের তিন স্তর"
+        "en": "Three tiers of panchayats: Gram Panchayat, Panchayat Samiti and Zilla Parishad",
+        "bn": "পঞ্চায়েতের তিন স্তর: গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি ও জেলা পরিষদ"
       },
       {
         "subConceptId": "SUB_POLITY_CONST-011-SC03",
@@ -11472,8 +11472,8 @@
       },
       {
         "subConceptId": "SUB_POLITY_CONST-011-SC06",
-        "en": "Finance and accounts",
-        "bn": "অর্থ ও হিসাব"
+        "en": "Panchayat finance and accounts: role of the State Finance Commission",
+        "bn": "পঞ্চায়েতের অর্থ ও হিসাব: রাজ্য অর্থ কমিশনের ভূমিকা"
       },
       {
         "subConceptId": "SUB_POLITY_CONST-011-SC07",
@@ -20182,13 +20182,19 @@
     "levelSubConceptSets": {
       "LEVEL_1_CLASS_VIII": [
         "SUB_ENG_LANG-020-SC01",
-        "SUB_ENG_LANG-020-SC02"
+        "SUB_ENG_LANG-020-SC02",
+        "SUB_ENG_LANG-020-SC09",
+        "SUB_ENG_LANG-020-SC10"
       ],
       "LEVEL_2_CLASS_X": [
         "SUB_ENG_LANG-020-SC01",
         "SUB_ENG_LANG-020-SC02",
         "SUB_ENG_LANG-020-SC03",
-        "SUB_ENG_LANG-020-SC04"
+        "SUB_ENG_LANG-020-SC04",
+        "SUB_ENG_LANG-020-SC09",
+        "SUB_ENG_LANG-020-SC10",
+        "SUB_ENG_LANG-020-SC11",
+        "SUB_ENG_LANG-020-SC12"
       ],
       "LEVEL_3_CLASS_XII": [
         "SUB_ENG_LANG-020-SC01",

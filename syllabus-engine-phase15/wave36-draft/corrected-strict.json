@@ -1,0 +1,66 @@
+{
+  "result": "PASS",
+  "scope": "LOCAL EDITORIAL PROTOTYPE ONLY; no official syllabus, qualification, current selection-stage, translation or pedagogical certification",
+  "checks": [
+    {
+      "name": "Registry structure and historical records",
+      "passed": true,
+      "detail": "0 schema errors; archived original fields preserved; editorial registry/canonical equality true"
+    },
+    {
+      "name": "50 ordered portfolios / seven segments",
+      "passed": true,
+      "detail": "Owner-defined portfolios, not independently verified exam count"
+    },
+    {
+      "name": "Owner-defined scope links",
+      "passed": true,
+      "detail": "0 portfolios missing scope links; scopes are not verified canonical recruitment routes"
+    },
+    {
+      "name": "Bilingual topic catalogue",
+      "passed": true,
+      "detail": "16 clusters and 260 editorial topic labels; translations not independently reviewed"
+    },
+    {
+      "name": "Sub-concept set inclusion",
+      "passed": true,
+      "detail": "0 invalid topics; minimum 8, unique bilingual IDs, cumulative explicit levels and complete final level; not class standards or instructional quality"
+    },
+    {
+      "name": "50 populated editorial portfolio sets",
+      "passed": true,
+      "detail": "50/50 portfolio unions populated; individual routes not independently profiled"
+    },
+    {
+      "name": "2500 set-based editorial comparisons",
+      "passed": true,
+      "detail": "0 comparison failures; percentages describe selected editorial sets only"
+    },
+    {
+      "name": "50 self-comparisons",
+      "passed": true,
+      "detail": "50 self comparisons; IDs compared within the editorial catalogue"
+    },
+    {
+      "name": "Local editorial export integrity",
+      "passed": true,
+      "detail": "Local prototype matches current inputs and computed matrix; not a production certification"
+    },
+    {
+      "name": "50 stages, qualifications and patterns; 8 evidence-linked portfolios",
+      "passed": true,
+      "detail": "50/50 have all fields; 8 portfolios link a retained historical source; editorial study targets are not official eligibility or patterns"
+    },
+    {
+      "name": "Granular differentiation, universal foundation and police",
+      "passed": true,
+      "detail": "50/50 distinct editorial signatures; universal foundation true; English included per Wave 3 owner instruction; uniqueness is not proof of syllabus correctness"
+    },
+    {
+      "name": "Web application integration and build",
+      "passed": true,
+      "detail": "Page, synced data and build proof match"
+    }
+  ]
+}
