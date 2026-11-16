@@ -1,0 +1,7 @@
+{
+  "productionDeployment": "a670c0b0-beb4-4a29-b180-917bc8e92d84",
+  "url": "https://a670c0b0.apexiawb.pages.dev",
+  "commit": "d584bda55695a572bdd0608016c339ea15f910e8",
+  "stage": "success",
+  "note": "Awaiting live smoke checks; early player remains incomplete."
+}

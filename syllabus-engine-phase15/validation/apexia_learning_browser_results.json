@@ -1,0 +1,52 @@
+{
+  "scope": "Browser emulation of early learning router and one percentage example; not full lesson authoring",
+  "origin": "https://apexiawb.pages.dev",
+  "engines": {
+    "chromium": {
+      "checks": {
+        "route": true,
+        "concept": true,
+        "bengali": true,
+        "blocks": true,
+        "slider": true,
+        "hintAssisted": true,
+        "noOverflow": true,
+        "honestPending": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    },
+    "firefox": {
+      "checks": {
+        "route": true,
+        "concept": true,
+        "bengali": true,
+        "blocks": true,
+        "slider": true,
+        "hintAssisted": true,
+        "noOverflow": true,
+        "honestPending": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    },
+    "webkit": {
+      "checks": {
+        "route": true,
+        "concept": true,
+        "bengali": true,
+        "blocks": true,
+        "slider": true,
+        "hintAssisted": true,
+        "noOverflow": true,
+        "honestPending": true,
+        "noRuntimeErrors": true
+      },
+      "errors": [],
+      "pass": true
+    }
+  },
+  "pass": true
+}
