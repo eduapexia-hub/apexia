@@ -1,0 +1,34 @@
+{
+  "status": "PART_2_LOCAL_CANDIDATE_NOT_DEPLOYED",
+  "baseline": {
+    "topics": 249,
+    "subconcepts": 1993,
+    "canonicalSha256": "b753a46a0af1ee8caf26d27467df98a2c52f3155460f5ba9a40f3a03e32016ef"
+  },
+  "candidate": {
+    "clusters": 16,
+    "topics": 260,
+    "subconcepts": 2081,
+    "newTopics": 11,
+    "newSubconcepts": 88,
+    "canonicalSha256": "be27cfe249d4ea40ef14c962bd2730909c729e35c6f87204e5d54f88b0c4955f"
+  },
+  "registryFiles": {
+    "/home/user/000_APEXIA_BATCH1011/syllabus-engine-cycle5/lib/syllabus-intelligence/registry.json": {
+      "before": "ab348764619d593661a6c270ca0deaeb782c891e7bbcaadeb01e41ad5a663681",
+      "after": "cf14e3c120b110c8360763405d3b074cbd33c59b28e96609d4a7858706ccd1dd"
+    },
+    "/home/user/APEXIA_WAVE3P2_WORK/syllabus-engine-phase15/lib/syllabus-intelligence/registry.json": {
+      "before": "c94c662f75f85455930eac6f6704d804c5975f9d695aeb3f818234e4208e9d88",
+      "after": "e27252fd3264e8d734f0dd0691d881c0c6da83576bc40e209dd1d1c7fe7a23b4"
+    }
+  },
+  "originalRegistryRecordsUnchanged": true,
+  "previous249TopicsUnchanged": true,
+  "profilesAndOfficialEvidenceUnchanged": true,
+  "translationReview": "Owner-certified only; not independently reviewed",
+  "claimReview": "Laws, medical or selection standards, benchmarks and route applicability require independent route/cycle evidence",
+  "specialistAnnex": "SPECIALIST_ELECTIVE_ANNEX remains unverified",
+  "learningEngine": "Content frozen",
+  "wave3Part3": "Not yet provided or completed"
+}

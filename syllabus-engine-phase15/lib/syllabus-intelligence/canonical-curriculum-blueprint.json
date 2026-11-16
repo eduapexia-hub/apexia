@@ -1,7 +1,7 @@
 {
   "layerType": "EDITORIAL_STUDY_BLUEPRINT",
-  "disclaimer": "Wave 3 Part 1 owner-certified editorial topics; named schemes, designations, dates and route applicability require independent verification. Not official syllabus coverage, eligibility, or a completed Wave 3.",
-  "status": "WAVE3_PART1_OWNER_CERTIFIED_EDITORIAL_CANDIDATE_NOT_RELEASED",
+  "disclaimer": "Wave 3 Parts 1–2 owner-certified editorial topic labels; named laws, standards, schemes, dates, and route applicability require independent verification. Not official syllabus coverage, eligibility, or a completed Wave 3.",
+  "status": "WAVE3_PART2_OWNER_CERTIFIED_EDITORIAL_CANDIDATE_NOT_RELEASED",
   "subjectClusters": [
     {
       "id": "SUB_MATH_ARITH",
@@ -37650,6 +37650,1757 @@
         "phase": "WAVE_3_PART_1"
       },
       "contentCaveat": "Owner-provided editorial study label; named schemes, classifications, dates, geography and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_POLITY_CONST-016",
+      "clusterId": "SUB_POLITY_CONST",
+      "title": {
+        "en": "West Bengal State Administration, Secretariat Hierarchy, RTI & Public Service Laws",
+        "bn": "পশ্চিমবঙ্গ রাজ্য প্রশাসন, সচিবালয় কাঠামো, তথ্য জানার অধিকার ও জনপরিষেবা আইন"
+      },
+      "subConcepts": {
+        "en": [
+          "West Bengal Unicameral Legislature, Legislative Assembly history and Speaker's powers",
+          "State Secretariat (Nabanna), Chief Secretary, Home Secretary and Departmental hierarchy",
+          "Divisional Commissioners, District Magistrate (DM), ADM, SDO and BDO administrative duties",
+          "Gorkhaland Territorial Administration (GTA), Sixth Schedule vs Autonomous Development Boards in WB",
+          "Right to Information (RTI) Act, 2005: SPIO, First Appellate Authority, SIC and exemptions",
+          "West Bengal Right to Public Services Act, 2013 and Citizen's Charter compliance",
+          "West Bengal Lokayukta, State Human Rights Commission, Women's Commission and WB Administrative Tribunal",
+          "Consumer Protection Act, 2019, e-Daakhil and three-tier consumer dispute redressal commissions"
+        ],
+        "bn": [
+          "পশ্চিমবঙ্গের এককক্ষবিশিষ্ট আইনসভা, বিধানসভার ইতিহাস ও অধ্যক্ষের ক্ষমতা",
+          "রাজ্য সচিবালয় (নবান্ন), মুখ্যসচিব, স্বরাষ্ট্রসচিব ও দপ্তরীয় কাঠামো",
+          "বিভাগীয় কমিশনার, জেলাশাসক (DM), মহকুমা শাসক (SDO) ও বিডিও (BDO) প্রশাসন",
+          "গোর্খাল্যান্ড টেরিটোরিয়াল অ্যাডমিনিস্ট্রেশন (GTA) ও আঞ্চলিক উন্নয়ন পর্ষদ",
+          "তথ্য জানার অধিকার আইন (RTI), ২০০৫: জনতথ্য আধিকারিক, আপিল কর্তৃপক্ষ ও ব্যতিক্রম",
+          "পশ্চিমবঙ্গ জনপরিষেবা অধিকার আইন, ২০১৩ ও সিটিজেনস চার্টার",
+          "পশ্চিমবঙ্গ লোকায়ুক্ত, মানবাধিকার কমিশন, মহিলা কমিশন ও প্রশাসনিক ট্রাইব্যুনাল",
+          "ক্রেতা সুরক্ষা আইন, ২০১৯, ই-দাখিল ও ত্রি-স্তরীয় ক্রেতা বিরোধ নিষ্পত্তি কমিশন"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC01",
+          "en": "West Bengal Unicameral Legislature, Legislative Assembly history and Speaker's powers",
+          "bn": "পশ্চিমবঙ্গের এককক্ষবিশিষ্ট আইনসভা, বিধানসভার ইতিহাস ও অধ্যক্ষের ক্ষমতা"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC02",
+          "en": "State Secretariat (Nabanna), Chief Secretary, Home Secretary and Departmental hierarchy",
+          "bn": "রাজ্য সচিবালয় (নবান্ন), মুখ্যসচিব, স্বরাষ্ট্রসচিব ও দপ্তরীয় কাঠামো"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC03",
+          "en": "Divisional Commissioners, District Magistrate (DM), ADM, SDO and BDO administrative duties",
+          "bn": "বিভাগীয় কমিশনার, জেলাশাসক (DM), মহকুমা শাসক (SDO) ও বিডিও (BDO) প্রশাসন"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC04",
+          "en": "Gorkhaland Territorial Administration (GTA), Sixth Schedule vs Autonomous Development Boards in WB",
+          "bn": "গোর্খাল্যান্ড টেরিটোরিয়াল অ্যাডমিনিস্ট্রেশন (GTA) ও আঞ্চলিক উন্নয়ন পর্ষদ"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC05",
+          "en": "Right to Information (RTI) Act, 2005: SPIO, First Appellate Authority, SIC and exemptions",
+          "bn": "তথ্য জানার অধিকার আইন (RTI), ২০০৫: জনতথ্য আধিকারিক, আপিল কর্তৃপক্ষ ও ব্যতিক্রম"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC06",
+          "en": "West Bengal Right to Public Services Act, 2013 and Citizen's Charter compliance",
+          "bn": "পশ্চিমবঙ্গ জনপরিষেবা অধিকার আইন, ২০১৩ ও সিটিজেনস চার্টার"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC07",
+          "en": "West Bengal Lokayukta, State Human Rights Commission, Women's Commission and WB Administrative Tribunal",
+          "bn": "পশ্চিমবঙ্গ লোকায়ুক্ত, মানবাধিকার কমিশন, মহিলা কমিশন ও প্রশাসনিক ট্রাইব্যুনাল"
+        },
+        {
+          "subConceptId": "SUB_POLITY_CONST-016-SC08",
+          "en": "Consumer Protection Act, 2019, e-Daakhil and three-tier consumer dispute redressal commissions",
+          "bn": "ক্রেতা সুরক্ষা আইন, ২০১৯, ই-দাখিল ও ত্রি-স্তরীয় ক্রেতা বিরোধ নিষ্পত্তি কমিশন"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_POLITY_CONST-016-SC01",
+          "SUB_POLITY_CONST-016-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_POLITY_CONST-016-SC01",
+          "SUB_POLITY_CONST-016-SC02",
+          "SUB_POLITY_CONST-016-SC03",
+          "SUB_POLITY_CONST-016-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_POLITY_CONST-016-SC01",
+          "SUB_POLITY_CONST-016-SC02",
+          "SUB_POLITY_CONST-016-SC03",
+          "SUB_POLITY_CONST-016-SC04",
+          "SUB_POLITY_CONST-016-SC05",
+          "SUB_POLITY_CONST-016-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_POLITY_CONST-016-SC01",
+          "SUB_POLITY_CONST-016-SC02",
+          "SUB_POLITY_CONST-016-SC03",
+          "SUB_POLITY_CONST-016-SC04",
+          "SUB_POLITY_CONST-016-SC05",
+          "SUB_POLITY_CONST-016-SC06",
+          "SUB_POLITY_CONST-016-SC07",
+          "SUB_POLITY_CONST-016-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_ECON_PLANNING-015",
+      "clusterId": "SUB_ECON_PLANNING",
+      "title": {
+        "en": "West Bengal State Economy, Land Reforms, Agriculture, MSME & State Budget",
+        "bn": "পশ্চিমবঙ্গের অর্থনীতি, ভূমি সংস্কার, কৃষি, ক্ষুদ্র শিল্প ও রাজ্য বাজেট"
+      },
+      "subConcepts": {
+        "en": [
+          "Structure of West Bengal's GSDP: share of agriculture, industry and service sectors",
+          "Land Reforms in WB: Estate Acquisition Act 1953, Land Reforms Act 1955, Operation Barga and patta distribution",
+          "Six agro-climatic zones of WB and cropping patterns (Aus-Aman-Boro paddy, potato, jute, tea, oilseeds)",
+          "Allied rural economy: inland/marine fisheries, sericulture (Murshidabad/Malda), animal husbandry and horticulture",
+          "MSME leadership in WB: handloom, textiles, leather (Bantala), foundry (Howrah), gems/jewellery and Biswa Bangla handicrafts",
+          "Industrial parks (WBIDC), IT hubs (Sector V, New Town, Silicon Valley Hub), freight corridors and logistics",
+          "West Bengal State Budget fundamentals: own-tax revenue, SGST, FRBM targets and capital outlay",
+          "Self-Help Groups (Anandadhara), three-tier cooperative credit structure (WBSCB, DCCBs, PACS) and micro-finance"
+        ],
+        "bn": [
+          "পশ্চিমবঙ্গের রাজ্য অভ্যন্তরীণ উৎপাদনের (GSDP) কাঠামো",
+          "পশ্চিমবঙ্গে ভূমি সংস্কার: অপারেশন বর্গা ও পাট্টা বণ্টন",
+          "পশ্চিমবঙ্গের ৬টি কৃষি-জলবায়ু অঞ্চল ও শস্য বিন্যাস",
+          "আনুষঙ্গিক গ্রামীণ অর্থনীতি: মৎস্য চাষ, রেশম শিল্প, পশুপালন ও উদ্যানপালন",
+          "ক্ষুদ্র ও মাঝারি শিল্পে (MSME) পশ্চিমবঙ্গ",
+          "শিল্প পার্ক, আইটি হাব ও লজিস্টিকস করিডোর",
+          "পশ্চিমবঙ্গ রাজ্য বাজেটের মূল ধারণা: রাজস্ব, SGST ও মূলধনী ব্যয়",
+          "স্বনির্ভর গোষ্ঠী (আনন্দধারা) ও ত্রি-স্তরীয় সমবায় কৃষি ঋণ ব্যবস্থা"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC01",
+          "en": "Structure of West Bengal's GSDP: share of agriculture, industry and service sectors",
+          "bn": "পশ্চিমবঙ্গের রাজ্য অভ্যন্তরীণ উৎপাদনের (GSDP) কাঠামো"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC02",
+          "en": "Land Reforms in WB: Estate Acquisition Act 1953, Land Reforms Act 1955, Operation Barga and patta distribution",
+          "bn": "পশ্চিমবঙ্গে ভূমি সংস্কার: অপারেশন বর্গা ও পাট্টা বণ্টন"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC03",
+          "en": "Six agro-climatic zones of WB and cropping patterns (Aus-Aman-Boro paddy, potato, jute, tea, oilseeds)",
+          "bn": "পশ্চিমবঙ্গের ৬টি কৃষি-জলবায়ু অঞ্চল ও শস্য বিন্যাস"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC04",
+          "en": "Allied rural economy: inland/marine fisheries, sericulture (Murshidabad/Malda), animal husbandry and horticulture",
+          "bn": "আনুষঙ্গিক গ্রামীণ অর্থনীতি: মৎস্য চাষ, রেশম শিল্প, পশুপালন ও উদ্যানপালন"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC05",
+          "en": "MSME leadership in WB: handloom, textiles, leather (Bantala), foundry (Howrah), gems/jewellery and Biswa Bangla handicrafts",
+          "bn": "ক্ষুদ্র ও মাঝারি শিল্পে (MSME) পশ্চিমবঙ্গ"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC06",
+          "en": "Industrial parks (WBIDC), IT hubs (Sector V, New Town, Silicon Valley Hub), freight corridors and logistics",
+          "bn": "শিল্প পার্ক, আইটি হাব ও লজিস্টিকস করিডোর"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC07",
+          "en": "West Bengal State Budget fundamentals: own-tax revenue, SGST, FRBM targets and capital outlay",
+          "bn": "পশ্চিমবঙ্গ রাজ্য বাজেটের মূল ধারণা: রাজস্ব, SGST ও মূলধনী ব্যয়"
+        },
+        {
+          "subConceptId": "SUB_ECON_PLANNING-015-SC08",
+          "en": "Self-Help Groups (Anandadhara), three-tier cooperative credit structure (WBSCB, DCCBs, PACS) and micro-finance",
+          "bn": "স্বনির্ভর গোষ্ঠী (আনন্দধারা) ও ত্রি-স্তরীয় সমবায় কৃষি ঋণ ব্যবস্থা"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_ECON_PLANNING-015-SC01",
+          "SUB_ECON_PLANNING-015-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_ECON_PLANNING-015-SC01",
+          "SUB_ECON_PLANNING-015-SC02",
+          "SUB_ECON_PLANNING-015-SC03",
+          "SUB_ECON_PLANNING-015-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_ECON_PLANNING-015-SC01",
+          "SUB_ECON_PLANNING-015-SC02",
+          "SUB_ECON_PLANNING-015-SC03",
+          "SUB_ECON_PLANNING-015-SC04",
+          "SUB_ECON_PLANNING-015-SC05",
+          "SUB_ECON_PLANNING-015-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_ECON_PLANNING-015-SC01",
+          "SUB_ECON_PLANNING-015-SC02",
+          "SUB_ECON_PLANNING-015-SC03",
+          "SUB_ECON_PLANNING-015-SC04",
+          "SUB_ECON_PLANNING-015-SC05",
+          "SUB_ECON_PLANNING-015-SC06",
+          "SUB_ECON_PLANNING-015-SC07",
+          "SUB_ECON_PLANNING-015-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_SCI_EVS-021",
+      "clusterId": "SUB_SCI_EVS",
+      "title": {
+        "en": "Disaster Management in West Bengal, Sundarbans/Himalayan Ecology & Civil Defence",
+        "bn": "পশ্চিমবঙ্গে বিপর্যয় মোকাবিলা, সুন্দরবন ও হিমালয় বাস্তুতন্ত্র এবং সিভিল ডিফেন্স"
+      },
+      "subConcepts": {
+        "en": [
+          "Hazard profile of WB: Bay of Bengal tropical cyclones, storm surges and coastal embankment vulnerability",
+          "Flood basins (Damodar, Ajay, Mayurakshi, Kangsabati, Teesta, Torsha) and Ganga-Padma riverbank erosion",
+          "Darjeeling-Kalimpong Himalayan landslides, seismic zones and flash-flood mitigation",
+          "Drought-prone western plateau (Purulia, Bankura, Jhargram) water harvesting and soil conservation",
+          "Sundarbans mangrove biosphere reserve, estuarine ecology, human-wildlife conflict and salinity adaptation",
+          "Eastern Himalayan & Dooars biodiversity corridors: Buxa, Jaldapara, Gorumara, Neora Valley and Singalila",
+          "Disaster Management Act 2005: NDMA, SDMA, DDMA, NDRF, SDRF and Civil Defence / Fire & Emergency protocols",
+          "Arsenic and fluoride groundwater contamination in WB, air quality management and solid waste rules"
+        ],
+        "bn": [
+          "পশ্চিমবঙ্গের প্রাকৃতিক বিপর্যয় মানচিত্র: ঘূর্ণিঝড় ও জলোচ্ছ্বাস",
+          "বন্যাপ্রবণ অববাহিকা ও গঙ্গা-পদ্মা নদীভাঙন সমস্যা",
+          "দার্জিলিং-কালিম্পং পার্বত্য অঞ্চলে ভূমিধস ও ভূমিকম্প ঝুঁকি",
+          "খরাপ্রবণ পশ্চিমাঞ্চলের মালভূমি: জল ও মৃত্তিকা সংরক্ষণ",
+          "সুন্দরবন ম্যানগ্রোভ বায়োস্ফিয়ার রিজার্ভ ও লবণাক্ততা অভিযোজন",
+          "পূর্ব হিমালয় ও ডুয়ার্স জীববৈচিত্র্য সংরক্ষণ",
+          "বিপর্যয় মোকাবিলা আইন ২০০৫ এবং সিভিল ডিফেন্স ও দমকল প্রোটোকল",
+          "পশ্চিমবঙ্গে আর্সেনিক ও ফ্লুরাইড দূষণ এবং বর্জ্য ব্যবস্থাপনা"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC01",
+          "en": "Hazard profile of WB: Bay of Bengal tropical cyclones, storm surges and coastal embankment vulnerability",
+          "bn": "পশ্চিমবঙ্গের প্রাকৃতিক বিপর্যয় মানচিত্র: ঘূর্ণিঝড় ও জলোচ্ছ্বাস"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC02",
+          "en": "Flood basins (Damodar, Ajay, Mayurakshi, Kangsabati, Teesta, Torsha) and Ganga-Padma riverbank erosion",
+          "bn": "বন্যাপ্রবণ অববাহিকা ও গঙ্গা-পদ্মা নদীভাঙন সমস্যা"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC03",
+          "en": "Darjeeling-Kalimpong Himalayan landslides, seismic zones and flash-flood mitigation",
+          "bn": "দার্জিলিং-কালিম্পং পার্বত্য অঞ্চলে ভূমিধস ও ভূমিকম্প ঝুঁকি"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC04",
+          "en": "Drought-prone western plateau (Purulia, Bankura, Jhargram) water harvesting and soil conservation",
+          "bn": "খরাপ্রবণ পশ্চিমাঞ্চলের মালভূমি: জল ও মৃত্তিকা সংরক্ষণ"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC05",
+          "en": "Sundarbans mangrove biosphere reserve, estuarine ecology, human-wildlife conflict and salinity adaptation",
+          "bn": "সুন্দরবন ম্যানগ্রোভ বায়োস্ফিয়ার রিজার্ভ ও লবণাক্ততা অভিযোজন"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC06",
+          "en": "Eastern Himalayan & Dooars biodiversity corridors: Buxa, Jaldapara, Gorumara, Neora Valley and Singalila",
+          "bn": "পূর্ব হিমালয় ও ডুয়ার্স জীববৈচিত্র্য সংরক্ষণ"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC07",
+          "en": "Disaster Management Act 2005: NDMA, SDMA, DDMA, NDRF, SDRF and Civil Defence / Fire & Emergency protocols",
+          "bn": "বিপর্যয় মোকাবিলা আইন ২০০৫ এবং সিভিল ডিফেন্স ও দমকল প্রোটোকল"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-021-SC08",
+          "en": "Arsenic and fluoride groundwater contamination in WB, air quality management and solid waste rules",
+          "bn": "পশ্চিমবঙ্গে আর্সেনিক ও ফ্লুরাইড দূষণ এবং বর্জ্য ব্যবস্থাপনা"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_SCI_EVS-021-SC01",
+          "SUB_SCI_EVS-021-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_SCI_EVS-021-SC01",
+          "SUB_SCI_EVS-021-SC02",
+          "SUB_SCI_EVS-021-SC03",
+          "SUB_SCI_EVS-021-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_SCI_EVS-021-SC01",
+          "SUB_SCI_EVS-021-SC02",
+          "SUB_SCI_EVS-021-SC03",
+          "SUB_SCI_EVS-021-SC04",
+          "SUB_SCI_EVS-021-SC05",
+          "SUB_SCI_EVS-021-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_SCI_EVS-021-SC01",
+          "SUB_SCI_EVS-021-SC02",
+          "SUB_SCI_EVS-021-SC03",
+          "SUB_SCI_EVS-021-SC04",
+          "SUB_SCI_EVS-021-SC05",
+          "SUB_SCI_EVS-021-SC06",
+          "SUB_SCI_EVS-021-SC07",
+          "SUB_SCI_EVS-021-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_SCI_EVS-022",
+      "clusterId": "SUB_SCI_EVS",
+      "title": {
+        "en": "Applied Science & Technology: Space (ISRO), Defence (DRDO), Biotech, Nuclear & Clean Energy",
+        "bn": "ফলিত বিজ্ঞান ও প্রযুক্তি: মহাকাশ (ISRO), প্রতিরক্ষা (DRDO), জৈবপ্রযুক্তি, পরমাণু ও পুনর্নবীকরণযোগ্য শক্তি"
+      },
+      "subConcepts": {
+        "en": [
+          "ISRO launch vehicles (PSLV, GSLV, LVM3, SSLV), orbit types (LEO, GEO, SSO) and satellite applications",
+          "Milestone Indian space missions: Chandrayaan, Aditya-L1, Mangalyaan, Gaganyaan and NavIC navigation",
+          "DRDO defence technology: missile systems (Prithvi, Agni, Nag, Akash), BrahMos, radar and naval systems",
+          "Nuclear energy in India: three-stage nuclear programme, fission vs fusion, heavy water and nuclear plants",
+          "Biotechnology applications: DNA fingerprinting, PCR, CRISPR gene editing, recombinant vaccines and GM crops",
+          "Renewable & clean energy: solar photovoltaic, wind, small hydro, biomass and National Green Hydrogen Mission",
+          "Nanotechnology, superconductors, lasers, optical fibres and semi-conductor fabrication basics",
+          "Emerging digital technologies: Artificial Intelligence (AI), Machine Learning, Robotics, IoT, 5G/6G and Quantum Computing"
+        ],
+        "bn": [
+          "ইসরোর রকেট যান, কক্ষপথের প্রকারভেদ ও উপগ্রহ প্রযুক্তি",
+          "ভারতের মহাকাশ অভিযান: চন্দ্রযান, আদিত্য-L1, গগনযান ও NavIC",
+          "প্রতিরক্ষা প্রযুক্তি: ক্ষেপণাস্ত্র কর্মসূচি, ব্রহ্মোস ও রাডার ব্যবস্থা",
+          "ভারতের ত্রি-স্তরীয় পরমাণু শক্তি কর্মসূচি ও পারমাণবিক বিদ্যুৎ কেন্দ্র",
+          "জৈবপ্রযুক্তি: ডিএনএ ফিঙ্গারপ্রিন্টিং, পিসিআর, জিন এডিটিং ও ভ্যাকসিন",
+          "পুনর্নবীকরণযোগ্য শক্তি ও গ্রিন হাইড্রোজেন মিশন",
+          "ন্যানোটেকনোলজি, অতিপরিবাহী, লেজার, অপটিক্যাল ফাইবার ও সেমিকন্ডাক্টর",
+          "কৃত্রিম বুদ্ধিমত্তা (AI), রোবোটিক্স, IoT, 5G ও কোয়ান্টাম কম্পিউটিং"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC01",
+          "en": "ISRO launch vehicles (PSLV, GSLV, LVM3, SSLV), orbit types (LEO, GEO, SSO) and satellite applications",
+          "bn": "ইসরোর রকেট যান, কক্ষপথের প্রকারভেদ ও উপগ্রহ প্রযুক্তি"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC02",
+          "en": "Milestone Indian space missions: Chandrayaan, Aditya-L1, Mangalyaan, Gaganyaan and NavIC navigation",
+          "bn": "ভারতের মহাকাশ অভিযান: চন্দ্রযান, আদিত্য-L1, গগনযান ও NavIC"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC03",
+          "en": "DRDO defence technology: missile systems (Prithvi, Agni, Nag, Akash), BrahMos, radar and naval systems",
+          "bn": "প্রতিরক্ষা প্রযুক্তি: ক্ষেপণাস্ত্র কর্মসূচি, ব্রহ্মোস ও রাডার ব্যবস্থা"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC04",
+          "en": "Nuclear energy in India: three-stage nuclear programme, fission vs fusion, heavy water and nuclear plants",
+          "bn": "ভারতের ত্রি-স্তরীয় পরমাণু শক্তি কর্মসূচি ও পারমাণবিক বিদ্যুৎ কেন্দ্র"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC05",
+          "en": "Biotechnology applications: DNA fingerprinting, PCR, CRISPR gene editing, recombinant vaccines and GM crops",
+          "bn": "জৈবপ্রযুক্তি: ডিএনএ ফিঙ্গারপ্রিন্টিং, পিসিআর, জিন এডিটিং ও ভ্যাকসিন"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC06",
+          "en": "Renewable & clean energy: solar photovoltaic, wind, small hydro, biomass and National Green Hydrogen Mission",
+          "bn": "পুনর্নবীকরণযোগ্য শক্তি ও গ্রিন হাইড্রোজেন মিশন"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC07",
+          "en": "Nanotechnology, superconductors, lasers, optical fibres and semi-conductor fabrication basics",
+          "bn": "ন্যানোটেকনোলজি, অতিপরিবাহী, লেজার, অপটিক্যাল ফাইবার ও সেমিকন্ডাক্টর"
+        },
+        {
+          "subConceptId": "SUB_SCI_EVS-022-SC08",
+          "en": "Emerging digital technologies: Artificial Intelligence (AI), Machine Learning, Robotics, IoT, 5G/6G and Quantum Computing",
+          "bn": "কৃত্রিম বুদ্ধিমত্তা (AI), রোবোটিক্স, IoT, 5G ও কোয়ান্টাম কম্পিউটিং"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_SCI_EVS-022-SC01",
+          "SUB_SCI_EVS-022-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_SCI_EVS-022-SC01",
+          "SUB_SCI_EVS-022-SC02",
+          "SUB_SCI_EVS-022-SC03",
+          "SUB_SCI_EVS-022-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_SCI_EVS-022-SC01",
+          "SUB_SCI_EVS-022-SC02",
+          "SUB_SCI_EVS-022-SC03",
+          "SUB_SCI_EVS-022-SC04",
+          "SUB_SCI_EVS-022-SC05",
+          "SUB_SCI_EVS-022-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_SCI_EVS-022-SC01",
+          "SUB_SCI_EVS-022-SC02",
+          "SUB_SCI_EVS-022-SC03",
+          "SUB_SCI_EVS-022-SC04",
+          "SUB_SCI_EVS-022-SC05",
+          "SUB_SCI_EVS-022-SC06",
+          "SUB_SCI_EVS-022-SC07",
+          "SUB_SCI_EVS-022-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_COMP_IT-013",
+      "clusterId": "SUB_COMP_IT",
+      "title": {
+        "en": "Practical Computer Skill Test, English & Bengali Typing Mastery & Office Automation Lab",
+        "bn": "ব্যবহারিক কম্পিউটার দক্ষতা পরীক্ষা, ইংরেজি ও বাংলা টাইপিং এবং অফিস অটোমেশন ল্যাব"
+      },
+      "subConcepts": {
+        "en": [
+          "Touch-typing ergonomics, home-row mastery and accuracy vs net-WPM calculation rules (error penalty formulas)",
+          "English typing test readiness (20 WPM to 35+ WPM benchmarks for Clerkship, SSC, High Court, DEO & Steno)",
+          "Bengali typing test readiness (Unicode, InScript and layout rules at 15 to 25+ WPM benchmarks)",
+          "MS Word practical lab: margins, page setup, header/footer, indentation, line spacing, tables and mail merge",
+          "MS Excel practical lab: cell formatting, SUM/AVERAGE/IF/VLOOKUP/COUNTIF formulas, sorting and chart creation",
+          "MS PowerPoint practical lab: slide master, layouts, tables, animations and print handouts",
+          "Database & data-entry lab: form entry accuracy, CSV/PDF export, file compression and folder naming",
+          "Online computer skill test simulation, timer discipline and troubleshooting keyboard/font settings"
+        ],
+        "bn": [
+          "টাচ-টাইপিং পদ্ধতি, হোম-রো অনুশীলন এবং নেট WPM গণনার নিয়ম",
+          "ইংরেজি টাইপিং পরীক্ষার প্রস্তুতি (২০ থেকে ৩৫+ WPM লক্ষ্যমাত্রা)",
+          "বাংলা ইউনিকোড ও ইনস্ক্রিপ্ট টাইপিং প্রস্তুতি (১৫ থেকে ২৫+ WPM লক্ষ্যমাত্রা)",
+          "এমএস ওয়ার্ড প্র্যাকটিক্যাল ল্যাব: পেজ সেটআপ, হেডার/ফুটার, টেবিল ও মেইল মার্জ",
+          "এমএস এক্সেল প্র্যাকটিক্যাল ল্যাব: ফর্মুলা (SUM, IF, VLOOKUP), সর্টিং ও চার্ট তৈরি",
+          "এমএস পাওয়ারপয়েন্ট প্র্যাকটিক্যাল ল্যাব: স্লাইড মাস্টার, লেআউট ও হ্যান্ডআউট",
+          "ডেটাবেস ও ডেটা-এন্ট্রি ল্যাব: ফর্ম এন্ট্রি ও ফাইল ব্যবস্থাপনা",
+          "অনলাইন কম্পিউটার স্কিল টেস্ট সিমুলেশন ও সময় ব্যবস্থাপনা"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC01",
+          "en": "Touch-typing ergonomics, home-row mastery and accuracy vs net-WPM calculation rules (error penalty formulas)",
+          "bn": "টাচ-টাইপিং পদ্ধতি, হোম-রো অনুশীলন এবং নেট WPM গণনার নিয়ম"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC02",
+          "en": "English typing test readiness (20 WPM to 35+ WPM benchmarks for Clerkship, SSC, High Court, DEO & Steno)",
+          "bn": "ইংরেজি টাইপিং পরীক্ষার প্রস্তুতি (২০ থেকে ৩৫+ WPM লক্ষ্যমাত্রা)"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC03",
+          "en": "Bengali typing test readiness (Unicode, InScript and layout rules at 15 to 25+ WPM benchmarks)",
+          "bn": "বাংলা ইউনিকোড ও ইনস্ক্রিপ্ট টাইপিং প্রস্তুতি (১৫ থেকে ২৫+ WPM লক্ষ্যমাত্রা)"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC04",
+          "en": "MS Word practical lab: margins, page setup, header/footer, indentation, line spacing, tables and mail merge",
+          "bn": "এমএস ওয়ার্ড প্র্যাকটিক্যাল ল্যাব: পেজ সেটআপ, হেডার/ফুটার, টেবিল ও মেইল মার্জ"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC05",
+          "en": "MS Excel practical lab: cell formatting, SUM/AVERAGE/IF/VLOOKUP/COUNTIF formulas, sorting and chart creation",
+          "bn": "এমএস এক্সেল প্র্যাকটিক্যাল ল্যাব: ফর্মুলা (SUM, IF, VLOOKUP), সর্টিং ও চার্ট তৈরি"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC06",
+          "en": "MS PowerPoint practical lab: slide master, layouts, tables, animations and print handouts",
+          "bn": "এমএস পাওয়ারপয়েন্ট প্র্যাকটিক্যাল ল্যাব: স্লাইড মাস্টার, লেআউট ও হ্যান্ডআউট"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC07",
+          "en": "Database & data-entry lab: form entry accuracy, CSV/PDF export, file compression and folder naming",
+          "bn": "ডেটাবেস ও ডেটা-এন্ট্রি ল্যাব: ফর্ম এন্ট্রি ও ফাইল ব্যবস্থাপনা"
+        },
+        {
+          "subConceptId": "SUB_COMP_IT-013-SC08",
+          "en": "Online computer skill test simulation, timer discipline and troubleshooting keyboard/font settings",
+          "bn": "অনলাইন কম্পিউটার স্কিল টেস্ট সিমুলেশন ও সময় ব্যবস্থাপনা"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_COMP_IT-013-SC01",
+          "SUB_COMP_IT-013-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_COMP_IT-013-SC01",
+          "SUB_COMP_IT-013-SC02",
+          "SUB_COMP_IT-013-SC03",
+          "SUB_COMP_IT-013-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_COMP_IT-013-SC01",
+          "SUB_COMP_IT-013-SC02",
+          "SUB_COMP_IT-013-SC03",
+          "SUB_COMP_IT-013-SC04",
+          "SUB_COMP_IT-013-SC05",
+          "SUB_COMP_IT-013-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_COMP_IT-013-SC01",
+          "SUB_COMP_IT-013-SC02",
+          "SUB_COMP_IT-013-SC03",
+          "SUB_COMP_IT-013-SC04",
+          "SUB_COMP_IT-013-SC05",
+          "SUB_COMP_IT-013-SC06",
+          "SUB_COMP_IT-013-SC07",
+          "SUB_COMP_IT-013-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_CDP_PEDAGOGY-012",
+      "clusterId": "SUB_CDP_PEDAGOGY",
+      "title": {
+        "en": "NEP 2020, NCF, RTE Act 2009, Subject-Specific Pedagogy & Classroom Micro-Teaching",
+        "bn": "জাতীয় শিক্ষানীতি ২০২০, NCF, শিক্ষার অধিকার আইন ২০০৯, বিষয়ভিত্তিক পেডাগজি ও ক্লাসরুম ডেমোনস্ট্রেশন"
+      },
+      "subConcepts": {
+        "en": [
+          "Right of Children to Free and Compulsory Education (RTE) Act, 2009: key sections, PTR and child rights",
+          "National Education Policy (NEP) 2020 (5+3+3+4 curricular structure, FLN/NIPUN Bharat) and NCF guidelines",
+          "Language Pedagogy (Bengali & English): LSRW skills, language acquisition vs learning (Chomsky, Krashen) and remedial teaching",
+          "Mathematics Pedagogy: mathematical thinking, Van Hiele geometry levels, error analysis and math phobia removal",
+          "Environmental Studies (EVS) & Science Pedagogy: integrated thematic approach, inquiry learning and experimentation",
+          "Social Studies (History/Geography) Pedagogy: timeline/map skills, primary sources and civic values",
+          "Special Education & Inclusive Classroom: RPwD Act 2016 (21 disabilities), IEP, Braille, Sign Language and assistive TLM",
+          "Classroom Demonstration (Micro-teaching): lesson plan design, set induction, blackboard summary and time management"
+        ],
+        "bn": [
+          "শিক্ষার অধিকার আইন (RTE), ২০০৯: প্রধান ধারা ও ছাত্র-শিক্ষক অনুপাত",
+          "জাতীয় শিক্ষানীতি ২০২০ (5+3+3+4 কাঠামো, নিপুণ ভারত) ও NCF নির্দেশিকা",
+          "ভাষা শিক্ষণবিজ্ঞান (বাংলা ও ইংরেজি): শোনা-বলা-পড়া-লেখা দক্ষতা ও সংশোধনী শিক্ষণ",
+          "গণিত শিক্ষণবিজ্ঞান: গাণিতিক চিন্তন, ত্রুটি বিশ্লেষণ ও ভীতি দূরীকরণ",
+          "পরিবেশবিদ্যা ও বিজ্ঞান শিক্ষণবিজ্ঞান: অনুসন্ধানমূলক ও পরীক্ষানির্ভর শিখন",
+          "সমাজবিদ্যা (ইতিহাস/ভূগোল) শিক্ষণবিজ্ঞান: মানচিত্র দক্ষতা ও নাগরিক মূল্যবোধ",
+          "বিশেষ শিক্ষা ও অন্তর্ভুক্তিমূলক শ্রেণিকক্ষ: RPwD আইন ২০১৬ ও IEP",
+          "ক্লাসরুম ডেমোনস্ট্রেশন (মাইক্রো-টিচিং): পাঠপরিকল্পনা ও ব্ল্যাকবোর্ড ব্যবহার"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC01",
+          "en": "Right of Children to Free and Compulsory Education (RTE) Act, 2009: key sections, PTR and child rights",
+          "bn": "শিক্ষার অধিকার আইন (RTE), ২০০৯: প্রধান ধারা ও ছাত্র-শিক্ষক অনুপাত"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC02",
+          "en": "National Education Policy (NEP) 2020 (5+3+3+4 curricular structure, FLN/NIPUN Bharat) and NCF guidelines",
+          "bn": "জাতীয় শিক্ষানীতি ২০২০ (5+3+3+4 কাঠামো, নিপুণ ভারত) ও NCF নির্দেশিকা"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC03",
+          "en": "Language Pedagogy (Bengali & English): LSRW skills, language acquisition vs learning (Chomsky, Krashen) and remedial teaching",
+          "bn": "ভাষা শিক্ষণবিজ্ঞান (বাংলা ও ইংরেজি): শোনা-বলা-পড়া-লেখা দক্ষতা ও সংশোধনী শিক্ষণ"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC04",
+          "en": "Mathematics Pedagogy: mathematical thinking, Van Hiele geometry levels, error analysis and math phobia removal",
+          "bn": "গণিত শিক্ষণবিজ্ঞান: গাণিতিক চিন্তন, ত্রুটি বিশ্লেষণ ও ভীতি দূরীকরণ"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC05",
+          "en": "Environmental Studies (EVS) & Science Pedagogy: integrated thematic approach, inquiry learning and experimentation",
+          "bn": "পরিবেশবিদ্যা ও বিজ্ঞান শিক্ষণবিজ্ঞান: অনুসন্ধানমূলক ও পরীক্ষানির্ভর শিখন"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC06",
+          "en": "Social Studies (History/Geography) Pedagogy: timeline/map skills, primary sources and civic values",
+          "bn": "সমাজবিদ্যা (ইতিহাস/ভূগোল) শিক্ষণবিজ্ঞান: মানচিত্র দক্ষতা ও নাগরিক মূল্যবোধ"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC07",
+          "en": "Special Education & Inclusive Classroom: RPwD Act 2016 (21 disabilities), IEP, Braille, Sign Language and assistive TLM",
+          "bn": "বিশেষ শিক্ষা ও অন্তর্ভুক্তিমূলক শ্রেণিকক্ষ: RPwD আইন ২০১৬ ও IEP"
+        },
+        {
+          "subConceptId": "SUB_CDP_PEDAGOGY-012-SC08",
+          "en": "Classroom Demonstration (Micro-teaching): lesson plan design, set induction, blackboard summary and time management",
+          "bn": "ক্লাসরুম ডেমোনস্ট্রেশন (মাইক্রো-টিচিং): পাঠপরিকল্পনা ও ব্ল্যাকবোর্ড ব্যবহার"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_CDP_PEDAGOGY-012-SC01",
+          "SUB_CDP_PEDAGOGY-012-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_CDP_PEDAGOGY-012-SC01",
+          "SUB_CDP_PEDAGOGY-012-SC02",
+          "SUB_CDP_PEDAGOGY-012-SC03",
+          "SUB_CDP_PEDAGOGY-012-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_CDP_PEDAGOGY-012-SC01",
+          "SUB_CDP_PEDAGOGY-012-SC02",
+          "SUB_CDP_PEDAGOGY-012-SC03",
+          "SUB_CDP_PEDAGOGY-012-SC04",
+          "SUB_CDP_PEDAGOGY-012-SC05",
+          "SUB_CDP_PEDAGOGY-012-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_CDP_PEDAGOGY-012-SC01",
+          "SUB_CDP_PEDAGOGY-012-SC02",
+          "SUB_CDP_PEDAGOGY-012-SC03",
+          "SUB_CDP_PEDAGOGY-012-SC04",
+          "SUB_CDP_PEDAGOGY-012-SC05",
+          "SUB_CDP_PEDAGOGY-012-SC06",
+          "SUB_CDP_PEDAGOGY-012-SC07",
+          "SUB_CDP_PEDAGOGY-012-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_RURAL_PANCHAYAT-012",
+      "clusterId": "SUB_RURAL_PANCHAYAT",
+      "title": {
+        "en": "West Bengal Municipal Act 1993, KMC Act 1980, Urban Local Bodies & Digital Panchayat Accounting",
+        "bn": "পশ্চিমবঙ্গ পৌর আইন ১৯৯৩, কলকাতা পুরসভা আইন ১৯৮০, পৌর প্রশাসন ও ডিজিটাল পঞ্চায়েত অ্যাকাউন্টিং"
+      },
+      "subConcepts": {
+        "en": [
+          "74th Constitutional Amendment Act, 1992: Twelfth Schedule, Nagar Panchayat, Municipality and Municipal Corporation",
+          "West Bengal Municipal Act, 1993: Board of Councillors, Chairman-in-Council, Ward Committee and municipal functions",
+          "Kolkata Municipal Corporation (KMC) Act, 1980: Mayor-in-Council, Borough Committees, property tax, water, drainage and conservancy",
+          "WB Gram Panchayat Accounts, Audit and Budget Rules: Cash Book, Ledger, Form 26/27 receipts, vouchers and muster rolls",
+          "Digital rural & financial governance: GPMS, e-GramSwaraj, PFMS, IFMS (WB) and GeM / e-Tender procurement",
+          "Central & State Finance Commission grants (Tied vs Untied grants) and Own Source Revenue (OSR)",
+          "Rural development schemes implementation: MGNREGA/Karmashree, Banglar Bari, NSAP, SBM-G and Jal Jeevan Mission",
+          "Registration of Births and Deaths, Trade License, Building Plan sanction and Vector-Borne Disease control"
+        ],
+        "bn": [
+          "৭৪তম সংবিধান সংশোধনী আইন, দ্বাদশ তপশিল ও পৌর প্রতিষ্ঠানের স্তরভেদ",
+          "পশ্চিমবঙ্গ পৌর আইন, ১৯৯৩: বোর্ড অফ কাউন্সিলরস ও ওয়ার্ড কমিটি",
+          "কলকাতা পুরসভা আইন, ১৯৮০: মেয়র-ইন-কাউন্সিল, বরো কমিটি ও জঞ্জাল সাফাই বিধি",
+          "গ্রাম পঞ্চায়েত হিসাব, নিরীক্ষা ও বাজেট বিধি: ক্যাশবুক, লেজার ও ভাউচার",
+          "ডিজিটাল পঞ্চায়েত ও আর্থিক পোর্টাল: GPMS, e-GramSwaraj, PFMS, IFMS ও ই-টেন্ডার",
+          "কেন্দ্রীয় ও রাজ্য অর্থ কমিশনের অনুদান (Tied ও Untied) এবং নিজস্ব রাজস্ব",
+          "গ্রামীণ উন্নয়ন প্রকল্প রূপায়ণ: কর্মশ্রী, আবাসন, নির্মল বাংলা ও জল জীবন মিশন",
+          "জন্ম-মৃত্যু নিবন্ধন, ট্রেড লাইসেন্স, গৃহনির্মাণ অনুমোদন ও পতঙ্গবাহিত রোগ নিয়ন্ত্রণ"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC01",
+          "en": "74th Constitutional Amendment Act, 1992: Twelfth Schedule, Nagar Panchayat, Municipality and Municipal Corporation",
+          "bn": "৭৪তম সংবিধান সংশোধনী আইন, দ্বাদশ তপশিল ও পৌর প্রতিষ্ঠানের স্তরভেদ"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC02",
+          "en": "West Bengal Municipal Act, 1993: Board of Councillors, Chairman-in-Council, Ward Committee and municipal functions",
+          "bn": "পশ্চিমবঙ্গ পৌর আইন, ১৯৯৩: বোর্ড অফ কাউন্সিলরস ও ওয়ার্ড কমিটি"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC03",
+          "en": "Kolkata Municipal Corporation (KMC) Act, 1980: Mayor-in-Council, Borough Committees, property tax, water, drainage and conservancy",
+          "bn": "কলকাতা পুরসভা আইন, ১৯৮০: মেয়র-ইন-কাউন্সিল, বরো কমিটি ও জঞ্জাল সাফাই বিধি"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC04",
+          "en": "WB Gram Panchayat Accounts, Audit and Budget Rules: Cash Book, Ledger, Form 26/27 receipts, vouchers and muster rolls",
+          "bn": "গ্রাম পঞ্চায়েত হিসাব, নিরীক্ষা ও বাজেট বিধি: ক্যাশবুক, লেজার ও ভাউচার"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC05",
+          "en": "Digital rural & financial governance: GPMS, e-GramSwaraj, PFMS, IFMS (WB) and GeM / e-Tender procurement",
+          "bn": "ডিজিটাল পঞ্চায়েত ও আর্থিক পোর্টাল: GPMS, e-GramSwaraj, PFMS, IFMS ও ই-টেন্ডার"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC06",
+          "en": "Central & State Finance Commission grants (Tied vs Untied grants) and Own Source Revenue (OSR)",
+          "bn": "কেন্দ্রীয় ও রাজ্য অর্থ কমিশনের অনুদান (Tied ও Untied) এবং নিজস্ব রাজস্ব"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC07",
+          "en": "Rural development schemes implementation: MGNREGA/Karmashree, Banglar Bari, NSAP, SBM-G and Jal Jeevan Mission",
+          "bn": "গ্রামীণ উন্নয়ন প্রকল্প রূপায়ণ: কর্মশ্রী, আবাসন, নির্মল বাংলা ও জল জীবন মিশন"
+        },
+        {
+          "subConceptId": "SUB_RURAL_PANCHAYAT-012-SC08",
+          "en": "Registration of Births and Deaths, Trade License, Building Plan sanction and Vector-Borne Disease control",
+          "bn": "জন্ম-মৃত্যু নিবন্ধন, ট্রেড লাইসেন্স, গৃহনির্মাণ অনুমোদন ও পতঙ্গবাহিত রোগ নিয়ন্ত্রণ"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_RURAL_PANCHAYAT-012-SC01",
+          "SUB_RURAL_PANCHAYAT-012-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_RURAL_PANCHAYAT-012-SC01",
+          "SUB_RURAL_PANCHAYAT-012-SC02",
+          "SUB_RURAL_PANCHAYAT-012-SC03",
+          "SUB_RURAL_PANCHAYAT-012-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_RURAL_PANCHAYAT-012-SC01",
+          "SUB_RURAL_PANCHAYAT-012-SC02",
+          "SUB_RURAL_PANCHAYAT-012-SC03",
+          "SUB_RURAL_PANCHAYAT-012-SC04",
+          "SUB_RURAL_PANCHAYAT-012-SC05",
+          "SUB_RURAL_PANCHAYAT-012-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_RURAL_PANCHAYAT-012-SC01",
+          "SUB_RURAL_PANCHAYAT-012-SC02",
+          "SUB_RURAL_PANCHAYAT-012-SC03",
+          "SUB_RURAL_PANCHAYAT-012-SC04",
+          "SUB_RURAL_PANCHAYAT-012-SC05",
+          "SUB_RURAL_PANCHAYAT-012-SC06",
+          "SUB_RURAL_PANCHAYAT-012-SC07",
+          "SUB_RURAL_PANCHAYAT-012-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_LAW_POLICE_CRIME-012",
+      "clusterId": "SUB_LAW_POLICE_CRIME",
+      "title": {
+        "en": "IPC-to-BNS, CrPC-to-BNSS & Evidence-to-BSA Crosswalk, PRB, Special Acts & Court Bailiff Rules",
+        "bn": "ভারতীয় ন্যায় সংহিতা (BNS), নাগরিক সুরক্ষা সংহিতা (BNSS), সাক্ষ্য অধিনিয়ম (BSA), পুলিশ রেগুলেশন ও বিশেষ আইন"
+      },
+      "subConcepts": {
+        "en": [
+          "IPC 1860 to Bharatiya Nyaya Sanhita (BNS 2023) crosswalk: offences against body, property, women/children and public tranquillity",
+          "CrPC 1973 to Bharatiya Nagarik Suraksha Sanhita (BNSS 2023) crosswalk: Zero FIR, e-FIR, arrest safeguards, remand and bail",
+          "Indian Evidence Act 1872 to Bharatiya Sakshya Adhiniyam (BSA 2023) crosswalk: dying declaration and electronic/digital records",
+          "Police Regulations of Bengal (PRB 1943) & Calcutta Police Act: station diaries, Malkhana, inquest and law-and-order protocols",
+          "West Bengal Correctional Services Act, 1992: prisoner rights, classification, parole, probation and jail security (for Warder)",
+          "Bengal Excise Act, 1909 & NDPS Act, 1985: illicit liquor prevention, search/seizure and narcotic control (for Excise)",
+          "Indian Forest Act 1927, Wildlife Protection Act 1972 & WB Fire Services Act 1950 (for Forest Guard, Bana Sahayak & Agragami)",
+          "CPC Order V summons/process service rules, bailiff duties, attachment warrants and Court registry procedures (for Court LDC/Steno/Group-D/Bailiff)"
+        ],
+        "bn": [
+          "IPC থেকে BNS-এর তুলনামূলক রূপরেখা",
+          "CrPC থেকে BNSS: জিরো এফআইআর, গ্রেপ্তার, রিমান্ড ও জামিন বিধি",
+          "সাক্ষ্য আইন থেকে BSA: মৌখিক, দালিলিক ও ইলেকট্রনিক সাক্ষ্য",
+          "পুলিশ রেগুলেশন অফ বেঙ্গল (PRB) ও কলকাতা পুলিশ আইন",
+          "পশ্চিমবঙ্গ সংশোধনাগার পরিষেবা আইন, ১৯৯২: বন্দি অধিকার ও কারা নিরাপত্তা",
+          "বেঙ্গল আবগারি আইন, ১৯০৯ ও NDPS আইন, ১৯৮৫",
+          "ভারতীয় বন আইন, বন্যপ্রাণী সুরক্ষা আইন ও দমকল পরিষেবা আইন",
+          "দেওয়ানি কার্যবিধি অনুযায়ী সমন জারি, বেলীফ/প্রসেস সার্ভারের দায়িত্ব ও আদালত বিধি"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC01",
+          "en": "IPC 1860 to Bharatiya Nyaya Sanhita (BNS 2023) crosswalk: offences against body, property, women/children and public tranquillity",
+          "bn": "IPC থেকে BNS-এর তুলনামূলক রূপরেখা"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC02",
+          "en": "CrPC 1973 to Bharatiya Nagarik Suraksha Sanhita (BNSS 2023) crosswalk: Zero FIR, e-FIR, arrest safeguards, remand and bail",
+          "bn": "CrPC থেকে BNSS: জিরো এফআইআর, গ্রেপ্তার, রিমান্ড ও জামিন বিধি"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC03",
+          "en": "Indian Evidence Act 1872 to Bharatiya Sakshya Adhiniyam (BSA 2023) crosswalk: dying declaration and electronic/digital records",
+          "bn": "সাক্ষ্য আইন থেকে BSA: মৌখিক, দালিলিক ও ইলেকট্রনিক সাক্ষ্য"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC04",
+          "en": "Police Regulations of Bengal (PRB 1943) & Calcutta Police Act: station diaries, Malkhana, inquest and law-and-order protocols",
+          "bn": "পুলিশ রেগুলেশন অফ বেঙ্গল (PRB) ও কলকাতা পুলিশ আইন"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC05",
+          "en": "West Bengal Correctional Services Act, 1992: prisoner rights, classification, parole, probation and jail security (for Warder)",
+          "bn": "পশ্চিমবঙ্গ সংশোধনাগার পরিষেবা আইন, ১৯৯২: বন্দি অধিকার ও কারা নিরাপত্তা"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC06",
+          "en": "Bengal Excise Act, 1909 & NDPS Act, 1985: illicit liquor prevention, search/seizure and narcotic control (for Excise)",
+          "bn": "বেঙ্গল আবগারি আইন, ১৯০৯ ও NDPS আইন, ১৯৮৫"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC07",
+          "en": "Indian Forest Act 1927, Wildlife Protection Act 1972 & WB Fire Services Act 1950 (for Forest Guard, Bana Sahayak & Agragami)",
+          "bn": "ভারতীয় বন আইন, বন্যপ্রাণী সুরক্ষা আইন ও দমকল পরিষেবা আইন"
+        },
+        {
+          "subConceptId": "SUB_LAW_POLICE_CRIME-012-SC08",
+          "en": "CPC Order V summons/process service rules, bailiff duties, attachment warrants and Court registry procedures (for Court LDC/Steno/Group-D/Bailiff)",
+          "bn": "দেওয়ানি কার্যবিধি অনুযায়ী সমন জারি, বেলীফ/প্রসেস সার্ভারের দায়িত্ব ও আদালত বিধি"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_LAW_POLICE_CRIME-012-SC01",
+          "SUB_LAW_POLICE_CRIME-012-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_LAW_POLICE_CRIME-012-SC01",
+          "SUB_LAW_POLICE_CRIME-012-SC02",
+          "SUB_LAW_POLICE_CRIME-012-SC03",
+          "SUB_LAW_POLICE_CRIME-012-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_LAW_POLICE_CRIME-012-SC01",
+          "SUB_LAW_POLICE_CRIME-012-SC02",
+          "SUB_LAW_POLICE_CRIME-012-SC03",
+          "SUB_LAW_POLICE_CRIME-012-SC04",
+          "SUB_LAW_POLICE_CRIME-012-SC05",
+          "SUB_LAW_POLICE_CRIME-012-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_LAW_POLICE_CRIME-012-SC01",
+          "SUB_LAW_POLICE_CRIME-012-SC02",
+          "SUB_LAW_POLICE_CRIME-012-SC03",
+          "SUB_LAW_POLICE_CRIME-012-SC04",
+          "SUB_LAW_POLICE_CRIME-012-SC05",
+          "SUB_LAW_POLICE_CRIME-012-SC06",
+          "SUB_LAW_POLICE_CRIME-012-SC07",
+          "SUB_LAW_POLICE_CRIME-012-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_HEALTH_NURSING_ICDS-012",
+      "clusterId": "SUB_HEALTH_NURSING_ICDS",
+      "title": {
+        "en": "Pharmacology, Medical Lab/X-Ray/ECG/OT Technology, FSSAI Food Safety, Ward Management & AYUSH",
+        "bn": "ফার্মাকোলজি, মেডিকেল ল্যাব/এক্স-রে/ইসিজি/ওটি প্রযুক্তি, খাদ্য সুরক্ষা আইন (FSSAI), ওয়ার্ড ম্যানেজমেন্ট ও আয়ুষ"
+      },
+      "subConcepts": {
+        "en": [
+          "Pharmacology & Pharmacy Practice: drug classification, dosage, routes, cold-chain and Drugs & Cosmetics Act (for Pharmacist)",
+          "Medical Lab Technology (MLT): haematology, biochemistry, staining, sterilization, blood banking and BMW colour coding",
+          "Radiology, ECG & Critical Care/OT Technology: X-ray safety, ECG leads, anaesthesia workstation and OT asepsis (for Medical Technologist)",
+          "Food Safety and Standards Act (FSSA), 2006 & FSSAI regulations: food adulteration tests, AGMARK and PDS grain storage hygiene (for Food SI & FSO)",
+          "Hospital Administration & Facility Management (Ward Master): OPD/IPD, triage, medical records, inventory, oxygen supply and patient safety",
+          "Midwifery, Obstetrics, Paediatrics & Medical-Surgical Nursing: partograph, APGAR, neonatal resuscitation and IV calculation (for Staff Nurse/ANM/GNM/CHO)",
+          "ICDS & Poshan 2.0 Field Operations: Anganwadi schedule, SNP norms, WHO growth charts, SAM/MAM, ECCE and Poshan Tracker App",
+          "NHM, DHFWS, Ayushman Arogya Mandir, National Disease Control Programmes (NTEP, NVBDCP) & AYUSH fundamentals"
+        ],
+        "bn": [
+          "ফার্মাকোলজি ও ওষুধ সংরক্ষণ বিধি",
+          "মেডিকেল ল্যাবরেটরি প্রযুক্তি ও বায়োমেডিকেল বর্জ্য ব্যবস্থাপনা",
+          "এক্স-রে, ইসিজি ও অপারেশন থিয়েটার (OT) প্রযুক্তি",
+          "খাদ্য সুরক্ষা ও মান আইন (FSSAI), ২০০৬, ভেজাল শনাক্তকরণ ও খাদ্যশস্য সংরক্ষণ",
+          "হাসপাতাল ও ওয়ার্ড ব্যবস্থাপনা (Ward Master)",
+          "মিডওয়াইফারি, শিশু ও মেডিকেল-সার্জিক্যাল নার্সিং",
+          "অঙ্গনওয়াড়ি ও পোষণ ২.০ পরিচালনা এবং পোষণ ট্র্যাকার অ্যাপ",
+          "জাতীয় স্বাস্থ্য মিশন (NHM), DHFWS ও জাতীয় রোগ নিয়ন্ত্রণ কর্মসূচি"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC01",
+          "en": "Pharmacology & Pharmacy Practice: drug classification, dosage, routes, cold-chain and Drugs & Cosmetics Act (for Pharmacist)",
+          "bn": "ফার্মাকোলজি ও ওষুধ সংরক্ষণ বিধি"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC02",
+          "en": "Medical Lab Technology (MLT): haematology, biochemistry, staining, sterilization, blood banking and BMW colour coding",
+          "bn": "মেডিকেল ল্যাবরেটরি প্রযুক্তি ও বায়োমেডিকেল বর্জ্য ব্যবস্থাপনা"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC03",
+          "en": "Radiology, ECG & Critical Care/OT Technology: X-ray safety, ECG leads, anaesthesia workstation and OT asepsis (for Medical Technologist)",
+          "bn": "এক্স-রে, ইসিজি ও অপারেশন থিয়েটার (OT) প্রযুক্তি"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC04",
+          "en": "Food Safety and Standards Act (FSSA), 2006 & FSSAI regulations: food adulteration tests, AGMARK and PDS grain storage hygiene (for Food SI & FSO)",
+          "bn": "খাদ্য সুরক্ষা ও মান আইন (FSSAI), ২০০৬, ভেজাল শনাক্তকরণ ও খাদ্যশস্য সংরক্ষণ"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC05",
+          "en": "Hospital Administration & Facility Management (Ward Master): OPD/IPD, triage, medical records, inventory, oxygen supply and patient safety",
+          "bn": "হাসপাতাল ও ওয়ার্ড ব্যবস্থাপনা (Ward Master)"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC06",
+          "en": "Midwifery, Obstetrics, Paediatrics & Medical-Surgical Nursing: partograph, APGAR, neonatal resuscitation and IV calculation (for Staff Nurse/ANM/GNM/CHO)",
+          "bn": "মিডওয়াইফারি, শিশু ও মেডিকেল-সার্জিক্যাল নার্সিং"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC07",
+          "en": "ICDS & Poshan 2.0 Field Operations: Anganwadi schedule, SNP norms, WHO growth charts, SAM/MAM, ECCE and Poshan Tracker App",
+          "bn": "অঙ্গনওয়াড়ি ও পোষণ ২.০ পরিচালনা এবং পোষণ ট্র্যাকার অ্যাপ"
+        },
+        {
+          "subConceptId": "SUB_HEALTH_NURSING_ICDS-012-SC08",
+          "en": "NHM, DHFWS, Ayushman Arogya Mandir, National Disease Control Programmes (NTEP, NVBDCP) & AYUSH fundamentals",
+          "bn": "জাতীয় স্বাস্থ্য মিশন (NHM), DHFWS ও জাতীয় রোগ নিয়ন্ত্রণ কর্মসূচি"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_HEALTH_NURSING_ICDS-012-SC01",
+          "SUB_HEALTH_NURSING_ICDS-012-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_HEALTH_NURSING_ICDS-012-SC01",
+          "SUB_HEALTH_NURSING_ICDS-012-SC02",
+          "SUB_HEALTH_NURSING_ICDS-012-SC03",
+          "SUB_HEALTH_NURSING_ICDS-012-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_HEALTH_NURSING_ICDS-012-SC01",
+          "SUB_HEALTH_NURSING_ICDS-012-SC02",
+          "SUB_HEALTH_NURSING_ICDS-012-SC03",
+          "SUB_HEALTH_NURSING_ICDS-012-SC04",
+          "SUB_HEALTH_NURSING_ICDS-012-SC05",
+          "SUB_HEALTH_NURSING_ICDS-012-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_HEALTH_NURSING_ICDS-012-SC01",
+          "SUB_HEALTH_NURSING_ICDS-012-SC02",
+          "SUB_HEALTH_NURSING_ICDS-012-SC03",
+          "SUB_HEALTH_NURSING_ICDS-012-SC04",
+          "SUB_HEALTH_NURSING_ICDS-012-SC05",
+          "SUB_HEALTH_NURSING_ICDS-012-SC06",
+          "SUB_HEALTH_NURSING_ICDS-012-SC07",
+          "SUB_HEALTH_NURSING_ICDS-012-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_TECH_DOMAIN-011",
+      "clusterId": "SUB_TECH_DOMAIN",
+      "title": {
+        "en": "Selection Stage Mastery: PMT/PET Physical Standards, Medical Norms, Interview & Document Verification",
+        "bn": "নিয়োগ পর্যায়ের পূর্ণাঙ্গ প্রস্তুতি: শারীরিক মাপজোক ও সক্ষমতা পরীক্ষা (PMT/PET), মেডিকেল, ইন্টারভিউ ও নথি যাচাই"
+      },
+      "subConcepts": {
+        "en": [
+          "Physical Measurement Test (PMT): height, weight, chest expansion and category/Gorkha/Rajbanshi/Garhwali/ST relaxation rules",
+          "Physical Efficiency Test (PET): 1600m/800m/400m timed run pacing, stamina, long/high jump and walking/swimming norms",
+          "Medical fitness standards: vision (6/6, colour blindness, squint), flat-foot, knock-knee and general health check",
+          "Personality Test & Viva-Voce fundamentals: formal dress code, board etiquette, body language and bilingual clarity",
+          "Answering home-district, graduation-subject, hobby, situational ethics and WB administrative questions in interviews",
+          "Teaching Classroom Demonstration & Viva: blackboard work, TLM usage, lesson introduction and child-centric questioning",
+          "Document Verification (DV) checklist: Madhyamik Admit, mark sheets, SC/ST/OBC-A/OBC-B/EWS/PwD certificates, NCL and NOC",
+          "OMR sheet filling accuracy, negative-marking risk management and multi-stage tie-breaking rules"
+        ],
+        "bn": [
+          "শারীরিক মাপজোক পরীক্ষা (PMT): উচ্চতা, ওজন, বুকের ছাতি ও সংরক্ষিত শ্রেণির ছাড়",
+          "শারীরিক সক্ষমতা পরীক্ষা (PET): দৌড়ের পেসিং ও স্ট্যামিনা প্রস্তুতি",
+          "মেডিকেল ফিটনেস মানদণ্ড: দৃষ্টিশক্তি, বর্ণান্ধতা, ফ্ল্যাট-ফুট ও নক-নি পরীক্ষা",
+          "পার্সোনালিটি টেস্ট ও ইন্টারভিউয়ের মূলনীতি: পোশাকবিধি, বোর্ড শিষ্টাচার ও স্পষ্ট কথোপকথন",
+          "ইন্টারভিউয়ে নিজ জেলা, স্নাতক বিষয়, পরিস্থিতিগত নৈতিকতা ও রাজ্য প্রশাসন সংক্রান্ত প্রশ্নের উত্তর কৌশল",
+          "শিক্ষক নিয়োগের ক্লাসরুম ডেমোনস্ট্রেশন ও ভাইভা প্রস্তুতি",
+          "নথি যাচাই (Document Verification) চেকলিস্ট",
+          "OMR শিট নির্ভুলভাবে পূরণ, নেগেটিভ মার্কিং নিয়ন্ত্রণ ও টাই-ব্রেকিং নিয়মাবলি"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC01",
+          "en": "Physical Measurement Test (PMT): height, weight, chest expansion and category/Gorkha/Rajbanshi/Garhwali/ST relaxation rules",
+          "bn": "শারীরিক মাপজোক পরীক্ষা (PMT): উচ্চতা, ওজন, বুকের ছাতি ও সংরক্ষিত শ্রেণির ছাড়"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC02",
+          "en": "Physical Efficiency Test (PET): 1600m/800m/400m timed run pacing, stamina, long/high jump and walking/swimming norms",
+          "bn": "শারীরিক সক্ষমতা পরীক্ষা (PET): দৌড়ের পেসিং ও স্ট্যামিনা প্রস্তুতি"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC03",
+          "en": "Medical fitness standards: vision (6/6, colour blindness, squint), flat-foot, knock-knee and general health check",
+          "bn": "মেডিকেল ফিটনেস মানদণ্ড: দৃষ্টিশক্তি, বর্ণান্ধতা, ফ্ল্যাট-ফুট ও নক-নি পরীক্ষা"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC04",
+          "en": "Personality Test & Viva-Voce fundamentals: formal dress code, board etiquette, body language and bilingual clarity",
+          "bn": "পার্সোনালিটি টেস্ট ও ইন্টারভিউয়ের মূলনীতি: পোশাকবিধি, বোর্ড শিষ্টাচার ও স্পষ্ট কথোপকথন"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC05",
+          "en": "Answering home-district, graduation-subject, hobby, situational ethics and WB administrative questions in interviews",
+          "bn": "ইন্টারভিউয়ে নিজ জেলা, স্নাতক বিষয়, পরিস্থিতিগত নৈতিকতা ও রাজ্য প্রশাসন সংক্রান্ত প্রশ্নের উত্তর কৌশল"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC06",
+          "en": "Teaching Classroom Demonstration & Viva: blackboard work, TLM usage, lesson introduction and child-centric questioning",
+          "bn": "শিক্ষক নিয়োগের ক্লাসরুম ডেমোনস্ট্রেশন ও ভাইভা প্রস্তুতি"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC07",
+          "en": "Document Verification (DV) checklist: Madhyamik Admit, mark sheets, SC/ST/OBC-A/OBC-B/EWS/PwD certificates, NCL and NOC",
+          "bn": "নথি যাচাই (Document Verification) চেকলিস্ট"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-011-SC08",
+          "en": "OMR sheet filling accuracy, negative-marking risk management and multi-stage tie-breaking rules",
+          "bn": "OMR শিট নির্ভুলভাবে পূরণ, নেগেটিভ মার্কিং নিয়ন্ত্রণ ও টাই-ব্রেকিং নিয়মাবলি"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_TECH_DOMAIN-011-SC01",
+          "SUB_TECH_DOMAIN-011-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_TECH_DOMAIN-011-SC01",
+          "SUB_TECH_DOMAIN-011-SC02",
+          "SUB_TECH_DOMAIN-011-SC03",
+          "SUB_TECH_DOMAIN-011-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_TECH_DOMAIN-011-SC01",
+          "SUB_TECH_DOMAIN-011-SC02",
+          "SUB_TECH_DOMAIN-011-SC03",
+          "SUB_TECH_DOMAIN-011-SC04",
+          "SUB_TECH_DOMAIN-011-SC05",
+          "SUB_TECH_DOMAIN-011-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_TECH_DOMAIN-011-SC01",
+          "SUB_TECH_DOMAIN-011-SC02",
+          "SUB_TECH_DOMAIN-011-SC03",
+          "SUB_TECH_DOMAIN-011-SC04",
+          "SUB_TECH_DOMAIN-011-SC05",
+          "SUB_TECH_DOMAIN-011-SC06",
+          "SUB_TECH_DOMAIN-011-SC07",
+          "SUB_TECH_DOMAIN-011-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change."
+    },
+    {
+      "topicCode": "SUB_TECH_DOMAIN-012",
+      "clusterId": "SUB_TECH_DOMAIN",
+      "title": {
+        "en": "WBCS Optionals, SLST Honours/PG Framework, Library Science, Agriculture/Specialist & Languages Crosswalk",
+        "bn": "ডব্লিউবিসিএস ঐচ্ছিক বিষয়, এসএলএসটি অনার্স/পিজি কাঠামো, গ্রন্থাগার বিজ্ঞান, কৃষি/স্পেশালিস্ট অফিসার ও বিশেষ ভাষা নির্দেশিকা"
+      },
+      "subConcepts": {
+        "en": [
+          "WBCS Group A & B Optional Paper I & II selection strategy, scoring trends and syllabus structure overview",
+          "Humanities & Social Science Optional/SLST PG overview: History, Geography, Political Science, Sociology, Psychology, Philosophy & Economics",
+          "Literature Optional/SLST & Specialist Language overview: Bengali, English, Sanskrit, Santali (Ol Chiki), Nepali, Urdu, Hindi, Odia & Telugu",
+          "Science & Mathematics Optional/SLST Honours-PG overview: Mathematics, Physics, Chemistry, Botany, Zoology, Physiology & Statistics",
+          "Library & Information Science (for Rank 26 Librarian): Five Laws of Ranganathan, DDC, Colon Classification, MARC21, KOHA and INFLIBNET",
+          "Agriculture, Fishery, Sericulture & Forestry (for Rank 10 KPS & Rank 50 Officers): agronomy, soil science, aquaculture, moriculture and silviculture",
+          "Legal Metrology, Labour Welfare, Motor Vehicles (MVI) & Industrial Development (IDO): Weights & Measures, Labour laws, transport rules and MSME promotion",
+          "WB SET Paper-I (Teaching & Research Aptitude) and Descriptive answer-writing architecture for 10/15/20/40-mark conventional papers"
+        ],
+        "bn": [
+          "WBCS গ্রুপ A ও B-এর ঐচ্ছিক পত্র (Paper I ও II) নির্বাচন কৌশল ও সিলেবাস কাঠামো",
+          "মানবিক ও সমাজবিজ্ঞান ঐচ্ছিক ও SLST PG রূপরেখা",
+          "সাহিত্য ঐচ্ছিক, SLST ও বিশেষ ভাষা (সাঁওতালি/অল চিকি, নেপালি, উর্দু, হিন্দি) কাঠামো",
+          "বিজ্ঞান ও গণিত ঐচ্ছিক ও SLST রূপরেখা",
+          "গ্রন্থাগার ও তথ্যবিজ্ঞান: রঙ্গনাথনের পঞ্চসূত্র, DDC, ক্যাটালগিং ও KOHA",
+          "কৃষিপ্রযুক্তি (KPS), মৎস্য, রেশম শিল্প ও বনবিজ্ঞান",
+          "লিগ্যাল মেট্রোলজি, শ্রম কল্যাণ, মোটর ভেহিকেলস (MVI) ও শিল্প উন্নয়ন (IDO)",
+          "WB SET পেপার-১ এবং বর্ণনামূলক উত্তর লেখার কৌশল"
+        ]
+      },
+      "status": "OWNER_CERTIFIED_BILINGUAL_CONCEPTS_AND_LEVEL_SLICES_NOT_OFFICIAL",
+      "subConceptRecords": [
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC01",
+          "en": "WBCS Group A & B Optional Paper I & II selection strategy, scoring trends and syllabus structure overview",
+          "bn": "WBCS গ্রুপ A ও B-এর ঐচ্ছিক পত্র (Paper I ও II) নির্বাচন কৌশল ও সিলেবাস কাঠামো"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC02",
+          "en": "Humanities & Social Science Optional/SLST PG overview: History, Geography, Political Science, Sociology, Psychology, Philosophy & Economics",
+          "bn": "মানবিক ও সমাজবিজ্ঞান ঐচ্ছিক ও SLST PG রূপরেখা"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC03",
+          "en": "Literature Optional/SLST & Specialist Language overview: Bengali, English, Sanskrit, Santali (Ol Chiki), Nepali, Urdu, Hindi, Odia & Telugu",
+          "bn": "সাহিত্য ঐচ্ছিক, SLST ও বিশেষ ভাষা (সাঁওতালি/অল চিকি, নেপালি, উর্দু, হিন্দি) কাঠামো"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC04",
+          "en": "Science & Mathematics Optional/SLST Honours-PG overview: Mathematics, Physics, Chemistry, Botany, Zoology, Physiology & Statistics",
+          "bn": "বিজ্ঞান ও গণিত ঐচ্ছিক ও SLST রূপরেখা"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC05",
+          "en": "Library & Information Science (for Rank 26 Librarian): Five Laws of Ranganathan, DDC, Colon Classification, MARC21, KOHA and INFLIBNET",
+          "bn": "গ্রন্থাগার ও তথ্যবিজ্ঞান: রঙ্গনাথনের পঞ্চসূত্র, DDC, ক্যাটালগিং ও KOHA"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC06",
+          "en": "Agriculture, Fishery, Sericulture & Forestry (for Rank 10 KPS & Rank 50 Officers): agronomy, soil science, aquaculture, moriculture and silviculture",
+          "bn": "কৃষিপ্রযুক্তি (KPS), মৎস্য, রেশম শিল্প ও বনবিজ্ঞান"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC07",
+          "en": "Legal Metrology, Labour Welfare, Motor Vehicles (MVI) & Industrial Development (IDO): Weights & Measures, Labour laws, transport rules and MSME promotion",
+          "bn": "লিগ্যাল মেট্রোলজি, শ্রম কল্যাণ, মোটর ভেহিকেলস (MVI) ও শিল্প উন্নয়ন (IDO)"
+        },
+        {
+          "subConceptId": "SUB_TECH_DOMAIN-012-SC08",
+          "en": "WB SET Paper-I (Teaching & Research Aptitude) and Descriptive answer-writing architecture for 10/15/20/40-mark conventional papers",
+          "bn": "WB SET পেপার-১ এবং বর্ণনামূলক উত্তর লেখার কৌশল"
+        }
+      ],
+      "levelSubConceptSets": {
+        "LEVEL_1_CLASS_VIII": [
+          "SUB_TECH_DOMAIN-012-SC01",
+          "SUB_TECH_DOMAIN-012-SC02"
+        ],
+        "LEVEL_2_CLASS_X": [
+          "SUB_TECH_DOMAIN-012-SC01",
+          "SUB_TECH_DOMAIN-012-SC02",
+          "SUB_TECH_DOMAIN-012-SC03",
+          "SUB_TECH_DOMAIN-012-SC04"
+        ],
+        "LEVEL_3_CLASS_XII": [
+          "SUB_TECH_DOMAIN-012-SC01",
+          "SUB_TECH_DOMAIN-012-SC02",
+          "SUB_TECH_DOMAIN-012-SC03",
+          "SUB_TECH_DOMAIN-012-SC04",
+          "SUB_TECH_DOMAIN-012-SC05",
+          "SUB_TECH_DOMAIN-012-SC06"
+        ],
+        "LEVEL_4_GRADUATE": [
+          "SUB_TECH_DOMAIN-012-SC01",
+          "SUB_TECH_DOMAIN-012-SC02",
+          "SUB_TECH_DOMAIN-012-SC03",
+          "SUB_TECH_DOMAIN-012-SC04",
+          "SUB_TECH_DOMAIN-012-SC05",
+          "SUB_TECH_DOMAIN-012-SC06",
+          "SUB_TECH_DOMAIN-012-SC07",
+          "SUB_TECH_DOMAIN-012-SC08"
+        ]
+      },
+      "depthSubsumptionProof": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthSubsumptionGraph": [
+        {
+          "from": "LEVEL_1_CLASS_VIII",
+          "to": "LEVEL_2_CLASS_X",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_2_CLASS_X",
+          "to": "LEVEL_3_CLASS_XII",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        },
+        {
+          "from": "LEVEL_3_CLASS_XII",
+          "to": "LEVEL_4_GRADUATE",
+          "subset": true,
+          "strict": true,
+          "reviewStatus": "MACHINE_VERIFIED_SUBCONCEPT_SUPERSET"
+        }
+      ],
+      "depthCaveat": "Owner-certified editorial ordering and level assignments; official standards and route/cycle applicability are unverified.",
+      "wave3Provenance": {
+        "ownerCertified": true,
+        "ownerProvidedBilingualTexts": true,
+        "ownerCertifiedCumulativeLevelSlices": true,
+        "independentSubjectAndTranslationReview": false,
+        "officialSourceVerified": false,
+        "phase": "WAVE_3_PART_2"
+      },
+      "contentCaveat": "Owner-provided editorial study labels only: laws, procedures, medical or selection standards, benchmarks and route applicability are not independently verified and may change.",
+      "specialistScope": "SPECIALIST_ELECTIVE_ANNEX",
+      "specialistReviewStatus": "UNVERIFIED_NOT_FULL_COVERAGE"
     }
   ],
   "proposedDepthLevels": [
