@@ -51,6 +51,6 @@ jobs:
         run: |
           git config user.name  "apexia-probe-bot"
           git config user.email "probe@apexia.ai"
-          git add probe/out
+          git add -f probe/out
           git diff --cached --quiet || git commit -m "C4: third-egress probe result (${GITHUB_RUN_ID})"
           git push
