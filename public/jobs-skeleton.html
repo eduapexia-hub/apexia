@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Apexia · Jobs engine — walking skeleton (M0)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--gold:#FFC400;--gold-hi:#FFE066;--gold-mid:#F59E0B;--amber600:#D97706;--amber700:#B45309;
+    --amber800:#92400E;--ink:#451A03;--ink-soft:#78350F;--cream:#FFFDF5;--cream2:#FFFBEB;
+    --cream3:#FFF7D6;--cream4:#FFE9C7;--cream5:#FDE68A;--open:#65A30D}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;
+    background:radial-gradient(760px 380px at 10% -8%,#FFF3C4,transparent 60%),linear-gradient(180deg,#FFFDF5,#FFF8E3);
+    color:var(--ink);-webkit-font-smoothing:antialiased;padding:22px 14px 60px;min-height:100vh}
+  .wrap{max-width:760px;margin:0 auto}
+  .head{display:flex;align-items:center;gap:9px;margin-bottom:16px}
+  .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 58%,var(--gold-mid));
+    display:grid;place-items:center;font-size:16px;box-shadow:0 2px 8px rgba(217,119,6,.32)}
+  .brand b{display:block;font-size:14px;font-weight:800;line-height:1}
+  .brand i{display:block;font-size:6.4px;font-style:normal;font-weight:800;letter-spacing:.1em;color:var(--amber700);margin-top:3px}
+  .env{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--cream3);border:1px solid var(--cream5);color:var(--amber800);padding:4px 9px;border-radius:999px}
+  h1{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.025em;margin:14px 0 6px}
+  h1 em{font-style:normal;color:var(--gold-mid)}
+  .sub{font-size:12.5px;line-height:1.55;color:var(--ink-soft);max-width:60ch}
+  .why{background:var(--cream2);border:1px solid var(--cream4);border-left:3px solid var(--gold);border-radius:10px;
+    padding:11px 13px;margin:16px 0;font-size:11.5px;line-height:1.55;color:var(--ink-soft)}
+  .why b{color:var(--ink)}
+  .shelf{margin-top:20px}
+  .sh{display:flex;align-items:center;gap:7px;margin-bottom:4px}
+  .sh b{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .sh span{font-size:9px;font-weight:800;background:var(--cream3);border:1px solid var(--cream5);
+    color:var(--amber800);border-radius:999px;padding:2px 7px;font-variant-numeric:tabular-nums}
+  .sn{font-size:10.5px;color:var(--ink-soft);font-weight:600;margin-bottom:9px}
+  .card{background:#fff;border:1px solid var(--cream4);border-radius:12px;padding:12px;margin-bottom:8px;
+    box-shadow:0 1px 2px rgba(69,26,3,.05),0 8px 20px -14px rgba(69,26,3,.3)}
+  .src{font-size:8.6px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--amber700)}
+  .ttl{font-size:13px;font-weight:800;line-height:1.28;margin:3px 0 0}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px;padding-top:9px;
+    border-top:1px dashed var(--cream5);font-size:9.6px;font-weight:800;font-variant-numeric:tabular-nums}
+  .pill{font-size:8.4px;font-weight:800;padding:3px 7px;border-radius:999px;white-space:nowrap}
+  .p-open{background:var(--open);color:#fff}.p-close{background:var(--amber600);color:#fff}
+  .p-kind{background:var(--cream3);border:1px solid var(--cream5);color:var(--amber800)}
+  .p-none{background:transparent;border:1.4px dashed var(--amber800);color:var(--amber800)}
+  .meta a{margin-left:auto;color:var(--amber700);text-decoration:none;font-weight:800}
+  .skel{height:76px;border-radius:12px;margin-bottom:8px;
+    background:linear-gradient(90deg,#FFF7D6 25%,#FFFDF5 37%,#FFF7D6 63%);background-size:400% 100%;
+    animation:sh 1.3s ease-in-out infinite;border:1px solid var(--cream4)}
+  @keyframes sh{0%{background-position:100% 0}100%{background-position:0 0}}
+  @media(prefers-reduced-motion:reduce){.skel{animation:none}}
+  .err{background:#FFF1F1;border:1px solid #F3C9C9;color:#8B1F1F;border-radius:10px;padding:11px;
+    font-size:11.5px;font-weight:700;line-height:1.5}
+  .foot{margin-top:24px;padding-top:14px;border-top:1px solid var(--cream5);
+    font-size:10.5px;line-height:1.6;color:var(--ink-soft)}
+  .foot b{color:var(--ink)}
+  .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 4px}
+  .st{background:var(--cream2);border:1px solid var(--cream4);border-radius:10px;padding:9px 10px}
+  .st b{display:block;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .st span{display:block;font-size:8.2px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--amber800);margin-top:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="mark">🦉</div>
+    <div class="brand"><b>APEXIA</b><i>OUR EFFORTS · YOUR ACHIEVEMENTS</i></div>
+    <div class="env">M0 · walking skeleton</div>
+  </div>
+
+  <h1>The engine is awake.<em>Two districts, live.</em></h1>
+  <p class="sub">These cards are not mock-ups. Each one was read from a Government of West Bengal
+  district recruitment page moments ago, stored, and re-read here through the public key. The title,
+  the dates and the PDF link are exactly as the district published them.</p>
+
+  <div class="why">
+    <b>What this page proves.</b> A real notice travels the whole pipe — district page → parser →
+    database → this card — with no human in between. Two district sites are wired so far:
+    Bankura and Purulia, both on the s3waas platform. The other 19 district pages and the boards
+    follow at M5 and M6.
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>Open right now</b><span id="count">…</span></div>
+    <div class="sn">Ordered by the last date printed on the notice itself.</div>
+    <div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  </div>
+
+  <div class="stat">
+    <div class="st"><b id="s-src">214</b><span>sources registered</span></div>
+    <div class="st"><b id="s-live">2</b><span>live watches</span></div>
+    <div class="st"><b id="s-reach">86</b><span>reachable today</span></div>
+  </div>
+
+  <div class="foot">
+    <p><b>Read-only by construction.</b> This page holds the public key, which can read published
+    notices and nothing else. Writing needs a key that never leaves the engine.</p>
+    <p style="margin-top:7px"><b>No invented vacancy, ever.</b> A notice appears here only after it was
+    read from an official page and stored with its own wording and its own link. If the district
+    publishes nothing, this page is empty — it is not filled.</p>
+    <p style="margin-top:7px" id="engine">Checking the engine…</p>
+  </div>
+</div>
+
+<script>
+const SB  = "https://grpljrehqhauydoxvgwx.supabase.co";
+const KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdycGxqcmVocWhhdXlkb3h2Z3d4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQwMzc5ODAsImV4cCI6MjEwOTYxMzk4MH0.Q-bFD6JtTbWsC6fit8KuhXtsjjs5R0M9imCfHnJdd2I";
+
+// Status is computed at RENDER time from the dates, in Asia/Kolkata, never stored.
+function kolkataToday(){
+  const f = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"});
+  return f.format(new Date());            // YYYY-MM-DD
+}
+function daysBetween(a,b){
+  return Math.round((Date.parse(b+"T00:00:00Z") - Date.parse(a+"T00:00:00Z"))/86400000);
+}
+function statusOf(endDate){
+  if(!endDate) return {cls:"p-none", label:"Last date not published"};
+  const d = daysBetween(kolkataToday(), endDate);
+  if(d < 0)  return {cls:"p-kind", label:"Closed " + Math.abs(d) + "d ago"};
+  if(d <= 7) return {cls:"p-close", label:d===0 ? "Closes today" : "Closes in " + d + "d"};
+  return {cls:"p-open", label:"Open · " + d + "d left"};
+}
+function esc(s){ return (s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function niceDate(iso){
+  if(!iso) return null;
+  const [y,m,d] = iso.split("-");
+  return new Date(Date.UTC(+y,+m-1,+d)).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+}
+
+async function load(){
+  const list = document.getElementById("list");
+  const url = SB + "/rest/v1/job_notices?select=host,kind,title,memo,start_date,end_date,href"
+          + "&state=eq.published&order=end_date.asc.nullslast&limit=40";
+  try{
+    const r = await fetch(url, {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const rows = await r.json();
+    const open = rows.filter(x => !x.end_date || daysBetween(kolkataToday(), x.end_date) >= 0);
+    document.getElementById("count").textContent = open.length;
+    if(!rows.length){
+      list.innerHTML = '<div class="err">The engine is connected but the districts have published no recruitment notice in this window. Nothing is shown rather than something invented.</div>';
+      return;
+    }
+    list.innerHTML = rows.map(function(x){
+      const st = statusOf(x.end_date);
+      const src = x.host.replace(/\.gov\.in$/, "").replace(/-/g," ");
+      const dates = [x.start_date ? "From " + niceDate(x.start_date) : null,
+                     x.end_date ? "Last date " + niceDate(x.end_date) : "Last date not published"]
+                    .filter(Boolean).join(" · ");
+      const link = x.href ? '<a href="'+esc(x.href)+'" target="_blank" rel="noopener noreferrer">Official notice ↗</a>' : "";
+      return '<article class="card"><div class="src">'+esc(src)+' · '+esc(x.kind)+'</div>'
+        + '<h2 class="ttl">'+esc(x.title)+'</h2>'
+        + '<div class="meta"><span class="pill '+st.cls+'">'+esc(st.label)+'</span>'
+        + '<span class="pill p-kind">'+esc(dates)+'</span>'+link+'</div></article>';
+    }).join("");
+  }catch(e){
+    list.innerHTML = '<div class="err">The board could not be read just now (' + esc(e.message) +
+      '). The notices are not lost — they are stored and will return as soon as this read succeeds.</div>';
+  }
+}
+async function engine(){
+  const el = document.getElementById("engine");
+  try{
+    const r = await fetch(SB + "/rest/v1/jobs_live_version?select=version,updated_at",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const v = (await r.json())[0];
+    el.innerHTML = '<b>Engine state:</b> connected · board version ' + v.version +
+      ' · every card on this page is a published row, nothing else.';
+  }catch(e){ el.innerHTML = '<b>Engine state:</b> unreachable from this browser just now.'; }
+}
+load(); engine();
+</script>
+</body>
+</html>
