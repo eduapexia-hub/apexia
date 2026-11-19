@@ -107,6 +107,26 @@
     <div id="dl" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"></div>
   </div>
 
+  <div class="shelf">
+    <div class="sh"><b>The 35 examinations</b><span id="ex-count">…</span></div>
+    <div class="sn">What each examination is, who conducts it, and which posts it fills.</div>
+    <div id="exams"><div class="skel"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The 99 posts</b><span id="po-count">…</span></div>
+    <div class="sn">Every post the corpus names, with the examination that fills it. A group is shown only where the corpus states one.</div>
+    <div id="posts"><div class="skel"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The directory</b><span id="au-count">…</span></div>
+    <div class="sn">Every authority, official, with the contact details its own page publishes — or the words Not published.</div>
+    <div id="auth"></div>
+    <button id="more" style="width:100%;font:inherit;font-size:12px;font-weight:800;padding:11px;border-radius:10px;
+      border:1.4px solid var(--cream5);background:var(--cream2);color:var(--amber800);cursor:pointer">Show more</button>
+  </div>
+
   <div class="stat">
     <div class="st"><b id="s-src">263</b><span>authorities listed</span></div>
     <div class="st"><b id="s-live">35</b><span>exams · 99 posts</span></div>
@@ -260,6 +280,84 @@ function loadDownloads(){
 
 loadRegs();
 loadDownloads();
+
+
+// ---------------------------------------------------------------- M1: exams
+async function loadExams(){
+  const box = document.getElementById("exams");
+  try{
+    const r = await fetch(SB + "/rest/v1/exam_public?select=slug,name,authority_slugs,stages,posts_covered&order=name.asc",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("ex-count").textContent = rows.length;
+    box.innerHTML = rows.map(x => {
+      const st = (x.stages || []).map(s => esc(s.text)).join(" → ");
+      const po = (x.posts_covered || []).map(esc).join("; ");
+      return '<div class="card"><div class="src">' + esc((x.authority_slugs || []).join(", ")) + '</div>'
+        + '<h2 class="ttl">' + esc(x.name) + '</h2>'
+        + (st ? '<div class="sn" style="margin-top:6px">' + st + '</div>' : '')
+        + (po ? '<div class="meta"><span class="pill p-kind">' + po.slice(0, 160) + '</span></div>' : '')
+        + '</div>';
+    }).join("");
+  }catch(e){ box.innerHTML = '<div class="err">The examinations did not load just now.</div>'; }
+}
+
+// ---------------------------------------------------------------- M1: posts
+async function loadPosts(){
+  const box = document.getElementById("posts");
+  try{
+    const r = await fetch(SB + "/rest/v1/post_public?select=slug,name,group_code&order=name.asc",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("po-count").textContent = rows.length;
+    box.innerHTML = rows.map(x =>
+      '<div class="card" style="padding:9px 12px"><div class="meta" style="border-top:none;padding-top:0;margin-top:0">'
+      + '<span class="ttl" style="font-size:12px">' + esc(x.name) + '</span>'
+      + '<span class="pill p-kind">' + (x.group_code ? "Group " + esc(x.group_code) : "group not stated") + '</span>'
+      + '</div></div>').join("");
+  }catch(e){ box.innerHTML = '<div class="err">The posts did not load just now.</div>'; }
+}
+
+// ----------------------------------------------------------- M1: directory
+let AU_PAGE = 0;
+const AU_SIZE = 25;
+function contactLine(c){
+  c = c || {};
+  const bits = [];
+  if(c.phones && c.phones.length) bits.push("☎ " + c.phones[0]);
+  if(c.emails && c.emails.length) bits.push("✉ " + c.emails[0]);
+  if(c.address) bits.push(c.address);
+  return bits.length ? bits.join(" · ") : "Contact not published";
+}
+async function loadAuth(more){
+  const box = document.getElementById("auth");
+  if(!more){ AU_PAGE = 0; box.innerHTML = '<div class="skel"></div>'; }
+  try{
+    const from = AU_PAGE * AU_SIZE;
+    const r = await fetch(SB + "/rest/v1/authority_public?select=slug,name,host,category,contact,public_label"
+      + "&order=name.asc&offset=" + from + "&limit=" + AU_SIZE,
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs",
+                "Range-Unit":"items","Range":from + "-" + (from + AU_SIZE - 1)}});
+    const rows = await r.json();
+    const html = rows.map(x =>
+      '<div class="card"><div class="src">' + esc(x.category || "") + ' · ' + esc(x.public_label || "Official") + '</div>'
+      + '<h2 class="ttl">' + esc(x.name) + '</h2>'
+      + '<div class="sn" style="margin-top:5px">' + esc(contactLine(x.contact)) + '</div>'
+      + (x.host ? '<div class="meta"><span class="pill p-kind">' + esc(x.host) + '</span>'
+         + '<a href="https://' + esc(x.host) + '" target="_blank" rel="noopener">Open official site</a></div>'
+         : '<div class="meta"><span class="pill p-none">listed body · no URL in the corpus</span></div>')
+      + '</div>').join("");
+    if(more){ box.insertAdjacentHTML("beforeend", html); } else { box.innerHTML = html; }
+    AU_PAGE++;
+    document.getElementById("au-count").textContent = Math.min(AU_PAGE * AU_SIZE, 263) + " of 263";
+    document.getElementById("more").style.display = rows.length < AU_SIZE ? "none" : "block";
+  }catch(e){ box.innerHTML = '<div class="err">The directory did not load just now.</div>'; }
+}
+document.getElementById("more").addEventListener("click", () => loadAuth(true));
+
+loadExams();
+loadPosts();
+loadAuth(false);
 
 </script>
 </body>
