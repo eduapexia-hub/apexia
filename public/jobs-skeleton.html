@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Apexia · Jobs engine — walking skeleton (M0)</title>
+<title>Apexia · Jobs directory — West Bengal (M1)</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   :root{--gold:#FFC400;--gold-hi:#FFE066;--gold-mid:#F59E0B;--amber600:#D97706;--amber700:#B45309;
@@ -65,19 +65,19 @@
   <div class="head">
     <div class="mark">🦉</div>
     <div class="brand"><b>APEXIA</b><i>OUR EFFORTS · YOUR ACHIEVEMENTS</i></div>
-    <div class="env">M0 · walking skeleton</div>
+    <div class="env">M1 · directory</div>
   </div>
 
-  <h1>The engine is awake.<em>Two districts, live.</em></h1>
-  <p class="sub">These cards are not mock-ups. Each one was read from a Government of West Bengal
-  district recruitment page moments ago, stored, and re-read here through the public key. The title,
-  the dates and the PDF link are exactly as the district published them.</p>
+  <h1>Every authority.<em>Every exam, on record.</em></h1>
+  <p class="sub">Two hundred and fourteen West Bengal sources, thirty-five competitive examinations,
+  ninety-nine posts, and the notices the engine has read from official pages. Nothing here is
+  invented: a row exists because a corpus sentence or a published page states it.</p>
 
   <div class="why">
-    <b>What this page proves.</b> A real notice travels the whole pipe — district page → parser →
-    database → this card — with no human in between. Two district sites are wired so far:
-    Bankura and Purulia, both on the s3waas platform. The other 19 district pages and the boards
-    follow at M5 and M6.
+    <b>What this page proves.</b> A notice travels the whole pipe — official page → parser →
+    database → this card — with no human in between, and the directory underneath it is queryable
+    in one request. Search runs against the same public key this page holds; the downloads are the
+    same rows, as CSV.
   </div>
 
   <div class="shelf">
@@ -86,10 +86,31 @@
     <div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
   </div>
 
+  <div class="shelf">
+    <div class="sh"><b>Search the directory</b><span id="s-q">type</span></div>
+    <div class="sn">Authorities, exams, posts and published notices. One query, one request.</div>
+    <input id="q" type="search" autocomplete="off" placeholder="e.g. clerk, police, primary teacher, PSC"
+      style="width:100%;font:inherit;font-size:14px;font-weight:700;padding:11px 13px;border-radius:10px;
+      border:1.4px solid var(--cream5);background:#fff;color:var(--ink);outline:none">
+    <div id="sres" style="margin-top:9px"></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The four registers</b><span id="reg-count">4</span></div>
+    <div class="sn">A register states how many bodies exist and how many are named. The gap is shown, not hidden.</div>
+    <div id="regs"><div class="skel" style="height:56px"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>Download</b><span>CSV</span></div>
+    <div class="sn">The same rows this page reads, as spreadsheets. No login, no key, no tracker.</div>
+    <div id="dl" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"></div>
+  </div>
+
   <div class="stat">
-    <div class="st"><b id="s-src">214</b><span>sources registered</span></div>
-    <div class="st"><b id="s-live">2</b><span>live watches</span></div>
-    <div class="st"><b id="s-reach">86</b><span>reachable today</span></div>
+    <div class="st"><b id="s-src">263</b><span>authorities listed</span></div>
+    <div class="st"><b id="s-live">35</b><span>exams · 99 posts</span></div>
+    <div class="st"><b id="s-reach">214</b><span>corpus sources</span></div>
   </div>
 
   <div class="foot">
@@ -170,6 +191,76 @@ async function engine(){
   }catch(e){ el.innerHTML = '<b>Engine state:</b> unreachable from this browser just now.'; }
 }
 load(); engine();
+
+// ---------------------------------------------------------------- M1: search
+const qEl = document.getElementById("q");
+let qTimer = null;
+qEl.addEventListener("input", () => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => runSearch(qEl.value.trim()), 220);
+});
+
+async function runSearch(q){
+  const box = document.getElementById("sres");
+  const badge = document.getElementById("s-q");
+  if(!q){ box.innerHTML = ""; badge.textContent = "type"; return; }
+  box.innerHTML = '<div class="skel" style="height:56px"></div>';
+  try{
+    const r = await fetch(SB + "/rest/v1/rpc/search", {
+      method:"POST",
+      headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Content-Type":"application/json",
+               "Content-Profile":"jobs", "Accept-Profile":"jobs"},
+      body: JSON.stringify({q})
+    });
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const rows = await r.json();
+    badge.textContent = rows.length + (rows.length === 1 ? " match" : " matches");
+    box.innerHTML = rows.length
+      ? rows.map(x =>
+          '<div class="card"><div class="src">' + esc(x.kind) + '</div>'
+          + '<h2 class="ttl">' + esc(x.title) + '</h2>'
+          + '<div class="meta"><span class="pill p-kind">' + esc(x.subtitle || "") + '</span>'
+          + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">Open official site</a>' : '')
+          + '</div></div>').join("")
+      : '<div class="why"><b>Nothing matches that.</b> Try a post name, an authority, or a word from a notice title.</div>';
+  }catch(e){
+    box.innerHTML = '<div class="err">Search did not answer just now. The registers and the downloads below still work.</div>';
+  }
+}
+
+// ------------------------------------------------------------- M1: registers
+async function loadRegs(){
+  const box = document.getElementById("regs");
+  try{
+    const r = await fetch(SB + "/rest/v1/register_public?select=key,title,total,named,members",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("reg-count").textContent = rows.length;
+    box.innerHTML = rows.map(x =>
+      '<div class="card"><div class="src">' + esc(x.key) + '</div>'
+      + '<h2 class="ttl">' + esc(x.title) + '</h2>'
+      + '<div class="meta"><span class="pill p-kind">' + x.named + ' named'
+      + (x.total > x.named ? ' of ' + x.total : '') + '</span>'
+      + '<a href="/data/jobs/registers.csv">CSV</a></div></div>').join("");
+  }catch(e){
+    box.innerHTML = '<div class="err">The registers did not load just now.</div>';
+  }
+}
+
+// ------------------------------------------------------------ M1: downloads
+const FILES = [["authorities.csv","263 authorities"],["exams.csv","35 exams"],
+               ["posts.csv","99 posts"],["notices.csv","published notices"]];
+function loadDownloads(){
+  document.getElementById("dl").innerHTML = FILES.map(f =>
+    '<a class="card" style="text-decoration:none;color:inherit;display:block" href="/data/jobs/' + f[0] + '">'
+    + '<div class="src">CSV</div><h2 class="ttl">' + f[1] + '</h2>'
+    + '<div class="meta" style="border-top:none;padding-top:2px"><span class="pill p-kind">'
+    + f[0] + '</span></div></a>').join("");
+}
+
+loadRegs();
+loadDownloads();
+
 </script>
 </body>
 </html>

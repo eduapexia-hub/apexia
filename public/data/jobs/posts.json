@@ -1,0 +1,695 @@
+[
+ {
+  "slug": "accounts-clerk",
+  "name": "Accounts Clerk",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "accounts-officer",
+  "name": "Accounts Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "agricultural-assistant",
+  "name": "Agricultural Assistant",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-agricultural-marketing-officer",
+  "name": "Assistant Agricultural Marketing Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-child-development-project-officer",
+  "name": "Assistant Child Development Project Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-commercial-tax-officer",
+  "name": "Assistant Commercial Tax Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-commissioner-of-revenue",
+  "name": "Assistant Commissioner of Revenue",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-engineer",
+  "name": "Assistant Engineer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-manager",
+  "name": "Assistant Manager",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-professor-colleges",
+  "name": "Assistant Professor (Colleges)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-teacher-class-9-12",
+  "name": "Assistant Teacher (Class 9-12)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii",
+  "name": "Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "audit-and-accounts-officer-in-finance-department",
+  "name": "Audit and Accounts Officer in Finance Department",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "audit-officer",
+  "name": "Audit Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "auditor-of-co-operative-societies",
+  "name": "Auditor of Co-operative Societies",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "block-welfare-officer",
+  "name": "Block Welfare Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "block-youth-officer",
+  "name": "Block Youth Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "civil-judge-junior-division",
+  "name": "Civil Judge (Junior Division)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "clerk-in-district-high-courts",
+  "name": "Clerk in District & High Courts",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "clerk-cum-typist",
+  "name": "Clerk-cum-Typist",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "clerk",
+  "name": "Clerks (Group C)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "commercial-tax-officer",
+  "name": "Commercial Tax Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "conservancy-mazdoor",
+  "name": "Conservancy Mazdoor",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "consumer-welfare-officer",
+  "name": "Consumer Welfare Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "copyist",
+  "name": "Copyist",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "deputy-assistant-director-of-consumer-affairs",
+  "name": "Deputy Assistant Director of Consumer Affairs",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "deputy-conservator",
+  "name": "Deputy Conservator",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "disaster-management-officer",
+  "name": "Disaster Management Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "elec",
+  "name": "Elec)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "excise-constable-including-lady-excise-constable",
+  "name": "Excise Constable (including Lady Excise Constable)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "executive-assistant",
+  "name": "Executive Assistant",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "female-warder",
+  "name": "Female Warder",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "field-officer",
+  "name": "Field Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "fire-operator",
+  "name": "Fire Operator",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "fire-operator-in-wb-fire-services",
+  "name": "Fire Operator in WB Fire Services",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "food-safety-inspector",
+  "name": "Food Safety Inspector",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "forest-ranger",
+  "name": "Forest Ranger",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "gram-panchayat-karmee",
+  "name": "Gram Panchayat Karmee",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "homoeopathic-medical-officer",
+  "name": "Homoeopathic Medical Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "icds-supervisor",
+  "name": "ICDS Supervisor",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "inspector-of-backward-classes-welfare",
+  "name": "Inspector of Backward Classes Welfare",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "inspector-of-bcw",
+  "name": "Inspector of BCW",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "inspector-of-co-operative-societies",
+  "name": "Inspector of Co-operative Societies",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "investigator",
+  "name": "Investigator",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "joint-bdo",
+  "name": "Joint BDO",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "joint-bdo-etc",
+  "name": "Joint BDO, etc",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "junior-assistant",
+  "name": "Junior Assistant",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "junior-engineer-elec-civil",
+  "name": "Junior Engineer (Elec/Civil)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "junior-social-welfare-service",
+  "name": "Junior Social Welfare Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "kp-constable",
+  "name": "KP Constable",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "kp-sub-inspector",
+  "name": "KP Sub-Inspector",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "krishi-prayukti-sahayak-agriculture-department",
+  "name": "Krishi Prayukti Sahayak (Agriculture Department)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "lady-constable-in-west-bengal-police-kolkata-police",
+  "name": "Lady Constable in West Bengal Police & Kolkata Police",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "lady-sub-inspector",
+  "name": "Lady Sub-Inspector",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "lower-division-assistant-lda",
+  "name": "Lower Division Assistant (LDA)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "lower-division-clerk-ldc",
+  "name": "Lower Division Clerk (LDC)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "matrons-group-d-in-state-aided-schools",
+  "name": "Matrons (Group D) in State-aided schools",
+  "group_code": "D",
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "mazdoor",
+  "name": "Mazdoor",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "mech",
+  "name": "Mech",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "medical-officer",
+  "name": "Medical Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "mvi-technical-non-technical",
+  "name": "MVI (Technical & Non-Technical)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "night-guards",
+  "name": "Night Guards",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "nirman-sahayak",
+  "name": "Nirman Sahayak",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "office-executive",
+  "name": "Office Executive",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "panchayat-development-officer",
+  "name": "Panchayat Development Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "paribesh-bandhu",
+  "name": "Paribesh Bandhu",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "peons",
+  "name": "Peons",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "pharmacist",
+  "name": "Pharmacist",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "physiotherapist",
+  "name": "Physiotherapist",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "police-constable",
+  "name": "Police Constable",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "police-sub-inspector",
+  "name": "Police Sub-Inspector",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "primary-school-teacher-classes-i-to-iv",
+  "name": "Primary School Teacher (Classes I to IV)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "primary-teacher-class-1-4",
+  "name": "Primary Teacher (Class 1-4)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "process-server",
+  "name": "Process Server",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "registrar-asst-registrar-of-consumer-disputes",
+  "name": "Registrar/Asst. Registrar of Consumer Disputes",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "rehabilitation-officer",
+  "name": "Rehabilitation Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sahayak",
+  "name": "Sahayak",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "samiti-education-officer",
+  "name": "Samiti Education Officer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sergeant",
+  "name": "Sergeant",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "staff-nurse-grade-ii",
+  "name": "Staff Nurse (Grade II)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "stenographer",
+  "name": "Stenographer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sub-assistant-engineer-civil-mechanical-electrical",
+  "name": "Sub-Assistant Engineer (Civil/Mechanical/Electrical)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sub-inspector-food-supplies-department",
+  "name": "Sub-Inspector (Food & Supplies Department)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sub-inspector-of-food-supplies",
+  "name": "Sub-Inspector of Food & Supplies",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sub-inspector-of-police-unarmed-branch",
+  "name": "Sub-Inspector of Police (Unarmed Branch)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "sub-overseer",
+  "name": "Sub-Overseer",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "subordinate-land-revenue-service",
+  "name": "Subordinate Land Revenue Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "superintendent-of-district-correctional-home",
+  "name": "Superintendent of District Correctional Home",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "supervisor",
+  "name": "Supervisor",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "supervisor-in-integrated-child-development-services-icds",
+  "name": "Supervisor in Integrated Child Development Services (ICDS)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "typist",
+  "name": "Typist",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "upper-primary-teacher-v-viii",
+  "name": "Upper Primary Teacher (Class 5-8)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "warder",
+  "name": "Warder",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-civil-service-exe",
+  "name": "West Bengal Civil Service (Exe.)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-co-operative-service",
+  "name": "West Bengal Co-operative Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-employment-service",
+  "name": "West Bengal Employment Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-food-and-supplies-service",
+  "name": "West Bengal Food and Supplies Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-labour-service",
+  "name": "West Bengal Labour Service",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ },
+ {
+  "slug": "west-bengal-police-service-wbps-dsp-rank",
+  "name": "West Bengal Police Service (WBPS - DSP rank)",
+  "group_code": null,
+  "department_slug": null,
+  "source_url": null
+ }
+]
