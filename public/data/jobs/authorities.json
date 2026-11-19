@@ -416,6 +416,22 @@
   "contact_source": ""
  },
  {
+  "slug": "ceowestbengal-wb-gov-in",
+  "name": "Chief Electoral Officer, West Bengal — application portal",
+  "name_bn": null,
+  "host": "ceowestbengal.wb.gov.in",
+  "category": "commissions",
+  "roles": "employer",
+  "public_label": "Official",
+  "status": "active",
+  "origin": "added",
+  "source_url": "https://ceowestbengal.wb.gov.in/",
+  "phone": "Not published",
+  "email": "Not published",
+  "address": "Not published",
+  "contact_source": ""
+ },
+ {
   "slug": "chdsw-gov-in",
   "name": "Child Development and Social Welfare host",
   "name_bn": null,
@@ -3070,6 +3086,22 @@
   "email": "admin@wbxpress.com",
   "address": "Not published",
   "contact_source": "https://wbxpress.com/about/"
+ },
+ {
+  "slug": "www-webel-in",
+  "name": "Webel — West Bengal Electronics Industry Development Corporation",
+  "name_bn": null,
+  "host": "www.webel.in",
+  "category": "psu",
+  "roles": "employer",
+  "public_label": "Official",
+  "status": "active",
+  "origin": "added",
+  "source_url": "https://www.webel.in/",
+  "phone": "Not published",
+  "email": "Not published",
+  "address": "Not published",
+  "contact_source": ""
  },
  {
   "slug": "webel-in",
