@@ -28,7 +28,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 UA = "Mozilla/5.0 (compatible; ApexiaProbe/1.0; +https://apexiawb.pages.dev/jobs)"
-TCP_T, HTTP_T = 10, 20
+TCP_T, HTTP_T = 5, 8
 
 
 def dns(host):
@@ -91,9 +91,12 @@ def main():
              if l.strip() and not l.startswith("#")]
     os.makedirs(OUT, exist_ok=True)
     print(f"egress: github-actions · {platform.platform()} · {len(hosts)} hosts")
-    results = []
-    for i, h in enumerate(hosts, 1):
-        r = {"host": h, "egress": "github-actions", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    results = [None] * len(hosts)
+
+    def one(i, h):
+        r = {"host": h, "egress": "github-actions",
+             "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
         r["dns"] = dns(h)
         r["tcp443"] = tcp(h, 443)
         r["tcp80"] = tcp(h, 80)
@@ -112,8 +115,22 @@ def main():
             r["result"] = "TLS_PROBLEM"
         else:
             r["result"] = "HTTP_PROBLEM"
-        results.append(r)
-        print(f"{i:>4}/{len(hosts)}  {h:<40} {r['result']}", flush=True)
+        return i, r
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futs = [ex.submit(one, i, h) for i, h in enumerate(hosts)]
+        for f in as_completed(futs):
+            i, r = f.result()
+            results[i] = r
+            done += 1
+            print(f"{done:>4}/{len(hosts)}  {r['host']:<40} {r['result']}", flush=True)
+            if done % 10 == 0:            # partial evidence survives a hard timeout
+                keep = [x for x in results if x]
+                json.dump({"egress": "github-actions", "partial": True, "count_done": len(keep),
+                           "count": len(hosts), "results": keep},
+                          open(os.path.join(OUT, "results.json"), "w"), indent=1)
+    results = [r for r in results if r]
 
     json.dump({"egress": "github-actions", "runner": platform.platform(),
                "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
