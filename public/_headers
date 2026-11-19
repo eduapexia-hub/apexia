@@ -21,3 +21,16 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+# ---------------------------------------------------------------------------
+# C8 · a preview must never be the page a search engine shows for Apexia.
+# These two paths are the M0 skeleton preview. They are removed from this list
+# only when the real Jobs section is released on the production branch.
+# ---------------------------------------------------------------------------
+/jobs-skeleton
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
+
+/jobs-skeleton.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
