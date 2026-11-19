@@ -11,7 +11,8 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # the result is committed back: the token in play cannot read
+                    # workflow artefacts, so the branch is the delivery channel
 
 jobs:
   probe:
@@ -45,3 +46,11 @@ jobs:
           name: apexia-probe-results
           path: probe/out/
           retention-days: 14
+
+      - name: Commit the result back to the branch
+        run: |
+          git config user.name  "apexia-probe-bot"
+          git config user.email "probe@apexia.ai"
+          git add probe/out
+          git diff --cached --quiet || git commit -m "C4: third-egress probe result (${GITHUB_RUN_ID})"
+          git push
