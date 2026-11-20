@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T12:38:01Z",
+  "generated_at": "2026-11-20T13:57:08Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "e185b2f",
+  "repo_commit": "ee9a274",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
