@@ -17,6 +17,8 @@ report. The patterns were: `not published`, `exam not named`, `today`, `moments 
 | 5 | "Read this **evening**" | same file, state `evening` | LD4 (no time word is derivable) | cannot stand | **state deleted**; the union type is now `"live" \| "listed"` |
 | 6 | "exam not named by the corpus" | nowhere on the live pages (searched: 0 hits) | W2-A (PARTIAL) | may not be introduced | nothing to remove; the sentence stays out until W2-A is PASS |
 | 7 | "Closes today" / "Closes in Nd" | `public/jobs-skeleton.html`, `kolkataToday()` | none — this is **not** a freshness claim | allowed | kept: a status derived in the browser from a stored `end_date`, which is what M3 requires. It asserts nothing about when the page was watched |
+| 9 | "Contact not published" | `public/jobs-skeleton.html` line 330 | W3-CONTACTS (OPEN) | cannot stand | **removed**: the block now renders nothing when there is no contact |
+| 10 | "Last date not published" | `public/jobs-skeleton.html` lines 159, 190 | X3 (vacancy ≠ notice) — **PASS** | allowed | kept. It is a statement about a parsed notice that carries no closing date, and X3 is PASS. It is not a contact claim and not a freshness claim |
 | 8 | banned closure words ("queued", "next sweep", "will be", "outside the window", "sandbox can't reach") | live pages | R1 | none found | 0 occurrences on both routes |
 
 ## What the live page must now prove

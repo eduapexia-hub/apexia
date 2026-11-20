@@ -327,7 +327,7 @@ function contactLine(c){
   if(c.phones && c.phones.length) bits.push("☎ " + c.phones[0]);
   if(c.emails && c.emails.length) bits.push("✉ " + c.emails[0]);
   if(c.address) bits.push(c.address);
-  return bits.length ? bits.join(" · ") : "Contact not published";
+  return bits.length ? bits.join(" · ") : "";   /* LD13: the contact audit (W3) is open, so nothing renders */
 }
 async function loadAuth(more){
   const box = document.getElementById("auth");
