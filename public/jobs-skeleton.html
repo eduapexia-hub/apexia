@@ -28,6 +28,9 @@
     padding:11px 13px;margin:16px 0;font-size:11.5px;line-height:1.55;color:var(--ink-soft)}
   .why b{color:var(--ink)}
   .shelf{margin-top:20px}
+  /* W2b CLS fix: fixed-height scrolling panels, so fetched rows cannot push the shelves below */
+  #list{height:300px;overflow:auto}
+  #auth{height:420px;overflow:auto}
   .sh{display:flex;align-items:center;gap:7px;margin-bottom:4px}
   .sh b{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
   .sh span{font-size:9px;font-weight:800;background:var(--cream3);border:1px solid var(--cream5);
@@ -128,9 +131,9 @@
   </div>
 
   <div class="stat">
-    <div class="st"><b id="s-src">263</b><span>authorities listed</span></div>
-    <div class="st"><b id="s-live">35</b><span>exams · posts</span></div>
-    <div class="st"><b id="s-reach">214</b><span>corpus sources</span></div>
+    <div class="st"><b id="s-src">268</b><span>authorities listed</span></div>
+    <div class="st"><b id="s-live">35</b><span>exams</span></div>
+    <div class="st"><b id="s-reach">214</b><span>hosts from the corpus</span></div>
   </div>
 
   <div class="foot">
@@ -268,7 +271,7 @@ async function loadRegs(){
 }
 
 // ------------------------------------------------------------ M1: downloads
-const FILES = [["authorities.csv","263 authorities"],["exams.csv","35 exams"],
+const FILES = [["authorities.csv","268 authorities"],["exams.csv","35 exams"],
                ["posts.csv","posts"],["notices.csv","published notices"]];
 function loadDownloads(){
   document.getElementById("dl").innerHTML = FILES.map(f =>
@@ -349,7 +352,7 @@ async function loadAuth(more){
       + '</div>').join("");
     if(more){ box.insertAdjacentHTML("beforeend", html); } else { box.innerHTML = html; }
     AU_PAGE++;
-    document.getElementById("au-count").textContent = Math.min(AU_PAGE * AU_SIZE, 263) + " of 263";
+    document.getElementById("au-count").textContent = Math.min(AU_PAGE * AU_SIZE, 268) + " of 268";
     document.getElementById("more").style.display = rows.length < AU_SIZE ? "none" : "block";
   }catch(e){ box.innerHTML = '<div class="err">The directory did not load just now.</div>'; }
 }

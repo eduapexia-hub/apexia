@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T12:17:04Z",
+  "generated_at": "2026-11-20T12:38:01Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "b5c3575",
+  "repo_commit": "e185b2f",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -593,6 +593,42 @@
    "note": null
   },
   {
+   "id": "posts.state_linked",
+   "label": "posts whose exam link is verified on a corpus line",
+   "value": 137,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post where exam_link_state='LINKED'",
+   "note": null
+  },
+  {
+   "id": "provenance.rows",
+   "label": "post provenance rows (internal)",
+   "value": 348,
+   "unit": "rows",
+   "source": "file:docs/w2/post_provenance.csv",
+   "query": "rows in docs/w2/post_provenance.csv",
+   "note": "one row per post; internal only"
+  },
+  {
+   "id": "provenance.unverified",
+   "label": "posts without a verbatim corpus line (no line or alias-only)",
+   "value": 85,
+   "unit": "rows",
+   "source": "file:docs/w2/post_provenance.csv",
+   "query": "rows with an empty source_line or a reason",
+   "note": "BLOCKED: above the 5 % bar (R4)"
+  },
+  {
+   "id": "provenance.unverified_pct",
+   "label": "share of posts unverified",
+   "value": 24.4,
+   "unit": "percent",
+   "source": "derived",
+   "query": "provenance.unverified / provenance.rows",
+   "note": "bar 5 %; BLOCKED (FX9)"
+  },
+  {
    "id": "departments.corpus_blocks",
    "label": "department blocks in Ecosystem C Section B",
    "value": 37,
@@ -721,7 +757,7 @@
   {
    "id": "posts.state_no_exam_named",
    "label": "posts whose corpus lines name no examination",
-   "value": 192,
+   "value": 191,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post where exam_link_state='NO-EXAM-NAMED'",
@@ -730,7 +766,7 @@
   {
    "id": "posts.state_unresolved",
    "label": "posts whose designation cannot be found in the corpus",
-   "value": 19,
+   "value": 20,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post where exam_link_state='UNRESOLVED'",
@@ -1260,6 +1296,22 @@
     "watch.cadence.WARM",
     "watch.cadence.HOT",
     "watch.cadence.COLD"
+   ]
+  },
+  {
+   "id": "identity.exam_link_states",
+   "lhs": "posts.total",
+   "rhs": [
+    "posts.state_linked",
+    "posts.state_no_exam_named",
+    "posts.state_unresolved"
+   ]
+  },
+  {
+   "id": "identity.provenance_rows",
+   "lhs": "posts.total",
+   "rhs": [
+    "provenance.rows"
    ]
   },
   {

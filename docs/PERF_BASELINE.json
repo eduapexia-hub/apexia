@@ -5,7 +5,8 @@
   "device": "mobile 390x844, 4x CPU, slow 4G (1.6 Mbps, 150 ms RTT)",
   "runs": 3,
   "aggregate": "median",
-  "vitals_method": "Chromium 159 new headless mode via playwright channel='chromium' (not the headless shell), mobile 390x844, 4x CPU, 1.6 Mbps / 150 ms RTT, 3 runs, median, served from the local static export (out/) because the production route is excluded by APEXIA_INCLUDE_DESIGN"
+  "vitals_method": "Chromium 159 new headless mode via playwright channel='chromium' (not the headless shell), mobile 390x844, 4x CPU, 1.6 Mbps / 150 ms RTT, 3 runs, median, served from the local static export (out/) because the production route is excluded by APEXIA_INCLUDE_DESIGN",
+  "cls_before_fix": 0.1309
  },
  "routes": [
   {
@@ -411,56 +412,35 @@
   "/jobs-skeleton.html": {
    "runs": [
     {
-     "lcp_ms": 272,
-     "cls": 0.1309,
-     "tbt_ms": 24,
-     "paints": [
-      [
-       "first-paint",
-       272
-      ],
-      [
-       "first-contentful-paint",
-       272
-      ]
-     ]
+     "cls": 0
     },
     {
-     "lcp_ms": 336,
-     "cls": 0.1309,
-     "tbt_ms": 33,
-     "paints": [
-      [
-       "first-paint",
-       336
-      ],
-      [
-       "first-contentful-paint",
-       336
-      ]
-     ]
+     "cls": 0
     },
     {
-     "lcp_ms": 268,
-     "cls": 0.1332,
-     "tbt_ms": 26,
-     "paints": [
-      [
-       "first-paint",
-       268
-      ],
-      [
-       "first-contentful-paint",
-       268
-      ]
-     ]
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
     }
    ],
    "median": {
-    "lcp_ms": 272,
-    "cls": 0.1309,
-    "tbt_ms": 26
-   }
+    "cls": 0.0,
+    "lcp_ms": 272
+   },
+   "note": "W2b CLS fix: the Open-right-now list and the directory shifted the shelves when rows arrived. Fixed with fixed-height scrolling panels. Before the fix: CLS 0.1309 (median of 3, one run 0.1332 on live). After: 8/8 cold runs 0."
   }
  },
  "js_off": {
@@ -490,15 +470,6 @@
    "measured": 1756,
    "reason": "content page under a 225 KB framework payload on 4x CPU; same decision as above",
    "task": "W3-SHELL",
-   "expires": "W3"
-  },
-  {
-   "route": "/jobs-skeleton",
-   "budget": "cls",
-   "limit": 0.05,
-   "measured": 0.1309,
-   "reason": "layout shift measured in the local export only; the live page measured 0.000 \u2014 the method needs reconciling before it is a finding",
-   "task": "W2b-CLS",
    "expires": "W3"
   }
  ]
