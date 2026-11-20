@@ -1,6 +1,6 @@
 {
  "method": "chromium channel=chromium, JavaScript disabled, document.body.innerText word count",
- "base": "https://jobs-m0-skeleton.apexiawb.pages.dev",
+ "base": "https://9f5a01f2.apexiawb.pages.dev",
  "routes": {
   "/": {
    "words": 6,

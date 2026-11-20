@@ -1,0 +1,290 @@
+{
+ "/jobs-skeleton": {
+  "html": {
+   "raw": 20920,
+   "gz": 6897,
+   "br": 6928,
+   "http": "200",
+   "enc_br_served": true
+  },
+  "css_files": [],
+  "js_files": [],
+  "js_sum": {
+   "raw": 0,
+   "gz": 0,
+   "br": 0
+  },
+  "css_sum": {
+   "raw": 0,
+   "gz": 0,
+   "br": 0
+  }
+ },
+ "/jobs/design": {
+  "html": {
+   "raw": 16792,
+   "gz": 4059,
+   "br": 4051,
+   "http": "200",
+   "enc_br_served": true
+  },
+  "css_files": [
+   {
+    "url": "/_next/static/css/a9b95f29e04912ec.css",
+    "raw": 50816,
+    "gz": 9229,
+    "br": 9196,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/css/c487df604fd5a0a1.css",
+    "raw": 10005,
+    "gz": 3129,
+    "br": 3311,
+    "http": "200",
+    "enc_br_served": true
+   }
+  ],
+  "js_files": [
+   {
+    "url": "/_next/static/chunks/1255-caa42d4444371779.js",
+    "raw": 174364,
+    "gz": 46723,
+    "br": 45180,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/2287-4cf916940dedf314.js",
+    "raw": 195639,
+    "gz": 56233,
+    "br": 56171,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/44530001-a2d65df546af1ff5.js",
+    "raw": 62501,
+    "gz": 13191,
+    "br": 13855,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+    "raw": 173020,
+    "gz": 54243,
+    "br": 54473,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/7599-c0c63ab267be3e8c.js",
+    "raw": 26678,
+    "gz": 9874,
+    "br": 10276,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/7824-e20e30250cc6b426.js",
+    "raw": 12593,
+    "gz": 4580,
+    "br": 4784,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-5fcfc9c2b0c24e78.js",
+    "raw": 8220,
+    "gz": 3373,
+    "br": 3390,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/app/page-dd50c075cbc827d3.js",
+    "raw": 2495,
+    "gz": 1214,
+    "br": 1223,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/main-app-071a5d536381c5dc.js",
+    "raw": 560,
+    "gz": 228,
+    "br": 207,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "raw": 112594,
+    "gz": 39401,
+    "br": 40673,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/webpack-8a982a6ed47a8f6a.js",
+    "raw": 3623,
+    "gz": 1874,
+    "br": 1896,
+    "http": "200",
+    "enc_br_served": true
+   }
+  ],
+  "js_sum": {
+   "raw": 772287,
+   "gz": 230934,
+   "br": 232128
+  },
+  "css_sum": {
+   "raw": 60821,
+   "gz": 12358,
+   "br": 12507
+  }
+ },
+ "/": {
+  "html": {
+   "raw": 115671,
+   "gz": 19485,
+   "br": 16098,
+   "http": "200",
+   "enc_br_served": true
+  },
+  "css_files": [
+   {
+    "url": "/_next/static/css/a9b95f29e04912ec.css",
+    "raw": 50816,
+    "gz": 9159,
+    "br": 9222,
+    "http": "200",
+    "enc_br_served": true
+   }
+  ],
+  "js_files": [
+   {
+    "url": "/_next/static/chunks/1255-caa42d4444371779.js",
+    "raw": 174364,
+    "gz": 46723,
+    "br": 45257,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/2287-4cf916940dedf314.js",
+    "raw": 195639,
+    "gz": 56233,
+    "br": 56112,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/44530001-a2d65df546af1ff5.js",
+    "raw": 62501,
+    "gz": 13191,
+    "br": 13855,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+    "raw": 173020,
+    "gz": 54243,
+    "br": 54473,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/7599-c0c63ab267be3e8c.js",
+    "raw": 26678,
+    "gz": 9874,
+    "br": 10276,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/7824-e20e30250cc6b426.js",
+    "raw": 12593,
+    "gz": 4580,
+    "br": 4780,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-5fcfc9c2b0c24e78.js",
+    "raw": 8220,
+    "gz": 3373,
+    "br": 3390,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/app/page-dd50c075cbc827d3.js",
+    "raw": 2495,
+    "gz": 1214,
+    "br": 1223,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/main-app-071a5d536381c5dc.js",
+    "raw": 560,
+    "gz": 228,
+    "br": 207,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+    "raw": 112594,
+    "gz": 39401,
+    "br": 40755,
+    "http": "200",
+    "enc_br_served": true
+   },
+   {
+    "url": "/_next/static/chunks/webpack-8a982a6ed47a8f6a.js",
+    "raw": 3623,
+    "gz": 1874,
+    "br": 1896,
+    "http": "200",
+    "enc_br_served": true
+   }
+  ],
+  "js_sum": {
+   "raw": 772287,
+   "gz": 230934,
+   "br": 232224
+  },
+  "css_sum": {
+   "raw": 50816,
+   "gz": 9159,
+   "br": 9222
+  }
+ },
+ "/data/jobs/authorities.json": {
+  "raw": 109517,
+  "gz": 11639,
+  "br": 12026,
+  "http": "200",
+  "enc_br_served": true
+ },
+ "/data/jobs/posts.json": {
+  "raw": 59953,
+  "gz": 6857,
+  "br": 7245,
+  "http": "200",
+  "enc_br_served": true
+ },
+ "/data/jobs/search-index.json": {
+  "raw": 62840,
+  "gz": 12227,
+  "br": 12423,
+  "http": "200",
+  "enc_br_served": true
+ }
+}
