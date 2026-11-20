@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20T19:15:25.356Z",
+ "generated": "2026-11-20T19:42:45.621Z",
  "results": [
   {
    "id": "T1",
@@ -894,16 +894,16 @@
    "id": "T5",
    "requirement": "Bytes and dependency diff (M2 JS ≤ 25 KB gz; no new packages)",
    "status": "PASS",
-   "detail": "M2 JS 3029 B gz (budget 25,600 B); CSS 5368 B gz; package files changed: none; non-builtin imports: 0",
+   "detail": "M2 JS 3029 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "M2 JS 33493 B gz (budget 25,600 B); CSS 5368 B gz; package files changed: none; non-builtin imports: 0"
+    "detail": "M2 JS 33498 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
    },
    "evidence": {
     "js_gz_bytes": 3029,
     "js_budget_bytes": 25600,
-    "css_gz_bytes": 5368,
+    "css_gz_bytes": 5394,
     "package_diff": "none",
     "external_imports": []
    },
@@ -913,11 +913,11 @@
    "id": "T6",
    "requirement": "CLS < 0.05 on every page",
    "status": "PASS",
-   "detail": "CLS on 7 pages at 390 px: max 0.0009; 0 at or above 0.05",
+   "detail": "CLS on 7 pages at 390 px: max 0.0019; 0 at or above 0.05",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "CLS on 7 pages at 390 px: max 0.2524; 1 at or above 0.05"
+    "detail": "CLS on 7 pages at 390 px: max 0.2548; 1 at or above 0.05"
    },
    "evidence": [
     {
@@ -938,7 +938,7 @@
     },
     {
      "path": "/jobs/post/accountant/",
-     "cls": 0.0009
+     "cls": 0.0019
     },
     {
      "path": "/jobs/authority/adibasikalyan-gov-in/",
@@ -977,51 +977,86 @@
   {
    "id": "T8",
    "requirement": "Bengali runs carry lang=\"bn\"",
-   "status": "PARTIAL",
-   "detail": "0 Bengali text runs rendered (corpus: 0 Bengali names); 0 without lang=\"bn\". Glyph rendering on phones is not verified here: CI fonts differ from phone fonts.",
+   "status": "PASS",
+   "detail": "4 widths: lang=bn true, text preserved true, Bengali face true, overflow 0 true; break-it caught true. Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts).",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "1 Bengali text runs rendered (corpus: 0 Bengali names); 1 without lang=\"bn\". Glyph rendering on phones is not verified here: CI fonts differ from phone fonts."
+    "detail": "4 widths: lang=bn false, text preserved true, Bengali face true, overflow 0 true; break-it caught true. Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts)."
    },
-   "evidence": [
-    {
-     "path": "/jobs/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
+   "evidence": {
+    "test": "M2-T8",
+    "fixture": {
+     "authority": "adibasikalyan-gov-in",
+     "name_bn": "পশ্চিমবঙ্গ লোক সেবা আয়োগ",
+     "note": "test-only fixture; production data untouched"
     },
-    {
-     "path": "/jobs/sites/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
+    "limitation": "Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts).",
+    "static_check": {
+     "ok": true,
+     "text": "পশ্চিমবঙ্গ লোক সেবা আয়োগ"
     },
-    {
-     "path": "/jobs/notices/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
+    "rows": [
+     {
+      "width": 360,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-360.png"
+     },
+     {
+      "width": 390,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-390.png"
+     },
+     {
+      "width": 768,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-768.png"
+     },
+     {
+      "width": 1280,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-1280.png"
+     }
+    ],
+    "break_it": {
+     "mutation": "remove lang=\"bn\"",
+     "caught": true
     },
-    {
-     "path": "/jobs/posts/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
-    },
-    {
-     "path": "/jobs/post/accountant/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
-    },
-    {
-     "path": "/jobs/authority/adibasikalyan-gov-in/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
-    },
-    {
-     "path": "/jobs/search/",
-     "bengali_runs": 0,
-     "without_lang_bn": []
-    }
-   ],
-   "seconds": 1
+    "verdict": "PASS"
+   },
+   "seconds": 6
   },
   {
    "id": "T9",
@@ -1185,21 +1220,21 @@
      "path": "/jobs/notices/",
      "controls": 2,
      "controls_printed": 0,
-     "pdf_bytes": 77170,
+     "pdf_bytes": 73201,
      "pdf_pages": 2
     },
     {
      "path": "/jobs/sites/",
      "controls": 1,
      "controls_printed": 0,
-     "pdf_bytes": 175307,
+     "pdf_bytes": 177749,
      "pdf_pages": 5
     },
     {
      "path": "/jobs/",
      "controls": 0,
      "controls_printed": 0,
-     "pdf_bytes": 54072,
+     "pdf_bytes": 51550,
      "pdf_pages": 2
     }
    ],
@@ -1208,25 +1243,25 @@
   {
    "id": "T12",
    "requirement": "List performance: p95 frame time under 4× CPU",
-   "status": "PASS",
-   "detail": "321 rows shown (NUMBERS 321); frame p50 16.70 ms, p95 16.70 ms under 4× CPU; limit 20 ms; control (home, 7 rows) p95 16.7 ms",
+   "status": "OPEN",
+   "detail": "321 rows shown (NUMBERS 321); frame p50 16.70 ms, p95 16.80 ms under 4× CPU; limit 16 ms; control (home, 7 rows) p95 16.8 ms",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "321 rows shown (NUMBERS 321); frame p50 50.00 ms, p95 50.10 ms under 4× CPU; limit 20 ms; control (home, 7 rows) p95 16.8 ms"
+    "detail": "321 rows shown (NUMBERS 321); frame p50 50.00 ms, p95 50.10 ms under 4× CPU; limit 16 ms; control (home, 7 rows) p95 16.8 ms"
    },
    "evidence": {
     "rows_shown": 321,
     "expected_rows": 321,
     "frames": 239,
     "p50_ms": 16.699999999999818,
-    "p95_ms": 16.700000000000273,
-    "limit_ms": 20,
+    "p95_ms": 16.799999999999955,
+    "limit_ms": 16,
     "control_home": {
      "path": "/jobs/",
      "frames": 239,
      "p50": 16.7,
-     "p95": 16.7
+     "p95": 16.8
     }
    },
    "seconds": 21

@@ -182,3 +182,10 @@ h1, h2, h3, p, dd, li { overflow-wrap: anywhere; }
 .chip { max-width: 100%; white-space: normal; text-align: left; }
 /* M2 rule: content-visibility:auto for long lists, instead of JS virtualisation */
 .jb-list > li.jb-row { content-visibility: auto; contain-intrinsic-size: auto 56px; }
+
+/* F2 defect fix (2026-11-19): the section switcher wraps instead of scrolling sideways. A horizontally
+   scrolling row hid items (e.g. "Do not conduct") with no visible cue. Root cause: overflow-x on the list. */
+.jb-switch ul { flex-wrap: wrap; overflow-x: visible; row-gap: var(--s-2); }
+/* M2-T10 fix (2026-11-19): at 320 px with 200% text one switcher label is wider than the viewport;
+   labels may wrap inside the viewport (root cause: nowrap on a fixed-size pill). */
+.jb-switch a { white-space: normal; max-width: 100%; text-align: center; }

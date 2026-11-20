@@ -2761,7 +2761,8 @@
    "start_date": "2026-11-02",
    "end_date": "2026-11-26",
    "deadline": "2026-11-26",
-   "public_state": "open"
+   "public_state": "open",
+   "notice_key": "advertisement-for-recruitment-of-additional-inspector-purely-on-contractual-basi"
   },
   {
    "slug": "notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-n",
@@ -2772,7 +2773,8 @@
    "start_date": "2026-11-17",
    "end_date": "2026-11-30",
    "deadline": null,
-   "public_state": "cancelled"
+   "public_state": "cancelled",
+   "notice_key": "notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-n"
   },
   {
    "slug": "notice-inviting-application-for-various-posts-under-backward-classes-welfare-tri",
@@ -2783,7 +2785,8 @@
    "start_date": "2026-11-19",
    "end_date": "2026-12-07",
    "deadline": "2026-12-07",
-   "public_state": "open"
+   "public_state": "open",
+   "notice_key": "notice-inviting-application-for-various-posts-under-backward-classes-welfare-tri"
   },
   {
    "slug": "panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-car",
@@ -2794,7 +2797,8 @@
    "start_date": "2026-02-08",
    "end_date": "2028-02-08",
    "deadline": null,
-   "public_state": "panel"
+   "public_state": "panel",
+   "notice_key": "panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-car"
   },
   {
    "slug": "pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangal",
@@ -2805,7 +2809,8 @@
    "start_date": "2026-02-08",
    "end_date": "2028-02-08",
    "deadline": null,
-   "public_state": "panel"
+   "public_state": "panel",
+   "notice_key": "pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangal"
   },
   {
    "slug": "recruitment-notification-under-department-of-health-family-welfare-office-of-the",
@@ -2816,7 +2821,8 @@
    "start_date": "2026-11-19",
    "end_date": "2026-12-03",
    "deadline": "2026-12-03",
-   "public_state": "open"
+   "public_state": "open",
+   "notice_key": "recruitment-notification-under-department-of-health-family-welfare-office-of-the-4a3377cc"
   },
   {
    "slug": "recruitment-notification-under-department-of-health-family-welfare-office-of-the",
@@ -2827,35 +2833,43 @@
    "start_date": "2026-11-05",
    "end_date": "2026-11-19",
    "deadline": "2026-11-19",
-   "public_state": "closing-soon"
+   "public_state": "closing-soon",
+   "notice_key": "recruitment-notification-under-department-of-health-family-welfare-office-of-the-98584f30"
   }
  ],
  "notice_vacancy": [
   {
+   "notice_key": "advertisement-for-recruitment-of-additional-inspector-purely-on-contractual-basi",
    "notice_slug": "advertisement-for-recruitment-of-additional-inspector-purely-on-contractual-basi",
    "vacancy_slug": "vac-006"
   },
   {
+   "notice_key": "notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-n",
    "notice_slug": "notice-for-cancellation-of-ayush-recruitment-under-national-ayush-mission-memo-n",
    "vacancy_slug": "vac-005"
   },
   {
+   "notice_key": "notice-inviting-application-for-various-posts-under-backward-classes-welfare-tri",
    "notice_slug": "notice-inviting-application-for-various-posts-under-backward-classes-welfare-tri",
    "vacancy_slug": "vac-003"
   },
   {
+   "notice_key": "panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-car",
    "notice_slug": "panel-i-c-w-recruitment-for-the-post-of-protection-officer-non-institutional-car",
    "vacancy_slug": "vac-002"
   },
   {
+   "notice_key": "pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangal",
    "notice_slug": "pannel-i-c-w-recruitment-for-the-post-of-counsellor-and-house-father-at-sumangal",
    "vacancy_slug": "vac-001"
   },
   {
+   "notice_key": "recruitment-notification-under-department-of-health-family-welfare-office-of-the-4a3377cc",
    "notice_slug": "recruitment-notification-under-department-of-health-family-welfare-office-of-the",
    "vacancy_slug": "vac-004"
   },
   {
+   "notice_key": "recruitment-notification-under-department-of-health-family-welfare-office-of-the-98584f30",
    "notice_slug": "recruitment-notification-under-department-of-health-family-welfare-office-of-the",
    "vacancy_slug": "vac-007"
   }

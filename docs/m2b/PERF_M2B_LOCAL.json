@@ -1,7 +1,7 @@
 {
  "meta": {
-  "measured_at": "2026-11-20T19:14:10Z",
-  "where": "LOCAL static serve of the candidate public/ tree (python http.server), NOT the live preview; live vitals to be re-measured after deploy",
+  "measured_at": "2026-11-20T19:43:53Z",
+  "where": "LOCAL static serve of the candidate public/ tree (python http.server), NOT the live preview",
   "device": "mobile 390x844 (Pixel 5 profile), 4x CPU, slow 4G 1.6 Mbps/150 ms",
   "runs": 3
  },
@@ -14,27 +14,27 @@
  "vitals_local": {
   "/jobs/": {
    "median": {
-    "lcp_ms": 515,
+    "lcp_ms": 494,
     "cls": 0,
     "tbt_ms": 0
    },
    "runs": [
     {
-     "lcp_ms": 560,
+     "lcp_ms": 530,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 2,
      "third_party": 0
     },
     {
-     "lcp_ms": 515,
+     "lcp_ms": 494,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 2,
      "third_party": 0
     },
     {
-     "lcp_ms": 499,
+     "lcp_ms": 486,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 2,
@@ -44,29 +44,29 @@
   },
   "/jobs/sites/": {
    "median": {
-    "lcp_ms": 625,
+    "lcp_ms": 641,
     "cls": 0,
-    "tbt_ms": 4
+    "tbt_ms": 15
    },
    "runs": [
     {
-     "lcp_ms": 651,
+     "lcp_ms": 643,
      "cls": 0,
-     "tbt_ms": 7,
+     "tbt_ms": 16,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 618,
+     "lcp_ms": 641,
      "cls": 0,
-     "tbt_ms": 3,
+     "tbt_ms": 15,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 625,
+     "lcp_ms": 639,
      "cls": 0,
-     "tbt_ms": 4,
+     "tbt_ms": 10,
      "requests": 3,
      "third_party": 0
     }
@@ -74,29 +74,29 @@
   },
   "/jobs/posts/": {
    "median": {
-    "lcp_ms": 536,
+    "lcp_ms": 531,
     "cls": 0,
     "tbt_ms": 0
    },
    "runs": [
     {
-     "lcp_ms": 536,
+     "lcp_ms": 531,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 535,
+     "lcp_ms": 528,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 546,
+     "lcp_ms": 532,
      "cls": 0,
-     "tbt_ms": 5,
+     "tbt_ms": 0,
      "requests": 3,
      "third_party": 0
     }
@@ -104,27 +104,27 @@
   },
   "/jobs/notices/": {
    "median": {
-    "lcp_ms": 512,
+    "lcp_ms": 511,
     "cls": 0,
     "tbt_ms": 0
    },
    "runs": [
     {
-     "lcp_ms": 507,
+     "lcp_ms": 516,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 512,
+     "lcp_ms": 509,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 3,
      "third_party": 0
     },
     {
-     "lcp_ms": 515,
+     "lcp_ms": 511,
      "cls": 0,
      "tbt_ms": 0,
      "requests": 3,
@@ -172,11 +172,11 @@
  "css_files": [
   "/jobs/assets/jobs.css"
  ],
- "css_gzip": 5343,
+ "css_gzip": 5369,
  "data": {
   "search-index.json": {
    "raw": 59671
   }
  },
- "note": "PERF_BASELINE.json (live, bbd1fe94) remains the comparison baseline and is NOT modified."
+ "note": "PERF_BASELINE.json (live, bbd1fe94) is the comparison baseline and is NOT modified."
 }

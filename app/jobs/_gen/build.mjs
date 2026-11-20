@@ -17,7 +17,9 @@ import { gzipSync } from "node:zlib";
 import * as C from "./composites.mjs";
 import { FRESHNESS } from "./freshness.mjs";
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
+// TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
+// Unset in production, where ROOT is the repository. Nothing in production data is read from it.
+const ROOT = process.env.APEXIA_BUILD_ROOT ? resolve(process.env.APEXIA_BUILD_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 // Departments are WITHHELD from every public page until their count is reconciled (owner ruling).
 const DEPTS_PUBLISHED = false;
 // "Today" for status (M3): the build date in Asia/Kolkata, yyyy-mm-dd.
@@ -73,7 +75,12 @@ const examSlugs = new Set(E.map((e) => e.slug));
 const deptSlugs = new Set(REL.departments.map((d) => d.slug));
 const regKeys = new Set(R.map((r) => r.key));
 const vacSlugs = new Set(REL.vacancy.map((v) => v.slug));
-const noticeSlugs = new Set(REL.notices.map((n) => n.slug));
+// Notice identity (Purulia fix, 2026-11-19): notice_key is unique; slugs may collide (80-char cut).
+// A notice_vacancy row keyed by slug is ambiguous, so it is rejected, not guessed.
+const noticeKeys = REL.notices.map((n) => n.notice_key);
+if (noticeKeys.some((k) => !k)) fails.push("notice without notice_key");
+if (new Set(noticeKeys).size !== noticeKeys.length) fails.push("notice_key is not unique");
+const noticeKeySet = new Set(noticeKeys);
 const dangling = (label, pairs, ok) => pairs.forEach((p) => { if (!ok(p)) fails.push(`dangling ${label}: ${JSON.stringify(p)}`); });
 dangling("post_department.post", REL.post_department, (r) => postSlugs.has(r.post_slug));
 dangling("post_department.dept", REL.post_department, (r) => deptSlugs.has(r.department_slug));
@@ -86,7 +93,7 @@ dangling("exam_authority.auth", REL.exam_authority, (r) => authSlugs.has(r.autho
 dangling("register_member.reg", REL.register_member, (r) => regKeys.has(r.register_key));
 dangling("register_member.auth", REL.register_member, (r) => authSlugs.has(r.authority_slug));
 dangling("vacancy.auth", REL.vacancy, (r) => !r.authority_slug || authSlugs.has(r.authority_slug));
-dangling("notice_vacancy.notice", REL.notice_vacancy, (r) => noticeSlugs.has(r.notice_slug));
+dangling("notice_vacancy.notice", REL.notice_vacancy, (r) => noticeKeySet.has(r.notice_key));
 dangling("notice_vacancy.vac", REL.notice_vacancy, (r) => vacSlugs.has(r.vacancy_slug));
 if (fails.length) {
   console.error("jobs-build: integrity failed\n  " + fails.join("\n  "));
@@ -103,7 +110,7 @@ const examBy = new Map(E.map((e) => [e.slug, e]));
 const deptBy = new Map(REL.departments.map((d) => [d.slug, d]));
 const regBy = new Map(R.map((r) => [r.key, r]));
 const vacBy = new Map(REL.vacancy.map((v) => [v.slug, v]));
-const noticeBy = new Map(REL.notices.map((n) => [n.slug, n]));
+const noticeBy = new Map(REL.notices.map((n) => [n.notice_key, n]));
 // Vacancy → notice is joined by the notice memo, not by slug.
 // DATA DEFECT (recorded, not repaired here): two notices share the slug
 //   "recruitment-notification-under-department-of-health-family-welfare-office-of-the"

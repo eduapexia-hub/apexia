@@ -2,7 +2,7 @@
 // break-it per test: the same check run on a deliberately broken copy of the built output MUST fail.
 // Run after `node app/jobs/_gen/build.mjs`. Writes docs/m2b/M2-T-RESULTS.json.
 // Needs Playwright (PW_PATH) and axe-core (AXE_PATH); both are test tools, not runtime dependencies.
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -21,7 +21,7 @@ const NUMS = JSON.parse(readFileSync(join(ROOT, "docs/NUMBERS.json"), "utf8")).n
 const numVal = (id) => NUMS.find((n) => n.id === id)?.value;
 const PAGES = ["/jobs/", "/jobs/sites/", "/jobs/notices/", "/jobs/posts/", `/jobs/post/${P[0].slug}/`, `/jobs/authority/${A[0].slug}/`, "/jobs/search/"];
 const WIDTHS = [360, 1280];
-const LIST_LIMIT_MS = 20; // AD-M2B-3 (revised 2026-11-19 on the owner's delegation): p95 frame ≤ 20 ms (50 fps) under 4× CPU. First measured limit was 16.7 ms = the vsync floor; see docs/m2b/RULINGS.md
+const LIST_LIMIT_MS = 16; // Authorised limit: LEAD_ORDERS.md (W13 M2-T12 "list performance"); ADDENDUM_1 line 60/193 "<16 ms". 16.7 and 20 were not sourced.
 
 // ---------------------------------------------------------------- server
 async function serve(dir, port) {
@@ -212,34 +212,15 @@ async function T7(ctx) {
 
 // ---------------------------------------------------------------- T8 Bengali: lang="bn" on every Bengali run
 async function T8(ctx) {
-  const page = await ctx.browser.newPage({ viewport: { width: 390, height: 844 } });
-  const rows = [];
-  for (const path of PAGES) {
-    await page.goto(ctx.base + path, { waitUntil: "load" });
-    const r = await page.evaluate(() => {
-      const bad = [];
-      let n = 0;
-      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-      while (walker.nextNode()) {
-        const t = walker.currentNode.textContent;
-        if (!/[\u0980-\u09FF]/.test(t)) continue;
-        n++;
-        const el = walker.currentNode.parentElement;
-        const lang = el.closest("[lang]")?.getAttribute("lang");
-        if (lang !== "bn") bad.push(t.trim().slice(0, 40));
-      }
-      return { bengali_runs: n, without_lang_bn: bad };
-    });
-    rows.push({ path, ...r });
-  }
-  await page.close();
-  const runs = rows.reduce((n, r) => n + r.bengali_runs, 0);
-  const bad = rows.flatMap((r) => r.without_lang_bn);
-  const corpusBn = A.filter((a) => (a.name_bn ?? "").trim()).length;
-  return { pass: bad.length === 0, partial: runs === 0, detail: `${runs} Bengali text runs rendered (corpus: ${corpusBn} Bengali names); ${bad.length} without lang="bn". Glyph rendering on phones is not verified here: CI fonts differ from phone fonts.`, evidence: rows };
+  // Runs the deterministic TEST-ONLY Bengali fixture (t8_bengali.mjs): genuine Bengali name in a temp copy,
+  // rendered by the real build templates. Reads the verdict it writes; never reports PASS on its own say-so.
+  const brk = existsSync(join(ctx.dir, "T8_BREAK"));
+  const r = spawnSync("node", [join(ROOT, "app/jobs/_tests/m2b/t8_bengali.mjs")], { encoding: "utf8", timeout: 600000, env: { ...process.env, T8_BREAK: brk ? "lang" : "" } });
+  const ev = JSON.parse(readFileSync(brk ? "/tmp/T8-BENGALI-break.json" : join(ROOT, "docs/m2b/T8-BENGALI.json"), "utf8"));
+  const pass = r.status === 0 && ev.verdict === "PASS";
+  return { pass, detail: `${ev.rows.length} widths: lang=bn ${ev.rows.every((x) => x.lang === "bn")}, text preserved ${ev.rows.every((x) => x.text_preserved)}, Bengali face ${ev.rows.every((x) => x.uses_bengali_face)}, overflow 0 ${ev.rows.every((x) => x.overflow_px === 0)}; break-it caught ${ev.break_it.caught}. ${ev.limitation}`, evidence: ev };
 }
 
-// ---------------------------------------------------------------- T9 44 px tap targets at 360 px
 async function T9(ctx) {
   const page = await ctx.browser.newPage({ viewport: { width: 360, height: 800 } });
   const rows = [];
@@ -362,8 +343,8 @@ const BREAK = {
   T4: (d) => { const f = join(d, "posts/index.html"); writeFileSync(f, readFileSync(f, "utf8").replace("<main", "<main><button></button>")); },
   T5: (d) => { const f = join(d, "assets/jobs.js"); const junk = require_random(40000); writeFileSync(f, readFileSync(f, "utf8") + `\nvar __pad="${junk}";\n`); },
   T6: (d) => { const f = join(d, "notices/index.html"); writeFileSync(f, readFileSync(f, "utf8").replace("</body>", "<script>setTimeout(function(){var x=document.createElement('div');x.style.height='300px';document.querySelector('main').prepend(x)},300)</script></body>")); },
+  T8: (d) => { writeFileSync(join(d, "T8_BREAK"), "lang"); }, // marker read by T8(): runs the lang-removed fixture
   T7: (d) => { const f = join(d, "assets/jobs.css"); writeFileSync(f, readFileSync(f, "utf8").replaceAll(/prefers-reduced-motion:\s*reduce/g, "prefers-reduced-motion: never")); },
-  T8: (d) => { const f = join(d, "notices/index.html"); writeFileSync(f, readFileSync(f, "utf8").replace("<main", "<main><p>আবেদন পত্র</p>")); },
   T9: (d) => { const f = join(d, "assets/jobs.css"); writeFileSync(f, readFileSync(f, "utf8").replace(/\.jb-btn\s*\{([^}]*?)min-height:\s*var\(--tap\)/, ".jb-btn {$1min-height: 20px")); },
   T10: (d) => { const f = join(d, "notices/index.html"); writeFileSync(f, readFileSync(f, "utf8").replace("<main", "<main><div style=\"width:600px;height:10px\"></div>")); },
   T11: (d) => { const f = join(d, "assets/jobs.css"); writeFileSync(f, readFileSync(f, "utf8").replaceAll("@media print", "@media printx")); },

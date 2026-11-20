@@ -419,3 +419,5 @@ h1, h2, h3, p, dd, li { overflow-wrap: anywhere; }
 .jb-chips li { max-width: 100%; }
 .chip { max-width: 100%; white-space: normal; text-align: left; }
 .jb-list > li.jb-row { content-visibility: auto; contain-intrinsic-size: auto 56px; }
+.jb-switch ul { flex-wrap: wrap; overflow-x: visible; row-gap: var(--s-2); }
+.jb-switch a { white-space: normal; max-width: 100%; text-align: center; }
