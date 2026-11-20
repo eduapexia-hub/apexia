@@ -99,6 +99,7 @@ Typed-stale grep on live HTML (`curl | grep`): `352`, `99 posts`, `265`, `263` �
 - AD-W2b-8: the 12 pre-FX8 exam links are accepted, because each passes the verbatim check today. The W2-A record is wrong and needs correcting (OI-W2b-2).
 
 ## 5. Open items
+X4 re-run after the W2b changes: 9/9 PASS (`apexia_synthesis/X4_EXIT_TESTS.md`); public JSON and live pages contain no internal field, no UNRESOLVED state, and no "not named by the corpus" sentence.
 - OI-W2b-1 — FX9 provenance BLOCKED (24.4 %). Needs a source-line recovery pass. Owner decision.
 - OI-W2b-2 — W2-A record says 9 links; the database holds 12 from that pass. Owner to correct the W2-A record. All 12 pass the verbatim check.
 - OI-W2b-3 — Seeded 25: 22 verbatim. `assistant-teacher-classes-ix-x-secondary` stays NO-EXAM-NAMED (its list line names no exam) — owner judgement. The 191 NO-EXAM-NAMED rows are spot-checked (25), not fully verified.
@@ -107,6 +108,7 @@ Typed-stale grep on live HTML (`curl | grep`): `352`, `99 posts`, `265`, `263` �
 - OI-W2b-6 — `/jobs/design` cold landing 225.4 KB gz and LCP 1,756 ms are measured on a local build with the flag, because production excludes the route. Waived to W3-SHELL, expires W3.
 - OI-W2b-7 — R18 scope decision: the public `index.html` says "Kolkata Police's 5,893 posts" (a news count, typed, not a NUMBERS key). Owner decides whether this must come from NUMBERS.
 - OI-W2b-8 — The `/jobs/design` LCP is not measured live (the route is empty in production by design).
+- OI-W2b-9 — X4 T5 (typed-number lint) passed while `public/jobs-skeleton.html` carried a typed "263 authorities": T5 does not scan `public/*.html`. R18 (`scripts/assert-r18.mjs`) now covers that case at build time. Owner decision: extend T5 to `public/**/*.html`, or keep R18 as the only gate.
 
 ## 6. PERF (P8)
 Cold-landing JS: `/jobs-skeleton` (live) **3,697 B gz — PASS** (cap 90 KB, target 30 KB). `/jobs/design` (local build) **225.4 KB gz — BREACH, waived W3-SHELL**. Site home `/` (live) **225.2 KB gz — BREACH, site-wide, W3-SHELL**. Jobs chunk 1,214 B gz; M2 total 6,338 B gz; LCP `/jobs-skeleton` 524 ms (live), `/jobs/design` 1,756 ms (local), `/` 3,388 ms (live). CLS `/jobs-skeleton` 0 (live, 8/8 cold).
