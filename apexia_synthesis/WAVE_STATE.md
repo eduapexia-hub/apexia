@@ -54,11 +54,11 @@ Updated: 2026-11-20 (W2 — fixes done, posts audited) · NUMBERS.json: 80 numbe
 | FX6 | performance baseline + gate | **PASS** | `docs/PERF_BASELINE.json`, `docs/BUDGETS.md`, `app/jobs/_tests/assert-perf.mjs` | this wave |
 | W2-A | exam-link audit | **PARTIAL** — all 236 scanned, 9 links fixed, 6 rejected; per-post hand check is `W2-A2` | `apexia_synthesis/w2/W2A_EXAM_LINKS.json` | this wave |
 | W2-B | post junk | **PASS** — 4 artefacts deleted, 3 short names kept with reasons | `apexia_synthesis/w2/W2B_JUNK.md` | this wave |
-| W2-B2 | per-post `source_line` provenance | **OPEN** | — | — |
+| W2-B2 | per-post `source_line` provenance | **BLOCKED (R4)** — 85/348 = 24.4 % unverified vs 5 % bar | `docs/w2/post_provenance.csv` | W2b |
 | W2-C | merged exams | **PASS** — `jobs.exam.variants`, 35 exams, 16 multi-row | `apexia_synthesis/w2/W2_REPORT.md` | this wave |
 | W2-D | categories | **PARTIAL** — 19 categories sum to 277; 18 register-member rows need a remap | `apexia_synthesis/w2/W2D_CATEGORIES.md` | this wave |
-| W2-D2 | remap the 18 register members, then delete | **OPEN** | — | — |
-| W2-A2 | hand-check every remaining zero-link post | **OPEN** | — | — |
+| W2-D2 | remap the 18 register members, then delete | **PASS** — 9 duplicates remapped and deleted, 6 reclassified, 70 members intact, 0 dangling | `docs/w2/unscheduled_hosts.md`, DB fingerprint 2ec3…→1654… | W2b |
+| W2-A2 | hand-check every remaining zero-link post | **PASS with open items** — 220 enumerated; 9 LINK-ADDED (5 demoted); 191 NO-EXAM-NAMED; 20 UNRESOLVED; see OI-W2b-2/3 | `docs/w2/zero_link_posts.csv`, `docs/w2/seeded_quotes.csv` | W2b |
 | W2-PERF-LCP | LCP for a client-rendered route in headless Chromium | **OPEN** | `docs/BUDGETS.md` §4 | — |
 
 ## C. Task IDs opened by the W1 wave
@@ -83,3 +83,29 @@ Updated: 2026-11-20 (W2 — fixes done, posts audited) · NUMBERS.json: 80 numbe
 | W5-VOLUMES | 6 specialised universities, ULBs, Notified Areas (R14 quotes) | **OPEN** | W5 |
 | W6-CRAWL | X1 pass C crawl, batches of 25, robots, resumable | **OPEN** | W6 |
 | W7-ROUTES | production-egress matrix, repeats, DoH, listing pages, SPN | **OPEN** | W7 |
+
+## W2b (ADDENDUM 2) — progress, updated per task
+
+| Task | Status | Evidence |
+|---|---|---|
+| FX10 register fix | PASS | DB fingerprint 2ec3f6716421145bd3689e7726e2f2b2 → 1654c7fd30b3ef570b1d73bdf44ae83e; register counts 11/31/7/21 = 70; 9 duplicates removed, 6 reclassified; 0 members point at a deleted row; break-its fail as they must |
+| FX8 zero-link enumeration | PASS (with 5 demotions) | `docs/w2/zero_link_posts.csv` 220 rows, 9 batch commits; 5 LINK-ADDED rows demoted to AMBIGUOUS (designation not verbatim on cited line, D38); exam_link_state LINKED 137 / NO-EXAM-NAMED 192 / UNRESOLVED 19 (all 348 posts); seeded 25: 22 verbatim, 3 mismatch recorded in `docs/w2/seeded_quotes.csv` |
+| FX9 provenance | BLOCKED (R4) | `docs/w2/post_provenance.csv` 348 rows; 18 no line + 67 alias-only = 85/348 = 24.4 % unverified (threshold 5 %) |
+| FX11a JS-off | PASS (cause found) | `/jobs/design` renders its content in the static HTML when built with APEXIA_INCLUDE_DESIGN=1 (75 words JS-off). The live 5-word result is the production gate in `page.tsx` (returns null unless the flag is set), not client rendering. No `use client` in app/jobs. |
+| FX11b LCP | MEASURED, waived to W3-SHELL | new headless Chromium 159 (channel chromium), 4× CPU, 1.6 Mbps/150 ms, median of 3: /jobs/design 1,756 ms; /jobs-skeleton 272 ms; assert-perf fails above 1,000 ms unless waived |
+| FX12 handover/budgets/errata | DONE | BUDGETS cold-landing row; ERRATA E-W2b-1; PART J log in `HANDOVER_PART_J_W2B.md` |
+| FX7 receipts | IN PROGRESS | W2_REPORT and R13 proof pending push |
+| FX7 receipts | RE-OPENED then re-done (see W2b recheck below) | docs/W2B_REPORT.md | — |
+
+## W2b RECHECK (after the first W2b report was reviewed)
+
+| Item | Status | Evidence |
+|---|---|---|
+| R18 build gate | PASS — built into `npm run build` after `next build`; break-it fails (263 in markup and in JS) | `scripts/assert-r18.mjs`, `scripts/render-jobs-skeleton.mjs` |
+| Skeleton counts from NUMBERS | PASS — 263 (stale) → 268 from NUMBERS | `scripts/jobs-skeleton.src.html` |
+| CLS on /jobs-skeleton | FIXED — 0.1309 → 0 over 8 cold runs (fixed-height panels); the fake "W2b-CLS" waiver removed | `docs/PERF_BASELINE.json` |
+| Seeded row `assistant-teacher-secondary-school` | corrected twice — NO-EXAM-NAMED was wrong; LINK added, then reverted to AMBIGUOUS (not verbatim, D38) | `docs/w2/zero_link_posts.csv` |
+| Link-count reconciliation | OPEN — DB holds 12 evidence-bearing links the W2-A report does not list (all 12 pass the verbatim check today) | OI-W2b-3 |
+| W2 report table | corrected — FX1–FX6 mapped from WAVE_STATE, not guessed | `docs/W2_REPORT.md` |
+
+| W2b report (R17) | rendered from template, rechecked; WAVE COMPLETE claim pending owner review | docs/W2B_REPORT.md, docs/W2_REPORT.md | this commit |

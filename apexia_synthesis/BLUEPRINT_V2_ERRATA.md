@@ -18,3 +18,10 @@ since contradicted. Read Blueprint v2 with this file open beside it.
 
 Every value above is read from `docs/NUMBERS.json` at generation time. Re-run
 `apexia_kit/tools/gen_numbers.py` and this table re-renders.
+
+## E-W2b-1 — cadence on 44 hosts (D36 vs Blueprint v2 §5)
+
+- **v2 §5:** archive-read and quiet bodies are COLD (daily).
+- **D36:** 44 hosts have `watch_config.cadence = none` (no schedule) until W7 measures their routes.
+- **Resolution (W2b):** keep "no cadence" until W7. `identity.cadence_sum` counts the 44 as an explicit `unscheduled` bucket (sum 218 = 218). Host list with routes: `repo/docs/w2/unscheduled_hosts.md`.
+- **Status:** conflict logged; v2 §5 is not changed by this entry. Decision to schedule these hosts belongs to W7.
