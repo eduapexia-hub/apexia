@@ -51,3 +51,7 @@ Defects found this session
 - Medium (governance): RESET recovered from 476e816, not in HEAD; restoration is an owner decision.
 
 Security note (no value recorded): `public/jobs-skeleton.html` (in HEAD before this session) embeds a Supabase `anon`-role key. It is public by design, but the skeleton page calls the Supabase host from the browser. Not part of the Jobs routes; flagged for owner review.
+
+
+## Update — final closure pass (eea52b1, deployment af124f66)
+See `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md`. Verdict: **M2B NOT COMPLETE — M2-T12 OPEN.** T1–T11 PASS (T8 with test-only fixture; physical device NOT PERFORMED, owner-accepted). M3 NOT authorised.
