@@ -22,3 +22,10 @@ Every number below is a `docs/NUMBERS.json` key (R19). Regenerated 2026-11-20 by
 - RL1 — FX9 provenance bar (5 %, 7.8 % measured): WAIVED by lead. The lead's word is "WAIVED"; it is not one of the R1 status words, so it is recorded as the lead's term.
 - RL2 — K1 live LCP 346–364 ms: CLOSED by lead ruling, under the 1.0 s budget.
 - LD17 performance waivers: unchanged (`docs/PERF_WAIVERS.json`, two `/jobs/design` entries). RL6 removes them in F2.
+
+## Known data defects (recorded, not repaired)
+- **Slug collision (Purulia notices).** Two notices share the 80-character slug `recruitment-notification-under-department-of-health-family-welfare-office-of-the` (memo 990 and memo 1039). `notice_vacancy` joins by slug, so it maps both windows to one notice. Public pages join vacancy to notice by memo text instead, and show a window's status only when the memo agrees.
+- **Zero-link evidence gaps.** 3 of the 216 rows in `docs/w2/zero_link_posts.csv` have no earlier evidence row; their evidence fields are blank.
+- **Department count unreconciled.** Database 50, category `departments` 46, handover 47. Withheld from every published page.
+- **Exam links, public versus database.** Database `exam_post` 145 rows; 10 of them belong to internal-only posts, so the public file has 135.
+- **Syllabus topics.** `exams.json` has no topic field; 0 of 35 exams have topics present (`docs/f1/syllabus_completeness.csv`).
