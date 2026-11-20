@@ -30,7 +30,12 @@ Brotli is the live server's `br` transfer (curl `Accept-Encoding: br`), not a lo
 | live `09ebe04a` (6119aea) | 2×5 | 376 | — | — | prior |
 Local A/B (static, same machine): W2-era 268/292 medians; HEAD 274/284 — within noise.
 
-## K1 — owner reading 524 ms
+## K1 — owner reading 524 ms (updated for final deployment 4ff6b482 = 1e15593)
+- Source of 524: `docs/PERF_BASELINE.json` "live" block, `/jobs-skeleton.html`, runs [556, 524, 452], median 524, deployment bbd1fe94 @ d4b1fc1. The W2 figure 328 is the "routes" block of the same file (and BUDGETS.md line 61).
+- Same deployment re-measured later (fx14_lcp, 2×5 runs): medians 346 and 346. Not reproduced.
+- Final deployment 4ff6b482 (= 1e15593, final HEAD): /jobs-skeleton runs [372, 328, 364, 364, 352], median 364; TBT median 17; CLS 0.
+- Home `/` (outside Jobs, measure only, R15): LCP runs [3444, 3388, 3360], median 3388.
+
 - Owner reported live `/jobs-skeleton` LCP 524 ms against W2 baseline 328 ms.
 - Measured live at 6119aea (W2-era), 55ba668, d4b1fc1, ee9a274 and 0d8316f: medians 346–400 ms; pooled run range 300–476 ms across 30+ runs.
 - 524 ms is not reproduced. The W2 baseline 328 ms sits inside the observed run range. The code path that differs between these deployments (the third-party fetch) is removed in 0d8316f and does not change the LCP median on the live page.

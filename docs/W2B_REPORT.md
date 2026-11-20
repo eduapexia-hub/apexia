@@ -1,88 +1,106 @@
-# W2b-CLOSE checkpoint report (ADDENDUM 3, FX13–FX18)
+# W2b-CLOSE report (ADDENDUM 3, FX7–FX18)
 
-Status: **OPEN — checkpoint, not complete.** FX13 is PASS. FX14–FX18 are OPEN. W2b is not closed and W3 has not started.
+Branch `jobs/m0-skeleton`. Final commit `1e15593`, live on Cloudflare deployment `4ff6b482` (success). Date 2026-11-20.
 
-## 1. Six-line summary
+Verdict: **W2b is NOT complete.** FX9 and FX18 are BLOCKED-2. FX7, FX8, FX11, FX12, FX14 and FX16 are PARTIAL. No "WAVE W2b COMPLETE" line is issued (R20 is not met). W3 has not started.
 
-1. FX13 done: the ledger of every change since W1 is generated from data (`docs/w2/ledger_changes.md`).
-2. The nine authorities removed by FX10 were all named-no-URL duplicates. No watch row, contact row, authority link or register count was lost.
-3. FX10 is re-graded PASS. Two merges are logged as AGENT DECISIONS with reversals (AD-FX13-1, AD-FX13-2).
-4. Break-it for assert-perf passes → fails (exit 1) → restores with matching checksum.
-5. HEAD `ee9a274` is live as deployment `3721468e` (success). Live counts match the database. No stale typed count on the Jobs pages.
-6. Still OPEN: speed proof (FX14), R18 closure (FX15), exam-link audit (FX16), provenance unblock (FX17, FX9 currently BLOCKED), status hygiene (FX18).
+---
 
-## 2. Task | Verdict | Artefact | Commit
+## 1. Status by item (R1 words only)
 
-| Task | Verdict | Artefact | Commit |
-|---|---|---|---|
-| FX7 receipts | PARTIAL | `docs/W2_REPORT.md` (not re-rendered after FX13); FX7b explanations now in the ledger | 0f45b12 |
-| FX8 zero-link enumeration | PARTIAL | `docs/w2/zero_link_posts.csv`; open items in FX16 | b5c3575 |
-| FX9 post provenance | BLOCKED (R4, 24.4 % unverified) | `docs/w2/post_provenance.csv`; unblock in FX17 | 85e2a7e |
-| FX10 register fix | PASS (AD-FX13-1, AD-FX13-2) | `docs/w2/ledger_changes.md` §2 | 183b22f |
-| FX11 design route speed | PARTIAL (see FX14) | `docs/PERF_BASELINE.json` | 43499d7 |
-| FX12 handover, budgets, errata | PARTIAL (see FX14) | `docs/BUDGETS.md`, `BLUEPRINT_V2_ERRATA.md` | 85e2a7e |
-| FX13 ledger and receipts | PASS | `docs/w2/ledger_changes.md`, `docs/w2/assert_perf_breakit.txt` | 183b22f |
-| FX14 speed proof | OPEN | — | — |
-| FX15 R18 closure | OPEN | OI-FX13-1 | — |
-| FX16 exam-link audit closure | OPEN | — | — |
-| FX17 provenance unblock | OPEN | — | — |
-| FX18 status hygiene | OPEN | — | — |
+| Item | Status | Evidence |
+|---|---|---|
+| FX7 receipts | PARTIAL | `docs/W2_REPORT.md` is not re-rendered after FX13 (still shows 137/211 wave-era numbers). |
+| FX8 zero-link enumeration | PARTIAL | `docs/w2/zero_link_posts.csv` has 220 rows; live zero-link posts = 216 (`posts.zero_link`). 4-row gap not reconciled. |
+| FX9 post provenance | BLOCKED-2 | 27 / 348 = 7.8 % UNTRACED (`provenance.unverified`, `provenance.unverified_pct`); bar 5 % (LD18). `docs/w2/untraced_posts.csv`. |
+| FX10 register fix | PASS | 268 authorities = `authorities.total` = live `/data/jobs/authorities.json` (268). Ledger in repo (`183b22f`, regenerated). AD-FX13-1/2. |
+| FX11 design route speed | PARTIAL | `/jobs/design` waived to W3-SHELL (LD17). Live LCP null (no LCP element). |
+| FX12 handover, budgets, errata | PARTIAL | Waits on the FX14 K1 decision. |
+| FX13 ledger and receipts | PASS | `docs/w2/ledger_changes.md` regenerated; `reason()` corrected for exam-link rows (150 rows = 129 + 21 at the time) and the zero-link CSV note (commit `7a65e15`). |
+| FX14 speed proof | PARTIAL | Third-party fix live (0 on load, `9f5a01f2`). LCP, TBT, CLS and sizes measured (section 3). K1 open. `docs/w2/fx14/FX14_RECORD.md`. |
+| FX15 R18 closure (K7) | PASS | `scripts/assert-r18.mjs` scans `out/**` and `public/*.html`. Jobs surface 12 typed counts, all NUMBERS values. Outside-Jobs hits reported, not failed. |
+| FX16 exam-link audit (K3, seeded, UNRESOLVED) | PARTIAL | K3 gap closed (21 → 16, rule applied). UNRESOLVED 26 → 0 (AD-FX16-4). Recall test 22/25 before corrections. `docs/w2/fx16/FX16_RECORD.md`. |
+| FX17 provenance trace (LD18) | PASS | 85 posts traced by three methods: 58 traced, 27 untraced. `docs/w2/fx17/FX17_18_RECORD.md`. |
+| FX18 untraced ≤ 5 % or BLOCKED-2 | BLOCKED-2 | 7.8 % > 5 %. Breakdown in `docs/w2/untraced_posts.csv` (27 rows; every token present in corpus, wording differs). Reported to lead. |
 
-## 3. Evidence excerpts
+Owner findings (ADDENDUM 3):
 
-**FX13a: the nine authorities (all origin named-no-URL, host null, contact fields empty before and after).**
-```
-pscwb     → psc-wb-gov-in        WebsitesTotalJobs__BestOne.txt:18
-wbprb     → prb-wb-gov-in        1stSearch__WebsiteLists.txt:16
-wbcssc    → westbengalssc-com    1stSearch__WebsiteLists.txt:25
-wbbpe     → wbbpe-wb-gov-in      1stSearch__WebsiteLists.txt:24   (was cited as 17ff — corrected)
-wbhrb     → hrb-wb-gov-in        1stSearch__WebsiteLists.txt:17   (line names wbhrb.in — AD-FX13-2)
-madrasah-service-commission → wbmsc-com        1stSearch__WebsiteLists.txt:27
-college-service-commission  → wbcsc-org-in    1stSearch__WebsiteLists.txt:26
-wb-municipal-service-commission → mscwb-org    1stSearch__WebsiteLists.txt:18
-prd-dlsc-wbprms → wbprms-in            Ecosystem__EcosystemA.pdf.txt:149-151
-```
-Counts: authority 277 → 268; named-no-URL 49 → 40; watch_config 218 → 218; authority_post 380 → 380; register_member 70 → 70.
+| K | Status | Note |
+|---|---|---|
+| K1 live LCP 524 ms | OPEN | Not reproduced at the same deployment (346 ms, 10 runs). The 524 reading is in `PERF_BASELINE.json` "live" block (3 runs, bbd1fe94). Lead decision. |
+| K2 owner waivers invalid | PASS | Sole waiver source `docs/PERF_WAIVERS.json`; one LD17 waiver (two rule entries). Break-it: `docs/w2/fx14/waiver_breakit.txt`. |
+| K3 9 vs 21 evidence links; zero-link CSV | PARTIAL | Evidence gap closed (16 rows, all rule COUNTS). CSV 220 vs live 216 still open. |
+| K4 seeded 22/25, 20 UNRESOLVED | PARTIAL | UNRESOLVED resolved (0). Seeded table corrected (`seeded_quotes_fx16.csv`). Recall 22/25 before corrections; sample is 25 rows. |
+| K5 authorities 277 → 268 | PASS | FX10 re-graded PASS (ledger in repo, checked against live). |
+| K6 HEAD vs Cloudflare | PASS | `ac3f776` = deployment `589990eb` (success). Final `1e15593` = `4ff6b482` (success). |
+| K7 typed counts in `out/` | PASS | FX15 scan extended. |
+| K8 status words | PASS | This report and the status file use R1 words only. |
+| K9 85 / 348 posts without source line | BLOCKED-2 | Now 27 untraced (FX18). |
+| K10 wrong gate | PASS | R20 applied: no COMPLETE line. |
 
-**FX13c: assert-perf break-it.** Full output in `docs/w2/assert_perf_breakit.txt`. Summary: PASS (exit 0) → 5,000 random declarations appended → "M2 total 88408 B gz > 25600 B" (exit 1) → restored, sha256 `d145755e…` matches → PASS (exit 0).
+## 2. What changed in this wave
 
-**FX13d: R13 for HEAD.** Latest deployments: `3721468e` = `ee9a274` success; `589990eb` = `ac3f776` success. Live (alias `jobs-m0-skeleton.apexiawb.pages.dev`, identical bytes on `3721468e`):
-- authorities.json 268 rows (109,517 B); posts.json 348 (59,953 B); search-index.json 658 (62,840 B); exams.json 35; notices.json 7; registers.json 4.
-- CSV data rows: authorities 268, posts 348, exams 35, notices 7, registers 4.
-- Stale strings ("352", "277", "671", "675", "263", "265", "99 posts") on `/jobs-skeleton`, `/jobs/design`, `/about`: 0 hits.
-- `/` contains "5,893" (see OI-FX13-1).
+- `0d8316f` FX14a: skeleton makes no data request on first paint (6 Supabase GETs moved to first interaction). `docs/PERF_WAIVERS.json` (LD17). `assert-perf` reads only the waiver file; fails on stale or expired waivers; Jobs routes only. Break-it: `docs/w2/fx14/waiver_breakit.txt` (5 steps, sha256 restored).
+- `052b155` FX14 record (perf line, K1, AD-FX14-1).
+- `7a65e15` FX13 `reason()` corrected; ledger and `docs/NUMBERS.json` regenerated.
+- `6f91399` FX15 / FX16: typed-count scan extended; K3 rule applied (AD-FX16-1..3); UNRESOLVED resolved (AD-FX16-4); seeded table corrected; recall test.
+- `1e15593` FX17 / FX18: 85 posts traced (three methods); `provenance_state` added to `docs/w2/post_provenance.csv` (internal); `docs/w2/untraced_posts.csv`; FX9 BLOCKED-2.
+- Live: `9f5a01f2` (0d8316f), `4ff6b482` (1e15593) deployed and measured.
 
-## 4. AGENT DECISIONS
+## 3. Perf line (every wave)
 
-- **AD-FX13-1 (LD2 vs FX10).** LD2 says the ledger total is unchanged when a URL is found. FX10 (ADDENDUM 2) deleted nine named-no-URL duplicates, so the total fell 277 → 268. The bodies are now represented by canonical corpus rows. Reversal: restore the nine rows as origin named-no-URL and repoint the register members back to them.
-- **AD-FX13-2 (canonical choice for WBHRB and WBBPE).** WBHRB was merged into `hrb-wb-gov-in` (host hrb.wb.gov.in). Its own corpus line (1stSearch:17) names `wbhrb.in`, which is already a separate corpus row `wbhrb-in`. WBBPE was merged into `wbbpe-wb-gov-in` (host wbbpe.wb.gov.in). Its corpus line (1stSearch:24) names `wbbpe.org`, which is already a corpus row `wbbpe-org`. Kept as merged because the names match exactly. Reversal: repoint those two register memberships to `wbhrb-in` and `wbbpe-org`.
-- **AD-FX13-3 (evidence correction).** The FX10 script cited WBBPE at "17ff". The correct line is 1stSearch__WebsiteLists.txt:24. The ledger uses the correct line; the script is not edited (history preserved).
+Live deployment `4ff6b482` (commit `1e15593`). Transfer bytes as served (raw / gzip / brotli). Source: `docs/w2/fx14/perf_line_1e15593.json`, `cold_deploy_1e15593.json`.
 
-## 5. Open items
+- **/jobs-skeleton** HTML 20,920 / 6,897 / 6,928 B. JS 0 external (inline 11,828 raw / 3,933 gz). CSS inline. Cold-landing JS 3,933 B gz. Delta vs baseline 3,697 B gz: **+236 B** (first-interaction activation code). LCP median of 3 (runs 372, 328, 364) = **364 ms** (5-run median 364). CLS 0. TBT median 17 ms. Requests on load 1; third-party on load **0** (baseline live: 6).
+- **/jobs/design** (WAIVED, LD17, expires W3-SHELL). HTML 16,792 / 4,062 / 4,052 B. JS 772,287 / 230,966 / 232,189 B (11 files). CSS 60,821 / 12,358 / 12,533 B (2 files). Cold-landing JS **230,966 B gz = 225.5 KiB** vs LD15 budget 90 KB (waived). Delta vs PERF_BASELINE cold JS gz 230,783: +183 B. LCP: null in 3 of 3 runs (no LCP element on the live page; TBT median 146 ms). CLS 0.
+- **/ (site home, outside Jobs, measure only, R15)** HTML 115,671 / 19,484 / 16,099 B. JS 772,287 / 230,934 / 232,267 B (11). CSS 50,816 / 9,229 / 9,222 B. LCP median 3,388 ms (3 runs). Not edited.
+- **Data**: `authorities.json` 109,517 / 11,639 / 12,026 B; `posts.json` 59,953 / 6,857 / 7,245 B; `search-index.json` 62,840 / 12,227 / 12,453 B.
+- **Aggregate Jobs gate** (`assert-perf`): M2 6,338 B gz (budget 25,600), jobs chunk 1,214 B gz, third-party 0. PASS, with one WAIVED entry (`/jobs/design`).
 
-- **OI-FX13-1** `/` (site home, outside Jobs) contains "Kolkata Police's 5,893 posts…". This sentence is not in the corpus. R15 bars editing `/`. Lead decision needed; handled in FX15.
-- **OI-FX13-2** `gen_numbers.py` overwrote the workspace mirror `apexia_synthesis/w1/NUMBERS.json`. The W1 baseline is kept at git `62bdb4a`.
-- **OI-FX13-3** `assert-perf` reports `/jobs-skeleton` cold-landing JS as 0.0 KB, but the live measurement is 3,697 B gz. Resolved in FX14.
-- **OI-FX14-1** `assert-perf` checks only the Jobs page chunk, not the cold-landing total (H3). Resolved in FX14b.
-- **OI-FX16-1** Exam-link receipts: 116 W1-linked posts, plus 9 FX8 LINK-ADDED, plus 12 evidence-bearing links with no ledger record = 137 (`docs/w2/ledger_changes.md`). Resolved in FX16a.
-- **OI-FX9-1** 85 of 348 posts (24.4 %) have no recorded source line. Unblock in FX17.
+Delta vs PERF_BASELINE `/jobs-skeleton` LCP: 328 → 364 ms (+36 ms, within the observed live range 300–476 ms). K1 is open for the 524 reading.
 
-## 6. PERF line
+## 4. Receipts (commands and outputs)
 
-| Route | Cold-landing JS gz | LCP | Source |
-|---|---|---|---|
-| `/jobs/design` | 225.4 KB (230,783 B) | 1,756 ms (local) | `docs/PERF_BASELINE.json`; waived to W3-SHELL |
-| `/jobs-skeleton` | 3,697 B (live) | 524 ms (live, W2 measured 328 ms) | `apexia_synthesis/w2b/live_vitals.json`; not re-measured this checkpoint |
-| `/` (outside Jobs) | 230,648 B (live) | 3,388 ms | measured only; not edited (R15) |
+- `npm run build` (full chain, including assert-numbers, assert-perf, render, `next build`, assert-r18): exit 0 (`/tmp/wt/npmbuild.log`, before FX15–18 data changes).
+- `node app/jobs/_tests/assert-numbers.mjs` → `PASS — 136 numbers, 10 identities, 6 files agree (commit 6f91399)`.
+- `node scripts/assert-r18.mjs` → `PASS — 12 typed counts in 3 Jobs pages, all NUMBERS values`; site scan `1509 typed counts, 822 not NUMBERS values outside Jobs (reported)`.
+- `node app/jobs/_tests/assert-perf.mjs` → `PASS` (one WAIVED).
+- DB (`apexia_kit/tools/q.py`): `posts.total` 348 · `posts.with_exam_link` 132 · `posts.without_exam_link` 216 · `exam_post` rows 145 · evidence rows 16 · `exam_link_state`: LINKED 132 / NO-EXAM-NAMED 216 / UNRESOLVED 0.
+- Provenance (`docs/w2/post_provenance.csv`): TRACED 321 / UNTRACED 27 (`provenance.unverified` 27; 7.8 %).
+- Live counts on `4ff6b482` (curl + JSON parse): `/data/jobs/authorities.json` 268, `/data/jobs/posts.json` 348. Third-party on load 0 (`fx14_requests.py` on `9f5a01f2`).
+- Break-it (`docs/w2/fx14/waiver_breakit.txt`): waivers emptied → breach fails; waiver moved → breach fails and moved waiver reported stale; `expiry_status` DONE → fails; restored sha256 matches.
 
-Delta vs baseline: not re-measured in this checkpoint. FX14 re-measures. Budgets are unchanged.
+## 5. AGENT DECISIONS (each with reversal)
 
-## 7. Phone links and RESOURCE REQUESTS
+- **AD-FX13-1** Nine named-no-URL authorities removed (277 → 268). Reversal: restore nine rows; repoint register members.
+- **AD-FX13-2** WBHRB merged to `hrb-wb-gov-in` and WBBPE to `wbbpe-wb-gov-in` while their lines name `wbhrb.in` and `wbbpe.org`. Reversal: repoint to `wbhrb-in` and `wbbpe-org`.
+- **AD-FX13-3** FX10 script cited WBBPE at "17ff"; correct line is 1stSearch:24. Script not edited.
+- **AD-FX14-1** `/jobs/design` production export kept (route waived, LD17). Reversal: remove the route from production before W3-SHELL if the lead rules so.
+- **AD-FX16-1** Demoted four links that fail the rule on their cited line: clerk-2, staff-nurse, west-bengal-audit-service-officers, west-bengal-civil-service-executive-group-a. Rows: `docs/w2/fx16/demoted_links_rows_before.jsonl`. Reversal: re-insert rows, set LINKED.
+- **AD-FX16-2** Demoted inspector-backward-classes-welfare (line reads "Inspector of Backward Classes Welfare") and miscellaneous-services (line names the exam, not a designation). Rows: `demoted_links_rows_before_2.jsonl`. Reversal: restore rows, set LINKED.
+- **AD-FX16-3** Linked junior to sae-psc (`1stSearch__CSV.pdf.txt:20`). Reversal: delete row, set NO-EXAM-NAMED.
+- **AD-FX16-4** Resolved all 26 UNRESOLVED rows to NO-EXAM-NAMED (no candidate line both ties the designation to a named exam). Candidates: `unresolved_by_rule.json`. Reversal: set those rows back to UNRESOLVED.
+- **AD-FX17-1** Traced rows take `source_file`/`source_line` from the first hit (M1 → M2 → M3). Reversal: restore `post_provenance.csv` from `6f91399`.
 
-- Preview: https://jobs-m0-skeleton.apexiawb.pages.dev/jobs-skeleton
-- Deployment: https://3721468e.apexiawb.pages.dev
-- Ledger: https://github.com/eduapexia-hub/apexia/blob/183b22f/docs/w2/ledger_changes.md
-- Break-it: https://github.com/eduapexia-hub/apexia/blob/183b22f/docs/w2/assert_perf_breakit.txt
-- This report: https://github.com/eduapexia-hub/apexia/blob/183b22f/docs/W2B_REPORT.md
+The written rule (`apexia_kit/tools/fx16_rule.py`): a hit counts only if (1) the quote is verbatim on the cited line, (2) the post's name (parenthetical removed) is whole-word on that line, (3) a named exam title (not a commission acronym, not the designation itself) is whole-word on the same line.
 
-RESOURCE REQUESTS: none.
+## 6. Open items and blockers
+
+- **BLOCKED-2 FX9 / FX18**: 27 posts (7.8 %) untraced after three methods. Every token of each name is in the corpus, but no single line carries the stored wording. Lead decision needed (accept a connector-level match, or accept the 27 as UNTRACED under LD18 with the 5 % bar waived).
+- **K1**: 524 ms live LCP unexplained. Re-measure requested from owner on `4ff6b482`.
+- **FX8 / K3 CSV gap**: `zero_link_posts.csv` 220 rows vs live 216. Four rows not reconciled.
+- **FX7**: `docs/W2_REPORT.md` not re-rendered.
+- **Seeded recall**: 22/25 before corrections; corrections in `seeded_quotes_fx16.csv`. Sample of 25 only.
+- **Home `/` text**: "Kolkata Police's 5,893 posts" on `/`, `/notifications`, `index.txt`. Not a NUMBERS key. R15: not edited. Lead decision (OI-FX13-1).
+- **Home `/` LCP**: 3,388 ms median (outside Jobs; measure only).
+- **Design route**: 225.5 KiB gz cold JS and null LCP, waived to W3-SHELL (LD17). The heavy shell ships to a visitor-facing page until W3.
+- **Post-level data**: 216 zero-link posts and 132 linked posts are in the DB; the public data JSON has no exam-link fields, so the public site did not change with FX16.
+
+## 7. Next steps (lead)
+
+1. Rule on FX9/FX18 (BLOCKED-2): the breakdown is in `docs/w2/untraced_posts.csv`.
+2. Rule on K1 and on AD-FX14-1; owner re-measure of `4ff6b482` for K1 if wanted.
+3. Reconcile `zero_link_posts.csv` (220) with live (216) to close FX8.
+4. Re-render `docs/W2_REPORT.md` (FX7).
+5. Decide the OI-FX13-1 text on `/` (R15 prevents an edit without lead order).
+6. W3 has not started. R20: "WAVE W2b COMPLETE — send CONTINUE" will be issued only when every FX7–FX18 item is PASS or BLOCKED with R4 evidence.
