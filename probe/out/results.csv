@@ -1,111 +1,217 @@
 host,result,dns,tcp443,tcp80,tls,http_status,http_ms,final,title
-adibasikalyan.gov.in,NO_TCP,103.38.191.110,False,False,False,URLError,8302,,
-agrimarketing.wb.gov.in,NO_TCP,202.61.117.211,False,False,False,URLError,8583,,
-amc.wb.gov.in,NO_TCP,103.38.191.215,False,False,False,URLError,8579,,
-anandadhara.wb.gov.in,NO_TCP,103.38.190.209,False,False,False,URLError,8602,,
-applythrunet.co.in,NO_TCP,43.254.40.35,False,False,False,URLError,8020,,
-ard.wb.gov.in,NO_TCP,103.38.190.195,False,False,False,URLError,8295,,
-banglarbhumi.gov.in,NO_TCP,103.38.191.86,False,False,False,URLError,8289,,
-banglarshiksha.gov.in,NO_TCP,164.100.199.138,False,False,False,URLError,8296,,
-banglarshiksha.wb.gov.in,NO_TCP,202.61.117.212,False,False,False,URLError,8302,,
-banglaruchchashiksha.wb.gov.in,NO_TCP,202.61.117.32,False,False,False,URLError,8298,,
-calcuttahighcourt.gov.in,NO_TCP,202.61.117.204,False,False,False,URLError,8311,,
-chandernagoremunicipalcorporation.in,NO_TCP,103.193.74.102,False,False,False,URLError,8055,,
-chdsw.gov.in,NO_TCP,164.100.182.9,False,False,False,URLError,8299,,
-coochbeharwb.in,NO_DNS,gaierror,False,False,False,URLError,41,,
-cooperation.wb.gov.in,NO_TCP,103.38.191.28,False,False,False,URLError,8295,,
-dakshindinajpur.gov.in,NO_DNS,gaierror,False,False,False,URLError,184,,
-dcourts.gov.in,NO_DNS,gaierror,False,False,False,URLError,298,,
-districts.ecourts.gov.in,NO_TCP,164.100.69.224,False,False,False,URLError,10712,,
-dstbt.bangla.gov.in,NO_TCP,202.61.117.43,False,False,False,URLError,8308,,
-employmentbankwb.gov.in,NO_TCP,202.61.117.60,False,False,False,URLError,8098,,
-excise.wb.gov.in,NO_TCP,202.61.117.137,False,False,False,URLError,8291,,
-finance.wb.gov.in,NO_TCP,202.61.117.49,False,False,False,URLError,8284,,
-food.wb.gov.in,NO_TCP,103.38.190.59,False,False,False,URLError,8282,,
-forest.wb.gov.in,NO_TCP,103.38.191.4,False,False,False,URLError,8288,,
-hda.gov.in,NO_TCP,103.171.45.210,False,False,False,URLError,8286,,
-hmcgov.in,NO_DNS,gaierror,False,False,False,URLError,28,,
-home.wb.gov.in,NO_TCP,202.61.117.189,False,False,False,URLError,8309,,
-hooghly.gov.in,NO_TCP,164.100.224.211,False,False,False,URLError,8299,,
-housing.wb.gov.in,NO_TCP,103.60.135.86,False,False,False,URLError,8282,,
-icad.wb.gov.in,NO_TCP,103.38.191.210,False,False,False,URLError,8285,,
-icdspsbdn.in,HTTP_PROBLEM,172.67.141.152,True,True,True,URLError,146,,
-itewb.gov.in,NO_TCP,202.61.117.69,False,False,False,URLError,8299,,
-kmcgov.in,NO_DNS,gaierror,False,False,False,URLError,285,,
-kmda.wb.gov.in,NO_TCP,103.38.190.210,False,False,False,URLError,8286,,
-kolkata.gov.in,NO_DNS,gaierror,False,False,False,URLError,25,,
-kolkatapolice.gov.in,NO_TCP,103.38.190.136,False,False,False,URLError,8306,,
-labour.wb.gov.in,NO_TCP,103.38.190.137,False,False,False,URLError,8284,,
-law.wb.gov.in,NO_TCP,202.61.117.127,False,False,False,URLError,8299,,
-malda.gov.in,NO_TCP,164.100.199.166,False,False,False,URLError,8307,,
-murshidabad.gov.in,NO_TCP,164.100.224.27,False,False,False,URLError,8331,,
-north24parganas.gov.in,NO_TCP,164.100.225.100,False,False,False,URLError,8295,,
-nres.wb.gov.in,NO_TCP,103.38.190.76,False,False,False,URLError,8288,,
-par.wb.gov.in,NO_TCP,202.61.117.239,False,False,False,URLError,8282,,
-peir.wb.gov.in,NO_TCP,103.38.191.16,False,False,False,URLError,8288,,
-power.wb.gov.in,NO_TCP,202.61.117.172,False,False,False,URLError,8288,,
-prb.wb.gov.in,NO_TCP,103.38.190.111,False,False,False,URLError,8010,,
-prd.wb.gov.in,NO_TCP,103.38.190.206,False,False,False,URLError,8283,,
-psc.wb.gov.in,NO_TCP,103.38.191.169,False,False,False,URLError,8288,,
-purbabardhaman.gov.in,NO_TCP,164.100.226.29,False,False,False,URLError,8304,,
-rhe.wb.gov.in,NO_TCP,202.61.117.168,False,False,False,URLError,8286,,
-sctvesd.wb.gov.in,NO_TCP,103.38.190.58,False,False,False,URLError,8284,,
-silpasathi.wb.gov.in,NO_TCP,103.38.190.188,False,False,False,URLError,8285,,
-tetsd.wb.gov.in,NO_TCP,103.38.190.151,False,False,False,URLError,8287,,
-textilesdirectorate.wb.gov.in,NO_TCP,103.60.135.15,False,False,False,URLError,8289,,
-transport.wb.gov.in,NO_TCP,202.61.117.141,False,False,False,URLError,8286,,
-udma.wb.gov.in,NO_TCP,103.38.190.148,False,False,False,URLError,8294,,
-ulbhrms.wb.gov.in,NO_TCP,103.38.190.34,False,False,False,URLError,8285,,
-wb.gov.in,NO_TCP,202.61.117.51,False,False,False,URLError,8290,,
+adibasikalyan.gov.in,NO_TCP,103.38.191.110,False,False,False,URLError,8283,,
+agrimarketing.wb.gov.in,NO_TCP,202.61.117.211,False,False,False,URLError,8062,,
+alipurduar.gov.in,OK,103.195.223.125,True,True,True,200,1666,https://alipurduar.gov.in/,Alipurduar District | Government of West Bengal | India
+amc.wb.gov.in,NO_TCP,103.38.191.215,False,False,False,URLError,8288,,
+anagrasarkalyan.gov.in,OK,103.13.114.38,True,True,False,200,13289,https://anagrasarkalyan.gov.in/,Anagrasarkalyan | Backward Classes Welfare Department
+anandadhara.wb.gov.in,NO_TCP,103.38.190.209,False,False,False,URLError,8312,,
+applythrunet.co.in,NO_TCP,43.254.40.35,False,False,False,URLError,8016,,
+ard.wb.gov.in,NO_TCP,103.38.190.195,False,False,False,URLError,8011,,
+banglarbhumi.gov.in,NO_TCP,103.38.191.86,False,False,False,URLError,8021,,
+banglarshiksha.gov.in,NO_TCP,164.100.199.138,False,False,False,URLError,8282,,
+banglarshiksha.wb.gov.in,NO_TCP,202.61.117.212,False,False,False,URLError,8258,,
+banglaruchchashiksha.wb.gov.in,NO_TCP,202.61.117.32,False,False,False,URLError,8268,,
+bankura.gov.in,OK,103.195.223.109,True,True,True,200,1370,https://bankura.gov.in/,"Bankura District, Government of West Bengal | Town of Terracotta | India"
+birbhum.gov.in,OK,103.195.223.117,True,True,True,200,1674,https://birbhum.gov.in/,"Birbhum District, West Bengal, India | Rahrbangla | India"
+bmcwbgov.in,OK,182.156.16.131,True,True,True,200,1611,https://bmcwbgov.in/,Home - Bidhannagar Municipal Corporation
+calcuttahighcourt.gov.in,NO_TCP,202.61.117.204,False,False,False,URLError,8296,,
+calcuttatramways.com,OK,160.153.138.201,True,True,True,200,319,https://www.calcuttatramways.com/,CTC &#8211; Official Website of Calcutta Tramways
+chandernagoremunicipalcorporation.in,NO_TCP,103.193.74.102,False,False,False,URLError,8011,,
+chandernagoremunicipalcorporation.org.in,OK,103.139.81.165,True,True,True,200,1710,https://chandernagoremunicipalcorporation.org.in/,
+chc.formflix.org,HTTP_PROBLEM,185.100.212.26,True,True,True,403,655,,
+chdsw.gov.in,NO_TCP,164.100.182.9,False,False,False,URLError,8301,,
+citycivilcourtcalcutta.dcourts.gov.in,OK,103.195.213.190,True,True,True,200,2419,https://citycivilcourtcalcutta.dcourts.gov.in/,"City Civil Court Calcutta, India | Justice for everyone | India"
+coochbehar.gov.in,OK,103.195.223.114,True,True,True,200,3658,https://coochbehar.gov.in/,Cooch Behar District | Cooch Behar &#8211; City of Beauty | India
+coochbeharwb.in,NO_DNS,gaierror,False,False,False,URLError,16,,
+cooperation.wb.gov.in,NO_TCP,103.38.191.28,False,False,False,URLError,8260,,
+dakshindinajpur.gov.in,NO_DNS,gaierror,False,False,False,URLError,33,,
+darjeeling.gov.in,OK,103.195.223.115,True,True,True,200,1779,https://darjeeling.gov.in/,"Darjeeling District, Government of West Bengal | Queen of the Hills | India"
+dcourts.gov.in,NO_DNS,gaierror,False,False,False,URLError,292,,
+ddinajpur.nic.in,OK,103.195.222.175,True,True,True,200,1613,https://ddinajpur.nic.in/,"District Dakshin Dinajpur, Government of West Bengal | District Administration | India"
+districts.ecourts.gov.in,NO_TCP,164.100.69.224,False,False,False,URLError,8014,,
+dlsasouth24pgns.org,OK,191.101.104.175,True,True,True,200,342,https://dlsasouth24pgns.org/,DLSA
+dpl.net.in,TLS_PROBLEM,61.246.88.153,True,False,False,URLError,550,,
+dstbt.bangla.gov.in,NO_TCP,202.61.117.43,False,False,False,URLError,8284,,
+durgapurmunicipalcorporation.org,OK,172.67.137.85,True,True,True,200,1106,https://durgapurmunicipalcorporation.org/,
+ecourts.gov.in,OK,103.195.217.32,True,True,True,200,2560,https://ecourts.gov.in/ecourts2.0/,Homepage | eCourts Single Sign-On
+employmentbankwb.gov.in,NO_TCP,202.61.117.60,False,False,False,URLError,8241,,
+excise.wb.gov.in,NO_TCP,202.61.117.137,False,False,False,URLError,8267,,
+finance.wb.gov.in,NO_TCP,202.61.117.49,False,False,False,URLError,8260,,
+food.wb.gov.in,NO_TCP,103.38.190.59,False,False,False,URLError,8279,,
+forest.wb.gov.in,NO_TCP,103.38.191.4,False,False,False,URLError,8265,,
+hda.gov.in,NO_TCP,103.171.45.210,False,False,False,URLError,8290,,
+hmcgov.in,NO_DNS,gaierror,False,False,False,URLError,36,,
+home.wb.gov.in,NO_TCP,202.61.117.189,False,False,False,URLError,8284,,
+hooghly.gov.in,NO_TCP,164.100.224.211,False,False,False,URLError,8288,,
+hooghly.nic.in,OK,103.195.222.178,True,True,True,200,1305,https://hooghly.nic.in/,"Hooghly District, Government of West Bengal | The land of cultural mosaic  | India"
+housing.wb.gov.in,NO_TCP,103.60.135.86,False,False,False,URLError,8256,,
+howrah.gov.in,OK,103.195.223.118,True,True,True,200,1590,https://howrah.gov.in/,Howrah District Website | India
+hr.wbhealth.gov.in,OK,14.139.216.57,True,True,True,200,5036,https://hr.wbhealth.gov.in/,Index
+hrb.wb.gov.in,TLS_PROBLEM,15.197.154.21,True,True,False,URLError,715,,
+icad.wb.gov.in,NO_TCP,103.38.191.210,False,False,False,URLError,8276,,
+icdspsbdn.in,HTTP_PROBLEM,172.67.141.152,True,True,True,URLError,78,,
+icdsrecruitmentpsbdn.in,OK,190.92.137.196,True,True,True,200,1134,https://icdsrecruitmentpsbdn.in/,ICDS 2026- Paschim Bardhaman
+icdswbportal.org,OK,82.25.107.105,True,True,True,200,1025,https://icdswbportal.org/,"Directorate of Integrated Child Development Service , Government of West Bengal"
+igod.gov.in,TLS_PROBLEM,103.207.128.60,True,True,False,URLError,787,,
+itewb.gov.in,NO_TCP,202.61.117.69,False,False,False,URLError,8011,,
+jalpaiguri.gov.in,OK,103.195.223.120,True,True,True,200,1560,https://jalpaiguri.gov.in/,"Jalpaiguri District, Govt of West Bengal | Jalpaiguri District Administration, W.B. | India"
+jhargram.gov.in,OK,103.195.223.110,True,True,True,200,1443,https://jhargram.gov.in/,"Jhargram District, Government of West Bengal | Jangalmahal | India"
+kalimpong.gov.in,OK,103.195.223.116,True,True,True,200,2181,https://kalimpong.gov.in/,Official Website Of Kalimpong District | India
+kmcgov.in,NO_DNS,gaierror,False,False,False,URLError,79,,
+kmda.wb.gov.in,NO_TCP,103.38.190.210,False,False,False,URLError,8299,,
+kolkata.gov.in,NO_DNS,gaierror,False,False,False,URLError,16,,
+kolkatacollectorate.wb.gov.in,OK,103.195.221.189,True,True,True,200,1618,https://kolkatacollectorate.wb.gov.in/,"Kolkata Collectorate | The City of Joy, Spirit of Bengal | India"
+kolkatapolice.gov.in,NO_TCP,103.38.190.136,False,False,False,URLError,8566,,
+labour.wb.gov.in,NO_TCP,103.38.190.137,False,False,False,URLError,8012,,
+law.wb.gov.in,NO_TCP,202.61.117.127,False,False,False,URLError,8281,,
+malda.gov.in,NO_TCP,164.100.199.166,False,False,False,URLError,8306,,
+meels.wb.gov.in,OK,164.100.52.190,True,True,True,200,2090,https://meels.wb.gov.in/,Homepage | MEELS | Mass Education Extension and Library Services | India
+mscwb.org,OK,5.9.143.30,True,True,True,200,700,https://mscwb.org/,~:: Welcome to Municipal Service Commission Official Website ::~
+mscwbonline.applythrunet.co.in,OK_HTTP_ONLY,20.193.129.124,True,True,True,404,935,,
+msduniv.ac.in,OK,104.21.81.4,True,True,True,200,1595,https://msduniv.ac.in/,"Murshidabad Maharaja Krishnanath University, Berhampore"
+msme.gov.in,HTTP_PROBLEM,164.100.220.80,True,True,True,403,1580,,
+murshidabad.gov.in,NO_TCP,164.100.224.27,False,False,False,URLError,8305,,
+myhmc.in,HTTP_PROBLEM,15.207.5.27,True,True,True,403,716,,
+nadia.gov.in,OK,103.195.223.119,True,True,True,200,1603,https://nadia.gov.in/,"Nadia District, Government of West Bengal | Oxford of Bengal | India"
+nbstc.in,OK,66.116.209.224,True,True,True,200,158,https://nbstc.in/,North Bengal State Transport Corporation
+north24parganas.gov.in,NO_TCP,164.100.225.100,False,False,False,URLError,8294,,
+north24parganashealth.org,OK,165.22.222.51,True,True,True,200,1801,https://north24parganashealth.org/,North 24 Parganas Health
+nres.wb.gov.in,NO_TCP,103.38.190.76,False,False,False,URLError,8266,,
+old.westbengalssc.com,OK,104.26.5.10,True,True,True,200,3135,https://old.westbengalssc.com/sscorg/wbssc/home/,Welcome to the official website of The West Bengal School Service Commission
+par.wb.gov.in,NO_TCP,202.61.117.239,False,False,False,URLError,8307,,
+paschimbardhaman.gov.in,OK,103.195.223.112,True,True,True,200,1683,https://paschimbardhaman.gov.in/,"District Paschim Bardhaman, Government of West Bengal  | The Industrial District | India"
+paschimmedinipur.gov.in,OK,103.195.223.122,True,True,True,200,1615,https://paschimmedinipur.gov.in/,District Paschim Medinipur | Land of Freedom Fighters | India
+peir.wb.gov.in,NO_TCP,103.38.191.16,False,False,False,URLError,8291,,
+portal.wbme.org,OK,103.253.125.58,True,True,True,200,1199,https://portal.wbme.org/,Home | West Bengal State Election Commission
+portal.wbsec.org,OK,103.253.125.58,True,True,True,200,923,https://portal.wbsec.org/,GEMS : Home
+power.wb.gov.in,NO_TCP,202.61.117.172,False,False,False,URLError,8282,,
+prb.wb.gov.in,NO_TCP,103.38.190.111,False,False,False,URLError,8261,,
+prd.wb.gov.in,NO_TCP,103.38.190.206,False,False,False,URLError,8255,,
+psc.wb.gov.in,NO_TCP,103.38.191.169,False,False,False,URLError,8292,,
+pscwbapplication.in,OK,18.245.113.101,True,True,True,200,99,https://pscwbapplication.in/,"Public Service Commission, West Bengal"
+purbabardhaman.gov.in,NO_TCP,164.100.226.29,False,False,False,URLError,8293,,
+purbabardhaman.nic.in,OK,103.195.222.188,True,True,True,200,1565,https://purbabardhaman.nic.in/,"Purba Bardhaman District , Govt. of WB | The Rice Bowl of Bengal | India"
+purbamedinipur.gov.in,OK,103.195.223.113,True,True,True,200,1682,https://purbamedinipur.gov.in/,Purba Medinipur | District Administration | India
+purulia.gov.in,OK,103.195.223.123,True,True,True,200,1368,https://purulia.gov.in/,"Purulia District, Government of West Bengal | Land of Chou and Palash | India"
+rhe.wb.gov.in,NO_TCP,202.61.117.168,False,False,False,URLError,8271,,
+s24pgs.gov.in,OK,103.195.223.126,True,True,True,200,1730,https://s24pgs.gov.in/,South 24 Parganas District | Office of The District Magistrate and District Collector | India
+s24pgs.in,OK,165.22.208.208,True,True,True,200,2918,https://s24pgs.in/s24p/,South 24 Parganas
+sbstconline.co.in,OK_HTTP_ONLY,140.238.242.5,True,True,False,URLError,560,,
+scertwb.org,OK,147.79.71.65,True,True,True,200,1143,https://scertwb.org/,SCERT &#8211; WEST BENGAL
+sctvesd.wb.gov.in,NO_TCP,103.38.190.58,False,False,False,URLError,8289,,
+shg.wbscl.in,OK,182.18.138.235,True,True,True,200,1461,https://shg.wbscl.in/,~:: Welcome to Official Website of WBSCL ::~
+siligurismc.in,OK,103.20.213.62,True,True,True,200,4075,https://www.siligurismc.in/,"Welcome to Siliguri Municipal Corporation, Siliguri, West Bengal"
+silpasathi.wb.gov.in,NO_TCP,103.38.190.188,False,False,False,URLError,8014,,
+srlmmis.in,OK,103.156.21.88,True,True,True,200,698,https://srlmmis.in/,WBSRLM Digital Services Dashboard
+sudawb.org,OK,103.186.184.139,True,True,True,200,1587,https://sudawb.org/,State Urban Development Agency - West Bengal
+sundarbanaffairswb.in,OK,103.107.66.204,True,True,True,200,1520,https://sundarbanaffairswb.in/,Sundarban Affairs Department
+tetsd.wb.gov.in,NO_TCP,103.38.190.151,False,False,False,URLError,8294,,
+textilesdirectorate.wb.gov.in,NO_TCP,103.60.135.15,False,False,False,URLError,8012,,
+transport.wb.gov.in,NO_TCP,202.61.117.141,False,False,False,URLError,8277,,
+udma.wb.gov.in,NO_TCP,103.38.190.148,False,False,False,URLError,8278,,
+ulbhrms.wb.gov.in,NO_TCP,103.38.190.34,False,False,False,URLError,8563,,
+uttardinajpur.gov.in,OK,103.195.223.124,True,True,True,200,1347,https://uttardinajpur.gov.in/,"Uttar Dinajpur District, West Bengal | Gateway to North East | India"
+warehousingwb.com,OK,103.21.58.139,True,True,True,200,3373,https://warehousingwb.com/,WBSWC -
+wb.gov.in,NO_TCP,202.61.117.51,False,False,False,URLError,8283,,
 wbagrimarketingboard.gov.in,NO_TCP,164.100.68.36,False,False,False,URLError,8299,,
-wbbpe.wb.gov.in,NO_TCP,103.38.190.162,False,False,False,URLError,8280,,
-wbbprimaryeducation.org,NO_DNS,gaierror,False,False,False,URLError,129,,
-wbbse.wb.gov.in,NO_TCP,202.61.117.2,False,False,False,URLError,8013,,
-wbcadb.com,NO_DNS,gaierror,False,False,False,URLError,20,,
-wbcdwdsw.gov.in,NO_DNS,gaierror,False,False,False,URLError,149,,
-wbceo.in,HTTP_PROBLEM,117.242.147.57,True,True,True,URLError,9561,,
-wbchse.ac.in,NO_DNS,gaierror,False,False,False,URLError,22,,
-wbchse.nic.in,NO_TCP,164.100.229.246,False,False,False,URLError,8284,,
-wbconsumers.gov.in,NO_TCP,103.60.135.65,False,False,False,URLError,8276,,
-wbcorrectionalservices.gov.in,NO_TCP,164.100.178.34,False,False,False,URLError,8299,,
-wbdmd.gov.in,NO_TCP,164.100.178.142,False,False,False,URLError,8291,,
-wberc.gov.in,NO_TCP,202.61.117.150,False,False,False,URLError,8289,,
-wbfes.gov.in,NO_TCP,202.61.117.152,False,False,False,URLError,8299,,
-wbfisheries.wb.gov.in,NO_TCP,103.38.191.26,False,False,False,URLError,8265,,
-wbfpih.gov.in,NO_TCP,202.61.117.135,False,False,False,URLError,8136,,
-wbgdrb.applythrunet.co.in,OK_HTTP_ONLY,45.114.141.219,True,True,False,URLError,503,,
-wbhealth.gov.in,NO_TCP,103.60.135.75,False,False,False,URLError,8360,,
-wbhed.gov.in,NO_TCP,164.100.233.164,False,False,False,URLError,8306,,
-wbhrc.wb.gov.in,NO_DNS,gaierror,False,False,False,URLError,281,,
-wbic.wb.gov.in,NO_TCP,103.38.190.191,False,False,False,URLError,8286,,
-wbindustries.gov.in,NO_TCP,164.100.229.189,False,False,False,URLError,8298,,
-wbiwd.gov.in,NO_TCP,164.100.58.71,False,False,False,URLError,8295,,
-wbja.wb.gov.in,NO_TCP,202.61.117.249,False,False,False,URLError,8288,,
+wbbeprimary.org,OK,82.25.107.105,True,True,True,200,1215,https://wbbeprimary.org/,West Bengal Board of Primary Education
+wbbme.org,OK,147.79.71.65,True,True,True,200,2027,https://wbbme.org/,WEST BENGAL BOARD OF MADRASAH EDUCATION &#8211; WBBME
+wbbpe.org,OK,104.18.4.238,True,True,True,200,188,https://xoilacvay.tv/,Xoilac TV - Trực tiếp bóng đá Xôi Lạc TV - Link Xoilac365 HD
+wbbpe.wb.gov.in,NO_TCP,103.38.190.162,False,False,False,URLError,8277,,
+wbbpeonline.com,OK,182.18.142.224,True,True,True,200,1629,https://wbbpeonline.com/,West Bengal Board of Primary Education
+wbbprimaryeducation.org,NO_DNS,gaierror,False,False,False,URLError,123,,
+wbbse.wb.gov.in,NO_TCP,202.61.117.2,False,False,False,URLError,8272,,
+wbcadb.com,NO_DNS,gaierror,False,False,False,URLError,8,,
+wbcdwdsw.gov.in,NO_DNS,gaierror,False,False,False,URLError,317,,
+wbceo.in,HTTP_PROBLEM,117.242.147.57,True,True,True,URLError,9699,,
+wbchse.ac.in,NO_DNS,gaierror,False,False,False,URLError,19,,
+wbchse.nic.in,NO_TCP,164.100.229.246,False,False,False,URLError,8011,,
+wbconsumers.gov.in,NO_TCP,103.60.135.65,False,False,False,URLError,8291,,
+wbcorrectionalservices.gov.in,NO_TCP,164.100.178.34,False,False,False,URLError,8311,,
+wbcsc.org.in,OK,108.181.154.181,True,True,True,200,297,https://wbcsc.org.in/wbcsc/,WBCSC
+wbcsconline.in,OK,45.113.189.61,True,True,True,200,2534,https://www.wbcsconline.in/,WBCSC Online | Official Website
+wbdmd.gov.in,NO_TCP,164.100.178.142,False,False,False,URLError,8266,,
+wberc.gov.in,NO_TCP,202.61.117.150,False,False,False,URLError,8270,,
+wbfdc.com,OK,190.92.174.212,True,True,True,200,1472,https://wbfdc.com/,Welcome to West Bengal Forest Development Corporation Ltd.
+wbfdc.net,OK,3.108.11.110,True,True,True,200,1422,https://wbfdc.net/,Home | West Bengal Forest Development Corporation Ltd.
+wbfes.gov.in,NO_TCP,202.61.117.152,False,False,False,URLError,8262,,
+wbfisheries.wb.gov.in,NO_TCP,103.38.191.26,False,False,False,URLError,8266,,
+wbfpih.gov.in,NO_TCP,202.61.117.135,False,False,False,URLError,8057,,
+wbgdrb.applythrunet.co.in,OK_HTTP_ONLY,45.114.141.219,True,True,False,URLError,465,,
+wbgdrb.in,OK,172.67.149.2,True,True,True,200,1307,https://www.wbgdrb.in/,WBGDRB
+wbgdrb.org,OK,66.116.229.163,True,True,True,200,1340,https://wbgdrb.org/,West Bengal Group-D Recruitment Board
+wbhealth.gov.in,NO_TCP,103.60.135.75,False,False,False,URLError,8817,,
+wbhealthprotal.org,OK,172.67.135.177,True,True,True,200,1765,https://wbhealthprotal.org/,WEST BENGAL HEALTH RECRUITMENT BOARD
+wbhed.gov.in,NO_TCP,164.100.233.164,False,False,False,URLError,8283,,
+wbhidcoltd.com,OK,103.133.214.216,True,True,True,200,1596,https://wbhidcoltd.com/,HIDCO Bhawan | WBHIDCO
+wbhousingboard.in,OK,182.18.138.235,True,True,True,200,1367,https://wbhousingboard.in/,~:: Welcome to the Official Website of West Bengal Housing Board ::~
+wbhrb.in,HTTP_PROBLEM,104.21.58.27,True,True,True,526,558,,
+wbhrc.wb.gov.in,NO_DNS,gaierror,False,False,False,URLError,2469,,
+wbic.wb.gov.in,NO_TCP,103.38.190.191,False,False,False,URLError,8283,,
+wbidc.com,OK,162.241.85.160,True,True,True,200,683,https://wbidc.com/,West Bengal Industrial Development Corporation
+wbindustries.gov.in,NO_TCP,164.100.229.189,False,False,False,URLError,8303,,
+wbiwd.gov.in,NO_TCP,164.100.58.71,False,False,False,URLError,8538,,
+wbiwd.magicoweb.com,OK,91.108.110.213,True,True,True,200,1371,https://wbiwd.magicoweb.com/,Irrigation &amp;amp; Waterways Department
+wbja.wb.gov.in,NO_TCP,202.61.117.249,False,False,False,URLError,8264,,
+wbjeeb.in,OK,192.124.249.179,True,True,True,200,328,https://wbjeeb.in/,
+wbjeeb.nic.in,OK,164.100.50.245,True,True,True,200,1767,https://wbjeeb.nic.in/,WBJEE BOARD | India
 wblabour.gov.in,NO_TCP,164.100.161.84,False,False,False,URLError,8301,,
-wbmdfc.org,OK_HTTP_ONLY,52.219.64.98,False,True,False,URLError,8056,,
-wbminorityaffairs.in,OK_HTTP_ONLY,13.204.239.194,False,True,False,URLError,267,,
-wbnorthbengaldev.gov.in,NO_TCP,164.100.178.146,False,False,False,URLError,8304,,
-wbpad.gov.in,NO_TCP,202.61.117.31,False,False,False,URLError,8210,,
-wbpcb.gov.in,NO_DNS,gaierror,False,False,False,URLError,2619,,
-wbpdcl.co.in,NO_TCP,1.7.180.195,False,False,False,URLError,8051,,
-wbpolice.gov.in,NO_TCP,103.38.191.197,False,False,False,URLError,8294,,
-wbprd.gov.in,NO_TCP,164.100.178.145,False,False,False,URLError,8006,,
-wbprd.wb.gov.in,NO_TCP,202.61.117.101,False,False,False,URLError,8299,,
-wbpsc.gov.in,NO_TCP,202.61.117.238,False,False,False,URLError,9334,,
+wbldc.in,OK,203.163.247.87,True,True,True,200,1761,https://wbldc.in/,West Bengal Livestock Development Corp Ltd. &#8211; : WBLDCL
+wbllroa.in,OK,195.35.60.93,True,True,True,200,164,https://wbllroa.in/,W.B.L.L.R.O.A &#8211; West Bengal Land &amp; Land Reforms Officers’ Association
+wbmdfc.org,OK_HTTP_ONLY,52.219.62.94,False,True,False,URLError,8078,,
+wbminorityaffairs.in,OK_HTTP_ONLY,13.204.239.194,False,True,False,URLError,309,,
+wbmsc.co.in,OK,69.62.78.35,True,True,True,200,911,https://wbmsc.co.in/,HTTP Server Test Page powered by CentOS-WebPanel.com
+wbmsc.com,OK,69.62.78.35,True,True,True,200,954,https://wbmsc.com/,HTTP Server Test Page powered by CentOS-WebPanel.com
+wbmsc.gov.in,OK,117.250.96.104,True,True,True,200,4179,https://wbmsc.gov.in/,West Bengal Medical Services Corporation Ltd.
+wbmsclrecruitment.in,OK,194.238.18.17,True,True,True,200,1151,https://wbmsclrecruitment.in/,Recruitment | WBMSCL
+wbnorthbengaldev.gov.in,NO_TCP,164.100.178.146,False,False,False,URLError,8266,,
+wbpad.gov.in,NO_TCP,202.61.117.31,False,False,False,URLError,8065,,
+wbpcb.gov.in,NO_DNS,gaierror,False,False,False,URLError,1970,,
+wbpdcl.co.in,NO_TCP,1.7.180.195,False,False,False,URLError,8045,,
+wbphed.gov.in,OK_HTTP_ONLY,117.250.96.12,True,True,False,URLError,571,,
+wbpolice.gov.in,NO_TCP,103.38.191.197,False,False,False,URLError,8011,,
+wbprb.applythrunet.co.in,OK,20.193.129.124,True,True,True,200,1158,https://wbprb.applythrunet.co.in/,Online Application Registering System
+wbprd.gov.in,NO_TCP,164.100.178.145,False,False,False,URLError,8276,,
+wbprd.wb.gov.in,NO_TCP,202.61.117.101,False,False,False,URLError,8273,,
+wbprms.in,OK,20.192.170.13,True,True,True,200,736,https://wbprms.in/,Panchayat Recruitment
+wbpsc.gov.in,NO_TCP,202.61.117.238,False,False,False,URLError,8260,,
 wbpspm.gov.in,NO_DNS,gaierror,False,False,False,URLError,26,,
-wbpwd.gov.in,NO_TCP,103.60.135.24,False,False,False,URLError,8297,,
-wbslsa.bangla.gov.in,NO_TCP,164.100.199.212,False,False,False,URLError,577,,
-wbspmg.wb.gov.in,NO_TCP,202.61.117.233,False,False,False,URLError,8295,,
-wbswc.in,NO_TCP,165.99.212.206,False,False,False,URLError,8030,,
-wbtc.co.in,NO_TCP,148.72.40.218,False,False,False,URLError,8064,,
-wbtourism.gov.in,NO_TCP,103.38.190.45,False,False,False,URLError,8301,,
-wbwridd.gov.in,NO_TCP,164.100.252.200,False,False,False,URLError,8009,,
-wbyouthservices.gov.in,NO_TCP,164.100.199.140,False,False,False,URLError,8310,,
-wcdsw.wb.gov.in,NO_TCP,103.38.191.51,False,False,False,URLError,8287,,
-webcsc.org,NO_TCP,103.153.58.144,False,False,False,URLError,8080,,
-webcsc.org.in,NO_DNS,gaierror,False,False,False,URLError,22,,
-webel-india.com,TLS_PROBLEM,216.92.3.120,False,True,False,URLError,8194,,
-webel.in,NO_TCP,202.61.117.34,False,False,False,URLError,8068,,
-webeltechnology.co.in,NO_DNS,gaierror,False,False,False,URLError,234,,
-westbengalforest.gov.in,NO_TCP,164.100.58.77,False,False,False,URLError,8007,,
-wtl.co.in,NO_TCP,202.61.117.105,False,False,False,URLError,8041,,
+wbpwd.gov.in,NO_TCP,103.60.135.24,False,False,False,URLError,8269,,
+wbsapcs.wbhealth.gov.in,OK,117.250.96.94,True,True,True,200,6888,https://wbsapcs.wbhealth.gov.in/,West Bengal State AIDS Prevention &amp; Control Society
+wbsedcl.in,OK,122.15.179.8,True,True,True,200,2942,https://wbsedcl.in/ConsumerLogin/Consumer_Login.jsp,Welcome to WBSEDCL
+wbsetcl.in,OK,223.30.227.180,True,False,True,200,1253,https://wbsetcl.in/,
+wbsfdcltd.com,OK,3.6.240.201,True,True,True,200,1439,https://wbsfdcltd.com/,THE STATE FISHERIES DEVELOPMENT CORPORATION LIMITED (GOVERNMENT OF WEST BENGAL UNDERTAKING)
+wbsidcl.in,OK,192.124.249.65,True,True,True,200,536,https://wbsidcl.in/,WBSIDCL :: The West Bengal Small Industries Development Corporation Limited
+wbslsa.bangla.gov.in,NO_TCP,164.100.199.212,False,False,False,URLError,554,,
+wbspmg.wb.gov.in,NO_TCP,202.61.117.233,False,False,False,URLError,8017,,
+wbsschelpdesk.com,HTTP_PROBLEM,172.67.128.187,True,True,True,TimeoutError,8033,,
+wbstcb.bank.in,OK,3.111.220.25,True,True,True,200,1724,https://wbstcb.bank.in/,West Bengal State Co-operative Bank Ltd. | WBSTCB
+wbswc.in,NO_TCP,165.99.212.206,False,False,False,URLError,8016,,
+wbtc.co.in,NO_TCP,148.72.40.218,False,False,False,URLError,8059,,
+wbtconline.in,OK,161.248.223.41,True,True,True,200,2141,https://wbtconline.in/home,:: WBTC ::
+wbtdcc.org,OK,188.208.141.247,True,True,True,200,3364,https://wbtdcc.org/WBTDCC/,West Bengal Tribal Development Co-operative Corporation Ltd.
+wbtdcl.com,HTTP_PROBLEM,15.197.225.128,True,True,True,404,954,,
+wbtdcl.wbtourismgov.in,OK,182.18.138.235,True,True,True,200,805,https://wbtdcl.wbtourismgov.in/,
+wbtenders.gov.in,OK,164.100.69.49,True,True,True,200,1504,https://wbtenders.gov.in/,E-Procurement
+wbtidcl.com,OK,103.184.242.132,True,True,True,200,2250,https://wbtidcl.com/,West Bengal Transport Infrastructure Development Corporation Limited - West Bengal Transport Infrastructure Development Corporation Limited
+wbtourism.gov.in,NO_TCP,103.38.190.45,False,False,False,URLError,8266,,
+wburbanservices.org,OK,20.244.4.146,True,True,True,200,1211,https://wburbanservices.org/,"Department of Urban Development and Municipal Affairs, Government of West Bengal"
+wbwridd.gov.in,NO_TCP,164.100.252.200,False,False,False,URLError,8276,,
+wbxpress.com,OK,172.235.18.123,True,True,True,200,1001,https://wbxpress.com/,WBXPress &#8211; West Bengal Government Notification
+wbyouthservices.gov.in,NO_TCP,164.100.199.140,False,False,False,URLError,8290,,
+wcdsw.wb.gov.in,NO_TCP,103.38.191.51,False,False,False,URLError,8268,,
+webcsc.org,NO_TCP,103.153.58.144,False,False,False,URLError,8076,,
+webcsc.org.in,NO_DNS,gaierror,False,False,False,URLError,27,,
+webel-india.com,TLS_PROBLEM,216.92.3.120,False,True,False,URLError,8076,,
+webel.in,NO_TCP,202.61.117.34,False,False,False,URLError,8057,,
+webeltechnology.co.in,NO_DNS,gaierror,False,False,False,URLError,269,,
+webscte.co.in,OK,103.184.242.7,True,True,True,200,1745,https://webscte.co.in/,West Bengal State Council of Technical  &amp; Vocational Education and Skill Development
+westbengal.nalsa.gov.in,OK,164.100.51.102,True,True,True,200,2937,https://westbengal.nalsa.gov.in/,Homepage | West Bengal State Legal Services Authority (WBSLSA) | Access To Justice For All | India
+westbengal.s3waas.gov.in,OK,164.100.50.132,True,True,True,200,1837,https://westbengal.s3waas.gov.in/,West Bengal | District Portal
+westbengalforest.gov.in,NO_TCP,164.100.58.77,False,False,False,URLError,8280,,
+westbengalssc.com,OK,104.26.5.10,True,True,True,200,2836,https://www.westbengalssc.com/otr/recruitment/,WBSSC Teacher and Non-Teacher Recruitment
+westbengalssc.org,OK,104.21.24.147,True,True,True,200,4311,https://ptliga365.live/main,DEPOBOS - Situs Slot Online Link Resmi Apk Terbaru 2026 Dijamin Keasliannya
+wsmscsl.com,OK,157.20.172.56,True,True,True,200,1738,https://wsmscsl.com/,Webel Support Multipurpose Service Co-operative Society Ltd.
+wtl.co.in,NO_TCP,202.61.117.105,False,False,False,URLError,8094,,
+www.webel.in,NO_TCP,202.61.117.34,False,False,False,URLError,8031,,
+ceowestbengal.wb.gov.in,NO_TCP,103.60.135.73,False,False,False,URLError,8019,,
