@@ -1,0 +1,25 @@
+{
+  "_doc": "LD17 (LEAD_ORDERS_ADDENDUM_3). The only place a performance budget may be waived. assert-perf reads ONLY this file. A breach passes only if an entry matches its route AND rule. An entry whose expiry_status is DONE fails the build.",
+  "_granted_by": "lead",
+  "_rules": ["cold_landing_js_gzip_kb", "lcp_ms", "cls", "third_party"],
+  "waivers": [
+    {
+      "route": "/jobs/design",
+      "rule": "cold_landing_js_gzip_kb",
+      "limit": 90,
+      "reason": "noindex lab page (page.tsx returns null in production unless APEXIA_INCLUDE_DESIGN=1). The 228.7 KB cold landing is the whole Next framework shell that the page is served in; the fix is the W3-SHELL decision.",
+      "granted_by": "lead",
+      "expires": "W3-SHELL",
+      "expiry_status": "OPEN"
+    },
+    {
+      "route": "/jobs/design",
+      "rule": "lcp_ms",
+      "limit": 1000,
+      "reason": "noindex lab page. The live page paints no content element, so LCP is not measurable live (docs/w2/fx14/lcp_live_design_3.json). The flagged export measured 1,756 ms earlier. Same W3-SHELL decision.",
+      "granted_by": "lead",
+      "expires": "W3-SHELL",
+      "expiry_status": "OPEN"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "method": "chromium channel=chromium, JavaScript disabled, document.body.innerText word count",
+ "base": "https://jobs-m0-skeleton.apexiawb.pages.dev",
+ "routes": {
+  "/": {
+   "words": 6,
+   "text_head": "Loading… Our efforts · Your achievements"
+  },
+  "/jobs-skeleton": {
+   "words": 309,
+   "text_head": "🦉 APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS M1 · DIRECTORY Every authority. Every exam, on record. Two hundred and fourteen"
+  },
+  "/jobs/design": {
+   "words": 0,
+   "text_head": ""
+  }
+ }
+}

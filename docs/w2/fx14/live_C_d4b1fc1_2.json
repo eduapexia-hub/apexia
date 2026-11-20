@@ -1,0 +1,36 @@
+{
+ "url": "https://bbd1fe94.apexiawb.pages.dev/jobs-skeleton",
+ "runs": [
+  {
+   "lcp_ms": 304,
+   "cls": 0,
+   "tbt_ms": 8
+  },
+  {
+   "lcp_ms": 372,
+   "cls": 0,
+   "tbt_ms": 32
+  },
+  {
+   "lcp_ms": 316,
+   "cls": 0,
+   "tbt_ms": 19
+  },
+  {
+   "lcp_ms": 396,
+   "cls": 0,
+   "tbt_ms": 24
+  },
+  {
+   "lcp_ms": 312,
+   "cls": 0,
+   "tbt_ms": 25
+  }
+ ],
+ "lcp_median": 316,
+ "lcp_min": 304,
+ "lcp_max": 396,
+ "cls_max": 0,
+ "tbt_median": 24,
+ "method": "chromium channel=chromium new headless; 390x844 mobile; 4x CPU; 1.6 Mbps/150 ms; fresh context per run"
+}

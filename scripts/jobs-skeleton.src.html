@@ -213,7 +213,7 @@ async function engine(){
       ' · every card on this page is a published row, nothing else.';
   }catch(e){ el.innerHTML = '<b>Engine state:</b> unreachable from this browser just now.'; }
 }
-load(); engine();
+// FX14 (P2/P7): data loads only after the first interaction — see activate() below.
 
 // ---------------------------------------------------------------- M1: search
 const qEl = document.getElementById("q");
@@ -281,7 +281,6 @@ function loadDownloads(){
     + f[0] + '</span></div></a>').join("");
 }
 
-loadRegs();
 loadDownloads();
 
 
@@ -358,9 +357,12 @@ async function loadAuth(more){
 }
 document.getElementById("more").addEventListener("click", () => loadAuth(true));
 
-loadExams();
-loadPosts();
-loadAuth(false);
+// FX14 (P2/P7): no Supabase request on first paint. The first pointer, key, focus or touch
+// activates the data layer once. Lists fill then; the landing paint is static.
+let ACTIVE = false;
+function activate(){ if (ACTIVE) return; ACTIVE = true; load(); engine(); loadRegs(); loadExams(); loadPosts(); loadAuth(false); }
+["pointerdown","keydown","focusin","touchstart"].forEach(ev =>
+  document.addEventListener(ev, activate, {once: true, passive: true, capture: true}));
 
 </script>
 </body>
