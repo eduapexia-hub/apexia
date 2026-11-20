@@ -61,9 +61,9 @@ Under LD2 the `origin` stays `named-no-URL` and the addition is carried by `url_
 
 ## 4. Exam links — F5
 
-`posts.with_exam_link` = 137 · `posts.without_exam_link` =
-211 · sum = 348. `posts.exam_link_rows` =
-150 is the link count, larger than the post count because a post can sit on
+`posts.with_exam_link` = 132 · `posts.without_exam_link` =
+216 · sum = 348. `posts.exam_link_rows` =
+145 is the link count, larger than the post count because a post can sit on
 more than one examination. The "27" that broke the arithmetic was the number of links my X2
 heuristic added, not a number of posts.
 

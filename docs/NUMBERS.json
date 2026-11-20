@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T13:57:08Z",
+  "generated_at": "2026-11-20T14:43:51Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "ee9a274",
+  "repo_commit": "7a65e15",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -199,7 +199,7 @@
   {
    "id": "posts.with_exam_link",
    "label": "posts linked to at least one examination",
-   "value": 137,
+   "value": 132,
    "unit": "rows",
    "source": "db",
    "query": "select count(distinct post_slug)::int from jobs.exam_post",
@@ -208,7 +208,7 @@
   {
    "id": "posts.without_exam_link",
    "label": "posts with no examination link",
-   "value": 211,
+   "value": 216,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
@@ -217,7 +217,7 @@
   {
    "id": "posts.exam_link_rows",
    "label": "post × examination links",
-   "value": 150,
+   "value": 145,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -262,7 +262,7 @@
   {
    "id": "exams.exam_post",
    "label": "examination → post links",
-   "value": 150,
+   "value": 145,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -595,7 +595,7 @@
   {
    "id": "posts.state_linked",
    "label": "posts whose exam link is verified on a corpus line",
-   "value": 137,
+   "value": 132,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post where exam_link_state='LINKED'",
@@ -730,7 +730,7 @@
   {
    "id": "exam_post.with_evidence",
    "label": "post-exam links that carry a file and line",
-   "value": 21,
+   "value": 16,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post where evidence_file is not null",
@@ -748,7 +748,7 @@
   {
    "id": "posts.zero_link",
    "label": "posts with no exam link after the W2b enumeration",
-   "value": 211,
+   "value": 216,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
@@ -757,7 +757,7 @@
   {
    "id": "posts.state_no_exam_named",
    "label": "posts whose corpus lines name no examination",
-   "value": 191,
+   "value": 216,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post where exam_link_state='NO-EXAM-NAMED'",
@@ -766,7 +766,7 @@
   {
    "id": "posts.state_unresolved",
    "label": "posts whose designation cannot be found in the corpus",
-   "value": 20,
+   "value": 0,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post where exam_link_state='UNRESOLVED'",

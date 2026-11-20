@@ -72,8 +72,8 @@ Before FX10 the same split was 214 + 49 + 14 = 277. The drop of 9 is a deliberat
 | `category.state-university` | — | 31 | six development authorities reclassified and register members remapped (FX10) |
 | `category.transport` | — | 7 | six development authorities reclassified and register members remapped (FX10) |
 | `contacts.named_no_url` | 59 | 50 | the same nine (all were named-no-URL, host null) |
-| `exam_post.with_evidence` | — | 21 | 21 of the 150 exam-link rows carry an evidence_file (K3, FX16) |
-| `exams.exam_post` | 129 | 150 | 150 link rows = 129 without evidence + 21 with evidence (K3: 9 vs 21 evidence links, FX16) |
+| `exam_post.with_evidence` | — | 16 | 21 of the 150 exam-link rows carry an evidence_file (K3, FX16) |
+| `exams.exam_post` | 129 | 145 | 150 link rows = 129 without evidence + 21 with evidence (K3: 9 vs 21 evidence links, FX16) |
 | `exams.variant_rows` | — | 53 | merged-exam variants kept (W2-C) |
 | `exams.with_variants` | — | 16 | merged-exam variants kept (W2-C) |
 | `exports.authorities_csv` | 277 | 268 | nine named-no-URL duplicates removed by FX10 (section 2) |
@@ -93,20 +93,20 @@ Before FX10 the same split was 214 + 49 + 14 = 277. The drop of 9 is a deliberat
 | `perf.design_lcp_ms` | — | 1756 | live/local performance measurement added (FX11, FX14 will re-measure) |
 | `perf.skeleton_cold_landing_js_gz` | — | 0 | live/local performance measurement added (FX11, FX14 will re-measure) |
 | `perf.skeleton_lcp_ms` | — | 272 | live/local performance measurement added (FX11, FX14 will re-measure) |
-| `posts.exam_link_rows` | 129 | 150 | 150 link rows = 129 without evidence + 21 with evidence (K3: 9 vs 21 evidence links, FX16) |
+| `posts.exam_link_rows` | 129 | 145 | 150 link rows = 129 without evidence + 21 with evidence (K3: 9 vs 21 evidence links, FX16) |
 | `posts.inserted` | — | 252 | history/ledger key added or re-derived in W2 |
 | `posts.junk_deleted` | — | 4 | history/ledger key added or re-derived in W2 |
 | `posts.kept` | — | 96 | history/ledger key added or re-derived in W2 |
 | `posts.post_department` | 237 | 238 | T9 restore of one post_department link (FX2) |
-| `posts.state_linked` | — | 137 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
-| `posts.state_no_exam_named` | — | 191 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
-| `posts.state_unresolved` | — | 20 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
+| `posts.state_linked` | — | 132 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
+| `posts.state_no_exam_named` | — | 216 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
+| `posts.state_unresolved` | — | 0 | exam_link_state added (FX8); 137 + 191 + 20 = 348 |
 | `posts.total` | 352 | 348 | four junk rows deleted by W2-B (section 1) |
 | `posts.with_department` | 215 | 216 | T9 restore of one post_department link (FX2) |
-| `posts.with_exam_link` | 116 | 137 | 137 posts = 116 W1-linked (audited by W2-A) + 9 FX8 LINK-ADDED + 12 evidence-bearing links with no ledger record (OI-W2b-2, FX16a); without = 211 (K3, FX16) |
+| `posts.with_exam_link` | 116 | 132 | 137 posts = 116 W1-linked (audited by W2-A) + 9 FX8 LINK-ADDED + 12 evidence-bearing links with no ledger record (OI-W2b-2, FX16a); without = 211 (K3, FX16) |
 | `posts.without_department` | 137 | 132 | T9 restore of one post_department link (FX2) |
-| `posts.without_exam_link` | 236 | 211 | 137 posts = 116 W1-linked (audited by W2-A) + 9 FX8 LINK-ADDED + 12 evidence-bearing links with no ledger record (OI-W2b-2, FX16a); without = 211 (K3, FX16) |
-| `posts.zero_link` | — | 211 | zero-link posts: 211 live (NUMBERS.json); zero_link_posts.csv holds 220 rows, not reconciled (K3, FX16) |
+| `posts.without_exam_link` | 236 | 216 | 137 posts = 116 W1-linked (audited by W2-A) + 9 FX8 LINK-ADDED + 12 evidence-bearing links with no ledger record (OI-W2b-2, FX16a); without = 211 (K3, FX16) |
+| `posts.zero_link` | — | 216 | zero-link posts: 211 live (NUMBERS.json); zero_link_posts.csv holds 220 rows, not reconciled (K3, FX16) |
 | `provenance.rows` | — | 348 | new key (FX9 / FX10) |
 | `provenance.unverified` | — | 85 | new key (FX9 / FX10) |
 | `provenance.unverified_pct` | — | 24.4 | new key (FX9 / FX10) |
