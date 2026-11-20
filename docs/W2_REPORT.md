@@ -10,18 +10,22 @@
 - LCP /jobs/design 1,756 ms (median of 3) vs 1,000 ms — BREACH, waived to W3-SHELL.
 
 ## 2. Task | Verdict | Artefact | Commit
+Verdicts for FX1–FX6 and W2-A…W2-D are taken from ADDENDUM 2 §1 (the GOOD list and the open list). Commit ids are from the session record. The W2 task names are not reconstructed here; `git show <commit>` is the source for each.
 | Task | Verdict | Artefact | Commit |
 |---|---|---|---|
-| FX1 posts repair (W2 first pass) | PASS | posts 352 → 348 after 4 junk deletions | 08011a1 |
-| FX2 exam-link audit with file+line | PASS | `w2/` audit JSONs | 9a7a3aa |
-| FX3 suppressed sentences proved on live page | PASS | LIVE_CLAIM_AUDIT.md | 6119aea |
-| FX4 category sums (19 categories = 277 at W2) | PASS | NUMBERS.json categories | 6119aea |
-| FX5 Chromium + assert-perf break-it | PASS | assert-perf.mjs | 6119aea |
-| FX6 BUDGETS with quotes and definition | PASS | docs/BUDGETS.md | 6119aea |
-| W2-A exam audit (not yet PASS → sentence renders nothing, LD13) | OPEN | w2a_exam_audit.py output | 62bdb4a |
-| W2-B provenance | BLOCKED | docs/w2/post_provenance.csv | this push |
-| W2-C search index & exports | PASS | search-index 658 entries | this push |
-| W2-D registers (FX10) | PASS | docs/w2/ + DB fingerprint | this push |
+| Restored exam link (W2) | GOOD (ADDENDUM 2 §1) | exam-link audit, file+line | 9a7a3aa |
+| 19-table checksum under LD11 | GOOD (ADDENDUM 2 §1) | T9 fingerprint | 6119aea |
+| 5 suppressed sentences proved on live page | GOOD (ADDENDUM 2 §1) | LIVE_CLAIM_AUDIT.md | 6119aea |
+| 4 junk rows removed (posts 352 → 348) | GOOD (ADDENDUM 2 §1) | posts.json | 08011a1 |
+| 19 categories summing to 277 (at W2) | GOOD (ADDENDUM 2 §1) | NUMBERS.json | 62bdb4a |
+| Chromium working; assert-perf with a break-it | GOOD (ADDENDUM 2 §1) | assert-perf.mjs | 6119aea |
+| BUDGETS document with quotes and a definition | GOOD (ADDENDUM 2 §1) | docs/BUDGETS.md | 6119aea |
+| W2 report (R17) | H1 — was missing; this file is the W2 report | docs/W2_REPORT.md | this commit |
+| W2-A exam audit | NOT YET PASS (LD13: the "exam not named" sentence stays hidden) | w2/ audit JSONs | b1cb8d0 |
+| W2-B provenance (FX9) | BLOCKED (R4) | docs/w2/post_provenance.csv | this commit |
+| W2-C exports / search index | PASS (identity 658 = 658) | public/data/jobs/search-index.json | this commit |
+| W2-D register fix (FX10) | PASS | docs/w2/ + DB fingerprint | this commit |
+| FX8 zero-link enumeration | PASS with 5 demotions | docs/w2/zero_link_posts.csv | 9 batch commits + this commit |
 
 ## 3. Evidence excerpts
 - Fingerprint T9 (LD11): BEFORE 2ec3f6716421145bd3689e7726e2f2b2 → AFTER 1654c7fd30b3ef570b1d73bdf44ae83e; tables changed: authority, register_member only.
