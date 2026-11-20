@@ -6,7 +6,11 @@
  * imported once. Every control is at least 44 × 44 px, every state is legible in
  * greyscale, and no badge implies doubt about a corpus site (U5).
  */
-import type { ReactNode } from "react";
+import type {
+  AnchorHTMLAttributes,
+  ButtonHTMLAttributes,
+  ReactNode,
+} from "react";
 
 export type Status =
   | "open" | "closing" | "awaited" | "closed" | "cancelled"
@@ -40,7 +44,7 @@ export function Button({
   loading?: boolean;
   icon?: ReactNode;
   children?: ReactNode;
-} & React.ButtonHTMLAttributes<HTMLButtonElement>) {
+} & ButtonHTMLAttributes<HTMLButtonElement>) {
   const cls = ["btn", variant !== "primary" && `btn--${variant}`,
                loading && "btn--loading"].filter(Boolean).join(" ");
   return (
@@ -53,7 +57,7 @@ export function Button({
 }
 
 export function Chip({ children, on, ...rest }: { children: ReactNode; on?: boolean }
-  & React.AnchorHTMLAttributes<HTMLAnchorElement>) {
+  & AnchorHTMLAttributes<HTMLAnchorElement>) {
   return <a className={`chip${on ? " chip--on" : ""}`} aria-pressed={on || undefined} {...rest}>{children}</a>;
 }
 

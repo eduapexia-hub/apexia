@@ -4,8 +4,6 @@
  * Build-time only. It renders the real components so the owner can look at them,
  * it is excluded from the production export (M2-T6), and it carries noindex.
  */
-import "../design/tokens.css";
-import "../design/primitives.css";
 import { Button, Card, Chip, HealthBadge, RetiredBadge, RoleBadge, StatusPill, Tag } from "@/components/jobs/design/Primitives";
 
 export const dynamic = "force-static";
