@@ -4,7 +4,8 @@
   "target": "https://jobs-m0-skeleton.apexiawb.pages.dev",
   "device": "mobile 390x844, 4x CPU, slow 4G (1.6 Mbps, 150 ms RTT)",
   "runs": 3,
-  "aggregate": "median"
+  "aggregate": "median",
+  "vitals_method": "Chromium 159 new headless mode via playwright channel='chromium' (not the headless shell), mobile 390x844, 4x CPU, 1.6 Mbps / 150 ms RTT, 3 runs, median, served from the local static export (out/) because the production route is excluded by APEXIA_INCLUDE_DESIGN"
  },
  "routes": [
   {
@@ -191,7 +192,9 @@
   "m2_total_gzip_kb": 25,
   "lcp_ms": 1000,
   "cls": 0.05,
-  "interaction_ms": 16
+  "interaction_ms": 16,
+  "cold_landing_js_gzip_kb": 90,
+  "cold_landing_target_gzip_kb": 30
  },
  "budget_source": "05_GRAND_BLUEPRINT_JOBS.md lines 331-337 (\u00a76) for LCP/CLS/JS-90KB/16ms; LEAD_ORDERS M2 and ADDENDUM 1 LD10 P1 for the 25 KB M2 total",
  "vitals": {
@@ -307,5 +310,196 @@
     "render_ms": null
    }
   }
- }
+ },
+ "cold_landing": {
+  "/jobs/design": {
+   "html": {
+    "raw": 23671,
+    "gzip": 5395,
+    "brotli": null
+   },
+   "js_files": 11,
+   "js": {
+    "raw": 772285,
+    "gzip": 230783,
+    "brotli": 0
+   },
+   "css_files": 2,
+   "css": {
+    "raw": 60798,
+    "gzip": 12352,
+    "brotli": 0
+   },
+   "requests": 14
+  },
+  "/jobs-skeleton": {
+   "html": {
+    "raw": 20264,
+    "gzip": 6577,
+    "brotli": null
+   },
+   "js_files": 0,
+   "js": {
+    "raw": 0,
+    "gzip": 0,
+    "brotli": 0
+   },
+   "css_files": 0,
+   "css": {
+    "raw": 0,
+    "gzip": 0,
+    "brotli": 0
+   },
+   "requests": 1
+  }
+ },
+ "vitals_local": {
+  "/jobs/design.html": {
+   "runs": [
+    {
+     "lcp_ms": 1756,
+     "cls": 0,
+     "tbt_ms": 123,
+     "paints": [
+      [
+       "first-paint",
+       1756
+      ],
+      [
+       "first-contentful-paint",
+       1756
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 1776,
+     "cls": 0,
+     "tbt_ms": 162,
+     "paints": [
+      [
+       "first-paint",
+       1776
+      ],
+      [
+       "first-contentful-paint",
+       1776
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 1748,
+     "cls": 0,
+     "tbt_ms": 151,
+     "paints": [
+      [
+       "first-paint",
+       1748
+      ],
+      [
+       "first-contentful-paint",
+       1748
+      ]
+     ]
+    }
+   ],
+   "median": {
+    "lcp_ms": 1756,
+    "cls": 0,
+    "tbt_ms": 151
+   }
+  },
+  "/jobs-skeleton.html": {
+   "runs": [
+    {
+     "lcp_ms": 272,
+     "cls": 0.1309,
+     "tbt_ms": 24,
+     "paints": [
+      [
+       "first-paint",
+       272
+      ],
+      [
+       "first-contentful-paint",
+       272
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 336,
+     "cls": 0.1309,
+     "tbt_ms": 33,
+     "paints": [
+      [
+       "first-paint",
+       336
+      ],
+      [
+       "first-contentful-paint",
+       336
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 268,
+     "cls": 0.1332,
+     "tbt_ms": 26,
+     "paints": [
+      [
+       "first-paint",
+       268
+      ],
+      [
+       "first-contentful-paint",
+       268
+      ]
+     ]
+    }
+   ],
+   "median": {
+    "lcp_ms": 272,
+    "cls": 0.1309,
+    "tbt_ms": 26
+   }
+  }
+ },
+ "js_off": {
+  "/jobs/design.html": {
+   "words": 75,
+   "sample": "Jobs \u00b7 primitives (M2a) Buttons Primary Secondary Ghost \u2315 Disabled Loading Status pills Open Closing soon Date awaited Closed Cancelled Panel published Reported Extended Corrigendum Postponed Badges A"
+  },
+  "/jobs-skeleton.html": {
+   "words": 309,
+   "sample": "\ud83e\udd89 APEXIA OUR EFFORTS \u00b7 YOUR ACHIEVEMENTS M1 \u00b7 DIRECTORY Every authority. Every exam, on record. Two hundred and fourteen West Bengal sources, thirty-five competitive examinations, ninety-nine posts, a"
+  }
+ },
+ "waivers": [
+  {
+   "route": "/jobs/design",
+   "budget": "cold_landing_js_gzip_kb",
+   "limit": 90,
+   "measured_kb": 225.4,
+   "reason": "the Next shell loads the site's whole framework; LD15 says the fix is the W3-SHELL decision",
+   "task": "W3-SHELL",
+   "expires": "W3"
+  },
+  {
+   "route": "/jobs/design",
+   "budget": "lcp_ms",
+   "limit": 1000,
+   "measured": 1756,
+   "reason": "content page under a 225 KB framework payload on 4x CPU; same decision as above",
+   "task": "W3-SHELL",
+   "expires": "W3"
+  },
+  {
+   "route": "/jobs-skeleton",
+   "budget": "cls",
+   "limit": 0.05,
+   "measured": 0.1309,
+   "reason": "layout shift measured in the local export only; the live page measured 0.000 \u2014 the method needs reconciling before it is a finding",
+   "task": "W2b-CLS",
+   "expires": "W3"
+  }
+ ]
 }

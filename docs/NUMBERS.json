@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T11:09:35Z",
+  "generated_at": "2026-11-20T12:17:04Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "9a7a3aa",
+  "repo_commit": "b5c3575",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -10,7 +10,7 @@
   {
    "id": "authorities.total",
    "label": "public authorities",
-   "value": 277,
+   "value": 268,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority",
@@ -28,7 +28,7 @@
   {
    "id": "authorities.named_no_url",
    "label": "corpus-named bodies with no URL in the corpus",
-   "value": 49,
+   "value": 40,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority where origin='named-no-URL'",
@@ -55,7 +55,7 @@
   {
    "id": "authorities.named_still_no_url",
    "label": "named-no-URL rows that still have no URL",
-   "value": 46,
+   "value": 37,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority where origin='named-no-URL' and host is null",
@@ -82,7 +82,7 @@
   {
    "id": "authorities.hostless",
    "label": "authorities with no host at all",
-   "value": 59,
+   "value": 50,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority where host is null",
@@ -199,7 +199,7 @@
   {
    "id": "posts.with_exam_link",
    "label": "posts linked to at least one examination",
-   "value": 125,
+   "value": 137,
    "unit": "rows",
    "source": "db",
    "query": "select count(distinct post_slug)::int from jobs.exam_post",
@@ -208,7 +208,7 @@
   {
    "id": "posts.without_exam_link",
    "label": "posts with no examination link",
-   "value": 223,
+   "value": 211,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
@@ -217,7 +217,7 @@
   {
    "id": "posts.exam_link_rows",
    "label": "post × examination links",
-   "value": 138,
+   "value": 150,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -262,7 +262,7 @@
   {
    "id": "exams.exam_post",
    "label": "examination → post links",
-   "value": 138,
+   "value": 150,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -397,7 +397,7 @@
   {
    "id": "contacts.named_no_url",
    "label": "authorities with no URL, so no contact page exists",
-   "value": 59,
+   "value": 50,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority where contact_state='NAMED-NO-URL'",
@@ -478,7 +478,7 @@
   {
    "id": "files.authorities_json",
    "label": "rows in public/data/jobs/authorities.json",
-   "value": 277,
+   "value": 268,
    "unit": "rows",
    "source": "file:public/data/jobs/authorities.json",
    "query": "len(public/data/jobs/authorities.json)",
@@ -523,7 +523,7 @@
   {
    "id": "files.search_index",
    "label": "entries in public/data/jobs/search-index.json",
-   "value": 667,
+   "value": 658,
    "unit": "rows",
    "source": "file:public/data/jobs/search-index.json",
    "query": "len(public/data/jobs/search-index.json)",
@@ -532,7 +532,7 @@
   {
    "id": "exports.authorities_csv",
    "label": "rows in apexia_synthesis/exports/authorities.csv",
-   "value": 277,
+   "value": 268,
    "unit": "rows",
    "source": "file:/home/user/apexia_synthesis/exports/authorities.csv",
    "query": "len(/home/user/apexia_synthesis/exports/authorities.csv)",
@@ -577,7 +577,7 @@
   {
    "id": "files.search_index_expected",
    "label": "search index entries the current data implies",
-   "value": 667,
+   "value": 658,
    "unit": "rows",
    "source": "file:sum of the five public files",
    "query": "authorities.json + posts.json + exams.json + notices.json",
@@ -586,7 +586,7 @@
   {
    "id": "exports.rows_total",
    "label": "rows across the five CSV downloads",
-   "value": 671,
+   "value": 662,
    "unit": "rows",
    "source": "file:sum of the five CSVs",
    "query": "authorities + posts + exams + notices + registers",
@@ -694,7 +694,7 @@
   {
    "id": "exam_post.with_evidence",
    "label": "post-exam links that carry a file and line",
-   "value": 9,
+   "value": 21,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post where evidence_file is not null",
@@ -703,16 +703,97 @@
   {
    "id": "categories.register_member_rows",
    "label": "authorities that are register members rather than bodies",
-   "value": 18,
+   "value": 3,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.authority where category like 'register member%'",
    "note": null
   },
   {
+   "id": "posts.zero_link",
+   "label": "posts with no exam link after the W2b enumeration",
+   "value": 211,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
+   "note": null
+  },
+  {
+   "id": "posts.state_no_exam_named",
+   "label": "posts whose corpus lines name no examination",
+   "value": 192,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post where exam_link_state='NO-EXAM-NAMED'",
+   "note": null
+  },
+  {
+   "id": "posts.state_unresolved",
+   "label": "posts whose designation cannot be found in the corpus",
+   "value": 19,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post where exam_link_state='UNRESOLVED'",
+   "note": null
+  },
+  {
+   "id": "register.members",
+   "label": "named members across the four registers",
+   "value": 70,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.register_member",
+   "note": null
+  },
+  {
+   "id": "perf.design_cold_landing_js_gz",
+   "label": "cold-landing JS on /jobs/design (gzip)",
+   "value": 230783,
+   "unit": "bytes",
+   "source": "file:docs/PERF_BASELINE.json",
+   "query": "sum of the gzip size of every <script src> in out/jobs/design.html",
+   "note": null
+  },
+  {
+   "id": "perf.skeleton_cold_landing_js_gz",
+   "label": "cold-landing JS on /jobs-skeleton (gzip)",
+   "value": 0,
+   "unit": "bytes",
+   "source": "file:docs/PERF_BASELINE.json",
+   "query": "no script src in the page",
+   "note": null
+  },
+  {
+   "id": "perf.design_lcp_ms",
+   "label": "LCP on /jobs/design (new headless, 4x CPU, slow 4G, median of 3)",
+   "value": 1756,
+   "unit": "ms",
+   "source": "file:docs/PERF_BASELINE.json",
+   "query": "median of 3 runs",
+   "note": null
+  },
+  {
+   "id": "perf.skeleton_lcp_ms",
+   "label": "LCP on /jobs-skeleton (same method)",
+   "value": 272,
+   "unit": "ms",
+   "source": "file:docs/PERF_BASELINE.json",
+   "query": "median of 3 runs",
+   "note": null
+  },
+  {
+   "id": "perf.design_js_off_words",
+   "label": "words readable on /jobs/design with JavaScript disabled",
+   "value": 75,
+   "unit": "words",
+   "source": "file:docs/PERF_BASELINE.json",
+   "query": "inner_text with java_script_enabled=False",
+   "note": null
+  },
+  {
    "id": "categories.distinct",
    "label": "distinct categories",
-   "value": 19,
+   "value": 18,
    "unit": "rows",
    "source": "db",
    "query": "select count(distinct category)::int from jobs.authority",
@@ -764,21 +845,21 @@
    "note": null
   },
   {
+   "id": "category.development-authority",
+   "label": "authorities in category development authority",
+   "value": 19,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='development authority'",
+   "note": null
+  },
+  {
    "id": "category.commissions",
    "label": "authorities in category commissions",
    "value": 17,
    "unit": "hosts",
    "source": "db",
    "query": "select count(*) from jobs.authority where category='commissions'",
-   "note": null
-  },
-  {
-   "id": "category.other",
-   "label": "authorities in category other",
-   "value": 15,
-   "unit": "hosts",
-   "source": "db",
-   "query": "select count(*) from jobs.authority where category='other'",
    "note": null
   },
   {
@@ -791,21 +872,12 @@
    "note": null
   },
   {
-   "id": "category.development-authority",
-   "label": "authorities in category development authority",
-   "value": 13,
+   "id": "category.other",
+   "label": "authorities in category other",
+   "value": 15,
    "unit": "hosts",
    "source": "db",
-   "query": "select count(*) from jobs.authority where category='development authority'",
-   "note": null
-  },
-  {
-   "id": "category.register-member--wb-rec",
-   "label": "authorities in category register member (WB-REC)",
-   "value": 11,
-   "unit": "hosts",
-   "source": "db",
-   "query": "select count(*) from jobs.authority where category='register member (WB-REC)'",
+   "query": "select count(*) from jobs.authority where category='other'",
    "note": null
   },
   {
@@ -836,12 +908,12 @@
    "note": null
   },
   {
-   "id": "category.register-member--wb-da",
-   "label": "authorities in category register member (WB-DA)",
+   "id": "category.power",
+   "label": "authorities in category power",
    "value": 6,
    "unit": "hosts",
    "source": "db",
-   "query": "select count(*) from jobs.authority where category='register member (WB-DA)'",
+   "query": "select count(*) from jobs.authority where category='power'",
    "note": null
   },
   {
@@ -851,15 +923,6 @@
    "unit": "hosts",
    "source": "db",
    "query": "select count(*) from jobs.authority where category='panchayat'",
-   "note": null
-  },
-  {
-   "id": "category.power",
-   "label": "authorities in category power",
-   "value": 6,
-   "unit": "hosts",
-   "source": "db",
-   "query": "select count(*) from jobs.authority where category='power'",
    "note": null
   },
   {
@@ -878,6 +941,15 @@
    "unit": "hosts",
    "source": "db",
    "query": "select count(*) from jobs.authority where category='police'",
+   "note": null
+  },
+  {
+   "id": "category.register-member--wb-rec",
+   "label": "authorities in category register member (WB-REC)",
+   "value": 2,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='register member (WB-REC)'",
    "note": null
   },
   {
@@ -962,8 +1034,8 @@
    "note": null
   },
   {
-   "id": "watch.cadence.none",
-   "label": "hosts with cadence none",
+   "id": "watch.cadence.unscheduled",
+   "label": "hosts with cadence unscheduled (D36: no route measured)",
    "value": 44,
    "unit": "hosts",
    "source": "db",
@@ -1184,7 +1256,7 @@
    "lhs": "watch.rows",
    "rhs": [
     "watch.cadence.COOL",
-    "watch.cadence.none",
+    "watch.cadence.unscheduled",
     "watch.cadence.WARM",
     "watch.cadence.HOT",
     "watch.cadence.COLD"
@@ -1199,19 +1271,18 @@
     "category.districts",
     "category.education",
     "category.psu",
-    "category.commissions",
-    "category.other",
-    "category.municipal",
     "category.development-authority",
-    "category.register-member--wb-rec",
+    "category.commissions",
+    "category.municipal",
+    "category.other",
     "category.judiciary",
     "category.health",
     "category.transport",
-    "category.register-member--wb-da",
-    "category.panchayat",
     "category.power",
+    "category.panchayat",
     "category.master",
     "category.police",
+    "category.register-member--wb-rec",
     "category.register-member--wb-mun"
    ]
   }

@@ -71,3 +71,17 @@ contentful paint for a client-rendered route. Three methods were tried before op
 observer, `performance.getEntriesByType('paint')`, and the same page with `renderTime` from the
 navigation timing entry. Two returned an entry, one returned null — so the metric is missing, not the
 page slow. The measurement method for that route is the open task, not the route.
+
+## Cold-landing JS (LD15, W2b FX12)
+
+Cold landing = every JavaScript byte a first-time visitor downloads, framework included, gzip.
+Measured on the static export (`out/`), summed over every `<script src>` in the page.
+
+| Route | Cold-landing JS gz | Hard cap | Target | Status |
+|---|---|---|---|---|
+| `/jobs/design` | 230,783 B = 225.4 KB (11 files) | 90 KB | ≤30 KB | **BREACH — waived to W3-SHELL** |
+| `/jobs-skeleton` | 0 B (0 files) | 90 KB | ≤30 KB | PASS |
+
+Separate from the cold-landing row: the Jobs page chunk on `/jobs/design` is 1,214 B gz (reported, not a PASS by itself, LD15).
+The site CSS on `/jobs/design` is 12,352 B gz — not counted in the JS row, but part of the cold landing.
+Waivers live in `docs/PERF_BASELINE.json` (`waivers`); `assert-perf` prints them and fails if they are removed.

@@ -21,8 +21,8 @@ twice: `www.webel.in` and `webel.in`.
 | WB-ADD-002 | ceowestbengal.wb.gov.in | CEO West Bengal | kept |
 | WB-ADD-003 … WB-ADD-015 | — | the 13 UDMA development authorities | kept, host still unknown |
 
-**214 corpus + 49 named + 14
-research-added = 277 authorities.** The duplicate is counted, not hidden:
+**214 corpus + 40 named + 14
+research-added = 268 authorities.** The duplicate is counted, not hidden:
 `authorities.duplicate_removed` = 1.
 
 ## 2. The three universities — found, and one wave late
@@ -36,10 +36,10 @@ research-added = 277 authorities.** The duplicate is counted, not hidden:
 Pass A found three university hosts and wrote them to its report; no row was ever updated, so the
 database still said "no URL" and the ledger counted two. **Three found, zero applied.** Now the
 count is a query: `authorities.named_with_url_found` = 3;
-`authorities.named_still_no_url` = 46 still have no URL.
+`authorities.named_still_no_url` = 37 still have no URL.
 
 Under LD2 the `origin` stays `named-no-URL` and the addition is carried by `url_found_by` and
-`evidence_url`; the ledger total is unchanged at 277.
+`evidence_url`; the ledger total is unchanged at 268.
 
 ## 3. Departments and the two link tables
 
@@ -61,9 +61,9 @@ Under LD2 the `origin` stays `named-no-URL` and the addition is carried by `url_
 
 ## 4. Exam links — F5
 
-`posts.with_exam_link` = 125 · `posts.without_exam_link` =
-223 · sum = 348. `posts.exam_link_rows` =
-138 is the link count, larger than the post count because a post can sit on
+`posts.with_exam_link` = 137 · `posts.without_exam_link` =
+211 · sum = 348. `posts.exam_link_rows` =
+150 is the link count, larger than the post count because a post can sit on
 more than one examination. The "27" that broke the arithmetic was the number of links my X2
 heuristic added, not a number of posts.
 
@@ -81,8 +81,8 @@ row's own qualification, age/stage text and post list into `exam_variant`.
 | hosts now | 218 | distinct hosts in `jobs.authority` |
 | from the corpus | 214 | origin `corpus` |
 | added from outside | 4 | `webel.in` and `ceowestbengal.wb.gov.in` |
-| named bodies | 49 | origin `named-no-URL` |
-| still without a URL | 46 | host is still NULL |
+| named bodies | 40 | origin `named-no-URL` |
+| still without a URL | 37 | host is still NULL |
 
 **218 → 214.** Blueprint v0 said 218. Four were line-wrap artefacts of PDF text,
 named in `UNIVERSE_RECONCILIATION.md` §2.
@@ -93,7 +93,7 @@ outside (`www.webel.in`, later deleted as a duplicate, and `ceowestbengal.wb.gov
 duplicate = **218**. The identity `identity.watch_one_per_host` holds:
 218 hosts, 218 watch rows.
 
-**~45 → 49.** The tilde estimate was quoted as a count; it never was one.
+**~45 → 40.** The tilde estimate was quoted as a count; it never was one.
 
 **"219 hosts have no watch target"** — withdrawn. The measurable fact is
 `watch.listing_url_missing` = 140: hosts with no listing page recorded.
@@ -149,18 +149,18 @@ spaced runs say otherwise (`W7-ROUTES`).
 
 | file | rows | equals |
 |---|---|---|
-| `authorities.json` | 277 | `authorities.total` |
+| `authorities.json` | 268 | `authorities.total` |
 | `posts.json` | 348 | `posts.total` |
 | `exams.json` | 35 | `exams.total` |
 | `notices.json` | 7 | `notices.total` |
 | `registers.json` | 4 | `registers.total` |
-| `search-index.json` | 667 | 667 implied by the data |
-| five CSV downloads | 671 | sum of the five |
+| `search-index.json` | 658 | 658 implied by the data |
+| five CSV downloads | 662 | sum of the five |
 
 The old index held 406 entries = 265 +
 99 + 35 + 7; the old downloads held
 410. The owner's estimate of ~672 was right for a 278-row
-authority table; with the duplicate gone the index is 667.
+authority table; with the duplicate gone the index is 658.
 
 ## 10. Contacts — what page was read
 
@@ -169,7 +169,7 @@ authority table; with the duplicate gone the index is 667.
 | PUBLISHED | 72 | a phone, email or address was found and is shown |
 | PAGE-READ-NONE-FOUND | 25 | a page was read, `read_url` records it, it published nothing |
 | NOT-YET-READ | 121 | no contact page read; the page renders nothing |
-| NAMED-NO-URL | 59 | the corpus names the body without a URL |
+| NAMED-NO-URL | 50 | the corpus names the body without a URL |
 
 `contacts.read_url_recorded` = 97. Ten rows claimed a page had been
 read with no page on record; under LD8 they are NOT-YET-READ, which is why this number is

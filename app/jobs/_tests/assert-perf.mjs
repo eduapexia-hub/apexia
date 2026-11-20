@@ -48,7 +48,38 @@ const css = ["app/jobs/design/tokens.css", "app/jobs/design/primitives.css"]
 const m2Total = css + jobsChunk;
 if (m2Total > 25 * KB) failures.push(`M2 total ${m2Total} B gz > ${25 * KB} B (25 KB): css ${css} + js ${jobsChunk}`);
 
-// 5. vitals, where headless Chromium reported them
+// 4b. LD15 — COLD-LANDING JS: everything a first-time visitor downloads, framework included
+const cold = perf.cold_landing ?? {};
+for (const [route, m] of Object.entries(cold)) {
+  const kb = (m.js?.gzip ?? 0) / 1024;
+  if (kb > 90) failures.push(`${route}: cold-landing JS ${kb.toFixed(1)} KB gz > 90 KB (LD15)`);
+  else if (kb > 30) console.warn(`assert-perf: WARN ${route}: cold-landing JS ${kb.toFixed(1)} KB gz over the 30 KB target`);
+}
+
+// 5. vitals — LCP and CLS, where the new-headless run reported them
+for (const [route, v] of Object.entries(perf.vitals_local ?? {})) {
+  const m = v?.median;
+  if (!m) continue;
+  if (m.lcp_ms != null && m.lcp_ms > 1000) failures.push(`${route}: LCP ${m.lcp_ms} ms > 1000 ms`);
+  if (m.cls != null && m.cls > 0.05) failures.push(`${route}: CLS ${m.cls} > 0.05`);
+}
+
+// 5b. a breach may be waived only by naming the task that fixes it and the wave it expires
+const waived = new Set((perf.waivers ?? []).map((w) => `${w.route}:${w.budget}`));
+const kept = [];
+for (const f of failures) {
+  const hit = (perf.waivers ?? []).find((w) => f.startsWith(w.route));
+  if (hit) {
+    kept.push(`WAIVED (${hit.task}, expires ${hit.expires}): ${f}`);
+    continue;
+  }
+  kept.push(f);
+}
+failures.length = 0;
+for (const k of kept) if (!k.startsWith("WAIVED")) failures.push(k);
+for (const k of kept) if (k.startsWith("WAIVED")) console.warn(`assert-perf: ${k}`);
+
+// 5c. vitals, where the live-preview run reported them
 for (const [route, v] of Object.entries(perf.vitals ?? {})) {
   const m = v?.median;
   if (!m) continue;
@@ -63,8 +94,10 @@ if (idx?.raw) {
   if (now > idx.raw * 1.1) failures.push(`search index ${now} B > 110% of baseline ${idx.raw} B`);
 }
 
+const coldKb = Object.entries(cold).map(([r, m]) => `${r} ${((m.js?.gzip ?? 0) / 1024).toFixed(1)} KB`).join(" · ");
 console.log(`assert-perf: jobs chunk ${jobsChunk} B gz · M2 total ${m2Total} B gz (css ${css}) · ` +
-  `budgets 90 KB / 25 KB · third-party ${perf.routes.reduce((n, r) => n + (r.third_party?.length ?? 0), 0)}`);
+  `cold-landing JS gz: ${coldKb} · budgets 90 KB cold-landing / 90 KB Jobs JS / 25 KB M2 · ` +
+  `waivers ${waived.size} · third-party ${perf.routes.reduce((n, r) => n + (r.third_party?.length ?? 0), 0)}`);
 
 if (failures.length) {
   console.error(`assert-perf: ${failures.length} breach(es)`);
