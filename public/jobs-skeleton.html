@@ -114,7 +114,7 @@
   </div>
 
   <div class="shelf">
-    <div class="sh"><b>The 99 posts</b><span id="po-count">…</span></div>
+    <div class="sh"><b>The posts</b><span id="po-count">…</span></div>
     <div class="sn">Every post the corpus names, with the examination that fills it. A group is shown only where the corpus states one.</div>
     <div id="posts"><div class="skel"></div></div>
   </div>
@@ -129,7 +129,7 @@
 
   <div class="stat">
     <div class="st"><b id="s-src">263</b><span>authorities listed</span></div>
-    <div class="st"><b id="s-live">35</b><span>exams · 99 posts</span></div>
+    <div class="st"><b id="s-live">35</b><span>exams · posts</span></div>
     <div class="st"><b id="s-reach">214</b><span>corpus sources</span></div>
   </div>
 
@@ -269,7 +269,7 @@ async function loadRegs(){
 
 // ------------------------------------------------------------ M1: downloads
 const FILES = [["authorities.csv","263 authorities"],["exams.csv","35 exams"],
-               ["posts.csv","99 posts"],["notices.csv","published notices"]];
+               ["posts.csv","posts"],["notices.csv","published notices"]];
 function loadDownloads(){
   document.getElementById("dl").innerHTML = FILES.map(f =>
     '<a class="card" style="text-decoration:none;color:inherit;display:block" href="/data/jobs/' + f[0] + '">'
