@@ -85,3 +85,11 @@ Measured on the static export (`out/`), summed over every `<script src>` in the 
 Separate from the cold-landing row: the Jobs page chunk on `/jobs/design` is 1,214 B gz (reported, not a PASS by itself, LD15).
 The site CSS on `/jobs/design` is 12,352 B gz — not counted in the JS row, but part of the cold landing.
 Waivers live in `docs/PERF_BASELINE.json` (`waivers`); `assert-perf` prints them and fails if they are removed.
+
+### Live cold-landing numbers (W2b recheck, deployment bbd1fe94 @ d4b1fc1)
+
+| Route | Cold-landing JS gz (live) | Cap | Status | Note |
+|---|---|---|---|---|
+| `/jobs-skeleton` | 3,697 B (3.6 KB, inline, 0 external requests) | 90 KB | PASS (target 30 KB met) | the Jobs read page that ships today |
+| `/` (site home, not a Jobs page) | 230,648 B (225.2 KB) | 90 KB | **BREACH — site-wide, W3-SHELL decides** | client-rendered: JS-off shows "Loading…" |
+| `/jobs/design` (build-time only, excluded from production) | 225.4 KB local build | 90 KB | BREACH — waived to W3-SHELL | not shipped to visitors; see PERF_BASELINE `waivers` |
