@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T14:43:51Z",
+  "generated_at": "2026-11-20T14:48:04Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "7a65e15",
+  "repo_commit": "6f91399",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -613,7 +613,7 @@
   {
    "id": "provenance.unverified",
    "label": "posts without a verbatim corpus line (no line or alias-only)",
-   "value": 85,
+   "value": 27,
    "unit": "rows",
    "source": "file:docs/w2/post_provenance.csv",
    "query": "rows with an empty source_line or a reason",
@@ -622,7 +622,7 @@
   {
    "id": "provenance.unverified_pct",
    "label": "share of posts unverified",
-   "value": 24.4,
+   "value": 7.8,
    "unit": "percent",
    "source": "derived",
    "query": "provenance.unverified / provenance.rows",

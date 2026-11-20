@@ -108,8 +108,8 @@ Before FX10 the same split was 214 + 49 + 14 = 277. The drop of 9 is a deliberat
 | `posts.without_exam_link` | 236 | 216 | 137 posts = 116 W1-linked (audited by W2-A) + 9 FX8 LINK-ADDED + 12 evidence-bearing links with no ledger record (OI-W2b-2, FX16a); without = 211 (K3, FX16) |
 | `posts.zero_link` | — | 216 | zero-link posts: 211 live (NUMBERS.json); zero_link_posts.csv holds 220 rows, not reconciled (K3, FX16) |
 | `provenance.rows` | — | 348 | new key (FX9 / FX10) |
-| `provenance.unverified` | — | 85 | new key (FX9 / FX10) |
-| `provenance.unverified_pct` | — | 24.4 | new key (FX9 / FX10) |
+| `provenance.unverified` | — | 27 | new key (FX9 / FX10) |
+| `provenance.unverified_pct` | — | 7.8 | new key (FX9 / FX10) |
 | `register.members` | — | 70 | new key (FX9 / FX10) |
 | `watch.cadence.COLD` | — | 4 | watch set regrouped; cadence 'none' renamed 'unscheduled' (FX12) |
 | `watch.cadence.COOL` | — | 123 | watch set regrouped; cadence 'none' renamed 'unscheduled' (FX12) |

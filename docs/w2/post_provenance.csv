@@ -1,349 +1,349 @@
-post_slug,raw_string,normalised,source_file,source_line,reason
-accountant,Accountant,accountant,Ecosystem__EcosystemA.pdf.txt,426,
-accountant-dlsa,Accountant (DLSA),accountant dlsa,Ecosystem__EcosystemC.pdf.txt,1543,
-accounts-clerk,Accounts Clerk,accounts clerk,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,
-accounts-manager,Accounts Manager,accounts manager,Ecosystem__EcosystemC.pdf.txt,322,
-accounts-officer,Accounts Officer,accounts officer,1stSearch__CSV.pdf.txt,18,
-additional-inspector-bcw-td,Additional Inspector BCW & TD,additional inspector bcw td,Ecosystem__EcosystemC.pdf.txt,787,matched only through an alias; the designation itself is not on that line
-administrative-officer,Administrative Officer,administrative officer,Ecosystem__EcosystemC.pdf.txt,578,
-advisor-engineering,Advisor (Engineering),advisor engineering,Ecosystem__EcosystemC.pdf.txt,375,
-agricultural-assistant,Agricultural Assistant,agricultural assistant,1stSearch__CSV.pdf.txt,26,
-agricultural-marketing,Agricultural Marketing,agricultural marketing,2search__CSV.txt,6,
-agricultural-marketing-officer,Agricultural Marketing Officer,agricultural marketing officer,2search__CSV.txt,6,
-agricultural-marketing-officer-training-canning,Agricultural Marketing Officer (Training & Canning),agricultural marketing officer training canning,2search__CSV.txt,6,matched only through an alias; the designation itself is not on that line
-agricultural-officer,Agricultural Officer,agricultural officer,Ecosystem__EcosystemC.pdf.txt,1233,
-anganwadi-helper,Anganwadi Helper,anganwadi helper,Ecosystem__EcosystemC.pdf.txt,1562,
-anganwadi-worker,Anganwadi Worker,anganwadi worker,1stSearch__WebsiteLists.txt,75,
-anganwadi-worker-helper,Anganwadi Worker/Helper,anganwadi worker helper,Ecosystem__EcosystemB.pdf.txt,396,
-anm,ANM,anm,Ecosystem__EcosystemC.pdf.txt,102,
-anm-auxiliary-nurse-midwife,ANM (Auxiliary Nurse Midwife),anm auxiliary nurse midwife,Ecosystem__EcosystemC.pdf.txt,1357,
-area-coordinator,Area Coordinator,area coordinator,Ecosystem__EcosystemC.pdf.txt,603,
-area-coordinator-wbsrlm,Area Coordinator (WBSRLM),area coordinator wbsrlm,Ecosystem__EcosystemC.pdf.txt,1473,
-assistant-agricultural-marketing-officer,Assistant Agricultural Marketing Officer,assistant agricultural marketing officer,2search__CSV.txt,6,
-assistant-agricultural-officer,Assistant Agricultural Officer,assistant agricultural officer,Ecosystem__EcosystemC.pdf.txt,1233,
-assistant-analyst,Assistant Analyst,assistant analyst,Ecosystem__EcosystemC.pdf.txt,321,
-assistant-blro,Assistant BLRO,assistant blro,Ecosystem__EcosystemC.pdf.txt,959,
-assistant-child-development-project-officer,Assistant Child Development Project Officer,assistant child development project officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,
-assistant-commercial-tax-officer,Assistant Commercial Tax Officer,assistant commercial tax officer,1stSearch__CSV.pdf.txt,3,matched only through an alias; the designation itself is not on that line
-assistant-commissioner-of-revenue,Assistant Commissioner of Revenue,assistant commissioner of revenue,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-assistant-engineer,Assistant Engineer,assistant engineer,1stSearch__CSV.pdf.txt,20,
-assistant-engineer-civil,Assistant Engineer (Civil),assistant engineer civil,2search__CSV.txt,22,
-assistant-engineer-civil-electrical-me-chanical,Assistant Engineer (Civil/Electrical/Me chanical),assistant engineer civil electrical me chanical,2search__CSV.txt,22,matched only through an alias; the designation itself is not on that line
-assistant-engineer-electrical-civil,Assistant Engineer (Electrical/Civil),assistant engineer electrical civil,Ecosystem__EcosystemA.pdf.txt,233,matched only through an alias; the designation itself is not on that line
-assistant-engineer-mechanical,Assistant Engineer (Mechanical),assistant engineer mechanical,Ecosystem__EcosystemC.pdf.txt,1431,
-assistant-fishery-officer,Assistant Fishery Officer,assistant fishery officer,Ecosystem__EcosystemC.pdf.txt,993,
-assistant-manager,Assistant Manager,assistant manager,1stSearch__CSV.pdf.txt,78,
-assistant-manager-co-operative-co-operative,Assistant Manager (Co-operative) Co-operative,assistant manager co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases
-assistant-manager-f-a,Assistant Manager (F&A),assistant manager f a,Ecosystem__EcosystemC.pdf.txt,237,
-assistant-manager-hr-a,Assistant Manager (HR&A),assistant manager hr a,Ecosystem__EcosystemA.pdf.txt,233,
-assistant-professor,Assistant Professor,assistant professor,1stSearch__CSV.pdf.txt,58,
-assistant-professor-colleges,Assistant Professor (Colleges),assistant professor colleges,1stSearch__CSV.pdf.txt,58,
-assistant-professor-government-aided-colleges,Assistant Professor (Government-aided Colleges),assistant professor government aided colleges,Ecosystem__EcosystemC.pdf.txt,151,matched only through an alias; the designation itself is not on that line
-assistant-professor-higher,Assistant Professor Higher,assistant professor higher,,,no line in the 20 corpus files matches the designation or its aliases
-assistant-teacher-class-9-12,Assistant Teacher (Class 9-12),assistant teacher class 9 12,1stSearch__CSV.pdf.txt,55,matched only through an alias; the designation itself is not on that line
-assistant-teacher-classes-i-v-primary,Assistant Teacher (Classes I-V / Primary),assistant teacher classes i v primary,Ecosystem__EcosystemC.pdf.txt,1329,
-assistant-teacher-classes-ix-x-secondary,Assistant Teacher (Classes IX-X / Secondary),assistant teacher classes ix x secondary,Ecosystem__EcosystemC.pdf.txt,1329,matched only through an alias; the designation itself is not on that line
-assistant-teacher-classes-vi-viii-upper-primary,Assistant Teacher (Classes VI-VIII / Upper Primary),assistant teacher classes vi viii upper primary,Ecosystem__EcosystemC.pdf.txt,1329,matched only through an alias; the designation itself is not on that line
-assistant-teacher-classes-xi-xii-higher-secondary,Assistant Teacher (Classes XI-XII / Higher Secondary),assistant teacher classes xi xii higher secondary,Ecosystem__EcosystemC.pdf.txt,1329,matched only through an alias; the designation itself is not on that line
-assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii,Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII),assistant teacher for secondary ix x and higher secondary xi xii,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,135,matched only through an alias; the designation itself is not on that line
-assistant-teacher-higher-secondary-school,Assistant Teacher (Higher Secondary) School,assistant teacher higher secondary school,Test_recruitment__B_Best_.pdf.txt,175,matched only through an alias; the designation itself is not on that line
-assistant-teacher-primary-school,Assistant Teacher (Primary) School,assistant teacher primary school,,,no line in the 20 corpus files matches the designation or its aliases
-assistant-teacher-secondary-hs-various-subjects,"Assistant Teacher (Secondary/HS, various subjects)",assistant teacher secondary hs various subjects,Ecosystem__EcosystemB.pdf.txt,439,
-assistant-teacher-secondary-school,Assistant Teacher (Secondary) School,assistant teacher secondary school,Ecosystem__EcosystemB.pdf.txt,439,matched only through an alias; the designation itself is not on that line
-assistant-teacher-upper-primary-school,Assistant Teacher (Upper Primary) School,assistant teacher upper primary school,2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt,146,matched only through an alias; the designation itself is not on that line
-assistant-teachers-classes-i-v-vi-viii-ix-x-xi-xii,"Assistant Teachers (Classes I-V, VI-VIII, IX-X, XI-XII)",assistant teachers classes i v vi viii ix x xi xii,Ecosystem__EcosystemC.pdf.txt,61,
-assistant-tourist-officer,Assistant Tourist Officer,assistant tourist officer,Ecosystem__EcosystemC.pdf.txt,1020,
-audit-accounts,Audit & Accounts,audit accounts,1stSearch__CSV.pdf.txt,18,
-audit-accounts-service,Audit & Accounts Service,audit accounts service,1stSearch__CSV.pdf.txt,18,
-audit-and-accounts-officer-in-finance-department,Audit and Accounts Officer in Finance Department,audit and accounts officer in finance department,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,46,matched only through an alias; the designation itself is not on that line
-audit-officer,Audit Officer,audit officer,1stSearch__CSV.pdf.txt,18,
-auditor-of-co-operative-societies,Auditor of Co-operative Societies,auditor of co operative societies,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,matched only through an alias; the designation itself is not on that line
-bank-assistant,Bank Assistant,bank assistant,Ecosystem__EcosystemC.pdf.txt,165,
-bank-assistant-co-operative,Bank Assistant Co-operative,bank assistant co operative,,,no line in the 20 corpus files matches the designation or its aliases
-block-agriculture-officer,Block Agriculture Officer,block agriculture officer,Ecosystem__EcosystemC.pdf.txt,1395,
-block-land-land-reforms-officer,Block Land & Land Reforms Officer,block land land reforms officer,Ecosystem__EcosystemC.pdf.txt,959,
-block-level-officers,Block-level Officers,block level officers,Ecosystem__EcosystemC.pdf.txt,211,
-block-welfare-officer,Block Welfare Officer,block welfare officer,1stSearch__CSV.pdf.txt,7,
-block-youth-officer,Block Youth Officer,block youth officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,
-bus-driver-contractual,Bus Driver (Contractual),bus driver contractual,Ecosystem__EcosystemC.pdf.txt,446,
-caretaker-cum-peon,Caretaker cum Peon,caretaker cum peon,Ecosystem__EcosystemC.pdf.txt,581,
-chemist,Chemist,chemist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,85,
-chief-engineer-contractual,Chief Engineer (Contractual),chief engineer contractual,Ecosystem__EcosystemC.pdf.txt,1521,
-child-helpline-administrator,Child Helpline Administrator,child helpline administrator,Ecosystem__EcosystemC.pdf.txt,803,
-child-helpline-administrator-wcd-sw-graduate-experience-selection-interview,Child Helpline Administrator WCD&SW Graduate + experience Selection → Interview,child helpline administrator wcd sw graduate experience selection interview,Ecosystem__EcosystemC.pdf.txt,803,matched only through an alias; the designation itself is not on that line
-civil-defence-volunteer,Civil Defence Volunteer,civil defence volunteer,Ecosystem__EcosystemC.pdf.txt,1325,
-civil-judge-junior-division,Civil Judge (Junior Division),civil judge junior division,1stSearch__CSV.pdf.txt,28,
-civil-judge-junior-division-via-wbjse,Civil Judge (Junior Division) - via WBJSE,civil judge junior division via wbjse,1stSearch__CSV.pdf.txt,28,matched only through an alias; the designation itself is not on that line
-civil-services,Civil Services,civil services,Ecosystem__EcosystemB.pdf.txt,50,
-clerk,Clerks (Group C),clerks group c,1stSearch__CSV.pdf.txt,10,matched only through an alias; the designation itself is not on that line
-clerk-2,Clerk,clerk,1stSearch__CSV.pdf.txt,10,
-clerk-co-operative-co-operative,Clerk (Co-operative) Co-operative,clerk co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases
-clerk-cum-typist,Clerk-cum-Typist,clerk cum typist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,232,
-clerk-in-district-high-courts,Clerk in District & High Courts,clerk in district high courts,1stSearch__CSV.pdf.txt,68,
-clerk-lower-division-clerk,Clerk / Lower Division Clerk,clerk lower division clerk,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,27,matched only through an alias; the designation itself is not on that line
-clerk-non-teaching,Clerk (Non-teaching),clerk non teaching,Ecosystem__EcosystemC.pdf.txt,1335,
-clerkship,Clerkship,clerkship,1stSearch__CSV.pdf.txt,10,
-clerkship-ldc-lda,Clerkship / LDC / LDA,clerkship ldc lda,Ecosystem__EcosystemB.pdf.txt,426,
-college-assistant-professor,College Assistant Professor,college assistant professor,Ecosystem__EcosystemB.pdf.txt,354,
-commercial-tax-officer,Commercial Tax Officer,commercial tax officer,1stSearch__CSV.pdf.txt,3,
-community-health-officer,Community Health Officer,community health officer,Ecosystem__EcosystemC.pdf.txt,1301,
-community-health-officer-nhm,Community Health Officer (NHM),community health officer nhm,Ecosystem__EcosystemC.pdf.txt,1301,matched only through an alias; the designation itself is not on that line
-community-health-officer-nhm-district,Community Health Officer NHM/District,community health officer nhm district,Ecosystem__EcosystemC.pdf.txt,1301,matched only through an alias; the designation itself is not on that line
-company-secretary,Company Secretary,company secretary,Ecosystem__EcosystemC.pdf.txt,375,
-company-secretary-wbtidcl,Company Secretary (WBTIDCL),company secretary wbtidcl,Ecosystem__EcosystemC.pdf.txt,1480,
-conductor,Conductor,conductor,Ecosystem__EcosystemB.pdf.txt,304,
-conservancy-mazdoor,Conservancy Mazdoor,conservancy mazdoor,1stSearch__CSV.pdf.txt,64,
-constable-lady-constable-wb-kolkata-police,Constable / Lady Constable (WB/Kolkata Police),constable lady constable wb kolkata police,1stSearch__CSV.pdf.txt,33,matched only through an alias; the designation itself is not on that line
-constable-male-female,Constable (Male/Female),constable male female,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,254,
-consultant,Consultant,consultant,Ecosystem__EcosystemC.pdf.txt,604,
-consumer-welfare-officer,Consumer Welfare Officer,consumer welfare officer,1stSearch__CSV.pdf.txt,7,
-contractual-bus-drivers,Contractual Bus Drivers,contractual bus drivers,Ecosystem__EcosystemC.pdf.txt,468,
-contractual-engagements,contractual engagements,contractual engagements,WebsitesTotalJobs__Volume_4.pdf.txt,297,
-cook,Cook,cook,Ecosystem__EcosystemC.pdf.txt,803,
-cook-icds,Cook (ICDS),cook icds,Ecosystem__EcosystemC.pdf.txt,2791,
-copyist,Copyist,copyist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,198,
-counselor,Counselor,counselor,Ecosystem__EcosystemC.pdf.txt,804,
-counselor-wcd-sw-ma-psychology-soci-al-work-selection-interview,Counselor WCD&SW MA Psychology/Soci al Work Selection → Interview,counselor wcd sw ma psychology soci al work selection interview,,,no line in the 20 corpus files matches the designation or its aliases
-deputy-assistant-director-of-consumer-affairs,Deputy Assistant Director of Consumer Affairs,deputy assistant director of consumer affairs,2search__CSV.txt,4,
-deputy-conservator,Deputy Conservator,deputy conservator,1stSearch__CSV.pdf.txt,31,
-deputy-conservator-of-forests,Deputy Conservator of Forests,deputy conservator of forests,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,78,matched only through an alias; the designation itself is not on that line
-deputy-director-of-technical-education,Deputy Director of Technical Education,deputy director of technical education,Ecosystem__EcosystemC.pdf.txt,655,matched only through an alias; the designation itself is not on that line
-deputy-director-of-technical-education-technical,Deputy Director of Technical Education Technical,deputy director of technical education technical,Ecosystem__EcosystemC.pdf.txt,664,matched only through an alias; the designation itself is not on that line
-director-labs,Director (labs),director labs,Ecosystem__EcosystemB.pdf.txt,452,
-disaster-management-officer,Disaster Management Officer,disaster management officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,
-district-level-trainer,District Level Trainer,district level trainer,Ecosystem__EcosystemC.pdf.txt,603,
-district-level-trainer-wbsrlm,District Level Trainer (WBSRLM),district level trainer wbsrlm,Ecosystem__EcosystemC.pdf.txt,603,matched only through an alias; the designation itself is not on that line
-divisional-accountant,Divisional Accountant,divisional accountant,Ecosystem__EcosystemC.pdf.txt,500,
-divisional-forest-officer,Divisional Forest Officer,divisional forest officer,Ecosystem__EcosystemC.pdf.txt,875,
-engineering-services,Engineering Services,engineering services,Ecosystem__EcosystemC.pdf.txt,31,
-english-typist,English Typist,english typist,Ecosystem__EcosystemC.pdf.txt,925,
-entomologist,Entomologist,entomologist,Ecosystem__EcosystemC.pdf.txt,580,
-environmental-analyst,Environmental Analyst,environmental analyst,Ecosystem__EcosystemC.pdf.txt,339,
-excise,Excise,excise,1stSearch__CSV.pdf.txt,45,
-excise-constable,Excise Constable,excise constable,1stSearch__CSV.pdf.txt,45,
-excise-constable-including-lady-excise-constable,Excise Constable (including Lady Excise Constable),excise constable including lady excise constable,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,115,matched only through an alias; the designation itself is not on that line
-excise-constable-male-female,Excise Constable (Male/Female),excise constable male female,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,254,matched only through an alias; the designation itself is not on that line
-excise-officer,Excise Officer,excise officer,Ecosystem__EcosystemC.pdf.txt,946,
-excise-sub-inspector,Excise Sub-Inspector,excise sub inspector,Ecosystem__EcosystemC.pdf.txt,82,
-executive,Executive,executive,1stSearch__CSV.pdf.txt,3,
-executive-assistant,Executive Assistant,executive assistant,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,
-executive-engineer,Executive Engineer,executive engineer,Ecosystem__EcosystemC.pdf.txt,1455,
-female-warder,Female Warder,female warder,1stSearch__CSV.pdf.txt,47,
-field-officer,Field Officer,field officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,232,
-finance-officer,Finance Officer,finance officer,Ecosystem__EcosystemC.pdf.txt,682,
-fire-emergency-services,Fire & Emergency Services,fire emergency services,1stSearch__WebsiteLists.txt,35,
-fire-engine-operator-cum-driver,Fire Engine Operator-cum- Driver,fire engine operator cum driver,Ecosystem__EcosystemB.pdf.txt,437,matched only through an alias; the designation itself is not on that line
-fire-operator,Fire Operator,fire operator,1stSearch__CSV.pdf.txt,24,
-fire-operator-in-wb-fire-services,Fire Operator in WB Fire Services,fire operator in wb fire services,1stSearch__CSV.pdf.txt,24,
-fireman,Fireman,fireman,Ecosystem__EcosystemC.pdf.txt,892,
-fisheries,Fisheries,fisheries,Ecosystem__EcosystemB.pdf.txt,320,
-fishery-extension-officer,Fishery Extension Officer,fishery extension officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,
-fishery-field-assistant,Fishery Field Assistant,fishery field assistant,Ecosystem__EcosystemC.pdf.txt,994,
-food-inspector,Food Inspector,food inspector,Ecosystem__EcosystemC.pdf.txt,1219,
-food-safety-inspector,Food Safety Inspector,food safety inspector,1stSearch__CSV.pdf.txt,66,
-forest,Forest,forest,1stSearch__CSV.pdf.txt,31,
-forest-guard,Forest Guard,forest guard,Ecosystem__EcosystemC.pdf.txt,871,
-forest-ranger,Forest Ranger,forest ranger,1stSearch__CSV.pdf.txt,31,
-forest-service,Forest Service,forest service,1stSearch__CSV.pdf.txt,31,
-gdmo-medical-officer-specialist,GDMO / Medical Officer (Specialist),gdmo medical officer specialist,Ecosystem__EcosystemA.pdf.txt,210,matched only through an alias; the designation itself is not on that line
-general-manager-mining,General Manager (Mining),general manager mining,Ecosystem__EcosystemC.pdf.txt,272,
-gnm,GNM,gnm,Ecosystem__EcosystemA.pdf.txt,345,
-gnm-general-nurse-midwife,GNM (General Nurse Midwife),gnm general nurse midwife,Ecosystem__EcosystemC.pdf.txt,1358,
-graduate-technical-apprentice,Graduate/Technical Apprentice,graduate technical apprentice,Ecosystem__EcosystemC.pdf.txt,254,
-gram-panchayat-karmee,Gram Panchayat Karmee,gram panchayat karmee,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,
-gram-panchayat-secretary,Gram Panchayat Secretary,gram panchayat secretary,Ecosystem__EcosystemC.pdf.txt,210,
-gram-rozgar-sevak,Gram Rozgar Sevak,gram rozgar sevak,Ecosystem__EcosystemC.pdf.txt,1471,
-group-a-b-c-services-across-all-state-departments,"Group A, B, C services across all state departments",group a b c services across all state departments,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,matched only through an alias; the designation itself is not on that line
-group-d-staff,Group D Staff,group d staff,Ecosystem__EcosystemA.pdf.txt,426,
-group-d-staff-across-all-departments,Group D Staff (across all departments),group d staff across all departments,Ecosystem__EcosystemA.pdf.txt,426,matched only through an alias; the designation itself is not on that line
-group-d-staff-non-teaching,Group D Staff (Non-teaching),group d staff non teaching,Ecosystem__EcosystemA.pdf.txt,426,matched only through an alias; the designation itself is not on that line
-headmaster-headmistress,Headmaster/Headmistress,headmaster headmistress,Ecosystem__EcosystemA.pdf.txt,215,
-health-assistant,Health Assistant,health assistant,Ecosystem__EcosystemC.pdf.txt,103,
-health-officer,Health Officer,health officer,Ecosystem__EcosystemC.pdf.txt,129,
-homoeopathic-medical-officer,Homoeopathic Medical Officer,homoeopathic medical officer,2search__CSV.txt,23,
-hydrologist,Hydrologist,hydrologist,Ecosystem__EcosystemC.pdf.txt,1108,
-icds-supervisor,ICDS Supervisor,icds supervisor,1stSearch__CSV.pdf.txt,15,
-industrial-development-officer,Industrial Development Officer,industrial development officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,
-inspector-backward-classes,"Inspector, Backward Classes",inspector backward classes,Ecosystem__EcosystemC.pdf.txt,786,
-inspector-backward-classes-welfare,"Inspector, Backward Classes Welfare",inspector backward classes welfare,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,matched only through an alias; the designation itself is not on that line
-inspector-of-backward-classes-welfare,Inspector of Backward Classes Welfare,inspector of backward classes welfare,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,
-inspector-of-bcw,Inspector of BCW,inspector of bcw,1stSearch__CSV.pdf.txt,8,
-inspector-of-co-operative-societies,Inspector of Co-operative Societies,inspector of co operative societies,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-investigator,Investigator,investigator,2search__CSV.txt,6,
-irbn-constable,IRBn Constable,irbn constable,Ecosystem__EcosystemC.pdf.txt,84,
-jail-superintendent,Jail Superintendent,jail superintendent,Ecosystem__EcosystemC.pdf.txt,909,
-joint-bdo,Joint BDO,joint bdo,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-joint-registrar,Joint Registrar,joint registrar,Ecosystem__EcosystemC.pdf.txt,768,
-joint-registrar-consumer-affairs,Joint Registrar (Consumer Affairs),joint registrar consumer affairs,,,no line in the 20 corpus files matches the designation or its aliases
-judicial,Judicial,judicial,1stSearch__CSV.pdf.txt,28,
-judicial-service,Judicial Service,judicial service,1stSearch__CSV.pdf.txt,28,
-junior,Junior,junior,1stSearch__CSV.pdf.txt,20,
-junior-assistant,Junior Assistant,junior assistant,1stSearch__CSV.pdf.txt,62,
-junior-assistant-co-operative-co-operative,Junior Assistant (Co-operative) Co-operative,junior assistant co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases
-junior-engineer,Junior Engineer,junior engineer,1stSearch__CSV.pdf.txt,20,
-junior-engineer-elec-civil,Junior Engineer (Elec/Civil),junior engineer elec civil,1stSearch__CSV.pdf.txt,76,
-junior-engineer-electrical-grade-ii,Junior Engineer (Electrical) Grade- II,junior engineer electrical grade ii,Ecosystem__EcosystemA.pdf.txt,233,matched only through an alias; the designation itself is not on that line
-junior-environmental-assistant,Junior Environmental Assistant,junior environmental assistant,Ecosystem__EcosystemC.pdf.txt,339,
-junior-research-fellow,Junior Research Fellow,junior research fellow,Ecosystem__EcosystemC.pdf.txt,640,
-junior-research-fellow-jrf,Junior Research Fellow (JRF),junior research fellow jrf,Ecosystem__EcosystemC.pdf.txt,640,
-junior-social-welfare-service,Junior Social Welfare Service,junior social welfare service,2search__CSV.txt,4,
-kolkata-armed-police,Kolkata Armed Police,kolkata armed police,Ecosystem__EcosystemC.pdf.txt,84,
-kolkata-armed-police-constable,Kolkata Armed Police Constable,kolkata armed police constable,Ecosystem__EcosystemC.pdf.txt,84,matched only through an alias; the designation itself is not on that line
-kp-constable,KP Constable,kp constable,1stSearch__CSV.pdf.txt,38,
-kp-sub-inspector,KP Sub-Inspector,kp sub inspector,1stSearch__CSV.pdf.txt,42,
-krishi-prayukti-sahayak-agriculture-department,Krishi Prayukti Sahayak (Agriculture Department),krishi prayukti sahayak agriculture department,1stSearch__CSV.pdf.txt,26,matched only through an alias; the designation itself is not on that line
-lab-assistant,Lab Assistant,lab assistant,WebsitesTotalJobs__Volume_4.pdf.txt,298,
-lab-technician,Lab Technician,lab technician,Ecosystem__EcosystemC.pdf.txt,102,
-labour-inspector,Labour Inspector,labour inspector,Ecosystem__EcosystemC.pdf.txt,822,
-lady-constable,Lady Constable,lady constable,1stSearch__CSV.pdf.txt,33,
-lady-constable-in-west-bengal-police-kolkata-police,Lady Constable in West Bengal Police & Kolkata Police,lady constable in west bengal police kolkata police,2search__CSV.txt,15,
-lady-sub-inspector,Lady Sub-Inspector,lady sub inspector,2search__CSV.txt,14,
-law-clerk-cum-research-assistant,Law Clerk-cum- Research Assistant,law clerk cum research assistant,Ecosystem__EcosystemC.pdf.txt,623,
-law-clerk-cum-research-assistant-contractual,Law Clerk-cum-Research Assistant (Contractual),law clerk cum research assistant contractual,Ecosystem__EcosystemC.pdf.txt,623,
-leading-fireman,Leading Fireman,leading fireman,Ecosystem__EcosystemC.pdf.txt,892,
-lecturer,Lecturer,lecturer,Ecosystem__EcosystemB.pdf.txt,158,
-legal-service,Legal Service,legal service,Ecosystem__EcosystemC.pdf.txt,606,
-librarian,Librarian,librarian,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,
-librarian-college-higher,Librarian (College) Higher,librarian college higher,,,no line in the 20 corpus files matches the designation or its aliases
-librarian-government-aided-colleges,Librarian (Government-aided Colleges),librarian government aided colleges,Ecosystem__EcosystemC.pdf.txt,151,matched only through an alias; the designation itself is not on that line
-librarian-non-teaching,Librarian (Non-teaching),librarian non teaching,Ecosystem__EcosystemC.pdf.txt,1336,
-librarian-school-school,Librarian (School) School,librarian school school,,,no line in the 20 corpus files matches the designation or its aliases
-livestock-development-assistant,Livestock Development Assistant,livestock development assistant,Ecosystem__EcosystemC.pdf.txt,1008,
-lower-division-assistant-lda,Lower Division Assistant (LDA),lower division assistant lda,1stSearch__CSV.pdf.txt,10,matched only through an alias; the designation itself is not on that line
-lower-division-clerk-ldc,Lower Division Clerk (LDC),lower division clerk ldc,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,27,
-machine-learning-engineer,Machine Learning Engineer,machine learning engineer,,,no line in the 20 corpus files matches the designation or its aliases
-madrasah-at,Madrasah AT,madrasah at,Ecosystem__EcosystemB.pdf.txt,443,
-manager,Manager,manager,1stSearch__CSV.pdf.txt,78,
-manager-co-operative-bank-co-operative,Manager (Co-operative Bank) Co-operative,manager co operative bank co operative,,,no line in the 20 corpus files matches the designation or its aliases
-matrons-group-d-in-state-aided-schools,Matrons (Group D) in State-aided schools,matrons group d in state aided schools,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,146,matched only through an alias; the designation itself is not on that line
-mazdoor,Mazdoor,mazdoor,1stSearch__CSV.pdf.txt,64,
-medical-officer,Medical Officer,medical officer,1stSearch__WebsiteLists.txt,17,
-medical-officer-general,Medical Officer (General),medical officer general,Ecosystem__EcosystemC.pdf.txt,128,
-mies-officer,MIES Officer,mies officer,Ecosystem__EcosystemC.pdf.txt,580,
-mining-engineer,Mining Engineer,mining engineer,Ecosystem__EcosystemC.pdf.txt,518,
-mining-engineers,Mining Engineers,mining engineers,Ecosystem__EcosystemC.pdf.txt,518,
-miscellaneous-services,Miscellaneous Services,miscellaneous services,1stSearch__CSV.pdf.txt,7,
-municipal-ulb,Municipal/ULB,municipal ulb,Ecosystem__EcosystemB.pdf.txt,466,
-mvi-technical-non-technical,MVI (Technical & Non-Technical),mvi technical non technical,1stSearch__CSV.pdf.txt,22,
-nhm-contractual-staff,NHM contractual staff,nhm contractual staff,Ecosystem__EcosystemC.pdf.txt,1301,
-night-guards,Night Guards,night guards,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,147,
-nirman-sahayak,Nirman Sahayak,nirman sahayak,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,
-non-teaching-group-c-clerk-group-d-peon-etc,"Non-teaching: Group C Clerk, Group D (Peon etc.)",non teaching group c clerk group d peon etc,Ecosystem__EcosystemB.pdf.txt,446,
-non-teaching-staff-clerk-librarian-group-d,"Non-teaching staff (Clerk, Librarian, Group D)",non teaching staff clerk librarian group d,1stSearch__WebsiteLists.txt,23,matched only through an alias; the designation itself is not on that line
-office-executive,Office Executive,office executive,1stSearch__CSV.pdf.txt,74,
-officer-cadre-co-operative-banks,Officer Cadre (Co-operative Banks),officer cadre co operative banks,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,232,matched only through an alias; the designation itself is not on that line
-officer-cadre-in-central-co-operative-banks-state-co-operative-bank,Officer cadre in Central Co-operative Banks and State Co-operative Bank,officer cadre in central co operative banks and state co operative bank,1stSearch__WebsiteLists.txt,19,matched only through an alias; the designation itself is not on that line
-officer-on-special-duty,Officer-On-Special Duty,officer on special duty,Ecosystem__EcosystemC.pdf.txt,1492,
-operator-cum-driver-sub-officer,Operator-cum-Driver/Sub-Officer,operator cum driver sub officer,Ecosystem__EcosystemB.pdf.txt,437,
-panchayat-development-officer,Panchayat Development Officer,panchayat development officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-panchayat-samiti-staff,Panchayat Samiti Staff,panchayat samiti staff,Ecosystem__EcosystemC.pdf.txt,210,
-paramedical-staff,Paramedical Staff,paramedical staff,Ecosystem__EcosystemC.pdf.txt,104,
-paribesh-bandhu,Paribesh Bandhu,paribesh bandhu,1stSearch__CSV.pdf.txt,64,
-peons,Peons,peons,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,147,
-personal-assistant,Personal Assistant,personal assistant,Ecosystem__EcosystemC.pdf.txt,500,
-pharmacist,Pharmacist,pharmacist,1stSearch__Adhoc.pdf.txt,5,
-physiotherapist,Physiotherapist,physiotherapist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,237,
-planning-officer,Planning Officer,planning officer,Ecosystem__EcosystemC.pdf.txt,1169,
-police-constable,Police Constable,police constable,1stSearch__CSV.pdf.txt,33,
-police-constable-male-female,Police Constable (Male/Female),police constable male female,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,254,
-police-sub-inspector,Police Sub-Inspector,police sub inspector,1stSearch__CSV.pdf.txt,36,
-primary-assistant-teacher,Primary Assistant Teacher,primary assistant teacher,Ecosystem__EcosystemB.pdf.txt,441,
-primary-school-teacher-classes-i-to-iv,Primary School Teacher (Classes I to IV),primary school teacher classes i to iv,2search__CSV.txt,18,
-primary-school-teacher-classes-i-v,Primary School Teacher (Classes I-V),primary school teacher classes i v,2search__CSV.txt,18,matched only through an alias; the designation itself is not on that line
-primary-teacher-class-1-4,Primary Teacher (Class 1-4),primary teacher class 1 4,1stSearch__CSV.pdf.txt,50,
-principal-college-higher,Principal (College) Higher,principal college higher,,,no line in the 20 corpus files matches the designation or its aliases
-principal-government-aided-colleges,Principal (Government-aided Colleges),principal government aided colleges,Ecosystem__EcosystemC.pdf.txt,151,matched only through an alias; the designation itself is not on that line
-principal-in-government-aided-colleges,Principal (in government-aided colleges),principal in government aided colleges,Ecosystem__EcosystemC.pdf.txt,151,matched only through an alias; the designation itself is not on that line
-principal-through-wbcsc,Principal (through WBCSC),principal through wbcsc,,,no line in the 20 corpus files matches the designation or its aliases
-probation-cum-after-care-officer,Probation-cum- After Care Officer,probation cum after care officer,Ecosystem__EcosystemC.pdf.txt,905,matched only through an alias; the designation itself is not on that line
-process-server,Process Server,process server,1stSearch__CSV.pdf.txt,70,
-professor,Professor,professor,1stSearch__CSV.pdf.txt,58,
-project-assistant,Project Assistant,project assistant,Ecosystem__EcosystemC.pdf.txt,641,
-project-associate,Project Associate,project associate,Ecosystem__EcosystemC.pdf.txt,641,
-project-based-research-positions,project-based research positions,project based research positions,Ecosystem__EcosystemC.pdf.txt,1057,
-project-coordinator,Project Coordinator,project coordinator,Ecosystem__EcosystemC.pdf.txt,1565,
-project-coordinator-wcd-sw-graduate-pg-selection-interview,Project Coordinator WCD&SW Graduate/PG Selection → Interview,project coordinator wcd sw graduate pg selection interview,,,no line in the 20 corpus files matches the designation or its aliases
-public-health-officer,Public Health Officer,public health officer,Ecosystem__EcosystemC.pdf.txt,580,
-radiographer,Radiographer,radiographer,Ecosystem__EcosystemC.pdf.txt,102,
-range-officer,Range Officer,range officer,Ecosystem__EcosystemC.pdf.txt,875,
-reader,Reader,reader,Ecosystem__EcosystemB.pdf.txt,451,
-registrar,Registrar,registrar,2search__CSV.txt,4,
-registrar-asst-registrar-of-consumer-disputes,Registrar/Asst. Registrar of Consumer Disputes,registrar asst registrar of consumer disputes,2search__CSV.txt,4,
-registrar-consumer-affairs,Registrar (Consumer Affairs),registrar consumer affairs,,,no line in the 20 corpus files matches the designation or its aliases
-rehabilitation-officer,Rehabilitation Officer,rehabilitation officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-research-fellow-grade-i-ii,Research Fellow Grade I & II,research fellow grade i ii,Ecosystem__EcosystemC.pdf.txt,682,
-research-investigator,Research Investigator,research investigator,Ecosystem__EcosystemC.pdf.txt,1155,
-research-officer,Research Officer,research officer,Ecosystem__EcosystemC.pdf.txt,1169,
-sahayak,Sahayak,sahayak,1stSearch__CSV.pdf.txt,26,
-samiti-education-officer,Samiti Education Officer,samiti education officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,
-sanitary-inspector,Sanitary Inspector,sanitary inspector,Ecosystem__EcosystemA.pdf.txt,229,
-scientific-officer,Scientific Officer,scientific officer,1stSearch__Adhoc.pdf.txt,5,
-senior-accountant,Senior Accountant,senior accountant,Ecosystem__EcosystemC.pdf.txt,432,
-senior-accountant-wbhidco-wbhidco-interview-b-com-m-com-experience-interview,Senior Accountant WBHIDCO WBHIDCO Interview B.Com/M.Com + experience Interview,senior accountant wbhidco wbhidco interview b com m com experience interview,,,no line in the 20 corpus files matches the designation or its aliases
-senior-assistant-engineer,Senior Assistant Engineer,senior assistant engineer,Ecosystem__EcosystemC.pdf.txt,237,
-senior-engineer,Senior Engineer,senior engineer,Ecosystem__EcosystemC.pdf.txt,273,
-senior-environmental-analyst,Senior Environmental Analyst,senior environmental analyst,Ecosystem__EcosystemC.pdf.txt,340,
-senior-research-fellow,Senior Research Fellow,senior research fellow,Ecosystem__EcosystemC.pdf.txt,640,
-senior-research-fellow-srf,Senior Research Fellow (SRF),senior research fellow srf,Ecosystem__EcosystemC.pdf.txt,640,matched only through an alias; the designation itself is not on that line
-sergeant,Sergeant,sergeant,1stSearch__CSV.pdf.txt,42,
-special-education-teacher,Special Education Teacher,special education teacher,Ecosystem__EcosystemB.pdf.txt,445,
-special-education-teacher-school,Special Education Teacher School,special education teacher school,Ecosystem__EcosystemB.pdf.txt,445,matched only through an alias; the designation itself is not on that line
-special-education-teachers,Special Education Teachers,special education teachers,Ecosystem__EcosystemB.pdf.txt,445,
-special-officer-security,Special Officer (Security),special officer security,Ecosystem__EcosystemC.pdf.txt,1442,
-specialist-doctor,Specialist Doctor,specialist doctor,Ecosystem__EcosystemC.pdf.txt,103,
-specialist-doctors,Specialist Doctors,specialist doctors,Ecosystem__EcosystemC.pdf.txt,103,
-staff-nurse,Staff Nurse,staff nurse,1stSearch__WebsiteLists.txt,17,
-staff-nurse-gr-ii-basic-b-sc-post-basic-gnm,Staff Nurse Gr. II (Basic B.Sc/Post-Basic/GNM),staff nurse gr ii basic b sc post basic gnm,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,237,matched only through an alias; the designation itself is not on that line
-staff-nurse-grade-ii,Staff Nurse Grade II,staff nurse grade ii,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,237,
-state-project-manager,State Project Manager,state project manager,Ecosystem__EcosystemC.pdf.txt,1474,
-state-project-manager-wbsrlm,State Project Manager (WBSRLM),state project manager wbsrlm,Ecosystem__EcosystemC.pdf.txt,1474,
-station-officer,Station Officer,station officer,Ecosystem__EcosystemC.pdf.txt,892,
-station-officer-fire,Station Officer (Fire),station officer fire,Ecosystem__EcosystemC.pdf.txt,1322,
-statistical-officer,Statistical Officer,statistical officer,Ecosystem__EcosystemC.pdf.txt,1155,
-statistician,Statistician,statistician,Ecosystem__EcosystemC.pdf.txt,683,
-steno-typist,Steno-typist,steno typist,Ecosystem__EcosystemC.pdf.txt,771,
-stenographer,Stenographer,stenographer,1stSearch__CSV.pdf.txt,72,
-sub-assistant-engineer,Sub-Assistant Engineer,sub assistant engineer,1stSearch__CSV.pdf.txt,20,
-sub-assistant-engineer-civil-mechanical-electrical,Sub-Assistant Engineer (Civil/Mechanical/Electrical),sub assistant engineer civil mechanical electrical,1stSearch__CSV.pdf.txt,20,matched only through an alias; the designation itself is not on that line
-sub-divisional-officer-various,Sub-Divisional Officer (various),sub divisional officer various,,,no line in the 20 corpus files matches the designation or its aliases
-sub-engineer,Sub-Engineer,sub engineer,Ecosystem__EcosystemC.pdf.txt,840,
-sub-inspector,Sub-Inspector,sub inspector,1stSearch__CSV.pdf.txt,13,
-sub-inspector-food-supplies-department,Sub-Inspector (Food & Supplies Department),sub inspector food supplies department,1stSearch__CSV.pdf.txt,13,matched only through an alias; the designation itself is not on that line
-sub-inspector-of-food-supplies,Sub-Inspector of Food & Supplies,sub inspector of food supplies,1stSearch__CSV.pdf.txt,13,
-sub-inspector-of-police,Sub-Inspector of Police,sub inspector of police,1stSearch__CSV.pdf.txt,13,matched only through an alias; the designation itself is not on that line
-sub-inspector-of-police-unarmed-branch,Sub-Inspector of Police (Unarmed Branch),sub inspector of police unarmed branch,1stSearch__CSV.pdf.txt,13,matched only through an alias; the designation itself is not on that line
-sub-inspector-sub-inspectress-ub-ab-sergeant,"Sub-Inspector / Sub-Inspectress (UB/AB), Sergeant",sub inspector sub inspectress ub ab sergeant,Ecosystem__EcosystemB.pdf.txt,336,matched only through an alias; the designation itself is not on that line
-sub-overseer,Sub-Overseer,sub overseer,2search__CSV.txt,22,
-sub-registrar,Sub-Registrar,sub registrar,Ecosystem__EcosystemC.pdf.txt,928,
-subordinate-land-revenue-service,Subordinate Land Revenue Service,subordinate land revenue service,2search__CSV.txt,4,
-superintendent,Superintendent,superintendent,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,
-superintendent-of-district-correctional-home,Superintendent of District Correctional Home,superintendent of district correctional home,2search__CSV.txt,4,
-supervisor,Supervisor,supervisor,1stSearch__CSV.pdf.txt,15,
-supervisor-in-integrated-child-development-services-icds,Supervisor in Integrated Child Development Services (ICDS),supervisor in integrated child development services icds,2search__CSV.txt,9,
-supply-officer,Supply Officer,supply officer,Ecosystem__EcosystemC.pdf.txt,1219,
-tram-operators,Tram operators,tram operators,Ecosystem__EcosystemC.pdf.txt,468,
-typist,Typist,typist,1stSearch__CSV.pdf.txt,68,
-university-teachers-non-teaching-staff-planned,University teachers and non-teaching staff (planned),university teachers and non teaching staff planned,Ecosystem__EcosystemC.pdf.txt,1269,
-university-teaching-posts-proposed-separate-commission,University teaching posts (proposed separate commission),university teaching posts proposed separate commission,Ecosystem__EcosystemC.pdf.txt,1249,matched only through an alias; the designation itself is not on that line
-upper-primary-teacher-v-viii,Upper Primary Teacher (Class 5-8),upper primary teacher class 5 8,1stSearch__CSV.pdf.txt,52,
-veterinary-officer,Veterinary Officer,veterinary officer,Ecosystem__EcosystemC.pdf.txt,1008,
-veterinary-pharmacist,Veterinary Pharmacist,veterinary pharmacist,Ecosystem__EcosystemC.pdf.txt,540,
-warder,Warder,warder,1stSearch__CSV.pdf.txt,47,
-warder-correctional-administration,Warder (Correctional Administration),warder correctional administration,Ecosystem__EcosystemC.pdf.txt,83,
-warder-male-female,Warder (Male/Female),warder male female,Ecosystem__EcosystemC.pdf.txt,908,
-wbcs-exe-etc-groups-a-b-c-d-various-depts-dy-magistrate-bdo-etc,"WBCS (Exe) etc. Groups A/B/C/D (various depts: Dy Magistrate, BDO, etc.)",wbcs exe etc groups a b c d various depts dy magistrate bdo etc,Ecosystem__EcosystemB.pdf.txt,422,
-wbcs-executive-various-group-a-posts,WBCS (Executive) - Various Group A posts,wbcs executive various group a posts,Ecosystem__EcosystemC.pdf.txt,1640,matched only through an alias; the designation itself is not on that line
-west-bengal-audit-service-officer,West Bengal Audit Service Officer,west bengal audit service officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,45,matched only through an alias; the designation itself is not on that line
-west-bengal-audit-service-officers,West Bengal Audit Service Officers,west bengal audit service officers,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,45,matched only through an alias; the designation itself is not on that line
-west-bengal-civil-service-exe,West Bengal Civil Service (Exe.),west bengal civil service exe,2search__CSV.txt,2,
-west-bengal-civil-service-executive-group-a,West Bengal Civil Service (Executive) - Group A,west bengal civil service executive group a,2search__CSV.txt,2,matched only through an alias; the designation itself is not on that line
-west-bengal-civil-service-various-branches,West Bengal Civil Service (Various branches),west bengal civil service various branches,2search__CSV.txt,2,matched only through an alias; the designation itself is not on that line
-west-bengal-co-operative-service,West Bengal Co-operative Service,west bengal co operative service,1stSearch__WebsiteLists.txt,19,
-west-bengal-employment-service,West Bengal Employment Service,west bengal employment service,1stSearch__WebsiteLists.txt,67,matched only through an alias; the designation itself is not on that line
-west-bengal-food-and-supplies-service,West Bengal Food and Supplies Service,west bengal food and supplies service,2search__CSV.txt,2,
-west-bengal-forest-service-deputy-conservator-of-forests,West Bengal Forest Service (Deputy Conservator of Forests),west bengal forest service deputy conservator of forests,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,77,matched only through an alias; the designation itself is not on that line
-west-bengal-labour-service,West Bengal Labour Service,west bengal labour service,2search__CSV.txt,2,
-west-bengal-legal-service-officer,West Bengal Legal Service Officer,west bengal legal service officer,Ecosystem__EcosystemC.pdf.txt,1181,matched only through an alias; the designation itself is not on that line
-west-bengal-legal-service-officers,West Bengal Legal Service Officers,west bengal legal service officers,Ecosystem__EcosystemC.pdf.txt,1181,matched only through an alias; the designation itself is not on that line
-west-bengal-police-service-wbps-dsp-rank,West Bengal Police Service (WBPS - DSP rank),west bengal police service wbps dsp rank,1stSearch__WebsiteLists.txt,16,matched only through an alias; the designation itself is not on that line
-young-professional,Young Professional,young professional,Ecosystem__EcosystemC.pdf.txt,604,
+post_slug,raw_string,normalised,source_file,source_line,reason,provenance_state,trace_method_fx17
+accountant,Accountant,accountant,Ecosystem__EcosystemA.pdf.txt,426,,TRACED,W2-source-line
+accountant-dlsa,Accountant (DLSA),accountant dlsa,Ecosystem__EcosystemC.pdf.txt,1543,,TRACED,W2-source-line
+accounts-clerk,Accounts Clerk,accounts clerk,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,,TRACED,W2-source-line
+accounts-manager,Accounts Manager,accounts manager,Ecosystem__EcosystemC.pdf.txt,322,,TRACED,W2-source-line
+accounts-officer,Accounts Officer,accounts officer,1stSearch__CSV.pdf.txt,18,,TRACED,W2-source-line
+additional-inspector-bcw-td,Additional Inspector BCW & TD,additional inspector bcw td,Ecosystem__EcosystemC.pdf.txt,1555,,TRACED,M1-exact
+administrative-officer,Administrative Officer,administrative officer,Ecosystem__EcosystemC.pdf.txt,578,,TRACED,W2-source-line
+advisor-engineering,Advisor (Engineering),advisor engineering,Ecosystem__EcosystemC.pdf.txt,375,,TRACED,W2-source-line
+agricultural-assistant,Agricultural Assistant,agricultural assistant,1stSearch__CSV.pdf.txt,26,,TRACED,W2-source-line
+agricultural-marketing,Agricultural Marketing,agricultural marketing,2search__CSV.txt,6,,TRACED,W2-source-line
+agricultural-marketing-officer,Agricultural Marketing Officer,agricultural marketing officer,2search__CSV.txt,6,,TRACED,W2-source-line
+agricultural-marketing-officer-training-canning,Agricultural Marketing Officer (Training & Canning),agricultural marketing officer training canning,2search__CSV.txt,6,,TRACED,M1-exact
+agricultural-officer,Agricultural Officer,agricultural officer,Ecosystem__EcosystemC.pdf.txt,1233,,TRACED,W2-source-line
+anganwadi-helper,Anganwadi Helper,anganwadi helper,Ecosystem__EcosystemC.pdf.txt,1562,,TRACED,W2-source-line
+anganwadi-worker,Anganwadi Worker,anganwadi worker,1stSearch__WebsiteLists.txt,75,,TRACED,W2-source-line
+anganwadi-worker-helper,Anganwadi Worker/Helper,anganwadi worker helper,Ecosystem__EcosystemB.pdf.txt,396,,TRACED,W2-source-line
+anm,ANM,anm,Ecosystem__EcosystemC.pdf.txt,102,,TRACED,W2-source-line
+anm-auxiliary-nurse-midwife,ANM (Auxiliary Nurse Midwife),anm auxiliary nurse midwife,Ecosystem__EcosystemC.pdf.txt,1357,,TRACED,W2-source-line
+area-coordinator,Area Coordinator,area coordinator,Ecosystem__EcosystemC.pdf.txt,603,,TRACED,W2-source-line
+area-coordinator-wbsrlm,Area Coordinator (WBSRLM),area coordinator wbsrlm,Ecosystem__EcosystemC.pdf.txt,1473,,TRACED,W2-source-line
+assistant-agricultural-marketing-officer,Assistant Agricultural Marketing Officer,assistant agricultural marketing officer,2search__CSV.txt,6,,TRACED,W2-source-line
+assistant-agricultural-officer,Assistant Agricultural Officer,assistant agricultural officer,Ecosystem__EcosystemC.pdf.txt,1233,,TRACED,W2-source-line
+assistant-analyst,Assistant Analyst,assistant analyst,Ecosystem__EcosystemC.pdf.txt,321,,TRACED,W2-source-line
+assistant-blro,Assistant BLRO,assistant blro,Ecosystem__EcosystemC.pdf.txt,959,,TRACED,W2-source-line
+assistant-child-development-project-officer,Assistant Child Development Project Officer,assistant child development project officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,,TRACED,W2-source-line
+assistant-commercial-tax-officer,Assistant Commercial Tax Officer,assistant commercial tax officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,M1-exact
+assistant-commissioner-of-revenue,Assistant Commissioner of Revenue,assistant commissioner of revenue,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+assistant-engineer,Assistant Engineer,assistant engineer,1stSearch__CSV.pdf.txt,20,,TRACED,W2-source-line
+assistant-engineer-civil,Assistant Engineer (Civil),assistant engineer civil,2search__CSV.txt,22,,TRACED,W2-source-line
+assistant-engineer-civil-electrical-me-chanical,Assistant Engineer (Civil/Electrical/Me chanical),assistant engineer civil electrical me chanical,1stSearch__CSV.pdf.txt,20,,TRACED,M1-exact
+assistant-engineer-electrical-civil,Assistant Engineer (Electrical/Civil),assistant engineer electrical civil,1stSearch__CSV.pdf.txt,20,,TRACED,M1-exact
+assistant-engineer-mechanical,Assistant Engineer (Mechanical),assistant engineer mechanical,Ecosystem__EcosystemC.pdf.txt,1431,,TRACED,W2-source-line
+assistant-fishery-officer,Assistant Fishery Officer,assistant fishery officer,Ecosystem__EcosystemC.pdf.txt,993,,TRACED,W2-source-line
+assistant-manager,Assistant Manager,assistant manager,1stSearch__CSV.pdf.txt,78,,TRACED,W2-source-line
+assistant-manager-co-operative-co-operative,Assistant Manager (Co-operative) Co-operative,assistant manager co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+assistant-manager-f-a,Assistant Manager (F&A),assistant manager f a,Ecosystem__EcosystemC.pdf.txt,237,,TRACED,W2-source-line
+assistant-manager-hr-a,Assistant Manager (HR&A),assistant manager hr a,Ecosystem__EcosystemA.pdf.txt,233,,TRACED,W2-source-line
+assistant-professor,Assistant Professor,assistant professor,1stSearch__CSV.pdf.txt,58,,TRACED,W2-source-line
+assistant-professor-colleges,Assistant Professor (Colleges),assistant professor colleges,1stSearch__CSV.pdf.txt,58,,TRACED,W2-source-line
+assistant-professor-government-aided-colleges,Assistant Professor (Government-aided Colleges),assistant professor government aided colleges,1stSearch__CSV.pdf.txt,58,,TRACED,M1-exact
+assistant-professor-higher,Assistant Professor Higher,assistant professor higher,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+assistant-teacher-class-9-12,Assistant Teacher (Class 9-12),assistant teacher class 9 12,1stSearch__CSV.pdf.txt,55,,TRACED,M1-exact
+assistant-teacher-classes-i-v-primary,Assistant Teacher (Classes I-V / Primary),assistant teacher classes i v primary,Ecosystem__EcosystemC.pdf.txt,1329,,TRACED,W2-source-line
+assistant-teacher-classes-ix-x-secondary,Assistant Teacher (Classes IX-X / Secondary),assistant teacher classes ix x secondary,1stSearch__CSV.pdf.txt,55,,TRACED,M1-exact
+assistant-teacher-classes-vi-viii-upper-primary,Assistant Teacher (Classes VI-VIII / Upper Primary),assistant teacher classes vi viii upper primary,1stSearch__CSV.pdf.txt,55,,TRACED,M1-exact
+assistant-teacher-classes-xi-xii-higher-secondary,Assistant Teacher (Classes XI-XII / Higher Secondary),assistant teacher classes xi xii higher secondary,1stSearch__CSV.pdf.txt,55,,TRACED,M1-exact
+assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii,Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII),assistant teacher for secondary ix x and higher secondary xi xii,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,135,matched only through an alias; the designation itself is not on that line,UNTRACED,
+assistant-teacher-higher-secondary-school,Assistant Teacher (Higher Secondary) School,assistant teacher higher secondary school,Test_recruitment__B_Best_.pdf.txt,175,matched only through an alias; the designation itself is not on that line,UNTRACED,
+assistant-teacher-primary-school,Assistant Teacher (Primary) School,assistant teacher primary school,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+assistant-teacher-secondary-hs-various-subjects,"Assistant Teacher (Secondary/HS, various subjects)",assistant teacher secondary hs various subjects,Ecosystem__EcosystemB.pdf.txt,439,,TRACED,W2-source-line
+assistant-teacher-secondary-school,Assistant Teacher (Secondary) School,assistant teacher secondary school,Ecosystem__EcosystemB.pdf.txt,439,matched only through an alias; the designation itself is not on that line,UNTRACED,
+assistant-teacher-upper-primary-school,Assistant Teacher (Upper Primary) School,assistant teacher upper primary school,2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt,146,matched only through an alias; the designation itself is not on that line,UNTRACED,
+assistant-teachers-classes-i-v-vi-viii-ix-x-xi-xii,"Assistant Teachers (Classes I-V, VI-VIII, IX-X, XI-XII)",assistant teachers classes i v vi viii ix x xi xii,Ecosystem__EcosystemC.pdf.txt,61,,TRACED,W2-source-line
+assistant-tourist-officer,Assistant Tourist Officer,assistant tourist officer,Ecosystem__EcosystemC.pdf.txt,1020,,TRACED,W2-source-line
+audit-accounts,Audit & Accounts,audit accounts,1stSearch__CSV.pdf.txt,18,,TRACED,W2-source-line
+audit-accounts-service,Audit & Accounts Service,audit accounts service,1stSearch__CSV.pdf.txt,18,,TRACED,W2-source-line
+audit-and-accounts-officer-in-finance-department,Audit and Accounts Officer in Finance Department,audit and accounts officer in finance department,2search__CSV.txt,10,,TRACED,M1-exact
+audit-officer,Audit Officer,audit officer,1stSearch__CSV.pdf.txt,18,,TRACED,W2-source-line
+auditor-of-co-operative-societies,Auditor of Co-operative Societies,auditor of co operative societies,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,,TRACED,M1-exact
+bank-assistant,Bank Assistant,bank assistant,Ecosystem__EcosystemC.pdf.txt,165,,TRACED,W2-source-line
+bank-assistant-co-operative,Bank Assistant Co-operative,bank assistant co operative,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+block-agriculture-officer,Block Agriculture Officer,block agriculture officer,Ecosystem__EcosystemC.pdf.txt,1395,,TRACED,W2-source-line
+block-land-land-reforms-officer,Block Land & Land Reforms Officer,block land land reforms officer,Ecosystem__EcosystemC.pdf.txt,959,,TRACED,W2-source-line
+block-level-officers,Block-level Officers,block level officers,Ecosystem__EcosystemC.pdf.txt,211,,TRACED,W2-source-line
+block-welfare-officer,Block Welfare Officer,block welfare officer,1stSearch__CSV.pdf.txt,7,,TRACED,W2-source-line
+block-youth-officer,Block Youth Officer,block youth officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,,TRACED,W2-source-line
+bus-driver-contractual,Bus Driver (Contractual),bus driver contractual,Ecosystem__EcosystemC.pdf.txt,446,,TRACED,W2-source-line
+caretaker-cum-peon,Caretaker cum Peon,caretaker cum peon,Ecosystem__EcosystemC.pdf.txt,581,,TRACED,W2-source-line
+chemist,Chemist,chemist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,85,,TRACED,W2-source-line
+chief-engineer-contractual,Chief Engineer (Contractual),chief engineer contractual,Ecosystem__EcosystemC.pdf.txt,1521,,TRACED,W2-source-line
+child-helpline-administrator,Child Helpline Administrator,child helpline administrator,Ecosystem__EcosystemC.pdf.txt,803,,TRACED,W2-source-line
+child-helpline-administrator-wcd-sw-graduate-experience-selection-interview,Child Helpline Administrator WCD&SW Graduate + experience Selection → Interview,child helpline administrator wcd sw graduate experience selection interview,Ecosystem__EcosystemC.pdf.txt,803,matched only through an alias; the designation itself is not on that line,UNTRACED,
+civil-defence-volunteer,Civil Defence Volunteer,civil defence volunteer,Ecosystem__EcosystemC.pdf.txt,1325,,TRACED,W2-source-line
+civil-judge-junior-division,Civil Judge (Junior Division),civil judge junior division,1stSearch__CSV.pdf.txt,28,,TRACED,W2-source-line
+civil-judge-junior-division-via-wbjse,Civil Judge (Junior Division) - via WBJSE,civil judge junior division via wbjse,Ecosystem__EcosystemC.pdf.txt,1540,,TRACED,M3-token-set
+civil-services,Civil Services,civil services,Ecosystem__EcosystemB.pdf.txt,50,,TRACED,W2-source-line
+clerk,Clerks (Group C),clerks group c,1stSearch__WebsiteLists.txt,4,,TRACED,M1-exact
+clerk-2,Clerk,clerk,1stSearch__CSV.pdf.txt,10,,TRACED,W2-source-line
+clerk-co-operative-co-operative,Clerk (Co-operative) Co-operative,clerk co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+clerk-cum-typist,Clerk-cum-Typist,clerk cum typist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,232,,TRACED,W2-source-line
+clerk-in-district-high-courts,Clerk in District & High Courts,clerk in district high courts,1stSearch__CSV.pdf.txt,68,,TRACED,W2-source-line
+clerk-lower-division-clerk,Clerk / Lower Division Clerk,clerk lower division clerk,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,27,matched only through an alias; the designation itself is not on that line,UNTRACED,
+clerk-non-teaching,Clerk (Non-teaching),clerk non teaching,Ecosystem__EcosystemC.pdf.txt,1335,,TRACED,W2-source-line
+clerkship,Clerkship,clerkship,1stSearch__CSV.pdf.txt,10,,TRACED,W2-source-line
+clerkship-ldc-lda,Clerkship / LDC / LDA,clerkship ldc lda,Ecosystem__EcosystemB.pdf.txt,426,,TRACED,W2-source-line
+college-assistant-professor,College Assistant Professor,college assistant professor,Ecosystem__EcosystemB.pdf.txt,354,,TRACED,W2-source-line
+commercial-tax-officer,Commercial Tax Officer,commercial tax officer,1stSearch__CSV.pdf.txt,3,,TRACED,W2-source-line
+community-health-officer,Community Health Officer,community health officer,Ecosystem__EcosystemC.pdf.txt,1301,,TRACED,W2-source-line
+community-health-officer-nhm,Community Health Officer (NHM),community health officer nhm,Ecosystem__EcosystemC.pdf.txt,1301,,TRACED,M1-exact
+community-health-officer-nhm-district,Community Health Officer NHM/District,community health officer nhm district,Test_recruitment__A.txt,115,,TRACED,M3-token-set
+company-secretary,Company Secretary,company secretary,Ecosystem__EcosystemC.pdf.txt,375,,TRACED,W2-source-line
+company-secretary-wbtidcl,Company Secretary (WBTIDCL),company secretary wbtidcl,Ecosystem__EcosystemC.pdf.txt,1480,,TRACED,W2-source-line
+conductor,Conductor,conductor,Ecosystem__EcosystemB.pdf.txt,304,,TRACED,W2-source-line
+conservancy-mazdoor,Conservancy Mazdoor,conservancy mazdoor,1stSearch__CSV.pdf.txt,64,,TRACED,W2-source-line
+constable-lady-constable-wb-kolkata-police,Constable / Lady Constable (WB/Kolkata Police),constable lady constable wb kolkata police,1stSearch__CSV.pdf.txt,33,,TRACED,M1-exact
+constable-male-female,Constable (Male/Female),constable male female,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,254,,TRACED,W2-source-line
+consultant,Consultant,consultant,Ecosystem__EcosystemC.pdf.txt,604,,TRACED,W2-source-line
+consumer-welfare-officer,Consumer Welfare Officer,consumer welfare officer,1stSearch__CSV.pdf.txt,7,,TRACED,W2-source-line
+contractual-bus-drivers,Contractual Bus Drivers,contractual bus drivers,Ecosystem__EcosystemC.pdf.txt,468,,TRACED,W2-source-line
+contractual-engagements,contractual engagements,contractual engagements,WebsitesTotalJobs__Volume_4.pdf.txt,297,,TRACED,W2-source-line
+cook,Cook,cook,Ecosystem__EcosystemC.pdf.txt,803,,TRACED,W2-source-line
+cook-icds,Cook (ICDS),cook icds,Ecosystem__EcosystemC.pdf.txt,2791,,TRACED,W2-source-line
+copyist,Copyist,copyist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,198,,TRACED,W2-source-line
+counselor,Counselor,counselor,Ecosystem__EcosystemC.pdf.txt,804,,TRACED,W2-source-line
+counselor-wcd-sw-ma-psychology-soci-al-work-selection-interview,Counselor WCD&SW MA Psychology/Soci al Work Selection → Interview,counselor wcd sw ma psychology soci al work selection interview,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+deputy-assistant-director-of-consumer-affairs,Deputy Assistant Director of Consumer Affairs,deputy assistant director of consumer affairs,2search__CSV.txt,4,,TRACED,W2-source-line
+deputy-conservator,Deputy Conservator,deputy conservator,1stSearch__CSV.pdf.txt,31,,TRACED,W2-source-line
+deputy-conservator-of-forests,Deputy Conservator of Forests,deputy conservator of forests,Ecosystem__EcosystemC.pdf.txt,1381,,TRACED,M1-exact
+deputy-director-of-technical-education,Deputy Director of Technical Education,deputy director of technical education,Ecosystem__EcosystemC.pdf.txt,664,,TRACED,M1-exact
+deputy-director-of-technical-education-technical,Deputy Director of Technical Education Technical,deputy director of technical education technical,Ecosystem__EcosystemC.pdf.txt,664,,TRACED,M3-token-set
+director-labs,Director (labs),director labs,Ecosystem__EcosystemB.pdf.txt,452,,TRACED,W2-source-line
+disaster-management-officer,Disaster Management Officer,disaster management officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,,TRACED,W2-source-line
+district-level-trainer,District Level Trainer,district level trainer,Ecosystem__EcosystemC.pdf.txt,603,,TRACED,W2-source-line
+district-level-trainer-wbsrlm,District Level Trainer (WBSRLM),district level trainer wbsrlm,Ecosystem__EcosystemC.pdf.txt,603,,TRACED,M1-exact
+divisional-accountant,Divisional Accountant,divisional accountant,Ecosystem__EcosystemC.pdf.txt,500,,TRACED,W2-source-line
+divisional-forest-officer,Divisional Forest Officer,divisional forest officer,Ecosystem__EcosystemC.pdf.txt,875,,TRACED,W2-source-line
+engineering-services,Engineering Services,engineering services,Ecosystem__EcosystemC.pdf.txt,31,,TRACED,W2-source-line
+english-typist,English Typist,english typist,Ecosystem__EcosystemC.pdf.txt,925,,TRACED,W2-source-line
+entomologist,Entomologist,entomologist,Ecosystem__EcosystemC.pdf.txt,580,,TRACED,W2-source-line
+environmental-analyst,Environmental Analyst,environmental analyst,Ecosystem__EcosystemC.pdf.txt,339,,TRACED,W2-source-line
+excise,Excise,excise,1stSearch__CSV.pdf.txt,45,,TRACED,W2-source-line
+excise-constable,Excise Constable,excise constable,1stSearch__CSV.pdf.txt,45,,TRACED,W2-source-line
+excise-constable-including-lady-excise-constable,Excise Constable (including Lady Excise Constable),excise constable including lady excise constable,1stSearch__CSV.pdf.txt,45,,TRACED,M1-exact
+excise-constable-male-female,Excise Constable (Male/Female),excise constable male female,1stSearch__CSV.pdf.txt,45,,TRACED,M1-exact
+excise-officer,Excise Officer,excise officer,Ecosystem__EcosystemC.pdf.txt,946,,TRACED,W2-source-line
+excise-sub-inspector,Excise Sub-Inspector,excise sub inspector,Ecosystem__EcosystemC.pdf.txt,82,,TRACED,W2-source-line
+executive,Executive,executive,1stSearch__CSV.pdf.txt,3,,TRACED,W2-source-line
+executive-assistant,Executive Assistant,executive assistant,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,,TRACED,W2-source-line
+executive-engineer,Executive Engineer,executive engineer,Ecosystem__EcosystemC.pdf.txt,1455,,TRACED,W2-source-line
+female-warder,Female Warder,female warder,1stSearch__CSV.pdf.txt,47,,TRACED,W2-source-line
+field-officer,Field Officer,field officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,232,,TRACED,W2-source-line
+finance-officer,Finance Officer,finance officer,Ecosystem__EcosystemC.pdf.txt,682,,TRACED,W2-source-line
+fire-emergency-services,Fire & Emergency Services,fire emergency services,1stSearch__WebsiteLists.txt,35,,TRACED,W2-source-line
+fire-engine-operator-cum-driver,Fire Engine Operator-cum- Driver,fire engine operator cum driver,Ecosystem__EcosystemC.pdf.txt,891,,TRACED,M2-normalised
+fire-operator,Fire Operator,fire operator,1stSearch__CSV.pdf.txt,24,,TRACED,W2-source-line
+fire-operator-in-wb-fire-services,Fire Operator in WB Fire Services,fire operator in wb fire services,1stSearch__CSV.pdf.txt,24,,TRACED,W2-source-line
+fireman,Fireman,fireman,Ecosystem__EcosystemC.pdf.txt,892,,TRACED,W2-source-line
+fisheries,Fisheries,fisheries,Ecosystem__EcosystemB.pdf.txt,320,,TRACED,W2-source-line
+fishery-extension-officer,Fishery Extension Officer,fishery extension officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,,TRACED,W2-source-line
+fishery-field-assistant,Fishery Field Assistant,fishery field assistant,Ecosystem__EcosystemC.pdf.txt,994,,TRACED,W2-source-line
+food-inspector,Food Inspector,food inspector,Ecosystem__EcosystemC.pdf.txt,1219,,TRACED,W2-source-line
+food-safety-inspector,Food Safety Inspector,food safety inspector,1stSearch__CSV.pdf.txt,66,,TRACED,W2-source-line
+forest,Forest,forest,1stSearch__CSV.pdf.txt,31,,TRACED,W2-source-line
+forest-guard,Forest Guard,forest guard,Ecosystem__EcosystemC.pdf.txt,871,,TRACED,W2-source-line
+forest-ranger,Forest Ranger,forest ranger,1stSearch__CSV.pdf.txt,31,,TRACED,W2-source-line
+forest-service,Forest Service,forest service,1stSearch__CSV.pdf.txt,31,,TRACED,W2-source-line
+gdmo-medical-officer-specialist,GDMO / Medical Officer (Specialist),gdmo medical officer specialist,Ecosystem__EcosystemB.pdf.txt,448,,TRACED,M1-exact
+general-manager-mining,General Manager (Mining),general manager mining,Ecosystem__EcosystemC.pdf.txt,272,,TRACED,W2-source-line
+gnm,GNM,gnm,Ecosystem__EcosystemA.pdf.txt,345,,TRACED,W2-source-line
+gnm-general-nurse-midwife,GNM (General Nurse Midwife),gnm general nurse midwife,Ecosystem__EcosystemC.pdf.txt,1358,,TRACED,W2-source-line
+graduate-technical-apprentice,Graduate/Technical Apprentice,graduate technical apprentice,Ecosystem__EcosystemC.pdf.txt,254,,TRACED,W2-source-line
+gram-panchayat-karmee,Gram Panchayat Karmee,gram panchayat karmee,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,,TRACED,W2-source-line
+gram-panchayat-secretary,Gram Panchayat Secretary,gram panchayat secretary,Ecosystem__EcosystemC.pdf.txt,210,,TRACED,W2-source-line
+gram-rozgar-sevak,Gram Rozgar Sevak,gram rozgar sevak,Ecosystem__EcosystemC.pdf.txt,1471,,TRACED,W2-source-line
+group-a-b-c-services-across-all-state-departments,"Group A, B, C services across all state departments",group a b c services across all state departments,Ecosystem__EcosystemC.pdf.txt,29,,TRACED,M1-exact
+group-d-staff,Group D Staff,group d staff,Ecosystem__EcosystemA.pdf.txt,426,,TRACED,W2-source-line
+group-d-staff-across-all-departments,Group D Staff (across all departments),group d staff across all departments,Ecosystem__EcosystemA.pdf.txt,426,,TRACED,M1-exact
+group-d-staff-non-teaching,Group D Staff (Non-teaching),group d staff non teaching,Ecosystem__EcosystemA.pdf.txt,426,,TRACED,M1-exact
+headmaster-headmistress,Headmaster/Headmistress,headmaster headmistress,Ecosystem__EcosystemA.pdf.txt,215,,TRACED,W2-source-line
+health-assistant,Health Assistant,health assistant,Ecosystem__EcosystemC.pdf.txt,103,,TRACED,W2-source-line
+health-officer,Health Officer,health officer,Ecosystem__EcosystemC.pdf.txt,129,,TRACED,W2-source-line
+homoeopathic-medical-officer,Homoeopathic Medical Officer,homoeopathic medical officer,2search__CSV.txt,23,,TRACED,W2-source-line
+hydrologist,Hydrologist,hydrologist,Ecosystem__EcosystemC.pdf.txt,1108,,TRACED,W2-source-line
+icds-supervisor,ICDS Supervisor,icds supervisor,1stSearch__CSV.pdf.txt,15,,TRACED,W2-source-line
+industrial-development-officer,Industrial Development Officer,industrial development officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,,TRACED,W2-source-line
+inspector-backward-classes,"Inspector, Backward Classes",inspector backward classes,Ecosystem__EcosystemC.pdf.txt,786,,TRACED,W2-source-line
+inspector-backward-classes-welfare,"Inspector, Backward Classes Welfare",inspector backward classes welfare,Ecosystem__EcosystemC.pdf.txt,786,,TRACED,M1-exact
+inspector-of-backward-classes-welfare,Inspector of Backward Classes Welfare,inspector of backward classes welfare,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,20,,TRACED,W2-source-line
+inspector-of-bcw,Inspector of BCW,inspector of bcw,1stSearch__CSV.pdf.txt,8,,TRACED,W2-source-line
+inspector-of-co-operative-societies,Inspector of Co-operative Societies,inspector of co operative societies,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+investigator,Investigator,investigator,2search__CSV.txt,6,,TRACED,W2-source-line
+irbn-constable,IRBn Constable,irbn constable,Ecosystem__EcosystemC.pdf.txt,84,,TRACED,W2-source-line
+jail-superintendent,Jail Superintendent,jail superintendent,Ecosystem__EcosystemC.pdf.txt,909,,TRACED,W2-source-line
+joint-bdo,Joint BDO,joint bdo,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+joint-registrar,Joint Registrar,joint registrar,Ecosystem__EcosystemC.pdf.txt,768,,TRACED,W2-source-line
+joint-registrar-consumer-affairs,Joint Registrar (Consumer Affairs),joint registrar consumer affairs,Ecosystem__EcosystemC.pdf.txt,768,,TRACED,M1-exact
+judicial,Judicial,judicial,1stSearch__CSV.pdf.txt,28,,TRACED,W2-source-line
+judicial-service,Judicial Service,judicial service,1stSearch__CSV.pdf.txt,28,,TRACED,W2-source-line
+junior,Junior,junior,1stSearch__CSV.pdf.txt,20,,TRACED,W2-source-line
+junior-assistant,Junior Assistant,junior assistant,1stSearch__CSV.pdf.txt,62,,TRACED,W2-source-line
+junior-assistant-co-operative-co-operative,Junior Assistant (Co-operative) Co-operative,junior assistant co operative co operative,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+junior-engineer,Junior Engineer,junior engineer,1stSearch__CSV.pdf.txt,20,,TRACED,W2-source-line
+junior-engineer-elec-civil,Junior Engineer (Elec/Civil),junior engineer elec civil,1stSearch__CSV.pdf.txt,76,,TRACED,W2-source-line
+junior-engineer-electrical-grade-ii,Junior Engineer (Electrical) Grade- II,junior engineer electrical grade ii,Ecosystem__EcosystemA.pdf.txt,233,matched only through an alias; the designation itself is not on that line,UNTRACED,
+junior-environmental-assistant,Junior Environmental Assistant,junior environmental assistant,Ecosystem__EcosystemC.pdf.txt,339,,TRACED,W2-source-line
+junior-research-fellow,Junior Research Fellow,junior research fellow,Ecosystem__EcosystemC.pdf.txt,640,,TRACED,W2-source-line
+junior-research-fellow-jrf,Junior Research Fellow (JRF),junior research fellow jrf,Ecosystem__EcosystemC.pdf.txt,640,,TRACED,W2-source-line
+junior-social-welfare-service,Junior Social Welfare Service,junior social welfare service,2search__CSV.txt,4,,TRACED,W2-source-line
+kolkata-armed-police,Kolkata Armed Police,kolkata armed police,Ecosystem__EcosystemC.pdf.txt,84,,TRACED,W2-source-line
+kolkata-armed-police-constable,Kolkata Armed Police Constable,kolkata armed police constable,Ecosystem__EcosystemC.pdf.txt,1315,,TRACED,M1-exact
+kp-constable,KP Constable,kp constable,1stSearch__CSV.pdf.txt,38,,TRACED,W2-source-line
+kp-sub-inspector,KP Sub-Inspector,kp sub inspector,1stSearch__CSV.pdf.txt,42,,TRACED,W2-source-line
+krishi-prayukti-sahayak-agriculture-department,Krishi Prayukti Sahayak (Agriculture Department),krishi prayukti sahayak agriculture department,1stSearch__CSV.pdf.txt,26,,TRACED,M1-exact
+lab-assistant,Lab Assistant,lab assistant,WebsitesTotalJobs__Volume_4.pdf.txt,298,,TRACED,W2-source-line
+lab-technician,Lab Technician,lab technician,Ecosystem__EcosystemC.pdf.txt,102,,TRACED,W2-source-line
+labour-inspector,Labour Inspector,labour inspector,Ecosystem__EcosystemC.pdf.txt,822,,TRACED,W2-source-line
+lady-constable,Lady Constable,lady constable,1stSearch__CSV.pdf.txt,33,,TRACED,W2-source-line
+lady-constable-in-west-bengal-police-kolkata-police,Lady Constable in West Bengal Police & Kolkata Police,lady constable in west bengal police kolkata police,2search__CSV.txt,15,,TRACED,W2-source-line
+lady-sub-inspector,Lady Sub-Inspector,lady sub inspector,2search__CSV.txt,14,,TRACED,W2-source-line
+law-clerk-cum-research-assistant,Law Clerk-cum- Research Assistant,law clerk cum research assistant,Ecosystem__EcosystemC.pdf.txt,623,,TRACED,W2-source-line
+law-clerk-cum-research-assistant-contractual,Law Clerk-cum-Research Assistant (Contractual),law clerk cum research assistant contractual,Ecosystem__EcosystemC.pdf.txt,623,,TRACED,W2-source-line
+leading-fireman,Leading Fireman,leading fireman,Ecosystem__EcosystemC.pdf.txt,892,,TRACED,W2-source-line
+lecturer,Lecturer,lecturer,Ecosystem__EcosystemB.pdf.txt,158,,TRACED,W2-source-line
+legal-service,Legal Service,legal service,Ecosystem__EcosystemC.pdf.txt,606,,TRACED,W2-source-line
+librarian,Librarian,librarian,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,83,,TRACED,W2-source-line
+librarian-college-higher,Librarian (College) Higher,librarian college higher,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+librarian-government-aided-colleges,Librarian (Government-aided Colleges),librarian government aided colleges,Ecosystem__EcosystemA.pdf.txt,219,,TRACED,M1-exact
+librarian-non-teaching,Librarian (Non-teaching),librarian non teaching,Ecosystem__EcosystemC.pdf.txt,1336,,TRACED,W2-source-line
+librarian-school-school,Librarian (School) School,librarian school school,Ecosystem__EcosystemC.pdf.txt,2458,,TRACED,M2-normalised
+livestock-development-assistant,Livestock Development Assistant,livestock development assistant,Ecosystem__EcosystemC.pdf.txt,1008,,TRACED,W2-source-line
+lower-division-assistant-lda,Lower Division Assistant (LDA),lower division assistant lda,1stSearch__CSV.pdf.txt,10,,TRACED,M1-exact
+lower-division-clerk-ldc,Lower Division Clerk (LDC),lower division clerk ldc,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,27,,TRACED,W2-source-line
+machine-learning-engineer,Machine Learning Engineer,machine learning engineer,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+madrasah-at,Madrasah AT,madrasah at,Ecosystem__EcosystemB.pdf.txt,443,,TRACED,W2-source-line
+manager,Manager,manager,1stSearch__CSV.pdf.txt,78,,TRACED,W2-source-line
+manager-co-operative-bank-co-operative,Manager (Co-operative Bank) Co-operative,manager co operative bank co operative,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+matrons-group-d-in-state-aided-schools,Matrons (Group D) in State-aided schools,matrons group d in state aided schools,2search__CSV.txt,20,,TRACED,M3-token-set
+mazdoor,Mazdoor,mazdoor,1stSearch__CSV.pdf.txt,64,,TRACED,W2-source-line
+medical-officer,Medical Officer,medical officer,1stSearch__WebsiteLists.txt,17,,TRACED,W2-source-line
+medical-officer-general,Medical Officer (General),medical officer general,Ecosystem__EcosystemC.pdf.txt,128,,TRACED,W2-source-line
+mies-officer,MIES Officer,mies officer,Ecosystem__EcosystemC.pdf.txt,580,,TRACED,W2-source-line
+mining-engineer,Mining Engineer,mining engineer,Ecosystem__EcosystemC.pdf.txt,518,,TRACED,W2-source-line
+mining-engineers,Mining Engineers,mining engineers,Ecosystem__EcosystemC.pdf.txt,518,,TRACED,W2-source-line
+miscellaneous-services,Miscellaneous Services,miscellaneous services,1stSearch__CSV.pdf.txt,7,,TRACED,W2-source-line
+municipal-ulb,Municipal/ULB,municipal ulb,Ecosystem__EcosystemB.pdf.txt,466,,TRACED,W2-source-line
+mvi-technical-non-technical,MVI (Technical & Non-Technical),mvi technical non technical,1stSearch__CSV.pdf.txt,22,,TRACED,W2-source-line
+nhm-contractual-staff,NHM contractual staff,nhm contractual staff,Ecosystem__EcosystemC.pdf.txt,1301,,TRACED,W2-source-line
+night-guards,Night Guards,night guards,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,147,,TRACED,W2-source-line
+nirman-sahayak,Nirman Sahayak,nirman sahayak,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,,TRACED,W2-source-line
+non-teaching-group-c-clerk-group-d-peon-etc,"Non-teaching: Group C Clerk, Group D (Peon etc.)",non teaching group c clerk group d peon etc,Ecosystem__EcosystemB.pdf.txt,446,,TRACED,W2-source-line
+non-teaching-staff-clerk-librarian-group-d,"Non-teaching staff (Clerk, Librarian, Group D)",non teaching staff clerk librarian group d,1stSearch__WebsiteLists.txt,23,,TRACED,M1-exact
+office-executive,Office Executive,office executive,1stSearch__CSV.pdf.txt,74,,TRACED,W2-source-line
+officer-cadre-co-operative-banks,Officer Cadre (Co-operative Banks),officer cadre co operative banks,Ecosystem__EcosystemA.pdf.txt,137,,TRACED,M1-exact
+officer-cadre-in-central-co-operative-banks-state-co-operative-bank,Officer cadre in Central Co-operative Banks and State Co-operative Bank,officer cadre in central co operative banks and state co operative bank,1stSearch__WebsiteLists.txt,19,matched only through an alias; the designation itself is not on that line,UNTRACED,
+officer-on-special-duty,Officer-On-Special Duty,officer on special duty,Ecosystem__EcosystemC.pdf.txt,1492,,TRACED,W2-source-line
+operator-cum-driver-sub-officer,Operator-cum-Driver/Sub-Officer,operator cum driver sub officer,Ecosystem__EcosystemB.pdf.txt,437,,TRACED,W2-source-line
+panchayat-development-officer,Panchayat Development Officer,panchayat development officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+panchayat-samiti-staff,Panchayat Samiti Staff,panchayat samiti staff,Ecosystem__EcosystemC.pdf.txt,210,,TRACED,W2-source-line
+paramedical-staff,Paramedical Staff,paramedical staff,Ecosystem__EcosystemC.pdf.txt,104,,TRACED,W2-source-line
+paribesh-bandhu,Paribesh Bandhu,paribesh bandhu,1stSearch__CSV.pdf.txt,64,,TRACED,W2-source-line
+peons,Peons,peons,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,147,,TRACED,W2-source-line
+personal-assistant,Personal Assistant,personal assistant,Ecosystem__EcosystemC.pdf.txt,500,,TRACED,W2-source-line
+pharmacist,Pharmacist,pharmacist,1stSearch__Adhoc.pdf.txt,5,,TRACED,W2-source-line
+physiotherapist,Physiotherapist,physiotherapist,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,237,,TRACED,W2-source-line
+planning-officer,Planning Officer,planning officer,Ecosystem__EcosystemC.pdf.txt,1169,,TRACED,W2-source-line
+police-constable,Police Constable,police constable,1stSearch__CSV.pdf.txt,33,,TRACED,W2-source-line
+police-constable-male-female,Police Constable (Male/Female),police constable male female,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,254,,TRACED,W2-source-line
+police-sub-inspector,Police Sub-Inspector,police sub inspector,1stSearch__CSV.pdf.txt,36,,TRACED,W2-source-line
+primary-assistant-teacher,Primary Assistant Teacher,primary assistant teacher,Ecosystem__EcosystemB.pdf.txt,441,,TRACED,W2-source-line
+primary-school-teacher-classes-i-to-iv,Primary School Teacher (Classes I to IV),primary school teacher classes i to iv,2search__CSV.txt,18,,TRACED,W2-source-line
+primary-school-teacher-classes-i-v,Primary School Teacher (Classes I-V),primary school teacher classes i v,2search__CSV.txt,18,,TRACED,M1-exact
+primary-teacher-class-1-4,Primary Teacher (Class 1-4),primary teacher class 1 4,1stSearch__CSV.pdf.txt,50,,TRACED,W2-source-line
+principal-college-higher,Principal (College) Higher,principal college higher,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+principal-government-aided-colleges,Principal (Government-aided Colleges),principal government aided colleges,Ecosystem__EcosystemA.pdf.txt,219,,TRACED,M1-exact
+principal-in-government-aided-colleges,Principal (in government-aided colleges),principal in government aided colleges,Ecosystem__EcosystemA.pdf.txt,219,,TRACED,M1-exact
+principal-through-wbcsc,Principal (through WBCSC),principal through wbcsc,Ecosystem__EcosystemA.pdf.txt,219,,TRACED,M1-exact
+probation-cum-after-care-officer,Probation-cum- After Care Officer,probation cum after care officer,Ecosystem__EcosystemC.pdf.txt,1324,,TRACED,M2-normalised
+process-server,Process Server,process server,1stSearch__CSV.pdf.txt,70,,TRACED,W2-source-line
+professor,Professor,professor,1stSearch__CSV.pdf.txt,58,,TRACED,W2-source-line
+project-assistant,Project Assistant,project assistant,Ecosystem__EcosystemC.pdf.txt,641,,TRACED,W2-source-line
+project-associate,Project Associate,project associate,Ecosystem__EcosystemC.pdf.txt,641,,TRACED,W2-source-line
+project-based-research-positions,project-based research positions,project based research positions,Ecosystem__EcosystemC.pdf.txt,1057,,TRACED,W2-source-line
+project-coordinator,Project Coordinator,project coordinator,Ecosystem__EcosystemC.pdf.txt,1565,,TRACED,W2-source-line
+project-coordinator-wcd-sw-graduate-pg-selection-interview,Project Coordinator WCD&SW Graduate/PG Selection → Interview,project coordinator wcd sw graduate pg selection interview,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+public-health-officer,Public Health Officer,public health officer,Ecosystem__EcosystemC.pdf.txt,580,,TRACED,W2-source-line
+radiographer,Radiographer,radiographer,Ecosystem__EcosystemC.pdf.txt,102,,TRACED,W2-source-line
+range-officer,Range Officer,range officer,Ecosystem__EcosystemC.pdf.txt,875,,TRACED,W2-source-line
+reader,Reader,reader,Ecosystem__EcosystemB.pdf.txt,451,,TRACED,W2-source-line
+registrar,Registrar,registrar,2search__CSV.txt,4,,TRACED,W2-source-line
+registrar-asst-registrar-of-consumer-disputes,Registrar/Asst. Registrar of Consumer Disputes,registrar asst registrar of consumer disputes,2search__CSV.txt,4,,TRACED,W2-source-line
+registrar-consumer-affairs,Registrar (Consumer Affairs),registrar consumer affairs,2search__CSV.txt,4,,TRACED,M1-exact
+rehabilitation-officer,Rehabilitation Officer,rehabilitation officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+research-fellow-grade-i-ii,Research Fellow Grade I & II,research fellow grade i ii,Ecosystem__EcosystemC.pdf.txt,682,,TRACED,W2-source-line
+research-investigator,Research Investigator,research investigator,Ecosystem__EcosystemC.pdf.txt,1155,,TRACED,W2-source-line
+research-officer,Research Officer,research officer,Ecosystem__EcosystemC.pdf.txt,1169,,TRACED,W2-source-line
+sahayak,Sahayak,sahayak,1stSearch__CSV.pdf.txt,26,,TRACED,W2-source-line
+samiti-education-officer,Samiti Education Officer,samiti education officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,189,,TRACED,W2-source-line
+sanitary-inspector,Sanitary Inspector,sanitary inspector,Ecosystem__EcosystemA.pdf.txt,229,,TRACED,W2-source-line
+scientific-officer,Scientific Officer,scientific officer,1stSearch__Adhoc.pdf.txt,5,,TRACED,W2-source-line
+senior-accountant,Senior Accountant,senior accountant,Ecosystem__EcosystemC.pdf.txt,432,,TRACED,W2-source-line
+senior-accountant-wbhidco-wbhidco-interview-b-com-m-com-experience-interview,Senior Accountant WBHIDCO WBHIDCO Interview B.Com/M.Com + experience Interview,senior accountant wbhidco wbhidco interview b com m com experience interview,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+senior-assistant-engineer,Senior Assistant Engineer,senior assistant engineer,Ecosystem__EcosystemC.pdf.txt,237,,TRACED,W2-source-line
+senior-engineer,Senior Engineer,senior engineer,Ecosystem__EcosystemC.pdf.txt,273,,TRACED,W2-source-line
+senior-environmental-analyst,Senior Environmental Analyst,senior environmental analyst,Ecosystem__EcosystemC.pdf.txt,340,,TRACED,W2-source-line
+senior-research-fellow,Senior Research Fellow,senior research fellow,Ecosystem__EcosystemC.pdf.txt,640,,TRACED,W2-source-line
+senior-research-fellow-srf,Senior Research Fellow (SRF),senior research fellow srf,Ecosystem__EcosystemC.pdf.txt,640,,TRACED,M1-exact
+sergeant,Sergeant,sergeant,1stSearch__CSV.pdf.txt,42,,TRACED,W2-source-line
+special-education-teacher,Special Education Teacher,special education teacher,Ecosystem__EcosystemB.pdf.txt,445,,TRACED,W2-source-line
+special-education-teacher-school,Special Education Teacher School,special education teacher school,Ecosystem__EcosystemB.pdf.txt,445,matched only through an alias; the designation itself is not on that line,UNTRACED,
+special-education-teachers,Special Education Teachers,special education teachers,Ecosystem__EcosystemB.pdf.txt,445,,TRACED,W2-source-line
+special-officer-security,Special Officer (Security),special officer security,Ecosystem__EcosystemC.pdf.txt,1442,,TRACED,W2-source-line
+specialist-doctor,Specialist Doctor,specialist doctor,Ecosystem__EcosystemC.pdf.txt,103,,TRACED,W2-source-line
+specialist-doctors,Specialist Doctors,specialist doctors,Ecosystem__EcosystemC.pdf.txt,103,,TRACED,W2-source-line
+staff-nurse,Staff Nurse,staff nurse,1stSearch__WebsiteLists.txt,17,,TRACED,W2-source-line
+staff-nurse-gr-ii-basic-b-sc-post-basic-gnm,Staff Nurse Gr. II (Basic B.Sc/Post-Basic/GNM),staff nurse gr ii basic b sc post basic gnm,Ecosystem__EcosystemB.pdf.txt,449,,TRACED,M1-exact
+staff-nurse-grade-ii,Staff Nurse Grade II,staff nurse grade ii,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,237,,TRACED,W2-source-line
+state-project-manager,State Project Manager,state project manager,Ecosystem__EcosystemC.pdf.txt,1474,,TRACED,W2-source-line
+state-project-manager-wbsrlm,State Project Manager (WBSRLM),state project manager wbsrlm,Ecosystem__EcosystemC.pdf.txt,1474,,TRACED,W2-source-line
+station-officer,Station Officer,station officer,Ecosystem__EcosystemC.pdf.txt,892,,TRACED,W2-source-line
+station-officer-fire,Station Officer (Fire),station officer fire,Ecosystem__EcosystemC.pdf.txt,1322,,TRACED,W2-source-line
+statistical-officer,Statistical Officer,statistical officer,Ecosystem__EcosystemC.pdf.txt,1155,,TRACED,W2-source-line
+statistician,Statistician,statistician,Ecosystem__EcosystemC.pdf.txt,683,,TRACED,W2-source-line
+steno-typist,Steno-typist,steno typist,Ecosystem__EcosystemC.pdf.txt,771,,TRACED,W2-source-line
+stenographer,Stenographer,stenographer,1stSearch__CSV.pdf.txt,72,,TRACED,W2-source-line
+sub-assistant-engineer,Sub-Assistant Engineer,sub assistant engineer,1stSearch__CSV.pdf.txt,20,,TRACED,W2-source-line
+sub-assistant-engineer-civil-mechanical-electrical,Sub-Assistant Engineer (Civil/Mechanical/Electrical),sub assistant engineer civil mechanical electrical,1stSearch__CSV.pdf.txt,20,,TRACED,M1-exact
+sub-divisional-officer-various,Sub-Divisional Officer (various),sub divisional officer various,,,no line in the 20 corpus files matches the designation or its aliases,UNTRACED,
+sub-engineer,Sub-Engineer,sub engineer,Ecosystem__EcosystemC.pdf.txt,840,,TRACED,W2-source-line
+sub-inspector,Sub-Inspector,sub inspector,1stSearch__CSV.pdf.txt,13,,TRACED,W2-source-line
+sub-inspector-food-supplies-department,Sub-Inspector (Food & Supplies Department),sub inspector food supplies department,1stSearch__CSV.pdf.txt,13,,TRACED,M1-exact
+sub-inspector-of-food-supplies,Sub-Inspector of Food & Supplies,sub inspector of food supplies,1stSearch__CSV.pdf.txt,13,,TRACED,W2-source-line
+sub-inspector-of-police,Sub-Inspector of Police,sub inspector of police,2search__CSV.txt,14,,TRACED,M1-exact
+sub-inspector-of-police-unarmed-branch,Sub-Inspector of Police (Unarmed Branch),sub inspector of police unarmed branch,2search__CSV.txt,14,,TRACED,M1-exact
+sub-inspector-sub-inspectress-ub-ab-sergeant,"Sub-Inspector / Sub-Inspectress (UB/AB), Sergeant",sub inspector sub inspectress ub ab sergeant,Ecosystem__EcosystemB.pdf.txt,434,,TRACED,M3-token-set
+sub-overseer,Sub-Overseer,sub overseer,2search__CSV.txt,22,,TRACED,W2-source-line
+sub-registrar,Sub-Registrar,sub registrar,Ecosystem__EcosystemC.pdf.txt,928,,TRACED,W2-source-line
+subordinate-land-revenue-service,Subordinate Land Revenue Service,subordinate land revenue service,2search__CSV.txt,4,,TRACED,W2-source-line
+superintendent,Superintendent,superintendent,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,W2-source-line
+superintendent-of-district-correctional-home,Superintendent of District Correctional Home,superintendent of district correctional home,2search__CSV.txt,4,,TRACED,W2-source-line
+supervisor,Supervisor,supervisor,1stSearch__CSV.pdf.txt,15,,TRACED,W2-source-line
+supervisor-in-integrated-child-development-services-icds,Supervisor in Integrated Child Development Services (ICDS),supervisor in integrated child development services icds,2search__CSV.txt,9,,TRACED,W2-source-line
+supply-officer,Supply Officer,supply officer,Ecosystem__EcosystemC.pdf.txt,1219,,TRACED,W2-source-line
+tram-operators,Tram operators,tram operators,Ecosystem__EcosystemC.pdf.txt,468,,TRACED,W2-source-line
+typist,Typist,typist,1stSearch__CSV.pdf.txt,68,,TRACED,W2-source-line
+university-teachers-non-teaching-staff-planned,University teachers and non-teaching staff (planned),university teachers and non teaching staff planned,Ecosystem__EcosystemC.pdf.txt,1269,,TRACED,W2-source-line
+university-teaching-posts-proposed-separate-commission,University teaching posts (proposed separate commission),university teaching posts proposed separate commission,Ecosystem__EcosystemC.pdf.txt,1249,,TRACED,M1-exact
+upper-primary-teacher-v-viii,Upper Primary Teacher (Class 5-8),upper primary teacher class 5 8,1stSearch__CSV.pdf.txt,52,,TRACED,W2-source-line
+veterinary-officer,Veterinary Officer,veterinary officer,Ecosystem__EcosystemC.pdf.txt,1008,,TRACED,W2-source-line
+veterinary-pharmacist,Veterinary Pharmacist,veterinary pharmacist,Ecosystem__EcosystemC.pdf.txt,540,,TRACED,W2-source-line
+warder,Warder,warder,1stSearch__CSV.pdf.txt,47,,TRACED,W2-source-line
+warder-correctional-administration,Warder (Correctional Administration),warder correctional administration,Ecosystem__EcosystemC.pdf.txt,83,,TRACED,W2-source-line
+warder-male-female,Warder (Male/Female),warder male female,Ecosystem__EcosystemC.pdf.txt,908,,TRACED,W2-source-line
+wbcs-exe-etc-groups-a-b-c-d-various-depts-dy-magistrate-bdo-etc,"WBCS (Exe) etc. Groups A/B/C/D (various depts: Dy Magistrate, BDO, etc.)",wbcs exe etc groups a b c d various depts dy magistrate bdo etc,Ecosystem__EcosystemB.pdf.txt,422,,TRACED,W2-source-line
+wbcs-executive-various-group-a-posts,WBCS (Executive) - Various Group A posts,wbcs executive various group a posts,Ecosystem__EcosystemC.pdf.txt,1640,matched only through an alias; the designation itself is not on that line,UNTRACED,
+west-bengal-audit-service-officer,West Bengal Audit Service Officer,west bengal audit service officer,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,45,matched only through an alias; the designation itself is not on that line,UNTRACED,
+west-bengal-audit-service-officers,West Bengal Audit Service Officers,west bengal audit service officers,Ecosystem__EcosystemC.pdf.txt,1137,,TRACED,M1-exact
+west-bengal-civil-service-exe,West Bengal Civil Service (Exe.),west bengal civil service exe,2search__CSV.txt,2,,TRACED,W2-source-line
+west-bengal-civil-service-executive-group-a,West Bengal Civil Service (Executive) - Group A,west bengal civil service executive group a,2search__CSV.txt,2,matched only through an alias; the designation itself is not on that line,UNTRACED,
+west-bengal-civil-service-various-branches,West Bengal Civil Service (Various branches),west bengal civil service various branches,2search__CSV.txt,2,,TRACED,M1-exact
+west-bengal-co-operative-service,West Bengal Co-operative Service,west bengal co operative service,1stSearch__WebsiteLists.txt,19,,TRACED,W2-source-line
+west-bengal-employment-service,West Bengal Employment Service,west bengal employment service,2search__CSV.txt,2,,TRACED,M1-exact
+west-bengal-food-and-supplies-service,West Bengal Food and Supplies Service,west bengal food and supplies service,2search__CSV.txt,2,,TRACED,W2-source-line
+west-bengal-forest-service-deputy-conservator-of-forests,West Bengal Forest Service (Deputy Conservator of Forests),west bengal forest service deputy conservator of forests,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,77,,TRACED,M1-exact
+west-bengal-labour-service,West Bengal Labour Service,west bengal labour service,2search__CSV.txt,2,,TRACED,W2-source-line
+west-bengal-legal-service-officer,West Bengal Legal Service Officer,west bengal legal service officer,Ecosystem__EcosystemC.pdf.txt,1181,matched only through an alias; the designation itself is not on that line,UNTRACED,
+west-bengal-legal-service-officers,West Bengal Legal Service Officers,west bengal legal service officers,Ecosystem__EcosystemC.pdf.txt,1541,,TRACED,M1-exact
+west-bengal-police-service-wbps-dsp-rank,West Bengal Police Service (WBPS - DSP rank),west bengal police service wbps dsp rank,1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt,13,,TRACED,M1-exact
+young-professional,Young Professional,young professional,Ecosystem__EcosystemC.pdf.txt,604,,TRACED,W2-source-line
