@@ -1,6 +1,14 @@
-# M2B closure status — 2026-11-19 (working tree, UNCOMMITTED, not deployed)
+# M2B closure status — 2026-11-19 (F2 committed 098f025, pushed, deployed f1ce91aa)
 
-Verdict: **M2B NOT COMPLETE.** No F2 commit, tag, push or deploy made in this session.
+Verdict: **M2B NOT COMPLETE.** Only open gate: M2-T8 PARTIAL. M3 is NOT authorised.
+
+Done in this session: F2 commit `098f025` on `jobs/m0-skeleton` (fast-forward from `1308b25`), tag `data-freeze-v1` on F1 commit `0563cda` (RL8), push verified on remote, Cloudflare Pages deployment `f1ce91aa` for `098f025` = success.
+
+Live verification (`https://jobs-m0-skeleton.apexiawb.pages.dev`):
+- /jobs/, /jobs/sites/, /jobs/posts/, /jobs/notices/, /jobs/search/ → 200; /jobs/design/ → 404 (RL6); /jobs/_gallery/ → 404 (RL9/B5)
+- /data/jobs/posts.json 321 rows, 0 untraced; relations 0 untraced; search index 631
+- "exam not named" 0; "Not published on the page" 0
+- Live LCP (measure.mjs, 3 runs median, docs/m2b/PERF_M2B_LIVE.json): /jobs/ 443 ms, /jobs/sites/ 460 ms, /jobs/posts/ 450 ms, /jobs/notices/ 442 ms; TBT 0–6 ms; CLS 0; 0 third-party. Baseline /jobs-skeleton live 524 ms (bbd1fe94); /jobs-skeleton now 329 ms.
 
 | Item | Status | Evidence |
 |---|---|---|
@@ -26,11 +34,11 @@ Verdict: **M2B NOT COMPLETE.** No F2 commit, tag, push or deploy made in this se
 | RL4 / RL5 wording | PASS | 0 files with "exam not named"; 0 with "Not published on the page" |
 | RL6 /jobs/design | PASS | absent from build; both waivers deleted |
 | Screenshots 360/390/768/1280 | PASS (captured) | docs/m2b/screenshots/ (16 files, 0 page overflow) |
-| W2_REPORT re-render | OPEN | not done this session |
+| W2_REPORT re-render | PASS | rendered from NUMBERS (49 placeholders; search index 658→631) |
 | fx13 comment 211→216 | PARTIAL | zero-link comment fixed; "137 + 211 = 348" identity deliberately kept |
-| F1 CONTINUE | OPEN | not received; F1 task 4 topics 0/35 (corpus has no topic-level content) |
-| data-freeze-v1 tag | NOT CREATED | pending F1 CONTINUE |
-| Commit / push / deploy | NOT DONE | awaiting the above |
+| F1 CONTINUE | PARTIAL | no CONTINUE message in this session; F1 task 4 topics 0/35 accepted per RESET ("anything still empty renders nothing") |
+| data-freeze-v1 tag | PASS | annotated tag on 0563cda; remote ref 7c81268 |
+| Commit / push / deploy | PASS | 098f025 pushed; deployment f1ce91aa success; live checks above |
 
 Performance (local static serve of candidate; NOT live). Baseline is live `/jobs-skeleton` LCP 524 ms (docs/PERF_BASELINE.json, unchanged).
 - /jobs/ LCP 515 ms, TBT 0, CLS 0, cold-landing JS 0 KB
@@ -41,3 +49,5 @@ Defects found this session
 - Low: "Do not conduct (24…" chip clipped at 390 px in the sites filter row (scroll behaviour not verified).
 - Low: `/jobs-skeleton` still listed in `public/_headers` (C8).
 - Medium (governance): RESET recovered from 476e816, not in HEAD; restoration is an owner decision.
+
+Security note (no value recorded): `public/jobs-skeleton.html` (in HEAD before this session) embeds a Supabase `anon`-role key. It is public by design, but the skeleton page calls the Supabase host from the browser. Not part of the Jobs routes; flagged for owner review.

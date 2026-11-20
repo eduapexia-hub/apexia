@@ -1,0 +1,157 @@
+{
+ "base": "https://jobs-m0-skeleton.apexiawb.pages.dev",
+ "device": "mobile 390x844 (Pixel 5 profile), 4x CPU, slow 4G 1.6 Mbps/150 ms",
+ "runs": 3,
+ "routes": {
+  "/jobs/": {
+   "runs": [
+    {
+     "lcp_ms": 524,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 2,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 441,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 2,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 443,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 2,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 443,
+    "cls": 0,
+    "tbt_ms": 0
+   }
+  },
+  "/jobs/sites/": {
+   "runs": [
+    {
+     "lcp_ms": 459,
+     "cls": 0,
+     "tbt_ms": 7,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 463,
+     "cls": 0,
+     "tbt_ms": 2,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 460,
+     "cls": 0,
+     "tbt_ms": 6,
+     "requests": 3,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 460,
+    "cls": 0,
+    "tbt_ms": 6
+   }
+  },
+  "/jobs/posts/": {
+   "runs": [
+    {
+     "lcp_ms": 451,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 448,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 450,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 450,
+    "cls": 0,
+    "tbt_ms": 0
+   }
+  },
+  "/jobs/notices/": {
+   "runs": [
+    {
+     "lcp_ms": 441,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 442,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 448,
+     "cls": 0,
+     "tbt_ms": 0,
+     "requests": 3,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 442,
+    "cls": 0,
+    "tbt_ms": 0
+   }
+  },
+  "/jobs-skeleton": {
+   "runs": [
+    {
+     "lcp_ms": 347,
+     "cls": 0,
+     "tbt_ms": 81,
+     "requests": 1,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 299,
+     "cls": 0,
+     "tbt_ms": 33,
+     "requests": 1,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 329,
+     "cls": 0,
+     "tbt_ms": 46,
+     "requests": 1,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 329,
+    "cls": 0,
+    "tbt_ms": 46
+   }
+  }
+ }
+}
