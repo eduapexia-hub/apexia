@@ -3,24 +3,24 @@
 Status words only: **PASS · PARTIAL · OPEN · BLOCKED · WITHDRAWN**. A heading may say CLOSED
 only if every line under it is PASS.
 
-Updated: 2026-11-20 (W1)
+Updated: 2026-11-20 (W1 COMPLETE) · NUMBERS.json: 80 numbers, 5 identities, all PASS
 
 ## A. Items named in the lead's verdict (F1–F12)
 
 | ID | item | status | artefact | commit |
 |---|---|---|---|---|
-| F1 | honest X-status table | **PASS** | `apexia_synthesis/W1_STATUS_TRUTH.md` | this wave |
-| F2 | search index stale (406 vs expected ~672); latency measured in Python, not a browser | **PARTIAL** — index rebuilt to current data in W1 item 6; browser latency goes to **W3-SEARCH-LATENCY** | `docs/RECONCILIATION.md` §6 | this wave |
-| F3 | research-added = 15 vs 13 added; webel removal never executed | **PASS** — row deleted, ledger re-derived, working shown | `docs/RECONCILIATION.md` §1 | this wave |
-| F4 | departments 196/47/23/37; post_department 238/237; authority_post 379/380 | **PASS** — every figure defined and recomputed | `docs/RECONCILIATION.md` §3 | this wave |
-| F5 | "236 posts have no exam link" vs 129 exam_post rows | **PASS** — the two numbers count different things; arithmetic shown | `docs/RECONCILIATION.md` §3b | this wave |
-| F6 | exams 55/56 rows, 38/35 distinct; hosts 218/214; no-URL 45/49; 111/108 | **PASS** — each term defined, each move named | `docs/RECONCILIATION.md` §4, §5, §2 | this wave |
-| F7 | `none-listed` means two things; routes moved from sandbox reads; HOT hosts on archive; 404-based conclusions; no alternate resolver | **PARTIAL** — split executed (LD3), sandbox removed as a route input, HOT reclassification deliverable in **W7-ROUTES** | `docs/RECONCILIATION.md` §2 | this wave |
-| F8 | 36 "Not published" rows without a recorded read URL | **PARTIAL** — column added and populated as far as the record supports; the reads themselves are **W3-CONTACTS** | `docs/RECONCILIATION.md` §7 | this wave |
-| F9 | secret scan cannot be "fixed" by env injection; no RLS audit | **PARTIAL** — claim withdrawn in the handover; allowlist + RLS audit is **W4-RLS** | `HANDOVER PART J2` | this wave |
-| F10 | static export has no API route; "server fallback in M4" has no home | **PARTIAL** — claim withdrawn; decision recorded as **D31**, the fallback becomes a Supabase RPC or Pages Function, decided in **W14** | `HANDOVER PART J2` | this wave |
-| F11 | stale component path in the report | **PASS** — corrected to `app/jobs/design/` everywhere | this file + handover | this wave |
-| F12 | status colours are not derivable from the four locked colours | **PARTIAL** — every derived colour now carries its formula; the honest statement is that they are **chosen and logged**, not derived, and the proof pack lands in **W4-M2A-PROOF** | `docs/COLOUR_PROVENANCE.md` | this wave |
+| F1 | honest X-status table | **PASS** | `apexia_synthesis/W1_STATUS_TRUTH.md` | 62bdb4a |
+| F2 | search index stale (406 vs expected ~672); latency measured in Python, not a browser | **PARTIAL** — index rebuilt to current data in W1 item 6; browser latency goes to **W3-SEARCH-LATENCY** | `docs/RECONCILIATION.md` §6 | 62bdb4a |
+| F3 | research-added = 15 vs 13 added; webel removal never executed | **PASS** — row deleted, ledger re-derived, working shown | `docs/RECONCILIATION.md` §1 | 62bdb4a |
+| F4 | departments 196/47/23/37; post_department 238/237; authority_post 379/380 | **PASS** — every figure defined and recomputed | `docs/RECONCILIATION.md` §3 | 62bdb4a |
+| F5 | "236 posts have no exam link" vs 129 exam_post rows | **PASS** — the two numbers count different things; arithmetic shown | `docs/RECONCILIATION.md` §3b | 62bdb4a |
+| F6 | exams 55/56 rows, 38/35 distinct; hosts 218/214; no-URL 45/49; 111/108 | **PASS** — each term defined, each move named | `docs/RECONCILIATION.md` §4, §5, §2 | 62bdb4a |
+| F7 | `none-listed` means two things; routes moved from sandbox reads; HOT hosts on archive; 404-based conclusions; no alternate resolver | **PARTIAL** — split executed (LD3), sandbox removed as a route input, HOT reclassification deliverable in **W7-ROUTES** | `docs/RECONCILIATION.md` §2 | 62bdb4a |
+| F8 | 36 "Not published" rows without a recorded read URL | **PARTIAL** — column added and populated as far as the record supports; the reads themselves are **W3-CONTACTS** | `docs/RECONCILIATION.md` §7 | 62bdb4a |
+| F9 | secret scan cannot be "fixed" by env injection; no RLS audit | **PARTIAL** — claim withdrawn in the handover; allowlist + RLS audit is **W4-RLS** | `HANDOVER PART J2` | 62bdb4a |
+| F10 | static export has no API route; "server fallback in M4" has no home | **PARTIAL** — claim withdrawn; decision recorded as **D31**, the fallback becomes a Supabase RPC or Pages Function, decided in **W14** | `HANDOVER PART J2` | 62bdb4a |
+| F11 | stale component path in the report | **PASS** — corrected to `app/jobs/design/` everywhere | this file + handover | 62bdb4a |
+| F12 | status colours are not derivable from the four locked colours | **PARTIAL** — every derived colour now carries its formula; the honest statement is that they are **chosen and logged**, not derived, and the proof pack lands in **W4-M2A-PROOF** | `docs/COLOUR_PROVENANCE.md` | 62bdb4a |
 
 ## B. X-items, honest status (supersedes "11 of 13")
 
@@ -32,13 +32,13 @@ Updated: 2026-11-20 (W1)
 | X4 | exit tests | **PASS** — 9/9 with break-it | `X4_EXIT_TESTS.md` | earlier |
 | X5 | corpus ids | **PASS** | `X5_CORPUS_IDS.csv` | earlier |
 | X6 | registers | **PARTIAL** — coverage PASS; specialised universities, ULBs and Notified Areas are **W5-VOLUMES** | `M2_WAVE_X1_X13.md` §X6 | earlier |
-| X7 | contacts | **PARTIAL** — four states PASS; read-URL audit is **W3-CONTACTS** | `docs/RECONCILIATION.md` §7 | this wave |
+| X7 | contacts | **PARTIAL** — four states PASS; read-URL audit is **W3-CONTACTS** | `docs/RECONCILIATION.md` §7 | 62bdb4a |
 | X8 | search | **PARTIAL** — golden set PASS in Python; browser latency and rebuilt index are **W3-SEARCH** | `X8_SEARCH.md` | earlier |
 | X9 | engine truth | **PARTIAL** — two-egress map PASS; repeat runs, DoH re-resolution, listing-page hashes, Save Page Now are **W7-ROUTES** | `M2_WAVE_X1_X13.md` §X9 | earlier |
-| X10 | watch config before/after | **PARTIAL** — method sets rebuilt on LD3; production-egress re-derivation is **W7-ROUTES** | `docs/RECONCILIATION.md` §2 | this wave |
+| X10 | watch config before/after | **PARTIAL** — method sets rebuilt on LD3; production-egress re-derivation is **W7-ROUTES** | `docs/RECONCILIATION.md` §2 | 62bdb4a |
 | X11 | C4 closed | **PASS** | `PROBE_WORKER_LOG.md` | earlier |
-| X12 | secret scan | **PARTIAL** — scan PASS; allowlist + RLS audit are **W4-RLS** | this file | this wave |
-| X13 | optional relay | **WITHDRAWN** (LD8/LD1) | this file | this wave |
+| X12 | secret scan | **PARTIAL** — scan PASS; allowlist + RLS audit are **W4-RLS** | this file | 62bdb4a |
+| X13 | optional relay | **WITHDRAWN** (LD8/LD1) | this file | 62bdb4a |
 | M2a | design system | **PARTIAL** — tokens/primitives built and live; proof pack is **W4-M2A-PROOF** | `M2A_CHECKS.md` | earlier |
 
 ## C. Task IDs opened by this wave
