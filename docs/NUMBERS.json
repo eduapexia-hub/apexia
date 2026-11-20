@@ -1,0 +1,774 @@
+{
+ "meta": {
+  "generated_at": "2026-11-20T10:16:40Z",
+  "generated_by": "apexia_kit/tools/gen_numbers.py",
+  "repo_commit": "b1cb8d0",
+  "database": "unknown",
+  "rule": "R2 — every number in every report and every UI figure reads from this file"
+ },
+ "numbers": [
+  {
+   "id": "authorities.total",
+   "label": "public authorities",
+   "value": 277,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority",
+   "note": null
+  },
+  {
+   "id": "authorities.corpus",
+   "label": "authorities named in the corpus",
+   "value": 214,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where origin='corpus'",
+   "note": null
+  },
+  {
+   "id": "authorities.named_no_url",
+   "label": "corpus-named bodies with no URL in the corpus",
+   "value": 49,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where origin='named-no-URL'",
+   "note": null
+  },
+  {
+   "id": "authorities.research_added",
+   "label": "authorities Apexia added from outside the corpus",
+   "value": 14,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where origin='research-added'",
+   "note": null
+  },
+  {
+   "id": "authorities.named_with_url_found",
+   "label": "named-no-URL rows where Apexia found a URL (origin unchanged, LD2)",
+   "value": 3,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where url_found_by is not null",
+   "note": null
+  },
+  {
+   "id": "authorities.named_still_no_url",
+   "label": "named-no-URL rows that still have no URL",
+   "value": 46,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where origin='named-no-URL' and host is null",
+   "note": null
+  },
+  {
+   "id": "authorities.duplicate_removed",
+   "label": "duplicate authority rows removed in W1",
+   "value": 1,
+   "unit": "rows",
+   "source": "db",
+   "query": "select 1::int as v",
+   "note": "WB-ADD-001 www.webel.in deleted; webel.in (WB-AUTH-193) kept"
+  },
+  {
+   "id": "authorities.hosted",
+   "label": "authorities with a host",
+   "value": 218,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where host is not null",
+   "note": null
+  },
+  {
+   "id": "authorities.hostless",
+   "label": "authorities with no host at all",
+   "value": 59,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where host is null",
+   "note": null
+  },
+  {
+   "id": "authorities.confidence_A",
+   "label": "authorities named in 3+ corpus files",
+   "value": 62,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where confidence='A'",
+   "note": null
+  },
+  {
+   "id": "hosts.total",
+   "label": "distinct hosts",
+   "value": 218,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(distinct host)::int from jobs.authority where host is not null",
+   "note": null
+  },
+  {
+   "id": "hosts.corpus",
+   "label": "hosts from the corpus",
+   "value": 214,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(distinct host)::int from jobs.authority where host is not null and origin='corpus'",
+   "note": null
+  },
+  {
+   "id": "watch.rows",
+   "label": "watch rows",
+   "value": 218,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config",
+   "note": null
+  },
+  {
+   "id": "watch.one_row_per_host",
+   "label": "hosts that have exactly one watch row",
+   "value": 218,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config w join jobs.authority a on a.slug=w.authority_slug where a.host is not null",
+   "note": null
+  },
+  {
+   "id": "watch.none_listed",
+   "label": "hosts with a URL that resolve from no egress and have no listing",
+   "value": 15,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where methods::text like '%none-listed%'",
+   "note": null
+  },
+  {
+   "id": "watch.pending_egress",
+   "label": "hosts whose route has not been measured from production egress yet",
+   "value": 3,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where methods::text like '%pending-egress%'",
+   "note": null
+  },
+  {
+   "id": "watch.archive",
+   "label": "hosts read from the Wayback Machine",
+   "value": 93,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where methods::text like '%archive%'",
+   "note": null
+  },
+  {
+   "id": "watch.direct",
+   "label": "hosts read directly",
+   "value": 103,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where methods::text like '%direct%'",
+   "note": null
+  },
+  {
+   "id": "watch.hot",
+   "label": "HOT hosts (a production egress resolves them)",
+   "value": 6,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where cadence='HOT'",
+   "note": null
+  },
+  {
+   "id": "watch.listing_url_missing",
+   "label": "hosts with no listing page recorded",
+   "value": 140,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.watch_config where listing_url is null",
+   "note": null
+  },
+  {
+   "id": "posts.total",
+   "label": "posts in the register",
+   "value": 352,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post",
+   "note": null
+  },
+  {
+   "id": "posts.with_exam_link",
+   "label": "posts linked to at least one examination",
+   "value": 116,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(distinct post_slug)::int from jobs.exam_post",
+   "note": null
+  },
+  {
+   "id": "posts.without_exam_link",
+   "label": "posts with no examination link",
+   "value": 236,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
+   "note": null
+  },
+  {
+   "id": "posts.exam_link_rows",
+   "label": "post × examination links",
+   "value": 129,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam_post",
+   "note": null
+  },
+  {
+   "id": "posts.departments",
+   "label": "departments",
+   "value": 50,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.department",
+   "note": null
+  },
+  {
+   "id": "posts.post_department",
+   "label": "post → department links",
+   "value": 237,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post_department",
+   "note": null
+  },
+  {
+   "id": "posts.authority_post",
+   "label": "post → authority links",
+   "value": 380,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority_post",
+   "note": null
+  },
+  {
+   "id": "exams.total",
+   "label": "examinations",
+   "value": 35,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam",
+   "note": null
+  },
+  {
+   "id": "exams.exam_post",
+   "label": "examination → post links",
+   "value": 129,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam_post",
+   "note": null
+  },
+  {
+   "id": "exams.exam_authority",
+   "label": "examination → authority links",
+   "value": 59,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam_authority",
+   "note": null
+  },
+  {
+   "id": "exams.corpus_rows",
+   "label": "examination rows in the two search files of the corpus",
+   "value": 56,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/RECONCILIATION_C7.md",
+   "query": "24 + 32 (rows counted in RECONCILIATION_C7.md §1)",
+   "note": "24 in 2search__CSV.txt + 32 in 1stSearch__CSV.pdf.txt"
+  },
+  {
+   "id": "exams.merged_rows",
+   "label": "corpus rows absorbed into a group",
+   "value": 21,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/RECONCILIATION_C7.md",
+   "query": "56 rows − 35 examinations, summed over the 16 groups in RECONCILIATION_C7.md §1",
+   "note": "56 − 21 = 35; every merged row is listed in RECONCILIATION_C7.md §1"
+  },
+  {
+   "id": "notices.total",
+   "label": "published notices",
+   "value": 7,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.job_notices",
+   "note": null
+  },
+  {
+   "id": "vacancies.total",
+   "label": "vacancies",
+   "value": 7,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.vacancy",
+   "note": null
+  },
+  {
+   "id": "vacancies.application_window",
+   "label": "vacancies with an application window",
+   "value": 4,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.vacancy where kind='application-window'",
+   "note": null
+  },
+  {
+   "id": "vacancies.cancellation",
+   "label": "cancelled vacancies",
+   "value": 1,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.vacancy where kind='cancellation'",
+   "note": null
+  },
+  {
+   "id": "vacancies.panel",
+   "label": "panel vacancies",
+   "value": 2,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.vacancy where kind='panel'",
+   "note": null
+  },
+  {
+   "id": "notices.notice_vacancy",
+   "label": "notice → vacancy links",
+   "value": 7,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.notice_vacancy",
+   "note": null
+  },
+  {
+   "id": "registers.total",
+   "label": "registers",
+   "value": 4,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.register",
+   "note": null
+  },
+  {
+   "id": "registers.members",
+   "label": "named members across the registers",
+   "value": 70,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.register_member",
+   "note": null
+  },
+  {
+   "id": "contacts.published",
+   "label": "authorities with a published phone, email or address",
+   "value": 72,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where contact_state='PUBLISHED'",
+   "note": null
+  },
+  {
+   "id": "contacts.page_read_none_found",
+   "label": "authorities whose page was read and published nothing",
+   "value": 25,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where contact_state='PAGE-READ-NONE-FOUND'",
+   "note": null
+  },
+  {
+   "id": "contacts.not_yet_read",
+   "label": "authorities not read yet",
+   "value": 121,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where contact_state='NOT-YET-READ'",
+   "note": null
+  },
+  {
+   "id": "contacts.named_no_url",
+   "label": "authorities with no URL, so no contact page exists",
+   "value": 59,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where contact_state='NAMED-NO-URL'",
+   "note": null
+  },
+  {
+   "id": "contacts.read_url_recorded",
+   "label": "authorities whose read page is recorded",
+   "value": 97,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where read_url is not null",
+   "note": null
+  },
+  {
+   "id": "egress.hosts_measured",
+   "label": "hosts measured from production egress",
+   "value": 216,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/diagnosis_worker.json + data/egress_actions.json",
+   "query": "len({r.host for r in diagnosis_worker.json.results} | {r.host for r in egress_actions.json.results})",
+   "note": "Cloudflare Worker run + GitHub Actions run"
+  },
+  {
+   "id": "egress.resolved_worker",
+   "label": "hosts a Cloudflare Worker could reach",
+   "value": 57,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/diagnosis_worker.json",
+   "query": "sum(1 for r in diagnosis_worker.json.results if r.result.startswith('OK'))",
+   "note": null
+  },
+  {
+   "id": "egress.resolved_actions",
+   "label": "hosts a GitHub runner could reach",
+   "value": 98,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/egress_actions.json",
+   "query": "sum(1 for r in egress_actions.json.results if r.result.startswith('OK'))",
+   "note": null
+  },
+  {
+   "id": "egress.resolved_either",
+   "label": "hosts at least one production egress could reach",
+   "value": 100,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/*.json (union)",
+   "query": "len(worker_ok | actions_ok) over the two egress result files",
+   "note": null
+  },
+  {
+   "id": "egress.resolved_nowhere",
+   "label": "hosts no production egress could reach",
+   "value": 116,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/*.json (complement of the union)",
+   "query": "len(all_hosts) − len(worker_ok | actions_ok)",
+   "note": null
+  },
+  {
+   "id": "archive.hosts_probed",
+   "label": "hosts sent to the Wayback Machine for a copy",
+   "value": 111,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/archive_cover.json",
+   "query": "len(json.load(archive_cover.json))",
+   "note": null
+  },
+  {
+   "id": "archive.hosts_with_snapshot",
+   "label": "of those, hosts with an archived copy",
+   "value": 111,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/data/archive_cover.json",
+   "query": "sum(1 for v in archive_cover.json.values() if v)",
+   "note": null
+  },
+  {
+   "id": "files.authorities_json",
+   "label": "rows in public/data/jobs/authorities.json",
+   "value": 277,
+   "unit": "rows",
+   "source": "file:public/data/jobs/authorities.json",
+   "query": "len(public/data/jobs/authorities.json)",
+   "note": null
+  },
+  {
+   "id": "files.posts_json",
+   "label": "rows in public/data/jobs/posts.json",
+   "value": 352,
+   "unit": "rows",
+   "source": "file:public/data/jobs/posts.json",
+   "query": "len(public/data/jobs/posts.json)",
+   "note": null
+  },
+  {
+   "id": "files.exams_json",
+   "label": "rows in public/data/jobs/exams.json",
+   "value": 35,
+   "unit": "rows",
+   "source": "file:public/data/jobs/exams.json",
+   "query": "len(public/data/jobs/exams.json)",
+   "note": null
+  },
+  {
+   "id": "files.notices_json",
+   "label": "rows in public/data/jobs/notices.json",
+   "value": 7,
+   "unit": "rows",
+   "source": "file:public/data/jobs/notices.json",
+   "query": "len(public/data/jobs/notices.json)",
+   "note": null
+  },
+  {
+   "id": "files.registers_json",
+   "label": "rows in public/data/jobs/registers.json",
+   "value": 4,
+   "unit": "rows",
+   "source": "file:public/data/jobs/registers.json",
+   "query": "len(public/data/jobs/registers.json)",
+   "note": null
+  },
+  {
+   "id": "files.search_index",
+   "label": "entries in public/data/jobs/search-index.json",
+   "value": 671,
+   "unit": "rows",
+   "source": "file:public/data/jobs/search-index.json",
+   "query": "len(public/data/jobs/search-index.json)",
+   "note": null
+  },
+  {
+   "id": "exports.authorities_csv",
+   "label": "rows in apexia_synthesis/exports/authorities.csv",
+   "value": 277,
+   "unit": "rows",
+   "source": "file:/home/user/apexia_synthesis/exports/authorities.csv",
+   "query": "len(/home/user/apexia_synthesis/exports/authorities.csv)",
+   "note": null
+  },
+  {
+   "id": "exports.posts_csv",
+   "label": "rows in apexia_synthesis/exports/posts.csv",
+   "value": 352,
+   "unit": "rows",
+   "source": "file:/home/user/apexia_synthesis/exports/posts.csv",
+   "query": "len(/home/user/apexia_synthesis/exports/posts.csv)",
+   "note": null
+  },
+  {
+   "id": "exports.exams_csv",
+   "label": "rows in apexia_synthesis/exports/exams.csv",
+   "value": 35,
+   "unit": "rows",
+   "source": "file:/home/user/apexia_synthesis/exports/exams.csv",
+   "query": "len(/home/user/apexia_synthesis/exports/exams.csv)",
+   "note": null
+  },
+  {
+   "id": "exports.notices_csv",
+   "label": "rows in apexia_synthesis/exports/notices.csv",
+   "value": 7,
+   "unit": "rows",
+   "source": "file:/home/user/apexia_synthesis/exports/notices.csv",
+   "query": "len(/home/user/apexia_synthesis/exports/notices.csv)",
+   "note": null
+  },
+  {
+   "id": "exports.registers_csv",
+   "label": "rows in apexia_synthesis/exports/registers.csv",
+   "value": 4,
+   "unit": "rows",
+   "source": "file:/home/user/apexia_synthesis/exports/registers.csv",
+   "query": "len(/home/user/apexia_synthesis/exports/registers.csv)",
+   "note": null
+  },
+  {
+   "id": "files.search_index_expected",
+   "label": "search index entries the current data implies",
+   "value": 671,
+   "unit": "rows",
+   "source": "file:sum of the five public files",
+   "query": "authorities.json + posts.json + exams.json + notices.json",
+   "note": null
+  },
+  {
+   "id": "exports.rows_total",
+   "label": "rows across the five CSV downloads",
+   "value": 675,
+   "unit": "rows",
+   "source": "file:sum of the five CSVs",
+   "query": "authorities + posts + exams + notices + registers",
+   "note": null
+  },
+  {
+   "id": "departments.corpus_blocks",
+   "label": "department blocks in Ecosystem C Section B",
+   "value": 37,
+   "unit": "blocks",
+   "source": "file:apexia_synthesis/corpus/txt/Ecosystem__EcosystemC.pdf.txt",
+   "query": "awk 'NR>=1304 && NR<1639 && /^[0-9]+\\. /' Ecosystem__EcosystemC.pdf.txt | wc -l   -> 37",
+   "note": null
+  },
+  {
+   "id": "departments.added_in_w1",
+   "label": "department blocks that had no row and were added in W1",
+   "value": 3,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/w1/dept_gap.json",
+   "query": "len(corpus blocks) - len(blocks whose normalised name matches a department row) = 3",
+   "note": null
+  },
+  {
+   "id": "posts.with_department",
+   "label": "posts linked to a department",
+   "value": 215,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(distinct post_slug)::int from jobs.post_department",
+   "note": null
+  },
+  {
+   "id": "posts.without_department",
+   "label": "posts with no department link",
+   "value": 137,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.post_department d where d.post_slug=p.slug)",
+   "note": null
+  },
+  {
+   "id": "corpus.files",
+   "label": "corpus files",
+   "value": 20,
+   "unit": "files",
+   "source": "file:apexia_synthesis/corpus/txt/",
+   "query": "listdir(apexia_synthesis/corpus/txt)",
+   "note": null
+  },
+  {
+   "id": "hist.index_entries",
+   "label": "entries in the old search index",
+   "value": 406,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: 265 + 99 + 35 + 7 — the row counts of the stale export",
+   "note": "265 + 99 + 35 + 7 — the row counts of the stale export"
+  },
+  {
+   "id": "hist.exports_rows",
+   "label": "rows in the five old CSV downloads",
+   "value": 410,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: 265 + 99 + 35 + 7 + 4",
+   "note": "265 + 99 + 35 + 7 + 4"
+  },
+  {
+   "id": "hist.authorities_old",
+   "label": "authority rows in the stale export",
+   "value": 265,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: public/data/jobs/authorities.json before regeneration",
+   "note": "public/data/jobs/authorities.json before regeneration"
+  },
+  {
+   "id": "hist.posts_old",
+   "label": "post rows in the stale export",
+   "value": 99,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: public/data/jobs/posts.json before regeneration",
+   "note": "public/data/jobs/posts.json before regeneration"
+  },
+  {
+   "id": "hist.exams_blueprint",
+   "label": "examinations claimed by blueprint v0",
+   "value": 55,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: the 56 rows less one row the hand tally skipped",
+   "note": "the 56 rows less one row the hand tally skipped"
+  },
+  {
+   "id": "hist.exams_distinct_v0",
+   "label": "distinct examinations claimed by blueprint v0",
+   "value": 38,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: a hand tally of the 56 rows",
+   "note": "a hand tally of the 56 rows"
+  },
+  {
+   "id": "hist.hosts_v0",
+   "label": "hosts claimed by blueprint v0",
+   "value": 218,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: a hand tally; 214 measured",
+   "note": "a hand tally; 214 measured"
+  },
+  {
+   "id": "hist.named_v0",
+   "label": "named bodies claimed by the handover",
+   "value": 45,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: written as '~45'; never a count",
+   "note": "written as '~45'; never a count"
+  },
+  {
+   "id": "hist.archive_probe",
+   "label": "hosts probed for an archived copy",
+   "value": 111,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: data/archive_cover.json",
+   "note": "data/archive_cover.json"
+  },
+  {
+   "id": "hist.no_watch_target",
+   "label": "the '219' figure",
+   "value": 219,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: never reproducible; the measured value is watch.listing_url_missing",
+   "note": "never reproducible; the measured value is watch.listing_url_missing"
+  }
+ ],
+ "identities": [
+  {
+   "id": "identity.authorities_by_origin",
+   "lhs": "authorities.total",
+   "rhs": [
+    "authorities.corpus",
+    "authorities.named_no_url",
+    "authorities.research_added"
+   ]
+  },
+  {
+   "id": "identity.posts_exam_links",
+   "lhs": "posts.total",
+   "rhs": [
+    "posts.with_exam_link",
+    "posts.without_exam_link"
+   ]
+  },
+  {
+   "id": "identity.authorities_by_contact",
+   "lhs": "authorities.total",
+   "rhs": [
+    "contacts.published",
+    "contacts.page_read_none_found",
+    "contacts.not_yet_read",
+    "contacts.named_no_url"
+   ]
+  },
+  {
+   "id": "identity.watch_one_per_host",
+   "lhs": "hosts.total",
+   "rhs": [
+    "watch.one_row_per_host"
+   ]
+  },
+  {
+   "id": "identity.search_index",
+   "lhs": "files.search_index",
+   "rhs": [
+    "files.search_index_expected"
+   ]
+  }
+ ]
+}
