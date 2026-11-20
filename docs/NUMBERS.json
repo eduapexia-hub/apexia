@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T14:48:04Z",
+  "generated_at": "2026-11-20T17:23:26Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "6f91399",
+  "repo_commit": "078f10d",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -487,7 +487,7 @@
   {
    "id": "files.posts_json",
    "label": "rows in public/data/jobs/posts.json",
-   "value": 348,
+   "value": 321,
    "unit": "rows",
    "source": "file:public/data/jobs/posts.json",
    "query": "len(public/data/jobs/posts.json)",
@@ -523,7 +523,7 @@
   {
    "id": "files.search_index",
    "label": "entries in public/data/jobs/search-index.json",
-   "value": 658,
+   "value": 631,
    "unit": "rows",
    "source": "file:public/data/jobs/search-index.json",
    "query": "len(public/data/jobs/search-index.json)",
@@ -577,7 +577,7 @@
   {
    "id": "files.search_index_expected",
    "label": "search index entries the current data implies",
-   "value": 658,
+   "value": 631,
    "unit": "rows",
    "source": "file:sum of the five public files",
    "query": "authorities.json + posts.json + exams.json + notices.json",

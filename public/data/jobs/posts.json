@@ -238,13 +238,6 @@
   "source_url": null
  },
  {
-  "slug": "assistant-manager-co-operative-co-operative",
-  "name": "Assistant Manager (Co-operative) Co-operative",
-  "group_code": "C",
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "assistant-manager-f-a",
   "name": "Assistant Manager (F&A)",
   "group_code": "C",
@@ -276,13 +269,6 @@
   "slug": "assistant-professor-government-aided-colleges",
   "name": "Assistant Professor (Government-aided Colleges)",
   "group_code": null,
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "assistant-professor-higher",
-  "name": "Assistant Professor Higher",
-  "group_code": "C",
   "department_slug": "department-of-school-education",
   "source_url": null
  },
@@ -322,43 +308,8 @@
   "source_url": null
  },
  {
-  "slug": "assistant-teacher-higher-secondary-school",
-  "name": "Assistant Teacher (Higher Secondary) School",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "assistant-teacher-primary-school",
-  "name": "Assistant Teacher (Primary) School",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "assistant-teacher-secondary-school",
-  "name": "Assistant Teacher (Secondary) School",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
   "slug": "assistant-teacher-secondary-hs-various-subjects",
   "name": "Assistant Teacher (Secondary/HS, various subjects)",
-  "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "assistant-teacher-upper-primary-school",
-  "name": "Assistant Teacher (Upper Primary) School",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii",
-  "name": "Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII)",
   "group_code": null,
   "department_slug": null,
   "source_url": null
@@ -416,13 +367,6 @@
   "slug": "bank-assistant",
   "name": "Bank Assistant",
   "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "bank-assistant-co-operative",
-  "name": "Bank Assistant Co-operative",
-  "group_code": "C",
   "department_slug": null,
   "source_url": null
  },
@@ -497,13 +441,6 @@
   "source_url": null
  },
  {
-  "slug": "child-helpline-administrator-wcd-sw-graduate-experience-selection-interview",
-  "name": "Child Helpline Administrator WCD&SW Graduate + experience Selection → Interview",
-  "group_code": "C",
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "civil-defence-volunteer",
   "name": "Civil Defence Volunteer",
   "group_code": null,
@@ -539,24 +476,10 @@
   "source_url": null
  },
  {
-  "slug": "clerk-co-operative-co-operative",
-  "name": "Clerk (Co-operative) Co-operative",
-  "group_code": "C",
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "clerk-non-teaching",
   "name": "Clerk (Non-teaching)",
   "group_code": null,
   "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "clerk-lower-division-clerk",
-  "name": "Clerk / Lower Division Clerk",
-  "group_code": "C",
-  "department_slug": null,
   "source_url": null
  },
  {
@@ -725,13 +648,6 @@
   "name": "Counselor",
   "group_code": null,
   "department_slug": "women-child-development-social-welfare-department",
-  "source_url": null
- },
- {
-  "slug": "counselor-wcd-sw-ma-psychology-soci-al-work-selection-interview",
-  "name": "Counselor WCD&SW MA Psychology/Soci al Work Selection → Interview",
-  "group_code": "C",
-  "department_slug": null,
   "source_url": null
  },
  {
@@ -1260,13 +1176,6 @@
   "source_url": null
  },
  {
-  "slug": "junior-assistant-co-operative-co-operative",
-  "name": "Junior Assistant (Co-operative) Co-operative",
-  "group_code": "C",
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "junior-engineer",
   "name": "Junior Engineer",
   "group_code": null,
@@ -1278,13 +1187,6 @@
   "name": "Junior Engineer (Elec/Civil)",
   "group_code": null,
   "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "junior-engineer-electrical-grade-ii",
-  "name": "Junior Engineer (Electrical) Grade- II",
-  "group_code": "C",
-  "department_slug": "power-department",
   "source_url": null
  },
  {
@@ -1435,13 +1337,6 @@
   "source_url": null
  },
  {
-  "slug": "librarian-college-higher",
-  "name": "Librarian (College) Higher",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
   "slug": "librarian-government-aided-colleges",
   "name": "Librarian (Government-aided Colleges)",
   "group_code": null,
@@ -1484,13 +1379,6 @@
   "source_url": null
  },
  {
-  "slug": "machine-learning-engineer",
-  "name": "Machine Learning Engineer",
-  "group_code": null,
-  "department_slug": "power-department",
-  "source_url": null
- },
- {
   "slug": "madrasah-at",
   "name": "Madrasah AT",
   "group_code": null,
@@ -1501,13 +1389,6 @@
   "slug": "manager",
   "name": "Manager",
   "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "manager-co-operative-bank-co-operative",
-  "name": "Manager (Co-operative Bank) Co-operative",
-  "group_code": "C",
   "department_slug": null,
   "source_url": null
  },
@@ -1626,13 +1507,6 @@
  {
   "slug": "officer-cadre-co-operative-banks",
   "name": "Officer Cadre (Co-operative Banks)",
-  "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "officer-cadre-in-central-co-operative-banks-state-co-operative-bank",
-  "name": "Officer cadre in Central Co-operative Banks and State Co-operative Bank",
   "group_code": null,
   "department_slug": null,
   "source_url": null
@@ -1764,13 +1638,6 @@
   "source_url": null
  },
  {
-  "slug": "principal-college-higher",
-  "name": "Principal (College) Higher",
-  "group_code": "C",
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
   "slug": "principal-government-aided-colleges",
   "name": "Principal (Government-aided Colleges)",
   "group_code": null,
@@ -1831,13 +1698,6 @@
   "name": "Project Coordinator",
   "group_code": null,
   "department_slug": "women-child-development-social-welfare-department",
-  "source_url": null
- },
- {
-  "slug": "project-coordinator-wcd-sw-graduate-pg-selection-interview",
-  "name": "Project Coordinator WCD&SW Graduate/PG Selection → Interview",
-  "group_code": "C",
-  "department_slug": null,
   "source_url": null
  },
  {
@@ -1960,13 +1820,6 @@
   "source_url": null
  },
  {
-  "slug": "senior-accountant-wbhidco-wbhidco-interview-b-com-m-com-experience-interview",
-  "name": "Senior Accountant WBHIDCO WBHIDCO Interview B.Com/M.Com + experience Interview",
-  "group_code": "C",
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "senior-assistant-engineer",
   "name": "Senior Assistant Engineer",
   "group_code": "C",
@@ -2012,13 +1865,6 @@
   "slug": "special-education-teacher",
   "name": "Special Education Teacher",
   "group_code": null,
-  "department_slug": "department-of-school-education",
-  "source_url": null
- },
- {
-  "slug": "special-education-teacher-school",
-  "name": "Special Education Teacher School",
-  "group_code": "C",
   "department_slug": "department-of-school-education",
   "source_url": null
  },
@@ -2138,13 +1984,6 @@
   "slug": "sub-assistant-engineer-civil-mechanical-electrical",
   "name": "Sub-Assistant Engineer (Civil/Mechanical/Electrical)",
   "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "sub-divisional-officer-various",
-  "name": "Sub-Divisional Officer (various)",
-  "group_code": "B",
   "department_slug": null,
   "source_url": null
  },
@@ -2331,20 +2170,6 @@
   "source_url": null
  },
  {
-  "slug": "wbcs-executive-various-group-a-posts",
-  "name": "WBCS (Executive) - Various Group A posts",
-  "group_code": "A",
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "west-bengal-audit-service-officer",
-  "name": "West Bengal Audit Service Officer",
-  "group_code": "A",
-  "department_slug": "finance-department",
-  "source_url": null
- },
- {
   "slug": "west-bengal-audit-service-officers",
   "name": "West Bengal Audit Service Officers",
   "group_code": null,
@@ -2356,13 +2181,6 @@
   "name": "West Bengal Civil Service (Exe.)",
   "group_code": null,
   "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "west-bengal-civil-service-executive-group-a",
-  "name": "West Bengal Civil Service (Executive) - Group A",
-  "group_code": null,
-  "department_slug": "personnel-administrative-reforms-department",
   "source_url": null
  },
  {
@@ -2405,13 +2223,6 @@
   "name": "West Bengal Labour Service",
   "group_code": null,
   "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "west-bengal-legal-service-officer",
-  "name": "West Bengal Legal Service Officer",
-  "group_code": "A",
-  "department_slug": "law-department-judiciary",
   "source_url": null
  },
  {

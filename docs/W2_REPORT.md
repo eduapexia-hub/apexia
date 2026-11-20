@@ -3,10 +3,10 @@
 Rendered from `docs/W2_REPORT.tmpl.md` + `docs/NUMBERS.json` (LD12). Every count below is a NUMBERS key.
 
 ## 1. Summary
-- Posts 348 · posts with an exam link 137 · exam link rows 150 · posts with no exam link 211.
-- Exam-link states: LINKED 137 · NO-EXAM-NAMED 191 · UNRESOLVED 20.
-- Provenance: BLOCKED (R4) — 85 of 348 posts (24.4 %) unverified against a 5 % bar.
-- Authorities 268 · registers 4 with 70 members (11/31/7/21) · departments 50.
+- Posts 348 · posts with an exam link 132 · exam link rows 145 · posts with no exam link 216.
+- Exam-link states: LINKED 132 · NO-EXAM-NAMED 216 · UNRESOLVED 0.
+- Provenance: WAIVED by lead ruling RL1 — 27 of 348 posts (7.8 %) unverified against a 5 % bar; the 27 UNTRACED posts stay internal-only and never appear in a public file.
+- Authorities 268 · registers 4 with 70 members (11/31/7/21) · departments: count withheld (unreconciled: DB 50, category 46, handover 47; see DATA_FREEZE.md).
 - W2 is complete as a report. Open items are listed in section 5; W2-A stays PARTIAL, so the public "exam not named" sentence stays hidden (LD13).
 
 ## 2. Task | Verdict | Artefact | Commit
@@ -23,7 +23,7 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 | W2-A — exam-link audit (116 linked at scan; 9+ links added) | PARTIAL (LD13) | `apexia_synthesis/w2/W2A_EXAM_LINKS.json`, `W2A_VERDICTS.json` | 6119aea |
 | W2-A2 — hand-check every zero-link post | PASS with open items | `docs/w2/zero_link_posts.csv` (220 rows), `docs/w2/seeded_quotes.csv` | e6b9a15 … b5c3575, 85e2a7e, 43499d7 |
 | W2-B — post junk (4 artefacts deleted) | PASS | `apexia_synthesis/w2/W2B_JUNK.md` | 6119aea |
-| W2-B2 — per-post source-line provenance | BLOCKED (R4) | `docs/w2/post_provenance.csv` (348 rows) | 85e2a7e |
+| W2-B2 — per-post source-line provenance | WAIVED (lead RL1) | `docs/w2/post_provenance.csv` (348 rows) | 85e2a7e |
 | W2-C — merged examinations (variants) | PASS | `jobs.exam.variants`, `apexia_synthesis/w2/W2_REPORT.md` | 6119aea |
 | W2-D — categories sum to authorities | PASS | `apexia_synthesis/w2/W2D_CATEGORIES.md` | 6119aea |
 | W2-D2 — remap 18 register members, then delete 9 duplicates | PASS | DB fingerprint 2ec3…→1654…; `w2b_register_fix.py` | 85e2a7e |
@@ -34,20 +34,20 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 | Key | Value | Query |
 |---|---|---|
 | posts.total | 348 | `select count(*) from jobs.post` |
-| posts.with_exam_link | 137 | `select count(distinct post_slug) from jobs.exam_post` (distinct linked posts; equals the LINKED state, 137) |
-| posts.without_exam_link | 211 | posts with no `exam_post` row |
-| posts.exam_link_rows | 150 | `select count(*) from jobs.exam_post` |
+| posts.with_exam_link | 132 | `select count(distinct post_slug) from jobs.exam_post` (distinct linked posts; equals the LINKED state, 132) |
+| posts.without_exam_link | 216 | posts with no `exam_post` row |
+| posts.exam_link_rows | 145 | `select count(*) from jobs.exam_post` |
 | posts.post_department | 238 | `select count(*) from jobs.post_department` |
 | posts.without_department | 132 | posts with no `post_department` row |
 | authorities.total | 268 | `select count(*) from jobs.authority` |
-| posts.departments | 50 | `select count(*) from jobs.department` |
+| posts.departments | withheld | `select count(*) from jobs.department` = 50; not published until reconciled with category 46 and handover 47 |
 | files.search_index | 658 | `len(public/data/jobs/search-index.json)` |
 | exports.posts_csv / authorities_csv | 348 / 268 | rows in the CSV exports |
 | exports.exams_csv / notices_csv / registers_csv | 35 / 7 / 4 | rows in the CSV exports |
-| posts.state_linked / no_exam_named / unresolved | 137 / 191 / 20 | `select count(*) from jobs.post where exam_link_state=…` |
-| provenance.rows / unverified / unverified_pct | 348 / 85 / 24.4 % | `docs/w2/post_provenance.csv` |
+| posts.state_linked / no_exam_named / unresolved | 132 / 216 / 0 | `select count(*) from jobs.post where exam_link_state=…` |
+| provenance.rows / unverified / unverified_pct | 348 / 27 / 7.8 % | `docs/w2/post_provenance.csv` |
 
-**Identities (all PASS):** authorities_by_origin, posts_exam_links, authorities_by_contact, watch_one_per_host, search_index, routes_sum_to_watch_rows, cadence_sum, exam_link_states (348 = 137 + 191 + 20), provenance_rows (348 = 348), categories_sum_to_authorities.
+**Identities (all PASS):** authorities_by_origin, posts_exam_links, authorities_by_contact, watch_one_per_host, search_index, routes_sum_to_watch_rows, cadence_sum, exam_link_states (348 = 132 + 216 + 0), provenance_rows (348 = 348), categories_sum_to_authorities.
 
 **Moves since W1, reconciled line by line:**
 - Posts 352 → 348: 4 junk rows deleted (W2-B). They had no exam link and no department: `without_department` 136 → 132 and `search-index` −4.
@@ -58,7 +58,7 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 
 **FX8 — seeded 25 (R14):** 22 of 25 carry the designation verbatim on the cited line. Three do not (`docs/w2/seeded_quotes.csv`): `group-a-b-c-services…` (AMBIGUOUS, as designed), `assistant-teacher-secondary-school` (first marked NO-EXAM-NAMED in error, now AMBIGUOUS), and `assistant-teacher-classes-ix-x-secondary` (the list names no exam; kept NO-EXAM-NAMED).
 
-**FX9 — BLOCKED:** 348 rows; 18 with no corpus line; 67 alias-only; 85 of 348 = 24.4 % against the 5 % bar.
+**FX9 — WAIVED (lead RL1):** 27 of 348 = 7.8 % against the 5 % bar. The breakdown of these rows is in `docs/w2/untraced_posts.csv`.
 
 ## 4. AGENT DECISIONS
 - AD-W2-1: five FX8 LINK-ADDED rows demoted to AMBIGUOUS, because the designation is not verbatim on the cited line (D38).
@@ -66,9 +66,9 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 - AD-W2-3: the W2 table now uses WAVE_STATE's FX1–FX6 definitions. The first draft invented them and was corrected.
 
 ## 5. Open items
-- OI-W2-1 — FX9 provenance BLOCKED (24.4 %). Needs a source-line recovery pass.
+- OI-W2-1 — FX9 provenance WAIVED by RL1 (7.8 %). No recovery pass; untraced posts stay internal-only.
 - OI-W2-2 — W2-A record says 9 links survived; the database holds 12 from that pass (all verbatim today). Owner to correct the W2-A record.
-- OI-W2-3 — 25 seeded quotes: 22 verbatim. The NO-EXAM-NAMED bucket (191) is only spot-checked.
+- OI-W2-3 — 25 seeded quotes: 22 verbatim. The NO-EXAM-NAMED bucket (216) is only spot-checked.
 - OI-W2-4 — W2-A stays PARTIAL, so the "exam not named" sentence stays hidden (LD13).
 
 ## 6. PERF (P8)

@@ -134,7 +134,7 @@ spaced runs say otherwise (`W7-ROUTES`).
 | file | rows | equals |
 |---|---|---|
 | `authorities.json` | {{files.authorities_json}} | `authorities.total` |
-| `posts.json` | {{files.posts_json}} | `posts.total` |
+| `posts.json` | {{files.posts_json}} | `files.posts_json` (listed); `posts.total` is {{posts.total}} in the database; {{provenance.unverified}} of them are internal-only (RL1) |
 | `exams.json` | {{files.exams_json}} | `exams.total` |
 | `notices.json` | {{files.notices_json}} | `notices.total` |
 | `registers.json` | {{files.registers_json}} | `registers.total` |

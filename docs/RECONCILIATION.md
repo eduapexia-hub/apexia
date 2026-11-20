@@ -150,17 +150,17 @@ spaced runs say otherwise (`W7-ROUTES`).
 | file | rows | equals |
 |---|---|---|
 | `authorities.json` | 268 | `authorities.total` |
-| `posts.json` | 348 | `posts.total` |
+| `posts.json` | 321 | `files.posts_json` (listed); `posts.total` is 348 in the database; 27 of them are internal-only (RL1) |
 | `exams.json` | 35 | `exams.total` |
 | `notices.json` | 7 | `notices.total` |
 | `registers.json` | 4 | `registers.total` |
-| `search-index.json` | 658 | 658 implied by the data |
+| `search-index.json` | 631 | 631 implied by the data |
 | five CSV downloads | 662 | sum of the five |
 
 The old index held 406 entries = 265 +
 99 + 35 + 7; the old downloads held
 410. The owner's estimate of ~672 was right for a 278-row
-authority table; with the duplicate gone the index is 658.
+authority table; with the duplicate gone the index is 631.
 
 ## 10. Contacts — what page was read
 
