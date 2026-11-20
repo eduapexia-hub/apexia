@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3000",
-    "build": "node app/jobs/_tests/assert-numbers.mjs && node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && next build && node scripts/apply-phase15-lesson-preservation.mjs",
+    "build": "node app/jobs/_tests/assert-numbers.mjs && node app/jobs/_tests/assert-perf.mjs && node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && next build && node scripts/apply-phase15-lesson-preservation.mjs",
     "start": "next start -H 0.0.0.0 -p 3000",
     "check:bundle": "node scripts/check-bundle.mjs",
     "check:routes": "node scripts/check-routes.mjs"

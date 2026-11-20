@@ -3,7 +3,7 @@
 Status words only: **PASS · PARTIAL · OPEN · BLOCKED · WITHDRAWN**. A heading may say CLOSED
 only if every line under it is PASS.
 
-Updated: 2026-11-20 (W1 COMPLETE) · NUMBERS.json: 80 numbers, 5 identities, all PASS
+Updated: 2026-11-20 (W2 — fixes done, posts audited) · NUMBERS.json: 80 numbers, 5 identities, all PASS
 
 ## A. Items named in the lead's verdict (F1–F12)
 
@@ -41,7 +41,27 @@ Updated: 2026-11-20 (W1 COMPLETE) · NUMBERS.json: 80 numbers, 5 identities, all
 | X13 | optional relay | **WITHDRAWN** (LD8/LD1) | this file | 62bdb4a |
 | M2a | design system | **PARTIAL** — tokens/primitives built and live; proof pack is **W4-M2A-PROOF** | `M2A_CHECKS.md` | earlier |
 
-## C. Task IDs opened by this wave
+
+## D. W2 — ADDENDUM 1 fixes (FX) and posts (W2-A…D)
+
+| ID | item | status | artefact | commit |
+|---|---|---|---|---|
+| FX1 | W1 evidence re-sent (table, break-its, R13) | **PASS** | report §2–§3 | this wave |
+| FX2 | the link T9 lost + LD11 harness | **PASS** | `apexia_kit/tools/db_checksum.py`, `t9_restore.py` | this wave |
+| FX3 | full route table + 2 identities | **PASS** | `docs/RECONCILIATION.md` §7 | this wave |
+| FX4 | document rendered from a template | **PASS** | `docs/RECONCILIATION.tmpl.md` | this wave |
+| FX5 | live-claim audit and suppression | **PASS** | `docs/LIVE_CLAIM_AUDIT.md` | this wave |
+| FX6 | performance baseline + gate | **PASS** | `docs/PERF_BASELINE.json`, `docs/BUDGETS.md`, `app/jobs/_tests/assert-perf.mjs` | this wave |
+| W2-A | exam-link audit | **PARTIAL** — all 236 scanned, 9 links fixed, 6 rejected; per-post hand check is `W2-A2` | `apexia_synthesis/w2/W2A_EXAM_LINKS.json` | this wave |
+| W2-B | post junk | **PASS** — 4 artefacts deleted, 3 short names kept with reasons | `apexia_synthesis/w2/W2B_JUNK.md` | this wave |
+| W2-B2 | per-post `source_line` provenance | **OPEN** | — | — |
+| W2-C | merged exams | **PASS** — `jobs.exam.variants`, 35 exams, 16 multi-row | `apexia_synthesis/w2/W2_REPORT.md` | this wave |
+| W2-D | categories | **PARTIAL** — 19 categories sum to 277; 18 register-member rows need a remap | `apexia_synthesis/w2/W2D_CATEGORIES.md` | this wave |
+| W2-D2 | remap the 18 register members, then delete | **OPEN** | — | — |
+| W2-A2 | hand-check every remaining zero-link post | **OPEN** | — | — |
+| W2-PERF-LCP | LCP for a client-rendered route in headless Chromium | **OPEN** | `docs/BUDGETS.md` §4 | — |
+
+## C. Task IDs opened by the W1 wave
 
 | ID | task | status | wave |
 |---|---|---|---|

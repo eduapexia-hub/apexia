@@ -1645,13 +1645,6 @@
   "source_url": null
  },
  {
-  "slug": "official-pages-failed-tool-access-e-g-direct-psc-prb-full-content-at-times",
-  "name": "official pages failed tool access (e.g., direct psc/prb full content at times",
-  "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
   "slug": "operator-cum-driver-sub-officer",
   "name": "Operator-cum-Driver/Sub-Officer",
   "group_code": null,
@@ -1957,27 +1950,6 @@
   "name": "Scientific Officer",
   "group_code": "C",
   "department_slug": "environment-department",
-  "source_url": null
- },
- {
-  "slug": "section-d",
-  "name": "SECTION D",
-  "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "section-e",
-  "name": "SECTION E",
-  "group_code": null,
-  "department_slug": null,
-  "source_url": null
- },
- {
-  "slug": "section-f",
-  "name": "SECTION F",
-  "group_code": null,
-  "department_slug": null,
   "source_url": null
  },
  {

@@ -9,7 +9,7 @@
 // identities instead: each identity binds a database figure to another figure, and
 // together they make a hand-edited number almost impossible to hide.
 
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
@@ -67,7 +67,23 @@ if (expected && idx !== expected.value) {
   failures.push(`search index has ${idx} entries, data implies ${expected.value}`);
 }
 
-// 5. no public file may carry more authorities than the database has
+// 5. LD12 — docs are rendered from a template, never typed
+const tmpl = "docs/RECONCILIATION.tmpl.md";
+const rendered = readFileSync(resolve(root, "docs/RECONCILIATION.md"), "utf8");
+if (/\{\{[a-zA-Z0-9_.]+\}\}/.test(rendered)) failures.push("RECONCILIATION.md has an unfilled placeholder");
+for (const m of readFileSync(resolve(root, tmpl), "utf8").matchAll(/\{\{([a-zA-Z0-9_.]+)\}\}/g)) {
+  if (!byId.has(m[1]) && !(doc.tables || {})[m[1]]) failures.push(`${tmpl}: placeholder ${m[1]} has no number in NUMBERS.json`);
+}
+// a doc may name a key and a number; the number must be the data's
+for (const f of readdirSync(resolve(root, "docs")).filter((f) => f.endsWith(".md"))) {
+  const text = readFileSync(resolve(root, "docs", f), "utf8");
+  for (const m of text.matchAll(/`([a-z][a-zA-Z0-9_]*\.[a-zA-Z0-9_.]+)`[^\n]{0,40}?=\s*(\d+)/g)) {
+    const n = byId.get(m[1]);
+    if (n && Number(m[2]) !== n.value) failures.push(`${f}: says \`${m[1]}\` = ${m[2]}, data says ${n.value}`);
+  }
+}
+
+// 6. no public file may carry more authorities than the database has
 const auth = byId.get("authorities.total")?.value ?? 0;
 const pubAuth = fileRows("public/data/jobs/authorities.json");
 if (pubAuth > auth) failures.push(`authorities.json has ${pubAuth} rows but the database has ${auth}`);

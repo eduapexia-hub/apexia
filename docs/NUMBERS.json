@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T10:16:40Z",
+  "generated_at": "2026-11-20T11:09:35Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "b1cb8d0",
+  "repo_commit": "9a7a3aa",
   "database": "unknown",
-  "rule": "R2 — every number in every report and every UI figure reads from this file"
+  "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
  "numbers": [
   {
@@ -190,7 +190,7 @@
   {
    "id": "posts.total",
    "label": "posts in the register",
-   "value": 352,
+   "value": 348,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post",
@@ -199,7 +199,7 @@
   {
    "id": "posts.with_exam_link",
    "label": "posts linked to at least one examination",
-   "value": 116,
+   "value": 125,
    "unit": "rows",
    "source": "db",
    "query": "select count(distinct post_slug)::int from jobs.exam_post",
@@ -208,7 +208,7 @@
   {
    "id": "posts.without_exam_link",
    "label": "posts with no examination link",
-   "value": 236,
+   "value": 223,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.exam_post e where e.post_slug=p.slug)",
@@ -217,7 +217,7 @@
   {
    "id": "posts.exam_link_rows",
    "label": "post × examination links",
-   "value": 129,
+   "value": 138,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -235,7 +235,7 @@
   {
    "id": "posts.post_department",
    "label": "post → department links",
-   "value": 237,
+   "value": 238,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post_department",
@@ -262,7 +262,7 @@
   {
    "id": "exams.exam_post",
    "label": "examination → post links",
-   "value": 129,
+   "value": 138,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.exam_post",
@@ -487,7 +487,7 @@
   {
    "id": "files.posts_json",
    "label": "rows in public/data/jobs/posts.json",
-   "value": 352,
+   "value": 348,
    "unit": "rows",
    "source": "file:public/data/jobs/posts.json",
    "query": "len(public/data/jobs/posts.json)",
@@ -523,7 +523,7 @@
   {
    "id": "files.search_index",
    "label": "entries in public/data/jobs/search-index.json",
-   "value": 671,
+   "value": 667,
    "unit": "rows",
    "source": "file:public/data/jobs/search-index.json",
    "query": "len(public/data/jobs/search-index.json)",
@@ -541,7 +541,7 @@
   {
    "id": "exports.posts_csv",
    "label": "rows in apexia_synthesis/exports/posts.csv",
-   "value": 352,
+   "value": 348,
    "unit": "rows",
    "source": "file:/home/user/apexia_synthesis/exports/posts.csv",
    "query": "len(/home/user/apexia_synthesis/exports/posts.csv)",
@@ -577,7 +577,7 @@
   {
    "id": "files.search_index_expected",
    "label": "search index entries the current data implies",
-   "value": 671,
+   "value": 667,
    "unit": "rows",
    "source": "file:sum of the five public files",
    "query": "authorities.json + posts.json + exams.json + notices.json",
@@ -586,7 +586,7 @@
   {
    "id": "exports.rows_total",
    "label": "rows across the five CSV downloads",
-   "value": 675,
+   "value": 671,
    "unit": "rows",
    "source": "file:sum of the five CSVs",
    "query": "authorities + posts + exams + notices + registers",
@@ -598,7 +598,7 @@
    "value": 37,
    "unit": "blocks",
    "source": "file:apexia_synthesis/corpus/txt/Ecosystem__EcosystemC.pdf.txt",
-   "query": "awk 'NR>=1304 && NR<1639 && /^[0-9]+\\. /' Ecosystem__EcosystemC.pdf.txt | wc -l   -> 37",
+   "query": "awk 'NR>=1304 && NR<1639 && /^[0-9]+\\. /' | wc -l",
    "note": null
   },
   {
@@ -607,13 +607,13 @@
    "value": 3,
    "unit": "rows",
    "source": "file:apexia_synthesis/w1/dept_gap.json",
-   "query": "len(corpus blocks) - len(blocks whose normalised name matches a department row) = 3",
+   "query": "len(blocks) - len(blocks whose normalised name matches a row)",
    "note": null
   },
   {
    "id": "posts.with_department",
    "label": "posts linked to a department",
-   "value": 215,
+   "value": 216,
    "unit": "rows",
    "source": "db",
    "query": "select count(distinct post_slug)::int from jobs.post_department",
@@ -622,7 +622,7 @@
   {
    "id": "posts.without_department",
    "label": "posts with no department link",
-   "value": 137,
+   "value": 132,
    "unit": "rows",
    "source": "db",
    "query": "select count(*)::int from jobs.post p where not exists (select 1 from jobs.post_department d where d.post_slug=p.slug)",
@@ -634,7 +634,367 @@
    "value": 20,
    "unit": "files",
    "source": "file:apexia_synthesis/corpus/txt/",
-   "query": "listdir(apexia_synthesis/corpus/txt)",
+   "query": "len(listdir())",
+   "note": null
+  },
+  {
+   "id": "hosts.added_from_outside",
+   "label": "hosts added from outside the corpus",
+   "value": 4,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where host is not null and origin<>'corpus'",
+   "note": null
+  },
+  {
+   "id": "posts.junk_deleted",
+   "label": "rows deleted in W2-B as parser artefacts",
+   "value": 4,
+   "unit": "rows",
+   "source": "file:apexia_synthesis/w2/W2B_JUNK.md",
+   "query": "section-d + section-e + section-f + the tool-access row",
+   "note": null
+  },
+  {
+   "id": "posts.inserted",
+   "label": "posts that came from the Ecosystem files",
+   "value": 252,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post where source_file::text like '%Ecosystem%'",
+   "note": null
+  },
+  {
+   "id": "posts.kept",
+   "label": "posts that came from the search files",
+   "value": 96,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.post where source_file::text not like '%Ecosystem%'",
+   "note": null
+  },
+  {
+   "id": "exams.with_variants",
+   "label": "examinations carrying more than one source row",
+   "value": 16,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam where jsonb_array_length(coalesce(variants->'stages_by_row','[]'::jsonb)) > 1",
+   "note": null
+  },
+  {
+   "id": "exams.variant_rows",
+   "label": "source rows preserved inside exam variants",
+   "value": 53,
+   "unit": "rows",
+   "source": "db",
+   "query": "select coalesce(sum(jsonb_array_length(coalesce(variants->'stages_by_row','[]'::jsonb))),0)::int from jobs.exam",
+   "note": null
+  },
+  {
+   "id": "exam_post.with_evidence",
+   "label": "post-exam links that carry a file and line",
+   "value": 9,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.exam_post where evidence_file is not null",
+   "note": null
+  },
+  {
+   "id": "categories.register_member_rows",
+   "label": "authorities that are register members rather than bodies",
+   "value": 18,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority where category like 'register member%'",
+   "note": null
+  },
+  {
+   "id": "categories.distinct",
+   "label": "distinct categories",
+   "value": 19,
+   "unit": "rows",
+   "source": "db",
+   "query": "select count(distinct category)::int from jobs.authority",
+   "note": null
+  },
+  {
+   "id": "category.departments",
+   "label": "authorities in category departments",
+   "value": 46,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='departments'",
+   "note": null
+  },
+  {
+   "id": "category.state-university",
+   "label": "authorities in category state university",
+   "value": 31,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='state university'",
+   "note": null
+  },
+  {
+   "id": "category.districts",
+   "label": "authorities in category districts",
+   "value": 29,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='districts'",
+   "note": null
+  },
+  {
+   "id": "category.education",
+   "label": "authorities in category education",
+   "value": 27,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='education'",
+   "note": null
+  },
+  {
+   "id": "category.psu",
+   "label": "authorities in category psu",
+   "value": 20,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='psu'",
+   "note": null
+  },
+  {
+   "id": "category.commissions",
+   "label": "authorities in category commissions",
+   "value": 17,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='commissions'",
+   "note": null
+  },
+  {
+   "id": "category.other",
+   "label": "authorities in category other",
+   "value": 15,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='other'",
+   "note": null
+  },
+  {
+   "id": "category.municipal",
+   "label": "authorities in category municipal",
+   "value": 15,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='municipal'",
+   "note": null
+  },
+  {
+   "id": "category.development-authority",
+   "label": "authorities in category development authority",
+   "value": 13,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='development authority'",
+   "note": null
+  },
+  {
+   "id": "category.register-member--wb-rec",
+   "label": "authorities in category register member (WB-REC)",
+   "value": 11,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='register member (WB-REC)'",
+   "note": null
+  },
+  {
+   "id": "category.judiciary",
+   "label": "authorities in category judiciary",
+   "value": 9,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='judiciary'",
+   "note": null
+  },
+  {
+   "id": "category.health",
+   "label": "authorities in category health",
+   "value": 9,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='health'",
+   "note": null
+  },
+  {
+   "id": "category.transport",
+   "label": "authorities in category transport",
+   "value": 7,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='transport'",
+   "note": null
+  },
+  {
+   "id": "category.register-member--wb-da",
+   "label": "authorities in category register member (WB-DA)",
+   "value": 6,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='register member (WB-DA)'",
+   "note": null
+  },
+  {
+   "id": "category.panchayat",
+   "label": "authorities in category panchayat",
+   "value": 6,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='panchayat'",
+   "note": null
+  },
+  {
+   "id": "category.power",
+   "label": "authorities in category power",
+   "value": 6,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='power'",
+   "note": null
+  },
+  {
+   "id": "category.master",
+   "label": "authorities in category master",
+   "value": 5,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='master'",
+   "note": null
+  },
+  {
+   "id": "category.police",
+   "label": "authorities in category police",
+   "value": 4,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='police'",
+   "note": null
+  },
+  {
+   "id": "category.register-member--wb-mun",
+   "label": "authorities in category register member (WB-MUN)",
+   "value": 1,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.authority where category='register member (WB-MUN)'",
+   "note": null
+  },
+  {
+   "id": "watch.set.direct",
+   "label": "hosts whose route is direct",
+   "value": 100,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"direct\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.archive+browser-link",
+   "label": "hosts whose route is archive + browser-link",
+   "value": 89,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"archive\", \"browser-link\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.none-listed",
+   "label": "hosts whose route is none-listed",
+   "value": 15,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"none-listed\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.browser-link",
+   "label": "hosts whose route is browser-link",
+   "value": 4,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"browser-link\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.reader-relay+archive",
+   "label": "hosts whose route is reader-relay + archive",
+   "value": 4,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"reader-relay\", \"archive\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.legacy-tls+direct",
+   "label": "hosts whose route is legacy-tls + direct",
+   "value": 3,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"legacy-tls\", \"direct\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.set.pending-egress",
+   "label": "hosts whose route is pending-egress",
+   "value": 3,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where methods::text = '[\"pending-egress\"]'",
+   "note": null
+  },
+  {
+   "id": "watch.cadence.COOL",
+   "label": "hosts with cadence COOL",
+   "value": 123,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where cadence='COOL'",
+   "note": null
+  },
+  {
+   "id": "watch.cadence.none",
+   "label": "hosts with cadence none",
+   "value": 44,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where cadence='none'",
+   "note": null
+  },
+  {
+   "id": "watch.cadence.WARM",
+   "label": "hosts with cadence WARM",
+   "value": 41,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where cadence='WARM'",
+   "note": null
+  },
+  {
+   "id": "watch.cadence.HOT",
+   "label": "hosts with cadence HOT",
+   "value": 6,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where cadence='HOT'",
+   "note": null
+  },
+  {
+   "id": "watch.cadence.COLD",
+   "label": "hosts with cadence COLD",
+   "value": 4,
+   "unit": "hosts",
+   "source": "db",
+   "query": "select count(*) from jobs.watch_config where cadence='COLD'",
    "note": null
   },
   {
@@ -643,8 +1003,8 @@
    "value": 406,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: 265 + 99 + 35 + 7 — the row counts of the stale export",
-   "note": "265 + 99 + 35 + 7 — the row counts of the stale export"
+   "query": "historical: 265 + 99 + 35 + 7",
+   "note": "265 + 99 + 35 + 7"
   },
   {
    "id": "hist.exports_rows",
@@ -661,8 +1021,8 @@
    "value": 265,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: public/data/jobs/authorities.json before regeneration",
-   "note": "public/data/jobs/authorities.json before regeneration"
+   "query": "historical: before regeneration",
+   "note": "before regeneration"
   },
   {
    "id": "hist.posts_old",
@@ -670,8 +1030,44 @@
    "value": 99,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: public/data/jobs/posts.json before regeneration",
-   "note": "public/data/jobs/posts.json before regeneration"
+   "query": "historical: before regeneration",
+   "note": "before regeneration"
+  },
+  {
+   "id": "hist.exams_old",
+   "label": "exam rows in the stale export",
+   "value": 35,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: before regeneration",
+   "note": "before regeneration"
+  },
+  {
+   "id": "hist.notices_old",
+   "label": "notice rows in the stale export",
+   "value": 7,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: before regeneration",
+   "note": "before regeneration"
+  },
+  {
+   "id": "hist.authorities_old_plus_one",
+   "label": "authority rows with the duplicate still present",
+   "value": 278,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: 277 + the duplicate",
+   "note": "277 + the duplicate"
+  },
+  {
+   "id": "hist.das_added",
+   "label": "UDMA development authorities added by pass B",
+   "value": 13,
+   "unit": "rows",
+   "source": "historical",
+   "query": "historical: WB-ADD-003..015",
+   "note": "WB-ADD-003..015"
   },
   {
    "id": "hist.exams_blueprint",
@@ -679,8 +1075,8 @@
    "value": 55,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: the 56 rows less one row the hand tally skipped",
-   "note": "the 56 rows less one row the hand tally skipped"
+   "query": "historical: hand tally",
+   "note": "hand tally"
   },
   {
    "id": "hist.exams_distinct_v0",
@@ -688,8 +1084,8 @@
    "value": 38,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: a hand tally of the 56 rows",
-   "note": "a hand tally of the 56 rows"
+   "query": "historical: hand tally",
+   "note": "hand tally"
   },
   {
    "id": "hist.hosts_v0",
@@ -697,8 +1093,8 @@
    "value": 218,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: a hand tally; 214 measured",
-   "note": "a hand tally; 214 measured"
+   "query": "historical: hand tally",
+   "note": "hand tally"
   },
   {
    "id": "hist.named_v0",
@@ -706,8 +1102,8 @@
    "value": 45,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: written as '~45'; never a count",
-   "note": "written as '~45'; never a count"
+   "query": "historical: written as '~45'",
+   "note": "written as '~45'"
   },
   {
    "id": "hist.archive_probe",
@@ -724,8 +1120,8 @@
    "value": 219,
    "unit": "rows",
    "source": "historical",
-   "query": "historical: never reproducible; the measured value is watch.listing_url_missing",
-   "note": "never reproducible; the measured value is watch.listing_url_missing"
+   "query": "historical: never reproducible",
+   "note": "never reproducible"
   }
  ],
  "identities": [
@@ -769,6 +1165,59 @@
    "rhs": [
     "files.search_index_expected"
    ]
+  },
+  {
+   "id": "identity.routes_sum_to_watch_rows",
+   "lhs": "watch.rows",
+   "rhs": [
+    "watch.set.direct",
+    "watch.set.archive+browser-link",
+    "watch.set.none-listed",
+    "watch.set.browser-link",
+    "watch.set.reader-relay+archive",
+    "watch.set.legacy-tls+direct",
+    "watch.set.pending-egress"
+   ]
+  },
+  {
+   "id": "identity.cadence_sum",
+   "lhs": "watch.rows",
+   "rhs": [
+    "watch.cadence.COOL",
+    "watch.cadence.none",
+    "watch.cadence.WARM",
+    "watch.cadence.HOT",
+    "watch.cadence.COLD"
+   ]
+  },
+  {
+   "id": "identity.categories_sum_to_authorities",
+   "lhs": "authorities.total",
+   "rhs": [
+    "category.departments",
+    "category.state-university",
+    "category.districts",
+    "category.education",
+    "category.psu",
+    "category.commissions",
+    "category.other",
+    "category.municipal",
+    "category.development-authority",
+    "category.register-member--wb-rec",
+    "category.judiciary",
+    "category.health",
+    "category.transport",
+    "category.register-member--wb-da",
+    "category.panchayat",
+    "category.power",
+    "category.master",
+    "category.police",
+    "category.register-member--wb-mun"
+   ]
   }
- ]
+ ],
+ "tables": {
+  "route_table": "| route set | hosts | state named in Blueprint v2 |\n|---|---|---|\n| direct | 100 | yes |\n| archive + browser-link | 89 | yes |\n| none-listed | 15 | yes |\n| browser-link | 4 | yes |\n| reader-relay + archive | 4 | yes |\n| legacy-tls + direct | 3 | yes |\n| pending-egress | 3 | no — pending-egress (LD14) |\n| **total** | **218** | equals `watch.rows` |",
+  "cadence_table": "| cadence | hosts |\n|---|---|\n| COOL | 123 |\n| none | 44 |\n| WARM | 41 |\n| HOT | 6 |\n| COLD | 4 |\n| **total** | **218** |"
+ }
 }

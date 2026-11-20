@@ -66,11 +66,13 @@ export function Tag({ children }: { children: ReactNode }) {
 }
 
 /** Source health is stated IN WORDS. There is no "verified" badge anywhere: U5. */
-export function HealthBadge({ state }: { state: "live" | "listed" | "evening" }) {
+/** LD4: the freshness wording is a CLOSED SET of two. No time word may appear here:
+ *  "today" and "moments ago" need a runtime check within 24 h, and a static build has none.
+ *  LD14: a host with a URL that no production egress has answered is "Listed". */
+export function HealthBadge({ state }: { state: "live" | "listed" }) {
   const label = {
-    live: "Reads directly today",
-    listed: "Listed, read from the archive",
-    evening: "Read this evening",
+    live: "Watched live",
+    listed: "Listed",
   }[state];
   return <span className="badge badge--health" data-state={state}>{label}</span>;
 }
