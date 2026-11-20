@@ -4,7 +4,7 @@
  * Build-time only. It renders the real components so the owner can look at them,
  * it is excluded from the production export (M2-T6), and it carries noindex.
  */
-import { Button, Card, Chip, HealthBadge, RetiredBadge, RoleBadge, StatusPill, Tag } from "@/components/jobs/design/Primitives";
+import { Button, Card, Chip, HealthBadge, RetiredBadge, RoleBadge, StatusPill, Tag } from "./Primitives";
 
 export const dynamic = "force-static";
 export const metadata = { robots: { index: false, follow: false }, title: "Jobs · primitives" };
