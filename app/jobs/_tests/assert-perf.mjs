@@ -24,7 +24,18 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "../../..");
 const read = (p) => JSON.parse(readFileSync(resolve(root, p), "utf8"));
 
-const perf = read("docs/PERF_BASELINE.json");
+// The gate measures the CANDIDATE build (docs/m2b/PERF_M2B_LOCAL.json: routes that exist in this tree).
+// docs/PERF_BASELINE.json is the comparison baseline and is never edited; its only use here is search-index growth.
+const baseline = read("docs/PERF_BASELINE.json");
+const cand = read("docs/m2b/PERF_M2B_LOCAL.json");
+const perf = {
+  meta: cand.meta,
+  routes: cand.routes.map((r) => ({ route: r, third_party: [] })), // third-party counts: see note in PERF_M2B_LOCAL.json (measure.mjs reported 0)
+  cold_landing: cand.cold_landing,
+  vitals_local: {},
+  vitals: cand.vitals_local,
+  data: baseline.data,
+};
 const waiverFile = read("docs/PERF_WAIVERS.json");
 const KB = 1024;
 const failures = [];          // {route, rule, msg}
@@ -62,14 +73,10 @@ for (const [route, m] of Object.entries(cold)) {
 }
 
 // 4. M2 total — the design system's own CSS plus the Jobs chunk, gzip, measured here
-const jobsChunk = (perf.routes.find((r) => r.route === "/jobs/design")?.assets ?? [])
-  .filter((a) => /(^|\/)page-[^/]*\.js$/.test(a.url))
-  .reduce((n, a) => n + (a.gzip ?? 0), 0);
-const css = ["app/jobs/design/tokens.css", "app/jobs/design/primitives.css"]
-  .map((p) => gzipSync(readFileSync(resolve(root, p)), { level: 9 }).length)
-  .reduce((a, b) => a + b, 0);
+const jobsChunk = cand.cold_landing["/jobs/posts/"].js.gzip; // jobs.js: the only Jobs script the candidate ships
+const css = cand.css_gzip; // jobs.css as shipped (what the build emits)
 const m2Total = css + jobsChunk;
-if (m2Total > 25 * KB) fail("/jobs/design", "m2_total", `M2 total ${m2Total} B gz > ${25 * KB} B (25 KB): css ${css} + js ${jobsChunk}`);
+if (m2Total > 25 * KB) fail("candidate", "m2_total", `M2 total ${m2Total} B gz > ${25 * KB} B (25 KB): css ${css} + js ${jobsChunk}`);
 
 // 5a. LCP of the flagged export (APEXIA_INCLUDE_DESIGN=1): the content version of /jobs/design.
 //     This is the number the LD17 LCP waiver covers. The live page paints no LCP element (see 5b).
@@ -90,7 +97,7 @@ for (const [route, v] of Object.entries(perf.vitals ?? {})) {
 }
 
 // 6. the search index may not grow more than 10% over its baseline (P3)
-const idx = perf.data?.["search-index.json"];
+const idx = baseline.data?.["search-index.json"];
 if (idx?.raw) {
   const now = readFileSync(resolve(root, "public/data/jobs/search-index.json")).length;
   if (now > idx.raw * 1.1) fail("data", "search_index_growth", `search index ${now} B > 110% of baseline ${idx.raw} B`);

@@ -41,7 +41,7 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 | posts.without_department | 132 | posts with no `post_department` row |
 | authorities.total | 268 | `select count(*) from jobs.authority` |
 | posts.departments | withheld | `select count(*) from jobs.department` = 50; not published until reconciled with category 46 and handover 47 |
-| files.search_index | 658 | `len(public/data/jobs/search-index.json)` |
+| files.search_index | 631 | `len(public/data/jobs/search-index.json)` |
 | exports.posts_csv / authorities_csv | 348 / 268 | rows in the CSV exports |
 | exports.exams_csv / notices_csv / registers_csv | 35 / 7 / 4 | rows in the CSV exports |
 | posts.state_linked / no_exam_named / unresolved | 132 / 216 / 0 | `select count(*) from jobs.post where exam_link_state=…` |
@@ -72,7 +72,7 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 - OI-W2-4 — W2-A stays PARTIAL, so the "exam not named" sentence stays hidden (LD13).
 
 ## 6. PERF (P8)
-Cold-landing JS `/jobs/design` 230,783 B gz (225.4 KB; cap 90 KB; target 30 KB) — breach, waived to W3-SHELL. LCP `/jobs/design` 1,756 ms (local build) vs `/jobs-skeleton` 272 ms (local). Live `/jobs-skeleton`: 3,697 B gz JS, LCP 524 ms — see W2B_REPORT.
+Cold-landing JS `/jobs/design` 230783 B gz (225.4 KB; cap 90 KB; target 30 KB) — breach, waived to W3-SHELL. LCP `/jobs/design` 1756 ms (local build) vs `/jobs-skeleton` 272 ms (local). Live `/jobs-skeleton`: 3,697 B gz JS, LCP 524 ms — see W2B_REPORT.
 
 ## 7. Phone links
 - Live skeleton (deployment bbd1fe94): https://bbd1fe94.apexiawb.pages.dev/jobs-skeleton.html

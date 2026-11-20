@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Apexia Jobs</title>
+<meta name="description" content="Search bodies, examinations, posts, departments, registers and notices in the Jobs database.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="canonical" href="/jobs/search/">
+<link rel="stylesheet" href="/jobs/assets/jobs.css">
+<meta name="theme-color" content="#FFC400">
+</head>
+<body class="apexia-design">
+<a class="jb-skip" href="#main">Skip to content</a>
+<header class="jb-top"><div class="jb-wrap">
+  <a class="jb-brand" href="/jobs/">Apexia Jobs<small>West Bengal</small></a>
+  <nav class="jb-nav" aria-label="Jobs sections"><a href="/jobs/sites/">Job websites</a><a href="/jobs/exams/">Examinations</a><a href="/jobs/posts/">Posts</a><a href="/jobs/notices/">Notices</a><a href="/jobs/registers/">Registers</a><a href="/jobs/search/" aria-current="page">Search</a></nav>
+</div></header>
+<main id="main" class="jb-wrap">
+<nav class="jb-crumbs" aria-label="Breadcrumb"><ol><li><a href="/jobs/">Jobs</a></li><li aria-current="page">Search</li></ol></nav>
+<h1>Search</h1>
+
+
+<form id="jb-search-form" class="jb-search" role="search" action="/jobs/search/" method="get">
+  <label class="vh" for="jb-q">Search Jobs</label>
+  <input id="jb-q" type="search" name="q" placeholder="Name, post, examination, town" autocomplete="off">
+  <button type="submit">Search</button>
+</form>
+<p id="jb-status" class="jb-sub" aria-live="polite"></p>
+<div id="jb-results"></div>
+<template id="jb-tpl-skel"><div class="jb-skel" aria-busy="true" aria-label="Loading the search index"><span></span><span></span><span></span></div></template>
+<template id="jb-tpl-error"><div class="jb-error" role="alert"><p>Search could not load right now. Browse the job websites, examinations or posts directly.</p></div></template>
+<template id="jb-tpl-offline"><div class="jb-offline" role="status"><p>You appear to be offline. The list shown is the last one loaded in this tab.</p></div></template>
+<noscript><div class="jb-note"><p>Search needs JavaScript. You can still browse the <a href="/jobs/sites/">job websites</a>, <a href="/jobs/exams/">examinations</a>, <a href="/jobs/posts/">posts</a> and <a href="/jobs/notices/">notices</a>.</p></div></noscript>
+
+<footer class="jb-foot">
+  <nav aria-label="Footer">
+    <a href="/jobs/">Jobs home</a><a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/">About this data</a>
+  </nav>
+  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the Jobs database and are checked at build time. Apexia additions are labelled as additions.</p>
+</footer>
+</main>
+<script src="/jobs/assets/search.js" defer></script>
+</body>
+</html>
