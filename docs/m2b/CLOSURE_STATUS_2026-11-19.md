@@ -55,3 +55,7 @@ Security note (no value recorded): `public/jobs-skeleton.html` (in HEAD before t
 
 ## Update — final closure pass (eea52b1, deployment af124f66)
 See `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md`. Verdict: **M2B NOT COMPLETE — M2-T12 OPEN.** T1–T11 PASS (T8 with test-only fixture; physical device NOT PERFORMED, owner-accepted). M3 NOT authorised.
+
+## Addendum 2026-11-20 (closure pass)
+- Status above is superseded. T12 is PASS under the owner's p95 work-per-frame definition (`docs/m2b/T12-WORK.json`, RULINGS AD-M2B-6). The verdict is M2B COMPLETE with one owner-accepted exception: physical Android Bengali rendering, NOT PERFORMED.
+- Final matrix: `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md`. Live deployment `c0879eb1` (06e2d4b).

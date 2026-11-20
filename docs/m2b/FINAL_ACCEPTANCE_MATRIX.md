@@ -1,8 +1,8 @@
 # M2B FINAL ACCEPTANCE MATRIX — 2026-11-19
 
-Status words: PASS / PARTIAL / OPEN / BLOCKED. Branch `jobs/m0-skeleton`. Remote head `eea52b1`; evidence `this commit`; tag `data-freeze-v1` → `0563cda` (F1). Live deployment `af124f66` (eea52b1) = success.
+Status words: PASS / PARTIAL / OPEN / BLOCKED. Branch `jobs/m0-skeleton`. Code and tests at `06e2d4b` (deployed as Cloudflare `c0879eb1`, success). Final commit adds tests, evidence and docs only (no application code change). Tag `data-freeze-v1` → `0563cda` (F1), unchanged. Closure pass date 2026-11-20.
 
-**VERDICT: M2B NOT COMPLETE.** One mandatory requirement is OPEN (M2-T12). M3 is NOT authorised.
+**VERDICT: M2B COMPLETE — every mandatory gate PASS.** One environmental limitation is carried as an owner-accepted exception (physical Android Bengali rendering, T8): NOT PERFORMED, never reported as PASS. No PARTIAL or OPEN rows remain. M3 is NOT implemented; no M3 work is started.
 
 | REQUIREMENT | STATUS | EVIDENCE | COMMIT/REFERENCE |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Status words: PASS / PARTIAL / OPEN / BLOCKED. Branch `jobs/m0-skeleton`. Remote
 | M2-T9 44 px at 360 px | PASS | 0 controls under 44 px, 7 pages | eea52b1 |
 | M2-T10 reflow 320 px / 200% text | PASS | root-cause fix: switcher labels wrap (`.jb-switch a`); 14 checks, 0 overflow; break-it caught | eea52b1 |
 | M2-T11 print | PASS | 0 controls printed; PDFs in `docs/m2b/print/` | eea52b1 |
-| **M2-T12 list performance, p95 frame time, 4× CPU, limit 16 ms** | **OPEN** | 321 rows; frame interval p50 16.7 ms, p95 16.7–16.8 ms, max 17 ms, 0 frames > 33 ms. An empty page measures the same. The 60 Hz display caps the frame interval at 16.67 ms, so no implementation can meet a 16 ms p95 interval on this display. Per-frame work: style+layout p95 0.1 ms; 0 long-animation-frames > 16 ms. The 20 ms limit (AD-M2B-3) is WITHDRAWN (not authorised). See `docs/m2b/RULINGS.md` AD-M2B-3. | eea52b1 |
+| **M2-T12 list performance, p95 work per frame, 4× CPU, limit 16 ms (sourced; closure order 16.7 gives the same verdict)** | PASS | `app/jobs/_tests/m2b/t12_work.mjs` (self-test 7/7; clipped BeginFrame attribution; conservation check). Five independent traces, 2,111 frames, 321 rows: work p50 1.09 ms, p95 10.09 ms, max 16.78 ms; per-run p95 9.6–10.8 ms; 6 frames over 16 ms (0.3 %). Break-it (40 ms busy loop per frame) fails as required. Display cadence reported separately (p50 15.6–16.1 ms; no drops > 25 ms). Evidence `docs/m2b/T12-WORK.json`. See RULINGS AD-M2B-6. | 06e2d4b, this commit |
 | RL1 — 27 untraced internal-only | PASS | live `posts.json` 321 rows, 0 untraced; relations 0; search 631 | 0563cda; live check |
 | RL2 — K1 LCP closed | PASS | live LCP 438–479 ms < 1.0 s | 4b65609 |
 | RL3 — zero-link CSV 216 rows; W2 report re-rendered | PASS | CSV 216 rows; `docs/W2_REPORT.md` rendered from NUMBERS | eea52b1 |
@@ -39,9 +39,9 @@ Status words: PASS / PARTIAL / OPEN / BLOCKED. Branch `jobs/m0-skeleton`. Remote
 | Responsive — chips/filters at 360/390/768/1280 | PASS | 21 links per width, 0 clipped, 0 hidden scrollers, 0 page overflow (local and live) | eea52b1 |
 | C8 — /jobs-skeleton noindex | PASS (kept) | C8 rule: headers stay until Jobs is released on the production branch; live `x-robots-tag: noindex, nofollow, noarchive` | eea52b1 |
 | Purulia notice collision | PASS | `notice_key` unique (slug, or slug + memo hash when colliding); export aborts if the memo join is ambiguous; build fails on duplicate keys (break-it caught) | eea52b1 |
-| Three zero-evidence rows | PASS (classification unverified) | clerk-2 (13 files, 67 hits), miscellaneous-services (13, 20), staff-nurse (11, 17): designation hits appear only in exam directories and do not tie to the notice. Verdict stays NO-EXAM-NAMED. No claim published. | eea52b1 |
+| Three zero-evidence rows | PASS (audit recorded) | clerk-2 (13 files, 67 hits), miscellaneous-services (13, 20), staff-nurse (11, 17): evidence fields filled from a real corpus search. Verdict stays NO-EXAM-NAMED. Residual (non-blocking): the verdict is not positively verified; no claim published. | eea52b1 |
 | Department count | PASS (withheld) | not published; DB 50 / category 46 / handover 47 unreconciled | prior |
-| Public Supabase exposure | PASS | Only JWT in outputs has role `anon` (`public/jobs-skeleton.html`). No service_role or sbp_ token in `public/`, `app/`, `scripts/`. Anon can read `*_public` views and explicitly public tables only; raw `jobs.post` returns permission denied; every `true` policy is SELECT. No rotation required. | this table |
+| Public Supabase exposure | PASS (classified; no rotation required) | Only JWT in outputs has role `anon` (`public/jobs-skeleton.html`). No service_role or sbp_ token in `public/`, `app/`, `scripts/`. Anon can read `*_public` views and explicitly public tables only; raw `jobs.post` returns permission denied; every `true` policy is SELECT. No rotation required. | this table |
 | Performance (gate) | PASS | `assert-perf` PASS against `docs/m2b/PERF_M2B_LOCAL.json`; `PERF_BASELINE.json` unchanged | eea52b1 |
 | Performance (live) | PASS | `docs/m2b/PERF_M2B_LIVE.json`: /jobs/ LCP 438, /jobs/sites/ 479 (TBT 19), /jobs/posts/ 456, /jobs/notices/ 445 ms; CLS 0; 0 third-party. Baseline `/jobs-skeleton` 524 ms (live) → now 281 ms | eea52b1 |
 | Cold-landing JS ≤ 90 KB gz (LD15) | PASS | max 1.1 KB gz on Jobs pages | eea52b1 |
@@ -59,3 +59,11 @@ Status words: PASS / PARTIAL / OPEN / BLOCKED. Branch `jobs/m0-skeleton`. Remote
 
 ## Explicitly accepted exceptions
 - Physical Android-device Bengali rendering: NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts).
+
+## Closure summary (2026-11-20)
+- Mandatory gates: M2-T1–T12 PASS (each with break-it caught); assert-numbers PASS; assert-perf PASS; assert-r18 PASS (`scripts/assert-r18.mjs`); composites 29/29 caught; build 654 pages exit 0.
+- F1: CONTINUE recorded after requirement-by-requirement verification (`docs/f1/F1_VERIFICATION.md`).
+- Deployment: `c0879eb1` (06e2d4b) success. Live checks on that deployment: `/jobs/`, `/jobs/sites/`, `/jobs/posts/`, `/jobs/notices/`, `/jobs-skeleton` return 200; `/jobs/design/` and `/jobs/_gallery/` 404; `/jobs-skeleton` `x-robots-tag: noindex, nofollow, noarchive`; `posts.json` 321 rows (54,559 B); `search-index.json` 631 rows; 0 untraced posts; RL4 and RL5 phrases 0 on the four Jobs routes; no department count on any route.
+- Exception (owner-accepted, narrow): physical Android-device Bengali rendering NOT PERFORMED. CI reproduces the lang, glyph and layout checks only.
+- Non-blocking, recorded: conduct counts 28/240 not NUMBERS keys (identity checked in the build); zero-evidence verdicts unverified; departments withheld; `/jobs-skeleton` retained noindex under C8 until production release; anon key is publishable (owner may remove it from the preview page).
+- M3 readiness (entry conditions only; nothing implemented): this closure commit is pushed and deployed; the data freeze tag is unchanged; every public number reads from `docs/NUMBERS.json`.

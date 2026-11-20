@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20T19:42:45.621Z",
+ "generated": "2026-11-20T20:05:25.568Z",
  "results": [
   {
    "id": "T1",
@@ -898,7 +898,7 @@
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "M2 JS 33498 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
+    "detail": "M2 JS 33502 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
    },
    "evidence": {
     "js_gz_bytes": 3029,
@@ -1243,28 +1243,39 @@
   {
    "id": "T12",
    "requirement": "List performance: p95 frame time under 4× CPU",
-   "status": "OPEN",
-   "detail": "321 rows shown (NUMBERS 321); frame p50 16.70 ms, p95 16.80 ms under 4× CPU; limit 16 ms; control (home, 7 rows) p95 16.8 ms",
+   "status": "PASS",
+   "detail": "2111 frames over 5 traces: work p50 1.09 ms, p95 10.09 ms, max 16.78 ms (threshold 16 ms); per-run p95 10.75, 10.07, 10.49, 9.6, 10.01; selftest true",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "321 rows shown (NUMBERS 321); frame p50 50.00 ms, p95 50.10 ms under 4× CPU; limit 16 ms; control (home, 7 rows) p95 16.8 ms"
+    "detail": "1809 frames over 5 traces: work p50 16.27 ms, p95 16.96 ms, max 23.33 ms (threshold 16 ms); per-run p95 17, 16.93, 16.91, 16.98, 17; selftest true"
    },
    "evidence": {
-    "rows_shown": 321,
-    "expected_rows": 321,
-    "frames": 239,
-    "p50_ms": 16.699999999999818,
-    "p95_ms": 16.799999999999955,
-    "limit_ms": 16,
-    "control_home": {
-     "path": "/jobs/",
-     "frames": 239,
-     "p50": 16.7,
-     "p95": 16.8
+    "pooled": {
+     "frames": 2111,
+     "p50": 1.09,
+     "p95": 10.09,
+     "max": 16.78,
+     "frames_over_threshold": 6,
+     "per_run_p95": [
+      10.75,
+      10.07,
+      10.49,
+      9.6,
+      10.01
+     ]
+    },
+    "selftest": {
+     "work_measured_exactly": true,
+     "good_trace_accepted": true,
+     "bad_trace_rejected": true,
+     "spike_detected": true,
+     "work_conserved_across_windows": true,
+     "nested_tasks_not_double_counted": true,
+     "idle_excluded": true
     }
    },
-   "seconds": 21
+   "seconds": 82
   }
  ]
 }

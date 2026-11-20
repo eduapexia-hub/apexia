@@ -21,7 +21,7 @@ Verdicts for FX1–FX6 and W2-A…W2-D come from `apexia_synthesis/WAVE_STATE.md
 | FX5 — live-claim audit and suppression (FX5b: last contact claim) | PASS | `docs/LIVE_CLAIM_AUDIT.md` | 6119aea, c039b7e |
 | FX6 — performance baseline, budgets, gate | PASS | `docs/PERF_BASELINE.json`, `docs/BUDGETS.md`, `app/jobs/_tests/assert-perf.mjs` | 6119aea |
 | W2-A — exam-link audit (116 linked at scan; 9+ links added) | PARTIAL (LD13) | `apexia_synthesis/w2/W2A_EXAM_LINKS.json`, `W2A_VERDICTS.json` | 6119aea |
-| W2-A2 — hand-check every zero-link post | PASS with open items | `docs/w2/zero_link_posts.csv` (220 rows), `docs/w2/seeded_quotes.csv` | e6b9a15 … b5c3575, 85e2a7e, 43499d7 |
+| W2-A2 — hand-check every zero-link post | PASS with open items | `docs/w2/zero_link_posts.csv` (216 rows after the RL3 regeneration), `docs/w2/seeded_quotes.csv` | e6b9a15 … b5c3575, 85e2a7e, 43499d7 |
 | W2-B — post junk (4 artefacts deleted) | PASS | `apexia_synthesis/w2/W2B_JUNK.md` | 6119aea |
 | W2-B2 — per-post source-line provenance | WAIVED (lead RL1) | `docs/w2/post_provenance.csv` (348 rows) | 85e2a7e |
 | W2-C — merged examinations (variants) | PASS | `jobs.exam.variants`, `apexia_synthesis/w2/W2_REPORT.md` | 6119aea |

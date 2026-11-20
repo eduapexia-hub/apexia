@@ -21,7 +21,7 @@ const NUMS = JSON.parse(readFileSync(join(ROOT, "docs/NUMBERS.json"), "utf8")).n
 const numVal = (id) => NUMS.find((n) => n.id === id)?.value;
 const PAGES = ["/jobs/", "/jobs/sites/", "/jobs/notices/", "/jobs/posts/", `/jobs/post/${P[0].slug}/`, `/jobs/authority/${A[0].slug}/`, "/jobs/search/"];
 const WIDTHS = [360, 1280];
-const LIST_LIMIT_MS = 16; // Authorised limit: LEAD_ORDERS.md (W13 M2-T12 "list performance"); ADDENDUM_1 line 60/193 "<16 ms". 16.7 and 20 were not sourced.
+const LIST_LIMIT_MS = 16; // Authorised limit: LEAD_ORDERS.md (W13 M2-T12 "list performance"); ADDENDUM_1 line 60/193 "<16 ms". Closure order names 16.7; 16 is the stricter sourced value and is kept (RULINGS AD-M2B-6). 20 was not sourced (withdrawn).
 
 // ---------------------------------------------------------------- server
 async function serve(dir, port) {
@@ -305,34 +305,15 @@ async function frameP95(ctx, path, clickMore) {
   return { path, frames: frames.length, p50: Math.round(s[Math.floor(s.length * 0.5)] * 10) / 10, p95: Math.round(s[Math.floor(s.length * 0.95)] * 10) / 10 };
 }
 async function T12(ctx) {
-  const c = await ctx.browser.newContext({ viewport: { width: 390, height: 844 } });
-  const page = await c.newPage();
-  const cdp = await c.newCDPSession(page);
-  await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
-  await page.goto(ctx.base + "/jobs/posts/", { waitUntil: "load" });
-  // reveal the whole list with load-more (JS), then measure frames while scrolling
-  for (let i = 0; i < 10; i++) {
-    const more = page.locator("[data-load-more]:not([disabled])");
-    if (!(await more.count())) break;
-    await more.first().click();
-  }
-  const rowsShown = await page.$$eval("li.jb-row", (els) => els.filter((e) => !e.hidden && getComputedStyle(e).display !== "none").length);
-  const frames = await page.evaluate(() => new Promise((resolve) => {
-    const deltas = []; let last = performance.now(); let y = 0; const t0 = last;
-    function step(now) {
-      deltas.push(now - last); last = now; y += 120; window.scrollTo(0, y);
-      if (now - t0 < 4000) requestAnimationFrame(step); else resolve(deltas.slice(2));
-    }
-    requestAnimationFrame(step);
-  }));
-  await c.close();
-  const sorted = [...frames].sort((a, b) => a - b);
-  const p95 = sorted[Math.floor(sorted.length * 0.95)];
-  const p50 = sorted[Math.floor(sorted.length * 0.5)];
-  const expected = numVal("files.posts_json") ?? P.length;
-  const control = await frameP95(ctx, "/jobs/", false);
-  const pass = p95 <= LIST_LIMIT_MS && rowsShown === expected;
-  return { pass, detail: `${rowsShown} rows shown (NUMBERS ${expected}); frame p50 ${p50.toFixed(2)} ms, p95 ${p95.toFixed(2)} ms under 4× CPU; limit ${LIST_LIMIT_MS} ms; control (home, 7 rows) p95 ${control.p95} ms`, evidence: { rows_shown: rowsShown, expected_rows: expected, frames: frames.length, p50_ms: p50, p95_ms: p95, limit_ms: LIST_LIMIT_MS, control_home: control } };
+  // Owner ruling (final): p95 main-thread frame-production WORK <= 16 ms, measured by t12_work.mjs from a browser trace.
+  // The display-cadence (rAF interval) is reported separately and is NOT the workload measure.
+  const brk = ctx.dir.includes("/m2b-break/"); // the break copy (busy-JS injected into the list page, see BREAK.T12)
+  const out = brk ? "/tmp/T12-WORK-break.json" : join(ROOT, "docs/m2b/T12-WORK.json");
+  const r = spawnSync("node", [join(ROOT, "app/jobs/_tests/m2b/t12_work.mjs"), ctx.base], { encoding: "utf8", timeout: 900000, env: { ...process.env, T12_OUT: out } });
+  const ev = JSON.parse(readFileSync(out, "utf8"));
+  const pass = r.status === 0 && ev.verdict === "PASS";
+  const p = ev.pooled || {};
+  return { pass, detail: `${p.frames ?? 0} frames over ${ev.runs?.length ?? 0} traces: work p50 ${p.p50} ms, p95 ${p.p95} ms, max ${p.max} ms (threshold ${ev.threshold_ms} ms); per-run p95 ${(p.per_run_p95 || []).join(", ")}; selftest ${ev.selftest?.pass}`, evidence: { pooled: p, selftest: ev.selftest?.checks } };
 }
 
 // ---------------------------------------------------------------- break-it mutations (each must make its test FAIL)
