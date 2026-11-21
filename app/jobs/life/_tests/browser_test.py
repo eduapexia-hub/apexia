@@ -67,6 +67,11 @@ with sync_playwright() as p:
     journey = page.inner_text("#journey")
     check("journey: seven stages present in order",
           all(s in journey for s in ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"]))
+    links = page.eval_on_selector_all("#journey li a", "els => els.map(e => ({href: e.getAttribute('href'), text: e.textContent}))")
+    bad = [l for l in links if not (l["href"].startswith("https://") or "legacy host" in l["text"])]
+    check("journey: stage links present; every link is https or explicitly labelled legacy host", links and not bad, bad[:3])
+    prep = page.evaluate("[...document.querySelectorAll('#journey li')].find(li => li.querySelector('h3')?.textContent === 'Prepare')?.innerText || ''")
+    check("journey: Prepare states that no official preparation page is recorded (no invented link)", "No official preparation or syllabus page is recorded" in prep, prep[:160])
     check("journey: closed window stated, not invented as open", "Applications closed on 2026-06-09" in journey, journey[:300])
 
     page.goto(f"{BASE}/jobs/life/")
@@ -90,6 +95,12 @@ with sync_playwright() as p:
           "Application recorded" in page.inner_text("#journey"), page.inner_text("#journey")[-200:])
     stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')"))
     check("milestone: stored under the profile's milestones", stored["milestones"].get("misc-services", {}).get("applied_on") == "2026-05-30")
+
+    # 4b. the dashboard timeline shows the candidate's own awaited application (from their entry, not a guess)
+    page.goto(f"{BASE}/jobs/life/"); page.wait_for_selector("#timeline-body h3")
+    tl = page.inner_text("#timeline-body")
+    check("timeline: three sections present", all(h in tl for h in ["Closes in the next 7 days", "Opened in the last 7 days", "Results awaited"]), tl[:200])
+    check("timeline: awaited result lists misc-services from the user's own application date", "Miscellaneous" in tl and "applied on 2026-05-30" in tl, tl[-300:])
 
     # 5. import: invalid JSON, wrong schema and future dob are rejected; saved profile unchanged
     before = page.evaluate("localStorage.getItem('apexia.life.profile.v1')")

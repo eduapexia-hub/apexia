@@ -2,9 +2,9 @@
 
 **M3 acceptance: NOT ACCEPTED (OPEN).**
 
-Matrix totals (12 rows, reconciled): **PASS 5 · PARTIAL 5 · FAIL 2 · BLOCKED 0 · NOT TESTED 0 · total 12.**
+Matrix totals (12 rows, reconciled): **PASS 6 · PARTIAL 6 · FAIL 0 · BLOCKED 0 · NOT TESTED 0 · total 12.**
 
-Two blueprint requirements fail outright: each journey stage must link to its official page (row 6), and the personal timeline of "closes in 7 days / opened / result awaited" is not built (row 8). Source coverage is also incomplete: only 3 of 35 exams have an official notification rule (row 3).
+No row fails outright. Two blueprint requirements remain only partly met: stage-specific official pages are not recorded for most stages (row 6), and only 3 of 35 exams have an official notification rule (rows 3–4). The 7-day personal timeline is now built and tested (row 8).
 
 ## 0. Provenance of the criteria, stated plainly
 - **Authoritative text:** `apexia_synthesis/MASTER_BLUEPRINT_JOBS_v2.md`, section "M3 — The Life Engine" (scope bullets 1–5, and the "Life Engine exit" bullet). The same six items appear in `docs/m3/M3_START_HANDOVER.md`, "Scope" 1–6, plus its "Constraints" line.
@@ -22,28 +22,29 @@ Statuses: PASS, PARTIAL, FAIL, BLOCKED, NOT TESTED.
 | 3 | For each examination, the engine answers "can this candidate apply" (eligible / not eligible / cannot be determined) | Blueprint M3 scope 2 | PARTIAL | All 35 exams receive a three-way answer; `evaluateExam` in `engine.mjs` | `engine.test.mjs` 39/39 | A meaningful answer exists for 3 exams only (misc-services, set, slst). The other 32 are undetermined, directory-only, or not accessible (`docs/m3/rules/coverage.json`) |
 | 4 | Each answer cites the corpus rule (with locator) and prints the reason | Blueprint M3 scope 2 | PARTIAL | Each criterion carries a `reason`; each rule carries publisher, document, URL, locator and SHA-256 (`docs/m3/rules/rules.json`) | Engine tests cover reasons for pass, fail and missing | Rules exist for 3 exams. `upper-primary-tet` has only a recruitment prerequisite, reclassified to CANNOT BE DETERMINED. The slst XI–XII criterion is also CANNOT BE DETERMINED |
 | 5 | Journey spine: Discover → Qualify → Prepare → Apply → Admit → Result → Next step, on each exam | Blueprint M3 scope 3 | PASS | Seven stages in `journey()` (`engine.mjs`), rendered on each exam page | `browser_test.py` journey check; grep confirms all 35 exam pages contain the seven stages; keyboard check: stages exposed as a list | "Card" is implemented as the exam page. The dashboard lists exams as rows |
-| 6 | Each journey stage links to the official page | Blueprint M3 scope 3 | **FAIL** | Only the Apply stage carries a source link, and only when a window source exists. Discover, Qualify, Prepare, Admit, Result and Next step have no link | None. No test asserts stage links, so this was not caught by the suite | Official per-exam page URLs are not recorded (`exams.json` `source_url` is null for most exams). Needs sourcing before this can pass |
+| 6 | Each journey stage links to the official page | Blueprint M3 scope 3 | PARTIAL | Links now attached per stage from recorded official data only (`officialLinks`, `journey()`): Discover, Admit, Result and Next step link to the authority's official home page; Qualify links to the rule's official notification (3 exams); Apply links to the window source; Prepare has none, and says so. | `engine.test.mjs`: every real exam's Discover has an https or labelled-legacy link; Prepare never links; Qualify link present for misc-services; every stage has a note. `browser_test.py`: stage links present, all https or labelled legacy. | Stage-specific pages (admit card, result, syllabus, next notice) are not in the corpus, so those stages link to the home page and say so. Prepare has no official page. One authority (WBPSC) is a legacy http host, shown as such |
 | 7 | Calendar: every published date becomes an event | Blueprint M3 scope 4 | PARTIAL | `calendarEvents()` builds events from published windows | `engine.test.mjs` calendar tests; `browser_test.py` shows a published deadline (2026-12-03) | Only the 5 published application windows are events. Other published dates in the corpus are not yet events |
-| 8 | Personal timeline: what closes in 7 days, what opened, what result is awaited | Blueprint M3 scope 4 | **FAIL** | Not built. No code path produces a 7-day view or a "result awaited" list | None | Needs a timeline view, plus user-entered milestones as the source for "awaited" |
+| 8 | Personal timeline: what closes in 7 days, what opened, what result is awaited | Blueprint M3 scope 4 | PASS | `personalTimeline()` in `engine.mjs`: closes (today ≤ close ≤ today+7), opened (today−7 ≤ open ≤ today), awaited (from the candidate's own application or exam date, with no result date). Shown in the dashboard section "Your timeline". Nothing is guessed | `engine.test.mjs`: 13 boundary tests with fixed dates (today, +7, +8, −1, −7, −8, year-end crossing, future open, no close date, sorting, unknown slug, no invented result date) plus a real-data rule check. `browser_test.py`: three sections present; awaited misc-services from the user's own date | "Result awaited" can only come from the candidate's entries: no published result dates exist in the corpus. Closes/opened depend on the 5 published windows. Timeline is built at the device's date (Asia/Kolkata) |
 | 9 | Syllabus and preparation hooks attached to the same exam record | Blueprint M3 scope 5 | PASS | Syllabus object per exam; hook on the exam page and in the journey Prepare stage. Topic count read by column name (corrected this run) | `build-life.mjs` validation; manual check of syllabus text | **Only infrastructure (state A).** Official syllabus data (B) and learning content (C) are not present: 0 of 35 exams have published topics |
 | 10 | Life Engine exit: ranked, explained list of exams the candidate can apply for today, each with the official link and the justifying sentence | Blueprint Life Engine exit | PARTIAL | `applyToday` (eligible AND open window), ranked by closing date; each item shows an official link and a justifying sentence (`justification()`, added this run) | `engine.test.mjs`: positive path (eligible + open window → listed, with sentence and https link) using a clearly labelled **fixture** window. Closed exams are excluded | The positive path has never been shown with real data: no exam is currently both eligible and open, so the live list is empty by design. Official link depends on the window having a recorded URL |
 | 11 | 12-month calendar built only from published dates | Blueprint Life Engine exit | PASS | `calendarEvents()` filters to [today, today + 12 months) using published windows only | `engine.test.mjs`; `browser_test.py` checks that no past date appears | Sparse: 5 published windows in the data |
-| 12 | Offline-first; accessibility; performance budgets | Blueprint M3 constraints (offline-first; M2 byte budgets); owner order 2026-11-21 (accessibility, performance) | PARTIAL | Service worker precaches 43 URLs (`apexia-life-…`); Life JS + CSS 12,965 B gzip (final build), under the 90 KB Jobs budget | Offline: `offline_test.py` PASS. Accessibility: axe 0 violations on 38 pages; `manual_keyboard_test.py` PASS. Performance: T12-Life p95 1.01–1.17 ms (see `docs/m3/perf/PERF_INVESTIGATION.md`) | No real screen-reader test. Native date-control focus not measurable from the DOM (LIMITATION). Cold-load long tasks up to 34 ms. The 96 ms task is not confirmed as the same as the 87.90 ms pooled pause. Physical Android not tested (inherited, NOT TESTED) |
+| 12 | Offline-first; accessibility; performance budgets | Blueprint M3 constraints (offline-first; M2 byte budgets); owner order 2026-11-21 (accessibility, performance) | PARTIAL | Service worker precaches 43 URLs (`apexia-life-…`); Life JS + CSS 12,965 B gzip (final build), under the 90 KB Jobs budget | Offline: `offline_test.py` PASS. Accessibility: axe 0 violations on 38 pages; `manual_keyboard_test.py` PASS. Performance: T12-Life p95 1.01–1.17 ms (see `docs/m3/perf/PERF_INVESTIGATION.md`) | No real screen-reader test. Native date-control focus not measurable from the DOM (LIMITATION). Cold-load long tasks up to 34 ms. The pooled maximum recurs at 84–100 ms in this harness (4 runs: 96.21, 87.90, 100.41, 84.79 ms). It is not confirmed as application code; see `PERF_INVESTIGATION.md`. Physical Android not tested (inherited, NOT TESTED) |
 
 ## 2. Reconciliation
-- PASS: rows 1, 2, 5, 9, 11 → 5
-- PARTIAL: rows 3, 4, 7, 10, 12 → 5
-- FAIL: rows 6, 8 → 2
+- PASS: rows 1, 2, 5, 8, 9, 11 → 6
+- PARTIAL: rows 3, 4, 6, 7, 10, 12 → 6
+- FAIL: none → 0
 - BLOCKED: 0. NOT TESTED: 0 (the physical Android test is inherited, NOT TESTED, and is not part of any row's PASS)
 - Total: 12. This matches the table.
 
 ## 3. Test results (this run, final build)
-- `node --test app/jobs/life/_tests/` → 39 pass, 0 fail (38 prior + 1 positive-path)
-- `browser_test.py` → 27/27
+- `node --test app/jobs/life/_tests/` → 57 pass, 0 fail (38 earlier; +1 apply-today positive path; +13 timeline; +5 official links)
+- `browser_test.py` → 31/31
 - `offline_test.py` → OFFLINE PASS
 - `manual_keyboard_test.py` → KEYBOARD PASS (native date stops reported as LIMITATION)
-- `a11y_perf_test.py` → axe 0 violations on 38 pages; harness control ≥30 ms; T12-Life p95 1.01 ms (pooled n=6941)
-- `build-life.mjs` → validation passed; service worker `apexia-life-c28b2468c195`
+- `a11y_perf_test.py` → axe 0 violations on 38 pages; harness control ≥30 ms; T12-Life p95 1.00 ms (pooled n=7015), but pooled max 84.79 ms (see row 12 and `docs/m3/perf/PERF_INVESTIGATION.md`)
+- `offline_test.py` → OFFLINE PASS; `manual_keyboard_test.py` → KEYBOARD PASS
+- `build-life.mjs` → validation passed; service worker `apexia-life-80f72ea0d2b6`
 
 ## 4. Source coverage
 - Rule-backed: misc-services, set, slst. `upper-primary-tet` reclassified to CANNOT BE DETERMINED.

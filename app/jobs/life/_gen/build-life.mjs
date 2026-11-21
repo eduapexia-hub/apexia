@@ -82,7 +82,7 @@ const exams = EXAMS.map((e) => ({
   stages: e.stages,
   subjects: e.subjects,
   posts_covered: e.posts_covered,
-  authorities: e.authority_slugs.split(",").map((s) => s.trim()).filter(Boolean).map((s) => ({ slug: s, name: AUTH_BY[s]?.name || s, host: AUTH_BY[s]?.host || null })),
+  authorities: e.authority_slugs.split(",").map((s) => s.trim()).filter(Boolean).map((s) => ({ slug: s, name: AUTH_BY[s]?.name || s, host: AUTH_BY[s]?.host || null, url: AUTH_BY[s]?.source_url || null, status: AUTH_BY[s]?.status || null })),
 }));
 const catalogue = { schema: "apexia.life.catalogue/1", built_for: TODAY, timezone: "Asia/Kolkata", exams, rules: RULES, windows: WINDOWS, coverage: COVERAGE, patterns: PATTERNS, syllabus, verification_states: RULESF.verification_states };
 
@@ -150,6 +150,11 @@ shell({
   <h2 id="apply-today">Apply today</h2>
   <p class="life-note">Shown only when your profile is eligible on an official rule <em>and</em> an application window is open on a published date. Nothing is invented.</p>
   <div id="apply-today-body"><p>Loading…</p></div>
+</section>
+<section class="life-card" aria-labelledby="timeline-h">
+  <h2 id="timeline-h">Your timeline</h2>
+  <p class="life-note">Published dates only, plus your own entries. Nothing is guessed.</p>
+  <div id="timeline-body"><p>Loading…</p></div>
 </section>
 <section class="life-card" aria-labelledby="all-exams">
   <h2 id="all-exams">All ${EXAMS.length} examinations</h2>

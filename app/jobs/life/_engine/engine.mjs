@@ -258,6 +258,7 @@ export function evaluateExam(exam, profile, ctx) {
     window,
     coverage: cov?.coverage || "CANNOT BE DETERMINED",
     context,
+    rule_sources: [...new Map(examRules.filter((r) => r.source?.url).map((r) => [r.source.url, { label: `${r.source.publisher}: ${r.source.document}`, url: r.source.url }])).values()],
   };
 }
 
@@ -313,6 +314,39 @@ export function calendarEvents(windows, rules, today, months = 12) {
   return ev.filter((e) => e.date >= today && e.date < end).sort((a, b) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label));
 }
 
+export function addDays(iso, n) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+
+// Personal timeline (blueprint M3 scope 4): what closes within `days`, what opened within the last `days`,
+// and which results are awaited. Only published window dates and the candidate's own entries are used.
+// Boundaries are inclusive and compared as YYYY-MM-DD strings:
+//   closes:  today <= close <= today + days      (a close before today is past; not listed)
+//   opened:  today - days <= open <= today        (a future open date is not "opened" yet)
+//   awaited: the candidate recorded an application or exam date and no result date. Never a guessed result date.
+export function personalTimeline(exams, windows, milestones, today, days = 7) {
+  const horizon = addDays(today, days);
+  const back = addDays(today, -days);
+  const closes = [];
+  const opened = [];
+  for (const w of windows) {
+    const exam = exams.find((e) => e.slug === w.exam_slug);
+    if (!exam) continue;
+    if (w.close && w.close >= today && w.close <= horizon) closes.push({ slug: w.exam_slug, name: exam.name, date: w.close, label: w.label, source: w.source });
+    if (w.open && w.open >= back && w.open <= today) opened.push({ slug: w.exam_slug, name: exam.name, date: w.open, label: w.label, source: w.source });
+  }
+  const awaited = [];
+  for (const exam of exams) {
+    const m = milestones?.[exam.slug] || {};
+    if ((m.applied_on || m.exam_on) && !m.result_on) {
+      awaited.push({ slug: exam.slug, name: exam.name, applied_on: m.applied_on || null, exam_on: m.exam_on || null });
+    }
+  }
+  const byDate = (a, b) => a.date.localeCompare(b.date) || a.name.localeCompare(b.name);
+  return { closes: closes.sort(byDate), opened: opened.sort(byDate), awaited: awaited.sort((a, b) => a.name.localeCompare(b.name)) };
+}
+
 export function addMonths(iso, n) {
   const [y, m, d] = iso.split("-").map(Number);
   const date = new Date(Date.UTC(y, m - 1 + n, d));
@@ -339,7 +373,31 @@ export function journey(exam, result, syllabus, milestones, today) {
   stages.push({ stage: "Result", state: m.result_on ? "recorded" : "unknown", text: m.result_on ? `Result recorded by you on ${m.result_on}.` : "No result date is published for this exam." });
   const next = nextStep(result, m, today);
   stages.push({ stage: "Next step", state: "info", text: next });
+  // Official links per stage. Only URLs recorded in the corpus or the retained notices are used.
+  // Stages with no recorded page say so, rather than pointing somewhere else.
+  const auth = officialLinks(exam);
+  const wl = w.sources?.[0]?.url ? [{ label: `${w.sources[0].publisher}: ${w.sources[0].document || "notice"}`, url: w.sources[0].url }] : [];
+  const map = {
+    Discover:    { links: auth, note: auth.length ? "Link is the authority's official home page; no exam-specific page is recorded." : "No official page is recorded for this authority." },
+    Qualify:     { links: result.rule_sources || [], note: (result.rule_sources || []).length ? "Link is the official notification the rule came from." : "No official notification rule is recorded for this exam." },
+    Prepare:     { links: [], note: "No official preparation or syllabus page is recorded for this exam." },
+    Apply:       { links: wl, note: wl.length ? "Link is the published window's official source." : "No official source is recorded for the application window." },
+    Admit:       { links: auth, note: "Link is the authority's official home page; no admit-card page is recorded." },
+    Result:      { links: auth, note: "Link is the authority's official home page; no result page is recorded." },
+    "Next step": { links: auth, note: "Link is the authority's official home page; check the official notice for the next stage." },
+  };
+  for (const st of stages) Object.assign(st, map[st.stage] || { links: [], note: "" });
   return stages;
+}
+
+// Official URLs for an exam: its authorities' recorded homepages, active https hosts first. A legacy host is kept
+// but labelled, so it is never presented as current.
+export function officialLinks(exam) {
+  return (exam.authorities || [])
+    .filter((a) => a.url)
+    .sort((x, y) => (x.status === "active" ? 0 : 1) - (y.status === "active" ? 0 : 1))
+    .slice(0, 2)
+    .map((a) => ({ label: `${a.name}${a.status === "active" ? "" : " (legacy host)"}`, url: a.url }));
 }
 
 export function nextStep(result, m, today) {

@@ -21,7 +21,7 @@ function el(tag, attrs = {}, ...kids) {
     else if (k.startsWith("data-") || k === "for" || k === "type" || k === "href" || k === "id" || k === "name" || k === "value" || k === "datetime" || k === "rel" || k === "aria-label" || k === "aria-pressed" || k === "role" || k === "aria-labelledby" || k === "aria-live") n.setAttribute(k, String(v));
     else n[k] = v;
   }
-  for (const k of kids.flat()) if (k != null && k !== false) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  for (const k of kids.flat(Infinity)) if (k != null && k !== false) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
   return n;
 }
 const status = (msg) => { const s = $("#life-status"); if (s) s.textContent = msg; };
@@ -101,6 +101,26 @@ function renderDashboard(profileState) {
     body.replaceChildren(el("p", {}, `None today. ${count("eligible")} examination(s) are eligible on the rules you entered, but ${openCount} examination(s) have an open published window. Apexia lists an exam only when both are true.`));
   }
   renderList(results, profile);
+  renderTimeline(profile);
+}
+
+// Personal timeline section (7-day view). Published dates are listed for everyone; "awaited" uses only the
+// candidate's own entries, so it is empty until a profile and a milestone exist.
+function renderTimeline(profile) {
+  const body = $("#timeline-body");
+  if (!body) return;
+  const t = E.personalTimeline(CAT.exams, ctx().windows, profile?.milestones || {}, ctx().today, 7);
+  const parts = [];
+  parts.push(el("h3", {}, "Closes in the next 7 days"), t.closes.length
+    ? el("ul", { class: "life-list" }, t.closes.map((c) => el("li", {}, el("a", { href: `/jobs/life/exam/${c.slug}/` }, c.name), ` · closes ${c.date} · ${c.label} · `, c.source?.url ? el("a", { href: c.source.url, rel: "noopener" }, c.source.publisher ? `${c.source.publisher}: ${c.source.document || "notice"}` : c.source.url) : "source link not recorded")))
+    : el("p", { class: "life-note" }, `No published application window closes between ${ctx().today} and ${E.addDays(ctx().today, 7)}.`));
+  parts.push(el("h3", {}, "Opened in the last 7 days"), t.opened.length
+    ? el("ul", { class: "life-list" }, t.opened.map((o) => el("li", {}, el("a", { href: `/jobs/life/exam/${o.slug}/` }, o.name), ` · opened ${o.date} · ${o.label}`)))
+    : el("p", { class: "life-note" }, "No published window opened in the last 7 days."));
+  parts.push(el("h3", {}, "Results awaited (from your entries)"), t.awaited.length
+    ? el("ul", { class: "life-list" }, t.awaited.map((a) => el("li", {}, el("a", { href: `/jobs/life/exam/${a.slug}/` }, a.name), a.applied_on ? ` · applied on ${a.applied_on}` : "", a.exam_on ? ` · exam on ${a.exam_on}` : "", " · no result recorded")))
+    : el("p", { class: "life-note" }, profile ? "No application or exam date recorded with a missing result." : "Create a profile and record your application dates to see awaited results."));
+  body.replaceChildren(...parts);
 }
 
 let FILTER = "all";
@@ -224,7 +244,8 @@ function renderExam(slug) {
   const journey = E.journey(exam, result, syl, milestones, E.istDate(new Date()));
   $("#journey").replaceChildren(...journey.map((s) => el("li", { class: `life-stage life-stage--${s.state}` },
     el("h3", {}, s.stage), el("span", { class: "life-chip" }, STATE_TEXT[s.state] || s.state), el("p", {}, s.text),
-    s.source ? el("p", { class: "life-note" }, "Source: ", el("a", { href: s.source.url || "#", rel: "noopener" }, s.source.document || s.source.publisher || "official source")) : null)));
+    s.links?.length ? el("p", { class: "life-note" }, "Official: ", s.links.map((l, i) => [i ? " · " : "", el("a", { href: l.url, rel: "noopener" }, l.label)])) : null,
+    s.note ? el("p", { class: "life-note" }, s.note) : null)));
   const m = $("#milestone-form");
   if (m) {
     for (const k of ["applied_on", "admit_card_on", "exam_on", "result_on"]) m.elements[k].value = milestones[slug]?.[k] || "";

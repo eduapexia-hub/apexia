@@ -12,7 +12,7 @@ PASS /jobs/life/calendar/: keyboard reaches controls (15 stops)
 PASS /jobs/life/calendar/: every non-native keyboard stop has a visible focus indicator
 PASS /jobs/life/calendar/: every form control and button has an accessible name
 PASS /jobs/life/exam/misc-services/: landmarks main+nav present
-PASS /jobs/life/exam/misc-services/: keyboard reaches controls (36 stops)
+PASS /jobs/life/exam/misc-services/: keyboard reaches controls (45 stops)
 LIMITATION /jobs/life/exam/misc-services/: 4 stop(s) inside native date control (host outline none; native focus ring not measurable)
 PASS /jobs/life/exam/misc-services/: every non-native keyboard stop has a visible focus indicator
 PASS /jobs/life/exam/misc-services/: every form control and button has an accessible name
@@ -28,16 +28,16 @@ ARIA journey (first 600 chars):
     - heading "Discover" [level=3]
     - text: Verified
     - paragraph: Miscellaneous Services Recruitment Examination. Listed in the official Jobs data.
+    - paragraph:
+      - text: "Official:"
+      - link "Public Service Commission, West Bengal":
+        - /url: https://psc.wb.gov.in/
+      - text: ·
+      - link "Public Service Commission, West Bengal (legacy domain) (legacy host)":
+        - /url: http://wbpsc.gov.in/
+    - paragraph: Link is the authority's official home page; no exam-specific page is recorded.
   - listitem:
     - heading "Qualify" [level=3]
-    - text: Partial
-    - paragraph: Some criteria need your details or an official rule Apexia does not yet hold.
-  - listitem:
-    - heading "Prepare" [level=3]
-    - text: Unknown
-    - paragraph: No topic-level syllabus is published in this record. Preparation hooks will attach here when topics are verified.
-  - listitem:
-    - heading "Apply" [level=3]
-    - text: Clo
+    
 PASS journey: list of seven stages exposed as a list
 KEYBOARD PASS

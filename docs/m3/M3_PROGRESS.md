@@ -27,7 +27,7 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 - Not committed. Not pushed. No application code yet.
 
 ## Latest status (this run)
-- M3 acceptance NOT ACCEPTED. Exit matrix (provisional, 12 rows): PASS 5 · PARTIAL 5 · FAIL 2. See docs/m3/EXIT_REPORT.md.
-- Fixed: apply-today official link and justifying sentence; syllabus topic-count parser; journey 'Recorded by you'; input focus ring.
-- 96 ms task: not reproduced at 96 ms; GC-driven 36 ms reproduction; no app fix. See docs/m3/perf/PERF_INVESTIGATION.md.
-- Next run: docs/m3/NEXT_RUN.md.
+- M3 NOT ACCEPTED. Matrix (provisional, 12 rows): PASS 6 · PARTIAL 6 · FAIL 0. See docs/m3/EXIT_REPORT.md.
+- Done: personal timeline (row 8, PASS with stated limits); per-stage official links (row 6, PARTIAL); el() flatten fix.
+- Tests on final build: node 57/57; browser 31/31; offline PASS; keyboard PASS; axe 0; T12-Life p95 1.00 ms; pooled max 84.79 ms (recurring tail, unresolved).
+- Next: docs/m3/NEXT_RUN.md.

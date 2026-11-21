@@ -313,3 +313,108 @@ test("every window and rule references an existing exam or is explicitly unlinke
   for (const w of WINDOWS) if (w.exam_slug) assert.ok(slugs.has(w.exam_slug), w.id);
   for (const r of RULES) assert.ok(slugs.has(r.exam_slug), r.id);
 });
+
+// ---------------------------------------------------------------- personal timeline (row 8)
+// FIXTURE windows below are test fixtures, NOT official dates. They exist only to test the boundaries.
+const TL_T = "2026-11-19";
+const fxWin = (slug, open, close, label = "FIXTURE (test only)") => ({ id: `fx-${slug}-${open}-${close}`, exam_slug: slug, label, open, close, source: { publisher: "TEST", document: "fixture", url: "https://psc.wb.gov.in/" } });
+const tl = (windows, milestones = {}, today = TL_T) => E.personalTimeline(EXAMS, windows, milestones, today, 7);
+
+test("timeline: close on today is included (inclusive lower bound)", () => {
+  assert.deepEqual(tl([fxWin("clerkship", null, TL_T)]).closes.map((c) => c.date), [TL_T]);
+});
+test("timeline: close on today+7 is included (inclusive upper bound)", () => {
+  assert.deepEqual(tl([fxWin("clerkship", null, "2026-11-26")]).closes.map((c) => c.date), ["2026-11-26"]);
+});
+test("timeline: close on today+8 is excluded", () => {
+  assert.equal(tl([fxWin("clerkship", null, "2026-11-27")]).closes.length, 0);
+});
+test("timeline: close yesterday is past and excluded", () => {
+  assert.equal(tl([fxWin("clerkship", null, "2026-11-18")]).closes.length, 0);
+});
+test("timeline: 7-day window crosses the year boundary correctly", () => {
+  const t = "2026-12-28";
+  assert.equal(tl([fxWin("clerkship", null, "2027-01-04")], {}, t).closes.length, 1, "2027-01-04 is today+7");
+  assert.equal(tl([fxWin("clerkship", null, "2027-01-05")], {}, t).closes.length, 0, "2027-01-05 is today+8");
+});
+test("timeline: window with no published close date never appears in closes", () => {
+  assert.equal(tl([fxWin("clerkship", "2026-11-18", null)]).closes.length, 0);
+});
+test("timeline: opened on today is included; opened today-7 included; today-8 excluded", () => {
+  assert.equal(tl([fxWin("clerkship", TL_T, "2027-06-01")]).opened.length, 1, "open = today");
+  assert.equal(tl([fxWin("clerkship", "2026-11-12", "2027-06-01")]).opened.length, 1, "open = today-7");
+  assert.equal(tl([fxWin("clerkship", "2026-11-11", "2027-06-01")]).opened.length, 0, "open = today-8");
+});
+test("timeline: a future opening date is not 'opened' yet", () => {
+  assert.equal(tl([fxWin("clerkship", "2026-11-20", "2027-06-01")]).opened.length, 0);
+});
+test("timeline: awaited only from the candidate's entries; applied or exam date with no result", () => {
+  const m = { set: { applied_on: "2026-10-01" }, slst: { exam_on: "2026-12-01" }, kps: { result_on: "2026-11-01", applied_on: "2026-09-01" }, clerkship: {} };
+  const slugs = tl([], m).awaited.map((a) => a.slug).sort();
+  assert.deepEqual(slugs, ["set", "slst"], "kps has a result; clerkship has no entry");
+});
+test("timeline: an awaited item never carries an invented result date", () => {
+  const a = tl([], { set: { applied_on: "2026-10-01" } }).awaited[0];
+  assert.equal(a.result_on, undefined);
+  assert.ok(!("result" in a) && !("result_date" in a));
+});
+test("timeline: empty milestones give no awaited results", () => {
+  assert.equal(tl([], {}).awaited.length, 0);
+});
+test("timeline: items are sorted by date then name; unknown exam slugs are ignored", () => {
+  const out = tl([fxWin("set", null, "2026-11-22"), fxWin("clerkship", null, "2026-11-20"), fxWin("no-such-exam", null, "2026-11-21")]);
+  assert.deepEqual(out.closes.map((c) => c.slug), ["clerkship", "set"]);
+});
+test("timeline on REAL published windows: every item obeys the rules and carries its published source", () => {
+  const out = E.personalTimeline(EXAMS, WINDOWS, {}, TL_T, 7);
+  const end = E.addDays(TL_T, 7);
+  for (const c of out.closes) {
+    assert.ok(c.date >= TL_T && c.date <= end, `close ${c.date} outside window`);
+    assert.ok(c.source && c.source.url, "source present");
+  }
+  for (const o of out.opened) {
+    assert.ok(o.date <= TL_T && o.date >= E.addDays(TL_T, -7), `open ${o.date} outside window`);
+  }
+});
+
+// ---------------------------------------------------------------- official links per stage (row 6)
+const CATALOGUE = JSON.parse(readFileSync(join(ROOT, "public/jobs/life/data/catalogue.json"), "utf8"));
+test("officialLinks: active https host first; a legacy host is kept but labelled; none when no URL", () => {
+  const out = E.officialLinks({ authorities: [
+    { name: "Old", url: "http://old.example/", status: "legacy" },
+    { name: "New", url: "https://new.example/", status: "active" },
+    { name: "NoUrl", url: null, status: "active" } ] });
+  assert.equal(out[0].url, "https://new.example/");
+  assert.equal(out[1].label, "Old (legacy host)");
+  assert.equal(E.officialLinks({ authorities: [{ name: "x", url: null }] }).length, 0);
+});
+test("every real exam: Discover links to a recorded official authority home page (https, or labelled legacy)", () => {
+  for (const x of CATALOGUE.exams) {
+    const d = E.journey(x, E.evaluateExam(x, E.emptyProfile(new Date("2026-11-19T00:00:00Z")), CTX), null, {}, TL_T).find((s) => s.stage === "Discover");
+    assert.ok(d.links.length >= 1, `${x.slug} has no official link`);
+    for (const l of d.links) {
+      assert.ok(l.url.startsWith("https://") || /legacy host/.test(l.label), `${x.slug}: non-https link not labelled legacy`);
+    }
+  }
+});
+test("Prepare never links anywhere: no official preparation page is recorded, and the stage says so", () => {
+  const x = CATALOGUE.exams.find((e) => e.slug === "misc-services");
+  const p = E.journey(x, E.evaluateExam(x, E.emptyProfile(new Date("2026-11-19T00:00:00Z")), CTX), null, {}, TL_T).find((s) => s.stage === "Prepare");
+  assert.equal(p.links.length, 0);
+  assert.match(p.note, /No official preparation or syllabus page is recorded/);
+});
+test("Qualify links to the official notification the rule came from (misc-services)", () => {
+  const x = CATALOGUE.exams.find((e) => e.slug === "misc-services");
+  const q = E.journey(x, E.evaluateExam(x, misc("1990-01-01", { category: "general", domicile: "wb" }), CTX), null, {}, TL_T).find((s) => s.stage === "Qualify");
+  assert.ok(q.links.length >= 1 && q.links[0].url.startsWith("https://"), "rule source link present");
+});
+test("every stage carries an honest note, and no stage link is an http URL unless labelled legacy", () => {
+  for (const x of CATALOGUE.exams) {
+    const st = E.journey(x, E.evaluateExam(x, E.emptyProfile(new Date("2026-11-19T00:00:00Z")), CTX), null, {}, TL_T);
+    assert.equal(st.length, 7);
+    for (const s of st) {
+      assert.ok(typeof s.note === "string" && s.note.length > 0, `${x.slug}/${s.stage} has no note`);
+      for (const l of s.links) assert.ok(l.url.startsWith("https://") || /legacy host/.test(l.label), `${x.slug}/${s.stage}: ${l.url}`);
+    }
+  }
+});

@@ -16,6 +16,19 @@
 
 Note on the last row: the pooled 96 ms figure from the earlier run did not recur at 96 ms. A pause of 87.90 ms did occur on the final build, so the earlier outlier is not a one-off.
 
+## 2a. Recurrence (corrects an earlier statement)
+Earlier this report said the 96 ms task did not recur. That was too strong. The pooled accessibility/performance run has shown a maximum of 84–100 ms in four separate runs:
+
+| Run (in order) | Pooled max |
+|---|---|
+| 1 (earlier session) | 96.21 ms |
+| 2 (previous run) | 87.90 ms |
+| 3 (this run, before the final rebuild) | 100.41 ms |
+| 4 (this run, final build 80f72ea0d2b6) | 84.79 ms |
+
+The interaction-only trace (no axe run first) has stayed under 12 ms in every run. The 38-page-prelude reproduction showed a 36 ms major GC.
+Working hypothesis, NOT confirmed: the accessibility harness runs axe-core in the same tab before tracing. axe-core allocates heavily, so a major GC can fall inside the traced window. This is untested. The harness does not record per-task children, so it cannot attribute these tasks. Next step: record children per long task in that harness, and run the performance trace in a fresh context. Do not alter the harness to get a lower number.
+
 ## 3. Attribution
 - The reproduced long task (36.32 ms, prelude scenario) has children `MajorGC`, `V8.GC_MARK_COMPACTOR`, `V8.GC_HEAP_EXTERNAL_SECOND_PASS_CALLBACKS`. **No Apexia script runs inside it.** It is V8 garbage collection on the renderer main thread, triggered by heap growth from many navigations in one tab. That is a test-session condition, not a candidate flow.
 - Cold-load long tasks (17–34 ms) contain `EvaluateScript`, `MinorGC`, and `HTMLDocumentParser` preload work. That is page-load cost, not interaction frame work.
