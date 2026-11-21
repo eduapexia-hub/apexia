@@ -21,7 +21,7 @@
 3. **Part 7 source retrieval** (bounded): read `docs/m3/SOURCE_LOG.md` first; attempt only new hypotheses (e.g. alternate official domains). Do not repeat logged attempts.
 4. **Part 6 date handling.** Sandbox clock 2026-11-21 vs build 2026-11-19. The build should derive "today" from Asia/Kolkata at build time, with an explicit override for tests. Not changed in this run.
 5. **Composite break-it tests and R13 batch review.** Not started.
-6. **Deployment.** The preview was not verified at commit `d96c4d0` or later. Check once after this run's push; record the mismatch if it persists. Do not poll.
+6. **Deployment.** Preview `jobs-m0-skeleton.apexiawb.pages.dev` serves `apexia-life-a2e759dbd10b`, which is the build of commit `4172d56`. Final code commit `cfcdd8a` builds `apexia-life-c28b2468c195`. History: at `d96c4d0` the preview served `6a8000dea713` (commit `81c37e9`); it has since advanced one build to `4172d56`'s, so it is lagging, not stuck. Re-check once in the next run; if still stale, record it as the mismatch and do not poll.
 7. **Manual a11y**: real screen-reader pass; native date focus visual check; 200% zoom and reflow.
 8. **Performance**: record children per long task in the a11y harness; examine cold-load script evaluation (up to 34 ms).
 9. **Android physical device:** NOT TESTED (inherited). No device available.

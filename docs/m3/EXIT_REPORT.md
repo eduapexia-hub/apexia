@@ -55,4 +55,4 @@ Statuses: PASS, PARTIAL, FAIL, BLOCKED, NOT TESTED.
 - Accessibility is automated plus scripted checks, not complete WCAG 2.2 AA conformance. No real screen reader was used.
 - The syllabus pillar is out of scope for M3. Only hooks exist.
 - The sandbox clock reads 2026-11-21; the build uses 2026-11-19 (see the date-discrepancy item in the handover). Not yet resolved.
-- Deployment: see `docs/m3/NEXT_RUN.md`.
+- **Deployment (checked once, this run): NOT VERIFIED — mismatch.** Preview `jobs-m0-skeleton.apexiawb.pages.dev` serves `apexia-life-a2e759dbd10b`, which is the build of commit `4172d56`. Final code commit `cfcdd8a` builds `apexia-life-c28b2468c195`. History: at `d96c4d0` the preview served `6a8000dea713` (commit `81c37e9`); it has since advanced one build to `4172d56`'s, so it is lagging, not stuck. Re-check once in the next run; if still stale, record it as the mismatch and do not poll.
