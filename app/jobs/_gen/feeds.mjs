@@ -184,11 +184,11 @@ export function robotsDisallowed(robotsText) {
   }
   return out;
 }
-// Existing app sitemap entries that robots.txt does not forbid, and that are not Jobs URLs.
-export function baseSitemapUrls(sitemapText, robotsText) {
+// Eligible app sitemap entries (M4 owner route policy). The allowlist is generated from
+// docs/m4/sitemap_audit/route_classification.json by docs/m4/sitemap_audit/classify.py. robots.txt is a second guard.
+export function baseSitemapUrls(allowlistUrls, robotsText) {
   const forbidden = robotsDisallowed(robotsText);
-  const locs = [...sitemapText.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  return locs.filter((u) => {
+  return allowlistUrls.filter((u) => {
     if (u.startsWith(`${SITE}/jobs/`)) return false;
     const path = u.replace(SITE, "") || "/";
     // A disallow rule matches the exact path or anything beneath it ("/admin" covers "/admin/x").
@@ -215,7 +215,8 @@ export function generate(root = ROOT) {
   if (!existsSync(join(jobsDir, "index.html"))) throw new Error("feeds: public/jobs is not generated; run app/jobs/_gen/build.mjs first");
   const jobsUrls = jobsPageUrls(jobsDir);
   // One sitemap: the app entries robots.txt allows, then the Jobs pages. Idempotent: /jobs/ entries are rebuilt, never duplicated.
-  const base = baseSitemapUrls(readFileSync(join(root, "public/sitemap.xml"), "utf8"), readFileSync(join(root, "public/robots.txt"), "utf8"));
+  const allow = JSON.parse(readFileSync(join(root, "app/jobs/_gen/app_sitemap_allowlist.json"), "utf8")).urls;
+  const base = baseSitemapUrls(allow, readFileSync(join(root, "public/robots.txt"), "utf8"));
   const all = [...base, ...jobsUrls];
   if (new Set(all).size !== all.length) throw new Error("feeds: duplicate sitemap URL");
   const files = {

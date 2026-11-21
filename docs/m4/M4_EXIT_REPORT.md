@@ -41,8 +41,8 @@ Out of scope, per baseline section N and owner decisions: Pillar 2 (syllabus), P
 
 | Check | Command | Result | Evidence |
 |---|---|---|---|
-| Jobs build (661 pages, feeds hook) | `node app/jobs/_gen/build.mjs` | PASS: 661 pages; feeds: 7 vacancy rows, 794 sitemap URLs (661 Jobs) | build output |
-| Feeds, CSV, RSS, sitemap, robots, links | `node --test app/jobs/_tests/m4/feeds.test.mjs` | 22/22 | — |
+| Jobs build (661 pages, feeds hook) | `node app/jobs/_gen/build.mjs` | PASS: 661 pages; feeds: 7 vacancy rows, 794 sitemap URLs (661 Jobs) at the time of this run; superseded by the route-policy final of 705 URLs (661 Jobs + 44 app), see §4 | build output |
+| Feeds, CSV, RSS, sitemap, robots, links | `node --test app/jobs/_tests/m4/feeds.test.mjs` | 22/22 at the earlier run; 23/23 after the route-policy change (new P4 policy test) | — |
 | P1 vacancy pages | `node --test app/jobs/_tests/m4/vacancy_detail.test.mjs` | 7/7 | `docs/m4/evidence/p1_vacancy_detail_tests.out` |
 | Internal links, all Jobs pages | `python3 app/jobs/_tests/m4/links_check.py public` | 661 pages, 13,111 internal links, 0 broken, 0 missing fragments | — |
 | No-JavaScript audit, all pages | `python3 app/jobs/_tests/m4/nojs_audit.py` | 661/661 pages; 366 pages have a content list; 1 closed native disclosure (`/jobs/registers/`, summary visible) | `docs/m4/NOJS_AUDIT.json`, `docs/m4/evidence/p6_nojs_audit.out` |
@@ -66,9 +66,9 @@ Out of scope, per baseline section N and owner decisions: Pillar 2 (syllabus), P
 ## 4. Sitemap and robots.txt
 
 - `public/robots.txt` already declares one absolute Sitemap line: `https://apexiawb.pages.dev/sitemap.xml`. That is the correct host and path. It is unchanged. The earlier note that robots.txt lacked a Sitemap line was wrong.
-- The declared file now lists 794 unique URLs on the canonical origin: 133 app entries and 661 Jobs pages. Every Jobs entry corresponds to a generated page, and every app entry corresponds to an app route. There are no duplicates.
+- **Final (route policy, owner-binding):** the declared file lists 705 unique URLs on the canonical origin: 44 eligible app routes and 661 Jobs pages. The 794 figure above is the superseded pre-policy count (133 app entries). The 44 are chosen by `docs/m4/sitemap_audit/classify.py` from the 133 pre-policy entries; the per-route table with reasons is `docs/m4/sitemap_audit/route_classification.json`. Classification is source-level: a rendered-HTML check was not obtained because `next build` was killed by the sandbox memory limit. Every Jobs entry corresponds to a generated page, and every app entry corresponds to an app route. There are no duplicates.
 - `/admin` was removed because robots.txt disallows it.
-- Not changed, flagged for the owner: the app entries include routes such as `/login`, `/dashboard`, `/notifications`, `/onboarding`, `/daily`, and many `/learn/*/coming-soon` placeholder pages. This report does not judge their eligibility. The baseline requires sitemap entries to be eligible public pages, so the owner should confirm which app routes belong in a public sitemap.
+- Excluded (89): `/login`, `/dashboard`, `/notifications`, `/onboarding`, `/admin`; all `/learn/*/coming-soon` placeholders; the 41 generated exam stubs; `/exams/live`; `/current-affairs` (all items are `[Format Sample]`); `/pyq` (archives in preparation); `/calendar`; `/contact` (visible placeholder for the official email); `/daily`, `/daily-quiz`, `/practice` (question-bank runtime fetch, not verified as substantive); `/tests`, `/tests/live`, `/tests/auto`, `/tests/exam`, `/tests/series`; `/learn/economy` (all lessons are placeholders).
 
 ## 5. Acceptance matrix (baseline D1–D10)
 
@@ -82,7 +82,7 @@ Out of scope, per baseline section N and owner decisions: Pillar 2 (syllabus), P
 | D6 | Vacancy card and detail | 7 pages at `/jobs/vacancy/<slug>/`; cards link to them | P1 tests 7/7; vacancy review 14/14; nojs content 28/28; axe 22/22 | PASS | The "Not published" defect was not reproduced; the earlier wording in the baseline is superseded (see §7) |
 | D7 | Search | `/jobs/search/`; `search.json`, `search.js` | Search fallback PASS (JS on and off) | PASS | Search needs JavaScript; with JS off the form is hidden and browse links are shown. A static host cannot search server-side |
 | D8 | CSV downloads incl. vacancies | `public/data/jobs/vacancies.csv` (7 rows, RFC 4180, CRLF); listed on `/jobs/downloads/` | Feeds tests (header, parity, escaping, download link); nojs content (200, `text/csv`) | PASS | — |
-| D9 | Sitemap lists Jobs pages | `public/sitemap.xml` (794 URLs) | Feeds tests (P4 set); robots declaration test | PASS | App entries not reviewed for eligibility (see §4) |
+| D9 | Sitemap lists Jobs pages | `public/sitemap.xml` (705 URLs final; 794 superseded) | Feeds tests (P4 set); robots declaration test | PASS | App entries not reviewed for eligibility (see §4) |
 | D10 | RSS | `public/jobs/rss.xml` (7 items, dates from `posted_on`); discovery link in Jobs head and downloads page | Feeds tests (well-formed, count, dates, links, discovery); nojs resource 200 | PASS | Feed items come from vacancy records with a stated posting date only |
 
 ## 6. Package and completion conditions (baseline P)
@@ -109,7 +109,7 @@ Out of scope, per baseline section N and owner decisions: Pillar 2 (syllabus), P
 - **Deployment:** unverified. The earlier live `sw.js` build-ID mismatch (`apexia-life-6dcc27c07de2`) is unresolved and was not re-investigated.
 - **Screen reader and physical Android:** NOT TESTED. Carried forward from M3.
 - **Posts A–Z:** deferred by owner (CF-12).
-- **Owner decisions still needed:** (a) the app sitemap entries' eligibility (§4); (b) the unresolved conflict between the Blueprint "Jobs section" definition and the LEAD_ORDERS W8–W10 composite batches, recorded in `M4_CARRY_FORWARD.md`.
+- **Owner decisions still needed:** (a) confirm the judgement calls in §4 that were made from source only: `/daily-quiz` and `/practice` excluded pending render; `/contact` excluded until a real channel exists; `/resources`, `/eligibility`, `/formulas`, `/interview` included as static content; `child-development-basics` included despite only 3 sections; (b) the unresolved conflict between the Blueprint "Jobs section" definition and the LEAD_ORDERS W8–W10 composite batches, recorded in `M4_CARRY_FORWARD.md`.
 
 ## 9. Future carry-forward
 

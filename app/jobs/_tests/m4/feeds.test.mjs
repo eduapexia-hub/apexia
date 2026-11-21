@@ -213,6 +213,20 @@ test("P4 every app entry maps to a real app route, and no robots-disallowed path
   assert.ok(!app.includes("/admin"), "/admin is disallowed by robots.txt and must not be listed");
 });
 
+test("P4 policy: the app entries equal the INCLUDE set of the classification; excluded routes are absent", () => {
+  const cls = JSON.parse(read("docs/m4/sitemap_audit/route_classification.json"));
+  const include = cls.routes.filter((r) => r.decision === "INCLUDE").map((r) => r.url).sort();
+  const app = locsOf(SITEMAP).filter((u) => !u.startsWith(`${SITE}/jobs/`)).sort();
+  assert.deepEqual(app, include, "sitemap app entries = classification INCLUDE set");
+  assert.equal(cls.include, include.length, "classification count matches");
+  assert.equal(cls.include + cls.exclude, cls.pre_policy_app_entries, "every pre-policy route is classified");
+  for (const bad of ["/login", "/dashboard", "/notifications", "/onboarding", "/admin", "/tests/live", "/daily", "/contact", "/current-affairs", "/pyq"]) {
+    assert.ok(!app.includes(SITE + bad), `${bad} must not be listed`);
+  }
+  assert.ok(!app.some((u) => u.endsWith("/coming-soon")), "no coming-soon placeholder listed");
+  assert.ok(!app.some((u) => /\/exams\//.test(u) && !/wb-police-constable|wbpsc-clerkship/.test(u)), "no generated exam stub listed");
+});
+
 // ---------- break-it: each check must fail on a broken input
 test("break-it: a naive CSV join (no quoting) fails the round-trip", () => {
   const naive = (rows) => rows.map((r) => r.join(",")).join("\r\n");
