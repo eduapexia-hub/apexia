@@ -1,0 +1,170 @@
+{
+ "batch": 1,
+ "hosts_in_batch": 17,
+ "rows": [
+  {
+   "host": "mscwb.org",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:08Z",
+   "result": "HTTP 200",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "prb.wb.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "FAILED",
+   "error": "curl: (28) Connection timed out after 20002 milliseconds",
+   "exit": 28
+  },
+  {
+   "host": "chc.formflix.org",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "HTTP 403",
+   "exit": 6,
+   "note": "Reachable. 403 = access restricted by host; not bypassed. Domain formflix.org is not a government domain: corpus-declared authority, status to be reviewed (U2 keeps declared status pending review)."
+  },
+  {
+   "host": "calcuttahighcourt.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "FAILED",
+   "error": "curl: (28) Connection timed out after 20001 milliseconds",
+   "exit": 28
+  },
+  {
+   "host": "westbengalssc.com",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "HTTP 301",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "old.westbengalssc.com",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "HTTP 301",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "wberc.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "FAILED",
+   "error": "curl: (28) Connection timed out after 20002 milliseconds",
+   "exit": 28
+  },
+  {
+   "host": "wbsedcl.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:09Z",
+   "result": "HTTP 302",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "dlsasouth24pgns.org",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "HTTP 200",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "FAILED",
+   "error": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading",
+   "exit": 35
+  },
+  {
+   "host": "hrb.wb.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "FAILED",
+   "error": "curl: (60) SSL certificate problem: certificate has expired\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish ",
+   "exit": 60
+  },
+  {
+   "host": "wbhrb.in",
+   "method": "M1 direct curl",
+   "result": "NOT RUN",
+   "note": "EXCLUDED: standing rule, host recorded as inaccessible; not retried"
+  },
+  {
+   "host": "wbcsc.org.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "HTTP 301",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "wbbpe.wb.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "FAILED",
+   "error": "curl: (28) Connection timed out after 20001 milliseconds",
+   "exit": 28
+  },
+  {
+   "host": "wbbeprimary.org",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "HTTP 200",
+   "ssl_verify": "0"
+  },
+  {
+   "host": "wbpsc.gov.in",
+   "method": "M1 direct curl (TLS verified)",
+   "checked_utc": "2026-11-21T19:10Z",
+   "result": "FAILED",
+   "error": "curl: (28) Connection timed out after 20002 milliseconds",
+   "exit": 28
+  },
+  {
+   "host": "psc.wb.gov.in",
+   "method": "M1 direct curl",
+   "result": "NOT RUN",
+   "note": "PRIOR: curl TLS EOF already recorded; not repeated (fetch_page reachable)"
+  }
+ ],
+ "corrections": [
+  {
+   "item": "chc-formflix-org",
+   "wrong_host_tried": "chc-formflix.org (DNS: no answer)",
+   "correct_host": "chc.formflix.org (from authorities.json host field)",
+   "note": "Earlier DNS failure was on the wrong name; not a DNS fault."
+  }
+ ],
+ "method2_fetch_page": {
+  "checked": "this run",
+  "rows": [
+   {
+    "host": "prb.wb.gov.in",
+    "result": "HTTP 500 (fetch service)"
+   },
+   {
+    "host": "calcuttahighcourt.gov.in",
+    "result": "HTTP 500 (fetch service)"
+   },
+   {
+    "host": "wberc.gov.in",
+    "result": "HTTP 500 (fetch service)"
+   },
+   {
+    "host": "wbbpe.wb.gov.in",
+    "result": "Failed to fetch (no status)"
+   },
+   {
+    "host": "wbslsa.bangla.gov.in",
+    "result": "HTTP 500 (fetch service)"
+   },
+   {
+    "host": "wbpsc.gov.in",
+    "result": "HTTP 500 (fetch service); same authority reachable at psc.wb.gov.in (fetch_page OK, prior run)"
+   }
+  ]
+ },
+ "status_summary": "Batch 1 INCOMPLETE. Method 1 (direct curl) and method 2 (fetch tool) run. Not yet three methods for hosts that failed both, so no BLOCKED result is recorded (R4). Remaining: methods 3-6 per M1 route ladder.",
+ "batch_scope": "17 normalised hosts from 17 authority slugs serving 35 exams (1 batch, under 25)."
+}

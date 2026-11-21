@@ -74,3 +74,32 @@ Deployment: NOT VERIFIED (unchanged). Production build not generated in this san
 - Decision: fire-operator stays CANNOT BE DETERMINED. Reason: no current official advertisement located in the reachable official source. Recorded in coverage.json (no rule added).
 - Next open item: the same check for icds-supervisor, kps, mvi, sae-psc, food-si and forest-service (psc host), and the mscwb.org and prb-wb-gov-in exams. Each needs a current official advertisement; a past cycle or a third-party page is not a substitute.
 - Deployment: NOT VERIFIED (unchanged). A production build cannot be generated in this sandbox; this run did not attempt one.
+
+## Run: recovery check, source inventory and retrieval batch 1 (2026-11-21, sandbox clock UTC)
+Owner directive: one source-retrieval campaign in batches of 25; product and campaign not blockers for each other. Zero budget.
+
+Recovery (Part A): repo at `70f4307`, remote branch matches (no history lost). Sandbox: 2 vCPU, ~2 GB RAM, 427 MB free, 20 GB disk, Node 20.20.2. No re-clone needed. Production build is performed by the existing Cloudflare Pages git integration (`wrangler.toml`: build `npm run build`, output `out`); this sandbox does not run it.
+
+Inventory (Part C.1): 35 exams (`public/data/jobs/exams.json`) → 17 authority slugs → 17 normalised hosts (batch 1, under 25). Ledger: `docs/m3/campaign/batch1_direct.json`.
+- Host names confirmed from `/home/user/apexia_synthesis/data/authorities.json` `host` field. Slug-derived names were NOT used as facts (one slug-derived name was wrong: `chc.formflix.org`).
+- `wbhrb.in`: NOT RUN (standing rule; host recorded inaccessible; not retried).
+- `psc.wb.gov.in`: curl TLS EOF (earlier run) and fetch tool OK (earlier run).
+
+Batch 1 results so far (methods 1 and 2 only):
+- HTTP 200 / reachable: mscwb.org; dlsasouth24pgns.org; wbbeprimary.org; psc.wb.gov.in (fetch tool).
+- Redirect: westbengalssc.com, old.westbengalssc.com (301); wbcsc.org.in (301); wbsedcl.in (302).
+- HTTP 403 (access restricted by host; not bypassed): chc.formflix.org. Domain `formflix.org` is not a government domain. Corpus-declared authority; status under review (U2 keeps declared status).
+- Timeout or TLS failure on curl, and HTTP 500 or no status on the fetch tool: prb.wb.gov.in, calcuttahighcourt.gov.in, wberc.gov.in, wbbpe.wb.gov.in, wbslsa.bangla.gov.in, wbpsc.gov.in. Three distinct methods are NOT yet complete for these, so no BLOCKED result is recorded (R4). Remaining: methods 3–6 from the M1 route ladder (not yet read in this run).
+- hrb.wb.gov.in: curl "certificate has expired" (TLS verification failed). Not bypassed. Fetch tool not yet tried.
+- wbsedcl.in and wberc.gov.in: wberc timed out on curl; wbsedcl redirected.
+- Remaining hosts of batch 1 to run methods 2–6: hrb.wb.gov.in (method 2); wbcsc.org.in; wbbpe.wb.gov.in (method 3+); and the outstanding ones above.
+
+Gap register status: unchanged. `docs/m3/rules/coverage.json` as_of 2026-11-19 is still the current register (3 RULE-BACKED, 17 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 6 DIRECTORY PATTERN ONLY, 2 NOT PUBLISHED). No new eligibility rule was added in this run: batch 1 is access evidence only.
+
+Product (Part E): not started in this run. Campaign and product are separate work. Candidate-profile, engine and calendar code from earlier runs remain as committed.
+
+Tests: `node --test app/jobs/life/_tests/` 88/88 (run earlier in this session; no product code changed in this run).
+
+Deployment: NOT VERIFIED. No build, no deployment ID, no live check in this run.
+
+Next exact action (one item): finish batch 1 by running method 2 (fetch tool) on hrb.wb.gov.in and wbcsc.org.in and method 3 (site-native search or notice index) on the six hosts that failed methods 1 and 2; then record each host as either a three-method BLOCKED result (exact errors and outcomes) or a reachable host with its evidence.
