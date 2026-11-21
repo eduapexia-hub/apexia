@@ -1,9 +1,9 @@
 # M4 exit report — the Jobs section
 
-**Status: IMPLEMENTATION COMPLETE, NOT CLOSED.** Two items block formal closure, and both are outside the code:
+**Status: IMPLEMENTATION COMPLETE AND PUSHED (897c6a4), NOT CLOSED.** One item blocks formal closure, and it is outside the code:
 
-1. **No git history in this sandbox.** The `.git` directory is absent from `/home/user/work/apexia`. The work is not committed in this run. The last recorded commit, `aa8e05d`, cannot be verified here.
-2. **No deployment verification.** Baseline P8 and completion condition 6 require one deployment check after the final commit. There is no pushed final commit to verify against, so the check was not run. Nothing here describes a deployment as successful.
+1. **Git history restored and pushed.** The original sandbox had no `.git`. With owner approval the repository was cloned to `/home/user/work/apexia_repo`. The earlier local commit `aa8e05d` was never pushed and is not on the remote. Its content was re-applied on top of the remote branch and pushed as `897c6a4` (branch `jobs/m0-skeleton`, verified with `git ls-remote`). `/home/user/work/apexia` is the older working copy and is no longer canonical.
+2. **No deployment verification.** Baseline P8 and completion condition 6 require one deployment check after the final commit. The commit `897c6a4` is pushed, but the deployment check has not been run, so no MATCH or MISMATCH is recorded. Nothing here describes a deployment as successful.
 
 Completion condition 6 of `M4_BASELINE.md` is therefore not met. M4 is not declared closed.
 

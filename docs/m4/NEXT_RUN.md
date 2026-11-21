@@ -1,9 +1,9 @@
 # M4 checkpoint (canonical)
 
-**Status: IMPLEMENTATION COMPLETE, NOT CLOSED.** Full record: `docs/m4/M4_EXIT_REPORT.md`.
+**Status: IMPLEMENTATION COMPLETE AND PUSHED (897c6a4), NOT CLOSED.** Full record: `docs/m4/M4_EXIT_REPORT.md`.
 
 ## Blockers to closure
-1. **No git history in this sandbox.** `/home/user/work/apexia` has no `.git`. The M4 work is uncommitted here. Last recorded commit `aa8e05d` cannot be verified. Re-establishing the repo would use `clone.sh`, which deletes the working tree first. Needs owner approval (back up first).
+1. **Resolved:** the repository was re-cloned to `/home/user/work/apexia_repo` (owner approved). The M4 work is pushed to `origin/jobs/m0-skeleton` as `897c6a4`. The earlier local `aa8e05d` was never pushed; its content is in `897c6a4`. `/home/user/work/apexia` is no longer canonical.
 2. **Deployment verification not run** (baseline P8, completion condition 6). Needs one check after the final commit is pushed. Not polled.
 
 ## Package state (baseline numbering)
@@ -30,7 +30,6 @@ NOT TESTED: screen reader; physical Android.
 ## Owner decisions still needed
 1. Eligibility of app sitemap entries (`/login`, `/dashboard`, `/notifications`, `/onboarding`, `/daily`, `/learn/*/coming-soon` etc.). Not changed.
 2. Blueprint "Jobs section" vs LEAD_ORDERS W8–W10 conflict, still unresolved in writing.
-3. Permission to re-establish the git repository (see blocker 1).
 
 ## Restore rule
 `build.mjs` deletes and rewrites `public/jobs`, including the Life tree. After any build: restore `public/jobs/life` and `public/jobs/assets/{life.js,life.css,life-engine.mjs}` from a copy taken before the build (git restore is unavailable while `.git` is absent).
