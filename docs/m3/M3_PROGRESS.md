@@ -31,3 +31,8 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 - Done: personal timeline (row 8, PASS with stated limits); per-stage official links (row 6, PARTIAL); el() flatten fix.
 - Tests on final build: node 57/57; browser 31/31; offline PASS; keyboard PASS; axe 0; T12-Life p95 1.00 ms; pooled max 84.79 ms (recurring tail, unresolved).
 - Next: docs/m3/NEXT_RUN.md.
+
+## Latest status (commit 3acadd0)
+- Finalisation steps 0 (deployment inspection, read-only) and 1 (Asia/Kolkata dates) complete. Matrix unchanged: PASS 6, PARTIAL 6, FAIL 0. M3 NOT ACCEPTED.
+- Gates: node 65/65; browser 31/31; offline PASS; keyboard PASS; axe 0 on 38 pages; T12-Life pooled max 117.79 ms (p95 1.29 ms, within the gate).
+- Next: step 2, stage-specific official links (`docs/m3/NEXT_RUN.md`).

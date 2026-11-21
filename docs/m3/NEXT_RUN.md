@@ -24,3 +24,18 @@
 
 ## Standing constraints (unchanged)
 Departments withheld (`DEPTS_PUBLISHED=false`). No paid services, webfonts or external libraries. Zero third-party requests. TET eligibility is not recruitment eligibility. Undetermined results are never shown as eligible or ineligible. No force-push or tag retargeting. Credentials are never printed. M4–M8, the watch engine, and the Learning and Syllabus pillars are out of scope.
+
+## Handover after the Asia/Kolkata date run (commit 3acadd0)
+
+Done this run:
+- Deployment read-only inspection (step 0): `wrangler.toml` sets `pages_build_output_dir = "out"`, and the stated build command is `npm run build`. The Pages build settings are held in the Cloudflare dashboard, not the repo, so the trigger and build config could not be verified from here. Hosting cause still unverified. Not polled.
+- Asia/Kolkata date handling (step 1): fixed impossible-date acceptance, month-end overflow, UTC-based DOB check, and the hard-coded build date. Build now records `built_at` separately from `built_for`. 65/65 engine and date tests pass.
+
+Exact next task (step 2, stage-specific official links):
+1. For each exam, find an official admit-card, result, and next-step page. Retrieve only from recorded authority hosts in `public/data/jobs/authorities.json`, within bounded retrieval. Record each URL and fetch result in `docs/m3/SOURCE_LOG.md`.
+2. Add a link only if it is verified. Otherwise keep the existing "no official page recorded" state. Do not infer URLs.
+3. Add tests asserting that every stage link is https (or an explicitly labelled legacy host) and appears in the source log.
+
+Still open: performance tail (117.79 ms max this run); screen-reader pass (NOT TESTED, no environment); the sandbox clock (2026-11-21) differs from the session date (2026-11-19); the build pins `APEXIA_TODAY=2026-11-19`.
+
+Note: this environment has no git identity. Commits use `Apexia Agent <agent@apexia.invalid>` set per command, matching the repository's existing authorship.
