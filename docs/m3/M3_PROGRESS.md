@@ -30,4 +30,4 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 
 - Steps 1–8 built. Step 9 partial. Step 10: exit report written, **M3 acceptance OPEN** (criterion 3: source coverage).
 - Accessibility (axe, 38 pages): 0 violations. Performance: T12-Life p95 0.99 ms. Offline: pass.
-- Deployment preview serves the same service-worker version as commit 81c37e9.
+- Deployment: preview served commit 81c37e9's build. Final commit 4172d56 (sw a2e759dbd10b) NOT yet visible on the preview; deployment OPEN.

@@ -27,7 +27,7 @@ The M3 exit criteria are not in any located file. The list below is derived from
 - `a11y_perf_test.py` → axe: 0 violations on 38 pages; harness control 30 ms task measured ≥ 30 ms; T12-Life pooled over 5 traces (latest run): n=6618, p50 0.10 ms, p95 1.18 ms, max 96.21 ms → PASS
 - `build-life.mjs` → validation passed (38 pages, 9 rules, 5 windows)
 - `sha256sum -c docs/m3/notices/SHA256SUMS.txt` → both OK
-- Deployment: the branch preview served `apexia-life-6a8000dea713` (commit `81c37e9`). After commit `b15cfcb`-or-later the version is `a2e759dbd10b`; re-check after the preview redeploys.
+- Deployment: **OPEN.** The branch preview `jobs-m0-skeleton.apexiawb.pages.dev` serves `apexia-life-6a8000dea713` (commit `81c37e9`). Final commit `4172d56` builds `apexia-life-a2e759dbd10b`. Checked at about 0 and 2 minutes after push; the preview had not updated. It is NOT verified as matching `4172d56`.
 
 ## 3. Source coverage and gaps
 - Rule-backed (official notification): misc-services, set, slst. upper-primary-tet has a retained recruitment prerequisite only, reclassified to CANNOT BE DETERMINED. See `docs/m3/rules/rules.json`.
@@ -47,4 +47,4 @@ The M3 exit criteria are not in any located file. The list below is derived from
 1. Criterion 3: source the remaining exams from official notifications, or record each as CANNOT BE DETERMINED with the reason. Retry blocked hosts once each by a materially different method, then stop.
 2. Composite break-it tests and R13 batch review.
 3. Manual accessibility pass.
-4. Final commit and deployment check after any change to `public/`.
+4. Deployment: re-check the preview until it serves `apexia-life-a2e759dbd10b`, then record it. Until then, deployment is OPEN.
