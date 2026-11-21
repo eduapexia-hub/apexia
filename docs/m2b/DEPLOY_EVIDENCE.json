@@ -1,0 +1,78 @@
+{
+ "_doc": "Release and live verification for M2B. Code commit e553fc3 (deployed). Each claim is a live check run on the production alias after deployment success.",
+ "code_commit": "e553fc3",
+ "branch": "jobs/m0-skeleton",
+ "push": "aa05213..e553fc3 jobs/m0-skeleton -> jobs/m0-skeleton (verified by git push output)",
+ "deployment": {
+  "id": "a0e21e5c-7c5d-49c2-943d-f395d8fb91cd",
+  "short": "a0e21e5c",
+  "status": "deploy success",
+  "commit": "e553fc3",
+  "preview_url": "https://a0e21e5c.apexiawb.pages.dev",
+  "source": "Cloudflare Pages API (project from apexia_kit/secrets.env; values not recorded)"
+ },
+ "production_alias": "https://jobs-m0-skeleton.apexiawb.pages.dev",
+ "routes": {
+  "/jobs/": 200,
+  "/jobs/sites/": 200,
+  "/jobs/posts/": 200,
+  "/jobs/notices/": 200,
+  "/jobs/exams/": 200,
+  "/jobs/search/": 200,
+  "/jobs/_gallery/": 404,
+  "/jobs/design/": 404,
+  "/jobs-skeleton": 200
+ },
+ "headers": {
+  "/jobs/": "x-robots-tag: noindex (branch deployment, C8)",
+  "/jobs-skeleton": "x-robots-tag: noindex, nofollow, noarchive",
+  "/jobs/ content-type": "text/html; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "strict-origin-when-cross-origin"
+ },
+ "counts_live": {
+  "authorities": 268,
+  "posts": 321,
+  "exams": 35,
+  "notices": 7
+ },
+ "bytes_equal_to_local_build_of_commit": {
+  "/jobs/": true,
+  "/jobs/sites/": true,
+  "/jobs/posts/": true,
+  "/jobs/notices/": true,
+  "/data/jobs/posts.json": true,
+  "/jobs/assets/jobs.css": true
+ },
+ "live_home_recent_notices_block": true,
+ "live_list_sizing_inline": "posts first list contain-intrinsic-size 828px",
+ "live_t12": {
+  "file": "docs/m2b/T12-LIVE-E553FC3.json",
+  "verdict": "PASS",
+  "pooled_p95_ms": 12.6,
+  "p50_ms": 5.98,
+  "max_ms": 16.62,
+  "per_run_p95_ms": [
+   12.69,
+   12.86,
+   11.58,
+   13.46,
+   11.03
+  ],
+  "note": "same instrument, run against the live alias; the official local five-trace result is in docs/m2b/T12-WORK.json"
+ },
+ "live_vitals": {
+  "file": "docs/m2b/PERF_LIVE_E553FC3.json",
+  "method": "Chromium 390x844 touch, 4x CPU, 1.6 Mbps / 150 ms, 3 runs per route",
+  "lcp_median_ms": {
+   "/jobs/": 465,
+   "/jobs/sites/": 574,
+   "/jobs/posts/": 501,
+   "/jobs/notices/": 502
+  },
+  "cls": 0,
+  "third_party_requests": 0
+ },
+ "known_nonblocking": "Chromium requests /favicon.ico by default; the site has no favicon, so one 404 console message appears on first load. No Jobs requirement covers a favicon; not changed (unrelated change).",
+ "verified_at_utc": "2026-11-21"
+}

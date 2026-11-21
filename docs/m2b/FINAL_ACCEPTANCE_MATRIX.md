@@ -102,13 +102,18 @@ The physical Android Bengali check is an owner-accepted limitation and is never 
 | `app/jobs/_tests/m2b/roles_regression.mjs` | PASS (6/6) |
 | `app/jobs/_tests/m2b/m2t.mjs` (T1–T12 with break-its) | PASS (ALL) |
 | `app/jobs/_tests/m2b/ld15.mjs` | PASS |
-| Live routes (after deployment; section 9) | see `docs/m2b/DEPLOY_EVIDENCE.json` |
+| Live routes on the production alias (deployment `a0e21e5c` = `e553fc3`) | PASS | `/jobs/`, `/jobs/sites/`, `/jobs/posts/`, `/jobs/notices/`, `/jobs/exams/`, `/jobs/search/` 200; `/jobs/_gallery/`, `/jobs/design/` 404; `/jobs-skeleton` noindex, nofollow, noarchive; counts 268 / 321 / 35 / 7; four HTML routes and `posts.json` and `jobs.css` byte-identical to the local build of `e553fc3`; `docs/m2b/DEPLOY_EVIDENCE.json` |
+| Live T12 (same instrument, live alias) | PASS | pooled p95 12.6 ms; runs 12.69, 12.86, 11.58, 13.46, 11.03 ms (`docs/m2b/T12-LIVE-E553FC3.json`) |
+| Live LD15-type vitals (3 runs per route) | PASS | LCP medians 465 / 574 / 501 / 502 ms; CLS 0; 0 third-party requests (`docs/m2b/PERF_LIVE_E553FC3.json`) |
 
 Roles: the public `authorities.json` `roles` field is the database array joined with ", " (268 rows, 0 mismatches). 18 rows carry the `conducts` token; 28 is the union with exam-linked authorities (the conducts split). Regression: `roles_regression.mjs` against `docs/m2b/roles_db_snapshot.json`.
 
 ## 9. Release
 
-Commit, push and deployment record: `docs/m2b/DEPLOY_EVIDENCE.json` (written after the push and deployment; verified against the commit).
+- Code commit `e553fc3` on `jobs/m0-skeleton`, pushed (`aa05213..e553fc3`).
+- Cloudflare Pages deployment `a0e21e5c` for `e553fc3`: status success (API). Previous deployment `10712e79` = `aa05213`.
+- Record: `docs/m2b/DEPLOY_EVIDENCE.json`. Live checks in section 8.
+- This evidence file is committed after `e553fc3`; its own deployment is verified separately.
 
 ## 10. M3
 
@@ -120,4 +125,5 @@ M3 (Life Engine) is NOT implemented. Starting handover: `docs/m3/M3_START_HANDOV
 2. Physical Android Bengali check: owner-accepted limitation (never PASS).
 3. `docs/PERF_BASELINE.json` still holds the historical `/jobs/design` reference used by `assert-perf` (non-blocking; passes).
 4. `fx13_ledger.py` comment cites 211 zero-link posts; the database, NUMBERS and CSV all agree on 216 (comment only).
-5. Governance: RESET governs (owner). The handover text "never a lead order" is superseded; not yet copied into RULINGS as a separate ruling.
+5. Known non-blocking: `/favicon.ico` 404 (no favicon on the site; one console message on first load). Not a Jobs requirement; not changed.
+6. Governance: RESET governs (owner). The handover text "never a lead order" is superseded; not yet copied into RULINGS as a separate ruling.
