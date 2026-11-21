@@ -1,0 +1,6 @@
+original: apexia_synthesis/corpus/txt/Ecosystem__EcosystemA.pdf.txt
+c70d63290dfc661d0787bf183a9c6099a97f0bb26fc05daab71679fedf2b3c7e  /home/user/apexia_synthesis/corpus/txt/Ecosystem__EcosystemA.pdf.txt
+excerpt lines 255-420 of the original, verbatim
+66aee213df54c215c481741cf68bdb9533bb93e891eb768c528ff04e8090e4ae  docs/m3/source/ecosystem_a_directory_pages_4_5_lines_255_420.txt
+original: apexia_synthesis/corpus/txt/Test_recruitment__A.txt
+4630d413f2a231f1b59febb0f9223d07e9f6efbfcbb262c7ba700f2576916b89  /home/user/apexia_synthesis/corpus/txt/Test_recruitment__A.txt
