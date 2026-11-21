@@ -66,8 +66,16 @@ for (const c of COVERAGE) must(SLUGS.has(c.exam_slug), `coverage ${c.exam_slug}:
 if (fails.length) { console.error("LIFE BUILD FAILED:\n - " + fails.join("\n - ")); process.exit(1); }
 
 // ---------------------------------------------------------------- data for the browser
-const syllabusRows = readFileSync(join(ROOT, "docs/f1/syllabus_completeness.csv"), "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(","));
-const syllabus = Object.fromEntries(syllabusRows.map((c) => [c[1], { topics: Number(c[4]) || 0, status: c[9] }]));
+// Columns are read BY HEADER NAME. (A positional read used column 4, variants_n, as the topic count.)
+const sylLines = readFileSync(join(ROOT, "docs/f1/syllabus_completeness.csv"), "utf8").trim().split(/\r?\n/);
+const sylHead = sylLines[0].split(",");
+const col = (name) => { const i = sylHead.indexOf(name); must(i >= 0, `syllabus csv missing column ${name}`); return i; };
+const syllabusRows = sylLines.slice(1).map((l) => l.split(","));
+const syllabus = Object.fromEntries(syllabusRows.map((c) => [c[col("exam")], {
+  topics: Number(c[col("topics_in_corpus_field")]) || 0,       // published topic count; 0 means none published
+  topics_status: c[col("topics_status")],
+  status: c[col("status")],
+}]));
 const exams = EXAMS.map((e) => ({
   slug: e.slug,
   name: e.name,

@@ -107,6 +107,22 @@ test("misc-services: full profile is eligible on the rule, but the window is clo
   assert.equal(E.applyToday([r]).length, 0);
 });
 
+// POSITIVE PATH (previously untested). FIXTURE window below is a test fixture, NOT an official date:
+// it exists only to prove that an eligible exam with an open window reaches apply-today with its link and sentence.
+test("apply-today positive path: eligible + open window -> listed, with official link and justifying sentence (fixture window)", () => {
+  const base = WINDOWS.find((w) => w.exam_slug === "misc-services");
+  const fixture = { ...base, id: "fixture-open", open: "2026-11-01", close: "2026-12-31", label: "FIXTURE (test only)" };
+  const ctx = { ...CTX, windows: [...WINDOWS.filter((w) => w.exam_slug !== "misc-services"), fixture] };
+  const r = E.evaluateExam(exam("misc-services"), misc("1990-01-01", { category: "general", domicile: "wb" }), ctx);
+  assert.equal(r.verdict, "eligible");
+  assert.equal(r.window.state, "OPEN");
+  const list = E.applyToday([r]);
+  assert.equal(list.length, 1);
+  const sentence = E.justification(list[0]);
+  assert.match(sentence, /^Eligible on the rules you entered: .+ closes on 2026-12-31\.$/);
+  assert.ok(list[0].window.sources[0].url.startsWith("https://"), "official link must be https");
+});
+
 test("empty profile: misc-services is potentially eligible with explicit missing fields, never not-eligible", () => {
   const r = ev("misc-services", E.emptyProfile());
   assert.equal(r.verdict, "potentially_eligible");

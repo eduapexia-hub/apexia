@@ -11,7 +11,7 @@ const VERDICT_TEXT = {
   not_eligible: "Not eligible on a rule",
   undetermined: "Undetermined",
 };
-const STATE_TEXT = { verified: "Verified", partial: "Partial", unknown: "Unknown", blocked: "Blocked", closed: "Closed", info: "Info" };
+const STATE_TEXT = { verified: "Verified", partial: "Partial", unknown: "Unknown", blocked: "Blocked", closed: "Closed", info: "Info", recorded: "Recorded by you" };
 
 function el(tag, attrs = {}, ...kids) {
   const n = document.createElement(tag);
@@ -88,7 +88,13 @@ function renderDashboard(profileState) {
   if (!profile) {
     body.replaceChildren(el("p", {}, "Create a profile to see which examinations you can apply for today."));
   } else if (today.length) {
-    body.replaceChildren(el("ol", { class: "life-list" }, today.map((r) => el("li", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " · closes ", r.window.close))));
+    body.replaceChildren(el("ol", { class: "life-list" }, today.map((r) => {
+      const src = r.window.sources?.[0];
+      return el("li", { class: "life-row" },
+        el("div", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " · closes ", r.window.close),
+        el("div", { class: "life-note" }, E.justification(r)),
+        src?.url ? el("div", { class: "life-note" }, "Official source: ", el("a", { href: src.url, rel: "noopener" }, src.publisher ? `${src.publisher}: ${src.document || "notice"}` : src.url)) : el("div", { class: "life-note" }, "Official source link not recorded for this window."));
+    })));
   } else {
     const count = (v) => results.filter((r) => r.verdict === v).length;
     const openCount = results.filter((r) => r.window.state === "OPEN").length;

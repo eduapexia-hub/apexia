@@ -43,3 +43,7 @@
 .life .life-msg { margin: 0.3rem 0; padding: 0.4rem 0.6rem; border-radius: 4px; }
 .life .life-msg--error { background: #fde7e7; color: #8b1a1a; }
 .life .life-msg--info { background: #e5eefb; color: #1a3f73; }
+
+/* Visible keyboard focus on every control, including inputs outside a .life wrapper (found by manual keyboard check). */
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #1a3f73; outline-offset: 2px; }
+.life .life-stage--recorded { border-color: #1a3f73; }

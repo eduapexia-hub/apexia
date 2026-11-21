@@ -1,0 +1,23 @@
+{
+ "pages_visited_first": 38,
+ "tasks": 1392,
+ "p50_ms": 0.1,
+ "p95_ms": 1.64,
+ "max_ms": 36.32,
+ "over_16ms": 1,
+ "over_50ms": 0,
+ "long_tasks": [
+  {
+   "t_ms": 1913.1,
+   "dur_ms": 36.32,
+   "children_ms": {
+    "V8.GC_HEAP_EXTERNAL_SECOND_PASS_CALLBACKS": 21.14,
+    "MajorGC": 15.03,
+    "V8.GC_MARK_COMPACTOR": 14.92,
+    "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 5.46,
+    "V8.GC_HEAP_EPILOGUE_SAFEPOINT": 3.27,
+    "V8.GC_MC_CLEAR": 1.91
+   }
+  }
+ ]
+}

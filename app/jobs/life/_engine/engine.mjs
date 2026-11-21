@@ -291,6 +291,14 @@ export function rankAll(results) {
     a.name.localeCompare(b.name));
 }
 
+// The sentence shown beside each apply-today item. Built only from the rule reasons that passed
+// and the published window close date; nothing is inferred.
+export function justification(r) {
+  const passes = r.criteria.filter((c) => c.result === "pass").map((c) => c.reason).filter(Boolean);
+  const basis = passes.length ? passes.join(" ") : "Every criterion Apexia holds for this exam is met.";
+  return `Eligible on the rules you entered: ${basis} The published application window closes on ${r.window.close}.`;
+}
+
 // Calendar: published dates only, within [today, today + months).
 export function calendarEvents(windows, rules, today, months = 12) {
   const end = addMonths(today, months);
@@ -327,8 +335,8 @@ export function journey(exam, result, syllabus, milestones, today) {
   stages.push({ stage: "Prepare", state: syllabus?.topics ? "verified" : "unknown", text: syllabus?.topics ? `${syllabus.topics} topics published.` : "No topic-level syllabus is published in this record. Preparation hooks will attach here when topics are verified." });
   const w = result.window;
   stages.push({ stage: "Apply", state: w.state === "OPEN" ? "verified" : w.state === "NOT PUBLISHED" ? "unknown" : "closed", text: w.state === "NOT PUBLISHED" ? "No application window is published for this exam." : w.state === "CLOSED" ? `Applications closed on ${w.close}.` : w.state === "UPCOMING" ? `Opens ${w.open}; closes ${w.close}.` : `Open until ${w.close}${w.openPublished ? "" : " (opening date not published)"}.`, source: w.sources?.[0] || null });
-  stages.push({ stage: "Admit", state: m.admit_card_on ? "verified" : "unknown", text: m.admit_card_on ? `Admit card recorded by you on ${m.admit_card_on}.` : "No admit-card date is published for this exam." });
-  stages.push({ stage: "Result", state: m.result_on ? "verified" : "unknown", text: m.result_on ? `Result recorded by you on ${m.result_on}.` : "No result date is published for this exam." });
+  stages.push({ stage: "Admit", state: m.admit_card_on ? "recorded" : "unknown", text: m.admit_card_on ? `Admit card recorded by you on ${m.admit_card_on}.` : "No admit-card date is published for this exam." });
+  stages.push({ stage: "Result", state: m.result_on ? "recorded" : "unknown", text: m.result_on ? `Result recorded by you on ${m.result_on}.` : "No result date is published for this exam." });
   const next = nextStep(result, m, today);
   stages.push({ stage: "Next step", state: "info", text: next });
   return stages;

@@ -26,8 +26,8 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 - `docs/m3/source/`: verbatim excerpt of the directory pages with SHA-256 record.
 - Not committed. Not pushed. No application code yet.
 
-## Latest status
-
-- Steps 1–8 built. Step 9 partial. Step 10: exit report written, **M3 acceptance OPEN** (criterion 3: source coverage).
-- Accessibility (axe, 38 pages): 0 violations. Performance: T12-Life p95 0.99 ms. Offline: pass.
-- Deployment: preview served commit 81c37e9's build. Final commit 4172d56 (sw a2e759dbd10b) NOT yet visible on the preview; deployment OPEN.
+## Latest status (this run)
+- M3 acceptance NOT ACCEPTED. Exit matrix (provisional, 12 rows): PASS 5 · PARTIAL 5 · FAIL 2. See docs/m3/EXIT_REPORT.md.
+- Fixed: apply-today official link and justifying sentence; syllabus topic-count parser; journey 'Recorded by you'; input focus ring.
+- 96 ms task: not reproduced at 96 ms; GC-driven 36 ms reproduction; no app fix. See docs/m3/perf/PERF_INVESTIGATION.md.
+- Next run: docs/m3/NEXT_RUN.md.
