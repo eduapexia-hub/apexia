@@ -404,8 +404,8 @@
   {
    "exam_slug": "upper-primary-tet",
    "name": "Upper Primary TET",
-   "coverage": "RULE-BACKED",
-   "reason": "Official rule records exist; see rules.json.",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "Only a recruitment prerequisite is retained (WBSSC Rules 2025 Sch. I-C: TET pass). The TET eligibility itself is not in any retained source; the WBBPE host is not accessible. Not a TET eligibility rule.",
    "authority_hosts": [
     "westbengalssc.com",
     "old.westbengalssc.com"
