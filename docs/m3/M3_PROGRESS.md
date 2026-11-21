@@ -64,3 +64,13 @@ Not done in this run (remaining gap work, by authority):
 Next exact action: locate the official advertisement for the first PSC exam in the CANNOT BE DETERMINED list that has a reachable host (fire-operator, Advt. via psc.wb.gov.in, using fetch_page on the homepage archive links). Read its eligibility clause, record it with locator and any retained file hash, update `rules.json` and `coverage.json` for that exam only, and run `node --test app/jobs/life/_tests/`.
 
 Deployment: NOT VERIFIED (unchanged). Production build not generated in this sandbox. The live site is not represented as updated.
+
+
+## Run: fire-operator source check (2026-11-21, sandbox clock)
+- Target: the first CANNOT BE DETERMINED exam with a reachable official host (fire-operator, psc.wb.gov.in).
+- PSC homepage (fetch_page, earlier run) lists no current Fire Operator advertisement. Its "What's New" list is a dated snapshot.
+- Web search returned only third-party sites (GovtPayIndia, Testbook, Toppers Exam, Careeradda, FreshersWorld). These are NOT official and are NOT used. They also disagree with each other.
+- The only Fire Operator advertisement described in those results is No. 15/2018 (a past cycle, "18 to 27 as on 01.01.2018"). It is NOT the current cycle, and it is not verified against the official PDF. Not used as a current rule.
+- Decision: fire-operator stays CANNOT BE DETERMINED. Reason: no current official advertisement located in the reachable official source. Recorded in coverage.json (no rule added).
+- Next open item: the same check for icds-supervisor, kps, mvi, sae-psc, food-si and forest-service (psc host), and the mscwb.org and prb-wb-gov-in exams. Each needs a current official advertisement; a past cycle or a third-party page is not a substitute.
+- Deployment: NOT VERIFIED (unchanged). A production build cannot be generated in this sandbox; this run did not attempt one.
