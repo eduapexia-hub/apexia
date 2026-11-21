@@ -81,3 +81,56 @@ Each link now carries `kind`: `stage` (dedicated official notice for the exam) o
 Inventory (35 exams, `docs/m3/stage_links.json`): Discover 35 GENERAL_AUTHORITY; Qualify 3 STAGE_SPECIFIC, 32 NO_VERIFIED_PAGE; Prepare 35 NO_VERIFIED_PAGE; Apply 1 STAGE_SPECIFIC (misc-services, closed window), 34 NO_VERIFIED_PAGE; Admit 35 GENERAL_AUTHORITY; Result 35 GENERAL_AUTHORITY; Next step 35 GENERAL_AUTHORITY.
 Criterion 6 remains PARTIAL: no verified stage-specific admit-card, result or next-step page exists for any exam, and Prepare has none. Not converted to PASS.
 Tests: `stage_links.test.mjs` (9 tests). `node --test` 74/74. Browser 31/31 on port 8790. Offline PASS. axe 0 violations on 38 pages; T12-Life pooled n=7108, p95 1.15 ms, max 50.60 ms.
+
+---
+## RECONCILED MATRIX — controlled-completion run (Step 9). PROVISIONAL.
+
+Final grades: **PASS 6 · PARTIAL 6 · FAIL 0 · BLOCKED 0 · NOT TESTED 2 (sub-items of row 12).**
+**M3 status: NOT ACCEPTED.** Six criteria are PARTIAL and two checks are NOT TESTED. The owner must accept these limitations explicitly before M3 can close.
+
+Changes from the previous matrix: no status changed by progress alone. Row 11 gained boundary evidence (date tests, CALENDAR_MONTHS, mutation M13 and M16 killed). Row 6 gained explicit kinds (stage vs general authority) but remains PARTIAL. Row 12 gained the accessibility-tree and validation checks, but a screen-reader pass was NOT performed.
+
+| # | Requirement | Implementation evidence | Test evidence | Status | Outstanding limitation / exception |
+|---|---|---|---|---|---|
+| 1 | Profile stored locally; no account, login, email, password or server PII; no third-party requests | `localStorage` only (`apexia.life.profile.v1`); the only storage write is the profile key (grep). No page loads external script, style, image or frame (grep) | `browser_run.txt` 31/31 incl. privacy (no request leaves the origin) and console; security greps clean | PASS | The absence of a server write path is confirmed by code review and grep, not by a network test across all sessions |
+| 2 | Profile exportable and importable as JSON, schema versioned | Export and import in `life.js`; `schema_version: 1` | Browser: export valid; round-trip; corrupted JSON, wrong schema and future DOB rejected with saved profile unchanged. `break_it`: unsupported version rejected (M14, M15 killed). `validation_messages_run.txt` | PASS | Only v1 exists; no migration path for a future version is tested |
+| 3 | For each exam, a three-way answer (eligible / not eligible / cannot be determined) | All 35 exams receive a verdict from `evaluateExam` | `node --test` 88/88; `break_it` sweep: no not-eligible verdict without a verified rule, for all 35 exams | PARTIAL | A meaningful verdict exists for 3 exams only (misc-services, set, slst). The other 32 are CANNOT BE DETERMINED, NOT ACCESSIBLE, NOT PUBLISHED or CONFLICTING (`AUDIT_35.md`). VERIFIED 0 |
+| 4 | Each answer cites the corpus rule (locator) and prints the reason | Each criterion has a `reason`; each rule carries publisher, document, URL, locator, SHA-256 where retained | Engine tests for pass, fail and missing reasons | PARTIAL | Rules exist for 3 exams only. Four exam-level classifications are PARTIALLY VERIFIED (rule text verified, cycle applicability not). Two rule records labelled VERIFIED are downgraded at exam level in `AUDIT_35.md` |
+| 5 | Journey spine: Discover → Qualify → Prepare → Apply → Admit → Result → Next step | Seven stages in `journey()`; rendered on each exam page | Browser journey check; grep: all 35 exam pages carry the seven stages; keyboard: stages exposed as a list; `stage_links.test.mjs` | PASS | 'Card' is the exam page; the dashboard lists rows |
+| 6 | Each journey stage links to the official page | `kind` on every link: `stage` (dedicated official notice) or `authority` (general home page). Admit, Result and Next step show general authority pages only, labelled as such. Inventory: `docs/m3/stage_links.json` | `stage_links.test.mjs` (9): no stage link on Admit/Result/Next step; https only; legacy labelled; no third-party host. Browser: stage links present; Prepare states no page recorded | PARTIAL | Inventory of 35 exams: Discover 35 general; Qualify 3 stage-specific; Prepare 0; Apply 1 (closed window); Admit 0 stage-specific; Result 0; Next step 0. No verified stage-specific admit-card, result or next-step page exists. WBPSC is a legacy http host shown as such. gp-ps authority mapping flagged for review |
+| 7 | Calendar: every published date becomes an event | `calendarEvents()` from published windows and rule test dates | `engine.test.mjs`; `break_it` calendar boundaries; browser shows a published deadline (2026-12-03) | PARTIAL | Only the published windows and rule test dates are events. Other published dates in the corpus are not yet events |
+| 8 | Personal timeline: closes in 7 days, opened, result awaited | `personalTimeline()`; dashboard section "Your timeline" | 13 boundary tests; `break_it`: awaited only from the candidate's own application; browser timeline checks (3 sections; awaited lists misc-services from the user's own date) | PASS | Result-awaited only from the candidate's entries; no published result dates exist in the corpus |
+| 9 | Syllabus and preparation hooks on the same exam record | Syllabus object per exam; hook on the exam page and in the journey Prepare stage | Build validation; browser Prepare check | PASS (hooks only) | **Infrastructure only.** Syllabus topics (state B) and learning content (state C) are NOT PRESENT. 0 of 35 exams have published topics. The three completion states stay distinct |
+| 10 | Ranked, explained list of exams the candidate can apply for today, with official link and justifying sentence | `applyToday` (eligible AND open window), ranked by closing date; `justification()` | Engine positive path uses a labelled FIXTURE window; `break_it` ranking and expired-window tests; browser apply-today (closed exam not listed; empty state explains) | PARTIAL | Positive path has never been shown with real data: no exam is currently eligible and open, so the live list is empty by design |
+| 11 | 12-month calendar built only from published dates | `calendarEvents()` over `[today, today + CALENDAR_MONTHS)`; constant shared by browser and build | Boundary tests: today included, 12 months ahead excluded, default horizon; M13 killed; date tests for month-end and year-end (`date.test.mjs`) | PASS | Sparse: 5 published windows and a few test dates |
+| 12 | Offline-first; accessibility; performance budgets | Service worker precaches 43 URLs; Life JS+CSS within the 90 KB budget. SW version is a build hash | Offline PASS; axe 0 violations on 38 pages; keyboard PASS; accessibility-tree check PASS; validation messages PASS; T12-Life pooled p95 1.18 ms (gate ≤ 16 ms) | PARTIAL | See sub-items 12a and 12b and the performance tail below |
+| 12a | *Sub-item, NOT TESTED:* screen-reader pass with real assistive technology | None | None. No screen reader, speech output or display server is installed (`SCREEN_READER.md`) | NOT TESTED | Environment limitation; not claimed |
+| 12b | *Sub-item, NOT TESTED:* physical Android device test (inherited M2 T8) | None | None | NOT TESTED | Owner-accepted M2 limitation. Must remain NOT TESTED. Not performed |
+| 12c | *Sub-item, limitation:* performance tail | `PERF_ATTRIBUTION.md`: tooling (axe) confirmed as the source of audit-mode long tasks. Interaction-only: 1 task > 16 ms in 5,892 observations (78.18 ms, GC-dominated) | `attribution.json`; T12 pooled max this run 106.44 ms | (within row 12) | Application-side source NOT confirmed. Candidate fix identified and not made. The recurring pooled maximum (50–118 ms) is unresolved. The p95 gate passes |
+
+### Acceptance matrix totals (reconciled)
+- PASS: 1, 2, 5, 8, 9, 11 = **6**
+- PARTIAL: 3, 4, 6, 7, 10, 12 = **6**
+- FAIL: **0**
+- BLOCKED: **0**
+- NOT TESTED: **2** (12a screen reader; 12b physical Android). Both are sub-items of row 12, which is PARTIAL. Neither is converted to PASS.
+
+### Owner acceptance required before M3 closes
+1. Syllabus content is not present (row 9 limitation).
+2. No verified stage-specific admit-card, result or next-step page exists (row 6).
+3. Only 3 exams carry a verdict; the rest are not determined (rows 3, 4).
+4. Screen-reader pass NOT TESTED (12a). Physical Android NOT TESTED (12b).
+5. Performance tail unresolved (12c).
+
+---
+## R13 review (deployment truth), per LEAD_ORDERS.md line 163
+
+**Requirement (verbatim):** "after any push that matters, report the deployment id, the commit SHA it built, and a live-bytes check (curl size + a grep for the new content). A green push is not a deployed page."
+
+**Method:** report the deployment id; report the commit SHA the build came from; fetch the live `sw.js` once after the final push; grep for the expected build version.
+
+**Evidence before final push:** the build version is `apexia-life-d8c72b8b2086` (from the final regression build). Commit SHA: to be recorded at the final push. The deployment id is not obtainable from the sandbox (hosting dashboard, no connected app).
+
+**Findings so far:** the last live observation (earlier run) was `apexia-life-a2e759dbd10b`, which does not match any recent commit. Cause not established from the repository. The R13 check is performed once in the final step of this run.
+
+**Status:** PENDING. R13 is unproven for the final commit until the live check is recorded below.

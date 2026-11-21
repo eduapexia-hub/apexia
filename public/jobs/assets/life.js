@@ -266,7 +266,7 @@ function renderExam(slug) {
 // ---------------------------------------------------------------- calendar (re-rendered for today's India date)
 function renderCalendar() {
   const today = E.istDate(new Date());
-  const ev = E.calendarEvents(CAT.windows, CAT.rules, today, 12);
+  const ev = E.calendarEvents(CAT.windows, CAT.rules, today, E.CALENDAR_MONTHS);
   const body = $("#cal-body");
   body.replaceChildren(ev.length
     ? el("ol", { class: "life-cal" }, ev.map((e) => el("li", {}, el("time", { datetime: e.date }, e.date), " ", el("strong", {}, e.kind), ` · ${e.label} `, el("span", { class: "life-note" }, "Source: ", el("a", { href: e.source?.url || "#", rel: "noopener" }, e.source?.document || e.source?.publisher || "official source")))))

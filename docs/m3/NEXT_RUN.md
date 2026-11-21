@@ -69,3 +69,44 @@ G. Exact action to finish F
 - Start from `docs/m3/stage_links.json` and `docs/m3/rules/coverage.json`. For each exam, write one row with the classification and the reason for uncertainty. Use only sources already recorded in `SOURCE_LOG.md`. Do not retry blocked hosts. Commit the table as `docs/m3/AUDIT_35.md` and update `coverage.json` only where a classification changes with evidence.
 
 Remaining after F, in order: composite break-it tests (locate the Blueprint definitions first); R13 (locate the definition first, record as unresolved if not found); performance attribution (interaction-only, audit-only, combined; p50/p95/max and counts over 16 and 50 ms); screen-reader pass (NOT TESTED unless an environment exists); matrix reconciliation; final regression; one deployment check.
+
+## CANONICAL CHECKPOINT (A–G) — after the remaining-tasks run
+
+A. Completed tasks (do not repeat)
+- Date handling (Asia/Kolkata): VERIFIED, CLOSED. Browser check in Chromium with timezone set to Los Angeles, Tokyo and UTC, with a fixed clock (`docs/m3/EXIT_REPORT.md`).
+- Step 2, stage-specific official links: INVENTORY CLOSED. `docs/m3/stage_links.json`.
+- Step 3, 35-exam source audit: COMPLETE. `docs/m3/AUDIT_35.md`, `docs/m3/audit_35.json`. Distribution: VERIFIED 0; PARTIALLY VERIFIED 4; CONFLICTING 1; NOT PUBLISHED 2; NOT ACCESSIBLE 8; CANNOT BE DETERMINED 20.
+- Step 4, composite break-it tests: COMPLETE. `docs/m3/BREAK_IT.md`. 16 of 16 seeded faults killed (`docs/m3/perf/mutation_results.json`). Two survivors fixed (M13, M16). `break_it.test.mjs` (13 tests).
+- Step 5 (R13 definition located): `LEAD_ORDERS.md` line 163. Review recorded in `EXIT_REPORT.md`. Live check PENDING (see F).
+- Step 6, performance attribution: COMPLETE as an attribution. `docs/m3/perf/PERF_ATTRIBUTION.md`. Tooling confirmed as the source of audit-mode long tasks. Application source NOT confirmed. No code change made.
+- Step 7, screen-reader pass: NOT TESTED (no assistive technology in the environment). `docs/m3/a11y/SCREEN_READER.md`. Accessibility-tree check PASS, validation messages PASS.
+- Step 8, matrix reconciliation: COMPLETE. `EXIT_REPORT.md` reconciled section. PASS 6, PARTIAL 6, FAIL 0, BLOCKED 0, NOT TESTED 2 (sub-items of row 12).
+- Step 9, final regression: COMPLETE on build `apexia-life-d8c72b8b2086`. node 88/88; browser 31/31; offline PASS; keyboard PASS; axe 0 violations on 38 pages; tree check PASS; validation messages PASS; security greps clean; T12-Life pooled p95 1.18 ms, max 106.44 ms.
+
+B. In progress
+- None.
+
+C. Awaiting verification
+- Deployment (R13 live check). Expected service-worker version: `apexia-life-d8c72b8b2086`. Last observed live version: `apexia-life-a2e759dbd10b` (an older build).
+
+D. Blocked by external limitations
+- Screen-reader pass (12a): no assistive technology, speech output or display server in the sandbox.
+- Physical Android (12b): inherited, owner-accepted; never PASS.
+- Official hosts blocked: PRB, High Court, WBPSC legacy, WBBPE, HRB, WBSLSA, WBERC (not retried without new evidence).
+- Stale service-worker upgrade path: not directly tested.
+
+E. Evidence and commits
+- See the commit list in `EXIT_REPORT.md` and the final commit message. Evidence files: `docs/m3/a11y/*_run.txt`, `docs/m3/perf/attribution.json`, `docs/m3/perf/mutation_results.json`.
+
+F. Next single unfinished task
+- Record the R13 live check for the final commit: fetch `https://jobs-m0-skeleton.apexiawb.pages.dev/jobs/life/sw.js` ONCE, grep for the expected version, and record the deployment ID (or state that it is not obtainable). Do not poll.
+
+G. Exact action to finish F
+- Single fetch of the live sw.js. If it shows `apexia-life-d8c72b8b2086`, R13 PASS for that commit. If not, record the exact value, mark R13 as unresolved with that value, and do not change hosting settings or credentials. Then stop.
+
+Open items after F (for the owner, not for another run): 
+1. Owner acceptance of the 5 listed limitations (EXIT_REPORT, "Owner acceptance required").
+2. A screen-reader environment, if the owner wants 12a closed.
+3. Performance: measure GC events per 40-click run over more traces before any application change.
+4. Authority mapping for gp-ps (legal-aid bodies) needs review.
+5. Stale service-worker upgrade-path test.

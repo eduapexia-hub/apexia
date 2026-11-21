@@ -222,7 +222,7 @@ shell({
 });
 
 // ---------------------------------------------------------------- /jobs/life/calendar/ (static list, JS re-renders with today's date)
-const calEvents = E.calendarEvents(WINDOWS, RULES, TODAY, 12);
+const calEvents = E.calendarEvents(WINDOWS, RULES, TODAY, E.CALENDAR_MONTHS);
 const calHtml = calEvents.length
   ? `<ol class="life-cal">${calEvents.map((e) => `<li><time datetime="${esc(e.date)}">${esc(e.date)}</time> <strong>${esc(e.kind)}</strong> · ${esc(e.label)} <span class="life-note">Source: ${srcLink(e.source)}</span></li>`).join("")}</ol>`
   : `<p>No published date falls in the next 12 months from ${esc(TODAY)}.</p>`;

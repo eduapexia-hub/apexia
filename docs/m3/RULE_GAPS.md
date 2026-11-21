@@ -50,3 +50,6 @@ Sources: `docs/m3/SOURCE_LOG.md`, `docs/m3/rules/rules.json`.
 Remaining without evidence: 26 exams, including the 2 above where only indicative adverts exist. Blocked official hosts (PRB, Police, High Court, WBBPE) prevent reading their notifications for the remaining exams. These remain `cannot_determine` and are not invented.
 
 Conflict carried forward: `prb-si` (20–27 vs "up to 30"), and `slst` XI–XII qualification (NCTE reference only).
+
+## Step 3 audit (2026-11-19 checks)
+Full 35-exam accountability: `docs/m3/AUDIT_35.md` (readable) and `docs/m3/audit_35.json` (machine-readable). Result: VERIFIED 0; PARTIALLY VERIFIED 4 (misc-services, set, slst, upper-primary-tet); CONFLICTING 1 (prb-si); NOT PUBLISHED 2 (audit-accounts, judicial-service); NOT ACCESSIBLE 8; CANNOT BE DETERMINED 20. Open flag: gp-ps authority mapping.

@@ -29,15 +29,14 @@ ARIA journey (first 600 chars):
     - text: Verified
     - paragraph: Miscellaneous Services Recruitment Examination. Listed in the official Jobs data.
     - paragraph:
-      - text: "Official:"
+      - text: "General authority page (not a dedicated page):"
       - link "Public Service Commission, West Bengal":
         - /url: https://psc.wb.gov.in/
       - text: ·
       - link "Public Service Commission, West Bengal (legacy domain) (legacy host)":
         - /url: http://wbpsc.gov.in/
-    - paragraph: Link is the authority's official home page; no exam-specific page is recorded.
+    - paragraph: General authority home page. No exam-specific page is recorded.
   - listitem:
-    - heading "Qualify" [level=3]
-    
+    - heading "Q
 PASS journey: list of seven stages exposed as a list
 KEYBOARD PASS

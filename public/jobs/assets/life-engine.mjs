@@ -308,7 +308,9 @@ export function justification(r) {
 }
 
 // Calendar: published dates only, within [today, today + months).
-export function calendarEvents(windows, rules, today, months = 12) {
+// The calendar horizon. Both the browser and the build use this constant; change it here only.
+export const CALENDAR_MONTHS = 12;
+export function calendarEvents(windows, rules, today, months = CALENDAR_MONTHS) {
   const end = addMonths(today, months);
   const ev = [];
   for (const w of windows) {
