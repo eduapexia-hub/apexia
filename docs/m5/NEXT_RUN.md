@@ -3,23 +3,22 @@
 **Status: IN PROGRESS.** Authorised by owner (M4 closed as owner-accepted with documented exceptions). Baseline: `docs/m5/M5_BASELINE.md`. Carry-forward: `docs/m5/M5_CARRY_FORWARD.md`.
 
 ## Current work package
-**WP-M5.1 — DONE** (listing reader, table layout; rule-based kind classifier). Tests: `python3 -m unittest app/jobs/_tests/m5/test_reader_table.py` → 17 tests, OK, run at sandbox clock 2026-11-21 18:15 UTC. **Date conflict:** the session's stated date is 2026-11-19 (Asia/Calcutta); the sandbox clock disagrees. Recorded as the sandbox time, not reconciled.
+**WP-M5.2 — DONE** (listing discovery and pagination, table layout). `app/jobs/_watch/discovery.py`; tests `app/jobs/_tests/m5/test_discovery.py`: 15 tests, OK. The WP-M5.1 suite still passes (17 OK).
 
 What it does:
-- `app/jobs/_watch/reader_table.py` reads a listing page and returns one of three states: ITEMS, EMPTY, UNRECOGNISED. Row errors are reported, never dropped.
-- Titles, descriptions and dates are kept verbatim. Dates parse strictly as dd/mm/yyyy; unparseable dates keep raw text.
-- `classify_kind` returns one of application, cancellation, panel, result, admit_card, corrigendum, or unclassified, with the matched rule.
-- A misspelt "Pannel" was found in real data and handled, with a test.
+- Follows only the next link inside the site's own pagination block (aria-label "Pagination", or a class containing pagination/pegination; the live site misspells the class). Accepts » › next or rel="next". URLs are never constructed by guessing.
+- Stop reasons, always reported: NO_NEXT_LINK, LOOP, BOUND (max 200), CROSS_HOST, FETCH_ERROR (one attempt; no retry).
+- De-duplicates items across pages (attachment URL, else title+description+dates) and counts duplicates.
+- Records the site's declared total ("Page - N of M") and reports a discrepancy when the site's own pagination ends before the declared count. The declared count never sets the bound.
 
-Evidence: two recorded listings in `app/jobs/_tests/m5/fixtures/` (checksums in its README):
-- Bankura (`bankura.gov.in`): ITEMS, 4 notices, all with dates and attachments. Kinds: cancellation, application, panel, panel.
-- Alipurduar (`alipurduar.gov.in`): EMPTY ("no notice matched this category"). It has no table at the time of capture.
+Evidence (recorded, checksummed in the fixtures README):
+- Bankura page 1 (ITEMS, 4 notices) → page 2 (`page/2/`, HTTP 200, EMPTY, no next link). Discovery stops at NO_NEXT_LINK after 2 pages with 4 items.
+- **Finding (not resolved):** Bankura page 1 declares "Page - 1 of 42", but page 2 is empty. The site's declared count does not match its pages. Recorded as a discrepancy. Cause not established. Do not assume the 42 pages exist.
+- Alipurduar: one page, EMPTY, no next link.
+- Mutation check: breaking loop detection fails the loop test; widening the nav scope fails the nav and chain tests. The tests can fail.
 
 ## Next unfinished work package
-**WP-M5.2 — Listing discovery and pagination for the table layout.**
-- Bankura's listing has a `page/2/` link and a feed link. Discovery must follow pages, de-duplicate items, and stop at a defined bound.
-- Input: a recorded listing page and its next-page link. Tests must use recorded page 2 for Bankura. Capture it first (`curl`, one request, recorded with checksum). Do not guess the page URL structure beyond what the page links to.
-- Done when: discovery returns the ordered list of listing URLs for a host from recorded pages, de-duplicated, with an explicit stop reason.
+**WP-M5.3 — WordPress reader via `wp-json` (7 hosts).** Not started. Dependencies: CF-M5-07 (host→family reconciliation) must be resolved first; CF-M5-11 fixtures per family are required.
 
 ## Blockers and decisions
 - No blocker for WP-M5.2.
