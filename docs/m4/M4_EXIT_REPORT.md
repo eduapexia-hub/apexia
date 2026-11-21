@@ -124,3 +124,8 @@ CF-11 offline Jobs (roadmap stage, owner-deferred); CF-12 A–Z for posts (owner
 - `docs/m4/`: this report, `M4_CLOSURE.md` (pointer), `NEXT_RUN.md`, `M4_CARRY_FORWARD.md`, `NOJS_AUDIT.json`, `AXE_JOBS.json`, `evidence/`.
 
 The Life tree (`public/jobs/life`, three Life assets) was restored from the pre-run copy after the build, because the build deletes it and the git restore command is not available.
+
+## 5. Deployment check (route-policy run)
+
+- Pushed commit `69c59b1`. Remote tip verified with an authenticated `git ls-remote`: `69c59b1`.
+- One request to `https://apexiawb.pages.dev/sitemap.xml`: HTTP 200, 134 `<loc>` entries (original pre-M4 sitemap). Expected 705. Classification: **MISMATCH**. Cause not investigated; not polled. The deployment is not described as successful.

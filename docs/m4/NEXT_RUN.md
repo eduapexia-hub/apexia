@@ -1,13 +1,13 @@
 # M4 checkpoint (canonical)
 
-**Status: NOT CLOSED.** Implementation complete for P1–P7; sitemap route policy applied in this run (uncommitted at time of writing). Full record: `docs/m4/M4_EXIT_REPORT.md`. Carry-forward register: `docs/m4/M4_CARRY_FORWARD.md`.
+**Status: NOT CLOSED.** Implementation complete for P1–P7; sitemap route policy applied and pushed as `69c59b1`. Full record: `docs/m4/M4_EXIT_REPORT.md`. Carry-forward register: `docs/m4/M4_CARRY_FORWARD.md`.
 
-Repository: `/home/user/work/apexia_repo`, branch `jobs/m0-skeleton`. Last pushed commit `065758f` (in sync with origin at that point). This run's changes are not yet committed or pushed.
+Repository: `/home/user/work/apexia_repo`, branch `jobs/m0-skeleton`. Pushed HEAD `69c59b1` (in sync with `origin/jobs/m0-skeleton`).
 
 ## Blockers to closure
-1. **Deployment verification not run** (baseline P8, completion condition 6). Needs one check after the final commit is pushed and its preview is built. Not polled. Classify MATCH, MISMATCH or PENDING when run.
+1. **Deployment verification: MISMATCH (one check, not polled).** Pushed commit `69c59b1` (705 URLs). `https://apexiawb.pages.dev/sitemap.xml` returned HTTP 200 with 134 `<loc>` entries, the original pre-M4 root sitemap. It matches neither 705 nor the earlier 794. Cause not investigated (build lag or deployment not picking up the branch are both possible). Do not describe the deployment as successful. Next run: re-check once the preview build is confirmed, then reclassify.
 2. **Rendered-HTML route check not obtained.** `next build` was killed by the sandbox memory limit (SIGKILL, twice). The sitemap classification therefore rests on source-level evidence. Retry on a machine with more memory, then confirm the 44 INCLUDE routes render with substantive content and that no EXCLUDE route is needed.
-3. **Commit and push of the route-policy change** (see "Uncommitted changes").
+3. **Confirm the RC-level sitemap decisions** (see owner decisions).
 4. **Full M2B/Life/M4 regression at closure** is not run yet. Run once, after the commit above.
 
 ## Route policy (owner-binding) — applied this run
@@ -47,10 +47,10 @@ Repository: `/home/user/work/apexia_repo`, branch `jobs/m0-skeleton`. Last pushe
 NOT RUN (unavailable environment): m2b gallery-gate, ld15, m2t, t8_bengali, t12_work.
 NOT TESTED: screen reader; physical Android.
 
-## Uncommitted changes (this run)
+## Changes in this run (committed `69c59b1`, pushed)
 - Modified: `app/jobs/_gen/feeds.mjs`, `app/jobs/_tests/m4/feeds.test.mjs`, `public/sitemap.xml`, `docs/m4/M4_EXIT_REPORT.md`, `docs/m4/NEXT_RUN.md`.
 - New: `app/jobs/_gen/app_sitemap_allowlist.json`, `app/jobs/_tests/m4/app_route_inventory.py`, `docs/m4/sitemap_audit/` (inventory, classification, pre-policy URL list, classify.py).
-- Not to stage: `bank-integrity.generated.json` (absent; never create or stage it). `node_modules` and `.next` are build artefacts.
+- Not staged: `bank-integrity.generated.json` (absent; never create or stage it). `node_modules` and `.next` are build artefacts.
 
 ## Owner decisions still needed
 1. Confirm the judgement calls above (especially `/daily-quiz`, `/practice`, `/contact`).
