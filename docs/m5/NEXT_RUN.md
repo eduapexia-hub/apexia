@@ -3,7 +3,7 @@
 **Status: IN PROGRESS.** Authorised by owner (M4 closed as owner-accepted with documented exceptions). Baseline: `docs/m5/M5_BASELINE.md`. Carry-forward: `docs/m5/M5_CARRY_FORWARD.md`.
 
 ## Current work package
-**WP-M5.1 — DONE** (listing reader, table layout; rule-based kind classifier). Tests: `python3 -m unittest app/jobs/_tests/m5/test_reader_table.py` → 17 tests, OK, run 2026-11-21 18:15 UTC on the commit recorded in the closure commit message.
+**WP-M5.1 — DONE** (listing reader, table layout; rule-based kind classifier). Tests: `python3 -m unittest app/jobs/_tests/m5/test_reader_table.py` → 17 tests, OK, run at sandbox clock 2026-11-21 18:15 UTC. **Date conflict:** the session's stated date is 2026-11-19 (Asia/Calcutta); the sandbox clock disagrees. Recorded as the sandbox time, not reconciled.
 
 What it does:
 - `app/jobs/_watch/reader_table.py` reads a listing page and returns one of three states: ITEMS, EMPTY, UNRECOGNISED. Row errors are reported, never dropped.

@@ -7,9 +7,9 @@ Purpose: record what has been built, what is live, and the evidence still missin
 | Field | Value |
 |---|---|
 | Expected sitemap (source build) | 705 URLs: 661 Jobs pages + 44 app routes (`app/jobs/_gen/app_sitemap_allowlist.json`) |
-| Source commit | `69c59b1` (route policy); HEAD of the record `708eb49` (the sitemap file is unchanged in both) |
+| Source commit | `708eb49` (M4 final; the sitemap is generated from the route policy added in `69c59b1`) |
 | Observed live sitemap | `https://apexiawb.pages.dev/sitemap.xml` returned HTTP 200 with **134 `<loc>` entries** (the pre-M4 root sitemap) |
-| Date of the observation | Recorded in the M4 final run as "after `69c59b1`"; the exact timestamp was not written down at the time |
+| Date of the observation | **Not recorded.** The timestamp of the single live request was not saved. The M4 closure record gives no date for it. Do not infer one. |
 | Expected production build generated? | **No.** `next build` was not completed in this environment (memory limit). No `.next/BUILD_ID` exists. |
 | Deployment build identifiable? | **No.** No deployment ID was retrieved. Cloudflare settings and credentials were not accessed or changed. |
 | Status | **MISMATCH** |

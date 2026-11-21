@@ -10,7 +10,7 @@ Labels used below: **[BLUEPRINT]** = stated in the master blueprint v2. **[ENG]*
 "The watch engine, part 1: readers." Read notices from West Bengal government recruitment sites so that the Jobs section can show real, sourced notices.
 
 ## B. Authoritative scope  [BLUEPRINT]
-Master blueprint v2, §3 (M5 entry):
+Master blueprint v2, §3 (M5 entry, lines 147–151):
 - parsers per family: s3waas ×25, WordPress ×7 via `wp-json`, custom HTML/ASP ×28, NIC ×2;
 - listing discovery;
 - notice extraction;
@@ -18,7 +18,7 @@ Master blueprint v2, §3 (M5 entry):
 - kind classification: application / cancellation / panel / result / admit card / corrigendum;
 - the archive reader for hosts no server-side client can reach.
 
-**Superseded definition (not carried forward):** `05_GRAND_BLUEPRINT_JOBS.md` line 370 describes M5 as "Watchdog Tier 1: Cloudflare Worker + Cron + Supabase notices table + publish gate; a real notice appears on the live site within 15 min, unattended". Master blueprint v2 §0 states that it "replaces the milestone ladder in `05_GRAND_BLUEPRINT_JOBS.md`". The scheduled, unattended runtime is therefore M6 in v2 (scheduling to measured cadence). This is a document-hierarchy decision, not a new decision: the v2 header gives it priority.
+**Superseded definition (not carried forward):** `05_GRAND_BLUEPRINT_JOBS.md` line 370 describes M5 as "Watchdog Tier 1: Cloudflare Worker + Cron + Supabase notices table + publish gate; a real notice appears on the live site within 15 min, unattended". The v2 header states that v2 "supersedes v1 of the Jobs blueprint", and the §0 table moves the engine to M5–M7. Whether `05_GRAND_BLUEPRINT_JOBS.md` is the v1 document has not been verified, and its M5 wording is treated as superseded on that basis. The scheduled runtime is placed in M6 by v2 §3; the exact scheduling scope of M6 is not re-read here.
 
 ## C. Functional requirements
 
@@ -63,7 +63,7 @@ M5 delivers data. It adds no screen. Notices reach the interface through the M2/
 No new interface in M5. Accessibility obligations attach when the notice data is displayed. M8 holds accessibility certification.
 
 ## J. Performance requirements  [OPEN]
-The blueprint sets no performance budget for M5 readers. **[ENG]** parsing must be linear in the size of the page, and tests must run in under a few seconds. Cadence and quotas belong to M6 (HOT 15 min, WARM 60 min, COOL 6 h, COLD daily; to be re-derived from current free-tier documents).
+The blueprint sets no performance budget for M5 readers. **[ENG]** parsing must be linear in the size of the page, and tests must run in under a few seconds. Cadence and quotas belong to M6. v2 §5 gives targets (HOT 15 min for 12 hosts, WARM 60 min, COOL 6 h, COLD daily) and says they must be re-derived from current free-tier documents.
 
 ## K. Offline and local-data requirements  [BLUEPRINT]
 Offline-first applies to the reading interface, not to the readers. Readers run outside the browser and write to the data store.
