@@ -103,3 +103,21 @@ Tests: `node --test app/jobs/life/_tests/` 88/88 (run earlier in this session; n
 Deployment: NOT VERIFIED. No build, no deployment ID, no live check in this run.
 
 Next exact action (one item): finish batch 1 by running method 2 (fetch tool) on hrb.wb.gov.in and wbcsc.org.in and method 3 (site-native search or notice index) on the six hosts that failed methods 1 and 2; then record each host as either a three-method BLOCKED result (exact errors and outcomes) or a reachable host with its evidence.
+
+## Run: repository recovery and batch 1 completion (2026-11-21 19:49 UTC, sandbox clock)
+
+Repository recovery: `/home/user/work/apexia_repo` had lost its `.git` directory (snapshot restore; working files present, `.git` absent). Recovered by re-cloning `jobs/m0-skeleton` into a new folder and promoting it to the canonical path (`27f2bef`, remote matches). The snapshot is preserved at `/home/user/work/apexia_repo_snapshot_no_git_preserved` (not deleted). Comparison: every file present in both is byte-identical; the snapshot had no files missing from the clone that were uncommitted. The clone's `.git/config` contains no token.
+
+Batch 1 (17 normalised hosts; ledger `docs/m3/campaign/batch1_direct.json`; R4 record `docs/m3/campaign/batch1_r4.json`):
+- Three methods now run on every failing host: M1 curl with TLS verification on; M2 fetch tool; M3 Python urllib with TLS verification on (certificate verification NOT disabled). DNS and TCP 443 checked separately.
+- NOT ACCESSIBLE (technical), R4 three methods recorded: prb.wb.gov.in, calcuttahighcourt.gov.in, wberc.gov.in, wbbpe.wb.gov.in, wbslsa.bangla.gov.in, hrb.wb.gov.in (expired certificate), wbpsc.gov.in (alternative official route: psc.wb.gov.in, same authority).
+- Official status retained for every host (O7). Public message for an unreadable portal: "Apexia could not read this portal today. Open the official site." (U7).
+- Reachable: mscwb.org, dlsasouth24pgns.org, wbbeprimary.org, wbcsc.org.in, psc.wb.gov.in, westbengalssc.com and old.westbengalssc.com (redirects), wbsedcl.in (redirect).
+- HTTP 403: chc.formflix.org (access restricted; not bypassed). Its domain is not government; corpus-declared status under review.
+- NOT RUN: wbhrb.in (standing rule).
+
+Coverage and rules: NO change in this run. Access evidence is recorded; no eligibility criteria were read or added. Register remains: 3 RULE-BACKED, 17 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 6 DIRECTORY PATTERN ONLY, 2 NOT PUBLISHED.
+
+Not done (open): methods 4–6 (parent department, gazette/rules, archive) for the NOT ACCESSIBLE hosts; batches 2+ of the inventory; all candidate-product work (Part E); production build and deployment verification (NOT VERIFIED; no build or live check run in this session).
+
+Next exact action: the candidate product cannot be completed on the current source base. Next runnable step: method 4 for the PSC authority, reading the PSC advertisement archive through psc.wb.gov.in (for the 12 PSC-served exams), recording each advertisement's date, status (current/historical) and clause.
