@@ -21,7 +21,14 @@ const QUAL_RANK = Object.fromEntries(QUAL_LEVELS.map((q, i) => [q, i]));
 const DOMICILES = ["wb", "other"];
 const TODAY_FALLBACK = "1970-01-01";
 
-const isISODate = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + "T00:00:00Z"));
+export function isValidISODate(s) { return isISODate(s); }
+// Strict calendar date: YYYY-MM-DD and a real day of that month (rejects 2026-02-30, 2026-13-01).
+const isISODate = (s) => {
+  if (typeof s !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const [y, m, d] = s.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+};
 const toNum = (v) => (typeof v === "number" && Number.isFinite(v) ? v : null);
 
 // ---------------------------------------------------------------- profile
@@ -49,7 +56,7 @@ export function emptyProfile(now = new Date()) {
 const MILESTONE_KEYS = ["applied_on", "admit_card_on", "exam_on", "result_on"];
 
 // Returns { ok, errors, warnings, value }. Unknown keys are dropped and reported, never silently kept.
-export function validateProfile(input, knownSlugs = null) {
+export function validateProfile(input, knownSlugs = null, now = new Date()) {
   const errors = [];
   const warnings = [];
   if (!input || typeof input !== "object" || Array.isArray(input)) {
@@ -61,7 +68,7 @@ export function validateProfile(input, knownSlugs = null) {
   const v = { ...base, updated_at: typeof input.updated_at === "string" ? input.updated_at : base.updated_at };
   if (input.dob !== null && input.dob !== undefined) {
     if (!isISODate(input.dob)) errors.push("dob must be YYYY-MM-DD");
-    else if (input.dob > new Date().toISOString().slice(0, 10)) errors.push("dob cannot be in the future");
+    else if (input.dob > istDate(now)) errors.push("dob cannot be in the future (India date)");
     else v.dob = input.dob;
   }
   if (input.domicile != null) { if (DOMICILES.includes(input.domicile)) v.domicile = input.domicile; else errors.push("domicile must be wb or other"); }
@@ -314,9 +321,11 @@ export function calendarEvents(windows, rules, today, months = 12) {
   return ev.filter((e) => e.date >= today && e.date < end).sort((a, b) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label));
 }
 
+// Calendar arithmetic on YYYY-MM-DD strings, done in UTC so no local timezone can shift the result.
 export function addDays(iso, n) {
   const [y, m, d] = iso.split("-").map(Number);
-  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+  const dt = new Date(Date.UTC(y, m - 1, d + n));
+  return `${dt.getUTCFullYear()}-${String(dt.getUTCMonth() + 1).padStart(2, "0")}-${String(dt.getUTCDate()).padStart(2, "0")}`;
 }
 
 // Personal timeline (blueprint M3 scope 4): what closes within `days`, what opened within the last `days`,
@@ -347,10 +356,14 @@ export function personalTimeline(exams, windows, milestones, today, days = 7) {
   return { closes: closes.sort(byDate), opened: opened.sort(byDate), awaited: awaited.sort((a, b) => a.name.localeCompare(b.name)) };
 }
 
+// Adds calendar months and clamps the day to the target month's length (31 Jan + 1 month = 28/29 Feb, not 3 Mar).
 export function addMonths(iso, n) {
   const [y, m, d] = iso.split("-").map(Number);
-  const date = new Date(Date.UTC(y, m - 1 + n, d));
-  return date.toISOString().slice(0, 10);
+  const target = new Date(Date.UTC(y, m - 1 + n, 1));
+  const ty = target.getUTCFullYear(), tm = target.getUTCMonth();
+  const lastDay = new Date(Date.UTC(ty, tm + 1, 0)).getUTCDate();
+  const day = Math.min(d, lastDay);
+  return `${ty}-${String(tm + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 
 // ---------------------------------------------------------------- journey

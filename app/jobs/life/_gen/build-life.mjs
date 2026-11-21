@@ -19,10 +19,14 @@ const OUT = join(ROOT, "public", "jobs", "life");
 const ASSETS = join(ROOT, "public", "jobs", "assets");
 const rd = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 // Build date (India time). Defaults to the session date given to the project (2026-11-19).
-// The sandbox clock reads 2026-11-21, which disagrees with that date; the static pages state this
-// build date, and the browser recomputes every date from the visitor's own clock at runtime.
-const TODAY = process.env.APEXIA_TODAY || "2026-11-19";
-if (!/^\d{4}-\d{2}-\d{2}$/.test(TODAY)) { console.error("APEXIA_TODAY must be YYYY-MM-DD"); process.exit(1); }
+// Two separate notions of time:
+//  - BUILD_AT: the instant the build ran (ISO timestamp, recorded for provenance only).
+//  - TODAY: the India (Asia/Kolkata) calendar date used for the static "as built" snapshot. It comes from the
+//    build clock unless APEXIA_TODAY (YYYY-MM-DD) pins it for a reproducible build. The browser recomputes
+//    every date from the visitor's own clock at runtime, so this value only affects the static fallback text.
+const BUILD_AT = new Date().toISOString();
+const TODAY = process.env.APEXIA_TODAY || E.istDate(new Date());
+if (!E.isValidISODate(TODAY)) { console.error("APEXIA_TODAY must be a real YYYY-MM-DD date"); process.exit(1); }
 const fails = [];
 const must = (cond, msg) => { if (!cond) fails.push(msg); };
 
@@ -84,7 +88,7 @@ const exams = EXAMS.map((e) => ({
   posts_covered: e.posts_covered,
   authorities: e.authority_slugs.split(",").map((s) => s.trim()).filter(Boolean).map((s) => ({ slug: s, name: AUTH_BY[s]?.name || s, host: AUTH_BY[s]?.host || null, url: AUTH_BY[s]?.source_url || null, status: AUTH_BY[s]?.status || null })),
 }));
-const catalogue = { schema: "apexia.life.catalogue/1", built_for: TODAY, timezone: "Asia/Kolkata", exams, rules: RULES, windows: WINDOWS, coverage: COVERAGE, patterns: PATTERNS, syllabus, verification_states: RULESF.verification_states };
+const catalogue = { schema: "apexia.life.catalogue/1", built_for: TODAY, built_at: BUILD_AT, timezone: "Asia/Kolkata", exams, rules: RULES, windows: WINDOWS, coverage: COVERAGE, patterns: PATTERNS, syllabus, verification_states: RULESF.verification_states };
 
 // ---------------------------------------------------------------- HTML helpers
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -318,5 +322,5 @@ self.addEventListener("fetch", (e) => {
 `);
   console.log("life: service worker cache " + version + ", " + pre.length + " precached URLs");
 }
-writeFileSync(join(OUT, "build-report.json"), JSON.stringify({ built_for: TODAY, pages: pages.length, exams: dataExamPages.length, rules: RULES.length, windows: WINDOWS.length, calendar_events: calEvents.length, validation: "passed" }, null, 1));
+writeFileSync(join(OUT, "build-report.json"), JSON.stringify({ built_for: TODAY, built_at: BUILD_AT, pages: pages.length, exams: dataExamPages.length, rules: RULES.length, windows: WINDOWS.length, calendar_events: calEvents.length, validation: "passed" }, null, 1));
 console.log(`life: ${pages.length} pages, ${RULES.length} rules, ${WINDOWS.length} windows, validation passed, built for ${TODAY}`);

@@ -59,3 +59,19 @@ Statuses: PASS, PARTIAL, FAIL, BLOCKED, NOT TESTED.
 - **Deployment (checked once, this run): NOT VERIFIED — mismatch.** Preview `jobs-m0-skeleton.apexiawb.pages.dev` serves `apexia-life-a2e759dbd10b`, which is the build of commit `4172d56`. Final code commit `cfcdd8a` builds `apexia-life-c28b2468c195`. History: at `d96c4d0` the preview served `6a8000dea713` (commit `81c37e9`); it has since advanced one build to `4172d56`'s, so it is lagging, not stuck. Re-check once in the next run; if still stale, record it as the mismatch and do not poll.
 
 - Deployment: - **Deployment (checked once this run): NOT VERIFIED — stale.** Preview serves `apexia-life-a2e759dbd10b` (build of commit `4172d56`). Commits `cfcdd8a`, `583129a` and `91ce8e2` (final, expected `apexia-life-80f72ea0d2b6`) are not deployed. The preview has been at `4172d56` since the previous run, so it has stopped following the branch, not just lagged. I cannot see the deploy pipeline from the sandbox and I am not permitted to change hosting settings. Next run: read the repository's deployment configuration (read-only) and record the cause; check once; do not poll.
+
+## Run record: Asia/Kolkata date handling (step 1 of finalisation)
+
+Provisional. Matrix grades are unchanged by this run; it supports rows 7 and 11 with deterministic tests.
+
+Defects found and fixed in `engine.mjs` and `build-life.mjs`:
+- `isISODate` accepted impossible dates (`Date.parse("2026-02-30")` is valid in V8). Now a strict calendar check (`isValidISODate` exported).
+- `addMonths` overflowed (31 Jan + 1 month gave 3 Mar). Now clamps to the target month's last day. `addDays` now uses UTC components explicitly.
+- Date-of-birth "future" check used the UTC date. Now uses the India date from an injected clock (`validateProfile(input, slugs, now)`).
+- Build default date was hard-coded to 2026-11-19. Now the India date from the build clock, overridable by `APEXIA_TODAY`; `built_at` (ISO instant) recorded separately from `built_for` (India date).
+
+New tests: `app/jobs/life/_tests/date.test.mjs`, 8 deterministic controlled-clock tests (midnight, month and year end, leap day, invalid dates, DOB boundary, UTC-versus-IST case). `node --test app/jobs/life/_tests/` = 65/65.
+
+Limitation: the sandbox clock reads 2026-11-21 IST, which disagrees with the session date 2026-11-19. This build pins `APEXIA_TODAY=2026-11-19` for its static snapshot. Browsers recompute all dates from the visitor's clock at runtime.
+
+Gates on build `apexia-life-994734cd4df3`: node 65/65; browser 31/31; offline PASS; keyboard PASS (5 native date-control stops, LIMITATION); axe 0 violations on 38 pages; T12-Life pooled n=6530, p95 1.29 ms, max 117.79 ms (recurring tail, unresolved; gate is p95 ≤ 16 ms).
