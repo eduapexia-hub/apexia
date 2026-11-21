@@ -1,6 +1,7 @@
 # M4 exit report — The Jobs section, built (FINAL)
 
-**Status: IMPLEMENTATION COMPLETE. Recommended for owner acceptance with the limitations in §16. NOT DECLARED CLOSED.** Owner acceptance is required to close M4.
+**Final milestone status: OWNER-ACCEPTED WITH DOCUMENTED EXCEPTIONS.** Owner decision recorded in `docs/m4/OWNER_ACCEPTANCE.md`. Three states are kept separate: (A) M4 implementation acceptance: owner-accepted; (B) technical verification outstanding: rendered check of 43 app routes BLOCKED BY ENVIRONMENT, production build BLOCKED BY ENVIRONMENT, screen reader NOT TESTED, physical Android NOT TESTED, five M2B scripts NOT RUN; (C) production release: NOT VERIFIED (deployment MISMATCH, see `docs/RELEASE_REGISTER.md`).
+
 
 Repository: `/home/user/work/apexia_repo`, branch `jobs/m0-skeleton`. Last pushed commit: `f663738`. Historical record of the earlier report: `docs/m4/history/M4_EXIT_REPORT_pre-final_f663738.md` (superseded by this file).
 
@@ -207,3 +208,28 @@ Not owner-accepted, and still open: the deployment MISMATCH; the rendered-route 
 - Remaining open items are environmental or hosting: the rendered-route check, the production build, and the deployment MISMATCH. None is a software defect that has been demonstrated. They should be resolved by an environment with more memory and a deployment check after the preview build, not by further development cycles.
 
 M4 is not closed until the owner accepts this recommendation. M5 is not started.
+
+---
+
+## 19. Owner acceptance and milestone closure
+
+- Decision: M4 implementation **OWNER-ACCEPTED WITH DOCUMENTED EXCEPTIONS** (`docs/m4/OWNER_ACCEPTANCE.md`).
+- The 28-row matrix (§15) is unchanged: PASS 15 · PARTIAL 2 · BLOCKED 2 · MISMATCH 1 · NOT TESTED 2 · NOT RUN 1 · DEFERRED BY OWNER 3 · NOT IN SCOPE 2. Acceptance does not promote any row.
+- Production release is NOT VERIFIED. Live sitemap: 134 entries, expected 705. See `docs/RELEASE_REGISTER.md`.
+- M4 execution queue is closed. No further M4 feature work.
+
+## 20. Test provenance (which results are fresh and which are earlier)
+
+Fresh = executed in the closure run on commit `708eb49` (sandbox clock, UTC: 2026-11-21 18:13). Earlier = executed in an earlier run; not presented as fresh.
+
+| Test | Result | Executed | Provenance |
+|---|---|---|---|
+| Feeds, CSV, RSS, sitemap policy (`app/jobs/_tests/m4/feeds.test.mjs`) | 23/23 | 2026-11-21 18:13 UTC, `708eb49` | Fresh |
+| P1 vacancy detail (`app/jobs/_tests/m4/vacancy_detail.test.mjs`) | 7/7 | 2026-11-21 18:13 UTC, `708eb49` | Fresh |
+| Life Engine unit (`app/jobs/life/_tests/`) | 88/88 | 2026-11-21 18:13 UTC, `708eb49` | Fresh |
+| Sitemap integrity (`docs/m4/sitemap_audit/sitemap_integrity.py`) | 13/13 | 2026-11-21 18:13 UTC, `708eb49` | Fresh |
+| Route classification (`docs/m4/sitemap_audit/classify.py`, exactly-once assertion) | 133 classified; 44 INCLUDE, 89 EXCLUDE | 2026-11-21 18:13 UTC, `708eb49` | Fresh; output unchanged |
+| No-JS audit (661/661), no-JS content (28/28), search fallback, links (13,111, 0 broken), axe (22 checks, 0 serious/critical), numbers, performance, M2B composites (31/31), M2B roles (6/6), Life browser (31/31), Life offline, Life a11y tree | as listed | earlier run; execution dates not recorded in the earlier report | **Earlier-run evidence.** Jobs HTML and Life code have not changed since. Not re-run in the closure run. |
+| Rendered check, homepage (`/`, dev server) | HTTP 200; one `<h1>` | earlier run | Earlier-run evidence; partial (1 of 44 routes) |
+| Production build (`next build`) | BLOCKED BY ENVIRONMENT | earlier run | Two attempts (memory limit) |
+| Live sitemap request | 134 entries (expected 705) | earlier run, after `69c59b1`; date not recorded | One request; MISMATCH |
