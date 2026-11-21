@@ -1,0 +1,299 @@
+// M3 Life Engine — node:test. Runs on the REAL committed rule files, not fixtures,
+// plus break-it cases for every rule kind. Run: node --test app/jobs/life/_tests/
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import * as E from "../_engine/engine.mjs";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../../..");
+const rd = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
+const RULES = rd("docs/m3/rules/rules.json").rules;
+const WINDOWS = rd("docs/m3/rules/windows.json").windows;
+const COVERAGE = rd("docs/m3/rules/coverage.json").exams;
+const EXAMS = rd("public/data/jobs/exams.json");
+const TODAY = "2026-11-19";
+const CTX = { rules: RULES, windows: WINDOWS, coverage: COVERAGE, today: TODAY };
+const exam = (slug) => EXAMS.find((e) => e.slug === slug);
+const profile = (over = {}) => ({ ...E.emptyProfile(new Date("2026-11-19T00:00:00Z")), ...over });
+const ev = (slug, p) => E.evaluateExam(exam(slug), p, CTX);
+
+// ---------------------------------------------------------------- dates
+test("ageOn: birthday boundary and leap day", () => {
+  assert.equal(E.ageOn("1980-01-01", "2024-01-01"), 44);
+  assert.equal(E.ageOn("1980-01-02", "2024-01-01"), 43);
+  assert.equal(E.ageOn("2000-02-29", "2026-02-28"), 25);
+  assert.equal(E.ageOn("2000-02-29", "2026-03-01"), 26);
+  assert.equal(E.ageOn(null, "2024-01-01"), null);
+  assert.equal(E.ageOn("2000-13-01", "2024-01-01"), null);
+});
+
+test("istDate returns an India-time calendar day", () => {
+  // 2026-11-18T20:00Z is already 2026-11-19 in Asia/Kolkata
+  assert.equal(E.istDate(new Date("2026-11-18T20:00:00Z")), "2026-11-19");
+});
+
+// ---------------------------------------------------------------- profile validation (offline import)
+test("validateProfile accepts a clean export and round-trips", () => {
+  const p = profile({ dob: "1990-05-05", highest_qualification: "graduate", domicile: "wb", category: "general" });
+  const r = E.validateProfile(JSON.parse(JSON.stringify(p)));
+  assert.equal(r.ok, true);
+  assert.deepEqual(r.value.dob, "1990-05-05");
+});
+
+test("validateProfile rejects wrong schema, future dob, bad enums and bad percentages", () => {
+  assert.equal(E.validateProfile({ schema: "x", schema_version: 1 }).ok, false);
+  assert.equal(E.validateProfile({ schema: E.PROFILE_SCHEMA, schema_version: 2 }).ok, false);
+  assert.equal(E.validateProfile(profile({ dob: "2999-01-01" })).ok, false);
+  assert.equal(E.validateProfile(profile({ highest_qualification: "PhD-ish" })).ok, false);
+  assert.equal(E.validateProfile(profile({ graduation_percent: 140 })).ok, false);
+  assert.equal(E.validateProfile(profile({ category: "martian" })).ok, false);
+  assert.equal(E.validateProfile("not an object").ok, false);
+});
+
+test("validateProfile warns on unknown fields and keeps only known keys", () => {
+  const r = E.validateProfile({ ...profile(), email: "a@b.c" });
+  assert.equal(r.ok, true);
+  assert.ok(r.warnings.some((w) => w.includes("email")));
+  assert.equal("email" in r.value, false, "personal fields outside the schema must not be kept");
+});
+
+test("validateProfile reports unknown preference slugs as warnings, not errors", () => {
+  const r = E.validateProfile(profile({ preferences: ["misc-services", "no-such-exam"] }), EXAMS.map((e) => e.slug));
+  assert.equal(r.ok, true);
+  assert.ok(r.warnings.some((w) => w.includes("no-such-exam")));
+});
+
+// ---------------------------------------------------------------- misc-services (age + relaxation + qualification)
+const misc = (dob, extra = {}) => profile({ dob, highest_qualification: "graduate", ...extra });
+test("misc-services age: 44 on 01.01.2024 passes, 45 fails for general", () => {
+  assert.equal(ev("misc-services", misc("1980-01-01", { category: "general", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "pass");
+  assert.equal(ev("misc-services", misc("1979-01-01", { category: "general", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "fail");
+});
+
+test("misc-services relaxation: SC/ST and OBC-NCL only for West Bengal domicile", () => {
+  const sc49wb = ev("misc-services", misc("1975-01-01", { category: "sc", domicile: "wb" }));
+  assert.equal(sc49wb.criteria.find((c) => c.criterion === "age").result, "pass");
+  const sc49other = ev("misc-services", misc("1975-01-01", { category: "sc", domicile: "other" }));
+  assert.equal(sc49other.criteria.find((c) => c.criterion === "age").result, "fail");
+  assert.equal(ev("misc-services", misc("1976-12-31", { category: "obc_ncl", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "pass");
+  assert.equal(ev("misc-services", misc("1976-12-31", { category: "obc_ncl", domicile: "other" })).criteria.find((c) => c.criterion === "age").result, "fail");
+});
+
+test("misc-services PwBD upper limit is 45 regardless of domicile", () => {
+  assert.equal(ev("misc-services", misc("1978-12-31", { category: "pwbd", domicile: "other" })).criteria.find((c) => c.criterion === "age").result, "pass");
+  assert.equal(ev("misc-services", misc("1977-12-31", { category: "pwbd", domicile: "other" })).criteria.find((c) => c.criterion === "age").result, "fail", "46 on 01.01.2024 exceeds 45");
+});
+
+test("misc-services: over the limit with no category asks for category, not 'not eligible'", () => {
+  const r = ev("misc-services", misc("1975-01-01"));
+  const age = r.criteria.find((c) => c.criterion === "age");
+  assert.equal(age.result, "missing");
+  assert.equal(r.verdict, "potentially_eligible");
+  assert.ok(r.missing.includes("category"));
+});
+
+test("misc-services qualification: madhyamik is NOT eligible on a verified rule", () => {
+  const r = ev("misc-services", profile({ dob: "1990-01-01", highest_qualification: "madhyamik", category: "general", domicile: "wb" }));
+  assert.equal(r.verdict, "not_eligible");
+  assert.ok(r.criteria.some((c) => c.criterion === "qualification" && c.result === "fail"));
+});
+
+test("misc-services: full profile is eligible on the rule, but the window is closed so it is not in apply-today", () => {
+  const r = ev("misc-services", misc("1990-01-01", { category: "general", domicile: "wb" }));
+  assert.equal(r.verdict, "eligible");
+  assert.equal(r.window.state, "CLOSED");
+  assert.equal(E.applyToday([r]).length, 0);
+});
+
+test("empty profile: misc-services is potentially eligible with explicit missing fields, never not-eligible", () => {
+  const r = ev("misc-services", E.emptyProfile());
+  assert.equal(r.verdict, "potentially_eligible");
+  assert.ok(r.missing.length > 0);
+});
+
+// ---------------------------------------------------------------- SET (percentage + PG + unverified subject)
+test("SET: 55% threshold for general; 50% for OBC-NCL; subject always flagged", () => {
+  const g = ev("set", profile({ highest_qualification: "post_graduate", masters_percent: 52, category: "general" }));
+  assert.equal(g.criteria.find((c) => c.id === "elig.set.qualification").result, "fail");
+  assert.equal(g.verdict, "not_eligible");
+  const o = ev("set", profile({ highest_qualification: "post_graduate", masters_percent: 52, category: "obc_ncl" }));
+  const q = o.criteria.find((c) => c.id === "elig.set.qualification");
+  assert.equal(q.result, "pass");
+  assert.ok(q.unverified.length >= 1, "subject match is an unverified condition");
+  assert.notEqual(o.verdict, "eligible", "an unverified subject condition blocks a plain 'eligible'");
+});
+
+test("SET: a graduate without a Master's is not eligible; a Master's percentage counts as a Master's", () => {
+  assert.equal(ev("set", profile({ highest_qualification: "graduate", has_masters: false, category: "general" })).verdict, "not_eligible");
+  assert.equal(ev("set", profile({ highest_qualification: "graduate", masters_percent: 80, category: "general" })).criteria.find((c) => c.id === "elig.set.qualification").result, "pass");
+  const pursuing = ev("set", profile({ highest_qualification: "graduate", pursuing_post_graduate: true, category: "general" }));
+  assert.notEqual(pursuing.verdict, "not_eligible");
+  assert.equal(pursuing.criteria.find((c) => c.id === "elig.set.qualification").result, "unknown");
+});
+
+test("SET age: no limit stated for recruitment is unknown, never a pass", () => {
+  const r = ev("set", profile({ dob: "1950-01-01", highest_qualification: "post_graduate", masters_percent: 70, category: "general" }));
+  assert.equal(r.criteria.find((c) => c.id === "elig.set.age").result, "unknown");
+  assert.notEqual(r.verdict, "eligible");
+});
+
+// ---------------------------------------------------------------- SLST (reference date not established; IX-X qualification)
+test("SLST age is UNKNOWN because the advertisement year is not established (not assumed)", () => {
+  const r = ev("slst", profile({ dob: "1995-01-01", highest_qualification: "graduate", graduation_percent: 60, has_bed: true }));
+  const age = r.criteria.find((c) => c.id === "elig.slst.age");
+  assert.equal(age.result, "unknown");
+  assert.match(age.reason, /not established/);
+  assert.notEqual(r.verdict, "eligible");
+});
+
+test("SLST IX–X: graduate 50% with B.Ed passes; without B.Ed and no B.A.Ed fails", () => {
+  const ok = ev("slst", profile({ highest_qualification: "graduate", graduation_percent: 55, has_bed: true, has_baed_or_bsced: false }));
+  assert.equal(ok.criteria.find((c) => c.id === "elig.slst.qualification.ix_x").result, "pass");
+  const no = ev("slst", profile({ highest_qualification: "graduate", graduation_percent: 55, has_bed: false, has_baed_or_bsced: false }));
+  assert.equal(no.criteria.find((c) => c.id === "elig.slst.qualification.ix_x").result, "fail");
+  assert.equal(no.verdict, "not_eligible");
+});
+
+test("SLST IX–X: B.A.Ed route passes even without B.Ed", () => {
+  const r = ev("slst", profile({ highest_qualification: "graduate", graduation_percent: 40, has_bed: false, has_baed_or_bsced: true }));
+  assert.equal(r.criteria.find((c) => c.id === "elig.slst.qualification.ix_x").result, "pass");
+});
+
+test("SLST XI–XII is CANNOT BE DETERMINED and never fails", () => {
+  const r = ev("slst", profile({ highest_qualification: "madhyamik" }));
+  const x = r.criteria.find((c) => c.id === "elig.slst.qualification.xi_xii");
+  assert.equal(x.result, "unknown", "a rule with no structured form is unknown, shown as unknown");
+  assert.ok(r.unknown.some((u) => u.id === "elig.slst.qualification.xi_xii"));
+});
+
+// ---------------------------------------------------------------- undetermined and conflicts
+test("exam with no official rule is UNDETERMINED for any profile, including a strong one", () => {
+  const strong = profile({ dob: "1995-01-01", highest_qualification: "post_graduate", masters_percent: 90, category: "general", domicile: "wb", has_bed: true, graduation_percent: 80 });
+  for (const slug of ["coop-bank", "forest-service", "mvi", "kps"]) {
+    assert.equal(ev(slug, strong).verdict, "undetermined", slug);
+  }
+});
+
+test("upper-primary-tet (recruitment-scope rule only) is UNDETERMINED for the TET itself", () => {
+  assert.equal(ev("upper-primary-tet", profile({ dob: "1995-01-01", highest_qualification: "graduate" })).verdict, "undetermined");
+});
+
+test("a CONFLICTING rule is unknown, never a verdict", () => {
+  const fake = [{ id: "x", exam_slug: "t", criterion: "age", verification: "CONFLICTING", structured: { kind: "age", min: 20, max: 27 }, source: {}, cycle: { reference_date: "2026-01-01" } }];
+  const r = E.evaluateExam({ slug: "t", name: "T" }, profile({ dob: "2000-01-01" }), { rules: fake, windows: [], coverage: [], today: TODAY });
+  assert.equal(r.verdict, "undetermined");
+  assert.equal(r.criteria[0].result, "unknown");
+});
+
+test("directory patterns are never in the verdict: prb-si conflict stays out of criteria", () => {
+  const r = ev("prb-si", profile({ dob: "1990-01-01", highest_qualification: "graduate" }));
+  assert.equal(r.verdict, "undetermined");
+  assert.equal(r.criteria.length, 0);
+});
+
+test("a 'notice' record is not a criterion", () => {
+  const r = ev("misc-services", misc("1990-01-01", { category: "general", domicile: "wb" }));
+  assert.equal(r.criteria.some((c) => c.id === "elig.misc-services.age.amendment"), false);
+});
+
+// ---------------------------------------------------------------- windows, apply-today, ranking, calendar
+test("windowState: not published, closed, upcoming and open", () => {
+  assert.equal(E.windowState("coop-bank", WINDOWS, TODAY).state, "NOT PUBLISHED");
+  assert.equal(E.windowState("misc-services", WINDOWS, TODAY).state, "CLOSED");
+  const ws = [{ id: "a", exam_slug: "t", open: "2027-01-01", close: "2027-02-01", source: {} }];
+  assert.equal(E.windowState("t", ws, TODAY).state, "UPCOMING");
+  const os = [{ id: "b", exam_slug: "t", open: null, close: "2026-12-01", source: {} }];
+  const o = E.windowState("t", os, TODAY);
+  assert.equal(o.state, "OPEN");
+  assert.equal(o.openPublished, false, "an open window without a published opening date is flagged, not invented");
+});
+
+test("apply-today contains only eligible exams with an OPEN window", () => {
+  const eligibleOpen = { verdict: "eligible", name: "B", window: { state: "OPEN", close: "2026-12-01" } };
+  const eligibleClosed = { verdict: "eligible", name: "A", window: { state: "CLOSED", close: "2026-01-01" } };
+  const potentialOpen = { verdict: "potentially_eligible", name: "C", window: { state: "OPEN", close: "2026-12-01" } };
+  const list = E.applyToday([eligibleOpen, eligibleClosed, potentialOpen]);
+  assert.deepEqual(list.map((x) => x.name), ["B"]);
+});
+
+test("apply-today is empty for the real data today (no exam has an eligible verdict and an open window)", () => {
+  const p = profile({ dob: "1990-01-01", highest_qualification: "post_graduate", masters_percent: 80, category: "general", domicile: "wb", graduation_percent: 70, has_bed: true, has_baed_or_bsced: true });
+  const all = EXAMS.map((e) => E.evaluateExam(e, p, CTX));
+  assert.equal(E.applyToday(all).length, 0);
+});
+
+test("rankAll puts eligible first and undetermined before not-eligible", () => {
+  const a = { verdict: "not_eligible", name: "A", window: { close: null } };
+  const b = { verdict: "undetermined", name: "B", window: { close: null } };
+  const c = { verdict: "eligible", name: "C", window: { close: "2027-01-01" } };
+  assert.deepEqual(E.rankAll([a, b, c]).map((x) => x.name), ["C", "B", "A"]);
+});
+
+test("calendar: only published dates within the next 12 months, sorted, with sources", () => {
+  const cal = E.calendarEvents(WINDOWS, RULES, TODAY, 12);
+  assert.ok(cal.length > 0);
+  for (const e of cal) {
+    assert.ok(e.date >= TODAY && e.date < E.addMonths(TODAY, 12), e.date);
+    assert.ok(e.source, "every event cites its source");
+  }
+  assert.deepEqual(cal.map((e) => e.date), [...cal.map((e) => e.date)].sort());
+  assert.ok(!cal.some((e) => e.date < TODAY), "no past event");
+});
+
+test("calendar does not invent dates: the 2026-06-09 misc-services close is past and excluded", () => {
+  assert.equal(E.calendarEvents(WINDOWS, RULES, TODAY, 12).some((e) => e.date === "2026-06-09"), false);
+});
+
+test("addMonths handles year rollover", () => {
+  assert.equal(E.addMonths("2026-11-19", 12), "2027-11-19");
+  assert.equal(E.addMonths("2026-11-19", 3), "2027-02-19");
+});
+
+// ---------------------------------------------------------------- journey
+test("journey has the seven stages in order and never invents an apply, admit or result date", () => {
+  const r = ev("coop-bank", E.emptyProfile());
+  const j = E.journey(exam("coop-bank"), r, null, {}, TODAY);
+  assert.deepEqual(j.map((s) => s.stage), E.STAGES);
+  assert.equal(j.find((s) => s.stage === "Admit").state, "unknown");
+  assert.equal(j.find((s) => s.stage === "Result").state, "unknown");
+});
+
+test("journey shows user-entered milestones as the user's entry, not as published", () => {
+  const r = ev("misc-services", E.emptyProfile());
+  const j = E.journey(exam("misc-services"), r, null, { "misc-services": { applied_on: "2026-05-01", result_on: "2026-12-01" } }, TODAY);
+  assert.match(j.find((s) => s.stage === "Result").text, /recorded by you/);
+  assert.equal(j.find((s) => s.stage === "Next step").text, "Result recorded. Check the official notice for the next stage.");
+});
+
+// ---------------------------------------------------------------- data integrity of the committed files
+test("every rule has a valid verification state, a cycle label and a source URL on an official host", () => {
+  const states = rd("docs/m3/rules/rules.json").verification_states;
+  const hosts = ["psc.wb.gov.in", "wbcsc.org.in", "westbengalssc.com", "mscwb.org", "prb.wb.gov.in", "wbbeprimary.org", "wbsedcl.in"];
+  for (const r of RULES) {
+    assert.ok(states.includes(r.verification), r.id);
+    assert.ok(r.cycle?.label, r.id);
+    assert.ok(r.source?.url, r.id);
+    assert.ok(hosts.some((h) => new URL(r.source.url).host.endsWith(h)), `${r.id} host ${new URL(r.source.url).host}`);
+  }
+});
+
+test("every retained file's SHA-256 matches the value recorded in the rule", async () => {
+  const { createHash } = await import("node:crypto");
+  for (const r of RULES.filter((x) => x.source?.file)) {
+    const got = createHash("sha256").update(readFileSync(join(ROOT, r.source.file))).digest("hex");
+    assert.equal(got, r.source.sha256, r.id);
+  }
+});
+
+test("every exam in exams.json has exactly one coverage row", () => {
+  assert.equal(COVERAGE.length, EXAMS.length);
+  for (const e of EXAMS) assert.equal(COVERAGE.filter((c) => c.exam_slug === e.slug).length, 1, e.slug);
+});
+
+test("every window and rule references an existing exam or is explicitly unlinked", () => {
+  const slugs = new Set(EXAMS.map((e) => e.slug));
+  for (const w of WINDOWS) if (w.exam_slug) assert.ok(slugs.has(w.exam_slug), w.id);
+  for (const r of RULES) assert.ok(slugs.has(r.exam_slug), r.id);
+});

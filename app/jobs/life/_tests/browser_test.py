@@ -1,0 +1,162 @@
+"""M3 Life Engine — browser tests (Chromium via Playwright). Real clicks, real localStorage.
+
+Run:  python3 app/jobs/life/_tests/browser_test.py http://127.0.0.1:8790
+(serve public/ first:  python3 -m http.server 8790 --directory public)
+
+Checks: empty state; save profile; verdicts; closed window; import rejects bad files and keeps the
+saved profile; valid import; export; delete; no request leaves the origin; no console errors.
+"""
+import json, sys, tempfile, os
+from playwright.sync_api import sync_playwright
+
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8790").rstrip("/")
+results = []
+def check(name, cond, detail=""):
+    results.append((name, bool(cond), detail))
+    print(("PASS " if cond else "FAIL ") + name + ("" if cond else f"  [{detail}]"))
+
+GOOD_PROFILE = {
+    "schema": "apexia.life.profile", "schema_version": 1, "dob": "1990-06-15",
+    "domicile": "wb", "category": "general", "highest_qualification": "graduate",
+    "graduation_percent": 62, "masters_percent": None, "has_masters": False,
+    "pursuing_post_graduate": False, "pg_subject": "", "has_bed": True, "has_baed_or_bsced": False,
+    "preferences": ["misc-services"], "milestones": {},
+}
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    ctx = browser.new_context(accept_downloads=True)
+    page = ctx.new_page()
+    origins, console_errors = set(), []
+    page.on("request", lambda r: origins.add(r.url.split("/")[2] if "://" in r.url else r.url))
+    page.on("console", lambda m: console_errors.append(m.text) if m.type == "error" else None)
+    page.on("pageerror", lambda e: console_errors.append(str(e)))
+
+    # 1. empty state on the dashboard
+    page.goto(f"{BASE}/jobs/life/")
+    page.wait_for_selector("#exam-list ul", timeout=15000)
+    check("dashboard: empty state says create a profile",
+          "Create a profile to see which examinations" in page.inner_text("#apply-today-body"))
+    check("dashboard: all 35 exams listed", page.locator("#exam-list li.life-row").count() == 35,
+          page.locator("#exam-list li.life-row").count())
+
+    # 2. profile page: save a profile through the form
+    page.goto(f"{BASE}/jobs/life/profile/")
+    page.wait_for_selector("#profile-form")
+    page.fill("input[name=dob]", GOOD_PROFILE["dob"])
+    page.select_option("select[name=domicile]", "wb")
+    page.select_option("select[name=category]", "general")
+    page.select_option("select[name=highest_qualification]", "graduate")
+    page.fill("input[name=graduation_percent]", "62")
+    page.select_option("select[name=has_masters]", "false")
+    page.select_option("select[name=has_bed]", "true")
+    page.select_option("select[name=has_baed_or_bsced]", "false")
+    page.check("#pref-list input[value=misc-services]")
+    page.click("#profile-form button[type=submit]")
+    page.wait_for_function("document.querySelector('#life-status').textContent.includes('saved')", timeout=5000)
+    stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')") or "null")
+    check("profile: saved to localStorage with schema v1",
+          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 1)
+    check("profile: dob stored", stored and stored.get("dob") == "1990-06-15", stored)
+
+    # 3. exam page: misc-services should be eligible on the rules, closed window, not on apply-today
+    page.goto(f"{BASE}/jobs/life/exam/misc-services/")
+    page.wait_for_function("document.querySelector('#your-verdict .life-verdict-body .life-chip')", timeout=10000)
+    verdict = page.inner_text("#your-verdict .life-verdict-body .life-chip")
+    check("exam: misc-services is 'Eligible on the rules' for this profile", "Eligible" in verdict, verdict)
+    journey = page.inner_text("#journey")
+    check("journey: seven stages present in order",
+          all(s in journey for s in ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"]))
+    check("journey: closed window stated, not invented as open", "Applications closed on 2026-06-09" in journey, journey[:300])
+
+    page.goto(f"{BASE}/jobs/life/")
+    page.wait_for_selector("#exam-list ul")
+    today_txt = page.inner_text("#apply-today-body")
+    check("apply-today: closed exam is NOT listed", "Misc" not in today_txt and "Miscellaneous" not in today_txt, today_txt)
+    check("apply-today: empty state explains why", "None today" in today_txt, today_txt)
+    # filter 'Eligible' shows misc-services only
+    page.click("[data-filter=eligible]")
+    rows = page.locator("#exam-list li.life-row").count()
+    check("filter: 'Eligible' shows the one eligible exam", rows == 1, rows)
+
+    # 4. milestones on the exam page are the user's entries
+    page.goto(f"{BASE}/jobs/life/exam/misc-services/")
+    page.wait_for_selector("#milestone-form")
+    page.fill("#milestone-form input[name=applied_on]", "2026-05-30")
+    page.click("#milestone-form button[type=submit]")
+    page.wait_for_function("document.querySelector('#life-status').textContent.includes('dates are saved')", timeout=5000)
+    page.reload(); page.wait_for_selector("#journey li")
+    check("milestone: next step reflects the user's application entry",
+          "Application recorded" in page.inner_text("#journey"), page.inner_text("#journey")[-200:])
+    stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')"))
+    check("milestone: stored under the profile's milestones", stored["milestones"].get("misc-services", {}).get("applied_on") == "2026-05-30")
+
+    # 5. import: invalid JSON, wrong schema and future dob are rejected; saved profile unchanged
+    before = page.evaluate("localStorage.getItem('apexia.life.profile.v1')")
+    tmp = tempfile.mkdtemp()
+    bad = os.path.join(tmp, "bad.json"); open(bad, "w").write("{not json")
+    wrong = os.path.join(tmp, "wrong.json"); open(wrong, "w").write(json.dumps({"schema": "other", "schema_version": 1}))
+    future = os.path.join(tmp, "future.json"); open(future, "w").write(json.dumps({**GOOD_PROFILE, "dob": "2999-01-01"}))
+    page.goto(f"{BASE}/jobs/life/profile/")
+    page.wait_for_selector("#import-file")
+    for name, f in [("invalid JSON", bad), ("wrong schema", wrong), ("future dob", future)]:
+        page.set_input_files("#import-file", f)
+        page.wait_for_function("document.querySelector('#io-messages').textContent.length > 0", timeout=5000)
+        msg = page.inner_text("#io-messages")
+        check(f"import rejects {name} and says so", "NOT imported" in msg or "not valid JSON" in msg, msg)
+    check("import: saved profile unchanged after rejected files",
+          page.evaluate("localStorage.getItem('apexia.life.profile.v1')") == before)
+
+    # 6. export produces a JSON download that validates
+    with page.expect_download() as dl:
+        page.click("#export-btn")
+    path = dl.value.path()
+    exported = json.load(open(path))
+    check("export: downloads a JSON profile with schema v1",
+          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 1)
+
+    # 7. import a valid file (round trip) — confirm dialog accepted
+    page.once("dialog", lambda d: d.accept())
+    good = os.path.join(tmp, "good.json"); open(good, "w").write(json.dumps(exported))
+    page.set_input_files("#import-file", good)
+    page.wait_for_function("document.querySelector('#io-messages').textContent.includes('Imported')", timeout=5000)
+    check("import: valid file accepted after confirmation", True)
+
+    # 8. delete the profile (confirm dialog)
+    page.once("dialog", lambda d: d.accept())
+    page.click("#clear-btn")
+    page.wait_for_function("document.querySelector('#io-messages').textContent.includes('deleted')", timeout=5000)
+    check("delete: profile removed from localStorage", page.evaluate("localStorage.getItem('apexia.life.profile.v1')") is None)
+
+    # 9. empty profile: the dashboard says 'potentially eligible', never 'not eligible'
+    page.goto(f"{BASE}/jobs/life/")
+    page.wait_for_selector("#exam-list ul")
+    page.evaluate("localStorage.setItem('apexia.life.profile.v1', JSON.stringify({schema:'apexia.life.profile',schema_version:1,dob:null,domicile:null,category:null,highest_qualification:null,graduation_percent:null,masters_percent:null,has_masters:null,pursuing_post_graduate:null,pg_subject:'',has_bed:null,has_baed_or_bsced:null,preferences:[],milestones:{}}))")
+    page.reload(); page.wait_for_selector("#exam-list ul")
+    text = page.inner_text("#exam-list")
+    check("missing data: no exam is shown 'Not eligible' from an empty profile", "Not eligible on a rule" not in text, text[:200])
+    check("missing data: 'Add to check' prompts appear", "Add to check" in text)
+
+    # 10. invalid stored profile is reported, not silently overwritten
+    page.evaluate("localStorage.setItem('apexia.life.profile.v1', '{bad')")
+    page.reload(); page.wait_for_selector("#profile-summary")
+    check("invalid stored profile: reported on dashboard", "has errors and was not used" in page.inner_text("#profile-summary"))
+    check("invalid stored profile: kept (not overwritten)", page.evaluate("localStorage.getItem('apexia.life.profile.v1')") == "{bad")
+
+    # 11. calendar renders published dates only
+    page.goto(f"{BASE}/jobs/life/calendar/")
+    page.wait_for_selector("#cal-body")
+    cal = page.inner_text("#cal-body")
+    check("calendar: shows a published vacancy deadline (2026-12-03)", "2026-12-03" in cal, cal[:200])
+    check("calendar: no past date in the 12-month list", "2026-06-09" not in cal.split("Past")[0])
+
+    # 12. zero third-party requests and no console errors across the session
+    allowed = {"127.0.0.1:8790", "localhost:8790", "127.0.0.1", "localhost"}
+    third = sorted(o for o in origins if o and o not in allowed and not o.startswith("data:") and not o.startswith("blob:"))
+    check("privacy: no request left the origin", not third, third)
+    check("console: no errors", not console_errors, console_errors[:3])
+    browser.close()
+
+failed = [r for r in results if not r[1]]
+print(f"\n{len(results) - len(failed)}/{len(results)} checks passed")
+sys.exit(1 if failed else 0)

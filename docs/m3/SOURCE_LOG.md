@@ -19,3 +19,8 @@ Rule: only official government or commission sources. Third-party sites were sea
 Blocked official hosts (PRB, Police, High Court, WBPSC legacy, WBBPE) must be retried. These are the sources for the jail-warder, excise-constable, fire-operator, HC group D, HC clerical, HC LDC and HC stenographer exams.
 
 Third-party pages seen in search (not evidence): rrbapply.in, news18.com, dajobb.com, e-apply.in, toppersexam.com, sarkari-info.com, byjusexamprep.com, eduetc.com, scribd.com. They conflict with each other (for example Forest Service 2018 vs 2024; Jail Warder age 18–27 vs 18–27 with different dates). Not used.
+
+## Session addendum (2026-11-19, step 2 build)
+- prb.wb.gov.in uploads (176493813372337.pdf): HTTP 500 again on retry. Not a source. Recorded as NOT ACCESSIBLE.
+- notices/SHA256SUMS.txt re-verified with `sha256sum -c`: set-27-advt-2025.pdf OK, wbssc-rules-2025-appointment.pdf OK.
+- SET mapped to exams.json slug `set` (rule record in rules.json; criteria: Master's 55%/50%; no age limit).

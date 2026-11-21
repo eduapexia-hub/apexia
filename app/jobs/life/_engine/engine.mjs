@@ -1,0 +1,346 @@
+// APEXIA · M3 Life Engine — pure logic (no DOM, no network, no storage).
+// Used by the browser (copied to /jobs/assets/life-engine.mjs) and by node:test.
+//
+// Verdicts (per exam, for one profile):
+//   not_eligible        a verified rule is failed by a value the candidate has given
+//   eligible            every evaluable criterion passes; nothing unknown, missing or unverified
+//   potentially_eligible no criterion fails, but some are missing from the profile, unknown
+//                       to Apexia, or unverified. Never "not eligible" for missing data.
+//   undetermined        no evaluable official criterion exists for this exam
+//
+// Rule evidence states come from docs/m3/rules/rules.json verbatim:
+//   VERIFIED | PARTIALLY VERIFIED | CONFLICTING | NOT PUBLISHED | NOT ACCESSIBLE | CANNOT BE DETERMINED
+// A rule with CANNOT BE DETERMINED, or with no structured payload, is 'unknown', never pass or fail.
+
+export const PROFILE_SCHEMA = "apexia.life.profile";
+export const PROFILE_VERSION = 1;
+export const VERDICTS = ["eligible", "potentially_eligible", "not_eligible", "undetermined"];
+export const QUAL_LEVELS = ["below_madhyamik", "madhyamik", "higher_secondary", "graduate", "post_graduate", "phd"];
+export const CATEGORIES = ["general", "ews", "sc", "st", "obc_ncl", "pwbd", "transgender"];
+const QUAL_RANK = Object.fromEntries(QUAL_LEVELS.map((q, i) => [q, i]));
+const DOMICILES = ["wb", "other"];
+const TODAY_FALLBACK = "1970-01-01";
+
+const isISODate = (s) => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + "T00:00:00Z"));
+const toNum = (v) => (typeof v === "number" && Number.isFinite(v) ? v : null);
+
+// ---------------------------------------------------------------- profile
+export function emptyProfile(now = new Date()) {
+  return {
+    schema: PROFILE_SCHEMA,
+    schema_version: PROFILE_VERSION,
+    updated_at: now.toISOString(),
+    dob: null,
+    domicile: null,
+    category: null,
+    highest_qualification: null,
+    graduation_percent: null,
+    masters_percent: null,
+    has_masters: null,
+    pursuing_post_graduate: null,
+    pg_subject: "",
+    has_bed: null,
+    has_baed_or_bsced: null,
+    preferences: [],
+    milestones: {},
+  };
+}
+
+const MILESTONE_KEYS = ["applied_on", "admit_card_on", "exam_on", "result_on"];
+
+// Returns { ok, errors, warnings, value }. Unknown keys are dropped and reported, never silently kept.
+export function validateProfile(input, knownSlugs = null) {
+  const errors = [];
+  const warnings = [];
+  if (!input || typeof input !== "object" || Array.isArray(input)) {
+    return { ok: false, errors: ["profile must be a JSON object"], warnings, value: null };
+  }
+  if (input.schema !== PROFILE_SCHEMA) errors.push(`schema must be "${PROFILE_SCHEMA}"`);
+  if (input.schema_version !== PROFILE_VERSION) errors.push(`unsupported schema_version ${JSON.stringify(input.schema_version)} (this build reads ${PROFILE_VERSION})`);
+  const base = emptyProfile();
+  const v = { ...base, updated_at: typeof input.updated_at === "string" ? input.updated_at : base.updated_at };
+  if (input.dob !== null && input.dob !== undefined) {
+    if (!isISODate(input.dob)) errors.push("dob must be YYYY-MM-DD");
+    else if (input.dob > new Date().toISOString().slice(0, 10)) errors.push("dob cannot be in the future");
+    else v.dob = input.dob;
+  }
+  if (input.domicile != null) { if (DOMICILES.includes(input.domicile)) v.domicile = input.domicile; else errors.push("domicile must be wb or other"); }
+  if (input.category != null) { if (CATEGORIES.includes(input.category)) v.category = input.category; else errors.push("category is not recognised"); }
+  if (input.highest_qualification != null) { if (QUAL_LEVELS.includes(input.highest_qualification)) v.highest_qualification = input.highest_qualification; else errors.push("highest_qualification is not recognised"); }
+  for (const k of ["graduation_percent", "masters_percent"]) {
+    if (input[k] != null) {
+      const n = toNum(input[k]);
+      if (n === null || n < 0 || n > 100) errors.push(`${k} must be a number from 0 to 100`); else v[k] = n;
+    }
+  }
+  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced"]) {
+    if (input[k] != null) { if (typeof input[k] === "boolean") v[k] = input[k]; else errors.push(`${k} must be true or false`); }
+  }
+  if (input.pg_subject != null) {
+    if (typeof input.pg_subject === "string" && input.pg_subject.length <= 80) v.pg_subject = input.pg_subject.trim();
+    else errors.push("pg_subject must be text up to 80 characters");
+  }
+  if (input.preferences != null) {
+    if (!Array.isArray(input.preferences) || input.preferences.some((s) => typeof s !== "string")) errors.push("preferences must be a list of exam slugs");
+    else {
+      const uniq = [...new Set(input.preferences)];
+      const unknown = knownSlugs ? uniq.filter((s) => !knownSlugs.includes(s)) : [];
+      if (unknown.length) warnings.push(`preferences not in this catalogue (kept, not shown): ${unknown.join(", ")}`);
+      v.preferences = uniq.slice(0, 100);
+    }
+  }
+  if (input.milestones != null) {
+    if (typeof input.milestones !== "object" || Array.isArray(input.milestones)) errors.push("milestones must be an object keyed by exam slug");
+    else {
+      for (const [slug, m] of Object.entries(input.milestones)) {
+        if (!m || typeof m !== "object") { errors.push(`milestones.${slug} must be an object`); continue; }
+        const clean = {};
+        for (const k of MILESTONE_KEYS) {
+          if (m[k] == null) continue;
+          if (isISODate(m[k])) clean[k] = m[k]; else errors.push(`milestones.${slug}.${k} must be YYYY-MM-DD`);
+        }
+        if (m.note && typeof m.note === "string") clean.note = m.note.slice(0, 200);
+        v.milestones[slug] = clean;
+      }
+    }
+  }
+  const extra = Object.keys(input).filter((k) => !(k in base) && !["schema", "schema_version"].includes(k));
+  if (extra.length) warnings.push(`unknown fields ignored: ${extra.join(", ")}`);
+  return { ok: errors.length === 0, errors, warnings, value: errors.length ? null : v };
+}
+
+// ---------------------------------------------------------------- dates
+export function ageOn(dob, refISO) {
+  if (!isISODate(dob) || !isISODate(refISO)) return null;
+  const [y1, m1, d1] = dob.split("-").map(Number);
+  const [y2, m2, d2] = refISO.split("-").map(Number);
+  let age = y2 - y1;
+  if (m2 < m1 || (m2 === m1 && d2 < d1)) age -= 1;
+  return age;
+}
+
+// India-time calendar date (yyyy-mm-dd) for an instant.
+export function istDate(now = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+}
+
+// ---------------------------------------------------------------- rules
+function upperLimitFor(structured, profile) {
+  let upper = structured.max;
+  const notes = [];
+  let relaxationUnknown = false;
+  for (const r of structured.relaxation || []) {
+    const catMatch = profile.category ? r.categories?.includes(profile.category) : null;
+    const domMatch = r.domicile ? (profile.domicile ? profile.domicile === r.domicile : null) : true;
+    if (catMatch === null || domMatch === null) { relaxationUnknown = true; continue; }
+    if (catMatch && domMatch) {
+      if (typeof r.extra_upper === "number") { upper = Math.max(upper, structured.max + r.extra_upper); notes.push(`+${r.extra_upper} years relaxation for ${profile.category}`); }
+      if (typeof r.hard_upper === "number") { upper = Math.max(upper, r.hard_upper); notes.push(`upper limit ${r.hard_upper} for ${profile.category}`); }
+    }
+  }
+  return { upper, notes, relaxationUnknown };
+}
+
+function evalAge(rule, profile) {
+  const s = rule.structured;
+  const ref = s.reference_date || rule.cycle?.reference_date || null;
+  if (s.min == null && s.max == null) return { result: "unknown", reason: `No age limit is stated for this recruitment (${s.recruitment_age || "not stated"}).` };
+  if (!ref) return { result: "unknown", reason: `The age reference date for this cycle is not established (rule: ${s.reference}). Apexia will not assume the advertisement year.` };
+  if (!profile.dob) return { result: "missing", reason: "Add your date of birth to check this." , needs: "dob" };
+  const age = ageOn(profile.dob, ref);
+  const { upper, notes, relaxationUnknown } = upperLimitFor(s, profile);
+  const lower = s.min ?? 0;
+  const basis = `age ${age} on ${ref}; allowed ${lower}–${upper}`;
+  if (age >= lower && age <= upper) return { result: "pass", reason: `You are ${age} on ${ref}; the limit is ${lower}–${upper}. ${notes.join("; ")}`.trim() };
+  if (age > upper && !profile.category && s.relaxation?.length) return { result: "missing", reason: `${basis}. Add your category: relaxation may apply.`, needs: "category" };
+  if (relaxationUnknown && age > upper) return { result: "missing", reason: `${basis}. Add your domicile and category to check relaxation.`, needs: "domicile" };
+  if (age < lower) return { result: "fail", reason: `You are ${age} on ${ref}; the minimum is ${lower}.` };
+  return { result: "fail", reason: `You are ${age} on ${ref}; the upper limit is ${upper}.` };
+}
+
+function evalPercent(rule, profile) {
+  const s = rule.structured;
+  const pgRank = QUAL_RANK.post_graduate;
+  // A Master's percentage or an explicit Master's flag is itself evidence of a Master's degree.
+  const hasPG = profile.has_masters === true || profile.masters_percent != null;
+  if (!profile.highest_qualification && !hasPG) return { result: "missing", reason: "Add your highest qualification to check this.", needs: "highest_qualification" };
+  const rank = hasPG ? Math.max(pgRank, QUAL_RANK[profile.highest_qualification] ?? 0) : QUAL_RANK[profile.highest_qualification];
+  if (rank < pgRank) {
+    if (profile.pursuing_post_graduate === true) return { result: "unknown", reason: "You are pursuing a Master's degree. Official rule: eligible only after passing at the required percentage within two years of the result." };
+    if (profile.has_masters === false) return { result: "fail", reason: "This requires a Master's degree or equivalent." };
+    if (profile.pursuing_post_graduate == null && profile.has_masters == null) return { result: "missing", reason: "Tell Apexia whether you hold or are pursuing a Master's degree.", needs: "has_masters" };
+    return { result: "fail", reason: "This requires a Master's degree or equivalent." };
+  }
+  if (profile.masters_percent == null) return { result: "missing", reason: "Add your Master's percentage to check this.", needs: "masters_percent" };
+  if (!profile.category) return { result: "missing", reason: "Add your category: the minimum percentage depends on it.", needs: "category" };
+  const level = s.levels.find((l) => l.categories.includes(profile.category));
+  if (!level) return { result: "unknown", reason: `No percentage threshold is stated for category ${profile.category}.` };
+  if (profile.masters_percent >= level.min_percent) return { result: "pass", reason: `Master's ${profile.masters_percent}% meets the ${level.min_percent}% minimum for ${profile.category}.` };
+  return { result: "fail", reason: `Master's ${profile.masters_percent}% is below the ${level.min_percent}% minimum for ${profile.category}.` };
+}
+
+function evalQualification(rule, profile) {
+  const s = rule.structured;
+  if (s.kind === "qualification" && s.min_level) {
+    if (!profile.highest_qualification) return { result: "missing", reason: "Add your highest qualification to check this.", needs: "highest_qualification" };
+    const ok = QUAL_RANK[profile.highest_qualification] >= QUAL_RANK[s.min_level];
+    return ok
+      ? { result: "pass", reason: `Your qualification (${profile.highest_qualification}) meets the minimum (${s.min_level} or equivalent).` }
+      : { result: "fail", reason: `Your highest qualification (${profile.highest_qualification}) is below the required ${s.min_level}.` };
+  }
+  if (s.kind === "qualification_any") {
+    const optA = [];
+    const needsA = [];
+    const pct = Math.max(profile.graduation_percent ?? -1, profile.masters_percent ?? -1);
+    const hasGrad = profile.highest_qualification && QUAL_RANK[profile.highest_qualification] >= QUAL_RANK.graduate;
+    if (!profile.highest_qualification) needsA.push("highest_qualification");
+    if (pct < 0) needsA.push("graduation_percent");
+    if (profile.has_bed == null) needsA.push("has_bed");
+    const aMet = hasGrad && pct >= 50 && profile.has_bed === true;
+    const aFalse = (profile.highest_qualification && !hasGrad) || (pct >= 0 && pct < 50) || profile.has_bed === false;
+    const bKnown = profile.has_baed_or_bsced != null;
+    const bMet = profile.has_baed_or_bsced === true;
+    if (aMet || bMet) return { result: "pass", reason: "You meet one of the stated routes: graduate/PG at 50% with B.Ed, or B.A.Ed/B.Sc.Ed." };
+    if (aFalse && bKnown && !bMet) return { result: "fail", reason: "You do not meet either stated route (graduate/PG at 50% with B.Ed, or B.A.Ed/B.Sc.Ed)." };
+    const need = [...needsA, ...(bKnown ? [] : ["has_baed_or_bsced"])];
+    return { result: "missing", reason: `Add ${need.join(", ")} to check this.`, needs: need[0] };
+  }
+  return { result: "unknown", reason: "This qualification rule has no structured form yet." };
+}
+
+// Evaluate one rule for one profile. Output keeps provenance so every line can cite its source.
+export function evaluateRule(rule, profile) {
+  const base = { id: rule.id, criterion: rule.criterion, verification: rule.verification, source: rule.source, cycle: rule.cycle?.label || null, advert_no: rule.cycle?.advert_no || null, unverified: [] };
+  if (rule.verification === "CANNOT BE DETERMINED" || rule.verification === "NOT PUBLISHED" || rule.verification === "NOT ACCESSIBLE" || !rule.structured) {
+    return { ...base, result: "unknown", reason: rule.reason || "No verified structured criterion is available for this rule." };
+  }
+  if (rule.verification === "CONFLICTING") return { ...base, result: "unknown", reason: "Sources conflict on this criterion; both values are shown in the record." };
+  if (rule.structured.kind === "notice") return { ...base, result: "notice", reason: "Notice, not a criterion." };
+  let out;
+  if (rule.structured.kind === "age") out = evalAge(rule, profile);
+  else if (rule.structured.kind === "percent_qualification") out = evalPercent(rule, profile);
+  else if (rule.structured.kind === "qualification" || rule.structured.kind === "qualification_any") out = evalQualification(rule, profile);
+  else out = { result: "unknown", reason: `Unsupported rule kind ${rule.structured.kind}.` };
+  if (rule.structured.unmodelled?.length) base.unverified.push(...rule.structured.unmodelled.map((u) => `Not checked by Apexia: ${u}`));
+  if (rule.structured.kind === "percent_qualification") base.unverified.push("Subject: must match the candidate's post-graduation subject (subject list not modelled).");
+  return { ...base, ...out };
+}
+
+// ---------------------------------------------------------------- exam verdict
+export function evaluateExam(exam, profile, ctx) {
+  const { rules, windows, today, coverage } = ctx;
+  const mine = rules.filter((r) => r.exam_slug === exam.slug);
+  // 'recruitment'-scope rules (e.g. a TET pass for a post) are context, not the exam's own eligibility.
+  // 'notice' records (dates, amendments) are not criteria.
+  const examRules = mine.filter((r) => r.scope !== "recruitment" && r.structured?.kind !== "notice");
+  const criteria = examRules.map((r) => evaluateRule(r, profile));
+  const evaluable = criteria.filter((c) => ["pass", "fail", "missing"].includes(c.result));
+  const fails = criteria.filter((c) => c.result === "fail");
+  const missing = criteria.filter((c) => c.result === "missing");
+  const unknown = criteria.filter((c) => c.result === "unknown");
+  const unverified = criteria.flatMap((c) => c.unverified);
+  let verdict;
+  if (fails.length) verdict = "not_eligible";
+  else if (evaluable.length === 0) verdict = "undetermined";
+  else if (criteria.every((c) => c.result === "pass") && unknown.length === 0 && unverified.length === 0) verdict = "eligible";
+  else verdict = "potentially_eligible";
+  const window = windowState(exam.slug, windows, today);
+  const cov = coverage.find((c) => c.exam_slug === exam.slug) || null;
+  const context = mine.filter((r) => r.scope === "recruitment").map((r) => ({ id: r.id, text: r.text, source: r.source }));
+  return {
+    slug: exam.slug,
+    name: exam.name,
+    verdict,
+    criteria,
+    missing: [...new Set(missing.map((m) => m.needs).filter(Boolean))],
+    unknown: unknown.map((u) => ({ id: u.id, reason: u.reason })),
+    unverified,
+    window,
+    coverage: cov?.coverage || "CANNOT BE DETERMINED",
+    context,
+  };
+}
+
+// ---------------------------------------------------------------- windows
+export function windowState(slug, windows, today) {
+  const ws = windows.filter((w) => w.exam_slug === slug);
+  if (!ws.length) return { state: "NOT PUBLISHED", close: null, open: null, sources: [] };
+  // earliest upcoming or open window first; if all closed, the latest closed
+  const sorted = [...ws].sort((a, b) => (a.close || "9999").localeCompare(b.close || "9999"));
+  const live = sorted.find((w) => w.close && w.close >= today);
+  const w = live || sorted[sorted.length - 1];
+  if (!w.close) return { state: "NOT PUBLISHED", close: null, open: w.open, sources: [w.source] };
+  if (w.close < today) return { state: "CLOSED", close: w.close, open: w.open, sources: [w.source], id: w.id };
+  if (w.open && today < w.open) return { state: "UPCOMING", close: w.close, open: w.open, sources: [w.source], id: w.id };
+  return { state: "OPEN", close: w.close, open: w.open, openPublished: !!w.open, sources: [w.source], id: w.id };
+}
+
+// ---------------------------------------------------------------- lists
+// Apply today: eligible AND an open published window. Nothing else.
+export function applyToday(results) {
+  return results
+    .filter((r) => r.verdict === "eligible" && r.window.state === "OPEN")
+    .sort((a, b) => a.window.close.localeCompare(b.window.close) || a.name.localeCompare(b.name));
+}
+
+const VERDICT_ORDER = { eligible: 0, potentially_eligible: 1, undetermined: 2, not_eligible: 3 };
+export function rankAll(results) {
+  return [...results].sort((a, b) =>
+    VERDICT_ORDER[a.verdict] - VERDICT_ORDER[b.verdict] ||
+    (a.window.close || "9999").localeCompare(b.window.close || "9999") ||
+    a.name.localeCompare(b.name));
+}
+
+// Calendar: published dates only, within [today, today + months).
+export function calendarEvents(windows, rules, today, months = 12) {
+  const end = addMonths(today, months);
+  const ev = [];
+  for (const w of windows) {
+    if (w.open) ev.push({ date: w.open, kind: "window opens", label: w.label, exam_slug: w.exam_slug, source: w.source });
+    if (w.close) ev.push({ date: w.close, kind: "closes", label: w.label, exam_slug: w.exam_slug, source: w.source });
+  }
+  for (const r of rules) {
+    if (r.cycle?.test_date) ev.push({ date: r.cycle.test_date, kind: "examination date", label: r.cycle.label, exam_slug: r.exam_slug, source: r.source });
+  }
+  return ev.filter((e) => e.date >= today && e.date < end).sort((a, b) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label));
+}
+
+export function addMonths(iso, n) {
+  const [y, m, d] = iso.split("-").map(Number);
+  const date = new Date(Date.UTC(y, m - 1 + n, d));
+  return date.toISOString().slice(0, 10);
+}
+
+// ---------------------------------------------------------------- journey
+// Seven stages per exam. Each stage states what is known and its source; nothing is inferred.
+export const STAGES = ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"];
+export function journey(exam, result, syllabus, milestones, today) {
+  const m = milestones?.[exam.slug] || {};
+  const stages = [];
+  stages.push({ stage: "Discover", state: "verified", text: `${exam.name}. Listed in the official Jobs data.` });
+  const qv = result.verdict;
+  stages.push({
+    stage: "Qualify",
+    state: qv === "eligible" ? "verified" : qv === "not_eligible" ? "blocked" : qv === "potentially_eligible" ? "partial" : "unknown",
+    text: { eligible: "Every checked criterion is met by your profile.", potentially_eligible: "Some criteria need your details or an official rule Apexia does not yet hold.", not_eligible: "A verified criterion is not met. See the explanation.", undetermined: "No verified eligibility rule is available for this exam yet." }[qv],
+  });
+  stages.push({ stage: "Prepare", state: syllabus?.topics ? "verified" : "unknown", text: syllabus?.topics ? `${syllabus.topics} topics published.` : "No topic-level syllabus is published in this record. Preparation hooks will attach here when topics are verified." });
+  const w = result.window;
+  stages.push({ stage: "Apply", state: w.state === "OPEN" ? "verified" : w.state === "NOT PUBLISHED" ? "unknown" : "closed", text: w.state === "NOT PUBLISHED" ? "No application window is published for this exam." : w.state === "CLOSED" ? `Applications closed on ${w.close}.` : w.state === "UPCOMING" ? `Opens ${w.open}; closes ${w.close}.` : `Open until ${w.close}${w.openPublished ? "" : " (opening date not published)"}.`, source: w.sources?.[0] || null });
+  stages.push({ stage: "Admit", state: m.admit_card_on ? "verified" : "unknown", text: m.admit_card_on ? `Admit card recorded by you on ${m.admit_card_on}.` : "No admit-card date is published for this exam." });
+  stages.push({ stage: "Result", state: m.result_on ? "verified" : "unknown", text: m.result_on ? `Result recorded by you on ${m.result_on}.` : "No result date is published for this exam." });
+  const next = nextStep(result, m, today);
+  stages.push({ stage: "Next step", state: "info", text: next });
+  return stages;
+}
+
+export function nextStep(result, m, today) {
+  if (m.result_on) return "Result recorded. Check the official notice for the next stage.";
+  if (m.admit_card_on) return "Admit card recorded. Keep it for the examination date once published.";
+  if (m.applied_on) return "Application recorded. Watch for the admit card; nothing more is published yet.";
+  if (result.verdict === "eligible" && result.window.state === "OPEN") return `Apply before ${result.window.close} on the official site.`;
+  if (result.verdict === "eligible") return "Eligible on the rules you have. Apply when a window is published.";
+  if (result.verdict === "potentially_eligible") return result.missing.length ? `Add ${result.missing.join(", ")} to your profile to check eligibility.` : "Check the official notice for criteria Apexia does not yet hold.";
+  if (result.verdict === "not_eligible") return "Not eligible on the rule shown. Other exams may fit your profile.";
+  return "No verified eligibility rule yet. Check the official notice.";
+}

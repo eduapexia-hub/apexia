@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your profile · Apexia Life Engine</title>
+<meta name="description" content="Stored only in this browser. Export it as a file to keep a copy or move it to another device. Leave any field blank if you do not want to share it; Ap">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="stylesheet" href="/jobs/assets/jobs.css">
+<link rel="stylesheet" href="/jobs/assets/life.css">
+<meta name="theme-color" content="#FFC400">
+</head>
+<body class="apexia-design life">
+<a class="jb-skip" href="#main">Skip to content</a>
+<header class="jb-top"><div class="jb-wrap">
+  <a class="jb-brand" href="/jobs/">Apexia Jobs<small>West Bengal</small></a>
+  <nav class="jb-nav" aria-label="Life Engine sections"><a href="/jobs/">Jobs</a><a href="/jobs/life/">Life Engine</a><a href="/jobs/life/profile/" aria-current="page">Profile</a><a href="/jobs/life/calendar/">Calendar</a></nav>
+</div></header>
+<main id="main" class="jb-wrap">
+<nav class="jb-crumbs" aria-label="Breadcrumb"><ol><li><a href="/jobs/">Jobs</a></li><li><a href="/jobs/life/">Life Engine</a></li><li aria-current="page">Profile</li></ol></nav>
+<h1>Your profile</h1>
+<p class="jb-lead">Stored only in this browser. Export it as a file to keep a copy or move it to another device. Leave any field blank if you do not want to share it; Apexia will then say what is missing.</p>
+<p class="life-status" role="status" aria-live="polite" id="life-status"></p>
+
+<form id="profile-form" class="life-card" aria-labelledby="pf-h">
+  <h2 id="pf-h">Eligibility details</h2>
+  <div class="life-grid">
+    <label>Date of birth <input type="date" name="dob" autocomplete="bday"></label>
+    <label>Domicile <select name="domicile"><option value="">Not stated</option><option value="wb">West Bengal</option><option value="other">Other state</option></select></label>
+    <label>Category <select name="category"><option value="">Not stated</option><option value="general">General / UR</option><option value="ews">EWS</option><option value="sc">Scheduled Caste</option><option value="st">Scheduled Tribe</option><option value="obc_ncl">OBC (non-creamy layer)</option><option value="pwbd">Person with benchmark disability</option><option value="transgender">Transgender</option></select></label>
+    <label>Highest qualification <select name="highest_qualification"><option value="">Not stated</option><option value="below_madhyamik">Below Madhyamik</option><option value="madhyamik">Madhyamik</option><option value="higher_secondary">Higher Secondary</option><option value="graduate">Graduate (degree)</option><option value="post_graduate">Post-graduate (Master's)</option><option value="phd">Ph.D.</option></select></label>
+    <label>Graduation percentage <input type="number" name="graduation_percent" min="0" max="100" step="0.01"></label>
+    <label>Do you hold a Master's degree? <select name="has_masters"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+    <label>Master's percentage <input type="number" name="masters_percent" min="0" max="100" step="0.01"></label>
+    <label>Pursuing a Master's now? <select name="pursuing_post_graduate"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+    <label>Master's subject <input type="text" name="pg_subject" maxlength="80"></label>
+    <label>B.Ed (NCTE recognised) <select name="has_bed"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+    <label>B.A.Ed or B.Sc.Ed <select name="has_baed_or_bsced"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+  </div>
+  <fieldset class="life-prefs"><legend>Examinations you are interested in (optional)</legend><div id="pref-list"></div></fieldset>
+  <p><button type="submit" class="life-btn">Save on this device</button></p>
+</form>
+<section class="life-card" aria-labelledby="io-h">
+  <h2 id="io-h">Export and import</h2>
+  <p><button type="button" id="export-btn" class="life-btn life-btn--ghost">Export profile (JSON file)</button></p>
+  <p><label>Import a profile file <input type="file" id="import-file" accept="application/json,.json"></label></p>
+  <div id="io-messages" role="alert"></div>
+  <p><button type="button" id="clear-btn" class="life-btn life-btn--danger">Delete profile from this device</button></p>
+</section>
+<footer class="jb-foot">
+  <p>Everything on these pages is computed in your browser from your own entries and from official sources listed on each record. Apexia does not receive, store or transmit your profile. Apexia's reading of an official rule is not a legal opinion; the official notice decides.</p>
+  <nav aria-label="Footer"><a href="/jobs/">Jobs home</a><a href="/jobs/life/">Life Engine</a><a href="/jobs/life/profile/">Your profile</a></nav>
+</footer>
+</main>
+<script type="module" src="/jobs/assets/life.js"></script>
+</body>
+</html>

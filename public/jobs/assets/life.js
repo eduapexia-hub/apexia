@@ -1,0 +1,274 @@
+// APEXIA · M3 Life Engine — browser behaviour. Same-origin only; no network request except
+// loading /jobs/life/data/catalogue.json and /jobs/assets/life-engine.mjs. Profile lives in localStorage.
+import * as E from "/jobs/assets/life-engine.mjs";
+
+const KEY = "apexia.life.profile.v1";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const VERDICT_TEXT = {
+  eligible: "Eligible on the rules",
+  potentially_eligible: "Potentially eligible",
+  not_eligible: "Not eligible on a rule",
+  undetermined: "Undetermined",
+};
+const STATE_TEXT = { verified: "Verified", partial: "Partial", unknown: "Unknown", blocked: "Blocked", closed: "Closed", info: "Info" };
+
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === "class") n.className = v;
+    else if (k.startsWith("data-") || k === "for" || k === "type" || k === "href" || k === "id" || k === "name" || k === "value" || k === "datetime" || k === "rel" || k === "aria-label" || k === "aria-pressed" || k === "role" || k === "aria-labelledby" || k === "aria-live") n.setAttribute(k, String(v));
+    else n[k] = v;
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return n;
+}
+const status = (msg) => { const s = $("#life-status"); if (s) s.textContent = msg; };
+
+// ---------------------------------------------------------------- storage (local only)
+function loadStored() {
+  let raw;
+  try { raw = localStorage.getItem(KEY); } catch { return { state: "unavailable" }; }
+  if (!raw) return { state: "none" };
+  try {
+    const parsed = JSON.parse(raw);
+    const v = E.validateProfile(parsed, CAT.exams.map((e) => e.slug));
+    if (!v.ok) return { state: "invalid", errors: v.errors, raw };
+    return { state: "ok", profile: v.value, warnings: v.warnings };
+  } catch (err) {
+    return { state: "invalid", errors: ["stored profile is not valid JSON"], raw };
+  }
+}
+function saveProfile(p) {
+  const v = E.validateProfile({ ...p, updated_at: new Date().toISOString() }, CAT.exams.map((e) => e.slug));
+  if (!v.ok) return { ok: false, errors: v.errors };
+  try { localStorage.setItem(KEY, JSON.stringify(v.value)); } catch { return { ok: false, errors: ["This browser does not allow local storage; the profile cannot be kept."] }; }
+  return { ok: true, value: v.value, warnings: v.warnings };
+}
+
+let CAT = null;
+const ctx = () => ({ rules: CAT.rules, windows: CAT.windows, coverage: CAT.coverage, today: E.istDate(new Date()) });
+const resultsFor = (profile) => CAT.exams.map((e) => E.evaluateExam(e, profile || E.emptyProfile(), ctx()));
+
+// ---------------------------------------------------------------- shared renderers
+function verdictChip(v) {
+  return el("span", { class: `life-chip life-chip--${v.replace(/_/g, "-")}` }, VERDICT_TEXT[v]);
+}
+function windowLine(w) {
+  if (w.state === "OPEN") return `Open until ${w.close}${w.openPublished ? "" : " (opening date not published)"}`;
+  if (w.state === "CLOSED") return `Closed on ${w.close}`;
+  if (w.state === "UPCOMING") return `Opens ${w.open}; closes ${w.close}`;
+  return "No application window published";
+}
+function criterionLine(c) {
+  const label = { pass: "Met", fail: "Not met", missing: "Needs your entry", unknown: "Not checkable", notice: "Notice" }[c.result] || c.result;
+  return el("li", { class: `life-crit life-crit--${c.result}` },
+    el("strong", {}, `${label}: `), c.reason, " ",
+    el("span", { class: "life-note" }, `Rule ${c.id} · ${c.verification} · `, el("a", { href: c.source?.url || "#", rel: "noopener" }, c.source?.document || "source")));
+}
+
+// ---------------------------------------------------------------- dashboard
+function renderDashboard(profileState) {
+  const summary = $("#profile-summary");
+  const stored = profileState;
+  if (stored.state === "none" || stored.state === "unavailable") {
+    summary.replaceChildren(el("p", {}, stored.state === "unavailable" ? "This browser does not allow local storage. You can still browse; you cannot save a profile." : "No profile yet. Create one to see what fits you. Nothing is sent anywhere."));
+  } else if (stored.state === "invalid") {
+    summary.replaceChildren(el("p", { role: "alert" }, "Your saved profile has errors and was not used: ", stored.errors.join("; "), ". Fix it on the profile page or import a valid file."));
+  } else {
+    const p = stored.profile;
+    const fields = ["dob", "domicile", "category", "highest_qualification"].filter((k) => p[k] == null).length;
+    summary.replaceChildren(el("p", {}, `Saved on this device. ${fields ? `${fields} key field${fields > 1 ? "s" : ""} not stated, so some verdicts are potentially eligible.` : "Key fields are filled in."}`));
+  }
+  const profile = stored.state === "ok" ? stored.profile : null;
+  const results = resultsFor(profile);
+  const today = E.applyToday(results);
+  const body = $("#apply-today-body");
+  if (!profile) {
+    body.replaceChildren(el("p", {}, "Create a profile to see which examinations you can apply for today."));
+  } else if (today.length) {
+    body.replaceChildren(el("ol", { class: "life-list" }, today.map((r) => el("li", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " · closes ", r.window.close))));
+  } else {
+    const count = (v) => results.filter((r) => r.verdict === v).length;
+    const openCount = results.filter((r) => r.window.state === "OPEN").length;
+    body.replaceChildren(el("p", {}, `None today. ${count("eligible")} examination(s) are eligible on the rules you entered, but ${openCount} examination(s) have an open published window. Apexia lists an exam only when both are true.`));
+  }
+  renderList(results, profile);
+}
+
+let FILTER = "all";
+function renderList(results, profile) {
+  const host = $("#exam-list");
+  const rows = E.rankAll(results).filter((r) => FILTER === "all" || r.verdict === FILTER);
+  host.replaceChildren(...(profile ? [] : [el("p", { class: "life-note" }, "No profile yet: these are general rule statuses, not your verdicts.")]), el("ul", { class: "life-list" }, rows.map((r) => el("li", { class: "life-row" },
+    el("div", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " ", verdictChip(r.verdict)),
+    el("div", { class: "life-note" }, windowLine(r.window), r.coverage !== "RULE-BACKED" ? ` · Coverage: ${r.coverage}` : ""),
+    profile && r.missing.length ? el("div", { class: "life-note" }, `Add to check: ${r.missing.join(", ")}`) : null,
+  ))));
+  if (!rows.length) host.replaceChildren(el("p", {}, "No examination matches this filter."));
+}
+
+// ---------------------------------------------------------------- profile form
+function fillForm(p) {
+  const f = $("#profile-form");
+  for (const k of ["dob", "domicile", "category", "highest_qualification", "graduation_percent", "masters_percent", "pg_subject"]) {
+    if (f.elements[k]) f.elements[k].value = p?.[k] ?? "";
+  }
+  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced"]) {
+    if (f.elements[k]) f.elements[k].value = p?.[k] === true ? "true" : p?.[k] === false ? "false" : "";
+  }
+  const prefs = $("#pref-list");
+  if (prefs && !prefs.childElementCount) {
+    prefs.replaceChildren(...CAT.exams.map((e) => el("label", { class: "life-pref" }, el("input", { type: "checkbox", value: e.slug, name: "preferences" }), " ", e.name)));
+  }
+  for (const cb of $$("#pref-list input")) cb.checked = !!p?.preferences?.includes(cb.value);
+}
+function readForm() {
+  const f = $("#profile-form");
+  const tri = (v) => (v === "true" ? true : v === "false" ? false : null);
+  const num = (v) => (v === "" ? null : Number(v));
+  const str = (v) => (v === "" ? null : v);
+  return {
+    schema: E.PROFILE_SCHEMA, schema_version: E.PROFILE_VERSION,
+    dob: str(f.elements.dob.value), domicile: str(f.elements.domicile.value), category: str(f.elements.category.value),
+    highest_qualification: str(f.elements.highest_qualification.value),
+    graduation_percent: num(f.elements.graduation_percent.value), masters_percent: num(f.elements.masters_percent.value),
+    has_masters: tri(f.elements.has_masters.value), pursuing_post_graduate: tri(f.elements.pursuing_post_graduate.value),
+    pg_subject: f.elements.pg_subject.value, has_bed: tri(f.elements.has_bed.value), has_baed_or_bsced: tri(f.elements.has_baed_or_bsced.value),
+    preferences: $$("#pref-list input:checked").map((i) => i.value),
+    milestones: (E.validateProfile(JSON.parse(localStorage.getItem(KEY) || "null") ?? {}, null).value?.milestones) || {},
+  };
+}
+function showMessages(lines, kind = "info") {
+  const box = $("#io-messages");
+  box.replaceChildren(...lines.map((l) => el("p", { class: `life-msg life-msg--${kind}` }, l)));
+}
+
+function bindProfilePage() {
+  const stored = loadStored();
+  if (stored.state === "ok") fillForm(stored.profile);
+  else if (stored.state === "invalid") showMessages([`Your saved profile has errors and was not loaded: ${stored.errors.join("; ")}. Your saved copy is kept until you save a new one.`], "error");
+  else fillForm(E.emptyProfile());
+  $("#profile-form").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const base = stored.state === "ok" ? stored.profile : E.emptyProfile();
+    const r = saveProfile({ ...readForm(), milestones: base.milestones });
+    if (r.ok) { status("Profile saved on this device."); showMessages(r.warnings.map((w) => w), "info"); }
+    else { status("Profile not saved. See the messages below."); showMessages(r.errors, "error"); }
+  });
+  $("#export-btn").addEventListener("click", () => {
+    const s = loadStored();
+    if (s.state !== "ok") { showMessages(["There is no valid profile to export. Save one first."], "error"); return; }
+    const blob = new Blob([JSON.stringify(s.profile, null, 2)], { type: "application/json" });
+    const a = el("a", { href: URL.createObjectURL(blob), download: "apexia-life-profile-v1.json" });
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    showMessages(["Exported. The file is on your device only."]);
+  });
+  $("#import-file").addEventListener("change", async (ev) => {
+    const file = ev.target.files[0];
+    if (!file) return;
+    if (file.size > 200_000) { showMessages(["That file is too large to be a profile (limit 200 KB)."], "error"); return; }
+    let text;
+    try { text = await file.text(); } catch { showMessages(["The file could not be read."], "error"); return; }
+    let parsed;
+    try { parsed = JSON.parse(text); } catch { showMessages(["The file is not valid JSON."], "error"); return; }
+    const v = E.validateProfile(parsed, CAT.exams.map((e) => e.slug));
+    if (!v.ok) { showMessages(["The file was NOT imported. Errors: " + v.errors.join("; ")], "error"); return; }
+    if (!window.confirm("Replace the profile on this device with the imported file?")) { ev.target.value = ""; return; }
+    const r = saveProfile(v.value);
+    if (r.ok) { fillForm(r.value); showMessages(["Imported and saved. " + (v.warnings.join(" ") || "")]); status("Profile imported."); }
+    else showMessages(r.errors, "error");
+    ev.target.value = "";
+  });
+  $("#clear-btn").addEventListener("click", () => {
+    if (!window.confirm("Delete your profile from this device? This cannot be undone unless you exported it.")) return;
+    try { localStorage.removeItem(KEY); } catch {}
+    fillForm(E.emptyProfile());
+    showMessages(["Profile deleted from this device."]);
+    status("Profile deleted.");
+  });
+}
+
+// ---------------------------------------------------------------- exam journey
+function renderExam(slug) {
+  const exam = CAT.exams.find((e) => e.slug === slug);
+  if (!exam) return;
+  const stored = loadStored();
+  const profile = stored.state === "ok" ? stored.profile : null;
+  const result = E.evaluateExam(exam, profile || E.emptyProfile(), ctx());
+  const syl = CAT.syllabus[slug] || null;
+  const milestones = profile?.milestones || {};
+  const box = $("#your-verdict .life-verdict-body");
+  if (!profile) {
+    box.replaceChildren(
+      el("p", {}, "No profile yet, so nothing about you has been checked. General rule status for this exam: ", verdictChip(result.verdict), "."),
+      el("p", { class: "life-note" }, "Add your details on the profile page to see which criteria apply to you."));
+  } else {
+    box.replaceChildren(
+      el("p", {}, verdictChip(result.verdict), " ", el("span", { class: "life-note" }, `Coverage: ${result.coverage}`)),
+      result.criteria.length ? el("ul", { class: "life-crits" }, result.criteria.map(criterionLine)) : el("p", {}, "No official eligibility rule is recorded for this exam, so no criterion can be checked."),
+      result.missing.length ? el("p", {}, `Add to check: ${result.missing.join(", ")} (your profile page).`) : null,
+      result.unknown.length ? el("ul", { class: "life-note" }, result.unknown.map((u) => el("li", {}, u.reason))) : null,
+      result.unverified.length ? el("ul", { class: "life-note" }, result.unverified.map((u) => el("li", {}, u))) : null,
+      el("p", { class: "life-note" }, "Apexia's reading of the official rule, not a legal opinion. The official notice decides."),
+    );
+  }
+  const journey = E.journey(exam, result, syl, milestones, E.istDate(new Date()));
+  $("#journey").replaceChildren(...journey.map((s) => el("li", { class: `life-stage life-stage--${s.state}` },
+    el("h3", {}, s.stage), el("span", { class: "life-chip" }, STATE_TEXT[s.state] || s.state), el("p", {}, s.text),
+    s.source ? el("p", { class: "life-note" }, "Source: ", el("a", { href: s.source.url || "#", rel: "noopener" }, s.source.document || s.source.publisher || "official source")) : null)));
+  const m = $("#milestone-form");
+  if (m) {
+    for (const k of ["applied_on", "admit_card_on", "exam_on", "result_on"]) m.elements[k].value = milestones[slug]?.[k] || "";
+    m.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const cur = loadStored();
+      const base = cur.state === "ok" ? cur.profile : E.emptyProfile();
+      const entry = {};
+      for (const k of ["applied_on", "admit_card_on", "exam_on", "result_on"]) if (m.elements[k].value) entry[k] = m.elements[k].value;
+      base.milestones = { ...base.milestones, [slug]: entry };
+      const r = saveProfile(base);
+      if (r.ok) { status("Your dates are saved on this device."); renderExam(slug); }
+      else { status("Dates not saved."); showMessages(r.errors, "error"); }
+    });
+  }
+}
+
+// ---------------------------------------------------------------- calendar (re-rendered for today's India date)
+function renderCalendar() {
+  const today = E.istDate(new Date());
+  const ev = E.calendarEvents(CAT.windows, CAT.rules, today, 12);
+  const body = $("#cal-body");
+  body.replaceChildren(ev.length
+    ? el("ol", { class: "life-cal" }, ev.map((e) => el("li", {}, el("time", { datetime: e.date }, e.date), " ", el("strong", {}, e.kind), ` · ${e.label} `, el("span", { class: "life-note" }, "Source: ", el("a", { href: e.source?.url || "#", rel: "noopener" }, e.source?.document || e.source?.publisher || "official source")))))
+    : el("p", {}, `No published date falls in the 12 months from ${today}.`));
+}
+
+// ---------------------------------------------------------------- start
+async function start() {
+  const res = await fetch("/jobs/life/data/catalogue.json");
+  if (!res.ok) { status("The Life Engine data could not be loaded."); return; }
+  CAT = await res.json();
+  if (document.getElementById("profile-summary")) {
+    renderDashboard(loadStored());
+    for (const b of $$("[data-filter]")) {
+      b.addEventListener("click", () => {
+        FILTER = b.dataset.filter;
+        for (const x of $$("[data-filter]")) x.setAttribute("aria-pressed", String(x === b));
+        renderDashboard(loadStored());
+      });
+    }
+  }
+  if (document.getElementById("profile-form")) bindProfilePage();
+  if (document.getElementById("cal-body")) renderCalendar();
+  const ex = document.getElementById("your-verdict");
+  if (ex) renderExam(ex.dataset.exam || document.querySelector("#exam-data") && JSON.parse(document.querySelector("#exam-data").textContent).slug);
+  status("");
+}
+start().catch(() => status("The Life Engine could not start. Your saved profile is unchanged."));
+// Offline: the service worker (same-origin, scoped to /jobs/life/) precaches this section after one visit.
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  navigator.serviceWorker.register("/jobs/life/sw.js", { scope: "/jobs/life/" }).catch(() => {});
+}
