@@ -28,7 +28,7 @@ Last updated: 2026-11-19 (Asia/Kolkata). Branch `jobs/m0-skeleton`.
 
 **E. Evidence and commits**
 - Evidence: `docs/m4/evidence/node_m4_p1.txt`, `docs/m4/evidence/axe_m4_p1.txt`.
-- Commits: P1 commit recorded in `git log` (message begins "M4 P1").
+- Commits: `c89bb62` (M3 owner acceptance + M4 P1 vacancy detail + home date fix), pushed to `origin/jobs/m0-skeleton`.
 - Life tree after P1: unchanged from HEAD (verified: 0 changes; SW `apexia-life-d8c72b8b2086`).
 
 **F. Next single task — P2: vacancies CSV (D8)**

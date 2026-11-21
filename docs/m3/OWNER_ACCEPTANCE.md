@@ -19,7 +19,7 @@ Decision date: 2026-11-19 (Asia/Kolkata). Decision by: the project owner, in the
 | Branch | `jobs/m0-skeleton` |
 | Final M3 code commit (work) | `d73566f` |
 | Final M3 record commits | `b6a641b` (R13 live check record), `e945cfe` (host closure, audit correction, checkpoint) |
-| Final M3 record commit for this acceptance | the commit that adds this file (see `git log`; it is the next commit on the branch after `e945cfe`) |
+| Final M3 record commit for this acceptance | `c89bb62` (adds this file; pushed) |
 | Build (committed SW version) | `apexia-life-d8c72b8b2086` |
 | Live SW observed (once, `b6a641b`) | `apexia-life-6dcc27c07de2` (= build of `5a5b14c`) — **MISMATCH** |
 
