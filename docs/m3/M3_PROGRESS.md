@@ -8,16 +8,16 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 
 | Step | Name | Status | Evidence |
 |---|---|---|---|
-| 1 | Architecture and data-source mapping | IN PROGRESS | docs/m3/ARCHITECTURE.md (to write) |
-| 2 | Structured eligibility rules and coverage | NOT STARTED | |
-| 3 | Local candidate profile and privacy | NOT STARTED | |
-| 4 | Eligibility evaluation engine | NOT STARTED | |
-| 5 | Ranked opportunities dashboard | NOT STARTED | |
-| 6 | Candidate journey | NOT STARTED | |
-| 7 | Calendar and timeline | NOT STARTED | |
-| 8 | Syllabus / preparation hooks | NOT STARTED | |
-| 9 | Integration and responsive polish | NOT STARTED | |
-| 10 | Full M3 testing and release | NOT STARTED | |
+| 1 | Architecture and data-source mapping | DONE (draft) | docs/m3/ARCHITECTURE.md; commit 3b4203f |
+| 2 | Structured eligibility rules and coverage | PARTIAL (criterion 3 OPEN) | rules.json v2, coverage.json; commit 6b79c99 + 81c37e9 |
+| 3 | Local candidate profile and privacy | DONE | commit 81c37e9; browser_test.py 27/27 |
+| 4 | Eligibility evaluation engine | DONE | commit 81c37e9; engine.test.mjs 38/38 |
+| 5 | Ranked opportunities dashboard | DONE | commit 81c37e9; browser tests |
+| 6 | Candidate journey | DONE | commit 81c37e9; 35/35 exam pages |
+| 7 | Calendar and timeline | DONE (5 published windows) | commit 81c37e9 |
+| 8 | Syllabus / preparation hooks | DONE (placeholder; 0 topics published) | commit 81c37e9 |
+| 9 | Integration and responsive polish | PARTIAL | offline_test.py OK; a11y_perf_test.py OK; manual a11y OPEN |
+| 10 | Full M3 testing and release | OPEN | docs/m3/EXIT_REPORT.md: acceptance OPEN |
 
 ## Step 1 status (updated)
 
@@ -25,3 +25,9 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 - `docs/m3/RULE_GAPS.md`: written; 6 directory-pattern exams, 1 conflict, 29 gaps, 0 notification-level rules.
 - `docs/m3/source/`: verbatim excerpt of the directory pages with SHA-256 record.
 - Not committed. Not pushed. No application code yet.
+
+## Latest status
+
+- Steps 1–8 built. Step 9 partial. Step 10: exit report written, **M3 acceptance OPEN** (criterion 3: source coverage).
+- Accessibility (axe, 38 pages): 0 violations. Performance: T12-Life p95 0.99 ms. Offline: pass.
+- Deployment preview serves the same service-worker version as commit 81c37e9.
