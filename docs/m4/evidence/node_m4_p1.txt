@@ -1,0 +1,45 @@
+TAP version 13
+# Subtest: one detail page per vacancy record, with no problems
+ok 1 - one detail page per vacancy record, with no problems
+  ---
+  duration_ms: 3.763441
+  ...
+# Subtest: every notice card on /jobs/notices/ links to its detail page
+ok 2 - every notice card on /jobs/notices/ links to its detail page
+  ---
+  duration_ms: 0.452272
+  ...
+# Subtest: home Recent notices shows the linked notice dates (regression: was 'Not published' for all)
+ok 3 - home Recent notices shows the linked notice dates (regression: was 'Not published' for all)
+  ---
+  duration_ms: 2.281123
+  ...
+# Subtest: a panel or cancellation has no window status pill
+ok 4 - a panel or cancellation has no window status pill
+  ---
+  duration_ms: 0.566787
+  ...
+# Subtest: break-it: a notice card with its detail link removed fails the link check
+ok 5 - break-it: a notice card with its detail link removed fails the link check
+  ---
+  duration_ms: 0.52343
+  ...
+# Subtest: break-it: a script added to a detail page fails the no-JavaScript check
+ok 6 - break-it: a script added to a detail page fails the no-JavaScript check
+  ---
+  duration_ms: 0.449211
+  ...
+# Subtest: break-it: a stale home date fails the date check
+ok 7 - break-it: a stale home date fails the date check
+  ---
+  duration_ms: 0.741866
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 91.224849

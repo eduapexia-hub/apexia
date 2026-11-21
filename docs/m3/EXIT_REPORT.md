@@ -1,3 +1,9 @@
+> **FINAL ACCEPTED VERSION (2026-11-19):** M3 is **OWNER-ACCEPTED WITH DOCUMENTED EXCEPTIONS**. The authoritative record is `docs/m3/OWNER_ACCEPTANCE.md`. The authoritative matrix is the **RECONCILED MATRIX** below (search for "RECONCILED MATRIX"). Criterion statuses are unchanged by owner acceptance: PASS 6, PARTIAL 6, FAIL 0, BLOCKED 0, NOT TESTED 2.
+>
+> **Criterion 9 (resolved):** the requirement is syllabus and preparation *hooks* on the exam record (integration infrastructure). Status PASS, scoped to infrastructure. Populated syllabus content is not an M3 criterion; it is carry-forward CF-04/CF-05 in `docs/m4/M4_CARRY_FORWARD.md`.
+>
+> Everything below this note is history and is kept as recorded. Where an older section disagrees with the reconciled matrix, the reconciled matrix governs.
+
 # M3 Life Engine — exit report
 
 **M3 acceptance: NOT ACCEPTED (OPEN).**

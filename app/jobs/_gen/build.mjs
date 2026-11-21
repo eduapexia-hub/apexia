@@ -327,9 +327,9 @@ ${openWindows.length ? `<ul class="jb-list">${openWindows.map((v) => {
 
 <section aria-labelledby="recent-h">
 <h2 id="recent-h">Recent notices</h2>
-<ul class="jb-list">${[...REL.vacancy].sort((a, b) => String(b.start_date ?? "").localeCompare(String(a.start_date ?? ""))).map((v) => {
+<ul class="jb-list">${[...REL.vacancy].sort((a, b) => String(vacNotice.get(b.slug)?.start_date ?? "").localeCompare(String(vacNotice.get(a.slug)?.start_date ?? ""))).map((v) => {
   const np = (x) => (x ? esc(x) : "Not published");
-  return `<li class="jb-row"><a class="jb-name" href="/jobs/notices/#${esc(v.slug)}">${esc(v.title)}</a> <div class="jb-meta"><span>${esc(v.kind)}</span><span>Starts: ${np(v.start_date)}</span><span>Ends: ${np(v.end_date)}</span></div></li>`;
+  return `<li class="jb-row"><a class="jb-name" href="/jobs/notices/#${esc(v.slug)}">${esc(v.title)}</a> <div class="jb-meta"><span>${esc(v.kind)}</span><span>Starts: ${np(vacNotice.get(v.slug)?.start_date)}</span><span>Ends: ${np(vacNotice.get(v.slug)?.end_date)}</span></div></li>`;
 }).join("")}</ul>
 <p><a href="/jobs/notices/">All ${REL.vacancy.length} notices</a></p>
 </section>
@@ -440,7 +440,8 @@ ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a 
 function vacCard(v) {
   const n = vacNotice.get(v.slug);
   return C.noticeCard({ slug: v.slug, title: n ? n.title : v.title, memo: n?.memo ?? null, state: C.windowStatus(v, TODAY), deadline: v.deadline, kind: v.kind,
-    authorityName: authBy.get(v.authority_slug).name, authorityHref: `/jobs/authority/${v.authority_slug}/` });
+    authorityName: authBy.get(v.authority_slug).name, authorityHref: `/jobs/authority/${v.authority_slug}/` })
+    + `<p class="jb-meta"><a href="/jobs/vacancy/${esc(v.slug)}/">Notice record and official source</a></p>`;
 }
 
 // ---------------------------------------------------------------- EXAMS
@@ -600,6 +601,58 @@ ${sectionFor("panel").map(vacCard).join("") || C.emptyState("No panel in the dat
 ${sectionFor("cancellation").map(vacCard).join("") || C.emptyState("No cancellation in the database.")}
 `,
 });
+
+// ---------------------------------------------------------------- VACANCY DETAIL (M4 P1)
+// One record page per vacancy. Every value is read from the record. A missing value is said to be
+// missing ("Not stated" / "Not published"); it is never filled in. Status is derived from TODAY, never stored.
+const orNot = (x, missing = "Not stated in the record") => (x ? esc(x) : missing);
+const KIND_NOTE = {
+  "application-window": "Deadlines are the dates stated in the notice. The status is worked out from the build date and is not stored.",
+  panel: "A panel is a list of people approved for a post. It is not an application window.",
+  cancellation: "A cancellation withdraws a notice. It is not an open window.",
+};
+for (const v of REL.vacancy) {
+  const n = vacNotice.get(v.slug);
+  const auth = authBy.get(v.authority_slug);
+  const title = n ? n.title : v.title;
+  const state = windowState(v);
+  let statusHtml;
+  if (v.kind === "application-window") statusHtml = state ? pill(state) : `<span class="tag">Status not shown: the notice memo does not match this window's reference</span>`;
+  else if (v.kind === "panel") statusHtml = pill("panel");
+  else statusHtml = pill("cancelled");
+  const linkedPosts = REL.vacancy_post.filter((r) => r.vacancy_slug === v.slug);
+  const src = v.source_url && /^https:\/\//.test(v.source_url)
+    ? `<p>${officialLink(v.source_url, "Official notice document")}</p>`
+    : `<p>No official source link is recorded for this notice.</p>`;
+  layout({
+    file: `vacancy/${v.slug}/index.html`,
+    title,
+    desc: `Notice record: ${KIND_LABEL[v.kind] ?? v.kind} from ${auth.name}, with its dates, status and official source, as stated in the Jobs database.`,
+    h1: title,
+    crumbs: [["/jobs/notices/", "Notices"], [`/jobs/vacancy/${v.slug}/`, "Notice record"]],
+    current: "/jobs/notices/",
+    lead: KIND_NOTE[v.kind] ?? "",
+    body: `
+<section aria-labelledby="facts-h"><h2 id="facts-h">Record</h2>
+<dl class="jb-facts">
+<dt>Kind</dt><dd>${esc(KIND_LABEL[v.kind] ?? v.kind)}</dd>
+<dt>Status</dt><dd>${statusHtml}</dd>
+<dt>Authority</dt><dd>${authLink(v.authority_slug, auth.name)}</dd>
+<dt>Posted</dt><dd>${orNot(v.posted_on)}</dd>
+<dt>Deadline</dt><dd>${orNot(v.deadline)}</dd>
+<dt>Notice dates (from the linked notice)</dt><dd>Starts: ${orNot(n?.start_date, "Not published")} · Ends: ${orNot(n?.end_date, "Not published")}</dd>
+<dt>Notice reference</dt><dd>${orNot(v.notice_ref)}</dd>
+<dt>Memo</dt><dd>${orNot(n?.memo)}</dd>
+<dt>Selection method</dt><dd>${orNot(v.selection_method)}</dd>
+</dl></section>
+<section aria-labelledby="posts-h"><h2 id="posts-h">Posts</h2>
+<p>${linkedPosts.length ? "This notice is linked to posts in the database." : "No post is linked to this notice in the database."}</p></section>
+<section aria-labelledby="src-h"><h2 id="src-h">Official source</h2>
+${src}
+<p><a href="/jobs/notices/">All notices, windows, panels and cancellations</a></p></section>
+`,
+  });
+}
 
 // ---------------------------------------------------------------- REGISTERS
 layout({

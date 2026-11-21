@@ -1,3 +1,9 @@
+# M3 EXECUTION QUEUE — CLOSED (2026-11-19)
+
+M3 is **OWNER-ACCEPTED WITH DOCUMENTED EXCEPTIONS** (`docs/m3/OWNER_ACCEPTANCE.md`). The M3 execution queue is closed. The sections below are historical checkpoints for M3 and are kept unchanged.
+
+Do not run M3 continuation work. Any new M3 defect requires new evidence and an owner request. The current checkpoint is `docs/m4/NEXT_RUN.md`.
+
 # M3 — handover for the next run
 
 ## Actual state (verify at the start of the next run)
