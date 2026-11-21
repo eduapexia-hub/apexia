@@ -1,6 +1,6 @@
 # M3 Source Audit — 35 examinations (Step 3)
 
-As of 2026-11-19 (session date). Host checks made 2026-11-19 to 2026-11-21 (sandbox clock). Generated from `docs/m3/audit_35.json`, which is the machine-readable record.
+As of 2026-11-19 (session date). **Correction (final-completion run):** this audit (Step 3) made NO network requests. It was generated from the existing corpus, `coverage.json`, `rules.json` and `RULE_GAPS.md`. Host results cited below come from the earlier Step 2 log and from two single attempts recorded on 2026-11-19 in the final-completion run (`old.westbengalssc.com` fetched; `wbhrb.in` failed). Machine record: `docs/m3/audit_35.json`. Carry-forward reasons are marked as such.
 
 ## Method and rules applied
 
@@ -36,7 +36,7 @@ As of 2026-11-19 (session date). Host checks made 2026-11-19 to 2026-11-21 (sand
 | 7 | gp-ps | CANNOT BE DETERMINED | dlsasouth24pgns-org (active), wbslsa-bangla-gov-in (active) | not identified | not identified | — | Detailed notification, criteria and correct authority | none | Authority mapping needs review: the corpus maps this exam to legal-aid bodies (DLSA South 24 Parganas, WBSLSA). DLSA home page reached; it lists legal-aid engagement notices, none for this exam. WBSLSA HTTP 500. The mapping is recorded as is and flagged, not corrected. |
 | 8 | wssc-group-cd | CANNOT BE DETERMINED | westbengalssc-com (active), old-westbengalssc-com (legacy) | not identified | not identified | — | Detailed notification and criteria | none | WBSSC home page reachable; no group-D detailed notice read. |
 | 9 | hc-groupd | NOT ACCESSIBLE | chc-formflix-org (declared), calcuttahighcourt-gov-in (active) | not identified | not identified | — | All criteria (High Court host blocked) | none | calcuttahighcourt.gov.in blocked (HTTP 500 / timeouts; not retried). chc.formflix.org excluded: declared host, no source URL, not an official site. |
-| 10 | hrb-services | NOT ACCESSIBLE | hrb-wb-gov-in (active), wbhrb-in (declared) | not identified | not identified | — | All criteria (HRB host blocked) | none | hrb.wb.gov.in HTTP 500 in Step 2. wbhrb.in not attempted in this audit. |
+| 10 | hrb-services | NOT ACCESSIBLE | hrb-wb-gov-in (active), wbhrb-in (declared) | not identified | not identified | — | All criteria (HRB host blocked) | none | hrb.wb.gov.in HTTP 500 in Step 2. wbhrb.in attempted once on 2026-11-19 (fetch error, not retried). Carry-forward from Step 2 for hrb.wb.gov.in; wbhrb.in result recorded this run. |
 | 11 | icds-supervisor | CANNOT BE DETERMINED | psc-wb-gov-in (active), wbpsc-gov-in (legacy) | not identified | not identified | — | Detailed notification and criteria | none | PSC host reachable; no detailed notice read for this exam. |
 | 12 | jail-warder | NOT ACCESSIBLE | prb-wb-gov-in (active) | not identified | not identified | — | All criteria (PRB host blocked) | none | prb.wb.gov.in blocked; not an unpublished notice. |
 | 13 | hc-clerical | NOT ACCESSIBLE | chc-formflix-org (declared), calcuttahighcourt-gov-in (active) | not identified | not identified | — | All criteria (High Court host blocked) | none | calcuttahighcourt.gov.in blocked. chc.formflix.org excluded (not official). |

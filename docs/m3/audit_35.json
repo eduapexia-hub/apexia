@@ -180,7 +180,7 @@
    },
    "official_source_availability": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "advertisement": "not identified",
    "recruitment_cycle": "not identified",
@@ -226,7 +226,7 @@
    },
    "official_source_availability": {
     "hrb.wb.gov.in": "NOT ACCESSIBLE",
-    "wbhrb.in": "NOT ATTEMPTED"
+    "wbhrb.in": "FAILED 2026-11-19: single fetch attempt, fetch error; not retried"
    },
    "advertisement": "not identified",
    "recruitment_cycle": "not identified",
@@ -234,7 +234,7 @@
    "missing_criteria": "All criteria (HRB host blocked)",
    "conflicts": "none",
    "classification": "NOT ACCESSIBLE",
-   "reason": "hrb.wb.gov.in HTTP 500 in Step 2. wbhrb.in not attempted in this audit."
+   "reason": "hrb.wb.gov.in HTTP 500 in Step 2. wbhrb.in attempted once on 2026-11-19: fetch error; not retried."
   },
   {
    "slug": "icds-supervisor",
@@ -497,7 +497,7 @@
    },
    "official_source_availability": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "advertisement": "WBSSC Recruitment Rules 2025 (Kolkata Gazette Extraordinary, 29.05.2025), Rule 3(iv), Schedules I-A and I-B. Retained with SHA-256 (93c4c0b3…)",
    "recruitment_cycle": "Rule-level; no cycle advertisement retrieved",
@@ -636,7 +636,7 @@
    },
    "official_source_availability": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "advertisement": "WBSSC Recruitment Rules 2025, Schedule I-C (29.05.2025), retained with SHA-256",
    "recruitment_cycle": "Rule-level",

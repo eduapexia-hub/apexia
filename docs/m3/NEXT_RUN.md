@@ -116,3 +116,14 @@ Open items after F (for the owner, not for another run):
 - Expected for `d73566f`: `apexia-life-d8c72b8b2086`. MISMATCH. Deployment verification UNRESOLVED.
 - Deployment ID not obtainable from the sandbox. Cause not established. Not polled. No hosting change.
 - Next single task: none in M3 engineering. The remaining decision is the owner's: accept the listed limitations, or supply access to the hosting build log so the trigger can be checked. Do not repeat the live check without a new push.
+
+## CANONICAL CHECKPOINT (A–G) — final-completion run (2026-11-19, Asia/Kolkata)
+Repo compared before the run: HEAD and origin at `b6a641b`; tree clean; SW `apexia-life-d8c72b8b2086`. Older checkpoints above are history.
+
+A. **Completed this run:** mechanical audit reconciliation (35/35 exams, rule IDs, notice hashes); host closure for `old.westbengalssc.com` (FETCHED, procedural only) and `wbhrb.in` (FAILED once); audit header correction; SOURCE_LOG addendum; machine-record updates in `audit_35.json` and `coverage.json`; EXIT_REPORT superseded labels and final-completion run record.
+B. **In progress:** none.
+C. **Awaiting verification:** the R13 live-deployment mismatch. The committed build is `d8c72b8b2086`; the live preview was last seen as `6dcc27c07de2`. Verification is not possible from the sandbox.
+D. **Blocked:** screen-reader testing (no assistive technology in the environment; NOT TESTED — ASSISTIVE TECHNOLOGY UNAVAILABLE). Physical Android (inherited, owner-accepted, NOT TESTED). `prb.wb.gov.in`, `calcuttahighcourt.gov.in`, `wbpsc.gov.in`, `wbbpe.wb.gov.in`, `wbhrb.in`, `hrb.wb.gov.in`, `wbslsa.bangla.gov.in`, `wberc.gov.in` are unreachable or failing. Not retried.
+E. **Evidence and commits:** tests 88/88; browser 31/31; offline PASS; a11y tree PASS (on 8790). Commits: `81c37e9`, `b15cfcb`, `4172d56`, `d96c4d0`, `cfcdd8a`, `583129a`, `91ce8e2`, `0aeae25`, `5a5b14c`, `d73566f` (work), `b6a641b` (R13 record), and the docs commit for this run (see git log).
+F. **Next single task:** owner decision on the listed limitations (syllabus content, stage-specific pages, verdict coverage, screen reader, physical Android, performance tail, deployment MISMATCH). No further development loop is recommended unless the owner directs one. M4 is not started.
+G. **Exact action:** present the reconciled matrix and the owner-decision list to the owner. Do not change status words without new evidence. Do not begin M4.

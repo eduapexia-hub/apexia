@@ -36,3 +36,11 @@ Bounded: one discovery pass per authority host, no repeat of earlier failed atte
 Not retried (previously recorded as blocked): prb.wb.gov.in, calcuttahighcourt.gov.in, wbpsc.gov.in (legacy), wbbpe.wb.gov.in.
 Excluded: chc-formflix-org (status declared, no source_url, not an official host). Its High Court exams keep calcuttahighcourt-gov-in.
 Outcome: 0 new stage-specific pages verified. Inventory in docs/m3/stage_links.json (generated from the engine for all 35 exams).
+
+## Final-completion run addendum (2026-11-19)
+Purpose: close the two hosts cited by the 35-exam audit that had no recorded attempt. One attempt each. No retries.
+| Host (authority slug) | Attempt | Result | Used for |
+|---|---|---|---|
+| old.westbengalssc.com (old-westbengalssc-com; legacy subdomain of WBSSC, same official commission) | fetch, chunk 0 of 19 | OK: "Welcome to the official website of The West Bengal School Service Commission". Lists procedural notices for 2nd SLST (AT) 2025, 1st SLST (NTS) 2025 (Clerk, Group D), and 2016 upper-primary petitioners | Context only. NO eligibility criteria found in the chunk read. No classification change. Stage-specific admit or result pages not identified. Not treated as a rule source. |
+| wbhrb.in (wbhrb-in; declared, not confirmed official) | fetch, once | FAILED: "Failed to fetch page" | Not used. hrb-services stays NOT ACCESSIBLE. Not retried. |
+Note: the old WBSSC host's notices include a memorandum dated 17.11.2026 about SLST counselling. It is a process notice, not an eligibility rule, and it is not used to change any exam's classification.

@@ -111,7 +111,7 @@
    ],
    "host_status": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "rule_ids": []
   },
@@ -141,7 +141,7 @@
    ],
    "host_status": {
     "hrb.wb.gov.in": "NOT ACCESSIBLE",
-    "wbhrb.in": "NOT ATTEMPTED"
+    "wbhrb.in": "FAILED 2026-11-19: single fetch attempt, fetch error; not retried"
    },
    "rule_ids": []
   },
@@ -319,7 +319,7 @@
    ],
    "host_status": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "rule_ids": [
     "elig.slst.age",
@@ -412,7 +412,7 @@
    ],
    "host_status": {
     "westbengalssc.com": "REACHABLE",
-    "old.westbengalssc.com": "NOT ATTEMPTED"
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
    },
    "rule_ids": [
     "elig.upper-primary-tet.recruitment-pass"

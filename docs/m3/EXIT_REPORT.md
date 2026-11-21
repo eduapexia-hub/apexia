@@ -12,7 +12,9 @@ No row fails outright. Two blueprint requirements remain only partly met: stage-
 - **Not found:** a formal numbered list of 12 M3 exit criteria. Earlier reports used 12 criteria. They were my own derivation, not an approved list.
 - **Therefore:** the 12-row matrix below is an **owner-scope-derived provisional assessment**. It is not an officially approved acceptance list. Every blueprint scope item and the exit bullet are covered by at least one row.
 
-## 1. Acceptance matrix (provisional)
+## 1. Acceptance matrix (provisional) — SUPERSEDED
+> **Superseded.** This earlier table is kept for history only. The authoritative 12-row matrix is the **RECONCILED MATRIX** in the section headed "RECONCILED MATRIX — controlled-completion run" below. Where the two differ, use the reconciled matrix.
+
 Statuses: PASS, PARTIAL, FAIL, BLOCKED, NOT TESTED.
 
 | # | Exact criterion | Original source | Status | Implementation evidence | Test evidence | Outstanding limitation |
@@ -44,7 +46,7 @@ Statuses: PASS, PARTIAL, FAIL, BLOCKED, NOT TESTED.
 - `manual_keyboard_test.py` → KEYBOARD PASS (native date stops reported as LIMITATION)
 - `a11y_perf_test.py` → axe 0 violations on 38 pages; harness control ≥30 ms; T12-Life p95 1.00 ms (pooled n=7015), but pooled max 84.79 ms (see row 12 and `docs/m3/perf/PERF_INVESTIGATION.md`)
 - `offline_test.py` → OFFLINE PASS; `manual_keyboard_test.py` → KEYBOARD PASS
-- `build-life.mjs` → validation passed; service worker `apexia-life-80f72ea0d2b6`
+- `build-life.mjs` → validation passed; service worker `apexia-life-80f72ea0d2b6`  _(historical, superseded: current build is `apexia-life-d8c72b8b2086`)_
 
 ## 4. Source coverage
 - Rule-backed: misc-services, set, slst. `upper-primary-tet` reclassified to CANNOT BE DETERMINED.
@@ -141,3 +143,37 @@ Changes from the previous matrix: no status changed by progress alone. Row 11 ga
 - Previous observation: `a2e759dbd10b` (older). The live build has moved forward since then, but is still behind the final commit.
 
 **Status:** R13 for `d73566f` = **NOT PROVEN (FAIL for this check)**. Deployment verification = **UNRESOLVED**. Recorded exactly; not polled; no hosting or credential change made.
+
+---
+
+## Run record: final-completion run (2026-11-19, Asia/Kolkata)
+
+**Scope:** continuation only. Checkpoint reconciled against the repo, then: audit host closure, audit header correction, documentation alignment, one final regression on the committed build. No product code changed.
+
+**Repo state at start:** HEAD and `origin/jobs/m0-skeleton` at `b6a641b`; working tree clean; committed SW `apexia-life-d8c72b8b2086`.
+
+**Audit reconciliation (mechanical):** 35 exams in `audit_35.json` match the 35 in `exams.json`. Every rule ID resolves. Notice hashes verified: `set-27-advt-2025.pdf` OK, `wbssc-rules-2025-appointment.pdf` OK. Four unrecorded host citations were found. Two were closed with a single attempt each:
+- `old.westbengalssc.com`: FETCHED. Official WBSSC host. Procedural notices only, no eligibility criteria. No classification change.
+- `wbhrb.in`: FAILED (single attempt). Not retried. `hrb-services` stays NOT ACCESSIBLE.
+
+**Audit header correction:** done. The Step 3 audit made no network requests. Its host statements are now sourced to Step 2 or to this run, and carry-forward reasons are marked.
+
+**Tests on the committed build (`apexia-life-d8c72b8b2086`):**
+- `node --test app/jobs/life/_tests/`: 88/88 PASS.
+- `browser_test.py` on 8790: 31/31 PASS.
+- `offline_test.py`: OFFLINE PASS.
+- `a11y_tree_check.py http://127.0.0.1:8790`: PASS.
+- axe and keyboard were NOT re-run in this run. No app code changed since `d73566f`, where both passed (axe 0 violations on 38 pages; keyboard PASS).
+
+**Screen reader:** NOT TESTED — ASSISTIVE TECHNOLOGY UNAVAILABLE (no screen reader, speech output or display server). Row 12a.
+
+**Physical Android:** NOT TESTED (inherited M2 T8, owner-accepted limitation). Row 12b.
+
+**Deployment:** one verification was already used in this run and recorded in `b6a641b`. Live `sw.js` served `apexia-life-6dcc27c07de2`. Expected `apexia-life-d8c72b8b2086`. MISMATCH, UNRESOLVED. No second fetch, no polling. The commit made in this run is docs-only, so the expected SW is unchanged.
+
+**Matrix status:** the reconciled matrix (PASS 6, PARTIAL 6, FAIL 0, BLOCKED 0, NOT TESTED 2) stands. No status changed by progress alone.
+
+**Owner decisions needed before M3 can close** (listed in the reconciled matrix, unchanged): syllabus content absent (row 9); no verified stage-specific admit-card, result or next-step page (row 6); verdicts for only 3 exams (rows 3–4); screen reader NOT TESTED (12a); physical Android NOT TESTED (12b); performance tail unresolved (12c); live deployment MISMATCH (R13).
+
+**M3 status: NOT ACCEPTED.**
+
