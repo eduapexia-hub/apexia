@@ -18,7 +18,7 @@
 3. **Rows 3–4 coverage.** Only 3 of 35 exams have notification rules. Retrieve official notifications for the rest, or record each as CANNOT BE DETERMINED with the reason.
 4. **Composite break-it tests and the R13 batch review.** Not started.
 5. **Performance attribution.** Record child events per long task in `a11y_perf_test.py`, and run a fresh-context trace alongside the existing one. Do not change the existing harness to get a lower number. The pooled max has recurred at 84–100 ms in four runs.
-6. **Deployment.** Re-check the preview once. Last check (this run's prior commit): it served `a2e759dbd10b`, one build behind. Expected for the final commit: `apexia-life-80f72ea0d2b6`. Record the mismatch if it persists, and do not poll.
+6. **Deployment (first task).** Preview serves `apexia-life-a2e759dbd10b` (build of commit `4172d56`). Commits `cfcdd8a`, `583129a` and `91ce8e2` (final, expected `apexia-life-80f72ea0d2b6`) are not deployed. The preview has been at `4172d56` since the previous run, so it has stopped following the branch, not just lagged. I cannot see the deploy pipeline from the sandbox and I am not permitted to change hosting settings. Next run: read the repository's deployment configuration (read-only) and record the cause; check once; do not poll.
 7. **Manual accessibility.** A real screen-reader pass; visual check of the native date focus ring; 200% zoom and 320 px reflow.
 8. **Android physical device:** NOT TESTED (inherited). No device is available.
 
