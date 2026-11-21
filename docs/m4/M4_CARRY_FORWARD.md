@@ -45,3 +45,17 @@ Recorded as separate future roadmap workstreams. M4 stays limited to the Jobs se
 ## Scope note
 
 The Blueprint "Jobs section, built" definition of M4 remains in force. The conflict with the LEAD_ORDERS composite batches W8–W10 (lines 501–515) is not yet resolved in writing. It is recorded under CF-10's named gap, not resolved here.
+
+## Scope reconciliation: current M4 Blueprint versus historical LEAD_ORDERS W8–W10 (owner decision, final)
+
+- **Governing scope:** the current M4 Blueprint, "M4 — The Jobs section, built" (`/home/user/apexia_synthesis/MASTER_BLUEPRINT_JOBS_v2.md`, line 140). This governs M4 acceptance.
+- **Historical process:** LEAD_ORDERS composite batches W8–W10 (lines 501–515) are M2B process documentation. They are not an additional M4 implementation requirement.
+- **Named historical gap:** no separate W8, W9 or W10 batch commits and no per-batch wave reports exist. The work was delivered in the M2B closure commits. No retrospective commits or reports have been fabricated, and history has not been rewritten.
+- **Decision:** closed. Do not reopen it, and do not create an M4 package for the batch-label issue.
+- Recorded consistently in this register, in `M4_EXIT_REPORT.md` (§12) and in `NEXT_RUN.md`.
+
+## Environment-blocked items (not software defects, not owner exceptions)
+
+- Production build (`next build`): BLOCKED BY ENVIRONMENT. Two attempts; the sandbox memory limit killed the build worker (SIGKILL) and then made the sandbox unresponsive. Not retried identically.
+- Rendered HTML verification of the 44 included app routes: BLOCKED BY ENVIRONMENT. A dev-server check rendered `/` only; the dev server then crashed under memory pressure. Details in `M4_EXIT_REPORT.md` §7.
+- Deployment verification: MISMATCH (see `M4_EXIT_REPORT.md` §14). Not polled further.

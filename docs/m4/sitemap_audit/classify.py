@@ -42,7 +42,7 @@ INCLUDE = {
  "/learn/mathematics/profit-loss/profit-loss-basics": "Authored lesson (10 sections, 24 practice items).",
  "/learn/mathematics/ratio-proportion/ratio-basics": "Authored lesson (10 sections, 24 practice items).",
  "/learn/mathematics/time-work/time-work-basics": "Authored lesson (9 sections, 24 practice items).",
- "/learn/pedagogy/child-development/child-development-basics": "Authored lesson (3 sections, 8 practice items; thinnest included lesson, see NEXT_RUN).",
+ "/learn/pedagogy/child-development/child-development-basics": "Authored lesson, retained after content review of lib/lessons.ts: growth vs development, Piaget stages with correct age bands, teaching maxims, RTE provisions; matches its title. 3 sections, 8 practice items. Rendered check BLOCKED BY ENVIRONMENT. Content-improvement candidate: vague RTE sentence ('no detention policy context').",
  "/learn/polity/constitution-basics/constitution-basics": "Authored lesson (10 sections, 26 practice items).",
  "/learn/reasoning/blood-relation/blood-relation-basics": "Authored lesson (9 sections, 24 practice items).",
  "/learn/reasoning/coding-decoding/coding-basics": "Authored lesson (9 sections, 24 practice items).",
@@ -89,6 +89,9 @@ for r in routes:
     dec = "INCLUDE" if r in INCLUDE else "EXCLUDE"
     rows.append({"route": r, "url": SITE + r if r != "/" else SITE + "/", "decision": dec, "reason": reason(r)})
 
+assert len(set(routes)) == len(routes), "duplicate pre-policy route"
+assert len({r["route"] for r in rows}) == len(rows) == 133, "each source route must be classified exactly once"
+assert all(r["reason"] for r in rows), "every decision needs a reason"
 missing = [r for r in INCLUDE if r not in routes]
 if missing: sys.exit(f"include list names routes not in pre-policy sitemap: {missing}")
 

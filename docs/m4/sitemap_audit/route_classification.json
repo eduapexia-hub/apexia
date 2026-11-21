@@ -591,7 +591,7 @@
       "route": "/learn/pedagogy/child-development/child-development-basics",
       "url": "https://apexiawb.pages.dev/learn/pedagogy/child-development/child-development-basics",
       "decision": "INCLUDE",
-      "reason": "Authored lesson (3 sections, 8 practice items; thinnest included lesson, see NEXT_RUN)."
+      "reason": "Authored lesson, retained after content review of lib/lessons.ts: growth vs development, Piaget stages with correct age bands, teaching maxims, RTE provisions; matches its title. 3 sections, 8 practice items. Rendered check BLOCKED BY ENVIRONMENT. Content-improvement candidate: vague RTE sentence ('no detention policy context')."
     },
     {
       "route": "/learn/pedagogy/inclusive-education/coming-soon",
