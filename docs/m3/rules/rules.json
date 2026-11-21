@@ -1,0 +1,85 @@
+{
+  "schema": "apexia.m3.rules/1",
+  "as_of": "2026-11-19",
+  "note": "Only official-notification or official-rule evidence. Directory patterns are in docs/m3/source and are not listed here as verdicts. Verification column: 'hash' = file saved and SHA-256 recorded; 'url-text' = text read via the fetch tool from the official host, file not saved (sandbox could not reach the host directly).",
+  "rules": [
+    {
+      "id": "elig.misc-services.age",
+      "exam_slug": "misc-services",
+      "criterion": "age",
+      "value": {"min": 20, "max": 44, "reference_date": "2024-01-01", "dob_window": ["1980-01-02", "2004-01-01"], "relaxation": {"SC_ST_WB": 5, "OBC_NCL_WB": 3, "PwBD": "upper limit up to 45"}},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "West Bengal Public Service Commission", "document": "Detailed Advertisement No. 13/2024 (Miscellaneous Services Recruitment Examination, 2024)", "url": "https://psc.wb.gov.in/Download?param1=Cur_20260520214511_Advertisement132024NEW.pdf&param2=advertisement", "locator": "Age: 'Not below 20 years but not more than 44 years as on 01.01.2024'", "verification": "url-text"}
+    },
+    {
+      "id": "elig.misc-services.age.amendment",
+      "exam_slug": "misc-services",
+      "criterion": "age",
+      "status": "notification",
+      "value": {"upper_limit": 44, "last_date_online_application": "2026-06-09"},
+      "source": {"tier": "T1", "publisher": "West Bengal Public Service Commission", "document": "Important Announcement, Advt. No. 13/2024, dated 20.05.2026 (citing Notification No. 1707-F(P2) dated 16.05.2026)", "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement", "locator": "Full text", "verification": "url-text"}
+    },
+    {
+      "id": "elig.misc-services.qualification",
+      "exam_slug": "misc-services",
+      "criterion": "qualification",
+      "value": {"text": "A degree from a recognized University or its equivalent; Bengali ability required unless mother tongue is Nepali", "must_hold_by": "closing date for online application"},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "West Bengal Public Service Commission", "document": "Detailed Advertisement No. 13/2024", "url": "https://psc.wb.gov.in/Download?param1=Cur_20260520214511_Advertisement132024NEW.pdf&param2=advertisement", "locator": "Qualifications (i)-(iii)", "verification": "url-text"}
+    },
+    {
+      "id": "elig.set.qualification",
+      "exam_slug": "set",
+      "criterion": "qualification",
+      "value": {"general_ews_min_percent": 55, "obc_ncl_sc_st_pwd_transgender_min_percent": 50, "phd_pre_1991_relaxation": "5 points (55 to 50) if Master's completed by 19 Sep 1991", "subject": "candidate must appear in the subject of PG", "pursuing_masters": "may apply; eligible only after passing at the required percentage within two years of SET result"},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "West Bengal College Service Commission", "document": "Advertisement No. 27/SET (State Eligibility Test), 01.08.2025; test on 14 Dec 2025", "url": "https://wbcsc.org.in/wbcsc/PDFDOC/27thSET_ADVT_01082025.pdf", "locator": "Clause 2(i)-(v)", "file": "docs/m3/notices/set-27-advt-2025.pdf", "sha256": "fcfe2c4afcac8e3011e5a91dc1de41ea27ab7fa6a608b6c3da53b639c42e35f7", "verification": "hash"}
+    },
+    {
+      "id": "elig.set.age",
+      "exam_slug": "set",
+      "criterion": "age",
+      "value": null,
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "West Bengal College Service Commission", "document": "Advertisement No. 27/SET", "locator": "Clause 2(viii): 'There is no upper age limit for applying for SET. However, for the purpose of recruitment, the relevant Government Order will be applicable.'", "file": "docs/m3/notices/set-27-advt-2025.pdf", "sha256": "fcfe2c4afcac8e3011e5a91dc1de41ea27ab7fa6a608b6c3da53b639c42e35f7", "verification": "hash"},
+      "note": "No age limit for SET; recruitment age is not stated in this advertisement, so age for a recruitment post is cannot_determine."
+    },
+    {
+      "id": "elig.slst.age",
+      "exam_slug": "slst",
+      "criterion": "age",
+      "value": {"min": 21, "max": 40, "reference": "1 January of the year of advertisement", "relaxation": "as per State Government norms for SC/ST/OBC/PH (West Bengal certificates only)"},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "West Bengal Board / WBSSC (Kolkata Gazette, Extraordinary, Part I)", "document": "West Bengal School Service Commission Recruitment Rules 2025 (Gazette 29 May 2025), Rule 3(iv) and Schedule I-A/I-B", "url": "https://www.westbengalssc.com/otr/downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf", "locator": "Rule 3(iv); Schedule I-A and I-B", "file": "docs/m3/notices/wbssc-rules-2025-appointment.pdf", "sha256": "93c4c0b3fdd72081b56e9fd7b827bef038f995d9d667e1d78be877517b188eee", "verification": "hash"},
+      "note": "Rule-level evidence. The individual SLST advertisement is not yet read; verdicts must cite that the rule text governs."
+    },
+    {
+      "id": "elig.slst.qualification.ix_x",
+      "exam_slug": "slst",
+      "criterion": "qualification",
+      "scope": "Assistant Teacher, Classes IX and X",
+      "value": {"text": "Graduate or Post Graduate with at least 50% marks, AND B.Ed from an NCTE-recognised institution; OR 4-year B.A.Ed / B.Sc.Ed from an NCTE-recognised institution. Subject requirement: 300 full marks in the subject at graduation or PG."},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "WBSSC / Kolkata Gazette", "document": "WBSSC Recruitment Rules 2025, Schedule I-A", "locator": "Schedule I-A (Essential (b) and (a)/(b) list)", "file": "docs/m3/notices/wbssc-rules-2025-appointment.pdf", "sha256": "93c4c0b3fdd72081b56e9fd7b827bef038f995d9d667e1d78be877517b188eee", "verification": "hash"}
+    },
+    {
+      "id": "elig.slst.qualification.xi_xii",
+      "exam_slug": "slst",
+      "criterion": "qualification",
+      "scope": "Assistant Teacher, Classes XI and XII",
+      "value": {"text": "The minimum qualification as prescribed by NCTE for Assistant Teachers of Classes XI and XII (the rule refers to NCTE; the specific NCTE qualification is not restated in the rule text)"},
+      "status": "conflicting",
+      "source": {"tier": "T1", "publisher": "WBSSC / Kolkata Gazette", "document": "WBSSC Recruitment Rules 2025, Schedule I-B", "locator": "Schedule I-B, Essential (b)", "file": "docs/m3/notices/wbssc-rules-2025-appointment.pdf", "sha256": "93c4c0b3fdd72081b56e9fd7b827bef038f995d9d667e1d78be877517b188eee", "verification": "hash"},
+      "note": "Not determinable from this text. Verdict = cannot_determine until the NCTE figure is cited from an official source."
+    },
+    {
+      "id": "elig.upper-primary-tet.qualification",
+      "exam_slug": "upper-primary-tet",
+      "criterion": "qualification",
+      "value": {"text": "Minimum NCTE qualification for Upper Primary Assistant Teachers, plus pass in TET (for recruitment, not for TET itself)"},
+      "status": "notification",
+      "source": {"tier": "T1", "publisher": "WBSSC / Kolkata Gazette", "document": "WBSSC Recruitment Rules 2025, Schedule I-C", "locator": "Schedule I-C Essential (b) and (c)", "file": "docs/m3/notices/wbssc-rules-2025-appointment.pdf", "sha256": "93c4c0b3fdd72081b56e9fd7b827bef038f995d9d667e1d78be877517b188eee", "verification": "hash"},
+      "note": "This rule concerns a TET pass for recruitment. It is not the eligibility to sit the Upper Primary TET. TET-own eligibility is cannot_determine: the WBBPE site could not be reached."
+    }
+  ]
+}

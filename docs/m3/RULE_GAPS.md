@@ -32,3 +32,21 @@ Action: each needs a T1 notification source before any rule can be added. None w
 ## Data-field gap
 
 `exams.json` has no age, qualification, or cut-off fields. `posts.json` has none either. The M1 data (`exams.json`, `posts.json`, `notices.json`, `relations.json`) and `data/x2_posts.json` (0 age keys) cannot supply rules.
+
+
+## Update: official-notification pass (2026-11-19)
+
+Sources: `docs/m3/SOURCE_LOG.md`, `docs/m3/rules/rules.json`.
+
+| Exam | Status now | Source |
+|---|---|---|
+| misc-services | notification: age 20–44 as on 01.01.2024; degree; applications closed 09.06.2026 | PSC Advt 13/2024 + age notice 20.05.2026 |
+| set | notification: Master's 55% (general/EWS), 50% (OBC-NCL/SC/ST/PwD/transgender); age: cannot_determine for recruitment | WBCSC Advt 27/SET (01.08.2025), SHA-256 recorded |
+| slst | rule-level: age 21–40 as on 01.01 of advert year; IX–X qualification stated; XI–XII defers to NCTE (conflicting → cannot_determine) | WBSSC Rules 2025 (Gazette 29.05.2025), SHA-256 recorded |
+| upper-primary-tet | recruitment rule only (TET pass); TET's own eligibility cannot_determine | WBSSC Rules 2025 Schedule I-C |
+| audit-accounts | no criteria in indicative advertisement (9/2025); detailed advert not published | PSC Indicative 9/2025 |
+| judicial-service | no criteria in indicative advertisement (02/2025); detailed advert not published | PSC Indicative 02/2025 |
+
+Remaining without evidence: 26 exams, including the 2 above where only indicative adverts exist. Blocked official hosts (PRB, Police, High Court, WBBPE) prevent reading their notifications for the remaining exams. These remain `cannot_determine` and are not invented.
+
+Conflict carried forward: `prb-si` (20–27 vs "up to 30"), and `slst` XI–XII qualification (NCTE reference only).
