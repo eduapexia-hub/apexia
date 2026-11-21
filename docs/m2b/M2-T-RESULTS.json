@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21T07:03:43.124Z",
+ "generated": "2026-11-21T08:57:23.839Z",
  "results": [
   {
    "id": "T1",
@@ -790,7 +790,7 @@
      "focus_returned": true
     }
    },
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "T4",
@@ -888,22 +888,22 @@
      "serious_or_critical": []
     }
    ],
-   "seconds": 17
+   "seconds": 11
   },
   {
    "id": "T5",
    "requirement": "Bytes and dependency diff (M2 JS ≤ 25 KB gz; no new packages)",
    "status": "PASS",
-   "detail": "M2 JS 3029 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0",
+   "detail": "M2 JS 3029 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "M2 JS 33499 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
+    "detail": "M2 JS 33497 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0"
    },
    "evidence": {
     "js_gz_bytes": 3029,
     "js_budget_bytes": 25600,
-    "css_gz_bytes": 5394,
+    "css_gz_bytes": 5341,
     "package_diff": "none",
     "external_imports": []
    },
@@ -913,7 +913,7 @@
    "id": "T6",
    "requirement": "CLS < 0.05 on every page",
    "status": "PASS",
-   "detail": "CLS on 7 pages at 390 px: max 0.0019; 0 at or above 0.05",
+   "detail": "CLS on 7 pages at 390 px: max 0; 0 at or above 0.05",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
@@ -938,7 +938,7 @@
     },
     {
      "path": "/jobs/post/accountant/",
-     "cls": 0.0019
+     "cls": 0
     },
     {
      "path": "/jobs/authority/adibasikalyan-gov-in/",
@@ -949,7 +949,7 @@
      "cls": 0
     }
    ],
-   "seconds": 23
+   "seconds": 22
   },
   {
    "id": "T7",
@@ -1056,7 +1056,7 @@
     },
     "verdict": "PASS"
    },
-   "seconds": 7
+   "seconds": 6
   },
   {
    "id": "T9",
@@ -1203,7 +1203,7 @@
      "overflows": false
     }
    ],
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "T11",
@@ -1213,7 +1213,7 @@
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "print: 3 controls printed across 3 pages; PDFs 3pp, 5pp, 2pp in docs/m2b/print/"
+    "detail": "print: 3 controls printed across 3 pages; PDFs 3pp, 5pp, 3pp in docs/m2b/print/"
    },
    "evidence": [
     {
@@ -1227,14 +1227,14 @@
      "path": "/jobs/sites/",
      "controls": 1,
      "controls_printed": 0,
-     "pdf_bytes": 177749,
+     "pdf_bytes": 180824,
      "pdf_pages": 5
     },
     {
      "path": "/jobs/",
      "controls": 0,
      "controls_printed": 0,
-     "pdf_bytes": 51550,
+     "pdf_bytes": 57167,
      "pdf_pages": 2
     }
    ],
@@ -1243,26 +1243,26 @@
   {
    "id": "T12",
    "requirement": "List performance: p95 frame time under 4× CPU",
-   "status": "OPEN",
-   "detail": "2130 frames over 5 traces: work p50 11.25 ms, p95 17.51 ms, max 29.66 ms (threshold 16 ms); per-run p95 17.3, 16.85, 17.49, 18.38, 17.97; selftest true",
+   "status": "PASS",
+   "detail": "1193 frames over 5 traces: work p50 4.38 ms, p95 9.71 ms, max 19.08 ms (threshold 16 ms); per-run p95 9.73, 10.21, 9.48, 9.95, 8.61; selftest true",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "1749 frames over 5 traces: work p50 16.06 ms, p95 17.54 ms, max 29.7 ms (threshold 16 ms); per-run p95 17.47, 17.5, 17.53, 17.68, 18; selftest true"
+    "detail": "1204 frames over 5 traces: work p50 16.66 ms, p95 17.5 ms, max 36.77 ms (threshold 16 ms); per-run p95 17.71, 17.75, 17.41, 17.72, 17.43; selftest true"
    },
    "evidence": {
     "pooled": {
-     "frames": 2130,
-     "p50": 11.25,
-     "p95": 17.51,
-     "max": 29.66,
-     "frames_over_threshold": 635,
+     "frames": 1193,
+     "p50": 4.38,
+     "p95": 9.71,
+     "max": 19.08,
+     "frames_over_threshold": 9,
      "per_run_p95": [
-      17.3,
-      16.85,
-      17.49,
-      18.38,
-      17.97
+      9.73,
+      10.21,
+      9.48,
+      9.95,
+      8.61
      ]
     },
     "selftest": {
@@ -1272,10 +1272,11 @@
      "spike_detected": true,
      "work_conserved_across_windows": true,
      "nested_tasks_not_double_counted": true,
-     "idle_excluded": true
+     "idle_excluded": true,
+     "other_process_beginframe_ignored": true
     }
    },
-   "seconds": 101
+   "seconds": 83
   }
  ]
 }

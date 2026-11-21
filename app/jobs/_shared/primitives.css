@@ -13,7 +13,6 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: 400 var(--t-md)/var(--lh-body) var(--font-body);
-  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, h3, h4 { font-family: var(--font-ui); line-height: var(--lh-tight);
@@ -53,8 +52,8 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
               box-shadow var(--d-fast) var(--ease-out);
   -webkit-tap-highlight-color: transparent;
 }
-.btn:hover { background: #FFD233; transform: translateY(-1px); }
-.btn:active { background: #E6B000; transform: translateY(0); box-shadow: var(--shadow-1); }
+.btn:hover { background: color-mix(in srgb, var(--gold) 85%, white); transform: translateY(-1px); } /* derived from --gold (F2 task 2) */
+.btn:active { background: color-mix(in srgb, var(--gold) 85%, black); transform: translateY(0); box-shadow: var(--shadow-1); }
 .btn:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offset); }
 .btn[disabled], .btn[aria-disabled="true"] {
   background: var(--paper-3); border-color: var(--rule-strong); color: var(--ink-3);

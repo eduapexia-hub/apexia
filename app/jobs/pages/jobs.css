@@ -74,6 +74,7 @@ p { margin: 0 0 var(--s-3); max-width: var(--measure); }
 .jb-name:hover { text-decoration: underline; }
 .jb-meta { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-2); align-items: center; color: var(--ink-2); font-size: var(--t-sm); margin-top: 2px; }
 .jb-meta a { min-height: var(--tap); display: inline-flex; align-items: center; }
+.jb-meta span { overflow-wrap: anywhere; } /* long host names must break at 320 px (T10); scoped to metadata only */
 .jb-sub { color: var(--ink-3); font-size: var(--t-sm); }
 .jb-empty { color: var(--ink-2); font-style: normal; padding: var(--s-3) 0; }
 
@@ -154,7 +155,8 @@ dl.jb-facts dd { margin: 0; }
 .jb-folder { border-top: 1px solid var(--rule); margin: var(--s-3) 0; }
 .jb-folder > summary { min-height: var(--tap); display: flex; align-items: center; cursor: pointer; font-weight: 700; font-size: var(--t-lg); }
 .jb-folder-body { padding-top: var(--s-2); }
-.jb-switch { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--rule); margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter); }
+/* OWNER DECISION (sticky switcher removed): the section switcher is a normal-flow navigation block. No sticky, fixed or scroll-linked behaviour. */
+
 .jb-switch ul { display: flex; gap: var(--s-2); overflow-x: auto; list-style: none; margin: 0; padding: var(--s-2) 0; }
 .jb-switch a { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 var(--s-3); border: 1px solid var(--rule-strong); border-radius: var(--r-pill); white-space: nowrap; text-decoration: none; }
 .jb-switch a[aria-current="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
@@ -173,15 +175,15 @@ dl.jb-facts dd { margin: 0; }
 .jb-name { display: block; min-height: var(--tap); overflow-wrap: anywhere; }
 a.jb-meta { min-height: var(--tap); display: inline-flex; align-items: center; }
 .jb-crumbs a { min-width: var(--tap); justify-content: center; }
-.jb-switch { margin: 0 0 var(--s-3); padding: 0; max-width: 100%; box-sizing: border-box; }
+
 .jb-switch ul { max-width: 100%; }
 .chip { min-height: var(--tap); display: inline-flex; align-items: center; }
-h1, h2, h3, p, dd, li { overflow-wrap: anywhere; }
+h1, h2, h3, p, dd, li { overflow-wrap: break-word; } /* AD-M2B-10: break-word; anywhere costs layout on every row */
 .jb-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); list-style: none; margin: 0; padding: 0; }
 .jb-chips li { max-width: 100%; }
 .chip { max-width: 100%; white-space: normal; text-align: left; }
 /* M2 rule: content-visibility:auto for long lists, instead of JS virtualisation */
-.jb-list > li.jb-row { content-visibility: auto; contain-intrinsic-size: auto 56px; }
+.jb-list { content-visibility: auto; contain-intrinsic-size: auto 56px; } /* LD15 / P4: the list is the long-list element */
 
 /* F2 defect fix (2026-11-19): the section switcher wraps instead of scrolling sideways. A horizontally
    scrolling row hid items (e.g. "Do not conduct") with no visible cue. Root cause: overflow-x on the list. */

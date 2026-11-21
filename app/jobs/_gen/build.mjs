@@ -189,6 +189,22 @@ const NAV = [
   ["/jobs/registers/", "Registers"],
   ["/jobs/search/", "Search"],
 ];
+
+// LD15 / P4 (content-visibility:auto on long lists) + P5 (zero layout shift).
+// Each list is the content-visibility element. Its placeholder height (contain-intrinsic-size) is the
+// height it has at first paint: the first-page rows (rows past the page are jb-extra, hidden by JS) times a
+// measured row height. Measured 2026-11-21 at 390 px: compact row 69 px; row with metadata 144 px.
+const ROW_PX_COMPACT = 69;
+const ROW_PX_RICH = 144;
+function sizeLists(html) {
+  return html.replace(/<(ul|ol) class="jb-list">([\s\S]*?)<\/\1>/g, (m, tag, body) => {
+    const rows = body.match(/<li class="jb-row[^"]*"/g) || [];
+    if (!rows.length) return m;
+    const visible = rows.filter((r) => !r.includes("jb-extra")).length;
+    const px = visible * (/jb-meta|<div/.test(body) ? ROW_PX_RICH : ROW_PX_COMPACT);
+    return `<${tag} class="jb-list" style="contain-intrinsic-size:auto ${px}px">${body}</${tag}>`;
+  });
+}
 const pagesWritten = [];
 function layout({ file, title, desc, crumbs = [], h1, lead = "", body, js = false, enh = false, current = "" }) {
   const canon = "/jobs/" + file.replace(/index\.html$/, "");
@@ -232,7 +248,7 @@ ${js ? '<script src="/jobs/assets/search.js" defer></script>' : ""}${enh ? '<scr
 `;
   const dest = join(OUT, file);
   mkdirSync(dirname(dest), { recursive: true });
-  writeFileSync(dest, html);
+  writeFileSync(dest, sizeLists(html));
   pagesWritten.push({ file, html });
 }
 
@@ -307,6 +323,15 @@ ${openWindows.length ? `<ul class="jb-list">${openWindows.map((v) => {
   <div class="jb-meta">${pill(windowState(v))}<span>Deadline: ${esc(v.deadline ?? "not stated")}</span><span>${authLink(v.authority_slug, authBy.get(v.authority_slug).name)}</span></div></li>`;
 }).join("")}</ul>` : `<p class="jb-empty">No application window is open in the database.</p>`}
 <p><a href="/jobs/notices/">All notices, panels and cancellations</a></p>
+</section>
+
+<section aria-labelledby="recent-h">
+<h2 id="recent-h">Recent notices</h2>
+<ul class="jb-list">${[...REL.vacancy].sort((a, b) => String(b.start_date ?? "").localeCompare(String(a.start_date ?? ""))).map((v) => {
+  const np = (x) => (x ? esc(x) : "Not published");
+  return `<li class="jb-row"><a class="jb-name" href="/jobs/notices/#${esc(v.slug)}">${esc(v.title)}</a> <div class="jb-meta"><span>${esc(v.kind)}</span><span>Starts: ${np(v.start_date)}</span><span>Ends: ${np(v.end_date)}</span></div></li>`;
+}).join("")}</ul>
+<p><a href="/jobs/notices/">All ${REL.vacancy.length} notices</a></p>
 </section>
 `,
 });

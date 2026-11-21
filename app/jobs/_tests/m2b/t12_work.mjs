@@ -16,13 +16,18 @@ const r2 = (x) => Math.round(x * 100) / 100;
 
 // Pure instrument. events: Chrome trace events (ts/dur in microseconds).
 // rendererPid/tid: CrRendererMain. Returns per-frame busy work (ms) and display cadence (ms).
-export function computeFrames(events, rendererPid, rendererTid, { warmup = 2 } = {}) {
+// ROOT CAUSE FIXED (2026-11-20): BeginFrame events were pooled across ALL processes. A Chrome trace also
+// contains Scheduler::BeginFrame on the browser process (CrBrowserMain), which split the timeline into ~2x
+// windows (display cadence p50 8–15 ms instead of 16.67). Only the renderer's own compositor-thread
+// BeginFrame defines a display frame. compositorTid is required for the live measurement.
+export function computeFrames(events, rendererPid, rendererTid, { warmup = 2, compositorTid = null } = {}) {
   const busy = events
     .filter((e) => e.ph === "X" && e.name === "RunTask" && e.pid === rendererPid && e.tid === rendererTid)
     .map((e) => [e.ts, e.ts + e.dur])
     .sort((a, b) => a[0] - b[0]);
   const beginFrames = events
-    .filter((e) => e.ph === "X" && e.name === "Scheduler::BeginFrame")
+    .filter((e) => e.ph === "X" && e.name === "Scheduler::BeginFrame" && e.pid === rendererPid &&
+      (compositorTid === null || e.tid === compositorTid))
     .map((e) => e.ts).sort((a, b) => a - b);
   // union of busy intervals (merges nested / overlapping RunTask so nothing is double-counted)
   const merged = [];
@@ -59,7 +64,7 @@ export function selfTest() {
     const ev = []; let cursor = 0;
     workList.forEach((w, k) => {
       const frameStart = k * 16667;
-      ev.push({ ph: "X", name: "Scheduler::BeginFrame", pid: 9, tid: 9, ts: frameStart, dur: 1 });
+      ev.push({ ph: "X", name: "Scheduler::BeginFrame", pid: 1, tid: 1, ts: frameStart, dur: 1 }); // renderer frame clock
       const start = Math.max(frameStart + 100, cursor);
       ev.push({ ph: "X", name: "RunTask", pid: 1, tid: 1, ts: start, dur: w * 1000 });
       cursor = start + w * 1000;
@@ -90,6 +95,15 @@ export function selfTest() {
     })(),
     nested_tasks_not_double_counted: (() => { const ev = mk([4, 4]); ev.push({ ph: "X", name: "RunTask", pid: 1, tid: 1, ts: 150, dur: 2000 }); return Math.abs(computeFrames(ev, 1, 1, { warmup: 0 }).work_ms[0] - 4) < 0.01; })(),
     idle_excluded: (() => { const ev = mk([4, 4, 4]); const f = computeFrames(ev, 1, 1, { warmup: 0 }).work_ms; return f.length === 2 && f.every((x) => Math.abs(x - 4) < 0.01); })(),
+    // regression for the root cause: a BeginFrame from another process (browser) must not create frame windows
+    other_process_beginframe_ignored: (() => {
+      const ev = mk([4, 4, 4, 4]);
+      const base = computeFrames(ev, 1, 1, { warmup: 0 });
+      const extra = ev.concat([{ ph: "X", name: "Scheduler::BeginFrame", pid: 2, tid: 2, ts: 8000, dur: 1 },
+                               { ph: "X", name: "Scheduler::BeginFrame", pid: 2, tid: 2, ts: 25000, dur: 1 }]);
+      const withExtra = computeFrames(extra, 1, 1, { warmup: 0 });
+      return withExtra.work_ms.length === base.work_ms.length && withExtra.cadence_ms.every((x, i) => Math.abs(x - base.cadence_ms[i]) < 0.01);
+    })(),
   };
   return { checks, pass: Object.values(checks).every(Boolean), vBad, vSpike };
 }
@@ -123,7 +137,9 @@ async function live(base, runs) {
       const names = {}; for (const e of events) if (e.ph === "M" && e.name === "thread_name") names[`${e.pid}/${e.tid}`] = e.args.name;
       const main = Object.entries(counts).filter(([k]) => names[k] === "CrRendererMain").sort((a, b) => b[1] - a[1])[0][0];
       const [pid, tid] = main.split("/").map(Number);
-      const c = computeFrames(events, pid, tid, { warmup: 2 });
+      const compTid = Object.keys(names).filter((k) => k.startsWith(pid + "/") && names[k] === "Compositor").map((k) => +k.split("/")[1])[0];
+      if (compTid === undefined) throw new Error("T12: renderer Compositor thread not found in trace");
+      const c = computeFrames(events, pid, tid, { warmup: 2, compositorTid: compTid });
       out.push({ run: i + 1, rows_shown: rows, renderer: main, frames: c.work_ms.length, work: validateT12(c.work_ms), cadence: { p50: r2(pct(c.cadence_ms, 0.5)), p95: r2(pct(c.cadence_ms, 0.95)), max: r2(Math.max(...c.cadence_ms)), dropped_frames_over_25ms: c.cadence_ms.filter((x) => x > 25).length }, work_ms_all: c.work_ms.map(r2) });
       await ctx.close();
     }

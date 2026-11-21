@@ -1,129 +1,123 @@
-# M2B FINAL ACCEPTANCE MATRIX — closure pass 2026-11-20 (corrected)
+# M2B FINAL ACCEPTANCE MATRIX — 2026-11-21 (final source; supersedes 2026-11-20 matrix)
 
-Status words: PASS / PARTIAL / OPEN / BLOCKED only.
-Branch `jobs/m0-skeleton`. Tag `data-freeze-v1` → `0563cda` (unchanged).
+Status words: PASS / PASS WITH OWNER-ACCEPTED LIMITATION / SUPERSEDED / OPEN / FAIL / BLOCKED.
+Branch `jobs/m0-skeleton`. Tag `data-freeze-v1` → `0563cda` (unchanged). Source revision: the commit that contains this file
+(see section 9 for the commit and the deployment record).
 
-## VERDICT: M2B NOT COMPLETE — M2-T12 OPEN
+## VERDICT
 
-This matrix supersedes the commit `f6844f1` text, which said "T12 PASS" and "FINAL_ACCEPTANCE_MATRIX = COMPLETE". That text was wrong. The M2-T12 instrument failed on this host in every full run this pass (p95 16.99–17.51 ms against a 16 ms threshold; per-run 16.85–18.38 ms). The "M2B COMPLETE" verdict is withdrawn. No threshold or measurement condition was changed.
+**Technical gates: all PASS on one source revision** (LD15, T1–T12, 31 break-its, roles 6/6, build, numbers, perf, R18).
+**M2B is not declared COMPLETE yet.** One mandatory requirement is OPEN: M4 batch record (section 7). It needs an owner decision.
+The physical Android Bengali check is an owner-accepted limitation and is never reported as PASS.
 
-Also OPEN or PARTIAL (not PASS): the line-by-line audit of every composite break-it and every Blueprint M2b item has NOT been completed; rows marked PARTIAL below say so.
+## 1. Governance and owner decisions
 
-Owner-accepted exception: physical Android Bengali rendering is NOT PERFORMED (T8 automated PASS only). It is never reported as PASS.
+| Requirement | Status | Evidence |
+|---|---|---|
+| Owner: LD15 and T12 both mandatory; no relaxation | PASS | `docs/m2b/PERF_LD15_T12_INVESTIGATION.md` sections 2–4 |
+| T12 threshold 16 ms (AD-M2B-6), unchanged | PASS | `app/jobs/_tests/m2b/t12_work.mjs` THRESHOLD_MS = 16; `m2t.mjs` LIST_LIMIT_MS = 16 |
+| T12 measure: non-overlapping main-thread work per frame; idle and display wait excluded; display cadence reported separately | PASS | `t12_work.mjs` self-test 8/8 (incl. `other_process_beginframe_ignored`, `idle_excluded`, `nested_tasks_not_double_counted`); `docs/m2b/T12-WORK.json` `runs[].cadence` |
+| Sticky shelf-switcher removed (owner decision, final) | PASS | `jobs.css` `.jb-switch` normal flow; T10 PASS |
+| Physical Android Bengali rendering | PASS WITH OWNER-ACCEPTED LIMITATION | T8 automated fixture PASS (4 widths); physical device NOT PERFORMED (owner accepted narrow limitation) |
+| Credentials: values never printed; uploaded files and restored `.git` only | PASS | Cloudflare, GitHub and Supabase checks by status code only (earlier pass); no value in any file |
+| Departments withheld from every public page and PR file (`DEPTS_PUBLISHED=false`) | PASS | build check; DB 50 / category 46 / handover 47 unreconciled; no count published |
+| Supabase publishable-key exposure | PASS | RULINGS closure pass; no rotation required (owner) |
 
-## 1. Owner decisions and governance
+## 2. Lead rulings RL1–RL9 (RESET, authoritative text in `apexia_synthesis/LEAD_ORDERS_RESET.md`)
 
-| REQUIREMENT | STATUS | EVIDENCE | REFERENCE |
+| Ruling | Status | Evidence (re-checked 2026-11-21) |
+|---|---|---|
+| RL1 27 untraced posts internal-only | PASS | 27 slugs (`docs/w2/untraced_posts.csv`); token-boundary scan of 681 files under `public/`: 0 hits; `posts.json` 321 rows |
+| RL2 K1 live LCP under 1.0 s budget | PASS | RESET line 63 ("CLOSED, live LCP 346–364 ms"); live `docs/m2b/PERF_M2B_LIVE.json` `/jobs/` median 438 ms, `/jobs/sites/` 479–490 ms; local LD15 medians (final run) `/jobs/` 516, `/jobs/sites/` 746, `/jobs/posts/` 515, `/jobs/notices/` 541 ms |
+| RL3 zero-link ledger 216 rows | PASS | `docs/w2/zero_link_posts.csv` 216 data rows = `posts.without_exam_link` 216 in `docs/NUMBERS.json` |
+| RL4 never "exam not named" | PASS | `grep -ril 'exam not named' public` → 0 files |
+| RL5 published-only contacts | PASS | composites `contactBlock` four states; break-it; "Not published on the page" retired |
+| RL6 `/jobs/design` removed from production | PASS | `public/jobs/design/` absent; live `/jobs/design/` 404 (section 8) |
+| RL7 home `/` not edited; one BACKLOG line | PASS | `git diff 0563cda HEAD -- public/index.html` 0 lines; working tree 0 lines; `apexia_synthesis/BACKLOG.md` RL7 line matches `docs/f1/PERF_F1.json` `/` (JS 230,934 B gz in 11 scripts; LCP 1,595 ms; TBT 795 ms; 3 third-party requests) |
+| RL8 data freeze | PASS | tag `data-freeze-v1` → `0563cda`; `docs/DATA_FREEZE.md` |
+| RL9 static HTML shell, no gallery (AD-M2B-9) | PASS | `/jobs/_gallery/` 404; `_gallery` and `__fixture` in `public/`: 0 |
+
+## 3. F1 (`docs/f1/F1_VERIFICATION.md`, checked 2026-11-20 at `0563cda`)
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| F1 tasks 1–5 (RL1–RL3, RL8; display ready; conducts 28 + 240 = 268; syllabus 35 rows; data regenerated) | PASS | `F1_VERIFICATION.md` 1a–5; re-checked 2026-11-21: `docs/NUMBERS.json` 138 numbers, 11 identities (was 136 / 10 at verification; regeneration added 2 identities, verified by `assert-numbers` PASS) |
+| Syllabus topics | PASS (recorded as missing) | 0 of 35 exams have a topic field; recorded, not invented (`docs/f1/syllabus_completeness.csv`) |
+| M3 (Life Engine) | NOT STARTED | preparation handover only; see section 10 |
+
+## 4. F2 (light shell, composites, RL6)
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| F2 task 1 — static HTML shell; JS-off reading | PASS | `LD15_EVIDENCE.json` `js_off`: `/jobs/` 3 rows, `/jobs/sites/` 268, `/jobs/posts/` 321, `/jobs/notices/` 7 |
+| F2 task 2 — tokens; no new colours without derivation | PASS | Colour audit of `jobs.css` and `primitives.css`: every literal is either a token (`tokens.css`), derived (`rgba(146,64,14,·)` = `--amber800` #92400E at alpha; hover/active `color-mix()` of `--gold`, AD-M2B-12), or a documented derivation (`#fff`, AD-M2B-7), or neutral black at alpha for shadows/scrim. T1: 22 token pairs, 0 below 4.5:1. |
+| F2 task 3 — components; ten status-pill shapes; "Retired domain" badge | PASS | T2: 10 pills, 5 distinct labels, none without label or border; build count of "Retired domain" = 6 |
+| F2 task 4 — home: judge strip, search, three shelf cards, recent notices | PASS | judge strip from NUMBERS; GET search form to `/jobs/search/` (works JS-off); three shelf cards (`shelfCard`: conducting bodies, A–Z bodies, exams); "Recent notices" block of all 7 notices (AD-M2B-12); "from the corpus + 14 added by Apexia" on `/jobs/`; 360 px layout via T9/T10 |
+| F2 task 5 — screenshots 360/390/768/1280 | PASS | 20 files in `docs/m2b/screenshots/` (home, notices, posts, sites, T8 Bengali × 4 widths) |
+
+## 5. M2-T1…T12 (`docs/m2b/M2-T-RESULTS.json`, generated 2026-11-21T08:57:23Z, final source)
+
+| ID | Status | Detail | Break-it |
 |---|---|---|---|
-| T12 threshold 16 ms (AD-M2B-6); not loosened | PASS | `m2t.mjs` LIST_LIMIT_MS=16; `t12_work.mjs` THRESHOLD_MS=16 | RULINGS.md |
-| Measure p95 main-thread frame work, display cadence reported separately (owner) | PASS | `t12_work.mjs` self-test 7/7 | docs/m2b/T12-WORK.json |
-| T8 Bengali: automated PASS; physical Android NOT PERFORMED (owner-accepted) | PASS (exception) | `docs/m2b/T8-BENGALI.json` | owner order |
-| RESET restored in repository, identical to recovered copy | PASS | `cmp` with `/home/user/work/LEAD_ORDERS_RESET.recovered.md` | eea52b1 |
-| C8: `/jobs-skeleton` noindex until production release | PASS | live `x-robots-tag: noindex, nofollow, noarchive` | public/_headers |
-| Departments withheld (`DEPTS_PUBLISHED=false`) | PASS | build check present; live /jobs/ routes show no department count | build.mjs |
-| Supabase publishable key exposure classified | PASS | `sbp_` and `service_role` strings in public/, app/, scripts/: 0 and 0 | RULINGS.md |
+| T1 contrast | PASS | 22 token pairs, 0 below 4.5:1 | caught (3 below) |
+| T2 greyscale | PASS | 10 pills; 5 distinct labels | caught |
+| T3 keyboard | PASS | 70 Tab stops; focus visible; folder aria-expanded; sheet Escape; focus return | caught |
+| T4 axe | PASS | 14 runs (7 pages × 360, 1280 px); 0 serious or critical | caught |
+| T5 bytes | PASS | M2 JS 3,029 B gz (budget 25,600 B); CSS 5,341 B gz | caught |
+| T6 CLS | PASS | max 0 on 7 pages at 390 px; 0 at or above 0.05 | caught |
+| T7 reduced motion | PASS | rule present; transition 0.16 s → 0 s | caught |
+| T8 Bengali | PASS WITH OWNER-ACCEPTED LIMITATION | 4 widths; lang=bn; Bengali face; overflow 0; physical Android NOT PERFORMED | caught |
+| T9 targets | PASS | 0 controls under 44 px at 360 px across 7 pages | caught |
+| T10 reflow | PASS | 14 checks at 320 px; 0 horizontal overflow | caught |
+| T11 print | PASS | 0 controls printed on 3 pages; PDFs 2 / 5 / 2 pp | caught |
+| T12 p95 main-thread work per frame ≤ 16 ms | PASS | pooled p95 9.71 ms; see section 6 | caught |
 
-## 2. Lead rulings RL1–RL9
+## 6. T12 and LD15 (same source; details in `PERF_LD15_T12_INVESTIGATION.md`)
 
-| REQUIREMENT | STATUS | EVIDENCE | REFERENCE |
-|---|---|---|---|
-| RL1 27 untraced posts internal-only | PASS | exact-token scan of public files: 0 hits (earlier pass); live posts 321 | RULINGS / F1 |
-| RL2 LCP | PARTIAL | live `PERF_M2B_LIVE.json` LCP /jobs/ 438 ms median; local emulation /jobs/sites/ 795 ms, under the 1.0 s budget, above the 500 ms target | LD15_EVIDENCE.json |
-| RL3 zero-link ledger 216 rows | PASS | `docs/w2/zero_link_posts.csv` 216 rows; `W2_REPORT.md` corrected 220→216 | W2_REPORT.md |
-| RL4 never "exam not named" | PASS | live 4 Jobs routes: 0 occurrences (earlier pass) | build output |
-| RL5 published-only contacts | PASS | contactBlock: NOT-YET-READ and NAMED-NO-URL render nothing; PAGE-READ-NONE-FOUND never says "Not published on the page" | composites.mjs lines 51–57 |
-| RL6 `/jobs/design` removed | PASS | live `/jobs/design/` → 404 | — |
-| RL7 home `/` untouched; one BACKLOG line | PARTIAL | BACKLOG line not re-verified this pass | BACKLOG.md |
-| RL8 data freeze tag | PASS | tag → `0563cda` | DATA_FREEZE.md |
-| RL9 static HTML shell; no gallery | PASS | live `/jobs/_gallery/` → 404; `__fixture`/`_gallery` in public output: 0; decision AD-M2B-9 | RULINGS.md |
+- **T12 pooled p95 9.71 ms (PASS).** p50 4.38 ms; max 19.08 ms; 1,193 frames over 5 traces.
+- Individual run p95: 9.73, 10.21, 9.48, 9.95, 8.61 ms. All five included. Previous full-suite run on the same workload: 14.46 ms (host variance disclosed in PERF_LD15_T12_INVESTIGATION.md section 4).
+- Raw per-frame work and cadence: `docs/m2b/T12-WORK.json`.
+- Host: Linux sandbox; Chromium (Playwright 1.49.1); 390×844; 4× CPU; static serve on 127.0.0.1.
+- **LD15 PASS:** `content-visibility:auto` on `.jb-list` (the long-list element, LEAD_ORDERS line 479, ADDENDUM_1 P4); `contain-intrinsic-size` sized to first-page rows; CLS max 0; LCP medians (final run) 516 / 746 / 515 / 541 ms, all under the 1.0 s budget (local emulation); 0 third-party; JS 1,088 B gz cold landing.
+- Diagnostic: the row-level rule created one IntersectionObserver per row (`computeIntersections` 524.8 ms in one trace). Moving the rule to the list removed it from the profile.
 
-## 3. F1 tasks 1–5
+## 7. M4, M5 and the Blueprint M2b list
 
-| REQUIREMENT | STATUS | EVIDENCE |
+| Requirement | Status | Evidence |
 |---|---|---|
-| F1 tasks 1–5 (RL1–RL3, RL8; DISPLAY_READY; conducts 28+240; syllabus 35 rows; data regenerated) | PASS | F1 verification record: `docs/f1/F1_VERIFICATION.md`; syllabus 35 rows (17 PASS, 18 PARTIAL, topics 0 of 35 recorded not invented); conducts 28 + 240 = 268; R13 `532f4520` (earlier) |
+| M5 break-it per composite | PASS | 25 composite functions in `app/jobs/_gen/composites.mjs` each have ≥ 1 break-it; `composites.mjs` 31/31 cases caught. (The earlier "29" was a case count at that time, not a composite count.) |
+| M1–M3 composite rules (null → "Not published"; deadlines only for application windows; N from corpus + M added by Apexia) | PASS | `windowStatus`, `countLine`, `judgeStrip` tests; `/jobs/` "from the corpus + 14 added by Apexia" |
+| Blueprint M2b list (judge strip … load more) | PASS | `docs/m2b/BLUEPRINT_M2B_AUDIT.md` (item by item; sticky switcher and gallery SUPERSEDED with reasons) |
+| **M4 batch record (W8, W9, W10: per-batch commits, screenshots, preview deploy, R13, wave report)** | **OPEN** | `docs/m2b/M4_BATCH_RECORD.md`: composites and screenshots exist; per-batch commits and per-batch wave reports do not. Owner decision needed. |
 
-## 4. M2-T1–T12 (from `M2-T-RESULTS.json`, this pass)
+## 8. Build, data, live and release gates (final source, run 2026-11-21 08:4x–08:50 UTC)
 
-| ID | STATUS | DETAIL |
-|---|---|---|
-| T1 contrast | PASS | 22 token pairs, 0 below 4.5:1 |
-| T2 greyscale | PASS | 10 pills read in greyscale; 5 distinct labels |
-| T3 keyboard | PASS | 70 Tab stops; focus visible; sheet Escape close verified |
-| T4 axe | PASS | 14 runs (7 pages × 2 widths); 0 serious/critical |
-| T5 bytes | PASS | M2 JS 3,029 B gz (budget 25,600 B); CSS 5,394 B gz |
-| T6 CLS | PASS | max 0.0019 on 7 pages at 390 px |
-| T7 reduced motion | PASS | rule present; transition 0.16 s → 0 s |
-| T8 Bengali | PASS (CI) — exception | 4 widths; lang=bn; physical Android NOT PERFORMED |
-| T9 targets | PASS | 0 controls under 44 px at 360 px across 7 pages |
-| T10 reflow | PASS | 14 checks at 320 px; 0 horizontal overflow |
-| T11 print | PASS | 0 controls printed across 3 pages; PDFs 2/5/2 pp |
-| T12 p95 frame work | **OPEN** | 2,130 frames over 5 traces: work p50 11.25 ms, p95 17.51 ms, max 29.66 ms (threshold 16 ms); per-run p95 17.3, 16.85, 17.49, 18.38, 17.97. Earlier today: 16.99, 17.12, 17.29 ms. The same instrument passed earlier (p95 10.09 ms); the cause is unresolved. Environmental contention on this 2-vCPU host is a hypothesis only. |
+| Gate | Result |
+|---|---|
+| `app/jobs/_gen/build.mjs` | PASS (exit 0; 654 pages; largest gz 10,763 B) |
+| `app/jobs/_tests/assert-numbers.mjs` | PASS (138 numbers, 11 identities) |
+| `app/jobs/_tests/assert-perf.mjs` | PASS |
+| `scripts/assert-r18.mjs` | PASS |
+| `app/jobs/_tests/m2b/composites.mjs` | PASS (31/31 break-its) |
+| `app/jobs/_tests/m2b/roles_regression.mjs` | PASS (6/6) |
+| `app/jobs/_tests/m2b/m2t.mjs` (T1–T12 with break-its) | PASS (ALL) |
+| `app/jobs/_tests/m2b/ld15.mjs` | PASS |
+| Live routes (after deployment; section 9) | see `docs/m2b/DEPLOY_EVIDENCE.json` |
 
-## 5. F2 tasks 1–5
+Roles: the public `authorities.json` `roles` field is the database array joined with ", " (268 rows, 0 mismatches). 18 rows carry the `conducts` token; 28 is the union with exam-linked authorities (the conducts split). Regression: `roles_regression.mjs` against `docs/m2b/roles_db_snapshot.json`.
 
-| REQUIREMENT | STATUS | EVIDENCE |
-|---|---|---|
-| F2 task 1 — static HTML shell proof; JS-off reading | PASS | `LD15_EVIDENCE.json` JS-off: /jobs/ 3 rows, /jobs/sites/ 268, /jobs/posts/ 321, /jobs/notices/ 7 |
-| F2 task 2 — tokens; no new colours without derivation | PARTIAL | `#fff` derivation AD-M2B-7; full colour audit not re-run this pass |
-| F2 task 3 — components; ten status-pill shapes; "Retired domain" badge | PARTIAL | six legacy authorities show "Retired domain" (build count check = 6); 10-shape pill audit not re-run |
-| F2 task 4 — home: judge strip, search, three shelf cards, recent notices | PARTIAL | home has 3 shelf cards; GET search form to `/jobs/search/` (JS-off works); "from the corpus" and "added by Apexia" present; recent-notices block not re-verified |
-| F2 task 5 — screenshots 360/390/768/1280 | PASS | 20 files in `docs/m2b/screenshots/` |
+## 9. Release
 
-## 6. LD15 speed law and M2 performance
+Commit, push and deployment record: `docs/m2b/DEPLOY_EVIDENCE.json` (written after the push and deployment; verified against the commit).
 
-| REQUIREMENT | STATUS | EVIDENCE |
-|---|---|---|
-| Cold-landing JS ≤ 15 KB gz (target 8 KB) | PASS | `jobsJsGz` 1,088 B; `searchJsGz` 1,941 B |
-| One shared CSS ≤ 8 KB gz | PASS | 5,394 B gz |
-| HTML per page ≤ 25 KB gz; A–Z directory ≤ 40 KB gz | PASS | largest 10,615 B gz over 654 pages |
-| LCP ≤ 1.0 s; target 500 ms | PARTIAL | budget met in local emulation (622–795 ms); 500 ms target NOT met locally, met live for /jobs/ (438 ms) |
-| CLS < 0.05 | PASS | 0 on all four routes |
-| No data fetch on first paint; search index on focus | PASS | `requests_before_focus` 0; `requests_after_focus` 1 (`/jobs/search/`) |
-| No third-party requests; no font requests | PASS | 0 and 0 |
-| Long lists content-visibility:auto | PASS | `jobs.css` line 184 |
-| Page over budget is a defect; no waivers | PASS | `docs/PERF_WAIVERS.json` waivers 0 |
+## 10. M3
 
-## 7. LEAD_ORDERS M1–M5 and Blueprint M2b list
+M3 (Life Engine) is NOT implemented. Starting handover: `docs/m3/M3_START_HANDOVER.md` (preparation only).
 
-| REQUIREMENT | STATUS | EVIDENCE |
-|---|---|---|
-| M1 code under `app/jobs/**` | PASS | — |
-| M2 native elements | PASS | `<dialog>` 2 and `<details>` 2 in composites |
-| M3 null renders "Not published"; deadlines only for application windows | PASS | windowStatus logic; composites 29/29 |
-| M3 counts "N from the corpus + M added by Apexia" | PASS | present on /jobs/ |
-| M3 freshness only from LD4 set | PASS | `freshness.mjs` 5 sentences; banned-word scan: 1 hit, verbatim text of a body's 2015 notice, not an Apexia sentence |
-| M4 batches | PARTIAL | process record only |
-| M5 break-it per composite | PARTIAL | 29 composite cases pass; per-composite break-it NOT verified this pass |
-| Blueprint M2b list (all states, scam-shield, toast) | PARTIAL | not re-audited line by line |
+## 11. Open items
 
-## 8. Build, data and release gates (this pass)
-
-| REQUIREMENT | STATUS | EVIDENCE |
-|---|---|---|
-| Build exit 0 | PASS | 654 pages |
-| assert-numbers | PASS | 138 numbers, 11 identities |
-| assert-perf | PASS | exit 0 |
-| assert-r18 | PASS | exit 0 |
-| Composites | PASS | 29/29 |
-| `m2t.mjs` full suite | FAIL | exit 1: T1–T11 PASS; T12 OPEN |
-| `ld15.mjs` | PASS | corrected search check (after the earlier wrong-path PASS) |
-| Live routes | PASS | `/jobs/`, `/jobs/sites/`, `/jobs/posts/`, `/jobs/notices/` 200; `/jobs/_gallery/`, `/jobs/design/` 404; `/jobs-skeleton` noindex |
-
-## 9. M3
-
-M3 (Life Engine): preparation only. NOT implemented. M2B is not complete, so M3 implementation does not begin.
-
-## 10. Open items (must be resolved before any "complete" claim)
-
-1. M2-T12 OPEN: decide with the owner, or measure on a host that meets the stated conditions. Do not loosen the threshold.
-2. Line-by-line audit of Blueprint M2b items and M5 per-composite break-its.
-3. RL7 BACKLOG line verification; F2 shell decision logged (AD-M2B-9 done).
-4. Public `authorities.json`: `roles` serialised as string; DB holds an array (18 vs 28 conducts). Unresolved.
-5. `docs/PERF_BASELINE.json` still holds the historical `/jobs/design` measurement.
-6. Non-blocking: departments withheld; three zero-evidence rows (`NO-EXAM-NAMED`, verdict not positively verified).
-7. Physical Android Bengali rendering NOT PERFORMED (owner-accepted exception).
-
-## 11. Correction record
-
-Commit `f6844f1` (pushed) recorded "T12 PASS" and "COMPLETE". Both are withdrawn here. This matrix is the correction. History is not rewritten.
+1. **M4 batch record** (section 7): owner decision required (accept the consolidated delivery as a process limitation, or require a retrospective wave report).
+2. Physical Android Bengali check: owner-accepted limitation (never PASS).
+3. `docs/PERF_BASELINE.json` still holds the historical `/jobs/design` reference used by `assert-perf` (non-blocking; passes).
+4. `fx13_ledger.py` comment cites 211 zero-link posts; the database, NUMBERS and CSV all agree on 216 (comment only).
+5. Governance: RESET governs (owner). The handover text "never a lead order" is superseded; not yet copied into RULINGS as a separate ruling.

@@ -1,0 +1,1988 @@
+{
+ "source": "jobs.authority.roles (text[]) and jobs.exam_authority, read-only query 2026-11-21",
+ "rows": [
+  {
+   "slug": "adibasikalyan-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "agrimarketing-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "alipurduar-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "alipurduar-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "amc-wb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "anagrasarkalyan-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "anandadhara-wb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "applythrunet-co-in",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "ard-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "asansol-durgapur-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "baba-saheb-ambedkar-education-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "bakreswar-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "banglarbhumi-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "banglarshiksha-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "banglarshiksha-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "banglaruchchashiksha-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "bankura-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "bankura-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "birbhum-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "birsingha-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "biswa-bangla-biswabidyalay",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "bmcwbgov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "burdwan-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "calcuttahighcourt-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "calcuttatramways-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "ceowestbengal-wb-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "chandannagore-municipal-corporation",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "chandernagoremunicipalcorporation-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "chandernagoremunicipalcorporation-org-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "changra-bandha-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "chc-formflix-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "chdsw-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "citycivilcourtcalcutta-dcourts-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "cooch-behar-panchanan-barma-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "coochbehar-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "coochbeharwb-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "cooperation-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "dakshin-dinajpur-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "dakshindinajpur-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "darjeeling-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "darjeeling-hills-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "dcourts-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "ddinajpur-nic-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "diamond-harbour-women-s-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "digha-sankarpur-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "districts-ecourts-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "dlsasouth24pgns-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "dpl-net-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "dstbt-bangla-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "durgapurmunicipalcorporation-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "ecourts-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "employmentbankwb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "excise-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "finance-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "food-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "forest-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "furfura-sharif-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "gangasagar-bakkhali-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "gazoldoba-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "harichand-guruchand-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hda-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "high-court-district-judiciary-route",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hindi-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hmcgov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "home-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hooghly-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hooghly-nic-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "housing-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "howrah-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hr-wbhealth-gov-in",
+   "roles": [
+    "apply",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "hrb-wb-gov-in",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "icad-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "icdspsbdn-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "icdsrecruitmentpsbdn-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "icdswbportal-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "igod-gov-in",
+   "roles": [
+    "master"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "itewb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "jadavpur-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "jaigaon-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "jalpaiguri-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "jhargram-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kalimpong-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kanyashree-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kazi-nazrul-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kmcgov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kmda-wb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kolkata-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kolkatacollectorate-wb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "kolkatapolice-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "labour-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "law-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "mahatma-gandhi-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "makaut",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "malda-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "meels-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "midnapore-kharagpur-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "mohabani-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "mscwb-org",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "mscwbonline-applythrunet-co-in",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "msduniv-ac-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "msme-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "mukutmanipur-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "murshidabad-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "murshidabad-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "myhmc-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "nadia-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "nbstc-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "netaji-subhas-open-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "newtown-kolkata-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "north24parganas-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "north24parganashealth-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "nres-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "old-westbengalssc-com",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "par-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "paschimbardhaman-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "paschimmedinipur-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "patharchapuri-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "peir-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "portal-wbme-org",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "portal-wbsec-org",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "power-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "prb-wb-gov-in",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "prd-wb-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "presidency-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "psc-wb-gov-in",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "pscwbapplication-in",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "purbabardhaman-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "purbabardhaman-nic-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "purbamedinipur-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "purulia-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "rabindra-bharati-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "raiganj-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "rani-rashmoni-green-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "rhe-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "s24pgs-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "s24pgs-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sadhu-ramchand-murmu-university-of-jhargram",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sanskrit-college-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sbstconline-co-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "scertwb-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sctvesd-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "shg-wbscl-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sidho-kanho-birsha-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "siliguri-jalpaiguri-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "siligurismc-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "silpasathi-wb-gov-in",
+   "roles": [
+    "master"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sriniketan-santiniketan-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "srlmmis-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sudawb-org",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "sundarbanaffairswb-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "tarapith-rampurhat-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "tarkeshwar-development-authority",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "tetsd-wb-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "textilesdirectorate-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "transport-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "udma-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "ulbhrms-wb-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "university-of-burdwan",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "university-of-calcutta",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "university-of-gour-banga",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "university-of-kalyani",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "university-of-north-bengal",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "uttardinajpur-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "vidyasagar-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "warehousingwb-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wb-gov-in",
+   "roles": [
+    "master",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbagrimarketingboard-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbbeprimary-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbbme-org",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbbpe-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbbpe-wb-gov-in",
+   "roles": [
+    "conducts",
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbbpeonline-com",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbbprimaryeducation-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbbse-wb-gov-in",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbcadb-com",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbcdwdsw-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbceo-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbchse-ac-in",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbchse-nic-in",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbconsumers-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbcorrectionalservices-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbcsc-org-in",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbcsconline-in",
+   "roles": [
+    "apply",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbdmd-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wberc-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbfdc-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbfdc-net",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbfes-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbfisheries-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbfpih-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbgdrb-applythrunet-co-in",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbgdrb-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbgdrb-org",
+   "roles": [
+    "conducts",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhealth-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhealthprotal-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhed-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhidcoltd-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhousingboard-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbhrb-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbhrc-wb-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbic-wb-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbidc-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbindustries-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbiwd-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbiwd-magicoweb-com",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbja-wb-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbjeeb-in",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbjeeb-nic-in",
+   "roles": [
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wblabour-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbldc-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbllroa-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbmdfc-org",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbminorityaffairs-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbmsc-co-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbmsc-com",
+   "roles": [
+    "conducts",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbmsc-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbmsclrecruitment-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbnorthbengaldev-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpad-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpcb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpdcl-co-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbphed-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbphidcl-for-its-own-competitive-contract-recruitment",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpolice-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbprb-applythrunet-co-in",
+   "roles": [
+    "apply"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbprd-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbprd-wb-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbprms-in",
+   "roles": [
+    "apply",
+    "notices",
+    "conducts"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpsc-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbpspm-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbpwd-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbsapcs-wbhealth-gov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbsedcl-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbsetcl-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbsfdcltd-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbsidcl-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbslsa-bangla-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "wbspmg-wb-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbsschelpdesk-com",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbstcb-bank-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbswc-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtc-co-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtconline-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtdcc-org",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtdcl-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtdcl-wbtourismgov-in",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtenders-gov-in",
+   "roles": [
+    "master"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtidcl-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbtourism-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wburbanservices-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbwridd-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbxpress-com",
+   "roles": [
+    "master"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wbyouthservices-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wcdsw-wb-gov-in",
+   "roles": [
+    "notices",
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webcsc-org",
+   "roles": [
+    "conducts",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webcsc-org-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webel-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webel-india-com",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webeltechnology-co-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "webscte-co-in",
+   "roles": [
+    "conducts",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "west-bengal-state-university",
+   "roles": [
+    "employer"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "westbengal-nalsa-gov-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "westbengal-s3waas-gov-in",
+   "roles": [
+    "master"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "westbengalforest-gov-in",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "westbengalssc-com",
+   "roles": [
+    "conducts",
+    "notices",
+    "apply"
+   ],
+   "exam_linked": true
+  },
+  {
+   "slug": "westbengalssc-org",
+   "roles": [
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wsmscsl-com",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  },
+  {
+   "slug": "wtl-co-in",
+   "roles": [
+    "employer",
+    "notices"
+   ],
+   "exam_linked": false
+  }
+ ]
+}

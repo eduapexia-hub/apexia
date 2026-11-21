@@ -74,6 +74,10 @@ const CASES = [
     ["${esc(message)}</p>`; }", "${message}</p>`; }"]],
   ["countLine: Not published for a null added count", (m) => m.countLine({ corpus: 1, added: null, label: "bodies" }).includes("Not published"),
     ["${orNotPublished(added)} added by Apexia", "${added ?? 0} added by Apexia"]],
+  ["tag: escapes its text", (m) => m.tag("<b>x</b>") === '<span class="tag">&lt;b&gt;x&lt;/b&gt;</span>',
+    ["${esc(t)}</span>`;", "${t}</span>`;"]],
+  ["shelfHeader: escapes the title and shows the count", (m) => m.shelfHeader({ id: "a", title: "<i>T</i>", count: 3 }).includes("&lt;i&gt;T&lt;/i&gt;") && m.shelfHeader({ id: "a", title: "T", count: 3 }).includes("(3)"),
+    ["${esc(title)}${count", "${title}${count"]],
 ];
 
 async function main() {

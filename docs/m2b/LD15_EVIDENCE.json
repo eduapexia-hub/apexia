@@ -1,17 +1,17 @@
 {
  "meta": {
-  "measured_at": "2026-11-21T07:05:44.256Z",
+  "measured_at": "2026-11-21T08:58:00.802Z",
   "conditions": "Chromium (Playwright), 390x844 mobile emulation, 4x CPU, 1.6 Mbps down / 150 ms RTT, median of 3, local static serve of public/",
-  "base": "http://127.0.0.1:8123",
+  "base": "http://127.0.0.1:8171",
   "pass": true
  },
  "budgets": {
   "htmlMaxRel": "jobs/sites/index.html",
-  "htmlMaxGz": 10615,
+  "htmlMaxGz": 10763,
   "htmlLimitGz": 25600,
-  "azGz": 10615,
+  "azGz": 10763,
   "azLimitGz": 40960,
-  "cssGz": 5394,
+  "cssGz": 5341,
   "cssLimitGz": 8192,
   "jobsJsGz": 1088,
   "searchJsGz": 1941,
@@ -21,11 +21,11 @@
   "/jobs/": {
    "route": "/jobs/",
    "lcp_ms_runs": [
-    647,
-    615,
-    622
+    516,
+    499,
+    530
    ],
-   "lcp_ms_median": 622,
+   "lcp_ms_median": 516,
    "cls_runs": [
     0,
     0,
@@ -39,21 +39,21 @@
    "cold_landing_js_gz": 0,
    "content_visibility_rule_present": true,
    "js_off": {
-    "text": 1693,
-    "rows": 3,
+    "text": 1724,
+    "rows": 10,
     "h1": "Jobs",
     "details": 0,
-    "links": 26
+    "links": 34
    }
   },
   "/jobs/sites/": {
    "route": "/jobs/sites/",
    "lcp_ms_runs": [
-    795,
-    815,
-    732
+    698,
+    748,
+    746
    ],
-   "lcp_ms_median": 795,
+   "lcp_ms_median": 746,
    "cls_runs": [
     0,
     0,
@@ -69,7 +69,7 @@
    "cold_landing_js_gz": 1088,
    "content_visibility_rule_present": true,
    "js_off": {
-    "text": 2155,
+    "text": 5085,
     "rows": 268,
     "h1": "Job websites",
     "details": 1,
@@ -79,11 +79,11 @@
   "/jobs/posts/": {
    "route": "/jobs/posts/",
    "lcp_ms_runs": [
-    625,
-    628,
-    628
+    515,
+    515,
+    520
    ],
-   "lcp_ms_median": 628,
+   "lcp_ms_median": 515,
    "cls_runs": [
     0,
     0,
@@ -99,7 +99,7 @@
    "cold_landing_js_gz": 1088,
    "content_visibility_rule_present": true,
    "js_off": {
-    "text": 1232,
+    "text": 1266,
     "rows": 321,
     "h1": "Posts",
     "details": 0,
@@ -109,11 +109,11 @@
   "/jobs/notices/": {
    "route": "/jobs/notices/",
    "lcp_ms_runs": [
-    625,
-    599,
-    609
+    523,
+    558,
+    541
    ],
-   "lcp_ms_median": 609,
+   "lcp_ms_median": 541,
    "cls_runs": [
     0,
     0,
