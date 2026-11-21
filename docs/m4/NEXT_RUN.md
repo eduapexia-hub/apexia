@@ -1,46 +1,39 @@
-# M4 — CANONICAL CHECKPOINT
+# M4 checkpoint (canonical)
 
-Scope and definition: `docs/m4/M4_BASELINE.md` (Blueprint M4 = "The Jobs section, built"). Carry-forward register: `docs/m4/M4_CARRY_FORWARD.md`. M3 is closed: `docs/m3/OWNER_ACCEPTANCE.md`.
+**Status: IMPLEMENTATION COMPLETE, NOT CLOSED.** Full record: `docs/m4/M4_EXIT_REPORT.md`.
 
-Last updated: 2026-11-19 (Asia/Kolkata). Branch `jobs/m0-skeleton`.
+## Blockers to closure
+1. **No git history in this sandbox.** `/home/user/work/apexia` has no `.git`. The M4 work is uncommitted here. Last recorded commit `aa8e05d` cannot be verified. Re-establishing the repo would use `clone.sh`, which deletes the working tree first. Needs owner approval (back up first).
+2. **Deployment verification not run** (baseline P8, completion condition 6). Needs one check after the final commit is pushed. Not polled.
 
-## Checkpoint sections
+## Package state (baseline numbering)
+- P1 vacancy cards and detail: complete, accepted, not rebuilt.
+- P2 vacancies CSV: complete.
+- P3 RSS: complete.
+- P4 sitemap: complete. Corrected this run: one `public/sitemap.xml` (app entries minus robots-disallowed paths, plus 661 Jobs pages, 794 total). Separate `/jobs/sitemap.xml` retired.
+- P5 A–Z for posts: DEFERRED BY OWNER (CF-12). The directive's "P5/P6" wording refers to the no-JS audit, which is P6 here.
+- P6 no-JavaScript audit: complete. 661/661 pages; content 28/28; links 13,111, 0 broken; resources 200.
+- P7 search fallback: complete. Defect fixed: the dead form is hidden without scripts.
+- P8 closure regression: run, except deployment verification (blocked, see above).
 
-**A. Completed**
-- M3 owner-acceptance record, final matrix, criterion 9 resolution, exceptions, carry-forward (`docs/m3/OWNER_ACCEPTANCE.md`).
-- M4 baseline A–O and work packages P1–P8 (`docs/m4/M4_BASELINE.md`).
-- Carry-forward register CF-01…CF-13 (`docs/m4/M4_CARRY_FORWARD.md`).
-- **P1 — Vacancy card and detail (D6):** 7 detail pages; card links; home Recent-notices date defect fixed.
-  - Files: `app/jobs/_gen/build.mjs` (new vacancy section; vacCard link; Recent-notices date join), `app/jobs/_tests/m4/vacancy_detail.test.mjs`, `app/jobs/_tests/m4/axe_m4.py`, generated `public/jobs/vacancy/**`, `public/jobs/notices/index.html`, `public/jobs/index.html`, two authority pages, `public/jobs/build-report.json`.
-  - Tests: node 7/7 (incl. 3 break-it); axe 12 page-width checks, 0 violations; Jobs `assert-numbers` PASS; `assert-perf` PASS; `build` PASS (661 pages).
+## Defect records
+- Home "Recent notices" date defect: NOT reproduced; no code change; regression tests in place.
+- `/admin` was listed in the sitemap although robots.txt disallows it. Removed.
+- robots.txt: already declares one absolute Sitemap line (`https://apexiawb.pages.dev/sitemap.xml`). Unchanged. Earlier note that it lacked one was wrong.
 
-**B. In progress**
-- None.
+## Verification this run (details in exit report)
+Feeds 22/22 · P1 7/7 · nojs 661/661 · nojs content 28/28 · search fallback PASS · links 0 broken · axe 22/22 zero serious/critical · numbers PASS · perf PASS · M2B composites 31/31 · M2B roles 6/6 · Life unit 88/88 · Life browser 31/31 · Life offline PASS · Life a11y tree PASS.
 
-**C. Awaiting verification**
-- Deployment of this commit: not checked. Owner accepted the live MISMATCH for M3 (`apexia-life-6dcc27c07de2` observed, `apexia-life-d8c72b8b2086` expected). One deployment check is due at M4 closure (P8), not in P1.
+NOT RUN (unavailable environment): m2b gallery-gate, ld15, m2t, t8_bengali, t12_work.
+NOT TESTED: screen reader; physical Android.
 
-**D. Blocked / not run (recorded, not blocking M4)**
-- `app/jobs/_tests/m2b/{gallery-gate,ld15,m2t,t8_bengali,t12_work}.mjs`: need a Playwright install at `/home/user/work/perf-tools` and/or an `out/` directory from `next build`. Not present in this environment. Not a regression; not installed (owner: no unrelated installs). Re-run when the environment has them.
-- Screen-reader pass: NOT TESTED (no assistive technology). CF-06.
-- Physical Android: NOT TESTED. CF-07.
-- Jobs generator deletes all of `public/jobs` on each run, including the Life pages and assets. After every Jobs build, restore the Life tree from git (`git checkout HEAD -- public/jobs/life public/jobs/assets/life.js public/jobs/assets/life.css public/jobs/assets/life-engine.mjs`) unless the Life build is also re-run. This is a known hazard; record it in any future package.
+## Owner decisions still needed
+1. Eligibility of app sitemap entries (`/login`, `/dashboard`, `/notifications`, `/onboarding`, `/daily`, `/learn/*/coming-soon` etc.). Not changed.
+2. Blueprint "Jobs section" vs LEAD_ORDERS W8–W10 conflict, still unresolved in writing.
+3. Permission to re-establish the git repository (see blocker 1).
 
-**E. Evidence and commits**
-- Evidence: `docs/m4/evidence/node_m4_p1.txt`, `docs/m4/evidence/axe_m4_p1.txt`.
-- Commits: `c89bb62` (M3 owner acceptance + M4 P1 vacancy detail + home date fix), pushed to `origin/jobs/m0-skeleton`.
-- Life tree after P1: unchanged from HEAD (verified: 0 changes; SW `apexia-life-d8c72b8b2086`).
+## Restore rule
+`build.mjs` deletes and rewrites `public/jobs`, including the Life tree. After any build: restore `public/jobs/life` and `public/jobs/assets/{life.js,life.css,life-engine.mjs}` from a copy taken before the build (git restore is unavailable while `.git` is absent).
 
-**F. Next single task — P2: vacancies CSV (D8)**
-- Add `public/data/jobs/vacancies.csv` generated from `relations.json` (7 rows; fields from the vacancy record; the notice title and memo from the same join rule as the generator).
-- List it on `/jobs/downloads/`.
-- Test: row count 7; header; no invented field; the downloads page links it.
-- Then P3 (RSS, D10), P4 (sitemap, D9), P6 (no-JavaScript reading audit, all generated pages).
-
-**G. Exact action**
-1. `git status` and confirm the tree matches section E.
-2. Implement P2 in `app/jobs/_gen/build.mjs` and test in `app/jobs/_tests/m4/`.
-3. Run `node app/jobs/_gen/build.mjs`, then restore the Life tree (see D), then `node --test app/jobs/_tests/m4/`.
-4. Record evidence under `docs/m4/evidence/`, update this checkpoint, commit, push.
-
-**Owner decisions still open (do not decide without the owner):** CF-10 (M2B M4 batch record), CF-11 (Jobs offline), CF-12 (posts A–Z), CF-13 (Pillar 2/3 placement and non-Jobs routes).
+## Sandbox tooling (test-only, not project dependencies)
+Playwright (Python) and Chromium system libraries were installed; axe-core installed under /tmp/a11y. `package.json` is unchanged.

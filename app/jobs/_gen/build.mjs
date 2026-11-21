@@ -16,6 +16,7 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import * as C from "./composites.mjs";
 import { FRESHNESS } from "./freshness.mjs";
+import { generate as generateFeeds, csvParse } from "./feeds.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -206,7 +207,7 @@ function sizeLists(html) {
   });
 }
 const pagesWritten = [];
-function layout({ file, title, desc, crumbs = [], h1, lead = "", body, js = false, enh = false, current = "" }) {
+function layout({ file, title, desc, crumbs = [], h1, lead = "", body, js = false, enh = false, current = "", headExtra = "" }) {
   const canon = "/jobs/" + file.replace(/index\.html$/, "");
   const crumbHtml = crumbs.length
     ? `<nav class="jb-crumbs" aria-label="Breadcrumb"><ol>${[["/jobs/", "Jobs"], ...crumbs].map(([h, l], i, arr) =>
@@ -222,7 +223,9 @@ function layout({ file, title, desc, crumbs = [], h1, lead = "", body, js = fals
 <meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="canonical" href="${esc(canon)}">
 <link rel="stylesheet" href="/jobs/assets/jobs.css">
+${headExtra}
 <meta name="theme-color" content="#FFC400">
+<link rel="alternate" type="application/rss+xml" title="Apexia Jobs: notices, windows and panels" href="/jobs/rss.xml">
 </head>
 <body class="apexia-design">
 <a class="jb-skip" href="#main">Skip to content</a>
@@ -678,8 +681,10 @@ const CSV = [
   ["posts.csv", "Posts", P.length],
   ["notices.csv", "Notices", REL.notices.length],
   ["registers.csv", "Registers", R.length],
+  ["vacancies.csv", "Notices and windows, with dates and sources", REL.vacancy.length],
 ];
-const csvRows = (name) => readFileSync(join(ROOT, "public/data/jobs", name), "utf8").split("\n").filter((l) => l.trim()).length - 1;
+// RFC 4180 record count (a quoted field may contain a line break, so counting lines is wrong).
+const csvRows = (name) => csvParse(readFileSync(join(ROOT, "public/data/jobs", name), "utf8")).length - 1;
 for (const [name, , want] of CSV) {
   const got = csvRows(name);
   if (got !== want) { console.error(`jobs-build: ${name} has ${got} rows, expected ${want}`); process.exit(1); }
@@ -691,7 +696,8 @@ layout({
   h1: "Downloads (CSV)",
   crumbs: [["/jobs/downloads/", "Downloads"]],
   lead: "Each file is a plain CSV with a header row. Rows match the pages on this site.",
-  body: `<ul class="jb-list">${CSV.map(([name, label, n]) => `<li class="jb-row"><a class="jb-name" href="/data/jobs/${esc(name)}" download>${esc(label)}</a> <div class="jb-meta"><span>${n} rows</span><span>${esc(name)}</span></div></li>`).join("")}</ul>`,
+  body: `<ul class="jb-list">${CSV.map(([name, label, n]) => `<li class="jb-row"><a class="jb-name" href="/data/jobs/${esc(name)}" download>${esc(label)}</a> <div class="jb-meta"><span>${n} rows</span><span>${esc(name)}</span></div></li>`).join("")}<li class="jb-row"><a class="jb-name" href="/jobs/rss.xml">RSS feed: notices, windows and panels</a> <div class="jb-meta"><span>Feed</span><span>rss.xml</span></div></li></ul>
+<p class="jb-sub">In vacancies.csv, a blank cell means the record does not state that value. Status (open, closing soon, closed) is not stored in the file; it is worked out from the date of viewing.</p>`,
 });
 
 // ---------------------------------------------------------------- ABOUT
@@ -738,6 +744,8 @@ layout({
   crumbs: [["/jobs/search/", "Search"]],
   current: "/jobs/search/",
   js: true,
+  // Without JavaScript the form cannot search (the page is static), so it is hidden; the noscript message and browse links remain.
+  headExtra: '<noscript><style>#jb-search-form{display:none}</style></noscript>',
   body: `
 <form id="jb-search-form" class="jb-search" role="search" action="/jobs/search/" method="get">
   <label class="vh" for="jb-q">Search Jobs</label>
@@ -797,3 +805,7 @@ if (fails.length) {
 console.log(`jobs-build: PASS — ${htmlCount} pages · every count shown equals its docs/NUMBERS.json value · relations have no dangling slugs`);
 console.log(`jobs-build: css ${report.css_raw} B raw / ${report.css_gz} B gz · search.js ${report.search_js_gz} B gz · search.json ${report.search_json_gz} B gz`);
 console.log(`jobs-build: largest page gz ${htmlMaxGz} B (${htmlMaxFile}) · scripts only on ${scriptPages.join(", ")}`);
+
+// M4 P2–P4: vacancies CSV, RSS feed and sitemap (deletes nothing; deterministic).
+const feeds = generateFeeds(ROOT);
+console.log(`jobs-build: feeds — ${feeds.rows} vacancy rows (CSV, RSS) · ${feeds.urls} sitemap URLs`);

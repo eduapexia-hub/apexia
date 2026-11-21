@@ -1,0 +1,6 @@
+PASS sw: registered and controlling the page
+PASS offline: /jobs/life/ renders
+PASS offline: /jobs/life/profile/ renders
+PASS offline: /jobs/life/calendar/ renders
+PASS offline: /jobs/life/exam/misc-services/ renders
+OFFLINE PASS

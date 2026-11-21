@@ -33,7 +33,7 @@ Verification was done from the built output in `public/jobs/`, on the current bu
 | D3 | Authority page | Present: 268 pages | `public/jobs/authority/<slug>/` |
 | D4 | Exam page | Present: 35 pages | `public/jobs/exam/<slug>/` |
 | D5 | Post page | Present: 321 pages | `public/jobs/post/<slug>/` |
-| D6 | Vacancy card and detail | **PASS (P1, 2026-11-19).** 7 detail pages at `/jobs/vacancy/<slug>/`; each notice card links to its detail page. Defect fixed in the same package: home Recent notices showed "Starts: Not published" for all 7 (read from the vacancy record, which has no start date) | `app/jobs/_tests/m4/vacancy_detail.test.mjs` (7/7, break-it included); `docs/m4/evidence/` |
+| D6 | Vacancy card and detail | **PASS (P1, 2026-11-19).** 7 detail pages at `/jobs/vacancy/<slug>/`; each notice card links to its detail page. [SUPERSEDED, see docs/m4/M4_EXIT_REPORT.md §2: this defect was not reproduced in current code or output; no code change was made] Originally recorded as fixed in the same package: home Recent notices showed "Starts: Not published" for all 7 (read from the vacancy record, which has no start date) | `app/jobs/_tests/m4/vacancy_detail.test.mjs` (7/7, break-it included); `docs/m4/evidence/` |
 | D7 | Search | Present: `/jobs/search/` with `search.json` and `search.js` | `public/jobs/search/index.html`; `public/jobs/search.json` |
 | D8 | CSV downloads | Partial: 5 CSVs (authorities, exams, notices, posts, registers). **No vacancies CSV** | `public/data/jobs/*.csv`; `/jobs/downloads/` |
 | D9 | Sitemap | Present as `public/sitemap.xml`, but it lists the Next.js app routes. **Jobs pages not verified in it** | `public/sitemap.xml` (134 URLs) |
