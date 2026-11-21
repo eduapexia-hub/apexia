@@ -133,4 +133,11 @@ Changes from the previous matrix: no status changed by progress alone. Row 11 ga
 
 **Findings so far:** the last live observation (earlier run) was `apexia-life-a2e759dbd10b`, which does not match any recent commit. Cause not established from the repository. The R13 check is performed once in the final step of this run.
 
-**Status:** PENDING. R13 is unproven for the final commit until the live check is recorded below.
+**Live check (single fetch, this run, no polling):** `https://jobs-m0-skeleton.apexiawb.pages.dev/jobs/life/sw.js` serves `apexia-life-6dcc27c07de2`.
+- That is the build of commit `5a5b14c` (verified with `git show 5a5b14c:public/jobs/life/sw.js`), the commit before this run's final work.
+- Expected for the final commit `d73566f`: `apexia-life-d8c72b8b2086`. **Mismatch.** Commits `29b1408` (`apexia-life-994734cd4df3`) and `d73566f` are not live.
+- Deployment ID: NOT OBTAINABLE from the sandbox (hosting dashboard, no connected app). Not guessed.
+- Cause: NOT ESTABLISHED from the repository. The wrangler configuration sets `pages_build_output_dir = out`; the build trigger and settings are held outside the repo.
+- Previous observation: `a2e759dbd10b` (older). The live build has moved forward since then, but is still behind the final commit.
+
+**Status:** R13 for `d73566f` = **NOT PROVEN (FAIL for this check)**. Deployment verification = **UNRESOLVED**. Recorded exactly; not polled; no hosting or credential change made.

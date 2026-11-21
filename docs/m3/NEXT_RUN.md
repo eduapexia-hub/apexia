@@ -110,3 +110,9 @@ Open items after F (for the owner, not for another run):
 3. Performance: measure GC events per 40-click run over more traces before any application change.
 4. Authority mapping for gp-ps (legal-aid bodies) needs review.
 5. Stale service-worker upgrade-path test.
+
+## R13 LIVE CHECK RESULT (final step of the remaining-tasks run)
+- Single fetch of live `sw.js`: `apexia-life-6dcc27c07de2` = build of `5a5b14c`.
+- Expected for `d73566f`: `apexia-life-d8c72b8b2086`. MISMATCH. Deployment verification UNRESOLVED.
+- Deployment ID not obtainable from the sandbox. Cause not established. Not polled. No hosting change.
+- Next single task: none in M3 engineering. The remaining decision is the owner's: accept the listed limitations, or supply access to the hosting build log so the trigger can be checked. Do not repeat the live check without a new push.
