@@ -41,3 +41,26 @@ Working repo re-cloned from GitHub after environment restore; restored copy kept
 - Completed: date verification (closed); stage-link inventory (closed); 35-exam audit (complete); composite break-it (16/16 killed); performance attribution (tooling confirmed, application source not confirmed); screen-reader status (NOT TESTED, reason recorded); matrix reconciled; final regression.
 - Matrix: PASS 6, PARTIAL 6, FAIL 0, BLOCKED 0, NOT TESTED 2 (sub-items of row 12). M3 NOT ACCEPTED.
 - Next: R13 live check, one fetch (`docs/m3/NEXT_RUN.md` section F).
+
+
+## Gap-only run (owner order: "work on the recorded gaps only"; official sources allowed; deployment NOT VERIFIED)
+Date: 2026-11-21 (sandbox clock; session date 2026-11-19, unreconciled). Scope: M3 gaps only. M5 suspended. No M4 work.
+
+Reconciliation (what the record actually says):
+- `docs/m3/rules/coverage.json` (as of 2026-11-19) is the current register: RULE-BACKED 3 (misc-services, slst, set); CANNOT BE DETERMINED 17; NOT ACCESSIBLE 7; DIRECTORY PATTERN ONLY 6; NOT PUBLISHED 2 (audit-accounts, judicial-service). Total 35.
+- `docs/m3/RULE_GAPS.md` (step 1) is stale for set/misc-services/slst. A reconciliation note was appended; the original text is kept.
+- The owner order's "29 gaps" is the step-1 figure. The current figure of undetermined exams is 17.
+
+Verified in this run:
+- `set`: `docs/m3/notices/set-27-advt-2025.pdf` SHA-256 `fcfe2c4a…` matches `rules.json`. Clause 2(i) (55% general/EWS; 50% OBC-NCL/SC/ST/PwD/transgender) and 2(viii) (no upper age limit; recruitment governed by the Government Order) were re-read from the retained extract. Consistent with `elig.set.qualification` and `elig.set.age`. No change.
+- `judicial-service`: PSC Indicative Advertisement 02/2025 read via fetch_page (verbatim excerpt `docs/m3/source/psc_judicial_indicative_2025.txt`). It publishes no criteria; "in due course". Consistent with NOT PUBLISHED. No change.
+- PSC homepage (`https://psc.wb.gov.in/`) reachable via fetch_page. Direct curl gave a TLS error (not retried with curl).
+- Baseline: `node --test app/jobs/life/_tests/` 88/88 before and after this run.
+
+Not done in this run (remaining gap work, by authority):
+- 17 CANNOT BE DETERMINED exams. Those with a reachable host still need their advertisement located and read: psc.wb.gov.in (fire-operator, icds-supervisor, kps, mvi, sae-psc, food-si, forest-service, misc-services already rule-backed), mscwb.org (coop-bank, municipal-mazdoor, municipal-fso, municipal-ja, wbmsc-services), prb-wb-gov-in (excise-constable, jail-warder), calcuttahighcourt / chc-formflix (hc-groupd, hc-clerical, hc-ldc, hc-steno), and others. Each needs its own advertisement located and read; none is inferred from another exam.
+- NOT ACCESSIBLE (7): not retried. wbhrb.in remains excluded per the standing rule.
+
+Next exact action: locate the official advertisement for the first PSC exam in the CANNOT BE DETERMINED list that has a reachable host (fire-operator, Advt. via psc.wb.gov.in, using fetch_page on the homepage archive links). Read its eligibility clause, record it with locator and any retained file hash, update `rules.json` and `coverage.json` for that exam only, and run `node --test app/jobs/life/_tests/`.
+
+Deployment: NOT VERIFIED (unchanged). Production build not generated in this sandbox. The live site is not represented as updated.

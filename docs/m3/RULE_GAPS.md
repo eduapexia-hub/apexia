@@ -53,3 +53,6 @@ Conflict carried forward: `prb-si` (20–27 vs "up to 30"), and `slst` XI–XII 
 
 ## Step 3 audit (2026-11-19 checks)
 Full 35-exam accountability: `docs/m3/AUDIT_35.md` (readable) and `docs/m3/audit_35.json` (machine-readable). Result: VERIFIED 0; PARTIALLY VERIFIED 4 (misc-services, set, slst, upper-primary-tet); CONFLICTING 1 (prb-si); NOT PUBLISHED 2 (audit-accounts, judicial-service); NOT ACCESSIBLE 8; CANNOT BE DETERMINED 20. Open flag: gp-ps authority mapping.
+
+---
+**Reconciliation note (added 2026-11-21, not a rewrite of the step-1 record above).** This file is the step-1 snapshot. The current register is `docs/m3/rules/coverage.json` (as of 2026-11-19) and `docs/m3/rules/rules.json`. In those files, `set`, `misc-services` and `slst` are RULE-BACKED, and this file's "no evidence" list is out of date for those exams. `set` is verified against the locally retained `docs/m3/notices/set-27-advt-2025.pdf` (SHA-256 matches). `judicial-service` and `audit-accounts` are NOT PUBLISHED (indicative advertisement only).
