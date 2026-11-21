@@ -1,8 +1,8 @@
 {
  "meta": {
-  "measured_at": "2026-11-21T08:58:00.802Z",
+  "measured_at": "2026-11-21T10:43:32.125Z",
   "conditions": "Chromium (Playwright), 390x844 mobile emulation, 4x CPU, 1.6 Mbps down / 150 ms RTT, median of 3, local static serve of public/",
-  "base": "http://127.0.0.1:8171",
+  "base": "http://127.0.0.1:8192",
   "pass": true
  },
  "budgets": {
@@ -21,11 +21,11 @@
   "/jobs/": {
    "route": "/jobs/",
    "lcp_ms_runs": [
-    516,
-    499,
-    530
+    528,
+    560,
+    532
    ],
-   "lcp_ms_median": 516,
+   "lcp_ms_median": 532,
    "cls_runs": [
     0,
     0,
@@ -49,11 +49,11 @@
   "/jobs/sites/": {
    "route": "/jobs/sites/",
    "lcp_ms_runs": [
-    698,
-    748,
-    746
+    696,
+    688,
+    668
    ],
-   "lcp_ms_median": 746,
+   "lcp_ms_median": 688,
    "cls_runs": [
     0,
     0,
@@ -79,11 +79,11 @@
   "/jobs/posts/": {
    "route": "/jobs/posts/",
    "lcp_ms_runs": [
-    515,
-    515,
+    528,
+    532,
     520
    ],
-   "lcp_ms_median": 515,
+   "lcp_ms_median": 528,
    "cls_runs": [
     0,
     0,
@@ -109,11 +109,11 @@
   "/jobs/notices/": {
    "route": "/jobs/notices/",
    "lcp_ms_runs": [
-    523,
-    558,
-    541
+    552,
+    540,
+    532
    ],
-   "lcp_ms_median": 541,
+   "lcp_ms_median": 540,
    "cls_runs": [
     0,
     0,

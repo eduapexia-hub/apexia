@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21T08:57:23.839Z",
+ "generated": "2026-11-21T10:42:48.703Z",
  "results": [
   {
    "id": "T1",
@@ -888,7 +888,7 @@
      "serious_or_critical": []
     }
    ],
-   "seconds": 11
+   "seconds": 8
   },
   {
    "id": "T5",
@@ -898,7 +898,7 @@
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "M2 JS 33497 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0"
+    "detail": "M2 JS 33499 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0"
    },
    "evidence": {
     "js_gz_bytes": 3029,
@@ -1056,7 +1056,7 @@
     },
     "verdict": "PASS"
    },
-   "seconds": 6
+   "seconds": 7
   },
   {
    "id": "T9",
@@ -1220,21 +1220,21 @@
      "path": "/jobs/notices/",
      "controls": 2,
      "controls_printed": 0,
-     "pdf_bytes": 73201,
+     "pdf_bytes": 46298,
      "pdf_pages": 2
     },
     {
      "path": "/jobs/sites/",
      "controls": 1,
      "controls_printed": 0,
-     "pdf_bytes": 180824,
+     "pdf_bytes": 176897,
      "pdf_pages": 5
     },
     {
      "path": "/jobs/",
      "controls": 0,
      "controls_printed": 0,
-     "pdf_bytes": 57167,
+     "pdf_bytes": 53193,
      "pdf_pages": 2
     }
    ],
@@ -1244,25 +1244,25 @@
    "id": "T12",
    "requirement": "List performance: p95 frame time under 4× CPU",
    "status": "PASS",
-   "detail": "1193 frames over 5 traces: work p50 4.38 ms, p95 9.71 ms, max 19.08 ms (threshold 16 ms); per-run p95 9.73, 10.21, 9.48, 9.95, 8.61; selftest true",
+   "detail": "1198 frames over 5 traces: work p50 2.41 ms, p95 7.19 ms, max 18.48 ms (threshold 16 ms); per-run p95 7.54, 8.35, 6.23, 6.18, 10.35; selftest true",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "1204 frames over 5 traces: work p50 16.66 ms, p95 17.5 ms, max 36.77 ms (threshold 16 ms); per-run p95 17.71, 17.75, 17.41, 17.72, 17.43; selftest true"
+    "detail": "1205 frames over 5 traces: work p50 16.66 ms, p95 17.23 ms, max 23.15 ms (threshold 16 ms); per-run p95 17.04, 17.26, 17.07, 17.16, 17.52; selftest true"
    },
    "evidence": {
     "pooled": {
-     "frames": 1193,
-     "p50": 4.38,
-     "p95": 9.71,
-     "max": 19.08,
-     "frames_over_threshold": 9,
+     "frames": 1198,
+     "p50": 2.41,
+     "p95": 7.19,
+     "max": 18.48,
+     "frames_over_threshold": 2,
      "per_run_p95": [
-      9.73,
-      10.21,
-      9.48,
-      9.95,
-      8.61
+      7.54,
+      8.35,
+      6.23,
+      6.18,
+      10.35
      ]
     },
     "selftest": {
@@ -1276,7 +1276,7 @@
      "other_process_beginframe_ignored": true
     }
    },
-   "seconds": 83
+   "seconds": 77
   }
  ]
 }

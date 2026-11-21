@@ -4,6 +4,7 @@
 // every .html and .txt under out/ and public/*.html.
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join } from "node:path";
+import { runGate } from "../app/jobs/_tests/m2b/gallery-gate.mjs";
 const numbers = JSON.parse(readFileSync("docs/NUMBERS.json", "utf8")).numbers;
 const allowed = new Set(numbers.map((n) => String(n.value)));
 const walk = (d, out = []) => { for (const f of readdirSync(d)) { const p = join(d, f); statSync(p).isDirectory() ? walk(p, out) : out.push(p); } return out; };
@@ -43,3 +44,5 @@ for (const b of outside) { const a = area(b.split(":")[0]); byArea[a] = (byArea[
 for (const [a, n] of Object.entries(byArea).sort((x, y) => y[1] - x[1]).slice(0, 8)) console.log(`  OUTSIDE-JOBS ${a}: ${n}`);
 const kolkata = siteFiles.filter((f) => /\.(html|txt)$/.test(f) && readFileSync(f, "utf8").includes("5,893 posts"));
 console.log(`  OUTSIDE-JOBS "5,893 posts" (Kolkata Police news figure, not a NUMBERS key): ${kolkata.length} files, e.g. ${kolkata.slice(0, 3).join(", ")}`);
+// M2b gallery production gate (LD5/LD6): the dev gallery and labelled fixtures must not reach out/.
+if (runGate("out").length) process.exit(1);

@@ -34,3 +34,10 @@
 /jobs-skeleton.html
   X-Robots-Tag: noindex, nofollow, noarchive
   X-Content-Type-Options: nosniff
+
+# M2b development gallery (LD6). Never shipped to production: the build gate fails on a leak.
+# Even when present in a preview, it is noindex and not in the sitemap or robots.
+/jobs/_gallery
+  X-Robots-Tag: noindex, nofollow, noarchive
+/jobs/_gallery/*
+  X-Robots-Tag: noindex, nofollow, noarchive
