@@ -105,7 +105,7 @@ Out of scope, per baseline section N and owner decisions: Pillar 2 (syllabus), P
 
 ## 8. Known limitations
 
-- **Git history:** this sandbox has no `.git`. The M4 work is not committed here, and commit `aa8e05d` cannot be verified. Re-establishing the repository needs the owner's approval, because the workspace clone script deletes the working tree.
+- **Git history:** resolved. Pushed as `897c6a4` on `jobs/m0-skeleton` (follow-up record `d66015e`). The earlier local `aa8e05d` was never pushed and is superseded by `897c6a4`. `/home/user/work/apexia` is an older working copy, not canonical.
 - **Deployment:** unverified. The earlier live `sw.js` build-ID mismatch (`apexia-life-6dcc27c07de2`) is unresolved and was not re-investigated.
 - **Screen reader and physical Android:** NOT TESTED. Carried forward from M3.
 - **Posts A–Z:** deferred by owner (CF-12).
