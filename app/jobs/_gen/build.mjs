@@ -155,9 +155,12 @@ const conductsBasis = (slug) => {
 const conducts = A.filter((a) => examLinked.has(a.slug) || roleConducts.has(a.slug)).sort(byName);
 const publishesOnly = A.filter((a) => !(examLinked.has(a.slug) || roleConducts.has(a.slug))).sort(byName);
 eq("conducts + publishes-only", conducts.length + publishesOnly.length, A.length);
+eq("authorities.conducts (NUMBERS)", conducts.length, num("authorities.conducts"));
+eq("authorities.publishes_only (NUMBERS)", publishesOnly.length, num("authorities.publishes_only"));
 
 const ROLE_LABEL = { notices: "Publishes notices", employer: "Employer", conducts: "Conducts exams", apply: "Takes applications", master: "Master (corpus role)" };
-const STATUS_LABEL = { active: "Active", declared: "Declared", legacy: "Legacy", "merger-pending": "Merger pending" };
+// legacy = a retired domain (Blueprint: "6 retired domains"; F2 task 3 badge "Retired domain").
+const STATUS_LABEL = { active: "Active", declared: "Declared", legacy: "Retired domain", "merger-pending": "Merger pending" };
 const categories = [...new Set(A.map((a) => a.category))].sort((x, y) => x.localeCompare(y, "en"));
 const catSlug = new Map(categories.map((c) => [c, slugify(c)]));
 const letterOf = (name) => { const c = name.trim().charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
@@ -250,6 +253,7 @@ function letterGroups(list, idPrefix) {
 const corpusCount = num("authorities.corpus") + num("authorities.named_no_url");
 const addedCount = num("authorities.research_added");
 eq("corpus + added", corpusCount + addedCount, num("authorities.total"));
+eq("retired domains (legacy) = badge count", A.filter((a) => a.status === "legacy").length, 6);
 const openWindows = REL.vacancy.filter((v) => v.kind === "application-window" && ["open", "closing-soon"].includes(windowState(v)))
   .sort((a, b) => String(a.deadline).localeCompare(String(b.deadline)));
 
@@ -707,6 +711,11 @@ const report = {
   data_defects_recorded: { notice_slug_collisions: slugCollisions, note: 'vacancy→notice joined by memo; see scripts/jobs-build.mjs' },
 };
 writeFileSync(join(OUT, "build-report.json"), JSON.stringify(report, null, 1));
+// Final enforcement. Checks recorded after the early gate (above) must not be silently dropped.
+if (fails.length) {
+  console.error("jobs-build: integrity failed (late checks)\n  " + fails.join("\n  "));
+  process.exit(1);
+}
 console.log(`jobs-build: PASS — ${htmlCount} pages · every count shown equals its docs/NUMBERS.json value · relations have no dangling slugs`);
 console.log(`jobs-build: css ${report.css_raw} B raw / ${report.css_gz} B gz · search.js ${report.search_js_gz} B gz · search.json ${report.search_json_gz} B gz`);
 console.log(`jobs-build: largest page gz ${htmlMaxGz} B (${htmlMaxFile}) · scripts only on ${scriptPages.join(", ")}`);

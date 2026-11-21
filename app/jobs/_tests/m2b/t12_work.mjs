@@ -96,6 +96,8 @@ export function selfTest() {
 
 // ---- live measurement on the built site ----
 async function live(base, runs) {
+  // N comes from NUMBERS.json (LEAD_ORDERS M2-T12: "for N rows read from NUMBERS.json"); the page must render exactly N.
+  const N = JSON.parse(readFileSync(join(REPO, "docs/NUMBERS.json"), "utf8")).numbers.find((n) => n.id === "files.posts_json").value;
   const { chromium } = await import("/home/user/work/perf-tools/node_modules/playwright/index.mjs");
   const browser = await chromium.launch({ channel: "chromium" });
   const out = [];
@@ -108,6 +110,7 @@ async function live(base, runs) {
       await page.goto(base + "/jobs/posts/", { waitUntil: "load" });
       for (let k = 0; k < 10; k++) { const m = page.locator("[data-load-more]:not([disabled])"); if (!(await m.count())) break; await m.first().click(); }
       const rows = await page.$$eval("li.jb-row", (els) => els.filter((e) => !e.hidden && getComputedStyle(e).display !== "none").length);
+      if (rows !== N) throw new Error(`T12: /jobs/posts/ rendered ${rows} rows, NUMBERS files.posts_json = ${N}`);
       const events = [];
       cdp.on("Tracing.dataCollected", (d) => events.push(...d.value));
       const done = new Promise((res) => cdp.once("Tracing.tracingComplete", res));

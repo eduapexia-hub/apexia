@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20T20:05:25.568Z",
+ "generated": "2026-11-21T07:03:43.124Z",
  "results": [
   {
    "id": "T1",
@@ -790,7 +790,7 @@
      "focus_returned": true
     }
    },
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "T4",
@@ -888,7 +888,7 @@
      "serious_or_critical": []
     }
    ],
-   "seconds": 10
+   "seconds": 17
   },
   {
    "id": "T5",
@@ -898,7 +898,7 @@
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "M2 JS 33502 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
+    "detail": "M2 JS 33499 B gz (budget 25,600 B); CSS 5394 B gz; package files changed: none; non-builtin imports: 0"
    },
    "evidence": {
     "js_gz_bytes": 3029,
@@ -949,7 +949,7 @@
      "cls": 0
     }
    ],
-   "seconds": 22
+   "seconds": 23
   },
   {
    "id": "T7",
@@ -1056,7 +1056,7 @@
     },
     "verdict": "PASS"
    },
-   "seconds": 6
+   "seconds": 7
   },
   {
    "id": "T9",
@@ -1203,7 +1203,7 @@
      "overflows": false
     }
    ],
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "T11",
@@ -1243,26 +1243,26 @@
   {
    "id": "T12",
    "requirement": "List performance: p95 frame time under 4× CPU",
-   "status": "PASS",
-   "detail": "2111 frames over 5 traces: work p50 1.09 ms, p95 10.09 ms, max 16.78 ms (threshold 16 ms); per-run p95 10.75, 10.07, 10.49, 9.6, 10.01; selftest true",
+   "status": "OPEN",
+   "detail": "2130 frames over 5 traces: work p50 11.25 ms, p95 17.51 ms, max 29.66 ms (threshold 16 ms); per-run p95 17.3, 16.85, 17.49, 18.38, 17.97; selftest true",
    "break_it": {
     "ran": true,
     "test_failed_as_required": true,
-    "detail": "1809 frames over 5 traces: work p50 16.27 ms, p95 16.96 ms, max 23.33 ms (threshold 16 ms); per-run p95 17, 16.93, 16.91, 16.98, 17; selftest true"
+    "detail": "1749 frames over 5 traces: work p50 16.06 ms, p95 17.54 ms, max 29.7 ms (threshold 16 ms); per-run p95 17.47, 17.5, 17.53, 17.68, 18; selftest true"
    },
    "evidence": {
     "pooled": {
-     "frames": 2111,
-     "p50": 1.09,
-     "p95": 10.09,
-     "max": 16.78,
-     "frames_over_threshold": 6,
+     "frames": 2130,
+     "p50": 11.25,
+     "p95": 17.51,
+     "max": 29.66,
+     "frames_over_threshold": 635,
      "per_run_p95": [
-      10.75,
-      10.07,
-      10.49,
-      9.6,
-      10.01
+      17.3,
+      16.85,
+      17.49,
+      18.38,
+      17.97
      ]
     },
     "selftest": {
@@ -1275,7 +1275,7 @@
      "idle_excluded": true
     }
    },
-   "seconds": 82
+   "seconds": 101
   }
  ]
 }

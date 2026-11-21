@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T17:23:26Z",
+  "generated_at": "2026-11-21T06:45:56Z",
   "generated_by": "apexia_kit/tools/gen_numbers.py",
-  "repo_commit": "078f10d",
+  "repo_commit": "f6844f1",
   "database": "unknown",
   "rule": "R2/LD12 — every number in every report and every UI figure reads from this file"
  },
@@ -24,6 +24,24 @@
    "source": "db",
    "query": "select count(*)::int from jobs.authority where origin='corpus'",
    "note": null
+  },
+  {
+   "id": "authorities.conducts",
+   "label": "websites that conduct exams (linked to an exam, or stated as conducting in the corpus)",
+   "value": 28,
+   "unit": "authorities",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority a where (a.slug in (select authority_slug from jobs.exam_authority) or a.roles @> array['conducts'])",
+   "note": "build rule: exam_authority link OR roles token conducts (CONDUCTS_RULE.md)"
+  },
+  {
+   "id": "authorities.publishes_only",
+   "label": "websites that publish jobs but do not conduct exams",
+   "value": 240,
+   "unit": "authorities",
+   "source": "db",
+   "query": "select count(*)::int from jobs.authority a where not (a.slug in (select authority_slug from jobs.exam_authority) or a.roles @> array['conducts'])",
+   "note": "complement of authorities.conducts"
   },
   {
    "id": "authorities.named_no_url",
@@ -1265,6 +1283,14 @@
    "lhs": "hosts.total",
    "rhs": [
     "watch.one_row_per_host"
+   ]
+  },
+  {
+   "id": "identity.conducts_split",
+   "lhs": "authorities.total",
+   "rhs": [
+    "authorities.conducts",
+    "authorities.publishes_only"
    ]
   },
   {

@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "measured_at": "2026-11-21T07:05:44.256Z",
+  "conditions": "Chromium (Playwright), 390x844 mobile emulation, 4x CPU, 1.6 Mbps down / 150 ms RTT, median of 3, local static serve of public/",
+  "base": "http://127.0.0.1:8123",
+  "pass": true
+ },
+ "budgets": {
+  "htmlMaxRel": "jobs/sites/index.html",
+  "htmlMaxGz": 10615,
+  "htmlLimitGz": 25600,
+  "azGz": 10615,
+  "azLimitGz": 40960,
+  "cssGz": 5394,
+  "cssLimitGz": 8192,
+  "jobsJsGz": 1088,
+  "searchJsGz": 1941,
+  "htmlPages": 654
+ },
+ "routes": {
+  "/jobs/": {
+   "route": "/jobs/",
+   "lcp_ms_runs": [
+    647,
+    615,
+    622
+   ],
+   "lcp_ms_median": 622,
+   "cls_runs": [
+    0,
+    0,
+    0
+   ],
+   "cls_max": 0,
+   "third_party_requests": [],
+   "font_requests": 0,
+   "data_fetch_on_first_paint": [],
+   "cold_landing_js_files": [],
+   "cold_landing_js_gz": 0,
+   "content_visibility_rule_present": true,
+   "js_off": {
+    "text": 1693,
+    "rows": 3,
+    "h1": "Jobs",
+    "details": 0,
+    "links": 26
+   }
+  },
+  "/jobs/sites/": {
+   "route": "/jobs/sites/",
+   "lcp_ms_runs": [
+    795,
+    815,
+    732
+   ],
+   "lcp_ms_median": 795,
+   "cls_runs": [
+    0,
+    0,
+    0
+   ],
+   "cls_max": 0,
+   "third_party_requests": [],
+   "font_requests": 0,
+   "data_fetch_on_first_paint": [],
+   "cold_landing_js_files": [
+    "/jobs/assets/jobs.js"
+   ],
+   "cold_landing_js_gz": 1088,
+   "content_visibility_rule_present": true,
+   "js_off": {
+    "text": 2155,
+    "rows": 268,
+    "h1": "Job websites",
+    "details": 1,
+    "links": 557
+   }
+  },
+  "/jobs/posts/": {
+   "route": "/jobs/posts/",
+   "lcp_ms_runs": [
+    625,
+    628,
+    628
+   ],
+   "lcp_ms_median": 628,
+   "cls_runs": [
+    0,
+    0,
+    0
+   ],
+   "cls_max": 0,
+   "third_party_requests": [],
+   "font_requests": 0,
+   "data_fetch_on_first_paint": [],
+   "cold_landing_js_files": [
+    "/jobs/assets/jobs.js"
+   ],
+   "cold_landing_js_gz": 1088,
+   "content_visibility_rule_present": true,
+   "js_off": {
+    "text": 1232,
+    "rows": 321,
+    "h1": "Posts",
+    "details": 0,
+    "links": 335
+   }
+  },
+  "/jobs/notices/": {
+   "route": "/jobs/notices/",
+   "lcp_ms_runs": [
+    625,
+    599,
+    609
+   ],
+   "lcp_ms_median": 609,
+   "cls_runs": [
+    0,
+    0,
+    0
+   ],
+   "cls_max": 0,
+   "third_party_requests": [],
+   "font_requests": 0,
+   "data_fetch_on_first_paint": [],
+   "cold_landing_js_files": [
+    "/jobs/assets/jobs.js"
+   ],
+   "cold_landing_js_gz": 1088,
+   "content_visibility_rule_present": true,
+   "js_off": {
+    "text": 2713,
+    "rows": 7,
+    "h1": "Notices, windows and panels",
+    "details": 0,
+    "links": 20
+   }
+  },
+  "search_index": {
+   "page": "/jobs/search/",
+   "requests_before_focus": 0,
+   "requests_after_focus": 1,
+   "focus_target_found": true
+  },
+  "home_search_form": {
+   "action": "/jobs/search/",
+   "method": "get"
+  }
+ },
+ "failures": []
+}

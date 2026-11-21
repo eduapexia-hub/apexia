@@ -28,7 +28,7 @@ Live verification (`https://jobs-m0-skeleton.apexiawb.pages.dev`):
 | M2-T9 44 px | PASS | 0 controls under 44 px at 360 px |
 | M2-T10 reflow 320 px | PASS | 14 checks, 0 overflow |
 | M2-T11 print | PASS | PDFs in docs/m2b/print |
-| M2-T12 list performance | PASS on revised limit | 321 rows, p95 16.7 ms, limit 20 ms (revised after first measurement; disclosed in RULINGS.md AD-M2B-3) |
+| M2-T12 list performance | SUPERSEDED (see addendum): OPEN | Earlier 20 ms limit withdrawn (AD-M2B-3); 16 ms limit; re-runs p95 16.99–17.51 ms |
 | Break-its T1–T12 | PASS | all "fails as required" in run 3 |
 | RL1 untraced | PASS | 0 untraced in posts.json, relations, search index (631), build pages |
 | RL4 / RL5 wording | PASS | 0 files with "exam not named"; 0 with "Not published on the page" |
@@ -56,6 +56,10 @@ Security note (no value recorded): `public/jobs-skeleton.html` (in HEAD before t
 ## Update — final closure pass (eea52b1, deployment af124f66)
 See `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md`. Verdict: **M2B NOT COMPLETE — M2-T12 OPEN.** T1–T11 PASS (T8 with test-only fixture; physical device NOT PERFORMED, owner-accepted). M3 NOT authorised.
 
-## Addendum 2026-11-20 (closure pass)
-- Status above is superseded. T12 is PASS under the owner's p95 work-per-frame definition (`docs/m2b/T12-WORK.json`, RULINGS AD-M2B-6). The verdict is M2B COMPLETE with one owner-accepted exception: physical Android Bengali rendering, NOT PERFORMED.
-- Final matrix: `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md`. Live deployment `c0879eb1` (06e2d4b).
+## Addendum 2026-11-20 (closure pass) — CORRECTED
+
+- The earlier addendum in this file, which said "T12 is PASS" and "M2B COMPLETE", is WITHDRAWN. It was written from a T12 run that does not hold on re-run. The commit `f6844f1` text says the same, and it is also withdrawn.
+- Verdict: **M2B NOT COMPLETE — M2-T12 OPEN.** Re-runs on this host gave p95 16.99–17.51 ms against 16 ms (AD-M2B-6; threshold unchanged).
+- T1–T11 PASS. T8: automated PASS; physical Android NOT PERFORMED (owner-accepted exception).
+- Final matrix: `docs/m2b/FINAL_ACCEPTANCE_MATRIX.md` (corrected).
+- M3: preparation only, not implemented.
