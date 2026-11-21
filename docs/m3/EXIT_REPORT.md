@@ -75,3 +75,9 @@ New tests: `app/jobs/life/_tests/date.test.mjs`, 8 deterministic controlled-cloc
 Limitation: the sandbox clock reads 2026-11-21 IST, which disagrees with the session date 2026-11-19. This build pins `APEXIA_TODAY=2026-11-19` for its static snapshot. Browsers recompute all dates from the visitor's clock at runtime.
 
 Gates on build `apexia-life-994734cd4df3`: node 65/65; browser 31/31; offline PASS; keyboard PASS (5 native date-control stops, LIMITATION); axe 0 violations on 38 pages; T12-Life pooled n=6530, p95 1.29 ms, max 117.79 ms (recurring tail, unresolved; gate is p95 ≤ 16 ms).
+
+## Run record: stage-specific official links (Step 2, closed)
+Each link now carries `kind`: `stage` (dedicated official notice for the exam) or `authority` (general authority home page, not a dedicated page). Admit, Result and Next step only ever show `authority` links, labelled "General authority page (not a dedicated page)". Non-http(s) URLs are never emitted.
+Inventory (35 exams, `docs/m3/stage_links.json`): Discover 35 GENERAL_AUTHORITY; Qualify 3 STAGE_SPECIFIC, 32 NO_VERIFIED_PAGE; Prepare 35 NO_VERIFIED_PAGE; Apply 1 STAGE_SPECIFIC (misc-services, closed window), 34 NO_VERIFIED_PAGE; Admit 35 GENERAL_AUTHORITY; Result 35 GENERAL_AUTHORITY; Next step 35 GENERAL_AUTHORITY.
+Criterion 6 remains PARTIAL: no verified stage-specific admit-card, result or next-step page exists for any exam, and Prepare has none. Not converted to PASS.
+Tests: `stage_links.test.mjs` (9 tests). `node --test` 74/74. Browser 31/31 on port 8790. Offline PASS. axe 0 violations on 38 pages; T12-Life pooled n=7108, p95 1.15 ms, max 50.60 ms.

@@ -24,3 +24,15 @@ Third-party pages seen in search (not evidence): rrbapply.in, news18.com, dajobb
 - prb.wb.gov.in uploads (176493813372337.pdf): HTTP 500 again on retry. Not a source. Recorded as NOT ACCESSIBLE.
 - notices/SHA256SUMS.txt re-verified with `sha256sum -c`: set-27-advt-2025.pdf OK, wbssc-rules-2025-appointment.pdf OK.
 - SET mapped to exams.json slug `set` (rule record in rules.json; criteria: Master's 55%/50%; no age limit).
+
+## Step 2 retrieval log: stage-specific official links (2026-11-21 sandbox date; session date 2026-11-19)
+Bounded: one discovery pass per authority host, no repeat of earlier failed attempts.
+| Host (authority slug) | Attempt | Result | Used for |
+|---|---|---|---|
+| wberc.gov.in (wberc-gov-in) | fetch, first attempt this step | Failed to fetch | Not used (power-je, power-oe general link stays as recorded in corpus) |
+| hrb.wb.gov.in (hrb-wb-gov-in) | fetch, first attempt this step | HTTP 500 | Not used (hrb-services) |
+| dlsasouth24pgns.org (dlsasouth24pgns-org) | fetch chunk 0 | OK: home page with notices | General home page only. No admit-card, result or application page for any Apexia exam. |
+| wbslsa.bangla.gov.in (wbslsa-bangla-gov-in) | fetch, first attempt this step | HTTP 500 | Not used (gp-ps) |
+Not retried (previously recorded as blocked): prb.wb.gov.in, calcuttahighcourt.gov.in, wbpsc.gov.in (legacy), wbbpe.wb.gov.in.
+Excluded: chc-formflix-org (status declared, no source_url, not an official host). Its High Court exams keep calcuttahighcourt-gov-in.
+Outcome: 0 new stage-specific pages verified. Inventory in docs/m3/stage_links.json (generated from the engine for all 35 exams).

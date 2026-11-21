@@ -1,0 +1,1842 @@
+{
+  "schema": "apexia.m3.stage_links/1",
+  "as_of": "2026-11-19",
+  "note": "Generated from the engine's journey() for all 35 exams. STAGE_SPECIFIC = dedicated official notice for this exam; GENERAL_AUTHORITY = authority home page (not a dedicated page); NO_VERIFIED_PAGE = none recorded.",
+  "counts": {
+    "Discover": {
+      "GENERAL_AUTHORITY": 35
+    },
+    "Qualify": {
+      "NO_VERIFIED_PAGE": 32,
+      "STAGE_SPECIFIC": 3
+    },
+    "Prepare": {
+      "NO_VERIFIED_PAGE": 35
+    },
+    "Apply": {
+      "NO_VERIFIED_PAGE": 34,
+      "STAGE_SPECIFIC": 1
+    },
+    "Admit": {
+      "GENERAL_AUTHORITY": 35
+    },
+    "Result": {
+      "GENERAL_AUTHORITY": 35
+    },
+    "Next step": {
+      "GENERAL_AUTHORITY": 35
+    }
+  },
+  "exams": [
+    {
+      "slug": "clerkship",
+      "name": "Clerkship Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "coop-bank",
+      "name": "Co-operative Bank & Society Recruitment",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "municipal-mazdoor",
+      "name": "Conservancy Mazdoor (Municipalities)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "excise-constable",
+      "name": "Excise Constable Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fire-operator",
+      "name": "Fire Operator Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "municipal-fso",
+      "name": "Food Safety Officer (Municipalities)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gp-ps",
+      "name": "Gram Panchayat and Panchayat Samiti Recruitment",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://dlsasouth24pgns.org/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbslsa.bangla.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://dlsasouth24pgns.org/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbslsa.bangla.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://dlsasouth24pgns.org/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbslsa.bangla.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://dlsasouth24pgns.org/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbslsa.bangla.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wssc-group-cd",
+      "name": "Group C and Group D Recruitment (Schools)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hc-groupd",
+      "name": "Group D / Process Server (High Court & District Courts)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hrb-services",
+      "name": "Health Services Recruitment (Competitive Exams & Merit)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.hrb.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbhrb.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.hrb.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbhrb.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.hrb.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbhrb.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.hrb.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbhrb.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "icds-supervisor",
+      "name": "ICDS Supervisor Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jail-warder",
+      "name": "Jail Warder Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hc-clerical",
+      "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "municipal-ja",
+      "name": "Junior Assistant / LDC (Municipalities)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "power-je",
+      "name": "Junior Engineer (WBSEDCL / WBSETCL)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kps",
+      "name": "Krishi Prayukti Sahayak (KPS)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hc-ldc",
+      "name": "LDC / Typist (High Court & District Courts)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "misc-services",
+      "name": "Miscellaneous Services Recruitment Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "STAGE_SPECIFIC",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "STAGE_SPECIFIC",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [
+          {
+            "url": "https://psc.wb.gov.in/Download?param1=Cur_20260520214511_Advertisement132024NEW.pdf&param2=advertisement",
+            "kind": "stage"
+          }
+        ],
+        "Prepare": [],
+        "Apply": [
+          {
+            "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement",
+            "kind": "stage"
+          }
+        ],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mvi",
+      "name": "Motor Vehicles Inspector Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wbmsc-services",
+      "name": "Municipal Services Recruitment (WBMSC)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "power-oe",
+      "name": "Office Executive (WBSEDCL / WBSETCL)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://wberc.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://www.wbsedcl.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "slst",
+      "name": "SLST (State Level Selection Test)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "STAGE_SPECIFIC",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [
+          {
+            "url": "https://www.westbengalssc.com/otr/downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf",
+            "kind": "stage"
+          }
+        ],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "set",
+      "name": "State Eligibility Test (SET)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "STAGE_SPECIFIC",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://wbcsc.org.in/wbcsc/Default.aspx",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [
+          {
+            "url": "https://wbcsc.org.in/wbcsc/PDFDOC/27thSET_ADVT_01082025.pdf",
+            "kind": "stage"
+          }
+        ],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://wbcsc.org.in/wbcsc/Default.aspx",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://wbcsc.org.in/wbcsc/Default.aspx",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://wbcsc.org.in/wbcsc/Default.aspx",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hc-steno",
+      "name": "Stenographer (High Court & District Courts)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://calcuttahighcourt.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "municipal-sae",
+      "name": "Sub-Assistant Engineer (Municipalities / KMC)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.mscwb.org/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sae-psc",
+      "name": "Sub-Assistant Engineer Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "food-si",
+      "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "upper-primary-tet",
+      "name": "Upper Primary TET",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://www.westbengalssc.com/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://old.westbengalssc.com/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "primary-tet",
+      "name": "WB Primary Teacher Eligibility Test (TET)",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://wbbpe.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbbeprimary.org/Recruitment",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://wbbpe.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbbeprimary.org/Recruitment",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://wbbpe.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbbeprimary.org/Recruitment",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://wbbpe.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "https://wbbeprimary.org/Recruitment",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wbcs",
+      "name": "WBCS (Executive) Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "prb-constable",
+      "name": "WBP / KP Constable Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "prb-si",
+      "name": "WBP / KP Sub-Inspector Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://prb.wb.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "audit-accounts",
+      "name": "West Bengal Audit and Accounts Service Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "forest-service",
+      "name": "West Bengal Forest Service Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "judicial-service",
+      "name": "West Bengal Judicial Service Examination",
+      "stages": {
+        "Discover": "GENERAL_AUTHORITY",
+        "Qualify": "NO_VERIFIED_PAGE",
+        "Prepare": "NO_VERIFIED_PAGE",
+        "Apply": "NO_VERIFIED_PAGE",
+        "Admit": "GENERAL_AUTHORITY",
+        "Result": "GENERAL_AUTHORITY",
+        "Next step": "GENERAL_AUTHORITY"
+      },
+      "links": {
+        "Discover": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Qualify": [],
+        "Prepare": [],
+        "Apply": [],
+        "Admit": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Result": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ],
+        "Next step": [
+          {
+            "url": "https://psc.wb.gov.in/",
+            "kind": "authority"
+          },
+          {
+            "url": "http://wbpsc.gov.in/",
+            "kind": "authority"
+          }
+        ]
+      }
+    }
+  ]
+}

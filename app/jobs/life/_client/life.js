@@ -244,7 +244,7 @@ function renderExam(slug) {
   const journey = E.journey(exam, result, syl, milestones, E.istDate(new Date()));
   $("#journey").replaceChildren(...journey.map((s) => el("li", { class: `life-stage life-stage--${s.state}` },
     el("h3", {}, s.stage), el("span", { class: "life-chip" }, STATE_TEXT[s.state] || s.state), el("p", {}, s.text),
-    s.links?.length ? el("p", { class: "life-note" }, "Official: ", s.links.map((l, i) => [i ? " · " : "", el("a", { href: l.url, rel: "noopener" }, l.label)])) : null,
+    s.links?.length ? el("p", { class: "life-note" }, s.links[0].kind === "authority" ? "General authority page (not a dedicated page): " : "Official notice: ", s.links.map((l, i) => [i ? " · " : "", el("a", { href: l.url, rel: "noopener" }, l.label)])) : null,
     s.note ? el("p", { class: "life-note" }, s.note) : null)));
   const m = $("#milestone-form");
   if (m) {

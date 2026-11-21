@@ -389,15 +389,18 @@ export function journey(exam, result, syllabus, milestones, today) {
   // Official links per stage. Only URLs recorded in the corpus or the retained notices are used.
   // Stages with no recorded page say so, rather than pointing somewhere else.
   const auth = officialLinks(exam);
-  const wl = w.sources?.[0]?.url ? [{ label: `${w.sources[0].publisher}: ${w.sources[0].document || "notice"}`, url: w.sources[0].url }] : [];
+  const wl = w.sources?.[0]?.url ? [{ label: `${w.sources[0].publisher}: ${w.sources[0].document || "notice"}`, url: w.sources[0].url, kind: "stage" }] : [];
+  // kind "stage": a dedicated official notice for this exam. kind "authority": the authority's general home page,
+  // which is NOT an admit-card, result or application page. A stage with neither has no verified official page.
+  const ruleLinks = (result.rule_sources || []).map((l) => ({ ...l, kind: "stage" }));
   const map = {
-    Discover:    { links: auth, note: auth.length ? "Link is the authority's official home page; no exam-specific page is recorded." : "No official page is recorded for this authority." },
-    Qualify:     { links: result.rule_sources || [], note: (result.rule_sources || []).length ? "Link is the official notification the rule came from." : "No official notification rule is recorded for this exam." },
+    Discover:    { links: auth, note: auth.length ? "General authority home page. No exam-specific page is recorded." : "No official page is recorded for this authority." },
+    Qualify:     { links: ruleLinks, note: ruleLinks.length ? "Official notification the rule came from." : "No official notification rule is recorded for this exam." },
     Prepare:     { links: [], note: "No official preparation or syllabus page is recorded for this exam." },
-    Apply:       { links: wl, note: wl.length ? "Link is the published window's official source." : "No official source is recorded for the application window." },
-    Admit:       { links: auth, note: "Link is the authority's official home page; no admit-card page is recorded." },
-    Result:      { links: auth, note: "Link is the authority's official home page; no result page is recorded." },
-    "Next step": { links: auth, note: "Link is the authority's official home page; check the official notice for the next stage." },
+    Apply:       { links: wl, note: wl.length ? "Official notice for the published window." : "No official notice is recorded for the application window." },
+    Admit:       { links: auth, note: auth.length ? "General authority home page. It is not an admit-card page; none is recorded." : "No official admit-card page is recorded." },
+    Result:      { links: auth, note: auth.length ? "General authority home page. It is not a result page; none is recorded." : "No official result page is recorded." },
+    "Next step": { links: auth, note: auth.length ? "General authority home page. Check the official notices for the next stage." : "No official next-step page is recorded." },
   };
   for (const st of stages) Object.assign(st, map[st.stage] || { links: [], note: "" });
   return stages;
@@ -407,10 +410,10 @@ export function journey(exam, result, syllabus, milestones, today) {
 // but labelled, so it is never presented as current.
 export function officialLinks(exam) {
   return (exam.authorities || [])
-    .filter((a) => a.url)
+    .filter((a) => typeof a.url === "string" && /^https?:\/\//.test(a.url))
     .sort((x, y) => (x.status === "active" ? 0 : 1) - (y.status === "active" ? 0 : 1))
     .slice(0, 2)
-    .map((a) => ({ label: `${a.name}${a.status === "active" ? "" : " (legacy host)"}`, url: a.url }));
+    .map((a) => ({ label: `${a.name}${a.status === "active" ? "" : " (legacy host)"}`, url: a.url, kind: "authority" }));
 }
 
 export function nextStep(result, m, today) {

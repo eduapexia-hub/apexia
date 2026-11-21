@@ -39,3 +39,33 @@ Exact next task (step 2, stage-specific official links):
 Still open: performance tail (117.79 ms max this run); screen-reader pass (NOT TESTED, no environment); the sandbox clock (2026-11-21) differs from the session date (2026-11-19); the build pins `APEXIA_TODAY=2026-11-19`.
 
 Note: this environment has no git identity. Commits use `Apexia Agent <agent@apexia.invalid>` set per command, matching the repository's existing authorship.
+
+## CANONICAL CHECKPOINT (A–G) — updated after the controlled-completion run
+
+A. Completed tasks
+- Asia/Kolkata date handling: VERIFIED, CLOSED. Browser-level check in Chromium with timezone set to Los Angeles, Tokyo and UTC, and a fixed clock: `istDate` returned the India date in all 4 cases, including the 31 Dec → 1 Jan rollover. A date of birth equal to the India date was accepted. Do not reopen without a new defect.
+- Step 2, stage-specific official links: INVENTORY COMPLETE, CLOSED. Each link carries `kind` (`stage` or `authority`). Admit, Result and Next step show general authority pages only, labelled as such. Inventory: `docs/m3/stage_links.json`. Do not repeat unless a specific broken link or new official notice is found.
+- Retrieval (Step 2): wberc, hrb, wbslsa attempted once each (failed); dlsasouth24pgns fetched (general only). Logged in `docs/m3/SOURCE_LOG.md`.
+
+B. In progress
+- None.
+
+C. Awaiting verification
+- Deployment: the live preview has not been re-checked in this run. The expected service-worker version is `apexia-life-6dcc27c07de2` (latest build); the last observed live version was `a2e759dbd10b`.
+
+D. Blocked by external limitations
+- Official host access: prb, calcuttahighcourt, wbpsc (legacy), wbbpe, hrb, wbslsa, wberc (see SOURCE_LOG). Not retried without new evidence.
+- Screen-reader testing: no assistive-technology environment has been set up in the sandbox. NOT TESTED.
+- Physical Android device test: inherited, owner-accepted limitation. NOT TESTED.
+
+E. Evidence and commits
+- `3acadd0` date handling; `29b1408` handover. This run's changes are not yet committed (see F).
+- Gates on build `apexia-life-6dcc27c07de2`: node 74/74; browser 31/31 (port 8790); offline PASS; axe 0 violations on 38 pages; T12-Life pooled n=7108, p95 1.15 ms, max 50.60 ms.
+
+F. Next single unfinished task
+- Step 3: 35-exam source audit. Reconcile each exam's authority, advertisement number and date, cycle, and classification (VERIFIED, PARTIALLY VERIFIED, CONFLICTING, NOT PUBLISHED, NOT ACCESSIBLE, CANNOT BE DETERMINED), extending `rules.json`, `SOURCE_LOG.md` and `RULE_GAPS.md`. Do not reopen Step 2.
+
+G. Exact action to finish F
+- Start from `docs/m3/stage_links.json` and `docs/m3/rules/coverage.json`. For each exam, write one row with the classification and the reason for uncertainty. Use only sources already recorded in `SOURCE_LOG.md`. Do not retry blocked hosts. Commit the table as `docs/m3/AUDIT_35.md` and update `coverage.json` only where a classification changes with evidence.
+
+Remaining after F, in order: composite break-it tests (locate the Blueprint definitions first); R13 (locate the definition first, record as unresolved if not found); performance attribution (interaction-only, audit-only, combined; p50/p95/max and counts over 16 and 50 ms); screen-reader pass (NOT TESTED unless an environment exists); matrix reconciliation; final regression; one deployment check.
