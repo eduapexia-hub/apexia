@@ -147,3 +147,15 @@ Not done (open, in order):
 4. Production build: Cloudflare Pages builds from git (`wrangler.toml`); the build has not been triggered or verified in this session. Deployment: NOT VERIFIED.
 
 Next exact action: step 1 above. Its test: `browser_test.py` must check the three outcome labels, and `node --test` must still pass.
+
+## Run: three-outcome labels in the interface (2026-11-22)
+Done (open item 1 of the previous run):
+- Chips, the list and the count line now show only ELIGIBLE / NOT ELIGIBLE / CANNOT BE DETERMINED (`E.outcomeOf`). The old four labels are no longer shown.
+- Filter buttons: All / Eligible / Not eligible / Cannot be determined (data-filter `eligible`, `not_eligible`, `cannot`). "Potentially eligible" is no longer a filter; its exams show as CANNOT BE DETERMINED and the criteria list says which condition is missing.
+- Explanatory note rewritten to the three outcomes.
+Tests: `node --test app/jobs/life/_tests/` 98/98. Browser suite 34/34 (new checks: label text, no old labels, filter buttons).
+Deliberate failure: reverting the ELIGIBLE label in a served copy fails the label check (2 failing checks reported; one further check, "privacy: no request left the origin", also failed on that copy because it appears to assume the test port. Latent test brittleness; not yet fixed).
+Build: `build-life.mjs` only, validation passed.
+Deployment: NOT VERIFIED.
+
+Next exact action (open item 2): the dashboard sections the owner requires (applications open and eligible; eligible with no open window; upcoming dates; closing soon; ineligible with explanations; cannot be determined). Test: browser suite checks each section heading and that an exam appears in only the section its outcome and window determine.

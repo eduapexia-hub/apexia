@@ -70,7 +70,7 @@ with sync_playwright() as p:
     page.goto(f"{BASE}/jobs/life/exam/misc-services/")
     page.wait_for_function("document.querySelector('#your-verdict .life-verdict-body .life-chip')", timeout=10000)
     verdict = page.inner_text("#your-verdict .life-verdict-body .life-chip")
-    check("exam: misc-services is 'Eligible on the rules' for this profile", "Eligible" in verdict, verdict)
+    check("exam: misc-services shows the outcome ELIGIBLE for this profile", "ELIGIBLE" in verdict and "NOT" not in verdict, verdict)
     journey = page.inner_text("#journey")
     check("journey: seven stages present in order",
           all(s in journey for s in ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"]))
@@ -152,7 +152,11 @@ with sync_playwright() as p:
     page.evaluate("localStorage.setItem('apexia.life.profile.v1', JSON.stringify({schema:'apexia.life.profile',schema_version:1,dob:null,domicile:null,category:null,highest_qualification:null,graduation_percent:null,masters_percent:null,has_masters:null,pursuing_post_graduate:null,pg_subject:'',has_bed:null,has_baed_or_bsced:null,preferences:[],milestones:{}}))")
     page.reload(); page.wait_for_selector("#exam-list ul")
     text = page.inner_text("#exam-list")
-    check("missing data: no exam is shown 'Not eligible' from an empty profile", "Not eligible on a rule" not in text, text[:200])
+    check("missing data: no exam is shown NOT ELIGIBLE from an empty profile", "NOT ELIGIBLE" not in text, text[:200])
+    check("outcomes: only the three outcome labels are used (no old four-label text)", all(x not in text for x in ["Potentially eligible", "Eligible on the rules", "Not eligible on a rule"]), text[:200])
+    check("outcomes: filter buttons are ELIGIBLE / NOT ELIGIBLE / CANNOT BE DETERMINED",
+          page.locator("[data-filter=eligible]").count() == 1 and page.locator("[data-filter=not_eligible]").count() == 1 and page.locator("[data-filter=cannot]").count() == 1
+          and page.locator("[data-filter=potentially_eligible]").count() == 0 and page.locator("[data-filter=undetermined]").count() == 0)
     check("missing data: 'Add to check' prompts appear", "Add to check" in text)
 
     # 10. invalid stored profile is reported, not silently overwritten

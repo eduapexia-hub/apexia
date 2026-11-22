@@ -162,14 +162,13 @@ shell({
 </section>
 <section class="life-card" aria-labelledby="all-exams">
   <h2 id="all-exams">All ${EXAMS.length} examinations</h2>
-  <div class="life-filters" role="group" aria-label="Filter by verdict">
+  <div class="life-filters" role="group" aria-label="Filter by outcome">
     <button type="button" class="life-btn life-btn--ghost" data-filter="all" aria-pressed="true">All</button>
     <button type="button" class="life-btn life-btn--ghost" data-filter="eligible" aria-pressed="false">Eligible</button>
-    <button type="button" class="life-btn life-btn--ghost" data-filter="potentially_eligible" aria-pressed="false">Potentially eligible</button>
-    <button type="button" class="life-btn life-btn--ghost" data-filter="undetermined" aria-pressed="false">Undetermined</button>
+    <button type="button" class="life-btn life-btn--ghost" data-filter="cannot" aria-pressed="false">Cannot be determined</button>
     <button type="button" class="life-btn life-btn--ghost" data-filter="not_eligible" aria-pressed="false">Not eligible</button>
   </div>
-  <p class="life-note">Verdicts: <strong>Eligible</strong> = every checked official criterion is met. <strong>Potentially eligible</strong> = nothing fails, but something is missing from your profile or no official rule covers it yet. <strong>Not eligible</strong> = a verified official criterion is not met. <strong>Undetermined</strong> = no verified official rule yet. Missing data never counts as not eligible.</p>
+  <p class="life-note">Outcomes: <strong>ELIGIBLE</strong> = every mandatory official criterion is checked and met. <strong>NOT ELIGIBLE</strong> = a verified official criterion is not met. <strong>CANNOT BE DETERMINED</strong> = a mandatory criterion is missing from your profile, or no verified official rule covers it yet. Missing data never counts as not eligible. The criteria list on each exam page shows which condition was checked and why.</p>
   <div id="exam-list"><noscript><p>Turn on JavaScript to see your verdicts. The full list of examinations and their official-source status is on each exam page.</p></noscript></div>
 </section>
 <section class="life-card" aria-labelledby="coverage">

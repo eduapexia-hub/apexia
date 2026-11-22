@@ -5,12 +5,10 @@ import * as E from "/jobs/assets/life-engine.mjs";
 const KEY = "apexia.life.profile.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
-const VERDICT_TEXT = {
-  eligible: "Eligible on the rules",
-  potentially_eligible: "Potentially eligible",
-  not_eligible: "Not eligible on a rule",
-  undetermined: "Undetermined",
-};
+// The three outcomes the candidate sees (E.outcomeOf). Internal verdicts stay in the engine and tests.
+const OUTCOME_TEXT = { "ELIGIBLE": "ELIGIBLE", "NOT ELIGIBLE": "NOT ELIGIBLE", "CANNOT BE DETERMINED": "CANNOT BE DETERMINED" };
+// Filter keys (data-filter in the page) and the outcome each one shows.
+const FILTER_OUTCOME = { eligible: "ELIGIBLE", not_eligible: "NOT ELIGIBLE", cannot: "CANNOT BE DETERMINED" };
 const STATE_TEXT = { verified: "Verified", partial: "Partial", unknown: "Unknown", blocked: "Blocked", closed: "Closed", info: "Info", recorded: "Recorded by you" };
 
 function el(tag, attrs = {}, ...kids) {
@@ -53,7 +51,8 @@ const resultsFor = (profile) => CAT.exams.map((e) => E.evaluateExam(e, profile |
 
 // ---------------------------------------------------------------- shared renderers
 function verdictChip(v) {
-  return el("span", { class: `life-chip life-chip--${v.replace(/_/g, "-")}` }, VERDICT_TEXT[v]);
+  const outcome = E.outcomeOf(v);
+  return el("span", { class: `life-chip life-chip--${outcome === "ELIGIBLE" ? "eligible" : outcome === "NOT ELIGIBLE" ? "not-eligible" : "undetermined"}` }, OUTCOME_TEXT[outcome]);
 }
 function windowLine(w) {
   if (w.state === "OPEN") return `Open until ${w.close}${w.openPublished ? "" : " (opening date not published)"}`;
@@ -96,7 +95,7 @@ function renderDashboard(profileState) {
         src?.url ? el("div", { class: "life-note" }, "Official source: ", el("a", { href: src.url, rel: "noopener" }, src.publisher ? `${src.publisher}: ${src.document || "notice"}` : src.url)) : el("div", { class: "life-note" }, "Official source link not recorded for this window."));
     })));
   } else {
-    const count = (v) => results.filter((r) => r.verdict === v).length;
+    const count = (v) => results.filter((r) => r.verdict === v).length; // verdict-level count, shown as ELIGIBLE below
     const openCount = results.filter((r) => r.window.state === "OPEN").length;
     body.replaceChildren(el("p", {}, `None today. ${count("eligible")} examination(s) are eligible on the rules you entered, but ${openCount} examination(s) have an open published window. Apexia lists an exam only when both are true.`));
   }
@@ -126,7 +125,7 @@ function renderTimeline(profile) {
 let FILTER = "all";
 function renderList(results, profile) {
   const host = $("#exam-list");
-  const rows = E.rankAll(results).filter((r) => FILTER === "all" || r.verdict === FILTER);
+  const rows = E.rankAll(results).filter((r) => FILTER === "all" || E.outcomeOf(r.verdict) === FILTER_OUTCOME[FILTER]);
   host.replaceChildren(...(profile ? [] : [el("p", { class: "life-note" }, "No profile yet: these are general rule statuses, not your verdicts.")]), el("ul", { class: "life-list" }, rows.map((r) => el("li", { class: "life-row" },
     el("div", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " ", verdictChip(r.verdict)),
     el("div", { class: "life-note" }, windowLine(r.window), r.coverage !== "RULE-BACKED" ? ` · Coverage: ${r.coverage}` : ""),
