@@ -82,25 +82,57 @@ function renderDashboard(profileState) {
   }
   const profile = stored.state === "ok" ? stored.profile : null;
   const results = resultsFor(profile);
-  const today = E.applyToday(results);
-  const body = $("#apply-today-body");
-  if (!profile) {
-    body.replaceChildren(el("p", {}, "Create a profile to see which examinations you can apply for today."));
-  } else if (today.length) {
-    body.replaceChildren(el("ol", { class: "life-list" }, today.map((r) => {
-      const src = r.window.sources?.[0];
-      return el("li", { class: "life-row" },
-        el("div", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " · closes ", r.window.close),
-        el("div", { class: "life-note" }, E.justification(r)),
-        src?.url ? el("div", { class: "life-note" }, "Official source: ", el("a", { href: src.url, rel: "noopener" }, src.publisher ? `${src.publisher}: ${src.document || "notice"}` : src.url)) : el("div", { class: "life-note" }, "Official source link not recorded for this window."));
-    })));
-  } else {
-    const count = (v) => results.filter((r) => r.verdict === v).length; // verdict-level count, shown as ELIGIBLE below
-    const openCount = results.filter((r) => r.window.state === "OPEN").length;
-    body.replaceChildren(el("p", {}, `None today. ${count("eligible")} examination(s) are eligible on the rules you entered, but ${openCount} examination(s) have an open published window. Apexia lists an exam only when both are true.`));
-  }
+  renderSections(results, profile);
   renderList(results, profile);
   renderTimeline(profile);
+}
+
+// Dashboard sections. Partition and date rules live in E.dashboardSections (tested in dashboard.test.mjs).
+function sourceLine(src) {
+  return src?.url ? el("span", { class: "life-note" }, "Official source: ", el("a", { href: src.url, rel: "noopener" }, src.publisher ? `${src.publisher}: ${src.document || "notice"}` : src.url))
+    : el("span", { class: "life-note" }, "Official source link not recorded for this window.");
+}
+function examLink(r) { return el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name); }
+function sectionBody(id, rows, emptyText, mk) {
+  const host = document.getElementById(id);
+  if (!host) return;
+  host.replaceChildren(rows.length
+    ? el("ul", { class: "life-list" }, rows.map(mk))
+    : el("p", { class: "life-note" }, emptyText));
+}
+function renderSections(results, profile) {
+  const S = E.dashboardSections(results, ctx().today);
+  // Open and eligible
+  const openBody = $("#apply-today-body");
+  if (!profile) openBody.replaceChildren(el("p", {}, "Create a profile to see which examinations you can apply for today."));
+  else if (S.open.length) {
+    openBody.replaceChildren(el("ol", { class: "life-list" }, S.open.map((r) => el("li", { class: "life-row" },
+      el("div", {}, examLink(r), " ", verdictChip(r.verdict), " · closes ", r.window.close),
+      el("div", { class: "life-note" }, E.justification(r)),
+      el("div", {}, sourceLine(r.window.sources?.[0])),
+    ))));
+  } else {
+    openBody.replaceChildren(el("p", {}, `None today. ${S.eligibleNoWindow.length} examination(s) are ELIGIBLE on the rules you entered but have no open published window. Apexia lists an exam here only when both are true.`));
+  }
+  // Eligible, no open window
+  sectionBody("sec-elig-nowin-body", profile ? S.eligibleNoWindow : [], profile ? "No examination is ELIGIBLE without an open window." : "Create a profile to see this section.", (r) => el("li", { class: "life-row" },
+    el("div", {}, examLink(r), " ", verdictChip(r.verdict)), el("div", { class: "life-note" }, windowLine(r.window))));
+  // Upcoming dates
+  sectionBody("sec-upcoming-body", S.upcoming, "No published window opens in the future.", (r) => el("li", { class: "life-row" },
+    el("div", {}, examLink(r), " ", verdictChip(r.verdict), ` · opens ${r.window.open || "date not published"}; closes ${r.window.close}`),
+    el("div", { class: "life-note" }, sourceLine(r.window.sources?.[0]))));
+  // Closing soon
+  sectionBody("sec-closing-body", S.closingSoon, `No open published window closes between ${ctx().today} and ${E.addDays(ctx().today, E.CLOSING_SOON_DAYS)}.`, (r) => el("li", { class: "life-row" },
+    el("div", {}, examLink(r), " ", verdictChip(r.verdict), ` · closes ${r.window.close}`),
+    el("div", { class: "life-note" }, sourceLine(r.window.sources?.[0]))));
+  // Not eligible, with reasons (only exams whose verdict is not_eligible)
+  sectionBody("sec-inelig-body", S.ineligible, "No examination is NOT ELIGIBLE on your entries.", (r) => el("li", { class: "life-row" },
+    el("div", {}, examLink(r), " ", verdictChip(r.verdict)),
+    el("ul", { class: "life-note" }, r.criteria.filter((c) => c.result === "fail").map((c) => el("li", {}, c.reason, " ", el("a", { href: c.source?.url || "#", rel: "noopener" }, c.source?.document || "source"))))));
+  // Cannot be determined
+  sectionBody("sec-cannot-body", S.cannot, "Every examination has an outcome.", (r) => el("li", { class: "life-row" },
+    el("div", {}, examLink(r), " ", verdictChip(r.verdict)),
+    el("div", { class: "life-note" }, r.missing.length ? `Add to check: ${r.missing.join(", ")}.` : (r.coverage !== "RULE-BACKED" ? `No verified official rule yet (coverage: ${r.coverage}).` : "A criterion could not be checked; see the exam page."))));
 }
 
 // Personal timeline section (7-day view). Published dates are listed for everyone; "awaited" uses only the

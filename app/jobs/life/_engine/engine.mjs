@@ -321,6 +321,28 @@ export function applyToday(results) {
     .sort((a, b) => a.window.close.localeCompare(b.window.close) || a.name.localeCompare(b.name));
 }
 
+// Dashboard sections (AGENT DECISION: closing soon = open window closing within CLOSING_SOON_DAYS).
+// The four OUTCOME sections partition the exams: each exam is in exactly one of
+//   open (ELIGIBLE and window OPEN), eligibleNoWindow (ELIGIBLE, any other window state),
+//   ineligible (NOT ELIGIBLE), cannot (CANNOT BE DETERMINED).
+// The two DATE sections (upcoming, closingSoon) are views of published windows and may repeat an exam;
+// every row in them still shows its outcome.
+export const CLOSING_SOON_DAYS = 14;
+export function dashboardSections(results, today, closingDays = CLOSING_SOON_DAYS) {
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const byClose = (a, b) => (a.window.close || "9999").localeCompare(b.window.close || "9999") || byName(a, b);
+  const out = (r) => outcomeOf(r.verdict);
+  const soonLimit = addDays(today, closingDays);
+  return {
+    open: results.filter((r) => out(r) === "ELIGIBLE" && r.window.state === "OPEN").sort(byClose),
+    eligibleNoWindow: results.filter((r) => out(r) === "ELIGIBLE" && r.window.state !== "OPEN").sort(byName),
+    upcoming: results.filter((r) => r.window.state === "UPCOMING").sort((a, b) => (a.window.open || "9999").localeCompare(b.window.open || "9999") || byName(a, b)),
+    closingSoon: results.filter((r) => r.window.state === "OPEN" && r.window.close && r.window.close <= soonLimit).sort(byClose),
+    ineligible: results.filter((r) => out(r) === "NOT ELIGIBLE").sort(byName),
+    cannot: results.filter((r) => out(r) === "CANNOT BE DETERMINED").sort(byName),
+  };
+}
+
 const VERDICT_ORDER = { eligible: 0, potentially_eligible: 1, undetermined: 2, not_eligible: 3 };
 export function rankAll(results) {
   return [...results].sort((a, b) =>

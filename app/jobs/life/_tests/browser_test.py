@@ -7,6 +7,7 @@ Checks: empty state; save profile; verdicts; closed window; import rejects bad f
 saved profile; valid import; export; delete; no request leaves the origin; no console errors.
 """
 import json, sys, tempfile, os
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 BASE = (sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8790").rstrip("/")
@@ -14,6 +15,31 @@ results = []
 def check(name, cond, detail=""):
     results.append((name, bool(cond), detail))
     print(("PASS " if cond else "FAIL ") + name + ("" if cond else f"  [{detail}]"))
+
+HEADINGS = ["Open and eligible", "Eligible, no open window", "Upcoming dates", "Closing soon",
+            "Not eligible, with reasons", "Cannot be determined"]
+OUTCOME_HEADINGS = ["Open and eligible", "Eligible, no open window", "Not eligible, with reasons", "Cannot be determined"]
+
+def dash_sections(page):
+    """Each dashboard sub-section: heading and the exam slugs linked inside it."""
+    return page.evaluate("""() => [...document.querySelectorAll('section.life-sub')].map(s => ({
+        h: s.querySelector('h3')?.textContent || '',
+        slugs: [...s.querySelectorAll('a[href^="/jobs/life/exam/"]')].map(a => a.getAttribute('href').split('/')[4])
+    }))""")
+
+def outcome_placements(page):
+    """Every exam must sit in exactly one OUTCOME section. Returns (ok, detail)."""
+    secs = dash_sections(page)
+    counts = {}
+    for sec in secs:
+        if sec["h"] in OUTCOME_HEADINGS:
+            for slug in sec["slugs"]:
+                counts[slug] = counts.get(slug, 0) + 1
+    dup = {k: v for k, v in counts.items() if v != 1}
+    return (len(counts) == 35 and not dup), {"count": len(counts), "dup": dup}
+
+def in_section(page, heading, slug):
+    return any(s["h"] == heading and slug in s["slugs"] for s in dash_sections(page))
 
 GOOD_PROFILE = {
     "schema": "apexia.life.profile", "schema_version": 1, "dob": "1990-06-15",
@@ -39,6 +65,10 @@ with sync_playwright() as p:
           "Create a profile to see which examinations" in page.inner_text("#apply-today-body"))
     check("dashboard: all 35 exams listed", page.locator("#exam-list li.life-row").count() == 35,
           page.locator("#exam-list li.life-row").count())
+    heads = [s["h"] for s in dash_sections(page)]
+    check("dashboard: six required sections present, in order", [h for h in heads if h in HEADINGS] == HEADINGS, heads)
+    ok, detail = outcome_placements(page)
+    check("dashboard: with no profile each exam is in exactly one outcome section (35 total)", ok, detail)
 
     # 2. profile page: save a profile through the form
     page.goto(f"{BASE}/jobs/life/profile/")
@@ -108,6 +138,16 @@ with sync_playwright() as p:
     tl = page.inner_text("#timeline-body")
     check("timeline: three sections present", all(h in tl for h in ["Closes in the next 7 days", "Opened in the last 7 days", "Results awaited"]), tl[:200])
     check("timeline: awaited result lists misc-services from the user's own application date", "Miscellaneous" in tl and "applied on 2026-05-30" in tl, tl[-300:])
+    check("sections: misc-services (ELIGIBLE, window closed 2026-06-09) is in 'Eligible, no open window'",
+          in_section(page, "Eligible, no open window", "misc-services"), dash_sections(page))
+    check("sections: misc-services is NOT in 'Open and eligible' (closed window)",
+          not in_section(page, "Open and eligible", "misc-services"))
+    check("sections: misc-services is NOT in 'Closing soon' (window closed)",
+          not in_section(page, "Closing soon", "misc-services"))
+    check("sections: misc-services is NOT in 'Cannot be determined' (it is ELIGIBLE)",
+          not in_section(page, "Cannot be determined", "misc-services"))
+    ok, detail = outcome_placements(page)
+    check("sections: each exam in exactly one outcome section (35 total)", ok, detail)
 
     # 5. import: invalid JSON, wrong schema and future dob are rejected; saved profile unchanged
     before = page.evaluate("localStorage.getItem('apexia.life.profile.v1')")
@@ -158,6 +198,10 @@ with sync_playwright() as p:
           page.locator("[data-filter=eligible]").count() == 1 and page.locator("[data-filter=not_eligible]").count() == 1 and page.locator("[data-filter=cannot]").count() == 1
           and page.locator("[data-filter=potentially_eligible]").count() == 0 and page.locator("[data-filter=undetermined]").count() == 0)
     check("missing data: 'Add to check' prompts appear", "Add to check" in text)
+    ok, detail = outcome_placements(page)
+    check("sections: empty profile -> each exam in exactly one outcome section (35 total)", ok, detail)
+    check("sections: empty profile -> 'Not eligible, with reasons' section is empty",
+          "No examination is NOT ELIGIBLE" in page.inner_text("section[aria-labelledby=sec-inelig]"))
 
     # 10. invalid stored profile is reported, not silently overwritten
     page.evaluate("localStorage.setItem('apexia.life.profile.v1', '{bad')")
@@ -173,7 +217,9 @@ with sync_playwright() as p:
     check("calendar: no past date in the 12-month list", "2026-06-09" not in cal.split("Past")[0])
 
     # 12. zero third-party requests and no console errors across the session
-    allowed = {"127.0.0.1:8790", "localhost:8790", "127.0.0.1", "localhost"}
+    # Allow exactly the origin this run was served from (no hard-coded port).
+    _u = urlparse(BASE)
+    allowed = {_u.netloc, _u.hostname}
     third = sorted(o for o in origins if o and o not in allowed and not o.startswith("data:") and not o.startswith("blob:"))
     check("privacy: no request left the origin", not third, third)
     check("console: no errors", not console_errors, console_errors[:3])

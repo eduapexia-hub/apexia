@@ -159,3 +159,23 @@ Build: `build-life.mjs` only, validation passed.
 Deployment: NOT VERIFIED.
 
 Next exact action (open item 2): the dashboard sections the owner requires (applications open and eligible; eligible with no open window; upcoming dates; closing soon; ineligible with explanations; cannot be determined). Test: browser suite checks each section heading and that an exam appears in only the section its outcome and window determine.
+
+## Run: dashboard sections (2026-11-22, sandbox clock)
+Done (open item 2 of the previous run):
+- Engine: `dashboardSections(results, today)` in `app/jobs/life/_engine/engine.mjs`. Four OUTCOME sections partition the exams: open (ELIGIBLE and window OPEN); eligibleNoWindow (ELIGIBLE, any other window state); ineligible (NOT ELIGIBLE, with each failing criterion's reason and rule source); cannot (CANNOT BE DETERMINED). Two DATE sections: upcoming (window UPCOMING) and closingSoon (window OPEN, closing within `CLOSING_SOON_DAYS` = 14). Date rows may repeat an exam and always show its outcome.
+- AGENT DECISION: closing soon = 14 days (boundary inclusive). Owner has not set this; it is one constant in the engine.
+- Dashboard (`build-life.mjs`, `life.js`): card "Your dashboard" with six sub-sections (Open and eligible; Eligible, no open window; Upcoming dates; Closing soon; Not eligible, with reasons; Cannot be determined). The `#apply-today-body` id is kept on the open section.
+- Browser fix: privacy check now allows exactly the origin the suite was served from (`urlparse(BASE).netloc`), not a hard-coded port.
+
+Tests:
+- `dashboard.test.mjs` (new, 9 tests): partition, sort order, boundary of closing soon, missing data never ineligible.
+- `node --test app/jobs/life/_tests/`: 107/107.
+- Browser suite on port 8790: 43/43 (new: six headings in order; each exam in exactly one outcome section for empty and eligible profiles; misc-services in "Eligible, no open window" only; "Not eligible" section empty with no profile).
+- Browser suite on port 8791 (the port that broke the old privacy check): 43/43, privacy and console checks pass.
+- Mutation (open section also takes NOT ELIGIBLE rows): 2 dashboard tests fail. Caught.
+- Defect found and fixed during this run: a stray parenthesis in `life.js` broke the whole page (caught by the browser suite, not by unit tests). Recorded so the browser suite stays in the gate.
+
+Build: `build-life.mjs` only: 38 pages, 9 rules, 5 windows, validation passed.
+Deployment: NOT VERIFIED.
+
+Next exact action (open item 3 of the first run, and Track B): PSC consolidated review of the 12 PSC-served records, starting from the PSC advertisement archive via psc.wb.gov.in (method 4), with each advertisement's date, status (current or historical) and clause recorded. No eligibility rule is added unless the clause is read in an official notice.

@@ -27,10 +27,39 @@
   <div id="profile-summary"><p>Loading your profile from this device…</p></div>
   <p><a class="life-btn" href="/jobs/life/profile/">Create or edit your profile</a></p>
 </section>
-<section class="life-card" aria-labelledby="apply-today">
-  <h2 id="apply-today">Apply today</h2>
-  <p class="life-note">Shown only when your profile is eligible on an official rule <em>and</em> an application window is open on a published date. Nothing is invented.</p>
-  <div id="apply-today-body"><p>Loading…</p></div>
+<section class="life-card" aria-labelledby="dash-h">
+  <h2 id="dash-h">Your dashboard</h2>
+  <p class="life-note">Each examination appears once in the three outcome sections (open and eligible, eligible with no open window, not eligible) or in cannot be determined. Upcoming and closing-soon lists are views of published dates and show each exam's outcome. Nothing is guessed.</p>
+  <section class="life-sub" aria-labelledby="sec-open">
+    <h3 id="sec-open">Open and eligible</h3>
+    <p class="life-note">ELIGIBLE on every mandatory official criterion you entered, and an application window is open on a published date.</p>
+    <div id="apply-today-body"><p>Loading…</p></div>
+  </section>
+  <section class="life-sub" aria-labelledby="sec-elig-nowin">
+    <h3 id="sec-elig-nowin">Eligible, no open window</h3>
+    <p class="life-note">ELIGIBLE on your entries, but no application window is open today on a published date.</p>
+    <div id="sec-elig-nowin-body"><p>Loading…</p></div>
+  </section>
+  <section class="life-sub" aria-labelledby="sec-upcoming">
+    <h3 id="sec-upcoming">Upcoming dates</h3>
+    <p class="life-note">Published windows that have not opened yet. Outcome shown on each row.</p>
+    <div id="sec-upcoming-body"><p>Loading…</p></div>
+  </section>
+  <section class="life-sub" aria-labelledby="sec-closing">
+    <h3 id="sec-closing">Closing soon</h3>
+    <p class="life-note">Open published windows that close within 14 days. Outcome shown on each row.</p>
+    <div id="sec-closing-body"><p>Loading…</p></div>
+  </section>
+  <section class="life-sub" aria-labelledby="sec-inelig">
+    <h3 id="sec-inelig">Not eligible, with reasons</h3>
+    <p class="life-note">A verified official criterion is not met on your entries. Each reason names the rule.</p>
+    <div id="sec-inelig-body"><p>Loading…</p></div>
+  </section>
+  <section class="life-sub" aria-labelledby="sec-cannot">
+    <h3 id="sec-cannot">Cannot be determined</h3>
+    <p class="life-note">A mandatory criterion is missing from your profile, or no verified official rule covers this exam yet. Not the same as not eligible.</p>
+    <div id="sec-cannot-body"><p>Loading…</p></div>
+  </section>
 </section>
 <section class="life-card" aria-labelledby="timeline-h">
   <h2 id="timeline-h">Your timeline</h2>
