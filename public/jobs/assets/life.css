@@ -47,3 +47,16 @@
 /* Visible keyboard focus on every control, including inputs outside a .life wrapper (found by manual keyboard check). */
 input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #1a3f73; outline-offset: 2px; }
 .life .life-stage--recorded { border-color: #1a3f73; }
+.life-cal-nav{display:flex;gap:.75rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:.5rem}
+.life-cal-title{margin:0;font-size:1.1rem}
+.life-grid{border-collapse:collapse;width:100%;table-layout:fixed}
+.life-grid th{font-size:.8rem;text-align:left;padding:.25rem;color:inherit}
+.life-grid td{border:1px solid currentColor;border-color:rgba(127,127,127,.35);vertical-align:top;height:3rem;padding:.2rem;position:relative}
+.life-grid__blank{background:rgba(127,127,127,.08)}
+.life-grid__day button{background:none;border:0;color:inherit;font:inherit;padding:.15rem .25rem;cursor:pointer;min-width:2.2rem;min-height:2.2rem;text-align:left}
+.life-grid__today button{font-weight:700;text-decoration:underline}
+.life-grid__soon{box-shadow:inset 0 -3px 0 #b45309}
+.life-grid__count{font-size:.75rem;display:inline-block;margin-left:.2rem}
+.life-cal-day{margin-top:1rem}
+.life-cal-detail li{margin-bottom:.6rem}
+.life-chip--closing{margin-left:.25rem}
