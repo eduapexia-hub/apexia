@@ -1,0 +1,65 @@
+/* APEXIA · M3 Life Engine styles. Local only: no web fonts, no external images. */
+.life .life-card { border: 1px solid #d9d4c5; border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0; background: #fffdf6; }
+.life .life-card h2 { margin-top: 0; font-size: 1.2rem; }
+.life .life-status:empty { display: none; }
+.life .life-status { font-weight: 600; }
+.life .life-note { color: #4a4a4a; font-size: 0.92rem; }
+.life .life-mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85em; word-break: break-all; }
+.life .life-chip { display: inline-block; border: 1px solid currentColor; border-radius: 999px; padding: 0.05rem 0.55rem; font-size: 0.85rem; font-weight: 600; margin: 0.1rem 0.2rem; }
+.life .life-chip--eligible, .life .life-chip--eligible-on-the-rules, .life .life-chip--verified { color: #1b5e20; background: #e8f5e9; }
+.life .life-chip--potentially-eligible, .life .life-chip--partial { color: #6d4c00; background: #fff3cd; }
+.life .life-chip--not-eligible, .life .life-chip--blocked { color: #8b1a1a; background: #fde7e7; }
+.life .life-chip--undetermined, .life .life-chip--unknown, .life .life-chip--cannot-be-determined, .life .life-chip--not-accessible, .life .life-chip--not-published { color: #3d3d3d; background: #ececec; }
+.life .life-chip--partially-verified { color: #6d4c00; background: #fff3cd; }
+.life .life-chip--conflicting { color: #8b1a1a; background: #fde7e7; }
+.life .life-chip--directory-pattern-only, .life .life-chip--directory-pattern { color: #1a3f73; background: #e5eefb; }
+.life .life-btn { display: inline-block; background: #ffc400; color: #111; border: 2px solid #111; border-radius: 6px; padding: 0.45rem 0.9rem; font-weight: 700; cursor: pointer; text-decoration: none; }
+.life .life-btn--ghost { background: #fff; }
+.life .life-btn--danger { background: #fff; border-color: #8b1a1a; color: #8b1a1a; }
+.life .life-btn:focus-visible, .life a:focus-visible, .life input:focus-visible, .life select:focus-visible { outline: 3px solid #1a3f73; outline-offset: 2px; }
+.life form.life-grid, .life .life-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.7rem 1rem; }
+.life label { display: flex; flex-direction: column; gap: 0.25rem; font-weight: 600; }
+.life input, .life select { font: inherit; padding: 0.4rem; border: 1px solid #777; border-radius: 4px; background: #fff; min-height: 2.2rem; }
+.life .life-prefs { margin-top: 1rem; border: 1px solid #d9d4c5; border-radius: 6px; padding: 0.6rem; }
+.life .life-pref { display: block; font-weight: 400; padding: 0.15rem 0; }
+.life .life-pref input { min-height: auto; }
+.life .life-list { padding-left: 1.2rem; }
+.life .life-row { margin-bottom: 0.6rem; }
+.life .life-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.life .life-crits li { margin-bottom: 0.5rem; }
+.life .life-crit--fail strong { color: #8b1a1a; }
+.life .life-crit--pass strong { color: #1b5e20; }
+.life .life-crit--missing strong { color: #6d4c00; }
+.life .life-journey { list-style: none; padding: 0; display: grid; gap: 0.6rem; }
+.life .life-stage { border-left: 5px solid #bbb; padding: 0.4rem 0.8rem; background: #fff; border-radius: 4px; }
+.life .life-stage--verified { border-color: #1b5e20; }
+.life .life-stage--partial { border-color: #c79100; }
+.life .life-stage--blocked { border-color: #8b1a1a; }
+.life .life-stage h3 { display: inline; font-size: 1rem; margin-right: 0.5rem; }
+.life .life-stage p { margin: 0.3rem 0 0; }
+.life .life-table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+.life .life-table th, .life .life-table td { border: 1px solid #d9d4c5; padding: 0.4rem; vertical-align: top; text-align: left; }
+.life .life-cover li, .life .life-cal li { margin-bottom: 0.4rem; }
+.life .life-msg { margin: 0.3rem 0; padding: 0.4rem 0.6rem; border-radius: 4px; }
+.life .life-msg--error { background: #fde7e7; color: #8b1a1a; }
+.life .life-msg--info { background: #e5eefb; color: #1a3f73; }
+
+/* Visible keyboard focus on every control, including inputs outside a .life wrapper (found by manual keyboard check). */
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #1a3f73; outline-offset: 2px; }
+.life .life-stage--recorded { border-color: #1a3f73; }
+.life-cal-nav{display:flex;gap:.75rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:.5rem}
+.life-cal-title{margin:0;font-size:1.1rem}
+.life-grid{border-collapse:collapse;width:100%;table-layout:fixed}
+.life-grid th{font-size:.8rem;text-align:left;padding:.25rem;color:inherit}
+.life-grid td{border:1px solid currentColor;border-color:rgba(127,127,127,.35);vertical-align:top;height:3rem;padding:.2rem;position:relative}
+.life-grid__blank{background:rgba(127,127,127,.08)}
+.life-grid__day button{background:none;border:0;color:inherit;font:inherit;padding:.15rem .25rem;cursor:pointer;min-width:2.2rem;min-height:2.2rem;text-align:left}
+.life-grid__today button{font-weight:700;text-decoration:underline}
+.life-grid__soon{box-shadow:inset 0 -3px 0 #b45309}
+.life-grid__count{font-size:.75rem;display:inline-block;margin-left:.2rem}
+.life-cal-day{margin-top:1rem}
+.life-cal-detail li{margin-bottom:.6rem}
+.life-chip--closing{margin-left:.25rem}
+/* Long official URLs and dates must wrap inside table cells on narrow screens (no horizontal page scroll). */
+.life .life-table th, .life .life-table td { overflow-wrap: anywhere; word-break: normal; min-width: 0; }
+.life .life-table { max-width: 100%; }
