@@ -43,11 +43,21 @@ test("Discover links are general authority pages, labelled as such", () => {
   }
 });
 
-test("Prepare has no link: no official preparation page is recorded for any exam", () => {
+test("Prepare links only where an official preparation document is recorded (PREP_REFERENCES), with that exact URL", () => {
   for (const e of CAT.exams) {
     const j = E.journey(e, E.evaluateExam(e, E.emptyProfile(), CTX), null, {}, "2026-11-19");
-    assert.equal(j.find((s) => s.stage === "Prepare").links.length, 0, e.slug);
+    const links = j.find((s) => s.stage === "Prepare").links;
+    const rec = E.PREP_REFERENCES[e.slug] || [];
+    assert.deepEqual(links.map((l) => l.url), rec.map((p) => p.url), e.slug);
   }
+});
+test("WBCS Prepare links to the official scheme and syllabus PDF (senior-reviewed)", () => {
+  const e = CAT.exams.find((x) => x.slug === "wbcs");
+  const j = E.journey(e, E.evaluateExam(e, E.emptyProfile(), CTX), null, {}, "2026-11-19");
+  const p = j.find((s) => s.stage === "Prepare");
+  assert.equal(p.links.length, 1);
+  assert.match(p.links[0].url, /^https:\/\/psc\.wb\.gov\.in\/Download\?param1=20251114121739_SCHEME_SYLLABUS-2024_Final\.pdf/);
+  assert.match(p.note, /Topic-level syllabus is not modelled/);
 });
 
 test("Admit/Result notes say explicitly that no dedicated page is recorded (no misleading wording)", () => {

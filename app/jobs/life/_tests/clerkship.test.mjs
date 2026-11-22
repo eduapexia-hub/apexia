@@ -41,9 +41,10 @@ test("age: CONFLICTING record; the result is CANNOT BE DETERMINED only inside th
   assert.equal(ageRes(profile({ dob: "1978-01-01", category: "general", domicile: "wb" })).result, "fail");
 });
 
-test("age: a conflicting age band does not stop other criteria from deciding NOT ELIGIBLE", () => {
+test("age and qualification unconfirmed: below-Madhyamik does not decide NOT ELIGIBLE (qualification text not confirmed)", () => {
   const res = E.evaluateExam(exam, profile({ dob: "1978-06-15", category: "general", domicile: "wb", highest_qualification: "below_madhyamik" }), ctx);
-  assert.equal(res.outcome, "NOT ELIGIBLE", "a verified failed qualification still decides the outcome");
+  assert.notEqual(res.outcome, "NOT ELIGIBLE", "the qualification text is not confirmed, so it must not exclude the candidate");
+  assert.equal(res.outcome, "CANNOT BE DETERMINED");
 });
 
 test("age: both readings of the notice are recorded, not one silently chosen", () => {
@@ -58,11 +59,12 @@ test("age: ex-servicemen service deduction is listed as unmodelled", () => {
   assert.ok(r.structured.unmodelled.some((u) => /Ex-servicemen/.test(u)));
 });
 
-test("qualification: Madhyamik or equivalent is the minimum", () => {
-  assert.equal(qualRes(profile({ highest_qualification: "below_madhyamik" })).result, "fail");
-  assert.equal(qualRes(profile({ highest_qualification: "madhyamik" })).result, "pass");
-  assert.equal(qualRes(profile({ highest_qualification: "graduate" })).result, "pass");
-  assert.equal(qualRes(profile({ highest_qualification: null })).result, "missing");
+test("qualification: Madhyamik text is recorded but NOT confirmed, so every value is unknown (never inferred)", () => {
+  for (const q of ["below_madhyamik", "madhyamik", "graduate", null]) {
+    const r = qualRes(profile({ highest_qualification: q }));
+    assert.equal(r.result, "unknown", `qualification ${q}`);
+  }
+  assert.match(qualRes(profile({ highest_qualification: "madhyamik" })).reason, /not confirmed/);
 });
 
 test("typing and Bengali tests are never checked by Apexia (listed as unmodelled)", () => {

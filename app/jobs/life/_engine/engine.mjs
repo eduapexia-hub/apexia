@@ -533,6 +533,17 @@ export function addMonths(iso, n) {
 // ---------------------------------------------------------------- journey
 // Seven stages per exam. Each stage states what is known and its source; nothing is inferred.
 export const STAGES = ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"];
+// Official preparation documents recorded for an exam (scheme/syllabus PDFs). Each entry carries its source.
+// Only entries with a retained or senior-reviewed official URL are listed. Topic-level syllabus is NOT modelled.
+export const PREP_REFERENCES = {
+  wbcs: [{
+    label: "WBCS (Exe.) etc. Examination, 2024: Scheme and Syllabus (West Bengal Public Service Commission)",
+    url: "https://psc.wb.gov.in/Download?param1=20251114121739_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement",
+    note: "Official scheme and syllabus document (senior-developer review; 59 pages). Topic-level syllabus is not modelled by Apexia.",
+    kind: "stage",
+  }],
+};
+
 export function journey(exam, result, syllabus, milestones, today) {
   const m = milestones?.[exam.slug] || {};
   const stages = [];
@@ -560,7 +571,9 @@ export function journey(exam, result, syllabus, milestones, today) {
   const map = {
     Discover:    { links: auth, note: auth.length ? "General authority home page. No exam-specific page is recorded." : "No official page is recorded for this authority." },
     Qualify:     { links: ruleLinks, note: ruleLinks.length ? "Official notification the rule came from." : "No official notification rule is recorded for this exam." },
-    Prepare:     { links: [], note: "No official preparation or syllabus page is recorded for this exam." },
+    Prepare:     PREP_REFERENCES[exam.slug]?.length
+      ? { links: PREP_REFERENCES[exam.slug].map((p) => ({ label: p.label, url: p.url, kind: p.kind })), note: PREP_REFERENCES[exam.slug][0].note }
+      : { links: [], note: "No official preparation or syllabus page is recorded for this exam." },
     Apply:       { links: wl, note: wl.length ? "Official notice for the published window." : "No official notice is recorded for the application window." },
     Admit:       { links: auth, note: auth.length ? "General authority home page. It is not an admit-card page; none is recorded." : "No official admit-card page is recorded." },
     Result:      { links: auth, note: auth.length ? "General authority home page. It is not a result page; none is recorded." : "No official result page is recorded." },

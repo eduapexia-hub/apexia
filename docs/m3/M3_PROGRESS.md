@@ -299,3 +299,13 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Local checks: axe WCAG 2.2 AA zero violations on 38 Life pages; T12 p95 main-thread work within 16 ms (pooled n=8133); accessibility-tree check PASS; offline test PASS; unit 138/138.
 - Test-script fix: filter keys updated to all/eligible/not_eligible/cannot in the performance scripts (they still used the retired potentially_eligible/undetermined keys).
 - Not yet done before any production release: PSC G0 (pages 2–256), the Food-SI and WBCS PDFs, screen-reader testing (not run), physical Android testing (not run), and the owner's decision on merging `jobs/m0-skeleton` into `main`. Production `main` remains `7397cbf`; no production deploy.
+
+## Run: senior-reviewed rule integration and corrections (2026-11-22)
+- WBCS 08/2024 window: closing date corrected to 17.12.2025 (final reported application deadline). The 19–23 Dec 2025 text in the search-retrieved notice is recorded as an editing/certificate-upload period, not the closing date. Window stays CLOSED.
+- WBCS scheme and syllabus PDF linked from the journey's Prepare stage (`PREP_REFERENCES` in engine; URL from senior-developer review; topic-level syllabus not modelled).
+- Clerkship 12/2024 qualification (Madhyamik): set to CANNOT BE DETERMINED. The re-read of the detailed advertisement failed on 22 Nov 2026 (fetch error, not retried). Not inferred from the indicative advertisement. Clerkship tests updated.
+- Misc-services 13/2024: 39-year reading is superseded; the 20.05.2026 extension (44 as on 01.01.2024) is recorded; birth-date conflict band kept CONFLICTING. Tests added.
+- Food SI 04/2023: no court-stay status is published; no window; not rule-backed. Test added.
+- Historical Fire Operator 15/2018, MVI 21/2018 and ICDS 08/2019 cycles: no open window. Test added.
+- Tests: unit 144/144. Browser 46/46; profile v3 12/12; offline PASS; accessibility-tree PASS; axe zero WCAG 2.2 AA violations, T12 p95 within 16 ms (local build).
+- Not done: PSC G0 pages 2–256 (fetch and direct route fail); Food SI and WBCS PDFs not re-retrieved; screen-reader and Android testing; production release. `main` unchanged at 7397cbf.

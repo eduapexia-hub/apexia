@@ -188,3 +188,42 @@ test("profile v3 validation: enrolment date must be a real date; govt service mu
   assert.equal(E.validateProfile({ ...base, govt_service_years: 61 }, null, new Date("2026-11-22T00:00:00Z")).ok, false);
   assert.equal(E.validateProfile({ ...base, law_degree: "yes" }, null, new Date("2026-11-22T00:00:00Z")).ok, false);
 });
+
+// ---------------------------------------------------------------- senior-review corrections (22 Nov 2026)
+test("WBCS 08/2024: the application closing date is 17.12.2025 (not 23.12.2025); the later 19–23 Dec text is an edit/upload period", () => {
+  const w = WINDOWS.find((x) => x.id === "win.wbcs.2024");
+  assert.equal(w.close, "2025-12-17");
+  assert.match(w.source.locator, /17\.12\.2025 is the final reported application deadline/);
+  assert.match(w.source.locator, /NOT used as the application closing date/);
+  assert.equal(E.windowState("wbcs", WINDOWS, TODAY).state, "CLOSED");
+});
+
+test("Misc-services 13/2024: the superseded 39-year limit is never the upper bound; the 20.05.2026 extension (44) is recorded", () => {
+  const amend = RULES.find((x) => x.id === "elig.misc-services.age.amendment");
+  assert.match(amend.text, /44 years as on 01\.01\.2024/);
+  assert.match(amend.text, /09\.06\.2026/);
+  const age = RULES.find((x) => x.id === "elig.misc-services.age");
+  assert.ok(age.structured.chronology.some((c) => c.reading.includes("up to 44 years")));
+  assert.equal(age.structured.chronology.find((c) => c.date === "2026-04-25").status.startsWith("superseded"), true);
+});
+
+test("Clerkship 12/2024: Madhyamik qualification is not confirmed, so it is never inferred", () => {
+  const q = RULES.find((x) => x.id === "elig.clerkship.qualification");
+  assert.equal(q.verification, "CANNOT BE DETERMINED");
+  assert.match(q.reason, /Not inferred from the indicative advertisement/);
+});
+
+test("Food SI 04/2023: no court-stay status is published; the exam has no window and is not rule-backed", () => {
+  const c = COVERAGE.find((x) => x.exam_slug === "food-si" || x.exam_slug === "food-sub-inspector" || /food/i.test(x.exam_slug));
+  assert.ok(c, "food exam present in coverage");
+  assert.notEqual(c.coverage, "RULE-BACKED");
+  assert.equal(WINDOWS.some((w) => /food/i.test(w.exam_slug || "")), false);
+  assert.equal(RULES.some((r) => /food/i.test(r.exam_slug || "") && /stay/i.test(JSON.stringify(r))), false);
+});
+
+test("Historical cycles (Fire Operator 15/2018, MVI 21/2018, ICDS 08/2019) never create an open or current window", () => {
+  for (const slug of ["fire-operator", "mvi", "icds"]) {
+    assert.equal(WINDOWS.some((w) => (w.exam_slug || "") === slug && w.open_state === "OPEN"), false, slug);
+  }
+  assert.equal(WINDOWS.some((w) => /15\/2018|21\/2018|08\/2019/.test(w.label || "") && w.open_state === "OPEN"), false);
+});

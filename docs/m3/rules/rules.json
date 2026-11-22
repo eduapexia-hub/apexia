@@ -451,7 +451,7 @@
           "Bengali knowledge test for candidates whose mother tongue is not Bengali or Nepali: not checked by Apexia."
         ]
       },
-      "verification": "PARTIALLY VERIFIED",
+      "verification": "CANNOT BE DETERMINED",
       "source": {
         "publisher": "West Bengal Public Service Commission",
         "document": "Detailed Advertisement No. 12/2024 (Clerkship Examination, 2024)",
@@ -460,7 +460,8 @@
         "retained": false,
         "read_via": "fetch tool (text)",
         "note": "Official text read via the fetch tool on 2026-11-22; original not retained, no SHA-256."
-      }
+      },
+      "reason": "Qualification (Madhyamik or equivalent) was recorded from an earlier read of the detailed advertisement 12/2024. A re-read on 2026-11-22 failed, so the text is not confirmed in this session. Not inferred from the indicative advertisement. Confirm Table QUALIFICATIONS in the official detailed advertisement before relying on this criterion."
     },
     {
       "id": "elig.wbcs.qualification",

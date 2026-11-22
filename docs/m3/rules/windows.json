@@ -97,12 +97,12 @@
       "exam_slug": "wbcs",
       "label": "Online application, WBCS (Exe.) etc. 2024 (Advt 08/2024)",
       "open": null,
-      "close": "2025-12-23",
+      "close": "2025-12-17",
       "open_state": "NOT PUBLISHED",
       "source": {
         "publisher": "West Bengal Public Service Commission",
         "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
-        "locator": "Closing-date chronology. Senior-developer finding: 05.12.2025 extended to 16.12.2025; 16.12.2025 extended to 17.12.2025; later notices concern editing and certificates. Conflict recorded: the search-retrieved 05.12.2025 announcement (An_20251205171638_IMPORTANT_ANNOUNCEMENT_WBCS_2024.pdf) reads 'from 9 December 2025 to applications from 19 to 23 December 2025'. Shown here as 23 Dec 2025 (the later date). Every date in the record is before 2026-11-22, so the CLOSED state is not affected."
+        "locator": "Closing-date chronology (senior-developer review, authorised input, 22 Nov 2026): application deadline extended 05.12.2025 to 16.12.2025, then 16.12.2025 to 17.12.2025; 17.12.2025 is the final reported application deadline. Later notices concern editing of applications and certificate upload. Conflict recorded: the search-retrieved notice An_20251205171638_IMPORTANT_ANNOUNCEMENT_WBCS_2024.pdf (05.12.2025) reads 'from 9 December 2025 to applications from 19 to 23 December 2025'. That reading is NOT used as the application closing date. Every date in the record is before 2026-11-22, so the CLOSED state is not affected."
       }
     }
   ]
