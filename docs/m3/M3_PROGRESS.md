@@ -292,3 +292,10 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Checks: `profile_v3_browser_test.py` 12/12; `browser_test.py` 46/46 (schema expectations moved to v3); `offline_test.py` OFFLINE PASS; unit 138/138; build validated (38 pages, 21 rules, 7 windows).
 - Coverage register: 35 exams = 6 RULE-BACKED, 17 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 4 DIRECTORY PATTERN ONLY, 1 NOT PUBLISHED; all 35 exam pages built.
 - Not done: ranked opportunities, seven-stage journey UI, calendar UI beyond existing, syllabus hooks, PSC G0, deployment. No deployment this run; `main` unchanged at 7397cbf.
+
+## Run: integrated checks on branch preview (2026-11-22)
+- Branch preview `499a6cb9` (commit `83fe709`, Cloudflare Pages `apexiawb`, status success): /jobs/life/, /profile/, /calendar/, /exam/misc-services/ return 200; profile form includes bar_enrolment_date.
+- Live checks against the preview: browser_test.py 46/46; profile_v3_browser_test.py 12/12.
+- Local checks: axe WCAG 2.2 AA zero violations on 38 Life pages; T12 p95 main-thread work within 16 ms (pooled n=8133); accessibility-tree check PASS; offline test PASS; unit 138/138.
+- Test-script fix: filter keys updated to all/eligible/not_eligible/cannot in the performance scripts (they still used the retired potentially_eligible/undetermined keys).
+- Not yet done before any production release: PSC G0 (pages 2–256), the Food-SI and WBCS PDFs, screen-reader testing (not run), physical Android testing (not run), and the owner's decision on merging `jobs/m0-skeleton` into `main`. Production `main` remains `7397cbf`; no production deploy.

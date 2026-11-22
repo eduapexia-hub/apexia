@@ -24,7 +24,7 @@ with sync_playwright() as p:
     cdp.send("Tracing.start", {"categories": "devtools.timeline,disabled-by-default-devtools.timeline", "transferMode": "ReportEvents"})
     pg.goto(BASE + "/jobs/life/"); pg.wait_for_selector("#exam-list li.life-row")
     for i in range(40):
-        pg.click(f"[data-filter={['all','eligible','not_eligible','potentially_eligible','undetermined'][i % 5]}]"); pg.wait_for_timeout(20)
+        pg.click(f"[data-filter={['all','eligible','not_eligible','cannot'][i % 4]}]"); pg.wait_for_timeout(20)
     cdp.send("Tracing.end"); pg.wait_for_timeout(1500)
     main = {(e["pid"], e["tid"]) for e in ev if e.get("name") == "thread_name" and e.get("args", {}).get("name") == "CrRendererMain"}
     tasks = sorted([e for e in ev if e.get("name") == "RunTask" and "dur" in e and (e["pid"], e["tid"]) in main], key=lambda e: e["ts"])

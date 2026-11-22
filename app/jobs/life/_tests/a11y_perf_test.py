@@ -61,7 +61,7 @@ with sync_playwright() as p:
         cdp.on("Tracing.tracingComplete", lambda e: done.setdefault("ok", True))
         cdp.send("Tracing.start", {"categories": "devtools.timeline,disabled-by-default-devtools.timeline", "transferMode": "ReportEvents"})
         for i in range(40):
-            pg.click(f"[data-filter={['all','eligible','not_eligible','potentially_eligible','undetermined'][i % 5]}]")
+            pg.click(f"[data-filter={['all','eligible','not_eligible','cannot'][i % 4]}]")
             pg.wait_for_timeout(20)
         cdp.send("Tracing.end"); pg.wait_for_function("true", timeout=1000)
         for _ in range(50):

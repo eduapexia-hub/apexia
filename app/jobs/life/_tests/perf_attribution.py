@@ -18,7 +18,7 @@ from collections import Counter
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1].rstrip("/"); AXE = sys.argv[2]; OUT = sys.argv[3]
-FILTERS = ["all", "eligible", "not_eligible", "potentially_eligible", "undetermined"]
+FILTERS = ["all", "eligible", "not_eligible", "cannot"]
 CATS = "devtools.timeline,disabled-by-default-devtools.timeline"
 TRACES = 5
 
@@ -80,7 +80,7 @@ with sync_playwright() as p:
 
     def click_all():
         for i in range(40):
-            pg.click(f"[data-filter={FILTERS[i % 5]}]")
+            pg.click(f"[data-filter={FILTERS[i % 4]}]")
             pg.wait_for_timeout(20)
 
     def axe_run():

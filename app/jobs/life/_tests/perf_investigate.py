@@ -10,7 +10,7 @@ PROFILE = {"schema": "apexia.life.profile", "schema_version": 1, "dob": "1990-06
            "highest_qualification": "graduate", "graduation_percent": 62, "masters_percent": None, "has_masters": False,
            "pursuing_post_graduate": False, "pg_subject": "", "has_bed": True, "has_baed_or_bsced": False,
            "preferences": ["misc-services"], "milestones": {}}
-FILTERS = ["all", "eligible", "not_eligible", "potentially_eligible", "undetermined"]
+FILTERS = ["all", "eligible", "not_eligible", "cannot"]
 runs = []
 def analyse(events, label):
     main = {(e["pid"], e["tid"]) for e in events if e.get("name") == "thread_name" and e.get("args", {}).get("name") == "CrRendererMain"}
@@ -38,7 +38,7 @@ with sync_playwright() as p:
         cdp.on("Tracing.dataCollected", lambda e: ev.extend(e["value"]))
         cdp.send("Tracing.start", {"categories": "devtools.timeline,disabled-by-default-devtools.timeline", "transferMode": "ReportEvents"})
         for i in range(40):
-            pg.click(f"[data-filter={FILTERS[i % 5]}]"); pg.wait_for_timeout(20)
+            pg.click(f"[data-filter={FILTERS[i % 4]}]"); pg.wait_for_timeout(20)
         cdp.send("Tracing.end"); pg.wait_for_timeout(1200)
         tasks, durs = analyse(ev, r)
         all_durs += durs; long_tasks += tasks
