@@ -13,7 +13,7 @@
 // A rule with CANNOT BE DETERMINED, or with no structured payload, is 'unknown', never pass or fail.
 
 export const PROFILE_SCHEMA = "apexia.life.profile";
-export const PROFILE_VERSION = 2;
+export const PROFILE_VERSION = 3;
 export const VERDICTS = ["eligible", "potentially_eligible", "not_eligible", "undetermined"];
 export const QUAL_LEVELS = ["below_madhyamik", "madhyamik", "higher_secondary", "graduate", "post_graduate", "phd"];
 export const CATEGORIES = ["general", "ews", "sc", "st", "obc_ncl", "pwbd", "transgender"];
@@ -62,16 +62,22 @@ export function emptyProfile(now = new Date()) {
     district: null,
     ex_serviceman: null,
     ph_pwd: null,
+    law_degree: null,
+    bar_enrolment_date: null,
+    govt_service_years: null,
     preferences: [],
     milestones: {},
   };
 }
 
-// Schema migration. Version 1 profiles gain the four v2 fields as null (declared "not stated").
-// Nothing else is changed. Unknown versions are left alone so validateProfile can reject them.
+// Schema migration. v1 -> v2 adds the four v2 fields; v2 -> v3 adds the three legal/service fields (all null,
+// meaning "not stated"). Nothing else is changed. Unknown versions are left alone so validateProfile can reject them.
 export function migrateProfile(input) {
   if (input && typeof input === "object" && !Array.isArray(input) && input.schema === PROFILE_SCHEMA && input.schema_version === 1) {
-    return { gender: null, district: null, ex_serviceman: null, ph_pwd: null, ...input, schema_version: 2 };
+    input = { gender: null, district: null, ex_serviceman: null, ph_pwd: null, ...input, schema_version: 2 };
+  }
+  if (input && typeof input === "object" && !Array.isArray(input) && input.schema === PROFILE_SCHEMA && input.schema_version === 2) {
+    return { law_degree: null, bar_enrolment_date: null, govt_service_years: null, ...input, schema_version: 3 };
   }
   return input;
 }
@@ -109,8 +115,17 @@ export function validateProfile(rawInput, knownSlugs = null, now = new Date()) {
     if (typeof input.district === "string" && input.district.trim().length <= DISTRICT_MAX) v.district = input.district.trim() || null;
     else errors.push(`district must be text up to ${DISTRICT_MAX} characters`);
   }
-  for (const k of ["ex_serviceman", "ph_pwd", "has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced"]) {
+  for (const k of ["ex_serviceman", "ph_pwd", "has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "law_degree"]) {
     if (input[k] != null) { if (typeof input[k] === "boolean") v[k] = input[k]; else errors.push(`${k} must be true or false`); }
+  }
+  if (input.bar_enrolment_date != null) {
+    if (isISODate(input.bar_enrolment_date)) v.bar_enrolment_date = input.bar_enrolment_date;
+    else errors.push("bar_enrolment_date must be YYYY-MM-DD");
+  }
+  if (input.govt_service_years != null) {
+    const n = toNum(input.govt_service_years);
+    if (n === null || n < 0 || n > 60) errors.push("govt_service_years must be a number from 0 to 60");
+    else v.govt_service_years = n;
   }
   if (input.pg_subject != null) {
     if (typeof input.pg_subject === "string" && input.pg_subject.length <= 80) v.pg_subject = input.pg_subject.trim();
@@ -165,16 +180,25 @@ function upperLimitFor(structured, profile) {
   let upper = structured.max;
   const notes = [];
   let relaxationUnknown = false;
+  const unknownNeeds = [];
   for (const r of structured.relaxation || []) {
-    const catMatch = profile.category ? r.categories?.includes(profile.category) : null;
+    const catMatch = r.categories ? (profile.category ? r.categories.includes(profile.category) : null) : true;
     const domMatch = r.domicile ? (profile.domicile ? profile.domicile === r.domicile : null) : true;
-    if (catMatch === null || domMatch === null) { relaxationUnknown = true; continue; }
-    if (catMatch && domMatch) {
+    const govtMatch = r.govt_service_min_years ? (profile.govt_service_years == null ? null : profile.govt_service_years >= r.govt_service_min_years) : true;
+    if (catMatch === null || domMatch === null || govtMatch === null) {
+      relaxationUnknown = true;
+      if (catMatch === null) unknownNeeds.push("category");
+      if (domMatch === null) unknownNeeds.push("domicile");
+      if (govtMatch === null) unknownNeeds.push("govt_service_years");
+      continue;
+    }
+    if (catMatch && domMatch && govtMatch) {
+      if (r.govt_service_min_years) notes.push(`+${r.extra_upper} years for ${r.govt_service_min_years}+ years of government service`);
       if (typeof r.extra_upper === "number") { upper = Math.max(upper, structured.max + r.extra_upper); notes.push(`+${r.extra_upper} years relaxation for ${profile.category}`); }
       if (typeof r.hard_upper === "number") { upper = Math.max(upper, r.hard_upper); notes.push(`upper limit ${r.hard_upper} for ${profile.category}`); }
     }
   }
-  return { upper, notes, relaxationUnknown };
+  return { upper, notes, relaxationUnknown, unknownNeeds: [...new Set(unknownNeeds)] };
 }
 
 function evalAge(rule, profile) {
@@ -184,12 +208,12 @@ function evalAge(rule, profile) {
   if (!ref) return { result: "unknown", reason: `The age reference date for this cycle is not established (rule: ${s.reference}). Apexia will not assume the advertisement year.` };
   if (!profile.dob) return { result: "missing", reason: "Add your date of birth to check this." , needs: "dob" };
   const age = ageOn(profile.dob, ref);
-  const { upper, notes, relaxationUnknown } = upperLimitFor(s, profile);
+  const { upper, notes, relaxationUnknown, unknownNeeds } = upperLimitFor(s, profile);
   const lower = s.min ?? 0;
   const basis = `age ${age} on ${ref}; allowed ${lower}–${upper}`;
   if (age >= lower && age <= upper) return { result: "pass", reason: `You are ${age} on ${ref}; the limit is ${lower}–${upper}. ${notes.join("; ")}`.trim() };
   if (age > upper && !profile.category && s.relaxation?.length) return { result: "missing", reason: `${basis}. Add your category: relaxation may apply.`, needs: "category" };
-  if (relaxationUnknown && age > upper) return { result: "missing", reason: `${basis}. Add your domicile and category to check relaxation.`, needs: "domicile" };
+  if (relaxationUnknown && age > upper) return { result: "missing", reason: `${basis}. Add ${unknownNeeds.join(" and ") || "your details"} to check relaxation.`, needs: unknownNeeds[0] || "domicile" };
   if (age < lower) return { result: "fail", reason: `You are ${age} on ${ref}; the minimum is ${lower}.` };
   return { result: "fail", reason: `You are ${age} on ${ref}; the upper limit is ${upper}.` };
 }
@@ -286,6 +310,24 @@ function evalQualification(rule, profile) {
   return { result: "unknown", reason: "This qualification rule has no structured form yet." };
 }
 
+// A yes/no fact the candidate states (e.g. holds a law degree). Null = not stated.
+function evalFlag(rule, profile) {
+  const s = rule.structured;
+  const v = profile[s.field];
+  if (v == null) return { result: "missing", reason: `Tell Apexia: ${s.label}.`, needs: s.field };
+  return v === true ? { result: "pass", reason: `${s.label}: yes.` } : { result: "fail", reason: `${s.label}: no. This is required.` };
+}
+
+// A date the candidate states must be on or before a published cutoff (e.g. enrolment as advocate on a date).
+function evalDateBefore(rule, profile) {
+  const s = rule.structured;
+  const d = profile[s.field];
+  if (!d) return { result: "missing", reason: `Add ${s.label} to check this.`, needs: s.field };
+  return d <= s.cutoff
+    ? { result: "pass", reason: `${s.label} ${d} is on or before ${s.cutoff}.` }
+    : { result: "fail", reason: `${s.label} ${d} is after ${s.cutoff}. This is required on ${s.cutoff}.` };
+}
+
 // Evaluate one rule for one profile. Output keeps provenance so every line can cite its source.
 export function evaluateRule(rule, profile) {
   const base = { id: rule.id, criterion: rule.criterion, verification: rule.verification, source: rule.source, cycle: rule.cycle?.label || null, advert_no: rule.cycle?.advert_no || null, unverified: [] };
@@ -295,7 +337,10 @@ export function evaluateRule(rule, profile) {
   if (rule.verification === "CONFLICTING" && !rule.structured.readings) return { ...base, result: "unknown", reason: "Sources conflict on this criterion; both values are shown in the record." };
   if (rule.structured.kind === "notice") return { ...base, result: "notice", reason: "Notice, not a criterion." };
   let out;
-  if (rule.structured.kind === "age" && rule.structured.readings) out = evalAgeReadings(rule, profile);
+  if (rule.structured.kind === "profile_flag") out = evalFlag(rule, profile);
+  else if (rule.structured.kind === "date_before") out = evalDateBefore(rule, profile);
+  else if (rule.structured.kind === "physical") out = { result: "unknown", reason: `${rule.structured.label}: not checked by Apexia. Judged by the Commission.` };
+  else if (rule.structured.kind === "age" && rule.structured.readings) out = evalAgeReadings(rule, profile);
   else if (rule.structured.kind === "age") out = evalAge(rule, profile);
   else if (rule.structured.kind === "percent_qualification") out = evalPercent(rule, profile);
   else if (rule.structured.kind === "qualification" || rule.structured.kind === "qualification_any") out = evalQualification(rule, profile);
@@ -312,7 +357,29 @@ export function evaluateExam(exam, profile, ctx) {
   // 'recruitment'-scope rules (e.g. a TET pass for a post) are context, not the exam's own eligibility.
   // 'notice' records (dates, amendments) are not criteria.
   const examRules = mine.filter((r) => r.scope !== "recruitment" && r.structured?.kind !== "notice");
-  const criteria = examRules.map((r) => evaluateRule(r, profile));
+  // Rules with `choice: { set, option }` are alternatives. A candidate may qualify under any option
+  // (e.g. WBCS Group A, B, C or D, each with its own age). The set passes if one option passes completely;
+  // it fails only if every option fails; otherwise it is missing or unknown. Never a silent choice.
+  const plainRules = examRules.filter((r) => !r.choice);
+  const choiceRules = examRules.filter((r) => r.choice);
+  const criteria = plainRules.map((r) => evaluateRule(r, profile));
+  for (const set of [...new Set(choiceRules.map((r) => r.choice.set))]) {
+    const options = [...new Set(choiceRules.filter((r) => r.choice.set === set).map((r) => r.choice.option))].map((opt) => {
+      const rs = choiceRules.filter((r) => r.choice.set === set && r.choice.option === opt).map((r) => evaluateRule(r, profile));
+      const res = rs.some((c) => c.result === "fail") ? "fail" : rs.every((c) => c.result === "pass") ? "pass" : rs.some((c) => c.result === "missing") ? "missing" : "unknown";
+      return { option: opt, result: res, criteria: rs, needs: rs.find((c) => c.needs)?.needs || null };
+    });
+    const res = options.some((o) => o.result === "pass") ? "pass" : options.every((o) => o.result === "fail") ? "fail" : options.some((o) => o.result === "missing") ? "missing" : "unknown";
+    const passing = options.filter((o) => o.result === "pass").map((o) => o.option);
+    const text = options.map((o) => `${o.option}: ${o.result}`).join("; ");
+    criteria.push({
+      id: `choice:${set}`, criterion: set, verification: null, source: null, cycle: null, advert_no: null,
+      result: res, needs: options.find((o) => o.needs)?.needs || null,
+      reason: res === "pass" ? `Eligible under option(s) ${passing.join(", ")} (${text}).` : `No option is fully met (${text}).`,
+      unverified: options.flatMap((o) => o.criteria.flatMap((c) => c.unverified)),
+      options,
+    });
+  }
   const evaluable = criteria.filter((c) => ["pass", "fail", "missing"].includes(c.result));
   const fails = criteria.filter((c) => c.result === "fail");
   const missing = criteria.filter((c) => c.result === "missing");

@@ -25,10 +25,10 @@ const V1_STORED = {
   milestones: { clerkship: { applied_on: "2026-08-01" } },
 };
 
-test("version 1 profile migrates to version 2 with the four new fields as null and every stored value kept", () => {
+test("version 1 profile migrates to version 3 with the new fields as null and every stored value kept", () => {
   const r = E.validateProfile(structuredClone(V1_STORED), null, NOW);
   assert.equal(r.ok, true, JSON.stringify(r.errors));
-  assert.equal(r.value.schema_version, 2);
+  assert.equal(r.value.schema_version, 3);
   for (const k of ["gender", "district", "ex_serviceman", "ph_pwd"]) assert.equal(r.value[k], null, k);
   assert.equal(r.value.dob, "1995-06-15");
   assert.equal(r.value.category, "sc");
@@ -43,10 +43,10 @@ test("migration does not change a version 1 object in place (the stored copy sta
   assert.equal(JSON.stringify(V1_STORED), before);
 });
 
-test("an unknown future version (3) is still rejected, with a readable message", () => {
-  const r = E.validateProfile({ schema: E.PROFILE_SCHEMA, schema_version: 3 }, null, NOW);
+test("an unknown future version (4) is still rejected, with a readable message", () => {
+  const r = E.validateProfile({ schema: E.PROFILE_SCHEMA, schema_version: 4 }, null, NOW);
   assert.equal(r.ok, false);
-  assert.match(r.errors.join(" "), /unsupported schema_version 3/);
+  assert.match(r.errors.join(" "), /unsupported schema_version 4/);
 });
 
 test("version 1 with a wrong schema name is not migrated and is rejected", () => {
