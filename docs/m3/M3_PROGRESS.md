@@ -286,3 +286,9 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - BLOCKED: `/home/user/work/apexia_repo` has no `.git` directory (none found under /home/user). The uncommitted engine v3, choice-set, rule and window changes are present in the working tree and verified by the tests above.
 - BLOCKED: the GitHub token from the uploaded PDF returns `401 Bad credentials` on the GitHub API (both `Bearer` and `token` schemes). Clone and fetch were not possible. No commit, push or deploy was made in this run.
 - Next: owner to supply a valid GitHub token (or confirm the canonical repository location). Then restore `.git` from origin `jobs/m0-skeleton` (head expected `a755b20`) without touching the working tree, confirm the uncommitted diff, commit in increments, and push.
+
+## Run: profile v3 form (2026-11-22)
+- Profile form now exposes law_degree, bar_enrolment_date and govt_service_years; form uses novalidate so the engine's validation gives the messages. Export filename is apexia-life-profile-v3.json.
+- Checks: `profile_v3_browser_test.py` 12/12; `browser_test.py` 46/46 (schema expectations moved to v3); `offline_test.py` OFFLINE PASS; unit 138/138; build validated (38 pages, 21 rules, 7 windows).
+- Coverage register: 35 exams = 6 RULE-BACKED, 17 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 4 DIRECTORY PATTERN ONLY, 1 NOT PUBLISHED; all 35 exam pages built.
+- Not done: ranked opportunities, seven-stage journey UI, calendar UI beyond existing, syllabus hooks, PSC G0, deployment. No deployment this run; `main` unchanged at 7397cbf.
