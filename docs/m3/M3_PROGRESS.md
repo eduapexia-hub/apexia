@@ -201,3 +201,15 @@ Cloudflare Pages (project apexiawb, read-only checks by API, then one preview bu
 - Production: NOT deployed. Not verified in production. The preview is not the production build.
 
 Deployment status: preview VERIFIED (deployment 9e60ca17); production NOT VERIFIED (main not merged).
+
+## Run: production deployment (2026-11-22, owner decision: merge to main)
+Owner chose "Merge to main and deploy production" (ask_user, this session).
+- `main` fast-forwarded 60fb7c9 -> 5e032b3 (no force push; main was unchanged since check). 103 commits, 1,024 files; the same content as jobs/m0-skeleton.
+- Cloudflare production deployment 544a80a6-e656-428e-87de-4fc299df93de (environment production, branch main): queued, clone, build (`npm run build`) success, deploy success. Now canonical production: https://544a80a6.apexiawb.pages.dev and https://apexiawb.pages.dev.
+- Live checks (HTTP 200): /, /jobs/, /jobs/life/, /jobs/life/profile/, /jobs/life/calendar/, /jobs/life/exam/misc-services/, /jobs/assets/life-engine.mjs, /jobs/life/data/catalogue.json. Six dashboard sections present in the served HTML.
+- Browser suite against https://apexiawb.pages.dev: 43/43, privacy and console checks pass.
+- Previous production deployment 34719f82 (Wave 3.6) is replaced as canonical. It remains in the Cloudflare deployment history for rollback; the static rollback archive is in exports/current-production-rollback.tar.gz (handover).
+- Not done: physical Android and screen-reader testing remain NOT TESTED. PSC 12-record source review remains incomplete (chunk 0 of 8 only). wbhrb.in not retried. M5 suspended.
+- Supabase: not used (no server data in M3).
+
+Deployment status: production VERIFIED for HTTP and browser checks at deployment 544a80a6.
