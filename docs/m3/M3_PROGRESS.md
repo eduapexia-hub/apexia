@@ -273,3 +273,9 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Correction: the earlier 'page 2 read / paging confirmed' entries were wrong. whats_new.jsp?page=2, ?page=3 and ?search= all return page-1 content through the fetch tool. Superseded in psc_r6_2026-11-22.md.
 - Direct curl to psc.wb.gov.in timed out (25 s). Same egress; not an additional method.
 - Status: PSC G0 open (pages 2–256 unread). The 12-exam table in psc_r6_2026-11-22.md stands unchanged, except that no page beyond page 1 has been read.
+
+## Run: PSC search route, R7 (2026-11-22)
+- Paging via the fetch tool: pages 2, 3, 5 and the search, length and pageno variants all return page 1. Direct curl and Chromium from the sandbox time out (same egress).
+- Search route (site:psc.wb.gov.in web search, then fetch of the PDF URL) found: misc-services 25.04.2026 version (39), WBCS 08/2024 detailed advertisement (window closed 23 Dec 2025), MVI indicative 17/2024 and 18/2024, Food-SI 04/2023 (stay recorded), Fire Operator 15/2018 results, Forest 14/2018 results, AE 13/2020 and 15/2022.
+- Fetch FAILED after retry: WBCS 08/2024 PDF; Food-SI 04/2023 PDF. Recorded as NOT ACCESSIBLE, not inferred.
+- Record: docs/m3/campaign/psc_r7_search_2026-11-22.md. Open: G0 for remaining exams; WBCS and Food-SI criteria.

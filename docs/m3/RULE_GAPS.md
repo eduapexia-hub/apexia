@@ -75,3 +75,6 @@ Full 35-exam accountability: `docs/m3/AUDIT_35.md` (readable) and `docs/m3/audit
 - Correction to the summary: the increase is not uniform "five years in every category". It is a group-wise ceiling, and it applies only where the post's group is known. The group of each examination is not yet recorded in Apexia's rule data.
 - Effect on existing records: misc-services (Advt 13/2024) already states 44 years in its own 20.05.2026 announcement, so no change. Clerkship (Advt 12/2024): the group is not recorded; a Group C cap of 45 equals its existing summary limit and does not change the birth-date conflict. Result for clerkship and misc-services unchanged: CANNOT BE DETERMINED for the conflicting band.
 - Open: confirm the group of each PSC examination from its advertisement, and retain the notification PDF with a SHA-256. Until then the notification is context only.
+
+## 2026-11-22 — G2 history (search route, R7)
+- Misc-services Advt 13/2024 has a 25.04.2026 version with 20–39 (born not earlier than 02.01.1985). The 20.05.2026 announcement raised the upper limit to 44 and supersedes 39 on that point. The 44 detailed advertisement (rule source) still conflicts on the birth clause (02.01.1980). Band born 02.01.1979–01.01.1980: CANNOT BE DETERMINED. Record: docs/m3/campaign/psc_r7_search_2026-11-22.md.
