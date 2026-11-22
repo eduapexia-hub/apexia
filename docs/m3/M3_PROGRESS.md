@@ -337,3 +337,8 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Candidate journey browser test `candidate_journey_browser_test.py` (9 checks): seeded profile, date of birth changed through the profile form, dashboard reclassifies Misc-services, seven stages in order on the exam page, stage links internal or recorded official authority URLs, no console errors. Deliberate break (Admit stage renamed) caught.
 - Recorded finding: the Misc-services authority link is `http://wbpsc.gov.in/`. The sandbox could not reach wbpsc.gov.in over http or https (both returned no response), so the recorded scheme is kept and not verified. Coverage already records wbpsc.gov.in as NOT ACCESSIBLE.
 - Unit suite 189/189.
+
+## Run: responsive layout fix and M3 close-out (2026-11-22)
+- Defect found on production: the exam-page rules table overflowed a 390 px phone by 758 px (long official URLs did not wrap). Fixed in life.css (cells wrap long text; table semantics kept). Verified: no horizontal overflow at 360, 390, 768 and 1280 px on six Life pages (`responsive_overflow_test.py`, 24/24). Deliberate break (wrapping removed) caught: 17/24.
+- Local regression after the fix: unit 189/189; browser 46/46; profile v4 and v3 0 failures; offline PASS; accessibility-tree PASS; candidate journey 9/9; M3 completion 18/18; axe zero WCAG 2.2 AA violations on 38 pages; T12 p95 4.88 ms.
+- Still open (recorded, not blocking): topic-level syllabus data absent (honest empty state); PSC index pages not paged (G0); Food SI and WBCS PDFs not retained with hashes; authority scheme for wbpsc.gov.in unverified (host unreachable from sandbox); screen-reader and physical Android device testing not run.

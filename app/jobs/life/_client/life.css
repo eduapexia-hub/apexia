@@ -60,3 +60,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .life-cal-day{margin-top:1rem}
 .life-cal-detail li{margin-bottom:.6rem}
 .life-chip--closing{margin-left:.25rem}
+/* Long official URLs and dates must wrap inside table cells on narrow screens (no horizontal page scroll). */
+.life .life-table th, .life .life-table td { overflow-wrap: anywhere; word-break: normal; min-width: 0; }
+.life .life-table { max-width: 100%; }
