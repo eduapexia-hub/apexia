@@ -243,3 +243,5 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - `jobs/m0-skeleton` pushed: `fbb97e0..45e9b8b` on origin (fast-forward). Includes merge `3a34726`, probe-sweep stop `02c3e63`, age readings `64c3ff2`, register `45e9b8b`.
 - `main` NOT pushed or changed (`7397cbf` on origin). Production unchanged.
 - Age notification (WB Finance No. 1707-F(P2), effective 11 May 2026) recorded as G4. Group-wise caps (A 41, B 44, C/D 45 for PSC). It is not uniform +5 for every category. No verdict changed automatically.
+- Cloudflare token from the uploaded file: rejected by the API (401 on the verify endpoint, 400 "Invalid format for Authorization header" on the account endpoint). No deploy was made. Needs a fresh token from the owner.
+- PSC paging confirmed (`whats_new.jsp?page=N`, 10 per page). Pages 3–256 still unread (G0).
