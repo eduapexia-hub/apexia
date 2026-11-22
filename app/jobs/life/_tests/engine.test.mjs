@@ -68,18 +68,36 @@ test("validateProfile reports unknown preference slugs as warnings, not errors",
 
 // ---------------------------------------------------------------- misc-services (age + relaxation + qualification)
 const misc = (dob, extra = {}) => profile({ dob, highest_qualification: "graduate", ...extra });
-test("misc-services age: 44 on 01.01.2024 passes, 45 fails for general", () => {
-  assert.equal(ev("misc-services", misc("1980-01-01", { category: "general", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "pass");
-  assert.equal(ev("misc-services", misc("1979-01-01", { category: "general", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "fail");
+test("misc-services age: 44 on 01.01.2024 is CONFLICTING only for born 02.01.1979-01.01.1980; 45 fails for general", () => {
+  const age = (dob, extra = {}) => ev("misc-services", misc(dob, { category: "general", domicile: "wb", ...extra })).criteria.find((c) => c.criterion === "age");
+  assert.equal(age("1980-01-02").result, "pass", "43 on 01.01.2024: both readings allow it");
+  assert.equal(age("1980-01-01").result, "unknown", "44 on 01.01.2024: reading A allows, birth-date reading B excludes");
+  assert.equal(age("1979-01-02").result, "unknown", "44: the other end of the conflicting band");
+  assert.equal(age("1979-01-01").result, "fail", "45 on 01.01.2024: neither reading allows it");
+  assert.equal(age("2004-01-01").result, "pass", "20 on 01.01.2024: both readings allow it");
+  assert.equal(age("2004-01-02").result, "fail", "19 on 01.01.2024: neither reading allows it");
 });
 
-test("misc-services relaxation: SC/ST and OBC-NCL only for West Bengal domicile", () => {
-  const sc49wb = ev("misc-services", misc("1975-01-01", { category: "sc", domicile: "wb" }));
-  assert.equal(sc49wb.criteria.find((c) => c.criterion === "age").result, "pass");
-  const sc49other = ev("misc-services", misc("1975-01-01", { category: "sc", domicile: "other" }));
-  assert.equal(sc49other.criteria.find((c) => c.criterion === "age").result, "fail");
-  assert.equal(ev("misc-services", misc("1976-12-31", { category: "obc_ncl", domicile: "wb" })).criteria.find((c) => c.criterion === "age").result, "pass");
-  assert.equal(ev("misc-services", misc("1976-12-31", { category: "obc_ncl", domicile: "other" })).criteria.find((c) => c.criterion === "age").result, "fail");
+test("misc-services conflict is recorded as CONFLICTING with both readings and both quotations", () => {
+  const r = RULES.find((x) => x.id === "elig.misc-services.age");
+  assert.equal(r.verification, "CONFLICTING");
+  assert.equal(r.structured.readings.A_summary.max, 44);
+  assert.equal(r.structured.readings.B_explicit_dates.max, 43);
+  assert.equal(r.structured.readings.B_explicit_dates.born_from, "1980-01-02");
+  assert.match(r.text, /not more than 44 years as on 01\.01\.2024/);
+  assert.match(r.text, /born not earlier than 02\.01\.1980/);
+});
+
+test("misc-services relaxation: SC/ST and OBC-NCL only for West Bengal domicile (checked under both readings)", () => {
+  const age = (dob, cat, dom) => ev("misc-services", misc(dob, { category: cat, domicile: dom })).criteria.find((c) => c.criterion === "age").result;
+  // 49 on 01.01.2024 for SC of WB: reading A allows 44+5=49, reading B allows 43+5=48 -> conflict
+  assert.equal(age("1975-01-01", "sc", "wb"), "unknown");
+  // 48 on 01.01.2024 for SC of WB: both readings allow 48
+  assert.equal(age("1976-01-01", "sc", "wb"), "pass");
+  assert.equal(age("1975-01-01", "sc", "other"), "fail", "other-state SC is general");
+  // 46 on 01.01.2024 for OBC-NCL of WB: both readings allow 46 (A 47, B 46)
+  assert.equal(age("1977-12-31", "obc_ncl", "wb"), "pass");
+  assert.equal(age("1977-12-31", "obc_ncl", "other"), "fail");
 });
 
 test("misc-services PwBD upper limit is 45 regardless of domicile", () => {

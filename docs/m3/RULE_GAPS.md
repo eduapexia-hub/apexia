@@ -62,3 +62,8 @@ Full 35-exam accountability: `docs/m3/AUDIT_35.md` (readable) and `docs/m3/audit
 - G2 misc-services age (`elig.misc-services.age`): the same two-reading pattern, not yet flagged in the record. Not changed in this run. Owner decision needed.
 - Clerkship window: closing date extended to 1 Nov 2026 (PSC Announcement 26.10.2026). Closed on 19 Nov 2026.
 - Evidence: `docs/m3/campaign/psc_r6_2026-11-22.md`.
+
+## 2026-11-22 — Age conflicts modelled per condition (M3 directive, run 3)
+- G1 clerkship age (`elig.clerkship.age`): still CONFLICTING. Now modelled as two explicit readings (A summary 18–45; B birth dates 02.01.1979–01.01.2006 = 18–44). Result is CANNOT BE DETERMINED only for born 02.01.1978–01.01.1979. Verified against the PSC PDF text (fetch tool, 2026-11-22). The record carries no SHA-256 (original not retained).
+- G2 misc-services age (`elig.misc-services.age`): now recorded as CONFLICTING (was PARTIALLY VERIFIED with a single reading). Quotation: "Not below 20 years but not more than 44 years as on 01.01.2024 (i.e. born not earlier than 02.01.1980 and not later than 01.01.2004)." Readings A (20–44) and B (20–43) differ for born 02.01.1979–01.01.1980. The Important Announcement of 20.05.2026 restates "up to 44 years as on 01.01.2024" without the birth-date range and does not supersede Reading B. Result CANNOT BE DETERMINED for that band only. Owner decision no longer required for the engine (per directive); the Commission clarification remains open.
+- Relaxation (SC/ST +5, OBC-NCL +3, WB only; PwBD up to 45) is applied to each reading. Where the two readings differ after relaxation, the result is CANNOT BE DETERMINED.

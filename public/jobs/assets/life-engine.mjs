@@ -194,6 +194,48 @@ function evalAge(rule, profile) {
   return { result: "fail", reason: `You are ${age} on ${ref}; the upper limit is ${upper}.` };
 }
 
+// Age with explicit readings (M3 directive: never choose between conflicting readings of a notice).
+// Each reading is evaluated separately for the candidate's exact age on the reference date.
+//   every reading passes  -> pass (the conflict cannot change this result)
+//   every reading fails   -> fail
+//   readings disagree     -> unknown (CANNOT BE DETERMINED for this age band only)
+// Relaxation is applied to each reading's upper limit as the notice states it. A relaxation the candidate
+// may need but cannot be checked (category or domicile missing) gives 'missing', never a verdict.
+function evalAgeReadings(rule, profile) {
+  const s = rule.structured;
+  const ref = s.reference_date || rule.cycle?.reference_date || null;
+  if (!ref) return { result: "unknown", reason: `The age reference date for this cycle is not established (rule: ${s.reference}). Apexia will not assume the advertisement year.` };
+  if (!profile.dob) return { result: "missing", reason: "Add your date of birth to check this.", needs: "dob" };
+  const age = ageOn(profile.dob, ref);
+  const readings = Object.entries(s.readings);
+  const summary = readings.map(([, r]) => readingText(r)).join(" ; ");
+  let relaxNeeds = null;
+  const per = readings.map(([name, r]) => {
+    if (age < r.min) return { name, verdict: "fail", upper: r.max, notes: [] };      // relaxation never lowers the minimum
+    if (age <= r.max) return { name, verdict: "pass", upper: r.max, notes: [] };
+    const { upper, notes, relaxationUnknown } = upperLimitFor({ max: r.max, relaxation: s.relaxation || [] }, profile);
+    if (relaxationUnknown) relaxNeeds = relaxNeeds || (profile.category ? "domicile" : "category");
+    if (relaxationUnknown) return { name, verdict: "pending", upper: r.max, notes };
+    return { name, verdict: age <= upper ? "pass" : "fail", upper, notes };
+  });
+  if (relaxNeeds) return { result: "missing", reason: `You are ${age} on ${ref}. Add your ${relaxNeeds}: a relaxation of the upper age limit may apply.`, needs: relaxNeeds };
+  const passes = per.filter((p) => p.verdict === "pass");
+  const relNotes = [...new Set(per.flatMap((p) => p.notes))].join("; ");
+  if (passes.length === per.length) {
+    return { result: "pass", reason: `You are ${age} on ${ref}. Every reading of the notice allows this (${summary}).${relNotes ? " " + relNotes + "." : ""}` };
+  }
+  if (passes.length === 0) {
+    return { result: "fail", reason: `You are ${age} on ${ref}. No reading of the notice allows this (${summary}).` };
+  }
+  const passing = per.filter((p) => p.verdict === "pass").map((p) => p.name).join(", ");
+  return { result: "unknown", reason: `You are ${age} on ${ref}. The notice has two readings that differ for this age: ${summary}. Under the reading(s) ${passing} you are within the limit; under the other you are not. Apexia does not choose between them, so this is CANNOT BE DETERMINED until the official notice is clarified.` };
+}
+const readingText = (r) => {
+  const lim = `${r.min}–${r.max} years as on the reference date`;
+  if (r.born_from && r.born_to) return `${r.label}: ${lim}, i.e. born ${r.born_from} to ${r.born_to}`;
+  return `${r.label}: ${lim}`;
+};
+
 function evalPercent(rule, profile) {
   const s = rule.structured;
   const pgRank = QUAL_RANK.post_graduate;
@@ -250,10 +292,11 @@ export function evaluateRule(rule, profile) {
   if (rule.verification === "CANNOT BE DETERMINED" || rule.verification === "NOT PUBLISHED" || rule.verification === "NOT ACCESSIBLE" || !rule.structured) {
     return { ...base, result: "unknown", reason: rule.reason || "No verified structured criterion is available for this rule." };
   }
-  if (rule.verification === "CONFLICTING") return { ...base, result: "unknown", reason: "Sources conflict on this criterion; both values are shown in the record." };
+  if (rule.verification === "CONFLICTING" && !rule.structured.readings) return { ...base, result: "unknown", reason: "Sources conflict on this criterion; both values are shown in the record." };
   if (rule.structured.kind === "notice") return { ...base, result: "notice", reason: "Notice, not a criterion." };
   let out;
-  if (rule.structured.kind === "age") out = evalAge(rule, profile);
+  if (rule.structured.kind === "age" && rule.structured.readings) out = evalAgeReadings(rule, profile);
+  else if (rule.structured.kind === "age") out = evalAge(rule, profile);
   else if (rule.structured.kind === "percent_qualification") out = evalPercent(rule, profile);
   else if (rule.structured.kind === "qualification" || rule.structured.kind === "qualification_any") out = evalQualification(rule, profile);
   else out = { result: "unknown", reason: `Unsupported rule kind ${rule.structured.kind}.` };

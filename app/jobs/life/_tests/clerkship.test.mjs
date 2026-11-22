@@ -26,12 +26,24 @@ test("the clerkship rules are the two official ones and cite the 2024 advertisem
   }
 });
 
-test("age: CONFLICTING in the notice, so the result is CANNOT BE DETERMINED for every birth date", () => {
+test("age: CONFLICTING record; the result is CANNOT BE DETERMINED only inside the conflicting band (born 02.01.1978-01.01.1979)", () => {
   const r = rules.find((x) => x.id === "elig.clerkship.age");
   assert.equal(r.verification, "CONFLICTING");
-  for (const dob of ["2006-01-01", "2006-01-02", "1979-01-01", "1979-01-02", "1973-12-31", "1990-06-15"]) {
+  // Conflicting band: age 45 on 01.01.2024 under reading A, excluded by the birth-date range under reading B.
+  for (const dob of ["1978-01-02", "1978-06-15", "1979-01-01"]) {
     assert.equal(ageRes(profile({ dob, category: "general", domicile: "wb" })).result, "unknown", dob);
   }
+  // Outside the band both readings agree, so the result is determinate (condition-specific, not whole-exam).
+  assert.equal(ageRes(profile({ dob: "2006-01-01", category: "general", domicile: "wb" })).result, "pass");
+  assert.equal(ageRes(profile({ dob: "1979-01-02", category: "general", domicile: "wb" })).result, "pass");
+  assert.equal(ageRes(profile({ dob: "1990-06-15", category: "general", domicile: "wb" })).result, "pass");
+  assert.equal(ageRes(profile({ dob: "2006-01-02", category: "general", domicile: "wb" })).result, "fail");
+  assert.equal(ageRes(profile({ dob: "1978-01-01", category: "general", domicile: "wb" })).result, "fail");
+});
+
+test("age: a conflicting age band does not stop other criteria from deciding NOT ELIGIBLE", () => {
+  const res = E.evaluateExam(exam, profile({ dob: "1978-06-15", category: "general", domicile: "wb", highest_qualification: "below_madhyamik" }), ctx);
+  assert.equal(res.outcome, "NOT ELIGIBLE", "a verified failed qualification still decides the outcome");
 });
 
 test("age: both readings of the notice are recorded, not one silently chosen", () => {
