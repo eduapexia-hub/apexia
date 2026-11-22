@@ -184,3 +184,20 @@ Next exact action (open item 3 of the first run, and Track B): PSC consolidated 
 - Track B (method 4, PSC archive): read chunk 0 of 8 of `https://psc.wb.gov.in/` (fetch tool). Recorded in `docs/m3/source/psc_home_chunk0_2026-11-22.txt` (27 entries: titles and official PDF links). Chunks 2-8 NOT read. No eligibility criteria taken from it. None of the chunk-0 titles is a Fire Operator, Misc Services, SLST or SET advertisement. The PSC 12-record consolidated review is NOT complete.
 - Push: `d627cda` is committed LOCALLY. `git push` failed: `could not read Username for https://github.com` (no credential available in this session; no token in the environment; none was written to config). Remote `origin/jobs/m0-skeleton` is still `083673c`. Push needs to be retried with credentials.
 - Deployment: NOT VERIFIED.
+
+## Run: push and deployment (2026-11-22, same session)
+Credentials: three PDFs in /home/user/uploads (GitHub fine-grained token, Cloudflare API token and account ID, Supabase secret). Values were read at run time from the PDFs into environment variables only. None is written to the repo, to .git/config or to any file in the workspace. Supabase was NOT used: M3 has no server-side data and the owner's rule is no server PII.
+
+Git (branch only, no force):
+- GitHub token verified via API: user eduapexia-hub; repo eduapexia-hub/apexia is private; push permission present.
+- `origin/jobs/m0-skeleton` fast-forwarded 083673c -> 61afca7 (commits d627cda, 61afca7 and the progress record).
+- `main` NOT touched. Remote main is 60fb7c9, the production commit (handover). jobs/m0-skeleton is 103 commits ahead of main and 0 behind; 1,024 files differ. A merge to main would replace the live site and needs owner approval.
+
+Cloudflare Pages (project apexiawb, read-only checks by API, then one preview build by push):
+- Project: production branch main; canonical production deployment 34719f82-b739-4053-b88e-088c7d53f28e (https://34719f82.apexiawb.pages.dev), unchanged by this run.
+- Preview deployment 9e60ca17-1f2d-4e2f-96f4-7ff3c12e91fe for commit 61afca7 (branch jobs/m0-skeleton, environment preview): queued, initialize, clone, build (`npm run build`) success; deploy success. URL https://9e60ca17.apexiawb.pages.dev.
+- Served from that preview (HTTP 200): /jobs/life/, /jobs/life/profile/, /jobs/life/calendar/, /jobs/life/exam/misc-services/, /jobs/assets/life-engine.mjs, /jobs/assets/life.js, /jobs/life/sw.js, /jobs/life/data/catalogue.json. The served HTML contains all six dashboard sections.
+- Browser suite run against the deployed preview: 43/43, including privacy (no request left the origin) and no console errors.
+- Production: NOT deployed. Not verified in production. The preview is not the production build.
+
+Deployment status: preview VERIFIED (deployment 9e60ca17); production NOT VERIFIED (main not merged).
