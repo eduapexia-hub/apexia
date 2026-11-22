@@ -42,7 +42,7 @@ def in_section(page, heading, slug):
     return any(s["h"] == heading and slug in s["slugs"] for s in dash_sections(page))
 
 GOOD_PROFILE = {
-    "schema": "apexia.life.profile", "schema_version": 1, "dob": "1990-06-15",
+    "schema": "apexia.life.profile", "schema_version": 4, "dob": "1990-06-15", "bengali_ability": True, "nepali_mother_tongue": False, "exam_attempts": {},
     "domicile": "wb", "category": "general", "highest_qualification": "graduate",
     "graduation_percent": 62, "masters_percent": None, "has_masters": False,
     "pursuing_post_graduate": False, "pg_subject": "", "has_bed": True, "has_baed_or_bsced": False,
@@ -85,12 +85,14 @@ with sync_playwright() as p:
     page.fill("input[name=district]", "Bankura")
     page.select_option("select[name=ex_serviceman]", "false")
     page.select_option("select[name=ph_pwd]", "false")
+    page.select_option("select[name=bengali_ability]", "true")
+    page.select_option("select[name=nepali_mother_tongue]", "false")
     page.check("#pref-list input[value=misc-services]")
     page.click("#profile-form button[type=submit]")
     page.wait_for_function("document.querySelector('#life-status').textContent.includes('saved')", timeout=5000)
     stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')") or "null")
-    check("profile: saved to localStorage with schema v3 (current)",
-          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 3, stored and stored.get("schema_version"))
+    check("profile: saved to localStorage with schema v4 (current)",
+          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 4, stored and stored.get("schema_version"))
     check("profile: v2 inputs stored (gender, district, ex-serviceman, PH/PwD)",
           stored and stored.get("gender") == "female" and stored.get("district") == "Bankura"
           and stored.get("ex_serviceman") is False and stored.get("ph_pwd") is False, stored)
@@ -110,7 +112,7 @@ with sync_playwright() as p:
     bad = [l for l in links if not (l["href"].startswith("https://") or "legacy host" in l["text"])]
     check("journey: stage links present; every link is https or explicitly labelled legacy host", links and not bad, bad[:3])
     prep = page.evaluate("[...document.querySelectorAll('#journey li')].find(li => li.querySelector('h3')?.textContent === 'Prepare')?.innerText || ''")
-    check("journey: Prepare states that no official preparation page is recorded (no invented link)", "No official preparation or syllabus page is recorded" in prep, prep[:160])
+    check("journey: Prepare links only to the recorded Misc-services 13/2024 scheme PDF, and says the syllabus is not modelled", "Scheme and Syllabus" in prep and "Topic-level syllabus is not modelled" in prep, prep[:200])
     check("journey: closed window stated, not invented as open", "Applications closed on 2026-06-09" in journey, journey[:300])
 
     page.goto(f"{BASE}/jobs/life/")
@@ -172,8 +174,8 @@ with sync_playwright() as p:
         page.click("#export-btn")
     path = dl.value.path()
     exported = json.load(open(path))
-    check("export: downloads a JSON profile with schema v3 (current)",
-          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 3)
+    check("export: downloads a JSON profile with schema v4 (current)",
+          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 4)
 
     # 7. import a valid file (round trip) — confirm dialog accepted
     page.once("dialog", lambda d: d.accept())

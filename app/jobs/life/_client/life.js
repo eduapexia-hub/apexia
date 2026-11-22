@@ -157,12 +157,20 @@ function renderTimeline(profile) {
 }
 
 let FILTER = "all";
+// Recruitment-cycle state shown on every examination: what kind of advertisement the rules come from.
+function cycleText(r) {
+  const c = r.cycle;
+  if (!c) return "";
+  const adv = c.cycle?.advert_no ? ` (advertisement ${c.cycle.advert_no})` : "";
+  return `${c.label}${adv}`;
+}
 function renderList(results, profile) {
   const host = $("#exam-list");
   const rows = E.rankAll(results).filter((r) => FILTER === "all" || E.outcomeOf(r.verdict) === FILTER_OUTCOME[FILTER]);
   host.replaceChildren(...(profile ? [] : [el("p", { class: "life-note" }, "No profile yet: these are general rule statuses, not your verdicts.")]), el("ul", { class: "life-list" }, rows.map((r) => el("li", { class: "life-row" },
     el("div", {}, el("a", { href: `/jobs/life/exam/${r.slug}/` }, r.name), " ", verdictChip(r.verdict)),
     el("div", { class: "life-note" }, windowLine(r.window), r.coverage !== "RULE-BACKED" ? ` · Coverage: ${r.coverage}` : ""),
+    el("div", { class: "life-note" }, cycleText(r)),
     profile && r.missing.length ? el("div", { class: "life-note" }, `Add to check: ${r.missing.join(", ")}`) : null,
   ))));
   if (!rows.length) host.replaceChildren(el("p", {}, "No examination matches this filter."));
@@ -174,14 +182,25 @@ function fillForm(p) {
   for (const k of ["dob", "domicile", "category", "highest_qualification", "graduation_percent", "masters_percent", "pg_subject", "gender", "district", "bar_enrolment_date", "govt_service_years"]) {
     if (f.elements[k]) f.elements[k].value = p?.[k] ?? "";
   }
-  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "ex_serviceman", "ph_pwd", "law_degree"]) {
+  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "ex_serviceman", "ph_pwd", "law_degree", "bengali_ability", "nepali_mother_tongue"]) {
     if (f.elements[k]) f.elements[k].value = p?.[k] === true ? "true" : p?.[k] === false ? "false" : "";
   }
+  const att = p?.exam_attempts?.["judicial-service"];
+  if (f.elements.attempts_judicial) f.elements.attempts_judicial.value = Number.isInteger(att) ? String(att) : "";
   const prefs = $("#pref-list");
   if (prefs && !prefs.childElementCount) {
     prefs.replaceChildren(...CAT.exams.map((e) => el("label", { class: "life-pref" }, el("input", { type: "checkbox", value: e.slug, name: "preferences" }), " ", e.name)));
   }
   for (const cb of $$("#pref-list input")) cb.checked = !!p?.preferences?.includes(cb.value);
+}
+// Attempts are kept per examination. Only the Judicial Service field is on the form; other stored entries are kept.
+function attemptsFromForm(f) {
+  const prev = E.validateProfile(JSON.parse(localStorage.getItem(KEY) || "null") ?? {}, null).value?.exam_attempts || {};
+  const out = { ...prev };
+  const raw = f.elements.attempts_judicial.value;
+  if (raw === "") delete out["judicial-service"];
+  else out["judicial-service"] = Number(raw);
+  return out;
 }
 function readForm() {
   const f = $("#profile-form");
@@ -198,6 +217,8 @@ function readForm() {
     gender: str(f.elements.gender.value), district: str(f.elements.district.value),
     ex_serviceman: tri(f.elements.ex_serviceman.value), ph_pwd: tri(f.elements.ph_pwd.value),
     law_degree: tri(f.elements.law_degree.value), bar_enrolment_date: str(f.elements.bar_enrolment_date.value),
+    bengali_ability: tri(f.elements.bengali_ability.value), nepali_mother_tongue: tri(f.elements.nepali_mother_tongue.value),
+    exam_attempts: attemptsFromForm(f),
     govt_service_years: num(f.elements.govt_service_years.value),
     preferences: $$("#pref-list input:checked").map((i) => i.value),
     milestones: (E.validateProfile(JSON.parse(localStorage.getItem(KEY) || "null") ?? {}, null).value?.milestones) || {},
@@ -264,13 +285,19 @@ function renderExam(slug) {
   const syl = CAT.syllabus[slug] || null;
   const milestones = profile?.milestones || {};
   const box = $("#your-verdict .life-verdict-body");
+  // Cycle and legal status are shown whatever the profile says: they are facts about the examination, not the candidate.
+  const cycleNodes = [
+    el("p", { class: "life-note" }, `Recruitment cycle: ${result.cycle?.label || "No verified new advertisement"}${result.cycle?.cycle?.advert_no ? ` (advertisement ${result.cycle.cycle.advert_no})` : ""}. An eligibility result for a closed or unverified cycle is not an application today.`),
+    ...(result.window?.legal?.length ? [el("div", { class: "life-note" }, el("p", {}, "Legal proceedings recorded for this examination (not a determination of their current effect):"), el("ul", {}, result.window.legal.map((l) => el("li", {}, `${l.date} · ${l.kind === "court_order" ? `${l.authority}, ${l.case}: ${l.effect}` : l.reported} ${l.current_status}`))))] : []),
+  ];
   if (!profile) {
-    box.replaceChildren(
+    box.replaceChildren(...cycleNodes,
       el("p", {}, "No profile yet, so nothing about you has been checked. General rule status for this exam: ", verdictChip(result.verdict), "."),
       el("p", { class: "life-note" }, "Add your details on the profile page to see which criteria apply to you."));
   } else {
     // replaceChildren() turns null into the text "null", so empty entries are removed first.
     box.replaceChildren(...[
+      ...cycleNodes,
       el("p", {}, verdictChip(result.verdict), " ", el("span", { class: "life-note" }, `Coverage: ${result.coverage}`)),
       result.criteria.length ? el("ul", { class: "life-crits" }, result.criteria.map(criterionLine)) : el("p", {}, "No official eligibility rule is recorded for this exam, so no criterion can be checked."),
       result.missing.length ? el("p", {}, `Add to check: ${result.missing.join(", ")} (your profile page).`) : null,

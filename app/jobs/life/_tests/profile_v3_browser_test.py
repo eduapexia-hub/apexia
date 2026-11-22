@@ -36,7 +36,7 @@ with sync_playwright() as p:
     check("saved profile has law_degree true", stored and stored.get("law_degree") is True, str(stored))
     check("saved profile has enrolment date", stored and stored.get("bar_enrolment_date") == "2024-06-01")
     check("saved profile has govt years 3", stored and stored.get("govt_service_years") == 3)
-    check("schema_version is 3", stored and stored.get("schema_version") == 3)
+    check("schema_version is 4", stored and stored.get("schema_version") == 4)
 
     page.reload(); page.wait_for_selector("#profile-form")
     check("values survive reload (law_degree)", page.input_value('select[name="law_degree"]') == "true")

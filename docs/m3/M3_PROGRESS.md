@@ -309,3 +309,18 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Historical Fire Operator 15/2018, MVI 21/2018 and ICDS 08/2019 cycles: no open window. Test added.
 - Tests: unit 144/144. Browser 46/46; profile v3 12/12; offline PASS; accessibility-tree PASS; axe zero WCAG 2.2 AA violations, T12 p95 within 16 ms (local build).
 - Not done: PSC G0 pages 2–256 (fetch and direct route fail); Food SI and WBCS PDFs not re-retrieved; screen-reader and Android testing; production release. `main` unchanged at 7397cbf.
+
+## Run: senior-reviewed sources in the cycle-aware engine (2026-11-22)
+- Profile schema v4: bengali_ability, nepali_mother_tongue (Nepali exemption), exam_attempts (per exam, 0–20). v3→v4 migration keeps stored values.
+- Engine: `language` (Bengali with Nepali exemption) and `attempt_limit` (general 3; reserved 5 but categories not named, so unknown beyond 3) conditions; `cycleState` on every result (OPEN, UPCOMING, CLOSED, WINDOW_NOT_VERIFIED, NO_VERIFIED_CYCLE); window `legal` records passed through.
+- Cycles: every rule has a cycle id (misc-services-2024-13, wbcs-2024-08, wbjs-2024-09, clerkship-2024-12, food-si-2023-04, set-27-2025, wbssc-rules-2025-assistant-teacher, wbssc-rules-2025-upper-primary). Cycle status comes from windows, not hand-written labels.
+- Misc-services 13/2024: operative upper age 44 (amendment 20.05.2026); 39 superseded and kept as history; DOB-clause conflict limited to births 02.01.1979–01.01.1980; Lady EO restriction scoped to its post; window closed 09.06.2026, edit window closed 24.06.2026; scheme PDF linked on Prepare.
+- WBCS 08/2024: closing 17.12.2025; language rule with Nepali exemption; scheme PDF linked (unchanged).
+- Judicial 09/2024: law degree and advocate enrolment (07.12.2024) independent of graduate qualification; age 23–35 as on 07.12.2024; attempt limit; Bengali with Nepali exemption; window not verified.
+- Food SI 04/2023 (historical): Madhyamik; age 18–40 as on 01.01.2023 with relaxations; language; health and rural-tour condition unknown; window closed 20.09.2023. Court record on the window: order of 23.04.2024 in WPA 9071/2024 (stay until further orders), current effect NOT ESTABLISHED; later reported proceedings (05.10.2026) recorded as unverified and not used.
+- Clerkship 12/2024: retrieved document is an indicative advertisement (23.12.2024); age and qualification CANNOT BE DETERMINED; nothing borrowed from 2019 or 2023.
+- Historical cycles: Fire Operator 15/2018, MVI 21/2018, ICDS 08/2019, Audit & Accounts 09/2025 carry cycle notes; no window or application result is created from them.
+- Identity: KPS and Forest Service corroborated by the project syllabus registry; SAE-PSC identity is from the canonical list only (no corroboration found).
+- Coverage: 35 exams: 7 RULE-BACKED (WBCS, Judicial, Misc-services, Food SI and others as recorded), 16 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 4 DIRECTORY PATTERN ONLY, 1 NOT PUBLISHED.
+- Tests: unit 162/162 (new `v4_cycles.test.mjs`); browser 46/46; profile v3 and v4 browser checks pass; offline PASS; accessibility-tree PASS; axe zero WCAG 2.2 AA violations; T12 p95 within 16 ms.
+- Not done: PSC index pages (G0); Food SI and WBCS PDF binaries not retained (senior-reviewed extracts only, no SHA-256); screen-reader and Android testing; ranked-opportunity and syllabus UI beyond current; production release. `main` unchanged at 7397cbf.
