@@ -3,11 +3,10 @@
 # in apexia_synthesis/C4_PROBE_EGRESS.md. It reads public home pages only.
 name: apexia-probe
 
+# M3 (owner directive): the 219-host sweep is DISABLED. No push trigger and no
+# schedule. The job is gated off with `if: false`. To re-enable, the owner must
+# restore the `on:` block from commit 7397cbf and remove the job gate.
 on:
-  push:
-    paths:
-      - "probe/**"
-      - ".github/workflows/apexia-probe.yml"
   workflow_dispatch:
 
 permissions:
@@ -16,6 +15,7 @@ permissions:
 
 jobs:
   probe:
+    if: ${{ false }}   # disabled by M3 directive; see header comment
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
