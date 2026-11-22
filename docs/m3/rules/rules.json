@@ -320,6 +320,78 @@
     "sha256": "93c4c0b3fdd72081b56e9fd7b827bef038f995d9d667e1d78be877517b188eee"
    },
    "reason": "This is a recruitment prerequisite, not the eligibility to sit the Upper Primary TET. The TET's own eligibility is not in any retained source; the WBBPE host is not accessible."
+  },
+  {
+   "id": "elig.clerkship.age",
+   "exam_slug": "clerkship",
+   "criterion": "age",
+   "scope": "examination",
+   "cycle": {
+    "label": "Clerkship Examination, 2024",
+    "advert_no": "12/2024",
+    "issued_on": null,
+    "reference_date": "2024-01-01"
+   },
+   "text": "CONFLICTING within the notice. Reading A (summary): not below 18 and not more than 45 years as on 01.01.2024. Reading B (explicit dates in the same clause): born not earlier than 2nd January 1979 and not later than 1st January 2006. The two differ for everyone born from 2 January 1978 to 1 January 1979 (45 on 01.01.2024 under A, excluded under B). Apexia does not choose between them; the age result is CANNOT BE DETERMINED until the Commission clarifies or the candidate reads the notice. Ex-servicemen: relaxation by service period is not checked.",
+   "structured": {
+    "kind": "age",
+    "readings": {
+     "A_summary": {
+      "min": 18,
+      "max": 45,
+      "reference_date": "2024-01-01"
+     },
+     "B_explicit_dates": {
+      "born_from": "1979-01-02",
+      "born_to": "2006-01-01"
+     }
+    },
+    "relaxation_note": "SC/ST and OBC-NCL (West Bengal) and PwBD relaxations are stated in the notice but their base limit is itself in conflict; not applied.",
+    "unmodelled": [
+     "Ex-servicemen: upper limit relaxed by the period of service; not checked by Apexia."
+    ]
+   },
+   "verification": "CONFLICTING",
+   "source": {
+    "publisher": "West Bengal Public Service Commission",
+    "document": "Detailed Advertisement No. 12/2024 (Clerkship Examination, 2024)",
+    "url": "https://psc.wb.gov.in/Download?param1=CLERKSHIP2024.pdf&param2=advertisement",
+    "locator": "Clause 'AGE' and 'RELAXATION IN AGE LIMIT' (item 1 and item 2)",
+    "retained": false,
+    "read_via": "fetch tool (text)",
+    "note": "Official text read via the fetch tool on 2026-11-22; original not retained and no SHA-256, because the sandbox shell cannot reach psc.wb.gov.in. Re-verify by retaining the PDF."
+   }
+  },
+  {
+   "id": "elig.clerkship.qualification",
+   "exam_slug": "clerkship",
+   "criterion": "qualification",
+   "scope": "examination",
+   "cycle": {
+    "label": "Clerkship Examination, 2024",
+    "advert_no": "12/2024",
+    "issued_on": null,
+    "reference_date": "2024-01-01"
+   },
+   "text": "Passed the Madhyamik examination of the West Bengal Board of Secondary Education or its equivalent. Also: elementary knowledge of computer operation and typing at 20 words per minute in English or 10 words per minute in Bengali (option chosen at application; judged after Part-I and Part-II).",
+   "structured": {
+    "kind": "qualification",
+    "min_level": "madhyamik",
+    "unmodelled": [
+     "Computer knowledge and typing speed (20 wpm English or 10 wpm Bengali): not checked by Apexia; judged by the Commission.",
+     "Bengali knowledge test for candidates whose mother tongue is not Bengali or Nepali: not checked by Apexia."
+    ]
+   },
+   "verification": "PARTIALLY VERIFIED",
+   "source": {
+    "publisher": "West Bengal Public Service Commission",
+    "document": "Detailed Advertisement No. 12/2024 (Clerkship Examination, 2024)",
+    "url": "https://psc.wb.gov.in/Download?param1=CLERKSHIP2024.pdf&param2=advertisement",
+    "locator": "Table 'QUALIFICATIONS' (a) and (b)",
+    "retained": false,
+    "read_via": "fetch tool (text)",
+    "note": "Official text read via the fetch tool on 2026-11-22; original not retained, no SHA-256."
+   }
   }
  ]
 }

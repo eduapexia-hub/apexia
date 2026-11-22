@@ -213,3 +213,12 @@ Owner chose "Merge to main and deploy production" (ask_user, this session).
 - Supabase: not used (no server data in M3).
 
 Deployment status: production VERIFIED for HTTP and browser checks at deployment 544a80a6.
+
+## Run: clerkship rules from the official PSC notice, PSC R6 review (2026-11-22)
+Product: clerkship record now has official rules (`docs/m3/rules/rules.json`, `windows.json`, `coverage.json`): age (verification CONFLICTING, both readings recorded, result CANNOT BE DETERMINED), qualification Madhyamik (PARTIALLY VERIFIED), closing window 1 Nov 2026 (CLOSED). Typing and Bengali tests listed as unmodelled. Coverage: DIRECTORY PATTERN ONLY -> RULE-BACKED.
+Tests: `clerkship.test.mjs` 8/8; `node --test app/jobs/life/_tests/`: 115/115. Build: 38 pages, 11 rules, 6 windows, validation passed.
+Source: PSC home page chunks 0–7 read; whats_new index page 1 of 256 read; Clerkship Advt 12/2024 chunks 0–1 of 4; extension notice. R6 record: `docs/m3/campaign/psc_r6_2026-11-22.md` (12 PSC exams reviewed together). Open: index pages 2–256 (G0); misc-services age reading (G2, owner decision).
+Diagnosis (R4): psc.wb.gov.in resolves to 103.38.191.169; TCP 443 open; TLS ClientHello gets no ServerHello on the direct route (curl and openssl stall). Not bypassed.
+Defect found and fixed in this run: the exam page showed the text "null" in the criteria block whenever no criterion was missing (`replaceChildren()` receives `null` as text). Fixed in `life.js` (empty entries removed). Browser check added: "no stray 'null' text". Pre-existing on every exam page with no missing items.
+Browser suite: 44/44 (port 8790). Unit: node 115/115.
+Production: NOT changed in this run (main still 5e032b3). Branch preview only.

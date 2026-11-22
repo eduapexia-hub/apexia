@@ -1,523 +1,526 @@
 {
-  "schema": "apexia.m3.coverage/1",
-  "as_of": "2026-11-19",
-  "note": "One row per canonical exam in public/data/jobs/exams.json. States are as observed; NOT ACCESSIBLE and NOT ATTEMPTED are kept distinct.",
-  "exams": [
-    {
-      "exam_slug": "clerkship",
-      "name": "Clerkship Examination",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "coop-bank",
-      "name": "Co-operative Bank & Society Recruitment",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "municipal-mazdoor",
-      "name": "Conservancy Mazdoor (Municipalities)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "excise-constable",
-      "name": "Excise Constable Examination",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
-      "authority_hosts": [
-        "prb.wb.gov.in"
-      ],
-      "host_status": {
-        "prb.wb.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "fire-operator",
-      "name": "Fire Operator Examination",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "No current official advertisement located in the reachable official source (psc.wb.gov.in). Third-party pages and a past-cycle advertisement (15/2018) were found and not used.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "municipal-fso",
-      "name": "Food Safety Officer (Municipalities)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "gp-ps",
-      "name": "Gram Panchayat and Panchayat Samiti Recruitment",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "Official host not yet attempted.",
-      "authority_hosts": [
-        "dlsasouth24pgns.org",
-        "wbslsa.bangla.gov.in"
-      ],
-      "host_status": {
-        "dlsasouth24pgns.org": "NOT ATTEMPTED",
-        "wbslsa.bangla.gov.in": "NOT ATTEMPTED"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "wssc-group-cd",
-      "name": "Group C and Group D Recruitment (Schools)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "westbengalssc.com",
-        "old.westbengalssc.com"
-      ],
-      "host_status": {
-        "westbengalssc.com": "REACHABLE",
-        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "hc-groupd",
-      "name": "Group D / Process Server (High Court & District Courts)",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
-      "authority_hosts": [
-        "chc.formflix.org",
-        "calcuttahighcourt.gov.in"
-      ],
-      "host_status": {
-        "chc.formflix.org": "NOT ATTEMPTED",
-        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "hrb-services",
-      "name": "Health Services Recruitment (Competitive Exams & Merit)",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
-      "authority_hosts": [
-        "hrb.wb.gov.in",
-        "wbhrb.in"
-      ],
-      "host_status": {
-        "hrb.wb.gov.in": "NOT ACCESSIBLE",
-        "wbhrb.in": "FAILED 2026-11-19: single fetch attempt, fetch error; not retried"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "icds-supervisor",
-      "name": "ICDS Supervisor Examination",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "jail-warder",
-      "name": "Jail Warder Examination",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
-      "authority_hosts": [
-        "prb.wb.gov.in"
-      ],
-      "host_status": {
-        "prb.wb.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "hc-clerical",
-      "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
-      "authority_hosts": [
-        "chc.formflix.org",
-        "calcuttahighcourt.gov.in"
-      ],
-      "host_status": {
-        "chc.formflix.org": "NOT ATTEMPTED",
-        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "municipal-ja",
-      "name": "Junior Assistant / LDC (Municipalities)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "power-je",
-      "name": "Junior Engineer (WBSEDCL / WBSETCL)",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "wberc.gov.in",
-        "wbsedcl.in"
-      ],
-      "host_status": {
-        "wberc.gov.in": "NOT ATTEMPTED",
-        "wbsedcl.in": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "kps",
-      "name": "Krishi Prayukti Sahayak (KPS)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "hc-ldc",
-      "name": "LDC / Typist (High Court & District Courts)",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
-      "authority_hosts": [
-        "chc.formflix.org",
-        "calcuttahighcourt.gov.in"
-      ],
-      "host_status": {
-        "chc.formflix.org": "NOT ATTEMPTED",
-        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "misc-services",
-      "name": "Miscellaneous Services Recruitment Examination",
-      "coverage": "RULE-BACKED",
-      "reason": "Official rule records exist; see rules.json.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": [
-        "elig.misc-services.age",
-        "elig.misc-services.age.amendment",
-        "elig.misc-services.qualification"
-      ]
-    },
-    {
-      "exam_slug": "mvi",
-      "name": "Motor Vehicles Inspector Examination",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "wbmsc-services",
-      "name": "Municipal Services Recruitment (WBMSC)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "power-oe",
-      "name": "Office Executive (WBSEDCL / WBSETCL)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "wberc.gov.in",
-        "wbsedcl.in"
-      ],
-      "host_status": {
-        "wberc.gov.in": "NOT ATTEMPTED",
-        "wbsedcl.in": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "slst",
-      "name": "SLST (State Level Selection Test)",
-      "coverage": "RULE-BACKED",
-      "reason": "Official rule records exist; see rules.json.",
-      "authority_hosts": [
-        "westbengalssc.com",
-        "old.westbengalssc.com"
-      ],
-      "host_status": {
-        "westbengalssc.com": "REACHABLE",
-        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
-      },
-      "rule_ids": [
-        "elig.slst.age",
-        "elig.slst.qualification.ix_x",
-        "elig.slst.qualification.xi_xii"
-      ]
-    },
-    {
-      "exam_slug": "set",
-      "name": "State Eligibility Test (SET)",
-      "coverage": "RULE-BACKED",
-      "reason": "Official rule records exist; see rules.json.",
-      "authority_hosts": [
-        "wbcsc.org.in"
-      ],
-      "host_status": {
-        "wbcsc.org.in": "REACHABLE"
-      },
-      "rule_ids": [
-        "elig.set.qualification",
-        "elig.set.age"
-      ]
-    },
-    {
-      "exam_slug": "hc-steno",
-      "name": "Stenographer (High Court & District Courts)",
-      "coverage": "NOT ACCESSIBLE",
-      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
-      "authority_hosts": [
-        "chc.formflix.org",
-        "calcuttahighcourt.gov.in"
-      ],
-      "host_status": {
-        "chc.formflix.org": "NOT ATTEMPTED",
-        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "municipal-sae",
-      "name": "Sub-Assistant Engineer (Municipalities / KMC)",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "mscwb.org"
-      ],
-      "host_status": {
-        "mscwb.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "sae-psc",
-      "name": "Sub-Assistant Engineer Examination",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "food-si",
-      "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "upper-primary-tet",
-      "name": "Upper Primary TET",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "Only a recruitment prerequisite is retained (WBSSC Rules 2025 Sch. I-C: TET pass). The TET eligibility itself is not in any retained source; the WBBPE host is not accessible. Not a TET eligibility rule.",
-      "authority_hosts": [
-        "westbengalssc.com",
-        "old.westbengalssc.com"
-      ],
-      "host_status": {
-        "westbengalssc.com": "REACHABLE",
-        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
-      },
-      "rule_ids": [
-        "elig.upper-primary-tet.recruitment-pass"
-      ]
-    },
-    {
-      "exam_slug": "primary-tet",
-      "name": "WB Primary Teacher Eligibility Test (TET)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "wbbpe.wb.gov.in",
-        "wbbeprimary.org"
-      ],
-      "host_status": {
-        "wbbpe.wb.gov.in": "NOT ACCESSIBLE",
-        "wbbeprimary.org": "REACHABLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "wbcs",
-      "name": "WBCS (Executive) Examination",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "prb-constable",
-      "name": "WBP / KP Constable Examination",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "prb.wb.gov.in"
-      ],
-      "host_status": {
-        "prb.wb.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "prb-si",
-      "name": "WBP / KP Sub-Inspector Examination",
-      "coverage": "DIRECTORY PATTERN ONLY",
-      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
-      "authority_hosts": [
-        "prb.wb.gov.in"
-      ],
-      "host_status": {
-        "prb.wb.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "audit-accounts",
-      "name": "West Bengal Audit and Accounts Service Examination",
-      "coverage": "NOT PUBLISHED",
-      "reason": "Only an indicative advertisement is published; it contains no eligibility criteria.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "forest-service",
-      "name": "West Bengal Forest Service Examination",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    },
-    {
-      "exam_slug": "judicial-service",
-      "name": "West Bengal Judicial Service Examination",
-      "coverage": "NOT PUBLISHED",
-      "reason": "Only an indicative advertisement is published; it contains no eligibility criteria.",
-      "authority_hosts": [
-        "psc.wb.gov.in",
-        "wbpsc.gov.in"
-      ],
-      "host_status": {
-        "psc.wb.gov.in": "REACHABLE",
-        "wbpsc.gov.in": "NOT ACCESSIBLE"
-      },
-      "rule_ids": []
-    }
-  ]
+ "schema": "apexia.m3.coverage/1",
+ "as_of": "2026-11-19",
+ "note": "One row per canonical exam in public/data/jobs/exams.json. States are as observed; NOT ACCESSIBLE and NOT ATTEMPTED are kept distinct.",
+ "exams": [
+  {
+   "exam_slug": "clerkship",
+   "name": "Clerkship Examination",
+   "coverage": "RULE-BACKED",
+   "reason": "Official Detailed Advertisement 12/2024 read (age, qualification). Typing and Bengali tests are judged by the Commission and listed as unmodelled.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": [
+    "elig.clerkship.age",
+    "elig.clerkship.qualification"
+   ]
+  },
+  {
+   "exam_slug": "coop-bank",
+   "name": "Co-operative Bank & Society Recruitment",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "municipal-mazdoor",
+   "name": "Conservancy Mazdoor (Municipalities)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "excise-constable",
+   "name": "Excise Constable Examination",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
+   "authority_hosts": [
+    "prb.wb.gov.in"
+   ],
+   "host_status": {
+    "prb.wb.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "fire-operator",
+   "name": "Fire Operator Examination",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "No current official advertisement located in the reachable official source (psc.wb.gov.in). Third-party pages and a past-cycle advertisement (15/2018) were found and not used.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "municipal-fso",
+   "name": "Food Safety Officer (Municipalities)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "gp-ps",
+   "name": "Gram Panchayat and Panchayat Samiti Recruitment",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "Official host not yet attempted.",
+   "authority_hosts": [
+    "dlsasouth24pgns.org",
+    "wbslsa.bangla.gov.in"
+   ],
+   "host_status": {
+    "dlsasouth24pgns.org": "NOT ATTEMPTED",
+    "wbslsa.bangla.gov.in": "NOT ATTEMPTED"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "wssc-group-cd",
+   "name": "Group C and Group D Recruitment (Schools)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "westbengalssc.com",
+    "old.westbengalssc.com"
+   ],
+   "host_status": {
+    "westbengalssc.com": "REACHABLE",
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "hc-groupd",
+   "name": "Group D / Process Server (High Court & District Courts)",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+   "authority_hosts": [
+    "chc.formflix.org",
+    "calcuttahighcourt.gov.in"
+   ],
+   "host_status": {
+    "chc.formflix.org": "NOT ATTEMPTED",
+    "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "hrb-services",
+   "name": "Health Services Recruitment (Competitive Exams & Merit)",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+   "authority_hosts": [
+    "hrb.wb.gov.in",
+    "wbhrb.in"
+   ],
+   "host_status": {
+    "hrb.wb.gov.in": "NOT ACCESSIBLE",
+    "wbhrb.in": "FAILED 2026-11-19: single fetch attempt, fetch error; not retried"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "icds-supervisor",
+   "name": "ICDS Supervisor Examination",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "jail-warder",
+   "name": "Jail Warder Examination",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
+   "authority_hosts": [
+    "prb.wb.gov.in"
+   ],
+   "host_status": {
+    "prb.wb.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "hc-clerical",
+   "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+   "authority_hosts": [
+    "chc.formflix.org",
+    "calcuttahighcourt.gov.in"
+   ],
+   "host_status": {
+    "chc.formflix.org": "NOT ATTEMPTED",
+    "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "municipal-ja",
+   "name": "Junior Assistant / LDC (Municipalities)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "power-je",
+   "name": "Junior Engineer (WBSEDCL / WBSETCL)",
+   "coverage": "DIRECTORY PATTERN ONLY",
+   "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+   "authority_hosts": [
+    "wberc.gov.in",
+    "wbsedcl.in"
+   ],
+   "host_status": {
+    "wberc.gov.in": "NOT ATTEMPTED",
+    "wbsedcl.in": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "kps",
+   "name": "Krishi Prayukti Sahayak (KPS)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "hc-ldc",
+   "name": "LDC / Typist (High Court & District Courts)",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+   "authority_hosts": [
+    "chc.formflix.org",
+    "calcuttahighcourt.gov.in"
+   ],
+   "host_status": {
+    "chc.formflix.org": "NOT ATTEMPTED",
+    "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "misc-services",
+   "name": "Miscellaneous Services Recruitment Examination",
+   "coverage": "RULE-BACKED",
+   "reason": "Official rule records exist; see rules.json.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": [
+    "elig.misc-services.age",
+    "elig.misc-services.age.amendment",
+    "elig.misc-services.qualification"
+   ]
+  },
+  {
+   "exam_slug": "mvi",
+   "name": "Motor Vehicles Inspector Examination",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "wbmsc-services",
+   "name": "Municipal Services Recruitment (WBMSC)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "power-oe",
+   "name": "Office Executive (WBSEDCL / WBSETCL)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "wberc.gov.in",
+    "wbsedcl.in"
+   ],
+   "host_status": {
+    "wberc.gov.in": "NOT ATTEMPTED",
+    "wbsedcl.in": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "slst",
+   "name": "SLST (State Level Selection Test)",
+   "coverage": "RULE-BACKED",
+   "reason": "Official rule records exist; see rules.json.",
+   "authority_hosts": [
+    "westbengalssc.com",
+    "old.westbengalssc.com"
+   ],
+   "host_status": {
+    "westbengalssc.com": "REACHABLE",
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+   },
+   "rule_ids": [
+    "elig.slst.age",
+    "elig.slst.qualification.ix_x",
+    "elig.slst.qualification.xi_xii"
+   ]
+  },
+  {
+   "exam_slug": "set",
+   "name": "State Eligibility Test (SET)",
+   "coverage": "RULE-BACKED",
+   "reason": "Official rule records exist; see rules.json.",
+   "authority_hosts": [
+    "wbcsc.org.in"
+   ],
+   "host_status": {
+    "wbcsc.org.in": "REACHABLE"
+   },
+   "rule_ids": [
+    "elig.set.qualification",
+    "elig.set.age"
+   ]
+  },
+  {
+   "exam_slug": "hc-steno",
+   "name": "Stenographer (High Court & District Courts)",
+   "coverage": "NOT ACCESSIBLE",
+   "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+   "authority_hosts": [
+    "chc.formflix.org",
+    "calcuttahighcourt.gov.in"
+   ],
+   "host_status": {
+    "chc.formflix.org": "NOT ATTEMPTED",
+    "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "municipal-sae",
+   "name": "Sub-Assistant Engineer (Municipalities / KMC)",
+   "coverage": "DIRECTORY PATTERN ONLY",
+   "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+   "authority_hosts": [
+    "mscwb.org"
+   ],
+   "host_status": {
+    "mscwb.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "sae-psc",
+   "name": "Sub-Assistant Engineer Examination",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "food-si",
+   "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "upper-primary-tet",
+   "name": "Upper Primary TET",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "Only a recruitment prerequisite is retained (WBSSC Rules 2025 Sch. I-C: TET pass). The TET eligibility itself is not in any retained source; the WBBPE host is not accessible. Not a TET eligibility rule.",
+   "authority_hosts": [
+    "westbengalssc.com",
+    "old.westbengalssc.com"
+   ],
+   "host_status": {
+    "westbengalssc.com": "REACHABLE",
+    "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+   },
+   "rule_ids": [
+    "elig.upper-primary-tet.recruitment-pass"
+   ]
+  },
+  {
+   "exam_slug": "primary-tet",
+   "name": "WB Primary Teacher Eligibility Test (TET)",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "wbbpe.wb.gov.in",
+    "wbbeprimary.org"
+   ],
+   "host_status": {
+    "wbbpe.wb.gov.in": "NOT ACCESSIBLE",
+    "wbbeprimary.org": "REACHABLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "wbcs",
+   "name": "WBCS (Executive) Examination",
+   "coverage": "DIRECTORY PATTERN ONLY",
+   "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "prb-constable",
+   "name": "WBP / KP Constable Examination",
+   "coverage": "DIRECTORY PATTERN ONLY",
+   "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+   "authority_hosts": [
+    "prb.wb.gov.in"
+   ],
+   "host_status": {
+    "prb.wb.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "prb-si",
+   "name": "WBP / KP Sub-Inspector Examination",
+   "coverage": "DIRECTORY PATTERN ONLY",
+   "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+   "authority_hosts": [
+    "prb.wb.gov.in"
+   ],
+   "host_status": {
+    "prb.wb.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "audit-accounts",
+   "name": "West Bengal Audit and Accounts Service Examination",
+   "coverage": "NOT PUBLISHED",
+   "reason": "Only an indicative advertisement is published; it contains no eligibility criteria.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "forest-service",
+   "name": "West Bengal Forest Service Examination",
+   "coverage": "CANNOT BE DETERMINED",
+   "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  },
+  {
+   "exam_slug": "judicial-service",
+   "name": "West Bengal Judicial Service Examination",
+   "coverage": "NOT PUBLISHED",
+   "reason": "Only an indicative advertisement is published; it contains no eligibility criteria.",
+   "authority_hosts": [
+    "psc.wb.gov.in",
+    "wbpsc.gov.in"
+   ],
+   "host_status": {
+    "psc.wb.gov.in": "REACHABLE",
+    "wbpsc.gov.in": "NOT ACCESSIBLE"
+   },
+   "rule_ids": []
+  }
+ ]
 }

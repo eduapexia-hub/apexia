@@ -56,3 +56,9 @@ Full 35-exam accountability: `docs/m3/AUDIT_35.md` (readable) and `docs/m3/audit
 
 ---
 **Reconciliation note (added 2026-11-21, not a rewrite of the step-1 record above).** This file is the step-1 snapshot. The current register is `docs/m3/rules/coverage.json` (as of 2026-11-19) and `docs/m3/rules/rules.json`. In those files, `set`, `misc-services` and `slst` are RULE-BACKED, and this file's "no evidence" list is out of date for those exams. `set` is verified against the locally retained `docs/m3/notices/set-27-advt-2025.pdf` (SHA-256 matches). `judicial-service` and `audit-accounts` are NOT PUBLISHED (indicative advertisement only).
+
+## 2026-11-22 — PSC R6 review additions
+- G1 clerkship age (`elig.clerkship.age`): CONFLICTING within Advt 12/2024. Summary reading and explicit date reading differ for birth dates 2 Jan 1978–1 Jan 1979. Result CANNOT BE DETERMINED. Owner or Commission clarification needed.
+- G2 misc-services age (`elig.misc-services.age`): the same two-reading pattern, not yet flagged in the record. Not changed in this run. Owner decision needed.
+- Clerkship window: closing date extended to 1 Nov 2026 (PSC Announcement 26.10.2026). Closed on 19 Nov 2026.
+- Evidence: `docs/m3/campaign/psc_r6_2026-11-22.md`.

@@ -265,14 +265,15 @@ function renderExam(slug) {
       el("p", {}, "No profile yet, so nothing about you has been checked. General rule status for this exam: ", verdictChip(result.verdict), "."),
       el("p", { class: "life-note" }, "Add your details on the profile page to see which criteria apply to you."));
   } else {
-    box.replaceChildren(
+    // replaceChildren() turns null into the text "null", so empty entries are removed first.
+    box.replaceChildren(...[
       el("p", {}, verdictChip(result.verdict), " ", el("span", { class: "life-note" }, `Coverage: ${result.coverage}`)),
       result.criteria.length ? el("ul", { class: "life-crits" }, result.criteria.map(criterionLine)) : el("p", {}, "No official eligibility rule is recorded for this exam, so no criterion can be checked."),
       result.missing.length ? el("p", {}, `Add to check: ${result.missing.join(", ")} (your profile page).`) : null,
       result.unknown.length ? el("ul", { class: "life-note" }, result.unknown.map((u) => el("li", {}, u.reason))) : null,
       result.unverified.length ? el("ul", { class: "life-note" }, result.unverified.map((u) => el("li", {}, u))) : null,
       el("p", { class: "life-note" }, "Apexia's reading of the official rule, not a legal opinion. The official notice decides."),
-    );
+    ].filter((n) => n != null));
   }
   const journey = E.journey(exam, result, syl, milestones, E.istDate(new Date()));
   $("#journey").replaceChildren(...journey.map((s) => el("li", { class: `life-stage life-stage--${s.state}` },

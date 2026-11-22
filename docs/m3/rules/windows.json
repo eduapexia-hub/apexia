@@ -77,6 +77,20 @@
    },
    "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
    "kind": "application-window"
+  },
+  {
+   "id": "win.clerkship.2024",
+   "exam_slug": "clerkship",
+   "label": "Online application, Clerkship Examination 2024 (Advt 12/2024), closing date as extended",
+   "open": null,
+   "close": "2026-11-01",
+   "open_state": "NOT PUBLISHED",
+   "source": {
+    "publisher": "West Bengal Public Service Commission",
+    "url": "https://psc.wb.gov.in/Download?param1=An_20261025234341_Important_Announcement_extension_Clerkship.pdf&param2=advertisement",
+    "locator": "Closing date extended from 26 Oct 2026 to 1 Nov 2026 (Announcement dated 26.10.2026, No. 351/PSC(I))"
+   },
+   "verification": "PARTIALLY VERIFIED"
   }
  ]
 }

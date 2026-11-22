@@ -101,6 +101,8 @@ with sync_playwright() as p:
     page.wait_for_function("document.querySelector('#your-verdict .life-verdict-body .life-chip')", timeout=10000)
     verdict = page.inner_text("#your-verdict .life-verdict-body .life-chip")
     check("exam: misc-services shows the outcome ELIGIBLE for this profile", "ELIGIBLE" in verdict and "NOT" not in verdict, verdict)
+    vtext = page.inner_text("#your-verdict .life-verdict-body")
+    check("exam: no stray 'null' text in the criteria block", "null" not in vtext.split(), vtext[:200])
     journey = page.inner_text("#journey")
     check("journey: seven stages present in order",
           all(s in journey for s in ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Result", "Next step"]))
