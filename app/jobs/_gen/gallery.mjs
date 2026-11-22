@@ -66,7 +66,7 @@ export function renderGallery(root) {
     section("az", "A–Z rail (empty letters muted, not tappable)", C.azRail(letters, presentLetters, "gal-")),
     section("sheet", "Bottom sheet (native dialog; Esc; focus return)", C.bottomSheet({ id: "gal-sheet", title: "About this body", body: `<p>${C.countLine({ corpus: num("authorities.corpus"), added: num("authorities.research_added"), label: "bodies" })}</p>`, openerLabel: "Open the sheet" })),
     section("switch", "Shelf switcher (normal flow; not sticky, owner decision)", C.switcher({ items: [{ href: "/jobs/sites/#conducts", label: "Conduct exams" }, { href: "/jobs/sites/#publish", label: "Publish only" }], current: "/jobs/sites/#conducts" })),
-    section("pills", "Status pills (text and shape; never colour alone)", ["Open", "Closing soon", "Closed", "Cancelled", "Panel", C.NOT_PUBLISHED].map((l) => C.statusPill(l)).join(" ")),
+    section("pills", "Status pills (text and shape; never colour alone)", C.STATUS_VOCABULARY.map((l) => C.statusPill(l)).join(" ")),
     section("states", "Empty, skeleton, error, offline and stale states", [
       C.emptyState("No post in the database is linked to this examination."),
       fixture("skeleton", C.skeletonState("Loading the list"), "no real loading event in static data"),

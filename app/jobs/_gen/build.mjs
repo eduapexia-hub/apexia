@@ -138,7 +138,7 @@ const windowState = (v) => {
   const n = vacNotice.get(v.slug);
   if (!n) return null;
   if (v.kind === "application-window" && norm(n.memo) !== norm(v.notice_ref)) return null;
-  const key = { Open: "open", "Closing soon": "closing-soon", Closed: "closed", Cancelled: "cancelled", Panel: "panel" };
+  const key = { Open: "open", "Closing soon": "closing-soon", Closed: "closed", Cancelled: "cancelled", "Panel published": "panel" };
   return key[C.windowStatus(v, TODAY).label] ?? null;
 };
 
@@ -168,7 +168,7 @@ const letterOf = (name) => { const c = name.trim().charAt(0).toUpperCase(); retu
 const LETTERS = [...Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i))];
 
 const KIND_LABEL = { "application-window": "Application window", panel: "Panel", cancellation: "Cancellation" };
-const PILL = { open: ["pill--open", "Open"], "closing-soon": ["pill--closing", "Closing soon"], closed: ["pill--closed", "Closed"], cancelled: ["pill--cancelled", "Cancelled"], panel: ["pill--panel", "Panel"] };
+const PILL = { open: ["pill--open", "Open"], "closing-soon": ["pill--closing", "Closing soon"], closed: ["pill--closed", "Closed"], cancelled: ["pill--cancelled", "Cancelled"], panel: ["pill--panel", "Panel published"] };
 const pill = (state) => {
   const p = PILL[state];
   return p ? `<span class="pill ${p[0]}" data-state="${esc(state)}">${p[1]}</span>` : `<span class="tag">${esc(state)}</span>`;
@@ -255,6 +255,13 @@ ${js ? '<script src="/jobs/assets/search.js" defer></script>' : ""}${enh ? '<scr
   pagesWritten.push({ file, html });
 }
 
+// Notices linked to an examination through its posts (vacancy_post). Only database links are used; none is guessed.
+const examNotices = (slug) => {
+  const posts = new Set(REL.exam_post.filter((r) => r.exam_slug === slug).map((r) => r.post_slug));
+  const vs = new Set(REL.vacancy_post.filter((r) => posts.has(r.post_slug)).map((r) => r.vacancy_slug));
+  return REL.vacancy.filter((v) => vs.has(v.slug)).sort((a, b) => String(a.deadline ?? "9999").localeCompare(String(b.deadline ?? "9999")));
+};
+const LIFE_LINK = (slug, name) => `<a href="/jobs/life/exam/${esc(slug)}/">Check your eligibility for ${esc(name)} in the Life Engine</a>`;
 // ---------------------------------------------------------------- row components
 function authRow(a) {
   return C.authorityRow({ slug: a.slug, name: a.name, category: a.category, host: a.host, roles: a.roles.split(",").map((t) => t.trim()).filter(Boolean), sourceUrl: a.source_url, roleLabels: ROLE_LABEL, officialLinkHtml: (u) => officialLink(u) });
@@ -422,7 +429,7 @@ ${site}
   ${a.host ? `<dt>Website</dt><dd>${esc(a.host)}</dd>` : ""}
   ${basis ? `<dt>Conducts exams</dt><dd>Yes: ${esc(basis)}</dd>` : ""}
 </dl>
-${C.contactBlock({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source })}
+${C.contactBlock({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source, name: a.name })}
 ${exams.length ? `<h2>Examinations run (${exams.length})</h2><ul class="jb-list">${exams.map((e) => `<li class="jb-row">${examLink(e.slug)}</li>`).join("")}</ul>` : ""}
 ${regs.length ? `<h2>Registers</h2><ul class="jb-list">${regs.map((t) => `<li class="jb-row">${esc(t)}</li>`).join("")}</ul>` : ""}
 ${vacs.length ? `<h2>Notices and windows (${vacs.length})</h2>${vacs.map((v) => vacCard(v)).join("")}` : ""}
@@ -449,6 +456,14 @@ function vacCard(v) {
 
 // ---------------------------------------------------------------- EXAMS
 const examConductors = (slug) => REL.exam_authority.filter((r) => r.exam_slug === slug).map((r) => authBy.get(r.authority_slug)).sort(byName);
+function examLetterGroups(list, idPrefix) {
+  const groups = new Map();
+  for (const e of list) { const L = letterOf(e.name); if (!groups.has(L)) groups.set(L, []); groups.get(L).push(e); }
+  const rail = C.azRail(LETTERS.concat(["#"]), new Set(groups.keys()), idPrefix);
+  const sections = [...groups.keys()].sort((x, y) => (x === "#" ? 1 : y === "#" ? -1 : x.localeCompare(y))).map((L) =>
+    `<h2 class="jb-letter" id="${idPrefix}${L}">${L} <span class="jb-sub">(${groups.get(L).length})</span></h2><ul class="jb-list">${groups.get(L).map((e) => C.examRow({ slug: e.slug, name: e.name, bodies: examConductors(e.slug).length })).join("")}</ul>`).join("");
+  return rail + sections;
+}
 const examPosts = (slug) => REL.exam_post.filter((r) => r.exam_slug === slug).map((r) => postBy.get(r.post_slug)).sort(byName);
 layout({
   file: "exams/index.html",
@@ -458,7 +473,7 @@ layout({
   crumbs: [["/jobs/exams/", "Examinations"]],
   current: "/jobs/exams/",
   lead: `${E.length} examinations, A to Z. Each page shows its stages and subjects as the corpus states them.`,
-  body: `<ul class="jb-list">${[...E].sort((a, b) => a.name.localeCompare(b.name, "en")).map((e) => C.examRow({ slug: e.slug, name: e.name, bodies: examConductors(e.slug).length })).join("")}</ul>`,
+  body: examLetterGroups([...E].sort((a, b) => a.name.localeCompare(b.name, "en")), "exam-"),
 });
 for (const e of E) {
   const conductors = examConductors(e.slug);
@@ -479,6 +494,10 @@ for (const e of E) {
 <h2>Stages, subjects and posts</h2>
 ${variants}
 <p class="jb-sub">The database holds no official link for the examination itself. The official site of the body that runs it is linked above.</p>
+<h2>Eligibility and preparation</h2>
+<p>${LIFE_LINK(e.slug, e.name)}. The Life Engine works out eligibility from the official rules recorded for the current recruitment cycle, using only the profile you keep on this device.</p>
+<h2>Recruitment notices and application windows</h2>
+${examNotices(e.slug).length ? `<ul class="jb-list">${examNotices(e.slug).map((v) => `<li class="jb-row"><a class="jb-name" href="/jobs/vacancy/${esc(v.slug)}/">${esc(v.title)}</a> ${C.statusPill(C.windowStatus(v, TODAY).label)}</li>`).join("")}</ul>` : `<p class="jb-empty">No recruitment notice is linked to this examination in the database, so none is shown against it. Published notices are on <a href="/jobs/notices/">the notices page</a>.</p>`}
 <h2>Posts linked in the database (${posts.length})</h2>
 ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a class="jb-name" href="/jobs/post/${esc(p.slug)}/">${esc(p.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No post in the database is linked to this examination.</p>`}
 `;
@@ -538,7 +557,7 @@ for (const p of P) {
 <h2>Bodies (${auths.length})</h2>
 ${auths.length ? `<ul class="jb-list">${auths.map((a) => `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(a.slug)}/">${esc(a.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No body is linked to this post in the database.</p>`}
 <h2>Examinations (${exams.length})</h2>
-${exams.length ? `<ul class="jb-list">${exams.map((e) => `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(e.slug)}/">${esc(e.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No examination is linked to this post in the database.</p>`}
+${exams.length ? `<ul class="jb-list">${exams.map((e) => `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(e.slug)}/">${esc(e.name)}</a> · ${LIFE_LINK(e.slug, e.name)}</li>`).join("")}</ul>` : `<p class="jb-empty">No examination is linked to this post in the database, so no eligibility check is offered for it.</p>`}
 `;
   layout({
     file: `post/${p.slug}/index.html`,

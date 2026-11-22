@@ -19,6 +19,8 @@ function buildFixture() {
   rmSync(FIX, { recursive: true, force: true });
   mkdirSync(join(FIX, "public/data/jobs"), { recursive: true });
   for (const f of readdirSync(join(REPO, "public/data/jobs"))) copyFileSync(join(REPO, "public/data/jobs", f), join(FIX, "public/data/jobs", f));
+  mkdirSync(join(FIX, "public"), { recursive: true });
+  copyFileSync(join(REPO, "public/robots.txt"), join(FIX, "public/robots.txt")); // the feeds step reads robots.txt for the sitemap
   symlinkSync(join(REPO, "app"), join(FIX, "app"));
   symlinkSync(join(REPO, "docs"), join(FIX, "docs")); // NUMBERS.json is read (read-only) by the build gates
   const A = JSON.parse(readFileSync(join(FIX, "public/data/jobs/authorities.json"), "utf8"));

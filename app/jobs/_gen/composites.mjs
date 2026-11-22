@@ -13,15 +13,19 @@ export const CLOSING_DAYS = 7;
 const dayNumber = (iso) => Math.floor(Date.parse(`${iso}T00:00:00Z`) / 86400000);
 /** @param {{kind:string, deadline:string|null}} v @param {string} today ISO yyyy-mm-dd (Asia/Kolkata) */
 export function windowStatus(v, today) {
-  if (v.kind !== "application-window") return { kind: v.kind, label: v.kind === "panel" ? "Panel" : "Cancelled", deadline: null };
-  if (!v.deadline) return { kind: "application-window", label: NOT_PUBLISHED, deadline: null };
+  if (v.kind !== "application-window") return { kind: v.kind, label: v.kind === "panel" ? "Panel published" : "Cancelled", deadline: null };
+  // A window whose closing date is not stated is "Date awaited" (Blueprint M2a vocabulary), never "Open".
+  if (!v.deadline) return { kind: "application-window", label: "Date awaited", deadline: null };
   const left = dayNumber(v.deadline) - dayNumber(today);
   if (left < 0) return { kind: "application-window", label: "Closed", deadline: v.deadline };
   if (left <= CLOSING_DAYS) return { kind: "application-window", label: "Closing soon", deadline: v.deadline };
   return { kind: "application-window", label: "Open", deadline: v.deadline };
 }
 
-const PILL_CLASS = { Open: "pill--open", "Closing soon": "pill--closing", Closed: "pill--closed", Cancelled: "pill--cancelled", Panel: "pill--panel", [NOT_PUBLISHED]: "pill--closed" };
+// The ten status states of the Blueprint (M2a). A state is shown only when the record states it;
+// Reported, Extended, Corrigendum and Postponed have no source field in the current data, so no page shows them yet.
+export const STATUS_VOCABULARY = ["Open", "Closing soon", "Date awaited", "Closed", "Cancelled", "Panel published", "Reported", "Extended", "Corrigendum", "Postponed"];
+const PILL_CLASS = { Open: "pill--open", "Closing soon": "pill--closing", "Date awaited": "pill--awaited", Closed: "pill--closed", Cancelled: "pill--cancelled", "Panel published": "pill--panel", Reported: "pill--reported", Extended: "pill--extended", Corrigendum: "pill--corrigendum", Postponed: "pill--postponed", [NOT_PUBLISHED]: "pill--closed" };
 /** Status pill: text + shape (never colour alone; M2-T2). */
 export const statusPill = (label) => `<span class="pill ${PILL_CLASS[label] ?? "pill--closed"}" data-state="${esc(label)}">${esc(label)}</span>`;
 export const tag = (t) => `<span class="tag">${esc(t)}</span>`;
@@ -76,11 +80,12 @@ export function noticeCard({ slug, title, memo, state, deadline, kind, authority
   <dl class="jb-facts"><dt>Status</dt><dd>${statusPill(state.label)}</dd>${kind === "application-window" ? `<dt>Deadline</dt><dd>${orNotPublished(deadline)}</dd>` : ""}<dt>Memo</dt><dd>${orNotPublished(memo)}</dd><dt>Body</dt><dd><a href="${esc(authorityHref)}">${esc(authorityName)}</a></dd></dl></article>`;
 }
 /** Contact block (RL5): PUBLISHED shows the published fields; every other stored state renders nothing. */
-export function contactBlock({ state, phone, email, address, source }) {
+// AGENT DECISION (owner brief, M4 §4C "the four defined states"): the accepted X7 contract is followed.
+// It supersedes lead ruling RL5 for these two states, which rendered nothing. Logged in docs/m4/M4_ACCEPTANCE_REGISTER.md.
+export function contactBlock({ state, phone, email, address, source, name }) {
   if (state === "NOT-YET-READ") return "";
-  // RL5 (lead ruling): contacts show PUBLISHED data only. Any other state shows nothing here; the page's
-  // "Open the official site" link (the only other contact element) is rendered by the page itself.
-  if (state === "NAMED-NO-URL" || state === "PAGE-READ-NONE-FOUND") return "";
+  if (state === "PAGE-READ-NONE-FOUND") return `<h2>Contact</h2><p>Not published on the page.</p>`;
+  if (state === "NAMED-NO-URL") return `<h2>Contact</h2><p>${esc(name || "This body")} is named in the corpus without a web address, so Apexia shows no contact details for it.</p>`;
   if (state === "PUBLISHED") {
     const rows = [["Phone", phone], ["Email", email], ["Address", address]].filter(([, v]) => v);
     return `<h2>Published contact</h2><dl class="jb-facts">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>${source ? `<p class="jb-sub">Source: ${esc(source)}</p>` : ""}`;
