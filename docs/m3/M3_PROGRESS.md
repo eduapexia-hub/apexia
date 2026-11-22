@@ -279,3 +279,10 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Search route (site:psc.wb.gov.in web search, then fetch of the PDF URL) found: misc-services 25.04.2026 version (39), WBCS 08/2024 detailed advertisement (window closed 23 Dec 2025), MVI indicative 17/2024 and 18/2024, Food-SI 04/2023 (stay recorded), Fire Operator 15/2018 results, Forest 14/2018 results, AE 13/2020 and 15/2022.
 - Fetch FAILED after retry: WBCS 08/2024 PDF; Food-SI 04/2023 PDF. Recorded as NOT ACCESSIBLE, not inferred.
 - Record: docs/m3/campaign/psc_r7_search_2026-11-22.md. Open: G0 for remaining exams; WBCS and Food-SI criteria.
+
+## Run: senior-rule boundary tests and repository check (2026-11-22)
+- Added `app/jobs/life/_tests/senior_rules.test.mjs` (21 tests): WBCS per-group age and cutoffs, Group B height as unknown, relaxations, Judicial age/law/enrolment/govt-service, Misc-services chronology and Lady EO as context, profile v2→v3 migration and v3 validation. Result: 21/21.
+- Full unit suite `node --test app/jobs/life/_tests/`: 138/138. Build `node app/jobs/life/_gen/build-life.mjs`: exit 0 (38 pages, 21 rules, 7 windows).
+- BLOCKED: `/home/user/work/apexia_repo` has no `.git` directory (none found under /home/user). The uncommitted engine v3, choice-set, rule and window changes are present in the working tree and verified by the tests above.
+- BLOCKED: the GitHub token from the uploaded PDF returns `401 Bad credentials` on the GitHub API (both `Bearer` and `token` schemes). Clone and fetch were not possible. No commit, push or deploy was made in this run.
+- Next: owner to supply a valid GitHub token (or confirm the canonical repository location). Then restore `.git` from origin `jobs/m0-skeleton` (head expected `a755b20`) without touching the working tree, confirm the uncommitted diff, commit in increments, and push.
