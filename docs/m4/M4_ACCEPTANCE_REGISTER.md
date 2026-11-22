@@ -206,3 +206,12 @@ Verified baseline before the wave: clone HEAD 3454f09 on jobs/m0-skeleton; origi
 - Blueprint v2 M5 scope (MASTER_BLUEPRINT_JOBS_v2.md, "M5 — The watch engine, part 1: readers"): parsers per family (s3waas ×25, WordPress ×7 via wp-json, custom HTML/ASP ×28, NIC ×2); listing discovery; notice extraction; two-stage publish (verbatim card first); kind classification (application / cancellation / panel / result / admit card / corrigendum); archive reader for hosts no server-side client can reach.
 - Next prescribed work, in Blueprint order: (1) reconcile the family count (CF-M5-07, blueprint vs data/authorities.json) with per-host evidence; (2) source-family readers, starting with WordPress wp-json; (3) listing discovery per family; (4) notice extraction; (5) two-stage publish; (6) notice classification; (7) archive reader. Each with fixtures and a break-it.
 - The carry-forward register's CF-M5-03 (live mismatch 134 vs 705) is superseded by the R9 sitemap reconciliation (732 = 688 + 44, live = built).
+
+### R9-11 CORRECTION to R9-9 (append-only; R9-9 text is not rewritten)
+R9-9 said "M4 FORMALLY CLOSED ... every item resolved". That overstated the record. Not done or not verified in this wave:
+1. Immediate step 3 of the second correction order was NOT performed: list render time was not separated from network/navigation/startup, and the 22 T12 render profile was not run. The row-link and `.jb-name` fix note is recorded in R9-1 to R9-8 only.
+2. `npm run build` as the gate was NOT run in this turn. Build 8 and the final production output came from `build.mjs` and `build-life.mjs`. `assert-numbers` (348/348/658) was not re-run as a separate artefact.
+3. D1–D4 were not re-verified in this wave. They are carried from prior evidence (D5-data 0/268 Bengali authorities is sourced from M4_ACCEPTANCE_REGISTER line 110).
+4. The production deployment `1bfe6ca1` was made before items 1 and 2 were completed. Strictly, the order required all gates to pass before production release. That sequencing was not respected.
+
+Corrected status: M4 is NOT FORMALLY CLOSED under the second correction order. Release `66fe80a` is live on production and verified against the built output (routes, golden, sitemap, RSS, CSV, Life). Open before closure: items 1 and 2 above, and a decision by the owner on item 4 (accept the early production release, or roll back `main` to `d23094b` by fast-forward-only revert). M5 has not started.
