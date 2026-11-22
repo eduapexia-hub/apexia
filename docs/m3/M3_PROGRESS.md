@@ -222,3 +222,8 @@ Diagnosis (R4): psc.wb.gov.in resolves to 103.38.191.169; TCP 443 open; TLS Clie
 Defect found and fixed in this run: the exam page showed the text "null" in the criteria block whenever no criterion was missing (`replaceChildren()` receives `null` as text). Fixed in `life.js` (empty entries removed). Browser check added: "no stray 'null' text". Pre-existing on every exam page with no missing items.
 Browser suite: 44/44 (port 8790). Unit: node 115/115.
 Production: NOT changed in this run (main still 5e032b3). Branch preview only.
+Branch preview: deployment d4817c60 (commit a81f0af, branch jobs/m0-skeleton): build and deploy success. Browser suite on https://d4817c60.apexiawb.pages.dev: 44/44, privacy and console pass.
+
+Unreviewed commit on main (NOT made by this run): `7397cbf` "C4: third-egress probe result", author apexia-probe-bot, 06:23 UTC. It adds `probe/gh_probe.py`, `probe/hosts.txt` (219 hosts) and `probe/out/results.*` on top of 5e032b3. The script runs a concurrent GET sweep (thread pool) over the 219 hosts, with a fixed User-Agent and certificate verification not disabled. It was built into production as deployment a8144168 (success). Production still serves the Life build (HTTP 200 on /jobs/life/exam/clerkship/). Not reverted: a revert is a production change and needs the owner's decision. The campaign rule is host-grouped, no polling, and no repeated hits on inaccessible hosts; the sweep conflicts with that rule and needs owner review.
+
+Production state: main = 7397cbf (probe commit on top of the Life release 5e032b3). Clerkship rules and the null fix are on the branch only (a81f0af), not on main.
