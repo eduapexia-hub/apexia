@@ -171,10 +171,10 @@ function renderList(results, profile) {
 // ---------------------------------------------------------------- profile form
 function fillForm(p) {
   const f = $("#profile-form");
-  for (const k of ["dob", "domicile", "category", "highest_qualification", "graduation_percent", "masters_percent", "pg_subject", "gender", "district"]) {
+  for (const k of ["dob", "domicile", "category", "highest_qualification", "graduation_percent", "masters_percent", "pg_subject", "gender", "district", "bar_enrolment_date", "govt_service_years"]) {
     if (f.elements[k]) f.elements[k].value = p?.[k] ?? "";
   }
-  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "ex_serviceman", "ph_pwd"]) {
+  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "ex_serviceman", "ph_pwd", "law_degree"]) {
     if (f.elements[k]) f.elements[k].value = p?.[k] === true ? "true" : p?.[k] === false ? "false" : "";
   }
   const prefs = $("#pref-list");
@@ -197,6 +197,8 @@ function readForm() {
     pg_subject: f.elements.pg_subject.value, has_bed: tri(f.elements.has_bed.value), has_baed_or_bsced: tri(f.elements.has_baed_or_bsced.value),
     gender: str(f.elements.gender.value), district: str(f.elements.district.value),
     ex_serviceman: tri(f.elements.ex_serviceman.value), ph_pwd: tri(f.elements.ph_pwd.value),
+    law_degree: tri(f.elements.law_degree.value), bar_enrolment_date: str(f.elements.bar_enrolment_date.value),
+    govt_service_years: num(f.elements.govt_service_years.value),
     preferences: $$("#pref-list input:checked").map((i) => i.value),
     milestones: (E.validateProfile(JSON.parse(localStorage.getItem(KEY) || "null") ?? {}, null).value?.milestones) || {},
   };
@@ -222,7 +224,7 @@ function bindProfilePage() {
     const s = loadStored();
     if (s.state !== "ok") { showMessages(["There is no valid profile to export. Save one first."], "error"); return; }
     const blob = new Blob([JSON.stringify(s.profile, null, 2)], { type: "application/json" });
-    const a = el("a", { href: URL.createObjectURL(blob), download: "apexia-life-profile-v2.json" });
+    const a = el("a", { href: URL.createObjectURL(blob), download: "apexia-life-profile-v3.json" });
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     showMessages(["Exported. The file is on your device only."]);

@@ -89,8 +89,8 @@ with sync_playwright() as p:
     page.click("#profile-form button[type=submit]")
     page.wait_for_function("document.querySelector('#life-status').textContent.includes('saved')", timeout=5000)
     stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')") or "null")
-    check("profile: saved to localStorage with schema v2 (current)",
-          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 2, stored and stored.get("schema_version"))
+    check("profile: saved to localStorage with schema v3 (current)",
+          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 3, stored and stored.get("schema_version"))
     check("profile: v2 inputs stored (gender, district, ex-serviceman, PH/PwD)",
           stored and stored.get("gender") == "female" and stored.get("district") == "Bankura"
           and stored.get("ex_serviceman") is False and stored.get("ph_pwd") is False, stored)
@@ -172,8 +172,8 @@ with sync_playwright() as p:
         page.click("#export-btn")
     path = dl.value.path()
     exported = json.load(open(path))
-    check("export: downloads a JSON profile with schema v2 (current)",
-          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 2)
+    check("export: downloads a JSON profile with schema v3 (current)",
+          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 3)
 
     # 7. import a valid file (round trip) — confirm dialog accepted
     page.once("dialog", lambda d: d.accept())

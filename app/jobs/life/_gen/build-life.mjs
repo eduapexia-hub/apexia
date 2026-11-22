@@ -222,7 +222,7 @@ shell({
   lead: "Stored only in this browser. Export it as a file to keep a copy or move it to another device. Leave any field blank if you do not want to share it; Apexia will then say what is missing.",
   script: true,
   body: `
-<form id="profile-form" class="life-card" aria-labelledby="pf-h">
+<form id="profile-form" class="life-card" aria-labelledby="pf-h" novalidate>
   <h2 id="pf-h">Eligibility details</h2>
   <div class="life-grid">
     <label>Date of birth <input type="date" name="dob" autocomplete="bday"></label>
@@ -240,6 +240,9 @@ shell({
     <label>Master's subject <input type="text" name="pg_subject" maxlength="80"></label>
     <label>B.Ed (NCTE recognised) <select name="has_bed"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
     <label>B.A.Ed or B.Sc.Ed <select name="has_baed_or_bsced"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+    <label>Law degree (LL.B. or equivalent) <select name="law_degree"><option value="">Not stated</option><option value="true">Yes</option><option value="false">No</option></select></label>
+    <label>Advocate enrolment date (Judicial Service) <input type="date" name="bar_enrolment_date"></label>
+    <label>Years of government service (0–60) <input type="number" name="govt_service_years" min="0" max="60" step="1"></label>
   </div>
   <fieldset class="life-prefs"><legend>Examinations you are interested in (optional)</legend><div id="pref-list"></div></fieldset>
   <p><button type="submit" class="life-btn">Save on this device</button></p>
