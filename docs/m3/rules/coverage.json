@@ -275,7 +275,8 @@
         "elig.misc-services.qualification",
         "elig.misc-services.lady-eo-restriction",
         "elig.misc-services.language"
-      ]
+      ],
+      "post_note": "The reviewed advertisement 13/2024 states 19 post categories (senior-developer review). The project list shown above has a different count. The two are not reconciled, and no post-level result is shown beyond the post-specific restriction."
     },
     {
       "exam_slug": "mvi",

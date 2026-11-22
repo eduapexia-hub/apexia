@@ -289,7 +289,17 @@ for (const e of exams) {
   const patHtml = pats.length ? `<section class="life-card" aria-labelledby="pat-h"><h2 id="pat-h">Corpus directory pattern (context only)</h2><p class="life-note">A general pattern from the corpus directory. It varies by advertisement and is never used as a verdict for a post.</p><ul>${pats.map((p) => `<li>${esc(p.designation)}: qualification ${esc(p.qualification)}; age ${esc(p.age)}${p.status ? ` <strong>(${esc(p.status)}: ${esc(p.age_conflict || "")})</strong>` : ""}. <span class="life-note">${esc(p.source_locator)}</span></li>`).join("")}</ul></section>` : "";
   const winHtml = win.length ? `<ul>${win.map((w) => `<li>${esc(w.label)}: closes ${esc(w.close || "not published")}${w.open ? `, opens ${esc(w.open)}` : ", opening date not published"} · ${srcLink(w.source)}</li>`).join("")}</ul>` : `<p>No application window is published for this examination in the Jobs data.</p>`;
   const auth = e.authorities.map((a) => `<li>${a.host ? `<a href="/jobs/authority/${esc(a.slug)}/">${esc(a.name)}</a>` : esc(a.name)}</li>`).join("");
-  shell({
+  // The project record has the post names first, then "|" and other names used for the same posts (shown separately).
+const [postPart = "", ...aliasParts] = String(e.posts_covered || "").split("|");
+const postList = postPart.split(";").map((x) => x.trim()).filter(Boolean);
+const aliasList = aliasParts.join(",").split(/[,;\n]/).map((x) => x.trim()).filter(Boolean);
+const postsHtml = `<section class="life-card" aria-labelledby="posts-h"><h2 id="posts-h">Posts covered</h2>
+  <p class="life-note">Posts as recorded in the project's examination data. A post-level result is shown only where a post-specific rule is recorded.</p>
+  ${postList.length ? `<ul class="life-list">${postList.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p>No post list is recorded for this examination.</p>`}
+  ${aliasList.length ? `<p class="life-note">Other names recorded for these posts: ${esc(aliasList.join("; "))}.</p>` : ""}
+  ${cov?.post_note ? `<p class="life-note">${esc(cov.post_note)}</p>` : ""}
+</section>`;
+shell({
     file: `exam/${e.slug}/index.html`,
     title: e.name,
     h1: e.name,
@@ -302,6 +312,7 @@ for (const e of exams) {
   <h2 id="your-h">Your result</h2>
   <div class="life-verdict-body"><p>Enter your details on the <a href="/jobs/life/profile/">profile page</a> to see how the official rules apply to you. Without a profile, this exam is shown as undetermined for you, which means nothing has been checked yet.</p></div>
 </section>
+${postsHtml}
 <section class="life-card" aria-labelledby="journey-h"><h2 id="journey-h">Journey: Discover → Qualify → Prepare → Apply → Admit → Result → Next step</h2><ol class="life-journey" id="journey"></ol>
 <p class="life-note">Dates you enter for admit card, examination or result are recorded as your own entries, not as published dates.</p>
 <form id="milestone-form" class="life-grid" aria-label="Your milestones for ${esc(e.name)}">
