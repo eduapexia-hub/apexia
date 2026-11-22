@@ -13,7 +13,7 @@
 // A rule with CANNOT BE DETERMINED, or with no structured payload, is 'unknown', never pass or fail.
 
 export const PROFILE_SCHEMA = "apexia.life.profile";
-export const PROFILE_VERSION = 3;
+export const PROFILE_VERSION = 4;
 export const VERDICTS = ["eligible", "potentially_eligible", "not_eligible", "undetermined"];
 export const QUAL_LEVELS = ["below_madhyamik", "madhyamik", "higher_secondary", "graduate", "post_graduate", "phd"];
 export const CATEGORIES = ["general", "ews", "sc", "st", "obc_ncl", "pwbd", "transgender"];
@@ -65,6 +65,9 @@ export function emptyProfile(now = new Date()) {
     law_degree: null,
     bar_enrolment_date: null,
     govt_service_years: null,
+    bengali_ability: null,
+    nepali_mother_tongue: null,
+    exam_attempts: {},
     preferences: [],
     milestones: {},
   };
@@ -73,13 +76,12 @@ export function emptyProfile(now = new Date()) {
 // Schema migration. v1 -> v2 adds the four v2 fields; v2 -> v3 adds the three legal/service fields (all null,
 // meaning "not stated"). Nothing else is changed. Unknown versions are left alone so validateProfile can reject them.
 export function migrateProfile(input) {
-  if (input && typeof input === "object" && !Array.isArray(input) && input.schema === PROFILE_SCHEMA && input.schema_version === 1) {
-    input = { gender: null, district: null, ex_serviceman: null, ph_pwd: null, ...input, schema_version: 2 };
-  }
-  if (input && typeof input === "object" && !Array.isArray(input) && input.schema === PROFILE_SCHEMA && input.schema_version === 2) {
-    return { law_degree: null, bar_enrolment_date: null, govt_service_years: null, ...input, schema_version: 3 };
-  }
-  return input;
+  const isObj = (x) => x && typeof x === "object" && !Array.isArray(x) && x.schema === PROFILE_SCHEMA;
+  let x = input;
+  if (isObj(x) && x.schema_version === 1) x = { gender: null, district: null, ex_serviceman: null, ph_pwd: null, ...x, schema_version: 2 };
+  if (isObj(x) && x.schema_version === 2) x = { law_degree: null, bar_enrolment_date: null, govt_service_years: null, ...x, schema_version: 3 };
+  if (isObj(x) && x.schema_version === 3) x = { bengali_ability: null, nepali_mother_tongue: null, exam_attempts: {}, ...x, schema_version: 4 };
+  return x;
 }
 
 const MILESTONE_KEYS = ["applied_on", "admit_card_on", "exam_on", "result_on"];
@@ -115,12 +117,24 @@ export function validateProfile(rawInput, knownSlugs = null, now = new Date()) {
     if (typeof input.district === "string" && input.district.trim().length <= DISTRICT_MAX) v.district = input.district.trim() || null;
     else errors.push(`district must be text up to ${DISTRICT_MAX} characters`);
   }
-  for (const k of ["ex_serviceman", "ph_pwd", "has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "law_degree"]) {
+  for (const k of ["ex_serviceman", "ph_pwd", "has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced", "law_degree", "bengali_ability", "nepali_mother_tongue"]) {
     if (input[k] != null) { if (typeof input[k] === "boolean") v[k] = input[k]; else errors.push(`${k} must be true or false`); }
   }
   if (input.bar_enrolment_date != null) {
     if (isISODate(input.bar_enrolment_date)) v.bar_enrolment_date = input.bar_enrolment_date;
     else errors.push("bar_enrolment_date must be YYYY-MM-DD");
+  }
+  if (input.exam_attempts != null) {
+    if (typeof input.exam_attempts !== "object" || Array.isArray(input.exam_attempts)) errors.push("exam_attempts must be an object of exam id to a number of attempts");
+    else {
+      const out = {};
+      for (const [slug, n] of Object.entries(input.exam_attempts)) {
+        if (!/^[a-z0-9-]{1,60}$/.test(slug)) errors.push("exam_attempts has an invalid exam id");
+        else if (!Number.isInteger(n) || n < 0 || n > 20) errors.push(`exam_attempts.${slug} must be a whole number from 0 to 20`);
+        else out[slug] = n;
+      }
+      v.exam_attempts = out;
+    }
   }
   if (input.govt_service_years != null) {
     const n = toNum(input.govt_service_years);
@@ -311,6 +325,28 @@ function evalQualification(rule, profile) {
 }
 
 // A yes/no fact the candidate states (e.g. holds a law degree). Null = not stated.
+// Bengali reading, writing and speaking. Nepali mother-tongue candidates are exempt from it.
+function evalLanguage(rule, profile) {
+  const s = rule.structured;
+  if (profile.nepali_mother_tongue === true) return { result: "pass", reason: `${s.label}: exempt, as a Nepali mother-tongue candidate.` };
+  if (profile.bengali_ability === true) return { result: "pass", reason: `${s.label}: yes.` };
+  if (profile.bengali_ability === false && profile.nepali_mother_tongue === false) return { result: "fail", reason: `${s.label}: no, and you are not a Nepali mother-tongue candidate. This is required.` };
+  if (profile.bengali_ability == null) return { result: "missing", reason: `Tell Apexia: ${s.label}.`, needs: "bengali_ability" };
+  return { result: "missing", reason: "Tell Apexia whether your mother tongue is Nepali. Nepali mother-tongue candidates are exempt from the Bengali requirement.", needs: "nepali_mother_tongue" };
+}
+
+// Attempt limits, counted per examination. General candidates: general_max. Reserved categories: reserved_max,
+// but which categories those are is not named in the reviewed source, so beyond general_max they are unknown.
+function evalAttempts(rule, profile) {
+  const s = rule.structured;
+  const n = profile.exam_attempts?.[s.exam_slug];
+  if (n == null) return { result: "missing", reason: "Tell Apexia how many times you have already appeared for this examination (0 if none).", needs: `exam_attempts.${s.exam_slug}` };
+  if (n < s.general_max) return { result: "pass", reason: `You have used ${n} attempt(s), fewer than the ${s.general_max} allowed for every category.` };
+  if (profile.category == null) return { result: "missing", reason: "Tell Apexia your category: the attempt limit depends on it.", needs: "category" };
+  if (profile.category === "general") return { result: "fail", reason: `You have used ${n} attempt(s). General candidates may attempt this examination ${s.general_max} times.` };
+  return { result: "unknown", reason: `You have used ${n} attempt(s). Whether your category may attempt ${s.reserved_max} times is not named in the reviewed source. ${s.reserved_note}` };
+}
+
 function evalFlag(rule, profile) {
   const s = rule.structured;
   const v = profile[s.field];
@@ -343,6 +379,8 @@ export function evaluateRule(rule, profile) {
   else if (rule.structured.kind === "age" && rule.structured.readings) out = evalAgeReadings(rule, profile);
   else if (rule.structured.kind === "age") out = evalAge(rule, profile);
   else if (rule.structured.kind === "percent_qualification") out = evalPercent(rule, profile);
+  else if (rule.structured.kind === "language") out = evalLanguage(rule, profile);
+  else if (rule.structured.kind === "attempt_limit") out = evalAttempts(rule, profile);
   else if (rule.structured.kind === "qualification" || rule.structured.kind === "qualification_any") out = evalQualification(rule, profile);
   else out = { result: "unknown", reason: `Unsupported rule kind ${rule.structured.kind}.` };
   if (rule.structured.unmodelled?.length) base.unverified.push(...rule.structured.unmodelled.map((u) => `Not checked by Apexia: ${u}`));
@@ -351,6 +389,21 @@ export function evaluateRule(rule, profile) {
 }
 
 // ---------------------------------------------------------------- exam verdict
+// Recruitment-cycle state for an examination, derived from its published windows and recorded rule cycles.
+// OPEN: a published window is open today. UPCOMING: published, opens later. CLOSED: the window closed (historical
+// for new applications). WINDOW_NOT_VERIFIED: rules exist for a cycle but no window is verified.
+// NO_VERIFIED_CYCLE: no advertisement is recorded. Eligibility for a non-OPEN cycle is never an application today.
+export function cycleState(slug, rules, windows, today) {
+  const w = windowState(slug, windows, today);
+  const recs = [...new Map(rules.filter((r) => r.exam_slug === slug && r.cycle?.id && r.scope !== "recruitment").map((r) => [r.cycle.id, r.cycle])).values()];
+  const cycle = recs.length ? { id: recs[0].id, label: recs[0].label, advert_no: recs[0].advert_no || null } : null;
+  if (w.state === "OPEN") return { state: "OPEN", label: "Current application window open (published)", cycle };
+  if (w.state === "UPCOMING") return { state: "UPCOMING", label: "Officially published cycle: window opens later", cycle };
+  if (w.state === "CLOSED") return { state: "CLOSED", label: "Closed recruitment cycle (not an application today)", cycle };
+  if (cycle) return { state: "WINDOW_NOT_VERIFIED", label: "Advertisement rules recorded; application window not verified", cycle };
+  return { state: "NO_VERIFIED_CYCLE", label: "No verified new advertisement", cycle: null };
+}
+
 export function evaluateExam(exam, profile, ctx) {
   const { rules, windows, today, coverage } = ctx;
   const mine = rules.filter((r) => r.exam_slug === exam.slug);
@@ -392,7 +445,7 @@ export function evaluateExam(exam, profile, ctx) {
   else verdict = "potentially_eligible";
   const window = windowState(exam.slug, windows, today);
   const cov = coverage.find((c) => c.exam_slug === exam.slug) || null;
-  const context = mine.filter((r) => r.scope === "recruitment").map((r) => ({ id: r.id, text: r.text, source: r.source }));
+  const context = mine.filter((r) => r.scope === "recruitment" || r.scope === "post").map((r) => ({ id: r.id, text: r.text, source: r.source }));
   return {
     slug: exam.slug,
     name: exam.name,
@@ -403,6 +456,7 @@ export function evaluateExam(exam, profile, ctx) {
     unknown: unknown.map((u) => ({ id: u.id, reason: u.reason })),
     unverified,
     window,
+    cycle: cycleState(exam.slug, rules, windows, today),
     coverage: cov?.coverage || "CANNOT BE DETERMINED",
     context,
     rule_sources: [...new Map(examRules.filter((r) => r.source?.url).map((r) => [r.source.url, { label: `${r.source.publisher}: ${r.source.document}`, url: r.source.url }])).values()],
@@ -412,15 +466,15 @@ export function evaluateExam(exam, profile, ctx) {
 // ---------------------------------------------------------------- windows
 export function windowState(slug, windows, today) {
   const ws = windows.filter((w) => w.exam_slug === slug);
-  if (!ws.length) return { state: "NOT PUBLISHED", close: null, open: null, sources: [] };
+  if (!ws.length) return { state: "NOT PUBLISHED", close: null, open: null, sources: [], legal: [] };
   // earliest upcoming or open window first; if all closed, the latest closed
   const sorted = [...ws].sort((a, b) => (a.close || "9999").localeCompare(b.close || "9999"));
   const live = sorted.find((w) => w.close && w.close >= today);
   const w = live || sorted[sorted.length - 1];
-  if (!w.close) return { state: "NOT PUBLISHED", close: null, open: w.open, sources: [w.source] };
-  if (w.close < today) return { state: "CLOSED", close: w.close, open: w.open, sources: [w.source], id: w.id };
-  if (w.open && today < w.open) return { state: "UPCOMING", close: w.close, open: w.open, sources: [w.source], id: w.id };
-  return { state: "OPEN", close: w.close, open: w.open, openPublished: !!w.open, sources: [w.source], id: w.id };
+  if (!w.close) return { state: "NOT PUBLISHED", close: null, open: w.open, sources: [w.source], legal: w.legal || [] };
+  if (w.close < today) return { state: "CLOSED", close: w.close, open: w.open, sources: [w.source], id: w.id, legal: w.legal || [] };
+  if (w.open && today < w.open) return { state: "UPCOMING", close: w.close, open: w.open, sources: [w.source], id: w.id, legal: w.legal || [] };
+  return { state: "OPEN", close: w.close, open: w.open, openPublished: !!w.open, sources: [w.source], id: w.id, legal: w.legal || [] };
 }
 
 // ---------------------------------------------------------------- lists
@@ -536,6 +590,12 @@ export const STAGES = ["Discover", "Qualify", "Prepare", "Apply", "Admit", "Resu
 // Official preparation documents recorded for an exam (scheme/syllabus PDFs). Each entry carries its source.
 // Only entries with a retained or senior-reviewed official URL are listed. Topic-level syllabus is NOT modelled.
 export const PREP_REFERENCES = {
+  "misc-services": [{
+    label: "Miscellaneous Services Recruitment Examination 13/2024: Scheme and Syllabus (West Bengal Public Service Commission)",
+    url: "https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement",
+    note: "Official scheme and syllabus document (senior-developer review). Topic-level syllabus is not modelled by Apexia.",
+    kind: "stage",
+  }],
   wbcs: [{
     label: "WBCS (Exe.) etc. Examination, 2024: Scheme and Syllabus (West Bengal Public Service Commission)",
     url: "https://psc.wb.gov.in/Download?param1=20251114121739_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement",

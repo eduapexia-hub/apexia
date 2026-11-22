@@ -14,9 +14,10 @@
       "source": {
         "publisher": "West Bengal Public Service Commission",
         "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement",
-        "locator": "Last date extended to 09.06.2026"
+        "locator": "Last date extended to 09.06.2026 Senior-developer review (22 Nov 2026): application closing 09.06.2026; edit-window closing 24.06.2026; both closed. Age amendment 20.05.2026 extends the upper age to 44 as on 01.01.2024."
       },
-      "verification": "PARTIALLY VERIFIED"
+      "verification": "PARTIALLY VERIFIED",
+      "edit_close": "2026-06-24"
     },
     {
       "id": "win.vacancy.vac-003",
@@ -104,6 +105,38 @@
         "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
         "locator": "Closing-date chronology (senior-developer review, authorised input, 22 Nov 2026): application deadline extended 05.12.2025 to 16.12.2025, then 16.12.2025 to 17.12.2025; 17.12.2025 is the final reported application deadline. Later notices concern editing of applications and certificate upload. Conflict recorded: the search-retrieved notice An_20251205171638_IMPORTANT_ANNOUNCEMENT_WBCS_2024.pdf (05.12.2025) reads 'from 9 December 2025 to applications from 19 to 23 December 2025'. That reading is NOT used as the application closing date. Every date in the record is before 2026-11-22, so the CLOSED state is not affected."
       }
+    },
+    {
+      "id": "win.food-si.2023",
+      "exam_slug": "food-si",
+      "label": "Online application, Food SI 04/2023 (historical cycle)",
+      "open": null,
+      "close": "2023-09-20",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20230822152428_Advt4-2023SIfood.pdf&param2=advertisement",
+        "locator": "Application window closed 20.09.2023 (senior-developer review). This is a historical cycle; it does not establish any current window."
+      },
+      "legal": [
+        {
+          "date": "2024-04-23",
+          "kind": "court_order",
+          "authority": "Calcutta High Court",
+          "case": "WPA 9071/2024",
+          "effect": "Directed a stay of the recruitment process until further orders.",
+          "source_status": "Official PSC source material includes this order (senior-developer review). Order text not retained in the repository; no SHA-256.",
+          "related_psc_notice": "https://psc.wb.gov.in/Download?param1=An_20240429141827_SIFood2.pdf&param2=advertisement",
+          "current_status": "NOT ESTABLISHED. The current effect of this order (whether the stay is still in force) has not been verified against the primary court order."
+        },
+        {
+          "date": "2026-10-05",
+          "kind": "reported_later_proceedings",
+          "provenance": "Later case-text reproduction (not the Court's directly hosted primary document).",
+          "reported": "Applications concerning the original interim order and a fresh selection process; connected proceedings reported pending for December 2026.",
+          "current_status": "UNVERIFIED. Not used for any eligibility result or window."
+        }
+      ],
+      "status_note": "Not cancelled. No open application window. No new recruitment cycle is recorded."
     }
   ]
 }

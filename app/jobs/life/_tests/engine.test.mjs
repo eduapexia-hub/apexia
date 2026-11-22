@@ -67,7 +67,7 @@ test("validateProfile reports unknown preference slugs as warnings, not errors",
 });
 
 // ---------------------------------------------------------------- misc-services (age + relaxation + qualification)
-const misc = (dob, extra = {}) => profile({ dob, highest_qualification: "graduate", ...extra });
+const misc = (dob, extra = {}) => profile({ dob, highest_qualification: "graduate", bengali_ability: true, ...extra });
 test("misc-services age: 44 on 01.01.2024 is CONFLICTING only for born 02.01.1979-01.01.1980; 45 fails for general", () => {
   const age = (dob, extra = {}) => ev("misc-services", misc(dob, { category: "general", domicile: "wb", ...extra })).criteria.find((c) => c.criterion === "age");
   assert.equal(age("1980-01-02").result, "pass", "43 on 01.01.2024: both readings allow it");
@@ -416,11 +416,11 @@ test("every real exam: Discover links to a recorded official authority home page
     }
   }
 });
-test("Prepare never links anywhere: no official preparation page is recorded, and the stage says so", () => {
+test("Prepare links to the Misc-services 13/2024 scheme and syllabus (senior-supplied URL), not to anything else", () => {
   const x = CATALOGUE.exams.find((e) => e.slug === "misc-services");
   const p = E.journey(x, E.evaluateExam(x, E.emptyProfile(new Date("2026-11-19T00:00:00Z")), CTX), null, {}, TL_T).find((s) => s.stage === "Prepare");
-  assert.equal(p.links.length, 0);
-  assert.match(p.note, /No official preparation or syllabus page is recorded/);
+  assert.equal(p.links.length, 1);
+  assert.match(p.links[0].url, /20260425210212_SCHEME_SYLLABUS_13_2024\.pdf/);
 });
 test("Qualify links to the official notification the rule came from (misc-services)", () => {
   const x = CATALOGUE.exams.find((e) => e.slug === "misc-services");

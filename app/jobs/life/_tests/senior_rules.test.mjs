@@ -170,11 +170,11 @@ test("Misc-services: the Lady Extension Officer restriction is post-specific con
 });
 
 // ---------------------------------------------------------------- profile v3
-test("profile v2 migrates to v3 with the three new fields null and every stored value kept", () => {
+test("profile v2 migrates to v4 with the new fields null and every stored value kept", () => {
   const v2 = { schema: E.PROFILE_SCHEMA, schema_version: 2, dob: "1990-01-01", gender: "female", ex_serviceman: false, ph_pwd: null, district: "Kolkata", domicile: "wb", category: "general" };
   const r = E.validateProfile(v2, null, new Date("2026-11-22T00:00:00Z"));
   assert.equal(r.ok, true, r.errors.join("; "));
-  assert.equal(r.value.schema_version, 3);
+  assert.equal(r.value.schema_version, 4);
   assert.equal(r.value.law_degree, null);
   assert.equal(r.value.bar_enrolment_date, null);
   assert.equal(r.value.govt_service_years, null);
@@ -210,15 +210,19 @@ test("Misc-services 13/2024: the superseded 39-year limit is never the upper bou
 test("Clerkship 12/2024: Madhyamik qualification is not confirmed, so it is never inferred", () => {
   const q = RULES.find((x) => x.id === "elig.clerkship.qualification");
   assert.equal(q.verification, "CANNOT BE DETERMINED");
-  assert.match(q.reason, /Not inferred from the indicative advertisement/);
+  assert.match(q.reason, /indicative advertisement dated 23\.12\.2024/);
+  assert.match(q.reason, /Not confirmed/);
 });
 
-test("Food SI 04/2023: no court-stay status is published; the exam has no window and is not rule-backed", () => {
-  const c = COVERAGE.find((x) => x.exam_slug === "food-si" || x.exam_slug === "food-sub-inspector" || /food/i.test(x.exam_slug));
-  assert.ok(c, "food exam present in coverage");
-  assert.notEqual(c.coverage, "RULE-BACKED");
-  assert.equal(WINDOWS.some((w) => /food/i.test(w.exam_slug || "")), false);
-  assert.equal(RULES.some((r) => /food/i.test(r.exam_slug || "") && /stay/i.test(JSON.stringify(r))), false);
+test("Food SI 04/2023: the window is CLOSED (historical); the court stay is recorded on the window, NOT ESTABLISHED, and no rule carries it", () => {
+  const w = WINDOWS.find((x) => x.exam_slug === "food-si");
+  assert.equal(w.close, "2023-09-20");
+  assert.equal(E.windowState("food-si", WINDOWS, TODAY).state, "CLOSED");
+  const order = w.legal.find((l) => l.case === "WPA 9071/2024");
+  assert.equal(order.date, "2024-04-23");
+  assert.match(order.current_status, /NOT ESTABLISHED/);
+  assert.equal(w.legal.find((l) => l.kind === "reported_later_proceedings").current_status.startsWith("UNVERIFIED"), true);
+  assert.equal(RULES.some((r) => r.exam_slug === "food-si" && /stay|WPA/i.test(JSON.stringify(r))), false, "no eligibility rule carries court status");
 });
 
 test("Historical cycles (Fire Operator 15/2018, MVI 21/2018, ICDS 08/2019) never create an open or current window", () => {

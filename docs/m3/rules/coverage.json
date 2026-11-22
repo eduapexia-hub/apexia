@@ -6,8 +6,8 @@
     {
       "exam_slug": "clerkship",
       "name": "Clerkship Examination",
-      "coverage": "RULE-BACKED",
-      "reason": "Official Detailed Advertisement 12/2024 read (age, qualification). Typing and Bengali tests are judged by the Commission and listed as unmodelled.",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "Clerkship 12/2024: the retrieved PSC document is an indicative advertisement dated 23.12.2024; age and qualification particulars not confirmed, so both criteria are CANNOT BE DETERMINED. No criteria borrowed from 2019 or 2023. Application window closed 01.11.2026 (per PSC notice). Criteria unconfirmed: coverage is CANNOT BE DETERMINED until the detailed advertisement is verified.",
       "authority_hosts": [
         "psc.wb.gov.in",
         "wbpsc.gov.in"
@@ -73,7 +73,8 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 15/2018 (recommended list 04.03.2024). Not a new application window."
     },
     {
       "exam_slug": "municipal-fso",
@@ -161,7 +162,8 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 08/2019 non-joining recommendations (2025/2026). Not a new application window."
     },
     {
       "exam_slug": "jail-warder",
@@ -232,7 +234,12 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "Krishi Prayukti Sahayak (KPS)",
+        "corroboration": "Canonical list (exams.json) and project syllabus registry route \"route-wbpsc-kps\" (WBPSC Krishi Prayukti Sahayak) agree.",
+        "status": "canonical list; see note"
+      }
     },
     {
       "exam_slug": "hc-ldc",
@@ -253,7 +260,7 @@
       "exam_slug": "misc-services",
       "name": "Miscellaneous Services Recruitment Examination",
       "coverage": "RULE-BACKED",
-      "reason": "Official rule records exist; see rules.json.",
+      "reason": "Advertisement 13/2024: age upper limit 44 as on 01.01.2024 per amendment 20.05.2026 (39 superseded); qualification; Bengali (Nepali exception; assessed at Personality Test); 19 post categories; Lady EO post restriction. Date-of-birth clause conflict limited to births 02.01.1979–01.01.1980. Both windows closed (09.06.2026; edit 24.06.2026).",
       "authority_hosts": [
         "psc.wb.gov.in",
         "wbpsc.gov.in"
@@ -265,7 +272,9 @@
       "rule_ids": [
         "elig.misc-services.age",
         "elig.misc-services.age.amendment",
-        "elig.misc-services.qualification"
+        "elig.misc-services.qualification",
+        "elig.misc-services.lady-eo-restriction",
+        "elig.misc-services.language"
       ]
     },
     {
@@ -281,7 +290,8 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 21/2018 recommendation and interview records; MVI Non-Technical and Technical indicatives 17/2024 and 18/2024 carry no criteria and are not application windows."
     },
     {
       "exam_slug": "wbmsc-services",
@@ -387,13 +397,18 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "Sub-Assistant Engineer Examination",
+        "corroboration": "Canonical list only. No corroborating entry in the syllabus registry; the acronym is not expanded by Apexia.",
+        "status": "canonical list; see note"
+      }
     },
     {
       "exam_slug": "food-si",
       "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
-      "coverage": "CANNOT BE DETERMINED",
-      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "coverage": "RULE-BACKED",
+      "reason": "Senior-developer review of Detailed Advertisement 04/2023 (qualification, age 18–40 as on 01.01.2023, relaxations, language, health/rural-tour condition, selection). Historical cycle: application window closed 20.09.2023. Court proceedings are recorded separately on the window (WPA 9071/2024 stay order of 23.04.2024; current effect NOT ESTABLISHED).",
       "authority_hosts": [
         "psc.wb.gov.in",
         "wbpsc.gov.in"
@@ -402,7 +417,14 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [
+        "elig.food-si.qualification",
+        "elig.food-si.age",
+        "elig.food-si.language",
+        "elig.food-si.physical",
+        "elig.food-si.selection"
+      ],
+      "cycle_note": "Historical cycle 04/2023. Not a current application window."
     },
     {
       "exam_slug": "upper-primary-tet",
@@ -440,7 +462,7 @@
       "exam_slug": "wbcs",
       "name": "WBCS (Executive) Examination",
       "coverage": "RULE-BACKED",
-      "reason": "Official Detailed Advertisement 08/2024 read by senior-developer review: qualification, Group A/B/C/D age (group-specific), Group B height, relaxations. Bengali tests and Personality Test not modelled. Application window closed.",
+      "reason": "Advertisement 08/2024: Groups A/C 21–36, B 20–36, D 21–39 as on 01.01.2024; Group B height; Bengali (Nepali exception); closing 17.12.2025; scheme and syllabus PDF (59 pages) linked. Window closed.",
       "authority_hosts": [
         "psc.wb.gov.in",
         "wbpsc.gov.in"
@@ -454,7 +476,8 @@
         "elig.wbcs.age.B",
         "elig.wbcs.age.C",
         "elig.wbcs.age.D",
-        "elig.wbcs.height.B"
+        "elig.wbcs.height.B",
+        "elig.wbcs.language"
       ]
     },
     {
@@ -496,7 +519,8 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "cycle_note": "Indicative advertisement 09/2025 dated 24.12.2025; no detailed criteria. Criteria of 2020 or 2022 cycles are not applied to the 2025 cycle."
     },
     {
       "exam_slug": "forest-service",
@@ -511,13 +535,18 @@
         "psc.wb.gov.in": "REACHABLE",
         "wbpsc.gov.in": "NOT ACCESSIBLE"
       },
-      "rule_ids": []
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "West Bengal Forest Service Examination",
+        "corroboration": "Canonical list and syllabus registry route \"route-scope-priority-50-05\" (WBPSC Forest Service) agree.",
+        "status": "canonical list; see note"
+      }
     },
     {
       "exam_slug": "judicial-service",
       "name": "West Bengal Judicial Service Examination",
       "coverage": "RULE-BACKED",
-      "reason": "Official Detailed Advertisement 09/2024 (WBJS 2024) read by senior-developer review: law degree, advocate enrolment on 07.12.2024, age 23–35 on 07.12.2024 with relaxations. Bengali and attempt limit not modelled. No current application window recorded.",
+      "reason": "Senior-developer review of Detailed Advertisement 09/2024: law degree, advocate enrolment on 07.12.2024, age 23–35 as on 07.12.2024, relaxations, government-service +2, Bengali (Nepali exception), attempt limits (3 general; 5 specified reserved categories, not named). Application window not verified.",
       "authority_hosts": [
         "psc.wb.gov.in",
         "wbpsc.gov.in"
@@ -528,7 +557,9 @@
       "rule_ids": [
         "elig.judicial.qualification.law",
         "elig.judicial.enrolment",
-        "elig.judicial.age"
+        "elig.judicial.age",
+        "elig.judicial.language",
+        "elig.judicial.attempts"
       ]
     }
   ]
