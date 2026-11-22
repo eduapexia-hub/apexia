@@ -16,7 +16,7 @@ function el(tag, attrs = {}, ...kids) {
   for (const [k, v] of Object.entries(attrs)) {
     if (v == null || v === false) continue;
     if (k === "class") n.className = v;
-    else if (k.startsWith("data-") || k === "for" || k === "type" || k === "href" || k === "id" || k === "name" || k === "value" || k === "datetime" || k === "rel" || k === "aria-label" || k === "aria-pressed" || k === "role" || k === "aria-labelledby" || k === "aria-live") n.setAttribute(k, String(v));
+    else if (k.includes("-") || k === "for" || k === "type" || k === "href" || k === "id" || k === "name" || k === "value" || k === "datetime" || k === "rel" || k === "aria-label" || k === "aria-pressed" || k === "role" || k === "aria-labelledby" || k === "aria-live") n.setAttribute(k, String(v));
     else n[k] = v;
   }
   for (const k of kids.flat(Infinity)) if (k != null && k !== false) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
@@ -338,6 +338,64 @@ function renderCalendar() {
     : el("p", {}, `No published date falls in the 12 months from ${today}.`));
 }
 
+// ---------------------------------------------------------------- /jobs/life/calendar/ month view (M3 scope 7)
+// A real 12-month grid built from the same published data as the list. Navigation covers the current
+// month and the next eleven. Each day's events are listed on selection with their official source.
+let CAL_OFFSET = 0;
+function calendarDetail(day, events) {
+  const box = $("#cal-day");
+  if (!box) return;
+  const items = events.filter((e) => e.date === day);
+  box.replaceChildren(
+    el("h3", {}, `Events on ${day}`),
+    items.length ? el("ul", { class: "life-cal-detail" }, items.map((e) => el("li", {},
+      el("strong", {}, e.kind), ` · ${e.label} `,
+      el("span", { class: "life-chip" }, e.state === "completed" ? "Completed" : e.state === "today" ? "Today" : "Upcoming"),
+      e.closingSoon ? el("span", { class: "life-chip life-chip--closing" }, "Closes within 7 days") : null,
+      e.personal
+        ? el("p", { class: "life-note" }, "Your own entry. This is not an official date.")
+        : el("p", { class: "life-note" }, "Official source: ", e.source?.url ? el("a", { href: e.source.url, rel: "noopener" }, `${e.source.publisher}: ${e.source.document}`) : "source not recorded"),
+      e.exam_slug ? el("p", { class: "life-note" }, el("a", { href: `/jobs/life/exam/${e.exam_slug}/` }, "Open the examination page")) : null,
+    ))) : el("p", {}, "No published or recorded date on this day."),
+  );
+}
+function renderCalendarGrid() {
+  const host = $("#cal-grid");
+  if (!host) return;
+  const today = E.istDate(clockNow());
+  const stored = loadStored();
+  const events = E.gridEvents(CAT.exams, CAT.windows, CAT.rules, stored.state === "ok" ? stored.profile.milestones || {} : {}, today, E.CALENDAR_MONTHS);
+  const shown = E.addMonths(E.monthStart(today), CAL_OFFSET);
+  const y = Number(shown.slice(0, 4)), m = Number(shown.slice(5, 7));
+  const title = new Date(Date.UTC(y, m - 1, 1)).toLocaleString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+  const byDay = {};
+  for (const e of events) (byDay[e.date] ||= []).push(e);
+  const go = (delta) => { CAL_OFFSET = Math.min(E.CALENDAR_MONTHS - 1, Math.max(0, CAL_OFFSET + delta)); renderCalendarGrid(); };
+  const weeks = E.monthCells(y, m);
+  host.replaceChildren(
+    el("div", { class: "life-cal-nav" },
+      el("button", { type: "button", disabled: CAL_OFFSET <= 0, onclick: () => go(-1) }, "Previous month"),
+      el("h3", { "aria-live": "polite", class: "life-cal-title" }, title),
+      el("button", { type: "button", disabled: CAL_OFFSET >= E.CALENDAR_MONTHS - 1, onclick: () => go(1) }, "Next month"),
+    ),
+    el("table", { class: "life-grid" },
+      el("caption", { class: "sr-only" }, `Published dates for ${title}. Select a day to see its events.`),
+      el("thead", {}, el("tr", {}, ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => el("th", { scope: "col" }, d)))),
+      el("tbody", {}, weeks.map((w) => el("tr", {}, w.map((d) => {
+        if (!d) return el("td", { class: "life-grid__blank" });
+        const evs = byDay[d] || [];
+        const isToday = d === today;
+        const soon = evs.some((e) => e.closingSoon);
+        return el("td", { class: `life-grid__day${isToday ? " life-grid__today" : ""}${soon ? " life-grid__soon" : ""}`, "aria-current": isToday ? "date" : null },
+          el("button", { type: "button", "aria-label": `${d}: ${evs.length} event${evs.length === 1 ? "" : "s"}`, onclick: () => calendarDetail(d, events) }, String(Number(d.slice(8)))),
+          evs.length ? el("span", { class: "life-grid__count" }, `${evs.length}`) : null,
+        );
+      })))),
+    ),
+    el("div", { id: "cal-day", class: "life-cal-day", "aria-live": "polite" }, el("p", {}, "Select a day to see its events.")),
+  );
+}
+
 // ---------------------------------------------------------------- start
 async function start() {
   const res = await fetch("/jobs/life/data/catalogue.json");
@@ -355,6 +413,7 @@ async function start() {
   }
   if (document.getElementById("profile-form")) bindProfilePage();
   if (document.getElementById("cal-body")) renderCalendar();
+  if (document.getElementById("cal-grid")) renderCalendarGrid();
   const ex = document.getElementById("your-verdict");
   if (ex) renderExam(ex.dataset.exam || document.querySelector("#exam-data") && JSON.parse(document.querySelector("#exam-data").textContent).slug);
   status("");

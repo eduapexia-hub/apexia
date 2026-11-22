@@ -272,12 +272,28 @@ shell({
   crumbs: [["/jobs/life/calendar/", "Calendar"]],
   lead: "Every date here is taken from an official source listed beside it. Apexia does not estimate dates. Dates are India time (Asia/Kolkata).",
   script: true,
-  body: `<section class="life-card" aria-labelledby="cal-h"><h2 id="cal-h">Next 12 months</h2><div id="cal-body">${calHtml}</div></section>
+  body: `<section class="life-card" aria-labelledby="grid-h"><h2 id="grid-h">Month view</h2><p class="life-note">Your own entries are marked personal. Official dates are from the source beside them.</p><div id="cal-grid"></div></section>
+<section class="life-card" aria-labelledby="cal-h"><h2 id="cal-h">Next 12 months</h2><div id="cal-body">${calHtml}</div></section>
 <section class="life-card"><h2>Past published dates in the data</h2><p class="life-note">Shown for context. Entries here are already past as built.</p>
 <ul>${WINDOWS.filter((w) => w.close && w.close < TODAY).map((w) => `<li>${esc(w.close)} · ${esc(w.label)} · ${srcLink(w.source)}</li>`).join("") || "<li>None.</li>"}</ul></section>`,
 });
 
 // ---------------------------------------------------------------- /jobs/life/exam/<slug>/ (static record + JS verdict)
+
+// Syllabus hook for an exam page. Stages and subjects are shown as recorded in the canonical exam data
+// (variants are separated by " | " in the data). Topic-level content is shown only when it exists.
+const variantsOf = (t) => String(t || "").replace(/\s+/g, " ").split(" | ").map((x) => x.trim()).filter(Boolean);
+function syllabusHtml(e, sy) {
+  const stages = variantsOf(e.stages), subjects = variantsOf(e.subjects);
+  const list = (items) => `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  const prep = E.PREP_REFERENCES[e.slug] || [];
+  return `<p class="life-note">Canonical examination identity: <span class="life-mono">${esc(e.slug)}</span>. Same record as the eligibility and journey.</p>
+<h3>Stages</h3>${stages.length ? `<p>As recorded (${stages.length} variant${stages.length === 1 ? "" : "s"}):</p>${list(stages)}` : "<p>No stage list is recorded for this exam.</p>"}
+<h3>Subjects</h3>${subjects.length ? `<p>As recorded (${subjects.length} variant${subjects.length === 1 ? "" : "s"}):</p>${list(subjects)}` : "<p>No subject list is recorded for this exam.</p>"}
+<h3>Topics</h3><p>${sy.topics > 0 ? `${sy.topics} topics published in the record.` : "No topic-level syllabus is published in this record. Apexia does not invent topics."} Syllabus status in the data: <span class="life-mono">${esc(sy.status)}</span>.</p>
+<h3>Official preparation documents</h3>${prep.length ? `<ul>${prep.map((p) => `<li><a href="${esc(p.url)}" rel="noopener">${esc(p.label)}</a><br><span class="life-note">${esc(p.note)}</span></li>`).join("")}</ul>` : "<p>No official scheme or syllabus document is recorded for this exam.</p>"}`;
+}
+
 const dataExamPages = [];
 for (const e of exams) {
   const cov = COVERAGE.find((c) => c.exam_slug === e.slug);
@@ -325,7 +341,7 @@ ${postsHtml}
 <section class="life-card" aria-labelledby="rules-h"><h2 id="rules-h">Official rules and their sources</h2>${ruleRows}</section>
 ${patHtml}
 <section class="life-card" aria-labelledby="win-h"><h2 id="win-h">Application windows (published)</h2>${winHtml}</section>
-<section class="life-card" aria-labelledby="prep-h"><h2 id="prep-h">Syllabus and preparation</h2><p>${sy.topics > 0 ? `${sy.topics} topics published.` : "No topic-level syllabus is published in this record. Apexia does not invent topics."} Syllabus status in the data: <span class="life-mono">${esc(sy.status)}</span>.</p></section>
+<section class="life-card" aria-labelledby="prep-h"><h2 id="prep-h">Syllabus and preparation</h2>${syllabusHtml(e, sy)}</section>
 <section class="life-card" aria-labelledby="auth-h"><h2 id="auth-h">Conducting authorities</h2><ul>${auth || "<li>None listed.</li>"}</ul></section>
 <script type="application/json" id="exam-data">${JSON.stringify({ slug: e.slug })}</script>`,
   });

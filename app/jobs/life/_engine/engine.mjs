@@ -683,3 +683,56 @@ export function nextStep(result, m, today) {
   if (result.verdict === "not_eligible") return "Not eligible on the rule shown. Other exams may fit your profile.";
   return "No verified eligibility rule yet. Check the official notice.";
 }
+
+// ---------------------------------------------------------------- calendar grid (M3 scope 7)
+// Month cells for one calendar month. Weeks start on Sunday. null marks a day outside the month.
+export function monthCells(year, month) {
+  const lead = new Date(Date.UTC(year, month - 1, 1)).getUTCDay();
+  const days = new Date(Date.UTC(year, month, 0)).getUTCDate();
+  const cells = [];
+  for (let i = 0; i < lead; i++) cells.push(null);
+  for (let d = 1; d <= days; d++) cells.push(`${year}-${String(month).padStart(2, "0")}-${String(d).padStart(2, "0")}`);
+  while (cells.length % 7) cells.push(null);
+  const weeks = [];
+  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
+  return weeks;
+}
+
+// First day of the month containing an ISO date.
+export function monthStart(iso) { return `${iso.slice(0, 7)}-01`; }
+
+const MILESTONE_KIND = { applied_on: "you applied", admit_card_on: "your admit card", exam_on: "your exam", result_on: "your result" };
+
+// Every dated item in the grid window [monthStart(today), monthStart(today) + months).
+// Official dates come only from published windows and rule test dates. The candidate's own milestones are
+// marked personal and are never presented as official dates. Each event is classified against `today`:
+//   state: "completed" (before today), "today", "upcoming"
+//   closingSoon: a close date from today up to today + closingDays (inclusive)
+export function gridEvents(exams, windows, rules, milestones, today, months = CALENDAR_MONTHS, closingDays = CLOSING_SOON_DAYS) {
+  const from = monthStart(today);
+  const to = addMonths(from, months);
+  const horizon = addDays(today, closingDays);
+  const nameOf = (slug) => exams.find((e) => e.slug === slug)?.name || slug;
+  const ev = [];
+  for (const w of windows) {
+    if (w.open) ev.push({ date: w.open, kind: "window opens", label: w.label, exam_slug: w.exam_slug, source: w.source, personal: false });
+    if (w.close) ev.push({ date: w.close, kind: "closes", label: w.label, exam_slug: w.exam_slug, source: w.source, personal: false });
+  }
+  for (const r of rules) {
+    if (r.cycle?.test_date) ev.push({ date: r.cycle.test_date, kind: "examination date", label: r.cycle.label, exam_slug: r.exam_slug, source: r.source, personal: false });
+  }
+  for (const exam of exams) {
+    const m = milestones?.[exam.slug] || {};
+    for (const key of MILESTONE_KEYS) {
+      if (m[key]) ev.push({ date: m[key], kind: MILESTONE_KIND[key], label: nameOf(exam.slug), exam_slug: exam.slug, source: null, personal: true });
+    }
+  }
+  return ev
+    .filter((e) => e.date >= from && e.date < to)
+    .map((e) => ({
+      ...e,
+      state: e.date < today ? "completed" : e.date === today ? "today" : "upcoming",
+      closingSoon: e.kind === "closes" && e.date >= today && e.date <= horizon,
+    }))
+    .sort((a, b) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label) || a.kind.localeCompare(b.kind));
+}

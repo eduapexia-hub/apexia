@@ -324,3 +324,10 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Coverage: 35 exams: 7 RULE-BACKED (WBCS, Judicial, Misc-services, Food SI and others as recorded), 16 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 4 DIRECTORY PATTERN ONLY, 1 NOT PUBLISHED.
 - Tests: unit 162/162 (new `v4_cycles.test.mjs`); browser 46/46; profile v3 and v4 browser checks pass; offline PASS; accessibility-tree PASS; axe zero WCAG 2.2 AA violations; T12 p95 within 16 ms.
 - Not done: PSC index pages (G0); Food SI and WBCS PDF binaries not retained (senior-reviewed extracts only, no SHA-256); screen-reader and Android testing; ranked-opportunity and syllabus UI beyond current; production release. `main` unchanged at 7397cbf.
+
+## Run: M3 completion — calendar month view, syllabus hook, privacy checks (2026-11-22)
+- Calendar: real 12-month grid on /jobs/life/calendar/ (current month to +11), Sunday-first, previous/next navigation with bounds, today marked (aria-current), day detail with official source or "Your own entry" for candidate milestones, "Closes within 7 days" marker. Published-date list kept.
+- Engine: monthCells, monthStart, gridEvents (state completed/today/upcoming; closingSoon inclusive of today+7; personal milestones never official).
+- Syllabus hook on each exam page: canonical identity, recorded stages and subjects (variants split on " | "), topic empty state (no invented topics), official preparation documents recorded for the exam.
+- Tests: unit 182/182 (new calendar_syllabus.test.mjs, 13 tests); deliberate breaks caught for the 7-day boundary and the IST day boundary. Browser m3_completion_browser_test.py 18/18 (calendar, syllabus, privacy: no POST, no off-origin request, no DOB or district in any request, no console errors); deliberate break caught for today marker.
+- Existing suites at this revision: browser_test 46/46; profile v4 0 failures; profile v3 0 failures; offline PASS; accessibility-tree PASS; axe zero WCAG 2.2 AA violations on 38 pages; T12 p95 3.13 ms.
