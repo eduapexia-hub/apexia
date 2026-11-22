@@ -253,3 +253,10 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Tests: `node --test app/jobs/life/_tests/` 117/117. Browser suite (local public/, port 8790): 46/46, no console errors.
 - Cloudflare: the uploaded token fails format validation on the API (400, "Invalid format for Authorization header"). Pages builds from git, so a branch push may have triggered a preview build; this could not be confirmed. Production deploy NOT done.
 - Track B: PSC pages 3–256 not read (paging confirmed at 10 per page). Other authority hosts not processed in this run.
+
+## Run: Cloudflare token retest (2026-11-22)
+- New upload "Cloudflare 02.pdf": one token (cfat_, 62 characters) and account ID 57b2e9329664cf6704da924f0d6eca8c. No permission list.
+- /user/tokens/verify: 401, code 1000 "Invalid API Token". /accounts/{id}/pages/projects: 401, code 10000 "Authentication error". The format is now valid, but Cloudflare does not accept the value.
+- Older upload (95 characters): 400 "Invalid format for Authorization header". Not the same problem.
+- Needed from owner: a token created or rolled in the Cloudflare dashboard with Account > Cloudflare Pages > Edit (and Account > Account Settings > Read), copied in full, with no IP restriction that excludes the sandbox.
+- Production deploy: NOT done. Branch state unchanged (f672e62). main: 7397cbf.
