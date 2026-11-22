@@ -46,7 +46,9 @@ function saveProfile(p) {
 }
 
 let CAT = null;
-const ctx = () => ({ rules: CAT.rules, windows: CAT.windows, coverage: CAT.coverage, today: E.istDate(new Date()) });
+// The visitor's runtime clock. Tests inject a fixed instant through window.__APEXIA_NOW__ (set before page load).
+function clockNow() { return window.__APEXIA_NOW__ ? new Date(window.__APEXIA_NOW__) : new Date(); }
+const ctx = () => ({ rules: CAT.rules, windows: CAT.windows, coverage: CAT.coverage, today: E.istDate(clockNow()) });
 const resultsFor = (profile) => CAT.exams.map((e) => E.evaluateExam(e, profile || E.emptyProfile(), ctx()));
 
 // ---------------------------------------------------------------- shared renderers
@@ -275,7 +277,7 @@ function renderExam(slug) {
       el("p", { class: "life-note" }, "Apexia's reading of the official rule, not a legal opinion. The official notice decides."),
     ].filter((n) => n != null));
   }
-  const journey = E.journey(exam, result, syl, milestones, E.istDate(new Date()));
+  const journey = E.journey(exam, result, syl, milestones, E.istDate(clockNow()));
   $("#journey").replaceChildren(...journey.map((s) => el("li", { class: `life-stage life-stage--${s.state}` },
     el("h3", {}, s.stage), el("span", { class: "life-chip" }, STATE_TEXT[s.state] || s.state), el("p", {}, s.text),
     s.links?.length ? el("p", { class: "life-note" }, s.links[0].kind === "authority" ? "General authority page (not a dedicated page): " : "Official notice: ", s.links.map((l, i) => [i ? " · " : "", el("a", { href: l.url, rel: "noopener" }, l.label)])) : null,
@@ -299,7 +301,7 @@ function renderExam(slug) {
 
 // ---------------------------------------------------------------- calendar (re-rendered for today's India date)
 function renderCalendar() {
-  const today = E.istDate(new Date());
+  const today = E.istDate(clockNow());
   const ev = E.calendarEvents(CAT.windows, CAT.rules, today, E.CALENDAR_MONTHS);
   const body = $("#cal-body");
   body.replaceChildren(ev.length

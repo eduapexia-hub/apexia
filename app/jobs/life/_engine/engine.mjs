@@ -370,7 +370,7 @@ export function applyToday(results) {
 //   ineligible (NOT ELIGIBLE), cannot (CANNOT BE DETERMINED).
 // The two DATE sections (upcoming, closingSoon) are views of published windows and may repeat an exam;
 // every row in them still shows its outcome.
-export const CLOSING_SOON_DAYS = 14;
+export const CLOSING_SOON_DAYS = 7;  // M3 directive: closing within seven days
 export function dashboardSections(results, today, closingDays = CLOSING_SOON_DAYS) {
   const byName = (a, b) => a.name.localeCompare(b.name);
   const byClose = (a, b) => (a.window.close || "9999").localeCompare(b.window.close || "9999") || byName(a, b);

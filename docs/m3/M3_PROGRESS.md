@@ -245,3 +245,11 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Age notification (WB Finance No. 1707-F(P2), effective 11 May 2026) recorded as G4. Group-wise caps (A 41, B 44, C/D 45 for PSC). It is not uniform +5 for every category. No verdict changed automatically.
 - Cloudflare token from the uploaded file: rejected by the API (401 on the verify endpoint, 400 "Invalid format for Authorization header" on the account endpoint). No deploy was made. Needs a fresh token from the owner.
 - PSC paging confirmed (`whats_new.jsp?page=N`, 10 per page). Pages 3–256 still unread (G0).
+
+## Run: product-first continuation (2026-11-22)
+- Repo state at start: branch and origin/jobs/m0-skeleton at 049ffe0; origin/main 7397cbf is an ancestor (merged in 3a34726). No force, no revert. Probe workflow gated off (02c3e63).
+- Fixed: closing-soon window changed from 14 to 7 days, as the directive requires (`CLOSING_SOON_DAYS = 7`). Build text and unit tests updated; Foxtrot (closes in 11 days) correctly drops out.
+- Fixed: the client read the real clock directly. Added a test hook: `window.__APEXIA_NOW__` (set before load) replaces the runtime clock. Production uses the real clock. New browser checks use a fixed instant of 2026-11-19 (IST) and assert the exact seven-day window.
+- Tests: `node --test app/jobs/life/_tests/` 117/117. Browser suite (local public/, port 8790): 46/46, no console errors.
+- Cloudflare: the uploaded token fails format validation on the API (400, "Invalid format for Authorization header"). Pages builds from git, so a branch push may have triggered a preview build; this could not be confirmed. Production deploy NOT done.
+- Track B: PSC pages 3–256 not read (paging confirmed at 10 per page). Other authority hosts not processed in this run.

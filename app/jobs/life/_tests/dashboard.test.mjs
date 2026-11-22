@@ -51,13 +51,13 @@ test("upcoming: UPCOMING windows only, in opening order, whatever the outcome", 
   assert.deepEqual(names(S.upcoming), ["Charlie", "Hotel"]);
 });
 
-test("closingSoon: OPEN windows that close within 14 days, any outcome (boundary inclusive)", () => {
-  // Foxtrot is NOT ELIGIBLE but its window closes in 11 days; the date view still lists it, with its outcome.
-  assert.deepEqual(names(S.closingSoon), ["Golf", "Alpha", "Foxtrot"]);
-  const edge = E.dashboardSections([row("Edge", "eligible", OPEN("2026-12-03"))], TODAY);
-  assert.equal(edge.closingSoon.length, 1, "2026-12-03 is exactly 14 days after 2026-11-19");
-  const past = E.dashboardSections([row("Late", "eligible", OPEN("2026-12-04"))], TODAY);
-  assert.equal(past.closingSoon.length, 0, "15 days is outside the closing-soon window");
+test("closingSoon: OPEN windows that close within 7 days, any outcome (boundary inclusive)", () => {
+  // Foxtrot (NOT ELIGIBLE) closes in 11 days: outside the seven-day view, so it is not listed.
+  assert.deepEqual(names(S.closingSoon), ["Golf", "Alpha"]);
+  const edge = E.dashboardSections([row("Edge", "eligible", OPEN("2026-11-26"))], TODAY);
+  assert.equal(edge.closingSoon.length, 1, "2026-11-26 is exactly 7 days after 2026-11-19");
+  const past = E.dashboardSections([row("Late", "eligible", OPEN("2026-11-27"))], TODAY);
+  assert.equal(past.closingSoon.length, 0, "8 days is outside the closing-soon window");
 });
 
 test("missing data never lands in ineligible", () => {

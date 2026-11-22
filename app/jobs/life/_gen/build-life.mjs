@@ -170,7 +170,7 @@ shell({
   </section>
   <section class="life-sub" aria-labelledby="sec-closing">
     <h3 id="sec-closing">Closing soon</h3>
-    <p class="life-note">Open published windows that close within 14 days. Outcome shown on each row.</p>
+    <p class="life-note">Open published windows that close within 7 days. Outcome shown on each row.</p>
     <div id="sec-closing-body"><p>Loading…</p></div>
   </section>
   <section class="life-sub" aria-labelledby="sec-inelig">

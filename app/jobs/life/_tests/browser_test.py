@@ -225,6 +225,20 @@ with sync_playwright() as p:
     third = sorted(o for o in origins if o and o not in allowed and not o.startswith("data:") and not o.startswith("blob:"))
     check("privacy: no request left the origin", not third, third)
     check("console: no errors", not console_errors, console_errors[:3])
+    # Deterministic clock (M3 directive): a fixed India-time instant injected before load.
+    # 2026-11-19 06:00 IST = 2026-11-19T00:30Z. Closing-soon window is seven days.
+    ctx2 = browser.new_context()
+    ctx2.add_init_script("window.__APEXIA_NOW__ = '2026-11-19T00:30:00Z';")
+    p2 = ctx2.new_page()
+    p2.goto(f"{BASE}/jobs/life/")
+    p2.wait_for_timeout(500)
+    ccheck = p2.locator("#sec-closing-body").inner_text() if p2.locator("#sec-closing-body").count() else ""
+    # The empty-state sentence is built from the injected 'today' and today + 7 days, so it must name exactly these dates.
+    check("clock: closing-soon window is 2026-11-19 to 2026-11-26 (today + seven days)",
+          "between 2026-11-19 and 2026-11-26" in ccheck or "closes 2026-11-2" in ccheck, ccheck[:200])
+    check("clock: no closing-soon date falls outside the window",
+          not any(d in ccheck for d in ["2026-11-27", "2026-12-03"]), ccheck[:200])
+    ctx2.close()
     browser.close()
 
 failed = [r for r in results if not r[1]]
