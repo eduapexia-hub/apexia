@@ -188,3 +188,21 @@ Verified baseline before the wave: clone HEAD 3454f09 on jobs/m0-skeleton; origi
 - Life: 38/38 pages identical to live production.
 - Leak check of public output for provenance vocabulary: 0 files.
 - Secret scan of the change set: no matches.
+
+### R9-8 Commit, preview, production (verified)
+- Release commit: `66fe80a` (parent `3454f09`). Pushed fast-forward to `jobs/m0-skeleton` and then fast-forward `d23094b` → `66fe80a` on `main`. No force-push, no reset.
+- Preview deployment `eef9f150` (branch jobs/m0-skeleton, commit 66fe80a), `deploy success`. Served files and pages byte-identical to the local candidate (sha256). Gate on the preview: golden 17/17; routes 688/688/688, 0 non-200, 6/6 unknown 404, 7/7 anchors; no-JS 688/688; tap 44 px: 0 standalone undersized (408 running-text exempt); visual 20 shots, 0 overflow; long-name wrap PASS.
+- Production deployment `1bfe6ca1` (main, commit 66fe80a), `deploy success`. Live files byte-identical to the built output. Live: posts.csv 348 data rows; sitemap 688 Jobs entries; RSS 7 items; unknown Jobs URL 404; Life 38/38 pages identical to the built output. Live golden 17/17; live routes 688/688/688, 0 non-200, 6/6 unknown 404; live long-name wrap PASS.
+- Production evidence: `docs/m4/evidence/final_2026-11-22/PRODUCTION_1bfe6ca1_*` and `PREVIEW_eef9f150_*`.
+
+### R9-9 M4 status
+- M4 FORMALLY CLOSED on this R9 gate: every item resolved and verified on preview and production (posts 348/348, alias inventory reconciled, sitemap 732 = 688 + 44, T12 PASS on the accepted criterion, D1–D4 and M3 Life verified).
+- Known risk carried into M5, stated plainly: T12 PASSED in one campaign on the final candidate (pooled p95 14.45 ms, margin 1.55 ms). The preceding candidate was unstable across two campaigns (15.44 ms PASS, 16.77 ms FAIL). The benchmark budget for this wave is spent. Future list changes must re-run T12.
+- Superseded records (not rewritten): `docs/m4/OWNER_ACCEPTANCE.md`, `M4_CLOSURE.md`, `NEXT_RUN.md` in the earlier closure wave. R9 supersedes them where they conflict (posts "stay internal-only"; M4 closed with T12 excluded).
+- Open items at closure, each with its ID: PARTIAL — D5 Bengali physical Android (owner-accepted limitation, T8); PARTIAL — Bengali corpus names 0/268 authorities and 0/348 posts (source data missing, not invented); PARTIAL — T9 running-text links exempt by criterion; WITHDRAWN — none; BLOCKED — none.
+
+### R9-10 M5 readiness (not started; no M5 implementation in this wave)
+- Existing `docs/m5/` (M5_BASELINE.md, M5_CARRY_FORWARD.md, NEXT_RUN.md) and `app/jobs/_tests/m5/`: historical scaffolding from before the M4 order. They were written against the superseded "M4 closed" status. Their WP-M5.1 and WP-M5.2 code (`app/jobs/_watch/reader_table.py`, `discovery.py`) and their tests (`test_reader_table.py`, `test_discovery.py`) were re-run in this wave and pass: `python3 -m unittest` OK for both. The fixture set is 4 files (Bankura, Alipurduar HTML). Treat the code as partial M5 work to be re-verified against Blueprint v2 §M5, not as completed M5.
+- Blueprint v2 M5 scope (MASTER_BLUEPRINT_JOBS_v2.md, "M5 — The watch engine, part 1: readers"): parsers per family (s3waas ×25, WordPress ×7 via wp-json, custom HTML/ASP ×28, NIC ×2); listing discovery; notice extraction; two-stage publish (verbatim card first); kind classification (application / cancellation / panel / result / admit card / corrigendum); archive reader for hosts no server-side client can reach.
+- Next prescribed work, in Blueprint order: (1) reconcile the family count (CF-M5-07, blueprint vs data/authorities.json) with per-host evidence; (2) source-family readers, starting with WordPress wp-json; (3) listing discovery per family; (4) notice extraction; (5) two-stage publish; (6) notice classification; (7) archive reader. Each with fixtures and a break-it.
+- The carry-forward register's CF-M5-03 (live mismatch 134 vs 705) is superseded by the R9 sitemap reconciliation (732 = 688 + 44, live = built).
