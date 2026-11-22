@@ -104,6 +104,8 @@ dl.jb-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s
 @media (min-width: 560px) { dl.jb-facts { grid-template-columns: max-content minmax(0, 1fr); gap: var(--s-2) var(--s-4); } }
 dl.jb-facts dt { color: var(--ink-3); font-size: var(--t-sm); }
 dl.jb-facts dd { margin: 0; }
+/* M4 a11y: a link inside a fact value is not running text, so it must meet the 24 px minimum target (WCAG 2.5.8). */
+dl.jb-facts dd a { display: inline-flex; align-items: center; min-height: 24px; }
 
 /* cards for notices and vacancies */
 .jb-vcard { background: var(--paper-2); border: 1px solid var(--rule); border-radius: var(--r-lg); padding: var(--s-4); margin: var(--s-3) 0; box-shadow: var(--shadow-2); }
@@ -191,3 +193,6 @@ h1, h2, h3, p, dd, li { overflow-wrap: break-word; } /* AD-M2B-10: break-word; a
 /* M2-T10 fix (2026-11-19): at 320 px with 200% text one switcher label is wider than the viewport;
    labels may wrap inside the viewport (root cause: nowrap on a fixed-size pill). */
 .jb-switch a { white-space: normal; max-width: 100%; text-align: center; }
+/* M4 a11y (WCAG-era M2 tap criterion, M2-T9): a row link is a standalone target, not running text. Its inline box was 43.8 px
+   tall (line-height sized); give it a 44 px minimum box without changing the row layout. */
+li.jb-row > a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }

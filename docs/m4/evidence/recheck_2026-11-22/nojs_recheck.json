@@ -1,0 +1,5957 @@
+{
+ "tested": 661,
+ "passed": 661,
+ "failed": 0,
+ "failures": [],
+ "routes": [
+  {
+   "route": "/jobs/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jobs",
+   "text_chars": 1724,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/about/",
+   "problems": [],
+   "status": 200,
+   "h1": "About this data",
+   "text_chars": 1563,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/adibasikalyan-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Adibasi Kalyan (tribal welfare) portal",
+   "text_chars": 684,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/agrimarketing-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Marketing Department",
+   "text_chars": 677,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/alipurduar-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Alipurduar district",
+   "text_chars": 722,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/alipurduar-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Alipurduar University",
+   "text_chars": 738,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/amc-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Asansol Municipal Corporation",
+   "text_chars": 710,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/anagrasarkalyan-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Backward Classes Welfare Department",
+   "text_chars": 726,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/anandadhara-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Anandadhara — West Bengal State Rural Livelihoods Mission",
+   "text_chars": 730,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/applythrunet-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "ApplyThruNet (vendor platform used by WBPRB, WBMSC and WBGDRB)",
+   "text_chars": 730,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/ard-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Animal Resources Development Department",
+   "text_chars": 679,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/asansol-durgapur-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Asansol Durgapur Development Authority",
+   "text_chars": 870,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/baba-saheb-ambedkar-education-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Baba Saheb Ambedkar Education University",
+   "text_chars": 884,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/bakreswar-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bakreswar Development Authority",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/banglarbhumi-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Banglarbhumi — land records portal",
+   "text_chars": 675,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/banglarshiksha-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "School Education Department",
+   "text_chars": 661,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/banglarshiksha-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Banglar Shiksha — school education portal",
+   "text_chars": 692,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/banglaruchchashiksha-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Banglar Uchchashiksha — higher education portal",
+   "text_chars": 710,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/bankura-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bankura district",
+   "text_chars": 1768,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/bankura-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bankura University",
+   "text_chars": 818,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/birbhum-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Birbhum district",
+   "text_chars": 678,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/birsingha-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Birsingha Development Authority",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/biswa-bangla-biswabidyalay/",
+   "problems": [],
+   "status": 200,
+   "h1": "Biswa Bangla Biswabidyalay",
+   "text_chars": 842,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/bmcwbgov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bidhannagar Municipal Corporation",
+   "text_chars": 753,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/burdwan-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Burdwan Development Authority",
+   "text_chars": 843,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/calcuttahighcourt-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "High Court at Calcutta",
+   "text_chars": 1031,
+   "internal_links": 21,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/calcuttatramways-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "Calcutta Tramways Company",
+   "text_chars": 784,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/ceowestbengal-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chief Electoral Officer, West Bengal — application portal",
+   "text_chars": 712,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/chandannagore-municipal-corporation/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chandannagore Municipal Corporation",
+   "text_chars": 863,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/chandernagoremunicipalcorporation-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chandernagore Municipal Corporation",
+   "text_chars": 701,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/chandernagoremunicipalcorporation-org-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chandernagore Municipal Corporation notice page",
+   "text_chars": 843,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/changra-bandha-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Changra Bandha Development Authority",
+   "text_chars": 829,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/chc-formflix-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "Calcutta High Court Recruitment Cell — application portal",
+   "text_chars": 1085,
+   "internal_links": 21,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/chdsw-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Child Development and Social Welfare host",
+   "text_chars": 682,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/citycivilcourtcalcutta-dcourts-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "City Civil Court, Calcutta",
+   "text_chars": 819,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/cooch-behar-panchanan-barma-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Cooch Behar Panchanan Barma University",
+   "text_chars": 878,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/coochbehar-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Cooch Behar district",
+   "text_chars": 726,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/coochbeharwb-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Cooch Behar ICDS recruitment site",
+   "text_chars": 678,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/cooperation-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Co-operation Department",
+   "text_chars": 655,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dakshin-dinajpur-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Dakshin Dinajpur University",
+   "text_chars": 845,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dakshindinajpur-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Dakshin Dinajpur district (alternate domain)",
+   "text_chars": 696,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/darjeeling-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Darjeeling district",
+   "text_chars": 724,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/darjeeling-hills-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Darjeeling Hills University",
+   "text_chars": 845,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dcourts-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "District Courts of West Bengal (new domain)",
+   "text_chars": 686,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/ddinajpur-nic-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Dakshin Dinajpur district",
+   "text_chars": 770,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/diamond-harbour-women-s-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Diamond Harbour Women’s University",
+   "text_chars": 866,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/digha-sankarpur-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Digha Sankarpur Development Authority",
+   "text_chars": 867,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/districts-ecourts-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "District Courts — West Bengal district selector",
+   "text_chars": 704,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dlsasouth24pgns-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "District Legal Services Authority, South 24 Parganas",
+   "text_chars": 977,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dpl-net-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Durgapur Projects Ltd",
+   "text_chars": 722,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/dstbt-bangla-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Science & Technology and Biotechnology",
+   "text_chars": 707,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/durgapurmunicipalcorporation-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "Durgapur Municipal Corporation",
+   "text_chars": 851,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/ecourts-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "eCourts Services — West Bengal",
+   "text_chars": 729,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/employmentbankwb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Employment Bank, West Bengal",
+   "text_chars": 676,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/excise-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Excise Directorate",
+   "text_chars": 652,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/finance-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Finance Department",
+   "text_chars": 641,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/food-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Food & Supplies Department",
+   "text_chars": 654,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/forest-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest Department (department domain)",
+   "text_chars": 678,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/furfura-sharif-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Furfura Sharif Development Authority",
+   "text_chars": 829,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/gangasagar-bakkhali-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gangasagar Bakkhali Development Authority",
+   "text_chars": 844,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/gazoldoba-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gazoldoba Development Authority",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/harichand-guruchand-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Harichand Guruchand University",
+   "text_chars": 854,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hda-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Haldia Development Authority",
+   "text_chars": 688,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/high-court-district-judiciary-route/",
+   "problems": [],
+   "status": 200,
+   "h1": "High Court / district judiciary route",
+   "text_chars": 875,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hindi-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Hindi University",
+   "text_chars": 812,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hmcgov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Howrah Municipal Corporation (older site)",
+   "text_chars": 694,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/home-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Home Department",
+   "text_chars": 632,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hooghly-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Hooghly district (alternate domain)",
+   "text_chars": 670,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hooghly-nic-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Hooghly district",
+   "text_chars": 710,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/housing-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Housing Department",
+   "text_chars": 641,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/howrah-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Howrah district",
+   "text_chars": 706,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hr-wbhealth-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Health Department online application portal",
+   "text_chars": 743,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/hrb-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Health Recruitment Board",
+   "text_chars": 1135,
+   "internal_links": 25,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/icad-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Information & Cultural Affairs Department",
+   "text_chars": 680,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/icdspsbdn-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paschim Bardhaman ICDS recruitment site",
+   "text_chars": 689,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/icdsrecruitmentpsbdn-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paschim Bardhaman ICDS recruitment site (second host)",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/icdswbportal-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "Directorate of ICDS, West Bengal",
+   "text_chars": 781,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/igod-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "National Integrated Government Online Directory — West Bengal",
+   "text_chars": 756,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/itewb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Information Technology and Electronics",
+   "text_chars": 704,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/jadavpur-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jadavpur University",
+   "text_chars": 821,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/jaigaon-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jaigaon Development Authority",
+   "text_chars": 808,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/jalpaiguri-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jalpaiguri district",
+   "text_chars": 722,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/jhargram-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jhargram district",
+   "text_chars": 714,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kalimpong-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kalimpong district",
+   "text_chars": 720,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kanyashree-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kanyashree University",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kazi-nazrul-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kazi Nazrul University",
+   "text_chars": 830,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kmcgov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Municipal Corporation",
+   "text_chars": 706,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kmda-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Metropolitan Development Authority",
+   "text_chars": 738,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kolkata-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata district",
+   "text_chars": 632,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kolkatacollectorate-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Collectorate",
+   "text_chars": 889,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/kolkatapolice-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Police",
+   "text_chars": 640,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/labour-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Labour Department (alternate domain)",
+   "text_chars": 676,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/law-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Law Department",
+   "text_chars": 629,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/mahatma-gandhi-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mahatma Gandhi University",
+   "text_chars": 839,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/makaut/",
+   "problems": [],
+   "status": 200,
+   "h1": "MAKAUT",
+   "text_chars": 782,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/malda-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Malda district",
+   "text_chars": 635,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/meels-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Mass Education Extension and Library Services",
+   "text_chars": 754,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/midnapore-kharagpur-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Midnapore Kharagpur Development Authority",
+   "text_chars": 879,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/mohabani-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mohabani Development Authority",
+   "text_chars": 811,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/mscwb-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Municipal Service Commission",
+   "text_chars": 1349,
+   "internal_links": 29,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/mscwbonline-applythrunet-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBMSC online application portal (ApplyThruNet)",
+   "text_chars": 750,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/msduniv-ac-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Maulana Abul Kalam Azad University of Technology (formerly WBUT)",
+   "text_chars": 788,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/msme-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+   "text_chars": 729,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/mukutmanipur-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mukutmanipur Development Authority",
+   "text_chars": 823,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/murshidabad-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Murshidabad district",
+   "text_chars": 653,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/murshidabad-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Murshidabad University",
+   "text_chars": 830,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/myhmc-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Howrah Municipal Corporation",
+   "text_chars": 703,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/nadia-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Nadia district",
+   "text_chars": 672,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/nbstc-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "North Bengal State Transport Corporation",
+   "text_chars": 895,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/netaji-subhas-open-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Netaji Subhas Open University",
+   "text_chars": 851,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/newtown-kolkata-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Newtown Kolkata Development Authority",
+   "text_chars": 867,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/north24parganas-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "North 24 Parganas district",
+   "text_chars": 669,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/north24parganashealth-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "North 24 Parganas district health recruitment site",
+   "text_chars": 826,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/nres-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Non-Conventional & Renewable Energy Sources Department",
+   "text_chars": 706,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/old-westbengalssc-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Central School Service Commission (old site)",
+   "text_chars": 1032,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/par-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Personnel & Administrative Reforms Department",
+   "text_chars": 687,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/paschimbardhaman-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paschim Bardhaman district",
+   "text_chars": 774,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/paschimmedinipur-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paschim Medinipur district",
+   "text_chars": 750,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/patharchapuri-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Patharchapuri Development Authority",
+   "text_chars": 826,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/peir-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Enterprises & Industrial Reconstruction Department",
+   "text_chars": 712,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/portal-wbme-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Election Commission (alternate portal name in corpus)",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/portal-wbsec-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Election Commission",
+   "text_chars": 743,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/power-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Power Department",
+   "text_chars": 629,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/prb-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Police Recruitment Board",
+   "text_chars": 1636,
+   "internal_links": 42,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/prd-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panchayats & Rural Development Department",
+   "text_chars": 690,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/presidency-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Presidency University",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/psc-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Service Commission, West Bengal",
+   "text_chars": 5365,
+   "internal_links": 174,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/pscwbapplication-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBPSC online application portal",
+   "text_chars": 771,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/purbabardhaman-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Purba Bardhaman district (alternate domain)",
+   "text_chars": 693,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/purbabardhaman-nic-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Purba Bardhaman district",
+   "text_chars": 740,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/purbamedinipur-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Purba Medinipur district",
+   "text_chars": 766,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/purulia-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Purulia district",
+   "text_chars": 1956,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/rabindra-bharati-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Rabindra Bharati University",
+   "text_chars": 733,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/raiganj-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Raiganj University",
+   "text_chars": 818,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/rani-rashmoni-green-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Rani Rashmoni Green University",
+   "text_chars": 763,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/rhe-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Housing Department (RHE wing)",
+   "text_chars": 659,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/s24pgs-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "South 24 Parganas district",
+   "text_chars": 754,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/s24pgs-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "South 24 Parganas alternate recruitment site",
+   "text_chars": 764,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sadhu-ramchand-murmu-university-of-jhargram/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sadhu Ramchand Murmu University of Jhargram",
+   "text_chars": 893,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sanskrit-college-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sanskrit College & University",
+   "text_chars": 851,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sbstconline-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "South Bengal State Transport Corporation",
+   "text_chars": 844,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/scertwb-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Council of Educational Research and Training, West Bengal",
+   "text_chars": 831,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sctvesd-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Technical and Vocational Education and Skill Development Department",
+   "text_chars": 737,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/shg-wbscl-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Self-Help Group / Swanirbhar (WBSCL)",
+   "text_chars": 975,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sidho-kanho-birsha-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sidho Kanho Birsha University",
+   "text_chars": 851,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/siliguri-jalpaiguri-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Siliguri Jalpaiguri Development Authority",
+   "text_chars": 879,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/siligurismc-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Siliguri Municipal Corporation",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/silpasathi-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Silpa Sathi — state single-window portal",
+   "text_chars": 686,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sriniketan-santiniketan-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sriniketan Santiniketan Development Authority",
+   "text_chars": 856,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/srlmmis-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Rural Livelihoods Mission (Anandadhara) — digital services",
+   "text_chars": 754,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sudawb-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Urban Development Agency, West Bengal",
+   "text_chars": 779,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/sundarbanaffairswb-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sundarban Affairs Department",
+   "text_chars": 848,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/tarapith-rampurhat-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Tarapith Rampurhat Development Authority",
+   "text_chars": 841,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/tarkeshwar-development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "Tarkeshwar Development Authority",
+   "text_chars": 817,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/tetsd-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Technical Education, Training & Skill Development Department",
+   "text_chars": 732,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/textilesdirectorate-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Directorate of Textiles",
+   "text_chars": 663,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/transport-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Transport Department",
+   "text_chars": 647,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/udma-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Urban Development & Municipal Affairs Department",
+   "text_chars": 696,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/ulbhrms-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Urban Local Bodies HRMS portal",
+   "text_chars": 654,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/university-of-burdwan/",
+   "problems": [],
+   "status": 200,
+   "h1": "University of Burdwan",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/university-of-calcutta/",
+   "problems": [],
+   "status": 200,
+   "h1": "University of Calcutta",
+   "text_chars": 830,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/university-of-gour-banga/",
+   "problems": [],
+   "status": 200,
+   "h1": "University of Gour Banga",
+   "text_chars": 836,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/university-of-kalyani/",
+   "problems": [],
+   "status": 200,
+   "h1": "University of Kalyani",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/university-of-north-bengal/",
+   "problems": [],
+   "status": 200,
+   "h1": "University of North Bengal",
+   "text_chars": 842,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/uttardinajpur-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Uttar Dinajpur district",
+   "text_chars": 738,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/vidyasagar-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "Vidyasagar University",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/warehousingwb-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Warehousing Corporation (site)",
+   "text_chars": 898,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Government of West Bengal — state portal",
+   "text_chars": 693,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbagrimarketingboard-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Agricultural Marketing Board",
+   "text_chars": 686,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbeprimary-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Primary Education (alternate domain)",
+   "text_chars": 903,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbme-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Madrasah Education",
+   "text_chars": 905,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbpe-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Primary Education (legacy domain)",
+   "text_chars": 711,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbpe-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Primary Education",
+   "text_chars": 1227,
+   "internal_links": 21,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbpeonline-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBBPE online application portal",
+   "text_chars": 703,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbprimaryeducation-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Primary Education (legacy domain)",
+   "text_chars": 725,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbbse-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Board of Secondary Education",
+   "text_chars": 778,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbcadb-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Co-operative Agriculture & Rural Development Bank",
+   "text_chars": 703,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbcdwdsw-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Women and Child Development & Social Welfare Department",
+   "text_chars": 722,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbceo-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chief Electoral Officer, West Bengal",
+   "text_chars": 659,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbchse-ac-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Council of Higher Secondary Education",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbchse-nic-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Council of Higher Secondary Education (NIC domain)",
+   "text_chars": 820,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbconsumers-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Consumer Affairs Department",
+   "text_chars": 660,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbcorrectionalservices-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Directorate of Correctional Services (Prisons)",
+   "text_chars": 718,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbcsc-org-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal College Service Commission",
+   "text_chars": 1082,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbcsconline-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBCSC online application portal",
+   "text_chars": 782,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbdmd-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Civil Defence, West Bengal (Disaster Management Department)",
+   "text_chars": 718,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wberc-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Electricity Regulatory Commission",
+   "text_chars": 826,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbfdc-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Forest Development Corporation Ltd",
+   "text_chars": 833,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbfdc-net/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Forest Development Corporation Ltd (alternate domain)",
+   "text_chars": 876,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbfes-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Fire & Emergency Services",
+   "text_chars": 683,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbfisheries-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Fisheries",
+   "text_chars": 655,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbfpih-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Food Processing Industries and Horticulture",
+   "text_chars": 711,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbgdrb-applythrunet-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBGDRB online application portal (ApplyThruNet)",
+   "text_chars": 747,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbgdrb-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group-D Recruitment Board domain variant",
+   "text_chars": 772,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbgdrb-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Group-D Recruitment Board",
+   "text_chars": 1181,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhealth-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Health & Family Welfare",
+   "text_chars": 681,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhealthprotal-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBHRB public site seen online (unusual spelling)",
+   "text_chars": 803,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhed-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Higher Education",
+   "text_chars": 658,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhidcoltd-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Housing Infrastructure Development Corporation (HIDCO)",
+   "text_chars": 914,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhousingboard-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Housing Board",
+   "text_chars": 900,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhrb-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Health Recruitment Board (alternate domain)",
+   "text_chars": 884,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbhrc-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Human Rights Commission",
+   "text_chars": 664,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbic-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Information Commission",
+   "text_chars": 661,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbidc-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Industrial Development Corporation",
+   "text_chars": 948,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbindustries-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Industries Department",
+   "text_chars": 649,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbiwd-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Irrigation & Waterways Department",
+   "text_chars": 666,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbiwd-magicoweb-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "Irrigation & Waterways Department recruitment rules (vendor host)",
+   "text_chars": 852,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbja-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Judicial Academy",
+   "text_chars": 647,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbjeeb-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Joint Entrance Examinations Board",
+   "text_chars": 962,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbjeeb-nic-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Joint Entrance Examinations Board (NIC domain)",
+   "text_chars": 922,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wblabour-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Labour Department",
+   "text_chars": 637,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbldc-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Livestock Development Corporation Ltd",
+   "text_chars": 681,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbllroa-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal land and land reforms host named by the corpus",
+   "text_chars": 849,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbmdfc-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Minorities Development & Finance Corporation",
+   "text_chars": 730,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbminorityaffairs-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Minority Affairs and Madrasah Education Department",
+   "text_chars": 835,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbmsc-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Madrasah Service Commission domain variant",
+   "text_chars": 723,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbmsc-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Madrasah Service Commission",
+   "text_chars": 883,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbmsc-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Medical Services Corporation Ltd",
+   "text_chars": 973,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbmsclrecruitment-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Medical Services Corporation Ltd — recruitment",
+   "text_chars": 807,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbnorthbengaldev-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "North Bengal Development Department",
+   "text_chars": 681,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpad-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Parliamentary Affairs Department",
+   "text_chars": 660,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpcb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Pollution Control Board",
+   "text_chars": 679,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpdcl-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Power Development Corporation Ltd",
+   "text_chars": 693,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbphed-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Health Engineering Department",
+   "text_chars": 768,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbphidcl-for-its-own-competitive-contract-recruitment/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBPHIDCL for its own competitive contract recruitment",
+   "text_chars": 923,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpolice-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Police",
+   "text_chars": 643,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbprb-applythrunet-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBPRB online application portal (ApplyThruNet)",
+   "text_chars": 739,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbprd-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panchayats & Rural Development Department (alternate domain)",
+   "text_chars": 718,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbprd-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panchayats & Rural Development Department (older site)",
+   "text_chars": 709,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbprms-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Panchayat Recruitment Management System",
+   "text_chars": 1067,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpsc-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Service Commission, West Bengal (legacy domain)",
+   "text_chars": 2610,
+   "internal_links": 67,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpspm-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Department of Planning, Statistics and Programme Monitoring",
+   "text_chars": 715,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbpwd-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Works Department",
+   "text_chars": 655,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsapcs-wbhealth-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State AIDS Prevention & Control Society",
+   "text_chars": 736,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsedcl-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Electricity Distribution Company Ltd",
+   "text_chars": 897,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsetcl-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Electricity Transmission Company Ltd",
+   "text_chars": 990,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsfdcltd-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Food & Dairy Development Corporation",
+   "text_chars": 881,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsidcl-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Small Industries Development Corporation",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbslsa-bangla-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Legal Services Authority",
+   "text_chars": 884,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbspmg-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Mission for Clean Ganga, West Bengal",
+   "text_chars": 697,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbsschelpdesk-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBSSC candidate helpdesk",
+   "text_chars": 653,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbstcb-bank-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Co-operative Bank Ltd",
+   "text_chars": 857,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbswc-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Warehousing Corporation",
+   "text_chars": 679,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtc-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Transport Corporation",
+   "text_chars": 671,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtconline-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Transport Corporation (online portal)",
+   "text_chars": 789,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtdcc-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Tribal Development Co-operative Corporation Ltd",
+   "text_chars": 865,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtdcl-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Tourism Development Corporation Ltd",
+   "text_chars": 699,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtdcl-wbtourismgov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Tourism Development Corporation (tourism domain)",
+   "text_chars": 719,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtenders-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal eProcurement (tenders) portal",
+   "text_chars": 721,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtidcl-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Transport Infrastructure Development Corporation",
+   "text_chars": 1013,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbtourism-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Tourism Department",
+   "text_chars": 640,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wburbanservices-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "Urban Development & Municipal Affairs Department portal",
+   "text_chars": 752,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbwridd-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Water Resources Investigation & Development Department",
+   "text_chars": 710,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbxpress-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBXpress — West Bengal government news portal",
+   "text_chars": 768,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wbyouthservices-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Youth Services Department",
+   "text_chars": 660,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wcdsw-wb-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Women & Child Development & Social Welfare recruitment notices",
+   "text_chars": 736,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webcsc-org-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Co-operative Service Commission domain variant",
+   "text_chars": 695,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webcsc-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Co-operative Service Commission",
+   "text_chars": 848,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webel-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Webel — West Bengal Electronics Industry Development Corporation",
+   "text_chars": 725,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webel-india-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "Webel (alternate domain)",
+   "text_chars": 634,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webeltechnology-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Webel Technology Ltd (career menu site)",
+   "text_chars": 688,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/webscte-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Council of Technical and Vocational Education and Skill Development",
+   "text_chars": 1089,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/west-bengal-state-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State University",
+   "text_chars": 848,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/westbengal-nalsa-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal State Legal Services Authority (NALSA portal)",
+   "text_chars": 812,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/westbengal-s3waas-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal district portal (S3WaaS)",
+   "text_chars": 719,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/westbengalforest-gov-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest Department, West Bengal",
+   "text_chars": 671,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/westbengalssc-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Central School Service Commission",
+   "text_chars": 1520,
+   "internal_links": 29,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/westbengalssc-org/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBSSC domain variant seen in the corpus",
+   "text_chars": 720,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wsmscsl-com/",
+   "problems": [],
+   "status": 200,
+   "h1": "Webel Support / manpower support portal",
+   "text_chars": 858,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/authority/wtl-co-in/",
+   "problems": [],
+   "status": 200,
+   "h1": "Webel Technology Ltd",
+   "text_chars": 638,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/",
+   "problems": [],
+   "status": 200,
+   "h1": "Categories",
+   "text_chars": 637,
+   "internal_links": 27,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/commissions/",
+   "problems": [],
+   "status": 200,
+   "h1": "commissions",
+   "text_chars": 2560,
+   "internal_links": 27,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/departments/",
+   "problems": [],
+   "status": 200,
+   "h1": "departments",
+   "text_chars": 6109,
+   "internal_links": 56,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/development-authority/",
+   "problems": [],
+   "status": 200,
+   "h1": "development authority",
+   "text_chars": 2683,
+   "internal_links": 29,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/districts/",
+   "problems": [],
+   "status": 200,
+   "h1": "districts",
+   "text_chars": 3756,
+   "internal_links": 39,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/education/",
+   "problems": [],
+   "status": 200,
+   "h1": "education",
+   "text_chars": 3980,
+   "internal_links": 37,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/health/",
+   "problems": [],
+   "status": 200,
+   "h1": "health",
+   "text_chars": 1644,
+   "internal_links": 19,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/judiciary/",
+   "problems": [],
+   "status": 200,
+   "h1": "judiciary",
+   "text_chars": 1595,
+   "internal_links": 19,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/master/",
+   "problems": [],
+   "status": 200,
+   "h1": "master",
+   "text_chars": 1065,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/municipal/",
+   "problems": [],
+   "status": 200,
+   "h1": "municipal",
+   "text_chars": 2302,
+   "internal_links": 25,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/other/",
+   "problems": [],
+   "status": 200,
+   "h1": "other",
+   "text_chars": 2276,
+   "internal_links": 25,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/panchayat/",
+   "problems": [],
+   "status": 200,
+   "h1": "panchayat",
+   "text_chars": 1272,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/police/",
+   "problems": [],
+   "status": 200,
+   "h1": "police",
+   "text_chars": 909,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/power/",
+   "problems": [],
+   "status": 200,
+   "h1": "power",
+   "text_chars": 1103,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/psu/",
+   "problems": [],
+   "status": 200,
+   "h1": "psu",
+   "text_chars": 2878,
+   "internal_links": 30,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/register-member-wb-mun/",
+   "problems": [],
+   "status": 200,
+   "h1": "register member (WB-MUN)",
+   "text_chars": 545,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/register-member-wb-rec/",
+   "problems": [],
+   "status": 200,
+   "h1": "register member (WB-REC)",
+   "text_chars": 660,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/state-university/",
+   "problems": [],
+   "status": 200,
+   "h1": "state university",
+   "text_chars": 2935,
+   "internal_links": 41,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/category/transport/",
+   "problems": [],
+   "status": 200,
+   "h1": "transport",
+   "text_chars": 1310,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/departments/",
+   "problems": [],
+   "status": 200,
+   "h1": "Departments",
+   "text_chars": 445,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/downloads/",
+   "problems": [],
+   "status": 200,
+   "h1": "Downloads (CSV)",
+   "text_chars": 916,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/audit-accounts/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Audit and Accounts Service Examination",
+   "text_chars": 1872,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/clerkship/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerkship Examination",
+   "text_chars": 1942,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/coop-bank/",
+   "problems": [],
+   "status": 200,
+   "h1": "Co-operative Bank & Society Recruitment",
+   "text_chars": 1697,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/excise-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Constable Examination",
+   "text_chars": 1681,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/fire-operator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fire Operator Examination",
+   "text_chars": 1709,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/food-si/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+   "text_chars": 1772,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/forest-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Forest Service Examination",
+   "text_chars": 1480,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/gp-ps/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gram Panchayat and Panchayat Samiti Recruitment",
+   "text_chars": 1764,
+   "internal_links": 19,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/hc-clerical/",
+   "problems": [],
+   "status": 200,
+   "h1": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+   "text_chars": 1684,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/hc-groupd/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group D / Process Server (High Court & District Courts)",
+   "text_chars": 1420,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/hc-ldc/",
+   "problems": [],
+   "status": 200,
+   "h1": "LDC / Typist (High Court & District Courts)",
+   "text_chars": 1420,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/hc-steno/",
+   "problems": [],
+   "status": 200,
+   "h1": "Stenographer (High Court & District Courts)",
+   "text_chars": 1380,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/hrb-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Health Services Recruitment (Competitive Exams & Merit)",
+   "text_chars": 1709,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/icds-supervisor/",
+   "problems": [],
+   "status": 200,
+   "h1": "ICDS Supervisor Examination",
+   "text_chars": 1804,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/jail-warder/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jail Warder Examination",
+   "text_chars": 1564,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/judicial-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Judicial Service Examination",
+   "text_chars": 1776,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/kps/",
+   "problems": [],
+   "status": 200,
+   "h1": "Krishi Prayukti Sahayak (KPS)",
+   "text_chars": 1622,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/misc-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Miscellaneous Services Recruitment Examination",
+   "text_chars": 2352,
+   "internal_links": 25,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/municipal-fso/",
+   "problems": [],
+   "status": 200,
+   "h1": "Food Safety Officer (Municipalities)",
+   "text_chars": 1316,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/municipal-ja/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Assistant / LDC (Municipalities)",
+   "text_chars": 1309,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/municipal-mazdoor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Conservancy Mazdoor (Municipalities)",
+   "text_chars": 1329,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/municipal-sae/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Assistant Engineer (Municipalities / KMC)",
+   "text_chars": 1365,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/mvi/",
+   "problems": [],
+   "status": 200,
+   "h1": "Motor Vehicles Inspector Examination",
+   "text_chars": 1429,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/power-je/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Engineer (WBSEDCL / WBSETCL)",
+   "text_chars": 1416,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/power-oe/",
+   "problems": [],
+   "status": 200,
+   "h1": "Office Executive (WBSEDCL / WBSETCL)",
+   "text_chars": 1416,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/prb-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBP / KP Constable Examination",
+   "text_chars": 1813,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/prb-si/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBP / KP Sub-Inspector Examination",
+   "text_chars": 1992,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/primary-tet/",
+   "problems": [],
+   "status": 200,
+   "h1": "WB Primary Teacher Eligibility Test (TET)",
+   "text_chars": 1834,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/sae-psc/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Assistant Engineer Examination",
+   "text_chars": 1545,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/set/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Eligibility Test (SET)",
+   "text_chars": 1344,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/slst/",
+   "problems": [],
+   "status": 200,
+   "h1": "SLST (State Level Selection Test)",
+   "text_chars": 1453,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/upper-primary-tet/",
+   "problems": [],
+   "status": 200,
+   "h1": "Upper Primary TET",
+   "text_chars": 1749,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/wbcs/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBCS (Executive) Examination",
+   "text_chars": 2715,
+   "internal_links": 35,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/wbmsc-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Municipal Services Recruitment (WBMSC)",
+   "text_chars": 1629,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exam/wssc-group-cd/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group C and Group D Recruitment (Schools)",
+   "text_chars": 1590,
+   "internal_links": 16,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/exams/",
+   "problems": [],
+   "status": 200,
+   "h1": "Examinations",
+   "text_chars": 1320,
+   "internal_links": 44,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/notices/",
+   "problems": [],
+   "status": 200,
+   "h1": "Notices, windows and panels",
+   "text_chars": 2985,
+   "internal_links": 18,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/accountant-dlsa/",
+   "problems": [],
+   "status": 200,
+   "h1": "Accountant (DLSA)",
+   "text_chars": 795,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/accountant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Accountant",
+   "text_chars": 774,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/accounts-clerk/",
+   "problems": [],
+   "status": 200,
+   "h1": "Accounts Clerk",
+   "text_chars": 881,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/accounts-manager/",
+   "problems": [],
+   "status": 200,
+   "h1": "Accounts Manager",
+   "text_chars": 795,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/accounts-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Accounts Officer",
+   "text_chars": 889,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/additional-inspector-bcw-td/",
+   "problems": [],
+   "status": 200,
+   "h1": "Additional Inspector BCW & TD",
+   "text_chars": 810,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/administrative-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Administrative Officer",
+   "text_chars": 816,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/advisor-engineering/",
+   "problems": [],
+   "status": 200,
+   "h1": "Advisor (Engineering)",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/agricultural-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Assistant",
+   "text_chars": 859,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/agricultural-marketing-officer-training-canning/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Marketing Officer (Training & Canning)",
+   "text_chars": 896,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/agricultural-marketing-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Marketing Officer",
+   "text_chars": 863,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/agricultural-marketing/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Marketing",
+   "text_chars": 849,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/agricultural-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Agricultural Officer",
+   "text_chars": 830,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/anganwadi-helper/",
+   "problems": [],
+   "status": 200,
+   "h1": "Anganwadi Helper",
+   "text_chars": 793,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/anganwadi-worker-helper/",
+   "problems": [],
+   "status": 200,
+   "h1": "Anganwadi Worker/Helper",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/anganwadi-worker/",
+   "problems": [],
+   "status": 200,
+   "h1": "Anganwadi Worker",
+   "text_chars": 793,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/anm-auxiliary-nurse-midwife/",
+   "problems": [],
+   "status": 200,
+   "h1": "ANM (Auxiliary Nurse Midwife)",
+   "text_chars": 847,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/anm/",
+   "problems": [],
+   "status": 200,
+   "h1": "ANM",
+   "text_chars": 765,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/area-coordinator-wbsrlm/",
+   "problems": [],
+   "status": 200,
+   "h1": "Area Coordinator (WBSRLM)",
+   "text_chars": 815,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/area-coordinator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Area Coordinator",
+   "text_chars": 804,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-agricultural-marketing-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Agricultural Marketing Officer",
+   "text_chars": 938,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-agricultural-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Agricultural Officer",
+   "text_chars": 850,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-analyst/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Analyst",
+   "text_chars": 797,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-blro/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant BLRO",
+   "text_chars": 780,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-child-development-project-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Child Development Project Officer",
+   "text_chars": 935,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-commercial-tax-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Commercial Tax Officer",
+   "text_chars": 877,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-commissioner-of-revenue/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Commissioner of Revenue",
+   "text_chars": 879,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-engineer-civil-electrical-me-chanical/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Engineer (Civil/Electrical/Me chanical)",
+   "text_chars": 877,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-engineer-civil/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Engineer (Civil)",
+   "text_chars": 804,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-engineer-electrical-civil/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Engineer (Electrical/Civil)",
+   "text_chars": 837,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-engineer-mechanical/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Engineer (Mechanical)",
+   "text_chars": 814,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Engineer",
+   "text_chars": 982,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-fishery-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Fishery Officer",
+   "text_chars": 811,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-manager-f-a/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Manager (F&A)",
+   "text_chars": 818,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-manager-hr-a/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Manager (HR&A)",
+   "text_chars": 820,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-manager/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Manager",
+   "text_chars": 860,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-professor-colleges/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Professor (Colleges)",
+   "text_chars": 818,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-professor-government-aided-colleges/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Professor (Government-aided Colleges)",
+   "text_chars": 885,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-professor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Professor",
+   "text_chars": 807,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-class-9-12/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Class 9-12)",
+   "text_chars": 892,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-classes-i-v-primary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Classes I-V / Primary)",
+   "text_chars": 919,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-classes-ix-x-secondary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Classes IX-X / Secondary)",
+   "text_chars": 925,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-classes-vi-viii-upper-primary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Classes VI-VIII / Upper Primary)",
+   "text_chars": 939,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-classes-xi-xii-higher-secondary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Classes XI-XII / Higher Secondary)",
+   "text_chars": 943,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teacher-secondary-hs-various-subjects/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teacher (Secondary/HS, various subjects)",
+   "text_chars": 863,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-teachers-classes-i-v-vi-viii-ix-x-xi-xii/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Teachers (Classes I-V, VI-VIII, IX-X, XI-XII)",
+   "text_chars": 873,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/assistant-tourist-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Assistant Tourist Officer",
+   "text_chars": 811,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/audit-accounts-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Audit & Accounts Service",
+   "text_chars": 811,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/audit-accounts/",
+   "problems": [],
+   "status": 200,
+   "h1": "Audit & Accounts",
+   "text_chars": 795,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/audit-and-accounts-officer-in-finance-department/",
+   "problems": [],
+   "status": 200,
+   "h1": "Audit and Accounts Officer in Finance Department",
+   "text_chars": 953,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/audit-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Audit Officer",
+   "text_chars": 883,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/auditor-of-co-operative-societies/",
+   "problems": [],
+   "status": 200,
+   "h1": "Auditor of Co-operative Societies",
+   "text_chars": 915,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/bank-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bank Assistant",
+   "text_chars": 785,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/block-agriculture-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Block Agriculture Officer",
+   "text_chars": 849,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/block-land-land-reforms-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Block Land & Land Reforms Officer",
+   "text_chars": 827,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/block-level-officers/",
+   "problems": [],
+   "status": 200,
+   "h1": "Block-level Officers",
+   "text_chars": 805,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/block-welfare-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Block Welfare Officer",
+   "text_chars": 891,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/block-youth-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Block Youth Officer",
+   "text_chars": 887,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/bus-driver-contractual/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bus Driver (Contractual)",
+   "text_chars": 820,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/caretaker-cum-peon/",
+   "problems": [],
+   "status": 200,
+   "h1": "Caretaker cum Peon",
+   "text_chars": 799,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/chemist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chemist",
+   "text_chars": 775,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/chief-engineer-contractual/",
+   "problems": [],
+   "status": 200,
+   "h1": "Chief Engineer (Contractual)",
+   "text_chars": 817,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/child-helpline-administrator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Child Helpline Administrator",
+   "text_chars": 808,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/civil-defence-volunteer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Civil Defence Volunteer",
+   "text_chars": 835,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/civil-judge-junior-division-via-wbjse/",
+   "problems": [],
+   "status": 200,
+   "h1": "Civil Judge (Junior Division) - via WBJSE",
+   "text_chars": 834,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/civil-judge-junior-division/",
+   "problems": [],
+   "status": 200,
+   "h1": "Civil Judge (Junior Division)",
+   "text_chars": 904,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/civil-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Civil Services",
+   "text_chars": 791,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerk-2/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerk",
+   "text_chars": 806,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerk-cum-typist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerk-cum-Typist",
+   "text_chars": 814,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerk-in-district-high-courts/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerk in District & High Courts",
+   "text_chars": 892,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerk-non-teaching/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerk (Non-teaching)",
+   "text_chars": 877,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerk/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerks (Group C)",
+   "text_chars": 1303,
+   "internal_links": 20,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerkship-ldc-lda/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerkship / LDC / LDA",
+   "text_chars": 805,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/clerkship/",
+   "problems": [],
+   "status": 200,
+   "h1": "Clerkship",
+   "text_chars": 800,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/college-assistant-professor/",
+   "problems": [],
+   "status": 200,
+   "h1": "College Assistant Professor",
+   "text_chars": 817,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/commercial-tax-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Commercial Tax Officer",
+   "text_chars": 857,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/community-health-officer-nhm-district/",
+   "problems": [],
+   "status": 200,
+   "h1": "Community Health Officer NHM/District",
+   "text_chars": 846,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/community-health-officer-nhm/",
+   "problems": [],
+   "status": 200,
+   "h1": "Community Health Officer (NHM)",
+   "text_chars": 849,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/community-health-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Community Health Officer",
+   "text_chars": 811,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/company-secretary-wbtidcl/",
+   "problems": [],
+   "status": 200,
+   "h1": "Company Secretary (WBTIDCL)",
+   "text_chars": 817,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/company-secretary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Company Secretary",
+   "text_chars": 806,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/conductor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Conductor",
+   "text_chars": 781,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/conservancy-mazdoor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Conservancy Mazdoor",
+   "text_chars": 818,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/constable-lady-constable-wb-kolkata-police/",
+   "problems": [],
+   "status": 200,
+   "h1": "Constable / Lady Constable (WB/Kolkata Police)",
+   "text_chars": 855,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/constable-male-female/",
+   "problems": [],
+   "status": 200,
+   "h1": "Constable (Male/Female)",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/consultant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Consultant",
+   "text_chars": 783,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/consumer-welfare-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Consumer Welfare Officer",
+   "text_chars": 897,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/contractual-bus-drivers/",
+   "problems": [],
+   "status": 200,
+   "h1": "Contractual Bus Drivers",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/contractual-engagements/",
+   "problems": [],
+   "status": 200,
+   "h1": "contractual engagements",
+   "text_chars": 809,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/cook-icds/",
+   "problems": [],
+   "status": 200,
+   "h1": "Cook (ICDS)",
+   "text_chars": 798,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/cook/",
+   "problems": [],
+   "status": 200,
+   "h1": "Cook",
+   "text_chars": 760,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/copyist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Copyist",
+   "text_chars": 898,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/counselor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Counselor",
+   "text_chars": 770,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/deputy-assistant-director-of-consumer-affairs/",
+   "problems": [],
+   "status": 200,
+   "h1": "Deputy Assistant Director of Consumer Affairs",
+   "text_chars": 903,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/deputy-conservator-of-forests/",
+   "problems": [],
+   "status": 200,
+   "h1": "Deputy Conservator of Forests",
+   "text_chars": 845,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/deputy-conservator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Deputy Conservator",
+   "text_chars": 869,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/deputy-director-of-technical-education-technical/",
+   "problems": [],
+   "status": 200,
+   "h1": "Deputy Director of Technical Education Technical",
+   "text_chars": 857,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/deputy-director-of-technical-education/",
+   "problems": [],
+   "status": 200,
+   "h1": "Deputy Director of Technical Education",
+   "text_chars": 828,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/director-labs/",
+   "problems": [],
+   "status": 200,
+   "h1": "Director (labs)",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/disaster-management-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Disaster Management Officer",
+   "text_chars": 903,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/district-level-trainer-wbsrlm/",
+   "problems": [],
+   "status": 200,
+   "h1": "District Level Trainer (WBSRLM)",
+   "text_chars": 827,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/district-level-trainer/",
+   "problems": [],
+   "status": 200,
+   "h1": "District Level Trainer",
+   "text_chars": 816,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/divisional-accountant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Divisional Accountant",
+   "text_chars": 803,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/divisional-forest-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Divisional Forest Officer",
+   "text_chars": 839,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/engineering-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Engineering Services",
+   "text_chars": 803,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/english-typist/",
+   "problems": [],
+   "status": 200,
+   "h1": "English Typist",
+   "text_chars": 780,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/entomologist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Entomologist",
+   "text_chars": 796,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/environmental-analyst/",
+   "problems": [],
+   "status": 200,
+   "h1": "Environmental Analyst",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise-constable-including-lady-excise-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Constable (including Lady Excise Constable)",
+   "text_chars": 856,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise-constable-male-female/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Constable (Male/Female)",
+   "text_chars": 823,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Constable",
+   "text_chars": 836,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Officer",
+   "text_chars": 791,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise-sub-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise Sub-Inspector",
+   "text_chars": 829,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/excise/",
+   "problems": [],
+   "status": 200,
+   "h1": "Excise",
+   "text_chars": 775,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/executive-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Executive Assistant",
+   "text_chars": 891,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/executive-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Executive Engineer",
+   "text_chars": 814,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/executive/",
+   "problems": [],
+   "status": 200,
+   "h1": "Executive",
+   "text_chars": 787,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/female-warder/",
+   "problems": [],
+   "status": 200,
+   "h1": "Female Warder",
+   "text_chars": 772,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/field-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Field Officer",
+   "text_chars": 808,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/finance-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Finance Officer",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fire-emergency-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fire & Emergency Services",
+   "text_chars": 813,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fire-engine-operator-cum-driver/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fire Engine Operator-cum- Driver",
+   "text_chars": 908,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fire-operator-in-wb-fire-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fire Operator in WB Fire Services",
+   "text_chars": 873,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fire-operator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fire Operator",
+   "text_chars": 879,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fireman/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fireman",
+   "text_chars": 777,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fisheries/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fisheries",
+   "text_chars": 781,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fishery-extension-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fishery Extension Officer",
+   "text_chars": 811,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/fishery-field-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Fishery Field Assistant",
+   "text_chars": 807,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/food-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Food Inspector",
+   "text_chars": 789,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/food-safety-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Food Safety Inspector",
+   "text_chars": 818,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/forest-guard/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest Guard",
+   "text_chars": 848,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/forest-ranger/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest Ranger",
+   "text_chars": 896,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/forest-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest Service",
+   "text_chars": 791,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/forest/",
+   "problems": [],
+   "status": 200,
+   "h1": "Forest",
+   "text_chars": 775,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gdmo-medical-officer-specialist/",
+   "problems": [],
+   "status": 200,
+   "h1": "GDMO / Medical Officer (Specialist)",
+   "text_chars": 833,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/general-manager-mining/",
+   "problems": [],
+   "status": 200,
+   "h1": "General Manager (Mining)",
+   "text_chars": 811,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gnm-general-nurse-midwife/",
+   "problems": [],
+   "status": 200,
+   "h1": "GNM (General Nurse Midwife)",
+   "text_chars": 843,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gnm/",
+   "problems": [],
+   "status": 200,
+   "h1": "GNM",
+   "text_chars": 765,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/graduate-technical-apprentice/",
+   "problems": [],
+   "status": 200,
+   "h1": "Graduate/Technical Apprentice",
+   "text_chars": 821,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gram-panchayat-karmee/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gram Panchayat Karmee",
+   "text_chars": 895,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gram-panchayat-secretary/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gram Panchayat Secretary",
+   "text_chars": 866,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/gram-rozgar-sevak/",
+   "problems": [],
+   "status": 200,
+   "h1": "Gram Rozgar Sevak",
+   "text_chars": 808,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/group-a-b-c-services-across-all-state-departments/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group A, B, C services across all state departments",
+   "text_chars": 865,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/group-d-staff-across-all-departments/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group D Staff (across all departments)",
+   "text_chars": 866,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/group-d-staff-non-teaching/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group D Staff (Non-teaching)",
+   "text_chars": 893,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/group-d-staff/",
+   "problems": [],
+   "status": 200,
+   "h1": "Group D Staff",
+   "text_chars": 816,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/headmaster-headmistress/",
+   "problems": [],
+   "status": 200,
+   "h1": "Headmaster/Headmistress",
+   "text_chars": 883,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/health-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Health Assistant",
+   "text_chars": 830,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/health-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Health Officer",
+   "text_chars": 800,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/homoeopathic-medical-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Homoeopathic Medical Officer",
+   "text_chars": 922,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/hydrologist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Hydrologist",
+   "text_chars": 783,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/icds-supervisor/",
+   "problems": [],
+   "status": 200,
+   "h1": "ICDS Supervisor",
+   "text_chars": 850,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/industrial-development-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Industrial Development Officer",
+   "text_chars": 823,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/inspector-backward-classes-welfare/",
+   "problems": [],
+   "status": 200,
+   "h1": "Inspector, Backward Classes Welfare",
+   "text_chars": 822,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/inspector-backward-classes/",
+   "problems": [],
+   "status": 200,
+   "h1": "Inspector, Backward Classes",
+   "text_chars": 815,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/inspector-of-backward-classes-welfare/",
+   "problems": [],
+   "status": 200,
+   "h1": "Inspector of Backward Classes Welfare",
+   "text_chars": 923,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/inspector-of-bcw/",
+   "problems": [],
+   "status": 200,
+   "h1": "Inspector of BCW",
+   "text_chars": 881,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/inspector-of-co-operative-societies/",
+   "problems": [],
+   "status": 200,
+   "h1": "Inspector of Co-operative Societies",
+   "text_chars": 883,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/investigator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Investigator",
+   "text_chars": 873,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/irbn-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "IRBn Constable",
+   "text_chars": 817,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/jail-superintendent/",
+   "problems": [],
+   "status": 200,
+   "h1": "Jail Superintendent",
+   "text_chars": 801,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/joint-bdo/",
+   "problems": [],
+   "status": 200,
+   "h1": "Joint BDO",
+   "text_chars": 831,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/joint-registrar-consumer-affairs/",
+   "problems": [],
+   "status": 200,
+   "h1": "Joint Registrar (Consumer Affairs)",
+   "text_chars": 829,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/joint-registrar/",
+   "problems": [],
+   "status": 200,
+   "h1": "Joint Registrar",
+   "text_chars": 782,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/judicial-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Judicial Service",
+   "text_chars": 825,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/judicial/",
+   "problems": [],
+   "status": 200,
+   "h1": "Judicial",
+   "text_chars": 809,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Assistant",
+   "text_chars": 856,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-engineer-elec-civil/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Engineer (Elec/Civil)",
+   "text_chars": 1102,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Engineer",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-environmental-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Environmental Assistant",
+   "text_chars": 823,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-research-fellow-jrf/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Research Fellow (JRF)",
+   "text_chars": 819,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-research-fellow/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Research Fellow",
+   "text_chars": 805,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior-social-welfare-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior Social Welfare Service",
+   "text_chars": 871,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/junior/",
+   "problems": [],
+   "status": 200,
+   "h1": "Junior",
+   "text_chars": 802,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/kolkata-armed-police-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Armed Police Constable",
+   "text_chars": 849,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/kolkata-armed-police/",
+   "problems": [],
+   "status": 200,
+   "h1": "Kolkata Armed Police",
+   "text_chars": 803,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/kp-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "KP Constable",
+   "text_chars": 784,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/kp-sub-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "KP Sub-Inspector",
+   "text_chars": 800,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/krishi-prayukti-sahayak-agriculture-department/",
+   "problems": [],
+   "status": 200,
+   "h1": "Krishi Prayukti Sahayak (Agriculture Department)",
+   "text_chars": 911,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lab-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lab Assistant",
+   "text_chars": 789,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lab-technician/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lab Technician",
+   "text_chars": 826,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/labour-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Labour Inspector",
+   "text_chars": 831,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lady-constable-in-west-bengal-police-kolkata-police/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lady Constable in West Bengal Police & Kolkata Police",
+   "text_chars": 866,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lady-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lady Constable",
+   "text_chars": 801,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lady-sub-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lady Sub-Inspector",
+   "text_chars": 804,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/law-clerk-cum-research-assistant-contractual/",
+   "problems": [],
+   "status": 200,
+   "h1": "Law Clerk-cum-Research Assistant (Contractual)",
+   "text_chars": 844,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/law-clerk-cum-research-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Law Clerk-cum- Research Assistant",
+   "text_chars": 838,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/leading-fireman/",
+   "problems": [],
+   "status": 200,
+   "h1": "Leading Fireman",
+   "text_chars": 819,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lecturer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lecturer",
+   "text_chars": 779,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/legal-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Legal Service",
+   "text_chars": 789,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/librarian-government-aided-colleges/",
+   "problems": [],
+   "status": 200,
+   "h1": "Librarian (Government-aided Colleges)",
+   "text_chars": 865,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/librarian-non-teaching/",
+   "problems": [],
+   "status": 200,
+   "h1": "Librarian (Non-teaching)",
+   "text_chars": 885,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/librarian-school-school/",
+   "problems": [],
+   "status": 200,
+   "h1": "Librarian (School) School",
+   "text_chars": 818,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/librarian/",
+   "problems": [],
+   "status": 200,
+   "h1": "Librarian",
+   "text_chars": 781,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/livestock-development-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Livestock Development Assistant",
+   "text_chars": 823,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lower-division-assistant-lda/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lower Division Assistant (LDA)",
+   "text_chars": 859,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/lower-division-clerk-ldc/",
+   "problems": [],
+   "status": 200,
+   "h1": "Lower Division Clerk (LDC)",
+   "text_chars": 1122,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/madrasah-at/",
+   "problems": [],
+   "status": 200,
+   "h1": "Madrasah AT",
+   "text_chars": 785,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/manager/",
+   "problems": [],
+   "status": 200,
+   "h1": "Manager",
+   "text_chars": 771,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/matrons-group-d-in-state-aided-schools/",
+   "problems": [],
+   "status": 200,
+   "h1": "Matrons (Group D) in State-aided schools",
+   "text_chars": 928,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/mazdoor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mazdoor",
+   "text_chars": 790,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/medical-officer-general/",
+   "problems": [],
+   "status": 200,
+   "h1": "Medical Officer (General)",
+   "text_chars": 813,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/medical-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Medical Officer",
+   "text_chars": 944,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/mies-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "MIES Officer",
+   "text_chars": 796,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/mining-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mining Engineer",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/mining-engineers/",
+   "problems": [],
+   "status": 200,
+   "h1": "Mining Engineers",
+   "text_chars": 795,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/miscellaneous-services/",
+   "problems": [],
+   "status": 200,
+   "h1": "Miscellaneous Services",
+   "text_chars": 807,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/municipal-ulb/",
+   "problems": [],
+   "status": 200,
+   "h1": "Municipal/ULB",
+   "text_chars": 789,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/mvi-technical-non-technical/",
+   "problems": [],
+   "status": 200,
+   "h1": "MVI (Technical & Non-Technical)",
+   "text_chars": 891,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/nhm-contractual-staff/",
+   "problems": [],
+   "status": 200,
+   "h1": "NHM contractual staff",
+   "text_chars": 805,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/night-guards/",
+   "problems": [],
+   "status": 200,
+   "h1": "Night Guards",
+   "text_chars": 1143,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/nirman-sahayak/",
+   "problems": [],
+   "status": 200,
+   "h1": "Nirman Sahayak",
+   "text_chars": 942,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/non-teaching-group-c-clerk-group-d-peon-etc/",
+   "problems": [],
+   "status": 200,
+   "h1": "Non-teaching: Group C Clerk, Group D (Peon etc.)",
+   "text_chars": 859,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/non-teaching-staff-clerk-librarian-group-d/",
+   "problems": [],
+   "status": 200,
+   "h1": "Non-teaching staff (Clerk, Librarian, Group D)",
+   "text_chars": 855,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/office-executive/",
+   "problems": [],
+   "status": 200,
+   "h1": "Office Executive",
+   "text_chars": 868,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/officer-cadre-co-operative-banks/",
+   "problems": [],
+   "status": 200,
+   "h1": "Officer Cadre (Co-operative Banks)",
+   "text_chars": 825,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/officer-on-special-duty/",
+   "problems": [],
+   "status": 200,
+   "h1": "Officer-On-Special Duty",
+   "text_chars": 818,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/operator-cum-driver-sub-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Operator-cum-Driver/Sub-Officer",
+   "text_chars": 825,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/panchayat-development-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panchayat Development Officer",
+   "text_chars": 871,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/panchayat-samiti-staff/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panchayat Samiti Staff",
+   "text_chars": 809,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/paramedical-staff/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paramedical Staff",
+   "text_chars": 823,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/paribesh-bandhu/",
+   "problems": [],
+   "status": 200,
+   "h1": "Paribesh Bandhu",
+   "text_chars": 806,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/peons/",
+   "problems": [],
+   "status": 200,
+   "h1": "Peons",
+   "text_chars": 1289,
+   "internal_links": 19,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/personal-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Personal Assistant",
+   "text_chars": 797,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/pharmacist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Pharmacist",
+   "text_chars": 934,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/physiotherapist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Physiotherapist",
+   "text_chars": 944,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/planning-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Planning Officer",
+   "text_chars": 793,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/police-constable-male-female/",
+   "problems": [],
+   "status": 200,
+   "h1": "Police Constable (Male/Female)",
+   "text_chars": 849,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/police-constable/",
+   "problems": [],
+   "status": 200,
+   "h1": "Police Constable",
+   "text_chars": 907,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/police-sub-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Police Sub-Inspector",
+   "text_chars": 808,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/primary-assistant-teacher/",
+   "problems": [],
+   "status": 200,
+   "h1": "Primary Assistant Teacher",
+   "text_chars": 813,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/primary-school-teacher-classes-i-to-iv/",
+   "problems": [],
+   "status": 200,
+   "h1": "Primary School Teacher (Classes I to IV)",
+   "text_chars": 922,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/primary-school-teacher-classes-i-v/",
+   "problems": [],
+   "status": 200,
+   "h1": "Primary School Teacher (Classes I-V)",
+   "text_chars": 867,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/primary-teacher-class-1-4/",
+   "problems": [],
+   "status": 200,
+   "h1": "Primary Teacher (Class 1-4)",
+   "text_chars": 896,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/principal-government-aided-colleges/",
+   "problems": [],
+   "status": 200,
+   "h1": "Principal (Government-aided Colleges)",
+   "text_chars": 865,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/principal-in-government-aided-colleges/",
+   "problems": [],
+   "status": 200,
+   "h1": "Principal (in government-aided colleges)",
+   "text_chars": 843,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/principal-through-wbcsc/",
+   "problems": [],
+   "status": 200,
+   "h1": "Principal (through WBCSC)",
+   "text_chars": 813,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/probation-cum-after-care-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Probation-cum- After Care Officer",
+   "text_chars": 864,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/process-server/",
+   "problems": [],
+   "status": 200,
+   "h1": "Process Server",
+   "text_chars": 1072,
+   "internal_links": 15,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/professor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Professor",
+   "text_chars": 787,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/project-assistant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Project Assistant",
+   "text_chars": 795,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/project-associate/",
+   "problems": [],
+   "status": 200,
+   "h1": "Project Associate",
+   "text_chars": 795,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/project-based-research-positions/",
+   "problems": [],
+   "status": 200,
+   "h1": "project-based research positions",
+   "text_chars": 827,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/project-coordinator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Project Coordinator",
+   "text_chars": 790,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/public-health-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Public Health Officer",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/radiographer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Radiographer",
+   "text_chars": 822,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/range-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Range Officer",
+   "text_chars": 850,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/reader/",
+   "problems": [],
+   "status": 200,
+   "h1": "Reader",
+   "text_chars": 775,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/registrar-asst-registrar-of-consumer-disputes/",
+   "problems": [],
+   "status": 200,
+   "h1": "Registrar/Asst. Registrar of Consumer Disputes",
+   "text_chars": 905,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/registrar-consumer-affairs/",
+   "problems": [],
+   "status": 200,
+   "h1": "Registrar (Consumer Affairs)",
+   "text_chars": 817,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/registrar/",
+   "problems": [],
+   "status": 200,
+   "h1": "Registrar",
+   "text_chars": 776,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/rehabilitation-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Rehabilitation Officer",
+   "text_chars": 857,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/research-fellow-grade-i-ii/",
+   "problems": [],
+   "status": 200,
+   "h1": "Research Fellow Grade I & II",
+   "text_chars": 819,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/research-investigator/",
+   "problems": [],
+   "status": 200,
+   "h1": "Research Investigator",
+   "text_chars": 803,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/research-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Research Officer",
+   "text_chars": 784,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sahayak/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sahayak",
+   "text_chars": 928,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/samiti-education-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Samiti Education Officer",
+   "text_chars": 901,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sanitary-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sanitary Inspector",
+   "text_chars": 808,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/scientific-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Scientific Officer",
+   "text_chars": 808,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-accountant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Accountant",
+   "text_chars": 797,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-assistant-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Assistant Engineer",
+   "text_chars": 840,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Engineer",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-environmental-analyst/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Environmental Analyst",
+   "text_chars": 819,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-research-fellow-srf/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Research Fellow (SRF)",
+   "text_chars": 819,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/senior-research-fellow/",
+   "problems": [],
+   "status": 200,
+   "h1": "Senior Research Fellow",
+   "text_chars": 805,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sergeant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sergeant",
+   "text_chars": 823,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/special-education-teacher/",
+   "problems": [],
+   "status": 200,
+   "h1": "Special Education Teacher",
+   "text_chars": 887,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/special-education-teachers/",
+   "problems": [],
+   "status": 200,
+   "h1": "Special Education Teachers",
+   "text_chars": 815,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/special-officer-security/",
+   "problems": [],
+   "status": 200,
+   "h1": "Special Officer (Security)",
+   "text_chars": 824,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/specialist-doctor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Specialist Doctor",
+   "text_chars": 832,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/specialist-doctors/",
+   "problems": [],
+   "status": 200,
+   "h1": "Specialist Doctors",
+   "text_chars": 799,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/staff-nurse-gr-ii-basic-b-sc-post-basic-gnm/",
+   "problems": [],
+   "status": 200,
+   "h1": "Staff Nurse Gr. II (Basic B.Sc/Post-Basic/GNM)",
+   "text_chars": 855,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/staff-nurse-grade-ii/",
+   "problems": [],
+   "status": 200,
+   "h1": "Staff Nurse Grade II",
+   "text_chars": 954,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/staff-nurse/",
+   "problems": [],
+   "status": 200,
+   "h1": "Staff Nurse",
+   "text_chars": 785,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/state-project-manager-wbsrlm/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Project Manager (WBSRLM)",
+   "text_chars": 825,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/state-project-manager/",
+   "problems": [],
+   "status": 200,
+   "h1": "State Project Manager",
+   "text_chars": 814,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/station-officer-fire/",
+   "problems": [],
+   "status": 200,
+   "h1": "Station Officer (Fire)",
+   "text_chars": 833,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/station-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Station Officer",
+   "text_chars": 793,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/statistical-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Statistical Officer",
+   "text_chars": 799,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/statistician/",
+   "problems": [],
+   "status": 200,
+   "h1": "Statistician",
+   "text_chars": 787,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/steno-typist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Steno-typist",
+   "text_chars": 776,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/stenographer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Stenographer",
+   "text_chars": 1032,
+   "internal_links": 17,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-assistant-engineer-civil-mechanical-electrical/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Assistant Engineer (Civil/Mechanical/Electrical)",
+   "text_chars": 1024,
+   "internal_links": 14,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-assistant-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Assistant Engineer",
+   "text_chars": 823,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-engineer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Engineer",
+   "text_chars": 776,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector-food-supplies-department/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector (Food & Supplies Department)",
+   "text_chars": 965,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector-of-food-supplies/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector of Food & Supplies",
+   "text_chars": 945,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector-of-police-unarmed-branch/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector of Police (Unarmed Branch)",
+   "text_chars": 848,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector-of-police/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector of Police",
+   "text_chars": 835,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector-sub-inspectress-ub-ab-sergeant/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector / Sub-Inspectress (UB/AB), Sergeant",
+   "text_chars": 861,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-inspector/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Inspector",
+   "text_chars": 789,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-overseer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Overseer",
+   "text_chars": 813,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/sub-registrar/",
+   "problems": [],
+   "status": 200,
+   "h1": "Sub-Registrar",
+   "text_chars": 787,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/subordinate-land-revenue-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "Subordinate Land Revenue Service",
+   "text_chars": 877,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/superintendent-of-district-correctional-home/",
+   "problems": [],
+   "status": 200,
+   "h1": "Superintendent of District Correctional Home",
+   "text_chars": 901,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/superintendent/",
+   "problems": [],
+   "status": 200,
+   "h1": "Superintendent",
+   "text_chars": 795,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/supervisor-in-integrated-child-development-services-icds/",
+   "problems": [],
+   "status": 200,
+   "h1": "Supervisor in Integrated Child Development Services (ICDS)",
+   "text_chars": 927,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/supervisor/",
+   "problems": [],
+   "status": 200,
+   "h1": "Supervisor",
+   "text_chars": 802,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/supply-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Supply Officer",
+   "text_chars": 789,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/tram-operators/",
+   "problems": [],
+   "status": 200,
+   "h1": "Tram operators",
+   "text_chars": 791,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/typist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Typist",
+   "text_chars": 896,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/university-teachers-non-teaching-staff-planned/",
+   "problems": [],
+   "status": 200,
+   "h1": "University teachers and non-teaching staff (planned)",
+   "text_chars": 867,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/university-teaching-posts-proposed-separate-commission/",
+   "problems": [],
+   "status": 200,
+   "h1": "University teaching posts (proposed separate commission)",
+   "text_chars": 875,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/upper-primary-teacher-v-viii/",
+   "problems": [],
+   "status": 200,
+   "h1": "Upper Primary Teacher (Class 5-8)",
+   "text_chars": 866,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/veterinary-officer/",
+   "problems": [],
+   "status": 200,
+   "h1": "Veterinary Officer",
+   "text_chars": 797,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/veterinary-pharmacist/",
+   "problems": [],
+   "status": 200,
+   "h1": "Veterinary Pharmacist",
+   "text_chars": 805,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/warder-correctional-administration/",
+   "problems": [],
+   "status": 200,
+   "h1": "Warder (Correctional Administration)",
+   "text_chars": 861,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/warder-male-female/",
+   "problems": [],
+   "status": 200,
+   "h1": "Warder (Male/Female)",
+   "text_chars": 803,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/warder/",
+   "problems": [],
+   "status": 200,
+   "h1": "Warder",
+   "text_chars": 767,
+   "internal_links": 12,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/wbcs-exe-etc-groups-a-b-c-d-various-depts-dy-magistrate-bdo-etc/",
+   "problems": [],
+   "status": 200,
+   "h1": "WBCS (Exe) etc. Groups A/B/C/D (various depts: Dy Magistrate, BDO, etc.)",
+   "text_chars": 907,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-audit-service-officers/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Audit Service Officers",
+   "text_chars": 820,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-civil-service-exe/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Civil Service (Exe.)",
+   "text_chars": 877,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-civil-service-various-branches/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Civil Service (Various branches)",
+   "text_chars": 884,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-co-operative-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Co-operative Service",
+   "text_chars": 877,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-employment-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Employment Service",
+   "text_chars": 873,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-food-and-supplies-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Food and Supplies Service",
+   "text_chars": 887,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-forest-service-deputy-conservator-of-forests/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Forest Service (Deputy Conservator of Forests)",
+   "text_chars": 905,
+   "internal_links": 11,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-labour-service/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Labour Service",
+   "text_chars": 865,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-legal-service-officers/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Legal Service Officers",
+   "text_chars": 820,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/west-bengal-police-service-wbps-dsp-rank/",
+   "problems": [],
+   "status": 200,
+   "h1": "West Bengal Police Service (WBPS - DSP rank)",
+   "text_chars": 901,
+   "internal_links": 13,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/post/young-professional/",
+   "problems": [],
+   "status": 200,
+   "h1": "Young Professional",
+   "text_chars": 808,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/posts/",
+   "problems": [],
+   "status": 200,
+   "h1": "Posts",
+   "text_chars": 1266,
+   "internal_links": 330,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/registers/",
+   "problems": [],
+   "status": 200,
+   "h1": "Registers",
+   "text_chars": 957,
+   "internal_links": 79,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/search/",
+   "problems": [],
+   "status": 200,
+   "h1": "Search",
+   "text_chars": 460,
+   "internal_links": 9,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/sites/",
+   "problems": [],
+   "status": 200,
+   "h1": "Job websites",
+   "text_chars": 5085,
+   "internal_links": 295,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/sites/conducts/",
+   "problems": [],
+   "status": 200,
+   "h1": "Bodies that conduct exams",
+   "text_chars": 4563,
+   "internal_links": 37,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-001/",
+   "problems": [],
+   "status": 200,
+   "h1": "Pannel i.c.w. recruitment for the post of Counsellor and House Father at Sumangalam Home for Boys, Bishnupur, Bankura",
+   "text_chars": 1053,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-002/",
+   "problems": [],
+   "status": 200,
+   "h1": "Panel i.c.w. recruitment for the post of Protection Officer (Non-Institutional Care) at District Child Protection Unit, Bankura",
+   "text_chars": 1063,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-003/",
+   "problems": [],
+   "status": 200,
+   "h1": "Notice Inviting Application for Various Posts under Backward Classes Welfare & Tribal Development Section, Office of the District Magistrate, Purulia",
+   "text_chars": 1443,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-004/",
+   "problems": [],
+   "status": 200,
+   "h1": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
+   "text_chars": 1364,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-005/",
+   "problems": [],
+   "status": 200,
+   "h1": "NOTICE FOR CANCELLATION OF AYUSH RECRUITMENT UNDER NATIONAL AYUSH MISSION (MEMO NO -5863 DATED 03/12/2025)",
+   "text_chars": 1030,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-006/",
+   "problems": [],
+   "status": 200,
+   "h1": "Advertisement for Recruitment of Additional Inspector(Purely on Contractual Basis) BCW & TD, Bankura District, 2026",
+   "text_chars": 1117,
+   "internal_links": 10,
+   "result": "PASS"
+  },
+  {
+   "route": "/jobs/vacancy/vac-007/",
+   "problems": [],
+   "status": 200,
+   "h1": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
+   "text_chars": 1364,
+   "internal_links": 10,
+   "result": "PASS"
+  }
+ ]
+}

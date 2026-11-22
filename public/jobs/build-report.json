@@ -6,12 +6,12 @@
   "bytes": 10669,
   "budget_bytes": 25600
  },
- "css_raw": 23426,
- "css_gz": 5340,
- "search_js_raw": 4757,
- "search_js_gz": 1941,
- "search_json_raw": 69630,
- "search_json_gz": 11260,
+ "css_raw": 23604,
+ "css_gz": 5367,
+ "search_js_raw": 6011,
+ "search_js_gz": 2370,
+ "search_json_raw": 70096,
+ "search_json_gz": 11468,
  "pages_with_script": [
   "sites/index.html",
   "posts/index.html",

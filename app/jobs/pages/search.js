@@ -31,6 +31,20 @@
       .finally(function () { out.setAttribute("aria-busy", "false"); });
     return loading;
   }
+  var terms = { bengali: {}, query: {} }, termsLoading = null;
+  // Expansion terms come from the build (app/jobs/_data/x8-search-aliases.json). Missing file = no expansion, never a guess.
+  function loadTerms() {
+    if (termsLoading) return termsLoading;
+    termsLoading = fetch("/jobs/search-terms.json", { credentials: "omit" })
+      .then(function (r) { return r.ok ? r.json() : terms; })
+      .then(function (j) { terms = j; return j; })
+      .catch(function () { return terms; });
+    return termsLoading;
+  }
+  // A query token matches an entry if the token itself or one of its listed expansions matches.
+  function groupFor(tok) {
+    return [tok].concat(terms.bengali[tok] || [], terms.query[tok] || []);
+  }
   function run() {
     var q = input.value.trim().toLowerCase();
     try { history.replaceState(null, "", q ? "?q=" + encodeURIComponent(input.value.trim()) : location.pathname); } catch (e) {}
@@ -40,15 +54,25 @@
       return;
     }
     var tokens = q.split(/\s+/);
-    load().then(function (list) {
+    Promise.all([load(), loadTerms()]).then(function (both) {
+      var list = both[0];
+      var groups = tokens.map(groupFor);
       var hits = [];
       for (var i = 0; i < list.length; i++) {
         var e = list[i];
-        var hay = (e.t + " " + e.s + " " + e.k).toLowerCase();
-        var ok = true;
-        for (var j = 0; j < tokens.length; j++) { if (hay.indexOf(tokens[j]) < 0) { ok = false; break; } }
+        var hay = (e.t + " " + e.s + " " + e.k + " " + (e.q || "")).toLowerCase();
+        var words = hay.split(/[^a-z0-9\u0980-\u09ff]+/);
+        var ok = true, exact = true;
+        for (var g = 0; g < groups.length; g++) {
+          var grp = groups[g];
+          var inHay = grp.some(function (t) { return hay.indexOf(t) >= 0; });
+          if (!inHay) { ok = false; break; }
+          if (!grp.some(function (t) { return words.indexOf(t) >= 0; })) exact = false;
+        }
         if (!ok) continue;
-        var score = e.t.toLowerCase().indexOf(q) === 0 ? 0 : (e.t.toLowerCase().indexOf(q) >= 0 ? 1 : 2);
+        // Ranking: an exact word match (e.g. "si" = the word SI) first, then a title prefix, then a title substring.
+        var title = e.t.toLowerCase();
+        var score = exact ? -1 : (title.indexOf(q) === 0 ? 0 : (title.indexOf(q) >= 0 ? 1 : 2));
         hits.push({ e: e, score: score });
       }
       hits.sort(function (a, b) {

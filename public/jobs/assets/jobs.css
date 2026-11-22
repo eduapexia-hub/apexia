@@ -354,6 +354,7 @@ dl.jb-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s
 @media (min-width: 560px) { dl.jb-facts { grid-template-columns: max-content minmax(0, 1fr); gap: var(--s-2) var(--s-4); } }
 dl.jb-facts dt { color: var(--ink-3); font-size: var(--t-sm); }
 dl.jb-facts dd { margin: 0; }
+dl.jb-facts dd a { display: inline-flex; align-items: center; min-height: 24px; }
 .jb-vcard { background: var(--paper-2); border: 1px solid var(--rule); border-radius: var(--r-lg); padding: var(--s-4); margin: var(--s-3) 0; box-shadow: var(--shadow-2); }
 .jb-vcard h3 { margin-top: var(--s-2); font-size: var(--t-md); line-height: 1.4; font-weight: 600; }
 .jb-vcard .jb-meta { margin-top: var(--s-2); }
@@ -419,3 +420,4 @@ h1, h2, h3, p, dd, li { overflow-wrap: break-word; }
 .jb-list { content-visibility: auto; contain-intrinsic-size: auto 56px; }
 .jb-switch ul { flex-wrap: wrap; overflow-x: visible; row-gap: var(--s-2); }
 .jb-switch a { white-space: normal; max-width: 100%; text-align: center; }
+li.jb-row > a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }

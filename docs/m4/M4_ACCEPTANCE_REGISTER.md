@@ -68,3 +68,56 @@ Fresh in this pass: build (Jobs and Life), `assert-numbers`, `assert-perf`, `fee
 Not re-run: `app_route_inventory.py` (would overwrite `docs/m4/sitemap_audit/inventory.json`), `nojs_audit.py` (writes evidence).
 
 Test-run side effects were reverted: `docs/m2b/**` and `docs/m4/sitemap_audit/inventory.json` are back to their committed state.
+
+## Checkpoint C-R2 additions (append-only)
+
+### AGENT DECISION D4 — not-found inside app/jobs/** (owner directed agent decision, not a question)
+- Fact: next.config.ts sets `output: "export"`. Static export cannot render a per-request not-found for an unknown dynamic path. The only not-found component is the shared `app/not-found.tsx`, which must not change.
+- Decision: no `app/jobs/not-found.tsx` is added. Unknown `/jobs/...` URLs fall through to the shared 404 served by the static host. Jobs routes are the prebuilt HTML under public/jobs.
+- Evidence: route_reconcile.py returns HTTP 404 for all 6 unknown Jobs URLs on the local server (`/tmp/route_recheck.json`, unknown_not_404 = 0).
+- Limit: the local server (python http.server, port 8790) is not the production renderer, so the shared 404 page body is verified only on the Cloudflare preview at release (open, to be verified in stage 8).
+
+### Visual and small-target result (re-run in this checkpoint)
+- visual_check.py: 12 viewport checks at 360/390/768/1280 px, 0 horizontal overflow (`docs/m4/evidence/visual/visual_results.json`).
+- Undersized (<24 px) interactive targets: 9 distinct occurrences across 6 pages, all inline links in running text (p, li, td or dd). They are covered by the WCAG 2.5.8 inline exemption. Any standalone control under 24 px: 0.
+- Exemption record: `/jobs/` "All notices, panels and cancellations", "All 7 notices"; `/jobs/sites/` "28 conduct examinations"; `/jobs/exam/wbcs/` "Check your eligibility for WBCS…", "the notices page"; `/jobs/posts/` "the notices page".
+
+### AGENT DECISION D5 — 36 section and category routes
+- Routes: /jobs/, /jobs/about/, /jobs/category/ and its 19 category pages, /jobs/departments/, /jobs/downloads/, /jobs/exams/, /jobs/notices/, /jobs/posts/, /jobs/search/, /jobs/sites/, /jobs/sites/conducts/, /jobs/vacancy/vac-001 to vac-007.
+- Evidence: each returns HTTP 200 with rendered Jobs content (checked on the current tree), and each is in the sitemap (661 entries).
+- Decision: INCLUDED as canonical Jobs routes. The expected list in route_reconcile.py was incomplete. It is corrected, not the output.
+
+### AGENT DECISION D6 — notice anchors
+- The 7 entries `/jobs/notices/#vac-00N/` are fragment identifiers, not routes. They are not separate pages and were wrongly placed in the expected route list.
+- Evidence: `/jobs/notices/` contains `id="vac-001"` through `vac-007` (7 anchors). Canonical detail routes `/jobs/vacancy/vac-00N/` return 200.
+- Policy: each notice fragment is an in-page anchor on /jobs/notices/. Its canonical page is /jobs/vacancy/vac-00N/. Fragments are verified as existing anchors, not as separate routes.
+
+## R7 — final status of this completion pass (append-only, 2026-11-22)
+
+Status: **M4 NOT CLOSED.** M2-T12 is BLOCKED (see docs/m4/evidence/t12/T12_BLOCKED_RECORD.md). No waiver. No M5 work.
+
+| ID | Requirement | Status | Evidence (final build, out/) |
+|---|---|---|---|
+| R-REPO | Canonical repo and Git history restored | PASS | docs/m4/PROGRESS_CHECKPOINT.md R1; clone of origin jobs/m0-skeleton, e653fb1 ancestor |
+| R-BUILD | Full production build, no memory cap weakening, Learning input present | PASS | build5.log (BUILD_EXIT=0) with NODE_OPTIONS=--max-old-space-size=1200 |
+| D1 | JS-disabled reading, 661 pages | PASS | docs/m4/evidence/final_2026-11-22/nojs_all_661_FINAL.json (661/661, 0 failed) |
+| D2 | Golden search 17/17 | PASS | golden_search_FINAL.json (17/17); break-it golden_search_BREAKIT_no_aliases.json (exactly 6 fail) |
+| D3 | Route enumeration and 404 | PASS | route_reconciliation_FINAL.json: expected 661 = generated 661 = sitemap 661; 0 non-200; 6/6 unknown 404; 7/7 fragment anchors; break-it: removing one decision route is reported |
+| D4 | Visual 360/390/768/1280, overflow, focus, reduced motion | PASS (overflow, focus, reduced motion) | final_2026-11-22/visual/visual_results.json: 20 screenshots, 0 right-side overflow; skip link measured separately; break-it overflow_breakit (scrollWidth 1216 caught) |
+| D4-T9 | 44 px targets (T9 criterion) | PASS for controls, row links, rail; running-text links exempt per T9 | tap_target_44_audit_final.json: 0 standalone undersized; 381 running-text links in p/dd remain (exempt by T9 text) |
+| D5 | Bengali (T8 automated) | PASS (automated, test fixture, Noto Sans Bengali face) with OWNER-ACCEPTED LIMITATION (physical Android not performed) | final_2026-11-22/T8-BENGALI-rerun.json; accepted record docs/m2b/T8-BENGALI.json untouched |
+| D5-font | Production bundled Bengali font | NOT PRESENT: CSS names platform faces only; no font file tracked; bundling would break the M2 gzip budget | docs/m4/PROGRESS_CHECKPOINT.md R4 |
+| D5-data | Real Bengali corpus names | OPEN: name_bn is 0 of 268 authorities in M1 data; no Bengali names invented | DISPLAY_READY record |
+| F-COUNT | Authorities 268, exams 35, notices 7, registers 4, public posts 321 | PASS (CSV, JSON, RSS agree) | out/data/jobs/*.csv row counts; posts.csv 321 = posts.json 321 |
+| F-NUM | NUMBERS.json exports.posts_csv = 348 | DISCREPANCY: generated posts CSV has 321 rows; the 348 value is the database export count. Not edited (generator-owned). | docs/NUMBERS.json |
+| F-DB | 348 database posts, 27 not in the public export | PASS (not deleted, filter unchanged) | NUMBERS posts.total 348, files.posts_json 321 |
+| F-FEED | Vacancy feed 23/23, vacancy detail 7/7 | PASS | node app/jobs/_tests/m4/feeds.test.mjs; vacancy_detail.test.mjs |
+| F-SITEMAP | Sitemap 705 entries = live production; 661 Jobs; 0 Life; 3 /tests/ | PASS (matches live baseline) | out/sitemap.xml vs https://apexiawb.pages.dev/sitemap.xml |
+| F-M3 | 38 Life pages byte-identical to live production | PASS | 38 compared, 0 differing |
+| M2B | composites 31/31; roles regression 6/6 | PASS | node app/jobs/_tests/m2b/composites.mjs; roles_regression.mjs |
+| SEARCH-DATA | Alias source | Accepted M2 X8 table copied verbatim; file records 10 aliases while the M2 wave text says 123 (discrepancy recorded in app/jobs/_data/README.md) | app/jobs/_data/ |
+| T12 | p95 ≤ 16 ms | **BLOCKED** (host floor: plain control 16.47 ms on this host; no suitable host available) | T12_BLOCKED_RECORD.md |
+| PREVIEW / RELEASE | Fresh preview verified; main fast-forward; production verified | NOT DONE for release (M4 not closed). Preview is run only after push. | see R8 below if recorded |
+| M5 | Watch Engine Part 1 | NOT STARTED | — |
+
+AGENT DECISIONS in this pass: D7 (use the accepted X8 alias table as the only alias source; it contains no new translations); D8 (T9 running-text exemption applied to inline links in `p` and `dd` only; row links and rail letters are not exempt).

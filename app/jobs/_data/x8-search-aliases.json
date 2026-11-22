@@ -1,0 +1,105 @@
+{
+ "aliases": {
+  "psc-wb-gov-in": [
+   "psc",
+   "wb psc",
+   "public service commission",
+   "পিএসসি"
+  ],
+  "prb-wb-gov-in": [
+   "prb",
+   "wbprb",
+   "police recruitment board",
+   "পুলিশ"
+  ],
+  "westbengalssc-com": [
+   "wbssc",
+   "ssc",
+   "school service commission",
+   "slst"
+  ],
+  "wbbpe-wb-gov-in": [
+   "wbbpe",
+   "primary education",
+   "tet",
+   "প্রাথমিক"
+  ],
+  "hrb-wb-gov-in": [
+   "wbhrb",
+   "hrb",
+   "health recruitment board",
+   "staff nurse"
+  ],
+  "wbmsc-com": [
+   "wbmsc",
+   "madrasah service commission"
+  ],
+  "wbcsc-org-in": [
+   "wbcsc",
+   "college service commission"
+  ],
+  "webcsc-org": [
+   "webcsc",
+   "co operative service commission"
+  ],
+  "wbgdrb-org": [
+   "wbgdrb",
+   "group d",
+   "group-d"
+  ],
+  "wbprms-in": [
+   "wbprms",
+   "panchayat recruitment"
+  ]
+ },
+ "bengali_expansion": {
+  "নিয়োগ": [
+   "recruitment",
+   "notice"
+  ],
+  "বিজ্ঞপ্তি": [
+   "notice",
+   "notification"
+  ],
+  "প্রাথমিক": [
+   "primary"
+  ],
+  "শিক্ষক": [
+   "teacher"
+  ],
+  "পুলিশ": [
+   "police"
+  ],
+  "কমিশন": [
+   "commission"
+  ],
+  "বোর্ড": [
+   "board"
+  ],
+  "স্বাস্থ্য": [
+   "health"
+  ],
+  "শিক্ষা": [
+   "education"
+  ],
+  "পরীক্ষা": [
+   "exam",
+   "examination"
+  ],
+  "আবেদন": [
+   "application"
+  ],
+  "ফলাফল": [
+   "result"
+  ]
+ },
+ "query_expansion": {
+  "si": [
+   "sub inspector",
+   "sub-inspector"
+  ],
+  "sp": [
+   "sub inspector"
+  ]
+ }
+}

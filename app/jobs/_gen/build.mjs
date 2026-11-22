@@ -747,7 +747,18 @@ layout({
 
 // ---------------------------------------------------------------- SEARCH
 const searchEntries = [];
-for (const a of A) searchEntries.push({ k: "authority", t: a.name, s: a.category, u: `/jobs/authority/${a.slug}/` });
+// Search aliases: the only alias source is app/jobs/_data/x8-search-aliases.json (provenance in its README).
+const SEARCH_TERMS = JSON.parse(readFileSync(join(ROOT, "app/jobs/_data/x8-search-aliases.json"), "utf8"));
+const ALIAS_KEYS_MATCHED = new Set();
+for (const a of A) {
+  const al = SEARCH_TERMS.aliases[a.slug];
+  if (al) ALIAS_KEYS_MATCHED.add(a.slug);
+  searchEntries.push(al
+    ? { k: "authority", t: a.name, s: a.category, u: `/jobs/authority/${a.slug}/`, q: al.join(" ") }
+    : { k: "authority", t: a.name, s: a.category, u: `/jobs/authority/${a.slug}/` });
+}
+const unmatchedAliasKeys = Object.keys(SEARCH_TERMS.aliases).filter((k) => !ALIAS_KEYS_MATCHED.has(k));
+if (unmatchedAliasKeys.length) throw new Error("search aliases with no authority slug: " + unmatchedAliasKeys.join(", "));
 for (const e of E) searchEntries.push({ k: "exam", t: e.name, s: "examination", u: `/jobs/exam/${e.slug}/` });
 for (const p of P) searchEntries.push({ k: "post", t: p.name, s: p.group_code ? `Group ${p.group_code}` : "post", u: `/jobs/post/${p.slug}/` });
 if (DEPTS_PUBLISHED) for (const d of REL.departments) searchEntries.push({ k: "department", t: d.name, s: "department", u: `/jobs/department/${d.slug}/` });
@@ -755,6 +766,7 @@ for (const r of R) searchEntries.push({ k: "register", t: r.title, s: "register"
 for (const v of REL.vacancy) searchEntries.push({ k: "notice", t: (vacNotice.get(v.slug)?.title ?? v.title), s: KIND_LABEL[v.kind] ?? v.kind, u: `/jobs/notices/#${v.slug}` });
 mkdirSync(join(OUT), { recursive: true });
 writeFileSync(join(OUT, "search.json"), JSON.stringify(searchEntries));
+writeFileSync(join(OUT, "search-terms.json"), JSON.stringify({ bengali: SEARCH_TERMS.bengali_expansion, query: SEARCH_TERMS.query_expansion }));
 layout({
   file: "search/index.html",
   title: "Search",
