@@ -267,3 +267,9 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Live checks (HTTP 200): /jobs/life/, /jobs/life/profile/, /jobs/life/exam/clerkship/, /jobs/life/calendar/, /jobs/assets/life-engine.mjs, /jobs/life/data/catalogue.json (both URLs).
 - Browser suite against https://9eae10a3.apexiawb.pages.dev: 46/46, no console errors, privacy check passed.
 - Production: NOT deployed. M3 is not complete (Track B and coverage open), so main is not merged. Production remains main 7397cbf.
+
+## Run: M3 continuation — PSC route correction (2026-11-22)
+- Git: origin/jobs/m0-skeleton = 5798527 (HEAD); origin/main = 7397cbf (ancestor of HEAD). No force, no revert.
+- Correction: the earlier 'page 2 read / paging confirmed' entries were wrong. whats_new.jsp?page=2, ?page=3 and ?search= all return page-1 content through the fetch tool. Superseded in psc_r6_2026-11-22.md.
+- Direct curl to psc.wb.gov.in timed out (25 s). Same egress; not an additional method.
+- Status: PSC G0 open (pages 2–256 unread). The 12-exam table in psc_r6_2026-11-22.md stands unchanged, except that no page beyond page 1 has been read.
