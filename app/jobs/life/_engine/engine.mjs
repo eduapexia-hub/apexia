@@ -389,14 +389,32 @@ export function evaluateRule(rule, profile) {
 }
 
 // ---------------------------------------------------------------- exam verdict
+// The recruitment cycle (advertisement) whose rules govern an examination's result. Rules belong to one cycle; a
+// published (OPEN or UPCOMING) window governs only through its own cycle_id. A live window with no cycle_id governs
+// nothing ("__unbound__"), so no older cycle's conditions are applied to a new advertisement.
+// With no live window, the latest recorded cycle is evaluated and labelled as a closed or historical cycle.
+export function governingCycle(slug, rules, windows, today) {
+  const w = windowState(slug, windows, today);
+  const win = w.id ? windows.find((x) => x.id === w.id) : null;
+  if (w.state === "OPEN" || w.state === "UPCOMING") return { id: win?.cycle_id || "__unbound__", fromWindow: true };
+  if (win?.cycle_id) return { id: win.cycle_id, fromWindow: true };
+  const recs = rules.filter((r) => r.exam_slug === slug && r.cycle?.id && r.scope !== "recruitment")
+    .sort((a, b) => (b.cycle.issued_on || "").localeCompare(a.cycle.issued_on || ""));
+  return { id: recs[0]?.cycle.id || null, fromWindow: false };
+}
+
 // Recruitment-cycle state for an examination, derived from its published windows and recorded rule cycles.
 // OPEN: a published window is open today. UPCOMING: published, opens later. CLOSED: the window closed (historical
 // for new applications). WINDOW_NOT_VERIFIED: rules exist for a cycle but no window is verified.
 // NO_VERIFIED_CYCLE: no advertisement is recorded. Eligibility for a non-OPEN cycle is never an application today.
 export function cycleState(slug, rules, windows, today) {
   const w = windowState(slug, windows, today);
-  const recs = [...new Map(rules.filter((r) => r.exam_slug === slug && r.cycle?.id && r.scope !== "recruitment").map((r) => [r.cycle.id, r.cycle])).values()];
-  const cycle = recs.length ? { id: recs[0].id, label: recs[0].label, advert_no: recs[0].advert_no || null } : null;
+  const gov = governingCycle(slug, rules, windows, today);
+  const rec = gov.id && gov.id !== "__unbound__" ? rules.find((r) => r.exam_slug === slug && r.cycle?.id === gov.id) : null;
+  const cycle = rec ? { id: rec.cycle.id, label: rec.cycle.label, advert_no: rec.cycle.advert_no || null } : null;
+  if ((w.state === "OPEN" || w.state === "UPCOMING") && !cycle) {
+    return { state: "RULES_NOT_RECORDED", label: "Published advertisement with no verified rules yet. Earlier advertisements' rules are not applied.", cycle: gov.id === "__unbound__" ? null : { id: gov.id, label: null, advert_no: null } };
+  }
   if (w.state === "OPEN") return { state: "OPEN", label: "Current application window open (published)", cycle };
   if (w.state === "UPCOMING") return { state: "UPCOMING", label: "Officially published cycle: window opens later", cycle };
   if (w.state === "CLOSED") return { state: "CLOSED", label: "Closed recruitment cycle (not an application today)", cycle };
@@ -406,7 +424,9 @@ export function cycleState(slug, rules, windows, today) {
 
 export function evaluateExam(exam, profile, ctx) {
   const { rules, windows, today, coverage } = ctx;
-  const mine = rules.filter((r) => r.exam_slug === exam.slug);
+  // Only the rules of the governing cycle apply. Rules of other advertisements never apply to this result.
+  const gov = governingCycle(exam.slug, rules, windows, today);
+  const mine = rules.filter((r) => r.exam_slug === exam.slug && (gov.id === null ? false : r.cycle?.id === gov.id));
   // 'recruitment'-scope rules (e.g. a TET pass for a post) are context, not the exam's own eligibility.
   // 'notice' records (dates, amendments) are not criteria.
   const examRules = mine.filter((r) => r.scope !== "recruitment" && r.structured?.kind !== "notice");

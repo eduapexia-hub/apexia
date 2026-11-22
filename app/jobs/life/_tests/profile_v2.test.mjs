@@ -84,13 +84,13 @@ test("the three outcomes: eligible, not_eligible, and everything else is CANNOT 
 // The result must not be ELIGIBLE, however many other criteria pass. (A defect that let one pass win would fail here.)
 const AGE_PASS = {
   id: "t.age", exam_slug: "t-exam", criterion: "age", scope: "examination", verification: "VERIFIED",
-  cycle: { label: "Test cycle", reference_date: "2026-01-01" },
+  cycle: { id: "t-cycle-2026", label: "Test cycle", reference_date: "2026-01-01" },
   structured: { kind: "age", min: 18, max: 40, reference_date: "2026-01-01" },
   source: { publisher: "Test", document: "Test advert", url: "https://example.invalid/none" },
 };
 const QUAL_MISSING = {
   id: "t.qual", exam_slug: "t-exam", criterion: "qualification", scope: "examination", verification: "VERIFIED",
-  cycle: { label: "Test cycle" },
+  cycle: { id: "t-cycle-2026", label: "Test cycle" },
   structured: { kind: "qualification", min_level: "graduate" },
   source: { publisher: "Test", document: "Test advert", url: "https://example.invalid/none" },
 };

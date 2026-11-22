@@ -183,3 +183,61 @@ test("WBCS: closing 17.12.2025 is recorded; the 19–23 Dec text is recorded as 
   assert.equal(w.close, "2025-12-17");
   assert.match(w.source.locator, /17\.12\.2025 is the final reported application deadline/);
 });
+
+// ---------------------------------------------------------------- cycle binding: future advertisements never reuse old rules
+const FULL_WBCS = P({ dob: "1995-01-01", category: "general", domicile: "wb", highest_qualification: "graduate", bengali_ability: true });
+const withWindow = (w) => ({ ...CTX, windows: [...WINDOWS.filter((x) => x.exam_slug !== "wbcs"), w] });
+const futureOpen = { id: "fixture-wbcs-future", exam_slug: "wbcs", label: "FIXTURE future WBCS advertisement (test only)", open: "2026-11-01", close: "2026-12-31", cycle_id: "wbcs-2026-test", source: { publisher: "test", url: "https://psc.wb.gov.in/", locator: "fixture" } };
+
+test("a new open WBCS advertisement with no rules recorded is CANNOT BE DETERMINED; the 2024 conditions are NOT applied", () => {
+  const r = E.evaluateExam(exam("wbcs"), FULL_WBCS, withWindow(futureOpen));
+  assert.equal(r.criteria.length, 0, "no criterion may come from the 2024 advertisement");
+  assert.equal(r.outcome, "CANNOT BE DETERMINED");
+  assert.equal(r.cycle.state, "RULES_NOT_RECORDED");
+  assert.equal(E.applyToday([r]).length, 0, "no rules, so never an application today");
+});
+
+test("an open window with no cycle_id applies nothing (conservative: it cannot be tied to any advertisement)", () => {
+  const unbound = { ...futureOpen, id: "fixture-unbound", cycle_id: undefined };
+  const r = E.evaluateExam(exam("wbcs"), FULL_WBCS, withWindow(unbound));
+  assert.equal(r.criteria.length, 0);
+  assert.equal(r.outcome, "CANNOT BE DETERMINED");
+});
+
+test("an open window bound to a recorded cycle applies that cycle's rules (and only those)", () => {
+  const bound = { ...futureOpen, id: "fixture-wbcs-bound", cycle_id: "wbcs-2024-08" };
+  const r = E.evaluateExam(exam("wbcs"), FULL_WBCS, withWindow(bound));
+  assert.ok(r.criteria.length > 0);
+  assert.ok(r.criteria.every((c) => c.id.startsWith("choice:") || c.id.startsWith("elig.wbcs.")), "every criterion comes from the bound WBCS cycle");
+  assert.equal(r.cycle.state, "OPEN");
+});
+
+test("the closed 2024 WBCS cycle is evaluated only as a closed cycle, never as an application today", () => {
+  const r = E.evaluateExam(exam("wbcs"), FULL_WBCS, CTX);
+  assert.equal(r.cycle.state, "CLOSED");
+  assert.equal(E.applyToday([r]).some((x) => x.slug === "wbcs"), false);
+});
+
+test("data integrity: every rule has a cycle id; every exam window with a cycle points to a cycle that has rules", () => {
+  for (const r of RULES) assert.ok(r.cycle?.id, `rule ${r.id} has no cycle id`);
+  for (const w of WINDOWS.filter((x) => x.exam_slug)) {
+    if (!w.cycle_id) continue;
+    assert.ok(RULES.some((r) => r.cycle?.id === w.cycle_id), `window ${w.id} cycle ${w.cycle_id} has no rules`);
+  }
+});
+
+test("no open window ever yields a RULES_NOT_RECORDED or other historical state in apply-today", () => {
+  const rs = EXAMS.map((e) => E.evaluateExam(e, FULL_WBCS, withWindow(futureOpen)));
+  assert.equal(E.applyToday(rs).length, 0);
+});
+
+// ---------------------------------------------------------------- post coverage (project record, all 35 exams)
+test("all 35 canonical examinations have a non-empty post list in the project record, shown with the post-count note where it differs", () => {
+  assert.equal(EXAMS.length, 35);
+  for (const e of EXAMS) {
+    const names = String(e.posts_covered || "").split("|")[0].split(";").map((x) => x.trim()).filter(Boolean);
+    assert.ok(names.length >= 1, `${e.slug} has no post names`);
+  }
+  const misc = COVERAGE.find((c) => c.exam_slug === "misc-services");
+  assert.match(misc.post_note, /19 post categories/);
+});

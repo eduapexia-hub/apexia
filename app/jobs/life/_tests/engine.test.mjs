@@ -216,7 +216,7 @@ test("upper-primary-tet (recruitment-scope rule only) is UNDETERMINED for the TE
 });
 
 test("a CONFLICTING rule is unknown, never a verdict", () => {
-  const fake = [{ id: "x", exam_slug: "t", criterion: "age", verification: "CONFLICTING", structured: { kind: "age", min: 20, max: 27 }, source: {}, cycle: { reference_date: "2026-01-01" } }];
+  const fake = [{ id: "x", exam_slug: "t", criterion: "age", verification: "CONFLICTING", structured: { kind: "age", min: 20, max: 27 }, source: {}, cycle: { id: "t-cycle-2026", reference_date: "2026-01-01" } }];
   const r = E.evaluateExam({ slug: "t", name: "T" }, profile({ dob: "2000-01-01" }), { rules: fake, windows: [], coverage: [], today: TODAY });
   assert.equal(r.verdict, "undetermined");
   assert.equal(r.criteria[0].result, "unknown");
