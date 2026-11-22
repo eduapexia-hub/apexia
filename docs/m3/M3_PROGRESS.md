@@ -237,3 +237,9 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Tests: the previous clerkship test asserted CANNOT BE DETERMINED for every birth date. That was broader than the rule's own note. It is now limited to the conflicting band, and the regression tests were updated to the same rule. Three misc tests were changed for the same reason (1980-01-01, SC 1975 WB, OBC 1976 WB now fall in conflicting bands). New tests: both misc readings recorded; a conflict band does not stop a failed qualification from giving NOT ELIGIBLE.
 - Results: `node --test app/jobs/life/_tests/` 117/117. Build: 38 pages, 11 rules, 6 windows, validation passed. Browser suite on local `public/` (port 8790): 44/44, no console errors.
 - NOT done in this run: branch deploy, production deploy, PSC index traversal (pages 2–256), coverage for the other 33 exams, screen-reader and physical Android testing, syllabus data, the calendar and journey for new data.
+
+## Run: owner approval to push; GitHub token used; branch pushed (2026-11-22)
+- Owner approved pushing per directive. The GitHub token from the uploaded file was used once per git command (HTTP header), never written to the repo or disk.
+- `jobs/m0-skeleton` pushed: `fbb97e0..45e9b8b` on origin (fast-forward). Includes merge `3a34726`, probe-sweep stop `02c3e63`, age readings `64c3ff2`, register `45e9b8b`.
+- `main` NOT pushed or changed (`7397cbf` on origin). Production unchanged.
+- Age notification (WB Finance No. 1707-F(P2), effective 11 May 2026) recorded as G4. Group-wise caps (A 41, B 44, C/D 45 for PSC). It is not uniform +5 for every category. No verdict changed automatically.
