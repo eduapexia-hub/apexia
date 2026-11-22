@@ -121,3 +121,29 @@ Coverage and rules: NO change in this run. Access evidence is recorded; no eligi
 Not done (open): methods 4–6 (parent department, gazette/rules, archive) for the NOT ACCESSIBLE hosts; batches 2+ of the inventory; all candidate-product work (Part E); production build and deployment verification (NOT VERIFIED; no build or live check run in this session).
 
 Next exact action: the candidate product cannot be completed on the current source base. Next runnable step: method 4 for the PSC authority, reading the PSC advertisement archive through psc.wb.gov.in (for the 12 PSC-served exams), recording each advertisement's date, status (current/historical) and clause.
+
+## Run: product slice — profile v2, migration, three outcomes, browser tests (2026-11-22, sandbox clock)
+
+Environment: `.git` was absent from the restored folder again (snapshot restore; same 15 tracked paths missing from the snapshot). Re-cloned `jobs/m0-skeleton` and promoted it to `/home/user/work/apexia_repo` (HEAD `0b744a8` at that point). Restored folder kept as `apexia_repo_nogit_snapshot_2026-11-22`. Each restore drops `.git` and some tracked directories, so each session starts with a clone check.
+
+Changes (AGENT DECISIONS, O4):
+- Profile schema v2 (`PROFILE_VERSION` 2). New inputs: gender (female/male/other), district (text, max 60), ex_serviceman (true/false), ph_pwd (true/false). Stored only; no rule reads them yet, so none of them changes a verdict. Reason: published gender, district, ex-serviceman and PwD conditions must come from sources before any rule uses them.
+- Migration v1 → v2 in `migrateProfile()`: adds the four fields as null, sets schema_version 2, leaves everything else as stored. Applied on read and on import. Storage key stays `apexia.life.profile.v1` so existing profiles are not lost; the next save writes v2. Reversal: rename the key if a clean key is wanted later.
+- Test changed: `engine.test.mjs` assertion that version 2 is rejected now rejects PROFILE_VERSION+1 (the intent, an unknown future version, is kept).
+- Outcomes: `outcomeOf()` maps the four internal verdicts to exactly three outcomes (ELIGIBLE / NOT ELIGIBLE / CANNOT BE DETERMINED). `potentially_eligible` maps to CANNOT BE DETERMINED. Every exam result now carries `outcome`. The UI still shows the four-label chip text; moving the chips to the three outcomes is the next UI step.
+
+Tests (run this session):
+- `node --test app/jobs/life/_tests/`: 98/98 (88 existing; 10 new in `profile_v2.test.mjs`, including migration, bad inputs, outcome mapping, and "a missing mandatory criterion is never ELIGIBLE").
+- Deliberate-failure checks (mutations in a temp copy): outcome mapping mutant → 2 tests fail; "missing allows eligible" mutant → 1 test fails; migration not setting schema_version → 1 test fails. A mutant that only drops the null defaults is not detected, because the validator already fills them; that mutant is behaviour-preserving, not a defect.
+- Browser (`browser_test.py` against `public/` served locally, Chromium 1255 via Playwright): 32/32. Includes saving the v2 inputs, v2 export, no request leaving the origin, no console errors, and the existing import/delete/calendar/apply-today checks.
+- Build: `node app/jobs/life/_gen/build-life.mjs` (Life only, not the Jobs build, which clears public/jobs/): 38 pages, 9 rules, 5 windows, validation passed. The build records its run date (2026-11-22, sandbox clock) for provenance; the browser recomputes today's date from the device clock, so the page date is not taken from the build.
+
+Source/rules: no change this run. Coverage register unchanged (3 RULE-BACKED, 17 CANNOT BE DETERMINED, 7 NOT ACCESSIBLE, 6 DIRECTORY PATTERN ONLY, 2 NOT PUBLISHED).
+
+Not done (open, in order):
+1. Change the chips and dashboard headings from four verdict labels to the three outcomes (engine already provides `outcome`).
+2. Show the owner's required sections on the dashboard: applications open and eligible; eligible but no open window; upcoming dates; closing soon; ineligible with explanations; cannot determine.
+3. Source-retrieval batches 2+ and methods 4–6 for the NOT ACCESSIBLE hosts (not started this run).
+4. Production build: Cloudflare Pages builds from git (`wrangler.toml`); the build has not been triggered or verified in this session. Deployment: NOT VERIFIED.
+
+Next exact action: step 1 above. Its test: `browser_test.py` must check the three outcome labels, and `node --test` must still pass.

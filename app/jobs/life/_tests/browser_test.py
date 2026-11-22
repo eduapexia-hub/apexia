@@ -51,12 +51,19 @@ with sync_playwright() as p:
     page.select_option("select[name=has_masters]", "false")
     page.select_option("select[name=has_bed]", "true")
     page.select_option("select[name=has_baed_or_bsced]", "false")
+    page.select_option("select[name=gender]", "female")
+    page.fill("input[name=district]", "Bankura")
+    page.select_option("select[name=ex_serviceman]", "false")
+    page.select_option("select[name=ph_pwd]", "false")
     page.check("#pref-list input[value=misc-services]")
     page.click("#profile-form button[type=submit]")
     page.wait_for_function("document.querySelector('#life-status').textContent.includes('saved')", timeout=5000)
     stored = json.loads(page.evaluate("localStorage.getItem('apexia.life.profile.v1')") or "null")
-    check("profile: saved to localStorage with schema v1",
-          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 1)
+    check("profile: saved to localStorage with schema v2 (current)",
+          stored and stored.get("schema") == "apexia.life.profile" and stored.get("schema_version") == 2, stored and stored.get("schema_version"))
+    check("profile: v2 inputs stored (gender, district, ex-serviceman, PH/PwD)",
+          stored and stored.get("gender") == "female" and stored.get("district") == "Bankura"
+          and stored.get("ex_serviceman") is False and stored.get("ph_pwd") is False, stored)
     check("profile: dob stored", stored and stored.get("dob") == "1990-06-15", stored)
 
     # 3. exam page: misc-services should be eligible on the rules, closed window, not on apply-today
@@ -123,8 +130,8 @@ with sync_playwright() as p:
         page.click("#export-btn")
     path = dl.value.path()
     exported = json.load(open(path))
-    check("export: downloads a JSON profile with schema v1",
-          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 1)
+    check("export: downloads a JSON profile with schema v2 (current)",
+          exported.get("schema") == "apexia.life.profile" and exported.get("schema_version") == 2)
 
     # 7. import a valid file (round trip) — confirm dialog accepted
     page.once("dialog", lambda d: d.accept())

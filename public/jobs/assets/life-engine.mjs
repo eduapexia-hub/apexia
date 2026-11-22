@@ -13,10 +13,20 @@
 // A rule with CANNOT BE DETERMINED, or with no structured payload, is 'unknown', never pass or fail.
 
 export const PROFILE_SCHEMA = "apexia.life.profile";
-export const PROFILE_VERSION = 1;
+export const PROFILE_VERSION = 2;
 export const VERDICTS = ["eligible", "potentially_eligible", "not_eligible", "undetermined"];
 export const QUAL_LEVELS = ["below_madhyamik", "madhyamik", "higher_secondary", "graduate", "post_graduate", "phd"];
 export const CATEGORIES = ["general", "ews", "sc", "st", "obc_ncl", "pwbd", "transgender"];
+// Declared gender. Stored for future rules; no rule reads it yet (a published gender condition is needed first).
+export const GENDERS = ["female", "male", "other"];
+export const DISTRICT_MAX = 60;
+// The three outcomes the candidate sees. Derived from the four internal verdicts; never invented.
+export const OUTCOMES = ["ELIGIBLE", "NOT ELIGIBLE", "CANNOT BE DETERMINED"];
+export function outcomeOf(verdict) {
+  if (verdict === "eligible") return "ELIGIBLE";
+  if (verdict === "not_eligible") return "NOT ELIGIBLE";
+  return "CANNOT BE DETERMINED";
+}
 const QUAL_RANK = Object.fromEntries(QUAL_LEVELS.map((q, i) => [q, i]));
 const DOMICILES = ["wb", "other"];
 const TODAY_FALLBACK = "1970-01-01";
@@ -48,15 +58,29 @@ export function emptyProfile(now = new Date()) {
     pg_subject: "",
     has_bed: null,
     has_baed_or_bsced: null,
+    gender: null,
+    district: null,
+    ex_serviceman: null,
+    ph_pwd: null,
     preferences: [],
     milestones: {},
   };
 }
 
+// Schema migration. Version 1 profiles gain the four v2 fields as null (declared "not stated").
+// Nothing else is changed. Unknown versions are left alone so validateProfile can reject them.
+export function migrateProfile(input) {
+  if (input && typeof input === "object" && !Array.isArray(input) && input.schema === PROFILE_SCHEMA && input.schema_version === 1) {
+    return { gender: null, district: null, ex_serviceman: null, ph_pwd: null, ...input, schema_version: 2 };
+  }
+  return input;
+}
+
 const MILESTONE_KEYS = ["applied_on", "admit_card_on", "exam_on", "result_on"];
 
 // Returns { ok, errors, warnings, value }. Unknown keys are dropped and reported, never silently kept.
-export function validateProfile(input, knownSlugs = null, now = new Date()) {
+export function validateProfile(rawInput, knownSlugs = null, now = new Date()) {
+  const input = migrateProfile(rawInput);
   const errors = [];
   const warnings = [];
   if (!input || typeof input !== "object" || Array.isArray(input)) {
@@ -80,7 +104,12 @@ export function validateProfile(input, knownSlugs = null, now = new Date()) {
       if (n === null || n < 0 || n > 100) errors.push(`${k} must be a number from 0 to 100`); else v[k] = n;
     }
   }
-  for (const k of ["has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced"]) {
+  if (input.gender != null) { if (GENDERS.includes(input.gender)) v.gender = input.gender; else errors.push("gender must be female, male or other"); }
+  if (input.district != null) {
+    if (typeof input.district === "string" && input.district.trim().length <= DISTRICT_MAX) v.district = input.district.trim() || null;
+    else errors.push(`district must be text up to ${DISTRICT_MAX} characters`);
+  }
+  for (const k of ["ex_serviceman", "ph_pwd", "has_masters", "pursuing_post_graduate", "has_bed", "has_baed_or_bsced"]) {
     if (input[k] != null) { if (typeof input[k] === "boolean") v[k] = input[k]; else errors.push(`${k} must be true or false`); }
   }
   if (input.pg_subject != null) {
@@ -258,6 +287,7 @@ export function evaluateExam(exam, profile, ctx) {
     slug: exam.slug,
     name: exam.name,
     verdict,
+    outcome: outcomeOf(verdict),
     criteria,
     missing: [...new Set(missing.map((m) => m.needs).filter(Boolean))],
     unknown: unknown.map((u) => ({ id: u.id, reason: u.reason })),

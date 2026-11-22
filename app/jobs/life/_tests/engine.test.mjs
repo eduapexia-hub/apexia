@@ -44,7 +44,8 @@ test("validateProfile accepts a clean export and round-trips", () => {
 
 test("validateProfile rejects wrong schema, future dob, bad enums and bad percentages", () => {
   assert.equal(E.validateProfile({ schema: "x", schema_version: 1 }).ok, false);
-  assert.equal(E.validateProfile({ schema: E.PROFILE_SCHEMA, schema_version: 2 }).ok, false);
+  // Unknown future version must still be rejected (version 2 is now a valid, supported schema).
+  assert.equal(E.validateProfile({ schema: E.PROFILE_SCHEMA, schema_version: E.PROFILE_VERSION + 1 }).ok, false);
   assert.equal(E.validateProfile(profile({ dob: "2999-01-01" })).ok, false);
   assert.equal(E.validateProfile(profile({ highest_qualification: "PhD-ish" })).ok, false);
   assert.equal(E.validateProfile(profile({ graduation_percent: 140 })).ok, false);
