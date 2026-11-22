@@ -28,7 +28,7 @@ GOLDEN = [
 
 def link_ok(url):
     try:
-        with urllib.request.urlopen(url, timeout=30) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36 apexia-m4-check"}), timeout=30) as r:
             return r.status
     except Exception as e:
         return str(e)

@@ -505,7 +505,7 @@
   {
    "id": "files.posts_json",
    "label": "rows in public/data/jobs/posts.json",
-   "value": 321,
+   "value": 348,
    "unit": "rows",
    "source": "file:public/data/jobs/posts.json",
    "query": "len(public/data/jobs/posts.json)",
@@ -541,7 +541,7 @@
   {
    "id": "files.search_index",
    "label": "entries in public/data/jobs/search-index.json",
-   "value": 631,
+   "value": 658,
    "unit": "rows",
    "source": "file:public/data/jobs/search-index.json",
    "query": "len(public/data/jobs/search-index.json)",
@@ -595,7 +595,7 @@
   {
    "id": "files.search_index_expected",
    "label": "search index entries the current data implies",
-   "value": 631,
+   "value": 658,
    "unit": "rows",
    "source": "file:sum of the five public files",
    "query": "authorities.json + posts.json + exams.json + notices.json",

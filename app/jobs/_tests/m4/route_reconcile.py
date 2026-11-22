@@ -5,6 +5,8 @@ Unknown Jobs URLs must return 404. Usage: python3 route_reconcile.py BASE PUBLIC
 import json, os, re, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
+# Browser-style User-Agent: the edge answers the default Python agent with 403 (a client identification, not a page defect).
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36 apexia-m4-check"}
 base, pub, out = sys.argv[1].rstrip("/"), sys.argv[2], sys.argv[3]
 fetch = "--no-fetch" not in sys.argv
 
@@ -34,7 +36,7 @@ sitemap_jobs = {u for u in sitemap_jobs if u.startswith("/jobs/")}
 
 def status(path):
     try:
-        with urllib.request.urlopen(urllib.request.Request(base + path, method="GET"), timeout=30) as r:
+        with urllib.request.urlopen(urllib.request.Request(base + path, method="GET", headers=UA), timeout=30) as r:
             return r.status
     except urllib.error.HTTPError as e:
         return e.code

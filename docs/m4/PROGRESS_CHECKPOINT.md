@@ -48,3 +48,7 @@ Genuine external blocker: the canonical repository with its `.git` directory (HE
   Not changed: running-text links (exempt under T9 text, which is the original criterion).
 - BLOCKER CARRIED: T12 remains BLOCKED. M4 cannot close while T12 is not PASS.
 - R7 (this pass): final status table appended to M4_ACCEPTANCE_REGISTER.md. M4 NOT CLOSED (T12 BLOCKED).
+- R8: pushed 3454f09 (fast-forward). Preview 3976284d success; served content identical to local final build; 661/661 no-JS, 17/17 golden, routes 661/0/0 and 6/6 404, visual 0 overflow, Life 38/38 identical, feeds and CSV/JSON identical (see M4_ACCEPTANCE_REGISTER R8).
+- Canonical location: the verified repository with Git history is /home/user/recovery/canonical-clone (HEAD 3454f09). The orphaned tree is preserved unchanged at /home/user/work/apexia_repo (snapshot /home/user/recovery/snapshot-apexia_repo-20261122-173207). Moving the clone into /home/user/work/apexia_repo was NOT done: standing orders forbid moving the working directory.
+
+- R9 (2026-11-22): posts 348/348 public (AGENT DECISION over RL1; reversal = revert R9-1); alias inventory 10 records / 31 terms, "123" not reproducible; sitemap 732 = 688 Jobs + 44 site-wide (allowlist); T12 final candidate PASS (campaign 3, pooled p95 14.45 ms), earlier candidate unstable (15.44 / 16.77); 404 shared retained (AGENT DECISION). Full record: M4_ACCEPTANCE_REGISTER.md R9. Gate on the pushed commit and preview: pending.

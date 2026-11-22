@@ -174,7 +174,7 @@ dl.jb-facts dd a { display: inline-flex; align-items: center; min-height: 24px; 
 .jb-sheet { transition: transform var(--d-base) var(--ease-out); }
 .jb-bn { font-family: var(--font-bn); }
 /* M2-T9 / M2-T10 fixes: 44 px targets, long words wrap, the shelf switcher stays inside the screen */
-.jb-name { display: block; min-height: var(--tap); overflow-wrap: anywhere; }
+.jb-name { display: block; min-height: var(--tap); overflow-wrap: break-word; } /* M4 T12: anywhere costs layout on every row (AD-M2B-10); break-word still wraps long names (T10) */
 a.jb-meta { min-height: var(--tap); display: inline-flex; align-items: center; }
 .jb-crumbs a { min-width: var(--tap); justify-content: center; }
 
@@ -195,4 +195,5 @@ h1, h2, h3, p, dd, li { overflow-wrap: break-word; } /* AD-M2B-10: break-word; a
 .jb-switch a { white-space: normal; max-width: 100%; text-align: center; }
 /* M4 a11y (WCAG-era M2 tap criterion, M2-T9): a row link is a standalone target, not running text. Its inline box was 43.8 px
    tall (line-height sized); give it a 44 px minimum box without changing the row layout. */
-li.jb-row > a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+/* M4: row link is a block box, not a flex container: its full-width 44 px target meets M2-T9 and the name can wrap (a flex item sizes to an unbreakable word). T12: removes a flex layout from every row. */
+li.jb-row > a { display: block; min-height: 44px; }

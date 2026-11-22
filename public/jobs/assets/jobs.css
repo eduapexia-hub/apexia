@@ -408,7 +408,7 @@ details.jb-fold > .jb-fold-body { display: block !important; }
 .jb-folder > summary { transition: background-color var(--d-fast) var(--ease-out); }
 .jb-sheet { transition: transform var(--d-base) var(--ease-out); }
 .jb-bn { font-family: var(--font-bn); }
-.jb-name { display: block; min-height: var(--tap); overflow-wrap: anywhere; }
+.jb-name { display: block; min-height: var(--tap); overflow-wrap: break-word; }
 a.jb-meta { min-height: var(--tap); display: inline-flex; align-items: center; }
 .jb-crumbs a { min-width: var(--tap); justify-content: center; }
 .jb-switch ul { max-width: 100%; }
@@ -420,4 +420,4 @@ h1, h2, h3, p, dd, li { overflow-wrap: break-word; }
 .jb-list { content-visibility: auto; contain-intrinsic-size: auto 56px; }
 .jb-switch ul { flex-wrap: wrap; overflow-x: visible; row-gap: var(--s-2); }
 .jb-switch a { white-space: normal; max-width: 100%; text-align: center; }
-li.jb-row > a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+li.jb-row > a { display: block; min-height: 44px; }

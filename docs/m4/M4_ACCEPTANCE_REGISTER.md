@@ -121,3 +121,70 @@ Status: **M4 NOT CLOSED.** M2-T12 is BLOCKED (see docs/m4/evidence/t12/T12_BLOCK
 | M5 | Watch Engine Part 1 | NOT STARTED | — |
 
 AGENT DECISIONS in this pass: D7 (use the accepted X8 alias table as the only alias source; it contains no new translations); D8 (T9 running-text exemption applied to inline links in `p` and `dd` only; row links and rail letters are not exempt).
+
+## R8 — fresh preview verification (2026-11-22, after push of 3454f09)
+
+- Push: origin jobs/m0-skeleton fast-forward e653fb1..3454f09 (verified with git ls-remote).
+- Preview deployment: 3976284d (Cloudflare Pages project apexiawb, branch jobs/m0-skeleton, commit 3454f09), latest stage `deploy success`. URL https://3976284d.apexiawb.pages.dev
+- Served content equals the local final build: search.json, search-terms.json, assets/search.js, assets/jobs.css, all 38 M3 Life pages, sitemap.xml, jobs/rss.xml, data/jobs/*.csv and *.json (sha256 identical).
+- Functional suites run against the preview: 661/661 JavaScript-disabled (PREVIEW_3976284d_nojs_661.json); golden search 17/17 (PREVIEW_3976284d_golden.json); routes 661 expected = 661 generated = 661 sitemap, 0 non-200, 6/6 unknown 404 (PREVIEW_3976284d_routes.json); visual 20 screenshots, 0 overflow (visual_preview/).
+- Client note: the edge returns 403 to the default Python user agent and 200 to a browser user agent. The first preview route run therefore reported 661 false failures. The runners now send a browser user agent; the re-run is the recorded result.
+- Production: unchanged. e1bf179d serves d23094b from main. No main push, no production deploy, because M4 is not closed (T12 BLOCKED).
+- Records written after the push are not committed, so the verified commit remains 3454f09.
+
+## R9 — M4 final correction wave (2026-11-22). M4 status: NOT CLOSED until the R9 gate is verified on the pushed commit and production.
+
+Verified baseline before the wave: clone HEAD 3454f09 on jobs/m0-skeleton; origin jobs/m0-skeleton = 3454f09; origin main = d23094b; SHA-256 snapshot 1715/1715 OK.
+
+### R9-1 Posts: 348 canonical, 348 public (ID-level)
+- Canonical source: `jobs.post` (service-role read, 348 rows, 348 distinct ids and slugs).
+- Before R9: public posts.json 321, posts.csv 321, search index 631, relations authority_post 358 and exam_post 135. Cause: commit `0563cda` (RL1) removed the 27 UNTRACED posts from the public files.
+- Decision recorded: the directive of 2026-11-22 requires all 27 UNTRACED posts in public data. The cited "AD-FX17-2" is NOT present in any file in the repository or its history. The repository does hold lead ruling RL1 (`apexia_synthesis/LEAD_ORDERS_RESET.md`, "27 untraced posts stay internal-only"). The directive supersedes RL1 for this wave. This is an AGENT DECISION with reversal path: revert the R9-1 commit (restores 321 public posts).
+- Restored record values from the database, identical to the pre-RL1 files at `078f10d`: posts.json 59,953 bytes; posts.csv 19,155 bytes; search-index 658 entries, byte-identical to the pre-RL1 index.
+- Provenance (source_file, corpus_id, provenance_state, trace method) remains internal. The 27 restored records carry `source_url: null`; nothing was invented.
+- Relations: authority_post 358 → 380 and exam_post 135 → 145 (= database). Diff: 22 + 10 added rows, 0 removed. `meta.rule` reworded (no internal ruling label).
+- Generators: `docs/m4/evidence/reconciliation/regen_public_posts.py` (control: reproduces current 321-row bytes from the database before writing), `f2_export_relations_all_posts.py` (copy of the kit exporter with the untraced exclusion off).
+- Evidence: `post_reconciliation.json` RESULT PASS. The earlier RL1-criterion run is FAIL (27 missing; exact list = untraced_posts.csv). Break-it: removing one public post makes the check exit 1.
+- `db_post_routes.py` (independent, DB-derived): 348/348 pages, names on page, sitemap and data rows. Break-it (one sitemap entry dropped): exit 1.
+- NUMBERS.json: files.posts_json 321→348; files.search_index and files.search_index_expected 631→658. posts.total = files.posts_json = exports.posts_csv = 348 (F-NUM resolved).
+
+### R9-2 Alias inventory
+- Source table `apexia_synthesis/data/x8_aliases.json` = repo copy, byte-identical. 10 alias records (authority groups), 31 individual alias terms; 2 query-expansion keys (3 terms); 12 Bengali expansion terms.
+- The "123 entries now carry aliases" text in `M2_WAVE_X1_X13.md` is NOT reproducible. The repository, its history, the snapshot, apexia_synthesis and apexia_kit contain no alias table with more than 10 keys. No accepted alias entries are missing from any available source; 113 is not a count that can be recovered. Resolution: inventory = 10 records / 31 terms; all 31 present in the generated index (`alias_reconciliation.json`, RESULT PASS).
+- Golden search 17/17 on the final candidate.
+
+### R9-3 Sitemap: 705 and 661 are not the same count
+- Final sitemap: 732 entries = 688 Jobs + 44 site-wide. Distinct: 732; duplicates 0; host only apexiawb.pages.dev.
+- The 44 site-wide paths are exactly the 44 entries of `app/jobs/_gen/app_sitemap_allowlist.json` (path sets identical). Every sitemap URL has a built page in out/. No fixture, gallery, sample or demo URL. /jobs/life: 0. /tests/: 3.
+- The earlier 705 = 661 + 44 is now proven by this enumeration. The 27 restored posts add 27 Jobs routes (661 → 688), so the sitemap grows by 27 and no unrelated route changed.
+
+### R9-4 M2-T12 (benchmark budget used: 3 of 3)
+- Fixture: the accepted instrument reads N from NUMBERS `files.posts_json` = 348 and asserts that the page renders exactly 348 rows. The "265-row" text in the Blueprint is stale: `BLUEPRINT_V2_ERRATA.md` lines 10 and 32 and `LEAD_ORDERS` W12–W13 say N is read from NUMBERS. 321 is the diagnostic count of the earlier pass. Neither 265 nor 321 is the workload now.
+- Instrument unchanged: `app/jobs/_tests/m2b/t12_work.mjs` (sha identical to a5fae76). Threshold unchanged: 16 ms, pooled p95 of work per frame over 5 traces, 2 warm-up frames, 390×844, 4× CPU.
+- Tooling: the accepted record names Playwright 1.49.1. The sandbox tooling had been upgraded to 1.65.1 in this M4 session. It was reinstalled at 1.49.1 (Chromium 131.0.6778.33, build 1148) before measuring. Host: 2 vCPU Xeon 2.60 GHz, 1982 MB (`docs/m4/evidence/t12/C1_environment.txt`).
+- Earlier history reconciled: the 7.19 ms (`docs/m2b/T12-WORK.json`) and 7.05 ms (`T12-LIVE-a5fae76.json`) PASS were on 321 rows. Their instrument is the same file. The page then had a 1-row-per-flex link layout. The 16.47 ms "control" in the earlier blocker record does not state its tooling version or page, so it is not comparable and is not used here. The three campaigns of this wave are the only T12 numbers for the final candidate.
+- Campaign 1 (candidate before the row fix, N=348): PASS, pooled p95 15.44 ms, 1193 frames, per-run p95 16.7, 14.8, 15.2, 13.26, 12.86.
+- Campaign 2 (same candidate, repeat): FAIL, pooled p95 16.77 ms, per-run 17.04, 16.96, 13.99, 16.73, 16.82. This shows the earlier candidate sat at the threshold.
+- Genuine change 1: `.jb-name` `overflow-wrap: anywhere` → `break-word` (AD-M2B-10 found anywhere costs layout on every row). Broke long-name wrap; see change 2.
+- Genuine change 2: `li.jb-row > a` `display: inline-flex` → `display: block` (keeps min-height 44 px, full-width tap target). A flex item cannot wrap an unbroken word, so change 1 alone failed `long_name_wrap.py` (content 2236 px in a 288 px box). The check caught it. Block layout plus break-word: content 288 px = box (PASS); break-it FAIL (2236).
+- Campaign 3 (final candidate, out/ built after both changes): PASS, pooled p95 14.45 ms, p50 7.93, max 18.84, 1193 frames, 34 frames over 16 ms; per-run p95 16.53, 13.67, 11.58, 15.01, 13.86 (run 1 alone 16.53 > 16; the accepted criterion is pooled).
+- Verdict: T12 PASS for the final candidate on the accepted criterion, from one campaign. Margin 1.55 ms. The preceding candidate was unstable (15.44 / 16.77). Campaign budget is exhausted. Causal attribution of the gain to change 2 is NOT isolated by a controlled test and is stated as a likelihood, not a finding.
+- Records: `docs/m4/evidence/t12/C1_*`, `C2_*`, `C3_*` (raw JSON and stdout). The accepted `docs/m2b/T12-WORK.json` was not overwritten (T12_OUT used).
+
+### R9-5 404 (AGENT DECISION)
+- The shared site-wide 404 is retained and not altered. A Jobs-only 404 is not implemented: the static Pages host serves one 404 document for all unknown paths, so a Jobs-only fallback would require changing shared routing. Verified: 6/6 unknown Jobs URLs return 404 with the shared page.
+
+### R9-6 Bengali, fonts
+- Bengali names: 0 of 268 authorities and 0 of 348 posts carry `name_bn`. Recorded as missing source data. Not invented.
+- Rendering: system Bengali fallback stack. No webfont bundled. The test font (Noto, `fonts-noto-core`) is a test-host install. `t8_bengali` result unchanged from the R7 re-run (automated, four widths). Physical Android not performed (owner-accepted limitation).
+
+### R9-7 Checks on the final local candidate (out/, built after the last CSS change)
+- Jobs build PASS; Life build PASS; `npm run build` BUILD_EXIT=0; Life artefacts restored, clean.
+- golden 17/17 (`LOCAL_v8_golden.json`). Routes 688 expected = 688 generated = 688 sitemap; 0 non-200; 7/7 notice anchors; 6/6 unknown 404 (`LOCAL_v8_routes.json`).
+- no-JS: 688/688 (`LOCAL_v8_nojs_688.json`).
+- Visual: 20 screenshots, 0 overflow (`visual_local_v8/`).
+- Tap targets 44 px (M2-T9): 688 routes, 0 standalone undersized; 408 running-text links exempt (`LOCAL_v8_tap_target_44.json`).
+- Feeds 23/23; vacancy detail 7/7; composites 31/31; roles regression 6/6.
+- Life: 38/38 pages identical to live production.
+- Leak check of public output for provenance vocabulary: 0 files.
+- Secret scan of the change set: no matches.

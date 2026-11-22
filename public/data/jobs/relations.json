@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "jobs schema (read-only); columns limited to public-safe fields",
-  "exported_on": "2026-11-20",
+  "exported_on": "2026-11-22",
   "note": "Relations and classifications only. Counts are checked against docs/NUMBERS.json at build time.",
   "withheld_from_public": [
    "departments",
@@ -24,8 +24,8 @@
   "public_counts": {
    "departments": 0,
    "post_department": 0,
-   "authority_post": 358,
-   "exam_post": 135,
+   "authority_post": 380,
+   "exam_post": 145,
    "exam_authority": 59,
    "register_member": 70,
    "vacancy": 7,
@@ -35,8 +35,8 @@
    "authority_contact": 268,
    "research_added_evidence": 14
   },
-  "internal_only_posts_excluded": 27,
-  "rule": "RL1: untraced posts are excluded from every public relation; database counts kept in db_counts."
+  "internal_only_posts_excluded": 0,
+  "rule": "Every canonical post (348) is published, including posts whose source line is not traced. Provenance fields are not published."
  },
  "departments": [],
  "post_department": [],
@@ -248,6 +248,10 @@
   {
    "authority_slug": "old-westbengalssc-com",
    "post_slug": "assistant-teacher-class-9-12"
+  },
+  {
+   "authority_slug": "old-westbengalssc-com",
+   "post_slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii"
   },
   {
    "authority_slug": "old-westbengalssc-com",
@@ -548,6 +552,10 @@
   {
    "authority_slug": "psc-wb-gov-in",
    "post_slug": "clerk-2"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
+   "post_slug": "clerk-lower-division-clerk"
   },
   {
    "authority_slug": "psc-wb-gov-in",
@@ -911,6 +919,10 @@
   },
   {
    "authority_slug": "psc-wb-gov-in",
+   "post_slug": "sub-divisional-officer-various"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
    "post_slug": "sub-engineer"
   },
   {
@@ -959,11 +971,23 @@
   },
   {
    "authority_slug": "psc-wb-gov-in",
+   "post_slug": "wbcs-executive-various-group-a-posts"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
+   "post_slug": "west-bengal-audit-service-officer"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
    "post_slug": "west-bengal-audit-service-officers"
   },
   {
    "authority_slug": "psc-wb-gov-in",
    "post_slug": "west-bengal-civil-service-exe"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
+   "post_slug": "west-bengal-civil-service-executive-group-a"
   },
   {
    "authority_slug": "psc-wb-gov-in",
@@ -988,6 +1012,10 @@
   {
    "authority_slug": "psc-wb-gov-in",
    "post_slug": "west-bengal-labour-service"
+  },
+  {
+   "authority_slug": "psc-wb-gov-in",
+   "post_slug": "west-bengal-legal-service-officer"
   },
   {
    "authority_slug": "psc-wb-gov-in",
@@ -1023,6 +1051,10 @@
   },
   {
    "authority_slug": "wbbpe-wb-gov-in",
+   "post_slug": "assistant-teacher-primary-school"
+  },
+  {
+   "authority_slug": "wbbpe-wb-gov-in",
    "post_slug": "clerk-non-teaching"
   },
   {
@@ -1050,6 +1082,10 @@
    "post_slug": "special-education-teacher"
   },
   {
+   "authority_slug": "wbbpe-wb-gov-in",
+   "post_slug": "special-education-teacher-school"
+  },
+  {
    "authority_slug": "wbcsc-org-in",
    "post_slug": "assistant-professor-colleges"
   },
@@ -1059,7 +1095,19 @@
   },
   {
    "authority_slug": "wbcsc-org-in",
+   "post_slug": "assistant-professor-higher"
+  },
+  {
+   "authority_slug": "wbcsc-org-in",
+   "post_slug": "librarian-college-higher"
+  },
+  {
+   "authority_slug": "wbcsc-org-in",
    "post_slug": "librarian-government-aided-colleges"
+  },
+  {
+   "authority_slug": "wbcsc-org-in",
+   "post_slug": "principal-college-higher"
   },
   {
    "authority_slug": "wbcsc-org-in",
@@ -1104,6 +1152,10 @@
   {
    "authority_slug": "wbgdrb-org",
    "post_slug": "stenographer"
+  },
+  {
+   "authority_slug": "wbgdrb-org",
+   "post_slug": "west-bengal-civil-service-executive-group-a"
   },
   {
    "authority_slug": "wbgdrb-org",
@@ -1387,7 +1439,15 @@
   },
   {
    "authority_slug": "webcsc-org",
+   "post_slug": "assistant-manager-co-operative-co-operative"
+  },
+  {
+   "authority_slug": "webcsc-org",
    "post_slug": "bank-assistant"
+  },
+  {
+   "authority_slug": "webcsc-org",
+   "post_slug": "bank-assistant-co-operative"
   },
   {
    "authority_slug": "webcsc-org",
@@ -1395,11 +1455,23 @@
   },
   {
    "authority_slug": "webcsc-org",
+   "post_slug": "clerk-co-operative-co-operative"
+  },
+  {
+   "authority_slug": "webcsc-org",
    "post_slug": "junior-assistant"
   },
   {
    "authority_slug": "webcsc-org",
+   "post_slug": "junior-assistant-co-operative-co-operative"
+  },
+  {
+   "authority_slug": "webcsc-org",
    "post_slug": "manager"
+  },
+  {
+   "authority_slug": "webcsc-org",
+   "post_slug": "manager-co-operative-bank-co-operative"
   },
   {
    "authority_slug": "webcsc-org",
@@ -1424,6 +1496,22 @@
   {
    "authority_slug": "westbengalssc-com",
    "post_slug": "assistant-teacher-classes-xi-xii-higher-secondary"
+  },
+  {
+   "authority_slug": "westbengalssc-com",
+   "post_slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii"
+  },
+  {
+   "authority_slug": "westbengalssc-com",
+   "post_slug": "assistant-teacher-higher-secondary-school"
+  },
+  {
+   "authority_slug": "westbengalssc-com",
+   "post_slug": "assistant-teacher-secondary-school"
+  },
+  {
+   "authority_slug": "westbengalssc-com",
+   "post_slug": "assistant-teacher-upper-primary-school"
   },
   {
    "authority_slug": "westbengalssc-com",
@@ -1488,6 +1576,14 @@
    "post_slug": "audit-officer"
   },
   {
+   "exam_slug": "audit-accounts",
+   "post_slug": "west-bengal-audit-service-officer"
+  },
+  {
+   "exam_slug": "clerkship",
+   "post_slug": "clerk-lower-division-clerk"
+  },
+  {
    "exam_slug": "clerkship",
    "post_slug": "clerkship"
   },
@@ -1509,6 +1605,10 @@
   },
   {
    "exam_slug": "coop-bank",
+   "post_slug": "bank-assistant-co-operative"
+  },
+  {
+   "exam_slug": "coop-bank",
    "post_slug": "clerk"
   },
   {
@@ -1518,6 +1618,10 @@
   {
    "exam_slug": "coop-bank",
    "post_slug": "field-officer"
+  },
+  {
+   "exam_slug": "coop-bank",
+   "post_slug": "manager-co-operative-bank-co-operative"
   },
   {
    "exam_slug": "coop-bank",
@@ -1768,6 +1872,10 @@
    "post_slug": "clerk"
   },
   {
+   "exam_slug": "municipal-ja",
+   "post_slug": "junior-assistant-co-operative-co-operative"
+  },
+  {
    "exam_slug": "municipal-mazdoor",
    "post_slug": "mazdoor"
   },
@@ -1786,6 +1894,10 @@
   {
    "exam_slug": "power-je",
    "post_slug": "junior-engineer-elec-civil"
+  },
+  {
+   "exam_slug": "power-je",
+   "post_slug": "junior-engineer-electrical-grade-ii"
   },
   {
    "exam_slug": "power-oe",
@@ -1826,6 +1938,10 @@
   {
    "exam_slug": "prb-si",
    "post_slug": "sub-inspector-of-police-unarmed-branch"
+  },
+  {
+   "exam_slug": "primary-tet",
+   "post_slug": "assistant-teacher-primary-school"
   },
   {
    "exam_slug": "primary-tet",
@@ -1878,6 +1994,14 @@
   {
    "exam_slug": "slst",
    "post_slug": "assistant-teacher-class-9-12"
+  },
+  {
+   "exam_slug": "upper-primary-tet",
+   "post_slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii"
+  },
+  {
+   "exam_slug": "upper-primary-tet",
+   "post_slug": "assistant-teacher-upper-primary-school"
   },
   {
    "exam_slug": "upper-primary-tet",
@@ -1946,6 +2070,10 @@
   {
    "exam_slug": "wbcs",
    "post_slug": "superintendent-of-district-correctional-home"
+  },
+  {
+   "exam_slug": "wbcs",
+   "post_slug": "wbcs-executive-various-group-a-posts"
   },
   {
    "exam_slug": "wbcs",
