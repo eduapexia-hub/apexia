@@ -1,96 +1,109 @@
 {
- "schema": "apexia.m3.windows/1",
- "as_of": "2026-11-19",
- "timezone": "Asia/Kolkata",
- "note": "Published dates only. A vacancy with no exam link cannot appear on an exam's apply-today list.",
- "windows": [
-  {
-   "id": "win.misc-services.2024",
-   "exam_slug": "misc-services",
-   "label": "Online application, MSRE 2024 (Advt 13/2024)",
-   "open": null,
-   "close": "2026-06-09",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "West Bengal Public Service Commission",
-    "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement",
-    "locator": "Last date extended to 09.06.2026"
-   },
-   "verification": "PARTIALLY VERIFIED"
-  },
-  {
-   "id": "win.vacancy.vac-003",
-   "exam_slug": null,
-   "label": "Notice Inviting Application for Various Posts under Backward Classes Welfare & Tribal Development Section, Office of the District Magistrate",
-   "open": null,
-   "close": "2026-12-07",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "purulia-gov-in",
-    "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950685237664.pdf",
-    "locator": "relations.json vacancy record"
-   },
-   "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
-   "kind": "application-window"
-  },
-  {
-   "id": "win.vacancy.vac-004",
-   "exam_slug": null,
-   "label": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
-   "open": null,
-   "close": "2026-12-03",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "purulia-gov-in",
-    "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950713429012.pdf",
-    "locator": "relations.json vacancy record"
-   },
-   "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
-   "kind": "application-window"
-  },
-  {
-   "id": "win.vacancy.vac-006",
-   "exam_slug": null,
-   "label": "Advertisement for Recruitment of Additional Inspector(Purely on Contractual Basis) BCW & TD, Bankura District, 2026",
-   "open": null,
-   "close": "2026-11-26",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "bankura-gov-in",
-    "url": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/10/17932623785035.pdf",
-    "locator": "relations.json vacancy record"
-   },
-   "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
-   "kind": "application-window"
-  },
-  {
-   "id": "win.vacancy.vac-007",
-   "exam_slug": null,
-   "label": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
-   "open": null,
-   "close": "2026-11-19",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "purulia-gov-in",
-    "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17938871798545.pdf",
-    "locator": "relations.json vacancy record"
-   },
-   "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
-   "kind": "application-window"
-  },
-  {
-   "id": "win.clerkship.2024",
-   "exam_slug": "clerkship",
-   "label": "Online application, Clerkship Examination 2024 (Advt 12/2024), closing date as extended",
-   "open": null,
-   "close": "2026-11-01",
-   "open_state": "NOT PUBLISHED",
-   "source": {
-    "publisher": "West Bengal Public Service Commission",
-    "url": "https://psc.wb.gov.in/Download?param1=An_20261025234341_Important_Announcement_extension_Clerkship.pdf&param2=advertisement",
-    "locator": "Closing date extended from 26 Oct 2026 to 1 Nov 2026 (Announcement dated 26.10.2026, No. 351/PSC(I))"
-   },
-   "verification": "PARTIALLY VERIFIED"
-  }
- ]
+  "schema": "apexia.m3.windows/1",
+  "as_of": "2026-11-19",
+  "timezone": "Asia/Kolkata",
+  "note": "Published dates only. A vacancy with no exam link cannot appear on an exam's apply-today list.",
+  "windows": [
+    {
+      "id": "win.misc-services.2024",
+      "exam_slug": "misc-services",
+      "label": "Online application, MSRE 2024 (Advt 13/2024)",
+      "open": null,
+      "close": "2026-06-09",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement",
+        "locator": "Last date extended to 09.06.2026"
+      },
+      "verification": "PARTIALLY VERIFIED"
+    },
+    {
+      "id": "win.vacancy.vac-003",
+      "exam_slug": null,
+      "label": "Notice Inviting Application for Various Posts under Backward Classes Welfare & Tribal Development Section, Office of the District Magistrate",
+      "open": null,
+      "close": "2026-12-07",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "purulia-gov-in",
+        "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950685237664.pdf",
+        "locator": "relations.json vacancy record"
+      },
+      "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
+      "kind": "application-window"
+    },
+    {
+      "id": "win.vacancy.vac-004",
+      "exam_slug": null,
+      "label": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
+      "open": null,
+      "close": "2026-12-03",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "purulia-gov-in",
+        "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950713429012.pdf",
+        "locator": "relations.json vacancy record"
+      },
+      "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
+      "kind": "application-window"
+    },
+    {
+      "id": "win.vacancy.vac-006",
+      "exam_slug": null,
+      "label": "Advertisement for Recruitment of Additional Inspector(Purely on Contractual Basis) BCW & TD, Bankura District, 2026",
+      "open": null,
+      "close": "2026-11-26",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "bankura-gov-in",
+        "url": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/10/17932623785035.pdf",
+        "locator": "relations.json vacancy record"
+      },
+      "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
+      "kind": "application-window"
+    },
+    {
+      "id": "win.vacancy.vac-007",
+      "exam_slug": null,
+      "label": "Recruitment Notification under Department of Health & Family Welfare, Office of the Chief Medical Officer of Health, Purulia",
+      "open": null,
+      "close": "2026-11-19",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "purulia-gov-in",
+        "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17938871798545.pdf",
+        "locator": "relations.json vacancy record"
+      },
+      "verification": "VERIFIED (published in Jobs data; not linked to an exam)",
+      "kind": "application-window"
+    },
+    {
+      "id": "win.clerkship.2024",
+      "exam_slug": "clerkship",
+      "label": "Online application, Clerkship Examination 2024 (Advt 12/2024), closing date as extended",
+      "open": null,
+      "close": "2026-11-01",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20261025234341_Important_Announcement_extension_Clerkship.pdf&param2=advertisement",
+        "locator": "Closing date extended from 26 Oct 2026 to 1 Nov 2026 (Announcement dated 26.10.2026, No. 351/PSC(I))"
+      },
+      "verification": "PARTIALLY VERIFIED"
+    },
+    {
+      "id": "win.wbcs.2024",
+      "exam_slug": "wbcs",
+      "label": "Online application, WBCS (Exe.) etc. 2024 (Advt 08/2024)",
+      "open": null,
+      "close": "2025-12-23",
+      "open_state": "NOT PUBLISHED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Closing-date chronology. Senior-developer finding: 05.12.2025 extended to 16.12.2025; 16.12.2025 extended to 17.12.2025; later notices concern editing and certificates. Conflict recorded: the search-retrieved 05.12.2025 announcement (An_20251205171638_IMPORTANT_ANNOUNCEMENT_WBCS_2024.pdf) reads 'from 9 December 2025 to applications from 19 to 23 December 2025'. Shown here as 23 Dec 2025 (the later date). Every date in the record is before 2026-11-22, so the CLOSED state is not affected."
+      }
+    }
+  ]
 }

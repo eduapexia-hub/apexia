@@ -68,7 +68,31 @@
             "id": "elig.misc-services.age.amendment",
             "effect": "restates the 44-year upper limit; does not state the birth-date range; does not supersede Reading B"
           }
-        ]
+        ],
+        "chronology": [
+          {
+            "date": "2026-04-25",
+            "document": "Detailed Advertisement No. 13/2024 (25.04.2026 version)",
+            "url": "https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement",
+            "reading": "20–39 as on 01.01.2024; born not earlier than 02.01.1985 and not later than 01.01.2004. SC/ST WB +5; OBC NCL WB +3; PwBD up to 45.",
+            "status": "superseded on the upper limit by the 20.05.2026 announcement"
+          },
+          {
+            "date": "2026-05-20",
+            "document": "Important Announcement, Advt 13/2024 (age)",
+            "url": "https://psc.wb.gov.in/Download?param1=An_20260520163938_MSRE24_Age.pdf&param2=advertisement",
+            "reading": "Upper age limit extended up to 44 years as on 01.01.2024; usual reserved-category relaxation continues. Birth-date range not restated.",
+            "status": "amendment in force"
+          },
+          {
+            "date": "2026-05-20",
+            "document": "Detailed Advertisement No. 13/2024 (20.05.2026 version, rule source)",
+            "url": "https://psc.wb.gov.in/Download?param1=Cur_20260520214511_Advertisement132024NEW.pdf&param2=advertisement",
+            "reading": "Not below 20 and not more than 44 years as on 01.01.2024 (born not earlier than 02.01.1980 and not later than 01.01.2004).",
+            "status": "the two readings (A and B) above are taken from this version"
+          }
+        ],
+        "note": "The 44 limit (amendment) and the birth-date range of this version differ for born 02.01.1979–01.01.1980. Not resolved by any document read; result CANNOT BE DETERMINED for that band only."
       },
       "verification": "CONFLICTING",
       "source": {
@@ -436,6 +460,437 @@
         "retained": false,
         "read_via": "fetch tool (text)",
         "note": "Official text read via the fetch tool on 2026-11-22; original not retained, no SHA-256."
+      }
+    },
+    {
+      "id": "elig.wbcs.qualification",
+      "exam_slug": "wbcs",
+      "criterion": "qualification",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Recognised university degree (common to all groups). Bengali reading, writing and speaking, except Nepali mother-tongue candidates; Bengali knowledge tested at the Personality Test.",
+      "structured": {
+        "kind": "qualification",
+        "min_level": "graduate",
+        "unmodelled": [
+          "Bengali reading, writing and speaking (Nepali mother-tongue exception): not checked by Apexia.",
+          "Bengali knowledge test at the Personality Test: not checked by Apexia."
+        ]
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Qualifications, common clause (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.wbcs.age.A",
+      "exam_slug": "wbcs",
+      "criterion": "age",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Group A: age 21–36 years as on 01.01.2024. SC/ST (West Bengal) +5 years; OBC NCL (West Bengal) +3 years; PwBD upper age up to 45 years (senior-developer review).",
+      "structured": {
+        "kind": "age",
+        "reference_date": "2024-01-01",
+        "min": 21,
+        "max": 36,
+        "relaxation": [
+          {
+            "categories": [
+              "sc",
+              "st"
+            ],
+            "domicile": "wb",
+            "extra_upper": 5
+          },
+          {
+            "categories": [
+              "obc_ncl"
+            ],
+            "domicile": "wb",
+            "extra_upper": 3
+          },
+          {
+            "categories": [
+              "pwbd"
+            ],
+            "hard_upper": 45
+          }
+        ]
+      },
+      "choice": {
+        "set": "wbcs-group",
+        "option": "Group A"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Age table, Group A (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.wbcs.age.B",
+      "exam_slug": "wbcs",
+      "criterion": "age",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Group B: age 20–36 years as on 01.01.2024. SC/ST (West Bengal) +5 years; OBC NCL (West Bengal) +3 years; PwBD upper age up to 45 years (senior-developer review).",
+      "structured": {
+        "kind": "age",
+        "reference_date": "2024-01-01",
+        "min": 20,
+        "max": 36,
+        "relaxation": [
+          {
+            "categories": [
+              "sc",
+              "st"
+            ],
+            "domicile": "wb",
+            "extra_upper": 5
+          },
+          {
+            "categories": [
+              "obc_ncl"
+            ],
+            "domicile": "wb",
+            "extra_upper": 3
+          },
+          {
+            "categories": [
+              "pwbd"
+            ],
+            "hard_upper": 45
+          }
+        ]
+      },
+      "choice": {
+        "set": "wbcs-group",
+        "option": "Group B"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Age table, Group B (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.wbcs.age.C",
+      "exam_slug": "wbcs",
+      "criterion": "age",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Group C: age 21–36 years as on 01.01.2024. SC/ST (West Bengal) +5 years; OBC NCL (West Bengal) +3 years; PwBD upper age up to 45 years (senior-developer review).",
+      "structured": {
+        "kind": "age",
+        "reference_date": "2024-01-01",
+        "min": 21,
+        "max": 36,
+        "relaxation": [
+          {
+            "categories": [
+              "sc",
+              "st"
+            ],
+            "domicile": "wb",
+            "extra_upper": 5
+          },
+          {
+            "categories": [
+              "obc_ncl"
+            ],
+            "domicile": "wb",
+            "extra_upper": 3
+          },
+          {
+            "categories": [
+              "pwbd"
+            ],
+            "hard_upper": 45
+          }
+        ]
+      },
+      "choice": {
+        "set": "wbcs-group",
+        "option": "Group C"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Age table, Group C (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.wbcs.age.D",
+      "exam_slug": "wbcs",
+      "criterion": "age",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Group D: age 21–39 years as on 01.01.2024. SC/ST (West Bengal) +5 years; OBC NCL (West Bengal) +3 years; PwBD upper age up to 45 years (senior-developer review).",
+      "structured": {
+        "kind": "age",
+        "reference_date": "2024-01-01",
+        "min": 21,
+        "max": 39,
+        "relaxation": [
+          {
+            "categories": [
+              "sc",
+              "st"
+            ],
+            "domicile": "wb",
+            "extra_upper": 5
+          },
+          {
+            "categories": [
+              "obc_ncl"
+            ],
+            "domicile": "wb",
+            "extra_upper": 3
+          },
+          {
+            "categories": [
+              "pwbd"
+            ],
+            "hard_upper": 45
+          }
+        ]
+      },
+      "choice": {
+        "set": "wbcs-group",
+        "option": "Group D"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Age table, Group D (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.wbcs.height.B",
+      "exam_slug": "wbcs",
+      "criterion": "physical",
+      "scope": "examination",
+      "cycle": {
+        "label": "WBCS (Executive) etc. Examination, 2024",
+        "advert_no": "08/2024",
+        "issued_on": "2025-11-14",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Group B has additional physical (height) requirements. These apply to Group B only, not to Groups A, C or D.",
+      "structured": {
+        "kind": "physical",
+        "label": "Group B physical (height) requirement"
+      },
+      "choice": {
+        "set": "wbcs-group",
+        "option": "Group B"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 08/2024 (WBCS (Exe.) etc. Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20251114122448_Advertisement_2024_Final.pdf&param2=advertisement",
+        "locator": "Group B physical requirements (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded. Page/line not supplied; the locator names the clause."
+      }
+    },
+    {
+      "id": "elig.judicial.qualification.law",
+      "exam_slug": "judicial-service",
+      "criterion": "qualification",
+      "scope": "examination",
+      "cycle": {
+        "label": "West Bengal Judicial Service Examination (WBJS) 2024",
+        "advert_no": "09/2024",
+        "issued_on": "2025-08-13",
+        "reference_date": "2024-12-07"
+      },
+      "text": "Degree in Law from a recognised university or institution. Bengali reading, writing and speaking, with Nepali mother-tongue exception.",
+      "structured": {
+        "kind": "profile_flag",
+        "field": "law_degree",
+        "label": "Degree in Law from a recognised university or institution",
+        "unmodelled": [
+          "Bengali reading, writing and speaking (Nepali mother-tongue exception): not checked by Apexia."
+        ]
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 09/2024 (WBJS 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement",
+        "locator": "Qualifications clause (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded."
+      }
+    },
+    {
+      "id": "elig.judicial.enrolment",
+      "exam_slug": "judicial-service",
+      "criterion": "enrolment",
+      "scope": "examination",
+      "cycle": {
+        "label": "West Bengal Judicial Service Examination (WBJS) 2024",
+        "advert_no": "09/2024",
+        "issued_on": "2025-08-13",
+        "reference_date": "2024-12-07"
+      },
+      "text": "Enrolment as advocate in the Bar Council of an Indian State or Union Territory on 07.12.2024. Apexia reads this as enrolled on or before 07.12.2024; the exact wording should be confirmed against the advertisement.",
+      "structured": {
+        "kind": "date_before",
+        "field": "bar_enrolment_date",
+        "cutoff": "2024-12-07",
+        "label": "Enrolment as advocate (Bar Council of an Indian State or UT)"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 09/2024 (WBJS 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement",
+        "locator": "Eligibility clause, enrolment (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded."
+      }
+    },
+    {
+      "id": "elig.judicial.age",
+      "exam_slug": "judicial-service",
+      "criterion": "age",
+      "scope": "examination",
+      "cycle": {
+        "label": "West Bengal Judicial Service Examination (WBJS) 2024",
+        "advert_no": "09/2024",
+        "issued_on": "2025-08-13",
+        "reference_date": "2024-12-07"
+      },
+      "text": "Age 23–35 on 07.12.2024. SC/ST (West Bengal) +5 years; OBC NCL (West Bengal) +3 years; PwBD upper age 45 years; qualifying government employees with at least two years of government service: additional two years. Attempt limit (three; five for specified reserved categories) is not checked.",
+      "structured": {
+        "kind": "age",
+        "reference_date": "2024-12-07",
+        "min": 23,
+        "max": 35,
+        "relaxation": [
+          {
+            "categories": [
+              "sc",
+              "st"
+            ],
+            "domicile": "wb",
+            "extra_upper": 5
+          },
+          {
+            "categories": [
+              "obc_ncl"
+            ],
+            "domicile": "wb",
+            "extra_upper": 3
+          },
+          {
+            "categories": [
+              "pwbd"
+            ],
+            "hard_upper": 45
+          },
+          {
+            "govt_service_min_years": 2,
+            "extra_upper": 2
+          }
+        ],
+        "unmodelled": [
+          "Attempt limit (three; five for specified reserved categories): not checked by Apexia."
+        ]
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 09/2024 (WBJS 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=An_20250813164604_Advt_WBJS_2024.pdf&param2=advertisement",
+        "locator": "Age and relaxation clauses (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review of the official PDF (authorised input). The PDF is not retained in the repository and no SHA-256 is recorded."
+      }
+    },
+    {
+      "id": "elig.misc-services.lady-eo-restriction",
+      "exam_slug": "misc-services",
+      "criterion": "gender",
+      "scope": "recruitment",
+      "cycle": {
+        "label": "Miscellaneous Services Recruitment Examination, 2024",
+        "advert_no": "13/2024",
+        "issued_on": "2026-04-25",
+        "reference_date": "2024-01-01"
+      },
+      "text": "Men are unsuitable for the post of Lady Extension Officer, Mass Education Extension. This is a post-specific restriction; it is shown as context and is not applied to the examination as a whole.",
+      "structured": {
+        "kind": "notice"
+      },
+      "verification": "PARTIALLY VERIFIED",
+      "source": {
+        "publisher": "West Bengal Public Service Commission",
+        "document": "Detailed Advertisement No. 13/2024 (Miscellaneous Services Recruitment Examination, 2024)",
+        "url": "https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement",
+        "locator": "Post list, note under the post list (senior-developer review)",
+        "retained": false,
+        "read_via": "senior developer retrieval (authorised input, 2026-11-22); not re-downloaded here",
+        "note": "Senior-developer review. The 25.04.2026 detailed advertisement was also read in full (chunk 0) through the fetch tool at https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement; the same heading appears there."
       }
     }
   ]
