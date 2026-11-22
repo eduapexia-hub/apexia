@@ -1,0 +1,38 @@
+PSC home page, first chunk of 8 (psc.wb.gov.in, read 2026-11-22 via fetch tool, method 2).
+Chunks 2-8 NOT YET READ. This file records only what chunk 0 shows. No eligibility text is taken from it.
+Each entry: title as listed on the page | official PDF link. Dates come from the PDF file names (An_YYYYMMDD...), not from page text.
+
+Latest news (1):
+- Online application is live: INDUSTRIAL DEVELOPMENT OFFICER (IDO), Directorate of MSME, Advt. No. 15/2024 | (no PDF link on the page)
+
+What's New:
+- INDICATIVE ADVERTISEMENT, CIVIL JUDGE (JR. DIVN.), WB Judicial Service Examination 2025, Advt. No. 02/2025 | https://psc.wb.gov.in/Download?param1=An_20251122123405_Indicative_advt_judicial_2025.pdf
+- IMPORTANT ANNOUNCEMENT, WB Judicial Service (Preliminary) Examination 2023, Advt. No. 19/2023 (admit card) | https://psc.wb.gov.in/Download?param1=An_20251122123839_Important_announcement_Admit_card_WBJS_2023.pdf
+- IMPORTANT NOTICE, FISHERY FIELD ASSISTANT (FFA), Dept of Fisheries | https://psc.wb.gov.in/Download?param1=An_20251124133713_Notice_No_472.pdf
+- IMPORTANT ANNOUNCEMENT, Half-yearly departmental examination, WB Audit & Accounts Service, June 2025 | https://psc.wb.gov.in/Download?param1=An_20251124204753_Programme_merged.pdf
+- CUT OF MARKS, Technical Assistant Grade III, Directorate of Textiles, Advt. No. 15/2023 | https://psc.wb.gov.in/Download?param1=An_20251124134757_473_Addendum.pdf
+- IMPORTANT ANNOUNCEMENT, Junior Inspecting Officer, Advt. No. 16/2023 | https://psc.wb.gov.in/Download?param1=An_20251126222927_Ann-JIO.pdf
+- RECOMMENDATION, Assistant Translator (Santhali), Advt. No. 9(3)/2023 | https://psc.wb.gov.in/Download?param1=20251128160335_RecoAssttTranslatorSanthali.pdf
+- INDICATIVE ADVERTISEMENT, WB Civil Service (Executive) etc. Examination 2025, Advt. No. 03/2025 | https://psc.wb.gov.in/Download?param1=An_20251129151248_Indwbcs25.pdf
+- INDICATIVE ADVERTISEMENT, English Stenographers Basic Grade (Schedule A&B) Recruitment Examination 2025, Advt. No. 04/2025 | https://psc.wb.gov.in/Download?param1=An_20251129151445_INDstono25.pdf
+- IMPORTANT ANNOUNCEMENT, Deputy Director of Technical Education and Training, Advt. No. 9/2021 | https://psc.wb.gov.in/Download?param1=An_20251209164648_Advertisement.pdf
+- SCHEDULE OF INTERVIEW, Deputy Director of Technical Education and Training, Advt. No. 9/2021 | https://psc.wb.gov.in/Download?param1=20251209170108_Schedule_Deputy_Director_TETSD.pdf
+- IMPORTANT ANNOUNCEMENT, Clerkship Examination (Part II), 2023 | https://psc.wb.gov.in/Download?param1=An_20251210201445_CLERKSHIP_2023.pdf
+- IMPORTANT ANNOUNCEMENT, WBCS (Exe.) etc. Examination 2024, Advt. No. 08/2024 | https://psc.wb.gov.in/Download?param1=An_20251205171638_IMPORTANT_ANNOUNCEMENT_WBCS_2024.pdf
+- IMPORTANT NOTICE, Director, Cultural Research Institute (Backward Classes Welfare), Indicative Advt. No. 28/2024 | https://psc.wb.gov.in/Download?param1=An_20251126144502_474_PSC_Selection_1S_23_2023.pdf
+- RESULT, WB Audit & Accounts Service Recruitment (Main) Examination 2022, Advt. No. 13/2022 | https://psc.wb.gov.in/Download?param1=20251212142822_WBAAS22_MainsResult.pdf
+- ANSWER KEY, MCQ paper, WB Judicial Service (Prelim), Advt. No. 19/2023 | https://psc.wb.gov.in/Download?param1=202512121537_Judicial_2023_Answer_Key.pdf
+- IMPORTANT ANNOUNCEMENT, Director, Cultural Research Institute, Advt. No. 28/2024 | https://psc.wb.gov.in/Download?param1=An_20251210201722_IMPORTANT_ANNOUCEMENT_28_2024.pdf
+- INDICATIVE ADVERTISEMENT, Bengali Reporter Recruitment Examination 2025, Advt. No. 05/2025 | https://psc.wb.gov.in/Download?param1=An_20251213130329_Indicative_Advt_5_2025_Bengali_Reporter.pdf
+- INDICATIVE ADVERTISEMENT, English Reporter Recruitment Examination 2025, Advt. No. 06/2025 | https://psc.wb.gov.in/Download?param1=An_20251213130529_Indicative_Advt_6_2025_English_Reporter.pdf
+- INDICATIVE ADVERTISEMENT, Hindi Reporter Recruitment Examination 2025, Advt. No. 07/2025 | https://psc.wb.gov.in/Download?param1=An_20251213130727_Indicative_Advt_7_2025_Hindi_Reporter.pdf
+- INDICATIVE ADVERTISEMENT, Junior Bengali Reporter Recruitment Examination 2025, Advt. No. 08/2025 | https://psc.wb.gov.in/Download?param1=An_20251213131003_Indicative_Advt_8_2025_Junior_Bengali_Reporter.pdf
+- SCHEDULE OF PERSONALITY TEST, WB Audit & Accounts Service Recruitment Examination 2022, Advt. No. 13/2022 | https://psc.wb.gov.in/Download?param1=20251215190256_WBA_AS_22_PT_DETAILED_SCHEDULE.pdf
+- IMPORTANT ANNOUNCEMENT, Laboratory Assistant, Forensic Science Laboratory, Advt. No. 03/2024 | https://psc.wb.gov.in/Download?param1=An_20251216113245_short_announcement.pdf
+- SCHEDULE OF PERSONALITY TEST, Fishery Field Assistant, Advt. No. 10/2023 | https://psc.wb.gov.in/Download?param1=20251217120528_InterviewSchedule_10_2023.pdf
+- IMPORTANT ANNOUNCEMENT, Fishery Field Assistant, Directorate of Fisheries, Advt. No. 10/2023 | https://psc.wb.gov.in/Download?param1=An_20251217122838_Press_Announcement_10_2023.pdf
+
+Observations recorded from chunk 0 only:
+- No entry in chunk 0 is titled Fire Operator, Misc Services, SLST or SET. Those exams are not established on this page by this chunk. Chunks 2-8 are unread and may list them.
+- Dates shown are PDF file-name stamps (2025-11 to 2025-12). Publication dates are not confirmed by the page.
+- These are notices, announcements, results and indicative advertisements, not a full eligibility record. Indicative advertisements state no criteria (see psc_judicial_indicative_2025.txt).

@@ -179,3 +179,8 @@ Build: `build-life.mjs` only: 38 pages, 9 rules, 5 windows, validation passed.
 Deployment: NOT VERIFIED.
 
 Next exact action (open item 3 of the first run, and Track B): PSC consolidated review of the 12 PSC-served records, starting from the PSC advertisement archive via psc.wb.gov.in (method 4), with each advertisement's date, status (current or historical) and clause recorded. No eligibility rule is added unless the clause is read in an official notice.
+
+## Run: PSC source step and push status (2026-11-22, same session)
+- Track B (method 4, PSC archive): read chunk 0 of 8 of `https://psc.wb.gov.in/` (fetch tool). Recorded in `docs/m3/source/psc_home_chunk0_2026-11-22.txt` (27 entries: titles and official PDF links). Chunks 2-8 NOT read. No eligibility criteria taken from it. None of the chunk-0 titles is a Fire Operator, Misc Services, SLST or SET advertisement. The PSC 12-record consolidated review is NOT complete.
+- Push: `d627cda` is committed LOCALLY. `git push` failed: `could not read Username for https://github.com` (no credential available in this session; no token in the environment; none was written to config). Remote `origin/jobs/m0-skeleton` is still `083673c`. Push needs to be retried with credentials.
+- Deployment: NOT VERIFIED.
