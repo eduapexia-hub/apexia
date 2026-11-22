@@ -260,3 +260,10 @@ Production state: main = 7397cbf (probe commit on top of the Life release 5e032b
 - Older upload (95 characters): 400 "Invalid format for Authorization header". Not the same problem.
 - Needed from owner: a token created or rolled in the Cloudflare dashboard with Account > Cloudflare Pages > Edit (and Account > Account Settings > Read), copied in full, with no IP restriction that excludes the sandbox.
 - Production deploy: NOT done. Branch state unchanged (f672e62). main: 7397cbf.
+
+## Run: Cloudflare access restored; branch preview verified (2026-11-22)
+- Token supplied in chat (account-scoped, cfat_, permissions per owner). Verified against /accounts (1 account, 57b2e9…) and /accounts/57b2e9…/pages/projects (project `apexiawb`, production branch `main`, git source eduapexia-hub/apexia). The user-token verify endpoint is not the right check for an account token; it was not used as proof.
+- The git integration built the latest branch commit automatically: deployment `9eae10a3-60a0-4ddf-961e-7baad1e21d56`, branch `jobs/m0-skeleton`, commit `0d51c80b65865724222ca8bc4dd7693632118cf3`, stage deploy success. Preview URLs: https://9eae10a3.apexiawb.pages.dev and https://jobs-m0-skeleton.apexiawb.pages.dev.
+- Live checks (HTTP 200): /jobs/life/, /jobs/life/profile/, /jobs/life/exam/clerkship/, /jobs/life/calendar/, /jobs/assets/life-engine.mjs, /jobs/life/data/catalogue.json (both URLs).
+- Browser suite against https://9eae10a3.apexiawb.pages.dev: 46/46, no console errors, privacy check passed.
+- Production: NOT deployed. M3 is not complete (Track B and coverage open), so main is not merged. Production remains main 7397cbf.
