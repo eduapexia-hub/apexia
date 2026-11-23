@@ -232,3 +232,10 @@ Corrected status: M4 is NOT FORMALLY CLOSED under the second correction order. R
 - AGENT DECISION (startup finding): treat OPEN-P1 as a documented carry-forward and not a blocker for M4 closure. Reason: the accepted T12 criterion measures scroll frames, and the startup cost is outside that window. Reversal path: implement OPEN-P1, then re-run T12 with a fresh budget; if it fails, revert the CSS change.
 - Earlier R9-9 and R9-11 are superseded by this record for the closure decision. The R9-11 correction items 1 and 2 are now complete: the profile was run, and npm run build passed on the tree.
 - M4 status: CLOSED on the accepted criteria, with OPEN-P1 carried forward (see R10 decisions). The production release 66fe80a was made before this full gate was run; the build output it served is identical to build 9 (R10-6), so the sequencing gap is closed by evidence, not by a new release.
+
+### R10-12 Final deployment record (verified)
+- Verified gate commit: `39f0929` (R10 evidence commit on top of release `66fe80a`; the app output is identical to 66fe80a, see R10-6).
+- Preview: deployment `f4bf585a`, commit `39f0929`, `deploy success`. Golden 17/17; routes 688/688/688, 0 non-200, 6/6 unknown 404, 7/7 fragments; no-JS 688/688; Jobs, Life, data and sitemap 754/754 identical to build. Files: `PREVIEW_f4bf585a_{golden,routes,nojs_688}.json`.
+- Production: fast-forward `main` `66fe80a` → `39f0929`; deployment `5226dca5`, commit `39f0929`, `deploy success`. Live domain and deployment URL: 754/754 identical; posts.csv 348 rows; posts.json 348; sitemap 688 Jobs entries; RSS 7 items; golden 17/17; routes 688/688/688, 0 non-200, 6/6 unknown 404. Files: `PRODUCTION_5226dca5_{golden,routes}.json`.
+- Note: this record is in a docs-only commit after `39f0929`. The served application and data are those of `39f0929`; the docs commit adds no served file.
+- Previous production `1bfe6ca1` (66fe80a) is superseded; reversal path: fast-forward-only revert on `main` to `66fe80a` (both build outputs are identical).
