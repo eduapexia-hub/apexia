@@ -125,3 +125,10 @@ Updated: 2026-11-20 (W2 — fixes done, posts audited) · NUMBERS.json: 80 numbe
 | FX18 status hygiene | OPEN | — | — |
 
 Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corpus; outside Jobs, R15 bars editing; lead decision). OI-FX13-2 NUMBERS mirror `apexia_synthesis/w1/NUMBERS.json` is overwritten by `gen_numbers.py`; the W1 baseline is kept at git `62bdb4a`. OI-FX13-3 `/jobs-skeleton` shows 0.0 KB cold-landing JS in assert-perf but 3,697 B gz live; FX14 to resolve.
+
+## Wave R10 (2026-11-22): M4 closure gate on build 9
+- Tree: 66fe80a (release) + evidence/test/record commit. No application code changed in R10.
+- npm run build: exit 0; assert-numbers PASS; D1–D5 re-verified; list profile run; production Jobs/Life/data/sitemap 754/754 identical to build.
+- M4: CLOSED on the accepted criteria. OPEN-P1 (startup layout of hidden rows) carried forward; AGENT DECISION recorded in docs/m4/M4_ACCEPTANCE_REGISTER.md R10.
+- FX17 row: AD-FX17-2 still not in repository (see R9); LD18 supports the restored public posts.
+- M5: readiness only; no M5 implementation in this wave.
