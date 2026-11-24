@@ -162,3 +162,27 @@ Then build the thin REST-first / HTML-fallback dispatcher using the host's evide
 
 ### Next bounded task
 Correct WordPress media attachment relations. At present, the REST parser retains direct file links but also adds each `_links.wp:attachment[].href` relation endpoint to the attachment list. That relation is a WordPress media API endpoint, not necessarily a downloadable file. Implement a resolver using only those source-provided relation URLs, extract actual `source_url` values from returned media records, retain the raw relation and every failure status, and never label an unresolved API endpoint as a file. Add offline tests for successful resolution, malformed media records, HTTP denial, origin safety, and duplicate file links.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (WordPress media relations resolved)
+
+**Implementation HEAD:** `990bf510a716c43622d33b3f971879afce6e53a9`  
+**Branch:** `jobs/m5-primary-recovery`  
+**M5 state:** OPEN / PARTIAL.
+
+### Attachment correctness
+- REST `content.rendered` file URLs are retained as direct document links.
+- WordPress `_links.wp:attachment[].href` is a media API relation and is not itself an attachment URL.
+- `resolve_attachment_relations(result, fetch)` consumes only exact same-origin media relation URLs; follows relation pagination evidence; extracts actual `source_url`; keeps raw media responses in `source_fields.wordpress_media_resolution`; and records failures.
+- Any unresolved advertised relation makes the REST reader PARTIAL and blocks common Stage 1 card emission. REST dispatcher calls the resolver before Stage 1.
+- The media source URL may be a source-declared CDN URL; the resolver does not fetch the file itself.
+
+### Current verification state
+- WordPress test files: REST 22, HTML 16, shared adapter 10, dispatcher 10 = 58 test methods. They exist but were not executed in a canonical project shell during this recovery.
+- GitHub compare: 19 commits ahead of main, 0 behind, merge base is the accepted M4 SHA `39f0929b5b389dfee6036e9c20e69b67d5449327`.
+- No main, production, M6 scheduler, Supabase or Worker changes were made.
+
+### Next bounded task: per-page capture manifests
+Add a shared standard-library capture helper that records requested URL, status, safe response headers, body byte length, body SHA-256, capture time and an explicit body-encoding note. Use it for every REST collection page, each media relation page and each HTML listing page. Keep any final/redirect URL null unless supplied by the injected fetcher. Add tests for stable known hashes, bytes vs text input and sensitive-header exclusion. Attach per-page capture manifests into the Stage 1 `capture` field.

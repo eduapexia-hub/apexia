@@ -165,3 +165,10 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - Shared Stage 1 publication gate and evidence-gated REST-first / HTML-fallback dispatcher are committed. Branch remains 16 commits ahead of main, 0 behind.
 - Offline test inventory for WordPress modules: 49 methods; execution proof remains OPEN.
 - Next bounded work: resolve actual WordPress media URLs through exact source-provided attachment relations; do not mistake relation endpoints for downloadable documents.
+
+
+### M5 recovery status — WordPress attachment relation resolution
+- Current implementation checkpoint: `990bf510a716c43622d33b3f971879afce6e53a9` (19 commits ahead, 0 behind main; M4 merge base retained).
+- REST media API relation endpoints are separated from actual file URLs; source-advertised same-origin media records are resolved and raw responses retained. Failed/incomplete relations block Stage 1 publication.
+- WordPress reader test inventory: 58 methods across REST, HTML, common adapter and dispatcher. Execution evidence remains OPEN.
+- Next task: shared per-page source-capture manifest with body hashes, safe headers, timestamps and Stage 1 provenance.

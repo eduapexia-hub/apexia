@@ -67,3 +67,14 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Dispatcher tests: 9 methods. WordPress offline test modules currently contain REST 14 + HTML 16 + common adapter 10 + dispatcher 9 = 49 test methods. **None of these 49 has yet been verified in the canonical project shell during this recovery pass.**
 - Current branch checkpoint: `c0022d7dcd75d018f10dc7e6675114cdebb96d85`; GitHub comparison to `main`: 16 ahead, 0 behind; merge base remains accepted M4 `39f0929b5b389dfee6036e9c20e69b67d5449327`.
 - Next defect to address: `_links.wp:attachment` is currently represented as though the relation endpoint itself were a downloadable file. This must be corrected by resolving only the exact source-provided media relation, retaining relation failures as evidence, and extracting the actual media `source_url`; do not silently count a media API endpoint as a document download.
+
+
+## 2026-11-25 — WordPress media attachment relation resolution
+- Corrected `app/jobs/_watch/wp_rest.py`: `_links.wp:attachment[].href` is no longer counted as a downloadable document. It is retained separately as an attachment relation; direct file links in rendered post content remain in `attachments`.
+- Added `resolve_attachment_relations(result, fetch)`, which follows only exact same-origin relation URLs and source-provided pagination links, performs one attempt per URL/page, extracts only valid absolute media `source_url` values, deduplicates file URLs, and preserves media response objects + page outcomes under `source_fields.wordpress_media_resolution`.
+- HTTP denial, malformed media object/collection, missing `source_url`, off-origin relation, incomplete pagination, loop, page bound and fetch exception are explicit incomplete outcomes. They change an otherwise ITEMS result to PARTIAL. The common Stage 1 gate refuses to publish until all advertised media relations resolve or explicitly return an empty relation.
+- Updated `wp_dispatch.py` to resolve REST media relations before common Stage 1 publication. A partial REST result may fall back to verified HTML, but the two readers are never merged.
+- Expanded REST media tests and dispatcher integration tests. Latest test inventory: REST 22 + HTML 16 + family adapter 10 + dispatcher 10 = 58 methods. **No canonical-shell execution evidence exists yet; these counts are not test results.**
+- Implementation commits: `313c63c0f664e2ecea1b3123cdb072d576ea5961` and `990bf510a716c43622d33b3f971879afce6e53a9`.
+- Current branch HEAD: `990bf510a716c43622d33b3f971879afce6e53a9`. GitHub comparison: 19 ahead, 0 behind; merge base accepted M4 `39f0929b5b389dfee6036e9c20e69b67d5449327`.
+- Next bounded slice: capture provenance. Record requested URL, HTTP status, safe response metadata, body length and SHA-256 per page for REST and HTML; attach page-level capture manifests to Stage 1 capture provenance. No claims about redirect/final URL unless the injected fetcher supplies it.
