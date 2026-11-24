@@ -26,6 +26,34 @@ def _result(state, reader_family, listing_url, source_count=0):
             "reason_code": None}
 
 
+def _effective_capture(result, capture):
+    """Merge response-level page and media manifests into the Stage 1 capture record."""
+    combined = deepcopy(capture)
+    manifests = list(combined.get("page_captures", [])) if isinstance(combined.get("page_captures"), list) else []
+    items = result.get("items", []) if isinstance(result.get("items"), list) else []
+    pages = result.get("pages", []) if isinstance(result.get("pages"), list) else []
+    for page in pages:
+        if isinstance(page, dict) and isinstance(page.get("capture"), dict):
+            manifests.append(deepcopy(page["capture"]))
+    for item in items:
+        fields = item.get("source_fields") if isinstance(item, dict) else None
+        media = fields.get("wordpress_media_resolution", []) if isinstance(fields, dict) else []
+        for relation in media if isinstance(media, list) else []:
+            relation_pages = relation.get("pages", []) if isinstance(relation, dict) else []
+            for page in relation_pages if isinstance(relation_pages, list) else []:
+                if isinstance(page, dict) and isinstance(page.get("capture"), dict):
+                    manifests.append(deepcopy(page["capture"]))
+    unique, seen = [], set()
+    for record in manifests:
+        key = (record.get("requested_url"), record.get("body_sha256"), record.get("http_status"))
+        if key not in seen:
+            seen.add(key)
+            unique.append(record)
+    if unique:
+        combined["page_captures"] = unique
+    return combined
+
+
 def build_cards(result, *, authority_slug, host, capture, origin="corpus",
                 reader_family="unknown"):
     """Build cards atomically from one complete, source-proven reader result.
@@ -84,6 +112,7 @@ def build_cards(result, *, authority_slug, host, capture, origin="corpus",
 
     from contract import build_stage1, build_stage2, verify_stage1, CardError
 
+    effective_capture = _effective_capture(result, capture)
     cards, enrichments, rejected = [], [], []
     for index, item in enumerate(items):
         if not isinstance(item, dict):
@@ -116,7 +145,7 @@ def build_cards(result, *, authority_slug, host, capture, origin="corpus",
             card = build_stage1(
                 deepcopy(item), authority_slug=authority_slug.strip(), host=host.strip(),
                 source_url=source_url, listing_url=listing_url,
-                capture=deepcopy(capture), origin=origin.strip())
+                capture=deepcopy(effective_capture), origin=origin.strip())
             verify_stage1(card)
             enrichment = build_stage2(card)
             cards.append(card)
