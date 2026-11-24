@@ -167,6 +167,56 @@ def advertises_wp_types(api_index) -> bool:
     return isinstance(namespaces, list) and "wp/v2" in namespaces
 
 
+def summarize_wp_types(data) -> dict:
+    """Summarise entries returned by public /wp/v2/types?context=view.
+
+    The WordPress view-context payload commonly omits public/show_in_rest booleans.
+    The returned records are therefore described as types exposed by this endpoint,
+    not independently re-labelled with flags the response did not contain.
+    """
+    if not isinstance(data, dict):
+        return {"parse_state": "MALFORMED_TYPES_OBJECT", "types": []}
+    result = []
+    for slug, item in sorted(data.items()):
+        if not isinstance(item, dict):
+            continue
+        rest_namespace = item.get("rest_namespace")
+        rest_base = item.get("rest_base")
+        if rest_namespace != "wp/v2" or not isinstance(rest_base, str) or not rest_base.strip():
+            continue
+        links = item.get("_links") if isinstance(item.get("_links"), dict) else {}
+        item_links = links.get("wp:items") if isinstance(links.get("wp:items"), list) else []
+        href = item_links[0].get("href") if item_links and isinstance(item_links[0], dict) else None
+        result.append({
+            "slug": str(slug),
+            "label": item.get("name"),
+            "rest_base": rest_base,
+            "rest_namespace": rest_namespace,
+            "hierarchical": bool(item.get("hierarchical", False)),
+            "has_archive": bool(item.get("has_archive", False)),
+            "items_route_from_response": href,
+            "exposure_basis": "returned_by_unauthenticated_wp_v2_types_view_endpoint",
+        })
+    return {
+        "parse_state": "PARSED",
+        "types_returned": len(result),
+        "types": result,
+        "interpretation": (
+            "These are type records returned by the public view-context endpoint. "
+            "This is not proof that any type is a recruitment-notice feed."
+        ),
+    }
+
+
+def safe_error_detail(exc) -> str:
+    """Bound and sanitise network error text; never include request headers/secrets."""
+    reason = getattr(exc, "reason", None)
+    value = reason if reason is not None else exc
+    text = str(value)
+    text = " ".join("".join(ch if ch >= " " else " " for ch in text).split())
+    return text[:300]
+
+
 class SameOriginRedirectHandler(urllib.request.HTTPRedirectHandler):
     def __init__(self):
         super().__init__()
@@ -235,6 +285,9 @@ class CaptureRunner:
                 body = None
         except Exception as exc:
             error_name = type(exc).__name__
+            error_detail = safe_error_detail(exc)
+        if "error_detail" not in locals():
+            error_detail = None
 
         if handler.cross_origin_blocked:
             state = "CROSS_ORIGIN_REDIRECT_BLOCKED"
@@ -272,6 +325,7 @@ class CaptureRunner:
             "http_status": status,
             "state": state,
             "error_type": error_name,
+            "error_detail": error_detail,
             "final_url": final_url,
             "redirect_chain": handler.chain,
             "safe_response_headers": headers,
@@ -322,7 +376,7 @@ class CaptureRunner:
             "robots_crawl_delay_seconds": None,
             "routes": [],
             "wordpress_api_index": None,
-            "wordpress_public_types": None,
+            "wordpress_rest_types": None,
         }
 
         if robots.get("http_status") == 200 and robots_body is not None:
@@ -389,24 +443,16 @@ class CaptureRunner:
                         try:
                             raw_types = json.loads((host_dir / pathlib.Path(types_record["body_path"]).name).read_text(encoding="utf-8"))
                             if isinstance(raw_types, dict):
-                                for slug, info in raw_types.items():
-                                    if not isinstance(info, dict):
-                                        continue
-                                    rest_base = info.get("rest_base")
-                                    if info.get("public") is True and info.get("show_in_rest") is True and isinstance(rest_base, str) and rest_base:
-                                        labels = info.get("labels") if isinstance(info.get("labels"), dict) else {}
-                                        summary.append({
-                                            "slug": slug,
-                                            "rest_base": rest_base,
-                                            "label": labels.get("name"),
-                                            "singular_label": labels.get("singular_name"),
-                                        })
+                                summary = summarize_wp_types(raw_types)["types"]
                         except Exception:
                             types_record["json_parse_state"] = "MALFORMED_JSON"
-                    host_result["wordpress_public_types"] = {
+                    type_summary = summarize_wp_types(raw_types) if isinstance(raw_types if 'raw_types' in locals() else None, dict) else {
+                        "parse_state": "NOT_PARSED", "types_returned": 0, "types": [],
+                        "interpretation": "The response could not be parsed as a type object."
+                    }
+                    host_result["wordpress_rest_types"] = {
                         "capture": types_record,
-                        "public_rest_types": summary,
-                        "parse_state": "PARSED" if isinstance(raw_types if 'raw_types' in locals() else None, dict) else "NOT_PARSED",
+                        **type_summary,
                     }
                 else:
                     host_result["wordpress_public_types"] = {

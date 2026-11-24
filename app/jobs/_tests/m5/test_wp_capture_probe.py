@@ -109,6 +109,30 @@ class WordPressDiscoveryTests(unittest.TestCase):
         self.assertFalse(advertises_wp_types({"namespaces": ["wp/v1"]}))
         self.assertFalse(advertises_wp_types(None))
 
+    def test_types_summary_does_not_require_fields_absent_from_view_response(self):
+        data = {
+            "post": {"name": "Posts", "rest_base": "posts", "rest_namespace": "wp/v2",
+                     "_links": {"wp:items": [{"href": "https://example.gov.in/wp-json/wp/v2/posts"}]}},
+            "busroute": {"name": "Bus Route", "rest_base": "busroute", "rest_namespace": "wp/v2"},
+            "internal": {"name": "Private", "rest_base": "private", "rest_namespace": "private/v1"},
+            "no-base": {"name": "No REST base", "rest_namespace": "wp/v2"},
+        }
+        summary = summarize_wp_types(data)
+        self.assertEqual(summary["parse_state"], "PARSED")
+        self.assertEqual(summary["types_returned"], 2)
+        self.assertEqual([x["slug"] for x in summary["types"]], ["busroute", "post"])
+        self.assertEqual(summary["types"][1]["items_route_from_response"],
+                         "https://example.gov.in/wp-json/wp/v2/posts")
+        self.assertNotIn("public", summary["types"][0])
+        self.assertIn("not proof", summary["interpretation"])
+
+    def test_types_summary_reports_empty_valid_object_as_parsed(self):
+        self.assertEqual(summarize_wp_types({})["parse_state"], "PARSED")
+        self.assertEqual(summarize_wp_types({})["types_returned"], 0)
+
+    def test_types_summary_rejects_non_object(self):
+        self.assertEqual(summarize_wp_types([])["parse_state"], "MALFORMED_TYPES_OBJECT")
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
