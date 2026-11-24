@@ -275,3 +275,59 @@ Official route leads were researched for all seven assignments. Key findings:
 - WBTIDCL: /careers/ exposes a table with Subject, Details, Download PDF, Start Date and End Date; direct page capture is still needed.
 
 **Critical limitation:** the web research interface could not provide reliable raw HTTP response bodies/headers or verify /wp-json/ capability. The actual M5 runtime must perform direct GET captures with TLS verification, record safe response metadata and hashes, inspect API index/types and add offline fixtures. The seven register rows remain unresolved until that work is done. Do not treat this research note as satisfying M5 profile acceptance.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (four source-verified WordPress reader profiles)
+
+**Current verified implementation commit:** `7117df5ad68e4ab3b623da2f60938b266414d52f`  
+**Branch:** `jobs/m5-primary-recovery`  
+**Overall M5:** PARTIAL / OPEN. This checkpoint closes only the bounded attachment resolver task and the four specific WordPress HTML profiles below. It does not close all seven WordPress assignments, all 62 assignments, any complete M5 gate A–P or the milestone.
+
+### Implemented/verified host profiles
+
+1. **Calcutta Tramways — M5-FA-006**
+   - Reader route: `https://www.calcuttatramways.com/career/`
+   - Profile: `CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25`
+   - Captured SHA-256: `2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4`
+   - Reads the exact descriptive anchor about 220 contractual bus drivers and two same-origin application-format PDF links.
+   - No displayed publication/closing date; both remain null. Historical source material is not to be represented as an open/current vacancy.
+   - Tests cover direct parsing, automatic profile selection in the dispatcher, exact route scoping, Stage 1 source evidence and attachment links.
+
+2. **SCERT West Bengal — M5-FA-032**
+   - Route: `https://scertwb.org/notifications/`
+   - Profile: `SCERTWB-NOTIFICATIONS-TABLE-2026-11-25`
+   - Captured SHA-256: `59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8`
+   - Eight table rows, Subject / Date Published / Link. Published date is provenance metadata, not an application-window date.
+   - Exact linked file origins are allowed only in this profile.
+   - Tests verify exact title, all links, null application dates and the common Stage 1 dispatcher.
+
+3. **West Bengal State Warehousing Corporation — M5-FA-037**
+   - Reader route: `https://warehousingwb.com/documents/job-opportunities/`
+   - Profile: `WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25`
+   - Captured SHA-256: `7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594`
+   - 26 rows. Summary is exact title, Details contains PDF links, Jobs is preserved as displayed source date/status—not start/end/deadline.
+   - Canonical P4 `/vacancy/` page was captured and rejected as demo/test material (including “dev”, “ting ting”, bogus values and unrelated images). The registered reader is scoped to the separate Job Opportunities route. Notice and Tenders remain separate targets.
+
+4. **West Bengal Transport Infrastructure Development Corporation — M5-FA-060**
+   - Route: `https://wbtidcl.com/careers/`
+   - Profile: `WBTIDCL-CAREERS-TABLE-2026-11-25`
+   - Captured SHA-256: `7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310`
+   - Four rows; Subject / Details / Download PDF / Start Date / End Date. Invalid/reversed dates remain raw with ISO values null. Same-title rows with different source cells are preserved separately.
+
+### Shared implementation and tests
+- `app/jobs/_watch/wp_html.py`: source-evidenced table parser and static link-group parser; pagination wrapper forwards configured reader options.
+- `app/jobs/_watch/wp_profiles.py`: verified per-host profiles; unknown hosts have no automatic profile.
+- `app/jobs/_watch/wp_dispatch.py`: automatic host profile selection is additionally bound to the exact `evidence.listing_url`. Profiles cannot be applied to another route at the same host.
+- `app/jobs/_tests/m5/fixtures/wordpress/`: source-grounded offline fixtures; original raw captures remain separately stored with source hashes.
+- The CTC link-group reader initially failed because its result did not set `content_state`, so the common discovery aggregator correctly downgraded it to PARTIAL. That was corrected; the follow-up test expects the reader's exact limitation wording.
+- Final Actions run on commit `7117df5`: [45482882333](https://github.com/eduapexia-hub/apexia/actions/runs/45482882333), CPython 3.13.18; compileall passed; `python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v`: **178 tests, 0 failures, 0 errors, 0 skips; OK**. Duration 0.371 seconds.
+- Raw test artifact: [m5-reader-tests-7117df5ad68e4ab3b623da2f60938b266414d52f](https://github.com/eduapexia-hub/apexia/actions/runs/45482882333/artifacts/14962281811), artifact digest SHA-256 `825f880f0eb5f0902969eb814a570c7d188db173e5a092ba82d9530bad934fd0`.
+
+### Still unresolved in the seven WordPress assignments
+- **Anagraha / anagrasarkalyan.gov.in (M5-FA-002):** robots.txt GET timed out; routes skipped. No raw listing/API capture. Keep OPEN.
+- **WBGDRB / wbgdrb.in (M5-FA-041):** captured P4 route is an RRB NTPC article, not WBGDRB Board content; the career category also contained unrelated material. Do not ingest it; profile/identity OPEN.
+- **WBLLROA / wbllroa.in (M5-FA-049):** captured document/compendium routes exist, but no verified recruitment notice-list profile has yet been built. Preserve null dates. Keep OPEN until scope and source-row contract are verified.
+
+All four verified profiles above are still attached to reconstructed P4 assignment rows. The original 62-row identity/crosswalk and the 13 family + 2 listing adjudications have not been recovered; the assignment register must continue to distinguish profile verification from assignment reconciliation.
