@@ -142,10 +142,13 @@ def build_cards(result, *, authority_slug, host, capture, origin="corpus",
             rejected.append({"index": index, "reason_code": "SOURCE_FIELDS_NOT_AN_OBJECT"})
             continue
         try:
+            item_capture = deepcopy(effective_capture)
+            if isinstance(item.get("source_page_capture"), dict):
+                item_capture["item_page_capture"] = deepcopy(item["source_page_capture"])
             card = build_stage1(
                 deepcopy(item), authority_slug=authority_slug.strip(), host=host.strip(),
                 source_url=source_url, listing_url=listing_url,
-                capture=deepcopy(effective_capture), origin=origin.strip())
+                capture=item_capture, origin=origin.strip())
             verify_stage1(card)
             enrichment = build_stage2(card)
             cards.append(card)

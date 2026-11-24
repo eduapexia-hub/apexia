@@ -6,6 +6,7 @@ A page with an advertised next page is PARTIAL until a traversal layer reads tha
 """
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
+import copy
 import re
 from source_capture import build_capture_record, unpack_fetch_response
 
@@ -341,6 +342,7 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
                 duplicates += 1
             else:
                 seen_items.add(key)
+                item["source_page_capture"] = copy.deepcopy(capture)
                 items.append(item)
         pages.append({"url": current, "http_status": status, "state": page.get("state"),
                       "items": len(page.get("items", [])), "next_url": next_url,

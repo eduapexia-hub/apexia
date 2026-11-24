@@ -78,6 +78,9 @@ class SharedAdapterTests(unittest.TestCase):
     def test_capture_provenance_and_source_fields_are_retained(self):
         src = {"wordpress_post": {"id": 12, "modified": "raw source time"}}
         original = item("Recruitment notice", "https://example.gov.in/n/12/", src)
+        item_page = {"requested_url": "https://example.gov.in/notices/page/2/",
+                     "body_sha256": "e" * 64, "http_status": 200}
+        original["source_page_capture"] = item_page
         result = {"state": "ITEMS", "pagination_complete": True, "listing_url": LISTING, "items": [original],
                   "pages": [{"capture": {"requested_url": LISTING, "body_sha256": "f" * 64,
                                          "http_status": 200}}]}
@@ -86,6 +89,7 @@ class SharedAdapterTests(unittest.TestCase):
         self.assertEqual(r["stage1_cards"][0]["source_fields"]["wordpress_post"]["id"], 12)
         self.assertEqual(r["stage1_cards"][0]["capture"]["http_status"], CAPTURE["http_status"])
         self.assertEqual(r["stage1_cards"][0]["capture"]["page_captures"][0]["body_sha256"], "f" * 64)
+        self.assertEqual(r["stage1_cards"][0]["capture"]["item_page_capture"], item_page)
         self.assertTrue(verify_stage1(r["stage1_cards"][0]))
 
     def test_missing_capture_or_identity_is_rejected(self):

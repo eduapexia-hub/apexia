@@ -324,7 +324,7 @@ def resolve_attachment_relations(result, fetch, *, max_pages=100):
         resolved["stop_reason"] = "ATTACHMENT_RELATION_UNRESOLVED"
     return resolved
 
-def _post(post, api_root, listing_url, rest_base):
+def _post(post, api_root, listing_url, rest_base, page_capture=None):
     title = post.get("title") if isinstance(post.get("title"), dict) else {}
     excerpt = post.get("excerpt") if isinstance(post.get("excerpt"), dict) else {}
     content = post.get("content") if isinstance(post.get("content"), dict) else {}
@@ -338,6 +338,7 @@ def _post(post, api_root, listing_url, rest_base):
             "source_url": str(post.get("link") or guid.get("rendered") or ""),
             "listing_url": listing_url, "attachments": _attachments(post, api_root),
             "attachment_relations": _attachment_relations(post, api_root), "_source_id": post.get("id"),
+            "source_page_capture": copy.deepcopy(page_capture),
             # Retain the original JSON record. date/date_gmt are publication timestamps,
             # not notice application dates.
             "source_fields": {"wordpress_post": post}}
@@ -410,7 +411,7 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
         for raw in data:
             if not isinstance(raw, dict):
                 stop, state = "NON_OBJECT_POST", "PARTIAL"; continue
-            item = _post(raw, api_root, listing_url, rest_base)
+            item = _post(raw, api_root, listing_url, rest_base, page_capture=capture)
             ident = item.get("id")
             key = ("id", ident) if ident is not None else ("item", item.get("source_url"), item.get("title"), item.get("date_raw"))
             if key in seen_ids: duplicates += 1

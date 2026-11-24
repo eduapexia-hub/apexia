@@ -49,6 +49,8 @@ class CollectionTests(unittest.TestCase):
         self.assertTrue(r["pagination_complete"])
         self.assertEqual(calls[1], p2)
         self.assertEqual(r["pages"][0]["capture"]["requested_url"], calls[0])
+        self.assertEqual(r["items"][0]["source_page_capture"], r["pages"][0]["capture"])
+        self.assertEqual(r["items"][1]["source_page_capture"]["requested_url"], calls[1])
         self.assertEqual(len(r["pages"][0]["capture"]["body_sha256"]), 64)
         self.assertEqual(r["pages"][0]["capture"]["body_encoding"], "utf-8-encoded-text")
         self.assertEqual(r["items"][0]["title"], "Recruitment Notice")

@@ -91,6 +91,8 @@ class ArticlePageTests(unittest.TestCase):
         self.assertEqual(r["pages_read"], 2)
         self.assertEqual(r["pagination_method"], "source-next-link-chain")
         self.assertEqual(r["pages"][0]["capture"]["requested_url"], calls[0])
+        self.assertEqual(r["items"][0]["source_page_capture"], r["pages"][0]["capture"])
+        self.assertEqual(r["items"][1]["source_page_capture"], r["pages"][1]["capture"])
         self.assertEqual(len(r["pages"][0]["capture"]["body_sha256"]), 64)
         self.assertIsNone(r["pages"][0]["capture"]["final_url"])
         self.assertEqual([i["title"] for i in r["items"]], ["Notice A", "Notice B"])
