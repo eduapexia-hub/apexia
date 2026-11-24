@@ -89,3 +89,16 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Implementation commits: `b35b4201ab35d751581601bdb2e6ba56a5e0d083` (capture helper), `546319b34fb8abe4a134ac48f311a34fab88eb77` (tuple normalizer), `fa805145a2171a0d1d3d62d242be1a7b08cc169f` (REST/media page captures), `d3b7a1ee793567b3c00cbdd4ce1aaddad4cd856c` (HTML page captures), `fe5f0cfe445d94a885626361a4a7b59bc90b85be` (Stage 1 page-capture merge).
 - Current branch HEAD: `fe5f0cfe445d94a885626361a4a7b59bc90b85be`. Compare to main: 25 ahead, 0 behind; merge base remains accepted M4 `39f0929b5b389dfee6036e9c20e69b67d5449327`.
 - Next work: harden capture completeness and item-to-page provenance mapping (so each notice identifies its actual source page); then begin verified per-host WordPress profile inventory and source-specific fixtures. No live source coverage is claimed from synthetic profiles.
+
+
+## 2026-11-25 — WordPress attachment resolver integration, hardening and verification
+- Resumed from the live remote branch jobs/m5-primary-recovery, whose pre-change HEAD was ee749ab0777f4583b9beb6ebe43afb88c2b3d509 (27 commits ahead of main, 0 behind).
+- Hardened app/jobs/_watch/wp_rest.py media relation traversal: persistent pagination totals, next-page bounds, empty intermediate pages, strict normalized origin checks, redirect-chain origin checks, invalid API root/attachment data handling, immutable deep-copy result.
+- Updated app/jobs/_watch/wp_dispatch.py to preserve attachment resolution completeness/errors in attempt evidence. Added dispatcher integration coverage for fail-closed REST media relations and VERIFIED HTML-only fallback without merging partial REST results.
+- Added 8 resolver regression tests, including total-header retention, page-bound violations, empty-page continuation, cross-origin intermediate redirects, invalid API root, malformed attachments and input immutability. Extended success coverage to assert Stage 1 includes the exact item-page and media-page capture manifests.
+- Added .github/workflows/m5-reader-tests.yml for compileall + the complete offline M5 Python unittest suite. The first run passed all tests but failed artifact upload due to an invalid artifact name containing a backslash; the workflow was corrected and the next run succeeded.
+- Verified final checkpoint: 8cf67ca47e80f6fef932915552f7c12a89e2ff31; branch jobs/m5-primary-recovery.
+- GitHub Actions run 45475170433: CPython 3.13.18; compileall exit 0; full command python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v; 140 tests, 0 failures, 0 errors, 0 skips; OK. Duration 0.196 s.
+- Raw output artifact: https://github.com/eduapexia-hub/apexia/actions/runs/45475170433/artifacts/14959191767, artifact ID 14959191767, SHA-256 ebc11ac3a3f44d86ba92aa1ae23bf14f448cfe0a04b913aea49155995a8a92de.
+- This PASS applies to the 140-test offline M5 Python suite and compile check on this commit only. It does not establish live coverage for any of the seven WordPress hosts or close M5.
+- Overall M5 remains OPEN/PARTIAL. The 62-row register is still reconstructed from P4 and the seven WordPress assignments remain unresolved. Next slice: source-verified per-host WordPress profile discovery and captures for Anagraha, Calcutta Tramways, SCERTWB, WarehousingWB, WBGDRB, WBLLROA and WBTIDCL.
