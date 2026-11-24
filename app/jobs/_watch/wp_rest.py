@@ -186,7 +186,9 @@ def _resolve_one_media_relation(relation_url, api_root, fetch, *, max_pages=100)
             pages.append({"url": current, "http_status": status, "state": error, "reason": reason})
             return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_HTTP_OR_JSON_ERROR",
                     "relation_url": relation_url, "pages": pages, "records": records}
-        is_single = isinstance(data, dict) and "source_url" in data
+        # A singular media route may return an object missing source_url. Keep that as
+        # a malformed media record, rather than collapsing it into an untyped response.
+        is_single = isinstance(data, dict)
         if is_single:
             batch = [data]
         elif isinstance(data, list):

@@ -50,7 +50,9 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(calls[1], p2)
         self.assertEqual(r["items"][0]["title"], "Recruitment Notice")
         self.assertEqual(r["items"][0]["description"], "Apply online")
-        self.assertEqual(len(r["items"][0]["attachments"]), 3)
+        self.assertEqual(len(r["items"][0]["attachments"]), 2)
+        self.assertEqual(len(r["items"][0]["attachment_relations"]), 1)
+        self.assertFalse(r["attachment_resolution_complete"])
     def test_empty_collection(self):
         r = read_collection(API, "posts", lambda u: resp(headers={"X-WP-Total": "0", "X-WP-TotalPages": "1"}, data=[]))
         self.assertEqual(r["state"], "EMPTY")
@@ -145,5 +147,113 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(resolved["state"], "PARTIAL")
         self.assertEqual(resolved["attachment_resolution_errors"][0]["reason_code"],
                          "MEDIA_PAGINATION_INCOMPLETE")
+
+
+    def test_media_relation_resolves_actual_source_urls(self):
+        raw = [{"id": 11, "title": {"rendered": "Notice"},
+                "content": {"rendered": '<a href="/wp-content/uploads/direct.pdf">Direct file</a>'},
+                "link": "https://example.gov.in/notice/11/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media?parent=11"}]}}]
+        result = read_collection(API, "job_notice",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        calls = []
+        def media_fetch(url):
+            calls.append(url)
+            return resp(headers={"X-WP-TotalPages": "1"}, data=[{
+                "id": 71, "source_url": "https://cdn.example.gov.in/files/signed-notice.pdf",
+                "title": {"rendered": "Signed notice"}}])
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(result, media_fetch)
+        self.assertTrue(resolved["attachment_resolution_complete"])
+        self.assertEqual(len(calls), 1)
+        self.assertEqual([x["url"] for x in resolved["items"][0]["attachments"]], [
+            "https://example.gov.in/wp-content/uploads/direct.pdf",
+            "https://cdn.example.gov.in/files/signed-notice.pdf"])
+        self.assertEqual(resolved["items"][0]["attachments"][1]["label"], "Signed notice")
+        self.assertEqual(resolved["items"][0]["source_fields"]["wordpress_media_resolution"][0]["reason_code"],
+                         "MEDIA_TOTAL_PAGES_REACHED")
+        self.assertEqual(len(resolved["items"][0]["source_fields"]["wordpress_media_resolution"][0]["records"]), 1)
+
+    def test_media_relation_http_denial_marks_reader_partial(self):
+        raw = [{"id": 12, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/12/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media?parent=12"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        calls = []
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(
+            result, lambda u: (calls.append(u) or resp(403, raw="Forbidden")))
+        self.assertEqual(resolved["state"], "PARTIAL")
+        self.assertFalse(resolved["attachment_resolution_complete"])
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(resolved["attachment_resolution_errors"][0]["reason_code"],
+                         "MEDIA_RELATION_HTTP_OR_JSON_ERROR")
+        self.assertEqual(resolved["items"][0]["attachments"], [])
+
+    def test_cross_origin_media_relation_is_never_fetched(self):
+        raw = [{"id": 13, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/13/",
+                "_links": {"wp:attachment": [{"href": "https://evil.example/media/13"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        calls = []
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(result, lambda u: calls.append(u))
+        self.assertEqual(calls, [])
+        self.assertEqual(resolved["state"], "PARTIAL")
+        self.assertEqual(resolved["attachment_resolution_errors"][0]["reason_code"],
+                         "MEDIA_RELATION_CROSS_ORIGIN")
+
+    def test_malformed_media_object_without_source_url_is_not_a_file(self):
+        raw = [{"id": 14, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/14/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media/14"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(
+            result, lambda u: resp(data={"id": 14, "title": {"rendered": "Notice"}}))
+        self.assertEqual(resolved["state"], "PARTIAL")
+        self.assertEqual(resolved["items"][0]["attachments"], [])
+        self.assertEqual(resolved["attachment_resolution_errors"][0]["reason_code"],
+                         "MEDIA_RECORD_MISSING_SOURCE_URL")
+
+    def test_empty_media_relation_is_a_complete_empty_relation(self):
+        raw = [{"id": 15, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/15/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media?parent=15"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(result, lambda u: resp(data=[]))
+        self.assertTrue(resolved["attachment_resolution_complete"])
+        self.assertEqual(resolved["state"], "ITEMS")
+        self.assertEqual(resolved["items"][0]["attachments"], [])
+
+    def test_media_relation_pagination_collects_every_page(self):
+        raw = [{"id": 16, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/16/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media?parent=16"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        p2 = API + "wp/v2/media?parent=16&page=2"
+        calls = []
+        def media_fetch(url):
+            calls.append(url)
+            if len(calls) == 1:
+                return resp(headers={"X-WP-TotalPages": "2", "Link": f'<{p2}>; rel="next"'}, data=[
+                    {"id": 160, "source_url": "https://cdn.example.gov.in/a.pdf"}])
+            return resp(headers={"X-WP-TotalPages": "2"}, data=[
+                {"id": 161, "source_url": "https://cdn.example.gov.in/b.pdf"}])
+        from wp_rest import resolve_attachment_relations
+        resolved = resolve_attachment_relations(result, media_fetch)
+        self.assertTrue(resolved["attachment_resolution_complete"])
+        self.assertEqual(calls, [API + "wp/v2/media?parent=16", p2])
+        self.assertEqual(len(resolved["items"][0]["attachments"]), 2)
+
+    def test_unresolved_media_relation_blocks_stage1_publication(self):
+        raw = [{"id": 17, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/17/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media/17"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        cards = build_stage1_cards(result, authority_slug="ex", host="example.gov.in",
+                                   capture={"http_status": 200, "body_sha256": "a" * 64})
+        self.assertEqual(cards, [])
 
 if __name__ == "__main__": unittest.main(verbosity=2)
