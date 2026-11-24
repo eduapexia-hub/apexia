@@ -182,4 +182,84 @@ class DispatcherTests(unittest.TestCase):
                                  API + "wp/v2/media/88"])
 
 
+
+    def test_verified_scert_table_profile_uses_shared_stage1_contract(self):
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/scertwb_notifications_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        table_profile = {
+            "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25",
+            "table_classes": ["table"],
+            "header_aliases": {
+                "title": ["Subject"],
+                "published_date": ["Date Published"],
+                "attachment": ["Link"],
+            },
+            "allowed_link_origins": ["https://www.scertwb.org", "http://www.scertwb.org"],
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45478050982 route-01.html SHA-256 59bce112631c4df6",
+        }
+        profile = {"profile_state": "VERIFIED", "reader_options": {"table_profile": table_profile}}
+        r = read_listing("https://scertwb.org/notifications/", authority_slug="scertwb",
+                         host="scertwb.org", html_profile=profile,
+                         fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertEqual(r["emitted_count"], 8)
+        self.assertEqual(r["stage1_cards"][0]["title"], "Tender Notice NEW")
+        self.assertEqual(r["stage1_cards"][0]["source_fields"]["wordpress_html_table"]
+                         ["published_date_display_raw"], "November 18, 2025")
+        self.assertTrue(all(card["capture"]["item_page_capture"]["requested_url"]
+                            == "https://scertwb.org/notifications/" for card in r["stage1_cards"]))
+
+    def test_verified_wbtidcl_table_profile_emits_source_dates_and_attachments(self):
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/wbtidcl_careers_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        table_profile = {
+            "profile_id": "WBTIDCL-CAREERS-TABLE-2026-11-25",
+            "header_aliases": {
+                "title": ["Subject"],
+                "description": ["Details"],
+                "attachment": ["Download PDF"],
+                "start_date": ["Start Date"],
+                "end_date": ["End Date"],
+            },
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45478050982 route-01.html SHA-256 7c7adf551281d2b0",
+        }
+        profile = {"profile_state": "VERIFIED", "reader_options": {"table_profile": table_profile}}
+        r = read_listing("https://wbtidcl.com/careers/", authority_slug="wbtidcl",
+                         host="wbtidcl.com", html_profile=profile,
+                         fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["emitted_count"], 4)
+        first = r["stage1_cards"][0]
+        self.assertEqual(first["title"], "Walk In Interview on 27/08/2026")
+        self.assertEqual(first["dates"]["start_label_raw"], "27/08/2026")
+        self.assertEqual(first["dates"]["start_iso_if_unambiguous"], "2026-08-27")
+        self.assertEqual(first["attachments"][0]["url"],
+                         "https://wbtidcl.com/wp-content/uploads/2026/08/Scan-documents.pdf")
+        second = r["stage1_cards"][1]
+        self.assertEqual(second["dates"]["start_label_raw"], "19/07/2023")
+        self.assertIsNone(second["dates"]["start_iso_if_unambiguous"])
+        self.assertEqual(second["attachments"], [])
+
+    def test_single_page_table_profile_requires_terminal_evidence(self):
+        calls = []
+        profile = {"profile_state": "VERIFIED", "reader_options": {
+            "table_profile": {
+                "header_aliases": {"title": ["Subject"]},
+                "single_page_terminal": True,
+            }
+        }}
+        r = read_listing("https://example.gov.in/notices/", authority_slug="ex",
+                         host="example.gov.in", html_profile=profile,
+                         fetch_html=lambda url: calls.append(url) or (200, "<table><tr><th>Subject</th></tr><tr><td>Notice</td></tr></table>"),
+                         capture_html=CAPTURE)
+        self.assertEqual(calls, [])
+        self.assertEqual(r["reason_code"], "HTML_PROFILE_TERMINAL_EVIDENCE_MISSING")
+
 if __name__ == "__main__": unittest.main(verbosity=2)
