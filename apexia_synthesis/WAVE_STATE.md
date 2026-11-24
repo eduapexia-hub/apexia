@@ -132,3 +132,16 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - M4: CLOSED on the accepted criteria. OPEN-P1 (startup layout of hidden rows) carried forward; AGENT DECISION recorded in docs/m4/M4_ACCEPTANCE_REGISTER.md R10.
 - FX17 row: AD-FX17-2 still not in repository (see R9); LD18 supports the restored public posts.
 - M5: readiness only; no M5 implementation in this wave.
+
+
+---
+
+## M5 RECOVERY BUILD STATUS — 2026-11-25
+**Status: PARTIAL / M5 OPEN.** This addendum applies to branch `jobs/m5-primary-recovery`; it does not replace earlier wave records or close any M5 gate.
+
+- Accepted M4 base: `39f0929b5b389dfee6036e9c20e69b67d5449327`.
+- Verified implementation checkpoint before this addendum: `02b8f9bffc85fa6df6ef28e55a8bd978ca0266fd`; 7 commits ahead of main, 0 behind.
+- New bounded M5 work: WordPress REST reader, shared Stage 1 preservation of source-native JSON, and explicit rel-next pagination completion. See `docs/m5/M5_PROGRESS.md` and `docs/m5/NEXT_RUN.md`.
+- New WordPress tests exist but canonical-shell execution is still required. Do not mark those tests PASS until exact output and exit code are committed.
+- M5 source coverage is not yet complete: HTML fallback, live profiles for the seven WordPress assignments, 25 S3WaaS, 28 custom, 2 NIC, archive and reconciliation work remain OPEN.
+- No M6 implementation, production changes or deploy occurred in this recovery pass.

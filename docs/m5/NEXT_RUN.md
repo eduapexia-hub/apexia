@@ -36,3 +36,36 @@ Evidence (recorded, checksummed in the fixtures README):
 ## Repository state for this checkpoint
 - Canonical clone restored from `origin/jobs/m0-skeleton` (`708eb49`); the earlier partial working tree (576 files missing) was preserved at `/home/user/work/apexia_repo_degraded_snapshot_preserved` and is not used.
 - `bank-integrity.generated.json`: absent. Never create or stage it.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (supersedes earlier WP-M5.3 status above)
+
+**Canonical working branch for this recovery pass:** `jobs/m5-primary-recovery`  
+**Accepted M4 ancestor:** `39f0929b5b389dfee6036e9c20e69b67d5449327`  
+**Implementation checkpoint before this document commit:** `02b8f9bffc85fa6df6ef28e55a8bd978ca0266fd`  
+**Status:** M5 OPEN; this is not a closure report.
+
+### Current completed code slice
+- WordPress REST reader: `app/jobs/_watch/wp_rest.py`.
+- WordPress tests: `app/jobs/_tests/m5/test_wp_rest.py` (14 test methods; execution still required).
+- Shared Stage 1 raw-source preservation: `contract.py` optional `source_fields`, covered by the same Stage 1 checksum.
+- Pagination can be complete either through consistent `X-WP-TotalPages` evidence or a traversed same-origin `rel=next` chain. Missing headers with no next-link evidence and non-empty results remains PARTIAL.
+- The earlier statement “WP-M5.3 not started” is superseded only for this recovery branch. Live source validation and HTML fallback are still not complete.
+
+### First next task (keep it bounded)
+Implement a separate offline-testable WordPress HTML fallback reader. Do not change the REST reader in that task except for a narrow common Stage 1 adapter integration. It must:
+1. accept recorded HTML and the exact listing URL as inputs; no internal network calls;
+2. retain displayed title/date text and raw detail/source links without guessing dates;
+3. preserve every discovered attachment link and label, including relative URL resolution;
+4. distinguish ITEMS, EMPTY, UNRECOGNISED and malformed/partial states;
+5. reject off-origin next-page links and follow only source-provided pagination evidence;
+6. pass complete results through the shared Stage 1 contract, retaining HTML capture/provenance;
+7. include synthetic fixtures plus at least one real official-source fixture before any live-read claim.
+
+### Safe test command
+From repository root:
+`python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_rest.py' -v`
+
+No M6 scheduler, state machine, dedupe, lifecycle, Supabase write, Worker/Cron activation or production deploy is authorised during M5.
