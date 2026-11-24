@@ -1,0 +1,135 @@
+"""Offline tests for WordPress REST-first / verified HTML fallback dispatch."""
+import json, pathlib, sys, unittest
+ROOT = pathlib.Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
+from wp_dispatch import read_listing
+
+LISTING = "https://example.gov.in/notices/"
+API = "https://example.gov.in/wp-json/"
+REST_PROFILE = {"api_index_state": "READY", "types_state": "READY",
+                "api_root": API, "rest_base": "job_notice"}
+HTML_PROFILE = {"profile_state": "VERIFIED",
+                "reader_options": {"item_tag": "article"}}
+CAPTURE = {"http_status": 200, "body_sha256": "a" * 64}
+POST = {"id": 1, "type": "job_notice", "title": {"rendered": "Recruitment Notice"},
+        "excerpt": {"rendered": "Apply now"}, "content": {"rendered": "<p>Details</p>"},
+        "date": "2026-11-20T10:00:00", "link": "https://example.gov.in/notices/1/"}
+
+def rest_response(status=200, headers=None, data=None, raw=None):
+    return status, headers or {}, raw if raw is not None else json.dumps(data)
+
+class DispatcherTests(unittest.TestCase):
+    def test_complete_rest_wins_and_html_is_not_called(self):
+        html_calls = []
+        def rest_fetch(url):
+            return rest_response(headers={"X-WP-Total": "1", "X-WP-TotalPages": "1"}, data=[POST])
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE, fetch_rest=rest_fetch, capture_rest=CAPTURE,
+                         html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: html_calls.append(url) or (200, ""),
+                         capture_html=CAPTURE)
+        self.assertEqual(r["selected_reader"], "wordpress-rest")
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertEqual(r["emitted_count"], 1)
+        self.assertEqual(html_calls, [])
+
+    def test_rest_restriction_falls_back_to_verified_html_only(self):
+        html = '<article><h2 class="entry-title"><a href="/notice/a/">Advertisement for Clerk</a></h2></article><nav class="pagination"><span>1</span></nav>'
+        calls = []
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE,
+                         fetch_rest=lambda url: rest_response(403),
+                         capture_rest=CAPTURE, html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: calls.append(url) or (200, html),
+                         capture_html=CAPTURE)
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertEqual(r["emitted_count"], 1)
+        self.assertEqual(calls, [LISTING])
+        self.assertEqual([x["reader"] for x in r["attempts"]], ["wordpress-rest", "wordpress-html"])
+
+    def test_partial_rest_items_are_never_merged_into_html_items(self):
+        rest_post = dict(POST, id=99)
+        def rest_fetch(url):
+            return rest_response(headers={"X-WP-TotalPages": "2"}, data=[rest_post])
+        html = '<article><h2>HTML-only notice</h2></article><nav class="pagination"></nav>'
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE, fetch_rest=rest_fetch, capture_rest=CAPTURE,
+                         html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: (200, html), capture_html=CAPTURE)
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual([x["title"] for x in r["stage1_cards"]], ["HTML-only notice"])
+        self.assertNotIn(99, [x.get("source_fields", {}).get("wordpress_post", {}).get("id")
+                              for x in r["stage1_cards"]])
+
+    def test_unverified_rest_profile_is_skipped(self):
+        calls = []
+        profile = dict(REST_PROFILE, api_index_state="PROVISIONAL")
+        html = '<article><h2>HTML Notice</h2></article><nav class="pagination"></nav>'
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=profile, fetch_rest=lambda url: calls.append(url),
+                         html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: (200, html), capture_html=CAPTURE)
+        self.assertEqual(calls, [])
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["attempts"][0]["reason_code"], "REST_PROFILE_NOT_EVIDENCED")
+
+    def test_complete_rest_empty_does_not_fallback_to_html(self):
+        html_calls = []
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE,
+                         fetch_rest=lambda url: rest_response(headers={"X-WP-Total": "0", "X-WP-TotalPages": "1"}, data=[]),
+                         capture_rest=CAPTURE, html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: html_calls.append(url) or (200, ""),
+                         capture_html=CAPTURE)
+        self.assertEqual(r["state"], "EMPTY")
+        self.assertEqual(r["selected_reader"], "wordpress-rest")
+        self.assertEqual(r["stage1_cards"], [])
+        self.assertEqual(html_calls, [])
+
+    def test_html_fallback_requires_explicitly_verified_profile(self):
+        calls = []
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         html_profile={"profile_state": "RECONSTRUCTED"},
+                         fetch_html=lambda url: calls.append(url) or (200, ""),
+                         capture_html=CAPTURE)
+        self.assertEqual(calls, [])
+        self.assertEqual(r["reason_code"], "HTML_PROFILE_NOT_VERIFIED")
+
+    def test_html_profile_rejects_unrecognised_options(self):
+        calls = []
+        profile = {"profile_state": "VERIFIED", "reader_options": {"invented_route": "/jobs/"}}
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         html_profile=profile,
+                         fetch_html=lambda url: calls.append(url) or (200, ""),
+                         capture_html=CAPTURE)
+        self.assertEqual(calls, [])
+        self.assertEqual(r["reason_code"], "HTML_PROFILE_OPTIONS_INVALID")
+
+    def test_foreign_rest_api_root_is_not_contacted(self):
+        calls = []
+        profile = dict(REST_PROFILE, api_root="https://other.example/wp-json/")
+        html = '<article><h2>HTML Notice</h2></article><nav class="pagination"></nav>'
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=profile, fetch_rest=lambda url: calls.append(url),
+                         html_profile=HTML_PROFILE, fetch_html=lambda url: (200, html),
+                         capture_html=CAPTURE)
+        self.assertEqual(calls, [])
+        self.assertEqual(r["attempts"][0]["reason_code"], "REST_PROFILE_NOT_EVIDENCED")
+
+    def test_missing_rest_capture_skips_rest_but_allows_independently_captured_html(self):
+        rest_calls, html_calls = [], []
+        html = '<article><h2>HTML Notice</h2></article><nav class="pagination"></nav>'
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE,
+                         fetch_rest=lambda url: rest_calls.append(url) or rest_response(headers={"X-WP-TotalPages": "1"}, data=[POST]),
+                         capture_rest={}, html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: html_calls.append(url) or (200, html),
+                         capture_html=CAPTURE)
+        self.assertEqual(r["attempts"][0]["reason_code"], "REST_CAPTURE_MISSING")
+        self.assertEqual(rest_calls, [])
+        self.assertEqual(html_calls, [LISTING])
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["reason_code"], "HTML_FALLBACK_COMPLETE")
+
+if __name__ == "__main__": unittest.main(verbosity=2)
