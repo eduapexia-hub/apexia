@@ -234,8 +234,11 @@ def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
         result.update(state="PARTIAL", reason="next-page link leaves the listing origin; foreign link not followed")
     elif next_url:
         result.update(state="PARTIAL", reason="next page advertised; traversal required")
-    elif result["row_errors"] and not result["items"]:
-        result.update(state="PARTIAL", reason="item containers found but all were titleless")
+    elif result["row_errors"]:
+        # Keep successfully extracted items for diagnosis, but never call the page complete
+        # while any configured item container could not yield a title.
+        result.update(state="PARTIAL",
+                      reason=f"{len(result['row_errors'])} item container(s) were titleless")
     elif result["items"]:
         result.update(state="ITEMS", reason=f"{len(result['items'])} item(s) read")
     elif any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):

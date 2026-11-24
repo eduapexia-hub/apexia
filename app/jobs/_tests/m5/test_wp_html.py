@@ -53,6 +53,15 @@ class ArticlePageTests(unittest.TestCase):
         self.assertIsNone(r["next_url"])
         self.assertEqual(len(r["items"]), 1)
         self.assertIn("leaves the listing origin", r["reason"])
+    def test_titleless_item_makes_page_partial_even_when_other_items_parse(self):
+        html = '<article><h2>Readable Notice</h2></article><article><p>Unlabelled content</p></article><nav class="pagination"><span>1</span></nav>'
+        r = read_listing(html, LISTING)
+        self.assertEqual(len(r["items"]), 1)
+        self.assertEqual(len(r["row_errors"]), 1)
+        self.assertEqual(r["state"], "PARTIAL")
+        self.assertFalse(r["pagination_complete"])
+        self.assertEqual(build_stage1_cards(r, authority_slug="x", host="example.gov.in", capture={}), [])
+
     def test_unknown_is_not_empty(self):
         r = read_listing("<html><body><main><p>Site maintenance</p></main></body></html>", LISTING)
         self.assertEqual(r["state"], "UNRECOGNISED")
