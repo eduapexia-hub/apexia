@@ -128,3 +128,37 @@ Create a single shared M5 family-reader Stage 1 adapter used by both WordPress R
 6. have parity tests proving REST and HTML results create the same Stage 1 schema.
 
 Then build the thin REST-first / HTML-fallback dispatcher using the host's evidenced profile; no source route or REST base may be guessed.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (common Stage 1 adapter + REST/HTML dispatcher)
+
+**Implementation HEAD:** `c0022d7dcd75d018f10dc7e6675114cdebb96d85`  
+**Branch:** `jobs/m5-primary-recovery`  
+**M5 status:** OPEN / PARTIAL. No M5 gate is declared passed.
+
+### Shared Stage 1 publication gate
+- `app/jobs/_watch/family_reader.py` is now the only WordPress Stage 1 publication path.
+- It refuses reader results unless state is ITEMS/EMPTY and `pagination_complete is True`.
+- It validates absolute HTTP(S) listing/source/attachment URLs, authority/host, capture provenance and source-field object shape.
+- It verifies each Stage 1 checksum, builds additive Stage 2, and atomically rejects the batch if any item is malformed.
+- REST and HTML wrappers preserve their prior function signatures and delegate to this shared adapter.
+
+### REST-first / HTML fallback
+- `app/jobs/_watch/wp_dispatch.py` consumes explicit discovery profiles:
+  - REST requires API-index state READY, type state READY, same-origin API root and non-empty actual `rest_base`.
+  - HTML requires `profile_state=VERIFIED` and allowed reader options.
+- REST is preferred only when complete. Otherwise an evidenced HTML profile can be used.
+- A partial REST result is not merged with HTML items. Unverified routes/profiles are skipped. No route or selector is guessed.
+- The dispatcher’s 9 offline test methods and the adapter’s 10 methods are present but not run in the canonical project shell.
+
+### Test inventory / execution
+- WordPress REST tests: 14 methods.
+- WordPress HTML page + traversal tests: 16 methods.
+- Shared family-reader adapter: 10 methods.
+- REST-first dispatcher: 9 methods.
+- Total: 49 test methods in these four files. **This is a code inventory, not a PASS result.** Exact test output and exit code must be captured in the canonical shell before calling them passed.
+
+### Next bounded task
+Correct WordPress media attachment relations. At present, the REST parser retains direct file links but also adds each `_links.wp:attachment[].href` relation endpoint to the attachment list. That relation is a WordPress media API endpoint, not necessarily a downloadable file. Implement a resolver using only those source-provided relation URLs, extract actual `source_url` values from returned media records, retain the raw relation and every failure status, and never label an unresolved API endpoint as a file. Add offline tests for successful resolution, malformed media records, HTTP denial, origin safety, and duplicate file links.

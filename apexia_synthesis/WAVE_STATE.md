@@ -158,3 +158,10 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - Branch implementation checkpoint: `30ad56c0824d602e048e9743ba9aba47722f5b80`.
 - HTML page parsing and bounded source-link traversal are committed. 16 WordPress HTML offline test methods exist; execution proof remains OPEN.
 - Next build slice: one common Stage 1 family-reader adapter used by WordPress REST and HTML readers. M5 remains PARTIAL / OPEN.
+
+
+### M5 recovery status — WordPress adapters / dispatcher
+- Current code checkpoint: `c0022d7dcd75d018f10dc7e6675114cdebb96d85`.
+- Shared Stage 1 publication gate and evidence-gated REST-first / HTML-fallback dispatcher are committed. Branch remains 16 commits ahead of main, 0 behind.
+- Offline test inventory for WordPress modules: 49 methods; execution proof remains OPEN.
+- Next bounded work: resolve actual WordPress media URLs through exact source-provided attachment relations; do not mistake relation endpoints for downloadable documents.

@@ -56,3 +56,14 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Completion requires pagination evidence and a terminal page. Missing pagination evidence, unrecognised pages, titleless item containers, loops, off-origin links, page bounds and fetch/HTTP errors all remain PARTIAL.
 - Added six traversal tests; WordPress HTML test module now contains 16 test methods. Combined WordPress REST + HTML modules contain 30 test methods, not yet run in the canonical project shell.
 - M5 remains OPEN. The next engineering slice is to centralize Stage 1 card publication behind one common family-reader adapter so REST and HTML cannot drift into separate publication paths, then add the REST/HTML dispatch/fallback orchestration.
+
+
+## 2026-11-25 — Common WordPress Stage 1 gate and dispatch
+- Added `app/jobs/_watch/family_reader.py` and `app/jobs/_tests/m5/test_family_reader.py`; commit `e784d505003a15e10ea5767a11975207d47d5d7e`.
+- Both WordPress wrappers now delegate Stage 1 publication to the single family-reader gate. It requires a complete pagination state, absolute HTTP(S) listing/source/attachment URLs, authority/host identity, capture provenance, and valid reader-native source fields. It verifies Stage 1 checksums and produces Stage 2 records; any rejected item causes atomic rejection of the whole batch.
+- Added parity tests (10 methods) for REST/HTML card shape, source-field retention, capture retention, empty listings, incomplete listings and invalid data.
+- Added `app/jobs/_watch/wp_dispatch.py` and `app/jobs/_tests/m5/test_wp_dispatch.py`; commit `c0022d7dcd75d018f10dc7e6675114cdebb96d85`.
+- Dispatcher uses REST only when API-index and public-type states are READY and the API root is same-origin with the listing. It uses HTML only when a host-specific profile is explicitly VERIFIED. It selects one complete reader, never merges a partial REST batch into HTML output, and does not contact skipped/unverified routes.
+- Dispatcher tests: 9 methods. WordPress offline test modules currently contain REST 14 + HTML 16 + common adapter 10 + dispatcher 9 = 49 test methods. **None of these 49 has yet been verified in the canonical project shell during this recovery pass.**
+- Current branch checkpoint: `c0022d7dcd75d018f10dc7e6675114cdebb96d85`; GitHub comparison to `main`: 16 ahead, 0 behind; merge base remains accepted M4 `39f0929b5b389dfee6036e9c20e69b67d5449327`.
+- Next defect to address: `_links.wp:attachment` is currently represented as though the relation endpoint itself were a downloadable file. This must be corrected by resolving only the exact source-provided media relation, retaining relation failures as evidence, and extracting the actual media `source_url`; do not silently count a media API endpoint as a document download.
