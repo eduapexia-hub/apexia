@@ -15,3 +15,16 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Source: `P4_PARSE_READINESS.md` (sha256 `4e5d635d…ab8`, copied into the repo) and checked-in `public/data/jobs/authorities.json`.
 - Every row labelled RECONSTRUCTED_FROM_P4; profile UNRESOLVED; pagination/layout NOT_MEASURED; no capture hash yet.
 - Checks: 25 rows, unique host, unique slug, unique id.
+
+## 2026-11-24 — Pass B batches 2 and 3 (rows 26–62)
+- `build_register.py 2` → 50 rows; `build_register.py 3` → 62 rows. Final: s3waas 25, wordpress-rest 7, custom 28, nic 2 (= 62). Uniqueness of id, normalised host and slug: OK.
+- Each batch committed separately (commits `0d1edb6`, `2885814`).
+
+## 2026-11-24 — Pass C (shared contract, classifier, tests) — partial
+- Read checked-in `reader_table.py` and `discovery.py` in full before changing them (directive §6). Gaps found: only first attachment kept; corrigendum matched "Amendment Act"; panel matched "Panel Door"; application matched tender titles; no label per attachment (fixed here).
+- New: `app/jobs/_watch/contract.py` (SCHEMA_VERSION `m5-contract/1`; six kinds one-to-one; `classify_kind` shared by reader and Stage 2; Stage 1 card with checksum; Stage 2 refuses altered/missing cards).
+- Changed: `reader_table.py` — imports the shared classifier; keeps every attachment with raw label and resolved URL; `attachment_url` kept for compatibility.
+- New tests (offline, stdlib): `test_classification_cases.py`, `test_contract.py`, `test_register.py`. Full M5 suite: 63 tests (32 pre-existing + 31 new). See raw output in `docs/m5/evidence/final_pass_c/`.
+- Break-it proof: `docs/m5/evidence/breakit/run_breakit.py` → `breakit_results.txt`. Five defects each FAIL, each restore PASSes, source checksums unchanged.
+- Not yet done: WordPress REST readers and fixtures; S3WaaS profile expansion; custom profiles; NIC readers; archive adapter; M5_EXIT_REPORT; M5_COVERAGE.csv; handover entry; full Next build. M5 is OPEN.
+- M6 feasibility: `docs/m5/M6_FREE_TIER_FEASIBILITY.md` (report only). Verdict NOT ESTABLISHED.

@@ -1,0 +1,23 @@
+# M5 decisions (AGENT DECISIONS, each with reason and reversal condition)
+
+AD-M5-01 — Bootstrap script absent. `APEXIA_SAFE_RECOVERY_BOOTSTRAP.sh` named in the directive is not in the workspace or uploads. Its steps were performed by hand (new clone into `/home/user/m5_build/apexia`, branch `jobs/m5-readers` from `39f0929`). Reason: the directive requires a new branch from the accepted main SHA; that is achieved. Reversal: if the script is supplied, run it in a separate directory and diff the results.
+
+AD-M5-02 — Register is RECONSTRUCTED. The original 62-row register is not present on main. It is rebuilt from `P4_PARSE_READINESS.md` (sha256 `4e5d635d…ab8`, copied to `docs/m5/evidence/register_source/`) by `build_register.py`. Each row is labelled `RECONSTRUCTED_PROFILE_OPEN`. Reason: directive §3 allows a reconstruction when no original exists, labelled as such. Reversal: when an original register or adjudication file is recovered with provenance, reconcile row by row.
+
+AD-M5-03 — Truncated listing URLs rejected. Two P4 listing URLs (`anagrasarkalyan.gov.in`, `dpl.net.in`) are exactly 90 characters and are token-truncated. They are blank in the register with status `REJECTED_TRUNCATED_90_CHARS`. Reason: directive §4 (a 90-character truncated token is not a canonical URL). Reversal: a verified full URL from a fetched official page.
+
+AD-M5-04 — Normalisation is identity for the 62. All P4 hosts are already bare lowercase hostnames. No `www.` stripping is applied because the accepted normalisation rule was not found in the repository. Reason: no invented rule. Reversal: when the accepted rule is located, rerun the normalisation and diff.
+
+AD-M5-05 — Family mapping. `s3waas` → s3waas; `wordpress` → wordpress-rest; `custom-html` and `custom-asp-jsp` → custom (28 total, one custom family per directive §2). Reason: directive family totals. Reversal: per-host probe that shows a different family (for example, a WordPress host with no REST route moves to custom and the totals are re-reconciled, not forced).
+
+AD-M5-06 — Bare category labels are never classified. Titles such as "Recruitment" or "Circular Notices" return `unclassified`. Reason: they are menu headings observed in the P4 sample, not notices (directive §8, no guessing). Reversal: a real notice whose full title equals one of these labels.
+
+AD-M5-07 — Tender-type titles are blocked from Application, Result and Panel. Tender, quotation, NIT, NIQ and expression-of-interest titles fall to `unclassified` unless a Cancellation or Corrigendum rule matches. Reason: directive §8 ("Tenders are never Application or Result"; tender panel and quotation are named false positives). Reversal: evidence of a recruitment notice carrying tender wording.
+
+AD-M5-08 — "inviting application(s)" added to the Application rule. Reason: real P4 titles ("Notice inviting application for engagement…") were otherwise unclassified. Reversal: a false positive found in the labelled sample.
+
+AD-M5-09 — Stage 1 checksum scope. `card_sha256` covers every field except itself (canonical JSON, sorted keys). Stage 2 refuses a card whose checksum does not match. Reason: directive §7 ("must refuse safely when the source card is missing or altered"). Reversal: a schema change, recorded as a new `schema_version`.
+
+AD-M5-10 — Known limitation: corrigendum rule matches "Amendment of/to/in …", so a title such as "Amendment of Service Rules" is classified Corrigendum. Reason: no evidence yet to separate it. Reversal: labelled-sample evidence; a refinement would be a new rule with a test.
+
+AD-M5-11 — Shared rule set. `reader_table` re-exports `contract.classify_kind`; there is one classifier. Reason: directive §8 and §6 (single canonical implementation). Reversal: none expected.
