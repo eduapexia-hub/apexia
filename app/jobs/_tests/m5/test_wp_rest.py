@@ -48,6 +48,9 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual((r["state"], r["unique_items"], r["duplicates"]), ("ITEMS", 2, 0))
         self.assertTrue(r["pagination_complete"])
         self.assertEqual(calls[1], p2)
+        self.assertEqual(r["pages"][0]["capture"]["requested_url"], calls[0])
+        self.assertEqual(len(r["pages"][0]["capture"]["body_sha256"]), 64)
+        self.assertEqual(r["pages"][0]["capture"]["body_encoding"], "utf-8-encoded-text")
         self.assertEqual(r["items"][0]["title"], "Recruitment Notice")
         self.assertEqual(r["items"][0]["description"], "Apply online")
         self.assertEqual(len(r["items"][0]["attachments"]), 2)
@@ -255,5 +258,18 @@ class CollectionTests(unittest.TestCase):
         cards = build_stage1_cards(result, authority_slug="ex", host="example.gov.in",
                                    capture={"http_status": 200, "body_sha256": "a" * 64})
         self.assertEqual(cards, [])
+
+
+    def test_cross_origin_final_redirect_is_recorded_and_not_parsed(self):
+        seen = []
+        def fetch(url):
+            seen.append(url)
+            return 200, {"Content-Type": "application/json"}, json.dumps([{"id": 1}]), "https://evil.example/redirected"
+        r = read_collection(API, "posts", fetch, listing_url=LISTING)
+        self.assertEqual(r["state"], "PARTIAL")
+        self.assertEqual(r["stop_reason"], "REDIRECTED_CROSS_ORIGIN")
+        self.assertEqual(len(seen), 1)
+        self.assertEqual(r["pages"][0]["capture"]["final_url"], "https://evil.example/redirected")
+        self.assertEqual(r["pages"][0]["capture"]["requested_url"], seen[0])
 
 if __name__ == "__main__": unittest.main(verbosity=2)

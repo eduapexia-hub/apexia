@@ -6,6 +6,7 @@ import html
 import json
 import re
 from urllib.parse import urljoin, urlsplit
+from source_capture import build_capture_record, unpack_fetch_response
 
 SCHEMA = "m5-wordpress-reader/1"
 LINK_RE = re.compile(r'<([^>]+)>\s*;\s*rel\s*=\s*"?([^;\\"]+)"?', re.I)
@@ -174,16 +175,24 @@ def _resolve_one_media_relation(relation_url, api_root, fetch, *, max_pages=100)
                     "relation_url": relation_url, "pages": pages, "records": records}
         seen_urls.add(current)
         try:
-            status, headers, body = fetch(current)
+            status, headers, body, final_url, redirect_chain = unpack_fetch_response(fetch(current))
+            headers = _headers(headers)
+            capture = build_capture_record(current, status, headers, body,
+                                           final_url=final_url, redirect_chain=redirect_chain)
         except Exception as exc:
             pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR",
-                          "reason": type(exc).__name__})
+                          "capture": None, "reason": type(exc).__name__})
             return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_FETCH_ERROR",
                     "relation_url": relation_url, "pages": pages, "records": records}
-        headers = _headers(headers)
+        if final_url and not _same_origin(final_url, api_root):
+            pages.append({"url": current, "http_status": status, "state": "REDIRECTED_CROSS_ORIGIN",
+                          "capture": capture})
+            return {"state": "PARTIAL", "reason_code": "MEDIA_FINAL_URL_CROSS_ORIGIN",
+                    "relation_url": relation_url, "pages": pages, "records": records}
         data, error, reason = _decode(status, body)
         if error:
-            pages.append({"url": current, "http_status": status, "state": error, "reason": reason})
+            pages.append({"url": current, "http_status": status, "state": error,
+                          "reason": reason, "capture": capture})
             return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_HTTP_OR_JSON_ERROR",
                     "relation_url": relation_url, "pages": pages, "records": records}
         # A singular media route may return an object missing source_url. Keep that as
@@ -194,7 +203,8 @@ def _resolve_one_media_relation(relation_url, api_root, fetch, *, max_pages=100)
         elif isinstance(data, list):
             batch = data
         else:
-            pages.append({"url": current, "http_status": status, "state": "MALFORMED_MEDIA_RESPONSE"})
+            pages.append({"url": current, "http_status": status, "state": "MALFORMED_MEDIA_RESPONSE",
+                          "capture": capture})
             return {"state": "PARTIAL", "reason_code": "MALFORMED_MEDIA_RESPONSE",
                     "relation_url": relation_url, "pages": pages, "records": records}
         malformed = 0
@@ -206,7 +216,7 @@ def _resolve_one_media_relation(relation_url, api_root, fetch, *, max_pages=100)
         pages.append({"url": current, "http_status": status,
                       "state": "ITEMS" if batch else "EMPTY", "records": len(batch),
                       "valid_records": len(batch) - malformed,
-                      "x_wp_totalpages": headers.get("x-wp-totalpages")})
+                      "x_wp_totalpages": headers.get("x-wp-totalpages"), "capture": capture})
         if malformed:
             return {"state": "PARTIAL", "reason_code": "MEDIA_RECORD_MISSING_SOURCE_URL",
                     "relation_url": relation_url, "pages": pages, "records": records}
@@ -351,18 +361,26 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
             stop, state = "CROSS_ORIGIN_NEXT_LINK", "PARTIAL"; break
         seen_urls.add(current)
         try:
-            status, headers, body = fetch(current)
+            status, headers, body, final_url, redirect_chain = unpack_fetch_response(fetch(current))
+            headers = _headers(headers)
+            capture = build_capture_record(current, status, headers, body,
+                                           final_url=final_url, redirect_chain=redirect_chain)
         except Exception as exc:
             pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR", "items": 0,
-                          "reason": f"{type(exc).__name__}: {exc}"})
+                          "capture": None, "reason": f"{type(exc).__name__}: {exc}"})
             stop, state = "FETCH_ERROR", "PARTIAL"; break
-        headers = _headers(headers)
+        if final_url and not _same_origin(final_url, api_root):
+            pages.append({"url": current, "http_status": status, "state": "REDIRECTED_CROSS_ORIGIN",
+                          "items": 0, "capture": capture})
+            stop, state = "REDIRECTED_CROSS_ORIGIN", "PARTIAL"; break
         data, error, reason = _decode(status, body)
         if error:
-            pages.append({"url": current, "http_status": status, "state": error, "items": 0, "reason": reason})
+            pages.append({"url": current, "http_status": status, "state": error, "items": 0,
+                          "reason": reason, "capture": capture})
             stop, state = error, "PARTIAL"; break
         if not isinstance(data, list):
-            pages.append({"url": current, "http_status": status, "state": "MALFORMED_COLLECTION", "items": 0})
+            pages.append({"url": current, "http_status": status, "state": "MALFORMED_COLLECTION",
+                          "items": 0, "capture": capture})
             stop, state = "MALFORMED_COLLECTION", "PARTIAL"; break
         match = re.search(r"[?&]page=(\d+)", current)
         page_num = int(match.group(1)) if match else len(pages) + 1
@@ -387,7 +405,8 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
         if next_url:
             saw_next_link = True
         pages.append({"url": current, "http_status": status, "state": "ITEMS" if data else "EMPTY",
-                      "items": len(data), "x_wp_total": raw_total, "x_wp_totalpages": raw_pages, "link_next": next_url})
+                      "items": len(data), "x_wp_total": raw_total, "x_wp_totalpages": raw_pages,
+                      "link_next": next_url, "capture": capture})
         for raw in data:
             if not isinstance(raw, dict):
                 stop, state = "NON_OBJECT_POST", "PARTIAL"; continue
