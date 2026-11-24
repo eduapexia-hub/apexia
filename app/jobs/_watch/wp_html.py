@@ -312,13 +312,17 @@ def _read_link_group_listing(html_text, listing_url, profile, empty_markers):
             })
 
     if result["row_errors"]:
-        result.update(state="PARTIAL", reason=f"{len(result['row_errors'])} link-group item(s) failed attachment validation")
+        result.update(state="PARTIAL", content_state="PARTIAL",
+                      reason=f"{len(result['row_errors'])} link-group item(s) failed attachment validation")
     elif result["items"]:
-        result.update(state="ITEMS", reason=f"{len(result['items'])} source link-group item(s) read")
+        result.update(state="ITEMS", content_state="ITEMS",
+                      reason=f"{len(result['items'])} source link-group item(s) read")
     elif any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):
-        result.update(state="EMPTY", reason="configured explicit empty-state marker found")
+        result.update(state="EMPTY", content_state="EMPTY",
+                      reason="configured explicit empty-state marker found")
     else:
-        result.update(state="UNRECOGNISED", reason="no descriptive source link matched the profile")
+        result.update(state="UNRECOGNISED", content_state="UNRECOGNISED",
+                      reason="no descriptive source link matched the profile")
 
     if off_origin_next:
         result.update(state="PARTIAL", reason="next-page link leaves the listing origin; foreign link not followed")
