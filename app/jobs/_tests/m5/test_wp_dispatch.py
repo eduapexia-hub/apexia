@@ -323,4 +323,30 @@ class DispatcherTests(unittest.TestCase):
         self.assertNotEqual(profile["evidence"]["listing_url"],
                             "https://warehousingwb.com/vacancy/")
 
+    def test_builtin_ctc_career_profile_extracts_historical_link_group(self):
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/calcuttatramways_career_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        r = read_listing("https://www.calcuttatramways.com/career/", authority_slug="calcuttatramways",
+                         host="calcuttatramways.com", fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["emitted_count"], 1)
+        card = r["stage1_cards"][0]
+        self.assertEqual(card["title"],
+                         "The Company intends to recruit 220 Contractual Bus Drivers (no work, no pay basis)")
+        self.assertEqual(len(card["attachments"]), 2)
+        self.assertIsNone(card["dates"]["start_label_raw"])
+        self.assertIsNone(card["dates"]["end_label_raw"])
+        self.assertTrue(any("historical" in note for note in card["limitations"]))
+
+    def test_ctc_notice_route_does_not_receive_the_career_profile(self):
+        from wp_profiles import get_verified_html_profile
+        profile = get_verified_html_profile("calcuttatramways.com")
+        self.assertEqual(profile["evidence"]["listing_url"],
+                         "https://www.calcuttatramways.com/career/")
+        self.assertNotEqual(profile["evidence"]["listing_url"],
+                            "https://www.calcuttatramways.com/notice/")
+
+
 if __name__ == "__main__": unittest.main(verbosity=2)

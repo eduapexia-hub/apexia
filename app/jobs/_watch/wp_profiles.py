@@ -49,6 +49,41 @@ VERIFIED_HTML_PROFILES = {
             ),
         },
     },
+    "calcuttatramways.com": {
+        "profile_state": "VERIFIED",
+        "reader_options": {
+            "link_group_profile": {
+                "profile_id": "CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25",
+                "container_tag": "div",
+                "container_classes": ["col-md-12"],
+                "title_anchor_patterns": [
+                    r"^The Company intends to recruit 220 Contractual Bus Drivers"
+                ],
+                "single_page_terminal": True,
+                "terminal_evidence": (
+                    "docs/m5/evidence/wordpress_host_captures/run-45478050982/"
+                    "calcuttatramways-com/route-01.html; SHA-256 "
+                    "2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4; "
+                    "one captured career content group containing one descriptive notice link and its "
+                    "application-format link, no rel=next and no pagination container"
+                ),
+            }
+        },
+        "evidence": {
+            "assignment_id": "M5-FA-006",
+            "listing_url": "https://www.calcuttatramways.com/career/",
+            "capture_manifest": "docs/m5/evidence/wordpress_host_captures/run-45478050982/manifest.json",
+            "capture_file": "docs/m5/evidence/wordpress_host_captures/run-45478050982/calcuttatramways-com/route-01.html",
+            "capture_sha256": "2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4",
+            "fixture": "app/jobs/_tests/m5/fixtures/wordpress/calcuttatramways_career_2026-11-25.html",
+            "fixture_git_blob_sha": "0b510e02f50e83149d87c45ac3ffaf901184c511",
+            "verified_test_module": "app/jobs/_tests/m5/test_wp_html.py",
+            "source_age_warning": (
+                "No publication or application closing date is displayed. The linked material is historical; "
+                "do not represent it as a currently open vacancy or infer a deadline."
+            ),
+        },
+    },
     "warehousingwb.com": {
         "profile_state": "VERIFIED",
         "reader_options": {

@@ -179,6 +179,168 @@ def origin_key_for_table(value):
         return None
 
 
+
+
+def _read_link_group_listing(html_text, listing_url, profile, empty_markers):
+    """Read a narrow, source-evidenced static notice link group from a captured page."""
+    result = {
+        "schema": SCHEMA, "listing_url": listing_url, "state": "UNRECOGNISED",
+        "reason": "", "items": [], "row_errors": [], "duplicates": 0,
+        "pagination_observed": False, "next_url": None, "pagination_complete": False,
+    }
+    container_tag = profile.get("container_tag")
+    classes = set(profile.get("container_classes", []))
+    patterns = profile.get("title_anchor_patterns")
+    if (not isinstance(container_tag, str) or not container_tag or not classes
+            or not all(isinstance(x, str) and x for x in classes)
+            or not isinstance(patterns, (list, tuple)) or not patterns
+            or not all(isinstance(x, str) and x for x in patterns)):
+        result.update(state="PARTIAL", reason="invalid link-group profile")
+        return result
+    try:
+        compiled = [re.compile(p, re.I) for p in patterns]
+    except re.error:
+        result.update(state="PARTIAL", reason="invalid title-anchor regular expression")
+        return result
+
+    allowed = set(profile.get("allowed_link_origins", []))
+    if not all(isinstance(x, str) and origin_key_for_table(x) for x in allowed):
+        result.update(state="PARTIAL", reason="invalid allowed_link_origins")
+        return result
+
+    parser = _TreeParser()
+    parser.feed(html_text or "")
+    parser.close()
+    root = parser.root
+    page_text = _norm(_text(root))
+    next_url, pagination_observed = _next_page(root, listing_url)
+    result["pagination_observed"] = pagination_observed
+    result["next_url"] = next_url
+    off_origin_next = bool(next_url and not _same_origin(next_url, listing_url))
+    if off_origin_next:
+        result["next_url"] = None
+
+    containers = [
+        node for node in _walk(root)
+        if node.tag == container_tag and (_classes(node) & classes)
+    ]
+    if not containers:
+        result.update(state="UNRECOGNISED", reason="no configured link-group container found")
+        return result
+
+    seen = set()
+    for container_index, container in enumerate(containers, start=1):
+        links = [node for node in _walk(container) if node.tag == "a"]
+        matched = []
+        for link in links:
+            label = _norm(_text(link))
+            if label and any(pattern.search(label) for pattern in compiled):
+                matched.append((link, label))
+        for item_index, (title_link, title) in enumerate(matched, start=1):
+            attachment_urls = set()
+            attachments = []
+            rejected = []
+            raw_links = []
+            for link in links:
+                href = (link.attrs.get("href") or "").strip()
+                if not href:
+                    continue
+                url = urljoin(listing_url, href)
+                label = _norm(_text(link))
+                raw_links.append({"label": label, "href_raw": href, "resolved_url": url})
+                origin = origin_key_for_table(url)
+                base_origin = origin_key_for_table(listing_url)
+                approved = origin == base_origin or origin in {
+                    origin_key_for_table(x) for x in allowed
+                }
+                if not approved:
+                    rejected.append(url)
+                    continue
+                if _is_file_url(url) or "download" in link.attrs:
+                    if url not in attachment_urls:
+                        attachment_urls.add(url)
+                        attachments.append({
+                            "url": url, "label": label, "source": "wordpress-link-group",
+                        })
+
+            if not attachments:
+                result["row_errors"].append({
+                    "container_index": container_index, "item_index": item_index,
+                    "reason": "DESCRIPTIVE_LINK_GROUP_HAS_NO_APPROVED_ATTACHMENT",
+                    "title": title,
+                })
+                continue
+
+            item_text = _norm(_text(container))
+            identity = item_text + "\n" + "\n".join(sorted(attachment_urls))
+            source_item_key = "link-group:" + hashlib.sha256(identity.encode("utf-8")).hexdigest()
+            if source_item_key in seen:
+                result["duplicates"] += 1
+                continue
+            seen.add(source_item_key)
+
+            limitations = [
+                "captured page does not display a publication date or application closing date; neither was inferred",
+                "presence in this historical Career page does not establish that recruitment is currently open",
+            ]
+            if rejected:
+                limitations.append("off-origin links were not followed or attached")
+
+            title_href = (title_link.attrs.get("href") or "").strip()
+            result["items"].append({
+                "source_item_key": source_item_key,
+                "title": title,
+                "title_source": "wordpress-link-group-anchor",
+                "description": item_text,
+                "start_raw": None, "start_date": None,
+                "end_raw": None, "end_date": None,
+                "source_url": listing_url, "listing_url": listing_url,
+                "attachments": attachments,
+                "source_fields": {
+                    "wordpress_html_link_group": {
+                        "container_tag": container.tag,
+                        "container_attributes": dict(container.attrs),
+                        "container_text": item_text,
+                        "matched_title_link_href_raw": title_href,
+                        "matched_title_link_url": urljoin(listing_url, title_href) if title_href else None,
+                        "raw_links": raw_links,
+                        "published_times": [],
+                        "profile_id": profile.get("profile_id"),
+                    }
+                },
+                "limitations": limitations,
+            })
+
+    if result["row_errors"]:
+        result.update(state="PARTIAL", reason=f"{len(result['row_errors'])} link-group item(s) failed attachment validation")
+    elif result["items"]:
+        result.update(state="ITEMS", reason=f"{len(result['items'])} source link-group item(s) read")
+    elif any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):
+        result.update(state="EMPTY", reason="configured explicit empty-state marker found")
+    else:
+        result.update(state="UNRECOGNISED", reason="no descriptive source link matched the profile")
+
+    if off_origin_next:
+        result.update(state="PARTIAL", reason="next-page link leaves the listing origin; foreign link not followed")
+    elif next_url:
+        result.update(state="PARTIAL", reason="next page advertised; traversal required")
+    elif (not result["pagination_observed"] and profile.get("single_page_terminal") is True
+          and isinstance(profile.get("terminal_evidence"), str)
+          and profile["terminal_evidence"].strip()):
+        result["pagination_observed"] = True
+        result["pagination_method"] = "profile-verified-single-page"
+    elif result["pagination_observed"]:
+        result["pagination_method"] = "pagination-container"
+
+    if result["state"] in ("ITEMS", "EMPTY") and not result["pagination_observed"]:
+        result["reason"] += "; terminal pagination evidence absent"
+    result["pagination_complete"] = bool(
+        result["pagination_observed"] and not next_url and not off_origin_next
+        and result["state"] in ("ITEMS", "EMPTY")
+    )
+    return result
+
+
 def _read_table_listing(html_text, listing_url, profile, empty_markers):
     """Parse an evidence-backed WordPress table profile using literal header aliases."""
     result = {
@@ -441,7 +603,7 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
 def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
                  title_classes=(), excerpt_classes=(),
                  empty_markers=("no posts found", "no notices found", "no results found"),
-                 table_profile=None):
+                 table_profile=None, link_group_profile=None):
     """Parse one captured WordPress HTML page using an evidenced item profile.
 
     item_tag/item_classes, title_classes and excerpt_classes may be set per host after
@@ -454,6 +616,14 @@ def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
                     "duplicates": 0, "pagination_observed": False, "next_url": None,
                     "pagination_complete": False}
         return _read_table_listing(html_text, listing_url, table_profile, empty_markers)
+
+    if link_group_profile is not None:
+        if not isinstance(link_group_profile, dict):
+            return {"schema": SCHEMA, "listing_url": listing_url, "state": "PARTIAL",
+                    "reason": "link_group_profile must be an object", "items": [], "row_errors": [],
+                    "duplicates": 0, "pagination_observed": False, "next_url": None,
+                    "pagination_complete": False}
+        return _read_link_group_listing(html_text, listing_url, link_group_profile, empty_markers)
 
     parser = _TreeParser()
     parser.feed(html_text or "")

@@ -193,6 +193,7 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         cls.scert_html = (wordpress_fixtures / "scertwb_notifications_2026-11-25.html").read_text(encoding="utf-8")
         cls.wbtidcl_html = (wordpress_fixtures / "wbtidcl_careers_2026-11-25.html").read_text(encoding="utf-8")
         cls.wbswc_html = (wordpress_fixtures / "wbswc_job_opportunities_2026-11-25.html").read_text(encoding="utf-8")
+        cls.ctc_html = (wordpress_fixtures / "calcuttatramways_career_2026-11-25.html").read_text(encoding="utf-8")
 
     def test_scert_fixture_is_exact_captured_source_bytes(self):
         raw = (FIX / "wordpress" / "scertwb_notifications_2026-11-25.html").read_bytes()
@@ -360,6 +361,37 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         self.assertEqual(cards[0]["source_fields"]["wordpress_html_table"]["published_date_display_raw"], "21.08.2025")
         self.assertIsNone(cards[0]["dates"]["start_label_raw"])
         self.assertIsNone(cards[0]["dates"]["end_label_raw"])
+
+    def test_ctc_link_group_profile_extracts_descriptive_notice_and_both_files(self):
+        profile = {
+            "profile_id": "CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25",
+            "container_tag": "div",
+            "container_classes": ["col-md-12"],
+            "title_anchor_patterns": [r"^The Company intends to recruit 220 Contractual Bus Drivers"],
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45478050982 route-01.html SHA-256 2544641440e28cf5",
+        }
+        listing = "https://www.calcuttatramways.com/career/"
+        result = discover_listing(listing, lambda url: (200, self.ctc_html),
+                                  link_group_profile=profile)
+        self.assertEqual(result["state"], "ITEMS", result)
+        self.assertTrue(result["pagination_complete"], result)
+        self.assertEqual(result["pages_read"], 1)
+        self.assertEqual(len(result["items"]), 1)
+        item = result["items"][0]
+        self.assertEqual(item["title"],
+                         "The Company intends to recruit 220 Contractual Bus Drivers (no work, no pay basis)")
+        self.assertEqual(item["source_url"], listing)
+        self.assertIsNone(item["start_raw"])
+        self.assertIsNone(item["end_raw"])
+        self.assertEqual(
+            [a["url"] for a in item["attachments"]],
+            [
+                "https://www.calcuttatramways.com/wp-content/uploads/2019/02/NI_Application_Form_Contractual_Bus_Driver.pdf",
+                "https://www.calcuttatramways.com/wp-content/uploads/2019/02/Application_Form_Contractual_Bus_Driver.pdf",
+            ],
+        )
+        self.assertIn("no publication date", item["limitations"][0])
 
     def test_table_profile_does_not_follow_an_unapproved_external_attachment_host(self):
         html = '<table><tr><th>Subject</th><th>Link</th></tr><tr><td>Official notice</td><td><a href="https://evil.example/notice.pdf">Download</a></td></tr></table><nav class="pagination"></nav>'

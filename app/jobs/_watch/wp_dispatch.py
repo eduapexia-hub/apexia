@@ -12,7 +12,7 @@ from wp_rest import read_collection, resolve_attachment_relations
 from wp_html import discover_listing
 from wp_profiles import get_verified_html_profile
 
-HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers", "table_profile"}
+HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers", "table_profile", "link_group_profile"}
 
 
 def _same_origin(a, b):
@@ -79,6 +79,20 @@ def _profile_html(profile):
             origins = table["allowed_link_origins"]
             if not isinstance(origins, (list, tuple, set)) or not all(isinstance(x, str) for x in origins):
                 return None, "HTML_PROFILE_OPTIONS_INVALID"
+    if "link_group_profile" in options:
+        group = options["link_group_profile"]
+        if not isinstance(group, dict):
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if not isinstance(group.get("container_tag"), str) or not group.get("container_tag"):
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if not isinstance(group.get("container_classes"), (list, tuple)) or not group["container_classes"]:
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if not isinstance(group.get("title_anchor_patterns"), (list, tuple)) or not group["title_anchor_patterns"]:
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if group.get("single_page_terminal") is True and not (
+            isinstance(group.get("terminal_evidence"), str) and group["terminal_evidence"].strip()
+        ):
+            return None, "HTML_PROFILE_TERMINAL_EVIDENCE_MISSING"
     return deepcopy(options), None
 
 
