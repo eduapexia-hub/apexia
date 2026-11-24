@@ -1,5 +1,5 @@
 """Synthetic, offline tests for the WordPress HTML fallback page reader."""
-import pathlib, sys, unittest
+import hashlib, pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from wp_html import read_listing, discover_listing, build_stage1_cards
@@ -181,5 +181,140 @@ class ArticlePageTests(unittest.TestCase):
         self.assertEqual(r["pages"][0]["capture"]["body_sha256"],
                          __import__("hashlib").sha256(body).hexdigest())
         self.assertIn("বাংলা বিজ্ঞপ্তি", r["items"][0]["title"])
+
+
+class SourceGroundedTableProfileTests(unittest.TestCase):
+    SCERT_URL = "https://scertwb.org/notifications/"
+    WBTIDCL_URL = "https://wbtidcl.com/careers/"
+
+    @classmethod
+    def setUpClass(cls):
+        wordpress_fixtures = FIX / "wordpress"
+        cls.scert_html = (wordpress_fixtures / "scertwb_notifications_2026-11-25.html").read_text(encoding="utf-8")
+        cls.wbtidcl_html = (wordpress_fixtures / "wbtidcl_careers_2026-11-25.html").read_text(encoding="utf-8")
+
+    def test_scert_fixture_is_exact_captured_source_bytes(self):
+        raw = (FIX / "wordpress" / "scertwb_notifications_2026-11-25.html").read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8")
+
+    def test_wbtidcl_fixture_is_exact_captured_source_bytes(self):
+        raw = (FIX / "wordpress" / "wbtidcl_careers_2026-11-25.html").read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310")
+
+    def test_scert_table_uses_subject_not_view_link_as_title(self):
+        profile = {
+            "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25",
+            "table_classes": ["table"],
+            "header_aliases": {
+                "title": ["Subject"],
+                "published_date": ["Date Published"],
+                "attachment": ["Link"],
+            },
+            "allowed_link_origins": ["https://www.scertwb.org", "http://www.scertwb.org"],
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45478050982 manifest; route-01.html SHA-256 59bce112631c4df6",
+        }
+        result = discover_listing(self.SCERT_URL, lambda url: (200, self.scert_html),
+                                   table_profile=profile)
+        self.assertEqual(result["state"], "ITEMS")
+        self.assertTrue(result["pagination_complete"])
+        self.assertEqual(result["pagination_method"], "pagination-container" if result["pages"][0]["pagination_observed"] else "profile-verified-single-page")
+        self.assertEqual(result["pages_read"], 1)
+        self.assertEqual(len(result["items"]), 8)
+        self.assertEqual(result["items"][0]["title"], "Tender Notice NEW")
+        self.assertNotEqual(result["items"][0]["title"], "view")
+        self.assertEqual(result["items"][0]["source_url"], self.SCERT_URL)
+        self.assertEqual(result["items"][0]["attachments"][0]["url"],
+                         "https://www.scertwb.org/wp-content/uploads/2025/11/Memo-No.-1957-dated-17.11.2025.pdf")
+        self.assertEqual(result["items"][1]["attachments"][0]["url"],
+                         "http://www.scertwb.org/wp-content/uploads/2024/12/Memo-No.-1617-dated-20.12.2024-NOTICE-INVITING-QUOTATION.pdf")
+        self.assertEqual(result["items"][2]["source_url"], "https://scertwb.org/notice/memorandum/")
+        self.assertEqual(result["items"][0]["source_fields"]["wordpress_html_table"]["published_date_display_raw"],
+                         "November 18, 2025")
+        self.assertIsNone(result["items"][0]["start_raw"])
+
+    def test_scert_stage1_keeps_published_date_out_of_application_window_fields(self):
+        profile = {
+            "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25",
+            "table_classes": ["table"],
+            "header_aliases": {"title": ["Subject"], "published_date": ["Date Published"], "attachment": ["Link"]},
+            "allowed_link_origins": ["https://www.scertwb.org", "http://www.scertwb.org"],
+            "single_page_terminal": True,
+            "terminal_evidence": "captured route has no next link or pagination block",
+        }
+        result = discover_listing(self.SCERT_URL, lambda url: (200, self.scert_html), table_profile=profile)
+        cards = build_stage1_cards(result, authority_slug="scertwb", host="scertwb.org",
+                                   capture={"http_status": 200, "body_sha256":
+                                            "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8"})
+        self.assertEqual(len(cards), 8)
+        self.assertTrue(verify_stage1(cards[0]))
+        self.assertIsNone(cards[0]["dates"]["start_label_raw"])
+        self.assertIsNone(cards[0]["dates"]["end_label_raw"])
+        self.assertEqual(cards[0]["source_fields"]["wordpress_html_table"]["published_date_display_raw"],
+                         "November 18, 2025")
+        self.assertEqual(build_stage2(cards[0])["kind"], "unclassified")
+
+    def test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments(self):
+        profile = {
+            "profile_id": "WBTIDCL-CAREERS-TABLE-2026-11-25",
+            "header_aliases": {
+                "title": ["Subject"],
+                "description": ["Details"],
+                "attachment": ["Download PDF"],
+                "start_date": ["Start Date"],
+                "end_date": ["End Date"],
+            },
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45478050982 manifest; route-01.html SHA-256 7c7adf551281d2b0",
+        }
+        result = discover_listing(self.WBTIDCL_URL, lambda url: (200, self.wbtidcl_html),
+                                  table_profile=profile)
+        self.assertEqual(result["state"], "ITEMS")
+        self.assertTrue(result["pagination_complete"])
+        self.assertEqual(len(result["items"]), 4)
+        first = result["items"][0]
+        self.assertEqual(first["title"], "Walk In Interview on 27/08/2026")
+        self.assertEqual(first["description"],
+                         "Walk-in-interview for contractual engagement of 01 (One) Company Secretary in WBTIDCL")
+        self.assertEqual(first["start_raw"], "27/08/2026")
+        self.assertEqual(first["end_raw"], "27/08/2026")
+        self.assertEqual(first["start_date"], "2026-08-27")
+        self.assertEqual(first["end_date"], "2026-08-27")
+        self.assertEqual(first["attachments"][0]["url"],
+                         "https://wbtidcl.com/wp-content/uploads/2026/08/Scan-documents.pdf")
+        second = result["items"][1]
+        self.assertEqual(second["start_raw"], "19/07/2023")
+        self.assertEqual(second["end_raw"], "12/07/2023")
+        self.assertIsNone(second["start_date"])
+        self.assertIsNone(second["end_date"])
+        self.assertIn("start/end order conflicts", second["limitations"][0])
+        self.assertEqual(second["attachments"], [])
+        self.assertIn("empty href", second["limitations"][0])
+
+    def test_table_page_without_terminal_evidence_stays_incomplete(self):
+        profile = {
+            "profile_id": "SCERTWB-NO-TERMINAL-CLAIM",
+            "table_classes": ["table"],
+            "header_aliases": {"title": ["Subject"], "published_date": ["Date Published"], "attachment": ["Link"]},
+            "allowed_link_origins": ["https://www.scertwb.org", "http://www.scertwb.org"],
+        }
+        result = discover_listing(self.SCERT_URL, lambda url: (200, self.scert_html), table_profile=profile)
+        self.assertEqual(result["state"], "PARTIAL")
+        self.assertFalse(result["pagination_complete"])
+        self.assertEqual(result["stop_reason"], "PAGINATION_NOT_EXPOSED")
+
+    def test_table_profile_does_not_follow_an_unapproved_external_attachment_host(self):
+        html = '<table><tr><th>Subject</th><th>Link</th></tr><tr><td>Official notice</td><td><a href="https://evil.example/notice.pdf">Download</a></td></tr></table><nav class="pagination"></nav>'
+        profile = {
+            "profile_id": "SYNTHETIC-TABLE-ALLOWLIST",
+            "header_aliases": {"title": ["Subject"], "attachment": ["Link"]},
+            "single_page_terminal": False,
+        }
+        result = read_listing(html, self.SCERT_URL, table_profile=profile)
+        self.assertEqual(result["state"], "ITEMS")
+        self.assertEqual(result["items"][0]["attachments"], [])
+        self.assertIn("off-origin", result["items"][0]["limitations"][0])
 
 if __name__ == "__main__": unittest.main(verbosity=2)
