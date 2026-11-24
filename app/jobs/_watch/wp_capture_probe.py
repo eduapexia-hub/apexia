@@ -47,6 +47,7 @@ ASSIGNMENTS = [
         "identity_warning": "P4 route uses the www hostname; preserve redirect/canonical evidence rather than silently normalising.",
         "routes": [
             {"id": "career", "url": "https://www.calcuttatramways.com/career/", "role": "p4-listing-lead"},
+            {"id": "notice", "url": "https://www.calcuttatramways.com/notice/", "role": "career-page-linked-notice-lead"},
         ],
     },
     {
@@ -57,6 +58,7 @@ ASSIGNMENTS = [
         "identity_warning": "P4 notifications route; indexed table includes procurement notices and quotations as well as general memoranda.",
         "routes": [
             {"id": "notifications", "url": "https://scertwb.org/notifications/", "role": "p4-listing-lead"},
+            {"id": "recruitment-rules", "url": "https://scertwb.org/recruitment-rules/", "role": "menu-linked-recruitment-rules-reference"},
         ],
     },
     {
@@ -80,6 +82,7 @@ ASSIGNMENTS = [
         "routes": [
             {"id": "about-identity", "url": "https://www.wbgdrb.in/about", "role": "identity-reference-only"},
             {"id": "p4-route", "url": "https://www.wbgdrb.in/rrb-ntpc-graduate-recruitment/", "role": "p4-listing-lead-unverified"},
+            {"id": "career-category", "url": "https://www.wbgdrb.in/category/career/", "role": "about-page-menu-linked-category-lead-unverified"},
         ],
     },
     {

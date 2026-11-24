@@ -41,6 +41,8 @@ jobs:
             echo "No new capture files to commit."
           else
             git commit -m "M5: add WordPress host source captures (run $GITHUB_RUN_ID)"
+            git fetch origin jobs/m5-primary-recovery
+            git rebase origin/jobs/m5-primary-recovery
             git push origin HEAD:jobs/m5-primary-recovery
           fi
       - name: Preserve source capture artifact
