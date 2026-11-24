@@ -265,4 +265,34 @@ class DispatcherTests(unittest.TestCase):
         self.assertEqual(calls, [])
         self.assertEqual(r["reason_code"], "HTML_PROFILE_TERMINAL_EVIDENCE_MISSING")
 
+
+    def test_builtin_verified_scert_profile_is_selected_without_caller_injection(self):
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/scertwb_notifications_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        r = read_listing("https://scertwb.org/notifications/", authority_slug="scertwb",
+                         host="scertwb.org", fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["emitted_count"], 8)
+        self.assertEqual(r["stage1_cards"][0]["title"], "Tender Notice NEW")
+
+    def test_builtin_verified_wbtidcl_profile_is_selected_without_caller_injection(self):
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/wbtidcl_careers_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        r = read_listing("https://wbtidcl.com/careers/", authority_slug="wbtidcl",
+                         host="wbtidcl.com", fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["emitted_count"], 4)
+        self.assertEqual(r["stage1_cards"][0]["title"], "Walk In Interview on 27/08/2026")
+
+    def test_unverified_wordpress_host_has_no_automatic_html_profile(self):
+        from wp_profiles import get_verified_html_profile
+        self.assertIsNone(get_verified_html_profile("anagrasarkalyan.gov.in"))
+        self.assertIsNone(get_verified_html_profile("wbgdrb.in"))
+        self.assertIsNotNone(get_verified_html_profile("scertwb.org"))
+        self.assertIsNotNone(get_verified_html_profile("wbtidcl.com"))
+
 if __name__ == "__main__": unittest.main(verbosity=2)
