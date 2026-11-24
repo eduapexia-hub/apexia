@@ -7,6 +7,8 @@ A page with an advertised next page is PARTIAL until a traversal layer reads tha
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 import copy
+import hashlib
+import json
 import re
 from source_capture import build_capture_record, unpack_fetch_response
 
@@ -359,14 +361,16 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
 
         if rejected_links:
             limitations.append("off-origin row link(s) were not followed or attached")
-        key = (source_url, title)
-        if key in seen:
-            result["duplicates"] += 1
-            continue
-        seen.add(key)
-
         raw_values = {header: _norm(_text(cells[index]))
                       for index, header in enumerate(selected_header)}
+        row_identity = json.dumps(raw_values, ensure_ascii=False, sort_keys=True,
+                                  separators=(",", ":"))
+        source_item_key = "table-row:" + hashlib.sha256(row_identity.encode("utf-8")).hexdigest()
+        if source_item_key in seen:
+            result["duplicates"] += 1
+            continue
+        seen.add(source_item_key)
+
         source_fields = {
             "wordpress_html_table": {
                 "table_attributes": dict(selected.attrs),
@@ -380,6 +384,7 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
             }
         }
         result["items"].append({
+            "source_item_key": source_item_key,
             "title": title,
             "title_source": "html-table:" + str(selected_map.get("title")),
             "description": description,
@@ -639,7 +644,9 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
             for error in page["row_errors"]:
                 row_errors.append({"page_url": current, **error})
         for item in page.get("items", []):
-            key = (item.get("source_url"), item.get("title"))
+            source_item_key = item.get("source_item_key")
+            key = (("source-item", source_item_key) if source_item_key else
+                   ("source-url-title", item.get("source_url"), item.get("title")))
             if key in seen_items:
                 duplicates += 1
             else:
