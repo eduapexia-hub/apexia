@@ -45,7 +45,9 @@ def _summary(result):
             "pagination_complete": result.get("pagination_complete"),
             "pages_read": result.get("pages_read"),
             "unique_items": result.get("unique_items", len(result.get("items", []))
-                                       if isinstance(result.get("items"), list) else 0)}
+                                       if isinstance(result.get("items"), list) else 0),
+            "attachment_resolution_complete": result.get("attachment_resolution_complete"),
+            "attachment_resolution_errors": deepcopy(result.get("attachment_resolution_errors", []))}
 
 
 def _profile_html(profile):

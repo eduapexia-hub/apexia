@@ -147,7 +147,39 @@ class DispatcherTests(unittest.TestCase):
                          rest_profile=REST_PROFILE, fetch_rest=fetch, capture_rest=CAPTURE)
         self.assertEqual(r["selected_reader"], "wordpress-rest")
         self.assertEqual(r["emitted_count"], 1)
-        self.assertEqual(r["stage1_cards"][0]["attachments"][0]["url"],
+        card = r["stage1_cards"][0]
+        self.assertEqual(card["attachments"][0]["url"],
                          "https://cdn.example.gov.in/files/notice.pdf")
+        self.assertTrue(any(
+            page["requested_url"] == API + "wp/v2/media?parent=1"
+            for page in card["capture"].get("page_captures", [])))
+        self.assertEqual(card["capture"]["item_page_capture"]["requested_url"],
+                         API + "wp/v2/job_notice?per_page=100&page=1")
+        self.assertEqual(card["source_fields"]["wordpress_media_resolution"][0]["pages"][0]["capture"]["requested_url"],
+                         API + "wp/v2/media?parent=1")
+
+    def test_rest_attachment_resolution_failure_falls_back_without_merging(self):
+        post = dict(POST, id=88, _links={"wp:attachment": [{"href": API + "wp/v2/media/88"}]})
+        calls = []
+        html = '<article><h2 class="entry-title">HTML-only notice</h2></article><nav class="pagination"></nav>'
+        def rest_fetch(url):
+            calls.append(url)
+            if "/media/88" in url:
+                return rest_response(403, raw="Forbidden")
+            return rest_response(headers={"X-WP-Total": "1", "X-WP-TotalPages": "1"}, data=[post])
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE, fetch_rest=rest_fetch, capture_rest=CAPTURE,
+                         html_profile=HTML_PROFILE,
+                         fetch_html=lambda url: (200, html), capture_html=CAPTURE)
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["stage1_cards"][0]["title"], "HTML-only notice")
+        self.assertNotIn("wordpress_post", r["stage1_cards"][0]["source_fields"])
+        self.assertEqual(r["attempts"][0]["state"], "PARTIAL")
+        self.assertFalse(r["attempts"][0]["attachment_resolution_complete"])
+        self.assertEqual(r["attempts"][0]["attachment_resolution_errors"][0]["reason_code"],
+                         "MEDIA_RELATION_HTTP_OR_JSON_ERROR")
+        self.assertEqual(calls, [API + "wp/v2/job_notice?per_page=100&page=1",
+                                 API + "wp/v2/media/88"])
+
 
 if __name__ == "__main__": unittest.main(verbosity=2)
