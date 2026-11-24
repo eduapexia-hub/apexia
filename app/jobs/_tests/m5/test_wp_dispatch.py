@@ -236,6 +236,9 @@ class DispatcherTests(unittest.TestCase):
                                        "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310"})
         self.assertEqual(r["selected_reader"], "wordpress-html")
         self.assertEqual(r["emitted_count"], 4)
+        self.assertEqual(
+            [card["title"] for card in r["stage1_cards"]].count(
+                "Notification for Document Verification for various posts"), 2)
         first = r["stage1_cards"][0]
         self.assertEqual(first["title"], "Walk In Interview on 27/08/2026")
         self.assertEqual(first["dates"]["start_label_raw"], "27/08/2026")
