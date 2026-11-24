@@ -71,6 +71,7 @@ ASSIGNMENTS = [
             {"id": "notice", "url": "https://warehousingwb.com/notice/", "role": "p4-listing-lead"},
             {"id": "tenders", "url": "https://warehousingwb.com/tenders/", "role": "separate-category-lead"},
             {"id": "job-opportunities", "url": "https://warehousingwb.com/documents/job-opportunities/", "role": "recruitment-listing-lead"},
+            {"id": "vacancy-p4", "url": "https://warehousingwb.com/vacancy/", "role": "canonical-p4-listing-lead"},
         ],
     },
     {
