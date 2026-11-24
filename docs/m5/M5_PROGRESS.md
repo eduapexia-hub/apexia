@@ -48,3 +48,11 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Added synthetic-only fixtures `wp_html_articles.html` and `wp_html_empty.html`; SHA-256 prefixes and synthetic status are documented in `app/jobs/_tests/m5/fixtures/README.md`.
 - Current HTML fallback tests: 9 test methods. They have not yet been run in the canonical project shell. Run `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_html.py' -v` from the repository root and retain exact output before declaring PASS.
 - This is a page-reader foundation, not all seven WordPress host profiles, not multi-page traversal, and not live-source validation. M5 remains OPEN.
+
+
+## 2026-11-25 — WordPress HTML pagination traversal slice
+- Added `discover_listing(start_url, fetch, ...)` to `app/jobs/_watch/wp_html.py`; commit `30ad56c0824d602e048e9743ba9aba47722f5b80`.
+- Traversal follows only source-provided `rel=next` or recognized pagination-container next links. It rejects cross-origin hops, detects URL loops, caps pages at 200, makes one fetch attempt per page, preserves already-read items after a later-page failure, and counts within-listing duplicate items.
+- Completion requires pagination evidence and a terminal page. Missing pagination evidence, unrecognised pages, titleless item containers, loops, off-origin links, page bounds and fetch/HTTP errors all remain PARTIAL.
+- Added six traversal tests; WordPress HTML test module now contains 16 test methods. Combined WordPress REST + HTML modules contain 30 test methods, not yet run in the canonical project shell.
+- M5 remains OPEN. The next engineering slice is to centralize Stage 1 card publication behind one common family-reader adapter so REST and HTML cannot drift into separate publication paths, then add the REST/HTML dispatch/fallback orchestration.

@@ -94,3 +94,37 @@ Implement HTML multi-page traversal as a separate function that consumes the exa
   - `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_rest.py' -v`
   - `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_html.py' -v`
 - Exact test output and exit codes still need to be captured in the canonical project shell. No source live-read, full-suite, M4 regression, preview or production validation has been completed in this session.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (WordPress HTML traversal committed)
+
+**Implementation HEAD:** `30ad56c0824d602e048e9743ba9aba47722f5b80`  
+**Branch:** `jobs/m5-primary-recovery`  
+**M5 status:** OPEN.
+
+### New HTML traversal function
+`app/jobs/_watch/wp_html.py::discover_listing(start_url, fetch, ...)`
+
+- Uses the exact next URL advertised by source HTML; does not synthesize page numbers.
+- Same-origin restriction, loop detection, max-pages bound (maximum 200), single-attempt fetch, page-level error records, duplicate accounting.
+- Preserves previously extracted items when a later fetch fails.
+- Returns PARTIAL when an intermediate page is unrecognised or has any titleless configured item container; does not allow Stage 1 emission from a partial result.
+- A chain becomes complete only when pagination evidence is present and traversal reaches a page without a next link.
+
+### Test inventory
+- WordPress REST: 14 offline test methods.
+- WordPress HTML: 16 offline test methods.
+- Total in these two modules: 30 methods. **No canonical-shell test execution has yet been evidenced.** Do not label them PASS until the exact commands and outputs are recorded.
+
+### Immediate next bounded task
+Create a single shared M5 family-reader Stage 1 adapter used by both WordPress REST and HTML results. It must:
+1. reject partial/unrecognised reader results;
+2. validate source title and URL fields without inventing missing values;
+3. call only `contract.build_stage1` and verify each card checksum;
+4. preserve each reader's source-native fields and capture provenance;
+5. return explicit emitted/rejected counts and reason codes;
+6. have parity tests proving REST and HTML results create the same Stage 1 schema.
+
+Then build the thin REST-first / HTML-fallback dispatcher using the host's evidenced profile; no source route or REST base may be guessed.

@@ -152,3 +152,9 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - Code state at implementation checkpoint `f6d4de72743e637c821704ca01e4063739578567`: HTML reader page parsing is committed; HTML multi-page traversal remains OPEN.
 - Test methods present: WordPress REST 14; WordPress HTML 9. Execution evidence has not yet been captured in the canonical project shell.
 - M5 remains PARTIAL / OPEN. Do not claim HTML source coverage for any live WordPress authority until its route, profile, capture and complete pagination are evidenced.
+
+
+### M5 recovery status addendum — WordPress HTML traversal
+- Branch implementation checkpoint: `30ad56c0824d602e048e9743ba9aba47722f5b80`.
+- HTML page parsing and bounded source-link traversal are committed. 16 WordPress HTML offline test methods exist; execution proof remains OPEN.
+- Next build slice: one common Stage 1 family-reader adapter used by WordPress REST and HTML readers. M5 remains PARTIAL / OPEN.
