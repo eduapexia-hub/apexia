@@ -110,3 +110,13 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - WBGDRB requires special identity/content review: /about identifies the Board, but indexed homepage material contains unrelated recruitment articles. No unrelated content or non-corpus portal was used as an alternative source.
 - This is web route discovery only. No raw body/headers/HTTP capture or SHA-256 has been produced here; no /wp-json/ result is claimed. All seven WordPress assignment rows remain RECONSTRUCTED_PROFILE_OPEN / UNRESOLVED.
 - Next: direct per-host captures and source-profile fixtures using the M5 runner; do not claim parser coverage from a route lead or synthetic fixture.
+
+
+## 2026-11-25 — CTC link-group reader and four WordPress HTML profiles verified
+- Added a narrow static link-group parser to `app/jobs/_watch/wp_html.py` for CTC Career page: exact descriptive notice anchor and two related same-origin PDF attachments; no publication/closing date is inferred.
+- Fixed discovery aggregation by ensuring link-group reader output supplies the required content_state. The common Stage 1 dispatcher auto-selects a verified host profile only when the requested URL equals that profile's evidence.listing_url.
+- Verified HTML profiles now registered for exactly four assignments: CTC (M5-FA-006), SCERTWB (M5-FA-032), WBSWC Job Opportunities (M5-FA-037), and WBTIDCL (M5-FA-060). Their capture URLs/hashes, fixture paths and content limitations are recorded in the profile registry and CSV.
+- WBSWC canonical P4 /vacancy/ page was captured and rejected as demo/test data; the profile reads only /documents/job-opportunities/. Its Notice and Tenders routes are separate.
+- Anagraha remains OPEN (robots timeout); WBGDRB remains OPEN (wrong/unrelated RRB NTPC content and category content); WBLLROA remains OPEN (document archive captured, no approved recruitment feed profile).
+- Full suite on 7117df5: **178 tests passed**, zero failures/errors/skips, compileall passed; Actions run 45482882333; raw artifact ID 14962281811, SHA-256 825f880f0eb5f0902969eb814a570c7d188db173e5a092ba82d9530bad934fd0.
+- The 62-row register is still reconstructed; profile verification does not close its original identity/crosswalk requirement. Overall M5 remains OPEN/PARTIAL.
