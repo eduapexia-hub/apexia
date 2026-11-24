@@ -255,13 +255,7 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
 
 
 def build_stage1_cards(result, *, authority_slug, host, capture, origin="corpus"):
-    """Adapt eligible reader results into the shared immutable M5 Stage 1 contract."""
-    if result.get("state") not in ("ITEMS", "EMPTY"):
-        return []
-    from contract import build_stage1
-    cards = []
-    for item in result.get("items", []):
-        cards.append(build_stage1(item, authority_slug=authority_slug, host=host,
-                                  source_url=item.get("source_url") or result.get("listing_url"),
-                                  listing_url=result.get("listing_url"), capture=dict(capture), origin=origin))
-    return cards
+    """Compatibility wrapper around the common M5 family-reader publication gate."""
+    from family_reader import build_cards
+    return build_cards(result, authority_slug=authority_slug, host=host,
+                       capture=capture, origin=origin, reader_family="wordpress-rest")["stage1_cards"]
