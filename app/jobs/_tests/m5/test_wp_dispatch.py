@@ -295,4 +295,32 @@ class DispatcherTests(unittest.TestCase):
         self.assertIsNotNone(get_verified_html_profile("scertwb.org"))
         self.assertIsNotNone(get_verified_html_profile("wbtidcl.com"))
 
+
+    def test_builtin_verified_wbswc_profile_selects_only_job_opportunities_route(self):
+        from wp_profiles import get_verified_html_profile
+        profile = get_verified_html_profile("warehousingwb.com")
+        self.assertIsNotNone(profile)
+        self.assertEqual(profile["evidence"]["listing_url"],
+                         "https://warehousingwb.com/documents/job-opportunities/")
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wordpress/wbswc_job_opportunities_2026-11-25.html"
+        body = fixture.read_text(encoding="utf-8")
+        r = read_listing("https://warehousingwb.com/documents/job-opportunities/",
+                         authority_slug="warehousingwb", host="warehousingwb.com",
+                         fetch_html=lambda url: (200, body),
+                         capture_html={"http_status": 200, "body_sha256":
+                                       "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594"})
+        self.assertEqual(r["selected_reader"], "wordpress-html")
+        self.assertEqual(r["emitted_count"], 26)
+        self.assertTrue(all(card["dates"]["start_label_raw"] is None
+                            and card["dates"]["end_label_raw"] is None
+                            for card in r["stage1_cards"]))
+
+    def test_wbswc_demo_vacancy_route_does_not_receive_job_opportunities_profile(self):
+        from wp_profiles import get_verified_html_profile
+        profile = get_verified_html_profile("warehousingwb.com")
+        self.assertEqual(profile["evidence"]["listing_url"],
+                         "https://warehousingwb.com/documents/job-opportunities/")
+        self.assertNotEqual(profile["evidence"]["listing_url"],
+                            "https://warehousingwb.com/vacancy/")
+
 if __name__ == "__main__": unittest.main(verbosity=2)

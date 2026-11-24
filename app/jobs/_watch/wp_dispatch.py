@@ -93,7 +93,10 @@ def read_listing(listing_url, *, authority_slug, host,
     """
     out = _out("PARTIAL", listing_url, authority_slug, host)
     if html_profile is None:
-        html_profile = get_verified_html_profile(host)
+        candidate_profile = get_verified_html_profile(host)
+        candidate_evidence = (candidate_profile or {}).get("evidence", {})
+        if candidate_profile and candidate_evidence.get("listing_url") == listing_url:
+            html_profile = candidate_profile
     if not _valid_http_url(listing_url):
         out["reason_code"] = "INVALID_LISTING_URL"
         return out

@@ -305,6 +305,61 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         self.assertFalse(result["pagination_complete"])
         self.assertEqual(result["stop_reason"], "PAGINATION_NOT_EXPOSED")
 
+
+    def test_wbswc_fixture_matches_captured_body_hash(self):
+        raw = (FIX / "wordpress" / "wbswc_job_opportunities_2026-11-25.html").read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594")
+
+    def test_wbswc_job_opportunities_table_maps_summary_date_and_pdf(self):
+        profile = {
+            "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25",
+            "table_classes": ["cf-entries"],
+            "header_aliases": {
+                "title": ["Summary"],
+                "published_date": ["Jobs"],
+                "attachment": ["Details"],
+            },
+            "single_page_terminal": True,
+            "terminal_evidence": "run-45480588442 route-03.html SHA-256 7690097a2e9aaf8755",
+        }
+        listing = "https://warehousingwb.com/documents/job-opportunities/"
+        result = discover_listing(listing, lambda url: (200, self.wbswc_html),
+                                  table_profile=profile)
+        self.assertEqual(result["state"], "ITEMS")
+        self.assertTrue(result["pagination_complete"])
+        self.assertEqual(result["pages_read"], 1)
+        self.assertEqual(len(result["items"]), 26)
+        first = result["items"][0]
+        self.assertEqual(first["title"],
+                         "Waiting List of Candidate for the post of Superintendent (contractual) 2025")
+        self.assertEqual(first["source_url"], listing)
+        self.assertEqual(first["source_fields"]["wordpress_html_table"]["published_date_display_raw"], "21.08.2025")
+        self.assertEqual(first["attachments"][0]["url"],
+                         "https://warehousingwb.com/wp-content/uploads/2025/08/Waiting-List-of-Candidate-for-the-post-of-Superintendent-contractual-2025_0001.pdf")
+        malformed_date = result["items"][2]
+        self.assertEqual(malformed_date["source_fields"]["wordpress_html_table"]["published_date_display_raw"], "29.074.2025")
+        self.assertIsNone(malformed_date["start_raw"])
+        self.assertIsNone(malformed_date["end_raw"])
+
+    def test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline(self):
+        profile = {
+            "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25",
+            "table_classes": ["cf-entries"],
+            "header_aliases": {"title": ["Summary"], "published_date": ["Jobs"], "attachment": ["Details"]},
+            "single_page_terminal": True,
+            "terminal_evidence": "captured single page with no next link",
+        }
+        listing = "https://warehousingwb.com/documents/job-opportunities/"
+        result = discover_listing(listing, lambda url: (200, self.wbswc_html), table_profile=profile)
+        cards = build_stage1_cards(result, authority_slug="warehousingwb", host="warehousingwb.com",
+                                   capture={"http_status": 200, "body_sha256":
+                                            "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594"})
+        self.assertEqual(len(cards), 26)
+        self.assertEqual(cards[0]["source_fields"]["wordpress_html_table"]["published_date_display_raw"], "21.08.2025")
+        self.assertIsNone(cards[0]["dates"]["start_label_raw"])
+        self.assertIsNone(cards[0]["dates"]["end_label_raw"])
+
     def test_table_profile_does_not_follow_an_unapproved_external_attachment_host(self):
         html = '<table><tr><th>Subject</th><th>Link</th></tr><tr><td>Official notice</td><td><a href="https://evil.example/notice.pdf">Download</a></td></tr></table><nav class="pagination"></nav>'
         profile = {

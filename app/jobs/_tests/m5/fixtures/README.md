@@ -33,3 +33,7 @@ The source capture bodies remain in `docs/m5/evidence/wordpress_host_captures/ru
 The raw capture SHA-256 is not interchangeable with the fixture-copy SHA-256. The Stage 1 parser fixture is deliberately pinned to the bytes committed under the fixture path; the original response hash remains in the capture manifest. Rows with blank attachment hrefs retain no attachment. Two WBTIDCL rows with the same title/description but different date cells are distinct source rows and must not be merged.
 
 The table reader's single-page terminal flag is permitted only in a VERIFIED per-host profile containing the exact capture path/hash in `terminal_evidence`. Without this evidence, the parser does not claim pagination completeness.
+
+| `wordpress/wbswc_job_opportunities_2026-11-25.html` | M5-FA-037 WBSWC | https://warehousingwb.com/documents/job-opportunities/ | `7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594` | Git blob `f36352e6d3fb76473c888a7e46aa24e4e85ac77f` | 27 table rows including header; 26 source records; Jobs is a published/displayed label (not application deadline); Summary is exact title; Details is the source PDF link. |
+
+The separate P4 `/vacancy/` route was captured at run-45480588442 as well. It contains apparent demonstration/test rows (e.g. "dev", "ting ting", implausible numeric values and unrelated image attachments), so it is not registered as a recruitment reader target. WBSWC Notice and Tenders routes remain separate categories.

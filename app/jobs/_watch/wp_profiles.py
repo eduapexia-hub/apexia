@@ -49,6 +49,49 @@ VERIFIED_HTML_PROFILES = {
             ),
         },
     },
+    "warehousingwb.com": {
+        "profile_state": "VERIFIED",
+        "reader_options": {
+            "table_profile": {
+                "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25",
+                "table_classes": ["cf-entries"],
+                "header_aliases": {
+                    "title": ["Summary"],
+                    "published_date": ["Jobs"],
+                    "attachment": ["Details"],
+                },
+                "single_page_terminal": True,
+                "terminal_evidence": (
+                    "docs/m5/evidence/wordpress_host_captures/run-45480588442/"
+                    "warehousingwb-com/route-03.html; SHA-256 "
+                    "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594; "
+                    "one cf-entries table with 27 rows (one header + 26 items); "
+                    "no rel=next link or pagination container"
+                ),
+            }
+        },
+        "evidence": {
+            "assignment_id": "M5-FA-037",
+            "listing_url": "https://warehousingwb.com/documents/job-opportunities/",
+            "capture_manifest": "docs/m5/evidence/wordpress_host_captures/run-45480588442/manifest.json",
+            "capture_file": "docs/m5/evidence/wordpress_host_captures/run-45480588442/warehousingwb-com/route-03.html",
+            "capture_sha256": "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594",
+            "fixture": "app/jobs/_tests/m5/fixtures/wordpress/wbswc_job_opportunities_2026-11-25.html",
+            "fixture_git_blob_sha": "f36352e6d3fb76473c888a7e46aa24e4e85ac77f",
+            "verified_test_module": "app/jobs/_tests/m5/test_wp_html.py",
+            "categories_warning": (
+                "This historical Job Opportunities list includes applications, waiting lists, "
+                "test results, selected-candidate lists and other recruitment-stage notices. "
+                "Preserve all source wording. The Jobs cell is a displayed date/status label; "
+                "it is not an application-window start or end date. Do not infer a deadline."
+            ),
+            "excluded_route_warning": (
+                "The separate /vacancy/ P4 route was captured and contains apparent demo/test entries "
+                "such as dev and ting ting, fake numeric values and unrelated image attachments. "
+                "It is not used as the recruitment reader route. Notice and Tenders remain separate."
+            ),
+        },
+    },
     "wbtidcl.com": {
         "profile_state": "VERIFIED",
         "reader_options": {
