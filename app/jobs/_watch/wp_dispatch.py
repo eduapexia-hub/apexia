@@ -11,7 +11,7 @@ from family_reader import build_cards
 from wp_rest import read_collection, resolve_attachment_relations
 from wp_html import discover_listing
 
-HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers"}
+HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers", "table_profile"}
 
 
 def _same_origin(a, b):
@@ -61,6 +61,17 @@ def _profile_html(profile):
             return None, "HTML_PROFILE_OPTIONS_INVALID"
     if "item_tag" in options and not isinstance(options["item_tag"], str):
         return None, "HTML_PROFILE_OPTIONS_INVALID"
+    if "table_profile" in options:
+        table = options["table_profile"]
+        if not isinstance(table, dict):
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        aliases = table.get("header_aliases")
+        if not isinstance(aliases, dict) or not isinstance(aliases.get("title"), (list, tuple)):
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if table.get("single_page_terminal") is True and not (
+            isinstance(table.get("terminal_evidence"), str) and table["terminal_evidence"].strip()
+        ):
+            return None, "HTML_PROFILE_TERMINAL_EVIDENCE_MISSING"
     return deepcopy(options), None
 
 

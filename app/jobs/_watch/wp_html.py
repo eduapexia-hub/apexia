@@ -140,14 +140,295 @@ def _first(nodes):
     return nodes[0] if nodes else None
 
 
+
+def _table_header_key(value):
+    """Normalise a visible table header for exact, configured alias matching."""
+    return re.sub(r"[^a-z0-9]+", " ", _norm(value).lower()).strip()
+
+
+def _table_cell_nodes(row):
+    """Direct table cells only; tolerates malformed HTML nesting of later TR nodes."""
+    return [child for child in row.children
+            if isinstance(child, _Node) and child.tag in ("td", "th")]
+
+
+def _strict_dmy(raw):
+    raw = _norm(raw)
+    match = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", raw)
+    if not match:
+        return None
+    import datetime
+    day, month, year = (int(value) for value in match.groups())
+    try:
+        return datetime.date(year, month, day).isoformat()
+    except ValueError:
+        return None
+
+
+def _read_table_listing(html_text, listing_url, profile, empty_markers):
+    """Parse an evidence-backed WordPress table profile using literal header aliases."""
+    result = {
+        "schema": SCHEMA, "listing_url": listing_url, "state": "UNRECOGNISED",
+        "reason": "", "items": [], "row_errors": [], "duplicates": 0,
+        "pagination_observed": False, "next_url": None, "pagination_complete": False,
+        "pagination_method": "unverified",
+    }
+    aliases = profile.get("header_aliases")
+    if not isinstance(aliases, dict) or not isinstance(aliases.get("title"), (list, tuple)):
+        result.update(state="PARTIAL", reason="table profile must map a title header")
+        return result
+    allowed_fields = {"title", "description", "published_date", "start_date",
+                      "end_date", "attachment", "detail"}
+    if set(aliases) - allowed_fields:
+        result.update(state="PARTIAL", reason="table profile contains an unsupported field")
+        return result
+    alias_map = {}
+    for field, values in aliases.items():
+        if not isinstance(values, (list, tuple)) or not values or not all(isinstance(v, str) for v in values):
+            result.update(state="PARTIAL", reason=f"invalid aliases for {field}")
+            return result
+        alias_map[field] = {_table_header_key(v) for v in values}
+
+    parser = _TreeParser()
+    parser.feed(html_text or "")
+    parser.close()
+    root = parser.root
+    page_text = _norm(_text(root))
+    next_url, pagination_observed = _next_page(root, listing_url)
+    result["pagination_observed"] = pagination_observed
+    result["next_url"] = next_url
+    off_origin_next = bool(next_url and not _same_origin(next_url, listing_url))
+    if off_origin_next:
+        result["next_url"] = None
+
+    required_fields = profile.get("required_fields", ["title"])
+    if not isinstance(required_fields, (list, tuple)) or not all(field in aliases for field in required_fields):
+        result.update(state="PARTIAL", reason="table profile required_fields are invalid")
+        return result
+
+    table_classes = set(profile.get("table_classes", []))
+    tables = [node for node in _walk(root) if node.tag == "table"]
+    selected = None
+    selected_header = None
+    selected_map = None
+    selected_rows = None
+    header_row_index = None
+
+    for table in tables:
+        if table_classes and not (_classes(table) & table_classes):
+            continue
+        rows = [node for node in _walk(table) if node.tag == "tr"]
+        for row_index, row in enumerate(rows):
+            cells = _table_cell_nodes(row)
+            if not cells:
+                continue
+            headers = [_norm(_text(cell)) for cell in cells]
+            mapped = {}
+            for cell_index, header in enumerate(headers):
+                key = _table_header_key(header)
+                for field, choices in alias_map.items():
+                    if key in choices and field not in mapped:
+                        mapped[field] = cell_index
+            if all(field in mapped for field in required_fields):
+                selected = table
+                selected_header = headers
+                selected_map = mapped
+                selected_rows = rows
+                header_row_index = row_index
+                break
+        if selected is not None:
+            break
+
+    if selected is None:
+        if any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):
+            result.update(state="EMPTY", reason="configured explicit empty-state marker found",
+                          content_state="EMPTY")
+            if (not pagination_observed and profile.get("single_page_terminal") is True
+                    and profile.get("terminal_evidence")):
+                result["pagination_observed"] = True
+                result["pagination_method"] = "profile-verified-single-page"
+            result["pagination_complete"] = bool(result["pagination_observed"] and not next_url and not off_origin_next)
+        else:
+            result.update(state="UNRECOGNISED",
+                          reason="no table matched the configured header aliases and table classes",
+                          content_state="UNRECOGNISED")
+        if next_url or off_origin_next:
+            result.update(state="PARTIAL", reason="next-page link requires traversal")
+        return result
+
+    table_rows = []
+    for row_index, row in enumerate(selected_rows):
+        if row_index <= header_row_index:
+            continue
+        cells = _table_cell_nodes(row)
+        if cells:
+            table_rows.append((row_index, cells))
+
+    seen = set()
+    for source_row_number, cells in table_rows:
+        if len(cells) != len(selected_header):
+            result["row_errors"].append({
+                "row": source_row_number, "reason": "TABLE_CELL_COUNT_MISMATCH",
+                "expected_cells": len(selected_header), "actual_cells": len(cells),
+                "text": " | ".join(_norm(_text(cell)) for cell in cells)[:500],
+            })
+            continue
+
+        def value(field):
+            index = selected_map.get(field)
+            return _norm(_text(cells[index])) if index is not None else ""
+
+        title = value("title")
+        if not title:
+            result["row_errors"].append({
+                "row": source_row_number, "reason": "TABLE_ROW_TITLE_MISSING",
+                "text": " | ".join(_norm(_text(cell)) for cell in cells)[:500],
+            })
+            continue
+
+        description = value("description")
+        published_raw = value("published_date")
+        start_raw = value("start_date") or None
+        end_raw = value("end_date") or None
+        start_iso = _strict_dmy(start_raw) if start_raw else None
+        end_iso = _strict_dmy(end_raw) if end_raw else None
+        limitations = []
+        if start_raw and start_iso is None:
+            limitations.append("start date retained verbatim; strict dd/mm/yyyy parse did not succeed")
+        if end_raw and end_iso is None:
+            limitations.append("end date retained verbatim; strict dd/mm/yyyy parse did not succeed")
+        if start_iso and end_iso and start_iso > end_iso:
+            start_iso = None
+            end_iso = None
+            limitations.append("start/end order conflicts in source; both raw labels retained and ISO values left null")
+
+        attachments = []
+        link_cells = []
+        attachment_index = selected_map.get("attachment")
+        detail_index = selected_map.get("detail")
+        if attachment_index is not None:
+            link_cells.append(cells[attachment_index])
+        if detail_index is not None and detail_index != attachment_index:
+            link_cells.append(cells[detail_index])
+
+        source_url = listing_url
+        seen_attachment_urls = set()
+        rejected_links = []
+        for cell in link_cells:
+            for link in _walk(cell):
+                if link.tag != "a":
+                    continue
+                href = (link.attrs.get("href") or "").strip()
+                if not href:
+                    if _norm(_text(link)):
+                        limitations.append("source row contains a link label with an empty href")
+                    continue
+                absolute = urljoin(listing_url, href)
+                if not _same_origin(absolute, listing_url):
+                    rejected_links.append(absolute)
+                    continue
+                if _is_file_url(absolute) or "download" in link.attrs:
+                    if absolute not in seen_attachment_urls:
+                        seen_attachment_urls.add(absolute)
+                        attachments.append({
+                            "url": absolute, "label": _norm(_text(link)),
+                            "source": "wordpress-table-link",
+                        })
+                elif source_url == listing_url:
+                    source_url = absolute
+
+        if rejected_links:
+            limitations.append("off-origin row link(s) were not followed or attached")
+        key = (source_url, title)
+        if key in seen:
+            result["duplicates"] += 1
+            continue
+        seen.add(key)
+
+        raw_values = {header: _norm(_text(cells[index]))
+                      for index, header in enumerate(selected_header)}
+        source_fields = {
+            "wordpress_html_table": {
+                "table_attributes": dict(selected.attrs),
+                "header_cells": selected_header,
+                "column_map": dict(selected_map),
+                "source_row_index": source_row_number,
+                "raw_cell_values": raw_values,
+                "published_date_display_raw": published_raw or None,
+                "table_profile_id": profile.get("profile_id"),
+            }
+        }
+        result["items"].append({
+            "title": title,
+            "title_source": "html-table:" + str(selected_map.get("title")),
+            "description": description,
+            "start_raw": start_raw,
+            "start_date": start_iso,
+            "end_raw": end_raw,
+            "end_date": end_iso,
+            "source_url": source_url,
+            "listing_url": listing_url,
+            "attachments": attachments,
+            "source_fields": source_fields,
+            "limitations": limitations,
+        })
+
+    if result["row_errors"]:
+        result.update(state="PARTIAL", reason=f"{len(result['row_errors'])} table row(s) could not be read",
+                      content_state="PARTIAL")
+    elif result["items"]:
+        result.update(state="ITEMS", reason=f"{len(result['items'])} table row(s) read",
+                      content_state="ITEMS")
+    elif profile.get("header_only_empty") is True:
+        result.update(state="EMPTY", reason="configured header-only empty table",
+                      content_state="EMPTY")
+    elif any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):
+        result.update(state="EMPTY", reason="configured explicit empty-state marker found",
+                      content_state="EMPTY")
+    else:
+        result.update(state="UNRECOGNISED", reason="table found but contained no readable item rows",
+                      content_state="UNRECOGNISED")
+
+    if not result["pagination_observed"] and profile.get("single_page_terminal") is True:
+        # This flag is only usable via a VERIFIED per-host profile. Its evidence path/hash
+        # is recorded by the profile registry and is repeated in the terminal_evidence field.
+        if isinstance(profile.get("terminal_evidence"), str) and profile["terminal_evidence"].strip():
+            result["pagination_observed"] = True
+            result["pagination_method"] = "profile-verified-single-page"
+    elif result["pagination_observed"]:
+        result["pagination_method"] = "pagination-container" if not next_url else "source-next-link"
+
+    if off_origin_next:
+        result.update(state="PARTIAL", reason="next-page link leaves the listing origin; foreign link not followed")
+    elif next_url:
+        result.update(state="PARTIAL", reason="next page advertised; traversal required")
+    elif result["state"] in ("ITEMS", "EMPTY") and not result["pagination_observed"]:
+        result["reason"] += "; terminal pagination evidence absent"
+
+    result["pagination_complete"] = bool(
+        result["pagination_observed"] and not next_url and not off_origin_next
+        and result["state"] in ("ITEMS", "EMPTY")
+    )
+    return result
+
+
 def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
                  title_classes=(), excerpt_classes=(),
-                 empty_markers=("no posts found", "no notices found", "no results found")):
+                 empty_markers=("no posts found", "no notices found", "no results found"),
+                 table_profile=None):
     """Parse one captured WordPress HTML page using an evidenced item profile.
 
     item_tag/item_classes, title_classes and excerpt_classes may be set per host after
     inspection of the actual HTML. Unknown page shapes never become EMPTY.
     """
+    if table_profile is not None:
+        if not isinstance(table_profile, dict):
+            return {"schema": SCHEMA, "listing_url": listing_url, "state": "PARTIAL",
+                    "reason": "table_profile must be an object", "items": [], "row_errors": [],
+                    "duplicates": 0, "pagination_observed": False, "next_url": None,
+                    "pagination_complete": False}
+        return _read_table_listing(html_text, listing_url, table_profile, empty_markers)
+
     parser = _TreeParser()
     parser.feed(html_text or "")
     parser.close()
