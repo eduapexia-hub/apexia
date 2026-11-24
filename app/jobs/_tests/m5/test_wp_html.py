@@ -326,8 +326,8 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         listing = "https://warehousingwb.com/documents/job-opportunities/"
         result = discover_listing(listing, lambda url: (200, self.wbswc_html),
                                   table_profile=profile)
-        self.assertEqual(result["state"], "ITEMS")
-        self.assertTrue(result["pagination_complete"])
+        self.assertEqual(result["state"], "ITEMS", result)
+        self.assertTrue(result["pagination_complete"], result)
         self.assertEqual(result["pages_read"], 1)
         self.assertEqual(len(result["items"]), 26)
         first = result["items"][0]
