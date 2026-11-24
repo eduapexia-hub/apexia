@@ -165,6 +165,18 @@ def _strict_dmy(raw):
         return None
 
 
+def origin_key_for_table(value):
+    try:
+        parsed = urlsplit(value)
+        scheme = parsed.scheme.lower()
+        if scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None or parsed.password is not None:
+            return None
+        port = parsed.port or (443 if scheme == "https" else 80)
+        return (scheme, parsed.hostname.lower(), port)
+    except (TypeError, ValueError):
+        return None
+
+
 def _read_table_listing(html_text, listing_url, profile, empty_markers):
     """Parse an evidence-backed WordPress table profile using literal header aliases."""
     result = {
@@ -207,6 +219,10 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
         return result
 
     table_classes = set(profile.get("table_classes", []))
+    approved_link_origins = set(profile.get("allowed_link_origins", []))
+    if not all(isinstance(origin, str) and origin_key_for_table(origin) for origin in approved_link_origins):
+        result.update(state="PARTIAL", reason="table profile allowed_link_origins contains an invalid origin")
+        return result
     tables = [node for node in _walk(root) if node.tag == "table"]
     selected = None
     selected_header = None
@@ -324,7 +340,11 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
                         limitations.append("source row contains a link label with an empty href")
                     continue
                 absolute = urljoin(listing_url, href)
-                if not _same_origin(absolute, listing_url):
+                link_origin = origin_key_for_table(absolute)
+                listing_origin = origin_key_for_table(listing_url)
+                approved = (link_origin == listing_origin or
+                            link_origin in {origin_key_for_table(value) for value in approved_link_origins})
+                if not approved:
                     rejected_links.append(absolute)
                     continue
                 if _is_file_url(absolute) or "download" in link.attrs:
@@ -355,6 +375,7 @@ def _read_table_listing(html_text, listing_url, profile, empty_markers):
                 "source_row_index": source_row_number,
                 "raw_cell_values": raw_values,
                 "published_date_display_raw": published_raw or None,
+                "allowed_link_origins": sorted(approved_link_origins),
                 "table_profile_id": profile.get("profile_id"),
             }
         }

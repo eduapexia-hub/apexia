@@ -72,6 +72,12 @@ def _profile_html(profile):
             isinstance(table.get("terminal_evidence"), str) and table["terminal_evidence"].strip()
         ):
             return None, "HTML_PROFILE_TERMINAL_EVIDENCE_MISSING"
+        if "table_classes" in table and not isinstance(table["table_classes"], (list, tuple, set)):
+            return None, "HTML_PROFILE_OPTIONS_INVALID"
+        if "allowed_link_origins" in table:
+            origins = table["allowed_link_origins"]
+            if not isinstance(origins, (list, tuple, set)) or not all(isinstance(x, str) for x in origins):
+                return None, "HTML_PROFILE_OPTIONS_INVALID"
     return deepcopy(options), None
 
 
