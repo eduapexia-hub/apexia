@@ -128,6 +128,9 @@ def build_stage1(item, *, authority_slug, host, source_url, listing_url, capture
         ],
         "capture": capture,
         "limitations": list(item.get("limitations", [])),
+        # Preserve reader-native source data under the same Stage 1 checksum.
+        # WordPress publication timestamps are not application start/end dates.
+        "source_fields": copy.deepcopy(item.get("source_fields", {})),
     }
     card["card_sha256"] = sha256_text(canonical_json(_card_body(card)))
     return card

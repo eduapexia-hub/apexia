@@ -1,9 +1,10 @@
 """Offline WP REST reader tests. No network or third-party dependencies."""
-import json, pathlib, sys, types, unittest
+import json, pathlib, sys, unittest
 from urllib.parse import parse_qs, urlsplit
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from wp_rest import discover_rest_root, inspect_api_root, discover_public_types, read_collection, build_stage1_cards
+from contract import verify_stage1, build_stage2
 API = "https://example.gov.in/wp-json/"
 LISTING = "https://example.gov.in/notices/"
 def resp(status=200, headers=None, data=None, raw=None):
@@ -81,17 +82,36 @@ class CollectionTests(unittest.TestCase):
         b = read_collection(API, "posts", lambda u: resp(data={"error": "bad shape"}))
         self.assertEqual((a["state"], a["stop_reason"]), ("PARTIAL", "REST_RESTRICTED"))
         self.assertEqual(b["stop_reason"], "MALFORMED_COLLECTION")
-    def test_stage1_adapter_uses_shared_contract_and_rejects_partial(self):
-        calls = []
-        fake = types.ModuleType("contract")
-        def build(item, **kwargs): calls.append((item, kwargs)); return {"title": item["title"], **kwargs}
-        fake.build_stage1 = build
-        from unittest.mock import patch
-        with patch.dict(sys.modules, {"contract": fake}):
-            result = {"state": "ITEMS", "listing_url": LISTING, "items": [{"title": "Exact title", "source_url": "https://example.gov.in/n/1/", "attachments": []}]}
-            cards = build_stage1_cards(result, authority_slug="ex", host="example.gov.in", capture={"sha256": "abc"})
-        self.assertEqual(cards[0]["title"], "Exact title")
-        self.assertEqual(calls[0][1]["source_url"], "https://example.gov.in/n/1/")
-        self.assertEqual(build_stage1_cards({"state": "PARTIAL", "items": []}, authority_slug="x", host="x.gov.in", capture={}), [])
+    def test_stage1_adapter_preserves_raw_wordpress_record_and_uses_real_contract(self):
+        raw_post = {
+            "id": 1, "type": "job_notice", "slug": "clerk-recruitment",
+            "title": {"rendered": "Recruitment <b>Notice</b>"},
+            "excerpt": {"rendered": "Apply <em>online</em>"},
+            "content": {"rendered": "<p>Full source notice body</p>"},
+            "date": "2026-11-20T10:00:00", "date_gmt": "2026-11-20T04:30:00",
+            "modified": "2026-11-21T11:00:00", "link": "https://example.gov.in/notices/1/",
+            "_links": {"self": [{"href": "https://example.gov.in/wp-json/wp/v2/job_notice/1"}]}
+        }
+        result = read_collection(
+            API, "job_notice",
+            lambda _url: resp(headers={"X-WP-Total": "1", "X-WP-TotalPages": "1"}, data=[raw_post]),
+            listing_url=LISTING)
+        self.assertEqual(result["state"], "ITEMS")
+        self.assertEqual(result["items"][0]["source_fields"]["wordpress_post"]["content"]["rendered"],
+                         "<p>Full source notice body</p>")
+        cards = build_stage1_cards(result, authority_slug="ex", host="example.gov.in",
+                                   capture={"sha256": "abc", "http_status": 200})
+        card = cards[0]
+        self.assertTrue(verify_stage1(card))
+        self.assertEqual(card["title"], "Recruitment Notice")
+        self.assertEqual(card["source_fields"]["wordpress_post"]["date"], "2026-11-20T10:00:00")
+        self.assertEqual(card["source_fields"]["wordpress_post"]["modified"], "2026-11-21T11:00:00")
+        self.assertIsNone(card["dates"]["start_label_raw"])
+        self.assertIsNone(card["dates"]["end_label_raw"])
+        self.assertEqual(build_stage2(card)["kind"], "application")
+        raw_post["date"] = "mutated-after-card-build"
+        self.assertEqual(card["source_fields"]["wordpress_post"]["date"], "2026-11-20T10:00:00")
+        self.assertEqual(build_stage1_cards({"state": "PARTIAL", "items": []},
+                                             authority_slug="x", host="x.gov.in", capture={}), [])
 
 if __name__ == "__main__": unittest.main(verbosity=2)

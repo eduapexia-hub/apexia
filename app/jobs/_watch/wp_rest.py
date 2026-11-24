@@ -152,8 +152,12 @@ def _post(post, api_root, listing_url, rest_base):
             "description": _text(str(excerpt.get("rendered", ""))), "description_html": excerpt.get("rendered"),
             "content_html": content.get("rendered"), "date_raw": post.get("date"),
             "date_gmt_raw": post.get("date_gmt"), "modified_raw": post.get("modified"),
+            "title_source": "wp-json:title.rendered",
             "source_url": str(post.get("link") or guid.get("rendered") or ""),
-            "listing_url": listing_url, "attachments": _attachments(post, api_root), "_source_id": post.get("id")}
+            "listing_url": listing_url, "attachments": _attachments(post, api_root), "_source_id": post.get("id"),
+            # Retain the original JSON record. date/date_gmt are publication timestamps,
+            # not notice application dates.
+            "source_fields": {"wordpress_post": post}}
 
 
 def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=100, max_pages=100):
