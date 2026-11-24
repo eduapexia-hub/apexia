@@ -192,6 +192,7 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         wordpress_fixtures = FIX / "wordpress"
         cls.scert_html = (wordpress_fixtures / "scertwb_notifications_2026-11-25.html").read_text(encoding="utf-8")
         cls.wbtidcl_html = (wordpress_fixtures / "wbtidcl_careers_2026-11-25.html").read_text(encoding="utf-8")
+        cls.wbswc_html = (wordpress_fixtures / "wbswc_job_opportunities_2026-11-25.html").read_text(encoding="utf-8")
 
     def test_scert_fixture_is_exact_captured_source_bytes(self):
         raw = (FIX / "wordpress" / "scertwb_notifications_2026-11-25.html").read_bytes()
