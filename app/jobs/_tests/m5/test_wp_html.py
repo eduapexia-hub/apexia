@@ -291,7 +291,7 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         self.assertIsNone(second["end_date"])
         self.assertIn("start/end order conflicts", second["limitations"][0])
         self.assertEqual(second["attachments"], [])
-        self.assertIn("empty href", second["limitations"][0])
+        self.assertTrue(any("empty href" in note for note in second["limitations"]))
 
     def test_table_page_without_terminal_evidence_stays_incomplete(self):
         profile = {
