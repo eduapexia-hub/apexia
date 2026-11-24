@@ -52,7 +52,8 @@ class _TableParser(HTMLParser):
                 t["row"] = []
             t["cell"] = {"text": [], "th": tag == "th", "links": []}
         elif tag == "a" and t["cell"] is not None:
-            t["cell"]["links"].append(a.get("href", "") or "")
+            t["link"] = {"href": (a.get("href", "") or ""), "text": []}
+            t["cell"]["links"].append(t["link"])
         elif tag == "caption":
             t["in_caption"] = True
 
@@ -60,7 +61,9 @@ class _TableParser(HTMLParser):
         if not self._stack:
             return
         t = self._stack[-1]
-        if tag in ("td", "th") and t["cell"] is not None:
+        if tag == "a":
+            t["link"] = None
+        elif tag in ("td", "th") and t["cell"] is not None:
             if t["row"] is None:
                 t["row"] = []
             t["row"].append(t["cell"])
@@ -81,6 +84,8 @@ class _TableParser(HTMLParser):
         t = self._stack[-1]
         if t["cell"] is not None:
             t["cell"]["text"].append(data)
+            if t.get("link") is not None:
+                t["link"]["text"].append(data)
         elif t["in_caption"]:
             t["caption"] += data
 
@@ -100,21 +105,8 @@ def _parse_date(raw):
         return None
 
 
-def classify_kind(title):
-    """Return {'kind': ..., 'rule': ...}. Rules are ordered; the first match wins."""
-    t = (title or "").lower()
-    rules = [
-        ("cancellation", r"\bcancel", "title contains 'cancel'"),
-        ("corrigendum", r"corrigend|amendment|\bmodification|\brevised\b|\baddendum", "title contains a correction word"),
-        ("admit_card", r"admit\s*card|call\s*letter|hall\s*ticket", "title names an admit card or call letter"),
-        ("result", r"\bresults?\b|merit\s*list", "title names a result or merit list"),
-        ("panel", r"\bpann?el\b", "title names a panel (including the misspelling 'Pannel' seen in a live district listing)"),
-        ("application", r"advertis|recruitment|applications?\s+(?:are\s+)?invited|\bvacanc", "title names an advertisement, recruitment or vacancy"),
-    ]
-    for kind, pattern, why in rules:
-        if re.search(pattern, t):
-            return {"kind": kind, "rule": why}
-    return {"kind": "unclassified", "rule": "no rule matched"}
+# Single rule set lives in contract.py (shared with Stage 2). Re-exported here for existing callers.
+from contract import classify_kind  # noqa: E402  (import after module docstring; path set by the test/runner)
 
 
 def read_listing(html, listing_url):
@@ -155,7 +147,12 @@ def read_listing(html, listing_url):
             result["row_errors"].append({"row": idx, "cells": len(row), "text": " | ".join(_cell_text(c) for c in row)[:300]})
             continue
         title, desc, start_raw, end_raw, file_cell = (_cell_text(row[0]), _cell_text(row[1]), _cell_text(row[2]), _cell_text(row[3]), row[4])
-        attach = next((urljoin(listing_url, h) for h in file_cell["links"] if h.strip()), None)
+        # Every attachment link in the File cell is kept, with its raw label and resolved URL (directive §6).
+        atts = []
+        for lk in file_cell["links"]:
+            if not lk["href"].strip():
+                continue
+            atts.append({"url": urljoin(listing_url, lk["href"].strip()), "label": _norm("".join(lk["text"]))})
         item = {
             "title": title,
             "description": desc,
@@ -163,7 +160,8 @@ def read_listing(html, listing_url):
             "start_raw": start_raw,
             "end_date": _parse_date(end_raw),
             "end_raw": end_raw,
-            "attachment_url": attach,
+            "attachment_url": atts[0]["url"] if atts else None,
+            "attachments": atts,
             "source_url": listing_url,
             "kind": classify_kind(title),
         }
