@@ -391,7 +391,7 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
                 "https://www.calcuttatramways.com/wp-content/uploads/2019/02/Application_Form_Contractual_Bus_Driver.pdf",
             ],
         )
-        self.assertIn("no publication date", item["limitations"][0])
+        self.assertIn("does not display a publication date", item["limitations"][0])
 
     def test_table_profile_does_not_follow_an_unapproved_external_attachment_host(self):
         html = '<table><tr><th>Subject</th><th>Link</th></tr><tr><td>Official notice</td><td><a href="https://evil.example/notice.pdf">Download</a></td></tr></table><nav class="pagination"></nav>'
