@@ -50,6 +50,10 @@ def build_cards(result, *, authority_slug, host, capture, origin="corpus",
     if result.get("pagination_complete") is not True:
         out["reason_code"] = "PAGINATION_NOT_COMPLETE"
         return out
+    if any(isinstance(item, dict) and item.get("attachment_relations") for item in (result.get("items") or [])):
+        if result.get("attachment_resolution_complete") is not True:
+            out["reason_code"] = "ATTACHMENT_RELATIONS_NOT_RESOLVED"
+            return out
     if not _absolute_http_url(listing_url):
         out["reason_code"] = "INVALID_LISTING_URL"
         return out

@@ -132,4 +132,22 @@ class DispatcherTests(unittest.TestCase):
         self.assertEqual(r["selected_reader"], "wordpress-html")
         self.assertEqual(r["reason_code"], "HTML_FALLBACK_COMPLETE")
 
+
+    def test_rest_media_relations_resolve_before_stage1_cards_emitted(self):
+        post = dict(POST, _links={"wp:attachment": [{"href": API + "wp/v2/media?parent=1"}]})
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if "media?parent=1" in url:
+                return rest_response(headers={"X-WP-TotalPages": "1"}, data=[
+                    {"id": 101, "source_url": "https://cdn.example.gov.in/files/notice.pdf",
+                     "title": {"rendered": "Official attachment"}}])
+            return rest_response(headers={"X-WP-Total": "1", "X-WP-TotalPages": "1"}, data=[post])
+        r = read_listing(LISTING, authority_slug="ex", host="example.gov.in",
+                         rest_profile=REST_PROFILE, fetch_rest=fetch, capture_rest=CAPTURE)
+        self.assertEqual(r["selected_reader"], "wordpress-rest")
+        self.assertEqual(r["emitted_count"], 1)
+        self.assertEqual(r["stage1_cards"][0]["attachments"][0]["url"],
+                         "https://cdn.example.gov.in/files/notice.pdf")
+
 if __name__ == "__main__": unittest.main(verbosity=2)

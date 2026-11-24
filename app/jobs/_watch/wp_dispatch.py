@@ -8,7 +8,7 @@ from copy import deepcopy
 from urllib.parse import urlsplit
 
 from family_reader import build_cards
-from wp_rest import read_collection
+from wp_rest import read_collection, resolve_attachment_relations
 from wp_html import discover_listing
 
 HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers"}
@@ -101,6 +101,8 @@ def read_listing(listing_url, *, authority_slug, host,
                 rest_result = read_collection(
                     rest_profile["api_root"], rest_profile["rest_base"], fetch_rest,
                     listing_url=listing_url, max_pages=max_pages)
+                if rest_result.get("attachment_resolution_complete") is False:
+                    rest_result = resolve_attachment_relations(rest_result, fetch_rest)
             except Exception as exc:
                 rest_result = {"state": "PARTIAL", "pagination_complete": False,
                                "items": [], "stop_reason": "READER_EXCEPTION",

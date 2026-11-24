@@ -130,4 +130,20 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(build_stage1_cards({"state": "PARTIAL", "items": []},
                                              authority_slug="x", host="x.gov.in", capture={}), [])
 
+
+    def test_media_relation_pagination_without_terminal_evidence_is_partial(self):
+        raw = [{"id": 8, "title": {"rendered": "Notice"}, "link": "https://example.gov.in/n/8/",
+                "_links": {"wp:attachment": [{"href": API + "wp/v2/media?parent=8"}]}}]
+        result = read_collection(API, "posts",
+            lambda u: resp(headers={"X-WP-TotalPages": "1"}, data=raw), listing_url=LISTING)
+        calls = []
+        resolved = __import__("wp_rest").resolve_attachment_relations(
+            result, lambda u: (calls.append(u) or resp(headers={"X-WP-TotalPages": "2"},
+                    data=[{"id": 80, "source_url": "https://cdn.example.gov.in/a.pdf"}])))
+        self.assertEqual(calls, [API + "wp/v2/media?parent=8"])
+        self.assertFalse(resolved["attachment_resolution_complete"])
+        self.assertEqual(resolved["state"], "PARTIAL")
+        self.assertEqual(resolved["attachment_resolution_errors"][0]["reason_code"],
+                         "MEDIA_PAGINATION_INCOMPLETE")
+
 if __name__ == "__main__": unittest.main(verbosity=2)

@@ -1,6 +1,7 @@
 """Offline-testable WordPress REST reader. Network I/O is injected by the caller.
 No retries, persistence, scheduling, URL guessing or publication occur here.
 """
+import copy
 import html
 import json
 import re
@@ -120,6 +121,7 @@ def _same_origin(url, base):
 
 
 def _attachments(post, api_root):
+    """Extract actual file links embedded in the rendered post body only."""
     found, seen = [], set()
     content = post.get("content") if isinstance(post.get("content"), dict) else {}
     for m in ANCHOR_RE.finditer(content.get("rendered", "") or ""):
@@ -128,19 +130,187 @@ def _attachments(post, api_root):
             continue
         url = urljoin(api_root, html.unescape(href))
         path = urlsplit(url).path.lower()
-        if (path.endswith(FILE_EXT) or "/wp-content/uploads/" in path) and url not in seen:
+        if _absolute_http_url(url) and (path.endswith(FILE_EXT) or "/wp-content/uploads/" in path) and url not in seen:
             seen.add(url)
             found.append({"url": url, "label": _text(m.group(2)), "source": "content-link"})
+    return found
+
+
+def _attachment_relations(post, api_root):
+    """Retain exact wp:attachment relation endpoints separately from downloadable files."""
     links = post.get("_links") if isinstance(post.get("_links"), dict) else {}
     rel = links.get("wp:attachment", [])
-    for item in ([rel] if isinstance(rel, dict) else rel if isinstance(rel, list) else []):
+    relations, seen = [], set()
+    values = [rel] if isinstance(rel, dict) else rel if isinstance(rel, list) else []
+    for item in values:
         if isinstance(item, dict) and item.get("href"):
             url = urljoin(api_root, str(item["href"]))
             if url not in seen:
                 seen.add(url)
-                found.append({"url": url, "label": "WordPress attachment relation", "source": "wp:attachment"})
-    return found
+                relations.append({"url": url, "rel": "wp:attachment"})
+    return relations
 
+
+def _absolute_http_url(value):
+    try:
+        parsed = urlsplit(value or "")
+        return parsed.scheme.lower() in ("http", "https") and bool(parsed.hostname)
+    except (TypeError, ValueError):
+        return False
+
+
+def _resolve_one_media_relation(relation_url, api_root, fetch, *, max_pages=100):
+    """Resolve one exact WordPress media relation, retaining every page outcome."""
+    pages, records, seen_urls = [], [], set()
+    current = relation_url
+    expected_pages = None
+    saw_next = False
+    for _ in range(max(1, min(int(max_pages), 200))):
+        if current in seen_urls:
+            return {"state": "PARTIAL", "reason_code": "MEDIA_PAGINATION_LOOP",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        if not _same_origin(current, api_root):
+            return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_CROSS_ORIGIN",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        seen_urls.add(current)
+        try:
+            status, headers, body = fetch(current)
+        except Exception as exc:
+            pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR",
+                          "reason": type(exc).__name__})
+            return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_FETCH_ERROR",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        headers = _headers(headers)
+        data, error, reason = _decode(status, body)
+        if error:
+            pages.append({"url": current, "http_status": status, "state": error, "reason": reason})
+            return {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_HTTP_OR_JSON_ERROR",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        is_single = isinstance(data, dict) and "source_url" in data
+        if is_single:
+            batch = [data]
+        elif isinstance(data, list):
+            batch = data
+        else:
+            pages.append({"url": current, "http_status": status, "state": "MALFORMED_MEDIA_RESPONSE"})
+            return {"state": "PARTIAL", "reason_code": "MALFORMED_MEDIA_RESPONSE",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        malformed = 0
+        for raw in batch:
+            if not isinstance(raw, dict) or not _absolute_http_url(raw.get("source_url")):
+                malformed += 1
+                continue
+            records.append(raw)
+        pages.append({"url": current, "http_status": status,
+                      "state": "ITEMS" if batch else "EMPTY", "records": len(batch),
+                      "valid_records": len(batch) - malformed,
+                      "x_wp_totalpages": headers.get("x-wp-totalpages")})
+        if malformed:
+            return {"state": "PARTIAL", "reason_code": "MEDIA_RECORD_MISSING_SOURCE_URL",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        if is_single:
+            return {"state": "RESOLVED", "reason_code": "MEDIA_OBJECT_RESOLVED",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        if not batch:
+            return {"state": "RESOLVED", "reason_code": "MEDIA_RELATION_EMPTY",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        next_url = _links(headers.get("link", "")).get("next")
+        if next_url:
+            saw_next = True
+            current = urljoin(current, next_url)
+            continue
+        raw_total_pages = headers.get("x-wp-totalpages")
+        if raw_total_pages is not None:
+            try:
+                expected_pages = int(raw_total_pages)
+            except ValueError:
+                return {"state": "PARTIAL", "reason_code": "MEDIA_TOTAL_PAGES_INVALID",
+                        "relation_url": relation_url, "pages": pages, "records": records}
+            match = re.search(r"[?&]page=(\d+)", current)
+            page_num = int(match.group(1)) if match else len(pages)
+            if expected_pages < 0 or page_num < expected_pages:
+                return {"state": "PARTIAL", "reason_code": "MEDIA_PAGINATION_INCOMPLETE",
+                        "relation_url": relation_url, "pages": pages, "records": records}
+            if page_num > expected_pages:
+                return {"state": "PARTIAL", "reason_code": "MEDIA_PAGE_EXCEEDS_TOTAL",
+                        "relation_url": relation_url, "pages": pages, "records": records}
+            return {"state": "RESOLVED", "reason_code": "MEDIA_TOTAL_PAGES_REACHED",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        if saw_next:
+            return {"state": "RESOLVED", "reason_code": "MEDIA_REL_NEXT_CHAIN_EXHAUSTED",
+                    "relation_url": relation_url, "pages": pages, "records": records}
+        return {"state": "PARTIAL", "reason_code": "MEDIA_PAGINATION_UNVERIFIED",
+                "relation_url": relation_url, "pages": pages, "records": records}
+    return {"state": "PARTIAL", "reason_code": "MEDIA_PAGE_BOUND_REACHED",
+            "relation_url": relation_url, "pages": pages, "records": records}
+
+
+def resolve_attachment_relations(result, fetch, *, max_pages=100):
+    """Resolve source-advertised WordPress media relations into actual source_url files.
+
+    Returns a deep copy of the result. Relation APIs are never exposed as downloadable
+    attachments. Any unresolved relation keeps the reader result PARTIAL.
+    """
+    resolved = copy.deepcopy(result)
+    if not isinstance(resolved, dict) or not isinstance(resolved.get("items"), list):
+        return {"state": "PARTIAL", "pagination_complete": False, "items": [],
+                "stop_reason": "INVALID_READER_RESULT",
+                "attachment_resolution_complete": False}
+    api_root = resolved.get("api_root")
+    errors, cache, duplicate_files = [], {}, 0
+    all_complete = True
+    for item_index, item in enumerate(resolved["items"]):
+        if not isinstance(item, dict):
+            errors.append({"item_index": item_index, "reason_code": "INVALID_POST_ITEM"})
+            all_complete = False
+            continue
+        relations = item.get("attachment_relations", [])
+        relation_results = []
+        urls = {a.get("url") for a in item.get("attachments", [])
+                if isinstance(a, dict) and isinstance(a.get("url"), str)}
+        if not isinstance(relations, list):
+            relations = []
+            all_complete = False
+            errors.append({"item_index": item_index, "reason_code": "MEDIA_RELATIONS_NOT_A_LIST"})
+        for relation in relations:
+            if not isinstance(relation, dict) or not _absolute_http_url(relation.get("url")):
+                resolution = {"state": "PARTIAL", "reason_code": "INVALID_MEDIA_RELATION"}
+            elif not _same_origin(relation["url"], api_root):
+                resolution = {"state": "PARTIAL", "reason_code": "MEDIA_RELATION_CROSS_ORIGIN",
+                              "relation_url": relation["url"], "pages": [], "records": []}
+            elif relation["url"] in cache:
+                resolution = copy.deepcopy(cache[relation["url"]])
+            else:
+                resolution = _resolve_one_media_relation(relation["url"], api_root, fetch,
+                                                         max_pages=max_pages)
+                cache[relation["url"]] = copy.deepcopy(resolution)
+            # Preserve the raw media responses as source evidence, not only the derived URLs.
+            relation_results.append(copy.deepcopy(resolution))
+            if resolution.get("state") != "RESOLVED":
+                all_complete = False
+                errors.append({"item_index": item_index,
+                               "relation_url": resolution.get("relation_url"),
+                               "reason_code": resolution.get("reason_code")})
+            for media in resolution.get("records", []):
+                url = media["source_url"]
+                if url in urls:
+                    duplicate_files += 1
+                    continue
+                urls.add(url)
+                title = media.get("title") if isinstance(media.get("title"), dict) else {}
+                item.setdefault("attachments", []).append({
+                    "url": url, "label": _text(str(title.get("rendered", ""))),
+                    "source": "wp-media-source-url", "media_id": media.get("id")})
+        fields = item.setdefault("source_fields", {})
+        if isinstance(fields, dict):
+            fields["wordpress_media_resolution"] = relation_results
+    resolved["attachment_resolution_complete"] = all_complete
+    resolved["attachment_resolution_errors"] = errors
+    resolved["attachment_resolution_duplicates"] = duplicate_files
+    if not all_complete and resolved.get("state") == "ITEMS":
+        resolved["state"] = "PARTIAL"
+        resolved["stop_reason"] = "ATTACHMENT_RELATION_UNRESOLVED"
+    return resolved
 
 def _post(post, api_root, listing_url, rest_base):
     title = post.get("title") if isinstance(post.get("title"), dict) else {}
@@ -154,7 +324,8 @@ def _post(post, api_root, listing_url, rest_base):
             "date_gmt_raw": post.get("date_gmt"), "modified_raw": post.get("modified"),
             "title_source": "wp-json:title.rendered",
             "source_url": str(post.get("link") or guid.get("rendered") or ""),
-            "listing_url": listing_url, "attachments": _attachments(post, api_root), "_source_id": post.get("id"),
+            "listing_url": listing_url, "attachments": _attachments(post, api_root),
+            "attachment_relations": _attachment_relations(post, api_root), "_source_id": post.get("id"),
             # Retain the original JSON record. date/date_gmt are publication timestamps,
             # not notice application dates.
             "source_fields": {"wordpress_post": post}}
@@ -251,7 +422,9 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
                                  else "rel-next-chain" if saw_next_link
                                  else "empty-response" if not items and state == "EMPTY" else "unverified"),
             "pagination_complete": state in ("ITEMS", "EMPTY") and stop in
-                                   ("TOTAL_PAGES_REACHED", "REL_NEXT_CHAIN_EXHAUSTED", "EMPTY_COLLECTION")}
+                                   ("TOTAL_PAGES_REACHED", "REL_NEXT_CHAIN_EXHAUSTED", "EMPTY_COLLECTION"),
+            "attachment_resolution_complete": not any(item.get("attachment_relations") for item in items),
+            "attachment_resolution_errors": [], "attachment_resolution_duplicates": 0}
 
 
 def build_stage1_cards(result, *, authority_slug, host, capture, origin="corpus"):
