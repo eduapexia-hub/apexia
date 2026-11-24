@@ -19,3 +19,17 @@ Notes:
 | wp_html_empty.html | SYNTHETIC: example.gov.in/notices/ | N/A | EMPTY ("No posts found."; explicit terminal pagination nav) | 06f6e439d83573e3 |
 
 The two `wp_html_*` fixtures are hand-authored synthetic fixtures, not live captures and not evidence about any of the seven WordPress hosts. Their SHA-256 values are recorded above.
+
+
+## WordPress source-table fixtures (25 November 2026)
+
+The source capture bodies remain in `docs/m5/evidence/wordpress_host_captures/run-45478050982/`.
+
+| Fixture | Assignment | Source URL | Source capture SHA-256 | Fixture-copy SHA-256 | Notes |
+|---|---|---|---|---|---|
+| `wordpress/scertwb_notifications_2026-11-25.html` | M5-FA-032 SCERTWB | https://scertwb.org/notifications/ | `59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8` | Preserved from capture text; see test pin | Subject/Date Published/Link; eight rows; the official www.scertwb.org file origin is explicitly allow-listed only for this profile. |
+| `wordpress/wbtidcl_careers_2026-11-25.html` | M5-FA-060 WBTIDCL | https://wbtidcl.com/careers/ | `7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310` | `0443fdfd66f63850b98ea4c2af269cf829be02f884ffe2f304d50bf14cf5e2a9` | Repository text round-trip normalised the copy; the raw capture and original body hash remain separately in the evidence folder and Actions artifact. |
+
+The raw capture SHA-256 is not interchangeable with the fixture-copy SHA-256. The Stage 1 parser fixture is deliberately pinned to the bytes committed under the fixture path; the original response hash remains in the capture manifest. Rows with blank attachment hrefs retain no attachment. Two WBTIDCL rows with the same title/description but different date cells are distinct source rows and must not be merged.
+
+The table reader's single-page terminal flag is permitted only in a VERIFIED per-host profile containing the exact capture path/hash in `terminal_evidence`. Without this evidence, the parser does not claim pagination completeness.
