@@ -256,3 +256,22 @@ The reconstructed M5 assignment register identifies seven WordPress-family assig
 7. WBTIDCL (wbtidcl.com) — verify its careers route and public REST/type evidence.
 
 For each assignment, capture source-grounded evidence (requested URL, status, safe response metadata, raw body/capture reference and SHA-256), verify the REST API index/types and actual rest_base, or create a per-host HTML profile only after the real listing structure is captured. Add a deterministic offline fixture and tests. Keep live network probes out of unit tests. Do not mark a host covered based on the generic reader, a synthetic fixture or a guessed route.
+
+
+---
+
+## Recovery research checkpoint — 2026-11-25 (seven WordPress host route leads)
+
+**Research artefact:** docs/m5/evidence/wordpress_host_route_research_2026-11-25.md  
+**Evidence class:** WEB_RESEARCH_LEADS_ONLY. These are discovery leads, not raw HTTP captures, parser fixtures, source-profile PASS or pagination evidence.
+
+Official route leads were researched for all seven assignments. Key findings:
+- Anagraha: /all_notice is the actual Government of West Bengal Notice Archive; the P4 90-character token remains invalid.
+- Calcutta Tramways: /career/ is the visible career listing; it presents a contractual bus-driver notice and application-format DOC.
+- SCERTWB: /notifications/ exposes a table with Sl No, Date Published, Subject and Link; current examples include tenders/quotations and must not be forced into recruitment kinds.
+- WBSWC: /notice/, /tenders/ and /documents/job-opportunities/ are distinct targets. The Job Opportunities page is the recruitment-specific list; the Notice page is mixed content. Keep tender notices separate from recruitment categories.
+- WBGDRB: /about identifies the Board, but the indexed root contains unrelated recruitment articles. Treat root content as an identity/content-integrity warning; do not ingest unrelated content or substitute an unverified lookalike portal.
+- WBLLROA: /notifications/, /compendium-on-govt-orders-notifications-2/, /service-matter/ and /orders-circulars/ expose document listings; do not infer publication dates from document names.
+- WBTIDCL: /careers/ exposes a table with Subject, Details, Download PDF, Start Date and End Date; direct page capture is still needed.
+
+**Critical limitation:** the web research interface could not provide reliable raw HTTP response bodies/headers or verify /wp-json/ capability. The actual M5 runtime must perform direct GET captures with TLS verification, record safe response metadata and hashes, inspect API index/types and add offline fixtures. The seven register rows remain unresolved until that work is done. Do not treat this research note as satisfying M5 profile acceptance.
