@@ -168,6 +168,7 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
     current, listing_url = first, listing_url or api_root
     seen_urls, seen_ids, pages, items = set(), set(), [], []
     duplicates, expected_pages, total_items, stop, state = 0, None, None, None, "ITEMS"
+    saw_next_link = False
     while True:
         if current in seen_urls:
             stop, state = "PAGINATION_LOOP", "PARTIAL"; break
@@ -210,6 +211,8 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
             except ValueError:
                 stop, state = "INVALID_TOTAL_HEADER", "PARTIAL"
         next_url = _links(headers.get("link", "")).get("next")
+        if next_url:
+            saw_next_link = True
         pages.append({"url": current, "http_status": status, "state": "ITEMS" if data else "EMPTY",
                       "items": len(data), "x_wp_total": raw_total, "x_wp_totalpages": raw_pages, "link_next": next_url})
         for raw in data:
@@ -229,6 +232,10 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
             if page_num < expected_pages: stop, state = "TOTAL_PAGES_WITHOUT_NEXT_LINK", "PARTIAL"
             elif page_num > expected_pages: stop, state = "PAGE_EXCEEDS_TOTAL_PAGES", "PARTIAL"
             else: stop = "TOTAL_PAGES_REACHED"
+        elif saw_next_link:
+            # A complete same-origin rel=next chain is pagination evidence even when
+            # the server omits X-WP-TotalPages and X-WP-Total.
+            stop = "REL_NEXT_CHAIN_EXHAUSTED"
         elif not data:
             stop, state = "EMPTY_COLLECTION", "EMPTY" if state != "PARTIAL" else state
         else:
@@ -239,7 +246,12 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
             "listing_url": listing_url, "pages": pages, "pages_read": len(pages),
             "expected_pages": expected_pages, "total_items_reported": total_items, "items": items,
             "unique_items": len(items), "duplicates": duplicates, "stop_reason": stop,
-            "pagination_complete": state in ("ITEMS", "EMPTY") and stop in ("TOTAL_PAGES_REACHED", "EMPTY_COLLECTION")}
+            "pagination_method": ("x-wp-totalpages+rel-next" if expected_pages is not None and saw_next_link
+                                 else "x-wp-totalpages" if expected_pages is not None
+                                 else "rel-next-chain" if saw_next_link
+                                 else "empty-response" if not items and state == "EMPTY" else "unverified"),
+            "pagination_complete": state in ("ITEMS", "EMPTY") and stop in
+                                   ("TOTAL_PAGES_REACHED", "REL_NEXT_CHAIN_EXHAUSTED", "EMPTY_COLLECTION")}
 
 
 def build_stage1_cards(result, *, authority_slug, host, capture, origin="corpus"):

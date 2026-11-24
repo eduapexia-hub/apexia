@@ -55,6 +55,22 @@ class CollectionTests(unittest.TestCase):
         r = read_collection(API, "posts", lambda u: resp(headers={"X-WP-Total": "0", "X-WP-TotalPages": "1"}, data=[]))
         self.assertEqual(r["state"], "EMPTY")
         self.assertTrue(r["pagination_complete"])
+    def test_rel_next_chain_completes_without_wp_pagination_headers(self):
+        p2 = API + "wp/v2/posts?per_page=100&page=2"
+        seen = []
+        def fetch(url):
+            seen.append(url)
+            if page(url) == 1:
+                return resp(headers={"Link": f'<{p2}>; rel="next"'}, data=[{"id": 1}])
+            return resp(data=[{"id": 2}])
+        r = read_collection(API, "posts", fetch)
+        self.assertEqual(seen, [API + "wp/v2/posts?per_page=100&page=1", p2])
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertEqual(r["stop_reason"], "REL_NEXT_CHAIN_EXHAUSTED")
+        self.assertEqual(r["pagination_method"], "rel-next-chain")
+        self.assertTrue(r["pagination_complete"])
+        self.assertEqual(r["unique_items"], 2)
+
     def test_missing_pagination_metadata_is_partial(self):
         r = read_collection(API, "posts", lambda u: resp(data=[{"id": 1}]))
         self.assertEqual(r["stop_reason"], "PAGINATION_HEADERS_MISSING")
