@@ -13,3 +13,9 @@ Notes:
 - Bankura items include a cancellation notice and advertisements. Titles, dates and attachments are real publisher content and are used only as test inputs.
 - Captured for WP-M5.2 on 2026-11-21 18:21Z (sandbox clock, UTC), one request, unmodified. Its URL is the next link on Bankura page 1.
 - Bankura page 1 declares "Page - 1 of 42". Page 2 is empty and has no next link. The site's declared total does not match its own pages. Cause not established; recorded as a discrepancy, not resolved.
+
+
+| wp_html_articles.html | SYNTHETIC: example.gov.in/notices/ | N/A | ITEMS (2 article cards; explicit terminal pagination nav) | 81f825ad355b2efd |
+| wp_html_empty.html | SYNTHETIC: example.gov.in/notices/ | N/A | EMPTY ("No posts found."; explicit terminal pagination nav) | 06f6e439d83573e3 |
+
+The two `wp_html_*` fixtures are hand-authored synthetic fixtures, not live captures and not evidence about any of the seven WordPress hosts. Their SHA-256 values are recorded above.

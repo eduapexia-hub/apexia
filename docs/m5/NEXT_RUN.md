@@ -69,3 +69,28 @@ From repository root:
 `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_rest.py' -v`
 
 No M6 scheduler, state machine, dedupe, lifecycle, Supabase write, Worker/Cron activation or production deploy is authorised during M5.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (WordPress HTML page reader added)
+
+**Working branch:** `jobs/m5-primary-recovery`  
+**Implementation HEAD before this checkpoint update:** `f6d4de72743e637c821704ca01e4063739578567`  
+**Status:** M5 OPEN; no closure gate is being declared PASS here.
+
+### WordPress reader slices now present
+- REST reader: `app/jobs/_watch/wp_rest.py`; tests: 14 test methods.
+- Shared Stage 1 preserves reader-native `source_fields` under `card_sha256`; REST post JSON is retained without turning its publication timestamp into an application date.
+- HTML page reader: `app/jobs/_watch/wp_html.py`; tests: 9 test methods. It parses `article` containers by default and supports explicit host-specific item/title/excerpt class profiles. It records detail links, attachment links and publication-time evidence.
+- HTML page reader marks pages PARTIAL if a next page is advertised, a configured item container is titleless, or a next link is off-origin. It emits Stage 1 cards only for a page whose pagination container explicitly shows no next page.
+- Synthetic fixture hashes are in the fixtures README. These fixtures are not official-source captures.
+
+### Immediate next bounded build task
+Implement HTML multi-page traversal as a separate function that consumes the exact same-origin `next_url` supplied by `wp_html.read_listing`, rejects loops/off-origin links, uses a bounded page count, retains page-level states, de-duplicates items within this single source listing, and returns Stage 1 cards only when every page is complete. Add offline tests for normal chains, loops, off-origin links and mid-chain failures.
+
+### Verification
+- Run the REST and HTML unit test modules from repository root:
+  - `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_rest.py' -v`
+  - `python3 -m unittest discover -s app/jobs/_tests/m5 -p 'test_wp_html.py' -v`
+- Exact test output and exit codes still need to be captured in the canonical project shell. No source live-read, full-suite, M4 regression, preview or production validation has been completed in this session.

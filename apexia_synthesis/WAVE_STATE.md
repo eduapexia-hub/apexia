@@ -145,3 +145,10 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - New WordPress tests exist but canonical-shell execution is still required. Do not mark those tests PASS until exact output and exit code are committed.
 - M5 source coverage is not yet complete: HTML fallback, live profiles for the seven WordPress assignments, 25 S3WaaS, 28 custom, 2 NIC, archive and reconciliation work remain OPEN.
 - No M6 implementation, production changes or deploy occurred in this recovery pass.
+
+
+### M5 recovery status addendum — WordPress HTML page parser
+- New bounded slice: `app/jobs/_watch/wp_html.py` and synthetic fixture/test set.
+- Code state at implementation checkpoint `f6d4de72743e637c821704ca01e4063739578567`: HTML reader page parsing is committed; HTML multi-page traversal remains OPEN.
+- Test methods present: WordPress REST 14; WordPress HTML 9. Execution evidence has not yet been captured in the canonical project shell.
+- M5 remains PARTIAL / OPEN. Do not claim HTML source coverage for any live WordPress authority until its route, profile, capture and complete pagination are evidenced.
