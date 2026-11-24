@@ -2,7 +2,7 @@
 import pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
-from source_capture import build_capture_record
+from source_capture import build_capture_record, unpack_fetch_response
 
 class SourceCaptureTests(unittest.TestCase):
     def test_bytes_body_uses_exact_sha256_and_length(self):
@@ -45,5 +45,22 @@ class SourceCaptureTests(unittest.TestCase):
                                                  "https://www.example.gov.in/a"])
         self.assertEqual(r["final_url"], "https://www.example.gov.in/a")
         self.assertEqual(len(r["redirect_chain"]), 2)
+
+
+    def test_fetch_tuple_normalizer_supports_html_and_rest_shapes(self):
+        self.assertEqual(unpack_fetch_response((200, "<html/>")),
+                         (200, {}, "<html/>", None, []))
+        self.assertEqual(unpack_fetch_response((200, {"Content-Type": "application/json"}, b"{}")),
+                         (200, {"Content-Type": "application/json"}, b"{}", None, []))
+        self.assertEqual(unpack_fetch_response((200, {}, b"{}", "https://example.gov.in/final")),
+                         (200, {}, b"{}", "https://example.gov.in/final", []))
+        self.assertEqual(unpack_fetch_response((200, {}, b"{}", "https://example.gov.in/final",
+                                               ["https://example.gov.in/start"])),
+                         (200, {}, b"{}", "https://example.gov.in/final",
+                          ["https://example.gov.in/start"]))
+
+    def test_fetch_tuple_normalizer_rejects_ambiguous_shapes(self):
+        with self.assertRaises(ValueError):
+            unpack_fetch_response((200, {}, b"", None, [], "unexpected"))
 
 if __name__ == "__main__": unittest.main(verbosity=2)

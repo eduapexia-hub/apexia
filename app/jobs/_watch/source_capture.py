@@ -63,3 +63,26 @@ def build_capture_record(requested_url, status, headers, body, *,
         "capture_clock": clock_source,
     }
     return record
+
+
+def unpack_fetch_response(response):
+    """Normalize injected fetcher tuples to status, headers, body, final_url, redirect_chain.
+
+    Supported shapes are (status, body), (status, headers, body),
+    (status, headers, body, final_url), and the same with a fifth redirect-chain field.
+    """
+    if not isinstance(response, tuple):
+        raise TypeError("fetcher must return a tuple")
+    if len(response) == 2:
+        status, body = response
+        return status, {}, body, None, []
+    if len(response) == 3:
+        status, headers, body = response
+        return status, headers or {}, body, None, []
+    if len(response) == 4:
+        status, headers, body, final_url = response
+        return status, headers or {}, body, final_url, []
+    if len(response) == 5:
+        status, headers, body, final_url, redirect_chain = response
+        return status, headers or {}, body, final_url, redirect_chain or []
+    raise ValueError("fetcher tuple must contain 2, 3, 4 or 5 values")
