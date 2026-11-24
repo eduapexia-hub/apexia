@@ -230,6 +230,15 @@ def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
             "limitations": ["publication time is retained as source metadata, not treated as an application date"]
         })
 
+    if result["row_errors"]:
+        content_state = "PARTIAL"
+    elif result["items"]:
+        content_state = "ITEMS"
+    elif any(_norm(marker).lower() in page_text.lower() for marker in empty_markers if marker):
+        content_state = "EMPTY"
+    else:
+        content_state = "UNRECOGNISED"
+
     if off_origin_next:
         result.update(state="PARTIAL", reason="next-page link leaves the listing origin; foreign link not followed")
     elif next_url:
@@ -247,8 +256,125 @@ def read_listing(html_text, listing_url, *, item_tag="article", item_classes=(),
         result.update(state="UNRECOGNISED", reason="no configured item containers or explicit empty-state marker")
     # An evidenced pagination container with no next link is the only terminal-page signal
     # accepted by this one-page reader. Without it, Stage 1 publication remains blocked.
+    result["content_state"] = content_state
     result["pagination_complete"] = bool(pagination_observed and not next_url and not off_origin_next and result["state"] in ("ITEMS", "EMPTY"))
     return result
+
+
+
+def discover_listing(start_url, fetch, *, max_pages=50, **profile):
+    """Traverse a source-provided same-origin next-link chain for one HTML listing.
+
+    fetch(url) -> (http_status, html_text). A fetch failure is recorded once and never retried.
+    A chain is complete only when pagination evidence was observed and the terminal page
+    contains no next link. Unknown layouts, titleless items, loops and bounds stay PARTIAL.
+    """
+    max_pages = max(1, min(int(max_pages), 200))
+    current = start_url
+    seen_urls, seen_items = set(), set()
+    pages, items, row_errors = [], [], []
+    duplicates = 0
+    chain_evidence = False
+    saw_next_relation = False
+    partial_page_seen = False
+    stop_reason = None
+
+    while True:
+        if current in seen_urls:
+            stop_reason = "PAGINATION_LOOP"
+            break
+        if len(pages) >= max_pages:
+            stop_reason = "PAGE_BOUND_REACHED"
+            break
+        if not _same_origin(current, start_url):
+            stop_reason = "CROSS_ORIGIN_NEXT_LINK"
+            break
+        seen_urls.add(current)
+        try:
+            fetched = fetch(current)
+            if not isinstance(fetched, tuple) or len(fetched) != 2:
+                raise ValueError("fetch must return (http_status, html_text)")
+            status, html_text = fetched
+        except Exception as exc:
+            pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR",
+                          "items": 0, "reason": f"{type(exc).__name__}: {exc}"})
+            stop_reason = "FETCH_ERROR"
+            break
+        if status != 200:
+            pages.append({"url": current, "http_status": status, "state": "HTTP_ERROR",
+                          "items": 0, "reason": f"HTTP {status}"})
+            stop_reason = "HTTP_ERROR"
+            break
+        page = read_listing(html_text, current, **profile)
+        next_url = page.get("next_url")
+        if page.get("pagination_observed"):
+            chain_evidence = True
+        if page.get("content_state") not in ("ITEMS", "EMPTY"):
+            partial_page_seen = True
+        if next_url:
+            saw_next_relation = True
+        if page.get("row_errors"):
+            partial_page_seen = True
+            for error in page["row_errors"]:
+                row_errors.append({"page_url": current, **error})
+        for item in page.get("items", []):
+            key = (item.get("source_url"), item.get("title"))
+            if key in seen_items:
+                duplicates += 1
+            else:
+                seen_items.add(key)
+                items.append(item)
+        pages.append({"url": current, "http_status": status, "state": page.get("state"),
+                      "items": len(page.get("items", [])), "next_url": next_url,
+                      "pagination_observed": page.get("pagination_observed", False),
+                      "reason": page.get("reason", "")})
+
+        reason = page.get("reason", "")
+        if "leaves the listing origin" in reason:
+            stop_reason = "CROSS_ORIGIN_NEXT_LINK"
+            break
+        if next_url:
+            if not _same_origin(next_url, start_url):
+                stop_reason = "CROSS_ORIGIN_NEXT_LINK"
+                break
+            if next_url in seen_urls:
+                stop_reason = "PAGINATION_LOOP"
+                break
+            if len(pages) >= max_pages:
+                stop_reason = "PAGE_BOUND_REACHED"
+                break
+            current = next_url
+            continue
+        if page.get("state") == "UNRECOGNISED":
+            stop_reason = "UNRECOGNISED_PAGE"
+            break
+        if page.get("state") == "PARTIAL":
+            partial_page_seen = True
+            stop_reason = "PAGE_PARTIAL"
+            break
+        if page.get("state") not in ("ITEMS", "EMPTY"):
+            stop_reason = "INVALID_PAGE_STATE"
+            break
+        # A first/only page without a pagination control is not assumed to be the whole listing.
+        # After a same-origin next-link chain has begun, absence of another next link is terminal.
+        if chain_evidence and (page.get("pagination_observed") or len(pages) > 1 or not next_url):
+            stop_reason = "PAGINATION_EVIDENCE_EXHAUSTED"
+        else:
+            stop_reason = "PAGINATION_NOT_EXPOSED"
+            partial_page_seen = True
+        break
+
+    complete = stop_reason == "PAGINATION_EVIDENCE_EXHAUSTED" and not partial_page_seen
+    state = ("ITEMS" if items else "EMPTY") if complete else "PARTIAL"
+    if complete and not items and not any(p["state"] == "EMPTY" for p in pages):
+        complete, state, stop_reason = False, "PARTIAL", "EMPTY_NOT_CONFIRMED"
+    return {"schema": SCHEMA, "listing_url": start_url, "state": state,
+            "pages": pages, "pages_read": len(pages), "items": items,
+            "unique_items": len(items), "duplicates": duplicates, "row_errors": row_errors,
+            "pagination_method": "source-next-link-chain" if saw_next_relation
+                                 else "pagination-container" if chain_evidence else "unverified",
+            "stop_reason": stop_reason, "pagination_complete": complete}
+
 
 
 def build_stage1_cards(result, *, authority_slug, host, capture, origin="corpus"):

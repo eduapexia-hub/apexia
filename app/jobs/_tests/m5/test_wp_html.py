@@ -2,7 +2,7 @@
 import pathlib, sys, unittest
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
-from wp_html import read_listing, build_stage1_cards
+from wp_html import read_listing, discover_listing, build_stage1_cards
 from contract import verify_stage1, build_stage2
 
 FIX = pathlib.Path(__file__).with_name("fixtures")
@@ -75,5 +75,87 @@ class ArticlePageTests(unittest.TestCase):
         r = read_listing(html, LISTING)
         self.assertEqual(r["duplicates"], 1)
         self.assertEqual(len(r["items"]), 1)
+
+
+    def test_multi_page_rel_next_chain_completes_and_emits_cards(self):
+        first = '<article><h2><a href="/notices/a/">Notice A</a></h2></article><nav class="pagination"><a rel="next" href="/notices/page/2/">Next</a></nav>'
+        second = '<article><h2><a href="/notices/b/">Notice B</a></h2></article><nav class="pagination"><span>2</span></nav>'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return (200, first if len(calls) == 1 else second)
+        r = discover_listing(LISTING, fetch)
+        self.assertEqual(calls, [LISTING, "https://example.gov.in/notices/page/2/"])
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertTrue(r["pagination_complete"])
+        self.assertEqual(r["pages_read"], 2)
+        self.assertEqual(r["pagination_method"], "source-next-link-chain")
+        self.assertEqual([i["title"] for i in r["items"]], ["Notice A", "Notice B"])
+        self.assertEqual(len(build_stage1_cards(r, authority_slug="x", host="example.gov.in",
+                                                capture={"body_sha256": "b" * 64})), 2)
+
+    def test_unrecognised_intermediate_page_keeps_chain_partial(self):
+        first = '<main><p>Unknown page layout</p></main><a rel="next" href="/notices/page/2/">Next</a>'
+        second = '<article><h2>Readable Notice</h2></article><nav class="pagination"></nav>'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return (200, first if len(calls) == 1 else second)
+        r = discover_listing(LISTING, fetch)
+        self.assertEqual(r["pages_read"], 2)
+        self.assertEqual(r["unique_items"], 1)
+        self.assertEqual(r["state"], "PARTIAL")
+        self.assertFalse(r["pagination_complete"])
+
+    def test_pagination_loop_is_partial(self):
+        one = '<article><h2>One</h2></article><a rel="next" href="/notices/page/2/">Next</a>'
+        two = '<article><h2>Two</h2></article><a rel="next" href="/notices/">Next</a>'
+        def fetch(url): return (200, one if url == LISTING else two)
+        r = discover_listing(LISTING, fetch)
+        self.assertEqual(r["stop_reason"], "PAGINATION_LOOP")
+        self.assertEqual(r["state"], "PARTIAL")
+        self.assertFalse(r["pagination_complete"])
+        self.assertEqual(r["pages_read"], 2)
+
+    def test_off_origin_next_is_not_followed_and_current_items_retained(self):
+        page = '<article><h2>Visible Notice</h2></article><a rel="next" href="https://evil.example/page/2/">Next</a>'
+        calls = []
+        r = discover_listing(LISTING, lambda url: (calls.append(url) or 200, page))
+        self.assertEqual(calls, [LISTING])
+        self.assertEqual(r["stop_reason"], "CROSS_ORIGIN_NEXT_LINK")
+        self.assertEqual(r["items"][0]["title"], "Visible Notice")
+        self.assertFalse(r["pagination_complete"])
+
+    def test_mid_chain_fetch_failure_is_not_retried(self):
+        first = '<article><h2>Visible Notice</h2></article><a rel="next" href="/notices/page/2/">Next</a>'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if len(calls) == 1:
+                return 200, first
+            raise OSError("synthetic connection failure")
+        r = discover_listing(LISTING, fetch)
+        self.assertEqual(r["stop_reason"], "FETCH_ERROR")
+        self.assertEqual(calls, [LISTING, "https://example.gov.in/notices/page/2/"])
+        self.assertEqual(len(r["items"]), 1)
+        self.assertFalse(r["pagination_complete"])
+
+    def test_nonempty_page_without_pagination_evidence_is_partial(self):
+        html = '<article><h2>Notice</h2></article>'
+        r = discover_listing(LISTING, lambda url: (200, html))
+        self.assertEqual(r["stop_reason"], "PAGINATION_NOT_EXPOSED")
+        self.assertEqual(r["state"], "PARTIAL")
+
+    def test_duplicate_items_across_pages_are_counted(self):
+        first = '<article><h2><a href="/notice/a/">Same</a></h2></article><a rel="next" href="/notices/page/2/">Next</a>'
+        second = '<article><h2><a href="/notice/a/">Same</a></h2></article><nav class="pagination"></nav>'
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            return 200, first if len(calls) == 1 else second
+        r = discover_listing(LISTING, fetch)
+        self.assertEqual(r["duplicates"], 1)
+        self.assertEqual(r["unique_items"], 1)
+        self.assertTrue(r["pagination_complete"])
 
 if __name__ == "__main__": unittest.main(verbosity=2)
