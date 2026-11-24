@@ -213,3 +213,46 @@ Add a shared standard-library capture helper that records requested URL, status,
 Add explicit per-item source-page linkage: each WordPress post/card should reference the exact collection page capture from which it was extracted, rather than relying only on the listing-wide capture manifest. Preserve media-relation page manifests separately. Add tests for items on different pages, duplicate item suppression, and Stage 1 checksum inclusion of the item’s own page capture.
 
 After that, begin host-specific WordPress profile discovery against the official P4 URLs. Treat the truncated Anagraha URL as unresolved, and keep synthetic test profiles separate from verified official captures.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (WordPress attachment resolver verification)
+
+**Implementation HEAD:** 8cf67ca47e80f6fef932915552f7c12a89e2ff31  
+**Previous code commit:** c0c3a4e8cbfc6f3759e64f76e4617f6370d719e3  
+**Branch:** jobs/m5-primary-recovery  
+**M5 status:** OPEN / PARTIAL. This checkpoint closes only the bounded attachment-resolver verification task; it does not close M5 or any A–P milestone gate.
+
+### Resolver hardening completed
+- _links.wp:attachment[].href remains a relation endpoint, never a downloadable attachment URL.
+- The resolver retains declared page totals across the entire relation traversal, rejects inconsistent totals, rejects a next page beyond the declared total, and does not stop on an empty page when the source advertises a next link.
+- A non-empty collection without sufficient pagination evidence stays PARTIAL. Empty relation responses are COMPLETE only when the observed pagination/total evidence supports an empty result.
+- Same-origin validation now normalises effective HTTP/HTTPS ports and rejects URLs with embedded credentials.
+- Any cross-origin redirect hop supplied by the fetcher causes a PARTIAL result, even if the final URL returns to the original origin.
+- Invalid API roots, malformed attachment arrays, malformed media records and resolver exceptions are explicit fail-closed outcomes; unresolved relations prevent Stage 1 publication.
+- The resolver returns a deep copy and preserves raw page captures/media records under source_fields.wordpress_media_resolution.
+- Dispatcher attempt summaries now retain attachment-resolution completeness and explicit errors. If REST media resolution fails, only a separately VERIFIED HTML profile may be used; REST and HTML records are never merged.
+- Dispatcher integration tests now assert that the Stage 1 capture contains the item’s exact collection-page capture and the media-relation page capture.
+
+### Verification evidence — exact commit 8cf67ca
+- Runtime: CPython 3.13.18 on GitHub-hosted Ubuntu runner.
+- Compile command: python -m compileall -q app/jobs/_watch app/jobs/_tests/m5 — exit 0.
+- Test command: python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v — 140 tests, 0 failures, 0 errors, 0 skips; OK (0.196 seconds).
+- Successful GitHub Actions run: https://github.com/eduapexia-hub/apexia/actions/runs/45475170433
+- Raw log artifact: https://github.com/eduapexia-hub/apexia/actions/runs/45475170433/artifacts/14959191767; artifact ID 14959191767, SHA-256 ebc11ac3a3f44d86ba92aa1ae23bf14f448cfe0a04b913aea49155995a8a92de.
+- The first run (45475074167, on c0c3a4e) also ran all 140 tests successfully, but its artifact-upload step failed because the artifact name contained a literal backslash. The workflow was corrected in the next commit and the second run completed successfully. This first-run workflow error is not hidden or counted as a code-test failure.
+- Branch relation at this checkpoint: 28 commits ahead of accepted M4 main, 0 behind; accepted M4 merge base remains 39f0929b5b389dfee6036e9c20e69b67d5449327.
+- No change to main, M4 source, production aliases, production deployment, M6 scheduler or M7 infrastructure.
+
+### Next bounded task — source-verified WordPress host profiles
+The reconstructed M5 assignment register identifies seven WordPress-family assignments, all currently RECONSTRUCTED_PROFILE_OPEN / UNRESOLVED:
+1. Anagraha / Backward Classes Welfare Department (anagrasarkalyan.gov.in) — P4 listing URL is truncated and must not be used; verify the official Notice Archive route independently.
+2. Calcutta Tramways (calcuttatramways.com) — P4 career route needs live verification.
+3. SCERT West Bengal (scertwb.org) — verify its actual public notifications route, REST availability and public type.
+4. West Bengal State Warehousing Corporation (warehousingwb.com) — inspect Notice, Tenders and Job Opportunities separately; do not treat tenders as recruitment notices.
+5. WBGDRB (wbgdrb.in) — validate the corpus host, official route and actual WordPress type; do not assume the www hostname or route is canonical without evidence.
+6. WBLLROA (wbllroa.in) — verify its actual notifications/compendium route; do not invent a displayed date.
+7. WBTIDCL (wbtidcl.com) — verify its careers route and public REST/type evidence.
+
+For each assignment, capture source-grounded evidence (requested URL, status, safe response metadata, raw body/capture reference and SHA-256), verify the REST API index/types and actual rest_base, or create a per-host HTML profile only after the real listing structure is captured. Add a deterministic offline fixture and tests. Keep live network probes out of unit tests. Do not mark a host covered based on the generic reader, a synthetic fixture or a guessed route.
