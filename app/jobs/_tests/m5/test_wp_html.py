@@ -273,7 +273,7 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
                                   table_profile=profile)
         self.assertEqual(result["state"], "ITEMS")
         self.assertTrue(result["pagination_complete"])
-        self.assertEqual(len(result["items"]), 4)
+        self.assertEqual(len(result["items"]), 4, [item["title"] for item in result["items"]])
         first = result["items"][0]
         self.assertEqual(first["title"], "Walk In Interview on 27/08/2026")
         self.assertEqual(first["description"],
