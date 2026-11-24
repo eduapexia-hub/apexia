@@ -90,6 +90,9 @@ class ArticlePageTests(unittest.TestCase):
         self.assertTrue(r["pagination_complete"])
         self.assertEqual(r["pages_read"], 2)
         self.assertEqual(r["pagination_method"], "source-next-link-chain")
+        self.assertEqual(r["pages"][0]["capture"]["requested_url"], calls[0])
+        self.assertEqual(len(r["pages"][0]["capture"]["body_sha256"]), 64)
+        self.assertIsNone(r["pages"][0]["capture"]["final_url"])
         self.assertEqual([i["title"] for i in r["items"]], ["Notice A", "Notice B"])
         self.assertEqual(len(build_stage1_cards(r, authority_slug="x", host="example.gov.in",
                                                 capture={"body_sha256": "b" * 64})), 2)
@@ -157,5 +160,24 @@ class ArticlePageTests(unittest.TestCase):
         self.assertEqual(r["duplicates"], 1)
         self.assertEqual(r["unique_items"], 1)
         self.assertTrue(r["pagination_complete"])
+
+
+    def test_cross_origin_final_redirect_is_recorded_and_not_parsed(self):
+        body = '<article><h2>Could be a login redirect</h2></article><nav class="pagination"></nav>'
+        r = discover_listing(LISTING, lambda url: (200, {"Content-Type": "text/html"},
+                             body, "https://login.evil.example/"))
+        self.assertEqual(r["state"], "PARTIAL")
+        self.assertEqual(r["stop_reason"], "REDIRECTED_CROSS_ORIGIN")
+        self.assertEqual(r["items"], [])
+        self.assertEqual(r["pages"][0]["capture"]["final_url"], "https://login.evil.example/")
+
+    def test_byte_html_capture_hashes_raw_bytes_before_decoding(self):
+        body = '<article><h2>বাংলা বিজ্ঞপ্তি</h2></article><nav class="pagination"></nav>'.encode("utf-8")
+        r = discover_listing(LISTING, lambda url: (200, {"Content-Type": "text/html; charset=utf-8"}, body))
+        self.assertEqual(r["state"], "ITEMS")
+        self.assertEqual(r["pages"][0]["capture"]["body_encoding"], "bytes")
+        self.assertEqual(r["pages"][0]["capture"]["body_sha256"],
+                         __import__("hashlib").sha256(body).hexdigest())
+        self.assertIn("বাংলা বিজ্ঞপ্তি", r["items"][0]["title"])
 
 if __name__ == "__main__": unittest.main(verbosity=2)

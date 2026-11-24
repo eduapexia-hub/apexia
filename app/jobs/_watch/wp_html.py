@@ -7,6 +7,7 @@ A page with an advertised next page is PARTIAL until a traversal layer reads tha
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 import re
+from source_capture import build_capture_record, unpack_fetch_response
 
 SCHEMA = "m5-wordpress-html/1"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
@@ -291,18 +292,35 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
             break
         seen_urls.add(current)
         try:
-            fetched = fetch(current)
-            if not isinstance(fetched, tuple) or len(fetched) != 2:
-                raise ValueError("fetch must return (http_status, html_text)")
-            status, html_text = fetched
+            status, headers, body, final_url, redirect_chain = unpack_fetch_response(fetch(current))
+            capture = build_capture_record(current, status, headers, body,
+                                           final_url=final_url, redirect_chain=redirect_chain)
+            if isinstance(body, bytes):
+                content_type = str((headers or {}).get("content-type", (headers or {}).get("Content-Type", "")))
+                charset = re.search(r"charset\s*=\s*['\"]?([A-Za-z0-9._-]+)", content_type, re.I)
+                encoding = charset.group(1) if charset else "utf-8"
+                try:
+                    html_text = body.decode(encoding)
+                except (LookupError, UnicodeDecodeError):
+                    html_text = body.decode("utf-8", errors="replace")
+                    capture["body_decode_fallback"] = "utf-8-replacement"
+            elif isinstance(body, str):
+                html_text = body
+            else:
+                raise TypeError("HTML fetch body must be str or bytes")
         except Exception as exc:
             pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR",
-                          "items": 0, "reason": f"{type(exc).__name__}: {exc}"})
+                          "items": 0, "capture": None, "reason": f"{type(exc).__name__}: {exc}"})
             stop_reason = "FETCH_ERROR"
+            break
+        if final_url and not _same_origin(final_url, start_url):
+            pages.append({"url": current, "http_status": status, "state": "REDIRECTED_CROSS_ORIGIN",
+                          "items": 0, "capture": capture})
+            stop_reason = "REDIRECTED_CROSS_ORIGIN"
             break
         if status != 200:
             pages.append({"url": current, "http_status": status, "state": "HTTP_ERROR",
-                          "items": 0, "reason": f"HTTP {status}"})
+                          "items": 0, "capture": capture, "reason": f"HTTP {status}"})
             stop_reason = "HTTP_ERROR"
             break
         page = read_listing(html_text, current, **profile)
@@ -327,7 +345,7 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
         pages.append({"url": current, "http_status": status, "state": page.get("state"),
                       "items": len(page.get("items", [])), "next_url": next_url,
                       "pagination_observed": page.get("pagination_observed", False),
-                      "reason": page.get("reason", "")})
+                      "capture": capture, "reason": page.get("reason", "")})
 
         reason = page.get("reason", "")
         if "leaves the listing origin" in reason:
