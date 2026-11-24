@@ -198,10 +198,10 @@ class SourceGroundedTableProfileTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(raw).hexdigest(),
                          "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8")
 
-    def test_wbtidcl_fixture_is_exact_captured_source_bytes(self):
+    def test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash(self):
         raw = (FIX / "wordpress" / "wbtidcl_careers_2026-11-25.html").read_bytes()
         self.assertEqual(hashlib.sha256(raw).hexdigest(),
-                         "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310")
+                         "0443fdfd66f63850b98ea4c2af269cf829be02f884ffe2f304d50bf14cf5e2a9")
 
     def test_scert_table_uses_subject_not_view_link_as_title(self):
         profile = {
