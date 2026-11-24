@@ -102,3 +102,11 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Raw output artifact: https://github.com/eduapexia-hub/apexia/actions/runs/45475170433/artifacts/14959191767, artifact ID 14959191767, SHA-256 ebc11ac3a3f44d86ba92aa1ae23bf14f448cfe0a04b913aea49155995a8a92de.
 - This PASS applies to the 140-test offline M5 Python suite and compile check on this commit only. It does not establish live coverage for any of the seven WordPress hosts or close M5.
 - Overall M5 remains OPEN/PARTIAL. The 62-row register is still reconstructed from P4 and the seven WordPress assignments remain unresolved. Next slice: source-verified per-host WordPress profile discovery and captures for Anagraha, Calcutta Tramways, SCERTWB, WarehousingWB, WBGDRB, WBLLROA and WBTIDCL.
+
+
+## 2026-11-25 — Seven WordPress host route research leads
+- Added docs/m5/evidence/wordpress_host_route_research_2026-11-25.md.
+- Identified route leads for Anagraha (/all_notice), Calcutta Tramways (/career/), SCERTWB (/notifications/), WBSWC (/notice/, /tenders/, /documents/job-opportunities/), WBLLROA (/notifications/ and document pages), and WBTIDCL (/careers/).
+- WBGDRB requires special identity/content review: /about identifies the Board, but indexed homepage material contains unrelated recruitment articles. No unrelated content or non-corpus portal was used as an alternative source.
+- This is web route discovery only. No raw body/headers/HTTP capture or SHA-256 has been produced here; no /wp-json/ result is claimed. All seven WordPress assignment rows remain RECONSTRUCTED_PROFILE_OPEN / UNRESOLVED.
+- Next: direct per-host captures and source-profile fixtures using the M5 runner; do not claim parser coverage from a route lead or synthetic fixture.
