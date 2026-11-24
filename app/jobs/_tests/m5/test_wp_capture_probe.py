@@ -5,7 +5,8 @@ import unittest
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from wp_capture_probe import (  # noqa: E402
-    ASSIGNMENTS, advertises_wp_types, origin_key, robots_decision, safe_headers, same_origin
+    ASSIGNMENTS, advertises_wp_types, origin_key, robots_decision, safe_headers, same_origin,
+    summarize_wp_types
 )
 
 
