@@ -198,3 +198,20 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - Accepted M4 merge base: 39f0929b5b389dfee6036e9c20e69b67d5449327.
 - No production/main change, no M6 implementation and no production deployment.
 - Next bounded task: source-verified WordPress profiles/captures for the seven assignments; use real host evidence, do not infer profiles from synthetic fixtures.
+
+
+---
+
+## M5 RECOVERY — FOUR WORDPRESS HTML PROFILES (2026-11-25)
+**Overall M5 remains PARTIAL / OPEN.** This table records source-profile evidence only; it does not mark the 62-assignment reconciliation or M5 A–P closure gates complete.
+
+| Assignment | Profile | Status | Evidence |
+|---|---|---|---|
+| M5-FA-006 Calcutta Tramways | CTC career link-group | PASS — profile only | Capture `run-45478050982/calcuttatramways-com/route-01.html`; 1 descriptive notice link, 2 PDFs, no dates |
+| M5-FA-032 SCERTWB | SCERT notifications table | PASS — profile only | Capture SHA `59bce112631c4df6...`; 8 rows, Subject / Date Published / Link |
+| M5-FA-037 WBSWC | Job Opportunities table | PASS — profile only | Capture SHA `7690097a2e9aaf87...`; 26 rows; Summary / Jobs / Details; /vacancy/ demo route rejected |
+| M5-FA-060 WBTIDCL | Careers table | PASS — profile only | Capture SHA `7c7adf551281d2b0...`; 4 rows; dates and blank files preserved |
+
+**Still OPEN:** M5-FA-002 Anagraha (robots timeout); M5-FA-041 WBGDRB (source identity/content mismatch); M5-FA-049 WBLLROA (document archive not yet reconciled to recruitment notice contract). The 62-row register remains reconstructed and the 13+2 source-family adjudications remain incomplete.
+ 
+**Verification:** commit `7117df5ad68e4ab3b623da2f60938b266414d52f`; GitHub Actions run 45482882333; 178 tests PASS / 0 failures / 0 errors / 0 skips; raw output artifact 14962281811. No main or production changes.
