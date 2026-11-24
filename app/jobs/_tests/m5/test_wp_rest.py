@@ -1,0 +1,97 @@
+"""Offline WP REST reader tests. No network or third-party dependencies."""
+import json, pathlib, sys, types, unittest
+from urllib.parse import parse_qs, urlsplit
+ROOT = pathlib.Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
+from wp_rest import discover_rest_root, inspect_api_root, discover_public_types, read_collection, build_stage1_cards
+API = "https://example.gov.in/wp-json/"
+LISTING = "https://example.gov.in/notices/"
+def resp(status=200, headers=None, data=None, raw=None):
+    return status, headers or {"Content-Type": "application/json"}, raw if raw is not None else json.dumps(data)
+def page(url): return int(parse_qs(urlsplit(url).query).get("page", [1])[0])
+
+class DiscoveryTests(unittest.TestCase):
+    def test_advertised_api_root(self):
+        r = discover_rest_root("https://example.gov.in/", {"Link": '<https://example.gov.in/wp-json/>; rel="https://api.w.org/"'})
+        self.assertEqual((r["state"], r["url"]), ("FOUND", API))
+    def test_provisional_root_not_claimed_live(self):
+        r = discover_rest_root("https://example.gov.in/jobs/")
+        self.assertEqual((r["state"], r["url"]), ("PROVISIONAL", API))
+    def test_custom_type_uses_rest_base_and_excludes_private(self):
+        data = {"job_notice": {"name": "Job Notices", "rest_base": "recruitment-feed", "viewable": True},
+                "hidden": {"name": "Hidden", "rest_base": "hidden", "viewable": False}}
+        r = discover_public_types(API, lambda u: resp(data=data))
+        self.assertEqual(r["types"][0]["rest_base"], "recruitment-feed")
+        self.assertEqual(len(r["types"]), 1)
+    def test_403_is_restricted_not_empty(self):
+        r = discover_public_types(API, lambda u: resp(403, raw="Forbidden"))
+        self.assertEqual(r["state"], "REST_RESTRICTED")
+    def test_malformed_api_index_is_not_empty(self):
+        r = inspect_api_root(API, lambda u: resp(data={"routes": {}}))
+        self.assertEqual(r["state"], "MALFORMED_API_INDEX")
+
+class CollectionTests(unittest.TestCase):
+    def test_multi_page_and_all_attachments(self):
+        p2 = API + "wp/v2/recruitment-feed?per_page=100&page=2"
+        first = [{"id": 1, "title": {"rendered": "Recruitment <b>Notice</b>"}, "excerpt": {"rendered": "Apply <em>online</em>"},
+                  "content": {"rendered": '<a href="/wp-content/uploads/a.pdf">A</a><a href="/files/b.docx">B</a>'},
+                  "date": "2026-11-20T10:00:00", "link": "https://example.gov.in/notices/1/",
+                  "_links": {"wp:attachment": [{"href": "/wp-json/wp/v2/media/90"}]}}]
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if page(url) == 1:
+                return resp(headers={"X-WP-Total": "2", "X-WP-TotalPages": "2", "Link": f'<{p2}>; rel="next"'}, data=first)
+            return resp(headers={"X-WP-Total": "2", "X-WP-TotalPages": "2", "Link": f'<{API}wp/v2/recruitment-feed?page=1>; rel="prev"'}, data=[{"id": 2, "title": {"rendered": "Admit Card"}}])
+        r = read_collection(API, "recruitment-feed", fetch, listing_url=LISTING)
+        self.assertEqual((r["state"], r["unique_items"], r["duplicates"]), ("ITEMS", 2, 0))
+        self.assertTrue(r["pagination_complete"])
+        self.assertEqual(calls[1], p2)
+        self.assertEqual(r["items"][0]["title"], "Recruitment Notice")
+        self.assertEqual(r["items"][0]["description"], "Apply online")
+        self.assertEqual(len(r["items"][0]["attachments"]), 3)
+    def test_empty_collection(self):
+        r = read_collection(API, "posts", lambda u: resp(headers={"X-WP-Total": "0", "X-WP-TotalPages": "1"}, data=[]))
+        self.assertEqual(r["state"], "EMPTY")
+        self.assertTrue(r["pagination_complete"])
+    def test_missing_pagination_metadata_is_partial(self):
+        r = read_collection(API, "posts", lambda u: resp(data=[{"id": 1}]))
+        self.assertEqual(r["stop_reason"], "PAGINATION_HEADERS_MISSING")
+        self.assertFalse(r["pagination_complete"])
+    def test_total_pages_without_next_link_is_partial_and_not_guessed(self):
+        seen = []
+        def fetch(u): seen.append(u); return resp(headers={"X-WP-TotalPages": "2"}, data=[{"id": 1}])
+        r = read_collection(API, "posts", fetch)
+        self.assertEqual((r["state"], r["stop_reason"], len(seen)), ("PARTIAL", "TOTAL_PAGES_WITHOUT_NEXT_LINK", 1))
+    def test_cross_origin_next_is_not_followed(self):
+        def fetch(u): return resp(headers={"X-WP-TotalPages": "2", "Link": '<https://evil.example/posts?page=2>; rel="next"'}, data=[{"id": 1}])
+        r = read_collection(API, "posts", fetch)
+        self.assertEqual((r["state"], r["stop_reason"], r["pages_read"]), ("PARTIAL", "CROSS_ORIGIN_NEXT_LINK", 1))
+    def test_duplicate_ids_are_counted(self):
+        p2 = API + "wp/v2/posts?per_page=100&page=2"; n = 0
+        def fetch(u):
+            nonlocal n
+            n += 1
+            if n == 1: return resp(headers={"X-WP-TotalPages": "2", "Link": f'<{p2}>; rel="next"'}, data=[{"id": 9}])
+            return resp(headers={"X-WP-TotalPages": "2"}, data=[{"id": 9}])
+        r = read_collection(API, "posts", fetch)
+        self.assertEqual((r["unique_items"], r["duplicates"]), (1, 1))
+    def test_rest_error_and_bad_shape_are_not_empty(self):
+        a = read_collection(API, "posts", lambda u: resp(403, raw="Forbidden"))
+        b = read_collection(API, "posts", lambda u: resp(data={"error": "bad shape"}))
+        self.assertEqual((a["state"], a["stop_reason"]), ("PARTIAL", "REST_RESTRICTED"))
+        self.assertEqual(b["stop_reason"], "MALFORMED_COLLECTION")
+    def test_stage1_adapter_uses_shared_contract_and_rejects_partial(self):
+        calls = []
+        fake = types.ModuleType("contract")
+        def build(item, **kwargs): calls.append((item, kwargs)); return {"title": item["title"], **kwargs}
+        fake.build_stage1 = build
+        from unittest.mock import patch
+        with patch.dict(sys.modules, {"contract": fake}):
+            result = {"state": "ITEMS", "listing_url": LISTING, "items": [{"title": "Exact title", "source_url": "https://example.gov.in/n/1/", "attachments": []}]}
+            cards = build_stage1_cards(result, authority_slug="ex", host="example.gov.in", capture={"sha256": "abc"})
+        self.assertEqual(cards[0]["title"], "Exact title")
+        self.assertEqual(calls[0][1]["source_url"], "https://example.gov.in/n/1/")
+        self.assertEqual(build_stage1_cards({"state": "PARTIAL", "items": []}, authority_slug="x", host="x.gov.in", capture={}), [])
+
+if __name__ == "__main__": unittest.main(verbosity=2)
