@@ -179,3 +179,22 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - REST collection, REST media relations, and HTML page traversal now write page-level capture manifests. Stage 1 capture metadata aggregates listing and media page captures.
 - Test inventory is 68 methods across five M5 test modules; execution proof remains OPEN.
 - Next bounded task: link each item to the exact source page capture, then begin official host profile verification. M5 remains OPEN.
+
+
+---
+
+## M5 RECOVERY — ATTACHMENT RESOLVER VERIFICATION (2026-11-25)
+**Overall milestone: PARTIAL / OPEN.** This entry closes only the bounded resolver verification slice; it does not mark the M5 milestone or its A–P gates CLOSED.
+
+| ID | Task | Status | Evidence | Commit |
+|---|---|---|---|---|
+| M5-WP-WP-ATTACH | Resolve exact WordPress media relations, pagination and safe attachment source URLs | PASS | app/jobs/_watch/wp_rest.py; resolver tests in app/jobs/_tests/m5/test_wp_rest.py; dispatch/fallback tests in test_wp_dispatch.py | c0c3a4e |
+| M5-WP-WP-CAPTURE | Preserve exact item page and media relation capture provenance in Stage 1 | PASS | dispatcher success assertions; GitHub Actions run 45475170433 | c0c3a4e |
+| M5-WP-TESTS | Compile and execute complete offline M5 Python test suite | PASS | CPython 3.13.18; compileall exit 0; 140 tests OK; raw artifact 14959191767 | 8cf67ca |
+| M5-WP-PROFILES | Verify the seven WordPress assignments and produce per-host evidence-backed REST/HTML profiles | OPEN | docs/m5/M5_FAMILY_ASSIGNMENTS.csv rows M5-FA-002, 006, 032, 037, 041, 049, 060 remain unresolved | — |
+| M5-ALL-GATES | Complete all M5 A–P closure gates, preview and release evidence | OPEN | M5 final execution directive; no M5 closure record | — |
+
+- Current M5 branch: jobs/m5-primary-recovery, checkpoint 8cf67ca47e80f6fef932915552f7c12a89e2ff31, 28 commits ahead of main, 0 behind.
+- Accepted M4 merge base: 39f0929b5b389dfee6036e9c20e69b67d5449327.
+- No production/main change, no M6 implementation and no production deployment.
+- Next bounded task: source-verified WordPress profiles/captures for the seven assignments; use real host evidence, do not infer profiles from synthetic fixtures.
