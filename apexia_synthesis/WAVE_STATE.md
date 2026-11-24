@@ -172,3 +172,10 @@ Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corp
 - REST media API relation endpoints are separated from actual file URLs; source-advertised same-origin media records are resolved and raw responses retained. Failed/incomplete relations block Stage 1 publication.
 - WordPress reader test inventory: 58 methods across REST, HTML, common adapter and dispatcher. Execution evidence remains OPEN.
 - Next task: shared per-page source-capture manifest with body hashes, safe headers, timestamps and Stage 1 provenance.
+
+
+### M5 recovery status — per-page capture provenance
+- Branch checkpoint: `fe5f0cfe445d94a885626361a4a7b59bc90b85be`; 25 commits ahead, 0 behind main; accepted M4 merge base unchanged.
+- REST collection, REST media relations, and HTML page traversal now write page-level capture manifests. Stage 1 capture metadata aggregates listing and media page captures.
+- Test inventory is 68 methods across five M5 test modules; execution proof remains OPEN.
+- Next bounded task: link each item to the exact source page capture, then begin official host profile verification. M5 remains OPEN.

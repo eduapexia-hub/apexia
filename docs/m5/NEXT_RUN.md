@@ -186,3 +186,30 @@ Correct WordPress media attachment relations. At present, the REST parser retain
 
 ### Next bounded task: per-page capture manifests
 Add a shared standard-library capture helper that records requested URL, status, safe response headers, body byte length, body SHA-256, capture time and an explicit body-encoding note. Use it for every REST collection page, each media relation page and each HTML listing page. Keep any final/redirect URL null unless supplied by the injected fetcher. Add tests for stable known hashes, bytes vs text input and sensitive-header exclusion. Attach per-page capture manifests into the Stage 1 `capture` field.
+
+
+---
+
+## Recovery continuation checkpoint — 2026-11-25 (per-page capture manifests committed)
+
+**Implementation HEAD:** `fe5f0cfe445d94a885626361a4a7b59bc90b85be`  
+**Branch:** `jobs/m5-primary-recovery`  
+**M5 status:** OPEN / PARTIAL.
+
+### Capture helper and reader integration
+- `app/jobs/_watch/source_capture.py` records requested URL, status, safe headers, body byte length, SHA-256, capture timestamp/source, and only supplied final URL/redirect chain.
+- Byte bodies are hashed as exact supplied bytes. Text bodies are UTF-8 encoded for hashing and labelled `utf-8-encoded-text`; this is not claimed to be the original wire-byte hash.
+- Sensitive `Authorization`, `Cookie`, and `Set-Cookie` headers are excluded by allowlist.
+- REST collection pages and media relation pages now contain per-page capture manifests. HTML pages contain the same manifests; byte HTML is hashed before charset decoding.
+- A supplied cross-origin final URL is retained in the capture record but rejected as an authoritative parsed page.
+- `family_reader.build_cards` combines listing and media relation manifests into the Stage 1 `capture.page_captures`. They are therefore protected by the Stage 1 checksum.
+
+### Test inventory and limitations
+- Source capture 7 + REST 23 + HTML 18 + family adapter 10 + dispatcher 10 = 68 test methods.
+- Tests have **not** been run in the canonical repository shell in this recovery session. Do not label any of these methods PASS until exact command output and exit status are recorded.
+- Branch comparison: 25 commits ahead, 0 behind main; accepted M4 SHA remains the merge base.
+
+### Next bounded build task
+Add explicit per-item source-page linkage: each WordPress post/card should reference the exact collection page capture from which it was extracted, rather than relying only on the listing-wide capture manifest. Preserve media-relation page manifests separately. Add tests for items on different pages, duplicate item suppression, and Stage 1 checksum inclusion of the item’s own page capture.
+
+After that, begin host-specific WordPress profile discovery against the official P4 URLs. Treat the truncated Anagraha URL as unresolved, and keep synthetic test profiles separate from verified official captures.
