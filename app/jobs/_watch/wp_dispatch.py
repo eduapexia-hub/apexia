@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from family_reader import build_cards
 from wp_rest import read_collection, resolve_attachment_relations
 from wp_html import discover_listing
+from wp_profiles import get_verified_html_profile
 
 HTML_PROFILE_KEYS = {"item_tag", "item_classes", "title_classes", "excerpt_classes", "empty_markers", "table_profile"}
 
@@ -91,6 +92,8 @@ def read_listing(listing_url, *, authority_slug, host,
     HTML fallback is used only with a VERIFIED per-host profile. Results are never merged.
     """
     out = _out("PARTIAL", listing_url, authority_slug, host)
+    if html_profile is None:
+        html_profile = get_verified_html_profile(host)
     if not _valid_http_url(listing_url):
         out["reason_code"] = "INVALID_LISTING_URL"
         return out
