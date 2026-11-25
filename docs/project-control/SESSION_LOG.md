@@ -64,3 +64,21 @@
 - **No app/canonical data work:** only independent review; no code, canonical data, DB, migrations or deployment changed. No application tests run.
 - **M5 remains NOT ACCEPTED; M6 remains CLOSED.**
 - **Next:** junior fixes the same three files and PR metadata; senior repeats exact-head review.
+
+
+## 2026-11-26 — Third senior review, completion and merge of J-SOURCE-001
+
+- **User direction:** After repeated junior rework cycles, senior should accept the bounded work where supportable, perform remaining corrections directly, preserve audit history, update GitHub continuity records and state any owner action.
+- **Context reviewed:** Uploaded `J-SOURCE-001-senior-handover.md`; PR #3 metadata, PR patch, README, CSV, task register, prior review comments #7168780934 and #7170111227, current project-control records, and Cloudflare bot comment #7168400663.
+- **Repository:** `eduapexia-hub/apexia`; development branch `jobs/m5-primary-recovery`; base before integration `7ba45ffb681274c33c03ea5b232cf0dc980c4703`.
+- **Junior resubmission:** PR #3 head `a64cb23860363abd62a551e3d98867dd57876695`; exactly three changed paths. Independent compare confirmed no files outside `JUNIOR_TASKS.md`, the task CSV and README.
+- **Senior audit:** 53 CSV records × 18 columns; zero duplicate rows; expected match counts 35/7/7/4, role counts 30/15/5/3/0 and evidence counts 37/10/3/2/1 independently reproduced. Confirmed no stray whitespace, excerpt ellipses or non-HTTPS routes. Reviewed the 49 A-row / 54 B-entry crosswalk (36 exact, 9 label variants, 3 splits, 1 scope difference; 2 B-only) and the 268-row corpus comparison including Food Processing `wbfpih-gov-in`.
+- **Evidence refinements made by senior:** CID reviewer wording now treats recruitment notices as an archived 2026-09-11 observation, with current live status unverified. S&T&BT remains PUBLISHES on the rendered recruitment-labelled homepage link, but the issuer/employer of the image-only 2026 Project Fellow PDF is UNVERIFIED; the distinct 2023 JRF/SRF notice is no longer used to attribute the 2026 notice. README §0/§9 also discloses that the raw 60-capture junior bundle was not committed and the senior did not independently byte-verify all 39 junior-reported quotations.
+- **Senior overlay commit:** `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0`, parent `a64cb23860363abd62a551e3d98867dd57876695`. Updated only the same three permitted task paths; no force update.
+- **Review outcome:** ACCEPTED WITH QUALIFICATIONS for the bounded 53-IGOD-department discovery register. Four NO_MATCH cases remain unadjudicated research candidates; no canonical records added. Two no-hyperlink IGOD cases remain ambiguous; blocked/unverified and archive limitations remain explicit.
+- **PR metadata/comment:** PR description updated; senior acceptance comment [#7172590362](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7172590362).
+- **Merge:** Standard GitHub merge API succeeded with expected head `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0`; PR #3 CLOSED / MERGED. Merge commit and development branch HEAD `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`. Compare from base reports the three expected changed paths (task register, CSV, README); no application/canonical/DB/deployment configuration change.
+- **Cloudflare:** Cloudflare Workers and Pages app bot comment #7168400663 reports Build failed for commit `84c842b`. Check suite conclusion FAILURE; commit status endpoint had zero individual statuses. Failure log not accessible through the repository connector. The merge was not forced and no check bypass was used. Track PC-B-008; owner may need to open the bot's View logs link and share the first error block.
+- **Validation scope:** Junior reports README suites §8.1–§8.4 all PASS with embedded outputs matching fresh runs. Senior independently re-parsed the committed CSV and reviewed count/crosswalk consistency. No application/unit test suite or Cloudflare log was run by senior in this session.
+- **M5/M6:** M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Continue broad official-source discovery beyond departments; recover the historical 214-authority parser/family crosswalk and reconcile the distinct 268/145/62 populations; proceed to official exam and syllabus source inventories only with explicit evidence and denominators.

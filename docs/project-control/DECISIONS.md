@@ -115,3 +115,18 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** `REWORK_REQUIRED`, NOT ACCEPTED. PR #3 remains OPEN / UNMERGED. Keep original three-file task allowlist; PR description may be updated as metadata. No canonical data/app changes authorised.
 - **Review communication:** Detailed comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227).
 - **Status:** ACTIVE — awaiting corrected resubmission and further senior review.
+
+
+## D-PC-014 — J-SOURCE-001 accepted with qualifications and merged
+
+- **Date:** 2026-11-26
+- **Authority:** Senior third independent review following the owner's explicit instruction to stop cycling the junior after repeated rework and complete the remaining bounded corrections at senior level.
+- **Reviewed submission:** PR #3 junior head `a64cb23860363abd62a551e3d98867dd57876695`, based on `jobs/m5-primary-recovery@7ba45ffb681274c33c03ea5b232cf0dc980c4703`.
+- **Senior correction:** Commit `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0` corrected CID temporal wording and separated the 2026 S&T&BT image-only Project Fellow notice from the distinct 2023 JRF/SRF notice for issuer attribution.
+- **Positive evidence:** Exactly three permitted paths; 53×18 CSV; no duplicate rows; match counts 35/7/7/4; role counts 30/15/5/3/0; evidence counts 37/10/3/2/1; 49-row A↔B crosswalk with all 54 B entries accounted; Food Processing correctly present in the 268-row corpus; eight recruitment route rows with employer/publisher distinctions.
+- **Qualifications:** Four NO_MATCH findings remain research candidates and are not approved for canonical addition; two IGOD entries remain no-hyperlink/AMBIGUOUS; ten BLOCKED and three UNVERIFIED rows remain; Minorities Affairs archive security evidence remains time-bounded; Finance CDX evidence requires refresh; SUDA-linked PDF unavailable; raw 60-capture bundle not committed, so all 39 junior-reported quotation comparisons were not independently reproduced by the senior.
+- **Decision:** Accept J-SOURCE-001 for the specified 53-IGOD-department discovery register only. This does not establish the entire West Bengal official-source universe, does not adjudicate exam-conducting roles, and does not authorise canonical data additions.
+- **Merge:** PR #3 CLOSED / MERGED through the standard GitHub merge operation, merge commit `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`; development branch HEAD verified at that SHA. Three file paths changed; no application/canonical/DB/deployment configuration paths changed.
+- **Supersession:** D-PC-013 remains historical evidence of the second review but is superseded for the current J-SOURCE-001 outcome by this decision.
+- **Separate technical follow-up:** Cloudflare Workers and Pages bot reported Build failed (PR comment #7168400663); track under PC-B-008. The merge was not force-merged and no check was bypassed.
+- **Status:** ACTIVE — task complete; broader source discovery and all M5 gates remain open.

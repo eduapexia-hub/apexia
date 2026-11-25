@@ -1,6 +1,6 @@
 # Apexia Jobs — Current State
 
-**As of:** 2026-11-25  
+**As of:** 2026-11-26  
 **State:** M5 IN PROGRESS — NOT ACCEPTED  
 **Control-centre bootstrap:** PR #2 MERGED; project-control centre is live on the development branch.
 
@@ -98,3 +98,25 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - Detailed review posted to PR #3 comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227). Do not merge PR #3.
 - Rework remains confined to the original three task paths. PR body update is a PR metadata correction, not a fourth repository file. No canonical data/app/architecture/database/deployment changes authorised.
 - M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+## J-SOURCE-001 — accepted and merged checkpoint (2026-11-26)
+
+- PR #3: [CLOSED / MERGED](https://github.com/eduapexia-hub/apexia/pull/3).
+- Reviewed junior resubmission: `a64cb23860363abd62a551e3d98867dd57876695`; senior evidence-wording overlay: `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0`.
+- Merge commit and verified development branch HEAD: `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`.
+- PR #3 changed exactly three paths: the J-SOURCE-001 CSV, its evidence README and the J-SOURCE-001 task record in `JUNIOR_TASKS.md`. No application, canonical authority/exam/syllabus data, parser/reader, architecture, database, migration or deployment-configuration path changed.
+- Senior decision: **J-SOURCE-001 ACCEPTED WITH QUALIFICATIONS** as a bounded 53-IGOD-department discovery register. The task's match totals are EXACT 35 / ALIAS 7 / AMBIGUOUS 7 / NO_MATCH 4; role totals are NO_EVIDENCE 30 / ROLE_UNVERIFIED 15 / PUBLISHES 5 / DIRECT 3 / CONDUCTS 0; evidence totals are PARTIALLY_VERIFIED 37 / BLOCKED 10 / UNVERIFIED 3 / VERIFIED 2 / CONTRADICTED 1. Eight recruitment routes are recorded.
+- The 49-entry WB index A to 54-entry WB index B crosswalk is row-level (36 exact, 9 label variants, 3 splits, 1 label/scope difference; two B-only entries). Food Processing Industries and Horticulture is present in the 268-row corpus as `wbfpih-gov-in`, appears in both WB indexes and is absent from IGOD; it is not a corpus gap.
+- Senior overlay bounds CID to the 2026-09-11 archived notice evidence (current live availability unverified) and marks the issuer/employer of the 2026 image-only S&T&BT Project Fellow PDF UNVERIFIED. The separate 2023 JRF/SRF notice is not used to attribute the 2026 PDF.
+- Four NO_MATCH candidates are research findings only and are not approved for canonical additions. Two IGOD entries remain unlinked/AMBIGUOUS. Ten rows remain BLOCKED, three UNVERIFIED; Minorities Affairs' compromised 2024 archive observation remains time-bounded; Finance CDX evidence and the SUDA-linked PDF remain follow-ups. This task does not prove the full West Bengal source universe or adjudicate competitive examinations.
+- The junior reports all four README validator suites passing. The senior independently fetched and parsed the CSV: 53 rows, 18 columns per row, no duplicate rows, expected partition totals reproduced, no stray whitespace, no excerpt ellipses and only absolute HTTPS route URLs. The senior inspected the crosswalk and corpus comparison. The raw 60-file capture bundle was not included in GitHub, so the senior did not independently byte-verify all 39 quotations against that local bundle.
+- GitHub Cloudflare Workers and Pages bot comment [#7168400663](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168400663) reports **Build failed** for the PR head, including the senior-overlay revision. The normal GitHub merge succeeded; no bypass, force merge or check suppression was used. Root cause/log contents are not yet inspected. Track separately as PC-B-008.
+- **M5 remains IN PROGRESS — NOT ACCEPTED. M6 remains CLOSED.** J-SOURCE-001 acceptance is not milestone acceptance.
+
+## Next project-control priorities after J-SOURCE-001
+
+1. Continue the broader state-source universe beyond the 53 IGOD department entries: boards, commissions, corporations, societies, universities, local bodies and other statutory/public bodies must remain separate categories with explicit denominators. Keep the central-government-in-West-Bengal scope as a separate lane until the owner sets the boundary.
+2. Senior-led recovery of the original 214-authority parser/family crosswalk, then reconcile that evidence against the distinct 268 authority identities, 145 historical P4 hosts and 62 reconstructed M5 assignments. No forced arithmetic or parser-family decisions from target counts.
+3. Keep the official competitive-exam inventory and official syllabus extraction as separate evidence workstreams; the 53-department register does not establish either one.
+4. Investigate the Cloudflare build failure from its bot-linked logs before drawing any conclusion about the application build or preview deployment.
