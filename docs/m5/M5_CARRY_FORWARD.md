@@ -38,3 +38,6 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - No \`job_notices\` DDL was found in that SQL set. The old \`feed-fetcher\` inserts normalized candidates into \`feed_items\`, and does not populate \`raw\` or build the M5 Python Stage 1 card.
 - The Python contract is in-memory only; Stage 1 is hash-verified and Stage 2 is additive/checksum-linked. No migration, table adapter, or database write was added.
 - CF-M5-15 is partially reconciled at repository level but remains OPEN/BLOCKED pending an authenticated read-only deployed schema/migration inventory and an owner-approved persistence contract. Do not create a speculative table or repurpose \`feed_items.raw\`.
+
+
+| CF-M5-20 | WBCSC ASP.NET DataPager exposes enabled Next/Last form-postback controls; only first-page capture available | M5.4 | WBCSC route capture run 45569485098 and custom parser fixture; latest four-host capture run 45570508473 | 15 first-page rows parsed; pages 2–4 visible; no form postback or complete page traversal | **Yes**, before WBCSC Stage 1 publication | WP-M5.4 | P1 within M5 | Safe deterministic traversal of every page, terminal-state proof, stable dedupe and tests; otherwise retain PARTIAL / zero cards | M5 engineering |

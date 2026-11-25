@@ -386,3 +386,21 @@ Start from the live branch jobs/m5-primary-recovery; do not restart from the old
 3. WP-M5.5: investigate the two NIC-labelled assignments; use source evidence or explicit unsupported states.
 4. WP-M5.6: do not start persistence implementation until the deployed schema and owner-approved Stage 1/Stage 2 table contract are available.
 5. WP-M5.7 / WP-M5.8: archive scope, labelled classifier sample, full carry-forward and acceptance gates remain open.
+
+
+## 2026-11-25 — WP-M5.4 capture and parser checkpoint
+- Latest custom-candidate capture run: 45570508473; evidence directory: \`docs/m5/evidence/custom_host_captures/run-45570508473/\`.
+- Candidate set: WBCSC M5-FA-038, SHG/WBSCL M5-FA-033, Siliguri Municipal Corporation M5-FA-034, WBMSC M5-FA-051. Review each manifest first, then each permitted route body; do not infer outcome from a successful workflow run.
+- WBCSC's source-specific ListView parser reads 15 visible items on page 1. ASP.NET DataPager shows enabled Next/Last and pages 2–4, requiring server-side postback. Current parser state is PARTIAL and Stage 1 card count is zero. Keep this gate until a safe, deterministic, policy-compliant pagination method is proved.
+- Do not confuse WBCSC's source-page date with application dates. The PDF link title is the title; description remains null because it is not present.
+- Next: review the three other capture results. Only create one source-specific parser at a time after identifying the actual row/control structure, attachment policy, pagination behavior and raw fixture checksum. Any blocked, unrelated, archive-only or layout-unknown endpoint stays an explicit non-reader state.
+- The four host labels in this batch are reconstructed P4 labels. CF-M5-07 remains open; no family adjudication is implied.
+
+### Immediate M5 continuation order
+1. Review the three new custom-host capture manifests (M5-FA-033, 034, 051) and record only source-backed outcomes.
+2. Resolve WBCSC pagination without bypassing the source's server controls; otherwise keep it PARTIAL and non-publishable.
+3. Continue the remaining custom HTML/ASP-JSP assignments with capture-first, evidence-bound parsers.
+4. Investigate both NIC-labelled rows through actual endpoint captures.
+5. Keep CF-M5-07 blocked until the original 214-authority parser/crosswalk is recovered; keep the 13 family and 2 listing adjudications open.
+6. Keep WP-M5.6 blocked pending deployed Supabase schema inventory and owner-approved Stage 1/Stage 2 storage contract.
+7. Complete archive scope, classifier labelled sample, and full M5 acceptance matrix; do not merge or deploy while any exit gate is open.

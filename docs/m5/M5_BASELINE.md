@@ -116,3 +116,7 @@ M5 is complete when criteria O1–O7 are met on the final commit, every M5 test 
 
 ## 2026-11-25 status addendum — WordPress assignments
 The WordPress family has explicit evidence-backed dispositions for all seven P4-labelled rows in docs/m5/evidence/wordpress_host_captures/M5_WORDPRESS_DISPOSITIONS.json: four VERIFIED_HTML_PROFILE outcomes and three non-profile/open states (robots unavailable, unrelated source content, and association document archive). This is source disposition coverage, not a claim that WP-M5.3, the full family reconciliation or M5 acceptance is complete. The source family/identity crosswalk remains reconstructed pending CF-M5-07.
+
+
+### WP-M5.4 evidence note — 2026-11-25
+A first custom-host candidate (WBCSC M5-FA-038) now has a source-bound ASP.NET ListView parser. It reads 15 items from page 1 but detects enabled DataPager Next/Last postback controls. Its state is PARTIAL, pagination_complete=false and Stage 1 output is zero until full pagination is safely proven. Other three captured candidate sources remain pending separate review. The 28 P4 custom-family labels remain reconstructed, not authoritative family decisions.
