@@ -1,0 +1,10 @@
+{
+  "scope": "Exact public static files for Cloudflare immutable production deployment. Does not include Pages build settings, deployment secrets, database, or a tested live rollback.",
+  "deployment_id": "b1505b9f-cf26-4133-8e2a-fc2788e608ae",
+  "git_commit": "434798ac9046e2354470e1ad4087931623b1dbbd",
+  "file_count": 2248,
+  "archive_sha256": "e5b62f2c21c9c64bbfb7084b900dee86dbf11e53486a1b30b5e18f7f6f1e6d71",
+  "all_cloudflare_manifest_hashes_match": true,
+  "archive_restore_readback_verified": true,
+  "path": "/home/user/APEXIA_LEARNING_PRE_RELEASE_ROLLBACK.tar.gz"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Preserve eight existing production question subject labels, not new question content",
+  "changedFiles": {
+    "lib/bankbatch170.ts": 3,
+    "lib/bankbatch171.ts": 1,
+    "lib/bankbatch172.ts": 4
+  },
+  "questionIds": [
+    "q017430",
+    "q017443",
+    "q017456",
+    "q017487",
+    "q017590",
+    "q017591",
+    "q017625",
+    "q017638"
+  ],
+  "prodDeployment": "031dd75c-e4d4-4bc6-971f-f6989935cc4a",
+  "previewDeployment": "f4827a66-48f5-4429-956e-376b76408806"
+}

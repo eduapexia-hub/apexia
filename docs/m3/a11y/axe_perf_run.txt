@@ -1,0 +1,6 @@
+PASS axe: 38 Life pages scanned, WCAG 2.2 AA
+PASS axe: zero WCAG 2.2 AA violations on every Life page
+PASS harness control: 30 ms busy task measured >= 30 ms
+T12-Life pooled over 5 traces: n=6721 p50=0.10 ms p95=1.18 ms max=106.44 ms
+PASS T12-Life: p95 main-thread work <= 16 ms (pooled n=6721)
+A11Y+PERF PASS

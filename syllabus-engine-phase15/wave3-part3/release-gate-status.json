@@ -1,0 +1,29 @@
+{
+  "result": "NOT_READY",
+  "scope": "Fail-closed evidence aggregation; additional backup, preview, source, security and production gates remain necessary.",
+  "candidateCounts": {
+    "clusters": 16,
+    "topics": 260,
+    "subconcepts": 2081,
+    "portfolios": 50,
+    "comparisons": 2500
+  },
+  "candidateBundleSha256": "ae57e910a83866dff8d1d9e93e93478153e3ac7d5b82b7bf14ae9e7ac6689f4f",
+  "gates": {
+    "candidate_counts": true,
+    "checklist_all_reconciled": false,
+    "route_stage_reconciliation": false,
+    "editable_source_parity": false,
+    "live_db_matches_candidate": false,
+    "live_public_matches_candidate": false
+  },
+  "blocked": [
+    "checklist_all_reconciled",
+    "route_stage_reconciliation",
+    "editable_source_parity",
+    "live_db_matches_candidate",
+    "live_public_matches_candidate"
+  ],
+  "rank1RequestedCountsConflict": "Exact requested sets produce 236 topics / 1,889 sub-concepts, rather than 234 / 1,873.",
+  "caution": "Full-depth catalogue IDs are not proof of learner mastery. Stage records may remain explicitly unverified where source evidence is unavailable."
+}

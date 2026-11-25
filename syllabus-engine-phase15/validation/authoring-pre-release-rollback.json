@@ -1,0 +1,10 @@
+{
+  "scope": "Exact public static files for Cloudflare immutable production deployment. Does not include Pages build settings, deployment secrets, database, or a tested live rollback.",
+  "deployment_id": "a670c0b0-beb4-4a29-b180-917bc8e92d84",
+  "git_commit": "d584bda55695a572bdd0608016c339ea15f910e8",
+  "file_count": 2725,
+  "archive_sha256": "54499c6d666b5801709cc050c54536c900819e47ad61d6b728ca574ace1fa635",
+  "all_cloudflare_manifest_hashes_match": true,
+  "archive_restore_readback_verified": true,
+  "path": "/home/user/APEXIA_AUTHORING_PRE_RELEASE_ROLLBACK.tar.gz"
+}

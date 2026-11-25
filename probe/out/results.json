@@ -1,0 +1,7668 @@
+{
+ "egress": "github-actions",
+ "runner": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+ "at": "2026-11-22T06:23:25Z",
+ "count": 216,
+ "results": [
+  {
+   "host": "adibasikalyan.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.110",
+    "ms": 284
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5517
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5248
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8267
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8279
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "agrimarketing.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.211",
+    "ms": 476
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5276
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5243
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8013
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8238
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "alipurduar.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.125",
+    "ms": 262
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 538
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 539
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:01:40 2026 GMT",
+    "ms": 759
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://alipurduar.gov.in/",
+    "bytes": 200000,
+    "title": "Alipurduar District | Government of West Bengal | India",
+    "ms": 1553
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "amc.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.215",
+    "ms": 267
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5270
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5254
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8243
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8250
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "anagrasarkalyan.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.13.114.38",
+    "ms": 459
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 691
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 692
+   },
+   "tls": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5463
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8678
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8684
+   },
+   "result": "TLS_PROBLEM"
+  },
+  {
+   "host": "anandadhara.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.209",
+    "ms": 523
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5533
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5280
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8262
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "applythrunet.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "43.254.40.35",
+    "ms": 25
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5022
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5018
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8027
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8027
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "ard.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:38Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.195",
+    "ms": 509
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5535
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5256
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8524
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "banglarbhumi.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:16:42Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.86",
+    "ms": 261
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8017
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8273
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "banglarshiksha.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:03Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.199.138",
+    "ms": 513
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5267
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5264
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8253
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8276
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "banglarshiksha.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:04Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.212",
+    "ms": 255
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5254
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5254
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8292
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8249
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "banglaruchchashiksha.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:06Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.32",
+    "ms": 241
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5261
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5266
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8279
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "bankura.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:06Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.109",
+    "ms": 263
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 495
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 523
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Nov 29 04:39:37 2026 GMT",
+    "ms": 752
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://bankura.gov.in/",
+    "bytes": 190528,
+    "title": "Bankura District, Government of West Bengal | Town of Terracotta | India",
+    "ms": 1572
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "birbhum.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:06Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.117",
+    "ms": 247
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 525
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 527
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:03:11 2026 GMT",
+    "ms": 773
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://birbhum.gov.in/",
+    "bytes": 195845,
+    "title": "Birbhum District, West Bengal, India | Rahrbangla | India",
+    "ms": 1563
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "bmcwbgov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:06Z",
+   "dns": {
+    "ok": true,
+    "a": "182.156.16.131",
+    "ms": 94
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 406
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 346
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 19 23:59:59 2026 GMT",
+    "ms": 950
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://bmcwbgov.in/",
+    "bytes": 50244,
+    "title": "Home - Bidhannagar Municipal Corporation",
+    "ms": 1853
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "calcuttahighcourt.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:06Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.204",
+    "ms": 251
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5271
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5013
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8286
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8247
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "calcuttatramways.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:09Z",
+   "dns": {
+    "ok": true,
+    "a": "160.153.138.201",
+    "ms": 52
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 62
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 67
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  4 04:34:26 2027 GMT",
+    "ms": 101
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.calcuttatramways.com/",
+    "bytes": 120062,
+    "title": "CTC &#8211; Official Website of Calcutta Tramways",
+    "ms": 380
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:09Z",
+   "dns": {
+    "ok": true,
+    "a": "103.193.74.102",
+    "ms": 77
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5055
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5038
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8052
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8046
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.org.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:10Z",
+   "dns": {
+    "ok": true,
+    "a": "103.139.81.165",
+    "ms": 361
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 569
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 535
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 20 07:44:02 2027 GMT",
+    "ms": 799
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://chandernagoremunicipalcorporation.org.in/",
+    "bytes": 78533,
+    "title": "",
+    "ms": 1608
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "chc.formflix.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:10Z",
+   "dns": {
+    "ok": true,
+    "a": "185.100.212.26",
+    "ms": 151
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 481
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 464
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 16 10:48:16 2027 GMT",
+    "ms": 565
+   },
+   "http": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 929
+   },
+   "http80": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 1491
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "chdsw.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:10Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.182.9",
+    "ms": 253
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5252
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5270
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8280
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "citycivilcourtcalcutta.dcourts.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:13Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.213.190",
+    "ms": 528
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 540
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 514
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 29 05:13:28 2026 GMT",
+    "ms": 1027
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://citycivilcourtcalcutta.dcourts.gov.in/",
+    "bytes": 160770,
+    "title": "City Civil Court Calcutta, India | Justice for everyone | India",
+    "ms": 2061
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "coochbehar.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:14Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.114",
+    "ms": 242
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 554
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 530
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 08:28:28 2026 GMT",
+    "ms": 753
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://coochbehar.gov.in/",
+    "bytes": 200000,
+    "title": "Cooch Behar District | Cooch Behar &#8211; City of Beauty | India",
+    "ms": 1668
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "coochbeharwb.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:18Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 24
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 41
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 27
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 41
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 23
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "cooperation.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:18Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.28",
+    "ms": 232
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5248
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8231
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "dakshindinajpur.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:18Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 17
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 24
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 31
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 39
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 31
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "darjeeling.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:18Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.115",
+    "ms": 263
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 543
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 521
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:03:00 2026 GMT",
+    "ms": 788
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://darjeeling.gov.in/",
+    "bytes": 200000,
+    "title": "Darjeeling District, Government of West Bengal | Queen of the Hills | India",
+    "ms": 1411
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "dcourts.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:22Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 257
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 277
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 294
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 301
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "ddinajpur.nic.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:23Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.222.175",
+    "ms": 526
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 537
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5266
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 28 03:33:10 2026 GMT",
+    "ms": 757
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8257
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8281
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "districts.ecourts.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:31Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.69.224",
+    "ms": 276
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5276
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8271
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "dlsasouth24pgns.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:32Z",
+   "dns": {
+    "ok": true,
+    "a": "147.79.120.132",
+    "ms": 85
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 122
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 51
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 11 01:11:48 2027 GMT",
+    "ms": 117
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dlsasouth24pgns.org/",
+    "bytes": 24427,
+    "title": "DLSA",
+    "ms": 452
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "dpl.net.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:33Z",
+   "dns": {
+    "ok": true,
+    "a": "61.246.88.153",
+    "ms": 61
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 315
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "ConnectionRefusedError",
+    "ms": 312
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 616
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 573
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 309
+   },
+   "result": "TLS_PROBLEM"
+  },
+  {
+   "host": "dstbt.bangla.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:33Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.43",
+    "ms": 269
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5282
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5250
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8256
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "durgapurmunicipalcorporation.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:33Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.46.95",
+    "ms": 164
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 46
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 18 07:26:32 2027 GMT",
+    "ms": 23
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://durgapurmunicipalcorporation.org/",
+    "bytes": 40266,
+    "title": "",
+    "ms": 1346
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "ecourts.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:35Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.217.32",
+    "ms": 258
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 505
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 258
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  3 09:28:42 2027 GMT",
+    "ms": 515
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://ecourts.gov.in/ecourts2.0/",
+    "bytes": 141850,
+    "title": "Homepage | eCourts Single Sign-On",
+    "ms": 2341
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "employmentbankwb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:35Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.60",
+    "ms": 235
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5139
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5135
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8060
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8139
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "excise.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:35Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.137",
+    "ms": 248
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5237
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5007
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8253
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "finance.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:37Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.49",
+    "ms": 256
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5254
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8241
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8288
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "food.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:39Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.59",
+    "ms": 237
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5258
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5238
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8285
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8266
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "forest.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:45Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.4",
+    "ms": 247
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5261
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5252
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8245
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8270
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "hda.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:47Z",
+   "dns": {
+    "ok": true,
+    "a": "103.171.45.210",
+    "ms": 251
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5248
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5267
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8249
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8266
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "hmcgov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:58Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 21
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 28
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 23
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 19
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 217
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "home.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:17:58Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.189",
+    "ms": 243
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5232
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5241
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8287
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8233
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "hooghly.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:00Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.224.211",
+    "ms": 335
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5256
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5250
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8275
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8032
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "hooghly.nic.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:02Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.222.178",
+    "ms": 511
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 528
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 518
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 16 14:58:05 2026 GMT",
+    "ms": 518
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://hooghly.nic.in/",
+    "bytes": 200000,
+    "title": "Hooghly District, Government of West Bengal | The land of cultural mosaic  | India",
+    "ms": 1577
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "housing.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:02Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.86",
+    "ms": 265
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5239
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5275
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "howrah.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:04Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.118",
+    "ms": 264
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 720
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 543
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:03:18 2026 GMT",
+    "ms": 833
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://howrah.gov.in/",
+    "bytes": 200000,
+    "title": "Howrah District Website | India",
+    "ms": 1634
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "hr.wbhealth.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:05Z",
+   "dns": {
+    "ok": true,
+    "a": "117.250.96.78",
+    "ms": 338
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 5666
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 770
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "May 20 23:59:59 2027 GMT",
+    "ms": 1500
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://hr.wbhealth.gov.in/",
+    "bytes": 105860,
+    "title": "Index",
+    "ms": 13664
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "hrb.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:06Z",
+   "dns": {
+    "ok": true,
+    "a": "15.197.154.21",
+    "ms": 246
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 281
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 269
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 677
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 631
+   },
+   "http80": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 408
+   },
+   "result": "TLS_PROBLEM"
+  },
+  {
+   "host": "icad.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:08Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.210",
+    "ms": 229
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5243
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8248
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8280
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "icdspsbdn.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:08Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.38.252",
+    "ms": 29
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 40
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 17 05:37:52 2027 GMT",
+    "ms": 29
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 89
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 53
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "icdsrecruitmentpsbdn.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:09Z",
+   "dns": {
+    "ok": true,
+    "a": "190.92.137.196",
+    "ms": 293
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 494
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 504
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 22 14:33:11 2026 GMT",
+    "ms": 726
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://icdsrecruitmentpsbdn.in/",
+    "bytes": 25001,
+    "title": "ICDS 2026- Paschim Bardhaman",
+    "ms": 1750
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "icdswbportal.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:12Z",
+   "dns": {
+    "ok": true,
+    "a": "82.25.107.105",
+    "ms": 153
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 250
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 265
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 16 03:04:03 2027 GMT",
+    "ms": 441
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://icdswbportal.org/",
+    "bytes": 32209,
+    "title": "Directorate of Integrated Child Development Service , Government of West Bengal",
+    "ms": 1405
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "igod.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:12Z",
+   "dns": {
+    "ok": true,
+    "a": "103.207.128.60",
+    "ms": 245
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 501
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 514
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 514
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 769
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 1297
+   },
+   "result": "TLS_PROBLEM"
+  },
+  {
+   "host": "itewb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:14Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.69",
+    "ms": 242
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5249
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5292
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8271
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "jalpaiguri.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:15Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.120",
+    "ms": 242
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 513
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 528
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  8 16:29:53 2026 GMT",
+    "ms": 775
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://jalpaiguri.gov.in/",
+    "bytes": 200000,
+    "title": "Jalpaiguri District, Govt of West Bengal | Jalpaiguri District Administration, W.B. | India",
+    "ms": 1550
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "jhargram.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:16Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.110",
+    "ms": 259
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 573
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 529
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Nov 29 06:24:03 2026 GMT",
+    "ms": 805
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://jhargram.gov.in/",
+    "bytes": 198606,
+    "title": "Jhargram District, Government of West Bengal | Jangalmahal | India",
+    "ms": 1791
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "kalimpong.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:18Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.116",
+    "ms": 297
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 532
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 539
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:01:40 2026 GMT",
+    "ms": 791
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://kalimpong.gov.in/",
+    "bytes": 200000,
+    "title": "Official Website Of Kalimpong District | India",
+    "ms": 2057
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "kmcgov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:20Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 60
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 106
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 41
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 46
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 49
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "kmda.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:21Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.210",
+    "ms": 241
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5257
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5539
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8235
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8261
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "kolkata.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:23Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 22
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 41
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 31
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 38
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 16
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "kolkatacollectorate.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:23Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.221.189",
+    "ms": 492
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 504
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 634
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 02:53:27 2026 GMT",
+    "ms": 833
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://kolkatacollectorate.wb.gov.in/",
+    "bytes": 151747,
+    "title": "Kolkata Collectorate | The City of Joy, Spirit of Bengal | India",
+    "ms": 1487
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "kolkatapolice.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:25Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.136",
+    "ms": 257
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5519
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8542
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8292
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "labour.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:27Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.137",
+    "ms": 266
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5266
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5250
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8248
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "law.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:27Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.127",
+    "ms": 266
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5497
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8276
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "malda.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:27Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.199.166",
+    "ms": 266
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5303
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8273
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8295
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "meels.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:30Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.52.190",
+    "ms": 528
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 591
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 544
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 16 17:40:34 2026 GMT",
+    "ms": 1080
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://meels.wb.gov.in/",
+    "bytes": 139237,
+    "title": "Homepage | MEELS | Mass Education Extension and Library Services | India",
+    "ms": 2198
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "mscwb.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:35Z",
+   "dns": {
+    "ok": true,
+    "a": "5.9.143.30",
+    "ms": 63
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 199
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 196
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  4 00:07:31 2027 GMT",
+    "ms": 317
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://mscwb.org/",
+    "bytes": 56751,
+    "title": "~:: Welcome to Municipal Service Commission Official Website ::~",
+    "ms": 793
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "mscwbonline.applythrunet.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:36Z",
+   "dns": {
+    "ok": true,
+    "a": "20.193.129.124",
+    "ms": 17
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 232
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 243
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  7 23:59:59 2026 GMT",
+    "ms": 642
+   },
+   "http": {
+    "ok": false,
+    "status": 404,
+    "err": "HTTP_404",
+    "ms": 850
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://mscwbonline.applythrunet.co.in/",
+    "bytes": 703,
+    "title": "IIS Windows Server",
+    "ms": 450
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "msduniv.ac.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:36Z",
+   "dns": {
+    "ok": true,
+    "a": "172.67.136.147",
+    "ms": 25
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 33
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 10 17:45:22 2027 GMT",
+    "ms": 25
+   },
+   "http": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 49
+   },
+   "http80": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 28
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "msme.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:36Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.220.80",
+    "ms": 243
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 537
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 521
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  9 11:24:51 2026 GMT",
+    "ms": 755
+   },
+   "http": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 1434
+   },
+   "http80": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 804
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "murshidabad.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:38Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.224.27",
+    "ms": 242
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5283
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8275
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8269
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "myhmc.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:41Z",
+   "dns": {
+    "ok": true,
+    "a": "52.66.141.98",
+    "ms": 184
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 247
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 271
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 27 23:59:59 2027 GMT",
+    "ms": 486
+   },
+   "http": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 757
+   },
+   "http80": {
+    "ok": false,
+    "status": 403,
+    "err": "HTTP_403",
+    "ms": 457
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "nadia.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:41Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.119",
+    "ms": 240
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 497
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 523
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Nov 29 04:07:10 2026 GMT",
+    "ms": 809
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://nadia.gov.in/",
+    "bytes": 196483,
+    "title": "Nadia District, Government of West Bengal | Oxford of Bengal | India",
+    "ms": 1521
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "nbstc.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:43Z",
+   "dns": {
+    "ok": true,
+    "a": "66.116.209.224",
+    "ms": 109
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 137
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 132
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  5 12:50:26 2027 GMT",
+    "ms": 192
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://nbstc.in/",
+    "bytes": 57538,
+    "title": "North Bengal State Transport Corporation",
+    "ms": 351
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "north24parganas.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:44Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.225.100",
+    "ms": 261
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5266
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8273
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8272
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "north24parganashealth.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:45Z",
+   "dns": {
+    "ok": true,
+    "a": "165.22.222.51",
+    "ms": 49
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 290
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 258
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 23 18:28:50 2027 GMT",
+    "ms": 491
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://north24parganashealth.org/",
+    "bytes": 140333,
+    "title": "North 24 Parganas Health",
+    "ms": 1689
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "nres.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:48Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.76",
+    "ms": 254
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5236
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5250
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8237
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8291
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "old.westbengalssc.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:48Z",
+   "dns": {
+    "ok": true,
+    "a": "104.26.4.10",
+    "ms": 40
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 66
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 8
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  8 14:21:10 2027 GMT",
+    "ms": 31
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://old.westbengalssc.com/sscorg/wbssc/home/",
+    "bytes": 200000,
+    "title": "Welcome to the official website of The West Bengal School Service Commission",
+    "ms": 3708
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "par.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:52Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.239",
+    "ms": 271
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5240
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5249
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8270
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8279
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "paschimbardhaman.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:53Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.112",
+    "ms": 269
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 541
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 528
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 28 05:26:12 2027 GMT",
+    "ms": 774
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://paschimbardhaman.gov.in/",
+    "bytes": 200000,
+    "title": "District Paschim Bardhaman, Government of West Bengal  | The Industrial District | India",
+    "ms": 1290
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "paschimmedinipur.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:54Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.122",
+    "ms": 260
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 503
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 518
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Nov 29 04:49:04 2026 GMT",
+    "ms": 767
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://paschimmedinipur.gov.in/",
+    "bytes": 200000,
+    "title": "District Paschim Medinipur | Land of Freedom Fighters | India",
+    "ms": 1553
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "peir.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:55Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.16",
+    "ms": 246
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5288
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8232
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8271
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "portal.wbme.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:55Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10011
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10014
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10015
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 10025
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 10011
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "portal.wbsec.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:57Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10012
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10014
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 9919
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 5046
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 10021
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "power.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:18:58Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.172",
+    "ms": 269
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5257
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5251
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "prb.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:05Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.111",
+    "ms": 243
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5249
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8281
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8277
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "prd.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:11Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.206",
+    "ms": 242
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5247
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5235
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8238
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8257
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "psc.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:15Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.169",
+    "ms": 257
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5266
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8256
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "pscwbapplication.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:19Z",
+   "dns": {
+    "ok": true,
+    "a": "18.64.183.18",
+    "ms": 39
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 55
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 49
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 20 23:59:59 2027 GMT",
+    "ms": 93
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://pscwbapplication.in/",
+    "bytes": 15242,
+    "title": "Public Service Commission, West Bengal",
+    "ms": 86
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "purbabardhaman.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:20Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.226.29",
+    "ms": 261
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5289
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "purbabardhaman.nic.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:22Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.222.188",
+    "ms": 579
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 550
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 555
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 28 03:33:12 2026 GMT",
+    "ms": 978
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://purbabardhaman.nic.in/",
+    "bytes": 165159,
+    "title": "Purba Bardhaman District , Govt. of WB | The Rice Bowl of Bengal | India",
+    "ms": 1487
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "purbamedinipur.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:25Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.113",
+    "ms": 267
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 522
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 535
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  8 13:37:30 2026 GMT",
+    "ms": 825
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://purbamedinipur.gov.in/",
+    "bytes": 200000,
+    "title": "Purba Medinipur | District Administration | India",
+    "ms": 1754
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "purulia.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:26Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.123",
+    "ms": 252
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 499
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 540
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 11:02:40 2026 GMT",
+    "ms": 824
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://purulia.gov.in/",
+    "bytes": 192573,
+    "title": "Purulia District, Government of West Bengal | Land of Chou and Palash | India",
+    "ms": 1592
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "rhe.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:29Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.168",
+    "ms": 234
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5234
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5242
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8246
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8014
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "s24pgs.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:30Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.126",
+    "ms": 251
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 516
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 543
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 27 10:59:13 2026 GMT",
+    "ms": 512
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://s24pgs.gov.in/",
+    "bytes": 193902,
+    "title": "South 24 Parganas District | Office of The District Magistrate and District Collector | India",
+    "ms": 1538
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "s24pgs.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:33Z",
+   "dns": {
+    "ok": true,
+    "a": "165.22.208.208",
+    "ms": 60
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 293
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 269
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  7 17:07:29 2027 GMT",
+    "ms": 767
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://s24pgs.in/s24p/",
+    "bytes": 45397,
+    "title": "South 24 Parganas",
+    "ms": 2728
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "sbstconline.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:33Z",
+   "dns": {
+    "ok": true,
+    "a": "140.238.242.5",
+    "ms": 78
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 323
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 305
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 580
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 568
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://sbstconline.co.in/reservation-home;jsessionid=5FB7A19A47B8EA8A214A5A17C70C7810.jvm3?faces-redirect=true&deviceType=browser",
+    "bytes": 61454,
+    "title": "SBSTC Online Booking | SBSTC Bus Routes | Timetable and Fares",
+    "ms": 2113
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "scertwb.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:37Z",
+   "dns": {
+    "ok": true,
+    "a": "147.79.71.65",
+    "ms": 76
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 296
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 274
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 23 04:17:08 2027 GMT",
+    "ms": 601
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://scertwb.org/",
+    "bytes": 87319,
+    "title": "SCERT &#8211; WEST BENGAL",
+    "ms": 1079
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "sctvesd.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:37Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.58",
+    "ms": 258
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5271
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5256
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8240
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8280
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "shg.wbscl.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:39Z",
+   "dns": {
+    "ok": true,
+    "a": "182.18.138.235",
+    "ms": 53
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 295
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 283
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 17 11:01:02 2027 GMT",
+    "ms": 466
+   },
+   "http": {
+    "ok": false,
+    "status": 500,
+    "err": "HTTP_500",
+    "ms": 746
+   },
+   "http80": {
+    "ok": false,
+    "status": 500,
+    "err": "HTTP_500",
+    "ms": 1222
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "siligurismc.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:39Z",
+   "dns": {
+    "ok": true,
+    "a": "103.20.213.62",
+    "ms": 557
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 777
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 731
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  5 23:59:59 2027 GMT",
+    "ms": 1047
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.siligurismc.in/",
+    "bytes": 106217,
+    "title": "Welcome to Siliguri Municipal Corporation, Siliguri, West Bengal",
+    "ms": 3541
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "silpasathi.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:42Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.188",
+    "ms": 251
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5236
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8239
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "srlmmis.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:42Z",
+   "dns": {
+    "ok": true,
+    "a": "103.156.21.88",
+    "ms": 59
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 287
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 272
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 25 10:40:37 2027 GMT",
+    "ms": 467
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://srlmmis.in/",
+    "bytes": 11935,
+    "title": "WBSRLM Digital Services Dashboard",
+    "ms": 731
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "sudawb.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:42Z",
+   "dns": {
+    "ok": true,
+    "a": "103.186.184.139",
+    "ms": 236
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 469
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 444
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 13 14:16:17 2027 GMT",
+    "ms": 654
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://sudawb.org/",
+    "bytes": 200000,
+    "title": "State Urban Development Agency - West Bengal",
+    "ms": 1685
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "sundarbanaffairswb.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:44Z",
+   "dns": {
+    "ok": true,
+    "a": "103.107.66.204",
+    "ms": 56
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 284
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 327
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 12 11:10:02 2027 GMT",
+    "ms": 536
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://sundarbanaffairswb.in/",
+    "bytes": 54409,
+    "title": "Sundarban Affairs Department",
+    "ms": 1469
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "tetsd.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:45Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.151",
+    "ms": 252
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5239
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8257
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8260
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "textilesdirectorate.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:46Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.15",
+    "ms": 252
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5276
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5256
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8248
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8240
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "transport.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:46Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.141",
+    "ms": 268
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5264
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8279
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "udma.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:46Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.148",
+    "ms": 256
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5288
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5261
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8244
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "ulbhrms.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:47Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.34",
+    "ms": 230
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5258
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5280
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8256
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8251
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "uttardinajpur.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:56Z",
+   "dns": {
+    "ok": true,
+    "a": "103.195.223.124",
+    "ms": 250
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 555
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 515
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 16 15:30:32 2026 GMT",
+    "ms": 778
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://uttardinajpur.gov.in/",
+    "bytes": 200000,
+    "title": "Uttar Dinajpur District, West Bengal | Gateway to North East | India",
+    "ms": 1420
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "warehousingwb.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:19:59Z",
+   "dns": {
+    "ok": true,
+    "a": "103.21.58.139",
+    "ms": 270
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 479
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 446
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 11 23:59:59 2027 GMT",
+    "ms": 1726
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://warehousingwb.com/",
+    "bytes": 77228,
+    "title": "WBSWC -",
+    "ms": 6418
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:05Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.51",
+    "ms": 275
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5261
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8257
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbagrimarketingboard.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:09Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.68.36",
+    "ms": 267
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5301
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5271
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8284
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbbeprimary.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:09Z",
+   "dns": {
+    "ok": true,
+    "a": "82.25.107.105",
+    "ms": 50
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 246
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 261
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  1 19:16:47 2027 GMT",
+    "ms": 477
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbbeprimary.org/",
+    "bytes": 76918,
+    "title": "West Bengal Board of Primary Education",
+    "ms": 1306
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbbme.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:11Z",
+   "dns": {
+    "ok": true,
+    "a": "147.79.71.65",
+    "ms": 2026
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 311
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 270
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 22 04:16:55 2027 GMT",
+    "ms": 491
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbbme.org/",
+    "bytes": 100711,
+    "title": "WEST BENGAL BOARD OF MADRASAH EDUCATION &#8211; WBBME",
+    "ms": 1643
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbbpe.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:12Z",
+   "dns": {
+    "ok": true,
+    "a": "104.18.5.238",
+    "ms": 142
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 47
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  1 13:26:08 2027 GMT",
+    "ms": 28
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://xoilacvck.tv/",
+    "bytes": 200000,
+    "title": "Xoilac TV - Tr\u1ef1c ti\u1ebfp b\u00f3ng \u0111\u00e1 X\u00f4i L\u1ea1c TV - Link Xoilac365 HD",
+    "ms": 240
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbbpe.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:13Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.162",
+    "ms": 228
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5252
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8243
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbbpeonline.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:13Z",
+   "dns": {
+    "ok": true,
+    "a": "182.18.142.224",
+    "ms": 59
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 337
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 290
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Apr 30 23:59:59 2027 GMT",
+    "ms": 815
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbbpeonline.com/",
+    "bytes": 200000,
+    "title": "West Bengal Board of Primary Education",
+    "ms": 1769
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbbprimaryeducation.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:13Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 142
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 138
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 96
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 108
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 167
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbbse.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:14Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.2",
+    "ms": 231
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5263
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8235
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8246
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbcadb.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:14Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 26
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 53
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 27
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 37
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 47
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbcdwdsw.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:14Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 494
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 459
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 249
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 293
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 325
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbceo.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:14Z",
+   "dns": {
+    "ok": true,
+    "a": "117.242.147.57",
+    "ms": 65
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 319
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 336
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 11 23:59:59 2026 GMT",
+    "ms": 869
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 9401
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8803
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "wbchse.ac.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:16Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 22
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 22
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 26
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 30
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 38
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbchse.nic.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:16Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.229.246",
+    "ms": 232
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5286
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5246
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8236
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8252
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbconsumers.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:16Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.65",
+    "ms": 289
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5246
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8275
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbcorrectionalservices.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:16Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.178.34",
+    "ms": 271
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5269
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5280
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbcsc.org.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:32Z",
+   "dns": {
+    "ok": true,
+    "a": "108.181.154.181",
+    "ms": 66
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 121
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 21
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  7 23:59:59 2026 GMT",
+    "ms": 133
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbcsc.org.in/wbcsc/",
+    "bytes": 36718,
+    "title": "WBCSC",
+    "ms": 367
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbcsconline.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:33Z",
+   "dns": {
+    "ok": true,
+    "a": "45.113.189.61",
+    "ms": 22
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 262
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 264
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 13 23:59:59 2027 GMT",
+    "ms": 630
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.wbcsconline.in/",
+    "bytes": 200000,
+    "title": "WBCSC Online | Official Website",
+    "ms": 2408
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbdmd.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:34Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.178.142",
+    "ms": 263
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8261
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8278
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wberc.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:36Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.150",
+    "ms": 237
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5267
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5251
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8249
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8266
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbfdc.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:36Z",
+   "dns": {
+    "ok": true,
+    "a": "190.92.174.212",
+    "ms": 46
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 264
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 252
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 12 06:10:12 2027 GMT",
+    "ms": 461
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbfdc.com/",
+    "bytes": 200000,
+    "title": "Welcome to West Bengal Forest Development Corporation Ltd.",
+    "ms": 1537
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbfdc.net",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:39Z",
+   "dns": {
+    "ok": true,
+    "a": "3.111.143.165",
+    "ms": 58
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 279
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 262
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "May 20 23:59:59 2027 GMT",
+    "ms": 724
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbfdc.net/",
+    "bytes": 53621,
+    "title": "Home | West Bengal Forest Development Corporation Ltd.",
+    "ms": 1450
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbfes.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:40Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.152",
+    "ms": 250
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5284
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5247
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8014
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8254
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbfisheries.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:41Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.26",
+    "ms": 231
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5260
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8004
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8241
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbfpih.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:41Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.135",
+    "ms": 51
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5050
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5311
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8102
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8139
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbgdrb.applythrunet.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:43Z",
+   "dns": {
+    "ok": true,
+    "a": "45.114.141.219",
+    "ms": 18
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 262
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 242
+   },
+   "tls": {
+    "ok": false,
+    "err": "ConnectionResetError",
+    "ms": 469
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 495
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://wbgdrb.applythrunet.co.in/",
+    "bytes": 703,
+    "title": "IIS Windows Server",
+    "ms": 409
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "wbgdrb.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:43Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.29.126",
+    "ms": 27
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 33
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 6
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  7 10:00:25 2027 GMT",
+    "ms": 28
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.wbgdrb.in/",
+    "bytes": 90745,
+    "title": "WBGDRB",
+    "ms": 1245
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbgdrb.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:44Z",
+   "dns": {
+    "ok": true,
+    "a": "66.116.229.163",
+    "ms": 312
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 576
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 255
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 21 02:17:21 2027 GMT",
+    "ms": 803
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbgdrb.org/cgi-sys/suspendedpage.cgi",
+    "bytes": 7614,
+    "title": "Account Suspended",
+    "ms": 2163
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbhealth.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:45Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.75",
+    "ms": 1787
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 7640
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5487
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8014
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8357
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbhealthprotal.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:45Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.7.35",
+    "ms": 36
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 43
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 17 21:23:47 2027 GMT",
+    "ms": 29
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbhealthprotal.org/",
+    "bytes": 26748,
+    "title": "WEST BENGAL HEALTH RECRUITMENT BOARD",
+    "ms": 1305
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbhed.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:47Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.233.164",
+    "ms": 265
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5006
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8276
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8271
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbhidcoltd.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:48Z",
+   "dns": {
+    "ok": true,
+    "a": "103.133.214.216",
+    "ms": 273
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 474
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 505
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 778
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 737
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://wbhidcoltd.com/",
+    "bytes": 82236,
+    "title": "HIDCO Bhawan | WBHIDCO",
+    "ms": 1443
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "wbhousingboard.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:52Z",
+   "dns": {
+    "ok": true,
+    "a": "182.18.138.235",
+    "ms": 237
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 292
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 279
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 17 11:00:48 2027 GMT",
+    "ms": 525
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbhousingboard.in/",
+    "bytes": 71857,
+    "title": "~:: Welcome to the Official Website of West Bengal Housing Board ::~",
+    "ms": 1458
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbhrb.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:55Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.58.27",
+    "ms": 29
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 35
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 6
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 13 12:19:31 2027 GMT",
+    "ms": 26
+   },
+   "http": {
+    "ok": false,
+    "status": 526,
+    "err": "HTTP_526",
+    "ms": 523
+   },
+   "http80": {
+    "ok": false,
+    "status": 526,
+    "err": "HTTP_526",
+    "ms": 428
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "wbhrc.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:56Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 232
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 245
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 251
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 266
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 246
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbic.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:20:57Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.191",
+    "ms": 236
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5283
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8255
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbidc.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:01Z",
+   "dns": {
+    "ok": true,
+    "a": "162.241.85.160",
+    "ms": 164
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 177
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 214
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 18 16:20:59 2027 GMT",
+    "ms": 296
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbidc.com/",
+    "bytes": 67340,
+    "title": "West Bengal Industrial Development Corporation",
+    "ms": 766
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbindustries.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:03Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.229.189",
+    "ms": 263
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5288
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8247
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8265
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbiwd.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:03Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.58.71",
+    "ms": 247
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5276
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5269
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8269
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8273
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbiwd.magicoweb.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:07Z",
+   "dns": {
+    "ok": true,
+    "a": "91.108.110.213",
+    "ms": 83
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 334
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 270
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 12 18:06:26 2027 GMT",
+    "ms": 521
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbiwd.magicoweb.com/",
+    "bytes": 133179,
+    "title": "Irrigation &amp;amp; Waterways Department",
+    "ms": 1530
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbja.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:08Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.249",
+    "ms": 238
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5269
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8258
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8257
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbjeeb.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:08Z",
+   "dns": {
+    "ok": true,
+    "a": "192.124.249.179",
+    "ms": 115
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 233
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 177
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 13 15:19:04 2027 GMT",
+    "ms": 113
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbjeeb.in/",
+    "bytes": 200000,
+    "title": "",
+    "ms": 3508
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbjeeb.nic.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:10Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.50.245",
+    "ms": 514
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 506
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 272
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 14 16:57:18 2027 GMT",
+    "ms": 1121
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbjeeb.nic.in/",
+    "bytes": 87387,
+    "title": "WBJEE BOARD | India",
+    "ms": 1771
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wblabour.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:12Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.161.84",
+    "ms": 263
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8267
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbldc.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:14Z",
+   "dns": {
+    "ok": true,
+    "a": "203.163.247.87",
+    "ms": 32
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 292
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 312
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  3 04:02:57 2027 GMT",
+    "ms": 566
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbldc.in/",
+    "bytes": 89544,
+    "title": "West Bengal Livestock Development Corp Ltd. &#8211; : WBLDCL",
+    "ms": 1768
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbllroa.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:14Z",
+   "dns": {
+    "ok": true,
+    "a": "92.112.198.24",
+    "ms": 67
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 121
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 52
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  7 10:27:38 2027 GMT",
+    "ms": 110
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbllroa.in/",
+    "bytes": 139640,
+    "title": "W.B.L.L.R.O.A &#8211; West Bengal Land &amp; Land Reforms Officers\u2019 Association",
+    "ms": 327
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbmdfc.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:15Z",
+   "dns": {
+    "ok": true,
+    "a": "52.219.64.114",
+    "ms": 42
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5098
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 306
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8067
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://wbmdfc.org/",
+    "bytes": 105,
+    "title": "Access Denied",
+    "ms": 549
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "wbminorityaffairs.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:16Z",
+   "dns": {
+    "ok": true,
+    "a": "13.204.239.194",
+    "ms": 37
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "ConnectionRefusedError",
+    "ms": 303
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 308
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 278
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://wbminorityaffairs.in/",
+    "bytes": 65174,
+    "title": "Government of West Bengal \u2014 Minority Affairs &amp; Madrasah Education",
+    "ms": 1031
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "wbmsc.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:17Z",
+   "dns": {
+    "ok": true,
+    "a": "69.62.78.35",
+    "ms": 63
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 258
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 263
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  3 07:27:13 2027 GMT",
+    "ms": 675
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbmsc.co.in/",
+    "bytes": 5048,
+    "title": "HTTP Server Test Page powered by CentOS-WebPanel.com",
+    "ms": 957
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbmsc.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:18Z",
+   "dns": {
+    "ok": true,
+    "a": "69.62.78.35",
+    "ms": 80
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 272
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 262
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 29 15:01:20 2026 GMT",
+    "ms": 747
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbmsc.com/",
+    "bytes": 5048,
+    "title": "HTTP Server Test Page powered by CentOS-WebPanel.com",
+    "ms": 917
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbmsc.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:19Z",
+   "dns": {
+    "ok": true,
+    "a": "117.250.96.104",
+    "ms": 282
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5282
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 9690
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 10499
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbmsclrecruitment.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:20Z",
+   "dns": {
+    "ok": true,
+    "a": "194.238.18.17",
+    "ms": 435
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 682
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 669
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  3 16:01:16 2027 GMT",
+    "ms": 938
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbmsclrecruitment.in/",
+    "bytes": 10872,
+    "title": "Recruitment | WBMSCL",
+    "ms": 1089
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbnorthbengaldev.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:24Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.178.146",
+    "ms": 244
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5257
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8011
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8269
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbpad.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:24Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.31",
+    "ms": 246
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5129
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5148
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8230
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8126
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbpcb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:29Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10015
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10011
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 10012
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 9115
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 9977
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbpdcl.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:30Z",
+   "dns": {
+    "ok": true,
+    "a": "1.7.180.195",
+    "ms": 59
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5062
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5070
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8062
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8065
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbphed.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:31Z",
+   "dns": {
+    "ok": true,
+    "a": "164.164.189.68",
+    "ms": 256
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 4417
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 251
+   },
+   "tls": {
+    "ok": false,
+    "err": "SSLCertVerificationError",
+    "ms": 767
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 3129
+   },
+   "http80": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "http://wbphed.gov.in/en/home",
+    "bytes": 45876,
+    "title": "Public Health Engineering Department",
+    "ms": 4413
+   },
+   "result": "OK_HTTP_ONLY"
+  },
+  {
+   "host": "wbpolice.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:35Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.197",
+    "ms": 259
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5249
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8336
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8269
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbprb.applythrunet.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:40Z",
+   "dns": {
+    "ok": true,
+    "a": "20.193.129.124",
+    "ms": 6
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 224
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 220
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  7 23:59:59 2026 GMT",
+    "ms": 648
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbprb.applythrunet.co.in/",
+    "bytes": 20720,
+    "title": "Online Application Registering System",
+    "ms": 1030
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbprd.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:42Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.178.145",
+    "ms": 277
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5261
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8253
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8259
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbprd.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:44Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.101",
+    "ms": 238
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5234
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5259
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8240
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8010
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbprms.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:50Z",
+   "dns": {
+    "ok": true,
+    "a": "20.192.170.13",
+    "ms": 44
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 277
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 211
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 10 23:59:59 2027 GMT",
+    "ms": 483
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbprms.in/",
+    "bytes": 19044,
+    "title": "Panchayat Recruitment",
+    "ms": 647
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbpsc.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:51Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.238",
+    "ms": 476
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 6403
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5911
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8695
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 9233
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbpspm.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:51Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 33
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 35
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 35
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 20
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 25
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "wbpwd.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:51Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.24",
+    "ms": 254
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5253
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5263
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8297
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8242
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbsapcs.wbhealth.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:52Z",
+   "dns": {
+    "ok": true,
+    "a": "117.250.96.94",
+    "ms": 324
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5459
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5344
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8404
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8010
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbsedcl.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:21:57Z",
+   "dns": {
+    "ok": true,
+    "a": "1.7.209.202",
+    "ms": 269
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 522
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 545
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "May 16 23:59:59 2027 GMT",
+    "ms": 1080
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbsedcl.in/irj/go/km/docs/internet/new_website/Home.html",
+    "bytes": 65876,
+    "title": "Welcome to WBSEDCL",
+    "ms": 3201
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbsetcl.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:02Z",
+   "dns": {
+    "ok": true,
+    "a": "223.30.227.180",
+    "ms": 54
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 287
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5072
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "May 22 06:14:35 2027 GMT",
+    "ms": 602
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbsetcl.in/",
+    "bytes": 81685,
+    "title": "",
+    "ms": 1244
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbsfdcltd.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:02Z",
+   "dns": {
+    "ok": true,
+    "a": "3.6.240.201",
+    "ms": 91
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 322
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 329
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  4 21:14:02 2027 GMT",
+    "ms": 544
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbsfdcltd.com/",
+    "bytes": 104151,
+    "title": "THE STATE FISHERIES DEVELOPMENT CORPORATION LIMITED (GOVERNMENT OF WEST BENGAL UNDERTAKING)",
+    "ms": 1531
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbsidcl.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:05Z",
+   "dns": {
+    "ok": true,
+    "a": "192.124.249.65",
+    "ms": 111
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 115
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 73
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec 17 14:36:19 2026 GMT",
+    "ms": 213
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbsidcl.in/",
+    "bytes": 46656,
+    "title": "WBSIDCL :: The West Bengal Small Industries Development Corporation Limited",
+    "ms": 491
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:06Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.199.212",
+    "ms": 271
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "ConnectionRefusedError",
+    "ms": 504
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "ConnectionRefusedError",
+    "ms": 512
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 517
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 271
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbspmg.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:08Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.233",
+    "ms": 251
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5275
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5255
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8256
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8276
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbsschelpdesk.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:09Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.1.64",
+    "ms": 30
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 42
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 25 04:33:05 2027 GMT",
+    "ms": 27
+   },
+   "http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 8028
+   },
+   "http80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 8056
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "wbstcb.bank.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:09Z",
+   "dns": {
+    "ok": true,
+    "a": "3.111.220.25",
+    "ms": 260
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 469
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 465
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "May 22 11:28:06 2027 GMT",
+    "ms": 708
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbstcb.bank.in/",
+    "bytes": 122990,
+    "title": "West Bengal State Co-operative Bank Ltd. | WBSTCB",
+    "ms": 1795
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbswc.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:11Z",
+   "dns": {
+    "ok": true,
+    "a": "165.99.212.206",
+    "ms": 24
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5036
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5038
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8034
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8036
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbtc.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:13Z",
+   "dns": {
+    "ok": true,
+    "a": "148.72.40.218",
+    "ms": 65
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5064
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5071
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8047
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8064
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbtconline.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:18Z",
+   "dns": {
+    "ok": true,
+    "a": "161.248.223.41",
+    "ms": 59
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 269
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 227
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb 18 13:10:41 2027 GMT",
+    "ms": 2162
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbtconline.in/home",
+    "bytes": 144746,
+    "title": ":: WBTC ::",
+    "ms": 3917
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbtdcc.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:19Z",
+   "dns": {
+    "ok": true,
+    "a": "188.208.141.247",
+    "ms": 254
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 468
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 479
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  5 10:47:15 2027 GMT",
+    "ms": 690
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbtdcc.org/WBTDCC/",
+    "bytes": 117543,
+    "title": "West Bengal Tribal Development Co-operative Corporation Ltd.",
+    "ms": 3152
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbtdcl.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:19Z",
+   "dns": {
+    "ok": true,
+    "a": "15.197.225.128",
+    "ms": 58
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 68
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 105
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Apr 13 18:24:10 2027 GMT",
+    "ms": 192
+   },
+   "http": {
+    "ok": false,
+    "status": 404,
+    "err": "HTTP_404",
+    "ms": 910
+   },
+   "http80": {
+    "ok": false,
+    "status": 404,
+    "err": "HTTP_404",
+    "ms": 811
+   },
+   "result": "HTTP_PROBLEM"
+  },
+  {
+   "host": "wbtdcl.wbtourismgov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:21Z",
+   "dns": {
+    "ok": true,
+    "a": "182.18.138.235",
+    "ms": 0
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 289
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 285
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  6 02:00:44 2027 GMT",
+    "ms": 497
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbtdcl.wbtourismgov.in/",
+    "bytes": 0,
+    "title": "",
+    "ms": 780
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbtenders.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:22Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.69.49",
+    "ms": 253
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 488
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 543
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Apr  3 23:59:59 2027 GMT",
+    "ms": 957
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbtenders.gov.in/",
+    "bytes": 140,
+    "title": "E-Procurement",
+    "ms": 1199
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbtidcl.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:23Z",
+   "dns": {
+    "ok": true,
+    "a": "103.184.242.132",
+    "ms": 309
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 632
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 614
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 29 00:09:56 2027 GMT",
+    "ms": 852
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbtidcl.com/",
+    "bytes": 82865,
+    "title": "West Bengal Transport Infrastructure Development Corporation Limited - West Bengal Transport Infrastructure Development Corporation Limited",
+    "ms": 2737
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbtourism.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:24Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.190.45",
+    "ms": 272
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5280
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8497
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8320
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wburbanservices.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:24Z",
+   "dns": {
+    "ok": true,
+    "a": "20.244.4.146",
+    "ms": 174
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 292
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 292
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Mar 10 23:59:59 2027 GMT",
+    "ms": 702
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wburbanservices.org/",
+    "bytes": 33154,
+    "title": "Department of Urban Development and Municipal Affairs, Government of West Bengal",
+    "ms": 1104
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbwridd.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:25Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.252.200",
+    "ms": 287
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5272
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8274
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8495
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wbxpress.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:25Z",
+   "dns": {
+    "ok": true,
+    "a": "172.235.18.123",
+    "ms": 87
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 311
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 234
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  1 18:43:41 2027 GMT",
+    "ms": 487
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wbxpress.com/",
+    "bytes": 29977,
+    "title": "WBXPress &#8211; West Bengal Government Notification",
+    "ms": 996
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wbyouthservices.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:27Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.199.140",
+    "ms": 245
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5247
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5268
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8263
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8016
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "wcdsw.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:27Z",
+   "dns": {
+    "ok": true,
+    "a": "103.38.191.51",
+    "ms": 800
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5566
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5790
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8266
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8511
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "webcsc.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:28Z",
+   "dns": {
+    "ok": true,
+    "a": "103.153.58.144",
+    "ms": 69
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5070
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5074
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8077
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8078
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "webcsc.org.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:36Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 28
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 25
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 33
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 34
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 37
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "webel-india.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:36Z",
+   "dns": {
+    "ok": true,
+    "a": "216.92.3.120",
+    "ms": 123
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5147
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 207
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8262
+   },
+   "result": "TLS_PROBLEM"
+  },
+  {
+   "host": "webel.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:37Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.34",
+    "ms": 100
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5067
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5070
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8059
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8066
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "webeltechnology.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:39Z",
+   "dns": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 243
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 281
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "gaierror",
+    "ms": 335
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 235
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 237
+   },
+   "result": "NO_DNS"
+  },
+  {
+   "host": "webscte.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:41Z",
+   "dns": {
+    "ok": true,
+    "a": "103.184.242.7",
+    "ms": 259
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 2835
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 493
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Feb  1 23:59:59 2027 GMT",
+    "ms": 5009
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://webscte.co.in/",
+    "bytes": 134278,
+    "title": "West Bengal State Council of Technical  &amp; Vocational Education and Skill Development",
+    "ms": 3512
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "westbengal.nalsa.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:51Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.51.102",
+    "ms": 584
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 563
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 527
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Dec  8 22:53:27 2026 GMT",
+    "ms": 1043
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://westbengal.nalsa.gov.in/",
+    "bytes": 120996,
+    "title": "Homepage | West Bengal State Legal Services Authority (WBSLSA) | Access To Justice For All | India",
+    "ms": 2108
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "westbengal.s3waas.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:53Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.50.132",
+    "ms": 267
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 499
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 506
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 27 05:43:14 2027 GMT",
+    "ms": 1136
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://westbengal.s3waas.gov.in/",
+    "bytes": 30915,
+    "title": "West Bengal | District Portal",
+    "ms": 1624
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "westbengalforest.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:53Z",
+   "dns": {
+    "ok": true,
+    "a": "164.100.58.77",
+    "ms": 248
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5273
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5262
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8268
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8266
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "westbengalssc.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:54Z",
+   "dns": {
+    "ok": true,
+    "a": "104.26.5.10",
+    "ms": 28
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 31
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 7
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan  8 14:21:10 2027 GMT",
+    "ms": 32
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.westbengalssc.com/otr/recruitment/",
+    "bytes": 81233,
+    "title": "WBSSC Teacher and Non-Teacher Recruitment",
+    "ms": 3537
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "westbengalssc.org",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:55Z",
+   "dns": {
+    "ok": true,
+    "a": "104.21.24.147",
+    "ms": 44
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 47
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 10
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 20 14:56:50 2027 GMT",
+    "ms": 26
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://ptliga365.live/main",
+    "bytes": 200000,
+    "title": "DEPOBOS - Situs Slot Online Link Resmi Apk Terbaru 2026 Dijamin Keasliannya",
+    "ms": 4744
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wsmscsl.com",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:56Z",
+   "dns": {
+    "ok": true,
+    "a": "157.20.172.56",
+    "ms": 26
+   },
+   "tcp443": {
+    "ok": true,
+    "ms": 317
+   },
+   "tcp80": {
+    "ok": true,
+    "ms": 286
+   },
+   "tls": {
+    "ok": true,
+    "notAfter": "Jan 17 11:45:50 2027 GMT",
+    "ms": 561
+   },
+   "http": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://wsmscsl.com/",
+    "bytes": 35760,
+    "title": "Webel Support Multipurpose Service Co-operative Society Ltd.",
+    "ms": 1678
+   },
+   "http80": {
+    "ok": false,
+    "skipped": true
+   },
+   "result": "OK"
+  },
+  {
+   "host": "wtl.co.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:56Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.105",
+    "ms": 52
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5049
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5033
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8067
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8010
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "www.webel.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:57Z",
+   "dns": {
+    "ok": true,
+    "a": "202.61.117.34",
+    "ms": 0
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5063
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5016
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8066
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8104
+   },
+   "result": "NO_TCP"
+  },
+  {
+   "host": "ceowestbengal.wb.gov.in",
+   "egress": "github-actions",
+   "at": "2026-11-22T06:22:58Z",
+   "dns": {
+    "ok": true,
+    "a": "103.60.135.73",
+    "ms": 0
+   },
+   "tcp443": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5249
+   },
+   "tcp80": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 5235
+   },
+   "tls": {
+    "ok": false,
+    "err": "NO_TCP"
+   },
+   "http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8256
+   },
+   "http80": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 8279
+   },
+   "result": "NO_TCP"
+  }
+ ]
+}

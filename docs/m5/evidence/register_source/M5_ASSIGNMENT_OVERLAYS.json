@@ -1,0 +1,229 @@
+{
+  "schema_version": "m5-assignment-overlays/1",
+  "source_p4_sha256": "4e5d635dac4311aca2e9d22db6c272fefb5af721f195f6fca0eb3587f0ec8ab8",
+  "purpose": "Preserve source-verified reader-profile work without changing reconstructed authority identity or family assignments. Profile verification does not close the original assignment crosswalk.",
+  "assignments": [
+    {
+      "assignment_id": "M5-FA-006",
+      "expected_host_normalized": "calcuttatramways.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25",
+        "listing_url": "https://www.calcuttatramways.com/career/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/calcuttatramways-com/route-01.html",
+        "capture_sha256": "2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "STATIC_LINK_GROUP: descriptive title anchor + two PDFs",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Single historical link group read and Stage 1 tested. No displayed publication/closing date; never claim currently open. Original assignment identity/crosswalk remains reconstructed.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
+      }
+    },
+    {
+      "assignment_id": "M5-FA-032",
+      "expected_host_normalized": "scertwb.org",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25",
+        "listing_url": "https://scertwb.org/notifications/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/scertwb-org/route-01.html",
+        "capture_sha256": "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Subject / Date Published / Link; 8 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Exact title and attachments read through shared dispatcher; displayed date retained as source metadata not application dates. Tenders/quotations/memoranda are not auto-classified as recruitment.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
+      }
+    },
+    {
+      "assignment_id": "M5-FA-037",
+      "expected_host_normalized": "warehousingwb.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25",
+        "listing_url": "https://warehousingwb.com/documents/job-opportunities/",
+        "listing_url_status": "P4_ROUTE_CAPTURED_DEMO_CONTENT_REJECTED;RECRUITMENT_ROUTE_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45480588442/warehousingwb-com/route-03.html",
+        "capture_sha256": "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Jobs / Summary / Details; 26 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Do not ingest P4 /vacancy/ demo/test rows (dev/ting ting/fake values); reader profile is exact /documents/job-opportunities/ only. Notice/Tenders remain separate. Jobs cell is displayed date label not vacancy deadline.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
+      }
+    },
+    {
+      "assignment_id": "M5-FA-060",
+      "expected_host_normalized": "wbtidcl.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "WBTIDCL-CAREERS-TABLE-2026-11-25",
+        "listing_url": "https://wbtidcl.com/careers/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbtidcl-com/route-01.html",
+        "capture_sha256": "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Subject / Details / Download PDF / Start Date / End Date; 4 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Dates preserved and invalid/reversed date rows remain raw with ISO null; duplicate titles with differing source cells retained as separate rows.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
+      }
+    }
+  ],
+  "host_dispositions": [
+    {
+      "assignment_id": "M5-FA-002",
+      "expected_host_normalized": "anagrasarkalyan.gov.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "BLOCKED_ROBOTS_UNAVAILABLE",
+        "listing_url": "",
+        "listing_url_status": "REJECTED_TRUNCATED_90_CHARS;ROBOTS_FETCH_ERROR_TIMEOUT;ROUTES_SKIPPED_FAIL_CLOSED",
+        "evidence_kind": "CAPTURE_MANIFEST_ROBOTS_ERROR",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45480588442/manifest.json",
+        "capture_sha256": "",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ATTEMPTED_ROBOTS_UNAVAILABLE",
+        "item_layout_observed": "NOT_OBSERVED",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "robots.txt GET failed with URLError timed out in both capture runs 45478050982 and 45480588442. The configured /all_notice route and WordPress API probe were skipped under ROBOTS_UNAVAILABLE. No route body or body checksum exists. Do not bypass robots or treat the truncated P4 token as a route."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-041",
+      "expected_host_normalized": "wbgdrb.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_FETCHED_UNRELATED_RRB_NTPC_ARTICLE;CAREER_ARCHIVE_MIXED_EXTERNAL_RECRUITMENTS;WP_JSON_SKIPPED_ROBOTS",
+        "evidence_kind": "DIRECT_GET_CAPTURE_CONTENT_SCOPE_REVIEW",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbgdrb-in/route-02.html",
+        "capture_sha256": "3d08f1f05b6bcbabd09314e0b78e6f7abaf73fdcef2a894bc5129b06ccfca908",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ASSESSED_SOURCE_REJECTED",
+        "item_layout_observed": "EDITORIAL_RRB_NTPC_ARTICLE_AND_MIXED_CAREER_ARCHIVE",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured /about page identifies the West Bengal Group-D Recruitment Board, but the P4 route title/body is RRB NTPC Graduate Recruitment 2026 under Railway Recruitment Boards; /category/career/ contains posts for APSSB, OPSC, RRB and other unrelated recruiters. robots.txt disallows /wp-json/, so the API probe was skipped. No WBGDRB-specific recruitment listing is verified; keep profile and assignment open."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-049",
+      "expected_host_normalized": "wbllroa.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_FETCHED_ASSOCIATION_COMPENDIUM_NOT_RECRUITMENT_LISTING;NO_VERIFIED_RECRUITMENT_FEED",
+        "evidence_kind": "DIRECT_GET_CAPTURE_AND_PUBLIC_REST_INDEX",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbllroa-in/route-03.html",
+        "capture_sha256": "3e5603529a08e6d9ff1bc70b0ae730082a73179ba1c6d99ab6d0ce73110be20f",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ASSESSED_DOCUMENT_ARCHIVE",
+        "item_layout_observed": "OFFICERS_ASSOCIATION_COMPENDIUM_AND_DOCUMENT_NAVIGATION",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured page identifies W.B.L.L.R.O.A as the West Bengal Land & Land Reforms Officers' Association and presents a compendium of government orders, acts, service/land matters and publications, not a recruitment notice listing. The /notifications/ page is also a government-order/PDF archive. Public wp/v2 types returned 16 standard/plugin types (posts/pages/media plus site-builder/member items), with no recruitment-specific type. Do not create a recruitment reader from this evidence alone; keep profile and assignment open."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-038",
+      "expected_host_normalized": "wbcsc.org.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "SOURCE_CAPTURED_PARTIAL_PAGINATION",
+        "listing_url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+        "listing_url_status": "P4_ROUTE_CAPTURED_HTTP_200;15_ITEMS_ON_PAGE_1;DATAPAGER_NEXT_LAST_ENABLED",
+        "evidence_kind": "DIRECT_GET_CAPTURE_AND_SOURCE_SPECIFIC_PARTIAL_PARSE",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45569485098/wbcsc-org-in/route-01.html",
+        "capture_sha256": "8d2b0d9de0d6a0f24cc40b294053157e0386568b1febfc096d7d5121f7e36f26",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "ASP_NET_DATAPAGER_NEXT_LAST_ENABLED;FORM_POSTBACK_REQUIRED;PAGES_2_3_4_VISIBLE",
+        "item_layout_observed": "ASP.NET_LISTVIEW: LabelId serial + LabelName displayed date + HyperLink1 PDF title;15 rows on captured page",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "Robots.txt returned HTTP 404 (no robots rules supplied); route returned HTTP 200. Dedicated parser reads 15 page-1 rows. DataPager exposes enabled Next/Last and pages 2,3,4 via ASP.NET submit controls; GET-only reader does not submit postback. Reader state PARTIAL, pagination_complete false, Stage 1 card count 0. P4 family label custom-asp-jsp and original assignment crosswalk remain reconstructed; no verified profile or publication claim."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-033",
+      "expected_host_normalized": "shg.wbscl.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_CAPTURED_HISTORICAL_ROWS_2015_TO_2020;LATEST_CLOSING_DATE_2020-03-24;NOT_CURRENT_FEED",
+        "evidence_kind": "DIRECT_GET_CAPTURE_HISTORICAL_RECRUITMENT_ARCHIVE",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45570508473/shg-wbscl-in/route-01.html",
+        "capture_sha256": "fdea8e6c0b387f9052227fa1695ce40552d9223297b4b0364109c938eac3e1f5",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_OBSERVED_IN_CAPTURED_TABLE",
+        "item_layout_observed": "HTML_TABLE: Employment No / Publishing Date / Closing Date / Subject / Download;14 rows",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "Captured P4 route /home/recruitments is a historical employment archive as observed: 14 rows with publication dates 2015-07-14 through 2020-02-26 and closing dates through 2020-03-24. Rows include applications, interviews, eligible-candidate lists and selected-candidate lists. Footer last-updated date 2026-08-29 does not make these historical rows current. Keep effective listing_url blank; do not publish as current vacancies. Same-origin attachment links were not fetched; search form was not submitted."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-034",
+      "expected_host_normalized": "siligurismc.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT",
+        "listing_url": "",
+        "listing_url_status": "ROBOTS_HTTP_301_CROSS_ORIGIN_REDIRECT_BLOCKED;LISTING_ROUTE_NOT_FETCHED",
+        "evidence_kind": "ROBOTS_REDIRECT_RESPONSE_BODY_CAPTURE_NOT_LISTING",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45570508473/siligurismc-in/robots.html",
+        "capture_sha256": "e0d27dde5436acd154ebc968e73ae3cf2231a8e68219b58200295577e3d1336e",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ATTEMPTED_ROBOTS_UNAVAILABLE",
+        "item_layout_observed": "NOT_OBSERVED_LISTING_NOT_FETCHED",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "robots.txt returned HTTP 301 from https://siligurismc.in/robots.txt to https://www.siligurismc.in/robots.txt; the cross-origin redirect was blocked. The recorded SHA-256 is for the captured robots redirect response body, not a recruitment listing body. The listing route was not requested; the www host was not fetched or confirmed as canonical. Keep effective listing_url blank until authoritative host identity and robots evidence are resolved."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-051",
+      "expected_host_normalized": "wbmsc.gov.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "BLOCKED_ROBOTS_FETCH_TIMEOUT",
+        "listing_url": "",
+        "listing_url_status": "ROBOTS_FETCH_TIMEOUT_URLERROR;LISTING_ROUTE_SKIPPED_FAIL_CLOSED",
+        "evidence_kind": "CAPTURE_MANIFEST_ROBOTS_FETCH_ERROR_NO_BODY",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45570508473/manifest.json",
+        "capture_sha256": "",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ATTEMPTED_ROBOTS_UNAVAILABLE",
+        "item_layout_observed": "NOT_OBSERVED_LISTING_NOT_FETCHED",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The single robots.txt GET timed out with URLError and produced no response body. The recruitment route was skipped fail-closed. No listing body or response checksum exists. This is a retrieval failure, not evidence that no recruitment feed exists; any retry must be a separately recorded robots-first capture."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-005",
+      "expected_host_normalized": "bmcwbgov.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_HTTP_200;GENERIC_CIVIC_NOTICE_PROPERTY_TAX_AND_SERVICE_CONTENT;NO_RECRUITMENT_LISTING",
+        "evidence_kind": "DIRECT_GET_CAPTURE_CONTENT_SCOPE_REVIEW",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45579037204-fa005/bmcwbgov-in/route-01.html",
+        "capture_sha256": "d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_OBSERVED_SINGLE_NOTICE_ARTICLE",
+        "item_layout_observed": "SINGLE_CIVIC_NOTICE_ARTICLE_PROPERTY_TAX_AND_MUNICIPAL_SERVICES",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured P4 URL returns the page titled 'Notice - Bidhannagar Municipal Corporation', but its body is a single municipal/civic notice focused on Property Tax FY 2026-27 and general citizen services, with civic bye-law and service documents. No recruitment/vacancy listing items or pagination were observed. Reject this exact P4 route as a recruitment reader; keep effective listing_url blank and preserve the original P4 URL in p4_listing_url_raw. The site navigation exposes a separate 'Notice' link at /index.php/important-links/notice; that distinct route was not fetched and remains an unverified route lead. robots.txt returned 404 and the capture policy recorded ROBOTS_NOT_FOUND_NO_RULES."
+      }
+    }
+  ]
+}

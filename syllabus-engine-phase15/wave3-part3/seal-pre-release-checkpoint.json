@@ -1,0 +1,10 @@
+{
+  "scope": "Exact public static files for Cloudflare immutable production deployment. Does not include Pages build settings, deployment secrets, database, or a tested live rollback.",
+  "deployment_id": "75d4ae27-9e3d-4b23-b6cf-afef4eaaa16d",
+  "git_commit": "c77fe2a6dccdf984378f8dc1805056ff99b0734e",
+  "file_count": 2725,
+  "archive_sha256": "fe89523b3809c5144c17c92e54440765fcab7d128bf650feff519e78e6aa436d",
+  "all_cloudflare_manifest_hashes_match": true,
+  "archive_restore_readback_verified": true,
+  "path": "/home/user/APEXIA_SEAL_PRE_RELEASE_ROLLBACK.tar.gz"
+}

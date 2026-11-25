@@ -1,0 +1,5 @@
+360px lang=bn preserved=true face=Noto Sans Bengali overflow=0
+390px lang=bn preserved=true face=Noto Sans Bengali overflow=0
+768px lang=bn preserved=true face=Noto Sans Bengali overflow=0
+1280px lang=bn preserved=true face=Noto Sans Bengali overflow=0
+M2-T8 PASS — break-it (lang removed) caught: true

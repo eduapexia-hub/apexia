@@ -1,0 +1,10 @@
+{
+  "scope": "Exact public static files for Cloudflare immutable production deployment. Does not include Pages build settings, deployment secrets, database, or a tested live rollback.",
+  "deployment_id": "6fc6fea4-ce5b-4dc2-93fb-b9394d7cd4d0",
+  "git_commit": "5a5788c4dcab804fb546c944f7a685765927c0a6",
+  "file_count": 2769,
+  "archive_sha256": "5ec3594ede3f9dacb497eef59b51d5191cd68d577d859b552d552cd83f1b36ba",
+  "all_cloudflare_manifest_hashes_match": true,
+  "archive_restore_readback_verified": true,
+  "path": "/home/user/APEXIA_WAVE3_CURRENT_PRODUCTION_ROLLBACK.tar.gz"
+}

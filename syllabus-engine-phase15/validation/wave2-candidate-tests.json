@@ -1,0 +1,17 @@
+{
+  "scope": "Isolated candidate-specific tests; not the production 12/12 verifier, historical regressions, official confirmation, database validation or deployment",
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    "238 unique bilingual topics in 16 clusters",
+    "all topics have at least eight validated nested bilingual records",
+    "owner GS cluster additions for 21 priority portfolios",
+    "Food SI all arithmetic, clock/calendar and GS",
+    "police portfolios include economy and computer",
+    "TET social science and SLST reasoning additions",
+    "health portfolios add arithmetic 001–021 and Bengali",
+    "rank order and distinct mappings maintained",
+    "2500 directed candidate overlaps: integer half-up rounding, null official",
+    "all profile mapped ids belong to catalogue and declared level"
+  ]
+}

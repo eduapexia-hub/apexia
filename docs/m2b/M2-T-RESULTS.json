@@ -1,0 +1,1282 @@
+{
+ "generated": "2026-11-21T10:42:48.703Z",
+ "results": [
+  {
+   "id": "T1",
+   "requirement": "Contrast of every token pair used (WCAG AA 4.5:1 text)",
+   "status": "PASS",
+   "detail": "22 token pairs, 0 below 4.5:1",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "22 token pairs, 3 below 4.5:1"
+   },
+   "evidence": [
+    {
+     "fg": "ink",
+     "bg": "paper",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FFFDF5",
+     "ratio": 14.71,
+     "pass": true
+    },
+    {
+     "fg": "ink",
+     "bg": "paper-2",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FFF8E1",
+     "ratio": 14.1,
+     "pass": true
+    },
+    {
+     "fg": "ink",
+     "bg": "paper-3",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FDF1CF",
+     "ratio": 13.31,
+     "pass": true
+    },
+    {
+     "fg": "ink",
+     "bg": "cream",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FFFDF5",
+     "ratio": 14.71,
+     "pass": true
+    },
+    {
+     "fg": "ink-2",
+     "bg": "paper",
+     "fg_hex": "#6B3410",
+     "bg_hex": "#FFFDF5",
+     "ratio": 9.71,
+     "pass": true
+    },
+    {
+     "fg": "ink-2",
+     "bg": "paper-2",
+     "fg_hex": "#6B3410",
+     "bg_hex": "#FFF8E1",
+     "ratio": 9.31,
+     "pass": true
+    },
+    {
+     "fg": "ink-3",
+     "bg": "paper",
+     "fg_hex": "#8A5A2B",
+     "bg_hex": "#FFFDF5",
+     "ratio": 5.76,
+     "pass": true
+    },
+    {
+     "fg": "ink-3",
+     "bg": "paper-2",
+     "fg_hex": "#8A5A2B",
+     "bg_hex": "#FFF8E1",
+     "ratio": 5.52,
+     "pass": true
+    },
+    {
+     "fg": "ink-3",
+     "bg": "paper-3",
+     "fg_hex": "#8A5A2B",
+     "bg_hex": "#FDF1CF",
+     "ratio": 5.22,
+     "pass": true
+    },
+    {
+     "fg": "ink-on-gold",
+     "bg": "gold",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FFC400",
+     "ratio": 9.38,
+     "pass": true
+    },
+    {
+     "fg": "ink-inverse",
+     "bg": "ink",
+     "fg_hex": "#FFFDF5",
+     "bg_hex": "#451A03",
+     "ratio": 14.71,
+     "pass": true
+    },
+    {
+     "fg": "ink",
+     "bg": "gold",
+     "fg_hex": "#451A03",
+     "bg_hex": "#FFC400",
+     "ratio": 9.38,
+     "pass": true
+    },
+    {
+     "fg": "st-open",
+     "bg": "st-open-bg",
+     "fg_hex": "#14532D",
+     "bg_hex": "#ECFDF3",
+     "ratio": 8.64,
+     "pass": true
+    },
+    {
+     "fg": "st-closing",
+     "bg": "st-closing-bg",
+     "fg_hex": "#7C2D12",
+     "bg_hex": "#FFF1E7",
+     "ratio": 8.47,
+     "pass": true
+    },
+    {
+     "fg": "st-awaited",
+     "bg": "st-awaited-bg",
+     "fg_hex": "#4B3A12",
+     "bg_hex": "#FDF6DC",
+     "ratio": 10.14,
+     "pass": true
+    },
+    {
+     "fg": "st-closed",
+     "bg": "st-closed-bg",
+     "fg_hex": "#3F3F46",
+     "bg_hex": "#F2F2F0",
+     "ratio": 9.32,
+     "pass": true
+    },
+    {
+     "fg": "st-cancelled",
+     "bg": "st-cancelled-bg",
+     "fg_hex": "#7F1D1D",
+     "bg_hex": "#FDEDED",
+     "ratio": 8.83,
+     "pass": true
+    },
+    {
+     "fg": "st-panel",
+     "bg": "st-panel-bg",
+     "fg_hex": "#134E4A",
+     "bg_hex": "#E9F7F5",
+     "ratio": 8.61,
+     "pass": true
+    },
+    {
+     "fg": "st-reported",
+     "bg": "st-reported-bg",
+     "fg_hex": "#4C1D95",
+     "bg_hex": "#F3EEFE",
+     "ratio": 9.64,
+     "pass": true
+    },
+    {
+     "fg": "st-extended",
+     "bg": "st-extended-bg",
+     "fg_hex": "#0C4A6E",
+     "bg_hex": "#E8F4FA",
+     "ratio": 8.45,
+     "pass": true
+    },
+    {
+     "fg": "st-corrigendum",
+     "bg": "st-corrigendum-bg",
+     "fg_hex": "#701A75",
+     "bg_hex": "#FBEFFC",
+     "ratio": 9.01,
+     "pass": true
+    },
+    {
+     "fg": "st-postponed",
+     "bg": "st-postponed-bg",
+     "fg_hex": "#5C3A00",
+     "bg_hex": "#FBF3DF",
+     "ratio": 9.22,
+     "pass": true
+    }
+   ],
+   "seconds": 0
+  },
+  {
+   "id": "T2",
+   "requirement": "Greyscale: every status readable as text and shape",
+   "status": "PASS",
+   "detail": "10 pills read in greyscale; 5 distinct labels; 0 without label or border",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "10 pills read in greyscale; 6 distinct labels; 1 without label or border"
+   },
+   "evidence": {
+    "pills": [
+     {
+      "path": "/jobs/notices/",
+      "label": "Closed",
+      "state": "Closed",
+      "border": "solid",
+      "cls": "pill pill--closed"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Closing soon",
+      "state": "Closing soon",
+      "border": "solid",
+      "cls": "pill pill--closing"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Open",
+      "state": "Open",
+      "border": "solid",
+      "cls": "pill pill--open"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Open",
+      "state": "Open",
+      "border": "solid",
+      "cls": "pill pill--open"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Panel",
+      "state": "Panel",
+      "border": "solid",
+      "cls": "pill pill--panel"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Panel",
+      "state": "Panel",
+      "border": "solid",
+      "cls": "pill pill--panel"
+     },
+     {
+      "path": "/jobs/notices/",
+      "label": "Cancelled",
+      "state": "Cancelled",
+      "border": "solid",
+      "cls": "pill pill--cancelled"
+     },
+     {
+      "path": "/jobs/",
+      "label": "Closing soon",
+      "state": "closing-soon",
+      "border": "solid",
+      "cls": "pill pill--closing"
+     },
+     {
+      "path": "/jobs/",
+      "label": "Open",
+      "state": "open",
+      "border": "solid",
+      "cls": "pill pill--open"
+     },
+     {
+      "path": "/jobs/",
+      "label": "Open",
+      "state": "open",
+      "border": "solid",
+      "cls": "pill pill--open"
+     }
+    ],
+    "distinct_labels": [
+     "Closed",
+     "Closing soon",
+     "Open",
+     "Panel",
+     "Cancelled"
+    ]
+   },
+   "seconds": 1
+  },
+  {
+   "id": "T3",
+   "requirement": "Keyboard walk, visible focus, folder and sheet by keyboard",
+   "status": "PASS",
+   "detail": "70 stops in the Tab walk; 0 without a visible focus style; folder aria-expanded true after Enter; sheet open true, closed by Escape true, focus returned true",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "70 stops in the Tab walk; 0 without a visible focus style; folder aria-expanded true after Enter; sheet open true, closed by Escape true, focus returned true"
+   },
+   "evidence": {
+    "tab_walk": [
+     {
+      "tag": "A",
+      "text": "Skip to content",
+      "href": "#main",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Apexia JobsWest Bengal",
+      "href": "/jobs/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Job websites",
+      "href": "/jobs/sites/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Examinations",
+      "href": "/jobs/exams/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Posts",
+      "href": "/jobs/posts/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Notices",
+      "href": "/jobs/notices/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Registers",
+      "href": "/jobs/registers/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Search",
+      "href": "/jobs/search/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Jobs",
+      "href": "/jobs/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "28 conduct examinations",
+      "href": "#conducts",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "240 publish jobs and do not conduct exam",
+      "href": "#publishes",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Conduct exams (28)",
+      "href": "#conducts",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Do not conduct (240)",
+      "href": "#publishes",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Categories",
+      "href": "#categories",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "C",
+      "href": "#c-C",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "D",
+      "href": "#c-D",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "H",
+      "href": "#c-H",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "P",
+      "href": "#c-P",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "W",
+      "href": "#c-W",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Calcutta High Court Recruitment Cell — a",
+      "href": "/jobs/authority/chc-formflix-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "District Legal Services Authority, South",
+      "href": "/jobs/authority/dlsasouth24pgns-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://dlsasouth24pgns.org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "High Court at Calcutta",
+      "href": "/jobs/authority/calcuttahighcourt-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://calcuttahighcourt.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Public Service Commission, West Bengal",
+      "href": "/jobs/authority/psc-wb-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://psc.wb.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Public Service Commission, West Bengal (",
+      "href": "/jobs/authority/wbpsc-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "http://wbpsc.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Board of Madrasah Education",
+      "href": "/jobs/authority/wbbme-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbbme.org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Board of Primary Education",
+      "href": "/jobs/authority/wbbpe-wb-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbbpe.wb.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Board of Primary Education (",
+      "href": "/jobs/authority/wbbeprimary-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbbeprimary.org/Recruitment",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Board of Secondary Education",
+      "href": "/jobs/authority/wbbse-wb-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbbse.wb.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Central School Service Commi",
+      "href": "/jobs/authority/westbengalssc-com/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://www.westbengalssc.com/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Central School Service Commi",
+      "href": "/jobs/authority/old-westbengalssc-com/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://old.westbengalssc.com/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Co-operative Service Commiss",
+      "href": "/jobs/authority/webcsc-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://webcsc.org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal College Service Commission",
+      "href": "/jobs/authority/wbcsc-org-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbcsc.org.in/wbcsc/Default.aspx",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Council of Higher Secondary ",
+      "href": "/jobs/authority/wbchse-ac-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbchse.ac.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Council of Higher Secondary ",
+      "href": "/jobs/authority/wbchse-nic-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbchse.nic.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Electricity Regulatory Commi",
+      "href": "/jobs/authority/wberc-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wberc.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Group-D Recruitment Board",
+      "href": "/jobs/authority/wbgdrb-org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://www.wbgdrb.org/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Health Recruitment Board",
+      "href": "/jobs/authority/hrb-wb-gov-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://www.hrb.wb.gov.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Health Recruitment Board (al",
+      "href": "/jobs/authority/wbhrb-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbhrb.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Joint Entrance Examinations ",
+      "href": "/jobs/authority/wbjeeb-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbjeeb.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "West Bengal Joint Entrance Examinations ",
+      "href": "/jobs/authority/wbjeeb-nic-in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     },
+     {
+      "tag": "A",
+      "text": "Official site ↗ (opens in a new tab)",
+      "href": "https://wbjeeb.nic.in/",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "aria": null
+     }
+    ],
+    "folder_summaries_aria": [
+     "false"
+    ],
+    "folder_after_enter": {
+     "open": true,
+     "aria": "true"
+    },
+    "sheet": {
+     "opened": true,
+     "closed_by_escape": true,
+     "focus_returned": true
+    }
+   },
+   "seconds": 1
+  },
+  {
+   "id": "T4",
+   "requirement": "axe: zero serious or critical at 360 and 1280 px",
+   "status": "PASS",
+   "detail": "14 axe runs (7 pages × 360, 1280 px); 0 with serious or critical violations",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "14 axe runs (7 pages × 360, 1280 px); 2 with serious or critical violations"
+   },
+   "evidence": [
+    {
+     "width": 360,
+     "path": "/jobs/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/sites/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/notices/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/posts/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/post/accountant/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 360,
+     "path": "/jobs/search/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/sites/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/notices/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/posts/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/post/accountant/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    },
+    {
+     "width": 1280,
+     "path": "/jobs/search/",
+     "violations_all": 0,
+     "serious_or_critical": []
+    }
+   ],
+   "seconds": 8
+  },
+  {
+   "id": "T5",
+   "requirement": "Bytes and dependency diff (M2 JS ≤ 25 KB gz; no new packages)",
+   "status": "PASS",
+   "detail": "M2 JS 3029 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "M2 JS 33499 B gz (budget 25,600 B); CSS 5341 B gz; package files changed: none; non-builtin imports: 0"
+   },
+   "evidence": {
+    "js_gz_bytes": 3029,
+    "js_budget_bytes": 25600,
+    "css_gz_bytes": 5341,
+    "package_diff": "none",
+    "external_imports": []
+   },
+   "seconds": 0
+  },
+  {
+   "id": "T6",
+   "requirement": "CLS < 0.05 on every page",
+   "status": "PASS",
+   "detail": "CLS on 7 pages at 390 px: max 0; 0 at or above 0.05",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "CLS on 7 pages at 390 px: max 0.2548; 1 at or above 0.05"
+   },
+   "evidence": [
+    {
+     "path": "/jobs/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/sites/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/notices/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/posts/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/post/accountant/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "cls": 0
+    },
+    {
+     "path": "/jobs/search/",
+     "cls": 0
+    }
+   ],
+   "seconds": 22
+  },
+  {
+   "id": "T7",
+   "requirement": "Reduced motion removes transitions",
+   "status": "PASS",
+   "detail": "reduced-motion rule present true; sheet transition 0.16s (normal) → 0s (reduced)",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "reduced-motion rule present false; sheet transition 0.16s (normal) → 0.16s (reduced)"
+   },
+   "evidence": {
+    "media_rule": true,
+    "normal": {
+     "summary": "0.12s",
+     "sheet": "0.16s"
+    },
+    "reduced": {
+     "summary": "0s",
+     "sheet": "0s"
+    }
+   },
+   "seconds": 1
+  },
+  {
+   "id": "T8",
+   "requirement": "Bengali runs carry lang=\"bn\"",
+   "status": "PASS",
+   "detail": "4 widths: lang=bn true, text preserved true, Bengali face true, overflow 0 true; break-it caught true. Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts).",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "4 widths: lang=bn false, text preserved true, Bengali face true, overflow 0 true; break-it caught true. Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts)."
+   },
+   "evidence": {
+    "test": "M2-T8",
+    "fixture": {
+     "authority": "adibasikalyan-gov-in",
+     "name_bn": "পশ্চিমবঙ্গ লোক সেবা আয়োগ",
+     "note": "test-only fixture; production data untouched"
+    },
+    "limitation": "Physical Android-device rendering NOT PERFORMED (owner-accepted, CI cannot reproduce phone fonts).",
+    "static_check": {
+     "ok": true,
+     "text": "পশ্চিমবঙ্গ লোক সেবা আয়োগ"
+    },
+    "rows": [
+     {
+      "width": 360,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-360.png"
+     },
+     {
+      "width": 390,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-390.png"
+     },
+     {
+      "width": 768,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-768.png"
+     },
+     {
+      "width": 1280,
+      "lang": "bn",
+      "text_preserved": true,
+      "text_chars": 25,
+      "platform_fonts": [
+       "Noto Sans Bengali"
+      ],
+      "uses_bengali_face": true,
+      "overflow_px": 0,
+      "in_viewport": true,
+      "screenshot": "docs/m2b/screenshots/t8-bengali-1280.png"
+     }
+    ],
+    "break_it": {
+     "mutation": "remove lang=\"bn\"",
+     "caught": true
+    },
+    "verdict": "PASS"
+   },
+   "seconds": 7
+  },
+  {
+   "id": "T9",
+   "requirement": "44 px tap targets at 360 px",
+   "status": "PASS",
+   "detail": "0 controls under 44 px at 360 px across 7 pages",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "3 controls under 44 px at 360 px across 7 pages"
+   },
+   "evidence": [
+    {
+     "path": "/jobs/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/sites/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/notices/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/posts/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/post/accountant/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "small": [],
+     "count": 0
+    },
+    {
+     "path": "/jobs/search/",
+     "small": [],
+     "count": 0
+    }
+   ],
+   "seconds": 1
+  },
+  {
+   "id": "T10",
+   "requirement": "Reflow at 320 px and at 200% text",
+   "status": "PASS",
+   "detail": "14 reflow checks at 320 px; 0 overflow horizontally",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "14 reflow checks at 320 px; 2 overflow horizontally"
+   },
+   "evidence": [
+    {
+     "mode": "320",
+     "path": "/jobs/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/sites/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/notices/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/posts/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/post/accountant/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320",
+     "path": "/jobs/search/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/sites/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/notices/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/posts/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/post/accountant/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/authority/adibasikalyan-gov-in/",
+     "scrollWidth": 320,
+     "overflows": false
+    },
+    {
+     "mode": "320-text-200",
+     "path": "/jobs/search/",
+     "scrollWidth": 320,
+     "overflows": false
+    }
+   ],
+   "seconds": 1
+  },
+  {
+   "id": "T11",
+   "requirement": "Print: controls hidden; list prints",
+   "status": "PASS",
+   "detail": "print: 0 controls printed across 3 pages; PDFs 2pp, 5pp, 2pp in docs/m2b/print/",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "print: 3 controls printed across 3 pages; PDFs 3pp, 5pp, 3pp in docs/m2b/print/"
+   },
+   "evidence": [
+    {
+     "path": "/jobs/notices/",
+     "controls": 2,
+     "controls_printed": 0,
+     "pdf_bytes": 46298,
+     "pdf_pages": 2
+    },
+    {
+     "path": "/jobs/sites/",
+     "controls": 1,
+     "controls_printed": 0,
+     "pdf_bytes": 176897,
+     "pdf_pages": 5
+    },
+    {
+     "path": "/jobs/",
+     "controls": 0,
+     "controls_printed": 0,
+     "pdf_bytes": 53193,
+     "pdf_pages": 2
+    }
+   ],
+   "seconds": 1
+  },
+  {
+   "id": "T12",
+   "requirement": "List performance: p95 frame time under 4× CPU",
+   "status": "PASS",
+   "detail": "1198 frames over 5 traces: work p50 2.41 ms, p95 7.19 ms, max 18.48 ms (threshold 16 ms); per-run p95 7.54, 8.35, 6.23, 6.18, 10.35; selftest true",
+   "break_it": {
+    "ran": true,
+    "test_failed_as_required": true,
+    "detail": "1205 frames over 5 traces: work p50 16.66 ms, p95 17.23 ms, max 23.15 ms (threshold 16 ms); per-run p95 17.04, 17.26, 17.07, 17.16, 17.52; selftest true"
+   },
+   "evidence": {
+    "pooled": {
+     "frames": 1198,
+     "p50": 2.41,
+     "p95": 7.19,
+     "max": 18.48,
+     "frames_over_threshold": 2,
+     "per_run_p95": [
+      7.54,
+      8.35,
+      6.23,
+      6.18,
+      10.35
+     ]
+    },
+    "selftest": {
+     "work_measured_exactly": true,
+     "good_trace_accepted": true,
+     "bad_trace_rejected": true,
+     "spike_detected": true,
+     "work_conserved_across_windows": true,
+     "nested_tasks_not_double_counted": true,
+     "idle_excluded": true,
+     "other_process_beginframe_ignored": true
+    }
+   },
+   "seconds": 77
+  }
+ ]
+}

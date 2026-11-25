@@ -1,0 +1,111 @@
+{
+ "kept": [
+  [
+   "assistant-professor",
+   "set",
+   "1stSearch__CSV.pdf.txt",
+   58,
+   "assistant professor"
+  ],
+  [
+   "clerk-2",
+   "clerkship",
+   "1stSearch__CSV.pdf.txt",
+   10,
+   "clerk"
+  ],
+  [
+   "clerkship",
+   "clerkship",
+   "1stSearch__CSV.pdf.txt",
+   10,
+   "clerkship"
+  ],
+  [
+   "executive",
+   "wbcs",
+   "1stSearch__CSV.pdf.txt",
+   3,
+   "executive"
+  ],
+  [
+   "judicial",
+   "judicial-service",
+   "1stSearch__CSV.pdf.txt",
+   28,
+   "judicial"
+  ],
+  [
+   "judicial-service",
+   "judicial-service",
+   "1stSearch__CSV.pdf.txt",
+   28,
+   "judicial service"
+  ],
+  [
+   "miscellaneous-services",
+   "misc-services",
+   "1stSearch__CSV.pdf.txt",
+   7,
+   "miscellaneous services"
+  ],
+  [
+   "professor",
+   "set",
+   "1stSearch__CSV.pdf.txt",
+   58,
+   "professor"
+  ],
+  [
+   "staff-nurse",
+   "hrb-services",
+   "1stSearch__WebsiteLists.txt",
+   17,
+   "staff nurse"
+  ]
+ ],
+ "dropped": [
+  [
+   "agricultural-marketing",
+   "misc-services",
+   "2search__CSV.txt",
+   6,
+   "agricultural marketing"
+  ],
+  [
+   "agricultural-marketing-officer",
+   "misc-services",
+   "2search__CSV.txt",
+   6,
+   "agricultural marketing officer"
+  ],
+  [
+   "registrar",
+   "wbcs",
+   "2search__CSV.txt",
+   4,
+   "registrar"
+  ],
+  [
+   "superintendent",
+   "wbcs",
+   "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+   13,
+   "superintendent"
+  ],
+  [
+   "west-bengal-civil-service-executive-group-a",
+   "wbcs",
+   "2search__CSV.txt",
+   2,
+   "west bengal civil service executive grou"
+  ],
+  [
+   "west-bengal-civil-service-various-branches",
+   "wbcs",
+   "2search__CSV.txt",
+   2,
+   "west bengal civil service various branch"
+  ]
+ ]
+}

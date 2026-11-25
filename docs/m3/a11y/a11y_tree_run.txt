@@ -1,0 +1,78 @@
+{
+ "dashboard": {
+  "unnamed_interactive": [],
+  "h1_count": 1,
+  "headings": [
+   "Life Engine: what you can apply for",
+   "Your profile",
+   "Apply today",
+   "Your timeline",
+   "Closes in the next 7 days",
+   "Opened in the last 7 days",
+   "Results awaited (from your entries)",
+   "All 35 examinations",
+   "Source coverage (as built 2026-11-19)"
+  ],
+  "landmarks": [
+   "banner",
+   "main",
+   "navigation",
+   "region"
+  ]
+ },
+ "profile": {
+  "unnamed_interactive": [],
+  "h1_count": 1,
+  "headings": [
+   "Your profile",
+   "Eligibility details",
+   "Export and import"
+  ],
+  "landmarks": [
+   "banner",
+   "main",
+   "navigation",
+   "region"
+  ]
+ },
+ "calendar": {
+  "unnamed_interactive": [],
+  "h1_count": 1,
+  "headings": [
+   "Calendar: published dates only",
+   "Next 12 months",
+   "Past published dates in the data"
+  ],
+  "landmarks": [
+   "banner",
+   "main",
+   "navigation",
+   "region"
+  ]
+ },
+ "exam misc-services": {
+  "unnamed_interactive": [],
+  "h1_count": 1,
+  "headings": [
+   "Miscellaneous Services Recruitment Examination",
+   "Your result",
+   "Journey: Discover → Qualify → Prepare → Apply → Admit → Result → Next step",
+   "Discover",
+   "Qualify",
+   "Prepare",
+   "Apply",
+   "Admit",
+   "Result",
+   "Next step",
+   "Official rules and their sources",
+   "Application windows (published)"
+  ],
+  "landmarks": [
+   "banner",
+   "main",
+   "navigation",
+   "region"
+  ]
+ }
+}
+ACCESSIBILITY TREE CHECK PASS

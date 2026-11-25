@@ -1,0 +1,56 @@
+# APEXIA · C4 probe from a third egress (GitHub-hosted runner).
+# Temporary: this workflow is removed at the end of C4 with its result recorded
+# in apexia_synthesis/C4_PROBE_EGRESS.md. It reads public home pages only.
+name: apexia-probe
+
+# M3 (owner directive): the 219-host sweep is DISABLED. No push trigger and no
+# schedule. The job is gated off with `if: false`. To re-enable, the owner must
+# restore the `on:` block from commit 7397cbf and remove the job gate.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # the result is committed back: the token in play cannot read
+                    # workflow artefacts, so the branch is the delivery channel
+
+jobs:
+  probe:
+    if: ${{ false }}   # disabled by M3 directive; see header comment
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Report the egress
+        run: |
+          echo "runner: $(uname -a)"
+          echo "public IP: $(curl -s https://api.ipify.org)"
+          echo "location: $(curl -s https://ipinfo.io/json | head -c 400)"
+
+      - name: Run the layered probe
+        run: python3 probe/gh_probe.py
+
+      - name: Summarise
+        run: |
+          python3 - <<'PY'
+          import json, collections
+          d = json.load(open("probe/out/results.json"))
+          c = collections.Counter(r["result"] for r in d["results"])
+          print("egress:", d["egress"], "hosts:", d["count"])
+          for k, v in c.most_common():
+              print(f"  {k:<16} {v}")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apexia-probe-results
+          path: probe/out/
+          retention-days: 14
+
+      - name: Commit the result back to the branch
+        run: |
+          git config user.name  "apexia-probe-bot"
+          git config user.email "probe@apexia.ai"
+          git add -f probe/out
+          git diff --cached --quiet || git commit -m "C4: third-egress probe result (${GITHUB_RUN_ID})"
+          git push

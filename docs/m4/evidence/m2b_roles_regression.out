@@ -1,0 +1,7 @@
+PASS  row count equals database (268)  [268 vs 268]
+PASS  every public roles string equals the database array joined with ', '  [0 mismatches]
+PASS  roles token 'conducts' count from database = 18  [18]
+PASS  conducts union (roles token OR exam link) = 28  [28]
+PASS  public roles-token count equals database roles-token count  [18 vs 18]
+PASS  NUMBERS authorities.conducts equals the union (28)  [28]
+roles regression: 6/6 checks passed

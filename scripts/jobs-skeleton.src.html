@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Apexia · Jobs directory — West Bengal (M1)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--gold:#FFC400;--gold-hi:#FFE066;--gold-mid:#F59E0B;--amber600:#D97706;--amber700:#B45309;
+    --amber800:#92400E;--ink:#451A03;--ink-soft:#78350F;--cream:#FFFDF5;--cream2:#FFFBEB;
+    --cream3:#FFF7D6;--cream4:#FFE9C7;--cream5:#FDE68A;--open:#65A30D}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;
+    background:radial-gradient(760px 380px at 10% -8%,#FFF3C4,transparent 60%),linear-gradient(180deg,#FFFDF5,#FFF8E3);
+    color:var(--ink);-webkit-font-smoothing:antialiased;padding:22px 14px 60px;min-height:100vh}
+  .wrap{max-width:760px;margin:0 auto}
+  .head{display:flex;align-items:center;gap:9px;margin-bottom:16px}
+  .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 58%,var(--gold-mid));
+    display:grid;place-items:center;font-size:16px;box-shadow:0 2px 8px rgba(217,119,6,.32)}
+  .brand b{display:block;font-size:14px;font-weight:800;line-height:1}
+  .brand i{display:block;font-size:6.4px;font-style:normal;font-weight:800;letter-spacing:.1em;color:var(--amber700);margin-top:3px}
+  .env{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    background:var(--cream3);border:1px solid var(--cream5);color:var(--amber800);padding:4px 9px;border-radius:999px}
+  h1{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.025em;margin:14px 0 6px}
+  h1 em{font-style:normal;color:var(--gold-mid);display:block}
+  .sub{font-size:12.5px;line-height:1.55;color:var(--ink-soft);max-width:60ch}
+  .why{background:var(--cream2);border:1px solid var(--cream4);border-left:3px solid var(--gold);border-radius:10px;
+    padding:11px 13px;margin:16px 0;font-size:11.5px;line-height:1.55;color:var(--ink-soft)}
+  .why b{color:var(--ink)}
+  .shelf{margin-top:20px}
+  /* W2b CLS fix: fixed-height scrolling panels, so fetched rows cannot push the shelves below */
+  #list{height:300px;overflow:auto}
+  #auth{height:420px;overflow:auto}
+  .sh{display:flex;align-items:center;gap:7px;margin-bottom:4px}
+  .sh b{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .sh span{font-size:9px;font-weight:800;background:var(--cream3);border:1px solid var(--cream5);
+    color:var(--amber800);border-radius:999px;padding:2px 7px;font-variant-numeric:tabular-nums}
+  .sn{font-size:10.5px;color:var(--ink-soft);font-weight:600;margin-bottom:9px}
+  .card{background:#fff;border:1px solid var(--cream4);border-radius:12px;padding:12px;margin-bottom:8px;
+    box-shadow:0 1px 2px rgba(69,26,3,.05),0 8px 20px -14px rgba(69,26,3,.3)}
+  .src{font-size:8.6px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--amber700)}
+  .ttl{font-size:13px;font-weight:800;line-height:1.28;margin:3px 0 0}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px;padding-top:9px;
+    border-top:1px dashed var(--cream5);font-size:9.6px;font-weight:800;font-variant-numeric:tabular-nums}
+  .pill{font-size:8.4px;font-weight:800;padding:3px 7px;border-radius:999px;white-space:nowrap}
+  .p-open{background:var(--open);color:#fff}.p-close{background:var(--amber600);color:#fff}
+  .p-kind{background:var(--cream3);border:1px solid var(--cream5);color:var(--amber800)}
+  .p-none{background:transparent;border:1.4px dashed var(--amber800);color:var(--amber800)}
+  .meta a{margin-left:auto;color:var(--amber700);text-decoration:none;font-weight:800}
+  .skel{height:76px;border-radius:12px;margin-bottom:8px;
+    background:linear-gradient(90deg,#FFF7D6 25%,#FFFDF5 37%,#FFF7D6 63%);background-size:400% 100%;
+    animation:sh 1.3s ease-in-out infinite;border:1px solid var(--cream4)}
+  @keyframes sh{0%{background-position:100% 0}100%{background-position:0 0}}
+  @media(prefers-reduced-motion:reduce){.skel{animation:none}}
+  .err{background:#FFF1F1;border:1px solid #F3C9C9;color:#8B1F1F;border-radius:10px;padding:11px;
+    font-size:11.5px;font-weight:700;line-height:1.5}
+  .foot{margin-top:24px;padding-top:14px;border-top:1px solid var(--cream5);
+    font-size:10.5px;line-height:1.6;color:var(--ink-soft)}
+  .foot b{color:var(--ink)}
+  .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 4px}
+  .st{background:var(--cream2);border:1px solid var(--cream4);border-radius:10px;padding:9px 10px}
+  .st b{display:block;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .st span{display:block;font-size:8.2px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--amber800);margin-top:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="mark">🦉</div>
+    <div class="brand"><b>APEXIA</b><i>OUR EFFORTS · YOUR ACHIEVEMENTS</i></div>
+    <div class="env">M1 · directory</div>
+  </div>
+
+  <h1>Every authority.<em>Every exam, on record.</em></h1>
+  <p class="sub">Two hundred and fourteen West Bengal sources, thirty-five competitive examinations,
+  ninety-nine posts, and the notices the engine has read from official pages. Nothing here is
+  invented: a row exists because a corpus sentence or a published page states it.</p>
+
+  <div class="why">
+    <b>What this page proves.</b> A notice travels the whole pipe — official page → parser →
+    database → this card — with no human in between, and the directory underneath it is queryable
+    in one request. Search runs against the same public key this page holds; the downloads are the
+    same rows, as CSV.
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>Open right now</b><span id="count">…</span></div>
+    <div class="sn">Ordered by the last date printed on the notice itself.</div>
+    <div id="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>Search the directory</b><span id="s-q">type</span></div>
+    <div class="sn">Authorities, exams, posts and published notices. One query, one request.</div>
+    <input id="q" type="search" autocomplete="off" placeholder="e.g. clerk, police, primary teacher, PSC"
+      style="width:100%;font:inherit;font-size:14px;font-weight:700;padding:11px 13px;border-radius:10px;
+      border:1.4px solid var(--cream5);background:#fff;color:var(--ink);outline:none">
+    <div id="sres" style="margin-top:9px"></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The four registers</b><span id="reg-count">4</span></div>
+    <div class="sn">A register states how many bodies exist and how many are named. The gap is shown, not hidden.</div>
+    <div id="regs"><div class="skel" style="height:56px"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>Download</b><span>CSV</span></div>
+    <div class="sn">The same rows this page reads, as spreadsheets. No login, no key, no tracker.</div>
+    <div id="dl" style="display:grid;grid-template-columns:1fr 1fr;gap:8px"></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The 35 examinations</b><span id="ex-count">…</span></div>
+    <div class="sn">What each examination is, who conducts it, and which posts it fills.</div>
+    <div id="exams"><div class="skel"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The posts</b><span id="po-count">…</span></div>
+    <div class="sn">Every post the corpus names, with the examination that fills it. A group is shown only where the corpus states one.</div>
+    <div id="posts"><div class="skel"></div></div>
+  </div>
+
+  <div class="shelf">
+    <div class="sh"><b>The directory</b><span id="au-count">…</span></div>
+    <div class="sn">Every authority and official, with what each one publishes.</div>
+    <div id="auth"></div>
+    <button id="more" style="width:100%;font:inherit;font-size:12px;font-weight:800;padding:11px;border-radius:10px;
+      border:1.4px solid var(--cream5);background:var(--cream2);color:var(--amber800);cursor:pointer">Show more</button>
+  </div>
+
+  <div class="stat">
+    <div class="st"><b id="s-src">{{authorities.total}}</b><span>authorities listed</span></div>
+    <div class="st"><b id="s-live">{{exams.total}}</b><span>exams</span></div>
+    <div class="st"><b id="s-reach">{{hosts.corpus}}</b><span>hosts from the corpus</span></div>
+  </div>
+
+  <div class="foot">
+    <p><b>Read-only by construction.</b> This page holds the public key, which can read published
+    notices and nothing else. Writing needs a key that never leaves the engine.</p>
+    <p style="margin-top:7px"><b>No invented vacancy, ever.</b> A notice appears here only after it was
+    read from an official page and stored with its own wording and its own link. If the district
+    publishes nothing, this page is empty — it is not filled.</p>
+    <p style="margin-top:7px" id="engine">Checking the engine…</p>
+  </div>
+</div>
+
+<script>
+const SB  = "https://grpljrehqhauydoxvgwx.supabase.co";
+const KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdycGxqcmVocWhhdXlkb3h2Z3d4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQwMzc5ODAsImV4cCI6MjEwOTYxMzk4MH0.Q-bFD6JtTbWsC6fit8KuhXtsjjs5R0M9imCfHnJdd2I";
+
+// Status is computed at RENDER time from the dates, in Asia/Kolkata, never stored.
+function kolkataToday(){
+  const f = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"});
+  return f.format(new Date());            // YYYY-MM-DD
+}
+function daysBetween(a,b){
+  return Math.round((Date.parse(b+"T00:00:00Z") - Date.parse(a+"T00:00:00Z"))/86400000);
+}
+function statusOf(endDate){
+  if(!endDate) return {cls:"p-none", label:"Last date not published"};
+  const d = daysBetween(kolkataToday(), endDate);
+  if(d < 0)  return {cls:"p-kind", label:"Closed " + Math.abs(d) + "d ago"};
+  if(d <= 7) return {cls:"p-close", label:d===0 ? "Closes today" : "Closes in " + d + "d"};
+  return {cls:"p-open", label:"Open · " + d + "d left"};
+}
+function esc(s){ return (s||"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function niceDate(iso){
+  if(!iso) return null;
+  const [y,m,d] = iso.split("-");
+  return new Date(Date.UTC(+y,+m-1,+d)).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+}
+
+async function load(){
+  const list = document.getElementById("list");
+  const url = SB + "/rest/v1/job_notices?select=host,kind,title,memo,start_date,end_date,href"
+          + "&state=eq.published&order=end_date.asc.nullslast&limit=40";
+  try{
+    const r = await fetch(url, {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const rows = await r.json();
+    const open = rows.filter(x => !x.end_date || daysBetween(kolkataToday(), x.end_date) >= 0);
+    document.getElementById("count").textContent = open.length;
+    if(!rows.length){
+      list.innerHTML = '<div class="err">The engine is connected but the districts have published no recruitment notice in this window. Nothing is shown rather than something invented.</div>';
+      return;
+    }
+    list.innerHTML = rows.map(function(x){
+      const st = statusOf(x.end_date);
+      const src = x.host.replace(/\.gov\.in$/, "").replace(/-/g," ");
+      const dates = [x.start_date ? "From " + niceDate(x.start_date) : null,
+                     x.end_date ? "Last date " + niceDate(x.end_date) : "Last date not published"]
+                    .filter(Boolean).join(" · ");
+      const link = x.href ? '<a href="'+esc(x.href)+'" target="_blank" rel="noopener noreferrer">Official notice ↗</a>' : "";
+      return '<article class="card"><div class="src">'+esc(src)+' · '+esc(x.kind)+'</div>'
+        + '<h2 class="ttl">'+esc(x.title)+'</h2>'
+        + '<div class="meta"><span class="pill '+st.cls+'">'+esc(st.label)+'</span>'
+        + '<span class="pill p-kind">'+esc(dates)+'</span>'+link+'</div></article>';
+    }).join("");
+  }catch(e){
+    list.innerHTML = '<div class="err">The board could not be read just now (' + esc(e.message) +
+      '). The notices are not lost — they are stored and will return as soon as this read succeeds.</div>';
+  }
+}
+async function engine(){
+  const el = document.getElementById("engine");
+  try{
+    const r = await fetch(SB + "/rest/v1/jobs_live_version?select=version,updated_at",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const v = (await r.json())[0];
+    el.innerHTML = '<b>Engine state:</b> connected · board version ' + v.version +
+      ' · every card on this page is a published row, nothing else.';
+  }catch(e){ el.innerHTML = '<b>Engine state:</b> unreachable from this browser just now.'; }
+}
+// FX14 (P2/P7): data loads only after the first interaction — see activate() below.
+
+// ---------------------------------------------------------------- M1: search
+const qEl = document.getElementById("q");
+let qTimer = null;
+qEl.addEventListener("input", () => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => runSearch(qEl.value.trim()), 220);
+});
+
+async function runSearch(q){
+  const box = document.getElementById("sres");
+  const badge = document.getElementById("s-q");
+  if(!q){ box.innerHTML = ""; badge.textContent = "type"; return; }
+  box.innerHTML = '<div class="skel" style="height:56px"></div>';
+  try{
+    const r = await fetch(SB + "/rest/v1/rpc/search", {
+      method:"POST",
+      headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Content-Type":"application/json",
+               "Content-Profile":"jobs", "Accept-Profile":"jobs"},
+      body: JSON.stringify({q})
+    });
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    const rows = await r.json();
+    badge.textContent = rows.length + (rows.length === 1 ? " match" : " matches");
+    box.innerHTML = rows.length
+      ? rows.map(x =>
+          '<div class="card"><div class="src">' + esc(x.kind) + '</div>'
+          + '<h2 class="ttl">' + esc(x.title) + '</h2>'
+          + '<div class="meta"><span class="pill p-kind">' + esc(x.subtitle || "") + '</span>'
+          + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">Open official site</a>' : '')
+          + '</div></div>').join("")
+      : '<div class="why"><b>Nothing matches that.</b> Try a post name, an authority, or a word from a notice title.</div>';
+  }catch(e){
+    box.innerHTML = '<div class="err">Search did not answer just now. The registers and the downloads below still work.</div>';
+  }
+}
+
+// ------------------------------------------------------------- M1: registers
+async function loadRegs(){
+  const box = document.getElementById("regs");
+  try{
+    const r = await fetch(SB + "/rest/v1/register_public?select=key,title,total,named,members",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("reg-count").textContent = rows.length;
+    box.innerHTML = rows.map(x =>
+      '<div class="card"><div class="src">' + esc(x.key) + '</div>'
+      + '<h2 class="ttl">' + esc(x.title) + '</h2>'
+      + '<div class="meta"><span class="pill p-kind">' + x.named + ' named'
+      + (x.total > x.named ? ' of ' + x.total : '') + '</span>'
+      + '<a href="/data/jobs/registers.csv">CSV</a></div></div>').join("");
+  }catch(e){
+    box.innerHTML = '<div class="err">The registers did not load just now.</div>';
+  }
+}
+
+// ------------------------------------------------------------ M1: downloads
+const FILES = [["authorities.csv","{{authorities.total}} authorities"],["exams.csv","{{exams.total}} exams"],
+               ["posts.csv","posts"],["notices.csv","published notices"]];
+function loadDownloads(){
+  document.getElementById("dl").innerHTML = FILES.map(f =>
+    '<a class="card" style="text-decoration:none;color:inherit;display:block" href="/data/jobs/' + f[0] + '">'
+    + '<div class="src">CSV</div><h2 class="ttl">' + f[1] + '</h2>'
+    + '<div class="meta" style="border-top:none;padding-top:2px"><span class="pill p-kind">'
+    + f[0] + '</span></div></a>').join("");
+}
+
+loadDownloads();
+
+
+// ---------------------------------------------------------------- M1: exams
+async function loadExams(){
+  const box = document.getElementById("exams");
+  try{
+    const r = await fetch(SB + "/rest/v1/exam_public?select=slug,name,authority_slugs,stages,posts_covered&order=name.asc",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("ex-count").textContent = rows.length;
+    box.innerHTML = rows.map(x => {
+      const st = (x.stages || []).map(s => esc(s.text)).join(" → ");
+      const po = (x.posts_covered || []).map(esc).join("; ");
+      return '<div class="card"><div class="src">' + esc((x.authority_slugs || []).join(", ")) + '</div>'
+        + '<h2 class="ttl">' + esc(x.name) + '</h2>'
+        + (st ? '<div class="sn" style="margin-top:6px">' + st + '</div>' : '')
+        + (po ? '<div class="meta"><span class="pill p-kind">' + po.slice(0, 160) + '</span></div>' : '')
+        + '</div>';
+    }).join("");
+  }catch(e){ box.innerHTML = '<div class="err">The examinations did not load just now.</div>'; }
+}
+
+// ---------------------------------------------------------------- M1: posts
+async function loadPosts(){
+  const box = document.getElementById("posts");
+  try{
+    const r = await fetch(SB + "/rest/v1/post_public?select=slug,name,group_code&order=name.asc",
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs"}});
+    const rows = await r.json();
+    document.getElementById("po-count").textContent = rows.length;
+    box.innerHTML = rows.map(x =>
+      '<div class="card" style="padding:9px 12px"><div class="meta" style="border-top:none;padding-top:0;margin-top:0">'
+      + '<span class="ttl" style="font-size:12px">' + esc(x.name) + '</span>'
+      + '<span class="pill p-kind">' + (x.group_code ? "Group " + esc(x.group_code) : "group not stated") + '</span>'
+      + '</div></div>').join("");
+  }catch(e){ box.innerHTML = '<div class="err">The posts did not load just now.</div>'; }
+}
+
+// ----------------------------------------------------------- M1: directory
+let AU_PAGE = 0;
+const AU_SIZE = 25;
+function contactLine(c){
+  c = c || {};
+  const bits = [];
+  if(c.phones && c.phones.length) bits.push("☎ " + c.phones[0]);
+  if(c.emails && c.emails.length) bits.push("✉ " + c.emails[0]);
+  if(c.address) bits.push(c.address);
+  return bits.length ? bits.join(" · ") : "";   /* LD13: the contact audit (W3) is open, so nothing renders */
+}
+async function loadAuth(more){
+  const box = document.getElementById("auth");
+  if(!more){ AU_PAGE = 0; box.innerHTML = '<div class="skel"></div>'; }
+  try{
+    const from = AU_PAGE * AU_SIZE;
+    const r = await fetch(SB + "/rest/v1/authority_public?select=slug,name,host,category,contact,public_label"
+      + "&order=name.asc&offset=" + from + "&limit=" + AU_SIZE,
+      {headers:{apikey:KEY, Authorization:"Bearer "+KEY, "Accept-Profile":"jobs",
+                "Range-Unit":"items","Range":from + "-" + (from + AU_SIZE - 1)}});
+    const rows = await r.json();
+    const html = rows.map(x =>
+      '<div class="card"><div class="src">' + esc(x.category || "") + ' · ' + esc(x.public_label || "Official") + '</div>'
+      + '<h2 class="ttl">' + esc(x.name) + '</h2>'
+      + '<div class="sn" style="margin-top:5px">' + esc(contactLine(x.contact)) + '</div>'
+      + (x.host ? '<div class="meta"><span class="pill p-kind">' + esc(x.host) + '</span>'
+         + '<a href="https://' + esc(x.host) + '" target="_blank" rel="noopener">Open official site</a></div>'
+         : '<div class="meta"><span class="pill p-none">listed body · no URL in the corpus</span></div>')
+      + '</div>').join("");
+    if(more){ box.insertAdjacentHTML("beforeend", html); } else { box.innerHTML = html; }
+    AU_PAGE++;
+    document.getElementById("au-count").textContent = Math.min(AU_PAGE * AU_SIZE, {{authorities.total}}) + " of {{authorities.total}}";
+    document.getElementById("more").style.display = rows.length < AU_SIZE ? "none" : "block";
+  }catch(e){ box.innerHTML = '<div class="err">The directory did not load just now.</div>'; }
+}
+document.getElementById("more").addEventListener("click", () => loadAuth(true));
+
+// FX14 (P2/P7): no Supabase request on first paint. The first pointer, key, focus or touch
+// activates the data layer once. Lists fill then; the landing paint is static.
+let ACTIVE = false;
+function activate(){ if (ACTIVE) return; ACTIVE = true; load(); engine(); loadRegs(); loadExams(); loadPosts(); loadAuth(false); }
+["pointerdown","keydown","focusin","touchstart"].forEach(ev =>
+  document.addEventListener(ev, activate, {once: true, passive: true, capture: true}));
+
+</script>
+</body>
+</html>

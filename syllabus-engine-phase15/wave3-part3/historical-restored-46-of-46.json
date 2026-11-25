@@ -1,0 +1,232 @@
+[
+  {
+    "test": "scripts/test-cycle12.mjs",
+    "exit": 0,
+    "output": "PASS cycle12: section boundaries/marks/standards, true baseline lesson IDs, scoped joins, unresolved coverage and fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle13.mjs",
+    "exit": 0,
+    "output": "PASS cycle13: bounded route, selection weight provenance and arithmetic, TET/selection distinction, non-lesson mapping blocked\n"
+  },
+  {
+    "test": "scripts/test-cycle14.mjs",
+    "exit": 0,
+    "output": "PASS cycle14: mixed-page correction provenance, English baseline identity, draft-only crosswalk and mutation rejection\n"
+  },
+  {
+    "test": "scripts/test-cycle15.mjs",
+    "exit": 0,
+    "output": "PASS cycle15: GK identity, mandated review flags, fail-closed draft crosswalk\n"
+  },
+  {
+    "test": "scripts/test-cycle16.mjs",
+    "exit": 0,
+    "output": "PASS cycle16: source-bound scan fragments, identity, exposed review flags and fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle17.mjs",
+    "exit": 0,
+    "output": "PASS cycle17: selected Bengali fragments, editorial subject boundaries, missing baseline lessons and fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle18.mjs",
+    "exit": 0,
+    "output": "PASS cycle18: History source, stage-limited crosswalk, candidate flags and fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle19.mjs",
+    "exit": 0,
+    "output": "PASS cycle19: Hindi source fragments, editorial subject isolation, visible source context and fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle20.mjs",
+    "exit": 0,
+    "output": "PASS cycle20: selected English fragments, topic-only and unmapped vs candidate states, fail-closed\n"
+  },
+  {
+    "test": "scripts/test-cycle21.mjs",
+    "exit": 0,
+    "output": "PASS cycle21: Geography category records, partial candidates, honest per-stage link states\n"
+  },
+  {
+    "test": "scripts/test-cycle22.mjs",
+    "exit": 0,
+    "output": "PASS cycle22: 2024 route separation, official-parsed/secondary provenance, linked draft and fail-closed mutations\n"
+  },
+  {
+    "test": "scripts/test-cycle23.mjs",
+    "exit": 0,
+    "output": "PASS cycle23: Clerkship English/GK draft links, visible scoped translation, fail-closed language mutation\n"
+  },
+  {
+    "test": "scripts/test-cycle24.mjs",
+    "exit": 0,
+    "output": "PASS cycle24: source-bound Nepali fragments, visible evidence caveats and subject boundary\n"
+  },
+  {
+    "test": "scripts/test-cycle26.py",
+    "exit": 0,
+    "output": "PASS cycle26: 7 retained originals, all 35 page boundaries and native hashes; 21-page health, scanned 2-page corrigendum. No completeness claim.\n"
+  },
+  {
+    "test": "scripts/test-cycle27.mjs",
+    "exit": 0,
+    "output": "PASS cycle27: guarded canonical report, real Clerkship direction, search, fail-closed export, invalid page/duplicate ID/dangling reference\n"
+  },
+  {
+    "test": "scripts/test-cycle28.mjs",
+    "exit": 0,
+    "output": "PASS cycle28: canonical integrity, 14 lead-only routes, cycle and reconciliation references, WBP/Kolkata distinction\n"
+  },
+  {
+    "test": "scripts/test-cycle29.py",
+    "exit": 0,
+    "output": "PASS cycle29: original hash, 4 page boundaries/review status, 2 page-4 exact excerpts without links; WBCS 2024 separate cycle\n"
+  },
+  {
+    "test": "scripts/test-cycle30-journal.mjs",
+    "exit": 0,
+    "output": "PASS journal append/replay and simple tamper detection (not cryptographic user authentication)\n"
+  },
+  {
+    "test": "scripts/test-cycle30.mjs",
+    "exit": 0,
+    "output": "PASS real end-to-end register/extract/review/requirement/map (draft)\nPASS duplicate source bytes\nPASS same source changed hash\nPASS missing or corrupt file\nPASS wrong page number\nPASS empty extraction\nPASS scanned page misleading native header\nPASS table footnote not silently verified\nPASS ambiguous source version blocks supersession suggestion\nPASS conflicting requirements remain unresolved\nPASS corrigendum does not automatically supersede\nPASS unsupported source grade\nPASS wrong route stage association\nPASS duplicate requirement ID\nPASS dangling canonical ID\nPASS attempted export unreviewed\nPASS corrupt extraction or missing pages rejected\nPASS cycle30 17 named tests; synthetic cases do not validate real syllabus content\n"
+  },
+  {
+    "test": "scripts/test-cycle31.mjs",
+    "exit": 0,
+    "output": "PASS cycle31 priority: 50 ordered entries, canonical links, C/D separation, TET eligibility, demand labels\n"
+  },
+  {
+    "test": "scripts/test-cycle32.mjs",
+    "exit": 0,
+    "output": "PASS cycle32: 5 retained source hashes, 24 accounted pages, separate 30/15 existing exact fragments, draft-only mappings\n"
+  },
+  {
+    "test": "scripts/test-cycle33.py",
+    "exit": 0,
+    "output": "PASS new source register and per-page extraction\nPASS duplicate original source bytes\nPASS real retained source duplicate blocked\nPASS wrong route or stage denied\nPASS unsupported grade denied\nPASS unreviewed item denied\nPASS wrong page denied\nPASS page review stays draft\nPASS dangling canonical ID denied\nPASS proposal remains draft and unmapped\nPASS conflict flag remains draft\nPASS approval/export event denied\nPASS changed hash denied\nPASS missing/corrupt pages denied\nPASS unresolved version remains non-publishable\nPASS cycle33 14 named intake tests plus unresolved-version gate\n"
+  },
+  {
+    "test": "scripts/test-cycle34-36.py",
+    "exit": 0,
+    "output": "PASS Group C 30 exact items, mappings preserved, page hash and draft gate\nPASS Group D 15 exact items, mappings preserved, page hash and draft gate\nPASS computer topic ID/name caveat surfaced for both profiles\nPASS Rule 7(c), Rule 14(8), Schedule II page references exist; legal interpretation remains human review\nPASS official reacquisition duplicate and hidden-header caveat\nPASS Primary TET bounded recovery documentation\n"
+  },
+  {
+    "test": "scripts/test-cycle37.py",
+    "exit": 0,
+    "output": "PASS 29 existing requirements and 22 candidate links, unmodified IDs, draft gates, source and correction links, four original hashes/page counts, selected native stage claims\nNOTE: This test does not visually verify scans, independently review, adjudicate applicability, or prove complete amendments.\n"
+  },
+  {
+    "test": "scripts/test-cycle38.py",
+    "exit": 0,
+    "output": "PASS official original hash/14 pages, 11 exact-page snippets, 100-mark source allocation, band separation, unresolved legal and publication gates\nNOTE: does not verify courts, full transcription, independent review or current applicability.\n"
+  },
+  {
+    "test": "scripts/test-cycle39.py",
+    "exit": 0,
+    "output": "PASS history source hash, 10 image-transcribed sections, 21 existing IDs and 2 draft links, non-publishable gate, labelled page-only derivative and unresolved issue\nNOTE: cannot automatically establish image transcription accuracy, full PDF hash from derivative, court interpretation, independent review or current applicability.\n"
+  },
+  {
+    "test": "scripts/test-cycle40-42.py",
+    "exit": 0,
+    "output": "PASS: three source hashes and page counts; 10 geography groups; 44 stable-ID crosswalk rows/25 prior draft candidates; 52 life and 32 physical partial extracts; null editorial fields, no inferred science mappings, blocked publication; unchanged canonical registry; correction source hash.\nLIMIT: no OCR/image equivalence, full extraction, applicability, independent review, or publication approval established.\n"
+  },
+  {
+    "test": "scripts/test-cycle43-45.py",
+    "exit": 0,
+    "output": "PASS: four PDF hashes/page counts, official index snapshot/link association, 43 page-scoped draft groups, correction trail, draft ecology candidate and five synthetic fail-closed invariant cases; registry unchanged\nNOT TESTED: transcript-image equivalence, underlying index version, professional review or existing production export gates.\n"
+  },
+  {
+    "test": "scripts/test-cycle46-48.py",
+    "exit": 0,
+    "output": "PASS four originals/page counts; 11 page-wise unverified OCR hashes; 45 physical groups, 18 parent-linked life fragments, 2 tracked draft corrections, 15 Hindi fragments and 15 prior-ID crosswalk rows; 3 negative draft-invariant cases; registry unchanged\nLIMIT: no OCR/image equivalence, independent language/subject review, completeness, legal/current applicability, real production export, or publication established\n"
+  },
+  {
+    "test": "scripts/test-cycle49-51.py",
+    "exit": 0,
+    "output": "PASS cycle49-51 targeted source hashes, fragment-parent containment, IDs, correction trail, blocking and registry invariance; does not verify image accuracy or applicability\n"
+  },
+  {
+    "test": "scripts/test-cycle52-54.py",
+    "exit": 0,
+    "output": "PASS targeted lineage and draft-containment checks; image accuracy, independent review, applicability and publication not tested\n"
+  },
+  {
+    "test": "scripts/test-cycle55-57.py",
+    "exit": 0,
+    "output": "PASS draft containment, source hashes, six correction-occurrence references, blocking and registry invariance; not image accuracy, current applicability or independent review\n"
+  },
+  {
+    "test": "scripts/test-cycle58-60.py",
+    "exit": 0,
+    "output": "PASS page-group/source hashes, prior text and corrections, section labels, blocked status, registry and audit; does not test image accuracy or independence\n"
+  },
+  {
+    "test": "scripts/test-cycle64-66.py",
+    "exit": 0,
+    "output": "PASS originals, registry, referenced p3/p4 IDs, historical Sound drafts; no test can certify image reading or applicability\n"
+  },
+  {
+    "test": "scripts/test-cycle67-69.py",
+    "exit": 0,
+    "output": "PASS source/registry hashes, referenced IDs, unchanged old row, blocked labels; visual/correctness and applicability not mechanically verified\n"
+  },
+  {
+    "test": "scripts/test-cycle70-72.py",
+    "exit": 0,
+    "output": "PASS: source and registry hashes; 14 unique staged IDs, page links, blocked review and absent mappings. Visual accuracy not tested.\n"
+  },
+  {
+    "test": "scripts/test-cycle73-75.py",
+    "exit": 0,
+    "output": "PASS: source and registry hashes, 24 unique blocked rows, page locators and reciprocal cross-page links; visual fidelity and approval not tested.\n"
+  },
+  {
+    "test": "scripts/test-cycle76-78.py",
+    "exit": 0,
+    "output": "PASS: PDF/registry hashes, 52 unique provisional unmapped rows, six page locators and cross-page references. Transcription accuracy/applicability not tested.\n"
+  },
+  {
+    "test": "scripts/test-cycle79-81.py",
+    "exit": 0,
+    "output": "PASS: four retained hashes, historical-row references, and three blocked unmapped Hindi fragments; visual accuracy/applicability not tested.\n"
+  },
+  {
+    "test": "scripts/test-cycle82-84.py",
+    "exit": 0,
+    "output": "PASS: registry, sources and retained lesson hashes; two mapping audits, two blocked Hindi rows, noncontinuous prior-fragment link. No visual/legal/independent-review validation.\n"
+  },
+  {
+    "test": "scripts/test-cycle85-87.py",
+    "exit": 0,
+    "output": "PASS: unchanged registry; 48 candidate bullets trace to grouped parent and source hash; Hindi packet references exist; review request unsent. No visual, legal or independent validation.\n"
+  },
+  {
+    "test": "scripts/test-cycle88-90.py",
+    "exit": 0,
+    "output": "PASS: registry/candidate hashes, 41 inherited parent-linked blocked rows, reciprocal p4\u20135 context, conflict noted; no proof of issuer, visual fidelity or independent review.\n"
+  },
+  {
+    "test": "scripts/test-cycle91-93.py",
+    "exit": 0,
+    "output": "PASS: candidate copies, page count, 3 p4 text spans, 89 prior subdivisions and unchanged registry; no authentication or independent review established\n"
+  },
+  {
+    "test": "scripts/test-cycle94-96.py",
+    "exit": 0,
+    "output": "PASS: source hashes/pages, 11 distinct blocked/unmapped draft records, six conditioned ghazal entries and unchanged registry. Not a visual accuracy or independent-review test.\n"
+  },
+  {
+    "test": "scripts/test-cycle97-99.py",
+    "exit": 0,
+    "output": "PASS: Nepali PDF hash/page, 12 distinct blocked drafts, selected-list qualifiers, six pre-existing provisional mapping links, registry unchanged. No proof of transcription accuracy, applicability or independent review.\n"
+  },
+  {
+    "test": "scripts/test-cycle100-102.py",
+    "exit": 0,
+    "output": "PASS: source hash/page, five blocked drafts, two linked unresolved reading conflicts and unchanged historical registry records (migration metadata excluded). No proof of reading accuracy, version or independent review.\n"
+  }
+]

@@ -1,0 +1,26 @@
+{
+ "source_file_identical_to_repo_copy": true,
+ "alias_records_authority_groups": 10,
+ "alias_terms_individual": 31,
+ "alias_records_per_key": {
+  "psc-wb-gov-in": 4,
+  "prb-wb-gov-in": 4,
+  "westbengalssc-com": 4,
+  "wbbpe-wb-gov-in": 4,
+  "hrb-wb-gov-in": 4,
+  "wbmsc-com": 2,
+  "wbcsc-org-in": 2,
+  "webcsc-org": 2,
+  "wbgdrb-org": 3,
+  "wbprms-in": 2
+ },
+ "query_expansion_keys": 2,
+ "query_expansion_terms": 3,
+ "bengali_expansion_terms": 12,
+ "search_index_entries_with_alias_field": 10,
+ "search_index_alias_terms_present": 31,
+ "alias_terms_missing_from_index": [],
+ "old_claim_123_reproducible": false,
+ "search_sources_searched_for_>10_alias_keys": "workspace repos, snapshot, apexia_synthesis, apexia_kit: only table = 10 keys / 31 terms",
+ "RESULT": "PASS"
+}

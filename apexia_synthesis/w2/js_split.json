@@ -1,0 +1,6 @@
+{
+ "total_gzip": 243126,
+ "jobs_added_gzip": 1214,
+ "shared_framework_gzip": 241912,
+ "note": "page-*.js on /jobs/design is the only chunk the Jobs section adds; the rest is the site's shared Next.js baseline (P10: decision at W14, not now)"
+}

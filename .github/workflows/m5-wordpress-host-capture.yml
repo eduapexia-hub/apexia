@@ -1,0 +1,55 @@
+name: M5 WordPress host source captures
+
+on:
+  push:
+    branches:
+      - jobs/m5-primary-recovery
+    paths:
+      - "app/jobs/_watch/wp_capture_probe.py"
+      - ".github/workflows/m5-wordpress-host-capture.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m5-wordpress-capture-branch
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run safe public WordPress source capture
+        run: |
+          python app/jobs/_watch/wp_capture_probe.py --output-dir "docs/m5/evidence/wordpress_host_captures/run-$GITHUB_RUN_ID"
+      - name: Commit source captures to the M5 branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "apexia-m5-capture[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/m5/evidence/wordpress_host_captures/
+          if git diff --cached --quiet; then
+            echo "No new capture files to commit."
+          else
+            git commit -m "M5: add WordPress host source captures (run $GITHUB_RUN_ID)"
+            git fetch origin jobs/m5-primary-recovery
+            git rebase origin/jobs/m5-primary-recovery
+            git push origin HEAD:jobs/m5-primary-recovery
+          fi
+      - name: Preserve source capture artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m5-wordpress-captures
+          path: docs/m5/evidence/wordpress_host_captures/run-*/
+          if-no-files-found: warn
+          retention-days: 14

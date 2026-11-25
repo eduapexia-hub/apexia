@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /desk
+Disallow: /jobs-skeleton
+Disallow: /jobs-skeleton.html
+Sitemap: https://apexiawb.pages.dev/sitemap.xml

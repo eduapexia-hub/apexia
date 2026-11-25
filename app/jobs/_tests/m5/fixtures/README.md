@@ -1,0 +1,41 @@
+# M5 fixtures — recorded listing pages
+
+Captured with curl (User-Agent "Mozilla/5.0 (Apexia M5 fixture capture)") on 2026-11-21T18:13Z (sandbox clock, UTC).
+Stored unmodified. Checksums below. Re-capture is allowed; the tests depend on the recorded content, not on the live site.
+
+| file | source URL | HTTP | state at capture | sha256 (first 16) |
+|---|---|---|---|---|
+| s3waas_alipurduar_recruitment.html | https://alipurduar.gov.in/notice_category/recruitment/ | 200 | EMPTY ("Sorry, no notice matched this category") | 20c6db8263fdc7e3 |
+| s3waas_bankura_recruitment.html | https://bankura.gov.in/notice_category/recruitment/ | 200 | ITEMS (4 notices, table layout) | 5049d4521caf6274 |
+| s3waas_bankura_recruitment_page2.html | https://bankura.gov.in/notice_category/recruitment/page/2/ | 200 | EMPTY ("no notice matched this category."); no pagination block | 05fd98087c3740bf |
+Notes:
+- P4 readiness (synthesis folder, P4_PARSE_READINESS.md) recorded 5 sample items for alipurduar.gov.in at probe time. At capture time it had none. Its item layout is therefore NOT verified by any fixture here.
+- Bankura items include a cancellation notice and advertisements. Titles, dates and attachments are real publisher content and are used only as test inputs.
+- Captured for WP-M5.2 on 2026-11-21 18:21Z (sandbox clock, UTC), one request, unmodified. Its URL is the next link on Bankura page 1.
+- Bankura page 1 declares "Page - 1 of 42". Page 2 is empty and has no next link. The site's declared total does not match its own pages. Cause not established; recorded as a discrepancy, not resolved.
+
+
+| wp_html_articles.html | SYNTHETIC: example.gov.in/notices/ | N/A | ITEMS (2 article cards; explicit terminal pagination nav) | 81f825ad355b2efd |
+| wp_html_empty.html | SYNTHETIC: example.gov.in/notices/ | N/A | EMPTY ("No posts found."; explicit terminal pagination nav) | 06f6e439d83573e3 |
+
+The two `wp_html_*` fixtures are hand-authored synthetic fixtures, not live captures and not evidence about any of the seven WordPress hosts. Their SHA-256 values are recorded above.
+
+
+## WordPress source-table fixtures (25 November 2026)
+
+The source capture bodies remain in `docs/m5/evidence/wordpress_host_captures/run-45478050982/`.
+
+| Fixture | Assignment | Source URL | Source capture SHA-256 | Fixture-copy SHA-256 | Notes |
+|---|---|---|---|---|---|
+| `wordpress/scertwb_notifications_2026-11-25.html` | M5-FA-032 SCERTWB | https://scertwb.org/notifications/ | `59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8` | Preserved from capture text; see test pin | Subject/Date Published/Link; eight rows; the official www.scertwb.org file origin is explicitly allow-listed only for this profile. |
+| `wordpress/wbtidcl_careers_2026-11-25.html` | M5-FA-060 WBTIDCL | https://wbtidcl.com/careers/ | `7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310` | `0443fdfd66f63850b98ea4c2af269cf829be02f884ffe2f304d50bf14cf5e2a9` | Repository text round-trip normalised the copy; the raw capture and original body hash remain separately in the evidence folder and Actions artifact. |
+
+The raw capture SHA-256 is not interchangeable with the fixture-copy SHA-256. The Stage 1 parser fixture is deliberately pinned to the bytes committed under the fixture path; the original response hash remains in the capture manifest. Rows with blank attachment hrefs retain no attachment. Two WBTIDCL rows with the same title/description but different date cells are distinct source rows and must not be merged.
+
+The table reader's single-page terminal flag is permitted only in a VERIFIED per-host profile containing the exact capture path/hash in `terminal_evidence`. Without this evidence, the parser does not claim pagination completeness.
+
+| `wordpress/wbswc_job_opportunities_2026-11-25.html` | M5-FA-037 WBSWC | https://warehousingwb.com/documents/job-opportunities/ | `7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594` | Git blob `f36352e6d3fb76473c888a7e46aa24e4e85ac77f` | 27 table rows including header; 26 source records; Jobs is a published/displayed label (not application deadline); Summary is exact title; Details is the source PDF link. |
+
+The separate P4 `/vacancy/` route was captured at run-45480588442 as well. It contains apparent demonstration/test rows (e.g. "dev", "ting ting", implausible numeric values and unrelated image attachments), so it is not registered as a recruitment reader target. WBSWC Notice and Tenders routes remain separate categories.
+
+| `wordpress/calcuttatramways_career_2026-11-25.html` | M5-FA-006 CTC | https://www.calcuttatramways.com/career/ | `2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4` | Git blob `0b510e02f50e83149d87c45ac3ffaf901184c511` | One descriptive notice link group with two same-origin PDF attachments; no displayed publication/closing date, so not evidence of a currently open vacancy. |

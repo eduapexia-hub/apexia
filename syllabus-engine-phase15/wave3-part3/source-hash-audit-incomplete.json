@@ -1,0 +1,2390 @@
+{
+  "status": "SOURCE_METADATA_LINKED_PARITY_NOT_PROVEN",
+  "scope": "Integrity check of existing frozen overlay and prior visible-text crosswalk. No source migration or lesson modification.",
+  "overlayArtifactsVerified": 243,
+  "overlayCorrupt": 0,
+  "htmlRecords": 88,
+  "crosswalkRecordsWithTextMatch": 86,
+  "crosswalkRecordsWithoutTextMatch": 2,
+  "recordsWithFrozenHtml": 88,
+  "sourceFilesAvailableBySha256": {
+    "db8cbd3dc2720ff1fd128600396ea14ca59dea8787438845d7ba5d5deb378704": "syllabus-engine-phase15/recovery/lessons-step653.ts.txt",
+    "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff": "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+    "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7": "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt",
+    "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de": "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+    "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922": "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt"
+  },
+  "separateHistoricalReasoningCandidates": [
+    {
+      "path": "backups/step653-pre/lessons.ts",
+      "file": "lessons-step653.ts",
+      "sha256": "db8cbd3dc2720ff1fd128600396ea14ca59dea8787438845d7ba5d5deb378704",
+      "size": 64454,
+      "status": "HISTORICAL_VAULT_SOURCE_CANDIDATE_NOT_VERIFIED_AS_DEPLOYED"
+    },
+    {
+      "path": "backups/step691-pre/reasoningUniverse.ts",
+      "file": "reasoning-universe-step691.ts",
+      "sha256": "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+      "size": 95807,
+      "status": "HISTORICAL_VAULT_SOURCE_CANDIDATE_NOT_VERIFIED_AS_DEPLOYED"
+    },
+    {
+      "path": "backups/step694-pre/reasoningUniverse.ts",
+      "file": "reasoning-universe-step694.ts",
+      "sha256": "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7",
+      "size": 95717,
+      "status": "HISTORICAL_VAULT_SOURCE_CANDIDATE_NOT_VERIFIED_AS_DEPLOYED"
+    }
+  ],
+  "editableOutputParityVerified": false,
+  "caution": "Visible text and hashes do not prove source provenance, full rendered output, interactive behavior or parity. Separate candidates are not a substitute for those tests.",
+  "records": [
+    {
+      "key": "reasoning",
+      "overlayHtml": "/learn/reasoning.html",
+      "overlayHtmlSha256": "bdc7d70413c6cae9f4a9adfbe9edce6ad4c297e78974c8164983aed01edb0169",
+      "visibleTextMatchedSourceShas": [],
+      "locallyRetainedMatchingSourceFiles": [],
+      "status": "NO_UNIVERSE_TEXT_MATCH_IN_CROSSWALK",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/number-series/number-series-basics",
+      "overlayHtml": "/learn/reasoning/number-series/number-series-basics.html",
+      "overlayHtmlSha256": "8994e74b328710b5e5ffb0fc3cffbc2178610f5066c6804d31a239b68284c439",
+      "visibleTextMatchedSourceShas": [],
+      "locallyRetainedMatchingSourceFiles": [],
+      "status": "NO_UNIVERSE_TEXT_MATCH_IN_CROSSWALK",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-alpha-series/letter-number-pairs-a1-c3-f6-r1",
+      "overlayHtml": "/learn/reasoning/rx-alpha-series/letter-number-pairs-a1-c3-f6-r1.html",
+      "overlayHtmlSha256": "51be8f5c0fa4f7989b6bc5c95a6b136d6b559d8770046aa40f1240d2509096ab",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-alpha-series/series-completion-find-the-blank-in-the-middle-r3",
+      "overlayHtml": "/learn/reasoning/rx-alpha-series/series-completion-find-the-blank-in-the-middle-r3.html",
+      "overlayHtmlSha256": "7b4a77fafed8b0830bd074129c0c600dde0840c091e00ce026fdd7500896ff6e",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-alpha-series/symbol-letter-number-mixed-series-r2",
+      "overlayHtml": "/learn/reasoning/rx-alpha-series/symbol-letter-number-mixed-series-r2.html",
+      "overlayHtmlSha256": "6a522365dab11961bfb9fa89d1456c2ecf03abc20c1d1264ae30e3afa38d74ed",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-alpha-series/wrong-term-in-mixed-series-r4",
+      "overlayHtml": "/learn/reasoning/rx-alpha-series/wrong-term-in-mixed-series-r4.html",
+      "overlayHtmlSha256": "c8448c584d9a8379ea186e6b02821a0e94045d5994ab62446792ae260cd4f838",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-analogy-class/number-letter-analogy-r2",
+      "overlayHtml": "/learn/reasoning/rx-analogy-class/number-letter-analogy-r2.html",
+      "overlayHtmlSha256": "dd34adc2cf84d95865eedecb8e880d674ba454ef07358f4598c760e6e043b9df",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-analogy-class/odd-one-out-classification-discipline-r3",
+      "overlayHtml": "/learn/reasoning/rx-analogy-class/odd-one-out-classification-discipline-r3.html",
+      "overlayHtmlSha256": "dad2d30f68a6030749a8d2f89b3a1b8542e8c2100999f775de470fdb03494ee1",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-analogy-class/word-analogy-relation-families-r1",
+      "overlayHtml": "/learn/reasoning/rx-analogy-class/word-analogy-relation-families-r1.html",
+      "overlayHtmlSha256": "64357183c1bd1cc80cfaeca33081a5cbe6d69e6b7c5489c05b77e44573178b90",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-arith-reason/age-logic-without-algebra-traps-r1",
+      "overlayHtml": "/learn/reasoning/rx-arith-reason/age-logic-without-algebra-traps-r1.html",
+      "overlayHtmlSha256": "ab20577034b67d036e6c4998b17b82a305cfdaa7ffd1d1494d2701cd821b0d88",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-arith-reason/counting-people-objects-handshakes-r2",
+      "overlayHtml": "/learn/reasoning/rx-arith-reason/counting-people-objects-handshakes-r2.html",
+      "overlayHtmlSha256": "767df807e43358923839ee8051d42f674bb1f0bfdce733d751f5de88a890c725",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-arith-reason/queue-class-position-logic-r3",
+      "overlayHtml": "/learn/reasoning/rx-arith-reason/queue-class-position-logic-r3.html",
+      "overlayHtmlSha256": "2fe0547e1d7d850ac0e1789436445ce55679ebbde0c1d98812feafeb8793ee79",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-direction/family-tree-method-symbols-generations-r1",
+      "overlayHtml": "/learn/reasoning/rx-blood-direction/family-tree-method-symbols-generations-r1.html",
+      "overlayHtmlSha256": "96afa1132b52cc865ada52cdb5709d035a9135b26efd11913594c5e342a46465",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-direction/pointing-photo-relationship-chains-r2",
+      "overlayHtml": "/learn/reasoning/rx-blood-direction/pointing-photo-relationship-chains-r2.html",
+      "overlayHtmlSha256": "80d8a46ec5450ab9668f537686b25e33756e9456b3eae4e1ef31a16e39427644",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4",
+      "overlayHtml": "/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html",
+      "overlayHtmlSha256": "40a2d2a29eea8f34fcf591d7c181653bf8d3e8443e83fc323346b74994cb4908",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-lab/coded-blood-relations-a-b-means-r1",
+      "overlayHtml": "/learn/reasoning/rx-blood-lab/coded-blood-relations-a-b-means-r1.html",
+      "overlayHtmlSha256": "c9582f2cc87acaf216d3f397cf3d892a1ef7c3dab647c09d2d579f80ff912bb0",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-lab/family-puzzle-sets-multi-person-webs-r4",
+      "overlayHtml": "/learn/reasoning/rx-blood-lab/family-puzzle-sets-multi-person-webs-r4.html",
+      "overlayHtmlSha256": "ed4bca6c070bfa60e84a344cf4e3f62ce4fdff7d2aae34afe462b975572927db",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-lab/generations-in-laws-bengali-relation-words-r2",
+      "overlayHtml": "/learn/reasoning/rx-blood-lab/generations-in-laws-bengali-relation-words-r2.html",
+      "overlayHtmlSha256": "2bb7ecefa9281c45cbba3e3d42f2de3db5678f68eb13d194d9571da79b860456",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-blood-lab/pointing-photo-advanced-folds-r3",
+      "overlayHtml": "/learn/reasoning/rx-blood-lab/pointing-photo-advanced-folds-r3.html",
+      "overlayHtmlSha256": "a7c796ea050772a0aa648cdce6a3653bc3e79965507186570e0c5ecf235dbf67",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-clock-calendar-r/clock-angles-meetings-mirror-time-r3",
+      "overlayHtml": "/learn/reasoning/rx-clock-calendar-r/clock-angles-meetings-mirror-time-r3.html",
+      "overlayHtmlSha256": "ff6e5404fca67595c26fb22cb12cdf02d80443dcb9f67a80b0db6c56bdb126a0",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-clock-calendar-r/day-of-week-odd-days-method-r1",
+      "overlayHtml": "/learn/reasoning/rx-clock-calendar-r/day-of-week-odd-days-method-r1.html",
+      "overlayHtmlSha256": "614bd8b36889f83f330577bf7e5d734ba8e6a28220175ec91a85f92a82cfd293",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-clock-calendar-r/leap-years-month-ends-date-intervals-r2",
+      "overlayHtml": "/learn/reasoning/rx-clock-calendar-r/leap-years-month-ends-date-intervals-r2.html",
+      "overlayHtmlSha256": "90120204cbab95085ef0b162baac15fe976a5a2a8de33ec65df8e94002c567eb",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding-lab/letter-coding-by-word-structure-r2",
+      "overlayHtml": "/learn/reasoning/rx-coding-lab/letter-coding-by-word-structure-r2.html",
+      "overlayHtmlSha256": "1e8c14da178ce0c15d9478f976d54724ba551cf760f5a7d405155e6a28041d8b",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding-lab/position-arithmetic-codes-r1",
+      "overlayHtml": "/learn/reasoning/rx-coding-lab/position-arithmetic-codes-r1.html",
+      "overlayHtmlSha256": "e1e678d70842e540e6a8cbd3d227790e14ade0059ae66cf3f53be32029ed9301",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding/condition-based-file-order-codes-r4",
+      "overlayHtml": "/learn/reasoning/rx-coding/condition-based-file-order-codes-r4.html",
+      "overlayHtmlSha256": "749899ec064e1212fc0aaa5d5fb0a8c542b692948a4a437e2422302fc26739a7",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding/letter-shift-codes-caesar-family-r1",
+      "overlayHtml": "/learn/reasoning/rx-coding/letter-shift-codes-caesar-family-r1.html",
+      "overlayHtmlSha256": "e82e25a1d0663034c2b4ec0abec98039d5e068ae25dc2f3a233aae63afef41c5",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding/symbol-substitution-matrix-codes-r3",
+      "overlayHtml": "/learn/reasoning/rx-coding/symbol-substitution-matrix-codes-r3.html",
+      "overlayHtmlSha256": "74cc5361413041d929edaa76abe5a32d7f4dce2b388c784cbc461f253911d108",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-coding/word-number-sentence-codes-r2",
+      "overlayHtml": "/learn/reasoning/rx-coding/word-number-sentence-codes-r2.html",
+      "overlayHtmlSha256": "9b3389905c9aea96e4cfe885fd8c63d622f868ac642f2eff7a513ec020fca404",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-critical-lab/drawing-inferences-what-must-be-true-r2",
+      "overlayHtml": "/learn/reasoning/rx-critical-lab/drawing-inferences-what-must-be-true-r2.html",
+      "overlayHtmlSha256": "1efd308fb8b0b3040aa6eb50a82b29050b75854c14a160aa6c9c289a4618dd5f",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-direction-lab/combined-distance-direction-sets-r4",
+      "overlayHtml": "/learn/reasoning/rx-direction-lab/combined-distance-direction-sets-r4.html",
+      "overlayHtmlSha256": "9856e4ce26763bf79007f9b20b1c6536452db98b52de26283537f7ff78a7b4b7",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-direction-lab/shadow-sun-advanced-sets-r3",
+      "overlayHtml": "/learn/reasoning/rx-direction-lab/shadow-sun-advanced-sets-r3.html",
+      "overlayHtmlSha256": "fa37235076281ef2b2bc9572adb759287a0688b4df01aac09bb13c4a9e5b8893",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-direction-lab/shortest-distance-pythagoras-in-disguise-r1",
+      "overlayHtml": "/learn/reasoning/rx-direction-lab/shortest-distance-pythagoras-in-disguise-r1.html",
+      "overlayHtmlSha256": "b65a89caac42a938237a5f9e28fcbe7043bcf5729a07e22c5385ae4f1237f9fb",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-direction-lab/turn-tracking-facing-after-many-turns-r2",
+      "overlayHtml": "/learn/reasoning/rx-direction-lab/turn-tracking-facing-after-many-turns-r2.html",
+      "overlayHtmlSha256": "2e170e20044564740f83dafc8be15f37fc7a91a57996d6c19bcac542b067b039",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-inequalities/coded-symbols-families-r2",
+      "overlayHtml": "/learn/reasoning/rx-inequalities/coded-symbols-families-r2.html",
+      "overlayHtmlSha256": "12dca8a6a8008dc1e337c89f7f4befa69bc8e1ef604caaf3b80825b5e788624a",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-inequalities/direct-symbol-inequalities-r1",
+      "overlayHtml": "/learn/reasoning/rx-inequalities/direct-symbol-inequalities-r1.html",
+      "overlayHtmlSha256": "4346ac5d4b474483738264c776cfef58d03c4639f3d19378b1e9b80167a345be",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-inequalities/either-or-conclusions-r3",
+      "overlayHtml": "/learn/reasoning/rx-inequalities/either-or-conclusions-r3.html",
+      "overlayHtmlSha256": "8ff283a282b07b99d3391a788f4b8847eecd237fd4ffbd783eb11fea35c784dd",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-input-output/sequential-output-tracing-operations-r2",
+      "overlayHtml": "/learn/reasoning/rx-input-output/sequential-output-tracing-operations-r2.html",
+      "overlayHtmlSha256": "138c1d53a1c5debe45f67c473ce4770741660b22cd0e5e954df6e64318556a21",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-input-output/word-number-rearrangement-machines-r1",
+      "overlayHtml": "/learn/reasoning/rx-input-output/word-number-rearrangement-machines-r1.html",
+      "overlayHtmlSha256": "6746cea09d1431cbe1d3f532c6772a18e002e5a21dd86a81b0bfbd041b08a7a1",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-judgement-lab/coded-inequalities-reverse-either-or-advanced-r2",
+      "overlayHtml": "/learn/reasoning/rx-judgement-lab/coded-inequalities-reverse-either-or-advanced-r2.html",
+      "overlayHtmlSha256": "bcb7e0c6a89c229726ea97eb62f89e2b1aadcaa2781f7f80239a099d7a1e6c51",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-judgement-lab/eligibility-decision-making-marathon-r5",
+      "overlayHtml": "/learn/reasoning/rx-judgement-lab/eligibility-decision-making-marathon-r5.html",
+      "overlayHtmlSha256": "145bc7d2feebafdd15173adcf811ecfa1d5ba70efc450b24c0b8a9eb0cdf11d8",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-judgement-lab/input-output-advanced-machine-families-r3",
+      "overlayHtml": "/learn/reasoning/rx-judgement-lab/input-output-advanced-machine-families-r3.html",
+      "overlayHtmlSha256": "9e72596954b7a5e4b88377208dd2d48557609f63ab74c9228d2703d1fef485cb",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-judgement-lab/venn-arithmetic-sets-with-numbers-r4",
+      "overlayHtml": "/learn/reasoning/rx-judgement-lab/venn-arithmetic-sets-with-numbers-r4.html",
+      "overlayHtmlSha256": "d878dbcdadf79a8291882283397b6a79a0f11de672df21a104c83ef918bed0d9",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-letter-series/alphabet-positions-ejoty-anchors-r1",
+      "overlayHtml": "/learn/reasoning/rx-letter-series/alphabet-positions-ejoty-anchors-r1.html",
+      "overlayHtmlSha256": "25b5a01af4260eada7996b543236994346acacdb4a1e98b64ef8f1238b3c5cb9",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-letter-series/letter-groups-cluster-patterns-r2",
+      "overlayHtml": "/learn/reasoning/rx-letter-series/letter-groups-cluster-patterns-r2.html",
+      "overlayHtmlSha256": "ea57a5a6dcfbc839f6b7e903bb05879b3b1aa7f34384280b7144d302287425bb",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-letter-series/reverse-opposite-mirror-letters-r3",
+      "overlayHtml": "/learn/reasoning/rx-letter-series/reverse-opposite-mirror-letters-r3.html",
+      "overlayHtmlSha256": "8f9a2800e224aaa54156e953dfe99b7473c76bcca92d0b32fb6d3fe4be92dc2f",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3.html",
+      "overlayHtmlSha256": "174616d01585a80390a7b500f20ba829580e5b58b2b16cb29c940147c3b89acf",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4.html",
+      "overlayHtmlSha256": "1bb9bd4835dfbcbd2777aadc79c85202f3fb1a2874c5f59ce7b690c0850725a3",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5.html",
+      "overlayHtmlSha256": "970c706a6dc213cfa1d0e910f3c8b5b0b1bae8e8c96cb1f85bbb904bc19a7025",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6.html",
+      "overlayHtmlSha256": "a309ac6b802d53bda3a56c36d44fcf41bbe237b28f6511598fd48db5934ce97c",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1.html",
+      "overlayHtmlSha256": "0bbf830e79a81c75022fff71e307b1bffb951b674e156fe8fa44c0c578b20690",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2.html",
+      "overlayHtmlSha256": "3f4c4ccea94f734c108d299e5141914954c0f41a96802d8dc972cade0580a32d",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7.html",
+      "overlayHtmlSha256": "e6aa50dca5b4642e9b05a0af98d82744ddb82bb9f69edf110ecf6b072ac1a662",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal/embedded-figures-counting-dice-r4",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal/embedded-figures-counting-dice-r4.html",
+      "overlayHtmlSha256": "2f6407ba3125b2646d85d12dede4306e924c8062e77e7fea040e5efcce3f3e85",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal/figure-matrix-completion-r5",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal/figure-matrix-completion-r5.html",
+      "overlayHtmlSha256": "b3bbe585307ed28ac388c0c24ab2d959bd8b4588716c9030a17d3ba62e894956",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1.html",
+      "overlayHtmlSha256": "bbdc089476d764083f4521a4ae7292a13a5542b04bb4d7738d10abbcb4d47602",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal/mirror-water-images-r2",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal/mirror-water-images-r2.html",
+      "overlayHtmlSha256": "8fa026cdfad1dc2dce0a5a14987f1412308f929435024736220a9609b48ece01",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-nonverbal/paper-folding-cutting-r3",
+      "overlayHtml": "/learn/reasoning/rx-nonverbal/paper-folding-cutting-r3.html",
+      "overlayHtmlSha256": "511984bbc1b0ce87d264f00aa72ddae357db6c8f644d5336863424ebaee7812b",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-number-series/multiplication-k-c-patterns-r2",
+      "overlayHtml": "/learn/reasoning/rx-number-series/multiplication-k-c-patterns-r2.html",
+      "overlayHtmlSha256": "b7179dcb034077fe75aef6b54c929984444885489b7aa63afea668868082acd9",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-number-series/prime-fibonacci-special-families-r4",
+      "overlayHtml": "/learn/reasoning/rx-number-series/prime-fibonacci-special-families-r4.html",
+      "overlayHtmlSha256": "e03f0155d5c3c200d7df5d3f11da93b65adb0298108f97566539dc3a8d4af549",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-number-series/squares-cubes-their-neighbours-r3",
+      "overlayHtml": "/learn/reasoning/rx-number-series/squares-cubes-their-neighbours-r3.html",
+      "overlayHtmlSha256": "d9742ee3bec9299a0c11c095c795189446f313ef28bd8e0728c8281d7e0dcaa7",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-number-series/two-interleaved-series-r5",
+      "overlayHtml": "/learn/reasoning/rx-number-series/two-interleaved-series-r5.html",
+      "overlayHtmlSha256": "63ba15358af563ce8bcf22545cb3a524904b2a379f37c89578a5e19498921c2a",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-number-series/wrong-term-missing-term-drills-r6",
+      "overlayHtml": "/learn/reasoning/rx-number-series/wrong-term-missing-term-drills-r6.html",
+      "overlayHtmlSha256": "be479560bb8111e8160a135825aec2289c1956024b80870b553f4037b4047256",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-order-seating/circular-seating-facing-centre-vs-outside-r3",
+      "overlayHtml": "/learn/reasoning/rx-order-seating/circular-seating-facing-centre-vs-outside-r3.html",
+      "overlayHtmlSha256": "fc5061263313da85df74ccd8032b952810c0c48a696f6fadf2183e2cb9872e21",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-order-seating/comparison-order-puzzles-height-marks-age-r5",
+      "overlayHtml": "/learn/reasoning/rx-order-seating/comparison-order-puzzles-height-marks-age-r5.html",
+      "overlayHtmlSha256": "59df4f2cfe37a762aa50703bd372e0e4274a348298f744be2653f1f1d757e3c2",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-order-seating/linear-seating-left-right-discipline-r2",
+      "overlayHtml": "/learn/reasoning/rx-order-seating/linear-seating-left-right-discipline-r2.html",
+      "overlayHtmlSha256": "92f5e755ed28c53ed4ea3a554504e6e4c3edb3aa869f2e2f7760324795367613",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-order-seating/puzzles-floors-days-boxes-schedules-r4",
+      "overlayHtml": "/learn/reasoning/rx-order-seating/puzzles-floors-days-boxes-schedules-r4.html",
+      "overlayHtmlSha256": "be4e84ca66411e7fc1e21974131897da3644c68304eadcce8fa42b012fc84627",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/box-stacking-shelf-puzzles-r4",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/box-stacking-shelf-puzzles-r4.html",
+      "overlayHtmlSha256": "b24ad7c38f5ad4897bcd69328fe5df335151efd58c328bdec948858482b30e6b",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/day-week-month-scheduling-r3",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/day-week-month-scheduling-r3.html",
+      "overlayHtmlSha256": "2372a22f5728d4c6fbb7c50e60b25409c0ad1df421673cf2dba5164bc6eb612b",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/double-row-seating-facing-each-other-r1",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/double-row-seating-facing-each-other-r1.html",
+      "overlayHtmlSha256": "e27078bb2da601d593967c1d06ce3bf7eaf9319954ea7c7e954b840f473474bf",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/hybrid-puzzles-floor-family-job-city-r5",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/hybrid-puzzles-floor-family-job-city-r5.html",
+      "overlayHtmlSha256": "7c1b24f1d8fc90ef1587d4675a511b347cedd836183e93af26336a06f1fbf6af",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/puzzle-speed-craft-branching-contradiction-r6",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/puzzle-speed-craft-branching-contradiction-r6.html",
+      "overlayHtmlSha256": "a4ac88735ddc5fe56038229efc89ba264275176a40c533423a37b15d48d3df04",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-seating-lab/square-rectangular-table-seating-r2",
+      "overlayHtml": "/learn/reasoning/rx-seating-lab/square-rectangular-table-seating-r2.html",
+      "overlayHtmlSha256": "3725e95c76885e4b08d91e2401b13185c8879ac158706e3a011eaa739509822e",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-series-lab/advanced-squares-cubes-series-r2",
+      "overlayHtml": "/learn/reasoning/rx-series-lab/advanced-squares-cubes-series-r2.html",
+      "overlayHtmlSha256": "f26e0d072d4bd6254f5cadb44a39a6bb4ace40701a6d3bc3a1e586ab7aecab09",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-series-lab/alternating-operations-series-r3",
+      "overlayHtml": "/learn/reasoning/rx-series-lab/alternating-operations-series-r3.html",
+      "overlayHtmlSha256": "2e7b4135fc7018eb84246b1821993b85f7e2ad54947f231f28e2c334c4b5ce2f",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-series-lab/fraction-decimal-series-r1",
+      "overlayHtml": "/learn/reasoning/rx-series-lab/fraction-decimal-series-r1.html",
+      "overlayHtmlSha256": "3f38a5d965093672300a8dc7bfb592c1d3854a34390abe991d23d1a0f3a35bdc",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-series-lab/letter-number-group-series-a1z-b2y-r4",
+      "overlayHtml": "/learn/reasoning/rx-series-lab/letter-number-group-series-a1z-b2y-r4.html",
+      "overlayHtmlSha256": "b1a924b1b77842db5d0f98c03008d8974010e3bd3a04d7d63d5c19fabc88c578",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-series-lab/wrong-term-marathon-mixed-families-r6",
+      "overlayHtml": "/learn/reasoning/rx-series-lab/wrong-term-marathon-mixed-families-r6.html",
+      "overlayHtmlSha256": "eadea3cdc780788a92c07f2f4c8edfd783e1667c493e83aefc68267a3776db63",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3",
+      "overlayHtml": "/learn/reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3.html",
+      "overlayHtmlSha256": "6dda49d9bde0194a7cedaf79a4c7cd89f7b62f581a2d875e14dd0e0a7798a9e0",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1",
+      "overlayHtml": "/learn/reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1.html",
+      "overlayHtmlSha256": "ce28e476d5a5772f51b88202c906df2182f86129939fa49e4ae011b51005fa64",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-syllogism/cause-effect-course-of-action-arguments-r4",
+      "overlayHtml": "/learn/reasoning/rx-syllogism/cause-effect-course-of-action-arguments-r4.html",
+      "overlayHtmlSha256": "5ecc02cbd1fd5d539edd495ecfda4c2eab71b0a6b6eaa8fe2edd35bb4b52fdd9",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-syllogism/statements-conclusions-assumptions-r3",
+      "overlayHtml": "/learn/reasoning/rx-syllogism/statements-conclusions-assumptions-r3.html",
+      "overlayHtmlSha256": "5bb6b7746e2fe930f5efb24a6c78389c259f7f15f9c4ea8952a11bad599a942d",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-venn-eligibility/eligibility-tests-condition-checking-r2",
+      "overlayHtml": "/learn/reasoning/rx-venn-eligibility/eligibility-tests-condition-checking-r2.html",
+      "overlayHtmlSha256": "8a5e73daa72a0197d4f62e858138d638cdc4fb8ec9078e0cb6d50471bf8958bf",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-venn-eligibility/logical-venn-diagrams-category-sets-r1",
+      "overlayHtml": "/learn/reasoning/rx-venn-eligibility/logical-venn-diagrams-category-sets-r1.html",
+      "overlayHtmlSha256": "8bd7e720c9bad66716fa1db003f9819200b202951af4175b7b2d7fe2837591aa",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-verbal-lab/alphabet-position-puzzles-r3",
+      "overlayHtml": "/learn/reasoning/rx-verbal-lab/alphabet-position-puzzles-r3.html",
+      "overlayHtmlSha256": "ba4016b40afc138477c6ee13debec155498b3cdf00d56e768370a13aefe93f09",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-verbal-lab/letter-pairs-in-words-alphabet-gap-words-r2",
+      "overlayHtml": "/learn/reasoning/rx-verbal-lab/letter-pairs-in-words-alphabet-gap-words-r2.html",
+      "overlayHtmlSha256": "269bbea8c70c66e045c1c33190620ed4232bb4b68e448253ae53b819185f95a8",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-verbal-lab/logical-sequence-of-words-r1",
+      "overlayHtml": "/learn/reasoning/rx-verbal-lab/logical-sequence-of-words-r1.html",
+      "overlayHtmlSha256": "0692ab1c3d2fd55c67582d498fd63fdd0f69fa79423e0a08cc8f5635cc06e95f",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-verbal-misc/alphabet-order-dictionary-word-formation-r1",
+      "overlayHtml": "/learn/reasoning/rx-verbal-misc/alphabet-order-dictionary-word-formation-r1.html",
+      "overlayHtmlSha256": "c756789701d587e168bb1f239ff51ed22cb3ca046c72638fd597c1d80d6e83c7",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    },
+    {
+      "key": "reasoning/rx-verbal-misc/mathematical-operations-symbol-substitution-r2",
+      "overlayHtml": "/learn/reasoning/rx-verbal-misc/mathematical-operations-symbol-substitution-r2.html",
+      "overlayHtmlSha256": "031c66c60db6b9e21f5d42b2f83c775f26a5faf9f6dbc7ebce7be28f85401113",
+      "visibleTextMatchedSourceShas": [
+        "f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922",
+        "b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff",
+        "e3b81da279080081b831a7614388d457c75fd70e837850f5925328a51f698918",
+        "304dd6d89efd3219d400b021b3d3e4db901c9ffe77eff89464fb9624341c093e",
+        "325d3eb2516d9f40b741b7b70166a1e2aac1378dba4d86591f75bcbef87391b7",
+        "573ccc52ddda8eb799abfb2f12094e8818431b922dca7a0422c5232892d15a8d",
+        "5b9658a42bf86ea05d6432e58cc5cfd37ba55e3ae3a407ba6554b12e2702c948",
+        "50b84d023fd85e732c74b8495feb5db9029dd5016853717eae50959c08c9a32a",
+        "0d5d3bccee8b9906e1ae28c06511831c424df9bf6b3fd7cd6678467ed1b8b710",
+        "8472b62f9bb566c19978fa3464d044422ca0c454794ec15fbadcdcc8bacaecbe",
+        "c4b969ef68037e3a24bd2d3f492bcb815e91b02936cec87ceb4816e4ef304b18",
+        "b4bef3d15813a365c463d328ecb8f4174e445298b428117f8cd3c5a223c8b9de",
+        "cc67048cfdf22336ced84f3f4b0afc71744221fa9cd7b6fd9a496c9f82369013",
+        "00777d55edcc4c56239b6c0fee341a9f235ea371a386673bda8384ffe8161ef7"
+      ],
+      "locallyRetainedMatchingSourceFiles": [
+        "syllabus-engine-phase15/recovery/reasoning-universe-f9b96425e9a0f500f521ff75e8e79fe6944c240e6edd6f54419599a0d855f922.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-b143071162ab2910fcb751f85ca7ed6c7a3ed815f00dcfa4619062ee5bf9ebff.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step691.ts.txt",
+        "syllabus-engine-phase15/recovery/reasoning-universe-step694.ts.txt"
+      ],
+      "status": "TEXT_MATCH_ONLY_NOT_OUTPUT_PARITY",
+      "editableOutputParityVerified": false
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+ "inserted_sample": [
+  {
+   "slug": "special-education-teacher",
+   "name": "Special Education Teacher",
+   "sf": "{\"Ecosystem C · Section B (DEPARTMENT OF SCHOOL EDUCATION)\"}",
+   "corpus_id": "WB-POST-0129"
+  },
+  {
+   "slug": "executive",
+   "name": "Executive",
+   "sf": "{\"Ecosystem C · Section B (COMMERCE & INDUSTRIES DEPARTMENT)\"}",
+   "corpus_id": "WB-POST-0168"
+  },
+  {
+   "slug": "assistant-agricultural-officer",
+   "name": "Assistant Agricultural Officer",
+   "sf": "{\"Ecosystem C · Section B (AGRICULTURE DEPARTMENT)\"}",
+   "corpus_id": "WB-POST-0150"
+  },
+  {
+   "slug": "police-constable-male-female",
+   "name": "Police Constable (Male/Female)",
+   "sf": "{\"Ecosystem C · Section B (HOME & HILL AFFAIRS DEPARTMENT)\"}",
+   "corpus_id": "WB-POST-0114"
+  },
+  {
+   "slug": "senior-research-fellow",
+   "name": "Senior Research Fellow",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0090"
+  },
+  {
+   "slug": "fire-emergency-services",
+   "name": "Fire & Emergency Services",
+   "sf": "{\"Ecosystem C · Section A (Public Service Commission, West Bengal)\"}",
+   "corpus_id": "WB-POST-0204"
+  },
+  {
+   "slug": "assistant-manager-co-operative-co-operative",
+   "name": "Assistant Manager (Co-operative) Co-operative",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0068"
+  },
+  {
+   "slug": "fisheries",
+   "name": "Fisheries",
+   "sf": "{\"Ecosystem C · Section A (Public Service Commission, West Bengal)\"}",
+   "corpus_id": "WB-POST-0202"
+  },
+  {
+   "slug": "forest-guard",
+   "name": "Forest Guard",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0040"
+  },
+  {
+   "slug": "civil-defence-volunteer",
+   "name": "Civil Defence Volunteer",
+   "sf": "{\"Ecosystem C · Section B (HOME & HILL AFFAIRS DEPARTMENT)\"}",
+   "corpus_id": "WB-POST-0123"
+  },
+  {
+   "slug": "chemist",
+   "name": "Chemist",
+   "sf": "{\"Ecosystem C · Section C · GROUP B POSTS\"}",
+   "corpus_id": "WB-POST-0029"
+  },
+  {
+   "slug": "audit-accounts-service",
+   "name": "Audit & Accounts Service",
+   "sf": "{\"Ecosystem B · Section C\"}",
+   "corpus_id": "WB-POST-0257"
+  },
+  {
+   "slug": "primary-assistant-teacher",
+   "name": "Primary Assistant Teacher",
+   "sf": "{\"Ecosystem B · Section C\"}",
+   "corpus_id": "WB-POST-0262"
+  },
+  {
+   "slug": "excise-constable",
+   "name": "Excise Constable",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0038"
+  },
+  {
+   "slug": "station-officer",
+   "name": "Station Officer",
+   "sf": "{\"Ecosystem C · Section A (Directorate of Fire & Emergency Services)\"}",
+   "corpus_id": "WB-POST-0241"
+  },
+  {
+   "slug": "assistant-teacher-secondary-school",
+   "name": "Assistant Teacher (Secondary) School",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0035"
+  },
+  {
+   "slug": "advisor-engineering",
+   "name": "Advisor (Engineering)",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0094"
+  },
+  {
+   "slug": "librarian-school-school",
+   "name": "Librarian (School) School",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0069"
+  },
+  {
+   "slug": "university-teachers-non-teaching-staff-planned",
+   "name": "University teachers and non-teaching staff (planned)",
+   "sf": "{\"Ecosystem C · Section A (West Bengal University Service Commission (Proposed - Not yet operational as of November 2026))\"}",
+   "corpus_id": "WB-POST-0250"
+  },
+  {
+   "slug": "principal-government-aided-colleges",
+   "name": "Principal (Government-aided Colleges)",
+   "sf": "{\"Ecosystem C · Section B (DEPARTMENT OF HIGHER EDUCATION)\"}",
+   "corpus_id": "WB-POST-0135"
+  },
+  {
+   "slug": "assistant-manager-hr-a",
+   "name": "Assistant Manager (HR&A)",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0110"
+  },
+  {
+   "slug": "reader",
+   "name": "Reader",
+   "sf": "{\"Ecosystem C · Section A (State Council of Educational Research & Training, West Bengal)\"}",
+   "corpus_id": "WB-POST-0239"
+  },
+  {
+   "slug": "anganwadi-worker",
+   "name": "Anganwadi Worker",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0099"
+  },
+  {
+   "slug": "radiographer",
+   "name": "Radiographer",
+   "sf": "{\"Ecosystem C · Section C · GROUP C POSTS\"}",
+   "corpus_id": "WB-POST-0049"
+  },
+  {
+   "slug": "officer-cadre-in-central-co-operative-banks-state-co-operative-bank",
+   "name": "Officer cadre in Central Co-operative Banks and State Co-operative Bank",
+   "sf": "{\"Ecosystem C · Section A (West Bengal Co-operative Service Commission)\"}",
+   "corpus_id": "WB-POST-0217"
+  }
+ ],
+ "kept_sample": [
+  {
+   "slug": "assistant-commercial-tax-officer",
+   "name": "Assistant Commercial Tax Officer",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-079"
+  },
+  {
+   "slug": "warder",
+   "name": "Warder",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-031"
+  },
+  {
+   "slug": "west-bengal-civil-service-exe",
+   "name": "West Bengal Civil Service (Exe.)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-067"
+  },
+  {
+   "slug": "krishi-prayukti-sahayak-agriculture-department",
+   "name": "Krishi Prayukti Sahayak (Agriculture Department)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-036"
+  },
+  {
+   "slug": "assistant-engineer",
+   "name": "Assistant Engineer",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-054"
+  },
+  {
+   "slug": "homoeopathic-medical-officer",
+   "name": "Homoeopathic Medical Officer",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-027"
+  },
+  {
+   "slug": "assistant-child-development-project-officer",
+   "name": "Assistant Child Development Project Officer",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-039"
+  },
+  {
+   "slug": "lady-constable-in-west-bengal-police-kolkata-police",
+   "name": "Lady Constable in West Bengal Police & Kolkata Police",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-087"
+  },
+  {
+   "slug": "police-constable",
+   "name": "Police Constable",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-086"
+  },
+  {
+   "slug": "audit-officer",
+   "name": "Audit Officer",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-096"
+  },
+  {
+   "slug": "lady-sub-inspector",
+   "name": "Lady Sub-Inspector",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-090"
+  },
+  {
+   "slug": "west-bengal-co-operative-service",
+   "name": "West Bengal Co-operative Service",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-069"
+  },
+  {
+   "slug": "police-sub-inspector",
+   "name": "Police Sub-Inspector",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-091"
+  },
+  {
+   "slug": "sub-inspector-of-police-unarmed-branch",
+   "name": "Sub-Inspector of Police (Unarmed Branch)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-089"
+  },
+  {
+   "slug": "registrar-asst-registrar-of-consumer-disputes",
+   "name": "Registrar/Asst. Registrar of Consumer Disputes",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-080"
+  },
+  {
+   "slug": "gram-panchayat-karmee",
+   "name": "Gram Panchayat Karmee",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-018"
+  },
+  {
+   "slug": "forest-ranger",
+   "name": "Forest Ranger",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-097"
+  },
+  {
+   "slug": "staff-nurse-grade-ii",
+   "name": "Staff Nurse Grade II",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-024"
+  },
+  {
+   "slug": "junior-assistant",
+   "name": "Junior Assistant",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-052"
+  },
+  {
+   "slug": "kp-constable",
+   "name": "KP Constable",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-088"
+  },
+  {
+   "slug": "physiotherapist",
+   "name": "Physiotherapist",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-028"
+  },
+  {
+   "slug": "lower-division-assistant-lda",
+   "name": "Lower Division Assistant (LDA)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-001"
+  },
+  {
+   "slug": "excise-constable-including-lady-excise-constable",
+   "name": "Excise Constable (including Lady Excise Constable)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-010"
+  },
+  {
+   "slug": "icds-supervisor",
+   "name": "ICDS Supervisor",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-030"
+  },
+  {
+   "slug": "civil-judge-junior-division",
+   "name": "Civil Judge (Junior Division)",
+   "sf": "{\"exams.json ← 1stSearch/2search CSV+PDF\"}",
+   "corpus_id": "WB-POST-099"
+  }
+ ]
+}

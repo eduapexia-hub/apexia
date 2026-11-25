@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "scope": "Local Part 1 structural, exact provided strings, historic registry and editorial mapping preservation; not independent translation, official verification or deployment",
+  "topics": 249,
+  "concepts": 1993,
+  "newTopics": 11,
+  "newConcepts": 88,
+  "slices": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "oldTopicsUnchanged": 238,
+  "profilesAndOfficialEvidenceUnchanged": true,
+  "matrixUnchangedFromWave2": true,
+  "directedComparisons": 2500,
+  "officialOverlapsNonNull": 0,
+  "newTopicsMappedToRanks": false,
+  "officialExport": "FAIL_CLOSED",
+  "claimsRequireSourceReview": true
+}

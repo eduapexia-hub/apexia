@@ -1,0 +1,11 @@
+
+> apexia-web@0.1.0 build
+> node scripts/assert-learning-topic-index.mjs && node scripts/gen-syllabus-map.mjs && node scripts/gen-bank-json.mjs && next build && node scripts/apply-phase15-lesson-preservation.mjs
+
+Learning topic index verified: 260 topics, 2306 concepts; lesson authoring status is separate.
+syllabus export: source=examPaths-fallback exams=43 profiles=6 examAssignments=6015 hash=b80e940e71f89736 seedRows=6015
+bank shards: 31 subjects, 51027 unique questions (raw 51623), sampler 369, hash 636ca79abfb7fcaa
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+Next.js build worker exited with code: null and signal: SIGKILL

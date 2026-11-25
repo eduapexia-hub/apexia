@@ -1,0 +1,69 @@
+{
+  "releaseStatus": "OWNER_AUTHORIZED_WAVE36_RELEASE_CANDIDATE",
+  "bundleSha256": "c62d3fe260031fc7f9e46ff4d2c9872cdd64c7e195235e2842de203e171fba07",
+  "concepts": 2306,
+  "topics": 260,
+  "clusters": 16,
+  "profiles": 50,
+  "directedOverlapPairs": 2500,
+  "cumulativeDepthCounts": {
+    "LEVEL_1_CLASS_VIII": 658,
+    "LEVEL_2_CLASS_X": 1243,
+    "LEVEL_3_CLASS_XII": 1786,
+    "LEVEL_4_GRADUATE": 2306
+  },
+  "strictInclusionTopics": 260,
+  "selectedStageWeightedCounts": {
+    "2": 1058,
+    "4": 1106,
+    "6": 567,
+    "11": 1067,
+    "19": 1575,
+    "28": 1098,
+    "37": 1154
+  },
+  "literalChecklist": {
+    "hits": 448,
+    "total": 448,
+    "misses": 0,
+    "standard": "Owner-accepted subject-section allowlist literal audit; not semantic/pedagogical certification"
+  },
+  "strictChecks": "PASS 12/12",
+  "sourceLockFiles": 595,
+  "sourceLock": "PASS",
+  "preservedOverlayArtifacts": 243,
+  "supabase": {
+    "status": "APPENDED_AND_FRESH_READBACK_VERIFIED",
+    "bundle_sha256": "c62d3fe260031fc7f9e46ff4d2c9872cdd64c7e195235e2842de203e171fba07",
+    "official_eligibility_verified": false,
+    "official_pattern_verified": false,
+    "portfolios": 50,
+    "clusters": 16,
+    "topics": 260,
+    "subconcepts": 2306,
+    "comparisons": 2500,
+    "nonnull_official_overlaps": 0,
+    "cumulative_topics": 260,
+    "staged_bytes_sha256": "c62d3fe260031fc7f9e46ff4d2c9872cdd64c7e195235e2842de203e171fba07",
+    "previous_version_retained": 1,
+    "rls_enabled": true,
+    "anon_can_insert": false,
+    "authenticated_can_update": false,
+    "anon_can_read_staging": false
+  },
+  "staticRouteChecks": "Local final build: /syllabus-prototype and /exams 200; 260/260 topic routes 200",
+  "studentUiTitleTerms": "0 matches for overview, machine-assisted, checklist, label, or core concepts in audited topic titles and portfolio names; 0 visible-text matches in static syllabus-prototype and exams output for overview, machine-assisted, checklist, core concepts",
+  "rollbackArchive": {
+    "path": "/home/user/APEXIA_WAVE36_CURRENT_ROLLBACK.tar.gz",
+    "sha256": "754d2896365213e8b9d8c5870511902373d2d8d2bffc282c099a8a053d3e39e9",
+    "file_count": 2770,
+    "restore_readback_verified": true,
+    "bundleSha256": "c62d3fe260031fc7f9e46ff4d2c9872cdd64c7e195235e2842de203e171fba07",
+    "size": 21371041,
+    "scope": "Static output for Wave 3.6 candidate; does not include deployment settings, secrets, database or tested live rollback."
+  },
+  "officialVerified": false,
+  "independentReview": false,
+  "productionDeployment": "not yet deployed",
+  "mainCommit": "pending"
+}

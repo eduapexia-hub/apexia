@@ -1,0 +1,807 @@
+{
+  "policy": "owner-binding M4 sitemap route policy",
+  "method": "source-level; rendered HTML not obtained (next build killed by memory limit)",
+  "pre_policy_app_entries": 133,
+  "include": 44,
+  "exclude": 89,
+  "routes": [
+    {
+      "route": "/",
+      "url": "https://apexiawb.pages.dev/",
+      "decision": "INCLUDE",
+      "reason": "Homepage: canonical entry, public, static content."
+    },
+    {
+      "route": "/about",
+      "url": "https://apexiawb.pages.dev/about",
+      "decision": "INCLUDE",
+      "reason": "Public static information page."
+    },
+    {
+      "route": "/calendar",
+      "url": "https://apexiawb.pages.dev/calendar",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: events appear only when Admin publishes them; placeholder empty state."
+    },
+    {
+      "route": "/contact",
+      "url": "https://apexiawb.pages.dev/contact",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: visible placeholder ('Official email will be published here at launch')."
+    },
+    {
+      "route": "/current-affairs",
+      "url": "https://apexiawb.pages.dev/current-affairs",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: all items are labelled '[Format Sample]'; no verified published items."
+    },
+    {
+      "route": "/daily-quiz",
+      "url": "https://apexiawb.pages.dev/daily-quiz",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: practice engine fetching question bank at runtime; not verifiable as public substantive from source (render blocked)."
+    },
+    {
+      "route": "/dashboard",
+      "url": "https://apexiawb.pages.dev/dashboard",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: authenticated area (owner policy)."
+    },
+    {
+      "route": "/disclaimer",
+      "url": "https://apexiawb.pages.dev/disclaimer",
+      "decision": "INCLUDE",
+      "reason": "Public static disclaimer page."
+    },
+    {
+      "route": "/exams",
+      "url": "https://apexiawb.pages.dev/exams",
+      "decision": "INCLUDE",
+      "reason": "Exam index: links the two fully modelled exams."
+    },
+    {
+      "route": "/exams/anganwadi",
+      "url": "https://apexiawb.pages.dev/exams/anganwadi",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/anm-gnm",
+      "url": "https://apexiawb.pages.dev/exams/anm-gnm",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/asha",
+      "url": "https://apexiawb.pages.dev/exams/asha",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/audit-accounts",
+      "url": "https://apexiawb.pages.dev/exams/audit-accounts",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/cho",
+      "url": "https://apexiawb.pages.dev/exams/cho",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/civic-volunteer",
+      "url": "https://apexiawb.pages.dev/exams/civic-volunteer",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/cooperative-bank",
+      "url": "https://apexiawb.pages.dev/exams/cooperative-bank",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/court-stenographer",
+      "url": "https://apexiawb.pages.dev/exams/court-stenographer",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/deo-scheme",
+      "url": "https://apexiawb.pages.dev/exams/deo-scheme",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/district-court-ldc",
+      "url": "https://apexiawb.pages.dev/exams/district-court-ldc",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/excise-constable",
+      "url": "https://apexiawb.pages.dev/exams/excise-constable",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/executive-assistant",
+      "url": "https://apexiawb.pages.dev/exams/executive-assistant",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/food-si",
+      "url": "https://apexiawb.pages.dev/exams/food-si",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/gram-panchayat-karmee",
+      "url": "https://apexiawb.pages.dev/exams/gram-panchayat-karmee",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/gram-rozgar-sevak",
+      "url": "https://apexiawb.pages.dev/exams/gram-rozgar-sevak",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/green-police",
+      "url": "https://apexiawb.pages.dev/exams/green-police",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/icds-supervisor",
+      "url": "https://apexiawb.pages.dev/exams/icds-supervisor",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/ido",
+      "url": "https://apexiawb.pages.dev/exams/ido",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/judicial-service",
+      "url": "https://apexiawb.pages.dev/exams/judicial-service",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/kolkata-police-constable",
+      "url": "https://apexiawb.pages.dev/exams/kolkata-police-constable",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/kp-si-sergeant",
+      "url": "https://apexiawb.pages.dev/exams/kp-si-sergeant",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/live",
+      "url": "https://apexiawb.pages.dev/exams/live",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: depends on admin-published live exam data; no verified public content in source."
+    },
+    {
+      "route": "/exams/madrasah-slst",
+      "url": "https://apexiawb.pages.dev/exams/madrasah-slst",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/medical-technologist",
+      "url": "https://apexiawb.pages.dev/exams/medical-technologist",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/miscellaneous",
+      "url": "https://apexiawb.pages.dev/exams/miscellaneous",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/mscwb-clerk",
+      "url": "https://apexiawb.pages.dev/exams/mscwb-clerk",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/nirman-sahayak",
+      "url": "https://apexiawb.pages.dev/exams/nirman-sahayak",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/pharmacist",
+      "url": "https://apexiawb.pages.dev/exams/pharmacist",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/primary-tet",
+      "url": "https://apexiawb.pages.dev/exams/primary-tet",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/slst-ix-x",
+      "url": "https://apexiawb.pages.dev/exams/slst-ix-x",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/slst-xi-xii",
+      "url": "https://apexiawb.pages.dev/exams/slst-xi-xii",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/staff-nurse",
+      "url": "https://apexiawb.pages.dev/exams/staff-nurse",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/sub-asst-engineer",
+      "url": "https://apexiawb.pages.dev/exams/sub-asst-engineer",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/transport-wbtc",
+      "url": "https://apexiawb.pages.dev/exams/transport-wbtc",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/upper-primary",
+      "url": "https://apexiawb.pages.dev/exams/upper-primary",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/village-police",
+      "url": "https://apexiawb.pages.dev/exams/village-police",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/warder",
+      "url": "https://apexiawb.pages.dev/exams/warder",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/wb-police-constable",
+      "url": "https://apexiawb.pages.dev/exams/wb-police-constable",
+      "decision": "INCLUDE",
+      "reason": "Fully modelled exam (lib/exams.ts full model)."
+    },
+    {
+      "route": "/exams/wb-police-si",
+      "url": "https://apexiawb.pages.dev/exams/wb-police-si",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/wb-set",
+      "url": "https://apexiawb.pages.dev/exams/wb-set",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/wbcs",
+      "url": "https://apexiawb.pages.dev/exams/wbcs",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/wbpsc-clerkship",
+      "url": "https://apexiawb.pages.dev/exams/wbpsc-clerkship",
+      "decision": "INCLUDE",
+      "reason": "Fully modelled exam (lib/exams.ts full model)."
+    },
+    {
+      "route": "/exams/wbsedcl-office-executive",
+      "url": "https://apexiawb.pages.dev/exams/wbsedcl-office-executive",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/exams/wireless-operator",
+      "url": "https://apexiawb.pages.dev/exams/wireless-operator",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: generated exam stub with shared syllabus and 'being built' text (placeholder)."
+    },
+    {
+      "route": "/formulas",
+      "url": "https://apexiawb.pages.dev/formulas",
+      "decision": "INCLUDE",
+      "reason": "Static reference content (about 6.6 KB, no data dependency)."
+    },
+    {
+      "route": "/interview",
+      "url": "https://apexiawb.pages.dev/interview",
+      "decision": "INCLUDE",
+      "reason": "Static content (about 8.5 KB, no data dependency)."
+    },
+    {
+      "route": "/learn",
+      "url": "https://apexiawb.pages.dev/learn",
+      "decision": "INCLUDE",
+      "reason": "Learn index: lists subjects with authored lessons."
+    },
+    {
+      "route": "/learn/bengali",
+      "url": "https://apexiawb.pages.dev/learn/bengali",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson (chapter 1)."
+    },
+    {
+      "route": "/learn/bengali/bengali-chapter-1/sandhi-samas-basics",
+      "url": "https://apexiawb.pages.dev/learn/bengali/bengali-chapter-1/sandhi-samas-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/bengali/bengali-chapter-2/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/bengali/bengali-chapter-2/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/bengali/bengali-chapter-3/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/bengali/bengali-chapter-3/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/bengali/bengali-chapter-4/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/bengali/bengali-chapter-4/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/computer",
+      "url": "https://apexiawb.pages.dev/learn/computer",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/computer/computer-fundamentals/computer-fundamentals",
+      "url": "https://apexiawb.pages.dev/learn/computer/computer-fundamentals/computer-fundamentals",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (6 sections, 16 practice items)."
+    },
+    {
+      "route": "/learn/computer/cyber-safety/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/computer/cyber-safety/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/computer/internet-email/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/computer/internet-email/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/computer/ms-office-basics/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/computer/ms-office-basics/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/economy",
+      "url": "https://apexiawb.pages.dev/learn/economy",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: subject hub whose four lessons are all coming-soon placeholders."
+    },
+    {
+      "route": "/learn/economy/banking-money/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/economy/banking-money/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/economy/basics-of-economy/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/economy/basics-of-economy/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/economy/budget-taxes/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/economy/budget-taxes/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/economy/wb-economy/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/economy/wb-economy/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/english",
+      "url": "https://apexiawb.pages.dev/learn/english",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/english/comprehension/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/english/comprehension/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/english/grammar-basics/tenses-made-easy",
+      "url": "https://apexiawb.pages.dev/learn/english/grammar-basics/tenses-made-easy",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 30 practice items)."
+    },
+    {
+      "route": "/learn/english/vocabulary/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/english/vocabulary/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/english/writing-skills/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/english/writing-skills/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/geography",
+      "url": "https://apexiawb.pages.dev/learn/geography",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/geography/indian-geography/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/geography/indian-geography/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/geography/physical-geography/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/geography/physical-geography/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/geography/rivers-climate/rivers-india-wb",
+      "url": "https://apexiawb.pages.dev/learn/geography/rivers-climate/rivers-india-wb",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/geography/wb-geography/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/geography/wb-geography/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/gk-wb-special",
+      "url": "https://apexiawb.pages.dev/learn/gk-wb-special",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lessons."
+    },
+    {
+      "route": "/learn/gk-wb-special/wb-geography/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/gk-wb-special/wb-geography/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/gk-wb-special/wb-history/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/gk-wb-special/wb-history/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/gk-wb-special/wb-introduction/wb-at-a-glance",
+      "url": "https://apexiawb.pages.dev/learn/gk-wb-special/wb-introduction/wb-at-a-glance",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (free)."
+    },
+    {
+      "route": "/learn/history",
+      "url": "https://apexiawb.pages.dev/learn/history",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/history/ancient-india/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/history/ancient-india/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/history/bengal-history/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/history/bengal-history/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/history/medieval-india/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/history/medieval-india/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/history/modern-india-freedom-struggle/modern-india-timeline",
+      "url": "https://apexiawb.pages.dev/learn/history/modern-india-freedom-struggle/modern-india-timeline",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 27 practice items)."
+    },
+    {
+      "route": "/learn/mathematics",
+      "url": "https://apexiawb.pages.dev/learn/mathematics",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with four authored lessons."
+    },
+    {
+      "route": "/learn/mathematics/percentage/percentage-basics",
+      "url": "https://apexiawb.pages.dev/learn/mathematics/percentage/percentage-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (4 sections, 10 practice items)."
+    },
+    {
+      "route": "/learn/mathematics/profit-loss/profit-loss-basics",
+      "url": "https://apexiawb.pages.dev/learn/mathematics/profit-loss/profit-loss-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/mathematics/ratio-proportion/ratio-basics",
+      "url": "https://apexiawb.pages.dev/learn/mathematics/ratio-proportion/ratio-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/mathematics/time-work/time-work-basics",
+      "url": "https://apexiawb.pages.dev/learn/mathematics/time-work/time-work-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (9 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/pedagogy",
+      "url": "https://apexiawb.pages.dev/learn/pedagogy",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/pedagogy/assessment/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/pedagogy/assessment/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/pedagogy/child-development/child-development-basics",
+      "url": "https://apexiawb.pages.dev/learn/pedagogy/child-development/child-development-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson, retained after content review of lib/lessons.ts: growth vs development, Piaget stages with correct age bands, teaching maxims, RTE provisions; matches its title. 3 sections, 8 practice items. Rendered check BLOCKED BY ENVIRONMENT. Content-improvement candidate: vague RTE sentence ('no detention policy context')."
+    },
+    {
+      "route": "/learn/pedagogy/inclusive-education/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/pedagogy/inclusive-education/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/pedagogy/learning-teaching/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/pedagogy/learning-teaching/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/polity",
+      "url": "https://apexiawb.pages.dev/learn/polity",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/polity/constitution-basics/constitution-basics",
+      "url": "https://apexiawb.pages.dev/learn/polity/constitution-basics/constitution-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 sections, 26 practice items)."
+    },
+    {
+      "route": "/learn/polity/panchayati-raj/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/polity/panchayati-raj/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/polity/parliament-government/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/polity/parliament-government/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/polity/rights-duties/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/polity/rights-duties/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/reasoning",
+      "url": "https://apexiawb.pages.dev/learn/reasoning",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with three authored lessons."
+    },
+    {
+      "route": "/learn/reasoning/blood-relation/blood-relation-basics",
+      "url": "https://apexiawb.pages.dev/learn/reasoning/blood-relation/blood-relation-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (9 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/reasoning/coding-decoding/coding-basics",
+      "url": "https://apexiawb.pages.dev/learn/reasoning/coding-decoding/coding-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (9 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/reasoning/number-series/number-series-basics",
+      "url": "https://apexiawb.pages.dev/learn/reasoning/number-series/number-series-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (10 practice items; sections per parser: 3)."
+    },
+    {
+      "route": "/learn/science",
+      "url": "https://apexiawb.pages.dev/learn/science",
+      "decision": "INCLUDE",
+      "reason": "Subject hub with authored lesson."
+    },
+    {
+      "route": "/learn/science/biology-human-body/human-body-basics",
+      "url": "https://apexiawb.pages.dev/learn/science/biology-human-body/human-body-basics",
+      "decision": "INCLUDE",
+      "reason": "Authored lesson (9 sections, 24 practice items)."
+    },
+    {
+      "route": "/learn/science/chemistry-basics/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/science/chemistry-basics/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/science/environment/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/science/environment/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/learn/science/physics-in-daily-life/coming-soon",
+      "url": "https://apexiawb.pages.dev/learn/science/physics-in-daily-life/coming-soon",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: coming-soon placeholder (soon() helper in lib/lessons.ts)."
+    },
+    {
+      "route": "/login",
+      "url": "https://apexiawb.pages.dev/login",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: authentication page (owner policy)."
+    },
+    {
+      "route": "/notifications",
+      "url": "https://apexiawb.pages.dev/notifications",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: authenticated area (owner policy)."
+    },
+    {
+      "route": "/practice",
+      "url": "https://apexiawb.pages.dev/practice",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: practice engine fetching question bank at runtime; not verifiable from source (render blocked)."
+    },
+    {
+      "route": "/privacy",
+      "url": "https://apexiawb.pages.dev/privacy",
+      "decision": "INCLUDE",
+      "reason": "Public static policy page."
+    },
+    {
+      "route": "/pyq",
+      "url": "https://apexiawb.pages.dev/pyq",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: every paper archive is 'in preparation' (placeholder)."
+    },
+    {
+      "route": "/refund",
+      "url": "https://apexiawb.pages.dev/refund",
+      "decision": "INCLUDE",
+      "reason": "Public policy page; states current no-payment status."
+    },
+    {
+      "route": "/resources",
+      "url": "https://apexiawb.pages.dev/resources",
+      "decision": "INCLUDE",
+      "reason": "Static resource links (about 5.7 KB); DbPublic section is optional extra."
+    },
+    {
+      "route": "/terms",
+      "url": "https://apexiawb.pages.dev/terms",
+      "decision": "INCLUDE",
+      "reason": "Public static terms page."
+    },
+    {
+      "route": "/tests",
+      "url": "https://apexiawb.pages.dev/tests",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: hub lists features marked 'coming soon' and 'coming in next steps' (placeholder-heavy)."
+    },
+    {
+      "route": "/tests/auto",
+      "url": "https://apexiawb.pages.dev/tests/auto",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: query-driven utility engine (testfactory), not a canonical public page."
+    },
+    {
+      "route": "/tests/clerkship-free-mock-1",
+      "url": "https://apexiawb.pages.dev/tests/clerkship-free-mock-1",
+      "decision": "INCLUDE",
+      "reason": "Free mock test with authored questions (lib/tests.ts)."
+    },
+    {
+      "route": "/tests/exam",
+      "url": "https://apexiawb.pages.dev/tests/exam",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: query-driven utility engine (testfactory), not a canonical public page."
+    },
+    {
+      "route": "/tests/live",
+      "url": "https://apexiawb.pages.dev/tests/live",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: admin-published tests; page says tests 'may be unpublished or still being built'."
+    },
+    {
+      "route": "/tests/series",
+      "url": "https://apexiawb.pages.dev/tests/series",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: query-driven utility engine (testfactory), not a canonical public page."
+    },
+    {
+      "route": "/tests/wb-police-free-mock-1",
+      "url": "https://apexiawb.pages.dev/tests/wb-police-free-mock-1",
+      "decision": "INCLUDE",
+      "reason": "Free mock test with authored questions (lib/tests.ts)."
+    },
+    {
+      "route": "/tests/wb-police-free-mock-2",
+      "url": "https://apexiawb.pages.dev/tests/wb-police-free-mock-2",
+      "decision": "INCLUDE",
+      "reason": "Free mock test with authored questions (lib/tests.ts)."
+    },
+    {
+      "route": "/eligibility",
+      "url": "https://apexiawb.pages.dev/eligibility",
+      "decision": "INCLUDE",
+      "reason": "Public calculator using static age rules (lib/ageRules.ts); empty state before input is normal tool behaviour."
+    },
+    {
+      "route": "/onboarding",
+      "url": "https://apexiawb.pages.dev/onboarding",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: onboarding flow (owner policy)."
+    },
+    {
+      "route": "/daily",
+      "url": "https://apexiawb.pages.dev/daily",
+      "decision": "EXCLUDE",
+      "reason": "EXCLUDE: features listed as 'coming with' later steps; live board dependency."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+PASS dashboard: empty state says create a profile
+PASS dashboard: all 35 exams listed
+PASS profile: saved to localStorage with schema v1
+PASS profile: dob stored
+PASS exam: misc-services is 'Eligible on the rules' for this profile
+PASS journey: seven stages present in order
+PASS journey: stage links present; every link is https or explicitly labelled legacy host
+PASS journey: Prepare states that no official preparation page is recorded (no invented link)
+PASS journey: closed window stated, not invented as open
+PASS apply-today: closed exam is NOT listed
+PASS apply-today: empty state explains why
+PASS filter: 'Eligible' shows the one eligible exam
+PASS milestone: next step reflects the user's application entry
+PASS milestone: stored under the profile's milestones
+PASS timeline: three sections present
+PASS timeline: awaited result lists misc-services from the user's own application date
+PASS import rejects invalid JSON and says so
+PASS import rejects wrong schema and says so
+PASS import rejects future dob and says so
+PASS import: saved profile unchanged after rejected files
+PASS export: downloads a JSON profile with schema v1
+PASS import: valid file accepted after confirmation
+PASS delete: profile removed from localStorage
+PASS missing data: no exam is shown 'Not eligible' from an empty profile
+PASS missing data: 'Add to check' prompts appear
+PASS invalid stored profile: reported on dashboard
+PASS invalid stored profile: kept (not overwritten)
+PASS calendar: shows a published vacancy deadline (2026-12-03)
+PASS calendar: no past date in the 12-month list
+PASS privacy: no request left the origin
+PASS console: no errors
+
+31/31 checks passed

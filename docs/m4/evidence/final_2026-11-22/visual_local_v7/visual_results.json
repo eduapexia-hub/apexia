@@ -1,0 +1,393 @@
+{
+ "base": "http://127.0.0.1:8791",
+ "checks": [
+  {
+   "page": "/jobs/",
+   "width": 360,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/home-360.png",
+   "viewport": 360,
+   "scrollWidth": 360,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/exams/",
+   "width": 360,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exams-360.png",
+   "viewport": 360,
+   "scrollWidth": 360,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 328,
+   "railHeight": 244,
+   "railDisabledLetters": 13,
+   "railLinks": 14
+  },
+  {
+   "page": "/jobs/sites/",
+   "width": 360,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authorities-360.png",
+   "viewport": 360,
+   "scrollWidth": 360,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 328,
+   "railHeight": 246,
+   "railDisabledLetters": 27,
+   "railLinks": 27
+  },
+  {
+   "page": "/jobs/exam/wbcs/",
+   "width": 360,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exam-detail-360.png",
+   "viewport": 360,
+   "scrollWidth": 360,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 1,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/authority/bankura-gov-in/",
+   "width": 360,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authority-detail-360.png",
+   "viewport": 360,
+   "scrollWidth": 360,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/",
+   "width": 390,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/home-390.png",
+   "viewport": 390,
+   "scrollWidth": 390,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/exams/",
+   "width": 390,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exams-390.png",
+   "viewport": 390,
+   "scrollWidth": 390,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 358,
+   "railHeight": 196,
+   "railDisabledLetters": 13,
+   "railLinks": 14
+  },
+  {
+   "page": "/jobs/sites/",
+   "width": 390,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authorities-390.png",
+   "viewport": 390,
+   "scrollWidth": 390,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 358,
+   "railHeight": 196,
+   "railDisabledLetters": 27,
+   "railLinks": 27
+  },
+  {
+   "page": "/jobs/exam/wbcs/",
+   "width": 390,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exam-detail-390.png",
+   "viewport": 390,
+   "scrollWidth": 390,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/authority/bankura-gov-in/",
+   "width": 390,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authority-detail-390.png",
+   "viewport": 390,
+   "scrollWidth": 390,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/",
+   "width": 768,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/home-768.png",
+   "viewport": 768,
+   "scrollWidth": 768,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/exams/",
+   "width": 768,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exams-768.png",
+   "viewport": 768,
+   "scrollWidth": 768,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 720,
+   "railHeight": 96,
+   "railDisabledLetters": 13,
+   "railLinks": 14
+  },
+  {
+   "page": "/jobs/sites/",
+   "width": 768,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authorities-768.png",
+   "viewport": 768,
+   "scrollWidth": 768,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 720,
+   "railHeight": 96,
+   "railDisabledLetters": 27,
+   "railLinks": 27
+  },
+  {
+   "page": "/jobs/exam/wbcs/",
+   "width": 768,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exam-detail-768.png",
+   "viewport": 768,
+   "scrollWidth": 768,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/authority/bankura-gov-in/",
+   "width": 768,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authority-detail-768.png",
+   "viewport": 768,
+   "scrollWidth": 768,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/",
+   "width": 1280,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/home-1280.png",
+   "viewport": 1280,
+   "scrollWidth": 1280,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/exams/",
+   "width": 1280,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exams-1280.png",
+   "viewport": 1280,
+   "scrollWidth": 1280,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 1072,
+   "railHeight": 96,
+   "railDisabledLetters": 13,
+   "railLinks": 14
+  },
+  {
+   "page": "/jobs/sites/",
+   "width": 1280,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authorities-1280.png",
+   "viewport": 1280,
+   "scrollWidth": 1280,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": true,
+   "railWidth": 1072,
+   "railHeight": 96,
+   "railDisabledLetters": 27,
+   "railLinks": 27
+  },
+  {
+   "page": "/jobs/exam/wbcs/",
+   "width": 1280,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/exam-detail-1280.png",
+   "viewport": 1280,
+   "scrollWidth": 1280,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 2,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  },
+  {
+   "page": "/jobs/authority/bankura-gov-in/",
+   "width": 1280,
+   "screenshot": "docs/m4/evidence/final_2026-11-22/visual_local_v7/authority-detail-1280.png",
+   "viewport": 1280,
+   "scrollWidth": 1280,
+   "overflowing": [],
+   "offscreenLeft": [
+    "A.jb-skip"
+   ],
+   "smallTargets": 0,
+   "railPresent": false,
+   "railWidth": null,
+   "railHeight": null,
+   "railDisabledLetters": 0,
+   "railLinks": 0
+  }
+ ],
+ "keyboard_focus": [
+  {
+   "tag": "A",
+   "text": "Skip to content",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  },
+  {
+   "tag": "A",
+   "text": "Apexia Jobs\nWest Bengal",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  },
+  {
+   "tag": "A",
+   "text": "Job websites",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  },
+  {
+   "tag": "A",
+   "text": "Examinations",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  },
+  {
+   "tag": "A",
+   "text": "Posts",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  },
+  {
+   "tag": "A",
+   "text": "Notices",
+   "outline": "solid 3px",
+   "shadow": "none",
+   "focusVisible": true
+  }
+ ],
+ "reduced_motion": {
+  "transitionDuration": "0s",
+  "animationDuration": "0s"
+ }
+}

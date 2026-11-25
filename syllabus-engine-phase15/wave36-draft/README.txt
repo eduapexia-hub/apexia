@@ -1,0 +1,1 @@
+INCOMPLETE DRAFT - DO NOT MERGE OR DEPLOY. Local build and strict 12/12 passed with 595-file source lock and 243 preserved overlay artifacts. Tiers show inconsistencies, bilingual terminology is not comprehensively validated, and same-cluster literal proof uses a multi-cluster allowlist. No official or independent review. UI not browser-tested.

@@ -1,0 +1,13 @@
+{
+  "pass": true,
+  "scope": "Candidate editorial counts, specified sets, no-old-mapping loss and 2500 arithmetic checks; no official certification",
+  "bundleSha256": "ae57e910a83866dff8d1d9e93e93478153e3ac7d5b82b7bf14ae9e7ac6689f4f",
+  "topics": 260,
+  "concepts": 2081,
+  "profiles": 50,
+  "comparisons": 2500,
+  "officialOverlapNonNull": 0,
+  "rank1Topics": 236,
+  "rank1Concepts": 1889,
+  "priorLiveBundle": "f775555964f99c23424d185edf8857d8656f229b8be5fa7746de4331a7fe4e85"
+}

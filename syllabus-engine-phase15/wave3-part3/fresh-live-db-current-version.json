@@ -1,0 +1,25 @@
+{
+  "scope": "Fresh read-only query of existing live Wave 2 version and public byte hash; Wave 3 has not been published",
+  "data": [
+    {
+      "bundle_sha256": "f775555964f99c23424d185edf8857d8656f229b8be5fa7746de4331a7fe4e85",
+      "official_eligibility_verified": false,
+      "official_pattern_verified": false,
+      "portfolios": 50,
+      "clusters": 16,
+      "topics": 238,
+      "subconcepts": 1905,
+      "comparisons": 2500,
+      "nonnull_official_overlaps": 0,
+      "cumulative_topics": 238,
+      "staged_bytes_sha256": "f775555964f99c23424d185edf8857d8656f229b8be5fa7746de4331a7fe4e85",
+      "previous_version_retained": 1,
+      "rls_enabled": true,
+      "anon_can_insert": false,
+      "authenticated_can_update": false,
+      "anon_can_read_staging": false
+    }
+  ],
+  "publicBundleSha256": "f775555964f99c23424d185edf8857d8656f229b8be5fa7746de4331a7fe4e85",
+  "wave3Published": false
+}

@@ -1,0 +1,519 @@
+{
+ "meta": {
+  "measured_at": "2026-11-20T10:57:07.290783Z",
+  "target": "https://jobs-m0-skeleton.apexiawb.pages.dev",
+  "device": "mobile 390x844, 4x CPU, slow 4G (1.6 Mbps, 150 ms RTT)",
+  "runs": 3,
+  "aggregate": "median",
+  "vitals_method": "Chromium 159 new headless mode via playwright channel='chromium' (not the headless shell), mobile 390x844, 4x CPU, 1.6 Mbps / 150 ms RTT, 3 runs, median, served from the local static export (out/) because the production route is excluded by APEXIA_INCLUDE_DESIGN",
+  "cls_before_fix": 0.1309,
+  "live_checked": "2026-11-20, deployment bbd1fe94 @ d4b1fc1"
+ },
+ "routes": [
+  {
+   "route": "/jobs-skeleton",
+   "html": {
+    "raw": 20267,
+    "gzip": 6559,
+    "brotli": 5578
+   },
+   "inline_js_raw": 11278,
+   "inline_css_raw": 4453,
+   "assets": [],
+   "requests": 1,
+   "third_party": [],
+   "data_fetched_before_interaction": [],
+   "cache_headers": {
+    "cache-control": null,
+    "content-type": null,
+    "x-robots-tag": "noindex, nofollow, noarchive",
+    "age": null,
+    "etag": null
+   }
+  },
+  {
+   "route": "/jobs/design",
+   "html": {
+    "raw": 16792,
+    "gzip": 4061,
+    "brotli": 3377
+   },
+   "inline_js_raw": 13210,
+   "inline_css_raw": 0,
+   "assets": [
+    {
+     "url": "/_next/static/chunks/1255-caa42d4444371779.js",
+     "type": "js",
+     "raw": 174364,
+     "gzip": 46665,
+     "brotli": 38292
+    },
+    {
+     "url": "/_next/static/chunks/2287-4cf916940dedf314.js",
+     "type": "js",
+     "raw": 195639,
+     "gzip": 56183,
+     "brotli": 47827
+    },
+    {
+     "url": "/_next/static/chunks/44530001-a2d65df546af1ff5.js",
+     "type": "js",
+     "raw": 62501,
+     "gzip": 13191,
+     "brotli": 11552
+    },
+    {
+     "url": "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+     "type": "js",
+     "raw": 173020,
+     "gzip": 54229,
+     "brotli": 46689
+    },
+    {
+     "url": "/_next/static/chunks/7599-c0c63ab267be3e8c.js",
+     "type": "js",
+     "raw": 26678,
+     "gzip": 9874,
+     "brotli": 8383
+    },
+    {
+     "url": "/_next/static/chunks/7824-e20e30250cc6b426.js",
+     "type": "js",
+     "raw": 12593,
+     "gzip": 4580,
+     "brotli": 3977
+    },
+    {
+     "url": "/_next/static/chunks/app/layout-5fcfc9c2b0c24e78.js",
+     "type": "js",
+     "raw": 8220,
+     "gzip": 3373,
+     "brotli": 2927
+    },
+    {
+     "url": "/_next/static/chunks/app/page-dd50c075cbc827d3.js",
+     "type": "js",
+     "raw": 2495,
+     "gzip": 1214,
+     "brotli": 1062
+    },
+    {
+     "url": "/_next/static/chunks/main-app-071a5d536381c5dc.js",
+     "type": "js",
+     "raw": 560,
+     "gzip": 228,
+     "brotli": 206
+    },
+    {
+     "url": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+     "type": "js",
+     "raw": 112594,
+     "gzip": 39373,
+     "brotli": 35158
+    },
+    {
+     "url": "/_next/static/chunks/webpack-8a982a6ed47a8f6a.js",
+     "type": "js",
+     "raw": 3623,
+     "gzip": 1874,
+     "brotli": 1659
+    },
+    {
+     "url": "/_next/static/css/822c1432f3792ad4.css",
+     "type": "css",
+     "raw": 50757,
+     "gzip": 9213,
+     "brotli": 7920
+    },
+    {
+     "url": "/_next/static/css/c487df604fd5a0a1.css",
+     "type": "css",
+     "raw": 10005,
+     "gzip": 3129,
+     "brotli": 2754
+    }
+   ],
+   "requests": 14,
+   "third_party": [],
+   "data_fetched_before_interaction": [],
+   "cache_headers": {
+    "cache-control": null,
+    "content-type": null,
+    "x-robots-tag": "noindex",
+    "age": null,
+    "etag": null
+   }
+  }
+ ],
+ "data": {
+  "authorities.json": {
+   "raw": 121750,
+   "gzip": 11860,
+   "brotli": 9865,
+   "cache_control": null,
+   "referenced_by": []
+  },
+  "posts.json": {
+   "raw": 60578,
+   "gzip": 6976,
+   "brotli": 5986,
+   "cache_control": null,
+   "referenced_by": []
+  },
+  "exams.json": {
+   "raw": 17583,
+   "gzip": 4183,
+   "brotli": 3582,
+   "cache_control": null,
+   "referenced_by": []
+  },
+  "notices.json": {
+   "raw": 3442,
+   "gzip": 958,
+   "brotli": 806,
+   "cache_control": null,
+   "referenced_by": []
+  },
+  "registers.json": {
+   "raw": 2809,
+   "gzip": 946,
+   "brotli": 826,
+   "cache_control": null,
+   "referenced_by": []
+  },
+  "search-index.json": {
+   "raw": 63786,
+   "gzip": 12440,
+   "brotli": 10865,
+   "cache_control": null,
+   "referenced_by": []
+  }
+ },
+ "budgets": {
+  "jobs_js_gzip_kb": 90,
+  "m2_total_gzip_kb": 25,
+  "lcp_ms": 1000,
+  "cls": 0.05,
+  "interaction_ms": 16,
+  "cold_landing_js_gzip_kb": 90,
+  "cold_landing_target_gzip_kb": 30
+ },
+ "budget_source": "05_GRAND_BLUEPRINT_JOBS.md lines 331-337 (\u00a76) for LCP/CLS/JS-90KB/16ms; LEAD_ORDERS M2 and ADDENDUM 1 LD10 P1 for the 25 KB M2 total",
+ "vitals": {
+  "/jobs-skeleton": {
+   "runs": [
+    {
+     "lcp_ms": 348,
+     "cls": 0,
+     "tbt_ms": 71,
+     "load_ms": 332.5,
+     "paints": [
+      [
+       "first-paint",
+       348
+      ],
+      [
+       "first-contentful-paint",
+       348
+      ]
+     ],
+     "render_ms": null
+    },
+    {
+     "lcp_ms": 312,
+     "cls": 0,
+     "tbt_ms": 1,
+     "load_ms": 296.5,
+     "paints": [
+      [
+       "first-paint",
+       312
+      ],
+      [
+       "first-contentful-paint",
+       312
+      ]
+     ],
+     "render_ms": null
+    },
+    {
+     "lcp_ms": 328,
+     "cls": 0,
+     "tbt_ms": 29,
+     "load_ms": 313.3,
+     "paints": [
+      [
+       "first-paint",
+       328
+      ],
+      [
+       "first-contentful-paint",
+       328
+      ]
+     ],
+     "render_ms": null
+    }
+   ],
+   "median": {
+    "lcp_ms": 328,
+    "cls": 0,
+    "tbt_ms": 29,
+    "load_ms": 313.3,
+    "render_ms": null
+   }
+  },
+  "/jobs/design": {
+   "runs": [
+    {
+     "lcp_ms": null,
+     "cls": 0,
+     "tbt_ms": 118,
+     "load_ms": 1638.7,
+     "paints": [
+      [
+       "first-paint",
+       732
+      ]
+     ],
+     "render_ms": null
+    },
+    {
+     "lcp_ms": null,
+     "cls": 0,
+     "tbt_ms": 112,
+     "load_ms": 1629.2,
+     "paints": [
+      [
+       "first-paint",
+       744
+      ]
+     ],
+     "render_ms": null
+    },
+    {
+     "lcp_ms": null,
+     "cls": 0,
+     "tbt_ms": 74,
+     "load_ms": 1595.7,
+     "paints": [
+      [
+       "first-paint",
+       724
+      ]
+     ],
+     "render_ms": null
+    }
+   ],
+   "median": {
+    "lcp_ms": null,
+    "cls": 0,
+    "tbt_ms": 112,
+    "load_ms": 1629.2,
+    "render_ms": null
+   }
+  }
+ },
+ "cold_landing": {
+  "/jobs/design": {
+   "html": {
+    "raw": 23671,
+    "gzip": 5395,
+    "brotli": null
+   },
+   "js_files": 11,
+   "js": {
+    "raw": 772285,
+    "gzip": 230783,
+    "brotli": 0
+   },
+   "css_files": 2,
+   "css": {
+    "raw": 60798,
+    "gzip": 12352,
+    "brotli": 0
+   },
+   "requests": 14
+  },
+  "/jobs-skeleton": {
+   "html": {
+    "raw": 20264,
+    "gzip": 6577,
+    "brotli": null
+   },
+   "js_files": 0,
+   "js": {
+    "raw": 0,
+    "gzip": 0,
+    "brotli": 0
+   },
+   "css_files": 0,
+   "css": {
+    "raw": 0,
+    "gzip": 0,
+    "brotli": 0
+   },
+   "requests": 1
+  }
+ },
+ "vitals_local": {
+  "/jobs/design.html": {
+   "runs": [
+    {
+     "lcp_ms": 1756,
+     "cls": 0,
+     "tbt_ms": 123,
+     "paints": [
+      [
+       "first-paint",
+       1756
+      ],
+      [
+       "first-contentful-paint",
+       1756
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 1776,
+     "cls": 0,
+     "tbt_ms": 162,
+     "paints": [
+      [
+       "first-paint",
+       1776
+      ],
+      [
+       "first-contentful-paint",
+       1776
+      ]
+     ]
+    },
+    {
+     "lcp_ms": 1748,
+     "cls": 0,
+     "tbt_ms": 151,
+     "paints": [
+      [
+       "first-paint",
+       1748
+      ],
+      [
+       "first-contentful-paint",
+       1748
+      ]
+     ]
+    }
+   ],
+   "median": {
+    "lcp_ms": 1756,
+    "cls": 0,
+    "tbt_ms": 151
+   }
+  },
+  "/jobs-skeleton.html": {
+   "runs": [
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    },
+    {
+     "cls": 0
+    }
+   ],
+   "median": {
+    "cls": 0.0,
+    "lcp_ms": 272
+   },
+   "note": "W2b CLS fix: the Open-right-now list and the directory shifted the shelves when rows arrived. Fixed with fixed-height scrolling panels. Before the fix: CLS 0.1309 (median of 3, one run 0.1332 on live). After: 8/8 cold runs 0."
+  }
+ },
+ "js_off": {
+  "/jobs/design.html": {
+   "words": 75,
+   "sample": "Jobs \u00b7 primitives (M2a) Buttons Primary Secondary Ghost \u2315 Disabled Loading Status pills Open Closing soon Date awaited Closed Cancelled Panel published Reported Extended Corrigendum Postponed Badges A"
+  },
+  "/jobs-skeleton.html": {
+   "words": 309,
+   "sample": "\ud83e\udd89 APEXIA OUR EFFORTS \u00b7 YOUR ACHIEVEMENTS M1 \u00b7 DIRECTORY Every authority. Every exam, on record. Two hundred and fourteen West Bengal sources, thirty-five competitive examinations, ninety-nine posts, a"
+  }
+ },
+ "waivers": [
+  {
+   "route": "/jobs/design",
+   "budget": "cold_landing_js_gzip_kb",
+   "limit": 90,
+   "measured_kb": 225.4,
+   "reason": "the Next shell loads the site's whole framework; LD15 says the fix is the W3-SHELL decision",
+   "task": "W3-SHELL",
+   "expires": "W3"
+  },
+  {
+   "route": "/jobs/design",
+   "budget": "lcp_ms",
+   "limit": 1000,
+   "measured": 1756,
+   "reason": "content page under a 225 KB framework payload on 4x CPU; same decision as above",
+   "task": "W3-SHELL",
+   "expires": "W3"
+  }
+ ],
+ "live": {
+  "deployment": "bbd1fe94-b322-4d18-8303-2f22e5a7675d",
+  "commit": "d4b1fc1",
+  "method": "Chromium channel=chromium (new headless) 390x844 4x CPU 1.6Mbps/150ms RTT; fresh context per run; median of 3",
+  "/jobs-skeleton.html": {
+   "cold_landing_js_gz_bytes": 3697,
+   "cold_landing_js_note": "inline JS only (11,340 B raw); 0 external script requests; HTML 20,432 B raw / 6,664 B gz",
+   "lcp_ms": {
+    "runs": [
+     556,
+     524,
+     452
+    ],
+    "median": 524
+   },
+   "cls_cold_runs": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "js_off_words": 309
+  },
+  "/": {
+   "cold_landing_js_gz_bytes": 230648,
+   "cold_landing_js_note": "11 framework + page scripts; SITE-WIDE, not a Jobs page. Outside the Jobs gate; reported for W3-SHELL (LD15)",
+   "lcp_ms": {
+    "runs": [
+     3444,
+     3388,
+     3360
+    ],
+    "median": 3388
+   },
+   "js_off_words": 6,
+   "js_off_note": "home page is client-rendered: JS-off shows 'Loading\u2026'; W3-SHELL decision, not changed in W2b"
+  }
+ }
+}

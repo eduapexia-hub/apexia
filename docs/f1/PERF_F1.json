@@ -1,0 +1,183 @@
+{
+ "_doc": "F1 evidence (RL8/LD15 measurement). Measured on the commit host of 0563cda. Not a waiver; compares with docs/PERF_BASELINE.json 'live' block (deployment bbd1fe94 @ d4b1fc1).",
+ "deployment": "532f4520 (commit 0563cda, Cloudflare Pages preview, branch jobs/m0-skeleton)",
+ "method": "Playwright chromium channel, Pixel 5 profile 390x844, 4x CPU, slow 4G 1.6 Mbps / 150 ms RTT, fresh context per run, median of 3",
+ "vitals": {
+  "/jobs-skeleton": {
+   "runs": [
+    {
+     "lcp_ms": 461,
+     "cls": 0,
+     "tbt_ms": 179,
+     "requests": 1,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 455,
+     "cls": 0,
+     "tbt_ms": 174,
+     "requests": 1,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 481,
+     "cls": 0,
+     "tbt_ms": 186,
+     "requests": 1,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 461,
+    "cls": 0,
+    "tbt_ms": 179
+   }
+  },
+  "/jobs/design": {
+   "runs": [
+    {
+     "lcp_ms": 0,
+     "cls": 0,
+     "tbt_ms": 232,
+     "requests": 14,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 0,
+     "cls": 0,
+     "tbt_ms": 183,
+     "requests": 14,
+     "third_party": 0
+    },
+    {
+     "lcp_ms": 0,
+     "cls": 0,
+     "tbt_ms": 181,
+     "requests": 14,
+     "third_party": 0
+    }
+   ],
+   "median": {
+    "lcp_ms": 0,
+    "cls": 0,
+    "tbt_ms": 183
+   }
+  },
+  "/": {
+   "runs": [
+    {
+     "lcp_ms": 1595,
+     "cls": 0,
+     "tbt_ms": 795,
+     "requests": 30,
+     "third_party": 3
+    },
+    {
+     "lcp_ms": 1562,
+     "cls": 0,
+     "tbt_ms": 772,
+     "requests": 30,
+     "third_party": 3
+    },
+    {
+     "lcp_ms": 1633,
+     "cls": 0,
+     "tbt_ms": 820,
+     "requests": 30,
+     "third_party": 3
+    }
+   ],
+   "median": {
+    "lcp_ms": 1595,
+    "cls": 0,
+    "tbt_ms": 795
+   }
+  }
+ },
+ "sizes_bytes_raw_gz_br": {
+  "/jobs-skeleton": {
+   "html": {
+    "raw": 20920,
+    "gz": 6897,
+    "br": 6928
+   },
+   "js_files": 0,
+   "css_files": 0,
+   "js": {
+    "raw": 0,
+    "gz": 0,
+    "br": 0
+   },
+   "css": {
+    "raw": 0,
+    "gz": 0,
+    "br": 0
+   }
+  },
+  "/jobs/design": {
+   "html": {
+    "raw": 16792,
+    "gz": 4060,
+    "br": 4051
+   },
+   "js_files": 11,
+   "css_files": 2,
+   "js": {
+    "raw": 772287,
+    "gz": 230890,
+    "br": 232123
+   },
+   "css": {
+    "raw": 60821,
+    "gz": 12358,
+    "br": 12507
+   }
+  },
+  "/": {
+   "html": {
+    "raw": 115671,
+    "gz": 19485,
+    "br": 16099
+   },
+   "js_files": 11,
+   "css_files": 1,
+   "js": {
+    "raw": 772287,
+    "gz": 230934,
+    "br": 232160
+   },
+   "css": {
+    "raw": 50816,
+    "gz": 9229,
+    "br": 9222
+   }
+  },
+  "/data/jobs/authorities.json": {
+   "raw": 109517,
+   "gz": 11639,
+   "br": 12090
+  },
+  "/data/jobs/posts.json": {
+   "raw": 54559,
+   "gz": 6271,
+   "br": 6595
+  },
+  "/data/jobs/search-index.json": {
+   "raw": 59671,
+   "gz": 11723,
+   "br": 11876
+  }
+ },
+ "delta_vs_baseline": {
+  "/jobs-skeleton lcp_ms": {
+   "baseline_live_median": 524,
+   "now_median": 461,
+   "delta": -63
+  }
+ },
+ "notes": [
+  "/jobs/design: no LCP element is painted (lcp_ms 0), same as the baseline note. Cold JS 230,890 B gz exceeds the 90 KB LD15 bar; covered by the LD17 waiver until RL6 removes the route in F2.",
+  "/ (home): outside Jobs, measured only (RL7). 3 third-party requests per run; not edited.",
+  "The CLS of 0 on /jobs-skeleton matches the baseline."
+ ]
+}

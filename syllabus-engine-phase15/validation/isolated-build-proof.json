@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "bundleSha256": "ce2b5ad09f49f844ab42cb064381c4c205b0b4aaf2efaf454355da4519e63f6f",
+  "buildExit": 0,
+  "scope": "Isolated release candidate build only, not production",
+  "source": "APEXIA_PHASE15_RELEASE_BUILD.log"
+}

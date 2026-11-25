@@ -1,0 +1,31 @@
+{
+  "status": "PART_1_LOCAL_CANDIDATE_NOT_DEPLOYED",
+  "baseline": {
+    "topics": 238,
+    "subconcepts": 1905,
+    "canonicalSha256": "2eaaeec75070f3968ac96dab1545af744251b21937ae94f05bba10f8dc76f639"
+  },
+  "candidate": {
+    "topics": 249,
+    "subconcepts": 1993,
+    "newTopics": 11,
+    "newSubconcepts": 88,
+    "canonicalSha256": "b753a46a0af1ee8caf26d27467df98a2c52f3155460f5ba9a40f3a03e32016ef"
+  },
+  "registryFiles": {
+    "/home/user/000_APEXIA_BATCH1011/syllabus-engine-cycle5/lib/syllabus-intelligence/registry.json": {
+      "before": "c10478b96b86b71e398b6f7fe1c54a184dbed5393200da813515b26474348d50",
+      "after": "ab348764619d593661a6c270ca0deaeb782c891e7bbcaadeb01e41ad5a663681"
+    },
+    "/home/user/APEXIA_WAVE3_WORK/syllabus-engine-phase15/lib/syllabus-intelligence/registry.json": {
+      "before": "0d35a9652bbd02020ca2dc189aab60ebc49bb2d888406ef8c0ff7b9ff30328be",
+      "after": "c94c662f75f85455930eac6f6704d804c5975f9d695aeb3f818234e4208e9d88"
+    }
+  },
+  "originalRegistryRecordsUnchanged": true,
+  "profilesAndOfficialEvidenceUnchanged": true,
+  "translationReview": "Owner-certified only; not independently reviewed",
+  "timeSensitiveClaims": "Named scheme, geographic, heritage and administrative claims require source and date verification",
+  "learningEngine": "Frozen; no content authored",
+  "wave3Parts2And3": "Not yet provided or completed"
+}

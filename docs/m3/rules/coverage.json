@@ -1,0 +1,567 @@
+{
+  "schema": "apexia.m3.coverage/1",
+  "as_of": "2026-11-19",
+  "note": "One row per canonical exam in public/data/jobs/exams.json. States are as observed; NOT ACCESSIBLE and NOT ATTEMPTED are kept distinct.",
+  "exams": [
+    {
+      "exam_slug": "clerkship",
+      "name": "Clerkship Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "Clerkship 12/2024: the retrieved PSC document is an indicative advertisement dated 23.12.2024; age and qualification particulars not confirmed, so both criteria are CANNOT BE DETERMINED. No criteria borrowed from 2019 or 2023. Application window closed 01.11.2026 (per PSC notice). Criteria unconfirmed: coverage is CANNOT BE DETERMINED until the detailed advertisement is verified.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [
+        "elig.clerkship.age",
+        "elig.clerkship.qualification"
+      ]
+    },
+    {
+      "exam_slug": "coop-bank",
+      "name": "Co-operative Bank & Society Recruitment",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "municipal-mazdoor",
+      "name": "Conservancy Mazdoor (Municipalities)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "excise-constable",
+      "name": "Excise Constable Examination",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
+      "authority_hosts": [
+        "prb.wb.gov.in"
+      ],
+      "host_status": {
+        "prb.wb.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "fire-operator",
+      "name": "Fire Operator Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "No current official advertisement located in the reachable official source (psc.wb.gov.in). Third-party pages and a past-cycle advertisement (15/2018) were found and not used.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 15/2018 (recommended list 04.03.2024). Not a new application window."
+    },
+    {
+      "exam_slug": "municipal-fso",
+      "name": "Food Safety Officer (Municipalities)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "gp-ps",
+      "name": "Gram Panchayat and Panchayat Samiti Recruitment",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "Official host not yet attempted.",
+      "authority_hosts": [
+        "dlsasouth24pgns.org",
+        "wbslsa.bangla.gov.in"
+      ],
+      "host_status": {
+        "dlsasouth24pgns.org": "NOT ATTEMPTED",
+        "wbslsa.bangla.gov.in": "NOT ATTEMPTED"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "wssc-group-cd",
+      "name": "Group C and Group D Recruitment (Schools)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "westbengalssc.com",
+        "old.westbengalssc.com"
+      ],
+      "host_status": {
+        "westbengalssc.com": "REACHABLE",
+        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "hc-groupd",
+      "name": "Group D / Process Server (High Court & District Courts)",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+      "authority_hosts": [
+        "chc.formflix.org",
+        "calcuttahighcourt.gov.in"
+      ],
+      "host_status": {
+        "chc.formflix.org": "NOT ATTEMPTED",
+        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "hrb-services",
+      "name": "Health Services Recruitment (Competitive Exams & Merit)",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+      "authority_hosts": [
+        "hrb.wb.gov.in",
+        "wbhrb.in"
+      ],
+      "host_status": {
+        "hrb.wb.gov.in": "NOT ACCESSIBLE",
+        "wbhrb.in": "FAILED 2026-11-19: single fetch attempt, fetch error; not retried"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "icds-supervisor",
+      "name": "ICDS Supervisor Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 08/2019 non-joining recommendations (2025/2026). Not a new application window."
+    },
+    {
+      "exam_slug": "jail-warder",
+      "name": "Jail Warder Examination",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md).",
+      "authority_hosts": [
+        "prb.wb.gov.in"
+      ],
+      "host_status": {
+        "prb.wb.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "hc-clerical",
+      "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+      "authority_hosts": [
+        "chc.formflix.org",
+        "calcuttahighcourt.gov.in"
+      ],
+      "host_status": {
+        "chc.formflix.org": "NOT ATTEMPTED",
+        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "municipal-ja",
+      "name": "Junior Assistant / LDC (Municipalities)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "power-je",
+      "name": "Junior Engineer (WBSEDCL / WBSETCL)",
+      "coverage": "DIRECTORY PATTERN ONLY",
+      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+      "authority_hosts": [
+        "wberc.gov.in",
+        "wbsedcl.in"
+      ],
+      "host_status": {
+        "wberc.gov.in": "NOT ATTEMPTED",
+        "wbsedcl.in": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "kps",
+      "name": "Krishi Prayukti Sahayak (KPS)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "Krishi Prayukti Sahayak (KPS)",
+        "corroboration": "Canonical list (exams.json) and project syllabus registry route \"route-wbpsc-kps\" (WBPSC Krishi Prayukti Sahayak) agree.",
+        "status": "canonical list; see note"
+      }
+    },
+    {
+      "exam_slug": "hc-ldc",
+      "name": "LDC / Typist (High Court & District Courts)",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+      "authority_hosts": [
+        "chc.formflix.org",
+        "calcuttahighcourt.gov.in"
+      ],
+      "host_status": {
+        "chc.formflix.org": "NOT ATTEMPTED",
+        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "misc-services",
+      "name": "Miscellaneous Services Recruitment Examination",
+      "coverage": "RULE-BACKED",
+      "reason": "Advertisement 13/2024: age upper limit 44 as on 01.01.2024 per amendment 20.05.2026 (39 superseded); qualification; Bengali (Nepali exception; assessed at Personality Test); 19 post categories; Lady EO post restriction. Date-of-birth clause conflict limited to births 02.01.1979–01.01.1980. Both windows closed (09.06.2026; edit 24.06.2026).",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [
+        "elig.misc-services.age",
+        "elig.misc-services.age.amendment",
+        "elig.misc-services.qualification",
+        "elig.misc-services.lady-eo-restriction",
+        "elig.misc-services.language"
+      ],
+      "post_note": "The reviewed advertisement 13/2024 states 19 post categories (senior-developer review). The project list shown above has a different count. The two are not reconciled, and no post-level result is shown beyond the post-specific restriction."
+    },
+    {
+      "exam_slug": "mvi",
+      "name": "Motor Vehicles Inspector Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "cycle_note": "Historical cycle: Advt 21/2018 recommendation and interview records; MVI Non-Technical and Technical indicatives 17/2024 and 18/2024 carry no criteria and are not application windows."
+    },
+    {
+      "exam_slug": "wbmsc-services",
+      "name": "Municipal Services Recruitment (WBMSC)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "power-oe",
+      "name": "Office Executive (WBSEDCL / WBSETCL)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "wberc.gov.in",
+        "wbsedcl.in"
+      ],
+      "host_status": {
+        "wberc.gov.in": "NOT ATTEMPTED",
+        "wbsedcl.in": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "slst",
+      "name": "SLST (State Level Selection Test)",
+      "coverage": "RULE-BACKED",
+      "reason": "Official rule records exist; see rules.json.",
+      "authority_hosts": [
+        "westbengalssc.com",
+        "old.westbengalssc.com"
+      ],
+      "host_status": {
+        "westbengalssc.com": "REACHABLE",
+        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+      },
+      "rule_ids": [
+        "elig.slst.age",
+        "elig.slst.qualification.ix_x",
+        "elig.slst.qualification.xi_xii"
+      ]
+    },
+    {
+      "exam_slug": "set",
+      "name": "State Eligibility Test (SET)",
+      "coverage": "RULE-BACKED",
+      "reason": "Official rule records exist; see rules.json.",
+      "authority_hosts": [
+        "wbcsc.org.in"
+      ],
+      "host_status": {
+        "wbcsc.org.in": "REACHABLE"
+      },
+      "rule_ids": [
+        "elig.set.qualification",
+        "elig.set.age"
+      ]
+    },
+    {
+      "exam_slug": "hc-steno",
+      "name": "Stenographer (High Court & District Courts)",
+      "coverage": "NOT ACCESSIBLE",
+      "reason": "Official host(s) returned HTTP 500 or timed out (see SOURCE_LOG.md). Other listed hosts were not attempted.",
+      "authority_hosts": [
+        "chc.formflix.org",
+        "calcuttahighcourt.gov.in"
+      ],
+      "host_status": {
+        "chc.formflix.org": "NOT ATTEMPTED",
+        "calcuttahighcourt.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "municipal-sae",
+      "name": "Sub-Assistant Engineer (Municipalities / KMC)",
+      "coverage": "DIRECTORY PATTERN ONLY",
+      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+      "authority_hosts": [
+        "mscwb.org"
+      ],
+      "host_status": {
+        "mscwb.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "sae-psc",
+      "name": "Sub-Assistant Engineer Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "Sub-Assistant Engineer Examination",
+        "corroboration": "Canonical list only. No corroborating entry in the syllabus registry; the acronym is not expanded by Apexia.",
+        "status": "canonical list; see note"
+      }
+    },
+    {
+      "exam_slug": "food-si",
+      "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+      "coverage": "RULE-BACKED",
+      "reason": "Senior-developer review of Detailed Advertisement 04/2023 (qualification, age 18–40 as on 01.01.2023, relaxations, language, health/rural-tour condition, selection). Historical cycle: application window closed 20.09.2023. Court proceedings are recorded separately on the window (WPA 9071/2024 stay order of 23.04.2024; current effect NOT ESTABLISHED).",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [
+        "elig.food-si.qualification",
+        "elig.food-si.age",
+        "elig.food-si.language",
+        "elig.food-si.physical",
+        "elig.food-si.selection"
+      ],
+      "cycle_note": "Historical cycle 04/2023. Not a current application window."
+    },
+    {
+      "exam_slug": "upper-primary-tet",
+      "name": "Upper Primary TET",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "Only a recruitment prerequisite is retained (WBSSC Rules 2025 Sch. I-C: TET pass). The TET eligibility itself is not in any retained source; the WBBPE host is not accessible. Not a TET eligibility rule.",
+      "authority_hosts": [
+        "westbengalssc.com",
+        "old.westbengalssc.com"
+      ],
+      "host_status": {
+        "westbengalssc.com": "REACHABLE",
+        "old.westbengalssc.com": "FETCHED 2026-11-19: WBSSC official host (subdomain); notices page reachable; procedural notices only, no eligibility criteria"
+      },
+      "rule_ids": [
+        "elig.upper-primary-tet.recruitment-pass"
+      ]
+    },
+    {
+      "exam_slug": "primary-tet",
+      "name": "WB Primary Teacher Eligibility Test (TET)",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "wbbpe.wb.gov.in",
+        "wbbeprimary.org"
+      ],
+      "host_status": {
+        "wbbpe.wb.gov.in": "NOT ACCESSIBLE",
+        "wbbeprimary.org": "REACHABLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "wbcs",
+      "name": "WBCS (Executive) Examination",
+      "coverage": "RULE-BACKED",
+      "reason": "Advertisement 08/2024: Groups A/C 21–36, B 20–36, D 21–39 as on 01.01.2024; Group B height; Bengali (Nepali exception); closing 17.12.2025; scheme and syllabus PDF (59 pages) linked. Window closed.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE (senior-developer retrieval)"
+      },
+      "rule_ids": [
+        "elig.wbcs.qualification",
+        "elig.wbcs.age.A",
+        "elig.wbcs.age.B",
+        "elig.wbcs.age.C",
+        "elig.wbcs.age.D",
+        "elig.wbcs.height.B",
+        "elig.wbcs.language"
+      ]
+    },
+    {
+      "exam_slug": "prb-constable",
+      "name": "WBP / KP Constable Examination",
+      "coverage": "DIRECTORY PATTERN ONLY",
+      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+      "authority_hosts": [
+        "prb.wb.gov.in"
+      ],
+      "host_status": {
+        "prb.wb.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "prb-si",
+      "name": "WBP / KP Sub-Inspector Examination",
+      "coverage": "DIRECTORY PATTERN ONLY",
+      "reason": "Corpus directory table (general pattern; never a verdict for a post).",
+      "authority_hosts": [
+        "prb.wb.gov.in"
+      ],
+      "host_status": {
+        "prb.wb.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": []
+    },
+    {
+      "exam_slug": "audit-accounts",
+      "name": "West Bengal Audit and Accounts Service Examination",
+      "coverage": "NOT PUBLISHED",
+      "reason": "Only an indicative advertisement is published; it contains no eligibility criteria.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "cycle_note": "Indicative advertisement 09/2025 dated 24.12.2025; no detailed criteria. Criteria of 2020 or 2022 cycles are not applied to the 2025 cycle."
+    },
+    {
+      "exam_slug": "forest-service",
+      "name": "West Bengal Forest Service Examination",
+      "coverage": "CANNOT BE DETERMINED",
+      "reason": "An official host is reachable but the detailed advertisement has not yet been read.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE",
+        "wbpsc.gov.in": "NOT ACCESSIBLE"
+      },
+      "rule_ids": [],
+      "identity": {
+        "canonical_name": "West Bengal Forest Service Examination",
+        "corroboration": "Canonical list and syllabus registry route \"route-scope-priority-50-05\" (WBPSC Forest Service) agree.",
+        "status": "canonical list; see note"
+      }
+    },
+    {
+      "exam_slug": "judicial-service",
+      "name": "West Bengal Judicial Service Examination",
+      "coverage": "RULE-BACKED",
+      "reason": "Senior-developer review of Detailed Advertisement 09/2024: law degree, advocate enrolment on 07.12.2024, age 23–35 as on 07.12.2024, relaxations, government-service +2, Bengali (Nepali exception), attempt limits (3 general; 5 specified reserved categories, not named). Application window not verified.",
+      "authority_hosts": [
+        "psc.wb.gov.in",
+        "wbpsc.gov.in"
+      ],
+      "host_status": {
+        "psc.wb.gov.in": "REACHABLE (senior-developer retrieval)"
+      },
+      "rule_ids": [
+        "elig.judicial.qualification.law",
+        "elig.judicial.enrolment",
+        "elig.judicial.age",
+        "elig.judicial.language",
+        "elig.judicial.attempts"
+      ]
+    }
+  ]
+}

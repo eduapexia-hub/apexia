@@ -1,0 +1,433 @@
+{
+ "total": 17,
+ "passed": 17,
+ "failed": 0,
+ "rows": [
+  {
+   "query": "wbcs",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/exam/wbcs/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/wbcs-exe-etc-groups-a-b-c-d-various-depts-dy-magistrate-bdo-etc/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/wbcs-executive-various-group-a-posts/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "WBCS (Executive) Examination",
+    "WBCS (Exe) etc. Groups A/B/C/D (various depts: Dy Magistrate, BDO, etc.)",
+    "WBCS (Executive) - Various Group A posts"
+   ],
+   "expected_terms": [
+    "West Bengal Civil Service",
+    "WBCS"
+   ]
+  },
+  {
+   "query": "constable",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/exam/excise-constable/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/prb-constable/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/constable-male-female/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Excise Constable Examination",
+    "WBP / KP Constable Examination",
+    "Constable (Male/Female)"
+   ],
+   "expected_terms": [
+    "Constable"
+   ]
+  },
+  {
+   "query": "si",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/exam/food-si/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/sidho-kanho-birsha-university/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/siliguri-jalpaiguri-development-authority/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+    "Sidho Kanho Birsha University",
+    "Siliguri Jalpaiguri Development Authority"
+   ],
+   "expected_terms": [
+    "Sub-Inspector",
+    "Sub Inspector"
+   ]
+  },
+  {
+   "query": "sub inspector",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/exam/food-si/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/prb-si/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/excise-sub-inspector/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+    "WBP / KP Sub-Inspector Examination",
+    "Excise Sub-Inspector"
+   ],
+   "expected_terms": [
+    "Sub-Inspector",
+    "Sub Inspector"
+   ]
+  },
+  {
+   "query": "wbssc",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/wbsschelpdesk-com/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/westbengalssc-org/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/westbengalssc-com/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "WBSSC candidate helpdesk",
+    "WBSSC domain variant seen in the corpus",
+    "West Bengal Central School Service Commission"
+   ],
+   "expected_terms": [
+    "School Service Commission"
+   ]
+  },
+  {
+   "query": "slst",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/westbengalssc-com/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/slst/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "West Bengal Central School Service Commission",
+    "SLST (State Level Selection Test)"
+   ],
+   "expected_terms": [
+    "SLST",
+    "School Service Commission"
+   ]
+  },
+  {
+   "query": "tet",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/wbbpe-wb-gov-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/upper-primary-tet/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/primary-tet/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "West Bengal Board of Primary Education",
+    "Upper Primary TET",
+    "WB Primary Teacher Eligibility Test (TET)"
+   ],
+   "expected_terms": [
+    "TET",
+    "Primary Education"
+   ]
+  },
+  {
+   "query": "anganwadi",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/post/anganwadi-helper/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/anganwadi-worker/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/anganwadi-worker-helper/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Anganwadi Helper",
+    "Anganwadi Worker",
+    "Anganwadi Worker/Helper"
+   ],
+   "expected_terms": [
+    "Anganwadi",
+    "ICDS",
+    "Supervisor"
+   ]
+  },
+  {
+   "query": "group d",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/wbgdrb-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/wbgdrb-org/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/exam/wssc-group-cd/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Group-D Recruitment Board domain variant",
+    "West Bengal Group-D Recruitment Board",
+    "Group C and Group D Recruitment (Schools)"
+   ],
+   "expected_terms": [
+    "Group-D",
+    "Group D"
+   ]
+  },
+  {
+   "query": "staff nurse",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/hrb-wb-gov-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/staff-nurse/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/staff-nurse-gr-ii-basic-b-sc-post-basic-gnm/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "West Bengal Health Recruitment Board",
+    "Staff Nurse",
+    "Staff Nurse Gr. II (Basic B.Sc/Post-Basic/GNM)"
+   ],
+   "expected_terms": [
+    "Staff Nurse"
+   ]
+  },
+  {
+   "query": "clerk",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/post/accounts-clerk/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/clerk-2/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/clerk-co-operative-co-operative/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Accounts Clerk",
+    "Clerk",
+    "Clerk (Co-operative) Co-operative"
+   ],
+   "expected_terms": [
+    "Clerk"
+   ]
+  },
+  {
+   "query": "নিয়োগ",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/chc-formflix-org/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/chandernagoremunicipalcorporation-org-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/coochbeharwb-in/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Calcutta High Court Recruitment Cell — application portal",
+    "Chandernagore Municipal Corporation notice page",
+    "Cooch Behar ICDS recruitment site"
+   ],
+   "expected_terms": [
+    "Recruitment"
+   ]
+  },
+  {
+   "query": "বিজ্ঞপ্তি",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/chandernagoremunicipalcorporation-org-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/notices/#vac-006",
+     "status": 200
+    },
+    {
+     "href": "/jobs/notices/#vac-005",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Chandernagore Municipal Corporation notice page",
+    "Advertisement for Recruitment of Additional Inspector(Purely on Contractual Basi",
+    "NOTICE FOR CANCELLATION OF AYUSH RECRUITMENT UNDER NATIONAL AYUSH MISSION (MEMO "
+   ],
+   "expected_terms": [
+    "Notice"
+   ]
+  },
+  {
+   "query": "প্রাথমিক",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/wbbpe-wb-gov-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/wbbeprimary-org/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/wbbprimaryeducation-org/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "West Bengal Board of Primary Education",
+    "West Bengal Board of Primary Education (alternate domain)",
+    "West Bengal Board of Primary Education (legacy domain)"
+   ],
+   "expected_terms": [
+    "Primary"
+   ]
+  },
+  {
+   "query": "পুলিশ",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/authority/kolkatapolice-gov-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/wbprb-applythrunet-co-in/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/authority/wbpolice-gov-in/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "Kolkata Police",
+    "WBPRB online application portal (ApplyThruNet)",
+    "West Bengal Police"
+   ],
+   "expected_terms": [
+    "Police"
+   ]
+  },
+  {
+   "query": "শিক্ষক",
+   "pass": true,
+   "links": [
+    {
+     "href": "/jobs/exam/primary-tet/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/assistant-teacher-class-9-12/",
+     "status": 200
+    },
+    {
+     "href": "/jobs/post/assistant-teacher-classes-i-v-primary/",
+     "status": 200
+    }
+   ],
+   "top3": [
+    "WB Primary Teacher Eligibility Test (TET)",
+    "Assistant Teacher (Class 9-12)",
+    "Assistant Teacher (Classes I-V / Primary)"
+   ],
+   "expected_terms": [
+    "Teacher"
+   ]
+  },
+  {
+   "query": "zxqvw",
+   "pass": true,
+   "links": [],
+   "result_count": 0,
+   "empty_state_text": "No match in the Jobs database for “zxqvw”. Try a shorter word, or browse the job websites, examinations or posts."
+  }
+ ]
+}

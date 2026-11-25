@@ -1,0 +1,36 @@
+{
+ "url": "https://7032e207.apexiawb.pages.dev/jobs-skeleton",
+ "runs": [
+  {
+   "lcp_ms": 368,
+   "cls": 0,
+   "tbt_ms": 25
+  },
+  {
+   "lcp_ms": 388,
+   "cls": 0,
+   "tbt_ms": 89
+  },
+  {
+   "lcp_ms": 360,
+   "cls": 0,
+   "tbt_ms": 95
+  },
+  {
+   "lcp_ms": 316,
+   "cls": 0,
+   "tbt_ms": 125
+  },
+  {
+   "lcp_ms": 372,
+   "cls": 0,
+   "tbt_ms": 19
+  }
+ ],
+ "lcp_median": 368,
+ "lcp_min": 316,
+ "lcp_max": 388,
+ "cls_max": 0,
+ "tbt_median": 89,
+ "method": "chromium channel=chromium new headless; 390x844 mobile; 4x CPU; 1.6 Mbps/150 ms; fresh context per run"
+}

@@ -1,0 +1,26 @@
+{
+ "url": "https://jobs-m0-skeleton.apexiawb.pages.dev/jobs/design",
+ "runs": [
+  {
+   "lcp_ms": 0,
+   "cls": 0,
+   "tbt_ms": 142
+  },
+  {
+   "lcp_ms": 0,
+   "cls": 0,
+   "tbt_ms": 94
+  },
+  {
+   "lcp_ms": 0,
+   "cls": 0,
+   "tbt_ms": 169
+  }
+ ],
+ "lcp_median": 0,
+ "lcp_min": 0,
+ "lcp_max": 0,
+ "cls_max": 0,
+ "tbt_median": 142,
+ "method": "chromium channel=chromium new headless; 390x844 mobile; 4x CPU; 1.6 Mbps/150 ms; fresh context per run"
+}

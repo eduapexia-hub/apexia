@@ -1,0 +1,36 @@
+{
+ "url": "http://127.0.0.1:8102/jobs-skeleton.html",
+ "runs": [
+  {
+   "lcp_ms": 340,
+   "cls": 0,
+   "tbt_ms": 28
+  },
+  {
+   "lcp_ms": 248,
+   "cls": 0,
+   "tbt_ms": 122
+  },
+  {
+   "lcp_ms": 256,
+   "cls": 0,
+   "tbt_ms": 74
+  },
+  {
+   "lcp_ms": 268,
+   "cls": 0,
+   "tbt_ms": 30
+  },
+  {
+   "lcp_ms": 324,
+   "cls": 0,
+   "tbt_ms": 33
+  }
+ ],
+ "lcp_median": 268,
+ "lcp_min": 248,
+ "lcp_max": 340,
+ "cls_max": 0,
+ "tbt_median": 33,
+ "method": "chromium channel=chromium new headless; 390x844 mobile; 4x CPU; 1.6 Mbps/150 ms; fresh context per run"
+}

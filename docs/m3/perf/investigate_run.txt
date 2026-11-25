@@ -1,0 +1,9 @@
+{
+ "tasks_measured": 5922,
+ "p50_ms": 0.1,
+ "p95_ms": 1.17,
+ "max_ms": 11.78,
+ "over_16ms": 0,
+ "over_50ms": 0,
+ "methodology": "DevTools trace, 5 runs x 40 filter clicks on /jobs/life/ at 390px, CrRendererMain RunTask durations, first 2 tasks per run excluded"
+}

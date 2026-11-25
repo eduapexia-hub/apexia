@@ -1,0 +1,23 @@
+{
+ "expected_routes": 661,
+ "notice_fragments_checked": 7,
+ "notice_fragments_missing_anchor": [],
+ "generated_routes": 661,
+ "sitemap_jobs_routes": 661,
+ "expected_missing_from_generated": [],
+ "generated_not_expected": [],
+ "expected_not_in_sitemap": [],
+ "sitemap_not_generated": [],
+ "responses_not_200": {},
+ "sitemap_responses_not_200": {},
+ "unknown_urls": {
+  "/jobs/does-not-exist/": 404,
+  "/jobs/exam/no-such-exam/": 404,
+  "/jobs/authority/no-such-body/": 404,
+  "/jobs/post/no-such-post/": 404,
+  "/jobs/vacancy/vac-999/": 404,
+  "/jobs/nope": 404
+ },
+ "unknown_not_404": {},
+ "fetched": true
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "slug": "clerkship",
+  "name": "Clerkship Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Part-I (Objective) -> Part-II (Descriptive) -> Computer Typing Test | Part 1 (Objective), Part 2 (Descriptive), Computer Typing",
+  "subjects": "Part-I: English, General Studies, Arithmetic. Part-II: Group-A (English drafting/translation), Group-B (Bengali/Hindi/Urdu/Nepali drafting/translation). | Part 1: English, Gen \nStudies, Arithmetic. Part 2: English Drafting/Translation, Language Drafting/Translation.",
+  "posts_covered": "Lower Division Assistant (LDA); Lower Division Clerk (LDC) across State Secretariat, Directorates, and District Offices. | Lower Division Assistant, Lower Division \nClerk",
+  "source_url": null
+ },
+ {
+  "slug": "coop-bank",
+  "name": "Co-operative Bank & Society Recruitment",
+  "authority_slugs": "mscwb-org",
+  "stages": "Online Written Exam -> Interview | Written \nExam, Interview",
+  "subjects": "Quantitative Aptitude, Reasoning, English, General Awareness (Banking & Co-operative laws), Computer Knowledge, Bengali.” | English, Bengali, GK, Quantitative Aptitude, Reasoning, Accountancy \n(For Managers).",
+  "posts_covered": "Clerk-cum-Typist; Assistant Manager; Supervisor; Field Officer. | Clerk, Assistant Manager",
+  "source_url": null
+ },
+ {
+  "slug": "municipal-mazdoor",
+  "name": "Conservancy Mazdoor (Municipalities)",
+  "authority_slugs": "mscwb-org",
+  "stages": "Written Exam, \nInterview",
+  "subjects": "Basic General Knowledge, Reading Comprehension, Basic Arithmetic.",
+  "posts_covered": "Mazdoor, Paribesh Bandhu",
+  "source_url": null
+ },
+ {
+  "slug": "excise-constable",
+  "name": "Excise Constable Examination",
+  "authority_slugs": "prb-wb-gov-in",
+  "stages": "Prelims -> PMT/PET -> Final Written Test -> Interview | Written Exam, PMT/PET, \nInterview",
+  "subjects": "Prelims: Bengali/Nepali, General Knowledge & Reasoning. Final: General Awareness, English, Elementary Mathematics, Reasoning. | General Knowledge, Arithmetic, Reasoning, English, Bengali.",
+  "posts_covered": "Excise Constable (including Lady Excise Constable) under Finance Department. | Excise Constable",
+  "source_url": null
+ },
+ {
+  "slug": "fire-operator",
+  "name": "Fire Operator Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written Test -> Physical Measurement/Endurance Test -> Interview | Written Exam, PMT/PET, \nInterview",
+  "subjects": "Written: English, General Studies, Arithmetic. | English, Bengali, General Knowledge, Arithmetic.",
+  "posts_covered": "Fire Operator under West Bengal Fire & Emergency Services. | Fire Operator in WB Fire Services",
+  "source_url": null
+ },
+ {
+  "slug": "municipal-fso",
+  "name": "Food Safety Officer (Municipalities)",
+  "authority_slugs": "mscwb-org",
+  "stages": "Written Exam, \nInterview",
+  "subjects": "Food Technology, Agricultural Science, General Knowledge.",
+  "posts_covered": "Food Safety Inspector",
+  "source_url": null
+ },
+ {
+  "slug": "gp-ps",
+  "name": "Gram Panchayat and Panchayat Samiti Recruitment",
+  "authority_slugs": "dlsasouth24pgns-org, wbslsa-bangla-gov-in",
+  "stages": "Written Exam -> Interview / Practical Test (IT/Typing)",
+  "subjects": "English, Bengali, Arithmetic, General Knowledge. (Nirman Sahayak requires Civil Engineering syllabus; Executive Assistant requires Computer proficiency).",
+  "posts_covered": "Executive Assistant; Nirman Sahayak; Sahayak; Samiti Education Officer; Gram Panchayat Karmee; Accounts Clerk.",
+  "source_url": null
+ },
+ {
+  "slug": "wssc-group-cd",
+  "name": "Group C and Group D Recruitment (Schools)",
+  "authority_slugs": "westbengalssc-com, old-westbengalssc-com",
+  "stages": "Written Test -> Interview (Personality Test)",
+  "subjects": "General Knowledge, Current Affairs, General English (for Group C only), Arithmetic.",
+  "posts_covered": "Clerks (Group C); Peons, Night Guards, Matrons (Group D) in State-aided schools.",
+  "source_url": null
+ },
+ {
+  "slug": "hc-groupd",
+  "name": "Group D / Process Server (High Court & District Courts)",
+  "authority_slugs": "chc-formflix-org, calcuttahighcourt-gov-in",
+  "stages": "Written Exam, \nInterview",
+  "subjects": "Basic GK, Arithmetic, English, Bengali.",
+  "posts_covered": "Peon, Process Server",
+  "source_url": null
+ },
+ {
+  "slug": "hrb-services",
+  "name": "Health Services Recruitment (Competitive Exams & Merit)",
+  "authority_slugs": "hrb-wb-gov-in, wbhrb-in",
+  "stages": "Written Exam (if applications are high) -> Interview / Document Verification",
+  "subjects": "Syllabus strictly bound to relevant Medical, Nursing, or Pharmacy degrees/diplomas + General Knowledge.",
+  "posts_covered": "Staff Nurse (Grade II); Medical Officer; Pharmacist; Homoeopathic Medical Officer; Physiotherapist.",
+  "source_url": null
+ },
+ {
+  "slug": "icds-supervisor",
+  "name": "ICDS Supervisor Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Prelims -> Mains -> Interview | Prelims, Mains, \nInterview",
+  "subjects": "Prelims: General Knowledge, Arithmetic, Test of Reasoning. Mains: English, Mother Tongue, General Studies & Current Affairs, Arithmetic. | Prelims: GK, Arithmetic, Reasoning. Mains: English, Language, Gen \nStudies, Arithmetic.",
+  "posts_covered": "Supervisor in Integrated Child Development Services (ICDS) under Dept of Women & Child Development. | ICDS Supervisor",
+  "source_url": null
+ },
+ {
+  "slug": "jail-warder",
+  "name": "Jail Warder Examination",
+  "authority_slugs": "prb-wb-gov-in",
+  "stages": "Written Test -> PMT/PET -> Interview | Written Exam, PMT/PET, \nInterview",
+  "subjects": "General Awareness, English, Elementary Mathematics, Reasoning, Computer Literacy. | General Awareness, English, Elementary Mathematics, Reasoning, \nComputer Literacy.",
+  "posts_covered": "Warder; Female Warder in the Department of Correctional Administration. | Warder, Female Warder",
+  "source_url": null
+ },
+ {
+  "slug": "hc-clerical",
+  "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+  "authority_slugs": "chc-formflix-org, calcuttahighcourt-gov-in",
+  "stages": "Written Exam -> Typing/Skill Test (for LDC/Typist) -> Interview",
+  "subjects": "English (Objective & Descriptive), Arithmetic, General Knowledge, Computer Proficiency, Typing Speed Test.",
+  "posts_covered": "Lower Division Clerk (LDC); Typist; Copyist; Process Server; Peon; Night Guard.",
+  "source_url": null
+ },
+ {
+  "slug": "municipal-ja",
+  "name": "Junior Assistant / LDC (Municipalities)",
+  "authority_slugs": "mscwb-org",
+  "stages": "Written Exam, Typing \nTest",
+  "subjects": "General Knowledge, English, Arithmetic.",
+  "posts_covered": "Clerk under Municipalities",
+  "source_url": null
+ },
+ {
+  "slug": "power-je",
+  "name": "Junior Engineer (WBSEDCL / WBSETCL)",
+  "authority_slugs": "wberc-gov-in, wbsedcl-in",
+  "stages": "Written \nExam, Interview",
+  "subjects": "Core Engineering Subject, GK, Reasoning, English.",
+  "posts_covered": "Junior Engineer (Elec/Civil)",
+  "source_url": null
+ },
+ {
+  "slug": "kps",
+  "name": "Krishi Prayukti Sahayak (KPS)",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written Test -> Interview | Written Exam, \nInterview",
+  "subjects": "General Studies, English, Arithmetic. | Agriculture Science, General Knowledge, English, Arithmetic.",
+  "posts_covered": "Krishi Prayukti Sahayak (Agriculture Department). | Agricultural Assistant",
+  "source_url": null
+ },
+ {
+  "slug": "hc-ldc",
+  "name": "LDC / Typist (High Court & District Courts)",
+  "authority_slugs": "chc-formflix-org, calcuttahighcourt-gov-in",
+  "stages": "Written Exam, \nTyping Test",
+  "subjects": "English, Language, Arithmetic, GK, Computer Typing.",
+  "posts_covered": "Clerk in District & High Courts",
+  "source_url": null
+ },
+ {
+  "slug": "misc-services",
+  "name": "Miscellaneous Services Recruitment Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Prelims -> Mains -> Interview | Prelims, Mains, Interview",
+  "subjects": "Prelims: General Studies, Arithmetic. Mains: Paper-I (English), Paper-II (Bengali/Hindi/Urdu/Nepali/Santhali), Paper-III (General Studies & Arithmetic). | Prelims: Gen Studies, Arithmetic. Mains: \nEnglish, Language, Gen Studies, Arithmetic.",
+  "posts_covered": "Assistant Child Development Project Officer; Disaster Management Officer; Block Youth Officer; Inspector of Backward Classes Welfare; Assistant Agricultural Marketing Officer; Auditor of Co-operative Societies; Investigator. | Block Welfare Officer, Consumer Welfare Officer, \nInspector of BCW",
+  "source_url": null
+ },
+ {
+  "slug": "mvi",
+  "name": "Motor Vehicles Inspector Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written \nExam, Interview",
+  "subjects": "Non-Tech: GS, Arithmetic. Tech: Automobile/Mech Engineering.",
+  "posts_covered": "MVI (Technical & Non-Technical)",
+  "source_url": null
+ },
+ {
+  "slug": "wbmsc-services",
+  "name": "Municipal Services Recruitment (WBMSC)",
+  "authority_slugs": "mscwb-org",
+  "stages": "Written Exam -> Personality Test / Interview",
+  "subjects": "General Knowledge, English, Arithmetic. For Engineering posts: Domain-specific engineering and technical syllabus.",
+  "posts_covered": "Sub-Overseer; Conservancy Mazdoor; Junior Assistant; Clerks; Sub-Assistant Engineer (Civil/Mechanical/Electrical); Assistant Engineer.",
+  "source_url": null
+ },
+ {
+  "slug": "power-oe",
+  "name": "Office Executive (WBSEDCL / WBSETCL)",
+  "authority_slugs": "wberc-gov-in, wbsedcl-in",
+  "stages": "Written Exam, \nComputer Test, Interview",
+  "subjects": "GK, English, Arithmetic, Reasoning, Computer Knowledge.",
+  "posts_covered": "Office Executive",
+  "source_url": null
+ },
+ {
+  "slug": "slst",
+  "name": "SLST (State Level Selection Test)",
+  "authority_slugs": "westbengalssc-com, old-westbengalssc-com",
+  "stages": "PT, Subject Paper, Interview",
+  "subjects": "PT: GK, Current Affairs, English, Arithmetic. \nMains: Subject Expertise, Pedagogy.",
+  "posts_covered": "Assistant Teacher (Class \n9-12)",
+  "source_url": null
+ },
+ {
+  "slug": "set",
+  "name": "State Eligibility Test (SET)",
+  "authority_slugs": "wbcsc-org-in",
+  "stages": "Written Exam \n(Paper I & II)",
+  "subjects": "Paper 1: Teaching/Research Aptitude. Paper 2: Core Subject.",
+  "posts_covered": "Assistant Professor (Colleges)",
+  "source_url": null
+ },
+ {
+  "slug": "hc-steno",
+  "name": "Stenographer (High Court & District Courts)",
+  "authority_slugs": "chc-formflix-org, calcuttahighcourt-gov-in",
+  "stages": "Written Exam, Skill Test",
+  "subjects": "English, \nGK, Shorthand Dictation, Computer Typing.",
+  "posts_covered": "Stenographer",
+  "source_url": null
+ },
+ {
+  "slug": "municipal-sae",
+  "name": "Sub-Assistant Engineer (Municipalities / KMC)",
+  "authority_slugs": "mscwb-org",
+  "stages": "Written Exam, \nInterview",
+  "subjects": "Core Engineering Discipline, General Knowledge.",
+  "posts_covered": "Sub-Assistant Engineer",
+  "source_url": null
+ },
+ {
+  "slug": "sae-psc",
+  "name": "Sub-Assistant Engineer Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written \nExam, Interview",
+  "subjects": "Core Engineering Discipline, General Knowledge, English.",
+  "posts_covered": "Junior Engineer (Civil, Mech, Elec)",
+  "source_url": null
+ },
+ {
+  "slug": "food-si",
+  "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written Test -> Personality Test | Written \nExam, Interview",
+  "subjects": "Written: General Studies (Science, Current Affairs, History, Geography), Arithmetic (Madhyamik standard). | General Studies, Arithmetic.",
+  "posts_covered": "Sub-Inspector (Food & Supplies Department). | Sub-Inspector of Food & Supplies",
+  "source_url": null
+ },
+ {
+  "slug": "upper-primary-tet",
+  "name": "Upper Primary TET",
+  "authority_slugs": "westbengalssc-com, old-westbengalssc-com",
+  "stages": "Written Exam -> Interview | Written Exam, \nCounseling",
+  "subjects": "TET: Pedagogy, Languages, Math/Science or Social Studies. SLST: Subject-Specific exams (e.g., Physics, History, Bengali at UG/PG levels). | Child Development & Pedagogy, Language I, Language II, Math & \nScience OR Social Studies.",
+  "posts_covered": "Upper Primary Teacher (V-VIII); Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII). | Upper Primary Teacher (Class 5-8)",
+  "source_url": null
+ },
+ {
+  "slug": "primary-tet",
+  "name": "WB Primary Teacher Eligibility Test (TET)",
+  "authority_slugs": "wbbpe-wb-gov-in, wbbeprimary-org",
+  "stages": "Written Exam (TET) -> Interview / Viva-Voce -> Aptitude Test | Written Exam, Interview/\nCounseling",
+  "subjects": "Child Development & Pedagogy, Language-I (Bengali/Hindi/Urdu/Nepali), Language-II (English), Mathematics, Environmental Studies. | Child Development & Pedagogy, Language I, Language II, Math, EVS.",
+  "posts_covered": "Primary School Teacher (Classes I to IV). | Primary Teacher (Class 1-4)",
+  "source_url": null
+ },
+ {
+  "slug": "wbcs",
+  "name": "WBCS (Executive) Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Prelims -> Mains -> Personality Test | Prelims, Mains, Interview",
+  "subjects": "Prelims: English, General Science, Current Events, Indian History, Indian Geography, Indian Polity & Economy, Indian National Movement, Mental Ability. Mains: Language, English, GS-I, GS-II, Constitution & Economy, Arithmetic & Reasoning, Optional Subject. | Same as WBCS Group A (requires specific physical standards). | Same as WBCS Group A & B, but NO Optional Subject required in Mains. | Same as WBCS Group C (No Optional Subject). | Prelims: English, Gen. Science, Current Events, \nHistory, Geography, Polity, Economy, Mental Ability. Mains: Language, English, GS I, \nGS II, GS III, GS IV, Optional Subject.",
+  "posts_covered": "West Bengal Civil Service (Exe.); Assistant Commissioner of Revenue; West Bengal Co-operative Service; West Bengal Labour Service; West Bengal Food and Supplies Service; West Bengal Employment Service. | West Bengal Police Service (WBPS - DSP rank). | Superintendent of District Correctional Home; Joint BDO; Deputy Assistant Director of Consumer Affairs; Junior Social Welfare Service; Subordinate Land Revenue Service; Assistant Commercial Tax Officer; Registrar/Asst. Registrar of Consumer Disputes. | Inspector of Co-operative Societies; Panchayat Development Officer; Rehabilitation Officer. | BDO, DSP, Commercial Tax Officer, Joint \nBDO, etc.",
+  "source_url": null
+ },
+ {
+  "slug": "prb-constable",
+  "name": "WBP / KP Constable Examination",
+  "authority_slugs": "prb-wb-gov-in",
+  "stages": "Written Exam -> PMT/PET -> Interview | Single Written Exam, \nPMT/PET, Interview | Written Exam, PMT/PET, \nInterview",
+  "subjects": "General Awareness & General Knowledge, Elementary Mathematics, Reasoning, English. | General Awareness, Elementary Mathematics, Reasoning, \nEnglish. | General Knowledge, Elementary Mathematics, Reasoning, Basic English.",
+  "posts_covered": "Police Constable; Lady Constable in West Bengal Police & Kolkata Police. | Police Constable | KP Constable",
+  "source_url": null
+ },
+ {
+  "slug": "prb-si",
+  "name": "WBP / KP Sub-Inspector Examination",
+  "authority_slugs": "prb-wb-gov-in",
+  "stages": "Prelims -> PMT/PET -> Final Combined Competitive Exam -> Interview | Prelims, PMT/PET, Mains, \nInterview | Prelims, PMT/PET, \nMains, Interview",
+  "subjects": "Prelims: General Studies, Logical & Analytical Reasoning, Arithmetic. Final: Paper-I (GS & Arithmetic), Paper-II (English), Paper-III (Bengali/Hindi/Urdu/Nepali). | Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, Language. | Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, \nLanguage.",
+  "posts_covered": "Sub-Inspector of Police (Unarmed Branch); Sub-Inspector of Police (Armed Branch); Lady Sub-Inspector. | Police Sub-Inspector | KP Sub-Inspector, Sergeant",
+  "source_url": null
+ },
+ {
+  "slug": "audit-accounts",
+  "name": "West Bengal Audit and Accounts Service Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Prelims -> Mains -> Interview | Prelims, Mains, \nInterview",
+  "subjects": "Prelims: English, GK, Business Math, Accountancy, Economics. Mains: English, Regional Language, General Knowledge, Business Math/Statistics, Accountancy, Auditing, Taxation, Economics/Business Studies. | Business Math, Accountancy, Taxation, GK, English, Economics.",
+  "posts_covered": "Audit and Accounts Officer in Finance Department. | Accounts Officer, Audit Officer",
+  "source_url": null
+ },
+ {
+  "slug": "forest-service",
+  "name": "West Bengal Forest Service Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Written Exam, \nInterview",
+  "subjects": "English, GK, Math, Science/Forestry Subjects.",
+  "posts_covered": "Forest Ranger, Deputy Conservator",
+  "source_url": null
+ },
+ {
+  "slug": "judicial-service",
+  "name": "West Bengal Judicial Service Examination",
+  "authority_slugs": "psc-wb-gov-in, wbpsc-gov-in",
+  "stages": "Prelims -> Mains -> Interview | Prelims, \nMains, Interview",
+  "subjects": "English Composition, GK, Current Affairs, Reasoning, Substantive Law, Procedural Law (IPC, CrPC, CPC, Evidence Act, Contract Act, Torts, Transfer of Property). | English, GK, Current Affairs, Civil Law, Criminal Law, Property Law, \nContract Law.",
+  "posts_covered": "Civil Judge (Junior Division). | Civil Judge (Junior Division)",
+  "source_url": null
+ }
+]

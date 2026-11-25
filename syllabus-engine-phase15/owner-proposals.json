@@ -1,0 +1,111 @@
+{
+  "status": "DRAFT_OWNER_CHECKLIST_DERIVED_NOT_PUBLISHED",
+  "caution": "Editorial candidate additions; no official route relevance, current eligibility, completeness, translation approval, marks or examination stages are asserted. Retained separately pending route-specific evidence, semantic review, design migration and regression tests.",
+  "source": "Owner Phase 1.5 checklist, not an official notification",
+  "topics": [
+    {
+      "id": "P15-DRAFT-ENG-DESCRIPTIVE",
+      "title": {"en": "English descriptive drafting", "bn": "ইংরেজি নির্মিতিমূলক লেখা"},
+      "proposedCluster": "SUB_ENG_LANG",
+      "candidateScopes": ["WBPSC Clerkship Part II", "WBPSC Miscellaneous Mains", "WBCS language papers", "WBP/KP SI final papers"],
+      "routeMappingStatus": "CANDIDATE_ONLY_VERIFY_EACH_CYCLE_AND_PAPER",
+      "subConcepts": [
+        {"en": "Formal report structure and factual sequencing", "bn": "আনুষ্ঠানিক প্রতিবেদনের কাঠামো ও তথ্যের ক্রমবিন্যাস"},
+        {"en": "Précis: identify central ideas and compress a passage", "bn": "সারসংক্ষেপ: মূল ভাব চিহ্নিত করে অনুচ্ছেদ সংক্ষেপণ"},
+        {"en": "Formal letters and applications: purpose, format and tone", "bn": "আনুষ্ঠানিক চিঠি ও আবেদনপত্র: উদ্দেশ্য, বিন্যাস ও ভাষারীতি"},
+        {"en": "Summary writing without adding unsupported claims", "bn": "অপ্রমাণিত তথ্য না যোগ করে সারাংশ লেখা"},
+        {"en": "Bengali-to-English translation: meaning, register and grammar", "bn": "বাংলা থেকে ইংরেজি অনুবাদ: অর্থ, ভাষারীতি ও ব্যাকরণ"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-BENGALI-DESCRIPTIVE",
+      "title": {"en": "Bengali descriptive drafting", "bn": "বাংলা নির্মিতিমূলক লেখা"},
+      "proposedCluster": "SUB_BENG_LANG",
+      "candidateScopes": ["WBPSC Clerkship Part II", "WBPSC Miscellaneous Mains", "WBCS language papers", "WBP/KP SI final papers"],
+      "routeMappingStatus": "CANDIDATE_ONLY_VERIFY_EACH_CYCLE_AND_PAPER",
+      "subConcepts": [
+        {"en": "Report writing: structure, facts and coherent sequence", "bn": "প্রতিবেদন রচনা: কাঠামো, তথ্য ও সুসংবদ্ধ ক্রম"},
+        {"en": "Précis and summary: identify the central meaning", "bn": "সারাংশ ও সারমর্ম: মূল বক্তব্য চিহ্নিত করা"},
+        {"en": "English-to-Bengali translation with attention to meaning and register", "bn": "ইংরেজি থেকে বাংলা অনুবাদ: অর্থ ও ভাষারীতির প্রতি মনোযোগ"},
+        {"en": "Formal letter and application drafting", "bn": "আনুষ্ঠানিক পত্র ও আবেদনপত্র রচনা"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-WB-PANCHAYAT",
+      "title": {"en": "West Bengal Panchayat framework and local participation", "bn": "পশ্চিমবঙ্গের পঞ্চায়েত কাঠামো ও স্থানীয় অংশগ্রহণ"},
+      "proposedCluster": "SUB_RURAL_PANCHAYAT",
+      "candidateScopes": ["District-level Panchayat portfolios"],
+      "routeMappingStatus": "CANDIDATE_ONLY_VERIFY_POST_NOTICE_AND_CURRENT_LAW",
+      "subConcepts": [
+        {"en": "West Bengal Panchayat Act, 1973: locating the current amended text", "bn": "পশ্চিমবঙ্গ পঞ্চায়েত আইন, ১৯৭৩: সংশোধিত বর্তমান পাঠ খুঁজে দেখা"},
+        {"en": "Gram Panchayat, Panchayat Samiti and Zilla Parishad: distinct tiers", "bn": "গ্রাম পঞ্চায়েত, পঞ্চায়েত সমিতি ও জেলা পরিষদ: পৃথক স্তর"},
+        {"en": "Gram Sabha and Gram Sansad: source-specific roles and distinctions", "bn": "গ্রামসভা ও গ্রাম সংসদ: উৎসভিত্তিক ভূমিকা ও পার্থক্য"},
+        {"en": "Rural accounting records and basic audit concepts", "bn": "গ্রামীণ হিসাবের নথি ও নিরীক্ষার প্রাথমিক ধারণা"},
+        {"en": "Local e-governance, recordkeeping and service delivery", "bn": "স্থানীয় ই-শাসন, নথি সংরক্ষণ ও পরিষেবা প্রদান"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-HEALTH-ICDS",
+      "title": {"en": "Community health, nutrition and ICDS concepts", "bn": "জনস্বাস্থ্য, পুষ্টি ও আইসিডিএসের ধারণা"},
+      "proposedCluster": "SUB_HEALTH_NURSING_ICDS",
+      "candidateScopes": ["ICDS portfolios", "ANM/GNM and community health portfolios"],
+      "routeMappingStatus": "CANDIDATE_ONLY_VERIFY_POST_NOTICE_AND_CURRENT_GUIDELINES",
+      "subConcepts": [
+        {"en": "Balanced diets, nutrients and deficiency prevention", "bn": "সুষম খাদ্য, পুষ্টি উপাদান ও ঘাটতি প্রতিরোধ"},
+        {"en": "Maternal and child health: antenatal, postnatal and child-care concepts", "bn": "মা ও শিশুর স্বাস্থ্য: গর্ভকালীন, প্রসব-পরবর্তী ও শিশুর যত্নের ধারণা"},
+        {"en": "Immunization schedules: use the applicable current official schedule", "bn": "টিকাদানের সময়সূচি: প্রযোজ্য বর্তমান সরকারি সময়সূচি অনুসরণ"},
+        {"en": "ICDS programme structure and Anganwadi functions: verify current rules", "bn": "আইসিডিএস কর্মসূচির কাঠামো ও অঙ্গনওয়াড়ির কাজ: বর্তমান নিয়ম যাচাই"},
+        {"en": "Community health nursing, referral and first-aid basics", "bn": "সামাজিক স্বাস্থ্য নার্সিং, রেফারাল ও প্রাথমিক চিকিৎসার মূল ধারণা"},
+        {"en": "Hygiene, safe water and sanitation practices", "bn": "স্বাস্থ্যবিধি, নিরাপদ জল ও পরিচ্ছন্নতার অনুশীলন"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-WB-GEOGRAPHY",
+      "title": {"en": "West Bengal geographical regions and resources", "bn": "পশ্চিমবঙ্গের ভৌগোলিক অঞ্চল ও সম্পদ"},
+      "proposedCluster": "SUB_GEO_INDIA_WB",
+      "candidateScopes": ["General studies portfolios"],
+      "routeMappingStatus": "CANDIDATE_ONLY_VERIFY_EXAM_AND_CYCLE",
+      "subConcepts": [
+        {"en": "Neighbouring states and countries; verify current administrative boundaries", "bn": "প্রতিবেশী রাজ্য ও দেশ; বর্তমান প্রশাসনিক সীমানা যাচাই"},
+        {"en": "Districts and headquarters: consult the current official list", "bn": "জেলা ও সদর দপ্তর: বর্তমান সরকারি তালিকা অনুসরণ"},
+        {"en": "Darjeeling Himalaya, Terai and Dooars", "bn": "দার্জিলিং হিমালয়, তরাই ও ডুয়ার্স"},
+        {"en": "Northern and southern plains, Rarh and western plateau", "bn": "উত্তর ও দক্ষিণের সমভূমি, রাঢ় ও পশ্চিমের মালভূমি"},
+        {"en": "Sundarbans delta, tidal channels and coastal plains", "bn": "সুন্দরবন বদ্বীপ, জোয়ার-ভাটার নদীখাত ও উপকূলীয় সমভূমি"},
+        {"en": "North Bengal rivers and the Bhagirathi–Hooghly system", "bn": "উত্তরবঙ্গের নদী ও ভাগীরথী–হুগলি নদীপ্রণালী"},
+        {"en": "West Bengal climate, soil, vegetation and protected areas", "bn": "পশ্চিমবঙ্গের জলবায়ু, মৃত্তিকা, উদ্ভিদ ও সংরক্ষিত অঞ্চল"},
+        {"en": "Agriculture, irrigation, minerals, power and industries", "bn": "কৃষি, সেচ, খনিজ, বিদ্যুৎ ও শিল্প"},
+        {"en": "Transport, ports and census sources with year-specific interpretation", "bn": "পরিবহণ, বন্দর ও জনগণনার উৎসের বছরভিত্তিক ব্যাখ্যা"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-PEDAGOGY",
+      "title": {"en": "Child development and inclusive pedagogy", "bn": "শিশু বিকাশ ও অন্তর্ভুক্তিমূলক শিক্ষণ"},
+      "proposedCluster": "SUB_CDP_PEDAGOGY",
+      "candidateScopes": ["Primary TET eligibility", "Upper Primary TET eligibility", "Teacher recruitment"],
+      "routeMappingStatus": "CANDIDATE_ONLY_KEEP_ELIGIBILITY_AND_APPOINTMENT_SEPARATE",
+      "subConcepts": [
+        {"en": "Development principles, heredity, environment and socialization", "bn": "বিকাশের নীতি, বংশগতি, পরিবেশ ও সামাজিকীকরণ"},
+        {"en": "Piaget, Kohlberg and Vygotsky: distinct developmental perspectives", "bn": "পিয়াজে, কোলবার্গ ও ভাইগটস্কি: বিকাশের পৃথক দৃষ্টিভঙ্গি"},
+        {"en": "Child-centred learning and multiple intelligences", "bn": "শিশুকেন্দ্রিক শিক্ষা ও বহুবিধ বুদ্ধিমত্তা"},
+        {"en": "Individual differences, language, thought and gender", "bn": "ব্যক্তিগত পার্থক্য, ভাষা, চিন্তা ও লিঙ্গ"},
+        {"en": "Assessment, evaluation and feedback", "bn": "মূল্যায়ন, ফল নিরূপণ ও প্রতিক্রিয়া"},
+        {"en": "Inclusive education and children with special needs", "bn": "অন্তর্ভুক্তিমূলক শিক্ষা ও বিশেষ চাহিদাসম্পন্ন শিশু"},
+        {"en": "Learning, motivation and subject-specific pedagogical questions", "bn": "শেখা, প্রেরণা ও বিষয়ভিত্তিক শিক্ষণসংক্রান্ত প্রশ্ন"}
+      ]
+    },
+    {
+      "id": "P15-DRAFT-POLICING",
+      "title": {"en": "Civic, traffic and policing awareness", "bn": "নাগরিক, পথনিরাপত্তা ও পুলিশি সচেতনতা"},
+      "proposedCluster": "SUB_LAW_POLICE_CRIME",
+      "candidateScopes": ["WBP and Kolkata Police portfolios"],
+      "routeMappingStatus": "CANDIDATE_ONLY_PHYSICAL_STANDARDS_REQUIRE_OFFICIAL_NOTICE",
+      "subConcepts": [
+        {"en": "Civic duties and public-service ethics", "bn": "নাগরিক কর্তব্য ও জনসেবার নৈতিকতা"},
+        {"en": "Traffic signs, road safety and responsible conduct", "bn": "যানবাহনের সংকেত, পথনিরাপত্তা ও দায়িত্বশীল আচরণ"},
+        {"en": "Cybercrime awareness and safe reporting", "bn": "সাইবার অপরাধ সম্পর্কে সচেতনতা ও নিরাপদ অভিযোগ জানানো"},
+        {"en": "Legal and police procedures: verify current law and official syllabus", "bn": "আইনি ও পুলিশি পদ্ধতি: বর্তমান আইন ও সরকারি সিলেবাস যাচাই"},
+        {"en": "Physical measurement and efficiency standards: consult the relevant official notice", "bn": "শারীরিক মাপ ও দক্ষতার মান: সংশ্লিষ্ট সরকারি বিজ্ঞপ্তি অনুসরণ"}
+      ]
+    }
+  ]
+}

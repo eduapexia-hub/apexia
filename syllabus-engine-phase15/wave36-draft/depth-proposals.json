@@ -1,0 +1,2730 @@
+{
+  "status": "RULE_BASED_CANDIDATE_NOT_PUBLISHED",
+  "wave35Classified": 223,
+  "addedArithmeticIds": [
+    "SUB_MATH_ARITH-026-SC09",
+    "SUB_MATH_ARITH-026-SC10"
+  ],
+  "catalogueConcepts": 2306,
+  "depthCounts": {
+    "LEVEL_1_CLASS_VIII": 658,
+    "LEVEL_2_CLASS_X": 1241,
+    "LEVEL_3_CLASS_XII": 1785,
+    "LEVEL_4_GRADUATE": 2306
+  },
+  "rankStageCounts": [
+    {
+      "rank": 1,
+      "before": 2100,
+      "after": 2102
+    },
+    {
+      "rank": 2,
+      "before": 856,
+      "after": 1056
+    },
+    {
+      "rank": 3,
+      "before": 2020,
+      "after": 2022
+    },
+    {
+      "rank": 4,
+      "before": 904,
+      "after": 1104
+    },
+    {
+      "rank": 5,
+      "before": 860,
+      "after": 1060
+    },
+    {
+      "rank": 6,
+      "before": 430,
+      "after": 567
+    },
+    {
+      "rank": 7,
+      "before": 430,
+      "after": 567
+    },
+    {
+      "rank": 8,
+      "before": 2123,
+      "after": 2125
+    },
+    {
+      "rank": 9,
+      "before": 1999,
+      "after": 2001
+    },
+    {
+      "rank": 10,
+      "before": 1344,
+      "after": 1552
+    },
+    {
+      "rank": 11,
+      "before": 864,
+      "after": 1065
+    },
+    {
+      "rank": 12,
+      "before": 1296,
+      "after": 1509
+    },
+    {
+      "rank": 13,
+      "before": 864,
+      "after": 1065
+    },
+    {
+      "rank": 14,
+      "before": 1296,
+      "after": 1509
+    },
+    {
+      "rank": 15,
+      "before": 864,
+      "after": 1065
+    },
+    {
+      "rank": 16,
+      "before": 864,
+      "after": 1065
+    },
+    {
+      "rank": 17,
+      "before": 1356,
+      "after": 1569
+    },
+    {
+      "rank": 18,
+      "before": 904,
+      "after": 1105
+    },
+    {
+      "rank": 19,
+      "before": 1356,
+      "after": 1574
+    },
+    {
+      "rank": 20,
+      "before": 1356,
+      "after": 1574
+    },
+    {
+      "rank": 21,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 22,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 23,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 24,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 25,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 26,
+      "before": 2025,
+      "after": 2027
+    },
+    {
+      "rank": 27,
+      "before": 1346,
+      "after": 1554
+    },
+    {
+      "rank": 28,
+      "before": 896,
+      "after": 1096
+    },
+    {
+      "rank": 29,
+      "before": 448,
+      "after": 585
+    },
+    {
+      "rank": 30,
+      "before": 1344,
+      "after": 1552
+    },
+    {
+      "rank": 31,
+      "before": 1348,
+      "after": 1556
+    },
+    {
+      "rank": 32,
+      "before": 1346,
+      "after": 1554
+    },
+    {
+      "rank": 33,
+      "before": 898,
+      "after": 1098
+    },
+    {
+      "rank": 34,
+      "before": 2097,
+      "after": 2099
+    },
+    {
+      "rank": 35,
+      "before": 2017,
+      "after": 2019
+    },
+    {
+      "rank": 36,
+      "before": 2017,
+      "after": 2019
+    },
+    {
+      "rank": 37,
+      "before": 952,
+      "after": 1152
+    },
+    {
+      "rank": 38,
+      "before": 2017,
+      "after": 2019
+    },
+    {
+      "rank": 39,
+      "before": 2017,
+      "after": 2019
+    },
+    {
+      "rank": 40,
+      "before": 1416,
+      "after": 1626
+    },
+    {
+      "rank": 41,
+      "before": 1919,
+      "after": 1921
+    },
+    {
+      "rank": 42,
+      "before": 1919,
+      "after": 1921
+    },
+    {
+      "rank": 43,
+      "before": 856,
+      "after": 1056
+    },
+    {
+      "rank": 44,
+      "before": 1919,
+      "after": 1921
+    },
+    {
+      "rank": 45,
+      "before": 1919,
+      "after": 1921
+    },
+    {
+      "rank": 46,
+      "before": 904,
+      "after": 1105
+    },
+    {
+      "rank": 47,
+      "before": 452,
+      "after": 590
+    },
+    {
+      "rank": 48,
+      "before": 2020,
+      "after": 2022
+    },
+    {
+      "rank": 49,
+      "before": 1999,
+      "after": 2001
+    },
+    {
+      "rank": 50,
+      "before": 2100,
+      "after": 2102
+    }
+  ],
+  "tierCounts": {
+    "LEVEL_1_CLASS_VIII": 136,
+    "LEVEL_2_CLASS_X": 63,
+    "LEVEL_3_CLASS_XII": 24
+  },
+  "independentReview": false,
+  "officialVerified": false,
+  "limitation": "Rule-based editorial tier suggestions, not demonstrated WBBSE/WBCHSE grade standards. Bengali text, 133 route sequences and full 448 semantic crosswalk remain under review; do not publish as sealed.",
+  "assignments": [
+    {
+      "subConceptId": "SUB_MATH_ARITH-001-SC09",
+      "topicId": "SUB_MATH_ARITH-001",
+      "en": "Number system: integers, rationals and their ordering on the number line",
+      "bn": "সংখ্যা পদ্ধতি: পূর্ণসংখ্যা ও মূলদ সংখ্যা এবং সংখ্যারেখায় তাদের ক্রম",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-003-SC09",
+      "topicId": "SUB_MATH_ARITH-003",
+      "en": "BODMAS: evaluate brackets, orders, division, multiplication, addition and subtraction in the correct order",
+      "bn": "BODMAS: বন্ধনী, ঘাত, ভাগ, গুণ, যোগ ও বিয়োগের সঠিক ক্রমে রাশির মান নির্ণয়",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-003-SC10",
+      "topicId": "SUB_MATH_ARITH-003",
+      "en": "Square root: estimate and calculate square roots, including perfect squares",
+      "bn": "বর্গমূল: পূর্ণবর্গসহ সংখ্যার বর্গমূলের অনুমান ও গণনা",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-003-SC11",
+      "topicId": "SUB_MATH_ARITH-003",
+      "en": "Cube root: identify and calculate cube roots, including perfect cubes",
+      "bn": "ঘনমূল: পূর্ণঘনসহ সংখ্যার ঘনমূল শনাক্তকরণ ও গণনা",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-010-SC09",
+      "topicId": "SUB_MATH_ARITH-010",
+      "en": "Compound Interest: overview and key examples",
+      "bn": "চক্রবৃদ্ধি সুদ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-011-SC09",
+      "topicId": "SUB_MATH_ARITH-011",
+      "en": "Time and Work: overview and key examples",
+      "bn": "সময় ও কাজ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-012-SC09",
+      "topicId": "SUB_MATH_ARITH-012",
+      "en": "Pipes and Cisterns: overview and key examples",
+      "bn": "নল ও চৌবাচ্চা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-013-SC09",
+      "topicId": "SUB_MATH_ARITH-013",
+      "en": "Time Speed and Distance: overview and key examples",
+      "bn": "সময়, গতিবেগ ও দূরত্ব: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-014-SC09",
+      "topicId": "SUB_MATH_ARITH-014",
+      "en": "Problems on Trains: overview and key examples",
+      "bn": "ট্রেন সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-015-SC09",
+      "topicId": "SUB_MATH_ARITH-015",
+      "en": "Boats and Streams: overview and key examples",
+      "bn": "নৌকা ও স্রোত: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-016-SC09",
+      "topicId": "SUB_MATH_ARITH-016",
+      "en": "Statistics: data tables and interpretation of mean, median, mode and range",
+      "bn": "পরিসংখ্যান: তথ্যসারণি এবং গড়, মধ্যক, প্রচুরক ও পরিসরের ব্যাখ্যা",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-019-SC09",
+      "topicId": "SUB_MATH_ARITH-019",
+      "en": "Problems on Ages: overview and key examples",
+      "bn": "বয়স সংক্রান্ত সমস্যা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-021-SC09",
+      "topicId": "SUB_MATH_ARITH-021",
+      "en": "Cube: faces, edges, vertices, surface area and volume",
+      "bn": "ঘনক: তল, ধার, শীর্ষবিন্দু, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-021-SC10",
+      "topicId": "SUB_MATH_ARITH-021",
+      "en": "Hemisphere: curved and total surface area and volume",
+      "bn": "অর্ধগোলক: বক্র ও মোট পৃষ্ঠতলের ক্ষেত্রফল এবং আয়তন",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-021-SC11",
+      "topicId": "SUB_MATH_ARITH-021",
+      "en": "Prism: bases, cross-section, surface area and volume",
+      "bn": "প্রিজম: ভূমি, প্রস্থচ্ছেদ, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-021-SC12",
+      "topicId": "SUB_MATH_ARITH-021",
+      "en": "Pyramid: base, height, surface area and volume",
+      "bn": "পিরামিড: ভূমি, উচ্চতা, পৃষ্ঠতলের ক্ষেত্রফল ও আয়তন",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-022-SC09",
+      "topicId": "SUB_MATH_ARITH-022",
+      "en": "Polynomials: terms, degree, arithmetic operations and factorisation",
+      "bn": "বহুপদী: পদ, মাত্রা, গাণিতিক ক্রিয়া ও উৎপাদক বিশ্লেষণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-023-SC09",
+      "topicId": "SUB_MATH_ARITH-023",
+      "en": "Square: properties, perimeter and area using side or diagonal",
+      "bn": "বর্গক্ষেত্র: বৈশিষ্ট্য, বাহু বা কর্ণ থেকে পরিসীমা ও ক্ষেত্রফল",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-023-SC10",
+      "topicId": "SUB_MATH_ARITH-023",
+      "en": "Rhombus: side and diagonal properties, perimeter and area",
+      "bn": "রম্বস: বাহু ও কর্ণের বৈশিষ্ট্য, পরিসীমা ও ক্ষেত্রফল",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-023-SC11",
+      "topicId": "SUB_MATH_ARITH-023",
+      "en": "Polygon: sides, vertices, interior angles and regular polygon properties",
+      "bn": "বহুভুজ: বাহু, শীর্ষবিন্দু, অন্তঃকোণ ও সুষম বহুভুজের বৈশিষ্ট্য",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-023-SC12",
+      "topicId": "SUB_MATH_ARITH-023",
+      "en": "Circles: overview and key examples",
+      "bn": "বৃত্ত: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-024-SC09",
+      "topicId": "SUB_MATH_ARITH-024",
+      "en": "Trigonometry: overview and key examples",
+      "bn": "ত্রিকোণমিতি: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Intermediate mathematics provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-025-SC09",
+      "topicId": "SUB_MATH_ARITH-025",
+      "en": "Data Interpretation: overview and key examples",
+      "bn": "ডেটা ব্যাখ্যা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-025-SC10",
+      "topicId": "SUB_MATH_ARITH-025",
+      "en": "Bar Graphs: overview and key examples",
+      "bn": "বার গ্রাফ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_MATH_ARITH-025-SC11",
+      "topicId": "SUB_MATH_ARITH-025",
+      "en": "Pie Graphs: overview and key examples",
+      "bn": "পাই গ্রাফ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Arithmetic provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-002-SC09",
+      "topicId": "SUB_GI_REASONING-002",
+      "en": "Odd One Out: overview and key examples",
+      "bn": "বেমানানটি নির্বাচন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-003-SC09",
+      "topicId": "SUB_GI_REASONING-003",
+      "en": "Number Series: overview and key examples",
+      "bn": "সংখ্যা সিরিজ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-004-SC09",
+      "topicId": "SUB_GI_REASONING-004",
+      "en": "Letter Series: overview and key examples",
+      "bn": "বর্ণের ধারা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-005-SC09",
+      "topicId": "SUB_GI_REASONING-005",
+      "en": "Coding Decoding: overview and key examples",
+      "bn": "কোডিং ডিকোডিং: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-006-SC09",
+      "topicId": "SUB_GI_REASONING-006",
+      "en": "Blood Relations: overview and key examples",
+      "bn": "রক্তের সম্পর্ক: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-008-SC09",
+      "topicId": "SUB_GI_REASONING-008",
+      "en": "Ranking: overview and key examples",
+      "bn": "র‍্যাঙ্কিং: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-010-SC09",
+      "topicId": "SUB_GI_REASONING-010",
+      "en": "Syllogism: overview and key examples",
+      "bn": "সিলোজিজম: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-011-SC09",
+      "topicId": "SUB_GI_REASONING-011",
+      "en": "Venn Diagrams: overview and key examples",
+      "bn": "ভেন ডায়াগ্রাম: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-012-SC09",
+      "topicId": "SUB_GI_REASONING-012",
+      "en": "Clocks: overview and key examples",
+      "bn": "ঘড়ি: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-013-SC09",
+      "topicId": "SUB_GI_REASONING-013",
+      "en": "Calendar: overview and key examples",
+      "bn": "ক্যালেন্ডার: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-014-SC09",
+      "topicId": "SUB_GI_REASONING-014",
+      "en": "Mirror Image: overview and key examples",
+      "bn": "মিরর ইমেজ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-015-SC09",
+      "topicId": "SUB_GI_REASONING-015",
+      "en": "Water Image: overview and key examples",
+      "bn": "জলে প্রতিবিম্ব: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-016-SC09",
+      "topicId": "SUB_GI_REASONING-016",
+      "en": "Paper Folding: overview and key examples",
+      "bn": "কাগজ ভাঁজ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-016-SC10",
+      "topicId": "SUB_GI_REASONING-016",
+      "en": "Paper Cutting: overview and key examples",
+      "bn": "পেপার কাটিং: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-017-SC09",
+      "topicId": "SUB_GI_REASONING-017",
+      "en": "Dice: opposite and adjacent faces from two or more views",
+      "bn": "পাশা: দুই বা ততোধিক দৃশ্য থেকে বিপরীত ও সন্নিহিত তল নির্ণয়",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-017-SC10",
+      "topicId": "SUB_GI_REASONING-017",
+      "en": "Dice: rotations and valid orientations with fixed face labels",
+      "bn": "পাশা: নির্দিষ্ট তলচিহ্ন বজায় রেখে ঘূর্ণন ও সম্ভাব্য অবস্থান নির্ণয়",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-017-SC11",
+      "topicId": "SUB_GI_REASONING-017",
+      "en": "Cubes: nets, folding and opposite faces",
+      "bn": "ঘনক: জাল, ভাঁজ ও বিপরীত তল নির্ণয়",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-017-SC12",
+      "topicId": "SUB_GI_REASONING-017",
+      "en": "Painted cubes: counting small cubes with specified numbers of painted faces",
+      "bn": "রং করা ঘনক: নির্দিষ্ট সংখ্যক রং করা তলযুক্ত ছোট ঘনকের সংখ্যা নির্ণয়",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-017-SC13",
+      "topicId": "SUB_GI_REASONING-017",
+      "en": "Figure Counting: overview and key examples",
+      "bn": "ফিগার কাউন্টিং: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-001-SC09",
+      "topicId": "SUB_ENG_LANG-001",
+      "en": "Noun: overview and key examples",
+      "bn": "বিশেষ্য: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-001-SC10",
+      "topicId": "SUB_ENG_LANG-001",
+      "en": "Adverb: overview and key examples",
+      "bn": "ক্রিয়া বিশেষণ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-001-SC11",
+      "topicId": "SUB_ENG_LANG-001",
+      "en": "Conjunction: overview and key examples",
+      "bn": "সংযোজক অব্যয়: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-005-SC09",
+      "topicId": "SUB_ENG_LANG-005",
+      "en": "Articles: overview and key examples",
+      "bn": "ইংরেজি ব্যাকরণের আর্টিকল: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-007-SC09",
+      "topicId": "SUB_ENG_LANG-007",
+      "en": "Subject Verb Agreement: overview and key examples",
+      "bn": "কর্তা ও ক্রিয়ার সঙ্গতি: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-008-SC09",
+      "topicId": "SUB_ENG_LANG-008",
+      "en": "Fill in the blanks: choose grammatically appropriate words in a sentence",
+      "bn": "শূন্যস্থান পূরণ: বাক্যে ব্যাকরণসম্মত উপযুক্ত শব্দ নির্বাচন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-008-SC10",
+      "topicId": "SUB_ENG_LANG-008",
+      "en": "Fill in the blanks: use meaning, collocation and surrounding context to choose among options",
+      "bn": "শূন্যস্থান পূরণ: অর্থ, প্রচলিত শব্দযুগল ও পারিপার্শ্বিক প্রসঙ্গের ভিত্তিতে বিকল্প নির্বাচন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-008-SC11",
+      "topicId": "SUB_ENG_LANG-008",
+      "en": "Sentence improvement: replace an underlined phrase to correct grammar and retain meaning",
+      "bn": "বাক্য সংশোধন: অর্থ বজায় রেখে ব্যাকরণগত ভুল ঠিক করতে চিহ্নিত অংশের উপযুক্ত বিকল্প নির্বাচন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-008-SC12",
+      "topicId": "SUB_ENG_LANG-008",
+      "en": "Error Spotting: overview and key examples",
+      "bn": "ত্রুটি চিহ্নিত করা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-010-SC09",
+      "topicId": "SUB_ENG_LANG-010",
+      "en": "One Word Substitution: overview and key examples",
+      "bn": "এক শব্দ প্রতিস্থাপন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-014-SC09",
+      "topicId": "SUB_ENG_LANG-014",
+      "en": "Sentence Rearrangement: overview and key examples",
+      "bn": "বাক্য পুনর্বিন্যাস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-015-SC09",
+      "topicId": "SUB_ENG_LANG-015",
+      "en": "Cloze test: fill passage gaps using grammar and overall context",
+      "bn": "ক্লোজ টেস্ট: ব্যাকরণ ও অনুচ্ছেদের সামগ্রিক প্রসঙ্গ অনুযায়ী শূন্যস্থান পূরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Cloze provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-015-SC10",
+      "topicId": "SUB_ENG_LANG-015",
+      "en": "Cloze test: assess collocation, reference and coherence across adjacent sentences",
+      "bn": "ক্লোজ টেস্ট: সংলগ্ন বাক্যে প্রচলিত শব্দযুগল, নির্দেশিত বিষয় ও ভাবসংগতি বিচার",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Cloze provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-015-SC11",
+      "topicId": "SUB_ENG_LANG-015",
+      "en": "Reading Comprehension: overview and key examples",
+      "bn": "পড়া বোঝা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "English language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-005-SC09",
+      "topicId": "SUB_BENG_LANG-005",
+      "en": "Bengali grammatical suffixes: overview and key examples",
+      "bn": "প্রত্যয়: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-008-SC09",
+      "topicId": "SUB_BENG_LANG-008",
+      "en": "Transformation of parts of speech: overview and key examples",
+      "bn": "পদ পরিবর্তন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-009-SC09",
+      "topicId": "SUB_BENG_LANG-009",
+      "en": "Change of grammatical voice: overview and key examples",
+      "bn": "বাচ্য পরিবর্তন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-010-SC09",
+      "topicId": "SUB_BENG_LANG-010",
+      "en": "Transformation of direct and indirect speech: overview and key examples",
+      "bn": "উক্তি পরিবর্তন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-011-SC09",
+      "topicId": "SUB_BENG_LANG-011",
+      "en": "Change of sentence: overview and key examples",
+      "bn": "বাক্য পরিবর্তন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-013-SC09",
+      "topicId": "SUB_BENG_LANG-013",
+      "en": "Express in one word: overview and key examples",
+      "bn": "এক কথায় প্রকাশ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-015-SC09",
+      "topicId": "SUB_BENG_LANG-015",
+      "en": "Bengali error correction: identify and correct spelling and sentence usage errors in context",
+      "bn": "বাংলা অশুদ্ধি সংশোধন: প্রসঙ্গ অনুযায়ী বানান ও বাক্যপ্রয়োগের ভুল শনাক্ত ও সংশোধন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-018-SC09",
+      "topicId": "SUB_BENG_LANG-018",
+      "en": "Bengali saramarm: identify central meaning and express the essence of a passage concisely",
+      "bn": "সারমর্ম: অনুচ্ছেদের মূল ভাব শনাক্ত করে সংক্ষেপে প্রকাশ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-003-SC09",
+      "topicId": "SUB_GK_STATIC_CA-003",
+      "en": "Books: overview and key examples",
+      "bn": "বই: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-003-SC10",
+      "topicId": "SUB_GK_STATIC_CA-003",
+      "en": "Authors: overview and key examples",
+      "bn": "লেখক: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC09",
+      "topicId": "SUB_GK_STATIC_CA-004",
+      "en": "Nobel: core concepts, main features and examples",
+      "bn": "নোবেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC10",
+      "topicId": "SUB_GK_STATIC_CA-004",
+      "en": "Bharat Ratna: core concepts, main features and examples",
+      "bn": "ভারতরত্ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-004-SC11",
+      "topicId": "SUB_GK_STATIC_CA-004",
+      "en": "Sahitya Akademi: core concepts, main features and examples",
+      "bn": "সাহিত্য একাডেমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-005-SC09",
+      "topicId": "SUB_GK_STATIC_CA-005",
+      "en": "Trophies: core concepts, main features and examples",
+      "bn": "ট্রফি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-006-SC09",
+      "topicId": "SUB_GK_STATIC_CA-006",
+      "en": "Important Days: overview and key examples",
+      "bn": "গুরুত্বপূর্ণ দিন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-007-SC09",
+      "topicId": "SUB_GK_STATIC_CA-007",
+      "en": "International Organizations: core concepts, main features and examples",
+      "bn": "আন্তর্জাতিক সংস্থা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-008-SC09",
+      "topicId": "SUB_GK_STATIC_CA-008",
+      "en": "First in India: core concepts, main features and examples",
+      "bn": "ভারতে প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-008-SC10",
+      "topicId": "SUB_GK_STATIC_CA-008",
+      "en": "First in Bengal: core concepts, main features and examples",
+      "bn": "বাংলায় প্রথম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-001-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-001",
+      "en": "Indus Valley civilisation: urban planning, drainage, crafts and evidence from archaeological sites",
+      "bn": "সিন্ধু উপত্যকা সভ্যতা: নগর পরিকল্পনা, নিকাশি, কারুশিল্প ও প্রত্নস্থলের সাক্ষ্য",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-002-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-002",
+      "en": "Vedic age: comparing early and later Vedic society and textual sources",
+      "bn": "বৈদিক যুগ: প্রাচীন ও পরবর্তী বৈদিক সমাজ ও পাঠ্য উৎসের তুলনা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-005-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-005",
+      "en": "Delhi Sultanate: overview and key examples",
+      "bn": "দিল্লি সালতানাত: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-007",
+      "en": "Europeans: core concepts, main features and examples",
+      "bn": "ইউরোপীয়রা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC10",
+      "topicId": "SUB_HIST_INDIA_WB-007",
+      "en": "Governor General: core concepts, main features and examples",
+      "bn": "গভর্নর জেনারেল: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-007-SC11",
+      "topicId": "SUB_HIST_INDIA_WB-007",
+      "en": "Viceroy: core concepts, main features and examples",
+      "bn": "ভাইসরয়: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-008-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-008",
+      "en": "Revolt of 1857: overview and key examples",
+      "bn": "1857 সালের বিদ্রোহ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-009-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-009",
+      "en": "Raja Ram Mohan Roy: social reform, public debate and the Brahmo Sabha",
+      "bn": "রাজা রামমোহন রায়: সমাজসংস্কার, জনবিতর্ক ও ব্রাহ্মসভার ভূমিকা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-010-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-010",
+      "en": "Indian National Congress: overview and key examples",
+      "bn": "ভারতীয় জাতীয় কংগ্রেস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-011-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-011",
+      "en": "Partition of Bengal: overview and key examples",
+      "bn": "বঙ্গভঙ্গ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-013-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-013",
+      "en": "Indian National Army: organisation, role of Subhas Chandra Bose and the historical context of the INA trials",
+      "bn": "আজাদ হিন্দ ফৌজ: সংগঠন, সুভাষচন্দ্র বসুর ভূমিকা ও আইএনএ বিচারের ঐতিহাসিক প্রেক্ষাপট",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-014-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-014",
+      "en": "Anushilan Samiti: core concepts, main features and examples",
+      "bn": "অনুশীলন সমিতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-014-SC10",
+      "topicId": "SUB_HIST_INDIA_WB-014",
+      "en": "Surya Sen: core concepts, main features and examples",
+      "bn": "সূর্য সেন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-001",
+      "en": "Physiography of India: major landform regions and their characteristic features",
+      "bn": "ভারতের প্রাকৃতিক ভূপ্রকৃতি: প্রধান ভূরূপ অঞ্চল ও তাদের বৈশিষ্ট্য",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC10",
+      "topicId": "SUB_GEO_INDIA_WB-001",
+      "en": "Geomorphology: landforms shaped by weathering, erosion and deposition",
+      "bn": "ভূ-আকৃতিবিদ্যা: আবহবিকার, ক্ষয় ও সঞ্চয়ের ফলে গঠিত ভূরূপ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC11",
+      "topicId": "SUB_GEO_INDIA_WB-001",
+      "en": "solar system: core concepts, main features and examples",
+      "bn": "সৌরজগত: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC12",
+      "topicId": "SUB_GEO_INDIA_WB-001",
+      "en": "latitude: core concepts, main features and examples",
+      "bn": "অক্ষাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-001-SC13",
+      "topicId": "SUB_GEO_INDIA_WB-001",
+      "en": "longitude: core concepts, main features and examples",
+      "bn": "দ্রাঘিমাংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-002-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-002",
+      "en": "West Bengal neighbouring states: identify bordering Indian states on a map",
+      "bn": "পশ্চিমবঙ্গের প্রতিবেশী রাজ্যসমূহ: মানচিত্রে সীমান্তবর্তী ভারতীয় রাজ্য চিহ্নিতকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-003-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-003",
+      "en": "River systems: drainage basins, tributaries, confluences and river courses",
+      "bn": "নদী ব্যবস্থা: অববাহিকা, উপনদী, সঙ্গম ও নদীর গতিপথ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-004-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-004",
+      "en": "Tidal rivers: identify the influence of tides on flow and estuarine channels",
+      "bn": "জোয়ার-ভাটাপ্রভাবিত নদী: প্রবাহ ও মোহনার জলপথে জোয়ার-ভাটার প্রভাব শনাক্তকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-005-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-005",
+      "en": "Atmosphere: basic layers, weather variables and their relationship to climate",
+      "bn": "বায়ুমণ্ডল: প্রধান স্তর, আবহাওয়ার উপাদান ও জলবায়ুর সঙ্গে তাদের সম্পর্ক",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-006-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-006",
+      "en": "West Bengal soils: distribution, characteristics and relationship with land use",
+      "bn": "পশ্চিমবঙ্গের মৃত্তিকা: বণ্টন, বৈশিষ্ট্য ও ভূমি ব্যবহারের সম্পর্ক",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-006-SC10",
+      "topicId": "SUB_GEO_INDIA_WB-006",
+      "en": "West Bengal soil: overview and key examples",
+      "bn": "পশ্চিমবঙ্গের মাটি: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-008-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-008",
+      "en": "West Bengal wildlife sanctuaries: core concepts, main features and examples",
+      "bn": "পশ্চিমবঙ্গের বন্যপ্রাণী অভয়ারণ্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-008-SC10",
+      "topicId": "SUB_GEO_INDIA_WB-008",
+      "en": "West Bengal national parks: core concepts, main features and examples",
+      "bn": "পশ্চিমবঙ্গের জাতীয় উদ্যান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-009-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-009",
+      "en": "West Bengal agriculture: crop patterns, seasons and geographic influences",
+      "bn": "পশ্চিমবঙ্গের কৃষি: ফসলের ধরন, ঋতু ও ভৌগোলিক প্রভাব",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-009-SC10",
+      "topicId": "SUB_GEO_INDIA_WB-009",
+      "en": "West Bengal irrigation: irrigation sources, methods and regional importance",
+      "bn": "পশ্চিমবঙ্গের সেচ: সেচের উৎস, পদ্ধতি ও আঞ্চলিক গুরুত্ব",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-010-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-010",
+      "en": "West Bengal minerals: major mineral resources and their geographic distribution",
+      "bn": "পশ্চিমবঙ্গের খনিজ: প্রধান খনিজ সম্পদ ও ভৌগোলিক বণ্টন",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-011-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-011",
+      "en": "West Bengal power resources: thermal, hydropower and renewable energy sources",
+      "bn": "পশ্চিমবঙ্গের বিদ্যুৎ ও শক্তি সম্পদ: তাপবিদ্যুৎ, জলবিদ্যুৎ ও পুনর্নবীকরণযোগ্য শক্তির উৎস",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-012-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-012",
+      "en": "West Bengal industries: industrial location, inputs and regional transport connections",
+      "bn": "পশ্চিমবঙ্গের শিল্প: শিল্পের অবস্থান, উপকরণ ও আঞ্চলিক পরিবহণ সংযোগ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-013-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-013",
+      "en": "Census 2011: interpret population, literacy and demographic measures using the 2011 reference period",
+      "bn": "২০১১ সালের জনগণনা: ২০১১ সালের তথ্যের ভিত্তিতে জনসংখ্যা, সাক্ষরতা ও জনমিতিক সূচকের ব্যাখ্যা",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-014-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-014",
+      "en": "West Bengal districts: district location and relationship with administrative headquarters; verify current administrative changes",
+      "bn": "পশ্চিমবঙ্গের জেলাসমূহ: জেলার অবস্থান ও সদর দপ্তরের সম্পর্ক; বর্তমান প্রশাসনিক পরিবর্তন যাচাই",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC09",
+      "topicId": "SUB_POLITY_CONST-001",
+      "en": "Citizenship: constitutional provisions and the distinction between citizenship and residence",
+      "bn": "নাগরিকত্ব: সাংবিধানিক বিধান এবং নাগরিকত্ব ও বসবাসের পার্থক্য",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC10",
+      "topicId": "SUB_POLITY_CONST-001",
+      "en": "Articles: core concepts, main features and examples",
+      "bn": "সংবিধানের অনুচ্ছেদসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-001-SC11",
+      "topicId": "SUB_POLITY_CONST-001",
+      "en": "Schedules: core concepts, main features and examples",
+      "bn": "সংবিধানের তফসিলসমূহ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-003-SC09",
+      "topicId": "SUB_POLITY_CONST-003",
+      "en": "Fundamental Rights: overview and key examples",
+      "bn": "মৌলিক অধিকার: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-004-SC09",
+      "topicId": "SUB_POLITY_CONST-004",
+      "en": "Fundamental Duties: overview and key examples",
+      "bn": "মৌলিক কর্তব্য: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-006-SC09",
+      "topicId": "SUB_POLITY_CONST-006",
+      "en": "Vice President: election, constitutional office and role as ex officio chairperson of the Rajya Sabha",
+      "bn": "উপরাষ্ট্রপতি: নির্বাচন, সাংবিধানিক পদ ও রাজ্যসভার পদাধিকারবলে সভাপতির ভূমিকা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-006-SC10",
+      "topicId": "SUB_POLITY_CONST-006",
+      "en": "Prime Minister: leadership of the Union Council of Ministers and collective responsibility",
+      "bn": "প্রধানমন্ত্রী: কেন্দ্রীয় মন্ত্রিপরিষদের নেতৃত্ব ও যৌথ দায়বদ্ধতা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-006-SC11",
+      "topicId": "SUB_POLITY_CONST-006",
+      "en": "Chief Minister: core concepts, main features and examples",
+      "bn": "মুখ্যমন্ত্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-008-SC09",
+      "topicId": "SUB_POLITY_CONST-008",
+      "en": "State Legislature: overview and key examples",
+      "bn": "রাজ্য আইনসভা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-010-SC09",
+      "topicId": "SUB_POLITY_CONST-010",
+      "en": "Calcutta High Court: constitutional position, jurisdiction and distinction from subordinate courts",
+      "bn": "কলকাতা হাইকোর্ট: সাংবিধানিক অবস্থান, বিচারাধীন ক্ষেত্র ও অধস্তন আদালত থেকে পার্থক্য",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-011-SC09",
+      "topicId": "SUB_POLITY_CONST-011",
+      "en": "73rd constitutional amendment: framework for panchayats, local elections and reserved representation",
+      "bn": "৭৩তম সংবিধান সংশোধন: পঞ্চায়েত, স্থানীয় নির্বাচন ও সংরক্ষিত প্রতিনিধিত্বের কাঠামো",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-011-SC10",
+      "topicId": "SUB_POLITY_CONST-011",
+      "en": "73rd Amendment: overview and key examples",
+      "bn": "সংবিধানের ৭৩তম সংশোধনী: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-012-SC09",
+      "topicId": "SUB_POLITY_CONST-012",
+      "en": "74th constitutional amendment: framework for municipalities, urban local bodies and elections",
+      "bn": "৭৪তম সংবিধান সংশোধন: পৌরসভা, নগর স্থানীয় সংস্থা ও নির্বাচনের কাঠামো",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-012-SC10",
+      "topicId": "SUB_POLITY_CONST-012",
+      "en": "74th Amendment: overview and key examples",
+      "bn": "সংবিধানের ৭৪তম সংশোধনী: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-014-SC09",
+      "topicId": "SUB_POLITY_CONST-014",
+      "en": "UPSC: core concepts, main features and examples",
+      "bn": "UPSC: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_POLITY_CONST-014-SC10",
+      "topicId": "SUB_POLITY_CONST-014",
+      "en": "WBPSC: core concepts, main features and examples",
+      "bn": "ডব্লিউবিপিএসসি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-001-SC09",
+      "topicId": "SUB_ECON_PLANNING-001",
+      "en": "Gross national product: distinguish domestic output from national output and factor income from abroad",
+      "bn": "মোট জাতীয় উৎপাদন: দেশীয় ও জাতীয় উৎপাদনের পার্থক্য এবং বিদেশ থেকে উপাদান আয়ের ভূমিকা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-001-SC10",
+      "topicId": "SUB_ECON_PLANNING-001",
+      "en": "GNP: overview and key examples",
+      "bn": "মোট জাতীয় উৎপাদন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-004-SC09",
+      "topicId": "SUB_ECON_PLANNING-004",
+      "en": "Five Year Plans: overview and key examples",
+      "bn": "পঞ্চবার্ষিক পরিকল্পনা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-005-SC09",
+      "topicId": "SUB_ECON_PLANNING-005",
+      "en": "Reserve Bank of India: central banking functions, currency and monetary-policy roles",
+      "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: কেন্দ্রীয় ব্যাঙ্কিং, মুদ্রা ও মুদ্রানীতির ভূমিকা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-005-SC10",
+      "topicId": "SUB_ECON_PLANNING-005",
+      "en": "RBI: overview and key examples",
+      "bn": "ভারতীয় রিজার্ভ ব্যাঙ্ক: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-001-SC09",
+      "topicId": "SUB_SCI_EVS-001",
+      "en": "Measurements: selecting instruments, units, precision and reporting measurement uncertainty",
+      "bn": "পরিমাপ: উপযুক্ত যন্ত্র ও একক নির্বাচন, সূক্ষ্মতা এবং পরিমাপের অনিশ্চয়তা প্রকাশ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-003-SC09",
+      "topicId": "SUB_SCI_EVS-003",
+      "en": "Laws of motion: inertia, force and acceleration, and action-reaction pairs",
+      "bn": "গতিসূত্র: জড়তা, বল ও ত্বরণের সম্পর্ক এবং ক্রিয়া-প্রতিক্রিয়া বলের যুগল",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-003-SC10",
+      "topicId": "SUB_SCI_EVS-003",
+      "en": "Gravitation: attraction between masses and the distinction between mass and weight",
+      "bn": "মহাকর্ষ: ভরের মধ্যে আকর্ষণ এবং ভর ও ওজনের পার্থক্য",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-005-SC09",
+      "topicId": "SUB_SCI_EVS-005",
+      "en": "Optics: core concepts, main features and examples",
+      "bn": "অপটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-007-SC09",
+      "topicId": "SUB_SCI_EVS-007",
+      "en": "Magnetism: core concepts, main features and examples",
+      "bn": "চুম্বকত্ব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-007-SC10",
+      "topicId": "SUB_SCI_EVS-007",
+      "en": "Electricity: overview and key examples",
+      "bn": "বিদ্যুৎ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC09",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Properties of Matter: core concepts, main features and examples",
+      "bn": "পদার্থের বৈশিষ্ট্য: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC10",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Thermodynamics: core concepts, main features and examples",
+      "bn": "তাপগতিবিদ্যা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Advanced science provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC11",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Carbon: core concepts, main features and examples",
+      "bn": "কার্বন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC12",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Organic Chemistry: core concepts, main features and examples",
+      "bn": "জৈব রসায়ন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Advanced science provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC13",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Soaps: core concepts, main features and examples",
+      "bn": "সাবান: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC14",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Polymers: core concepts, main features and examples",
+      "bn": "পলিমার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC15",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Fuels: core concepts, main features and examples",
+      "bn": "জ্বালানী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-008-SC16",
+      "topicId": "SUB_SCI_EVS-008",
+      "en": "Fertilizers: core concepts, main features and examples",
+      "bn": "সার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-009-SC09",
+      "topicId": "SUB_SCI_EVS-009",
+      "en": "Periodic table: arrangement by atomic number, groups, periods and broad trends",
+      "bn": "পর্যায় সারণি: পারমাণবিক সংখ্যা অনুযায়ী বিন্যাস, গোষ্ঠী, পর্যায় ও সাধারণ প্রবণতা",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-009-SC10",
+      "topicId": "SUB_SCI_EVS-009",
+      "en": "Chemical bonding: electron transfer and sharing in ionic and covalent bonds",
+      "bn": "রাসায়নিক বন্ধন: আয়নিক ও সমযোজী বন্ধনে ইলেকট্রনের স্থানান্তর ও ভাগাভাগি",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-009-SC11",
+      "topicId": "SUB_SCI_EVS-009",
+      "en": "Atomic Structure: overview and key examples",
+      "bn": "পারমাণবিক গঠন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-010-SC09",
+      "topicId": "SUB_SCI_EVS-010",
+      "en": "Chemical Reactions: core concepts, main features and examples",
+      "bn": "রাসায়নিক বিক্রিয়া: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-011-SC09",
+      "topicId": "SUB_SCI_EVS-011",
+      "en": "Non Metals: core concepts, main features and examples",
+      "bn": "অ ধাতু: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-012-SC09",
+      "topicId": "SUB_SCI_EVS-012",
+      "en": "Cell biology: cell membrane, nucleus and organelles and their basic functions",
+      "bn": "কোষজীববিদ্যা: কোষঝিল্লি, নিউক্লিয়াস ও অঙ্গাণু এবং তাদের মৌলিক কাজ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-012-SC10",
+      "topicId": "SUB_SCI_EVS-012",
+      "en": "Genetics: core concepts, main features and examples",
+      "bn": "জেনেটিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Advanced science provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-012-SC11",
+      "topicId": "SUB_SCI_EVS-012",
+      "en": "Evolution: core concepts, main features and examples",
+      "bn": "বিবর্তন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-015-SC09",
+      "topicId": "SUB_SCI_EVS-015",
+      "en": "Deficiency Diseases: core concepts, main features and examples",
+      "bn": "অভাবজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC09",
+      "topicId": "SUB_SCI_EVS-016",
+      "en": "Viral Diseases: core concepts, main features and examples",
+      "bn": "ভাইরাল রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC10",
+      "topicId": "SUB_SCI_EVS-016",
+      "en": "Bacterial Diseases: core concepts, main features and examples",
+      "bn": "ব্যাকটেরিয়াজনিত রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-016-SC11",
+      "topicId": "SUB_SCI_EVS-016",
+      "en": "Protozoan Diseases: core concepts, main features and examples",
+      "bn": "প্রোটোজোয়ান রোগ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-017-SC09",
+      "topicId": "SUB_SCI_EVS-017",
+      "en": "Plant Kingdom: core concepts, main features and examples",
+      "bn": "উদ্ভিদ জগৎ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-017-SC10",
+      "topicId": "SUB_SCI_EVS-017",
+      "en": "Plant Physiology: overview and key examples",
+      "bn": "উদ্ভিদ দেহতত্ত্ব: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC09",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Ecosystems: interactions among organisms and physical environment, food chains and energy flow",
+      "bn": "বাস্তুতন্ত্র: জীব ও ভৌত পরিবেশের পারস্পরিক সম্পর্ক, খাদ্যশৃঙ্খল ও শক্তির প্রবাহ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC10",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Pollution: core concepts, main features and examples",
+      "bn": "দূষণ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC11",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Environmental Laws: core concepts, main features and examples",
+      "bn": "পরিবেশগত আইন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC12",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Chipko: core concepts, main features and examples",
+      "bn": "চিপকো: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC13",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Narmada Bachao: core concepts, main features and examples",
+      "bn": "নর্মদা বাঁচাও: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC14",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Silent Valley: core concepts, main features and examples",
+      "bn": "সাইলেন্ট ভ্যালি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC15",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "Ramsar: core concepts, main features and examples",
+      "bn": "রামসার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-018-SC16",
+      "topicId": "SUB_SCI_EVS-018",
+      "en": "East Kolkata Wetlands: core concepts, main features and examples",
+      "bn": "পূর্ব কলকাতা জলাভূমি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-020-SC09",
+      "topicId": "SUB_SCI_EVS-020",
+      "en": "Climate Change: overview and key examples",
+      "bn": "জলবায়ু পরিবর্তন: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Everyday science provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-001-SC09",
+      "topicId": "SUB_COMP_IT-001",
+      "en": "Computer generations: compare major hardware technologies and representative features",
+      "bn": "কম্পিউটারের প্রজন্ম: প্রধান হার্ডওয়্যার প্রযুক্তি ও বৈশিষ্ট্যের তুলনা",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-001-SC10",
+      "topicId": "SUB_COMP_IT-001",
+      "en": "Full Forms: core concepts, main features and examples",
+      "bn": "সংক্ষিপ্ত রূপের পূর্ণরূপ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-001-SC11",
+      "topicId": "SUB_COMP_IT-001",
+      "en": "Computer Architecture: overview and key examples",
+      "bn": "কম্পিউটার আর্কিটেকচার: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-004-SC09",
+      "topicId": "SUB_COMP_IT-004",
+      "en": "Windows operating system: files, folders, user accounts and basic settings",
+      "bn": "উইন্ডোজ অপারেটিং সিস্টেম: ফাইল, ফোল্ডার, ব্যবহারকারী অ্যাকাউন্ট ও মৌলিক সেটিংস",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-004-SC10",
+      "topicId": "SUB_COMP_IT-004",
+      "en": "Linux operating system: files, permissions and basic graphical or command-line navigation",
+      "bn": "লিনাক্স অপারেটিং সিস্টেম: ফাইল, অনুমতি এবং গ্রাফিক্যাল বা কমান্ড-লাইন নেভিগেশনের ভিত্তি",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-006-SC09",
+      "topicId": "SUB_COMP_IT-006",
+      "en": "Excel formulas: cell references, arithmetic expressions and functions such as SUM and AVERAGE",
+      "bn": "এক্সেল সূত্র: সেল রেফারেন্স, গাণিতিক রাশি এবং SUM ও AVERAGE-এর মতো ফাংশন",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-008-SC09",
+      "topicId": "SUB_COMP_IT-008",
+      "en": "Internet: overview and key examples",
+      "bn": "ইন্টারনেট: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-009-SC09",
+      "topicId": "SUB_COMP_IT-009",
+      "en": "Networking: overview and key examples",
+      "bn": "নেটওয়ার্কিং: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-010-SC09",
+      "topicId": "SUB_COMP_IT-010",
+      "en": "Cyber Security: overview and key examples",
+      "bn": "সাইবার নিরাপত্তা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-011-SC09",
+      "topicId": "SUB_COMP_IT-011",
+      "en": "DBMS: tables, records, fields, keys and basic retrieval of stored data",
+      "bn": "ডেটাবেস ম্যানেজমেন্ট সিস্টেম: টেবিল, রেকর্ড, ক্ষেত্র, কী ও সংরক্ষিত তথ্যের মৌলিক অনুসন্ধান",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC09",
+      "topicId": "SUB_CDP_PEDAGOGY-006",
+      "en": "Child Centered: core concepts, main features and examples",
+      "bn": "শিশু কেন্দ্রিক: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC10",
+      "topicId": "SUB_CDP_PEDAGOGY-006",
+      "en": "Progressive Education: core concepts, main features and examples",
+      "bn": "প্রগতিশীল শিক্ষা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC11",
+      "topicId": "SUB_CDP_PEDAGOGY-006",
+      "en": "Gardner: core concepts, main features and examples",
+      "bn": "গার্ডনার: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-006-SC12",
+      "topicId": "SUB_CDP_PEDAGOGY-006",
+      "en": "Multiple Intelligence: core concepts, main features and examples",
+      "bn": "একাধিক বুদ্ধিমত্তা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-007-SC09",
+      "topicId": "SUB_CDP_PEDAGOGY-007",
+      "en": "CCE: core concepts, main features and examples",
+      "bn": "সিসিই: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-008-SC09",
+      "topicId": "SUB_CDP_PEDAGOGY-008",
+      "en": "Bengali Pedagogy: core concepts, main features and examples",
+      "bn": "বাংলা ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-008-SC10",
+      "topicId": "SUB_CDP_PEDAGOGY-008",
+      "en": "English Pedagogy: core concepts, main features and examples",
+      "bn": "ইংরেজি ভাষা শিক্ষণ-পদ্ধতি: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-010-SC09",
+      "topicId": "SUB_CDP_PEDAGOGY-010",
+      "en": "Environmental studies pedagogy: observation, local surroundings and activity-based learning",
+      "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: পর্যবেক্ষণ, স্থানীয় পরিবেশ ও কার্যকলাপভিত্তিক শিখন",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-010-SC10",
+      "topicId": "SUB_CDP_PEDAGOGY-010",
+      "en": "EVS Pedagogy: overview and key examples",
+      "bn": "পরিবেশবিদ্যা শিক্ষণ-পদ্ধতি: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-001-SC09",
+      "topicId": "SUB_LAW_POLICE_CRIME-001",
+      "en": "Legal Awareness: core concepts, main features and examples",
+      "bn": "আইনি সচেতনতা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Legal/policing topic provisional HS tier; official application unverified",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-010-SC09",
+      "topicId": "SUB_LAW_POLICE_CRIME-010",
+      "en": "Cybercrime awareness: phishing, identity misuse, evidence preservation and reporting through appropriate channels",
+      "bn": "সাইবার অপরাধ সচেতনতা: ফিশিং, পরিচয়ের অপব্যবহার, প্রমাণ সংরক্ষণ ও উপযুক্ত মাধ্যমে অভিযোগ জানানো",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Legal/policing topic provisional HS tier; official application unverified",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-010-SC10",
+      "topicId": "SUB_LAW_POLICE_CRIME-010",
+      "en": "Cyber Crime: overview and key examples",
+      "bn": "সাইবার অপরাধ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Legal/policing topic provisional HS tier; official application unverified",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HEALTH_NURSING_ICDS-003-SC09",
+      "topicId": "SUB_HEALTH_NURSING_ICDS-003",
+      "en": "Maternal Health: overview and key examples",
+      "bn": "মাতৃস্বাস্থ্য: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Health/pedagogy provisional HS tier; specialist review required",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HEALTH_NURSING_ICDS-005-SC09",
+      "topicId": "SUB_HEALTH_NURSING_ICDS-005",
+      "en": "Immunization Schedule: core concepts, main features and examples",
+      "bn": "টিকাদানের সময়সূচী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Health/pedagogy provisional HS tier; specialist review required",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC09",
+      "topicId": "SUB_ENG_LANG-020",
+      "en": "Formal Report Writing: overview and key examples",
+      "bn": "আনুষ্ঠানিক প্রতিবেদন লেখা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Descriptive composition provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC10",
+      "topicId": "SUB_ENG_LANG-020",
+      "en": "Precis Writing: overview and key examples",
+      "bn": "সারসংক্ষেপ রচনা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Descriptive composition provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC11",
+      "topicId": "SUB_ENG_LANG-020",
+      "en": "Letter Writing: overview and key examples",
+      "bn": "চিঠি লেখা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Descriptive composition provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ENG_LANG-020-SC12",
+      "topicId": "SUB_ENG_LANG-020",
+      "en": "Application Writing: overview and key examples",
+      "bn": "আবেদনপত্র লেখা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Descriptive composition provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-020-SC09",
+      "topicId": "SUB_BENG_LANG-020",
+      "en": "Bengali translation: overview and key examples",
+      "bn": "বঙ্গানুবাদ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_CDP_PEDAGOGY-011-SC09",
+      "topicId": "SUB_CDP_PEDAGOGY-011",
+      "en": "Child Development: overview and key examples",
+      "bn": "শিশু বিকাশ: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Pedagogy, provisional HS editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC09",
+      "topicId": "SUB_LAW_POLICE_CRIME-011",
+      "en": "Civic Sense: core concepts, main features and examples",
+      "bn": "সিভিক সেন্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Civic basics provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_LAW_POLICE_CRIME-011-SC10",
+      "topicId": "SUB_LAW_POLICE_CRIME-011",
+      "en": "Policing Awareness: overview and key examples",
+      "bn": "পুলিশিং সচেতনতা: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Legal/policing topic provisional HS tier; official application unverified",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC09",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Direct inequalities: order relations, chaining and definite conclusions",
+      "bn": "প্রত্যক্ষ অসমতা: ক্রমসম্পর্ক, ধারাবাহিক যোগসূত্র ও নিশ্চিত সিদ্ধান্ত",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Inequalities provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC10",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Coded inequalities: decode comparison symbols and test conclusions",
+      "bn": "সাংকেতিক অসমতা: তুলনাচিহ্নের সংকেত ব্যাখ্যা করে সিদ্ধান্ত যাচাই",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Inequalities provisional Class X tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC11",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Mathematical operations: substitute coded operators before applying BODMAS",
+      "bn": "গাণিতিক ক্রিয়া: সাংকেতিক ক্রিয়াচিহ্ন প্রতিস্থাপন করে BODMAS অনুযায়ী হিসাব",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC12",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Interchanging operation signs or numbers and checking a resulting equation",
+      "bn": "গাণিতিক ক্রিয়াচিহ্ন বা সংখ্যা অদলবদল করে প্রাপ্ত সমীকরণ যাচাই",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC13",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Linear Sitting Arrangement: overview and key examples",
+      "bn": "সরলরেখায় বসার বিন্যাস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC14",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Circular Sitting Arrangement: overview and key examples",
+      "bn": "বৃত্তাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GI_REASONING-019-SC15",
+      "topicId": "SUB_GI_REASONING-019",
+      "en": "Square Sitting Arrangement: overview and key examples",
+      "bn": "বর্গাকারে বসার বিন্যাস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Reasoning provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC09",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "Tatsama vocabulary: identifying Bengali words borrowed with little change from Sanskrit",
+      "bn": "তৎসম শব্দ: সংস্কৃত থেকে প্রায় অপরিবর্তিত রূপে বাংলায় গৃহীত শব্দ শনাক্তকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC10",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "Tadbhava vocabulary: identifying Bengali words evolved from Sanskrit through intermediate forms",
+      "bn": "তদ্ভব শব্দ: মধ্যবর্তী রূপের মাধ্যমে সংস্কৃত থেকে বিবর্তিত বাংলা শব্দ শনাক্তকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC11",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "Deshi vocabulary: identifying Bengali words traced to indigenous non-Sanskrit sources",
+      "bn": "দেশি শব্দ: দেশীয় অ-সংস্কৃত উৎসজাত বাংলা শব্দ শনাক্তকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC12",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "Foreign loanwords: identifying Bengali words borrowed from other languages",
+      "bn": "বিদেশি শব্দ: অন্যান্য ভাষা থেকে বাংলায় গৃহীত শব্দ শনাক্তকরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC13",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "History of Bengali literature: overview and key examples",
+      "bn": "বাংলা সাহিত্যের ইতিহাস: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_BENG_LANG-022-SC14",
+      "topicId": "SUB_BENG_LANG-022",
+      "en": "Major authors of Bengali literature: overview and key examples",
+      "bn": "প্রধান লেখক: মূল ধারণা ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Bengali language provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GK_STATIC_CA-011-SC09",
+      "topicId": "SUB_GK_STATIC_CA-011",
+      "en": "Shikshashree: core concepts, main features and examples",
+      "bn": "শিক্ষাশ্রী: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "General awareness provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC09",
+      "topicId": "SUB_HIST_INDIA_WB-016",
+      "en": "Buddhism: core concepts, main features and examples",
+      "bn": "বৌদ্ধধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC10",
+      "topicId": "SUB_HIST_INDIA_WB-016",
+      "en": "Jainism: core concepts, main features and examples",
+      "bn": "জৈন ধর্ম: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC11",
+      "topicId": "SUB_HIST_INDIA_WB-016",
+      "en": "Chola: core concepts, main features and examples",
+      "bn": "চোল রাজবংশ: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC12",
+      "topicId": "SUB_HIST_INDIA_WB-016",
+      "en": "Vijayanagara: core concepts, main features and examples",
+      "bn": "বিজয়নগর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_HIST_INDIA_WB-016-SC13",
+      "topicId": "SUB_HIST_INDIA_WB-016",
+      "en": "Marathas: core concepts, main features and examples",
+      "bn": "মারাঠারা: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "History provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-016-SC09",
+      "topicId": "SUB_GEO_INDIA_WB-016",
+      "en": "West Bengal transport: core concepts, main features and examples",
+      "bn": "পশ্চিমবঙ্গ পরিবহন: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_GEO_INDIA_WB-016-SC10",
+      "topicId": "SUB_GEO_INDIA_WB-016",
+      "en": "West Bengal ports: core concepts, main features and examples",
+      "bn": "পশ্চিমবঙ্গের বন্দর: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_1_CLASS_VIII",
+      "basis": "Geography provisional foundation tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_ECON_PLANNING-015-SC09",
+      "topicId": "SUB_ECON_PLANNING-015",
+      "en": "Green Revolution: core concepts, main features and examples",
+      "bn": "সবুজ বিপ্লব: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Polity/economy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_SCI_EVS-022-SC09",
+      "topicId": "SUB_SCI_EVS-022",
+      "en": "Nuclear Physics: core concepts, main features and examples",
+      "bn": "নিউক্লিয়ার ফিজিক্স: মূল ধারণা, প্রধান বৈশিষ্ট্য ও উদাহরণ",
+      "proposedStartingTier": "LEVEL_3_CLASS_XII",
+      "basis": "Advanced science provisional HS tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    },
+    {
+      "subConceptId": "SUB_COMP_IT-013-SC09",
+      "topicId": "SUB_COMP_IT-013",
+      "en": "Shortcut keys: common keyboard shortcuts for editing, saving and navigation; application-specific differences",
+      "bn": "শর্টকাট কী: সম্পাদনা, সংরক্ষণ ও নেভিগেশনের সাধারণ কিবোর্ড শর্টকাট এবং অ্যাপভেদে পার্থক্য",
+      "proposedStartingTier": "LEVEL_2_CLASS_X",
+      "basis": "Computer literacy provisional Class X editorial tier",
+      "status": "EDITORIAL_RULE_PROPOSAL_REVIEW_REQUIRED",
+      "officialVerified": false,
+      "independentReview": false
+    }
+  ]
+}

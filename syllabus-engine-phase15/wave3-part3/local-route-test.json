@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "scope": "260 candidate static HTML paths on local Python server; not live or client routing",
+  "routes": 260,
+  "failed": [],
+  "note": "Initial title assertions did not HTML-decode ampersands; retry decoded HTML and UTF-8."
+}

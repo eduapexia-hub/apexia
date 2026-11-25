@@ -1,0 +1,807 @@
+{
+  "scope": "Rendered static HTML text comparison only; script behavior, offline parity and source content not proven",
+  "production": "031dd75c-e4d4-4bc6-971f-f6989935cc4a",
+  "preview": "f4827a66-48f5-4429-956e-376b76408806",
+  "counts": {
+    "same": 28,
+    "different": 929,
+    "error": 0
+  },
+  "commonPlus41LengthChanges": 841,
+  "otherChanges": [
+    {
+      "path": "/learn/reasoning.html",
+      "productionTextSha256": "cca090e9902509b0d2ef2f525cd5023bd25e491249f26e3d02f2e57565f64317",
+      "previewTextSha256": "fb0ef47d7669f6d1f8b4c5f6d067b1913e8ffeb0c9e9733eaf333a243b51cb58",
+      "productionLength": 11652,
+      "previewLength": 11765,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← All Subjects 🧩 Reasoning Puzzles that become marks, step by step · 29 chapters 🧭 Preparing for one specifi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← All Subjects 🧩 Reasoning Puzzles that become marks, step by step "
+    },
+    {
+      "path": "/learn/reasoning/number-series/number-series-basics.html",
+      "productionTextSha256": "c0600bca9fcfc984598be0e3662b83b19f743b761390c8bcf99ddcec8b563b47",
+      "previewTextSha256": "c915db72da13620e2276ff9a751dc6ec04ec3646ff461f124abfd137758c0ddc",
+      "productionLength": 2682,
+      "previewLength": 2737,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · Number Series ⏱ 10 minutes 🎁 FREE Lesson 📝 10 Practice Questions Number Series — Crack the Pat",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · Number Series ⏱ 10 minutes 🎁 FREE Lesson 📝 10 Practic"
+    },
+    {
+      "path": "/learn/reasoning/rx-alpha-series/letter-number-pairs-a1-c3-f6-r1.html",
+      "productionTextSha256": "ac3862291fd8ba51a56c12687668a3c2bceab621cdc16fa70451f91815f0604d",
+      "previewTextSha256": "eff8519880518b8f8534b49e401f06df15a41cd1d783a0079735d0fa38093b79",
+      "productionLength": 3091,
+      "previewLength": 6134,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-alpha-series/series-completion-find-the-blank-in-the-middle-r3.html",
+      "productionTextSha256": "aa700c765cafc92e8a02c7357285a2176a9f5c33a1000de63f0e24b22e7827e1",
+      "previewTextSha256": "7b258107b7d886429196c477ee986c7e2255a2fbec5b9e06e96b4cb380bb09ae",
+      "productionLength": 3146,
+      "previewLength": 6208,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-alpha-series/symbol-letter-number-mixed-series-r2.html",
+      "productionTextSha256": "fad2ec8c97970bfeb87dcd3fbd69727cad5fea756d69fe735214f714144218f7",
+      "previewTextSha256": "a012f1d996f94908d1d6cd0fe49bffcb2d744dd1ac0841b0170b3d524100bbb9",
+      "productionLength": 3058,
+      "previewLength": 6326,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-alpha-series/wrong-term-in-mixed-series-r4.html",
+      "productionTextSha256": "1f67ecd1ca2ce091f20acd619cd9d71e862842ab8911df11482247ffb718040e",
+      "previewTextSha256": "124e1780ce4b302e58c894f0d5e2dc211aab5e7e99c79bca31bdda09e2d20b1d",
+      "productionLength": 3120,
+      "previewLength": 6262,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧬 Alphanumeric & Symbol Series · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-analogy-class/number-letter-analogy-r2.html",
+      "productionTextSha256": "6e13048fbd4908eb353f4d54688cfa1d731d6dd4fc5def56404f537934531913",
+      "previewTextSha256": "2c983c638bc4f2e80012fb7abc90c2440b6c92ace1262ae3ad63a5e961919bef",
+      "productionLength": 3133,
+      "previewLength": 6152,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Adva"
+    },
+    {
+      "path": "/learn/reasoning/rx-analogy-class/odd-one-out-classification-discipline-r3.html",
+      "productionTextSha256": "ab4bdb02ec6c92b6adb5b59f4eefe834e2fa3754a719baafa89789274e68efe1",
+      "previewTextSha256": "70741a8fb4064caee8d352c36f0db0d9f37ea8ab61f7840975519072ce005520",
+      "productionLength": 3803,
+      "previewLength": 7517,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Adva"
+    },
+    {
+      "path": "/learn/reasoning/rx-analogy-class/word-analogy-relation-families-r1.html",
+      "productionTextSha256": "97bc51bc1eeca236460e7f3e8219c49fe5b43f3135fc506b7b8c4fbbacc43704",
+      "previewTextSha256": "2f31636144149c98509b14bdf9d3bdc81e4ce9ba0115df966e01eec869c3faa2",
+      "productionLength": 3940,
+      "previewLength": 7492,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔗 Analogy & Classification · Level 1–2 · Core to Adva"
+    },
+    {
+      "path": "/learn/reasoning/rx-arith-reason/age-logic-without-algebra-traps-r1.html",
+      "productionTextSha256": "faed36897787444e258e190ff9652b76782efa4d1bd4e66d1403a460de29022b",
+      "previewTextSha256": "26e5cd902adbdfb2dd95407f0bf8bd48501077efa2db96c046b0d8c43931ffa5",
+      "productionLength": 3772,
+      "previewLength": 7264,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-arith-reason/counting-people-objects-handshakes-r2.html",
+      "productionTextSha256": "d07c4aa3441c9d8e0a65852b4cbebb984fd76ca8a17256ed7600eb8b78591bfe",
+      "previewTextSha256": "416d774717cb1827b93537b4bcbd08288c7abee51de86d40743b804f0c3664a5",
+      "productionLength": 3715,
+      "previewLength": 7173,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-arith-reason/queue-class-position-logic-r3.html",
+      "productionTextSha256": "ffcfb07d170118fe1d286d0c23cfe39fd50b13dd390ea705b9c5a348706eef69",
+      "previewTextSha256": "d5b903ea8ecea5f6d31ea0483b44be2e6c4ff27b5a789c48e95d27b764822c90",
+      "productionLength": 3637,
+      "previewLength": 7129,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pr",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧮 Arithmetical & Age Reasoning · Level 1–2 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-direction/family-tree-method-symbols-generations-r1.html",
+      "productionTextSha256": "a5760e63ccdd68444459c983cad3561c28dbcb3da472bc4092acdaf1eb2c9726",
+      "previewTextSha256": "5bf6b77ec5fb37fcfd41e8d0bf45b553e5ba2a107ff39b5738f5cc872d7feb25",
+      "productionLength": 3786,
+      "previewLength": 7828,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-direction/pointing-photo-relationship-chains-r2.html",
+      "productionTextSha256": "e9f3c36c9cc0e1259f5ac33ee31450a9df4540b794bc34e321cd896fa96144eb",
+      "previewTextSha256": "51ebd835fa15467ed62ec21b739d0de90dc9172253f7abfac9b71e333d34c1a0",
+      "productionLength": 3965,
+      "previewLength": 8041,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html",
+      "productionTextSha256": "59bff5bca6ce7ab882e024a5b8ebd623d088506afde38ebac41b6116ae22ad0f",
+      "previewTextSha256": "5092aea6c2414cb1581d8f0aefa03d0675dca16ef8046d079ef4c1d3b13162db",
+      "productionLength": 3712,
+      "previewLength": 3749,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🧭 Blood Relations & Direction Sense · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-lab/coded-blood-relations-a-b-means-r1.html",
+      "productionTextSha256": "ddbd00c37c21d7202e4d832f75ffb0cea9ca2de93e94f2ef01c7573a32a90104",
+      "previewTextSha256": "642d70b855d88fbd58e2fe1796bf5b3ae4cfb6994cb70c12a3b0197609428d38",
+      "productionLength": 3424,
+      "previewLength": 6651,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-lab/family-puzzle-sets-multi-person-webs-r4.html",
+      "productionTextSha256": "ed5c71834eb25ab8d5c40068f116df629232ece5d7a47bee5bf3b21aa4c06c1c",
+      "previewTextSha256": "39ab71f661cc0d16fe2aa2228d219e12d4c09f5d38a8bca2cfdcc3c523995490",
+      "productionLength": 4638,
+      "previewLength": 7910,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-lab/generations-in-laws-bengali-relation-words-r2.html",
+      "productionTextSha256": "f27884e1d39c1eb4b2dc4709736525ceefe56ef55b7d7a705b6f07d4a8f37ae5",
+      "previewTextSha256": "2ba27b8cac92967feab8cfa0d474b0e444235594e7cfd202a6d1aeaa7cdf081c",
+      "productionLength": 4166,
+      "previewLength": 7565,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-blood-lab/pointing-photo-advanced-folds-r3.html",
+      "productionTextSha256": "3d0300d897109c6544e1ed8fb2a3105399895348fa0fc2a009c2b1e417050abe",
+      "previewTextSha256": "4fda97b4df86b3a0432cae01c0c047c3aa275cf526942027a6944a9656fd21e6",
+      "productionLength": 3814,
+      "previewLength": 7209,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Blood Relation Split Lab · Level 1–3 · Core to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-clock-calendar-r/clock-angles-meetings-mirror-time-r3.html",
+      "productionTextSha256": "e0fd8053e478529401c449a0a2af426ec20c0aeeaddb21705e6a41b99cd7f17d",
+      "previewTextSha256": "922897f2bc22a0f0f79e3c4707c3a3ae6b2c54a4dad68dc2aeff54bf573e8847",
+      "productionLength": 3678,
+      "previewLength": 6866,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to A"
+    },
+    {
+      "path": "/learn/reasoning/rx-clock-calendar-r/day-of-week-odd-days-method-r1.html",
+      "productionTextSha256": "03f284af2c49c2f4ea6c702be187019ceba6c4b052c68e1e67c9616d1f5017f0",
+      "previewTextSha256": "a1c432b09756dde70991d422877ac654b41b69e53c998384af5acf22db981aeb",
+      "productionLength": 3379,
+      "previewLength": 6624,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to A"
+    },
+    {
+      "path": "/learn/reasoning/rx-clock-calendar-r/leap-years-month-ends-date-intervals-r2.html",
+      "productionTextSha256": "fc65b4cf32b180d9416c92c05eb095b2fc360035edcd85248bac0114afced9a2",
+      "previewTextSha256": "55899a6bfc3037ce406b85de2a6239a8d2007116f3b265d891c288e30c53d360",
+      "productionLength": 3287,
+      "previewLength": 6540,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🗓️ Clock & Calendar Reasoning · Level 1–2 · Core to A"
+    },
+    {
+      "path": "/learn/reasoning/rx-coding-lab/letter-coding-by-word-structure-r2.html",
+      "productionTextSha256": "850bffd754e0d51f8f2db91d712393dcb56057541e0cf51be8def04fd59424cb",
+      "previewTextSha256": "98869a7206ae6b7b758d022335218d69ab7d7cc435c4cce542adcbc15db24a14",
+      "productionLength": 3427,
+      "previewLength": 6228,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Coding Split Lab — Every Micro-Code · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Coding Split Lab — Every Micro-Code · Level 2–3 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-coding-lab/position-arithmetic-codes-r1.html",
+      "productionTextSha256": "7cb1225def1a30db4f000892e0cabf1b9483cc6998c03a5d4b91e80a981089c6",
+      "previewTextSha256": "17d2098bc614221b6a8a7e9304504e99a0cd8fe1c759bc5eb237f63afc0b2912",
+      "productionLength": 3697,
+      "previewLength": 6277,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Coding Split Lab — Every Micro-Code · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Coding Split Lab — Every Micro-Code · Level 2–3 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-coding/condition-based-file-order-codes-r4.html",
+      "productionTextSha256": "fbc751853cb4d5a4b8b124f22a1852832bcace28db6a88a4db15c325d59d94dc",
+      "previewTextSha256": "616b51bf88911afb93969bc0ceeb48ce82213accd7a03c21dd4cf8faf527e8b6",
+      "productionLength": 3462,
+      "previewLength": 7425,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · C"
+    },
+    {
+      "path": "/learn/reasoning/rx-coding/letter-shift-codes-caesar-family-r1.html",
+      "productionTextSha256": "2d92577ea8d09c5bd6ab43a82203f283bd23e40387dc1c3a8aee58829e6736b3",
+      "previewTextSha256": "d67adf8c31c28c139d781c85f2f60598b708fc4e3b0de1efb4c55647bc6d900f",
+      "productionLength": 3455,
+      "previewLength": 6755,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · C"
+    },
+    {
+      "path": "/learn/reasoning/rx-coding/symbol-substitution-matrix-codes-r3.html",
+      "productionTextSha256": "b8eb58d99319bfe2dbf12f9aa02f3af85ebf351e80016775f1c4c3c3338d967c",
+      "previewTextSha256": "080dc11633e485d27de4cc41227fc4544cc41e1c8a7ac152c24e6dd163ebfd3f",
+      "productionLength": 3525,
+      "previewLength": 6655,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · C"
+    },
+    {
+      "path": "/learn/reasoning/rx-coding/word-number-sentence-codes-r2.html",
+      "productionTextSha256": "03ea6d8e418daf7bb9d2705148c9456423d6ab37558a4103a3fc9c89abce8778",
+      "previewTextSha256": "3c568a9a92807cc1ceff952cfa0106a84510dbe73f4b2fe5609dd51eac3483fc",
+      "productionLength": 4195,
+      "previewLength": 8056,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔐 Coding-Decoding — All Code Families · Level 1–2 · C"
+    },
+    {
+      "path": "/learn/reasoning/rx-critical-lab/drawing-inferences-what-must-be-true-r2.html",
+      "productionTextSha256": "8430e19ad0788d6695f5a7d1e897ff9125fbd2bfe039b5619a2b06af0a8f26e2",
+      "previewTextSha256": "f1125c52fc96c44f89ca107513b9e7a04ea1ddda71675d4bedd104147ba98305",
+      "productionLength": 3496,
+      "previewLength": 7441,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔍 Critical Reasoning Lab — Themes & Inferences · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FR",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔍 Critical Reasoning Lab — Themes & Inferences · Leve"
+    },
+    {
+      "path": "/learn/reasoning/rx-direction-lab/combined-distance-direction-sets-r4.html",
+      "productionTextSha256": "2e87cb2fac7290fe4254d96ee38ef622247efa29028179632863b176ff4d002e",
+      "previewTextSha256": "e7df1f31c160cae0e89d9f0e2311af576a93898fbe9a49184f6ff431b5791ba6",
+      "productionLength": 3472,
+      "previewLength": 6562,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Quest",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7"
+    },
+    {
+      "path": "/learn/reasoning/rx-direction-lab/shadow-sun-advanced-sets-r3.html",
+      "productionTextSha256": "4b5537465f5ad01cf03c89b6a5466dad77f86a0e0984cd6c1af0495629bb46b8",
+      "previewTextSha256": "147936deabffc455620d4a591d0dddc868490d1f378ed2cb538aedf6209304bc",
+      "productionLength": 3791,
+      "previewLength": 7168,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Quest",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7"
+    },
+    {
+      "path": "/learn/reasoning/rx-direction-lab/shortest-distance-pythagoras-in-disguise-r1.html",
+      "productionTextSha256": "0eb00d4601a4add6324e52ed1ec9c6f2822ed63827d8540f52ba9d58ef106e4b",
+      "previewTextSha256": "13e410e54297a565be685b38b8c5698b1dadd695916c82fd5be073e42b9c2a27",
+      "productionLength": 3561,
+      "previewLength": 6502,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Quest",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7"
+    },
+    {
+      "path": "/learn/reasoning/rx-direction-lab/turn-tracking-facing-after-many-turns-r2.html",
+      "productionTextSha256": "2904769b47a70d37f1094cf52a43aca101c21ee120098ab57097f3316ab2c5b6",
+      "previewTextSha256": "0cc39918a58a0c7f3121ec5b9a99d1b0a260cd0119e0bda0807850ad22b2e1f7",
+      "productionLength": 3543,
+      "previewLength": 6531,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Quest",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Direction Split Lab · Level 1–3 · Core to WBCS ⏱ 7"
+    },
+    {
+      "path": "/learn/reasoning/rx-inequalities/coded-symbols-families-r2.html",
+      "productionTextSha256": "aa01971aefe4a5a1fb5b51145e3cd3e44acc08892931d2af1578d7de7b430e6d",
+      "previewTextSha256": "d197b8fbe56be445409a994440f1dc8464416ffc920580f3bfc3be3c585ff5e8",
+      "productionLength": 4013,
+      "previewLength": 7196,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Que",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱"
+    },
+    {
+      "path": "/learn/reasoning/rx-inequalities/direct-symbol-inequalities-r1.html",
+      "productionTextSha256": "3411a699e5c51c2c1900ab85229627e6013a41316ff99d2ff16ba1b25aba41e7",
+      "previewTextSha256": "bfd375cd6606e8f476e28008e34771d6c19d467c800d80db86d641beababe6f2",
+      "productionLength": 3890,
+      "previewLength": 6769,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Que",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱"
+    },
+    {
+      "path": "/learn/reasoning/rx-inequalities/either-or-conclusions-r3.html",
+      "productionTextSha256": "b327d30091390b7b9c849261e55ba6caf9c3122a0f7e9ac0f0932f02bac71005",
+      "previewTextSha256": "3f6ac77fd593af3c18a5b3512d9d7f4b41073eedadb61271563c4a701a338dfd",
+      "productionLength": 3758,
+      "previewLength": 7177,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Que",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔣 Coded Inequalities · Level 2–3 · Advanced to WBCS ⏱"
+    },
+    {
+      "path": "/learn/reasoning/rx-input-output/sequential-output-tracing-operations-r2.html",
+      "productionTextSha256": "66fab34d93c251328c07872331601ecd553a1ae12b7757bb1aecc3aa3fc35ce0",
+      "previewTextSha256": "a304452016d3d6470fe60f1b4cc872b4e0efd9949e8ec365c8d0b4a7194d5075",
+      "productionLength": 3927,
+      "previewLength": 6753,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚙️ Input-Output & Sequential Tracing · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚙️ Input-Output & Sequential Tracing · Level 2–3 · Ad"
+    },
+    {
+      "path": "/learn/reasoning/rx-input-output/word-number-rearrangement-machines-r1.html",
+      "productionTextSha256": "fa655e39443c8638e109b8e0f4e1ffc2275245fa5edbcb5ad4e6ea1d16ec842d",
+      "previewTextSha256": "5376de3411f2335f95d62ab91c0c7af218d6ec8f9d30aeff59660ed7ea27956c",
+      "productionLength": 4292,
+      "previewLength": 7763,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚙️ Input-Output & Sequential Tracing · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚙️ Input-Output & Sequential Tracing · Level 2–3 · Ad"
+    },
+    {
+      "path": "/learn/reasoning/rx-judgement-lab/coded-inequalities-reverse-either-or-advanced-r2.html",
+      "productionTextSha256": "e627f581bc5b31803d2a5f72a43305bc1f2ad0c7419a448093ce2ac1b9142d99",
+      "previewTextSha256": "cbb85ff1b5ca7978b63c144ecca9de5d9da6e2f0814240018663a9a71a23c993",
+      "productionLength": 4192,
+      "previewLength": 7269,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decisions · Level 2–3 · Advanced to WBCS ⏱ 7 minu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decision"
+    },
+    {
+      "path": "/learn/reasoning/rx-judgement-lab/eligibility-decision-making-marathon-r5.html",
+      "productionTextSha256": "c8962229b55b7a97e4ea9f65fc8b73ad2f0c2a86679bca655ddc2c3841e7c6e4",
+      "previewTextSha256": "bb306c15e7f6f6af8c6791ff84a7aa582d9b8bcc295d43f3b293a2b6ea1a06db",
+      "productionLength": 4103,
+      "previewLength": 7145,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decisions · Level 2–3 · Advanced to WBCS ⏱ 7 minu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decision"
+    },
+    {
+      "path": "/learn/reasoning/rx-judgement-lab/input-output-advanced-machine-families-r3.html",
+      "productionTextSha256": "854fa5219f0a295c6e8e9fc5aff6105c72bc92cd6bea85b3cf752dfae8513617",
+      "previewTextSha256": "13da62010782bddab9473816509231746fbf5e638ff4e4cebb776c4c8dd8b617",
+      "productionLength": 3637,
+      "previewLength": 7081,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decisions · Level 2–3 · Advanced to WBCS ⏱ 7 minu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decision"
+    },
+    {
+      "path": "/learn/reasoning/rx-judgement-lab/venn-arithmetic-sets-with-numbers-r4.html",
+      "productionTextSha256": "ce143506a7d0cd9a8dac22f6cd200fbba1df667472658617863c6315509ebeb3",
+      "previewTextSha256": "f1304c15a66da7391c506d5c3522395903c5261e034f3e67c1ee96e4cddd27fa",
+      "productionLength": 3266,
+      "previewLength": 5796,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decisions · Level 2–3 · Advanced to WBCS ⏱ 7 minu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Judgement Split Lab — Sufficiency, Venn & Decision"
+    },
+    {
+      "path": "/learn/reasoning/rx-letter-series/alphabet-positions-ejoty-anchors-r1.html",
+      "productionTextSha256": "7736c0dbce16a8657e178baa4f91072b7e30914c7e1e1719996dd3e06491f0a4",
+      "previewTextSha256": "6be233d43cd3243b04a877f5721ffbf8f14375f3b4658b39ef7331add23053e5",
+      "productionLength": 2912,
+      "previewLength": 5879,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-letter-series/letter-groups-cluster-patterns-r2.html",
+      "productionTextSha256": "343e912073ab359984869e72cf247fea4287a0feb50a6f4af6f49dc59244ca76",
+      "previewTextSha256": "27b0ee532f33c10c6204822fdda696177b551255a272c511a9efd3ef1a46f8d8",
+      "productionLength": 3094,
+      "previewLength": 6821,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-letter-series/reverse-opposite-mirror-letters-r3.html",
+      "productionTextSha256": "676b233f3f4230588625eac043272c52b0b02c3cd324cdb612dcd98c40d7adfb",
+      "previewTextSha256": "f7ef65791b2a6ba8f6d27c4d6ef9e47f5617590ff6eb9593970ea4e87a566d01",
+      "productionLength": 2984,
+      "previewLength": 6370,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesson 📝",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔤 Letter Series & Alphabet Patterns · Level 1–2 · Cor"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/counting-triangles-squares-lines-r3.html",
+      "productionTextSha256": "d5d5de683c63ab7116b7bfe4304c96bf832c1a5ccc6a77446e6b473768c6f010",
+      "previewTextSha256": "c4b726ee033dcf261a20af2fd6fa70da20bb49e896ca73cf196e44f69a6a6f5e",
+      "productionLength": 3574,
+      "previewLength": 7080,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/cube-nets-dice-opposite-faces-deep-r4.html",
+      "productionTextSha256": "e2c361acbd7dc94a87f1863afdc0858f5bc6318497c5794dc4467713ba197873",
+      "previewTextSha256": "33e85c1187649c35c176714f2a72bc47d48c799731386bf6608df7b2a9f553c8",
+      "productionLength": 3754,
+      "previewLength": 7405,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/dot-problems-region-logic-r5.html",
+      "productionTextSha256": "563809d0f940f1d6dd4d192c9d16334ead1811b2a672c83615d2240db10fecd5",
+      "previewTextSha256": "29644b115d42572db82c261921a77b07d319f55bef5966ee1c1aec4d6206ed61",
+      "productionLength": 4076,
+      "previewLength": 7351,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/embedded-figures-advanced-rotations-r6.html",
+      "productionTextSha256": "8e2a274d71fed93b73dbe843839d86e5c404565038eb8d3b29a89570cffb5d62",
+      "previewTextSha256": "929a21954a04ed4416ae94c4e73759f87c6dc4b6e8d69228ce9ead443b6148c2",
+      "productionLength": 3598,
+      "previewLength": 7360,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/figure-analogy-relation-between-figures-r1.html",
+      "productionTextSha256": "ea0b6a5790f0f5acfb837b8eac2dd59e63d000f681934dc250c14c4ca47ba1eb",
+      "previewTextSha256": "adefb53c68059cc6dc5dc48cf44aead4af2d13787d970d9049c743864e6ca3a7",
+      "productionLength": 3450,
+      "previewLength": 6956,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/figure-classification-odd-figure-out-r2.html",
+      "productionTextSha256": "944e79ac2f6e146101d56af104bfd26e57d7daed5a3f30bf8d94b4f22ae33afb",
+      "previewTextSha256": "b1ba00407b6ef86fbffb5407c5be63083b3761b4672ba7e5dfb602fc18b26352",
+      "productionLength": 3723,
+      "previewLength": 7129,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal-lab/pattern-completion-symmetry-drills-r7.html",
+      "productionTextSha256": "56d96bb197ba27a345913403c585f11455fb8c1522d36b8e25cd8bc81c5338ec",
+      "previewTextSha256": "abd861731ef1f5c4a0688306cc968f5dadeb62237876aae2cdbde6da1202d63a",
+      "productionLength": 3742,
+      "previewLength": 7647,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice ",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Non-Verbal Split Lab · Level 2–3 · Advanced to WBC"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal/embedded-figures-counting-dice-r4.html",
+      "productionTextSha256": "462948b9521188906b170be0bc5dede4189b3871ceebc83cfd6b57382c61b5ab",
+      "previewTextSha256": "ec9213430d61983dc4ccb30e8e7b1f0c358dcff25a162849e9bc4f84804e0879",
+      "productionLength": 4168,
+      "previewLength": 7976,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in-Words · Level 1–3 · Core to WBCS ⏱ 7 min",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal/figure-matrix-completion-r5.html",
+      "productionTextSha256": "18a3790b2264737e4bbb3b71044fc31ee51e52d51941c66f517fbf0813f1d4d3",
+      "previewTextSha256": "71c1badbead2663808fccf8188990cd83167ab01db1bd1931934e02553c23a66",
+      "productionLength": 4075,
+      "previewLength": 7458,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in-Words · Level 1–3 · Core to WBCS ⏱ 7 min",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal/figure-series-rotation-count-element-changes-r1.html",
+      "productionTextSha256": "5de7f52e0e25cafbb60d276ac972a0c3f609a9bd4a4791d281fb90512694eda2",
+      "previewTextSha256": "2c1fd72e179230af6215db120f473cbbcb42bea910f510897f3d6f2e238fe53c",
+      "productionLength": 3138,
+      "previewLength": 6843,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in-Words · Level 1–3 · Core to WBCS ⏱ 7 min",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal/mirror-water-images-r2.html",
+      "productionTextSha256": "38dd5b055fd016a026d783ad1f8e501e62b6bdb374b7b5f7ef9ee2d4163e6a13",
+      "previewTextSha256": "890c3b789f9fec1f115c49786114253a192c304978b0a4661cd67aa82fc4d22f",
+      "productionLength": 4407,
+      "previewLength": 8106,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in-Words · Level 1–3 · Core to WBCS ⏱ 7 min",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in"
+    },
+    {
+      "path": "/learn/reasoning/rx-nonverbal/paper-folding-cutting-r3.html",
+      "productionTextSha256": "395e8fa212edd02a7b4ac84ecc7e8d269d9efc198ff9925c9ef4b07807852c22",
+      "previewTextSha256": "ee15a5d332faa99ee78eeaf95d6e8046ed2662240796d40fe58cb8c822773bac",
+      "productionLength": 4517,
+      "previewLength": 8643,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in-Words · Level 1–3 · Core to WBCS ⏱ 7 min",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🖼️ Non-Verbal Reasoning — Figures Without Pictures-in"
+    },
+    {
+      "path": "/learn/reasoning/rx-number-series/multiplication-k-c-patterns-r2.html",
+      "productionTextSha256": "1002a744ffca7c596ae596b9f1ba015834bcd5f2984a4a4b89049cf9a709bc11",
+      "previewTextSha256": "5114ce89b1eee1915a945ae0a939d36215ab27a499ae49fa2a5928b64068624e",
+      "productionLength": 3119,
+      "previewLength": 6367,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-number-series/prime-fibonacci-special-families-r4.html",
+      "productionTextSha256": "b8b4ac27023e2b855680fa232ebdf99a03b954ba34bca058bd7ed1ffb658613a",
+      "previewTextSha256": "c916b69990d22710d9edac75ac3d1bdc912dbc8c98191159b1747c0c59ea8233",
+      "productionLength": 3054,
+      "previewLength": 6763,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-number-series/squares-cubes-their-neighbours-r3.html",
+      "productionTextSha256": "a5fa2be55ab2e877ccad81ee7ec6c6fa1f470411f94c1646fca1c7d2a3f840dd",
+      "previewTextSha256": "61dc160a61f5806b69bfa927a2be9afaa8561e16d54b1bdf2a4cbadc93725d2e",
+      "productionLength": 3021,
+      "previewLength": 5975,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-number-series/two-interleaved-series-r5.html",
+      "productionTextSha256": "c563ba73b0dac3a7bbc40f91f01cdb4d735fa5082ffd138a4dfce32242f8bd58",
+      "previewTextSha256": "db64b568f9259ba5b0160df7f60b7d5450596a1957467ddcea2578c015a754f2",
+      "productionLength": 3049,
+      "previewLength": 6466,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-number-series/wrong-term-missing-term-drills-r6.html",
+      "productionTextSha256": "c7e8b5237863219f38293fe1f06ae6ded7dafcfe51c3fead462626495aa3e90e",
+      "previewTextSha256": "a50da8c9e63741677e999be3aba4fd12b0369eca17718d8cdfce7b61279a9782",
+      "productionLength": 2965,
+      "previewLength": 6982,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🔢 Number Series — Every Pattern Family · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-order-seating/circular-seating-facing-centre-vs-outside-r3.html",
+      "productionTextSha256": "fd8f2535ebf44c45c0184e289889a03500b5396f19eca792d26d3aed3977ac53",
+      "previewTextSha256": "cfae03b155aae02df4e2b0a9e307ca92055782885e863608b44441b537d92e87",
+      "productionLength": 4423,
+      "previewLength": 8286,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-order-seating/comparison-order-puzzles-height-marks-age-r5.html",
+      "productionTextSha256": "c3de5faa1e6ca63aa2d7876ea05e4c0495927f27e53e293c36b7478738f7c1bd",
+      "previewTextSha256": "a747481ef689e34d8adb6057c09ae5d4d599de0aaed3da6752392bdcafaab624",
+      "productionLength": 4050,
+      "previewLength": 7500,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-order-seating/linear-seating-left-right-discipline-r2.html",
+      "productionTextSha256": "698dfd35cc7b04061b7d9df94e98d43cd1c264dc12676f5b7d4c059248786d7f",
+      "previewTextSha256": "0f7fe3facad5a6ba04e872a4be13781c2e136949d002cfc343e261d05a09bc82",
+      "productionLength": 3964,
+      "previewLength": 7577,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-order-seating/puzzles-floors-days-boxes-schedules-r4.html",
+      "productionTextSha256": "37027c4b5b952c755b4cf8c429f7f4df41244903917b9bddd0df53028fda5441",
+      "previewTextSha256": "221a3ee73f18231a9ade6d5cfe75549edf18f018020a66a1d8a74aee940b532d",
+      "productionLength": 4020,
+      "previewLength": 7719,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · Core to Advanced ⏱ 7 minutes 🎁 FREE Lesso",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🪑 Ranking, Order & Seating Arrangement · Level 1–2 · "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/box-stacking-shelf-puzzles-r4.html",
+      "productionTextSha256": "44541d15f66dbafc448a1d7e440e319a89e6478181c8148af0ab923fb281e747",
+      "previewTextSha256": "f66cee076f1b8c3c24b01ca4402ccdf51375d3c833c13bf964fc14393c50705a",
+      "productionLength": 4126,
+      "previewLength": 7146,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/day-week-month-scheduling-r3.html",
+      "productionTextSha256": "a23d32b07b90e313b989658326fc8b43bb6c5409408c038b7ad73ef0fdd96766",
+      "previewTextSha256": "14f67ceee3f14da643988275aa6dd4061475aa0a3b102092ab61396f43c477f9",
+      "productionLength": 4780,
+      "previewLength": 7847,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/double-row-seating-facing-each-other-r1.html",
+      "productionTextSha256": "06ff18edf55c91e7ed826b46f945d3f6b2a496f5925ee767bbf0af0e6c9b1d5a",
+      "previewTextSha256": "52513ffbdd9d91df20a4946da017b0b2bd5fa9d7f0dd1f7eb7a261f2a8204d5a",
+      "productionLength": 3971,
+      "previewLength": 7630,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/hybrid-puzzles-floor-family-job-city-r5.html",
+      "productionTextSha256": "bb8ac2e7be74759ffd67d31b70f45e4899a02dda5652e2ea9104a890b23f3e2f",
+      "previewTextSha256": "bae95bb9e9b1c0cc43711fac851f72fa1cd79dad4df1df46fbbe0b3dedd1fcd2",
+      "productionLength": 3712,
+      "previewLength": 7814,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/puzzle-speed-craft-branching-contradiction-r6.html",
+      "productionTextSha256": "922c2394c1df1448bc8cf1e35ae557e22a3a9cd02c3cf1b8bf7c13e6dadaff7b",
+      "previewTextSha256": "dcf8549c0f1938fdff8ee6e3803ba133b25b284528c4f60a5707b1b14af9e031",
+      "productionLength": 3558,
+      "previewLength": 7339,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-seating-lab/square-rectangular-table-seating-r2.html",
+      "productionTextSha256": "9b85bca8681725f6bb0fe39e0a930aeb331878cf5e66938b920c79ec6f9ae051",
+      "previewTextSha256": "586474fc1e6ffdd4961ed912ed12705995dd0b208a6240247ea569460f460799",
+      "productionLength": 3541,
+      "previewLength": 7221,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Pra",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Seating & Puzzle Split Lab · Level 2–3 · Advanced "
+    },
+    {
+      "path": "/learn/reasoning/rx-series-lab/advanced-squares-cubes-series-r2.html",
+      "productionTextSha256": "a60feedaf1d5b3f80c819c2f0c47bd9e9fc6c4de070c6ff3f06ecd4680a46a1b",
+      "previewTextSha256": "871c0acdc2f0ec3ec64f277fcdd18e8ba1742fb667fc2e04eddc251280a86338",
+      "productionLength": 3259,
+      "previewLength": 6434,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3"
+    },
+    {
+      "path": "/learn/reasoning/rx-series-lab/alternating-operations-series-r3.html",
+      "productionTextSha256": "189fdd1a577642647bf46ab120dcb6cfa5235fe49c7ea66db5d926377489ff90",
+      "previewTextSha256": "c350706b7abb52ace67ef6dc2e6c7048c10ff7aa19a3f30246a35353e305cf3b",
+      "productionLength": 3288,
+      "previewLength": 6452,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3"
+    },
+    {
+      "path": "/learn/reasoning/rx-series-lab/fraction-decimal-series-r1.html",
+      "productionTextSha256": "e480357c36833ffa3cbf314508e420055227c02329088021e0d164707b925422",
+      "previewTextSha256": "5bf36935f72cd4e02e6104bc1adff2bbbe4abb6192ec12c9321b631e43668c4a",
+      "productionLength": 3197,
+      "previewLength": 7251,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3"
+    },
+    {
+      "path": "/learn/reasoning/rx-series-lab/letter-number-group-series-a1z-b2y-r4.html",
+      "productionTextSha256": "2d2c0a81f935e731d7066e09c9ea72437ef0aa3791b3fa2d939b8ac01f4ef536",
+      "previewTextSha256": "1aa88ae078cbb40b866548aa391109dc4bc71ee68c05365b08b60e77b83b9cfc",
+      "productionLength": 3286,
+      "previewLength": 6749,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3"
+    },
+    {
+      "path": "/learn/reasoning/rx-series-lab/wrong-term-marathon-mixed-families-r6.html",
+      "productionTextSha256": "07b30058527daba95f6a98dd051b986147aa0acb1b47706a8bccb5988d985c03",
+      "previewTextSha256": "e63639d17d3c00c60906ed4319f3455211ee1170dfaacbf9e3586af303e56cf7",
+      "productionLength": 4135,
+      "previewLength": 7848,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Series Split Lab — Every Micro-Pattern · Level 1–3"
+    },
+    {
+      "path": "/learn/reasoning/rx-syllogism-lab/all-some-no-statement-drills-r3.html",
+      "productionTextSha256": "857eb41120257dc6f3889da7909152a86a8d83db172b4463453d462fd9f2eb2d",
+      "previewTextSha256": "99eb54f05f85fe66957d7a4ae90717d7f91e3a2e5369a71d05fb2d2f1183717c",
+      "productionLength": 3962,
+      "previewLength": 7870,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Syllogism Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Q",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Syllogism Split Lab · Level 2–3 · Advanced to WBCS"
+    },
+    {
+      "path": "/learn/reasoning/rx-syllogism-lab/possibility-conclusions-in-syllogism-r1.html",
+      "productionTextSha256": "8060e8c9980330a5e43a4a301e24098492d990f757f9ba1b6d517f442b5638ae",
+      "previewTextSha256": "cfc48737669dd912a16324426a93aa416adb8d342053eb3037715deaa0cc5d90",
+      "productionLength": 3963,
+      "previewLength": 7890,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Syllogism Split Lab · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Q",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Syllogism Split Lab · Level 2–3 · Advanced to WBCS"
+    },
+    {
+      "path": "/learn/reasoning/rx-syllogism/cause-effect-course-of-action-arguments-r4.html",
+      "productionTextSha256": "c8ea9c6a3bf4c3ac083d65955e343f62b86ba5ff2a09a1d47b9f8c947fd0ac9a",
+      "previewTextSha256": "f61cbf776e77aa69921c7f96ca6beb98e84b64c55f99d1c5fa11fd8e814702c3",
+      "productionLength": 3860,
+      "previewLength": 8653,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚖️ Syllogism & Statement Logic · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚖️ Syllogism & Statement Logic · Level 1–3 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-syllogism/statements-conclusions-assumptions-r3.html",
+      "productionTextSha256": "abacc94b3344f8ad34c112a690d600fb8560bf01978bfab244026b515231cdf6",
+      "previewTextSha256": "b8d35a410ec51c9c7f0fabd154357ccf5a3fad62d2df7760e804586cfe0088a6",
+      "productionLength": 4294,
+      "previewLength": 8596,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚖️ Syllogism & Statement Logic · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practi",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ⚖️ Syllogism & Statement Logic · Level 1–3 · Core to "
+    },
+    {
+      "path": "/learn/reasoning/rx-venn-eligibility/eligibility-tests-condition-checking-r2.html",
+      "productionTextSha256": "5107edabaa6c989d5bf1b42f4d5cbd32abb259927d20328235e52a656ee6521d",
+      "previewTextSha256": "fd96ea25830a2d9c42780723c85317f1d1245b60106c5a52e277983a4e6a5f1f",
+      "productionLength": 3407,
+      "previewLength": 6702,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🎯 Logical Venn, Eligibility & Decision Tests · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🎯 Logical Venn, Eligibility & Decision Tests · Level "
+    },
+    {
+      "path": "/learn/reasoning/rx-venn-eligibility/logical-venn-diagrams-category-sets-r1.html",
+      "productionTextSha256": "93474adf4692aebed4b950189ef1f359fc5d5a7e1f408c86fe1a4cec7692dc78",
+      "previewTextSha256": "382d806e226d93692e0d66cd91c785872a8b5cfb05bf09e64f024cc2d40be9aa",
+      "productionLength": 3987,
+      "previewLength": 7392,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🎯 Logical Venn, Eligibility & Decision Tests · Level 2–3 · Advanced to WBCS ⏱ 7 minutes 🎁 FREE",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🎯 Logical Venn, Eligibility & Decision Tests · Level "
+    },
+    {
+      "path": "/learn/reasoning/rx-verbal-lab/alphabet-position-puzzles-r3.html",
+      "productionTextSha256": "a432dd85d9e6ae81416080743238b6a193230dfce9ac18e15d780f64a193a462",
+      "previewTextSha256": "9c2127fbfa2744c4891ef67614bd920d22915bbce5ac90e83abfe9a0aef5c451",
+      "productionLength": 3517,
+      "previewLength": 6033,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Qu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS "
+    },
+    {
+      "path": "/learn/reasoning/rx-verbal-lab/letter-pairs-in-words-alphabet-gap-words-r2.html",
+      "productionTextSha256": "a2c671fa06d6866268618ba0c03e38c371ea2b9ded8ebae53d7533190e44d80a",
+      "previewTextSha256": "d6ea6b66d7d5bcbf3c0f5fc6ba9ba6bf2940db5ab564c821f3761d824c2102c7",
+      "productionLength": 3604,
+      "previewLength": 6886,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Qu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS "
+    },
+    {
+      "path": "/learn/reasoning/rx-verbal-lab/logical-sequence-of-words-r1.html",
+      "productionTextSha256": "0ff1e56e638242ab42d79b5f10b9581da7d011102ebfc675f72b33a99882e30e",
+      "previewTextSha256": "cc8e2e280e5a6d9caf7d1d2f29250ffb8cc856ad26dccfdb1e6d03ee1df7dd71",
+      "productionLength": 4272,
+      "previewLength": 7677,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS ⏱ 7 minutes 🎁 FREE Lesson 📝 8 Practice Qu",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · ✂️ Verbal Logic Split Lab · Level 1–3 · Core to WBCS "
+    },
+    {
+      "path": "/learn/reasoning/rx-verbal-misc/alphabet-order-dictionary-word-formation-r1.html",
+      "productionTextSha256": "0f6d32ff1bd912cc6e6d65315140ddb524c054506bc0dc20a1e26e5da3424151",
+      "previewTextSha256": "6ca920873811cf2e226ef1d9e5b71b52cc1e48ff189b14ac1955ed35705c547d",
+      "productionLength": 3862,
+      "previewLength": 6975,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🛠️ Alphabet, Word Formation & Mathematical Operations · Level 1–2 · Core to Advanced ⏱ 7 minut",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🛠️ Alphabet, Word Formation & Mathematical Operations"
+    },
+    {
+      "path": "/learn/reasoning/rx-verbal-misc/mathematical-operations-symbol-substitution-r2.html",
+      "productionTextSha256": "cd575225030882609746d241d17f20fb1770f69fba57c3b39f7a4976fe31be6e",
+      "previewTextSha256": "b858d38137b3afc938bc10da9d0b322b70e626bbe43375a558cc9147304ccd60",
+      "productionLength": 3798,
+      "previewLength": 6993,
+      "productionExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🛠️ Alphabet, Word Formation & Mathematical Operations · Level 1–2 · Core to Advanced ⏱ 7 minut",
+      "previewExcerpt": "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation Loading… Our efforts · Your achievements 🏆 50,000+ explained questions LIVE — practise free! · 🎂 WB age limit +5 years (A 41 · B 44 · C/D 45) — tap Eligibility ✅ to check yours! APEXIA OUR EFFORTS · YOUR ACHIEVEMENTS Exams Today's Study Subjects Tests Current Affairs Updates Calendar PYQ Practice Eligibility ✅ Daily Quiz Why Apexia EN বাং हिं Start Free ▶ ← Reasoning · 🛠️ Alphabet, Word Formation & Mathematical Operations"
+    }
+  ],
+  "errors": [],
+  "warning": "Unexpected reasoning lesson text differences require source-level preservation review before merging main; the +41 byte length group is not independently established to be only loading text."
+}

@@ -1,0 +1,61 @@
+# M5 carry-forward register
+
+Each item: original milestone, evidence, limitation, whether it blocks M5, the M5 dependency, priority, completion condition, and whether it is a separate release or QA workstream. Items marked "does not block M5" must not become automatic M5 scope.
+
+| ID | Item | Original milestone | Evidence | Limitation | Blocks M5? | M5 dependency | Priority | Completion condition | Workstream |
+|---|---|---|---|---|---|---|---|---|---|
+| CF-M5-01 | Rendered-page check of 43 included app routes | M4 | `docs/m4/M4_EXIT_REPORT.md` §7; `render_check_PARTIAL_interrupted.json` (homepage only) | BLOCKED BY ENVIRONMENT (dev server died under memory pressure) | **No** | None; M5 changes no app route | P2 | Rendered check of the 43 routes against a production build, recorded with date and commit | Release QA |
+| CF-M5-02 | Resource-sufficient production build | M4 | Two `next build` attempts killed by memory limit; no `BUILD_ID` | BLOCKED BY ENVIRONMENT | **No** for reader development. **Yes** before any notice UI is released | WP-M5.6 (UI wiring only, later) | P1 for release | Successful build in a larger environment, output retained | Release engineering |
+| CF-M5-03 | Live deployment mismatch (134 entries vs 705) | M4 | `docs/RELEASE_REGISTER.md` R-001 | MISMATCH; cause not established | **No** | None | P1 for release | Evidence items 1–4 in R-001 | Release engineering |
+| CF-M5-04 | Screen-reader testing | M2, M4 | NOT TESTED in all milestones | No screen reader available | **No** (M5 adds no UI) | Applies when notices are displayed | P3 | Testing with a screen reader in a suitable environment | QA (M8 holds accessibility certification) |
+| CF-M5-05 | Physical Android testing | M2B (T8) | Owner accepted T8 limitation | No device | **No** | None | P3 | Test on a physical device, if one becomes available | QA |
+| CF-M5-06 | Five M2B scripts (gallery-gate, ld15, m2t, t8_bengali, t12_work) | M2B | NOT RUN | Environment unavailable | **No** | None. M5 does not touch the M2B composites | P3 | Run in the environment that has them | Historical regression |
+| CF-M5-07 | Family-count reconciliation | M1B, P4, M5 | Blueprint and P4: s3waas 25, WordPress 7, custom 28 (14 asp-jsp + 14 html), NIC 2 (62 hosts). `data/authorities.json` `parser` field: custom 101, nic 91, s3waas 22 (214 authorities) | Two sources disagree; neither is documented as the authority for families | **Yes**, for WP-M5.3 onward (which reader serves which host) | Host→family table | **P1 within M5** | A single host→family table, one row per host, with the evidence (probe or fixture) for each row, and the disagreement recorded | M5 engineering |
+| CF-M5-08 | Alipurduar item layout not verified | M1B / P4 | P4 recorded 5 sample items; the Alipurduar capture (`fixtures/s3waas_alipurduar_recruitment.html`) has none and no table | Item-bearing layout unknown; the family label `s3waas` covers at least two layouts | Blocks parsing claims for this host only | WP-M5.2 | P2 | A recorded listing with items for this host, or a documented EMPTY-only state | M5 engineering |
+| CF-M5-09 | Host readiness is a snapshot | M1B / P4 | `P4_PARSE_READINESS.md` (undated snapshot; states can change, see CF-M5-08) | Readiness is not current | No | M6 schedule re-probes | P3 | Re-probe scheduled in M6 with dated results | M6 |
+| CF-M5-10 | Non-parseable hosts: 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER | M1B / P4 | `P4_PARSE_READINESS.md` | M5 readers do not read them. NEEDS-BROWSER would need a rendering client | Partly: WP-M5.7 scope decision for NEEDS-BROWSER is open | WP-M5.7 | P2 | Each host given an explicit M5 state; NEEDS-BROWSER scope recorded for the owner | M5 engineering |
+| CF-M5-11 | Fixture coverage | M5 | Two recorded listings, both from `s3waas`-labelled hosts | Thin coverage; no WordPress, custom or NIC fixtures | **Yes**, for each family's WP | WP-M5.3–5.5 | P1 within M5 | At least one recorded real listing per family, with checksum | M5 engineering |
+| CF-M5-12 | Kind classifier validation | M5 | 17 tests; four real titles from one listing; a misspelling ("Pannel") found and handled | Rules are keyword-based; validated on very few real titles. Output is PARTIAL until a labelled sample exists | No | WP-M5.8 | P2 | A labelled sample of real titles from several families, with agreement recorded | M5 engineering |
+| CF-M5-13 | Owner-approved M5 exit tests | M5 | Blueprint v2 gives none | Acceptance criteria are engineering proposals | No (criteria are proposed) | M5 completion | P2 | Owner confirms or amends O1–O7 in `M5_BASELINE.md` | Owner decision (criteria only, not a scope change) |
+| CF-M5-14 | v1 M5 definition (Cloudflare Worker, Cron, Supabase notices, publish gate, "within 15 min") | Superseded | `05_GRAND_BLUEPRINT_JOBS.md` line 370; v2 §0 replaces it | Superseded by hierarchy; not carried forward | No | M6 covers scheduling | — | None. Recorded as superseded | — |
+| CF-M5-15 | M5 Stage 1/Stage 2 persistence table and deployed schema state | M1 / M5 | `docs/m5/M5_STAGE2_SCHEMA_RECONCILIATION.md`; checked-in SQL defines `notifications_posts`, `sources`, `feed_items`; no `job_notices` DDL found in inspected SQL | Repository inventory reconciled; deployed Supabase catalog and approved immutable Stage 1 persistence contract unavailable | **Yes**, for WP-M5.6 | WP-M5.6 | P1 within M5 | Read-only deployed schema/migration inventory + owner-approved Stage 1/Stage 2 persistence contract + local integration tests | M5 engineering / owner |
+| CF-M5-16 | Corpus raw files are not HTML | M1 | `synthesis/corpus/raw`: 20 PDF or document files | No recorded site HTML in the corpus | Yes, for fixtures | WP-M5.3–5.5 | P2 | Fixtures recorded per CF-M5-11 | M5 engineering |
+| CF-M5-17 | Earlier M3 items (PARTIAL criteria; live service-worker build mismatch; stale build-ID citations) | M3 | `docs/m3/OWNER_ACCEPTANCE.md` | Documented exceptions, owner-accepted | No | None | P3 | Per M3 record | Release QA |
+| CF-M5-18 | Sandbox memory limit for heavy builds | Environment | Two build attempts killed; the dev server died | Environmental | No for readers (standard library, small). Relevant to any later Next build | Release QA | P2 | A larger build environment | Release engineering |
+| CF-M5-19 | Bankura declared page count does not match its pages | M5 (WP-M5.2) | Page 1 says "Page - 1 of 42"; page 2 is an empty listing with no next link (`fixtures/s3waas_bankura_recruitment_page2.html`) | Cause not established (possibly a template value, or content not shown). Discovery follows site links only and records the discrepancy | No. Discovery already handles it. A later run could affect completeness claims for Bankura | WP-M5.8 acceptance (any completeness claim) | P2 | Cause determined from evidence, or the claim is limited to the pages actually read | M5 engineering |
+
+Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 historical gap (closed; no retrospective records). P5 A–Z for posts (deferred by owner, CF-12). Offline Jobs (CF-11, deferred). Pillars 2 and 3 (CF-13, future workstreams).
+
+
+### 2026-11-25 evidence follow-up — CF-M5-07
+- The current M5 branch contains public/data/jobs/authorities.json (268 authority rows), but its records have no parser field. The separate data/authorities.json cited by this carry-forward item is not present in the current branch tree.
+- The 62-row P4-derived register can be regenerated from P4 plus the current public authority identity data, but that does not resolve the 13 family or 2 listing disputes. The original parser/family crosswalk must be recovered before row-level adjudication.
+- Until then, keep the P4 family labels marked reconstructed; do not manufacture a 25/7/28/2 mapping or claim CF-M5-07 resolved.
+
+
+### 2026-11-25 evidence follow-up — CF-M5-15
+- Inspected all checked-in Supabase SQL files listed by the current branch. \`supabase/schema.sql\` defines \`notifications_posts\`; Step 515 adds liveboard fields and defines \`sources\` + \`feed_items\`; Step 530 adds \`is_reported\`.
+- No \`job_notices\` DDL was found in that SQL set. The old \`feed-fetcher\` inserts normalized candidates into \`feed_items\`, and does not populate \`raw\` or build the M5 Python Stage 1 card.
+- The Python contract is in-memory only; Stage 1 is hash-verified and Stage 2 is additive/checksum-linked. No migration, table adapter, or database write was added.
+- CF-M5-15 is partially reconciled at repository level but remains OPEN/BLOCKED pending an authenticated read-only deployed schema/migration inventory and an owner-approved persistence contract. Do not create a speculative table or repurpose \`feed_items.raw\`.
+
+
+| CF-M5-20 | WBCSC ASP.NET DataPager exposes enabled Next/Last form-postback controls; only first-page capture available | M5.4 | WBCSC route capture run 45569485098 and custom parser fixture; latest four-host capture run 45570508473 | 15 first-page rows parsed; pages 2–4 visible; no form postback or complete page traversal | **Yes**, before WBCSC Stage 1 publication | WP-M5.4 | P1 within M5 | Safe deterministic traversal of every page, terminal-state proof, stable dedupe and tests; otherwise retain PARTIAL / zero cards | M5 engineering |
+
+| CF-M5-21 | Three custom-host capture outcomes; register lacks a precise historical-recruitment-archive state | WP-M5.4 | Capture run 45570508473; `docs/m5/evidence/custom_host_captures/run-45570508473/CAPTURE_AUDIT.md`; `M5_CUSTOM_HOST_DISPOSITIONS.json` | SHG/WBSCL has 14 historical employment rows (2015–2020); Siliguri robots redirect is cross-origin and blocked; WBMSC robots request timed out. No new reader is verified. | **Yes**, before changing the assignment overlay or retrying blocked hosts | WP-M5.4 | P1 within M5 | Add and test an explicit historical-recruitment-archive register state; preserve blocked states; require authoritative canonical-host evidence for Siliguri and a separate robots-first retry for WBMSC | M5 engineering |
+
+
+| CF-M5-21 | Three custom-host capture outcomes not represented in the assignment overlay | WP-M5.4 | `CAPTURE_AUDIT.md`, capture run 45570508473 | Resolved at register level: SHG/WBSCL historical-only; Siliguri cross-origin robots redirect blocked; WBMSC robots timeout blocked. All three retain reconstructed family labels and unresolved profiles. | No for register representation; source identity and reader work remain open | WP-M5.4 | P1 within M5 | Continue with source-backed custom-host work; do not publish archive rows or bypass blocked robots states | M5 engineering |
+
+
+### CF-M5-21 verification
+- Register representation is implemented and reproducibility-tested. GitHub Actions run 45578045492 passed compileall and all 208 offline M5 tests (0 failures/errors/skips).
+- The three assignments remain non-reader/non-publishable; their source-family reconciliation remains open.
+
+| CF-M5-22 | M5-FA-005 P4 route is a civic/property-tax notice article, not a recruitment listing | WP-M5.4 | Capture run 45579037204; `run-45579037204-fa005/CAPTURE_AUDIT.md`; source SHA-256 `d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7` | Exact P4 route rejected as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; separate navigation link `/index.php/important-links/notice` is visible but untested | **Yes**, before treating alternate link as a source route | WP-M5.4 | P1 within M5 | Audit the source-linked Notice index as a separate robots-first capture; keep current P4 route disabled and create no parser until recruitment items and layout are evidenced | M5 engineering |
+
+
+### CF-M5-22 register and test verification
+- M5-FA-005 is now represented as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; its original P4 URL is preserved in `p4_listing_url_raw`, while the effective `listing_url` is blank.
+- Capture run 45579037204 and audit `docs/m5/evidence/custom_host_captures/run-45579037204-fa005/CAPTURE_AUDIT.md` provide the source-bound evidence. The separate navigation link `/index.php/important-links/notice` is still unverified.
+- CI run 45579528522 passed compileall and all 211 offline M5 tests on commit `5a63b1ec60efd0ba5731af57358a314fe0cf5a8f`.
