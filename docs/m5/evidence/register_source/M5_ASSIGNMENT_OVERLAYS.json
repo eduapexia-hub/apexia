@@ -1,0 +1,79 @@
+{
+  "schema_version": "m5-assignment-overlays/1",
+  "source_p4_sha256": "4e5d635dac4311aca2e9d22db6c272fefb5af721f195f6fca0eb3587f0ec8ab8",
+  "purpose": "Preserve source-verified reader-profile work without changing reconstructed authority identity or family assignments. Profile verification does not close the original assignment crosswalk.",
+  "assignments": [
+    {
+      "assignment_id": "M5-FA-006",
+      "expected_host_normalized": "calcuttatramways.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25",
+        "listing_url": "https://www.calcuttatramways.com/career/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/calcuttatramways-com/route-01.html",
+        "capture_sha256": "2544641440e28cf5b8d001aa7a94758d0b6d8c65fa4b8fb7d97c5421090acec4",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "STATIC_LINK_GROUP: descriptive title anchor + two PDFs",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Single historical link group read and Stage 1 tested. No displayed publication/closing date; never claim currently open. Original assignment identity/crosswalk remains reconstructed."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-032",
+      "expected_host_normalized": "scertwb.org",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25",
+        "listing_url": "https://scertwb.org/notifications/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/scertwb-org/route-01.html",
+        "capture_sha256": "59bce112631c4df63441009352fc7f5eb987e773f91d0a4a88fbb449efa98ba8",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Subject / Date Published / Link; 8 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Exact title and attachments read through shared dispatcher; displayed date retained as source metadata not application dates. Tenders/quotations/memoranda are not auto-classified as recruitment."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-037",
+      "expected_host_normalized": "warehousingwb.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25",
+        "listing_url": "https://warehousingwb.com/documents/job-opportunities/",
+        "listing_url_status": "P4_ROUTE_CAPTURED_DEMO_CONTENT_REJECTED;RECRUITMENT_ROUTE_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45480588442/warehousingwb-com/route-03.html",
+        "capture_sha256": "7690097a2e9aaf8755a816841e7123439a9537d937af2289784ccad44434a594",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Jobs / Summary / Details; 26 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Do not ingest P4 /vacancy/ demo/test rows (dev/ting ting/fake values); reader profile is exact /documents/job-opportunities/ only. Notice/Tenders remain separate. Jobs cell is displayed date label not vacancy deadline."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-060",
+      "expected_host_normalized": "wbtidcl.com",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "profile_id": "WBTIDCL-CAREERS-TABLE-2026-11-25",
+        "listing_url": "https://wbtidcl.com/careers/",
+        "listing_url_status": "P4_LISTED_CAPTURED",
+        "evidence_kind": "DIRECT_GET_CAPTURE",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbtidcl-com/route-01.html",
+        "capture_sha256": "7c7adf551281d2b0c6e402efe53b6d06212ed329bd1b610fc8e20cb6c8318310",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
+        "item_layout_observed": "TABLE: Subject / Details / Download PDF / Start Date / End Date; 4 rows",
+        "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
+        "notes": "Dates preserved and invalid/reversed date rows remain raw with ISO null; duplicate titles with differing source cells retained as separate rows."
+      }
+    }
+  ]
+}

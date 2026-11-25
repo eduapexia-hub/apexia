@@ -7,6 +7,9 @@ on:
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "docs/m5/M5_FAMILY_ASSIGNMENTS.csv"
+      - "docs/m5/evidence/register_source/**"
+      - "docs/m5/evidence/wordpress_host_captures/**"
       - ".github/workflows/m5-reader-tests.yml"
   pull_request:
     branches:
@@ -14,6 +17,9 @@ on:
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "docs/m5/M5_FAMILY_ASSIGNMENTS.csv"
+      - "docs/m5/evidence/register_source/**"
+      - "docs/m5/evidence/wordpress_host_captures/**"
       - ".github/workflows/m5-reader-tests.yml"
 
 permissions:

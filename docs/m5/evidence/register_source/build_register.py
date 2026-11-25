@@ -17,19 +17,22 @@ import json
 import os
 import sys
 from collections import Counter
+from urllib.parse import urlsplit
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
 P4 = os.path.join(REPO, "docs/m5/evidence/register_source/P4_PARSE_READINESS.md")
 AUTH = os.path.join(REPO, "public/data/jobs/authorities.json")
 OUT = os.path.join(REPO, "docs/m5/M5_FAMILY_ASSIGNMENTS.csv")
+OVERLAY = os.path.join(os.path.dirname(__file__), "M5_ASSIGNMENT_OVERLAYS.json")
+OVERLAY_SCHEMA = "m5-assignment-overlays/1"
 P4_SHA256 = "4e5d635dac4311aca2e9d22db6c272fefb5af721f195f6fca0eb3587f0ec8ab8"
 BATCH_SIZES = {1: 25, 2: 25, 3: 12}
 TRUNC_LEN = 90
 FAMILY_MAP = {"s3waas": "s3waas", "wordpress": "wordpress-rest", "custom-html": "custom", "custom-asp-jsp": "custom", "nic-portal": "nic"}
 COLUMNS = ["assignment_id", "authority_slug", "authority_name", "origin", "host_original", "host_normalized",
-           "shared_host", "family_p4", "family", "profile_id", "listing_url", "listing_url_status",
-           "evidence_kind", "evidence_path", "capture_sha256", "evidence_date", "pagination_observed",
-           "item_layout_observed", "p4_sample_items", "decision_status", "notes"]
+           "shared_host", "family_p4", "family", "profile_id", "listing_url", "p4_listing_url_raw",
+           "listing_url_status", "evidence_kind", "evidence_path", "capture_sha256", "evidence_date",
+           "pagination_observed", "item_layout_observed", "p4_sample_items", "decision_status", "notes"]
 
 
 def p4_rows():
@@ -44,6 +47,82 @@ def p4_rows():
             rows.append({"host": cells[0].strip("`").lower(), "family_p4": cells[2],
                          "listing": cells[3], "sample": int(cells[4])})
     return rows, got
+
+
+OVERLAY_ALLOWED_FIELDS = {
+    "profile_id", "listing_url", "listing_url_status", "evidence_kind", "evidence_path",
+    "capture_sha256", "evidence_date", "pagination_observed", "item_layout_observed",
+    "decision_status", "notes",
+}
+
+
+def apply_overlays(rows):
+    with open(OVERLAY, encoding="utf-8") as handle:
+        data = json.load(handle)
+    if not isinstance(data, dict) or data.get("schema_version") != OVERLAY_SCHEMA:
+        sys.exit("assignment overlay schema mismatch")
+    if data.get("source_p4_sha256") != P4_SHA256:
+        sys.exit("assignment overlay is pinned to a different P4 source")
+    entries = data.get("assignments")
+    if not isinstance(entries, list):
+        sys.exit("assignment overlay 'assignments' must be a list")
+
+    by_id = {row["assignment_id"]: row for row in rows}
+    seen_ids, seen_profiles = set(), set()
+    for entry in entries:
+        if not isinstance(entry, dict):
+            sys.exit("invalid assignment overlay entry")
+        if set(entry) != {"assignment_id", "expected_host_normalized", "expected_family", "field_updates"}:
+            sys.exit("assignment overlay entry has missing or unexpected keys")
+        assignment_id = entry["assignment_id"]
+        if assignment_id in seen_ids:
+            sys.exit("duplicate assignment overlay: " + str(assignment_id))
+        seen_ids.add(assignment_id)
+        row = by_id.get(assignment_id)
+        if row is None:
+            sys.exit("overlay references unknown assignment: " + str(assignment_id))
+        if row["host_normalized"] != entry["expected_host_normalized"]:
+            sys.exit("overlay host mismatch for " + assignment_id)
+        if row["family"] != entry["expected_family"]:
+            sys.exit("overlay family mismatch for " + assignment_id)
+
+        updates = entry["field_updates"]
+        if not isinstance(updates, dict) or not updates:
+            sys.exit("empty or invalid field_updates for " + assignment_id)
+        unexpected = set(updates) - OVERLAY_ALLOWED_FIELDS
+        if unexpected:
+            sys.exit("overlay attempts to change protected fields for " + assignment_id +
+                     ": " + ", ".join(sorted(unexpected)))
+        profile_id = updates.get("profile_id")
+        if not isinstance(profile_id, str) or not profile_id or profile_id == "UNRESOLVED":
+            sys.exit("overlay profile_id is invalid for " + assignment_id)
+        if profile_id in seen_profiles:
+            sys.exit("duplicate overlay profile_id: " + profile_id)
+        seen_profiles.add(profile_id)
+        if updates.get("decision_status") != "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN":
+            sys.exit("verified profile must leave assignment reconciliation open: " + assignment_id)
+        if updates.get("evidence_kind") != "DIRECT_GET_CAPTURE":
+            sys.exit("verified profile must cite a direct GET capture: " + assignment_id)
+        route = updates.get("listing_url")
+        if not isinstance(route, str) or not route.startswith("https://"):
+            sys.exit("verified listing_url must be HTTPS: " + assignment_id)
+        route_host = (urlsplit(route).hostname or "").lower()
+        if route_host.startswith("www."):
+            route_host = route_host[4:]
+        if route_host != row["host_normalized"]:
+            sys.exit("verified listing_url host mismatch: " + assignment_id)
+        if not isinstance(updates.get("evidence_path"), str) or not updates["evidence_path"]:
+            sys.exit("verified capture path missing: " + assignment_id)
+        digest = updates.get("capture_sha256")
+        if (not isinstance(digest, str) or len(digest) != 64
+                or any(char not in "0123456789abcdef" for char in digest)):
+            sys.exit("verified capture SHA-256 missing or malformed: " + assignment_id)
+        for required in ("listing_url_status", "evidence_date", "pagination_observed",
+                         "item_layout_observed", "notes"):
+            if not isinstance(updates.get(required), str) or not updates[required]:
+                sys.exit("verified profile field missing: " + required + " for " + assignment_id)
+        row.update(updates)
+    return rows
 
 
 def build():
@@ -77,6 +156,7 @@ def build():
             "family": FAMILY_MAP[r["family_p4"]],
             "profile_id": "UNRESOLVED",
             "listing_url": "" if truncated else listing,
+            "p4_listing_url_raw": listing,
             "listing_url_status": "REJECTED_TRUNCATED_90_CHARS" if truncated else "P4_LISTED_NOT_YET_FETCHED",
             "evidence_kind": "P4_PARSE_READINESS LIST-PARSEABLE row (RECONSTRUCTED)",
             "evidence_path": "docs/m5/evidence/register_source/P4_PARSE_READINESS.md",
@@ -89,7 +169,7 @@ def build():
             "notes": ("P4 listing URL is a 90-char truncated token; not canonical; full URL OPEN"
                       if truncated else ""),
         })
-    return out
+    return apply_overlays(out)
 
 
 def main():

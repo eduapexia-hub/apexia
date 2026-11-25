@@ -1,46 +1,114 @@
-"""M5 assignment register checks (directive §5, gate G2). Offline, stdlib only."""
+"""M5 assignment register checks (directive section 5, gate G2). Offline, stdlib only."""
 import csv
+import hashlib
 import pathlib
+import sys
 import unittest
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 CSV = ROOT / "docs/m5/M5_FAMILY_ASSIGNMENTS.csv"
+sys.path.insert(0, str(ROOT / "docs/m5/evidence/register_source"))
+sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
+import build_register
+from wp_profiles import VERIFIED_HTML_PROFILES
+
+EXPECTED_VERIFIED = {
+    "M5-FA-006": "calcuttatramways.com",
+    "M5-FA-032": "scertwb.org",
+    "M5-FA-037": "warehousingwb.com",
+    "M5-FA-060": "wbtidcl.com",
+}
 
 
 class Register(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        with open(CSV, newline="", encoding="utf-8") as fh:
-            cls.rows = list(csv.DictReader(fh))
+        with open(CSV, newline="", encoding="utf-8") as handle:
+            cls.rows = list(csv.DictReader(handle))
+        cls.by_id = {row["assignment_id"]: row for row in cls.rows}
 
     def test_exactly_62_rows(self):
         self.assertEqual(len(self.rows), 62)
 
     def test_unique_ids_hosts_slugs(self):
-        for col in ("assignment_id", "host_normalized", "authority_slug"):
-            vals = [r[col] for r in self.rows]
-            self.assertEqual(len(set(vals)), len(vals), col)
+        for column in ("assignment_id", "host_normalized", "authority_slug"):
+            values = [row[column] for row in self.rows]
+            self.assertEqual(len(set(values)), len(values), column)
 
     def test_family_totals_25_7_28_2(self):
-        c = Counter(r["family"] for r in self.rows)
-        self.assertEqual(c["s3waas"], 25)
-        self.assertEqual(c["wordpress-rest"], 7)
-        self.assertEqual(c["custom"], 28)
-        self.assertEqual(c["nic"], 2)
+        counts = Counter(row["family"] for row in self.rows)
+        self.assertEqual(counts["s3waas"], 25)
+        self.assertEqual(counts["wordpress-rest"], 7)
+        self.assertEqual(counts["custom"], 28)
+        self.assertEqual(counts["nic"], 2)
 
     def test_no_shared_hosts(self):
-        self.assertTrue(all(r["shared_host"] == "False" for r in self.rows))
+        self.assertTrue(all(row["shared_host"] == "False" for row in self.rows))
 
-    def test_truncated_listing_urls_are_not_canonical(self):
-        for r in self.rows:
-            if r["listing_url_status"].startswith("REJECTED_TRUNCATED"):
-                self.assertEqual(r["listing_url"], "")
+    def test_every_p4_listing_text_is_preserved_separately(self):
+        source_rows, source_hash = build_register.p4_rows()
+        self.assertEqual(source_hash, build_register.P4_SHA256)
+        self.assertEqual(len(source_rows), 62)
+        for source, row in zip(source_rows, self.rows):
+            self.assertEqual(row["p4_listing_url_raw"], source["listing"], row["assignment_id"])
 
-    def test_every_row_is_labelled_reconstructed_with_open_profile(self):
-        for r in self.rows:
-            self.assertEqual(r["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
-            self.assertEqual(r["profile_id"], "UNRESOLVED")
+    def test_truncated_p4_listing_is_not_used_as_a_route(self):
+        rows = [row for row in self.rows if row["listing_url_status"].startswith("REJECTED_TRUNCATED")]
+        self.assertGreaterEqual(len(rows), 1)
+        for row in rows:
+            self.assertEqual(row["listing_url"], "")
+            self.assertGreaterEqual(len(row["p4_listing_url_raw"]), 90)
+
+    def test_exactly_four_profile_overlays_are_verified(self):
+        verified = {row["assignment_id"]: row for row in self.rows
+                    if row["profile_id"] != "UNRESOLVED"}
+        self.assertEqual(set(verified), set(EXPECTED_VERIFIED))
+        for assignment_id, expected_host in EXPECTED_VERIFIED.items():
+            row = verified[assignment_id]
+            self.assertEqual(row["host_normalized"], expected_host)
+            self.assertEqual(row["decision_status"], "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN")
+        self.assertEqual(sum(row["profile_id"] == "UNRESOLVED" for row in self.rows), 58)
+
+    def test_unverified_assignments_remain_open(self):
+        for row in self.rows:
+            if row["profile_id"] == "UNRESOLVED":
+                self.assertEqual(row["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
+        for assignment_id in ("M5-FA-002", "M5-FA-041", "M5-FA-049"):
+            self.assertEqual(self.by_id[assignment_id]["profile_id"], "UNRESOLVED")
+
+    def test_verified_profile_route_and_capture_match_register(self):
+        for assignment_id, host in EXPECTED_VERIFIED.items():
+            row = self.by_id[assignment_id]
+            profile = VERIFIED_HTML_PROFILES[host]
+            evidence = profile["evidence"]
+            self.assertEqual(evidence["assignment_id"], assignment_id)
+            self.assertEqual(evidence["listing_url"], row["listing_url"])
+            self.assertEqual(evidence["capture_file"], row["evidence_path"])
+            self.assertEqual(evidence["capture_sha256"], row["capture_sha256"])
+            self.assertEqual(profile["profile_state"], "VERIFIED")
+
+    def test_verified_capture_bytes_match_recorded_sha256_and_fixture_exists(self):
+        for host in EXPECTED_VERIFIED.values():
+            evidence = VERIFIED_HTML_PROFILES[host]["evidence"]
+            capture_path = ROOT / evidence["capture_file"]
+            fixture_path = ROOT / evidence["fixture"]
+            self.assertTrue(capture_path.is_file(), str(capture_path))
+            self.assertTrue(fixture_path.is_file(), str(fixture_path))
+            digest = hashlib.sha256(capture_path.read_bytes()).hexdigest()
+            self.assertEqual(digest, evidence["capture_sha256"], host)
+
+    def test_wbswc_rejected_p4_route_is_preserved_but_not_used(self):
+        row = self.by_id["M5-FA-037"]
+        self.assertEqual(row["p4_listing_url_raw"], "https://warehousingwb.com/vacancy/")
+        self.assertEqual(row["listing_url"], "https://warehousingwb.com/documents/job-opportunities/")
+        self.assertIn("P4_ROUTE_CAPTURED_DEMO_CONTENT_REJECTED", row["listing_url_status"])
+        self.assertIn("/documents/job-opportunities/", row["notes"])
+
+    def test_register_rebuild_is_reproducible(self):
+        rebuilt = build_register.build()
+        expected = [{key: str(value) for key, value in row.items()} for row in rebuilt]
+        self.assertEqual(self.rows, expected)
 
 
 if __name__ == "__main__":
