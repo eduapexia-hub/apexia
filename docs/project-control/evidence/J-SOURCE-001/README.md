@@ -39,6 +39,12 @@ Full change log in §0.
 | 15 | Disaster Management and Civil Defence | `ALIAS` | `AMBIGUOUS` (downgraded) | IGOD entry carries **no hyperlink**, so no host relationship can be established |
 | 16 | Planning, Statistics and Programme Monitoring | `ALIAS` | `AMBIGUOUS` (downgraded) | IGOD entry carries **no hyperlink**, so no host relationship can be established |
 | 17 | PR #3 description | first-submission SHA and counts | rewritten to the current head and counts | §6, §8 |
+| 18 | **Every quoted string re-verified byte-for-byte** | 4 quoted notice titles and 1 quoted route did not match the captures | each quote now reproduces the capture exactly; 5 quotes replaced, 2 withdrawn | re-read of the raw captures: `h_dstbt.html`, `health_career.html`, `ica_notice.html`, `udma_rec.html`, `transport_home.html`, `ceo_home.html` |
+| 19 | **Criminal Investigation Department — route** | `https://cid.wb.gov.in/notice` (never captured) | `https://cid.wb.gov.in/` — the homepage NOTICE tab; notice links are `/notice/show/<encrypted-id>` | no `/notice` listing page exists in the capture; the bare URL was an inference, not evidence |
+| 20 | **Science and Technology and Biotechnology — route and quotes** | route `dstbt-recruitment/index.php`; quotes "Recruitment Notice : Junior Research Fellow…" and "Advertisement for Recruitment of JRF under TFRA…" | route is the **rendered** marquee link `Project%20Fellow%20recruitment_14.08.2026.pdf`; the two quoted titles and the old route exist **only inside HTML comments** | comment-span analysis of `h_dstbt.html`: those anchors sit inside `<!-- … -->` and never render |
+| 21 | **Transport — route and issuer claim** | route was a slug that does not exist; "the detail page is not archived, so the issuer could not be confirmed" | route `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/`; WBTIDCL is named **in the notice text** | archived homepage `20260815170933` prints both the notice text and its URL |
+| 22 | **Urban Development & Municipal Affairs — quotes** | quoted text "Application are invited for the posts of (i) Accountant, (ii) Sanitary Inspector …" and a "Namaste" PDF | three exact titles from `/recruitment`; the **Namaste claim is withdrawn** | `/recruitment` archive `20260613001929`; the SUDA PDF fails TLS live and has no archive capture |
+| 23 | **School Education — route caveat** | route presented as a live page | recorded as a **document URL**; the homepage anchor is commented out (04.03.2021) | `h_school.html` comment span around the `job_adv.pdf` anchor |
 
 ---
 
@@ -58,6 +64,7 @@ Bounded research register only. **No** change to the public authority catalogue 
 | Site capture | Live HTTPS first; archive fallback where the live host was unreachable | 2026-11-25 |
 | **Capture-existence audit** | CDX query per BLOCKED host: `…/cdx/search/cdx?url=<host>&output=json&filter=statuscode:200&limit=-2` | 2026-11-25 |
 | Notice verification | Exact first-party notice/route pages fetched and read; PDFs converted with `pdftotext` | 2026-11-25 |
+| **Quotation audit** | Every string inside quotation marks in the CSV and in this README was matched byte-for-byte against the raw capture; a quote that appears only inside an HTML comment is treated as **not rendered** and is withdrawn | 2026-11-25 |
 | Corpus matching | `public/data/jobs/authorities.json` (268 rows) at base `0239c14c`; read from the git object because the current base `7ba45ffb` does not carry the file | 2026-11-25 |
 
 **IGOD pagination is script-driven.** The page renders 25 entries and declares `count=53`, `items_on_first_page=25`, `per_page=5`, `total_pages=6`. The remaining 28 come from `organizations_more/{start}/{limit}` at offsets **25, 30, 35, 40, 45, 50**. Starting at 30 instead of 25 silently yields 48 rows — the count is reproducible only from the declared total.
@@ -319,25 +326,25 @@ Only these eight are supported by evidence at notice level.
 
 | Department | Role | Issuing / employing entity | Exact first-party route | Date |
 |---|---|---|---|---|
-| **Criminal Investigation Department** | DIRECT_RECRUITMENT | CID West Bengal itself | `https://cid.wb.gov.in/notice` | notices 2025-09 → 2026-09 (evidence: archived **homepage** `20260911180444`, which lists the notices) |
+| **Criminal Investigation Department** | DIRECT_RECRUITMENT | CID West Bengal itself | `https://cid.wb.gov.in/` — the homepage **NOTICE** tab; each notice links to `/notice/show/<encrypted-id>`. No standalone `/notice` listing page was captured, so that URL is **not** asserted. | archived homepage `20260911180444`; the listed notices carry 2025-09 → 2026-09 dates |
 | **Information and Cultural Affairs** | DIRECT_RECRUITMENT | I & CA Deptt. — the notice text names itself as employer | `https://icad.wb.gov.in/notice.php` | 08-05-2025; 28-10-2024; 24-11-2024 |
 | **School Education** | DIRECT_RECRUITMENT | **School Education Department itself** — the notice names the Department as the requiring entity and applications go to departmental e-mail | `https://banglarshiksha.gov.in/readwrite/job_adv.pdf` | notice captured 2024-07-13 (undated in the document) |
 | **Health and Family Welfare** | PUBLISHES_RECRUITMENT_NOTICE | **Multiple**: WB Health Recruitment Board (`wbhrb.in`), NHM, CMOH offices, SPMU/DPMU, medical colleges | `https://www.wbhealth.gov.in/pages/career` | page captured 2023-08-30 |
-| **Urban Development & Municipal Affairs** | PUBLISHES_RECRUITMENT_NOTICE | **Municipalities** (Champdany, Kalna, Suri, Ghatal, Garulia, Santipur, Dhuliyan) and SUDA | `https://udma.wb.gov.in/recruitment` | notices 2018-19; Namaste PDF 26-12-2024 |
-| **Transport** | PUBLISHES_RECRUITMENT_NOTICE | **WBTIDCL** — a separate corporation under the Transport Department | `https://transport.wb.gov.in/notice-inviting-applications-for-contractual-engagement-in-different-posts/` | historical / closed — deadline 30 July 2021 |
+| **Urban Development & Municipal Affairs** | PUBLISHES_RECRUITMENT_NOTICE | **Municipalities** (Champdany, Kalna, Suri, Ghatal, Garulia, Santipur, Dhuliyan among ~74 named) and SUDA | `https://udma.wb.gov.in/recruitment` | notices dated 2016 → 2026 on the page |
+| **Transport** | PUBLISHES_RECRUITMENT_NOTICE | **WBTIDCL** — named in the notice text as the engaging body | `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/` | notice dated 15-07-2021; closed 30-07-2021 |
 | **Technical Education, Training and Skill Development** | PUBLISHES_RECRUITMENT_NOTICE | **PBSSD** (Paschim Banga Society for Skill Development), a society under the Department | `https://www.pbssd.gov.in/result` | page captured 2026-02-09 |
-| **Science and Technology and Biotechnology** | PUBLISHES_RECRUITMENT_NOTICE | **WB State Council of Science and Technology / DSTBT** Geoinformatics and Remote Sensing Cell; projects sponsored by other departments | `https://dstbt.bangla.gov.in/dstbt-recruitment/index.php` | notices up to 2026-09-07 |
+| **Science and Technology and Biotechnology** | PUBLISHES_RECRUITMENT_NOTICE | **WB State Council of Science and Technology / DSTBT** Geoinformatics and Remote Sensing Cell; projects sponsored by other departments | `https://dstbt.bangla.gov.in/news_notification/Project%20Fellow%20recruitment_14.08.2026.pdf` | marquee notice, last date of submission 07-09-2026 |
 
 **Supporting page text:**
 
-- **CID** — "Interview Schedule for the Recruitment of Karmabandhu in CID West Bengal"; "List of selected and reserved candidates for the recruitment"; "List of Successful candidates - selected for appointment".
-- **I&CA** — "Walk-in-interview for the post of Advisor (Public Relations & Media initiatives) **under I & CA Deptt.**" (08-05-2025, PDF `…/uploads/notice/2421687545231746773287.pdf`); "Notice for recruitment of retired government drivers" (28-10-2024 and 24-11-2024).
-- **School Education** — "**There is an urgent requirement of software professionals in various eGovernance projects of School Education Department**": Software Developer (Mobile App), Senior Software Developer (PHP), Software Developer (PHP); contractual; "Interested candidates may send the CV in the email id egov.sedwb@gmail.com within 7 days from the date of publishing". A second notice (`Manpower-Advt-Notice-2.pdf`) is the same recruitment addressed to `udisewb@gmail.com`.
-- **Health** — career page lists "Recruitment notification for various posts under NHM", "Recruitment Notice for contractual staff of SPMU & DPMU", "Recruitment Notice for the post of Senior Residents", plus a link to the **Health Recruitment Board** (`wbhrb.in`).
-- **UDMA** — "Application are invited for the posts of (i) Accountant, (ii) Sanitary Inspector … **under the Champdany Municipality**"; equivalent notices for Kalna, Suri, Ghatal, Garulia, Santipur and Dhuliyan Municipalities.
-- **Transport** — homepage links "Notice inviting applications for contractual engagement in different posts/positions". The **detail page is not archived**, so the issuer could not be independently confirmed from the capture; senior review identifies WBTIDCL with a 30 July 2021 deadline.
+- **CID** — "Interview Schedule for the Recruitment of Karmabandhu in CID West Bengal"; "List of selected and reserved candidates for the recruitment"; "List of Successful candidates - selected for appointment". All three are rendered on the archived homepage NOTICE tab. The notices link to `/notice/show/<encrypted-id>`; a bare `/notice` listing page was **not** captured and is therefore not asserted as the route.
+- **I&CA** — "Walk-in-interview for the post of Advisor ( Public Relations & Media initiatives) **under I & CA Deptt.**" (08-05-2025, PDF `…/uploads/notice/2421687545231746773287.pdf`); "Notice for recruitment of retired government drivers" (28-10-2024 and 24-11-2024). The space after the opening parenthesis is present in the source.
+- **School Education** — "**There is an urgent requirement of software professionals in various eGovernance projects of School Education Department**": Software Developer (Mobile App), Senior Software Developer (PHP), Software Developer (PHP); contractual; "Interested candidates may send the CV in the email id egov.sedwb@gmail.com within 7 days from the date of publishing". A second notice (`Manpower-Advt-Notice-2.pdf`) is the same recruitment addressed to `udisewb@gmail.com`. **Caveat recorded:** the anchor to that PDF on the archived homepage is wrapped in an HTML comment dated 04.03.2021, so it is recorded as a document URL, not as a standing recruitment page.
+- **Health** — the career page section is titled "Recruitment for various posts under NHM" and lists "Recruitment Notice for the position of Engineer-In-Charge"; the homepage lists "Recruitment Notification for contractual staff of SPMU & DPMU" and links to the **Health Recruitment Board** (`wbhrb.in`) and an "Online Recruitment" portal (`hr.wbhealth.gov.in`).
+- **UDMA** — "Advertisement for Recruitment for the post of Accountant."; "Engagement of one Sanitary Inspector under Raghunathpur Municipality on contrac basis."; "Application are invited from the eligible candidates for engagement of Accountant, Dealing Assistant - cum Data Entry Operator and Community Organizer?under NULM?in?Champdany Municipality, Hooghly on contract basis." The page names Kalna, Suri, Ghatal, Garulia, Santipur and Dhuliyan Municipalities among ~74. A further SUDA recruitment PDF linked from the homepage on `wburbanservices.gov.in` could **not** be retrieved — live TLS is blocked from this sandbox and there is no archive capture — so no conclusion is drawn from it and it is **not** cited.
+- **Transport** — homepage carries "Notice inviting applications for contractual engagement in different posts/positions under WBTIDCL. No.241/DDR-20/WBTIDC/2021-22 Date - 15-07-2021", with applications "within 5 p.m of 30.07.2021", and prints the notice URL `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/`. **WBTIDCL is named in the notice text itself**, so the issuer is evidenced from the capture, not inferred.
 - **TETSD** — the homepage header carries a "Recruitment" link to `https://www.pbssd.gov.in/result`. That page is titled "Result | Paschim Banga Society for Skill Development" and lists "Recruitment Advertisement for engagement of trade apprentice in Government Polytechnics/ ITIs and offices under DIT/DTET in West Bengal" and merit lists for Borough Level Staff and State Project Manager posts.
-- **S&T&BT** — "Recruitment of Research Fellow in the RGA and RFA scheme (Last date of Submission: 07.09.2026)"; "Recruitment Notice : Junior Research Fellow (JRF) and Senior Research Fellow (SRF)"; "Advertisement for Recruitment of JRF under TFRA project, DSTBT, GoWB". The JRF/SRF notice is issued by the West Bengal State Council of Science and Technology / DSTBT Geoinformatics and Remote Sensing Cell "for engagement … in the following Projects", sponsored by other departments.
+- **S&T&BT** — the **only recruitment link rendered** on the archived homepage is "Recruitment of Research Fellow in the RGA and RFA scheme.(Last date of Submission: 07.09.2026)" → `news_notification/Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**. The JRF/SRF notice at `news_notification/Recruitment_Notice.pdf` reads "Applications are hereby invited from the intending Indian Nationals for engagement of Junior Research Fellow (JRF) and Senior Research Fellow (SRF)" and is issued by the West Bengal State Council of Science and Technology / DSTBT Geoinformatics and Remote Sensing Cell for projects sponsored by other departments. **The link `dstbt-recruitment/index.php` and two further notice titles appear only inside HTML comments** on that page; they are quoted nowhere in this revision.
 
 **Trap recorded, not fallen into:** School Education's `/Frontend/career/` link is labelled **"Career Portal"** but is **student career guidance** ("Understand Self and your Career Path… Career guidance and counselling solutions for students of classes VIII to XII"), **not** staff recruitment. It is deliberately **not** recorded as a recruitment route. The recruitment route is the departmental notice PDF.
 
@@ -467,11 +474,18 @@ chk(all(r[8]!="NO_MATCH" or not r[7] for r in data),
     "no NO_MATCH row carries an authority slug")
 chk(all(r[8]!="AMBIGUOUS" or r[7] for r in data),
     "every AMBIGUOUS row records its candidate slug")
+chk(not any("..." in r[14] or "\u2026" in r[14] for r in data),
+    "no evidence_excerpt carries an ellipsis (a paraphrase cannot hide inside a quotation)")
+chk(all(r[9].startswith("https://") and " " not in r[9] for r in data if r[9]),
+    "every recruitment route is an absolute https URL with no space")
+import hashlib
+fp=hashlib.sha256(open(P,"rb").read()).hexdigest()
 print()
 print("match_type     ", dict(collections.Counter(r[8] for r in data)))
 print("observed_role  ", dict(collections.Counter(r[10] for r in data)))
 print("evidence_status", dict(collections.Counter(r[11] for r in data)))
 print("routes         ", sum(1 for r in data if r[9]))
+print("sha256         ", fp)
 print("OVERALL:", "PASS" if ok else "FAIL")
 PY
 ```
@@ -495,11 +509,14 @@ PASS  every recruitment role carries a route
 PASS  every ALIAS row carries an explicit first-party evidence pointer
 PASS  no NO_MATCH row carries an authority slug
 PASS  every AMBIGUOUS row records its candidate slug
+PASS  no evidence_excerpt carries an ellipsis (a paraphrase cannot hide inside a quotation)
+PASS  every recruitment route is an absolute https URL with no space
 
 match_type      {'NO_MATCH': 4, 'EXACT': 35, 'ALIAS': 7, 'AMBIGUOUS': 7}
 observed_role   {'NO_EVIDENCE_IN_REVIEWED_PATHS': 30, 'ROLE_UNVERIFIED': 15, 'DIRECT_RECRUITMENT': 3, 'PUBLISHES_RECRUITMENT_NOTICE': 5}
 evidence_status {'PARTIALLY_VERIFIED': 37, 'UNVERIFIED': 3, 'BLOCKED': 10, 'VERIFIED': 2, 'CONTRADICTED': 1}
 routes          8
+sha256          6509ee94ef9fe061d1886b47c9a34e5265697d5a193d46419d20e7a4ad778fa6
 OVERALL: PASS
 ```
 
@@ -862,19 +879,21 @@ OVERALL: PASS
 1. **Live reachability.** 10 rows are BLOCKED and 3 are UNVERIFIED. They are not negative findings; three BLOCKED rows rest on a capture that is a hosting-provider default page or a vendor template, and the three UNVERIFIED rows are stale-domain migration notices.
 2. **Archive dating.** 37 rows rest on snapshots from 2017 to 2026. A snapshot proves what the page said *then*. Snapshot URLs and dates are recorded per row.
 3. **Bounded depth.** Homepages plus the specific notice routes named in §6.1 were reviewed. `NO_EVIDENCE_IN_REVIEWED_PATHS` means "not in reviewed paths", never "does not recruit".
-4. **One notice detail page is not archived.** Transport's notice could not be independently confirmed as WBTIDCL from the capture; the issuer is taken from senior review.
-5. **Two route targets are not archived.** `dstbt.bangla.gov.in/dstbt-recruitment/index.php` and the Transport detail page have no snapshot; the finding rests on the notices themselves, which are archived.
-6. **Single capture date** 2026-11-25 (IST); no freshness monitoring.
-7. **No exam adjudication.** Whether any department conducts a competitive examination is workstream B, not this task.
-8. **The 4 NO_MATCH entries are gaps in the 268-row corpus, not errors in it.** Adding them is a senior/owner decision.
-9. **Two AMBIGUOUS rows cannot be resolved from IGOD.** Disaster Management and Planning carry no hyperlink; resolving them needs the WB portal's department page or a directory fix.
+4. **One linked document could not be read.** The only recruitment link rendered on the archived S&T&BT homepage points to `Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**; its terms were therefore not machine-read, and the role rests on the rendered link plus the readable JRF/SRF notice.
+5. **Two homepage links exist only inside HTML comments.** On the archived S&T&BT page, `dstbt-recruitment/index.php` and two notice titles are commented out; on the archived School Education page the `job_adv.pdf` anchor is commented out (dated 04.03.2021). Neither is treated as a live link in this revision: S&T&BT's route is the rendered marquee link, School Education's is recorded as a document URL.
+6. **One linked PDF could not be retrieved.** The SUDA recruitment PDF on `wburbanservices.gov.in`, linked from the archived UDMA homepage, fails TLS from this sandbox and has no archive capture. It is not cited and no conclusion is drawn from it.
+7. **Single capture date** 2026-11-25 (IST); no freshness monitoring.
+8. **No exam adjudication.** Whether any department conducts a competitive examination is workstream B, not this task.
+9. **The 4 NO_MATCH entries are gaps in the 268-row corpus, not errors in it.** Adding them is a senior/owner decision.
+10. **Two AMBIGUOUS rows cannot be resolved from IGOD.** Disaster Management and Planning carry no hyperlink; resolving them needs the WB portal's department page or a directory fix.
+11. **The CSV is the deliverable, not its generator.** `rebuild.py` predates three rounds of hand correction; a guard now renders to memory, diffs against the committed file and **refuses to write** unless `--force` is passed (it currently reports 80 differing diff lines and exits 2). §8.1 prints the SHA-256 of the committed CSV so any silent regeneration is detectable.
 
 ## 10. Recommended next checks
 
-1. Re-capture the 4 unreachable-and-unarchived sites (Finance, P&AR, PHE, WCD) from a network that can reach the WB state datacentre range, or obtain first-party confirmation.
+1. Re-capture the 4 unreachable-and-unarchived sites (Finance, P&AR, PHE, WCD) from a network that can reach the WB state datacentre range, or obtain first-party confirmation. Re-read the SUDA/Namaste PDF on `wburbanservices.gov.in` from such a network before any UDMA finding is widened.
 2. Verify the **current live status** of `wbminorityaffairs.gov.in` and whether remediation occurred.
 3. Resolve the **2 no-hyperlink rows** (Disaster Management, Planning) through the WB portal department page or a directory correction.
-4. Decide the **4 NO_MATCH** entries — especially **Criminal Investigation Department**, which has a live recruitment board and is entirely absent from the corpus.
+4. Decide the **4 NO_MATCH** entries — especially **Criminal Investigation Department**, whose archived homepage carries a live recruitment notice board and which is entirely absent from the corpus.
 5. Resolve the **3 portfolio splits** in §4.1 into a single canonical grouping before any authority/exam linking.
 6. Confirm whether **Food Processing** (`wbfpih-gov-in`) needs an IGOD-side directory entry — it is a gap in IGOD, not in the corpus.
 7. Do **not** promote any row here into `authorities.json` without senior adjudication.
