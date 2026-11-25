@@ -1,0 +1,56 @@
+name: M5 custom-host source capture
+
+on:
+  push:
+    branches:
+      - jobs/m5-primary-recovery
+    paths:
+      - "app/jobs/_watch/wp_capture_probe.py"
+      - "app/jobs/_watch/custom_host_capture_probe.py"
+      - ".github/workflows/m5-custom-host-capture.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: m5-custom-host-capture-branch
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run robots-respecting public custom-host source capture
+        run: |
+          python app/jobs/_watch/custom_host_capture_probe.py --output-dir "docs/m5/evidence/custom_host_captures/run-$GITHUB_RUN_ID"
+      - name: Commit captured source bytes to M5 branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "apexia-m5-capture[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/m5/evidence/custom_host_captures/
+          if git diff --cached --quiet; then
+            echo "No new capture files to commit."
+          else
+            git commit -m "M5: capture WBCSC notice-board source (run $GITHUB_RUN_ID)"
+            git fetch origin jobs/m5-primary-recovery
+            git rebase origin/jobs/m5-primary-recovery
+            git push origin HEAD:jobs/m5-primary-recovery
+          fi
+      - name: Preserve capture artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m5-custom-host-capture
+          path: docs/m5/evidence/custom_host_captures/run-*/
+          if-no-files-found: warn
+          retention-days: 14

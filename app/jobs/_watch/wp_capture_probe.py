@@ -357,7 +357,7 @@ class CaptureRunner:
         source.replace(destination)
         record["body_path"] = str(pathlib.Path(host_slug) / destination.name)
 
-    def capture_host(self, assignment: dict) -> dict:
+    def capture_host(self, assignment: dict, *, probe_wordpress: bool = True) -> dict:
         host_dir = self.output_dir / assignment["slug"]
         host_dir.mkdir(parents=True, exist_ok=True)
         host_origin = assignment["root_url"]
@@ -414,67 +414,68 @@ class CaptureRunner:
                            "robots_decision": why})
             host_result["routes"].append(record)
 
-        api_index_url = urllib.parse.urljoin(host_origin, "/wp-json/")
-        api_allowed, api_robots_reason, api_delay = robots_decision(
-            robots.get("http_status"), robots_body, robots_url, api_index_url)
-        if isinstance(api_delay, (int, float)) and api_delay >= 0:
-            self._current_host_delay = max(MIN_REQUEST_INTERVAL_SECONDS, float(api_delay))
-        if api_allowed is True:
-            api_index = self.request(api_index_url)
-            self._move_body_to_host(api_index, host_dir, assignment["slug"], "wp-api-index")
-            api_index["robots_decision"] = api_robots_reason
-            host_result["wordpress_api_index"] = api_index
+        if probe_wordpress:
+            api_index_url = urllib.parse.urljoin(host_origin, "/wp-json/")
+            api_allowed, api_robots_reason, api_delay = robots_decision(
+                robots.get("http_status"), robots_body, robots_url, api_index_url)
+            if isinstance(api_delay, (int, float)) and api_delay >= 0:
+                self._current_host_delay = max(MIN_REQUEST_INTERVAL_SECONDS, float(api_delay))
+            if api_allowed is True:
+                api_index = self.request(api_index_url)
+                self._move_body_to_host(api_index, host_dir, assignment["slug"], "wp-api-index")
+                api_index["robots_decision"] = api_robots_reason
+                host_result["wordpress_api_index"] = api_index
 
-            api_document = None
-            if api_index.get("state") == "FETCHED" and api_index.get("body_capture_state") == "COMPLETE":
-                try:
-                    api_document = json.loads((host_dir / pathlib.Path(api_index["body_path"]).name).read_text(encoding="utf-8"))
-                except Exception:
-                    api_index["json_parse_state"] = "MALFORMED_JSON"
+                api_document = None
+                if api_index.get("state") == "FETCHED" and api_index.get("body_capture_state") == "COMPLETE":
+                    try:
+                        api_document = json.loads((host_dir / pathlib.Path(api_index["body_path"]).name).read_text(encoding="utf-8"))
+                    except Exception:
+                        api_index["json_parse_state"] = "MALFORMED_JSON"
 
-            if advertises_wp_types(api_document):
-                types_url = urllib.parse.urljoin(api_index_url, "wp/v2/types?context=view")
-                type_allowed, type_robots_reason, type_delay = robots_decision(
-                    robots.get("http_status"), robots_body, robots_url, types_url)
-                if isinstance(type_delay, (int, float)) and type_delay >= 0:
-                    self._current_host_delay = max(MIN_REQUEST_INTERVAL_SECONDS, float(type_delay))
-                if type_allowed is True:
-                    types_record = self.request(types_url)
-                    self._move_body_to_host(types_record, host_dir, assignment["slug"], "wp-public-types")
-                    types_record["robots_decision"] = type_robots_reason
-                    summary = []
-                    if types_record.get("state") == "FETCHED" and types_record.get("body_capture_state") == "COMPLETE":
-                        try:
-                            raw_types = json.loads((host_dir / pathlib.Path(types_record["body_path"]).name).read_text(encoding="utf-8"))
-                            if isinstance(raw_types, dict):
-                                summary = summarize_wp_types(raw_types)["types"]
-                        except Exception:
-                            types_record["json_parse_state"] = "MALFORMED_JSON"
-                    type_summary = summarize_wp_types(raw_types) if isinstance(raw_types if 'raw_types' in locals() else None, dict) else {
-                        "parse_state": "NOT_PARSED", "types_returned": 0, "types": [],
-                        "interpretation": "The response could not be parsed as a type object."
-                    }
-                    host_result["wordpress_rest_types"] = {
-                        "capture": types_record,
-                        **type_summary,
-                    }
+                if advertises_wp_types(api_document):
+                    types_url = urllib.parse.urljoin(api_index_url, "wp/v2/types?context=view")
+                    type_allowed, type_robots_reason, type_delay = robots_decision(
+                        robots.get("http_status"), robots_body, robots_url, types_url)
+                    if isinstance(type_delay, (int, float)) and type_delay >= 0:
+                        self._current_host_delay = max(MIN_REQUEST_INTERVAL_SECONDS, float(type_delay))
+                    if type_allowed is True:
+                        types_record = self.request(types_url)
+                        self._move_body_to_host(types_record, host_dir, assignment["slug"], "wp-public-types")
+                        types_record["robots_decision"] = type_robots_reason
+                        summary = []
+                        if types_record.get("state") == "FETCHED" and types_record.get("body_capture_state") == "COMPLETE":
+                            try:
+                                raw_types = json.loads((host_dir / pathlib.Path(types_record["body_path"]).name).read_text(encoding="utf-8"))
+                                if isinstance(raw_types, dict):
+                                    summary = summarize_wp_types(raw_types)["types"]
+                            except Exception:
+                                types_record["json_parse_state"] = "MALFORMED_JSON"
+                        type_summary = summarize_wp_types(raw_types) if isinstance(raw_types if 'raw_types' in locals() else None, dict) else {
+                            "parse_state": "NOT_PARSED", "types_returned": 0, "types": [],
+                            "interpretation": "The response could not be parsed as a type object."
+                        }
+                        host_result["wordpress_rest_types"] = {
+                            "capture": types_record,
+                            **type_summary,
+                        }
+                    else:
+                        host_result["wordpress_public_types"] = {
+                            "state": "SKIPPED_ROBOTS_POLICY",
+                            "robots_decision": type_robots_reason,
+                            "requested_url": types_url,
+                        }
                 else:
                     host_result["wordpress_public_types"] = {
-                        "state": "SKIPPED_ROBOTS_POLICY",
-                        "robots_decision": type_robots_reason,
-                        "requested_url": types_url,
+                        "state": "NOT_ADVERTISED_BY_API_INDEX",
+                        "api_index_capture": api_index.get("body_path"),
                     }
             else:
-                host_result["wordpress_public_types"] = {
-                    "state": "NOT_ADVERTISED_BY_API_INDEX",
-                    "api_index_capture": api_index.get("body_path"),
+                host_result["wordpress_api_index"] = {
+                    "state": "SKIPPED_ROBOTS_POLICY",
+                    "robots_decision": api_robots_reason,
+                    "requested_url": api_index_url,
                 }
-        else:
-            host_result["wordpress_api_index"] = {
-                "state": "SKIPPED_ROBOTS_POLICY",
-                "robots_decision": api_robots_reason,
-                "requested_url": api_index_url,
-            }
 
         return host_result
 
