@@ -130,8 +130,11 @@ def apply_overlays(rows):
         sys.exit("assignment overlay host_dispositions must be a list")
     allowed_states = {
         "BLOCKED_ROBOTS_UNAVAILABLE",
+        "BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT",
+        "BLOCKED_ROBOTS_FETCH_TIMEOUT",
         "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
         "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY",
         "SOURCE_CAPTURED_PARTIAL_PAGINATION",
     }
     host_seen = set()
@@ -171,12 +174,17 @@ def apply_overlays(rows):
             sys.exit("host disposition must leave assignment reconstruction open: " + assignment_id)
         disposition = updates.get("source_disposition")
         route = updates.get("listing_url", "")
-        if disposition in {
-            "BLOCKED_ROBOTS_UNAVAILABLE", "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        no_reader_route_states = {
+            "BLOCKED_ROBOTS_UNAVAILABLE",
+            "BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT",
+            "BLOCKED_ROBOTS_FETCH_TIMEOUT",
+            "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
             "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
-        }:
+            "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY",
+        }
+        if disposition in no_reader_route_states:
             if route != "":
-                sys.exit("rejected or blocked P4 route must not remain an effective reader route: " + assignment_id)
+                sys.exit("non-reader disposition must not retain an effective listing route: " + assignment_id)
         elif disposition == "SOURCE_CAPTURED_PARTIAL_PAGINATION":
             if not isinstance(route, str) or not route.startswith("https://"):
                 sys.exit("partial source capture must retain its HTTPS route: " + assignment_id)
@@ -193,9 +201,21 @@ def apply_overlays(rows):
         if digest and (not isinstance(digest, str) or len(digest) != 64
                        or any(char not in "0123456789abcdef" for char in digest)):
             sys.exit("host disposition SHA-256 malformed: " + assignment_id)
-        if updates["source_disposition"] == "BLOCKED_ROBOTS_UNAVAILABLE" and digest:
-            sys.exit("robots-unavailable disposition cannot claim a route body hash: " + assignment_id)
-        if updates["source_disposition"] == "SOURCE_CAPTURED_PARTIAL_PAGINATION" and not digest:
+        if disposition in {"BLOCKED_ROBOTS_UNAVAILABLE", "BLOCKED_ROBOTS_FETCH_TIMEOUT"} and digest:
+            sys.exit("robots fetch failure cannot claim a response body hash: " + assignment_id)
+        if disposition == "BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT":
+            if not digest:
+                sys.exit("captured cross-origin robots redirect must pin its response body SHA-256: " + assignment_id)
+            if "CROSS_ORIGIN_REDIRECT_BLOCKED" not in updates.get("listing_url_status", ""):
+                sys.exit("cross-origin robots redirect state is not explicit: " + assignment_id)
+            if "ROBOTS_REDIRECT" not in updates.get("evidence_kind", ""):
+                sys.exit("cross-origin redirect hash must identify robots response evidence: " + assignment_id)
+        if disposition == "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY":
+            if not digest:
+                sys.exit("historical recruitment archive must pin its captured source body SHA-256: " + assignment_id)
+            if "HISTORICAL" not in updates.get("listing_url_status", "") or "HISTORICAL" not in updates.get("evidence_kind", ""):
+                sys.exit("historical-only disposition must identify historical source evidence: " + assignment_id)
+        if disposition == "SOURCE_CAPTURED_PARTIAL_PAGINATION" and not digest:
             sys.exit("partial source capture must pin its raw body SHA-256: " + assignment_id)
         if updates["source_disposition"] == "SOURCE_CAPTURED_PARTIAL_PAGINATION":
             if "FORM_POSTBACK_REQUIRED" not in updates.get("pagination_observed", ""):

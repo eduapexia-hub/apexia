@@ -1,9 +1,13 @@
 """M5 assignment register checks (directive section 5, gate G2). Offline, stdlib only."""
 import csv
+import copy
+import json
 import hashlib
 import pathlib
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
@@ -92,6 +96,89 @@ class Register(unittest.TestCase):
         self.assertEqual(wbcsc["listing_url"], "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx")
         self.assertEqual(wbcsc["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
         self.assertIn("FORM_POSTBACK_REQUIRED", wbcsc["pagination_observed"])
+
+    def test_three_audited_custom_host_dispositions_are_nonpublishable(self):
+        expected = {
+            "M5-FA-033": ("HISTORICAL_RECRUITMENT_ARCHIVE_ONLY", "custom-html"),
+            "M5-FA-034": ("BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT", "custom-asp-jsp"),
+            "M5-FA-051": ("BLOCKED_ROBOTS_FETCH_TIMEOUT", "custom-asp-jsp"),
+        }
+        for assignment_id, (state, p4_family) in expected.items():
+            row = self.by_id[assignment_id]
+            self.assertEqual(row["source_disposition"], state)
+            self.assertEqual(row["family_p4"], p4_family)
+            self.assertEqual(row["family"], "custom")
+            self.assertEqual(row["profile_id"], "UNRESOLVED")
+            self.assertEqual(row["listing_url"], "")
+            self.assertEqual(row["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
+            self.assertNotEqual(row["p4_listing_url_raw"], "")
+
+        archive = self.by_id["M5-FA-033"]
+        self.assertIn("HISTORICAL", archive["listing_url_status"])
+        self.assertIn("2015", archive["notes"])
+        self.assertIn("2020", archive["notes"])
+        archive_path = ROOT / archive["evidence_path"]
+        self.assertTrue(archive_path.is_file())
+        self.assertEqual(hashlib.sha256(archive_path.read_bytes()).hexdigest(),
+                         archive["capture_sha256"])
+
+        redirect = self.by_id["M5-FA-034"]
+        self.assertIn("ROBOTS_REDIRECT", redirect["evidence_kind"])
+        self.assertIn("CROSS_ORIGIN_REDIRECT_BLOCKED", redirect["listing_url_status"])
+        redirect_path = ROOT / redirect["evidence_path"]
+        self.assertTrue(redirect_path.is_file())
+        self.assertEqual(hashlib.sha256(redirect_path.read_bytes()).hexdigest(),
+                         redirect["capture_sha256"])
+        self.assertIn("not a recruitment listing body", redirect["notes"])
+
+        timeout = self.by_id["M5-FA-051"]
+        self.assertEqual(timeout["capture_sha256"], "")
+        self.assertIn("TIMEOUT", timeout["listing_url_status"])
+        self.assertTrue((ROOT / timeout["evidence_path"]).is_file())
+        self.assertIn("no response body", timeout["notes"])
+
+    def test_historical_archive_overlay_requires_hash_and_no_effective_route(self):
+        base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))
+        entry = next(item for item in base["host_dispositions"]
+                     if item["assignment_id"] == "M5-FA-033")
+        mutations = (
+            ("capture_sha256", ""),
+            ("listing_url", "https://shg.wbscl.in/home/recruitments"),
+        )
+        for field, invalid_value in mutations:
+            altered = copy.deepcopy(base)
+            target = next(item for item in altered["host_dispositions"]
+                          if item["assignment_id"] == "M5-FA-033")
+            target["field_updates"][field] = invalid_value
+            with tempfile.TemporaryDirectory() as directory:
+                overlay_path = pathlib.Path(directory) / "overlay.json"
+                overlay_path.write_text(json.dumps(altered), encoding="utf-8")
+                with patch.object(build_register, "OVERLAY", str(overlay_path)):
+                    with self.assertRaises(SystemExit):
+                        build_register.build()
+
+    def test_blocked_custom_host_overlay_hash_semantics_are_enforced(self):
+        base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))
+        target = next(item for item in base["host_dispositions"]
+                      if item["assignment_id"] == "M5-FA-034")
+        target["field_updates"]["capture_sha256"] = ""
+        with tempfile.TemporaryDirectory() as directory:
+            overlay_path = pathlib.Path(directory) / "overlay.json"
+            overlay_path.write_text(json.dumps(base), encoding="utf-8")
+            with patch.object(build_register, "OVERLAY", str(overlay_path)):
+                with self.assertRaises(SystemExit):
+                    build_register.build()
+
+        base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))
+        target = next(item for item in base["host_dispositions"]
+                      if item["assignment_id"] == "M5-FA-051")
+        target["field_updates"]["capture_sha256"] = "a" * 64
+        with tempfile.TemporaryDirectory() as directory:
+            overlay_path = pathlib.Path(directory) / "overlay.json"
+            overlay_path.write_text(json.dumps(base), encoding="utf-8")
+            with patch.object(build_register, "OVERLAY", str(overlay_path)):
+                with self.assertRaises(SystemExit):
+                    build_register.build()
 
     def test_verified_profile_route_and_capture_match_register(self):
         for assignment_id, host in EXPECTED_VERIFIED.items():

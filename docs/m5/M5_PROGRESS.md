@@ -170,3 +170,11 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - No forms, downloads, off-origin routes or retries were used. No parser, fixture, source-family assignment or database change was made.
 - The register overlay has no exact historical-recruitment-archive disposition yet; the reconstructed CSV remains unchanged until that state is explicitly supported and tested.
 - **WP-M5.4 remains OPEN.** The three capture outcomes are accounted for, not three completed readers. WBCSC remains PARTIAL with zero Stage 1 cards; CF-M5-07 remains open.
+
+
+## 2026-11-25 — Custom-host dispositions integrated into the 62-row register
+- Extended `build_register.py` to accept the historical recruitment archive, cross-origin robots redirect and robots-fetch-timeout states. Non-reader states must have a blank effective `listing_url`; original P4 routes remain preserved in `p4_listing_url_raw`.
+- M5-FA-033 is explicitly historical-only with a hash-pinned captured listing body. M5-FA-034 is blocked with the captured robots redirect response hash clearly distinguished from a listing-body hash. M5-FA-051 is blocked after a robots timeout and has no response hash.
+- The checked-in register is regenerated for these three rows. All remain `profile_id=UNRESOLVED`, `decision_status=RECONSTRUCTED_PROFILE_OPEN`; family labels are unchanged and remain reconstructed.
+- Added tests for dispositions, evidence-file SHA-256, blank effective routes, and rejection of missing/invalid hashes or an accidentally re-enabled historical route.
+- Full M5 CI verification is triggered by this commit; do not treat the milestone as complete until that run passes.

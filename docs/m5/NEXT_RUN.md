@@ -415,3 +415,10 @@ Start from the live branch jobs/m5-primary-recovery; do not restart from the old
 
 ### Next proposed tiny milestone
 WP-M5.4 register integrity: extend the assignment overlay and its tests with one explicit `HISTORICAL_RECRUITMENT_ARCHIVE_ONLY` disposition, then represent all three audited outcomes without altering reconstructed family labels or enabling any blocked route. No new network capture, parser or publication in that milestone.
+
+
+## 2026-11-25 — Custom-host disposition register checkpoint
+- The register builder now supports `HISTORICAL_RECRUITMENT_ARCHIVE_ONLY`, `BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT` and `BLOCKED_ROBOTS_FETCH_TIMEOUT`.
+- M5-FA-033, 034 and 051 are recorded in `M5_ASSIGNMENT_OVERLAYS.json` and regenerated into `M5_FAMILY_ASSIGNMENTS.csv`. All effective reader routes are blank; P4 route strings remain in the raw column.
+- Family labels remain reconstructed and every one of the three profiles remains unresolved. No source row becomes publishable.
+- New tests cover the three outcomes, evidence hashes and invalid-state rejection.
