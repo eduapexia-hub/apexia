@@ -82,3 +82,6 @@
 - **Validation scope:** Junior reports README suites §8.1–§8.4 all PASS with embedded outputs matching fresh runs. Senior independently re-parsed the committed CSV and reviewed count/crosswalk consistency. No application/unit test suite or Cloudflare log was run by senior in this session.
 - **M5/M6:** M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
 - **Next:** Continue broad official-source discovery beyond departments; recover the historical 214-authority parser/family crosswalk and reconcile the distinct 268/145/62 populations; proceed to official exam and syllabus source inventories only with explicit evidence and denominators.
+
+
+**Final read-back correction addendum — 2026-11-26:** The first control-centre synchronization commit `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c` was built from a pre-overlay tree and unintentionally reverted the three J-SOURCE-001 task files. Senior caught this during final verification and restored the exact reviewed senior-overlay blobs in corrective commit `38a94c3c42389472e7326114a83caf5cae0df329` (parent `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c`), while retaining all project-control and archive changes. This follow-up is explicitly documented in the session report. No history was rewritten or force-pushed.

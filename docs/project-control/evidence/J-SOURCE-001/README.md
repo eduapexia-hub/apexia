@@ -4,7 +4,8 @@
 **Revision:** 3 — junior resubmission corrected after the second senior review (PR #3, comment `7170111227`)
 **Senior adjudication overlay:** 2026-11-26 — accepted for bounded department-source discovery, with two evidence-wording corrections and residual limits recorded below.
 **Submitted:** 2026-11-25 (Asia/Kolkata)
-**Status:** SUBMITTED — awaiting independent senior review. A submission, not an acceptance.
+**Junior submission status:** SUBMITTED — 2026-11-25. This records the junior's submission state only.  
+**Senior disposition:** ACCEPTED WITH QUALIFICATIONS — 2026-11-26. PR #3 is CLOSED / MERGED at `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`; residual limitations are listed below.
 **Deliverable:** `DEPARTMENT_DISCOVERY.csv` (53 rows, 18 columns)
 
 > **What changed in revision 3.**
