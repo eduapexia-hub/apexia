@@ -1,0 +1,364 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <style type="text/css">
+        .footer
+        {
+            background-color: #000735;
+            width: 100%;
+            float: left;
+            margin-top: 1px;
+            position: relative;
+            bottom: 0;
+            color: White;
+        }
+    </style>
+    <title>
+	NOTICE BOARD
+</title><link rel="icon" type="image/ico" href="Images/BannerLogo.png" /><link href="Style/bootstrap.css" rel="stylesheet" /><link rel="stylesheet" href="Style/StyleSheet.css" type="text/css" media="screen" /><link rel="stylesheet" href="Style/font-awesome/css/font-awesome.css" />
+    <script src="Script/jquery.min.js" type="text/javascript" ></script>
+    <script src="Script/menu.js" type="text/javascript"></script>
+    
+</head>
+<body>
+    <form method="post" action="./NoticeBoard.aspx" id="ctl01">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="4BF4B7D9" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="9YcRV4MfI/7FqfnSKFMtJKc30mUpp4MSPY2yooemTeOl9A25IezEUB8K9wWqF9rKc7rcIRX9SUuyPOp3WiS8wwptGL7Z2xAAJ8PWJn/xBcY3Pgm0IyIkSa+kgD20J6HeIZrldgAgRBm/j2poCoHEAOd0R1NUhEbItzmzfvKJahsJH2yemhpdpIbNv2irCUTKRGT3rXZ4xXuLOruBM0A/VuEHHU5JKOTMyIxsDVlQKU1XEzLTtsHxmOWwIeb96tR5oOw9LwU6sI26QyHCpC3ZwZyNQmc=" />
+    <div id="logo">
+        <table width="100%">
+            <tr>
+                <td valign="middle">
+                    <img id="img" border="0" alt="Null" src="Images/banner.jpg" style="width: 60%;" />
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div class="mainWrap">
+        <a id="touch-menu" class="mobile-menu" href="#"><i class="icon-reorder"></i>Menu</a>
+        <nav>
+    <ul class="menu">
+   <li><a href="Default.aspx">Home</a>
+   </li>
+   
+  <li><a  href="#">Careers</a>
+  <ul class="sub-menu">
+   <li><a href="Principal.aspx">Principal</a></li>
+   <li><a href="AsstProfLib.aspx">Assistant Prof. & Librarian</a></li>
+   </ul>
+  </li>
+  <li><a href="#">State Eligibility Test (SET)</a>
+  <ul class="sub-menu">
+  <li><a  href="SETNotice.aspx">Notice</a></li>
+  <li><a  href="SETSyllabus.aspx">Syllabus</a></li>
+  <li><a  href="SETQuestionPaper.aspx">Question Papers & Answer Key</a></li>
+  <li><a  href="https://www.wbcsconline.in/">E-Certificate</a></li>
+  </ul>
+  </li>
+  <li><a  href="NoticeBoard.aspx">Notice</a></li>
+  <li><a  href="RTI.aspx">Act & Regulation</a></li>
+  <li><a  href="Contact.aspx">Contact Us</a></li>
+  
+  </ul>
+  </nav>
+    </div>
+    <div>
+        
+<link href="Style/bootstrap.css" rel="stylesheet" />
+    <style>
+        hr.message-inner-separator
+        {
+            clear: both;
+            margin-top: 5px;
+            margin-bottom: 5px;
+            border: 0;
+            height: 1px;
+            background-image: -webkit-linear-gradient(left,rgba(0, 0, 0, 0),#0b7d0d,rgba(0, 0, 0, 0));
+            background-image: -moz-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+            background-image: -ms-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+            background-image: -o-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+        }
+        hr.message-inner-separator1
+        {
+            clear: both;
+            margin-top: 10px;
+            margin-bottom: 13px;
+            border: 0;
+            height: 1px;
+            background-image: -webkit-linear-gradient(left,rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.15),rgba(0, 0, 0, 0));
+            background-image: -moz-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+            background-image: -ms-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+            background-image: -o-linear-gradient(left,rgba(0,0,0,0),rgba(0,0,0,0.15),rgba(0,0,0,0));
+        }
+    </style>
+    <div class="container">
+    <div class="col-md-12">
+        <div class="panel panel-default">
+            <div class="panel-heading">
+                <h5>
+                    <strong>NOTICE BOARD</strong></h5>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <!-- <div class="panel panel-default" >
+         Div using .table-responsive class-->
+            <div class="col-md-1"> </div><div class="col-md-10">
+                <div class="table table-striped table-bordered table-hover" style="background-color: #d9edf7">
+                    
+                            
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_0">1</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_0">14/07/2026</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_0" href="PDFDOC/ASSISTANT%20PROFESSOR%20NOTICE%20FOR%20REQUISITION%20GDCTTC14072026.pdf" target="_blank">NOTICE : REQUISITION FOR THE POST OF ASSISTANT PROFESSOR IN GOVT.-AIDED GENERAL DEGREE & TEACHERS' TRAINING COLLEGES</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_1">2</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_1">15/01/2026</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_1" href="PDFDOC/ASSISTANT%20PROFESSOR%20NOTICE%20FOR%20REQUISITION%20REVISED%2015012026.pdf" target="_blank">REVISED REQUISITION  FOR THE POST OF ASSISTANT PROFESSOR</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_2">3</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_2">07/01/2026</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_2" href="PDFDOC/REQUISITION%20NOTIFICATION%20FOR%20ASST%20PROFESSOR%2007012026.pdf" target="_blank">NOTICE : REQUISITION FOR THE POST OF ASSISTANT PROFESSOR</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_3">4</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_3">17/01/2025</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_3" href="PDFDOC/VACANCY_NOTICE_LIBRARIAN17012025.pdf" target="_blank">FEEDBACK NOTICE ON VACANCY STATUS FOR THE POST OF LIBRARIAN (ADVT. NO. 1/2024)</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_4">5</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_4">10/06/2024</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_4" href="PDFDOC/PRINCIPAL_REQUSITION_NOTICE_10062024.pdf" target="_blank">NOTICE : REQUISITION FOR THE POST OF PRINCIPAL</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_5">6</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_5">08/06/2024</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_5" href="PDFDOC/VACANCY_NOTICE_07062024.pdf" target="_blank">FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) : ANTHROPOLOGY, DEFENCE STUDIES, ENVIRONMENTAL SCIENCE, FOOD & NUTRITION, JOURNALISM & MASS COMMUNICATION, MUSIC/DANCE, SANTALI </a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_6">7</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_6">11/03/2024</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_6" href="PDFDOC/LIBRARIAN_REQUISITION_11032024.pdf" target="_blank">NOTIFICATION :  REQUISITION FOR THE POST OF LIBRARIAN FOR STATE-AIDED GENERAL DEGREE COLLEGES</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_7">8</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_7">22/12/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_7" href="PDFDOC/VACANCY_NOTICE22122023.pdf" target="_blank"> FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) :  BENGALI, SANSKRIT, HINDI, URDU, GEOGRAPHY, MICROBIOLOGY, SOCIOLOGY</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_8">9</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_8">22/09/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_8" href="PDFDOC/VACANCY_NOTICE22092023.pdf" target="_blank">FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) : ENGLISH, BOTANY, PHYSIOLOGY, GEOLOGY, ARABIC & NEPALI</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_9">10</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_9">15/09/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_9" href="PDFDOC/VACANCY_NOTICE15092023.pdf" target="_blank">FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) : COMMERCE, ZOOLOGY, EDUCATION, PHYSICAL EDUCATION, LAW, PSYCHOLOGY</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_10">11</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_10">08/09/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_10" href="PDFDOC/VACANCY_NOTICE08092023.pdf" target="_blank">FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) : MATHEMATICS, PHYSICS, CHEMISTRY, STATISTICS, COMPUTER SCIENCE, ELECTRONICS / ELECTRONIC SCIENCE</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_11">12</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_11">01/09/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_11" href="PDFDOC/VACANCY_NOTICE01092023.pdf" target="_blank">FEEDBACK ON VACANCY STATUS FOR THE POST OF ASSISTANT PROFESSOR (ADVT. NO. 1/2020) : POLITICAL SCIENCE, ECONOMICS, PHILOSOPHY & HISTORY</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_12">13</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_12">07/08/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_12" href="PDFDOC/VACANCY%20STATUS%207-8-2023.pdf" target="_blank">IMPORTANT NOTIFICATION :  VACANCY STATUS FOR THE POSTS OF ASSISTANT PROFESSOR : DATED 07-08-2023</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_13">14</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_13">21/04/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_13" href="PDFDOC/corrigendum_vacancy_for_principal_advt_1_2022_21042023.pdf" target="_blank">NOTICE : CORRIGENDUM TO THE VACANCY FOR THE POST OF PRINCIPALS (ADVT. NO. 1/2022)</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                            <hr />
+                        
+                            <strong style="color: #31708f">
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelId_14">15</span>
+                                ::
+                                <span id="ContentPlaceHolder1_ListViewProductsN_LabelName_14">18/04/2023</span>
+                            </strong>
+                            <br />
+                            <em style="color: #31708f; font-family: Calibri; font-size: medium;">
+                                <a id="ContentPlaceHolder1_ListViewProductsN_HyperLink1_14" href="PDFDOC/Notice_PrincipalVacancy_18042023.pdf" target="_blank">NOTICE: VACANCY LIST FOR THE POST OF PRINCIPAL</a>
+                            </em>
+                            <hr class="message-inner-separator">
+                        
+                        
+                </div>
+            
+        </div><div class="col-md-1"> </div></div>
+        <div id="pager">
+            <center>
+                <span id="ContentPlaceHolder1_DataPagerProducts" CssClass="pagination pull-right"><input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl00$ctl00" value="First" disabled="disabled" class="aspNetDisabled" />&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl00$ctl01" value="Next" />&nbsp;<span>1</span>&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl01$ctl01" value="2" />&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl01$ctl02" value="3" />&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl01$ctl03" value="4" />&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl02$ctl00" value="Previous" disabled="disabled" class="aspNetDisabled" />&nbsp;<input type="submit" name="ctl00$ContentPlaceHolder1$DataPagerProducts$ctl02$ctl01" value="Last" />&nbsp;</span>
+            </center>
+        </div> 
+    </div>
+
+    </div>
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>
+                        <b>About Us</b></h5>
+                    <p style="font-size: small;">
+                        The West Bengal College Service Commission was established by an Act passed in the West Bengal Legislative Assembly in 1979. Its main functions are to select and recommend Assistant Professors, Librarians and Principals to the Government-aided Colleges (nearly 450) in West Bengal, as well as to conduct the State Eligibility Test (SET). The Act of 1979 was revised in 2012 and 2017.</p>
+                    <p style="font-size: small;">
+                        Best viewed in higher version of Browsers</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>
+                        <b>Location</b></h5>
+                    <p style="font-size: small;">
+                        “ASANNA” BUILDING, PLOT NO. DG-10/1, PREMISES NO. 13-0327,
+                        ACTION AREA – 1D, RAJARHAT, NEW TOWN, KOLKATA – 700 156</p>
+                    <h5>
+                        <b>Mail to us</b></h5>
+                    <p style="font-size: small;">
+                        wbcscgeneraloffice@gmail.com
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>
+                        <b>Important Links</b></h5>
+                    <p style="font-size: small;">
+                        <a href="Principal.aspx" style="color: White;">Principal</a></p>
+                    <p style="font-size: small;">
+                        <a href="AsstProfLib.aspx" style="color: White;">Assistant Prof. & Librarian</a></p>
+                    <p style="font-size: small;">
+                        <a href="SETNotice.aspx" style="color: White;">Notice (SET)</a></p>
+                    <p style="font-size: small;">
+                        <a href="SETSyllabus.aspx" style="color: White;">Syllabus (SET)</a></p>
+                    <p style="font-size: small;">
+                        <a href="SETQuestionPaper.aspx" style="color: White;">Question Papers (SET)</a></p>
+                    <p style="font-size: small;">
+                        <a href="NoticeBoard.aspx" style="color: White;">Notice</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>
