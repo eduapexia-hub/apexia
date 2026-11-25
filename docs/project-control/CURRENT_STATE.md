@@ -2,7 +2,7 @@
 
 **As of:** 2026-11-25  
 **State:** M5 IN PROGRESS — NOT ACCEPTED  
-**Control-centre bootstrap:** Proposed in PR; not yet merged into the development branch.
+**Control-centre bootstrap:** PR #2 MERGED; project-control centre is live on the development branch.
 
 ## Repository truth verified in this session
 
@@ -12,7 +12,8 @@
 | Connected GitHub permission | Admin / maintain / push / pull confirmed |
 | Default branch | `main` |
 | Current development branch | `jobs/m5-primary-recovery` |
-| Current development HEAD | `362ca5939d7d1e3e086837abc5cf0c3972450c0c` |
+| Development HEAD at post-merge verification (before this documentation sync) | `a783d659443953086eeda0f5bfd82b35f5542788` |
+| PR #2 merge commit | `a783d659443953086eeda0f5bfd82b35f5542788` |
 | Accepted M4 baseline / current main reference | `39f0929b5b389dfee6036e9c20e69b67d5449327` |
 | Audit branch | `audit/m5-independent-dossier` |
 | Audit PR | [PR #1](https://github.com/eduapexia-hub/apexia/pull/1), OPEN, UNMERGED |
@@ -22,7 +23,7 @@
 | Project-control directory before bootstrap | `docs/project-control/` absent on development branch |
 | Local working tree | NOT OBSERVABLE through remote GitHub inspection |
 
-The PR metadata confirms the audit branch is based on the current development HEAD. The PR body contains a stale dossier SHA in its description; use the actual PR `head_sha` above. No action was taken on the audit branch or PR #1.
+PR #1 remains OPEN and UNMERGED on `audit/m5-independent-dossier`; its historical base is `362ca5939d7d1e3e086837abc5cf0c3972450c0c`. PR #2 was merged documentation-only into the development branch. The audit branch and PR #1 were not changed or rebased. Use the actual PR #1 head SHA above when referring to the dossier.
 
 ## Current catalogue snapshot
 
@@ -47,12 +48,12 @@ Counts above were recomputed from the committed files at the verified HEAD or pr
 - Alipurduar sample count and Bankura declared-page-count evidence remain unresolved.
 - The classifier is fail-safe but lacks an independently labelled representative real-notice sample and measured false-positive/false-negative performance.
 - Stage 1/Stage 2 contracts are in memory. Deployed Supabase schema and migration state were not inspected. No approved M5 persistence contract is established.
-- The latest recorded full offline test run is 211 tests on `5a63b1ec60efd0ba5731af57358a314fe0cf5a8`, not this branch HEAD. The later `362ca593...` commit is documentation-only, but a final acceptance run must use the final candidate SHA.
+- The latest recorded full offline test run is 211 tests on `5a63b1ec60efd0ba5731af57358a314fe0cf5a8`. The later development commits `362ca593...` and PR #2 merge `a783d659...` are documented as documentation-only; this does not replace the required full acceptance run on the final candidate SHA.
 - Do not start M6.
 
 ## Work underway
 
-1. Establish the project-control centre via this documentation-only PR.
+1. Project-control centre established by merged PR #2; maintain its records and append-only archive.
 2. Start independent official-source discovery and reconcile it with, not overwrite, the current 268 identity rows.
 3. Recover or formally adjudicate the missing historical 214-authority parser/family crosswalk.
 4. Build a separate source-linked competitive-examination inventory; preserve existing subject/stage strings as unverified research leads for the syllabus engine.
@@ -61,3 +62,14 @@ Counts above were recomputed from the committed files at the verified HEAD or pr
 ## Immediate stop conditions
 
 No canonical authority/exam data changes, public UI count changes, reader-family reassignment, DB schema changes, live writes, deployment or production merge from this bootstrap. The owner must review and merge the project-control PR for these records to become the authoritative development-branch control centre.
+
+
+## Post-merge verification checkpoint — 2026-11-25
+
+- PR #2: CLOSED / MERGED at 2026-11-25 14:06:36 UTC; merge commit `a783d659443953086eeda0f5bfd82b35f5542788`.
+- The live `jobs/m5-primary-recovery` branch was independently listed at that exact SHA after merge.
+- PR #2 changed 14 files (+1,028 / 0); its recorded scope is documentation-only.
+- PR #1 remains OPEN / UNMERGED; its audit branch and content were not modified.
+- This session's control-record synchronization is a further documentation-only commit. Always resolve the actual branch HEAD from GitHub before creating a task branch; the SHA above is the verified post-merge starting checkpoint, not a promise that later documentation commits do not exist.
+- M5 remains NOT ACCEPTED; M6 remains CLOSED.
+

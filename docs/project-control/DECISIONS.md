@@ -69,4 +69,24 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Date:** 2026-11-25
 - **Authority:** Master protocol §18.
 - **Decision:** Create project-control documents on `work/senior-project-control-bootstrap` and open a PR into `jobs/m5-primary-recovery`. Do not bypass owner review or merge this branch from this session.
-- **Status:** ACTIVE.
+- **Status:** SUPERSEDED / COMPLETED BY D-PC-010.
+
+
+## D-PC-010 — Project-control bootstrap merged and verified
+
+- **Date:** 2026-11-25
+- **Authority:** Live GitHub PR metadata and development-branch listing.
+- **Observed state:** PR #2 is CLOSED / MERGED. Its merge commit `a783d659443953086eeda0f5bfd82b35f5542788` was independently confirmed as the `jobs/m5-primary-recovery` branch HEAD immediately after merge.
+- **Scope:** 14 files changed, 1,028 additions, zero deletions; PR #2's description and changed-file scope are documentation-only.
+- **Audit preservation:** PR #1 remains OPEN / UNMERGED and its branch/dossier were not modified.
+- **Status:** VERIFIED.
+
+## D-PC-011 — J-SOURCE-001 authorised for bounded execution
+
+- **Date:** 2026-11-25
+- **Authority:** Senior task-control decision under master protocol v84173, following verified PR #2 merge and official-source preflight.
+- **Decision:** Move J-SOURCE-001 to READY. Its scope, allowlist, evidence requirements and stop conditions remain unchanged. The exact working-branch base SHA must be copied from the senior's execution prompt after resolving the live development HEAD; the junior must not infer a base from a historical report.
+- **Evidence preflight:** IGOD's West Bengal departments page currently surfaces 53 results; both WB Government department indexes are surfaced as official comparison sources. This is a discovery lead only, not row-level capture or proof that the lists are identical.
+- **Constraints:** No canonical data changes, parser/family decisions, architecture changes, database work, deployment or merge authority is delegated.
+- **Status:** ACTIVE — READY FOR ASSIGNMENT.
+

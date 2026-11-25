@@ -22,3 +22,18 @@
 - **Changes in this session:** 12 documentation files prepared on an isolated branch. No application source/data, audit files, database or deployment changed.
 - **Commit trail:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7` (control-centre content), `cdd9139a031a34d21e7ceae6c47a2f9242e2f768` (session/work-register bookkeeping), and `9e8f315efd3515b83e269eec55eefb2ce629cf5a` (CSV quoting correction). The exact final branch HEAD is verified from the PR #2 head ref and repeated in the session handover.
 - **Next action:** Owner reviews/merges the documentation-only project-control PR into `jobs/m5-primary-recovery`; then the senior refreshes the exact development HEAD and activates J-SOURCE-001. Do not start junior work while task status is PROPOSED.
+
+
+## 2026-11-25 — Post-merge verification and J-SOURCE-001 activation
+
+- **Owner update:** Owner confirmed PR #2 was merged.
+- **PR #2 verified:** CLOSED / MERGED at 2026-11-25 14:06:36 UTC; base `jobs/m5-primary-recovery`; head `work/senior-project-control-bootstrap`; head SHA `bb2e86eca8bfa8e1bd34bea9ccc0e9f55eda3037`; merge commit `a783d659443953086eeda0f5bfd82b35f5542788`.
+- **Development branch:** GitHub branch listing showed `jobs/m5-primary-recovery` at exactly the merge commit immediately after merge.
+- **PR #1:** Still OPEN / UNMERGED; no audit-branch changes or rebase performed.
+- **Changed-file scope of PR #2:** 14 files, 1,028 additions, zero deletions; project-control bootstrap and archive only.
+- **Official-source preflight (2026-11-25):** IGOD West Bengal departments URL surfaced 53 results. Both WB Government department pages surfaced at `https://wb.gov.in/government-departments.aspx` and `https://wb.gov.in/government-departments-page.aspx`; their labels/order/grouping differ. Search-indexed page content is not substituted for direct row-by-row capture. Junior task must capture entries, destinations and evidence itself.
+- **Task-control decision:** J-SOURCE-001 advanced from PROPOSED to READY. Its bounded scope and allowlisted outputs remain unchanged. The senior execution prompt supplies the exact live development HEAD as starting SHA after the control-record synchronization is complete.
+- **No app/data work:** No application code, canonical datasets, reader code, tests, database, secrets or deployment files changed. No application tests were run.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Issue the bounded J-SOURCE-001 prompt using the final verified development HEAD; review the junior's submission independently; keep the 214-record crosswalk and remaining M5 gates open.
+

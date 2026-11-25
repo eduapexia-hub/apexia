@@ -44,4 +44,5 @@ Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
 |---|---|---|
+| [SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md](SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md) | Senior — post-merge verification and task activation | Verified PR #2 merge and live branch SHA; confirmed PR #1 untouched; refreshed control records and activated J-SOURCE-001; official directory preflight recorded. |
 | [SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md](SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md) | Senior — mobile owner guidance and continuity archive | PR merge instructions, owner archive request, report rules, junior submission expectations and next actions. |

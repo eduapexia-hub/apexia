@@ -18,7 +18,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 
 | ID | Workstream | Required outcome | Status |
 |---|---|---|---|
-| R0 | Project control and continuity | Permanent records, task governance, acceptance gates | IN PROGRESS — PR |
+| R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
 | R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | NOT STARTED — DISCOVERY LEADS ONLY |
 | R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover missing 214 crosswalk or obtain owner-approved replacement | BLOCKED / PARTIAL |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |

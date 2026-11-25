@@ -61,3 +61,16 @@ Directory counts are dated discovery evidence, not a complete source universe. I
 - Include capture date, official URL, excerpt/page/selector and hash for saved raw captures.
 - Never keep only screenshots where a URL and source text can be retained safely.
 - Avoid storing sensitive data, tokens or unnecessary personal information.
+
+
+## Official department-index preflight — 2026-11-25
+
+These are current discovery links for the bounded J-SOURCE-001 assignment. The search-indexed content surfaced the IGOD page with **53 results** and surfaced both WB Government department indexes. This preflight is not the junior's row-level capture and must not be treated as a verified reconciliation.
+
+| Source | Official URL | Preflight observation | Required next step |
+|---|---|---|---|
+| IGOD — West Bengal departments | https://igod.gov.in/sg/WB/E003/organizations | 53 results surfaced on 2026-11-25 | Reopen the actual page; extract all entries and link destinations with dated evidence |
+| WB Government department index A | https://wb.gov.in/government-departments.aspx | Page surfaced with department names; labels/order differ from index B | Capture every row and reconcile names/combined portfolios |
+| WB Government department index B | https://wb.gov.in/government-departments-page.aspx | Page surfaced with a separately structured department list | Capture every row and reconcile names/combined portfolios |
+
+No counts from the two WB pages are asserted here. No role, recruitment route, identity match or official-site destination is adjudicated by this preflight.

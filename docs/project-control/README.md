@@ -1,7 +1,7 @@
 # Apexia Jobs — Project Control Centre
 
-**Control-centre status:** Initial bootstrap proposed on `work/senior-project-control-bootstrap`  
-**Bootstrap base:** `jobs/m5-primary-recovery@362ca5939d7d1e3e086837abc5cf0c3972450c0c`  
+**Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
+**Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
 **Last verified:** 2026-11-25
 
 ## Purpose
@@ -56,7 +56,7 @@ Do not treat a search snippet, directory count, HTTP 200, page-one capture, inse
 
 ## Junior-agent control
 
-The senior controls task selection, scope, allowlisted files, priority, branch/base SHA, review and acceptance. A task must exist in `JUNIOR_TASKS.md` before execution. The junior submits evidence; only the senior can accept or reject it. Separate tasks by non-overlapping output paths. If the control-centre PR has not been merged into the development branch, do not claim these proposed records are yet the authoritative live controls.
+The senior controls task selection, scope, allowlisted files, priority, branch/base SHA, review and acceptance. A task must exist in `JUNIOR_TASKS.md` before execution. The junior submits evidence; only the senior can accept or reject it. Separate tasks by non-overlapping output paths. The project-control centre is live after PR #2 merged. Continue to verify live branch HEAD and current record contents before each assignment or consequential action.
 
 ## Change control
 
@@ -64,7 +64,7 @@ The senior controls task selection, scope, allowlisted files, priority, branch/b
 - The independent audit branch and PR #1 must remain unchanged unless the owner explicitly approves an action.
 - Work on isolated branches and use pull requests for meaningful changes.
 - Do not merge, deploy, write to production, alter Supabase, change security or rewrite canonical data without the approvals in the master protocol.
-- The current project-control bootstrap is documentation-only. It must be reviewed and merged by the owner before it becomes the authoritative control centre on the development branch.
+- PR #2 established the documentation-only control centre and was owner-merged. Further meaningful changes use isolated senior/junior branches and reviewed pull requests; small project-control bookkeeping updates may be committed directly by the senior only when non-destructive, scope-limited and protected by an exact expected-HEAD check.
 - Never put secrets, credential values or token-bearing screenshots in this directory.
 
 ## Product and UX direction

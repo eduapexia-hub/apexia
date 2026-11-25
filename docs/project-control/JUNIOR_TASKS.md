@@ -36,7 +36,7 @@ Only the senior may set `ACCEPTED`, `REJECTED` or `CANCELLED`.
 - **Assigned junior:** Owner-selected junior agent/session (identity to be recorded when started)
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — removes uncertainty in the official source universe
-- **Status:** PROPOSED — becomes READY only after this project-control bootstrap is reviewed and merged into `jobs/m5-primary-recovery`, and the senior confirms the exact starting SHA.
+- **Status:** READY — PR #2 is merged and the senior has reverified the live development branch. The exact starting SHA is supplied in the senior-issued execution prompt after the control-record synchronization; do not use a historical SHA.
 - **Created:** 2026-11-25
 - **Background:** Audit finding F-021 and risk R-001; the current 268 authority file is an identity corpus, not an exhaustive source directory. Official directory pages provide discovery leads but not final source completeness or recruitment-role proof.
 
@@ -48,7 +48,7 @@ This is a bounded research register, not a decision to change the public authori
 
 ### Starting sources
 
-1. IGOD West Bengal Departments: https://igod.gov.in/sg/WB/E003/organizations (search result states 53 results; confirm the actual page and record the exact count/date).
+1. IGOD West Bengal Departments: https://igod.gov.in/sg/WB/E003/organizations (preflight on 2026-11-25 surfaced 53 results; independently reproduce the count from the actual page and record the exact count/date).
 2. West Bengal Government department index: https://wb.gov.in/government-departments.aspx
 3. West Bengal Government alternate department index: https://wb.gov.in/government-departments-page.aspx
 4. Current authority identity data at `public/data/jobs/authorities.json` and `public/data/jobs/authorities.csv`.
@@ -60,9 +60,9 @@ The WB portal pages may disagree with IGOD or with each other. Record the differ
 
 - **Repository:** `eduapexia-hub/apexia`
 - **Base branch:** `jobs/m5-primary-recovery`
-- **Reference starting SHA:** `362ca5939d7d1e3e086837abc5cf0c3972450c0c`
+- **Execution starting SHA:** Supplied in the senior-issued J-SOURCE-001 execution prompt after the latest documentation-only control synchronization is committed and the live branch HEAD is reverified.
 - **Required working branch:** `work/junior-m5-J-SOURCE-001`
-- **Important:** Before starting, the senior must update this task packet with the actual current development HEAD if it has changed. Do not proceed from a stale SHA.
+- **Base rule:** Create this branch from the exact SHA in the senior prompt. Before editing, independently confirm that the live development branch still points to that SHA. If it has moved or differs, stop and ask the senior for a refreshed base; do not start from a stale or guessed SHA.
 - **Control record access:** Use the merged `docs/project-control/JUNIOR_TASKS.md` from the development branch. If it is not present, the task is not READY.
 
 ### Permitted output paths — only
@@ -162,4 +162,4 @@ Stop and message the senior if:
 9. Confirmation that no protected file or canonical dataset changed.
 10. Recommended senior review checklist.
 
-**Senior review:** Pending. No task acceptance is implied by the junior submission.
+**Senior review:** Not started. Task is READY but not assigned to a named junior until the owner chooses/pastes it into the junior agent. No task acceptance is implied by any submission.
