@@ -201,10 +201,23 @@ This is the main finding record. The machine-readable mirror is FINDINGS_REGISTE
 - **Classification:** Examination/syllabus coverage
 - **Severity:** CRITICAL
 - **Evidence state:** VERIFIED for the CSV contents; UNVERIFIED for full official syllabus completeness
-- **Observation:** docs/f1/syllabus_completeness.csv has 35 examination rows. Each row has topics_in_corpus_field = 0 and topics_status = MISSING. Several rows also show stages_have_subjects = no; other rows indicate subject-group presence while topics remain missing.
-- **Evidence:** docs/f1/syllabus_completeness.csv.
+- **Observation:** docs/f1/syllabus_completeness.csv has 35 examination rows. Each row has topics_in_corpus_field = 0 and topics_status = MISSING. docs/f1/F1_VERIFICATION.md records 17 PASS and 18 PARTIAL for per-stage subject checks, with topics missing for 35/35. The verification record says no syllabus work had started.
+- **Evidence:** docs/f1/syllabus_completeness.csv; docs/f1/F1_VERIFICATION.md.
 - **Impact:** Subject-group names or examination records do not establish topic/subtopic learning coverage. The full official syllabus route and language requirements are not reconciled in this audit.
 - **Acceptance:** For each approved examination route and stage, map official source wording to subject/topic/subtopic records, language variants and learning content; keep missing items visible.
+
+## Finding F-023 — All 35 examination records lack an official source_url field
+
+- **Classification:** Examination provenance
+- **Severity:** HIGH
+- **Evidence state:** VERIFIED
+- **Affected work package:** Examination and syllabus audit
+- **Observation:** public/data/jobs/exams.json contains 35 examination records. Every record has source_url=null (35/35); all 35 do contain authority_slugs, stages and subjects fields.
+- **Evidence:** public/data/jobs/exams.json; docs/f1/F1_VERIFICATION.md; docs/f1/syllabus_completeness.csv.
+- **Technical explanation:** Authority association is not a substitute for an official examination notification/scheme/syllabus URL. A null source_url prevents a direct record-level trace to the official examination source.
+- **Impact:** The examination catalogue cannot currently demonstrate official source provenance for any of its 35 exam records. Eligibility, stages, subjects and syllabus text require source-by-source verification before being treated as official.
+- **Recommended resolution:** Populate official source references only after verifying the exact official examination/scheme/syllabus document for each route; preserve null when no authoritative source is found.
+- **Acceptance:** All 35 records have verified official source URLs or an explicit UNVERIFIED/NOT_AVAILABLE status with evidence and owner-approved treatment.
 
 ## Finding F-019 — M4 owner authorisation is not M5 owner acceptance
 

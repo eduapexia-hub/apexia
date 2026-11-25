@@ -43,6 +43,14 @@
 8. M4 owner acceptance authorises M5 but is not M5 acceptance.
 9. The prior conversational audit's wider examination/syllabus claims are not treated as independently proven unless backed by repository evidence.
 
+### Additional examination/syllabus verification correction
+
+- Inspected docs/f1/F1_VERIFICATION.md, conducts_only.csv, conducts_split.csv, publishes_only.csv and public/data/jobs/exams.json.
+- Confirmed F1 split: 28 conducting authorities + 240 publishes-only authorities = 268 records; 37 named-no-URL flags.
+- Confirmed public/data/jobs/exams.json has 35 records and all 35 source_url values are null.
+- Confirmed F1 verification reports 17 PASS / 18 PARTIAL per-stage subject checks and topics missing for 35/35.
+- Added finding F-023 and updated the findings/risk/open-question registers. This corrects and strengthens the earlier conversational observation about missing official exam source URLs.
+
 ### New verification performed
 
 - Confirmed repository identity and default branch.

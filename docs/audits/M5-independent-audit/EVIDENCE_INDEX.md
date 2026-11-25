@@ -98,6 +98,9 @@ The 45579528522 raw job log was fetched. Job ID 139085759349. Test output: 211 t
 
 | Path | Link | Supports |
 |---|---|---|
+| F1 verification | docs/f1/F1_VERIFICATION.md | F1 recorded 17 PASS / 18 PARTIAL stage-subject checks and topics missing for 35/35 |
+| F1 conducts split | docs/f1/conducts_only.csv; docs/f1/conducts_split.csv; docs/f1/publishes_only.csv | 28 CONDUCTS + 240 PUBLISHES_ONLY = 268; 37 named-no-URL flags |
+| Examination records | public/data/jobs/exams.json | 35 records; all 35 source_url fields are null |
 | F1 syllabus completeness | docs/f1/syllabus_completeness.csv | 35 examination rows; topics_in_corpus_field zero and topics_status MISSING for every row |
 
 This is repository evidence of an existing gap register, not an independently verified official syllabus crosswalk.

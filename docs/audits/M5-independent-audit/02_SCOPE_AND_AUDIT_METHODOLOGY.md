@@ -33,7 +33,7 @@ The remote GitHub API was used to inspect the repository, refs, commits, recursi
 | Supabase SQL and feed-fetcher | REPOSITORY INVENTORY / DOCUMENTED RECONCILIATION INSPECTED | Schema reconciliation, SQL tree, Edge Function |
 | Deployed Supabase catalog | NOT INSPECTED | No live database connection or read-only catalog access |
 | Complete official recruitment source universe | NOT COMPLETED | No exhaustive external official-source survey |
-| Full examination universe | NOT COMPLETED | Existing project data inspected only partially |
+| Examination records and F1 route classification | PARTIALLY INSPECTED | 35 exam records, source_url fields, F1 conducting/publishes-only split and syllabus completeness evidence inspected; no exhaustive official route survey |
 | Official syllabus source-by-source reconciliation | NOT COMPLETED | F1 completeness CSV inspected; official syllabi not exhaustively checked |
 | Production live ingestion | NOT END-TO-END TESTED | No live database writes or publication |
 | Local working-tree status | NOT OBSERVABLE | Remote GitHub inspection only |

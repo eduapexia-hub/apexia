@@ -135,7 +135,7 @@ This is not automatically a defect against the narrower M5 v2 scope, but it is a
 
 ### 6.6 Examination and syllabus completeness remain separate, unclosed work
 
-The repository contains a 35-row docs/f1/syllabus_completeness.csv. Each row has topics_in_corpus_field = 0 and topics_status = MISSING. Some rows show subjects present; many show incomplete stage/subject mappings. This is direct repository evidence of gaps in that F1 inventory. It is not a verified, complete examination universe and was not reconciled against every current official syllabus in this audit.
+The repository contains 35 examination records in public/data/jobs/exams.json; all 35 have source_url=null, although all have authority_slugs. docs/f1/F1_VERIFICATION.md reports 17 PASS and 18 PARTIAL for per-stage subject checks, with topics MISSING for 35/35. docs/f1/syllabus_completeness.csv records topics_in_corpus_field = 0 and topics_status = MISSING for every row. This is direct repository evidence of source-provenance and content gaps. It is not a verified, complete examination universe and was not reconciled against every current official syllabus in this audit.
 
 The expanded examination and official syllabus scope in the independent audit prompt therefore remains only partially audited.
 

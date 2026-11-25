@@ -110,13 +110,24 @@ They do not prove:
 - Official examination/syllabus completeness.
 - M5 owner acceptance.
 
-## 8. M4 regression and acceptance context
+## 8. F1 examination/syllabus verification evidence
+
+The repository's F1 verification record is dated 2026-11-20. It records:
+- 35 examination rows in two batches (25 + 10).
+- Per-stage subject check: 17 PASS and 18 PARTIAL.
+- Topics missing for 35 of 35.
+- No topic field in exams.json at the time of the F1 check.
+- The current audited public/data/jobs/exams.json has 35 records and source_url is null for all 35.
+
+This is a repository-recorded verification of the F1 inventory and a direct data inspection in this audit. It is not a current official-source syllabus audit.
+
+## 9. M4 regression and acceptance context
 
 docs/m4/OWNER_ACCEPTANCE.md records M4 owner acceptance with documented exceptions and separately authorises M5. It explicitly distinguishes owner acceptance from technical verification and production release verification. The record notes that rendered-page verification, production build, screen-reader testing, physical Android testing, selected scripts and production deployment had outstanding or unverified states at that M4 acceptance point.
 
 The M5 branch is based on the accepted M4 main commit. This audit did not rerun the full M4 regression suite or production build. M5 acceptance must require whatever M4 regression and release checks the owner-approved M5 exit plan calls for.
 
-## 9. M5 acceptance gates
+## 10. M5 acceptance gates
 
 The M5 baseline lists O1–O7 as engineering-proposed exit criteria pending owner confirmation. The carry-forward record and latest NEXT_RUN snapshot state that M5 remains open. No M5 owner acceptance record was found in the audited branch tree.
 
@@ -129,6 +140,6 @@ Before M5 acceptance, the project should:
 6. Record all NOT RUN, blocked and partial cases.
 7. Record a separate owner acceptance decision.
 
-## 10. Conclusion
+## 11. Conclusion
 
 The latest offline suite is green and meaningful, but its scope is bounded. It must not be used as a proxy for complete recruitment-source coverage, operational persistence or M5 acceptance.

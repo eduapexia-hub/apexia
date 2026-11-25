@@ -59,18 +59,18 @@ Evidence state is separate from implementation state. A component may be impleme
 
 ## Findings register summary
 
-The current machine-readable register contains **22 individual findings**:
+The current machine-readable register contains **23 individual findings**:
 
 | Severity | Count |
 |---|---:|
 | CRITICAL | 7 |
-| HIGH | 13 |
+| HIGH | 14 |
 | MEDIUM | 1 |
 | LOW | 1 |
 
 | Evidence state | Count |
 |---|---:|
-| VERIFIED | 14 |
+| VERIFIED | 15 |
 | PARTIALLY VERIFIED | 4 |
 | UNVERIFIED | 4 |
 
@@ -106,7 +106,8 @@ The Stage 1 and Stage 2 contracts exist in memory. The inspected repository SQL 
 6. Obtain an independent labelled real-title sample for classifier accuracy.
 7. Obtain a read-only deployed database schema/migration inventory and owner-approved Stage 1/Stage 2 persistence contract.
 8. Complete examination-route and official-syllabus reconciliation; the existing F1 syllabus completeness CSV has 35 examination rows and reports zero topics in its corpus field for every row, but this is not a completed official-source syllabus audit.
-9. Confirm owner-approved M5 exit criteria and record M5 acceptance only after final-commit evidence.
+9. Restore official source references for the 35 examination records and reconcile their conducting routes.
+10. Confirm owner-approved M5 exit criteria and record M5 acceptance only after final-commit evidence.
 
 ## What this dossier can and cannot establish
 

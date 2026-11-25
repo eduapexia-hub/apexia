@@ -14,7 +14,7 @@ The source coverage record is not an exhaustive official recruitment-source univ
 | P4 parse-readiness snapshot | 145 | docs/m5/evidence/register_source/P4_PARSE_READINESS.md | Hosts with historical reachability/readiness assessment | All official recruitment sources; current availability |
 | M5 assignment register | 62 | docs/m5/M5_FAMILY_ASSIGNMENTS.csv | P4 LIST-PARSEABLE rows reconstructed as M5 assignments | Original 214 crosswalk; exhaustive universe; 62 complete readers |
 
-The current authority JSON has 268 records and fields: slug, name, name_bn, host, category, roles, public_label, status, origin, source_url, phone, email, address and contact_source. No record has a parser field.
+The current authority JSON has 268 records and fields: slug, name, name_bn, host, category, roles, public_label, status, origin, source_url, phone, email, address and contact_source. No record has a parser field. The F1 split records 28 CONDUCTS and 240 PUBLISHES_ONLY (268 total); 37 rows are flagged named_no_url. This is a role classification of authority records, not an exhaustive recruitment-route list or proof that each PUBLISHES_ONLY authority publishes recruitment notices.
 
 The P4 snapshot reports:
 - 62 LIST-PARSEABLE.
@@ -32,6 +32,10 @@ The 62 M5 rows have family labels:
 - Total: 62.
 
 The split 14 + 14 is the P4 custom subtype split; the M5 baseline groups the two custom subtypes into a 28-source custom family.
+
+## 3.1 Existing F1 authority-role split
+
+docs/f1/F1_VERIFICATION.md records 28 conducting authorities and 240 publishes-only authorities, with conducts_only.csv (28 rows), publishes_only.csv (240 rows) and conducts_split.csv (268 rows). The split includes 37 named-no-URL records labelled “named; official site not provided”. This is a useful F1 identity/role classification, but it is not equivalent to the M5 reader-family assignment. A conducting authority can use an external application portal; a publishes-only authority may publish notices without conducting an examination; neither role alone proves a recruitment listing route.
 
 ## 3. Original crosswalk and reconstruction
 
@@ -89,6 +93,10 @@ The custom-host disposition ledger has five of 28 reconstructed assignments with
 | M5-FA-005 | bmcwbgov.in | P4_ROUTE_CONTENT_SCOPE_MISMATCH | Captured route is a civic/property-tax notice article; separate Notice navigation link remains unverified |
 
 Twenty-three reconstructed custom assignments have no source disposition in the current ledger. None of the five rows is a complete custom reader profile.
+
+## 6.1 Examination record provenance finding
+
+The current public/data/jobs/exams.json contains 35 records. All 35 have a null source_url, although all have authority_slugs. This confirms the earlier audit observation that the examination records lack record-level official source URLs. The F1 verification also records 17 PASS and 18 PARTIAL for per-stage subject checks and topics missing for all 35. See finding F-023 and the syllabus section in 01_EXECUTIVE_AUDIT_REPORT.md.
 
 ## 7. S3WaaS
 

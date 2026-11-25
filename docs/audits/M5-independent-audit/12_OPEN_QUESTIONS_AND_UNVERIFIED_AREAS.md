@@ -32,6 +32,7 @@
 | Q-028 | Were final tests run on audited HEAD 362ca593? | Exact commit evidence is required | Workflow run on exact SHA | Query Actions after final commit | YES for final acceptance | Run final suite on final M5 SHA |
 | Q-029 | What is local working-tree status? | Remote refs do not show local changes | Local git status | Local operator records status | NO for remote dossier; yes before local operations | Do not claim clean working tree |
 | Q-030 | What is the complete current official recruitment-source universe beyond repository records? | Product's core completeness objective | Exhaustive official-source evidence | Approved independent discovery survey | YES for any comprehensive coverage claim | Keep source completeness unclaimed |
+| Q-031 | Which official source URL belongs to each of the 35 examination records? | All 35 current exams.json records have source_url=null | Official exam notification/scheme/syllabus URL per record | Verify official authority pages and exact examination documents; retain null if unavailable | YES for official exam provenance | Create a source-linked exam-route register |
 
 ## Explicitly uncompleted investigations
 

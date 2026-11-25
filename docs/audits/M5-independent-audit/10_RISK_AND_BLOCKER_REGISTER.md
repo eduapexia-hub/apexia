@@ -26,6 +26,7 @@ Likelihood and impact are qualitative engineering assessments, not measured prob
 | R-020 | Historical captures may no longer represent current source | MEDIUM | High | Medium | VERIFIED | Source evidence | Junior / senior | Re-probe under approved freshness schedule |
 | R-021 | Local working-tree state not visible remotely | LOW | Unknown | Medium | UNVERIFIED | Audit scope | Local operator | Record local git status before local work |
 | R-022 | Capture artifact retention is temporary | MEDIUM | High | Medium | VERIFIED | Evidence retention | Senior QA | Preserve committed raw outputs; record artifact expiry |
+| R-023 | All 35 exam records lack record-level official source URLs | HIGH | High | High | VERIFIED | Examination provenance | Senior + junior | Verify each route's official scheme/notification/syllabus URL or retain explicit unresolved state |
 
 ## Critical blockers
 
