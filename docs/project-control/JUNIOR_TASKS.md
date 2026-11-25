@@ -36,7 +36,7 @@ Only the senior may set `ACCEPTED`, `REJECTED` or `CANCELLED`.
 - **Assigned junior:** Owner-selected junior agent/session (identity to be recorded when started)
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — removes uncertainty in the official source universe
-- **Status:** SUBMITTED — 2026-11-25. Junior session executed J-SOURCE-001 against starting SHA `ca71f78c3b49da2f2d092758afaf9aa3812ad66b` on branch `work/junior-m5-J-SOURCE-001`. Deliverables: `docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv` (53 rows) and `README.md`. Awaiting independent senior review. Submission is not acceptance.
+- **Status:** SUBMITTED (resubmission after REWORK_REQUIRED) — 2026-11-25. Corrected deliverables committed on `work/junior-m5-J-SOURCE-001` against base `ca71f78c3b49da2f2d092758afaf9aa3812ad66b`. Senior review of the first submission recorded REWORK_REQUIRED (see PR #3 comment #7168780934); every required correction has been applied and is itemised in the revised `docs/project-control/evidence/J-SOURCE-001/README.md`. Awaiting repeat independent senior review. Resubmission is not acceptance.
 - **Created:** 2026-11-25
 - **Background:** Audit finding F-021 and risk R-001; the current 268 authority file is an identity corpus, not an exhaustive source directory. Official directory pages provide discovery leads but not final source completeness or recruitment-role proof.
 
@@ -162,6 +162,10 @@ Stop and message the senior if:
 9. Confirmation that no protected file or canonical dataset changed.
 10. Recommended senior review checklist.
 
-**Senior review:** Not started. Junior submission received 2026-11-25; the senior must independently inspect the branch and diff, validate the CSV, sample the official sources and record ACCEPTED or REWORK_REQUIRED. No task acceptance is implied by this submission.
+**Senior review:** REWORK_REQUIRED — 2026-11-25. PR #3 remains OPEN / UNMERGED and must not be merged. Required corrections are recorded in the senior PR comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934).
 
-**Submission reference:** branch `work/junior-m5-J-SOURCE-001`; commit SHA recorded in the PR; evidence folder `docs/project-control/evidence/J-SOURCE-001/`.
+The junior must correct the false Chief Electoral Officer NO_MATCH; recruitment issuer/role classifications (MEELS, Transport/WBTIDCL, P&RD/WBSRLM, and exact employer/issuer for Health, I&CA and UDMA); role states where no department page was actually reviewed; canonical-origin vs Internet Archive replay URLs; WB-index row-level arithmetic and Food Processing cross-listing; BLOCKED-row narrative; time-bounded Minorities Affairs archive wording; reproducible CSV validation; and exact first-party recruitment notice route pointers.
+
+Keep the existing three-path allowlist. Do not change canonical authority/exam/syllabus files, application code, parsers/readers, architecture, database, migrations or deployment. Update the task to SUBMITTED only after the corrected deliverables are ready. Resubmission does not imply acceptance.
+
+**Submission reference (resubmission):** branch `work/junior-m5-J-SOURCE-001`. First submission `d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a`; corrected resubmission commit is recorded on PR #3. Evidence folder `docs/project-control/evidence/J-SOURCE-001/`. The corrections above have been applied; awaiting repeat independent senior review. Resubmission does not imply acceptance.

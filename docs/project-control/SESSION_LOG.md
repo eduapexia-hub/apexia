@@ -37,3 +37,17 @@
 - **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
 - **Next:** Issue the bounded J-SOURCE-001 prompt using the final verified development HEAD; review the junior's submission independently; keep the 214-record crosswalk and remaining M5 gates open.
 
+
+
+## 2026-11-25 — Senior independent review of J-SOURCE-001 / PR #3
+
+- **Reviewed PR:** [#3](https://github.com/eduapexia-hub/apexia/pull/3), OPEN / UNMERGED; base `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`; head `work/junior-m5-J-SOURCE-001@d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a`.
+- **Changed paths:** Exactly three permitted files: task register, 53-row CSV and evidence README. No app or canonical data files changed.
+- **Independent CSV structural checks:** 53 data rows, 18 columns per row, zero duplicate exact rows, valid enumerations and capture date on every row. PASS for structure only.
+- **Independent evidence review:** Chief Electoral Officer already exists in the base corpus as `wbceo-in` (plus a distinct `ceowestbengal-wb-gov-in` application-portal record), so the NO_MATCH/six-gaps claim is false. MEELS advertisements do not establish staff recruitment. Transport notice is for WBTIDCL and has a 2021 deadline. P&RD examples name WBSRLM, a separate society. Blocked/no-page rows use the wrong role disposition. Archive replay URLs are in the canonical URL field. WB indexes' counts and Food Processing cross-list narrative do not reconcile. The blocked-site list contradicts the CSV. A 2024-06-09 archived gambling-spam capture is described too broadly as current live defacement.
+- **Senior decision:** `REWORK_REQUIRED`, NOT ACCEPTED. PR #3 remains open/unmerged and must not be merged.
+- **PR review communication:** Detailed correction checklist posted as PR comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934). Formal REQUEST_CHANGES review submission returned GitHub 422 because the connected repository author cannot request changes on its own PR; outcome is preserved as a conversation comment and in project-control records.
+- **No implementation work:** No application source, canonical data, reader/parser, contracts, DB, migration, deployment or production changes. No application tests run; independent structural CSV checks only.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Junior corrects the same three allowed paths, submits a new commit/updated PR, and senior repeats source/row review. Keep source-universe and exam/syllabus gates open.
+

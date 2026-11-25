@@ -88,5 +88,19 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Move J-SOURCE-001 to READY. Its scope, allowlist, evidence requirements and stop conditions remain unchanged. The exact working-branch base SHA must be copied from the senior's execution prompt after resolving the live development HEAD; the junior must not infer a base from a historical report.
 - **Evidence preflight:** IGOD's West Bengal departments page currently surfaces 53 results; both WB Government department indexes are surfaced as official comparison sources. This is a discovery lead only, not row-level capture or proof that the lists are identical.
 - **Constraints:** No canonical data changes, parser/family decisions, architecture changes, database work, deployment or merge authority is delegated.
-- **Status:** ACTIVE — READY FOR ASSIGNMENT.
+- **Status:** SUPERSEDED BY D-PC-012 — PR #3 received; senior review requires rework.
+
+
+
+## D-PC-012 — J-SOURCE-001 PR #3 requires rework; submission not accepted
+
+- **Date:** 2026-11-25
+- **Authority:** Senior independent review of the exact PR head and the authority corpus at the assigned base SHA.
+- **Reviewed submission:** PR #3, head `d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a`, based on `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`.
+- **Scope finding:** Exactly the three task-allowlisted files changed. No application or canonical data file was in the PR.
+- **Validation finding:** Independent CSV parse confirmed 53 data rows, exact 18-column header, every row 18 columns, zero duplicate exact rows, valid enum values and capture date on all rows. Basic structure PASS.
+- **Evidence/research finding:** NOT ACCEPTED. Chief Electoral Officer is already represented in the 268-row corpus (`wbceo-in` exact-name office identity plus a separate application-portal row); the NO_MATCH/six-gap claim is wrong. MEELS is overclassified from an “Advertisements” heading without staff recruitment evidence. Transport notice names WBTIDCL and is historical; P&RD examples name WBSRLM, a distinct society. Blocked/no-page cases are over-coded as NO_EVIDENCE_IN_REVIEWED_PATHS. Wayback replay URLs are placed in `observed_canonical_url`. The WB-index arithmetic/Food Processing narrative and 17 BLOCKED rows' explanation do not reconcile. The 2024-06-09 Minorities Affairs archive capture is stated too broadly as a current live defacement.
+- **Decision:** Set J-SOURCE-001 to `REWORK_REQUIRED`. PR #3 remains OPEN / UNMERGED and must not be merged. Rework stays within the original three paths; no canonical data or app changes are authorised.
+- **Review record:** Detailed findings and corrections posted as PR #3 conversation comment [7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934). The GitHub formal REQUEST_CHANGES review endpoint did not accept a review object because the connected author cannot request changes on its own PR; the decision is preserved in the PR conversation and these project-control records.
+- **Status:** ACTIVE — awaiting corrected junior resubmission and repeated senior review.
 

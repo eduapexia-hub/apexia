@@ -13,6 +13,7 @@
 | Default branch | `main` |
 | Current development branch | `jobs/m5-primary-recovery` |
 | Development HEAD at post-merge verification (before this documentation sync) | `a783d659443953086eeda0f5bfd82b35f5542788` |
+| Development HEAD at J-SOURCE-001 review start | `ca71f78c3b49da2f2d092758afaf9aa3812ad66b` |
 | PR #2 merge commit | `a783d659443953086eeda0f5bfd82b35f5542788` |
 | Accepted M4 baseline / current main reference | `39f0929b5b389dfee6036e9c20e69b67d5449327` |
 | Audit branch | `audit/m5-independent-dossier` |
@@ -71,5 +72,18 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - PR #2 changed 14 files (+1,028 / 0); its recorded scope is documentation-only.
 - PR #1 remains OPEN / UNMERGED; its audit branch and content were not modified.
 - This session's control-record synchronization is a further documentation-only commit. Always resolve the actual branch HEAD from GitHub before creating a task branch; the SHA above is the verified post-merge starting checkpoint, not a promise that later documentation commits do not exist.
+- M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+
+## J-SOURCE-001 review checkpoint — 2026-11-25
+
+- Junior PR #3: https://github.com/eduapexia-hub/apexia/pull/3 — OPEN / UNMERGED at review.
+- Submitted head: `d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a`; base: `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`.
+- Senior outcome: **REWORK_REQUIRED — NOT ACCEPTED**. Detailed findings are recorded in PR #3 conversation comment 7168780934. Do not merge PR #3.
+- The CSV's basic structure passed independent parsing (53 data rows, 18 columns, zero exact duplicate rows and valid enumerations). Evidence and interpretation did not pass.
+- Material issues: false Chief Electoral Officer NO_MATCH against the base authority corpus; recruitment-role/issuer errors; blocked/no-page cases marked as NO_EVIDENCE; Wayback replay URLs placed in the canonical URL field; inconsistent WB-index reconciliation; inconsistent blocked-site breakdown; and current-tense language for a historical 2024 archive defacement capture.
+- Rework is limited to the original three task paths. No canonical data, application, database, deployment or architecture change is authorised.
+- PR #3 did not change the development branch. This session's project-control review record is committed separately with expected-HEAD protection.
 - M5 remains NOT ACCEPTED; M6 remains CLOSED.
 
