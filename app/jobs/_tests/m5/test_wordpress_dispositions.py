@@ -64,7 +64,8 @@ class WordPressHostDispositions(unittest.TestCase):
             host = item["host"]
             profile = VERIFIED_HTML_PROFILES[host]
             self.assertEqual(profile["profile_state"], "VERIFIED")
-            self.assertEqual(profile["profile_id"], item["profile_id"])
+            reader_profile_ids = [options.get("profile_id") for options in profile["reader_options"].values()]
+            self.assertIn(item["profile_id"], reader_profile_ids)
             self.assertEqual(profile["evidence"]["listing_url"], item["reader_route"])
 
     def test_all_evidence_files_and_content_hashes_match(self):
