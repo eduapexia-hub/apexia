@@ -68,14 +68,23 @@ class Register(unittest.TestCase):
             row = verified[assignment_id]
             self.assertEqual(row["host_normalized"], expected_host)
             self.assertEqual(row["decision_status"], "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN")
+            self.assertEqual(row["source_disposition"], "VERIFIED_HTML_PROFILE")
         self.assertEqual(sum(row["profile_id"] == "UNRESOLVED" for row in self.rows), 58)
 
     def test_unverified_assignments_remain_open(self):
         for row in self.rows:
             if row["profile_id"] == "UNRESOLVED":
                 self.assertEqual(row["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
-        for assignment_id in ("M5-FA-002", "M5-FA-041", "M5-FA-049"):
-            self.assertEqual(self.by_id[assignment_id]["profile_id"], "UNRESOLVED")
+        expected_states = {
+            "M5-FA-002": "BLOCKED_ROBOTS_UNAVAILABLE",
+            "M5-FA-041": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+            "M5-FA-049": "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        }
+        for assignment_id, state in expected_states.items():
+            row = self.by_id[assignment_id]
+            self.assertEqual(row["profile_id"], "UNRESOLVED")
+            self.assertEqual(row["source_disposition"], state)
+            self.assertEqual(row["listing_url"], "")
 
     def test_verified_profile_route_and_capture_match_register(self):
         for assignment_id, host in EXPECTED_VERIFIED.items():

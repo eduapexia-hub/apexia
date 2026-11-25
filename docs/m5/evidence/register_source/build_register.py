@@ -30,7 +30,7 @@ BATCH_SIZES = {1: 25, 2: 25, 3: 12}
 TRUNC_LEN = 90
 FAMILY_MAP = {"s3waas": "s3waas", "wordpress": "wordpress-rest", "custom-html": "custom", "custom-asp-jsp": "custom", "nic-portal": "nic"}
 COLUMNS = ["assignment_id", "authority_slug", "authority_name", "origin", "host_original", "host_normalized",
-           "shared_host", "family_p4", "family", "profile_id", "listing_url", "p4_listing_url_raw",
+           "shared_host", "family_p4", "family", "profile_id", "source_disposition", "listing_url", "p4_listing_url_raw",
            "listing_url_status", "evidence_kind", "evidence_path", "capture_sha256", "evidence_date",
            "pagination_observed", "item_layout_observed", "p4_sample_items", "decision_status", "notes"]
 
@@ -51,7 +51,7 @@ def p4_rows():
 
 
 OVERLAY_ALLOWED_FIELDS = {
-    "profile_id", "listing_url", "listing_url_status", "evidence_kind", "evidence_path",
+    "profile_id", "source_disposition", "listing_url", "listing_url_status", "evidence_kind", "evidence_path",
     "capture_sha256", "evidence_date", "pagination_observed", "item_layout_observed",
     "decision_status", "notes",
 }
@@ -100,6 +100,8 @@ def apply_overlays(rows):
         if profile_id in seen_profiles:
             sys.exit("duplicate overlay profile_id: " + profile_id)
         seen_profiles.add(profile_id)
+        if updates.get("source_disposition") != "VERIFIED_HTML_PROFILE":
+            sys.exit("verified reader overlay must declare VERIFIED_HTML_PROFILE: " + assignment_id)
         if updates.get("decision_status") != "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN":
             sys.exit("verified profile must leave assignment reconciliation open: " + assignment_id)
         if updates.get("evidence_kind") != "DIRECT_GET_CAPTURE":
@@ -123,7 +125,66 @@ def apply_overlays(rows):
             if not isinstance(updates.get(required), str) or not updates[required]:
                 sys.exit("verified profile field missing: " + required + " for " + assignment_id)
         row.update(updates)
+    host_entries = data.get("host_dispositions", [])
+    if not isinstance(host_entries, list):
+        sys.exit("assignment overlay host_dispositions must be a list")
+    allowed_states = {
+        "BLOCKED_ROBOTS_UNAVAILABLE",
+        "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+    }
+    host_seen = set()
+    host_allowed_fields = {
+        "source_disposition", "listing_url", "listing_url_status", "evidence_kind",
+        "evidence_path", "capture_sha256", "evidence_date", "pagination_observed",
+        "item_layout_observed", "decision_status", "notes",
+    }
+    for entry in host_entries:
+        if not isinstance(entry, dict):
+            sys.exit("invalid host disposition entry")
+        if set(entry) != {"assignment_id", "expected_host_normalized", "expected_family", "field_updates"}:
+            sys.exit("host disposition entry has missing or unexpected keys")
+        assignment_id = entry["assignment_id"]
+        if assignment_id in host_seen or assignment_id in seen_ids:
+            sys.exit("duplicate or conflicting host disposition: " + str(assignment_id))
+        host_seen.add(assignment_id)
+        row = by_id.get(assignment_id)
+        if row is None:
+            sys.exit("host disposition references unknown assignment: " + str(assignment_id))
+        if row["host_normalized"] != entry["expected_host_normalized"]:
+            sys.exit("host disposition identity mismatch for " + assignment_id)
+        if row["family"] != entry["expected_family"]:
+            sys.exit("host disposition family mismatch for " + assignment_id)
+        if row["profile_id"] != "UNRESOLVED":
+            sys.exit("host disposition cannot overwrite a verified profile: " + assignment_id)
+        updates = entry["field_updates"]
+        if not isinstance(updates, dict) or not updates:
+            sys.exit("empty or invalid host disposition for " + assignment_id)
+        unexpected = set(updates) - host_allowed_fields
+        if unexpected:
+            sys.exit("host disposition attempts to change protected fields for " + assignment_id +
+                     ": " + ", ".join(sorted(unexpected)))
+        if updates.get("source_disposition") not in allowed_states:
+            sys.exit("unrecognised explicit host disposition for " + assignment_id)
+        if updates.get("decision_status") != "RECONSTRUCTED_PROFILE_OPEN":
+            sys.exit("host disposition must leave assignment reconstruction open: " + assignment_id)
+        if updates.get("listing_url") != "":
+            sys.exit("rejected or blocked P4 route must not remain an effective reader route: " + assignment_id)
+        if not isinstance(updates.get("evidence_path"), str) or not updates["evidence_path"]:
+            sys.exit("host disposition evidence path missing: " + assignment_id)
+        digest = updates.get("capture_sha256", "")
+        if digest and (not isinstance(digest, str) or len(digest) != 64
+                       or any(char not in "0123456789abcdef" for char in digest)):
+            sys.exit("host disposition SHA-256 malformed: " + assignment_id)
+        if updates["source_disposition"] == "BLOCKED_ROBOTS_UNAVAILABLE" and digest:
+            sys.exit("robots-unavailable disposition cannot claim a route body hash: " + assignment_id)
+        for required in ("listing_url_status", "evidence_kind", "evidence_date",
+                         "pagination_observed", "item_layout_observed", "notes"):
+            if not isinstance(updates.get(required), str) or not updates[required]:
+                sys.exit("host disposition field missing: " + required + " for " + assignment_id)
+        row.update(updates)
     return rows
+
 
 
 def build():
@@ -157,6 +218,7 @@ def build():
             "family_p4": r["family_p4"],
             "family": FAMILY_MAP[r["family_p4"]],
             "profile_id": "UNRESOLVED",
+            "source_disposition": "NOT_ASSESSED",
             "listing_url": "" if truncated else listing,
             "p4_listing_url_raw": listing,
             "listing_url_status": "REJECTED_TRUNCATED_90_CHARS" if truncated else "P4_LISTED_NOT_YET_FETCHED",

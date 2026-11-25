@@ -18,7 +18,8 @@
         "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
         "item_layout_observed": "STATIC_LINK_GROUP: descriptive title anchor + two PDFs",
         "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
-        "notes": "Single historical link group read and Stage 1 tested. No displayed publication/closing date; never claim currently open. Original assignment identity/crosswalk remains reconstructed."
+        "notes": "Single historical link group read and Stage 1 tested. No displayed publication/closing date; never claim currently open. Original assignment identity/crosswalk remains reconstructed.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
       }
     },
     {
@@ -36,7 +37,8 @@
         "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
         "item_layout_observed": "TABLE: Subject / Date Published / Link; 8 rows",
         "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
-        "notes": "Exact title and attachments read through shared dispatcher; displayed date retained as source metadata not application dates. Tenders/quotations/memoranda are not auto-classified as recruitment."
+        "notes": "Exact title and attachments read through shared dispatcher; displayed date retained as source metadata not application dates. Tenders/quotations/memoranda are not auto-classified as recruitment.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
       }
     },
     {
@@ -54,7 +56,8 @@
         "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
         "item_layout_observed": "TABLE: Jobs / Summary / Details; 26 rows",
         "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
-        "notes": "Do not ingest P4 /vacancy/ demo/test rows (dev/ting ting/fake values); reader profile is exact /documents/job-opportunities/ only. Notice/Tenders remain separate. Jobs cell is displayed date label not vacancy deadline."
+        "notes": "Do not ingest P4 /vacancy/ demo/test rows (dev/ting ting/fake values); reader profile is exact /documents/job-opportunities/ only. Notice/Tenders remain separate. Jobs cell is displayed date label not vacancy deadline.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
       }
     },
     {
@@ -72,7 +75,64 @@
         "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
         "item_layout_observed": "TABLE: Subject / Details / Download PDF / Start Date / End Date; 4 rows",
         "decision_status": "PROFILE_VERIFIED_ASSIGNMENT_RECON_OPEN",
-        "notes": "Dates preserved and invalid/reversed date rows remain raw with ISO null; duplicate titles with differing source cells retained as separate rows."
+        "notes": "Dates preserved and invalid/reversed date rows remain raw with ISO null; duplicate titles with differing source cells retained as separate rows.",
+        "source_disposition": "VERIFIED_HTML_PROFILE"
+      }
+    }
+  ],
+  "host_dispositions": [
+    {
+      "assignment_id": "M5-FA-002",
+      "expected_host_normalized": "anagrasarkalyan.gov.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "BLOCKED_ROBOTS_UNAVAILABLE",
+        "listing_url": "",
+        "listing_url_status": "REJECTED_TRUNCATED_90_CHARS;ROBOTS_FETCH_ERROR_TIMEOUT;ROUTES_SKIPPED_FAIL_CLOSED",
+        "evidence_kind": "CAPTURE_MANIFEST_ROBOTS_ERROR",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45480588442/manifest.json",
+        "capture_sha256": "",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ATTEMPTED_ROBOTS_UNAVAILABLE",
+        "item_layout_observed": "NOT_OBSERVED",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "robots.txt GET failed with URLError timed out in both capture runs 45478050982 and 45480588442. The configured /all_notice route and WordPress API probe were skipped under ROBOTS_UNAVAILABLE. No route body or body checksum exists. Do not bypass robots or treat the truncated P4 token as a route."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-041",
+      "expected_host_normalized": "wbgdrb.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_FETCHED_UNRELATED_RRB_NTPC_ARTICLE;CAREER_ARCHIVE_MIXED_EXTERNAL_RECRUITMENTS;WP_JSON_SKIPPED_ROBOTS",
+        "evidence_kind": "DIRECT_GET_CAPTURE_CONTENT_SCOPE_REVIEW",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbgdrb-in/route-02.html",
+        "capture_sha256": "3d08f1f05b6bcbabd09314e0b78e6f7abaf73fdcef2a894bc5129b06ccfca908",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ASSESSED_SOURCE_REJECTED",
+        "item_layout_observed": "EDITORIAL_RRB_NTPC_ARTICLE_AND_MIXED_CAREER_ARCHIVE",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured /about page identifies the West Bengal Group-D Recruitment Board, but the P4 route title/body is RRB NTPC Graduate Recruitment 2026 under Railway Recruitment Boards; /category/career/ contains posts for APSSB, OPSC, RRB and other unrelated recruiters. robots.txt disallows /wp-json/, so the API probe was skipped. No WBGDRB-specific recruitment listing is verified; keep profile and assignment open."
+      }
+    },
+    {
+      "assignment_id": "M5-FA-049",
+      "expected_host_normalized": "wbllroa.in",
+      "expected_family": "wordpress-rest",
+      "field_updates": {
+        "source_disposition": "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_FETCHED_ASSOCIATION_COMPENDIUM_NOT_RECRUITMENT_LISTING;NO_VERIFIED_RECRUITMENT_FEED",
+        "evidence_kind": "DIRECT_GET_CAPTURE_AND_PUBLIC_REST_INDEX",
+        "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/wbllroa-in/route-03.html",
+        "capture_sha256": "3e5603529a08e6d9ff1bc70b0ae730082a73179ba1c6d99ab6d0ce73110be20f",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_ASSESSED_DOCUMENT_ARCHIVE",
+        "item_layout_observed": "OFFICERS_ASSOCIATION_COMPENDIUM_AND_DOCUMENT_NAVIGATION",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured page identifies W.B.L.L.R.O.A as the West Bengal Land & Land Reforms Officers' Association and presents a compendium of government orders, acts, service/land matters and publications, not a recruitment notice listing. The /notifications/ page is also a government-order/PDF archive. Public wp/v2 types returned 16 standard/plugin types (posts/pages/media plus site-builder/member items), with no recruitment-specific type. Do not create a recruitment reader from this evidence alone; keep profile and assignment open."
       }
     }
   ]
