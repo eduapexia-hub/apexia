@@ -1,0 +1,81 @@
+# Apexia Jobs — Project Control Centre
+
+**Control-centre status:** Initial bootstrap proposed on `work/senior-project-control-bootstrap`  
+**Bootstrap base:** `jobs/m5-primary-recovery@362ca5939d7d1e3e086837abc5cf0c3972450c0c`  
+**Last verified:** 2026-11-25
+
+## Purpose
+
+This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
+
+It does not replace:
+- the immutable independent M5 audit at `docs/audits/M5-independent-audit/`;
+- the existing M5 execution history at `docs/m5/`;
+- the canonical public data files at `public/data/jobs/`;
+- owner-approved decisions or the master protocol.
+
+## Read these files first in every new session
+
+1. `CURRENT_STATE.md` — verified repository and work status.
+2. `MASTER_ROADMAP.md` — milestone order and dependencies.
+3. `WORK_REGISTER.csv` — canonical work-package status.
+4. `BLOCKERS.md` — unresolved blockers and smallest next action.
+5. `DECISIONS.md` — accepted decisions and their authority.
+6. `JUNIOR_TASKS.md` — the only authoritative junior assignment queue.
+7. `ACCEPTANCE_GATES.md` — what must be proven before M5 can be accepted.
+8. `EVIDENCE_INDEX.md` and `FOUNDATION_AUDIT.md` — source evidence and the current engineering assessment.
+9. `SESSION_LOG.md` — concise chronological operational handover.
+10. `session-reports/README.md` — append-only archive index of detailed session/agent reports; read the latest reports for continuity.
+
+## Source-of-truth order
+
+Apply the user's current master protocol and the latest explicitly owner-approved decision first. Then use the live development branch and its approved project-control records. Preserve the independent audit as a historical finding record. Treat earlier documents, source lists, reconstructed assignments, search results and agent recommendations as evidence leads until verified.
+
+A newer timestamp, filename or higher record count does not by itself make a document authoritative.
+
+## Identity model — do not collapse these entities
+
+Keep separate records for:
+- **Authority / organisation:** the department, board, commission, district body, municipality, university, PSU or other public institution.
+- **Official website / host:** the organisation's verified web presence; one organisation may have multiple sites and one host may serve multiple organisations.
+- **Source route:** the exact official listing, recruitment, career, notice, result or application page.
+- **Recruitment responsibility:** conducts an examination, directly recruits, publishes a recruitment notice, accepts applications, or has no verified recruitment role.
+- **Examination / recruitment route:** a named process, post, cycle, stages and official scheme/notification.
+- **Notice / document:** a specific advertisement, corrigendum, result, panel, admit card or other publication.
+- **Syllabus structure:** stage, paper, subject, topic and subtopic. This belongs to the separate syllabus/learning workstream and must retain its official source.
+
+An authority count, host count, source-route count, exam count, notice count and reader-profile count are different denominators.
+
+## Evidence vocabulary
+
+Use `VERIFIED`, `PARTIALLY VERIFIED`, `UNVERIFIED`, `CONTRADICTED`, `BLOCKED` and `NOT APPLICABLE`. Also distinguish implementation status from evidence status and owner acceptance.
+
+For an important factual row preserve its official URL, exact route URL, source identity, observed date, publication date if available, evidence location/excerpt, capture hash where applicable, method, reviewer, confidence, conflicting evidence and next check.
+
+Do not treat a search snippet, directory count, HTTP 200, page-one capture, inserted row or passing fixture as proof of complete recruitment coverage.
+
+## Junior-agent control
+
+The senior controls task selection, scope, allowlisted files, priority, branch/base SHA, review and acceptance. A task must exist in `JUNIOR_TASKS.md` before execution. The junior submits evidence; only the senior can accept or reject it. Separate tasks by non-overlapping output paths. If the control-centre PR has not been merged into the development branch, do not claim these proposed records are yet the authoritative live controls.
+
+## Change control
+
+- The canonical development branch is `jobs/m5-primary-recovery`, not the repository default branch `main`.
+- The independent audit branch and PR #1 must remain unchanged unless the owner explicitly approves an action.
+- Work on isolated branches and use pull requests for meaningful changes.
+- Do not merge, deploy, write to production, alter Supabase, change security or rewrite canonical data without the approvals in the master protocol.
+- The current project-control bootstrap is documentation-only. It must be reviewed and merged by the owner before it becomes the authoritative control centre on the development branch.
+- Never put secrets, credential values or token-bearing screenshots in this directory.
+
+## Product and UX direction
+
+Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain language, mobile-first navigation, readable typography, meaningful grouping, accessible tap targets and clear evidence/status language. Avoid a visual redesign until the underlying authority, route and exam records have been audited; do not make an unreliable catalogue look complete through design.
+
+## Key files
+
+- `session-reports/README.md` — indexed session archive and report requirements. Each meaningful agent session adds a separate dated report; this is distinct from task submissions and implementation files.
+
+- `FOUNDATION_AUDIT.md` — current data and job-engine baseline findings.
+- `MASTER_ROADMAP.md` — dependency-aware work plan.
+- `JUNIOR_TASKS.md` — assignments and submission lifecycle.
+- `evidence/source-discovery/README.md` — official directory discovery leads and limitations.

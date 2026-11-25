@@ -1,0 +1,24 @@
+# Session Log
+
+## 2026-11-25 — Senior bootstrap and foundation audit
+
+- **Starting repository:** `eduapexia-hub/apexia`
+- **Verified branch:** `jobs/m5-primary-recovery`
+- **Verified starting HEAD:** `362ca5939d7d1e3e086837abc5cf0c3972450c0c`
+- **M4/main reference:** `39f0929b5b389dfee6036e9c20e69b67d5449327`
+- **Audit branch/PR:** `audit/m5-independent-dossier`; PR #1 open/unmerged; actual PR head SHA `55924701ece555411c59841dba9770cd59bc0558`.
+- **Working branch created:** `work/senior-project-control-bootstrap`, based exactly on the verified M5 HEAD.
+- **Bootstrap content commit:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7`.
+- **Bootstrap PR:** [PR #2](https://github.com/eduapexia-hub/apexia/pull/2), open/unmerged, 12 documentation files changed, no application/data deletions.
+- **Repository access:** Admin / maintain / push / pull permissions verified.
+- **Local working tree:** Not observable through GitHub connector.
+- **Project-control directory:** absent on development branch at bootstrap; now proposed on the isolated senior branch.
+- **Audit review:** README, executive report, methodology, technical findings, architecture, source coverage, pagination, classification, persistence, testing/acceptance, risk register, remediation roadmap, open questions and evidence index reviewed. Audit branch untouched.
+- **Data audit:** 268 authorities; 50 null hosts; 42 null source URLs; 35 exams; 35 null official exam source URLs; 35/35 syllabus topics recorded missing; 28/240 authority role split; 62 reconstructed M5 assignments.
+- **Important UI finding:** Current generated Jobs pages already separate the all-websites directory from the competitive examination index and distinguish bodies that conduct exams from those that do not. No redesign was made; the existing gold/cream tokens are owner-locked. A clearer two-entry public navigation is a later, evidence-led UX decision.
+- **Reader baseline:** Four verified WP profiles; five custom assignment dispositions but no complete custom reader; two NIC assignments not inspected; S3WaaS/Bankura and WBCSC pagination issues persist.
+- **Classifier/persistence:** classifier ground truth absent; Stage 1/Stage 2 are in-memory; deployed Supabase catalog not inspected; no writes or schema changes.
+- **Test evidence:** latest known 211-test run is on `5a63b1ec...`, not current development HEAD.
+- **Changes in this session:** 12 documentation files prepared on an isolated branch. No application source/data, audit files, database or deployment changed.
+- **Commit trail:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7` (control-centre content), `cdd9139a031a34d21e7ceae6c47a2f9242e2f768` (session/work-register bookkeeping), and `9e8f315efd3515b83e269eec55eefb2ce629cf5a` (CSV quoting correction). The exact final branch HEAD is verified from the PR #2 head ref and repeated in the session handover.
+- **Next action:** Owner reviews/merges the documentation-only project-control PR into `jobs/m5-primary-recovery`; then the senior refreshes the exact development HEAD and activates J-SOURCE-001. Do not start junior work while task status is PROPOSED.
