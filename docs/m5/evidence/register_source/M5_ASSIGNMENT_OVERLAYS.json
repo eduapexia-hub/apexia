@@ -206,6 +206,24 @@
         "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
         "notes": "The single robots.txt GET timed out with URLError and produced no response body. The recruitment route was skipped fail-closed. No listing body or response checksum exists. This is a retrieval failure, not evidence that no recruitment feed exists; any retry must be a separately recorded robots-first capture."
       }
+    },
+    {
+      "assignment_id": "M5-FA-005",
+      "expected_host_normalized": "bmcwbgov.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+        "listing_url": "",
+        "listing_url_status": "P4_ROUTE_HTTP_200;GENERIC_CIVIC_NOTICE_PROPERTY_TAX_AND_SERVICE_CONTENT;NO_RECRUITMENT_LISTING",
+        "evidence_kind": "DIRECT_GET_CAPTURE_CONTENT_SCOPE_REVIEW",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45579037204-fa005/bmcwbgov-in/route-01.html",
+        "capture_sha256": "d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "NOT_OBSERVED_SINGLE_NOTICE_ARTICLE",
+        "item_layout_observed": "SINGLE_CIVIC_NOTICE_ARTICLE_PROPERTY_TAX_AND_MUNICIPAL_SERVICES",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "The captured P4 URL returns the page titled 'Notice - Bidhannagar Municipal Corporation', but its body is a single municipal/civic notice focused on Property Tax FY 2026-27 and general citizen services, with civic bye-law and service documents. No recruitment/vacancy listing items or pagination were observed. Reject this exact P4 route as a recruitment reader; keep effective listing_url blank and preserve the original P4 URL in p4_listing_url_raw. The site navigation exposes a separate 'Notice' link at /index.php/important-links/notice; that distinct route was not fetched and remains an unverified route lead. robots.txt returned 404 and the capture policy recorded ROBOTS_NOT_FOUND_NO_RULES."
+      }
     }
   ]
 }

@@ -3,6 +3,60 @@
   "scope": "Evidence dispositions for captured custom HTML/ASP-JSP candidates. P4 family/authority mapping remains reconstructed until CF-M5-07 is resolved.",
   "assignments": [
     {
+      "assignment_id": "M5-FA-005",
+      "host": "bmcwbgov.in",
+      "p4_family_label": "custom-asp-jsp",
+      "family_adjudication": "OPEN_RECONSTRUCTED",
+      "source_disposition": "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+      "profile_id": null,
+      "profile_state": "NOT_CREATED_ROUTE_CONTENT_MISMATCH",
+      "listing_url": "https://bmcwbgov.in/index.php/11-hot-news/52-notice",
+      "effective_listing_url": "",
+      "http_status": 200,
+      "robots_http_status": 404,
+      "robots_state": "HTTP_ERROR",
+      "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES",
+      "robots_capture_path": "docs/m5/evidence/custom_host_captures/run-45579037204-fa005/bmcwbgov-in/robots.html",
+      "robots_capture_sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+      "capture_path": "docs/m5/evidence/custom_host_captures/run-45579037204-fa005/bmcwbgov-in/route-01.html",
+      "capture_sha256": "d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7",
+      "body_length_bytes": 49757,
+      "captured_at_utc": "2026-11-25T08:45:25.079313+00:00",
+      "source_observations": {
+        "page_title": "Notice - Bidhannagar Municipal Corporation",
+        "page_heading": "Notice",
+        "route_shape": "Single Joomla hot-news/article route, not a recruitment listing collection",
+        "content_topics": [
+          "Property Tax Demand Notice for financial year 2026-27",
+          "Property tax payment modalities and ward information",
+          "Civic service announcements and online citizen services",
+          "BMC solid-waste bye-laws",
+          "Municipal notices and service information"
+        ],
+        "recruitment_signals_found": [],
+        "pagination_observed": false,
+        "forms_observed": false,
+        "downloads_visible": [
+          "Final Bye-law 2025 documents",
+          "property tax and municipal service documents",
+          "assessment and trade-licence documents"
+        ],
+        "alternative_source_link_observed": {
+          "label": "Notice",
+          "href": "/index.php/important-links/notice",
+          "status": "VISIBLE_IN_SITE_NAVIGATION_NOT_FETCHED"
+        }
+      },
+      "limitations": [
+        "The P4 route is a general municipal notice/article dominated by property tax and civic-service information, not a recruitment notice listing.",
+        "No recruitment/vacancy/employment listing items or pagination controls were observed on this captured route.",
+        "The route is rejected as an effective recruitment reader route; do not create a parser or Stage 1 vacancy cards from it.",
+        "The robots.txt request returned HTTP 404; the existing capture policy treats 404 as ROBOTS_NOT_FOUND_NO_RULES. No robots response rules were supplied.",
+        "The separately linked /index.php/important-links/notice route was visible in source navigation but was not captured; it remains a distinct unverified route lead, not an approved listing URL.",
+        "The P4 family/authority mapping remains reconstructed pending CF-M5-07."
+      ]
+    },
+    {
       "assignment_id": "M5-FA-038",
       "host": "wbcsc.org.in",
       "p4_family_label": "custom-asp-jsp",
@@ -156,5 +210,11 @@
     ],
     "result": "THREE_CAPTURE_OUTCOMES_REVIEWED_NO_NEW_VERIFIED_READER",
     "note": "WBCSC M5-FA-038 remains separately recorded as PARTIAL_PAGINATION with zero Stage 1 cards."
+  },
+  "latest_capture_run": {
+    "workflow_run_id": 45579037204,
+    "assignment_id": "M5-FA-005",
+    "branch_commit": "1824ce00c7e8da56cc15a6bb2240f8f6ebdb6bff",
+    "result": "P4_ROUTE_CONTENT_SCOPE_MISMATCH_NO_READER"
   }
 }

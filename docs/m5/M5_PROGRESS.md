@@ -185,3 +185,12 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Python 3.13 compileall passed; complete offline M5 suite: **208 tests, 0 failures, 0 errors, 0 skips**.
 - Register reproducibility test passed, confirming the checked-in 62-row CSV matches the overlay-driven builder output.
 - Test artifact: 15005745103. This verifies the register/state change only; it does not close WP-M5.4 or M5 acceptance.
+
+
+## 2026-11-25 — M5-FA-005 source capture audited
+- Added a single-assignment robots-first capture entry point and isolated workflow for Bidhannagar Municipal Corporation; capture run 45579037204. Two requests were made: robots HTTP 404 (policy state `ROBOTS_NOT_FOUND_NO_RULES`) and P4 route HTTP 200.
+- Captured route title is `Notice - Bidhannagar Municipal Corporation`, but the page is a single civic/property-tax notice and municipal-services article; no recruitment/vacancy listing or pagination was observed. The route is rejected as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`.
+- The captured page exposes a separate navigation link `/index.php/important-links/notice`; this route was not fetched and remains an unverified source-derived route lead only.
+- Added the hash-pinned outcome to the evidence ledger and register overlay, regenerated the CSV, and added route-rejection/evidence-hash tests. The original P4 URL is preserved in `p4_listing_url_raw`; effective `listing_url` is blank.
+- No parser, profile or Stage 1 card created. The P4 family label remains reconstructed; CF-M5-07 remains open.
+- Targeted capture workflow and its offline tests passed. The full M5 suite passed at **210 tests** on capture-runner commit `769a51197ebf56fd1353500705aaa06acbb359d5`; final register change test is run on the following commit and must be verified before this checkpoint is closed.

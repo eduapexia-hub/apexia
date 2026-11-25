@@ -429,3 +429,10 @@ WP-M5.4 register integrity: extend the assignment overlay and its tests with one
 - Python 3.13 compileall passed; full offline M5 suite: **208 tests, 0 failures, 0 errors, 0 skips**.
 - CSV rebuild reproducibility and new custom-host disposition/hash guard tests passed.
 - Artifact 15005745103. This does not close custom-host source coverage or permit M6.
+
+
+## 2026-11-25 — M5-FA-005 capture/audit checkpoint
+- The single-host capture run 45579037204 succeeded. robots HTTP 404 was recorded as `ROBOTS_NOT_FOUND_NO_RULES`; the P4 route returned HTTP 200 and is pinned by SHA-256 in the custom-host evidence ledger.
+- The captured P4 route is a generic civic/property-tax notice article, not a recruitment listing. It is recorded as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; the CSV keeps the raw P4 URL but the effective listing URL is blank.
+- The page exposes a different navigation link `/index.php/important-links/notice`. This is not yet captured or verified and is the next narrowly scoped WP-M5.4 source-discovery candidate.
+- No reader/profile/Stage 1 card was created. CF-M5-07 remains open; the family label is still reconstructed.

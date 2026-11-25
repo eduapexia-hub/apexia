@@ -51,3 +51,5 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 ### CF-M5-21 verification
 - Register representation is implemented and reproducibility-tested. GitHub Actions run 45578045492 passed compileall and all 208 offline M5 tests (0 failures/errors/skips).
 - The three assignments remain non-reader/non-publishable; their source-family reconciliation remains open.
+
+| CF-M5-22 | M5-FA-005 P4 route is a civic/property-tax notice article, not a recruitment listing | WP-M5.4 | Capture run 45579037204; `run-45579037204-fa005/CAPTURE_AUDIT.md`; source SHA-256 `d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7` | Exact P4 route rejected as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; separate navigation link `/index.php/important-links/notice` is visible but untested | **Yes**, before treating alternate link as a source route | WP-M5.4 | P1 within M5 | Audit the source-linked Notice index as a separate robots-first capture; keep current P4 route disabled and create no parser until recruitment items and layout are evidenced | M5 engineering |

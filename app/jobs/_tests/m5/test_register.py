@@ -97,6 +97,39 @@ class Register(unittest.TestCase):
         self.assertEqual(wbcsc["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
         self.assertIn("FORM_POSTBACK_REQUIRED", wbcsc["pagination_observed"])
 
+    def test_bidhannagar_p4_notice_route_is_rejected_as_non_recruitment(self):
+        row = self.by_id["M5-FA-005"]
+        self.assertEqual(row["source_disposition"], "P4_ROUTE_CONTENT_SCOPE_MISMATCH")
+        self.assertEqual(row["family_p4"], "custom-asp-jsp")
+        self.assertEqual(row["family"], "custom")
+        self.assertEqual(row["profile_id"], "UNRESOLVED")
+        self.assertEqual(row["listing_url"], "")
+        self.assertEqual(row["p4_listing_url_raw"],
+                         "https://bmcwbgov.in/index.php/11-hot-news/52-notice")
+        self.assertEqual(row["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
+        self.assertIn("NO_RECRUITMENT_LISTING", row["listing_url_status"])
+        self.assertIn("PROPERTY_TAX", row["item_layout_observed"])
+
+        capture_path = ROOT / row["evidence_path"]
+        self.assertTrue(capture_path.is_file(), str(capture_path))
+        self.assertEqual(hashlib.sha256(capture_path.read_bytes()).hexdigest(),
+                         row["capture_sha256"])
+        self.assertIn("important-links/notice", row["notes"])
+        self.assertIn("not fetched", row["notes"])
+
+        # A mismatched route can never be re-enabled as an effective reader route.
+        base = json.loads((ROOT / build_register.OVERLAY).read_text(encoding="utf-8"))
+        target = next(item for item in base["host_dispositions"]
+                      if item["assignment_id"] == "M5-FA-005")
+        target["field_updates"]["listing_url"] = (
+            "https://bmcwbgov.in/index.php/11-hot-news/52-notice")
+        with tempfile.TemporaryDirectory() as directory:
+            overlay_path = pathlib.Path(directory) / "overlay.json"
+            overlay_path.write_text(json.dumps(base), encoding="utf-8")
+            with patch.object(build_register, "OVERLAY", str(overlay_path)):
+                with self.assertRaises(SystemExit):
+                    build_register.build()
+
     def test_three_audited_custom_host_dispositions_are_nonpublishable(self):
         expected = {
             "M5-FA-033": ("HISTORICAL_RECRUITMENT_ARCHIVE_ONLY", "custom-html"),
