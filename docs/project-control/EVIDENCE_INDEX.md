@@ -1,0 +1,63 @@
+# Evidence Index
+
+This index is a navigation aid. Historical findings remain in their immutable source documents; new source records must point to the exact evidence and date.
+
+## Repository and audit records
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Live M5 development branch | https://github.com/eduapexia-hub/apexia/tree/jobs/m5-primary-recovery | Development files and exact current branch |
+| Current M5 HEAD | https://github.com/eduapexia-hub/apexia/commit/362ca5939d7d1e3e086837abc5cf0c3972450c0c | Verified development snapshot |
+| Independent M5 audit PR | https://github.com/eduapexia-hub/apexia/pull/1 | Immutable audit dossier; open/unmerged at bootstrap |
+| Audit README | `docs/audits/M5-independent-audit/README.md` at `55924701ece555411c59841dba9770cd59bc0558` | Population distinction and overall verdict |
+| Audit detailed findings | `docs/audits/M5-independent-audit/03_DETAILED_TECHNICAL_FINDINGS.md` | 23 findings including source-universe and exam provenance gaps |
+| Audit source coverage | `docs/audits/M5-independent-audit/05_SOURCE_COVERAGE_AND_AUTHORITY_AUDIT.md` | 268 /145 /62 populations, reader dispositions |
+| Audit pagination | `docs/audits/M5-independent-audit/06_PAGINATION_AND_DISCOVERY_AUDIT.md` | S3WaaS, WP, WBCSC completeness |
+| Audit classifier | `docs/audits/M5-independent-audit/07_CLASSIFICATION_AND_DATA_QUALITY_AUDIT.md` | Ground-truth and metrics gap |
+| Audit persistence | `docs/audits/M5-independent-audit/08_PERSISTENCE_AND_INTEGRATION_AUDIT.md` | In-memory contract; deployed schema not inspected |
+| Audit acceptance | `docs/audits/M5-independent-audit/09_TESTING_AND_ACCEPTANCE_EVIDENCE.md` | 211 tests on exact earlier SHA and bounded proof |
+| Audit roadmap | `docs/audits/M5-independent-audit/11_REMEDIATION_AND_RECOMMENDED_ROADMAP.md` | Dependency-ordered remediation plan |
+
+## Existing canonical project data
+
+| Path | Current observation | Use |
+|---|---|---|
+| `public/data/jobs/authorities.json` | 268 identity rows, no parser field; null host/source_url counts in CURRENT_STATE | Identity corpus to reconcile, not final complete source map |
+| `public/data/jobs/authorities.csv` | CSV export of authority records | Cross-check only |
+| `docs/f1/conducts_only.csv` | 28 role-labelled authorities | Existing exam-conducting candidate list |
+| `docs/f1/publishes_only.csv` | 240 role-labelled authorities | Existing residual authority list |
+| `public/data/jobs/exams.json` | 35 rows; all source_url null | Exam research leads, not officially verified catalogue |
+| `docs/f1/syllabus_completeness.csv` | 35 rows, recorded topic gaps | Syllabus backlog input |
+| `docs/m5/M5_FAMILY_ASSIGNMENTS.csv` | 62 reconstructed assignment rows | M5 engineering worklist only |
+| `docs/m5/evidence/register_source/P4_PARSE_READINESS.md` | 145 historical hosts | Historical reader readiness snapshot |
+
+## Official directory discovery leads (checked 2026-11-25)
+
+| Directory | URL | What it reports | Limitation / use |
+|---|---|---:|---|
+| IGOD — West Bengal Departments | https://igod.gov.in/sg/WB/E003/organizations | 53 results | Official national directory discovery index; each link still needs first-party verification |
+| IGOD — West Bengal Districts | https://igod.gov.in/sg/WB/E042/organizations | 23 results | Cross-check against WB State Portal and actual district sites |
+| IGOD — Boards / Undertakings | https://igod.gov.in/sg/WB/E011/organizations | 21 results | Discovery lead; individual entity and recruitment roles require proof |
+| IGOD — Statutory / Autonomous Bodies | https://igod.gov.in/sg/WB/E051/organizations | 18 results | Discovery lead; categories can overlap with departments/boards |
+| WB Government — Departments | https://wb.gov.in/government-departments.aspx | Listed department names | State portal index differs in structure from IGOD |
+| WB Government — alternate department index | https://wb.gov.in/government-departments-page.aspx | Separate list/labels | Reconcile differences; do not select by apparent freshness alone |
+| WB Government — Districts and Local Government | https://wb.gov.in/government-district-and-localgovt.aspx | District links | Page freshness and destination links must be checked |
+| WBSCHE — Universities | https://wbsche.wb.gov.in/universities | State, private, deemed and departmental-purview university lists | Category/purview counts need reconciliation with other official higher-education pages |
+| Banglar Uchchashiksha — Statistics | https://banglaruchchashiksha.wb.gov.in/statistics | Reports 57 universities across stated categories | Category basis differs; do not simply add or assume equivalence |
+
+Directory counts are dated discovery evidence, not a complete source universe. IGOD pages were returned by search with counts but some direct page opens timed out during this session. A junior must reproduce page counts and capture rows before treating them as verified source evidence.
+
+## Test evidence
+
+| Test record | Evidence |
+|---|---|
+| M5 full suite | Workflow 45579528522, commit `5a63b1ec60efd0ba5731af57358a314fe0cf5a8`, 211 tests; do not attribute to 362ca593 |
+| FA-005 capture | Workflow 45579037204; confirms the captured P4 Bidhannagar route was a civic notice article, not a recruitment route |
+| Latest candidate gate | Not run on exact current HEAD in the reviewed evidence |
+
+## Fresh evidence rules
+
+- Store every new task's row-level data in its own folder under `docs/project-control/evidence/<TASK-ID>/`.
+- Include capture date, official URL, excerpt/page/selector and hash for saved raw captures.
+- Never keep only screenshots where a URL and source text can be retained safely.
+- Avoid storing sensitive data, tokens or unnecessary personal information.

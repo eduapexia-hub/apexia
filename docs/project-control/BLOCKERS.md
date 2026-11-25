@@ -1,0 +1,23 @@
+# Blockers and Open Risks
+
+Statuses are not closure claims. A blocker remains open until the stated evidence is reviewed and its status is updated by the senior.
+
+| ID | Severity | Area | Current blocker | Impact | Smallest safe next action | Owner | Status |
+|---|---|---|---|---|---|---|---|
+| PC-B-001 / F-021 | CRITICAL | Official source universe | No exhaustive independent official-source inventory | Cannot claim all West Bengal government recruitment websites are covered | Reconcile official directories in bounded batches; retain exclusions and unknowns | Senior + Junior | OPEN |
+| CF-M5-07 / R-002 | CRITICAL | Authority/source crosswalk | Original 214-authority parser/family crosswalk missing; 13 family and 2 listing adjudications unresolved | Wrong parser routing or hidden source gaps | Recover original artifact from git/history/approved archives; compare to 268/145/62 populations | Senior | OPEN |
+| R-003 | HIGH | M5 assignment data | 62-row register reconstructed from P4 | Cannot treat as canonical source map | Keep reconstructed flag; reconcile rows one-by-one after crosswalk recovery | Senior | OPEN |
+| PC-B-002 | HIGH | Authority catalogue | 50 of 268 identity rows have null host; 42 have null source_url | 50 missing hosts and 42 URLs need classification (some may be named-only, shared-host or vendor/application records) | Determine the exact disposition of each row with official evidence; do not blindly fill | Senior + Junior | OPEN |
+| PC-B-003 / F-023 | HIGH | Exam provenance | All 35 current exam records have null source_url | No record-level official exam provenance | Verify exact current/official scheme, recruitment notification or exam page for each route | Senior + Junior | OPEN |
+| PC-B-004 | CRITICAL | Syllabus | Recorded topic coverage missing for 35/35 exam rows | Preparation data cannot claim full official syllabus | Extract official syllabus by route, cycle, stage and paper; retain gaps | Senior + Junior | OPEN |
+| R-005 | HIGH | Alipurduar | P4 sample five items vs captured fixture with no matching item table | Reader result unresolved | Obtain item-bearing permitted capture or explicit dated EMPTY-only evidence | Senior | OPEN |
+| R-006 / CF-M5-19 | HIGH | Bankura | Page 1 says 42 pages but captured page 2 is empty and has no next link | Archive completeness unresolved | Reconcile live source evidence; otherwise keep limitation explicit | Senior | OPEN |
+| R-007 | HIGH | WordPress | Four evidence-backed profiles; three non-reader/open dispositions | Seven P4 rows are not seven readers | Retain each profile/non-reader state; revalidate only with evidence | Senior | PARTIAL |
+| R-008 / CF-M5-20/21/22 | HIGH | Custom sources | Five of 28 reconstructed assignments have dispositions; no custom reader verified end-to-end; WBCSC partial; 23 undispositioned | Custom-family coverage overstated if counts are treated as reader coverage | Bounded source captures; senior owns ASP.NET postback and parser decisions | Senior | OPEN |
+| R-010 | HIGH | NIC | Two assignments, no NIC-specific reader evidence | Unknown reader coverage | Capture both official endpoints and disposition each | Senior + Junior | OPEN |
+| R-011 | HIGH | Classifier | No representative independent labelled sample | False positives/negatives unknown | Build frozen multi-family real-notice/negative sample and review labels | Senior + Junior | OPEN |
+| R-012/R-013 | CRITICAL | Persistence | In-memory Stage 1/2 only; deployed Supabase catalog/migrations unqueried | No operational M5 persistence proof | Read-only authorised inspection; owner approves contract before schema/write | Senior + Owner | BLOCKED |
+| R-015/R-017 | CRITICAL | Operations | No complete live lifecycle evidence; offline tests do not prove source universe or persistence | Cannot claim unattended operational engine | Keep M5/M6 boundary; define only approved M5 scope | Senior + Owner | OPEN |
+| R-016 | HIGH | Test evidence | Latest 211-test run on 5a63b1ec, not 362ca593 | Final candidate needs exact-SHA proof | Run full required suite on final candidate SHA | Senior | OPEN |
+| PC-B-005 | HIGH | Scope | State-only vs central-government employers/portals serving West Bengal is not explicitly finalised in this record | Source universe denominator could shift | Maintain separate central-government discovery lane; seek owner scope decision before including it in the West Bengal state count | Owner + Senior | OPEN |
+| PC-B-006 | HIGH | Project continuity | Project-control centre absent from development branch at bootstrap | New sessions cannot rely on one canonical control set | Review and merge this project-control bootstrap PR | Owner | AWAITING REVIEW |
