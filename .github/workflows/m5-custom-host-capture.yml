@@ -41,7 +41,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new capture files to commit."
           else
-            git commit -m "M5: capture WBCSC notice-board source (run $GITHUB_RUN_ID)"
+            git commit -m "M5: capture four custom-host listing sources (run $GITHUB_RUN_ID)"
             git fetch origin jobs/m5-primary-recovery
             git rebase origin/jobs/m5-primary-recovery
             git push origin HEAD:jobs/m5-primary-recovery

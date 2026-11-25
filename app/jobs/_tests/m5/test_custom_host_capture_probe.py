@@ -11,15 +11,25 @@ from wp_capture_probe import CaptureRunner
 
 
 class CustomCaptureConfigurationTests(unittest.TestCase):
-    def test_one_candidate_is_captured_without_adjudicating_family(self):
-        self.assertEqual(len(ASSIGNMENTS), 1)
-        item = ASSIGNMENTS[0]
-        self.assertEqual(item["id"], "M5-FA-038")
-        self.assertEqual(item["host"], "wbcsc.org.in")
-        self.assertEqual(item["source_family_label_from_reconstructed_register"], "custom-asp-jsp")
-        self.assertIn("CF-M5-07", item["identity_warning"])
-        self.assertEqual(item["routes"][0]["url"],
-                         "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx")
+    def test_four_candidates_are_bound_to_reconstructed_register_rows(self):
+        self.assertEqual(
+            [(item["id"], item["host"], item["source_family_label_from_reconstructed_register"])
+             for item in ASSIGNMENTS],
+            [
+                ("M5-FA-038", "wbcsc.org.in", "custom-asp-jsp"),
+                ("M5-FA-033", "shg.wbscl.in", "custom-html"),
+                ("M5-FA-034", "siligurismc.in", "custom-asp-jsp"),
+                ("M5-FA-051", "wbmsc.gov.in", "custom-asp-jsp"),
+            ],
+        )
+        self.assertTrue(all("CF-M5-07" in item["identity_warning"] for item in ASSIGNMENTS))
+        routes = {item["id"]: item["routes"][0]["url"] for item in ASSIGNMENTS}
+        self.assertEqual(routes, {
+            "M5-FA-038": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+            "M5-FA-033": "https://shg.wbscl.in/home/recruitments",
+            "M5-FA-034": "https://siligurismc.in/recruitments.php",
+            "M5-FA-051": "https://wbmsc.gov.in/recruitment-notice.php",
+        })
 
     def test_route_is_same_origin_and_validated_before_fetch(self):
         self.assertEqual(validate_assignments(), ASSIGNMENTS)
@@ -33,6 +43,10 @@ class CustomCaptureConfigurationTests(unittest.TestCase):
         duplicate = [dict(ASSIGNMENTS[0]), dict(ASSIGNMENTS[0])]
         with self.assertRaises(ValueError):
             validate_assignments(duplicate)
+        wrong_host = [dict(ASSIGNMENTS[0])]
+        wrong_host[0]["host"] = "elsewhere.example"
+        with self.assertRaises(ValueError):
+            validate_assignments(wrong_host)
 
     def test_capture_host_can_skip_all_wordpress_api_requests(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -77,13 +91,15 @@ class CustomCaptureRunTests(unittest.TestCase):
 
         class FakeRunner:
             def __init__(self, output_dir):
-                self.requests = 2
+                self.requests = 8
             def capture_host(self, assignment, *, probe_wordpress=True):
-                self.assertion = (assignment["id"], probe_wordpress)
+                if probe_wordpress:
+                    raise AssertionError("WordPress API probing must stay disabled")
                 return {
                     "assignment_id": assignment["id"],
+                    "host": assignment["host"],
                     "robots": {"state": "FETCHED"},
-                    "routes": [{"route_id": "notice-board-p4", "state": "FETCHED",
+                    "routes": [{"route_id": assignment["routes"][0]["id"], "state": "FETCHED",
                                 "http_status": 200, "body_sha256": "a" * 64}],
                     "wordpress_api_index": None,
                     "wordpress_rest_types": None,
@@ -98,7 +114,8 @@ class CustomCaptureRunTests(unittest.TestCase):
                 self.assertEqual(summary["wordpress_api_probes"], "DISABLED")
                 self.assertTrue((pathlib.Path(directory) / "manifest.json").is_file())
                 self.assertTrue((pathlib.Path(directory) / "README.md").is_file())
-                self.assertEqual(summary["assignments"][0]["assignment_id"], "M5-FA-038")
+                self.assertEqual([a["assignment_id"] for a in summary["assignments"]],
+                                 ["M5-FA-038", "M5-FA-033", "M5-FA-034", "M5-FA-051"])
         finally:
             module.CaptureRunner = original
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Capture one reconstructed custom-HTML/ASP-JSP notice-board candidate.
+"""Capture a small set of reconstructed custom-HTML/ASP-JSP listing candidates.
 
 Public GET only. The shared capture runner checks robots.txt first, follows only same-origin
 redirects, verifies TLS, disables environment proxies, makes one attempt and caps saved bodies.
@@ -18,24 +18,41 @@ from wp_capture_probe import CaptureRunner, origin_key, same_origin
 
 ASSIGNMENTS = [
     {
-        "id": "M5-FA-038",
-        "slug": "wbcsc-org-in",
-        "host": "wbcsc.org.in",
+        "id": "M5-FA-038", "slug": "wbcsc-org-in", "host": "wbcsc.org.in",
         "root_url": "https://wbcsc.org.in/",
         "source_family_label_from_reconstructed_register": "custom-asp-jsp",
-        "identity_warning": (
-            "Host, listing route and custom-asp-jsp label are taken from the reconstructed P4-derived "
-            "register. CF-M5-07 family/canonical-route adjudication remains open. This is a source "
-            "capture candidate, not an authoritative family decision or a verified reader."
-        ),
-        "routes": [
-            {
-                "id": "notice-board-p4",
-                "url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
-                "role": "p4-listed-notice-board-candidate",
-            }
-        ],
-    }
+        "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+        "routes": [{"id": "notice-board-p4",
+                    "url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+                    "role": "p4-listed-notice-board-candidate"}],
+    },
+    {
+        "id": "M5-FA-033", "slug": "shg-wbscl-in", "host": "shg.wbscl.in",
+        "root_url": "https://shg.wbscl.in/",
+        "source_family_label_from_reconstructed_register": "custom-html",
+        "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+        "routes": [{"id": "recruitments-p4",
+                    "url": "https://shg.wbscl.in/home/recruitments",
+                    "role": "p4-listed-recruitment-route-candidate"}],
+    },
+    {
+        "id": "M5-FA-034", "slug": "siligurismc-in", "host": "siligurismc.in",
+        "root_url": "https://siligurismc.in/",
+        "source_family_label_from_reconstructed_register": "custom-asp-jsp",
+        "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+        "routes": [{"id": "recruitments-p4",
+                    "url": "https://siligurismc.in/recruitments.php",
+                    "role": "p4-listed-recruitment-route-candidate"}],
+    },
+    {
+        "id": "M5-FA-051", "slug": "wbmsc-gov-in", "host": "wbmsc.gov.in",
+        "root_url": "https://wbmsc.gov.in/",
+        "source_family_label_from_reconstructed_register": "custom-asp-jsp",
+        "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+        "routes": [{"id": "recruitment-notice-p4",
+                    "url": "https://wbmsc.gov.in/recruitment-notice.php",
+                    "role": "p4-listed-recruitment-route-candidate"}],
+    },
 ]
 
 
@@ -124,7 +141,7 @@ def run(output_dir: pathlib.Path) -> dict:
     readme = [
         "# M5 custom-host source capture",
         "",
-        "One public notice-board candidate from the reconstructed P4 register.",
+        "A small batch of public listing candidates from the reconstructed P4 register.",
         "Evidence only: this does not adjudicate the 62-host family/canonical-route crosswalk.",
         "Review robots decision, route status, identity warning and exact response SHA-256 before making a fixture.",
         "No WordPress API, login, cookies, forms, CAPTCHA, proxy, TLS bypass, off-origin redirects or retries.",
@@ -145,16 +162,22 @@ def main(argv=None):
     if destination.exists() and any(destination.iterdir()):
         raise SystemExit("Refusing to overwrite a non-empty output directory: " + str(destination))
     summary = run(destination)
-    assignment = summary["assignments"][0]
     print(json.dumps({
         "schema": summary["schema"],
         "requests_total": summary["requests_total"],
         "assignments": len(summary["assignments"]),
-        "robots_state": assignment["robots"].get("state"),
-        "route_states": [
-            {"route_id": route.get("route_id"), "state": route.get("state"),
-             "status": route.get("http_status"), "sha256": route.get("body_sha256")}
-            for route in assignment["routes"]
+        "host_results": [
+            {
+                "assignment_id": assignment.get("assignment_id"),
+                "host": assignment.get("host"),
+                "robots_state": assignment.get("robots", {}).get("state"),
+                "route_states": [
+                    {"route_id": route.get("route_id"), "state": route.get("state"),
+                     "status": route.get("http_status"), "sha256": route.get("body_sha256")}
+                    for route in assignment.get("routes", [])
+                ],
+            }
+            for assignment in summary["assignments"]
         ],
         "output_dir": str(destination),
     }, indent=2))
