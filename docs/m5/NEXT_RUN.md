@@ -331,3 +331,27 @@ Official route leads were researched for all seven assignments. Key findings:
 - **WBLLROA / wbllroa.in (M5-FA-049):** captured document/compendium routes exist, but no verified recruitment notice-list profile has yet been built. Preserve null dates. Keep OPEN until scope and source-row contract are verified.
 
 All four verified profiles above are still attached to reconstructed P4 assignment rows. The original 62-row identity/crosswalk and the 13 family + 2 listing adjudications have not been recovered; the assignment register must continue to distinguish profile verification from assignment reconciliation.
+
+
+## 2026-11-25 — Current continuation point after register recovery
+Start from the live branch jobs/m5-primary-recovery; do not restart from the older jobs/m5-readers bundle or from a stale local snapshot. Verification code commit: eb515e73054814634184cf85f01eaed2b2274ecf.
+
+### Verified register state
+- M5_FAMILY_ASSIGNMENTS.csv has 62 rows, four evidence-backed WordPress profiles and 58 still-open reconstructed rows. Its generator now applies a source-pinned overlay and can reproduce the committed CSV.
+- The exact P4 route text is held in p4_listing_url_raw; listing_url is the effective evidence-backed reader route. This distinction is important for WBSWC: P4 /vacancy/ is preserved but rejected; /documents/job-opportunities/ is the verified reader route.
+- Anagraha's truncated P4 URL remains in the raw column only; do not use it as a canonical route.
+- Full offline suite: Actions run 45567345834, 184 tests passed, compileall passed. Correct SCERT source SHA is 59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8.
+
+### Next execution order
+1. Family and assignment reconciliation (CF-M5-07): compare each of the 62 P4 host rows with its corresponding authorities.json entry and the original M1/P4 evidence. Produce a row-by-row mismatch register for the 13 family and 2 listing disagreements. Do not resolve by majority, by name, or by the expected 25/7/28/2 totals; each resolution needs source evidence and a recorded rule. Preserve all reconstructed labels until the authoritative crosswalk is recovered.
+2. Finish WordPress host dispositions (WP-M5.3): retain Anagraha as blocked while robots retrieval is unavailable; reject WBGDRB's unrelated RRB NTPC/career-category material; document WBLLROA's captured association document archive as not yet a recruitment-feed profile. Do not force any of these into a VERIFIED reader. Complete the remaining WordPress API/HTML evidence only where a public, robots-permitted route is captured and tested.
+3. Custom HTML/ASP-JSP (WP-M5.4): build host profiles only from actual recorded source pages; one proven parser/layout at a time; retain explicit blocked, empty or unrecognised states where evidence cannot support a parser.
+4. NIC portals (WP-M5.5): inspect actual public endpoints and record fixtures or explicit unsupported states; do not presume NIC APIs from the family label.
+5. Before WP-M5.6: inspect supabase/ and migrations for the actual job_notices schema and write a documented schema/state reconciliation. No table migration, live write or Stage 2 publication until this is known.
+6. WP-M5.7 / WP-M5.8: disposition archive-reader scope and non-parseable hosts; then execute the complete acceptance matrix, fixture/family totals and carry-forward reconciliation. M5 remains OPEN until the full exit criteria and owner acceptance are recorded.
+
+### Guardrails for the next run
+- The P4 family and URL fields are reconstructed evidence, not an authority verdict. Never manufacture the 13/2 resolutions.
+- Source captures are evidence; they are not permission to ingest unrelated, private, blocked or demo/test data.
+- Do not relax a failing test to obtain green CI. Explain the source mismatch and fix the data or implementation.
+- Keep main and the accepted M4 baseline untouched. Do not merge or deploy an incomplete M5 branch.

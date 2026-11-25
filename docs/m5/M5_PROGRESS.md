@@ -120,3 +120,15 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Anagraha remains OPEN (robots timeout); WBGDRB remains OPEN (wrong/unrelated RRB NTPC content and category content); WBLLROA remains OPEN (document archive captured, no approved recruitment feed profile).
 - Full suite on 7117df5: **178 tests passed**, zero failures/errors/skips, compileall passed; Actions run 45482882333; raw artifact ID 14962281811, SHA-256 825f880f0eb5f0902969eb814a570c7d188db173e5a092ba82d9530bad934fd0.
 - The 62-row register is still reconstructed; profile verification does not close its original identity/crosswalk requirement. Overall M5 remains OPEN/PARTIAL.
+
+
+## 2026-11-25 — Assignment register recovery, reproducibility and CI verification
+- Audited the latest primary M5 branch rather than the earlier five-commit recovery bundle. The accepted M4 baseline remains the merge base; no M4/main files were changed.
+- Found that the reconstructed 62-row register had four source-verified WordPress profile updates that the register builder could not reproduce. Its test still required every row to be UNRESOLVED. A rebuild would have erased the four profiles.
+- Added source-pinned M5_ASSIGNMENT_OVERLAYS.json; restricted updates to reader/evidence fields; pinned the overlay to the accepted P4 source SHA; kept assignment identity, host and family protected.
+- Added p4_listing_url_raw so the exact original P4 route text is retained independently of the effective reader route. The Anagraha 90-character truncated token remains preserved as raw evidence and unusable as a route.
+- Corrected M5-FA-037: original P4 /vacancy/ remains preserved and marked demo/test content rejected; effective reader route is the evidence-backed /documents/job-opportunities/.
+- Added reproducibility, profile-route, fixture-existence and capture-byte SHA-256 tests. The CI path filter now includes all docs/m5/** changes, so register/evidence/document updates cannot silently skip the full M5 suite.
+- Corrected a SCERT checksum typo discovered by the new tests. The profile registry, overlay, CSV and capture file now agree on SHA-256 59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8.
+- Verification code commit: eb515e73054814634184cf85f01eaed2b2274ecf. GitHub Actions run 45567345834 completed SUCCESS on CPython 3.13.18: compileall passed; full suite 184 tests, 0 failures, 0 errors, 0 skips; duration 0.264 s. Raw artifact: m5-reader-tests-eb515e73054814634184cf85f01eaed2b2274ecf, ID 15000925041, SHA-256 172d78e6a141cadb8d6f11dbf81912e06df3efb4e82979ddbb51681744fc6072.
+- This closes the register reproducibility defect only. Four reader profiles are verified; their original assignment identity/crosswalk remains reconstructed. Three WordPress assignments, the other reader families, the original 13 family and 2 listing adjudications, Stage 2 schema, archive scope and M5 acceptance remain OPEN/PARTIAL.
