@@ -422,3 +422,10 @@ WP-M5.4 register integrity: extend the assignment overlay and its tests with one
 - M5-FA-033, 034 and 051 are recorded in `M5_ASSIGNMENT_OVERLAYS.json` and regenerated into `M5_FAMILY_ASSIGNMENTS.csv`. All effective reader routes are blank; P4 route strings remain in the raw column.
 - Family labels remain reconstructed and every one of the three profiles remains unresolved. No source row becomes publishable.
 - New tests cover the three outcomes, evidence hashes and invalid-state rejection.
+
+
+### Verification — custom-host register checkpoint
+- GitHub Actions run **45578045492** passed on commit `673f027410942be94996a18b49dbc1f313d69a83`.
+- Python 3.13 compileall passed; full offline M5 suite: **208 tests, 0 failures, 0 errors, 0 skips**.
+- CSV rebuild reproducibility and new custom-host disposition/hash guard tests passed.
+- Artifact 15005745103. This does not close custom-host source coverage or permit M6.

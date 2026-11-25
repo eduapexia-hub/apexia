@@ -46,3 +46,8 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 
 
 | CF-M5-21 | Three custom-host capture outcomes not represented in the assignment overlay | WP-M5.4 | `CAPTURE_AUDIT.md`, capture run 45570508473 | Resolved at register level: SHG/WBSCL historical-only; Siliguri cross-origin robots redirect blocked; WBMSC robots timeout blocked. All three retain reconstructed family labels and unresolved profiles. | No for register representation; source identity and reader work remain open | WP-M5.4 | P1 within M5 | Continue with source-backed custom-host work; do not publish archive rows or bypass blocked robots states | M5 engineering |
+
+
+### CF-M5-21 verification
+- Register representation is implemented and reproducibility-tested. GitHub Actions run 45578045492 passed compileall and all 208 offline M5 tests (0 failures/errors/skips).
+- The three assignments remain non-reader/non-publishable; their source-family reconciliation remains open.

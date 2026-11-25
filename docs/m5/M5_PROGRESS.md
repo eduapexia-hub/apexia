@@ -178,3 +178,10 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - The checked-in register is regenerated for these three rows. All remain `profile_id=UNRESOLVED`, `decision_status=RECONSTRUCTED_PROFILE_OPEN`; family labels are unchanged and remain reconstructed.
 - Added tests for dispositions, evidence-file SHA-256, blank effective routes, and rejection of missing/invalid hashes or an accidentally re-enabled historical route.
 - Full M5 CI verification is triggered by this commit; do not treat the milestone as complete until that run passes.
+
+
+### Verification — custom-host register milestone
+- GitHub Actions run **45578045492** completed successfully on commit `673f027410942be94996a18b49dbc1f313d69a83`.
+- Python 3.13 compileall passed; complete offline M5 suite: **208 tests, 0 failures, 0 errors, 0 skips**.
+- Register reproducibility test passed, confirming the checked-in 62-row CSV matches the overlay-driven builder output.
+- Test artifact: 15005745103. This verifies the register/state change only; it does not close WP-M5.4 or M5 acceptance.
