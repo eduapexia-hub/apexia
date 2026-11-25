@@ -36,7 +36,7 @@ Only the senior may set `ACCEPTED`, `REJECTED` or `CANCELLED`.
 - **Assigned junior:** Owner-selected junior agent/session (identity to be recorded when started)
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — removes uncertainty in the official source universe
-- **Status:** READY — PR #2 is merged and the senior has reverified the live development branch. The exact starting SHA is supplied in the senior-issued execution prompt after the control-record synchronization; do not use a historical SHA.
+- **Status:** REWORK_REQUIRED — senior independent review of PR #3 on 2026-11-25. Submitted head `d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a` on `work/junior-m5-J-SOURCE-001`; base `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`. The three-path scope and structural CSV checks passed, but evidence and interpretation require correction. See senior review comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934).
 - **Created:** 2026-11-25
 - **Background:** Audit finding F-021 and risk R-001; the current 268 authority file is an identity corpus, not an exhaustive source directory. Official directory pages provide discovery leads but not final source completeness or recruitment-role proof.
 
@@ -162,4 +162,8 @@ Stop and message the senior if:
 9. Confirmation that no protected file or canonical dataset changed.
 10. Recommended senior review checklist.
 
-**Senior review:** Not started. Task is READY but not assigned to a named junior until the owner chooses/pastes it into the junior agent. No task acceptance is implied by any submission.
+**Senior review:** REWORK_REQUIRED — 2026-11-25. PR #3 remains OPEN / UNMERGED and must not be merged. Required corrections are recorded in the senior PR comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934).
+
+The junior must correct the false Chief Electoral Officer NO_MATCH; recruitment issuer/role classifications (MEELS, Transport/WBTIDCL, P&RD/WBSRLM, and exact employer/issuer for Health, I&CA and UDMA); role states where no department page was actually reviewed; canonical-origin vs Internet Archive replay URLs; WB-index row-level arithmetic and Food Processing cross-listing; BLOCKED-row narrative; time-bounded Minorities Affairs archive wording; reproducible CSV validation; and exact first-party recruitment notice route pointers.
+
+Keep the existing three-path allowlist. Do not change canonical authority/exam/syllabus files, application code, parsers/readers, architecture, database, migrations or deployment. Update the task to SUBMITTED only after the corrected deliverables are ready. Resubmission does not imply acceptance.
