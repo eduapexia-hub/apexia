@@ -160,3 +160,13 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Updated the assignment overlay and register for M5-FA-038 to \`SOURCE_CAPTURED_PARTIAL_PAGINATION\`; profile remains UNRESOLVED and assignment/family reconciliation remains OPEN. Evidence ledger: \`docs/m5/evidence/custom_host_captures/M5_CUSTOM_HOST_DISPOSITIONS.json\`.
 - The expanded capture configuration and custom parser passed the M5 offline suite: **205 tests, 0 failures/errors/skips**, plus compileall. The capture evidence itself is a separate run and must still be reviewed host by host before assigning outcomes.
 - This advances WP-M5.4 reconnaissance only. It does not close any of the 28 reconstructed custom-family assignments, CF-M5-07, Stage 2 persistence or M5 acceptance.
+
+
+## 2026-11-25 — Three custom-host capture outcomes audited
+- Reviewed M5-FA-033, M5-FA-034 and M5-FA-051 from capture run 45570508473; detailed evidence and hashes are recorded in `docs/m5/evidence/custom_host_captures/run-45570508473/CAPTURE_AUDIT.md` and `docs/m5/evidence/custom_host_captures/M5_CUSTOM_HOST_DISPOSITIONS.json`.
+- SHG/WBSCL M5-FA-033: route is a structured 14-row Employment Notice table, but every visible record is historical (publication dates 2015–2020; latest closing date 2020-03-24). Classified historical-only as captured; no reader or Stage 1 card.
+- Siliguri Municipal Corporation M5-FA-034: robots request redirected cross-origin to `www.siligurismc.in`; redirect blocked and listing route skipped. Canonical host remains unverified.
+- WBMSC M5-FA-051: robots request timed out; listing route skipped fail-closed. No body was captured; retry remains a separate future capture.
+- No forms, downloads, off-origin routes or retries were used. No parser, fixture, source-family assignment or database change was made.
+- The register overlay has no exact historical-recruitment-archive disposition yet; the reconstructed CSV remains unchanged until that state is explicitly supported and tested.
+- **WP-M5.4 remains OPEN.** The three capture outcomes are accounted for, not three completed readers. WBCSC remains PARTIAL with zero Stage 1 cards; CF-M5-07 remains open.

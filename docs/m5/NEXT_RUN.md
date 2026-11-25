@@ -404,3 +404,14 @@ Start from the live branch jobs/m5-primary-recovery; do not restart from the old
 5. Keep CF-M5-07 blocked until the original 214-authority parser/crosswalk is recovered; keep the 13 family and 2 listing adjudications open.
 6. Keep WP-M5.6 blocked pending deployed Supabase schema inventory and owner-approved Stage 1/Stage 2 storage contract.
 7. Complete archive scope, classifier labelled sample, and full M5 acceptance matrix; do not merge or deploy while any exit gate is open.
+
+
+## 2026-11-25 — Three custom-host capture audit completed
+- M5-FA-033 SHG/WBSCL: 14 historical Employment Notice rows only (2015–2020); archive-only as captured, not a current vacancy feed.
+- M5-FA-034 Siliguri Municipal Corporation: cross-origin robots redirect blocked; no listing fetch.
+- M5-FA-051 WBMSC: robots timeout; route skipped fail-closed.
+- Full evidence: `docs/m5/evidence/custom_host_captures/run-45570508473/CAPTURE_AUDIT.md`.
+- No new reader or Stage 1 card. P4 family labels and assignment reconciliation remain open.
+
+### Next proposed tiny milestone
+WP-M5.4 register integrity: extend the assignment overlay and its tests with one explicit `HISTORICAL_RECRUITMENT_ARCHIVE_ONLY` disposition, then represent all three audited outcomes without altering reconstructed family labels or enabling any blocked route. No new network capture, parser or publication in that milestone.

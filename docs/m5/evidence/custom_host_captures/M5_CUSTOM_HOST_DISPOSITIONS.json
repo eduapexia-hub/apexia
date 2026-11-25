@@ -45,6 +45,116 @@
         "No description is present in the ListView item markup; description remains null.",
         "Family label and authority assignment remain reconstructed; this partial profile is not a VERIFIED_HTML_PROFILE."
       ]
+    },
+    {
+      "assignment_id": "M5-FA-033",
+      "host": "shg.wbscl.in",
+      "p4_family_label": "custom-html",
+      "family_adjudication": "OPEN_RECONSTRUCTED",
+      "source_disposition": "HISTORICAL_RECRUITMENT_ARCHIVE_ONLY",
+      "profile_id": null,
+      "profile_state": "NOT_CREATED_HISTORICAL_ONLY",
+      "listing_url": "https://shg.wbscl.in/home/recruitments",
+      "http_status": 200,
+      "robots_http_status": 200,
+      "robots_decision": "ROBOTS_RULE_CHECKED",
+      "robots_crawl_delay_seconds": null,
+      "robots_capture_path": "docs/m5/evidence/custom_host_captures/run-45570508473/shg-wbscl-in/robots.html",
+      "robots_capture_sha256": "7756f6469c435cb899cd7c7bcb10d90c789ba08c39e7a8a8932cf4de6a1c6251",
+      "capture_path": "docs/m5/evidence/custom_host_captures/run-45570508473/shg-wbscl-in/route-01.html",
+      "capture_sha256": "fdea8e6c0b387f9052227fa1695ce40552d9223297b4b0364109c938eac3e1f5",
+      "captured_at_utc": "2026-11-25T07:44:45.904465+00:00",
+      "source_observations": {
+        "page_heading": "Employment Notice",
+        "visible_table_rows": 14,
+        "date_range": "2015-07-14 through 2020-02-26 publication dates; closing dates through 2020-03-24",
+        "row_types": [
+          "application notices",
+          "walk-in interview notice",
+          "eligible-candidate lists",
+          "selected-candidate lists"
+        ],
+        "pagination_observed": false,
+        "item_layout": "HTML table: serial, employment number, publishing date, closing date, subject, download link",
+        "attachment_links": "Same-origin /home/download/ links are visible; no attachment was fetched",
+        "search_form": "POST form with CSRF token; not submitted",
+        "footer_last_updated": "2026-08-29",
+        "robots_note": "robots.txt names Googlebot and MSNbot with /assets/ disallow rules and contains Crawl-Delay: 20; manifest records null delay for ApexiaM5SourceCapture"
+      },
+      "limitations": [
+        "The latest visible vacancy-related publication is dated 2020-02-26 and its closing date is 2020-03-24; all 14 visible rows are historical.",
+        "Several rows are candidate/result notices rather than vacancies.",
+        "The page footer update date does not establish that the employment records are current.",
+        "The capture does not establish whether an older archive endpoint or a separate current recruitment endpoint exists.",
+        "The route is not approved for current Stage 1 vacancy publication."
+      ]
+    },
+    {
+      "assignment_id": "M5-FA-034",
+      "host": "siligurismc.in",
+      "p4_family_label": "custom-asp-jsp",
+      "family_adjudication": "OPEN_RECONSTRUCTED",
+      "source_disposition": "BLOCKED_CROSS_ORIGIN_ROBOTS_REDIRECT",
+      "profile_id": null,
+      "profile_state": "NOT_ASSESSED",
+      "listing_url": "https://siligurismc.in/recruitments.php",
+      "http_status": null,
+      "route_state": "SKIPPED_ROBOTS_POLICY",
+      "robots_http_status": 301,
+      "robots_state": "CROSS_ORIGIN_REDIRECT_BLOCKED",
+      "robots_decision": "ROBOTS_UNAVAILABLE",
+      "robots_capture_path": "docs/m5/evidence/custom_host_captures/run-45570508473/siligurismc-in/robots.html",
+      "robots_capture_sha256": "e0d27dde5436acd154ebc968e73ae3cf2231a8e68219b58200295577e3d1336e",
+      "redirect_target_not_followed": "https://www.siligurismc.in/robots.txt",
+      "capture_path": null,
+      "capture_sha256": null,
+      "captured_at_utc": "2026-11-25T07:44:47.184131+00:00",
+      "limitations": [
+        "The robots request redirected from siligurismc.in to www.siligurismc.in and was blocked by the same-origin redirect policy.",
+        "The recruitment route was not requested.",
+        "The www host was not fetched and is not adjudicated as the canonical authority host.",
+        "No parser profile or source-family decision is supported by this capture."
+      ]
+    },
+    {
+      "assignment_id": "M5-FA-051",
+      "host": "wbmsc.gov.in",
+      "p4_family_label": "custom-asp-jsp",
+      "family_adjudication": "OPEN_RECONSTRUCTED",
+      "source_disposition": "BLOCKED_ROBOTS_FETCH_TIMEOUT",
+      "profile_id": null,
+      "profile_state": "NOT_ASSESSED",
+      "listing_url": "https://wbmsc.gov.in/recruitment-notice.php",
+      "http_status": null,
+      "route_state": "SKIPPED_ROBOTS_POLICY",
+      "robots_http_status": null,
+      "robots_state": "FETCH_ERROR",
+      "robots_error_type": "URLError",
+      "robots_error_detail": "timed out",
+      "robots_decision": "ROBOTS_UNAVAILABLE",
+      "robots_capture_path": null,
+      "robots_capture_sha256": null,
+      "capture_path": null,
+      "capture_sha256": null,
+      "captured_at_utc": "2026-11-25T07:45:10.062995+00:00",
+      "limitations": [
+        "The single robots.txt request timed out.",
+        "No robots response body or listing-route body was captured.",
+        "The recruitment route was correctly skipped under the fail-closed policy.",
+        "This is a transient capture failure, not evidence that the host has no recruitment listing."
+      ]
     }
-  ]
+  ],
+  "audit_run": {
+    "workflow_run_id": 45570508473,
+    "reviewed_branch": "jobs/m5-primary-recovery",
+    "reviewed_head": "01cd17cf4a91f04ead6ce0c446655b152eacf0b3",
+    "audit_scope": [
+      "M5-FA-033",
+      "M5-FA-034",
+      "M5-FA-051"
+    ],
+    "result": "THREE_CAPTURE_OUTCOMES_REVIEWED_NO_NEW_VERIFIED_READER",
+    "note": "WBCSC M5-FA-038 remains separately recorded as PARTIAL_PAGINATION with zero Stage 1 cards."
+  }
 }
