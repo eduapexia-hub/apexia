@@ -24,7 +24,8 @@ It does not replace:
 6. `JUNIOR_TASKS.md` — the only authoritative junior assignment queue.
 7. `ACCEPTANCE_GATES.md` — what must be proven before M5 can be accepted.
 8. `EVIDENCE_INDEX.md` and `FOUNDATION_AUDIT.md` — source evidence and the current engineering assessment.
-9. `SESSION_LOG.md` — handover from the previous session.
+9. `SESSION_LOG.md` — concise chronological operational handover.
+10. `session-reports/README.md` — append-only archive index of detailed session/agent reports; read the latest reports for continuity.
 
 ## Source-of-truth order
 
@@ -71,6 +72,8 @@ The senior controls task selection, scope, allowlisted files, priority, branch/b
 Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain language, mobile-first navigation, readable typography, meaningful grouping, accessible tap targets and clear evidence/status language. Avoid a visual redesign until the underlying authority, route and exam records have been audited; do not make an unreliable catalogue look complete through design.
 
 ## Key files
+
+- `session-reports/README.md` — indexed session archive and report requirements. Each meaningful agent session adds a separate dated report; this is distinct from task submissions and implementation files.
 
 - `FOUNDATION_AUDIT.md` — current data and job-engine baseline findings.
 - `MASTER_ROADMAP.md` — dependency-aware work plan.

@@ -1,0 +1,47 @@
+# Apexia Jobs — Session Reports Archive
+
+This folder is the cumulative, append-only session-report archive for Apexia Jobs.
+
+## Purpose
+
+Preserve the project story across chats, agent sessions and handovers. It is separate from implementation outputs, task submissions, canonical project-control records and the independent M5 audit dossier.
+
+## How to use it
+
+1. **Every meaningful agent session must add a new report** using the template below. Do not overwrite prior reports.
+2. Senior sessions and junior sessions both contribute. Junior reports describe their bounded assignment and evidence; senior reports record audit, decisions, review, integration and the next plan.
+3. Reports must be added to GitHub in the appropriate task branch/PR. Do not assume a chat summary is durable until committed and verified.
+4. After each new report, update this index with the date, session ID, agent role, task/milestone, and link.
+5. Before work, every new agent reads this README and the latest 2–3 reports (or more when the index/roadmap directs it), plus current project-control records and the relevant older reports for the assigned task.
+6. The report is a **faithful structured record, not necessarily a verbatim transcript**. Capture the important findings, reasoning, evidence/source URLs, claims and their verification status, decisions, recommendations, questions, risks, actions actually performed, exact commits/PRs, tests, blockers and next steps. Never omit a material finding simply because it was discussed in chat.
+7. Do not paste raw chat wholesale if it contains secrets, access tokens, personal data, unnecessary sensitive information, repetitive dialogue, or unsupported claims. Redact secrets and do not reproduce them. If a user specifically requests transcript-level preservation, only preserve a safe sanitized transcript and clearly state omissions.
+8. Keep reports reasonably sized and session-specific. Create additional numbered files when a session is long or when distinct workstreams warrant separate reports; link them from the index. Do not accumulate all history in one giant file.
+9. The reports are narrative continuity/evidence pointers; the canonical current status remains in `CURRENT_STATE.md`, `WORK_REGISTER.csv`, `JUNIOR_TASKS.md`, `DECISIONS.md`, `BLOCKERS.md` and `ACCEPTANCE_GATES.md`. If a report conflicts with a current approved record, flag it and reconcile—do not silently treat the report as authority.
+10. Report only work actually performed and verified. Distinguish observed facts, analysis/inference, proposed actions and completed actions.
+
+## Naming convention
+
+`SESSION-YYYY-MM-DD-NN-<role-or-topic>.md`
+
+## Required report outline
+
+- Session ID, date/timezone, agent role, task/milestone, repository/branch, verified starting and ending SHA
+- What the user asked and scope
+- Context recovered (which control docs/audit evidence were read)
+- Findings and detailed observations (include metrics/denominators and evidence pointers)
+- Official/other sources reviewed, URLs and check date
+- Decisions made vs recommendations vs unresolved owner approvals
+- Work performed (files changed, actions, commit/PR links)
+- Junior assignment/submission/review status, if applicable
+- Tests/validation with exact commands and outputs; what was not tested
+- Risks, blockers, gaps and limitations
+- Next actions, prerequisites, owner and priority
+- Handover note for a fresh agent
+
+## Session index
+
+Newest reports appear first. This index is updated with each new report.
+
+| Session report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-25-01-senior-bootstrap-audit.md](SESSION-2026-11-25-01-senior-bootstrap-audit.md) | Senior — initial audit/bootstrap | Control-centre bootstrap and foundation audit; see current session report for follow-up continuity/archive decision. |
