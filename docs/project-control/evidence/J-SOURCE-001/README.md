@@ -92,8 +92,8 @@ Where the live host was unreachable the **Internet Archive snapshot of the same 
 | Youth Services site | https://www.wbyouthservices.gov.in/ | archive `20251121065923` |
 | WCD site | http://wbcdwdsw.gov.in/ | archive `20240820065010` (hosting default page) |
 | PHE site | http://wbphed.gov.in/ | archive `20171124103659` (OpenCMS template) |
-| Authority corpus | `public/data/jobs/authorities.json` | 268 rows |
-| Role registers | `docs/f1/conducts_only.csv` (28), `publishes_only.csv` (240) | read, unmodified |
+| Authority corpus | `public/data/jobs/authorities.json` | 268 rows at base `0239c14c`. **Not present on the current base branch** `7ba45ffb`; read from the git object. |
+| Role registers | `docs/f1/conducts_only.csv` (28), `publishes_only.csv` (240) | read at base `0239c14c`, unmodified. **No longer present on the current base branch** `7ba45ffb`, which contains only `docs/project-control/**`. |
 
 ## 4. Directory totals
 
@@ -241,7 +241,7 @@ Planning, Statistics and Programme Monitoring — A has the combined form; B spl
 
 ## 5. Authority corpus matching — corrected
 
-Matched against `public/data/jobs/authorities.json` (268 rows).
+Matched against `public/data/jobs/authorities.json` (268 rows) **at the assigned base `0239c14c597f840345b99c860277a2b4395ecb97`**, exactly as the review specifies. The current base branch `7ba45ffb` no longer carries that file, so §8.4 reads it from the git object rather than from the working tree.
 
 | Match type | Count | Meaning |
 |---|---:|---|
@@ -426,7 +426,7 @@ An Internet Archive capture **dated 2024-06-09** of `wbminorityaffairs.gov.in` c
 
 ## 8. Validation — reproducible
 
-**Validator path:** `docs/project-control/evidence/J-SOURCE-001/README.md` §8 (this section). The validators are **not** a fourth file — the task allowlist permits only the CSV, this README and the task-status fields, so every command is reproduced here and is self-contained.
+**Validator path:** `docs/project-control/evidence/J-SOURCE-001/README.md` §8 (this section). The validators are **not** a fourth file — the task allowlist permits only the CSV, this README and the task-status fields, so every command is reproduced here and is self-contained. §8.1–§8.3 need only the CSV and this README; §8.4 also needs `git`, because the corpus file exists only in the history of the assigned base.
 
 ### 8.1 Self-contained CSV validator (no repo files other than the CSV)
 
@@ -809,18 +809,23 @@ OVERALL: PASS
 
 ```bash
 python3 - <<'PY'
-import csv, json
+import csv, json, subprocess
 P="docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv"
-C="public/data/jobs/authorities.json"
+BASE="0239c14c597f840345b99c860277a2b4395ecb97"
+CORPUS="public/data/jobs/authorities.json"
 rows=list(csv.DictReader(open(P,encoding="utf-8")))
-corpus=json.load(open(C,encoding="utf-8"))
+try:
+    corpus=json.load(open(CORPUS,encoding="utf-8")); src="working tree"
+except FileNotFoundError:
+    blob=subprocess.run(["git","show",f"{BASE}:{CORPUS}"],capture_output=True,text=True,check=True).stdout
+    corpus=json.loads(blob); src="git object "+BASE
 idx={r["slug"]:r for r in corpus}
 hosts={r["host"] for r in corpus if r.get("host")}
 ok=True
 def chk(c,m):
     global ok
     print(("PASS  " if c else "FAIL  ")+m); ok = ok and c
-chk(len(corpus)==268, f"corpus has 268 rows (got {len(corpus)})")
+chk(len(corpus)==268, f"corpus has 268 rows (got {len(corpus)}; source: {src})")
 slugs=[r["authority_slug_match"] for r in rows if r["authority_slug_match"]]
 chk(all(s in idx for s in slugs), f"all {len(slugs)} EXACT/ALIAS/AMBIGUOUS slugs exist in the corpus")
 missing=[s for s in slugs if s not in idx]
@@ -841,11 +846,10 @@ chk(not any("Food Processing" in r["directory_entry_name"] for r in rows),
 print("OVERALL:", "PASS" if ok else "FAIL")
 PY
 ```
-
 **Actual output:**
 
 ```
-PASS  corpus has 268 rows (got 268)
+PASS  corpus has 268 rows (got 268; source: git object 0239c14c597f840345b99c860277a2b4395ecb97)
 PASS  all 49 EXACT/ALIAS/AMBIGUOUS slugs exist in the corpus
 PASS  NO_MATCH = 4 (got 4)
 PASS  no NO_MATCH row carries a slug
@@ -881,4 +885,4 @@ OVERALL: PASS
 
 ## 11. Confirmation of scope
 
-No file outside the three permitted paths was modified. `public/data/jobs/authorities.json`, `authorities.csv`, `exams.json`, `relations.json`, `docs/m5/**`, `docs/f1/**`, all reader/parser code, contracts and build scripts are untouched. No canonical identity decision was made beyond reading existing records, no source family assigned, no exam record created, and the 28/240 split was not altered.
+No file outside the three permitted paths was modified by this submission. The current base branch `7ba45ffb` contains only `docs/project-control/**`; `public/data/jobs/authorities.json`, `authorities.csv`, `exams.json`, `relations.json`, `docs/m5/**`, `docs/f1/**` and all reader/parser code, contracts and build scripts were removed by the senior's base commit, **not** by this submission. They were read at base `0239c14c` and are untouched there. No canonical identity decision was made beyond reading existing records, no source family assigned, no exam record created, and the 28/240 split was not altered.

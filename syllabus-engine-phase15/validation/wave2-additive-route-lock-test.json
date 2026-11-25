@@ -1,9 +1,0 @@
-{
-  "scope": "Isolated synthetic route probe only; not Phase 2 player, editable source migration, or production change",
-  "protectedExistingFiles": 594,
-  "existingHashesUnchanged": true,
-  "additionalRouteFileCount": 1,
-  "additiveRoutePass": true,
-  "modifiedProtectedReasoningSourceRejected": true,
-  "limitation": "Frozen 88 production renders still override lesson outputs and are not editable original source."
-}

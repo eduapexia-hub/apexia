@@ -51,3 +51,16 @@
 - **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
 - **Next:** Junior corrects the same three allowed paths, submits a new commit/updated PR, and senior repeats source/row review. Keep source-universe and exam/syllabus gates open.
 
+
+
+## 2026-11-25 — Second senior independent review of J-SOURCE-001 corrected resubmission
+
+- **PR:** [#3](https://github.com/eduapexia-hub/apexia/pull/3), OPEN / UNMERGED, mergeable; exactly 3 changed files.
+- **Reviewed head/base:** `8a8e662adbabd3af00218b7019b1ba02c0ee2eb7` / `jobs/m5-primary-recovery@0239c14c597f840345b99c860277a2b4395ecb97`.
+- **Independent CSV checks:** 53 rows, 18 columns per row, zero duplicates. Counts reproduced: match 34/9/5/5; roles 26/22/3/2; evidence 30/17/3/2/1. All EXACT/ALIAS slug values exist in the base corpus.
+- **Corrections that substantially pass:** CEO identity match; issuer distinctions; blocked/no-page role semantics; canonical URL separation; reconciled blocked breakdown; time-bounded Minorities archive statement; reproducible basic CSV validation.
+- **Remaining defects:** Food Processing Industries and Horticulture is already in the base 268-row corpus as `wbfpih-gov-in`, so README's “absent from corpus” claim is false. The purported row-level A↔B crosswalk enumerates only categories/aliases/splits, not all 36 exact pairs. Several ALIAS relationships are not proven by first-party identity evidence (blocked, no-link, service portal, archive wrapper/compromised capture). PR body still states first-submission SHA and obsolete counts/security wording.
+- **Decision:** `REWORK_REQUIRED`, NOT ACCEPTED. Detailed comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227). PR #3 not to be merged.
+- **No app/canonical data work:** only independent review; no code, canonical data, DB, migrations or deployment changed. No application tests run.
+- **M5 remains NOT ACCEPTED; M6 remains CLOSED.**
+- **Next:** junior fixes the same three files and PR metadata; senior repeats exact-head review.

@@ -104,3 +104,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Review record:** Detailed findings and corrections posted as PR #3 conversation comment [7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934). The GitHub formal REQUEST_CHANGES review endpoint did not accept a review object because the connected author cannot request changes on its own PR; the decision is preserved in the PR conversation and these project-control records.
 - **Status:** ACTIVE — awaiting corrected junior resubmission and repeated senior review.
 
+
+
+## D-PC-013 — J-SOURCE-001 corrected resubmission still requires rework
+
+- **Date:** 2026-11-25
+- **Authority:** Senior independent review of PR #3 exact head `8a8e662adbabd3af00218b7019b1ba02c0ee2eb7`, based on `jobs/m5-primary-recovery@0239c14c597f840345b99c860277a2b4395ecb97`.
+- **Positive findings:** Three-path scope preserved; 53×18 CSV structure and zero duplicates independently verified; all match/role/evidence totals reproduce; all EXACT/ALIAS slugs exist in the base corpus; CEO and first-round role/blocked/archive/security corrections substantially pass.
+- **Defects:** Food Processing Industries and Horticulture is present in the 268-row corpus as `wbfpih-gov-in`, contrary to README statements that it is absent. The claimed row-level A↔B crosswalk does not list the 36 exact correspondences. Several ALIAS relationships rely on blocked, unlinked, service-portal or unusable archive evidence without first-party proof of the alias relationship. PR body remains stale with first-submission SHA, counts and claims.
+- **Decision:** `REWORK_REQUIRED`, NOT ACCEPTED. PR #3 remains OPEN / UNMERGED. Keep original three-file task allowlist; PR description may be updated as metadata. No canonical data/app changes authorised.
+- **Review communication:** Detailed comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227).
+- **Status:** ACTIVE — awaiting corrected resubmission and further senior review.

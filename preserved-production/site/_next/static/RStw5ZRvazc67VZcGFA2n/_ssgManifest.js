@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fexams\u002F[slug]","\u002Flearn\u002F[subject]","\u002Flearn\u002F[subject]\u002F[chapter]\u002F[lesson]","\u002Ftests\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

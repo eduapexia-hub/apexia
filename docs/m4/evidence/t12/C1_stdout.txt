@@ -1,2 +1,0 @@
-selftest: PASS {"work_measured_exactly":true,"good_trace_accepted":true,"bad_trace_rejected":true,"spike_detected":true,"work_conserved_across_windows":true,"nested_tasks_not_double_counted":true,"idle_excluded":true,"other_process_beginframe_ignored":true}
-T12 PASS: pooled frames=1193 p50=7.96 ms p95=15.44 ms max=33.64 ms over16=43; per-run p95=16.7,14.8,15.2,13.26,12.86

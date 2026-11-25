@@ -87,3 +87,14 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - PR #3 did not change the development branch. This session's project-control review record is committed separately with expected-HEAD protection.
 - M5 remains NOT ACCEPTED; M6 remains CLOSED.
 
+
+
+## J-SOURCE-001 corrected resubmission review — 2026-11-25
+
+- PR #3 remains OPEN / UNMERGED; exact reviewed head `8a8e662adbabd3af00218b7019b1ba02c0ee2eb7`; base `jobs/m5-primary-recovery@0239c14c597f840345b99c860277a2b4395ecb97`; GitHub reports mergeable and exactly 3 changed files.
+- Independent structural checks: 53 CSV data rows; 18 columns in every row; zero duplicate rows. Counts independently reproduced: match EXACT 34 / ALIAS 9 / AMBIGUOUS 5 / NO_MATCH 5; role NO_EVIDENCE 26 / ROLE_UNVERIFIED 22 / PUBLISHES 3 / DIRECT 2; evidence PARTIALLY_VERIFIED 30 / BLOCKED 17 / UNVERIFIED 3 / VERIFIED 2 / CONTRADICTED 1.
+- Scope and first-round corrections substantially pass. All EXACT/ALIAS slugs exist in the base 268-row corpus.
+- Senior outcome: **REWORK_REQUIRED — NOT ACCEPTED**. New material defects: Food Processing Industries and Horticulture is incorrectly described as absent from the 268-row corpus (base contains `wbfpih-gov-in`); A↔B crosswalk does not enumerate all 36 exact row correspondences despite claiming row-level completeness; nine ALIAS classifications lack sufficient first-party identity evidence for several blocked, unlinked, service-portal or archive-stub cases; PR description still contains first-submission SHA/counts/claims and outdated security wording.
+- Detailed review posted to PR #3 comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227). Do not merge PR #3.
+- Rework remains confined to the original three task paths. PR body update is a PR metadata correction, not a fourth repository file. No canonical data/app/architecture/database/deployment changes authorised.
+- M5 remains NOT ACCEPTED; M6 remains CLOSED.

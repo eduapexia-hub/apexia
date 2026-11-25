@@ -1,1 +1,0 @@
-INCOMPLETE DRAFT; DO NOT MERGE OR DEPLOY. Only 39 draft bilingual records integrated. Other checklist items and route-specific appropriateness remain unreviewed. Conditional preparation options are not official stages. Public export and topic index are intentionally not synchronized. Preserve official verification false.
