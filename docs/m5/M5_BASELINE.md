@@ -42,7 +42,7 @@ Master blueprint v2, §3 (M5 entry, lines 147–151):
 - Notice states: open · closing-soon · date-awaited · closed · cancelled · panel-published · reported · extended · corrigendum · postponed.
 - Host route state: direct · legacy-tls · reader-relay · archive · browser-link · none-listed.
 - Existing corpus: `data/authorities.json` (214 authorities). Readiness: `P4_PARSE_READINESS.md` (145 hosts checked).
-- **[OPEN]** The notice table, the exact schema of `job_notices`, and its migration state are not verified in this repository. Inspect `supabase/` before WP-M5.6.
+- **[RECONCILED — REPOSITORY ONLY]** The inspected SQL defines `notifications_posts` (published notice cards), `sources` (legacy feed source registry), and `feed_items` (legacy classified/scored inbox with a `raw jsonb` column); no `job_notices` DDL was found in the inspected SQL set. The existing `feed-fetcher` writes normalized candidates to `feed_items`, not M5 Stage 1 cards. **[OPEN]** Actual deployed Supabase schema/migration state and the approved immutable Stage 1/Stage 2 persistence contract remain unverified; WP-M5.6 is blocked. See `docs/m5/M5_STAGE2_SCHEMA_RECONCILIATION.md`.
 
 ## F. Architecture and dependencies
 - Existing: Next.js static export; Jobs generation in Node (`app/jobs/_gen`); M1 data as JSON in `public/data/jobs`; Supabase folder present.

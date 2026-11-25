@@ -143,3 +143,10 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Added offline tests for all seven host dispositions, evidence file existence and SHA-256 values, the Anagraha robots fail-closed state, WBGDRB content mismatch, WBLLROA document-archive scope and registry consistency.
 - Verification commit: cdd4ce33c49a68d9914a83274bb7ee020b5a9206. GitHub Actions run 45568302334 completed SUCCESS: compileall passed; full suite **191 tests, 0 failures, 0 errors, 0 skips**; duration 0.394 s. Raw artifact ID 15001061552; SHA-256 759dec11f5b3d17c20fa490fb5150862d7007affacf89cc5009fa3cb8954b59e.
 - This records all seven WordPress source dispositions, not completion of the original identity/family crosswalk or of M5. The four profiles remain reader-profile verified but assignment reconciliation open; three host dispositions remain non-profile/open.
+
+
+## 2026-11-25 — WP-M5.6 repository schema reconciliation
+- Inspected the checked-in Supabase schema, policy scripts, Step 515/517/530 SQL, and deployed \`feed-fetcher\` source.
+- Repository objects: \`notifications_posts\` (published notice cards), \`sources\` (legacy source registry), and \`feed_items\` (legacy normalized candidate inbox, with \`raw jsonb\`). Step 515 defines \`feed_items\`; Step 530 adds \`is_reported\`.
+- No \`job_notices\` table DDL was found in the inspected Supabase SQL set. Existing \`feed-fetcher\` writes normalized candidates to \`feed_items\`, not M5 Stage 1 JSON/checksum; it does not populate \`raw\`.
+- Added \`docs/m5/M5_STAGE2_SCHEMA_RECONCILIATION.md\` and updated CF-M5-15. This closes only the repository inventory portion. Actual deployed Supabase catalog/migration state and the authoritative Stage 1/Stage 2 persistence decision remain unavailable, so WP-M5.6 stays BLOCKED. No SQL migration or live write was made.

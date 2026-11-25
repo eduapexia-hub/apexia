@@ -372,3 +372,17 @@ Start from the live branch jobs/m5-primary-recovery; do not restart from the old
 4. Continue NIC assignments (WP-M5.5) with actual endpoint captures or explicit unsupported states.
 5. Inspect supabase/ and migrations before any WP-M5.6 Stage 2 or database work.
 6. Complete archive scope, classifier labelled sample, carry-forward disposition and full M5 acceptance after reader families are evidenced.
+
+
+## 2026-11-25 — WP-M5.6 schema gate
+- Repository schema inventory is documented at \`docs/m5/M5_STAGE2_SCHEMA_RECONCILIATION.md\`.
+- Current SQL defines \`notifications_posts\` (published cards), \`sources\`, and \`feed_items\` (legacy intake inbox). The existing Edge Function inserts normalized candidate fields into \`feed_items\`; it does not persist the M5 Stage 1 card, and does not populate \`raw\`.
+- No \`job_notices\` DDL was found in the inspected SQL set. The deployed Supabase catalog/migration status is still unverified; WP-M5.6 stays blocked.
+- Do not add a migration, write to Supabase, or assume \`feed_items.raw\` is the approved Stage 1 store.
+
+### Revised immediate execution order
+1. CF-M5-07 remains blocked until the original 214-authority \`data/authorities.json\` / parser crosswalk is recovered; keep the 13 family and 2 listing adjudications open.
+2. WP-M5.4: audit the 28 custom HTML / ASP-JSP assignments under the current P4 labels; only create a profile when a dated, robots-permitted capture and fixture prove a real listing layout.
+3. WP-M5.5: investigate the two NIC-labelled assignments; use source evidence or explicit unsupported states.
+4. WP-M5.6: do not start persistence implementation until the deployed schema and owner-approved Stage 1/Stage 2 table contract are available.
+5. WP-M5.7 / WP-M5.8: archive scope, labelled classifier sample, full carry-forward and acceptance gates remain open.
