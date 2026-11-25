@@ -112,3 +112,7 @@ No personal data. No login. No account requiring a government ID, card or person
 
 ## Q. Completion definition
 M5 is complete when criteria O1–O7 are met on the final commit, every M5 test result is reported with its date and commit, the carry-forward items in `docs/m5/M5_CARRY_FORWARD.md` are dispositioned, and the owner has accepted M5. Milestone acceptance is recorded in `docs/m5/OWNER_ACCEPTANCE.md` when it occurs. It is not implied by completing the work packages.
+
+
+## 2026-11-25 status addendum — WordPress assignments
+The WordPress family has explicit evidence-backed dispositions for all seven P4-labelled rows in docs/m5/evidence/wordpress_host_captures/M5_WORDPRESS_DISPOSITIONS.json: four VERIFIED_HTML_PROFILE outcomes and three non-profile/open states (robots unavailable, unrelated source content, and association document archive). This is source disposition coverage, not a claim that WP-M5.3, the full family reconciliation or M5 acceptance is complete. The source family/identity crosswalk remains reconstructed pending CF-M5-07.

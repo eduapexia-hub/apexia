@@ -355,3 +355,20 @@ Start from the live branch jobs/m5-primary-recovery; do not restart from the old
 - Source captures are evidence; they are not permission to ingest unrelated, private, blocked or demo/test data.
 - Do not relax a failing test to obtain green CI. Explain the source mismatch and fix the data or implementation.
 - Keep main and the accepted M4 baseline untouched. Do not merge or deploy an incomplete M5 branch.
+
+
+## 2026-11-25 — WordPress host-disposition checkpoint
+- Latest tested code commit: cdd4ce33c49a68d9914a83274bb7ee020b5a9206.
+- WordPress-labelled M5 assignments are now 7/7 explicitly accounted for in M5_WORDPRESS_DISPOSITIONS.json and the source_disposition register field.
+- Four verified HTML profiles are CTC M5-FA-006, SCERTWB M5-FA-032, WBSWC M5-FA-037 and WBTIDCL M5-FA-060.
+- Three remain non-profile/open: Anagraha M5-FA-002 (robots unavailable; fail closed), WBGDRB M5-FA-041 (P4 route serves RRB NTPC content and career archive is mixed third-party content), WBLLROA M5-FA-049 (association document archive, not a verified recruitment listing).
+- WBGDRB and WBLLROA effective listing_url values are blank; their P4 routes are preserved in p4_listing_url_raw. The four verified routes remain exact-profile-bound in wp_profiles.py and wp_dispatch.py.
+- Actions run 45568302334 passed all 191 offline tests and compileall; artifact 15001061552, SHA-256 759dec11f5b3d17c20fa490fb5150862d7007affacf89cc5009fa3cb8954b59e.
+
+### Next blocking work
+1. Resolve CF-M5-07 only when the original family source/crosswalk is located. Current M5 checkout has public/data/jobs/authorities.json (268 records, no parser field) but no data/authorities.json cited by the carry-forward note. Do not infer the 13 family or 2 listing decisions from the target totals.
+2. Build the per-host source/family evidence table only after the actual authoritative family source is recovered. Keep the 62 assignments marked reconstructed otherwise.
+3. Continue custom HTML/ASP-JSP assignments (WP-M5.4) with capture-first, source-backed profiles; explicit unsupported states where evidence is insufficient.
+4. Continue NIC assignments (WP-M5.5) with actual endpoint captures or explicit unsupported states.
+5. Inspect supabase/ and migrations before any WP-M5.6 Stage 2 or database work.
+6. Complete archive scope, classifier labelled sample, carry-forward disposition and full M5 acceptance after reader families are evidenced.

@@ -25,3 +25,9 @@ Each item: original milestone, evidence, limitation, whether it blocks M5, the M
 | CF-M5-19 | Bankura declared page count does not match its pages | M5 (WP-M5.2) | Page 1 says "Page - 1 of 42"; page 2 is an empty listing with no next link (`fixtures/s3waas_bankura_recruitment_page2.html`) | Cause not established (possibly a template value, or content not shown). Discovery follows site links only and records the discrepancy | No. Discovery already handles it. A later run could affect completeness claims for Bankura | WP-M5.8 acceptance (any completeness claim) | P2 | Cause determined from evidence, or the claim is limited to the pages actually read | M5 engineering |
 
 Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 historical gap (closed; no retrospective records). P5 A–Z for posts (deferred by owner, CF-12). Offline Jobs (CF-11, deferred). Pillars 2 and 3 (CF-13, future workstreams).
+
+
+### 2026-11-25 evidence follow-up — CF-M5-07
+- The current M5 branch contains public/data/jobs/authorities.json (268 authority rows), but its records have no parser field. The separate data/authorities.json cited by this carry-forward item is not present in the current branch tree.
+- The 62-row P4-derived register can be regenerated from P4 plus the current public authority identity data, but that does not resolve the 13 family or 2 listing disputes. The original parser/family crosswalk must be recovered before row-level adjudication.
+- Until then, keep the P4 family labels marked reconstructed; do not manufacture a 25/7/28/2 mapping or claim CF-M5-07 resolved.
