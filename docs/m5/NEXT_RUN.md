@@ -436,3 +436,28 @@ WP-M5.4 register integrity: extend the assignment overlay and its tests with one
 - The captured P4 route is a generic civic/property-tax notice article, not a recruitment listing. It is recorded as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; the CSV keeps the raw P4 URL but the effective listing URL is blank.
 - The page exposes a different navigation link `/index.php/important-links/notice`. This is not yet captured or verified and is the next narrowly scoped WP-M5.4 source-discovery candidate.
 - No reader/profile/Stage 1 card was created. CF-M5-07 remains open; the family label is still reconstructed.
+
+
+## 2026-11-25 — M5 remaining-work snapshot (after M5-FA-005 audit)
+
+This is the current execution queue, not a declaration that any remaining work package is closed.
+
+| Work package | Verified state now | Remaining before M5 acceptance |
+|---|---|---|
+| WP-M5.1 — table reader / classifier | Shared reader contract, table reader and six-kind classifier are implemented and tested. | Independent labelled real-title sample and full classifier false-positive/false-negative evidence; retain `unclassified` for uncertain titles. |
+| WP-M5.2 — discovery / pagination | Discovery and pagination machinery exists; S3WaaS fixtures include Alipurduar and Bankura. | Reconcile the 25 S3WaaS-labelled assignments against real captures and pagination states; resolve or qualify Bankura's “42 pages” versus empty page-2 evidence. |
+| WP-M5.3 — WordPress | Four verified profiles (CTC, SCERTWB, WBSWC Job Opportunities, WBTIDCL); three explicit blocked/mismatch/archive dispositions. | Keep the seven source states linked to the authoritative crosswalk when recovered; confirm coverage and acceptance criteria, without forcing the three unsuitable/unavailable hosts into readers. |
+| WP-M5.4 — custom HTML / ASP-JSP | Five of 28 reconstructed assignments have evidence dispositions: WBCSC partial, SHG/WBSCL historical-only, Siliguri blocked, WBMSC timeout, Bidhannagar P4 route mismatch. No custom reader is yet verified end-to-end. | 23 assignments still lack source dispositions; safely resolve WBCSC pages 2–4 or keep it PARTIAL; inspect the source-linked Bidhannagar Notice index as a separate route; retry blocked hosts only in separate robots-first captures where justified. |
+| WP-M5.5 — NIC | Two assignments identified. | Capture their actual public endpoints and either build tested source-specific readers or record explicit unsupported/blocked states. |
+| WP-M5.6 — Stage 1 / Stage 2 persistence | Immutable Stage 1 and additive Stage 2 contracts and checksum gates exist in memory. Repository SQL inventory is documented. | Deployed Supabase schema/migration inventory and owner-approved persistence contract remain unavailable. Keep blocked; no speculative DDL, live writes or repurposing of `feed_items.raw`. |
+| WP-M5.7 — archive / non-parseable sources | Scope is documented as open. | Decide and implement archive reader coverage; explicitly disposition the 83 non-parseable hosts (46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER), including the browser-only scope decision. |
+| WP-M5.8 — acceptance | No final M5 exit report/coverage matrix or owner acceptance recorded. | Reconcile every host and family count across documents; complete fixture and break-it matrix, classifier sample, M4 regression and Gates A–P / preview / production-untouched checks; report all tests on the final commit; obtain owner confirmation of proposed O1–O7 and record final acceptance. |
+
+### Global blockers and evidence controls
+1. **CF-M5-07:** recover the original 214-authority parser/family crosswalk (`data/authorities.json` cited by the handover). The current register is reconstructed; 13 family and 2 listing adjudications remain open. Do not infer them from target totals.
+2. **CF-M5-15:** deployed Supabase catalog/migrations plus owner-approved Stage 1/Stage 2 storage contract are still required before WP-M5.6.
+3. **CF-M5-19 / CF-M5-20 / CF-M5-22:** Bankura pagination discrepancy, WBCSC ASP.NET DataPager completeness, and the separate Bidhannagar Notice index route remain open.
+4. The acceptance criteria O1–O7 in `M5_BASELINE.md` are engineering proposals pending owner confirmation. The milestone is not complete until O1–O7, all carry-forward items, final-commit tests and owner acceptance are satisfied.
+
+### Next small milestone proposal
+Capture only the exact source-linked Bidhannagar Notice index `https://bmcwbgov.in/index.php/important-links/notice` using the existing robots-first public-GET runner. Review it as a separate route. No parser or publication work unless that captured page proves a recruitment listing structure.

@@ -194,3 +194,10 @@ Branch `jobs/m5-readers`. Base `main` = `39f0929b5b389dfee6036e9c20e69b67d544932
 - Added the hash-pinned outcome to the evidence ledger and register overlay, regenerated the CSV, and added route-rejection/evidence-hash tests. The original P4 URL is preserved in `p4_listing_url_raw`; effective `listing_url` is blank.
 - No parser, profile or Stage 1 card created. The P4 family label remains reconstructed; CF-M5-07 remains open.
 - Targeted capture workflow and its offline tests passed. The full M5 suite passed at **210 tests** on capture-runner commit `769a51197ebf56fd1353500705aaa06acbb359d5`; final register change test is run on the following commit and must be verified before this checkpoint is closed.
+
+
+### Verification — M5-FA-005 register disposition
+- Final register commit: `5a63b1ec60efd0ba5731af57358a314fe0cf5a8f`.
+- GitHub Actions run **45579528522** completed SUCCESS: Python 3.13 compileall passed; complete offline M5 suite **211 tests, 0 failures, 0 errors, 0 skips**.
+- The new FA-005 regression verifies the captured route SHA-256 and rejects any attempt to restore the P4 civic-notice URL as an effective reader route.
+- The targeted capture workflow run **45579037204** completed SUCCESS and saved the robots and route bytes. The evidence audit records a route-content mismatch, not a verified reader.

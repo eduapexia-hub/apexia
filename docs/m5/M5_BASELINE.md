@@ -120,3 +120,8 @@ The WordPress family has explicit evidence-backed dispositions for all seven P4-
 
 ### WP-M5.4 evidence note — 2026-11-25
 A first custom-host candidate (WBCSC M5-FA-038) now has a source-bound ASP.NET ListView parser. It reads 15 items from page 1 but detects enabled DataPager Next/Last postback controls. Its state is PARTIAL, pagination_complete=false and Stage 1 output is zero until full pagination is safely proven. Other three captured candidate sources remain pending separate review. The 28 P4 custom-family labels remain reconstructed, not authoritative family decisions.
+
+
+
+### WP-M5.4 evidence addendum — M5-FA-005 (2026-11-25)
+The single-host capture of Bidhannagar Municipal Corporation M5-FA-005 returned HTTP 200 for the reconstructed P4 route, but the captured page is a single civic/property-tax notice article, not a recruitment listing. The exact P4 route is recorded as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`, with no effective listing URL, no reader profile and zero Stage 1 cards. The separate navigation link `/index.php/important-links/notice` is an unverified route lead only. The custom-host evidence ledger and assignment register contain the raw capture hash. This brings source dispositions to five of the 28 reconstructed custom assignments; it does not verify a custom-family reader or resolve CF-M5-07.

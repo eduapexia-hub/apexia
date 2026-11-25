@@ -53,3 +53,9 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - The three assignments remain non-reader/non-publishable; their source-family reconciliation remains open.
 
 | CF-M5-22 | M5-FA-005 P4 route is a civic/property-tax notice article, not a recruitment listing | WP-M5.4 | Capture run 45579037204; `run-45579037204-fa005/CAPTURE_AUDIT.md`; source SHA-256 `d22e7efaf961ecc91a53057ebfbfd1cd5d1d27e1388bd8ac331b7adf6a6351a7` | Exact P4 route rejected as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; separate navigation link `/index.php/important-links/notice` is visible but untested | **Yes**, before treating alternate link as a source route | WP-M5.4 | P1 within M5 | Audit the source-linked Notice index as a separate robots-first capture; keep current P4 route disabled and create no parser until recruitment items and layout are evidenced | M5 engineering |
+
+
+### CF-M5-22 register and test verification
+- M5-FA-005 is now represented as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; its original P4 URL is preserved in `p4_listing_url_raw`, while the effective `listing_url` is blank.
+- Capture run 45579037204 and audit `docs/m5/evidence/custom_host_captures/run-45579037204-fa005/CAPTURE_AUDIT.md` provide the source-bound evidence. The separate navigation link `/index.php/important-links/notice` is still unverified.
+- CI run 45579528522 passed compileall and all 211 offline M5 tests on commit `5a63b1ec60efd0ba5731af57358a314fe0cf5a8f`.
