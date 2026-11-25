@@ -31,7 +31,7 @@
         "listing_url_status": "P4_LISTED_CAPTURED",
         "evidence_kind": "DIRECT_GET_CAPTURE",
         "evidence_path": "docs/m5/evidence/wordpress_host_captures/run-45478050982/scertwb-org/route-01.html",
-        "capture_sha256": "59bce112631c4df63441009352fc7f5eb987e773f91d0a4a88fbb449efa98ba8",
+        "capture_sha256": "59bce112631c4df63441009352fc7f5eb987e773f91a0d4a88fbb449efa98ba8",
         "evidence_date": "2026-11-25",
         "pagination_observed": "OBSERVED_PROFILE_TERMINAL",
         "item_layout_observed": "TABLE: Subject / Date Published / Link; 8 rows",

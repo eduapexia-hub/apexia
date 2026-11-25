@@ -36,7 +36,8 @@ COLUMNS = ["assignment_id", "authority_slug", "authority_name", "origin", "host_
 
 
 def p4_rows():
-    text = open(P4, encoding="utf-8").read()
+    with open(P4, encoding="utf-8") as handle:
+        text = handle.read()
     got = hashlib.sha256(text.encode("utf-8")).hexdigest()
     rows = []
     for line in text.splitlines():
@@ -130,7 +131,8 @@ def build():
     if p4_hash != P4_SHA256:
         # The sha256 above is over the UTF-8 text; a different hash means the source changed.
         sys.exit(f"P4 source hash mismatch: {p4_hash}")
-    auth = json.load(open(AUTH, encoding="utf-8"))
+    with open(AUTH, encoding="utf-8") as handle:
+        auth = json.load(handle)
     by_host = {}
     for a in auth:
         h = (a.get("host") or "").strip().lower()
