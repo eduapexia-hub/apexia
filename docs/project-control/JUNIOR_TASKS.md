@@ -36,7 +36,7 @@ Only the senior may set `ACCEPTED`, `REJECTED` or `CANCELLED`.
 - **Assigned junior:** Owner-selected junior agent/session (identity to be recorded when started)
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — removes uncertainty in the official source universe
-- **Status:** REWORK_REQUIRED — senior independent review of PR #3 on 2026-11-25. Submitted head `d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a` on `work/junior-m5-J-SOURCE-001`; base `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`. The three-path scope and structural CSV checks passed, but evidence and interpretation require correction. See senior review comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934).
+- **Status:** REWORK_REQUIRED — second senior independent review of PR #3 on 2026-11-25. Reviewed head `8a8e662adbabd3af00218b7019b1ba02c0ee2eb7` against `jobs/m5-primary-recovery@0239c14c597f840345b99c860277a2b4395ecb97`. First-round corrections substantially pass, but Food Processing corpus claim, incomplete exact-row A↔B crosswalk, insufficient evidence for several ALIAS classifications, and stale PR description require correction. See review comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227). NOT ACCEPTED; PR #3 must remain unmerged.
 - **Created:** 2026-11-25
 - **Background:** Audit finding F-021 and risk R-001; the current 268 authority file is an identity corpus, not an exhaustive source directory. Official directory pages provide discovery leads but not final source completeness or recruitment-role proof.
 

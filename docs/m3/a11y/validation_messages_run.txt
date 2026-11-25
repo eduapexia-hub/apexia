@@ -1,2 +1,0 @@
-PASS corrupted JSON | role: alert | message: The file is not valid JSON.
-PASS wrong schema | role: alert | message: The file was NOT imported. Errors: schema must be "apexia.life.profile"

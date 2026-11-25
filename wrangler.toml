@@ -1,4 +1,0 @@
-name = "apexia"
-compatibility_date = "2024-11-01"
-pages_build_output_dir = "out"
-# Cloudflare Pages: build command = npm run build, output = out (static export)

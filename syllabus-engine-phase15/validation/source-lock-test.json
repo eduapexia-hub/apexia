@@ -1,9 +1,0 @@
-{
-  "scope": "Guarded local build; rendered artifact integrity, not source equivalence",
-  "buildExit": 0,
-  "sourceGuardFiles": 594,
-  "preservedAssetCount": 243,
-  "preservedAssetsMismatch": 0,
-  "bundleSha256": "ce2b5ad09f49f844ab42cb064381c4c205b0b4aaf2efaf454355da4519e63f6f",
-  "negativeTest": "Modified reasoningUniverse.ts was rejected"
-}

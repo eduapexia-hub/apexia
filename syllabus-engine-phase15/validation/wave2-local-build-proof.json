@@ -1,7 +1,0 @@
-{
-  "status": "PASS",
-  "bundleSha256": "f775555964f99c23424d185edf8857d8656f229b8be5fa7746de4331a7fe4e85",
-  "buildExit": 0,
-  "scope": "Wave 2 local guarded static build; preserved overlay not editable source; no production release",
-  "webRoot": "/home/user/APEXIA_WAVE2_WEB_WORK"
-}

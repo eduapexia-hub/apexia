@@ -1,8 +1,0 @@
-/* Focused builder verification; not independent subject or device audit. */
-const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),ts=require('typescript');const ctx={exports:{}};vm.runInNewContext(ts.transpile(fs.readFileSync('lib/deepLessonsMaths17.ts','utf8'),{module:ts.ModuleKind.CommonJS}),ctx);const l=ctx.exports.DEEP_MATHS_SERIES_SETS['mathematics/algebra/sets-venn-basic-logic-5'];
-['{3}','20','4','1','16','{5}','The numbers are inconsistent'].forEach((a,i)=>assert.equal(l.checks[i].options[l.checks[i].answer],a));
-const count=n=>n.toString(2).replace(/0/g,'').length;const U=7;let pairs=0,triples=0;
-for(let A=0;A<=U;A++)for(let B=0;B<=U;B++) {assert.equal((U^(A|B)),(U^A)&(U^B));assert.equal((U^(A&B)),(U^A)|(U^B));assert.equal(count(A|B),count(A)+count(B)-count(A&B));pairs++;for(let C=0;C<=U;C++){assert.equal(count(A|B|C),count(A)+count(B)+count(C)-count(A&B)-count(B&C)-count(C&A)+count(A&B&C));triples++}}
-assert.equal(pairs,64);assert.equal(triples,512);assert.equal(60+45-25,80);assert.equal(100-80,20);assert.equal(10+9+8-3-2-2+1,21);assert.equal((10-3-2+1)+(9-3-2+1)+(8-2-2+1),16);assert.equal(2**0,1);assert.equal(2**2,4);assert.ok(11>Math.min(10,8));
-assert.match(l.steps[0].body,/Do not confuse 1 ∈ A with \{1\} ⊆ A/);assert.match(l.steps[3].body,/Exactly one = 6 \+ 5 \+ 5 = 16/);assert.match(l.steps[4].body,/A′ ∩ B′/);let legacy=fs.readFileSync('lib/mathsUniverse.ts','utf8');assert.match(legacy,/Only A = A − \(B∪C\)/);assert.match(legacy,/each disjoint region is nonnegative/);
-console.log('PASS: 7 selected answers, 64 two-set and 512 three-set cases, De Morgan, power-set and feasibility samples');
