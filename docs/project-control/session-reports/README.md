@@ -44,4 +44,4 @@ Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-25-01-senior-bootstrap-audit.md](SESSION-2026-11-25-01-senior-bootstrap-audit.md) | Senior — initial audit/bootstrap | Control-centre bootstrap and foundation audit; see current session report for follow-up continuity/archive decision. |
+| [SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md](SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md) | Senior — mobile owner guidance and continuity archive | PR merge instructions, owner archive request, report rules, junior submission expectations and next actions. |
