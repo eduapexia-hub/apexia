@@ -1,0 +1,254 @@
+{
+  "schema": "m5-custom-host-source-captures/1",
+  "evidence_class": "DIRECT_PUBLIC_GET_CAPTURE",
+  "created_at_utc": "2026-11-25T20:04:08.097320+00:00",
+  "runner": "CaptureRunner / Python standard library urllib",
+  "user_agent": "ApexiaM5SourceCapture/1.0 (+https://github.com/eduapexia-hub/apexia)",
+  "tls_verification": "enabled_default_context",
+  "proxy_policy": "environment_proxies_disabled",
+  "timeouts_seconds": 20,
+  "max_body_bytes": 2097152,
+  "minimum_interval_seconds_between_requests": 1.05,
+  "retry_policy": "one_attempt_per_url_no_retry",
+  "wordpress_api_probes": "DISABLED",
+  "requests_total": 7,
+  "assignments": [
+    {
+      "assignment_id": "M5-FA-038",
+      "slug": "wbcsc-org-in",
+      "canonical_host_from_register": "wbcsc.org.in",
+      "root_url": "https://wbcsc.org.in/",
+      "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+      "robots": {
+        "requested_url": "https://wbcsc.org.in/robots.txt",
+        "http_status": 404,
+        "state": "HTTP_ERROR",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://wbcsc.org.in/robots.txt",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "content-type": "text/html",
+          "date": "Wed, 25 Nov 2026 20:04:06 GMT",
+          "content-length": "1245"
+        },
+        "body_path": "wbcsc-org-in/robots.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 1245,
+        "body_sha256": "dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f",
+        "captured_at_utc": "2026-11-25T20:03:58.080559+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1
+      },
+      "robots_crawl_delay_seconds": null,
+      "routes": [
+        {
+          "requested_url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+          "http_status": 200,
+          "state": "FETCHED",
+          "error_type": null,
+          "error_detail": null,
+          "final_url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+          "redirect_chain": [],
+          "safe_response_headers": {
+            "cache-control": "private",
+            "content-type": "text/html; charset=utf-8",
+            "date": "Wed, 25 Nov 2026 20:04:06 GMT",
+            "content-length": "27354"
+          },
+          "body_path": "wbcsc-org-in/route-01.html",
+          "body_capture_state": "COMPLETE",
+          "body_length_bytes": 27354,
+          "body_sha256": "27a35b0332ac22d922de5a35c8eba4397803774fb630b554e5773dcc2059bf61",
+          "captured_at_utc": "2026-11-25T20:03:59.089840+00:00",
+          "tls_verification": "urllib-default-verification-enabled",
+          "proxy_policy": "environment-proxies-disabled",
+          "attempts": 1,
+          "route_id": "notice-board-p4",
+          "role": "p4-listed-notice-board-candidate",
+          "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES"
+        }
+      ],
+      "wordpress_api_index": null,
+      "wordpress_rest_types": null
+    },
+    {
+      "assignment_id": "M5-FA-033",
+      "slug": "shg-wbscl-in",
+      "canonical_host_from_register": "shg.wbscl.in",
+      "root_url": "https://shg.wbscl.in/",
+      "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+      "robots": {
+        "requested_url": "https://shg.wbscl.in/robots.txt",
+        "http_status": 200,
+        "state": "FETCHED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://shg.wbscl.in/robots.txt",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Wed, 25 Nov 2026 20:04:00 GMT",
+          "last-modified": "Tue, 13 Mar 2018 09:43:59 GMT",
+          "accept-ranges": "bytes",
+          "content-length": "98",
+          "content-type": "text/plain"
+        },
+        "body_path": "shg-wbscl-in/robots.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 98,
+        "body_sha256": "7756f6469c435cb899cd7c7bcb10d90c789ba08c39e7a8a8932cf4de6a1c6251",
+        "captured_at_utc": "2026-11-25T20:04:00.568308+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1
+      },
+      "robots_crawl_delay_seconds": null,
+      "routes": [
+        {
+          "requested_url": "https://shg.wbscl.in/home/recruitments",
+          "http_status": 200,
+          "state": "FETCHED",
+          "error_type": null,
+          "error_detail": null,
+          "final_url": "https://shg.wbscl.in/home/recruitments",
+          "redirect_chain": [],
+          "safe_response_headers": {
+            "date": "Wed, 25 Nov 2026 20:04:01 GMT",
+            "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+            "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+            "content-type": "text/html; charset=UTF-8"
+          },
+          "body_path": "shg-wbscl-in/route-01.html",
+          "body_capture_state": "COMPLETE",
+          "body_length_bytes": 51758,
+          "body_sha256": "8afdffef5fe94ec90e0e0332fa0073071d482772ad40dab28fc28a43930be117",
+          "captured_at_utc": "2026-11-25T20:04:02.482487+00:00",
+          "tls_verification": "urllib-default-verification-enabled",
+          "proxy_policy": "environment-proxies-disabled",
+          "attempts": 1,
+          "route_id": "recruitments-p4",
+          "role": "p4-listed-recruitment-route-candidate",
+          "robots_decision": "ROBOTS_RULE_CHECKED"
+        }
+      ],
+      "wordpress_api_index": null,
+      "wordpress_rest_types": null
+    },
+    {
+      "assignment_id": "M5-FA-034",
+      "slug": "siligurismc-in",
+      "canonical_host_from_register": "siligurismc.in",
+      "root_url": "https://siligurismc.in/",
+      "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+      "robots": {
+        "requested_url": "https://siligurismc.in/robots.txt",
+        "http_status": 301,
+        "state": "CROSS_ORIGIN_REDIRECT_BLOCKED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://siligurismc.in/robots.txt",
+        "redirect_chain": [
+          {
+            "status": 301,
+            "from": "https://siligurismc.in/robots.txt",
+            "to": "https://www.siligurismc.in/robots.txt"
+          }
+        ],
+        "safe_response_headers": {
+          "content-type": "text/html",
+          "content-length": "818",
+          "date": "Wed, 25 Nov 2026 20:04:03 GMT",
+          "location": "https://www.siligurismc.in/robots.txt"
+        },
+        "body_path": "siligurismc-in/robots.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 818,
+        "body_sha256": "e0d27dde5436acd154ebc968e73ae3cf2231a8e68219b58200295577e3d1336e",
+        "captured_at_utc": "2026-11-25T20:04:03.687050+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1
+      },
+      "robots_crawl_delay_seconds": null,
+      "routes": [
+        {
+          "route_id": "recruitments-p4",
+          "url": "https://siligurismc.in/recruitments.php",
+          "role": "p4-listed-recruitment-route-candidate",
+          "state": "SKIPPED_ROBOTS_POLICY",
+          "robots_decision": "ROBOTS_UNAVAILABLE"
+        }
+      ],
+      "wordpress_api_index": null,
+      "wordpress_rest_types": null
+    },
+    {
+      "assignment_id": "M5-FA-051",
+      "slug": "wbmsc-gov-in",
+      "canonical_host_from_register": "wbmsc.gov.in",
+      "root_url": "https://wbmsc.gov.in/",
+      "identity_warning": "P4-reconstructed host/family/route; CF-M5-07 remains open.",
+      "robots": {
+        "requested_url": "https://wbmsc.gov.in/robots.txt",
+        "http_status": 404,
+        "state": "HTTP_ERROR",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://wbmsc.gov.in/robots.txt",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Wed, 25 Nov 2026 19:31:30 GMT",
+          "vary": "accept-language,accept-charset",
+          "accept-ranges": "bytes",
+          "content-type": "text/html; charset=utf-8"
+        },
+        "body_path": "wbmsc-gov-in/robots.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 1022,
+        "body_sha256": "9481fb71e4a1b696cfd9664a0603901949dd18d3634f808ce30f137668852d19",
+        "captured_at_utc": "2026-11-25T20:04:06.034173+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1
+      },
+      "robots_crawl_delay_seconds": null,
+      "routes": [
+        {
+          "requested_url": "https://wbmsc.gov.in/recruitment-notice.php",
+          "http_status": 200,
+          "state": "FETCHED",
+          "error_type": null,
+          "error_detail": null,
+          "final_url": "https://wbmsc.gov.in/recruitment-notice.php",
+          "redirect_chain": [],
+          "safe_response_headers": {
+            "date": "Wed, 25 Nov 2026 19:31:32 GMT",
+            "content-type": "text/html"
+          },
+          "body_path": "wbmsc-gov-in/route-01.html",
+          "body_capture_state": "COMPLETE",
+          "body_length_bytes": 30474,
+          "body_sha256": "1315bfcbf6aa41ce740c9d241794c3ec6922f67fa95dcb0f4fadcd418f014449",
+          "captured_at_utc": "2026-11-25T20:04:08.097220+00:00",
+          "tls_verification": "urllib-default-verification-enabled",
+          "proxy_policy": "environment-proxies-disabled",
+          "attempts": 1,
+          "route_id": "recruitment-notice-p4",
+          "role": "p4-listed-recruitment-route-candidate",
+          "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES"
+        }
+      ],
+      "wordpress_api_index": null,
+      "wordpress_rest_types": null
+    }
+  ],
+  "important": [
+    "This is a capture of a P4-reconstructed candidate, not a final family/canonical-route adjudication.",
+    "Robots is fetched before the listed route; unavailable or disallowed robots results in a fail-closed skip.",
+    "Only same-origin redirects are followed; cross-origin redirects are blocked.",
+    "Bodies are the exact bytes received before decoding and have SHA-256 values in the manifest.",
+    "No authentication, cookies, form submission, WordPress API probe, proxy, TLS bypass or retry is used.",
+    "Capture evidence alone does not verify a parser profile or permit public notice publication."
+  ]
+}
