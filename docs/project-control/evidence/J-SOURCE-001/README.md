@@ -1,7 +1,8 @@
 # J-SOURCE-001 — West Bengal State Departments: official website and recruitment-route discovery
 
 **Task ID:** J-SOURCE-001
-**Revision:** 3 — corrected after the second senior review (PR #3, comment `7170111227`)
+**Revision:** 3 — junior resubmission corrected after the second senior review (PR #3, comment `7170111227`)
+**Senior adjudication overlay:** 2026-11-26 — accepted for bounded department-source discovery, with two evidence-wording corrections and residual limits recorded below.
 **Submitted:** 2026-11-25 (Asia/Kolkata)
 **Status:** SUBMITTED — awaiting independent senior review. A submission, not an acceptance.
 **Deliverable:** `DEPARTMENT_DISCOVERY.csv` (53 rows, 18 columns)
@@ -45,6 +46,8 @@ Full change log in §0.
 | 21 | **Transport — route and issuer claim** | route was a slug that does not exist; "the detail page is not archived, so the issuer could not be confirmed" | route `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/`; WBTIDCL is named **in the notice text** | archived homepage `20260815170933` prints both the notice text and its URL |
 | 22 | **Urban Development & Municipal Affairs — quotes** | quoted text "Application are invited for the posts of (i) Accountant, (ii) Sanitary Inspector …" and a "Namaste" PDF | three exact titles from `/recruitment`; the **Namaste claim is withdrawn** | `/recruitment` archive `20260613001929`; the SUDA PDF fails TLS live and has no archive capture |
 | 23 | **School Education — route caveat** | route presented as a live page | recorded as a **document URL**; the homepage anchor is commented out (04.03.2021) | `h_school.html` comment span around the `job_adv.pdf` anchor |
+| 24 | **CID current-status wording** | "live recruitment notice board" | archival finding only; current live availability unverified | homepage capture `20260911180444` shows the NOTICE tab and notices dated 2025-09 to 2026-09; live host could not be reached in this review |
+| 25 | **S&T&BT issuer attribution** | readable 2023 JRF/SRF notice used to identify issuer for the 2026 Project Fellow link | issuer/employer of the image-only 2026 Project Fellow PDF marked **UNVERIFIED**; the 2023 JRF/SRF notice is explicitly separate and not used to attribute it | 2026 homepage capture `20260820060339` links to image-only PDF; readable JRF/SRF notice is a different 2023 artefact |
 
 ---
 
@@ -279,7 +282,7 @@ The IGOD-listed host `ceowestbengal.nic.in` being moved or unresolved **does not
 | IGOD department | Official site | Note |
 |---|---|---|
 | Agriculture Department | matirkatha.wb.gov.in | Not in corpus. Corpus holds `wbagrimarketingboard-gov-in` — the Agricultural Marketing Board, a different body. |
-| Criminal Investigation Department | cid.wb.gov.in | Not in corpus. **Has a live recruitment notice board** — high-value gap. |
+| Criminal Investigation Department | cid.wb.gov.in | Not in corpus. The 2026-09-11 archived homepage shows a NOTICE tab with recruitment-related notices dated 2025-09 to 2026-09; current live availability is unverified — high-value gap. |
 | Micro, Small & Medium Enterprises and Textiles | wbmsmet.gov.in | Not in corpus. Corpus holds `msme-gov-in` (Ministry of MSME, **Government of India**) and `textilesdirectorate-wb-gov-in` (a directorate under the Department) — neither is the Department. |
 | Self Help Group and Self Employment | shgsewb.gov.in | Not in corpus. Corpus holds `shg-wbscl-in` (Self-Help Group / Swanirbhar, **WBSCL**), a corporation and not the Department. |
 
@@ -333,7 +336,7 @@ Only these eight are supported by evidence at notice level.
 | **Urban Development & Municipal Affairs** | PUBLISHES_RECRUITMENT_NOTICE | **Municipalities** (Champdany, Kalna, Suri, Ghatal, Garulia, Santipur, Dhuliyan among ~74 named) and SUDA | `https://udma.wb.gov.in/recruitment` | notices dated 2016 → 2026 on the page |
 | **Transport** | PUBLISHES_RECRUITMENT_NOTICE | **WBTIDCL** — named in the notice text as the engaging body | `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/` | notice dated 15-07-2021; closed 30-07-2021 |
 | **Technical Education, Training and Skill Development** | PUBLISHES_RECRUITMENT_NOTICE | **PBSSD** (Paschim Banga Society for Skill Development), a society under the Department | `https://www.pbssd.gov.in/result` | page captured 2026-02-09 |
-| **Science and Technology and Biotechnology** | PUBLISHES_RECRUITMENT_NOTICE | **WB State Council of Science and Technology / DSTBT** Geoinformatics and Remote Sensing Cell; projects sponsored by other departments | `https://dstbt.bangla.gov.in/news_notification/Project%20Fellow%20recruitment_14.08.2026.pdf` | marquee notice, last date of submission 07-09-2026 |
+| **Science and Technology and Biotechnology** | PUBLISHES_RECRUITMENT_NOTICE | Department homepage publishes the recruitment-labelled link; **issuer/employer of the 2026 Project Fellow PDF is unverified** because the PDF is image-only | `https://dstbt.bangla.gov.in/news_notification/Project%20Fellow%20recruitment_14.08.2026.pdf` | marquee notice, last date of submission 07-09-2026 |
 
 **Supporting page text:**
 
@@ -344,7 +347,7 @@ Only these eight are supported by evidence at notice level.
 - **UDMA** — "Advertisement for Recruitment for the post of Accountant."; "Engagement of one Sanitary Inspector under Raghunathpur Municipality on contrac basis."; "Application are invited from the eligible candidates for engagement of Accountant, Dealing Assistant - cum Data Entry Operator and Community Organizer?under NULM?in?Champdany Municipality, Hooghly on contract basis." The page names Kalna, Suri, Ghatal, Garulia, Santipur and Dhuliyan Municipalities among ~74. A further SUDA recruitment PDF linked from the homepage on `wburbanservices.gov.in` could **not** be retrieved — live TLS is blocked from this sandbox and there is no archive capture — so no conclusion is drawn from it and it is **not** cited.
 - **Transport** — homepage carries "Notice inviting applications for contractual engagement in different posts/positions under WBTIDCL. No.241/DDR-20/WBTIDC/2021-22 Date - 15-07-2021", with applications "within 5 p.m of 30.07.2021", and prints the notice URL `https://transport.wb.gov.in/nog/241-ddr-20-wbtidc-2021-22/`. **WBTIDCL is named in the notice text itself**, so the issuer is evidenced from the capture, not inferred.
 - **TETSD** — the homepage header carries a "Recruitment" link to `https://www.pbssd.gov.in/result`. That page is titled "Result | Paschim Banga Society for Skill Development" and lists "Recruitment Advertisement for engagement of trade apprentice in Government Polytechnics/ ITIs and offices under DIT/DTET in West Bengal" and merit lists for Borough Level Staff and State Project Manager posts.
-- **S&T&BT** — the **only recruitment link rendered** on the archived homepage is "Recruitment of Research Fellow in the RGA and RFA scheme.(Last date of Submission: 07.09.2026)" → `news_notification/Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**. The JRF/SRF notice at `news_notification/Recruitment_Notice.pdf` reads "Applications are hereby invited from the intending Indian Nationals for engagement of Junior Research Fellow (JRF) and Senior Research Fellow (SRF)" and is issued by the West Bengal State Council of Science and Technology / DSTBT Geoinformatics and Remote Sensing Cell for projects sponsored by other departments. **The link `dstbt-recruitment/index.php` and two further notice titles appear only inside HTML comments** on that page; they are quoted nowhere in this revision.
+- **S&T&BT** — the **only recruitment link rendered** on the archived homepage is "Recruitment of Research Fellow in the RGA and RFA scheme.(Last date of Submission: 07.09.2026)" → `news_notification/Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**. This rendered recruitment-labelled link supports `PUBLISHES_RECRUITMENT_NOTICE`, but the **issuer/employer of this 2026 Project Fellow notice is not established** from the scan. A separate JRF/SRF notice at `news_notification/Recruitment_Notice.pdf` (archived 2023-03-25) names the West Bengal State Council of Science and Technology / DSTBT Geoinformatics and Remote Sensing Cell for externally sponsored projects; it is a different notice and cannot be used to attribute the 2026 Project Fellow notice. **The link `dstbt-recruitment/index.php` and two further notice titles appear only inside HTML comments** on that page; they are quoted nowhere in this revision.
 
 **Trap recorded, not fallen into:** School Education's `/Frontend/career/` link is labelled **"Career Portal"** but is **student career guidance** ("Understand Self and your Career Path… Career guidance and counselling solutions for students of classes VIII to XII"), **not** staff recruitment. It is deliberately **not** recorded as a recruitment route. The recruitment route is the departmental notice PDF.
 
@@ -516,7 +519,7 @@ match_type      {'NO_MATCH': 4, 'EXACT': 35, 'ALIAS': 7, 'AMBIGUOUS': 7}
 observed_role   {'NO_EVIDENCE_IN_REVIEWED_PATHS': 30, 'ROLE_UNVERIFIED': 15, 'DIRECT_RECRUITMENT': 3, 'PUBLISHES_RECRUITMENT_NOTICE': 5}
 evidence_status {'PARTIALLY_VERIFIED': 37, 'UNVERIFIED': 3, 'BLOCKED': 10, 'VERIFIED': 2, 'CONTRADICTED': 1}
 routes          8
-sha256          6509ee94ef9fe061d1886b47c9a34e5265697d5a193d46419d20e7a4ad778fa6
+sha256          60dc985ae6e2f333f459a97ea79c98818690915d6dc558dbf4c7877c2d864ea9
 OVERALL: PASS
 ```
 
@@ -879,7 +882,7 @@ OVERALL: PASS
 1. **Live reachability.** 10 rows are BLOCKED and 3 are UNVERIFIED. They are not negative findings; three BLOCKED rows rest on a capture that is a hosting-provider default page or a vendor template, and the three UNVERIFIED rows are stale-domain migration notices.
 2. **Archive dating.** 37 rows rest on snapshots from 2017 to 2026. A snapshot proves what the page said *then*. Snapshot URLs and dates are recorded per row.
 3. **Bounded depth.** Homepages plus the specific notice routes named in §6.1 were reviewed. `NO_EVIDENCE_IN_REVIEWED_PATHS` means "not in reviewed paths", never "does not recruit".
-4. **One linked document could not be read.** The only recruitment link rendered on the archived S&T&BT homepage points to `Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**; its terms were therefore not machine-read, and the role rests on the rendered link plus the readable JRF/SRF notice.
+4. **One linked document could not be read.** The only recruitment link rendered on the archived S&T&BT homepage points to `Project Fellow recruitment_14.08.2026.pdf`, an **image-only scan with no text layer**. The rendered recruitment-labelled link supports the `PUBLISHES_RECRUITMENT_NOTICE` classification, but the notice's issuer/employer is unverified. A separate readable 2023 JRF/SRF notice does not establish the issuer of the 2026 Project Fellow notice.
 5. **Two homepage links exist only inside HTML comments.** On the archived S&T&BT page, `dstbt-recruitment/index.php` and two notice titles are commented out; on the archived School Education page the `job_adv.pdf` anchor is commented out (dated 04.03.2021). Neither is treated as a live link in this revision: S&T&BT's route is the rendered marquee link, School Education's is recorded as a document URL.
 6. **One linked PDF could not be retrieved.** The SUDA recruitment PDF on `wburbanservices.gov.in`, linked from the archived UDMA homepage, fails TLS from this sandbox and has no archive capture. It is not cited and no conclusion is drawn from it.
 7. **Single capture date** 2026-11-25 (IST); no freshness monitoring.
@@ -887,6 +890,7 @@ OVERALL: PASS
 9. **The 4 NO_MATCH entries are gaps in the 268-row corpus, not errors in it.** Adding them is a senior/owner decision.
 10. **Two AMBIGUOUS rows cannot be resolved from IGOD.** Disaster Management and Planning carry no hyperlink; resolving them needs the WB portal's department page or a directory fix.
 11. **The CSV is the deliverable, not its generator.** `rebuild.py` predates three rounds of hand correction; a guard now renders to memory, diffs against the committed file and **refuses to write** unless `--force` is passed (it currently reports 80 differing diff lines and exits 2). §8.1 prints the SHA-256 of the committed CSV so any silent regeneration is detectable.
+12. **Raw capture bundle.** The junior reports checking 60 local HTML/PDF captures and byte-matching 39 quoted strings. Those local raw files are not included in the PR evidence directory; the durable pointers available to a later reviewer are the live URLs and Internet Archive snapshot URLs recorded in the CSV/README. The senior independently checked the submitted structure, counts, crosswalk logic and selected source relationships, but did not byte-verify all 39 quoted strings against the junior's uncommitted local capture set.
 
 ## 10. Recommended next checks
 

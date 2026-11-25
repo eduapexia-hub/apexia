@@ -142,3 +142,8 @@ Not performed: independent refetch of all 53 department sites; independent byte 
 5. Do not start M6 until M5 has passed all owner-approved acceptance gates.
 
 **Handover:** A new senior agent should verify the live development branch HEAD, read the current project-control files plus this report and the latest 2–3 reports, inspect PR #1 status, and continue from `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae` only if that is still the live branch HEAD.
+
+
+## Post-commit read-back correction — 2026-11-26
+
+A final read-back of the first senior project-control synchronization found that the control-record commit had been constructed from the pre-overlay tree snapshot. It therefore unintentionally restored the three J-SOURCE-001 paths to the junior's pre-senior-overlay contents, even though the review record described the senior corrections. This was caught before closing the session. A corrective commit restores the exact reviewed senior-overlay versions of the CSV, README and JUNIOR_TASKS, while retaining the project-control/archive updates. This correction is recorded explicitly so no handover treats the temporary intermediate tree as authoritative.
