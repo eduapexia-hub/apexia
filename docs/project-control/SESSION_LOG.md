@@ -20,5 +20,5 @@
 - **Classifier/persistence:** classifier ground truth absent; Stage 1/Stage 2 are in-memory; deployed Supabase catalog not inspected; no writes or schema changes.
 - **Test evidence:** latest known 211-test run is on `5a63b1ec...`, not current development HEAD.
 - **Changes in this session:** 12 documentation files prepared on an isolated branch. No application source/data, audit files, database or deployment changed.
-- **Last verified branch content SHA:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7` (the session-log finalisation commit, if any, is visible in the PR branch history).
+- **Commit trail:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7` (control-centre content), `cdd9139a031a34d21e7ceae6c47a2f9242e2f768` (session/work-register bookkeeping), and `9e8f315efd3515b83e269eec55eefb2ce629cf5a` (CSV quoting correction). The exact final branch HEAD is verified from the PR #2 head ref and repeated in the session handover.
 - **Next action:** Owner reviews/merges the documentation-only project-control PR into `jobs/m5-primary-recovery`; then the senior refreshes the exact development HEAD and activates J-SOURCE-001. Do not start junior work while task status is PROPOSED.
