@@ -58,7 +58,7 @@ Bounded research register only. **No** change to the public authority catalogue 
 | Site capture | Live HTTPS first; archive fallback where the live host was unreachable | 2026-11-25 |
 | **Capture-existence audit** | CDX query per BLOCKED host: `…/cdx/search/cdx?url=<host>&output=json&filter=statuscode:200&limit=-2` | 2026-11-25 |
 | Notice verification | Exact first-party notice/route pages fetched and read; PDFs converted with `pdftotext` | 2026-11-25 |
-| Corpus matching | `public/data/jobs/authorities.json` (268 rows) | 2026-11-25 |
+| Corpus matching | `public/data/jobs/authorities.json` (268 rows) at base `0239c14c`; read from the git object because the current base `7ba45ffb` does not carry the file | 2026-11-25 |
 
 **IGOD pagination is script-driven.** The page renders 25 entries and declares `count=53`, `items_on_first_page=25`, `per_page=5`, `total_pages=6`. The remaining 28 come from `organizations_more/{start}/{limit}` at offsets **25, 30, 35, 40, 45, 50**. Starting at 30 instead of 25 silently yields 48 rows — the count is reproducible only from the declared total.
 
@@ -172,10 +172,6 @@ Every A row appears exactly once. Every B row is accounted for exactly once — 
 | 47 | Water Investigation and Development | Water resources Investigation and Development | ALIAS | 'Water' vs 'Water resources'. |
 | 48 | Women and Child Development and Social Welfare | Women and Child Development and Social Welfare | EXACT |  |
 | 49 | Youth Services and Sports | Youth Services and Sports | EXACT |  |
-
-**B-only entries (present in B, absent from A) — 2**
-- Micro, Small and Medium Enterprises and Textiles
-- Public Enterprises and Industrial Reconstruction
 
 #### The three genuine portfolio splits (do not force one-to-one)
 
