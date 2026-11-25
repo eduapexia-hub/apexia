@@ -188,8 +188,8 @@ The IGOD-listed host `ceowestbengal.nic.in` being moved or unresolved **does not
 
 | Role | Count |
 |---|---:|
-| NO_EVIDENCE_IN_REVIEWED_PATHS | 25 |
-| ROLE_UNVERIFIED | 23 |
+| NO_EVIDENCE_IN_REVIEWED_PATHS | 26 |
+| ROLE_UNVERIFIED | 22 |
 | PUBLISHES_RECRUITMENT_NOTICE | 3 |
 | DIRECT_RECRUITMENT | 2 |
 | **CONDUCTS_COMPETITIVE_EXAM** | **0** |
@@ -202,7 +202,7 @@ Only these five are supported by evidence at notice level.
 
 | Department | Role | Issuing / employing entity | Exact first-party route | Date |
 |---|---|---|---|---|
-| **Criminal Investigation Department** | DIRECT_RECRUITMENT | CID West Bengal itself | `https://cid.wb.gov.in/notice` | notices 2025-09 → 2026-09 |
+| **Criminal Investigation Department** | DIRECT_RECRUITMENT | CID West Bengal itself | `https://cid.wb.gov.in/notice` | notices 2025-09 → 2026-09 (evidence: archived **homepage** `20260911180444`, which lists the notices) |
 | **Information and Cultural Affairs** | DIRECT_RECRUITMENT | I & CA Deptt. — the notice text names itself as employer | `https://icad.wb.gov.in/notice.php` | 08-05-2025; 28-10-2024; 24-11-2024 |
 | **Health and Family Welfare** | PUBLISHES_RECRUITMENT_NOTICE | **Multiple**: WB Health Recruitment Board (`wbhrb.in`), NHM, CMOH offices, SPMU/DPMU, medical colleges | `https://www.wbhealth.gov.in/pages/career` | page captured 2023-08-30 |
 | **Urban Development & Municipal Affairs** | PUBLISHES_RECRUITMENT_NOTICE | **Municipalities** (Champdany, Kalna, Suri, Ghatal, Garulia, Santipur, Dhuliyan) and SUDA | `https://udma.wb.gov.in/recruitment` | notices 2018-19; Namaste PDF 26-12-2024 |
@@ -275,9 +275,9 @@ Only these five are supported by evidence at notice level.
 
 ### 7.3 Blocked means role unverified, not "no recruitment"
 
-All 20 rows in §7.1–7.2 are coded **`ROLE_UNVERIFIED`**, together with 3 rows whose recruitment route could not be attributed to an employer (Panchayat and Rural Development, Minorities Affairs, and the CEO row above). **Total `ROLE_UNVERIFIED` = 23.**
+The 17 BLOCKED rows, the 2 archive-wrapper stubs and the CEO "Site Moved" row (20 in total) are coded **`ROLE_UNVERIFIED`**, together with 2 rows whose recruitment route could not be attributed to an employer — Panchayat and Rural Development (login-protected route) and Minorities Affairs (compromised capture). **Total `ROLE_UNVERIFIED` = 22.**
 
-`NO_EVIDENCE_IN_REVIEWED_PATHS` is used only where a real department page **was** reviewed and no recruitment surface was found — 25 rows. It never means "this department does not recruit".
+`NO_EVIDENCE_IN_REVIEWED_PATHS` is used only where a real department page **was** reviewed and no recruitment surface was found — 26 rows. This includes Agriculture, whose archived homepage "Matir Katha" (2026-06-09) was genuinely reviewed and carries no recruitment surface. It never means "this department does not recruit".
 
 ### 7.4 Minorities Affairs — time-bounded security finding
 
@@ -351,7 +351,7 @@ PASS  entry name never blank
 PASS  observed_canonical_url contains no Wayback replay URL
 
 match_type      {'NO_MATCH': 5, 'EXACT': 34, 'ALIAS': 9, 'AMBIGUOUS': 5}
-observed_role   {'ROLE_UNVERIFIED': 23, 'NO_EVIDENCE_IN_REVIEWED_PATHS': 25, 'DIRECT_RECRUITMENT': 2, 'PUBLISHES_RECRUITMENT_NOTICE': 3}
+observed_role   {'NO_EVIDENCE_IN_REVIEWED_PATHS': 26, 'ROLE_UNVERIFIED': 22, 'DIRECT_RECRUITMENT': 2, 'PUBLISHES_RECRUITMENT_NOTICE': 3}
 evidence_status {'PARTIALLY_VERIFIED': 30, 'BLOCKED': 17, 'UNVERIFIED': 3, 'VERIFIED': 2, 'CONTRADICTED': 1}
 OVERALL: PASS
 ```
