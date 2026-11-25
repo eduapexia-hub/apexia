@@ -57,6 +57,25 @@ The dossier uses the required evidence states:
 
 Evidence state is separate from implementation state. A component may be implemented but untested, tested only with fixtures, tested against captured real-world bytes, independently verified or accepted by the owner. These labels are not interchangeable.
 
+## Findings register summary
+
+The current machine-readable register contains **22 individual findings**:
+
+| Severity | Count |
+|---|---:|
+| CRITICAL | 7 |
+| HIGH | 13 |
+| MEDIUM | 1 |
+| LOW | 1 |
+
+| Evidence state | Count |
+|---|---:|
+| VERIFIED | 14 |
+| PARTIALLY VERIFIED | 4 |
+| UNVERIFIED | 4 |
+
+These counts describe the dossier's findings register, not the percentage of project coverage. The coverage register contains 62 reconstructed M5 assignment rows; it is not a 268-authority master inventory.
+
 ## Overall conclusion
 
 **Do not accept M5 yet. Do not begin M6.**

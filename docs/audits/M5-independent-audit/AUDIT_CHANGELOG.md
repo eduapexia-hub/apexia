@@ -70,6 +70,7 @@
 
 - Dossier branch: audit/m5-independent-dossier
 - Base SHA: 362ca5939d7d1e3e086837abc5cf0c3972450c0c
-- Dossier commit SHA: TO_BE_FILLED_AFTER_COMMIT
-- Pull request: TO_BE_FILLED_AFTER_CREATION
+- Initial full-dossier content commit: 5f509a9e00ac4d2d2eb00f87e1fb5281522d7417
+- Owner-review pull request: https://github.com/eduapexia-hub/apexia/pull/1
+- This follow-up updates the findings-count summary and records the PR. The current branch ref is the authoritative final dossier tip; a commit cannot embed its own SHA.
 - Merge status: NOT MERGED
