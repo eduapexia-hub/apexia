@@ -48,6 +48,7 @@ The remote GitHub API was used to inspect the repository, refs, commits, recursi
 - Compared main, M5 HEAD and the last tested SHA.
 - Retrieved a recursive tree for the audited commit (3,683 tree entries; not truncated).
 - Inspected relevant M5 docs, assignment CSV, readiness document, authority JSON, reader modules, test tree, fixtures, SQL paths and Edge Function path.
+- Inspected docs/f1/F1_VERIFICATION.md, conducts_only.csv, conducts_split.csv, publishes_only.csv, syllabus_completeness.csv and public/data/jobs/exams.json; counted 28 CONDUCTS, 240 PUBLISHES_ONLY, 37 named-no-URL flags and 35/35 null exam source_url fields.
 - Checked whether docs/audits and the proposed audit branch already existed before creating the audit branch.
 
 ### 4.2 Evidence inspection
