@@ -134,6 +134,24 @@
         "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
         "notes": "The captured page identifies W.B.L.L.R.O.A as the West Bengal Land & Land Reforms Officers' Association and presents a compendium of government orders, acts, service/land matters and publications, not a recruitment notice listing. The /notifications/ page is also a government-order/PDF archive. Public wp/v2 types returned 16 standard/plugin types (posts/pages/media plus site-builder/member items), with no recruitment-specific type. Do not create a recruitment reader from this evidence alone; keep profile and assignment open."
       }
+    },
+    {
+      "assignment_id": "M5-FA-038",
+      "expected_host_normalized": "wbcsc.org.in",
+      "expected_family": "custom",
+      "field_updates": {
+        "source_disposition": "SOURCE_CAPTURED_PARTIAL_PAGINATION",
+        "listing_url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+        "listing_url_status": "P4_ROUTE_CAPTURED_HTTP_200;15_ITEMS_ON_PAGE_1;DATAPAGER_NEXT_LAST_ENABLED",
+        "evidence_kind": "DIRECT_GET_CAPTURE_AND_SOURCE_SPECIFIC_PARTIAL_PARSE",
+        "evidence_path": "docs/m5/evidence/custom_host_captures/run-45569485098/wbcsc-org-in/route-01.html",
+        "capture_sha256": "8d2b0d9de0d6a0f24cc40b294053157e0386568b1febfc096d7d5121f7e36f26",
+        "evidence_date": "2026-11-25",
+        "pagination_observed": "ASP_NET_DATAPAGER_NEXT_LAST_ENABLED;FORM_POSTBACK_REQUIRED;PAGES_2_3_4_VISIBLE",
+        "item_layout_observed": "ASP.NET_LISTVIEW: LabelId serial + LabelName displayed date + HyperLink1 PDF title;15 rows on captured page",
+        "decision_status": "RECONSTRUCTED_PROFILE_OPEN",
+        "notes": "Robots.txt returned HTTP 404 (no robots rules supplied); route returned HTTP 200. Dedicated parser reads 15 page-1 rows. DataPager exposes enabled Next/Last and pages 2,3,4 via ASP.NET submit controls; GET-only reader does not submit postback. Reader state PARTIAL, pagination_complete false, Stage 1 card count 0. P4 family label custom-asp-jsp and original assignment crosswalk remain reconstructed; no verified profile or publication claim."
+      }
     }
   ]
 }

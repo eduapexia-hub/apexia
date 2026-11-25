@@ -1,0 +1,50 @@
+{
+  "schema_version": "m5-custom-host-dispositions/1",
+  "scope": "Evidence dispositions for captured custom HTML/ASP-JSP candidates. P4 family/authority mapping remains reconstructed until CF-M5-07 is resolved.",
+  "assignments": [
+    {
+      "assignment_id": "M5-FA-038",
+      "host": "wbcsc.org.in",
+      "p4_family_label": "custom-asp-jsp",
+      "family_adjudication": "OPEN_RECONSTRUCTED",
+      "source_disposition": "SOURCE_CAPTURED_PARTIAL_PAGINATION",
+      "profile_id": "WBCSC-NOTICEBOARD-ASPNET-LISTVIEW-2026-11-25",
+      "profile_state": "PARTIAL_PAGINATION",
+      "listing_url": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+      "http_status": 200,
+      "robots_http_status": 404,
+      "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES",
+      "capture_path": "docs/m5/evidence/custom_host_captures/run-45569485098/wbcsc-org-in/route-01.html",
+      "capture_sha256": "8d2b0d9de0d6a0f24cc40b294053157e0386568b1febfc096d7d5121f7e36f26",
+      "captured_at_utc": "2026-11-25T07:36:51.912183+00:00",
+      "parser": {
+        "schema": "m5-custom-wbcsc-listview/1",
+        "pages_read": 1,
+        "items_parsed": 15,
+        "row_errors": 0,
+        "state": "PARTIAL",
+        "pagination_observed": true,
+        "pagination_complete": false,
+        "pagination_method": "asp-net-datapager-form-postback",
+        "enabled_controls": [
+          "Next",
+          "Last"
+        ],
+        "visible_page_buttons": [
+          "2",
+          "3",
+          "4"
+        ],
+        "stop_reason": "ASP_NET_FORM_POSTBACK_REQUIRED",
+        "stage1_cards_emitted": 0
+      },
+      "limitations": [
+        "The source capture includes only page 1; pages 2, 3 and 4 are exposed through ASP.NET postback controls.",
+        "The capture workflow performs public GET only; it does not submit viewstate/event-validation form state.",
+        "Displayed dd/mm/yyyy is retained as source-page date, not mapped to application start/end dates.",
+        "No description is present in the ListView item markup; description remains null.",
+        "Family label and authority assignment remain reconstructed; this partial profile is not a VERIFIED_HTML_PROFILE."
+      ]
+    }
+  ]
+}

@@ -132,6 +132,7 @@ def apply_overlays(rows):
         "BLOCKED_ROBOTS_UNAVAILABLE",
         "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
         "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        "SOURCE_CAPTURED_PARTIAL_PAGINATION",
     }
     host_seen = set()
     host_allowed_fields = {
@@ -168,8 +169,24 @@ def apply_overlays(rows):
             sys.exit("unrecognised explicit host disposition for " + assignment_id)
         if updates.get("decision_status") != "RECONSTRUCTED_PROFILE_OPEN":
             sys.exit("host disposition must leave assignment reconstruction open: " + assignment_id)
-        if updates.get("listing_url") != "":
-            sys.exit("rejected or blocked P4 route must not remain an effective reader route: " + assignment_id)
+        disposition = updates.get("source_disposition")
+        route = updates.get("listing_url", "")
+        if disposition in {
+            "BLOCKED_ROBOTS_UNAVAILABLE", "P4_ROUTE_CONTENT_SCOPE_MISMATCH",
+            "DOCUMENT_ARCHIVE_NOT_RECRUITMENT_FEED",
+        }:
+            if route != "":
+                sys.exit("rejected or blocked P4 route must not remain an effective reader route: " + assignment_id)
+        elif disposition == "SOURCE_CAPTURED_PARTIAL_PAGINATION":
+            if not isinstance(route, str) or not route.startswith("https://"):
+                sys.exit("partial source capture must retain its HTTPS route: " + assignment_id)
+            route_host = (urlsplit(route).hostname or "").lower()
+            if route_host.startswith("www."):
+                route_host = route_host[4:]
+            if route_host != row["host_normalized"]:
+                sys.exit("partial capture route host mismatch: " + assignment_id)
+        else:
+            sys.exit("unsupported host disposition route semantics: " + assignment_id)
         if not isinstance(updates.get("evidence_path"), str) or not updates["evidence_path"]:
             sys.exit("host disposition evidence path missing: " + assignment_id)
         digest = updates.get("capture_sha256", "")
@@ -178,6 +195,11 @@ def apply_overlays(rows):
             sys.exit("host disposition SHA-256 malformed: " + assignment_id)
         if updates["source_disposition"] == "BLOCKED_ROBOTS_UNAVAILABLE" and digest:
             sys.exit("robots-unavailable disposition cannot claim a route body hash: " + assignment_id)
+        if updates["source_disposition"] == "SOURCE_CAPTURED_PARTIAL_PAGINATION" and not digest:
+            sys.exit("partial source capture must pin its raw body SHA-256: " + assignment_id)
+        if updates["source_disposition"] == "SOURCE_CAPTURED_PARTIAL_PAGINATION":
+            if "FORM_POSTBACK_REQUIRED" not in updates.get("pagination_observed", ""):
+                sys.exit("partial source pagination state is not explicit: " + assignment_id)
         for required in ("listing_url_status", "evidence_kind", "evidence_date",
                          "pagination_observed", "item_layout_observed", "notes"):
             if not isinstance(updates.get(required), str) or not updates[required]:

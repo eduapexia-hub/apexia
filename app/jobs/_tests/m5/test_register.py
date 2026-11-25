@@ -86,6 +86,13 @@ class Register(unittest.TestCase):
             self.assertEqual(row["source_disposition"], state)
             self.assertEqual(row["listing_url"], "")
 
+        wbcsc = self.by_id["M5-FA-038"]
+        self.assertEqual(wbcsc["profile_id"], "UNRESOLVED")
+        self.assertEqual(wbcsc["source_disposition"], "SOURCE_CAPTURED_PARTIAL_PAGINATION")
+        self.assertEqual(wbcsc["listing_url"], "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx")
+        self.assertEqual(wbcsc["decision_status"], "RECONSTRUCTED_PROFILE_OPEN")
+        self.assertIn("FORM_POSTBACK_REQUIRED", wbcsc["pagination_observed"])
+
     def test_verified_profile_route_and_capture_match_register(self):
         for assignment_id, host in EXPECTED_VERIFIED.items():
             row = self.by_id[assignment_id]
