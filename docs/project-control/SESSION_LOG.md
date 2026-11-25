@@ -99,3 +99,6 @@
 
 
 **Post-report project-control sync — 2026-11-26:** After the automated capture commits `31b756d`, `2f77228` and `c9ae801`, the session report and control centre were synchronized in commits `557b8d70c61d059d982088e760301522544a7309` and follow-up current-head bookkeeping. Verify live `jobs/m5-primary-recovery` before further work; at the start of this final sync the branch HEAD was `557b8d70c61d059d982088e760301522544a7309`. Cloudflare on `c9ae801` was still IN_PROGRESS; a further documentation sync may trigger a new check on the resulting head.
+
+
+**Final branch bookkeeping note — 2026-11-26:** The latest verified branch HEAD before this final control-record sync was `87921da8882603c0b4670a8bb69719b48ed970a3`; that commit retained the restored full project tree and the session-07 records. This sync updates only the four project-control records to point at that verified predecessor. The live development branch ref must be checked at the beginning of the next session; do not infer its final SHA from this note.

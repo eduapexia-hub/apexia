@@ -13,7 +13,7 @@
 | Default branch | `main` |
 | Current development branch | `jobs/m5-primary-recovery` |
 | Last automated M5 evidence-capture HEAD | `c9ae801533360a35e7af7c514c67ab5137b71501` |
-| Latest verified development HEAD after this session's project-control sync | `557b8d70c61d059d982088e760301522544a7309` |
+| Last verified development HEAD before final bookkeeping sync | `557b8d70c61d059d982088e760301522544a7309` |
 | Development HEAD at post-merge verification (before this documentation sync) | `a783d659443953086eeda0f5bfd82b35f5542788` |
 | Development HEAD at J-SOURCE-001 review start | `ca71f78c3b49da2f2d092758afaf9aa3812ad66b` |
 | PR #2 merge commit | `a783d659443953086eeda0f5bfd82b35f5542788` |
