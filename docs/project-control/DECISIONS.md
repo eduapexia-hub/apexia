@@ -130,3 +130,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Supersession:** D-PC-013 remains historical evidence of the second review but is superseded for the current J-SOURCE-001 outcome by this decision.
 - **Separate technical follow-up:** Cloudflare Workers and Pages bot reported Build failed (PR comment #7168400663); track under PC-B-008. The merge was not force-merged and no check was bypassed.
 - **Status:** ACTIVE — task complete; broader source discovery and all M5 gates remain open.
+
+
+## D-PC-015 — Cloudflare failure traced to deleted repository tree; restore intact project tree
+
+- **Date:** 2026-11-26
+- **Authority:** Owner-provided Cloudflare log and independent GitHub commit/tree comparison.
+- **Evidence:** Log shows clone/checkout of `84c842b`, then `npm run build` and ENOENT for root `/opt/buildhome/repo/package.json`. Parent `0239c14c` had 3,703 entries; senior documentation commit `7ba45ffb` had 11 entries and removed the application/build files.
+- **Decision:** Restore the intact tree from `0239c14c` plus current project-control/evidence overlays. Do not alter Cloudflare root settings, add a dummy manifest or weaken the build command.
+- **Recovery:** `858688166dc12d9c9418cc809422f5a920951f14`; root package and app tree restored. Cloudflare Pages check PASSED on this commit. Python-reader and three capture checks also passed.
+- **Subsequent capture automation:** `31b756d` (Bidhannagar capture), `2f77228` (four custom-host captures), and `c9ae801` (WordPress host captures) are subsequent evidence-only commits. Latest head check remains in progress.
+- **Status:** ACTIVE — ENOENT repaired; close PC-B-008 after latest head Cloudflare check succeeds.

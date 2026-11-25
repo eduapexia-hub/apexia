@@ -85,3 +85,14 @@
 
 
 **Final read-back correction addendum — 2026-11-26:** The first control-centre synchronization commit `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c` was built from a pre-overlay tree and unintentionally reverted the three J-SOURCE-001 task files. Senior caught this during final verification and restored the exact reviewed senior-overlay blobs in corrective commit `38a94c3c42389472e7326114a83caf5cae0df329` (parent `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c`), while retaining all project-control and archive changes. This follow-up is explicitly documented in the session report. No history was rewritten or force-pushed.
+
+
+## 2026-11-26 — Cloudflare root cause confirmed, tree restored and recovery build passed
+
+- **Owner upload:** `apexiawb.3bd99592-bf61-4bb3-a0ad-c6238d867ba9.log.txt`. Cloudflare clone of `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0` succeeded; root `npm run build` failed only because `/opt/buildhome/repo/package.json` was absent (ENOENT). No application compile was reached.
+- **Cause:** commit `7ba45ffb681274c33c03ea5b232cf0dc980c4703`, parent `0239c14c597f840345b99c860277a2b4395ecb97`, truncated the project tree from 3,703 tracked entries to 11 docs/project-control entries. It removed package.json and app/, components/, public/, scripts/, supabase/ and wrangler.toml. This predates PR #3; PR #3 did not delete source files.
+- **Repair:** recovery commit `858688166dc12d9c9418cc809422f5a920951f14` restored the intact parent tree and overlaid the latest project-control/evidence docs. Final tree: 3,708 entries, 209 app files, 40 component files; package.json, package-lock.json, next.config.ts and wrangler.toml are restored. Comparison from `0239c14c` to recovery shows only project-control/evidence paths changed.
+- **Recovery check results:** Cloudflare Pages PASS at 2026-11-25 20:05:57Z. `python-readers` PASS. Three capture checks PASS.
+- **Automated evidence commits triggered after recovery:** `31b756d697f177649cda2f92e04b21a0a748569d` (Bidhannagar Municipal Corporation source capture, run 45691273613); `2f77228c4f647cf16b56bfe9b9afc61a2b02763c` (four custom-host listing sources, run 45691273691); `c9ae801533360a35e7af7c514c67ab5137b71501` (WordPress host source captures, run 45691273663). They add evidence files and are not application source changes.
+- **Current verification:** branch head `c9ae801533360a35e7af7c514c67ab5137b71501`; Cloudflare check on that latest head is IN_PROGRESS. Do not close PC-B-008 until it completes.
+- **Supabase connection:** not needed for the build diagnosis. The repository's WP-M5.6 / CF-M5-15 records require a read-only deployed schema/migration inventory before Stage 1/Stage 2 persistence design. Supabase integration is available but not yet connected in ChatGPT. Owner should connect it before WP-M5.6; use least-privilege/read-only access if available. No DDL, migration, data write or policy change is authorised without separate approval.
