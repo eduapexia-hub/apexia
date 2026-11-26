@@ -207,3 +207,15 @@
 - **Changes:** created B1 Batch 02 report and B2 Conflict 001 report; updated B0 audit addendum, B1/B2 work register rows, blockers, decisions (D-PC-023), evidence index, roadmap, current state and session log. No canonical data, app code, readers, database or migrations changed.
 - **Tests:** no application tests run; evidence/documentation sprint only.
 - **Next:** continue B1 source-universe discovery; maintain the six under-department institutions as a separate population; keep M5-FA-023 unresolved until B0/B2 row-level adjudication.
+
+
+## 2026-11-26 — Senior Session 16: B0 recovery handoff access check
+
+- **Starting development HEAD:** `ebd789039da8d156bdf23fa5004d9aef6dc35b05`.
+- **Owner-reported new handoff:** `/var/tmp/apexia_scratch/junior-J-SOURCE-003/docs/project-control/evidence/research-recovery-20261124/` and `research-recovery-20261124.zip`, described as containing a 214-row historical recovery, separate 54-row audit, AB0/BB0 review, original ZIPs, 25 candidate additions and syllabus research.
+- **Access result:** exact folder/ZIP/prompt absent from this session's runtime, mounted `/var/tmp` and `/mnt/data`, conversation Files and accessible Library. No copy was found at the corresponding path in the current GitHub development tree.
+- **Older archive distinguished:** Library `APEXIA_M5_RECONCILIATION_PACKAGE.zip` was inspected. It contains a 37,614-byte Git bundle with only the `jobs/m5-readers` ref at `1c7276b78b12c27570519dab64507440c9820939`, on top of M4 base `39f0929...`. GitHub confirms the head commit changes only `M5_DECISIONS.md`, `M5_PROGRESS.md` and `M6_FREE_TIER_FEASIBILITY.md`; exact historical 214-row and crosswalk file fetches at that ref return NOT_FOUND. It is not the new B0 package.
+- **Decision:** B0 remains BLOCKED pending the actual new package and senior verification. This is an access limitation, not rejection of the reported recovery. The 214 rows, 54 audit, AB0/BB0, 25 additions and syllabus files must remain separate evidence sets. Three missing CAG files stay missing; no substitutes were created.
+- **Repository changes:** added Session 16 report; updated CURRENT_STATE, WORK_REGISTER B0 row and BLOCKERS note. No canonical data, assignments, family, aliases, source URLs, roles, exam/syllabus data, application code, reader/parser, database or deployment changes.
+- **M5:** B1 remains IN_PROGRESS; B2 OPEN; B0 BLOCKED; remaining B3–B8 statuses unchanged; B9 remains gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** owner attaches `research-recovery-20261124.zip` and prompt if separate. Senior first verifies exact archive SHA and inventory, then conducts row-level provenance and conflict review.
