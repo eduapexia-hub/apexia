@@ -116,7 +116,7 @@ Created the senior review branch directly from the live development baseline and
 - `docs/project-control/evidence/B1-SOURCE-UNIVERSE-ADDITIONS/JUDICIARY-WBKVIB-2026-11-24.md`
 - `docs/project-control/evidence/B5-SYLLABUS-SOURCE-STARTER/2026-11-24-public-source-starter.md`
 
-Next project-control actions in this same review branch: update B0/B1/B2/B5 work-register statuses and blockers, decisions, acceptance-gate notes, evidence index, current state and session archive.
+Project-control updates were completed in this review branch: B0/B1/B2/B5 work register; residual CF-M5-07 blockers; D-PC-024 and AD-M5-16 decisions; acceptance-gate addendum (G-02 remains FAIL); current state; evidence index; roadmap; session log and archive index. The M5 carry-forward register now supersedes the old missing-artifact note while preserving the detailed family gap.
 
 ## 11. Tests / deployment / data changes
 
@@ -137,3 +137,11 @@ Next project-control actions in this same review branch: update B0/B1/B2/B5 work
 6. B9/B10 remain final integration and explicit owner acceptance gates; M6 is not opened.
 
 **Handover:** Historical B0 artifact recovery is complete with qualifications. The detailed identity/family/route crosswalk is not complete. B1 can move forward independently, but do not close G-02 or edit canonical data until B2/B6 row-level adjudication is complete.
+
+
+## Session 18 follow-through — evidence preservation and final bookkeeping
+
+- The exact junior recovery tree was copied into this senior review branch as an immutable evidence snapshot. Source commit: `9405dd946a91817b1274475d127448eba754c621`; exact prefix copied: `docs/project-control/evidence/research-recovery-20261124/`; 120 blob files, 9,684,508 bytes, zero path collisions. The copy reused the exact Git blob SHAs and did not edit or reserialize the files. Senior-copy commit: `4496c392d0761d2b3c952672cc9dbb9ad40ce483`.
+- The senior evidence/controls were added on `senior/m5-b0-recovered-baseline-review`, based on `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`. This branch remains separate and has not been merged or deployed.
+- Additional control updates: `docs/m5/M5_CARRY_FORWARD.md` appends the 2026-11-27 CF-M5-07 recovery finding while preserving the 13+2 dispute register; `docs/m5/M5_DECISIONS.md` appends AD-M5-16. B0 historic source-recovery is completed with qualifications, while B2 and B6 remain open/partial.
+- The evidence snapshot was preserved separately from its review overlay; original junior commit history was not cherry-picked, and no original package files were overwritten.
