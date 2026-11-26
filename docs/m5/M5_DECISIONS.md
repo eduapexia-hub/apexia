@@ -33,3 +33,14 @@ AD-M5-14 — Do not infer the M5 Stage 1 persistence table from legacy Supabase 
 
 
 AD-M5-15 — Do not publish from a paginated ASP.NET first page. WBCSC's captured NoticeBoard uses a ListView whose item fields are paired by stable ASP.NET control-ID suffix. The same page exposes enabled DataPager Next/Last submit controls and page numbers 2–4. The M5 capture path uses public GET only and will not submit ViewState/event-validation forms. The reader may parse the captured first page for source analysis, but it must report PARTIAL and emit zero Stage 1 cards until every page is deterministically and safely captured. Reason: a first-page subset is not the complete listing and must not be mistaken for a complete recruitment feed. Reversal: a reviewed, policy-approved pagination method with fixtures for all pages, terminal-state verification and deduplication tests.
+
+
+AD-M5-16 — Accept recovered historical 214-row parser baseline; keep detailed M5 family reconciliation open.
+
+The recovered historical `apexia_synthesis/data/authorities.json` contains 214 unique hosts/slugs and exactly matches the current 214 `origin=corpus` rows on host, slug, name, historical `entry` vs current `source_url`, and lifecycle status. Its historical parser values are custom=101, nic=91, s3waas=22. Fourteen core extracted files independently match the recovery source manifest's SHA-256 values. The original 443 MB archive itself was not included, so its whole-file hash/CRC remain manifest-reported; senior did not replay the generator.
+
+**Decision:** accept the historical register as recovered source evidence and mark the B0 historical-source-recovery work item COMPLETED WITH QUALIFICATIONS. Preserve the 214 JSON and its lineage unchanged under the project-control evidence tree. Do not copy the historical parser field into the current 268-row canonical file.
+
+This decision does not replace AD-M5-05, AD-M5-12 or the detailed CF-M5-07 requirements. Historical parser metadata, observed P4 page family and operational reader disposition are different fields. Keep 13 family + 2 listing adjudications open, record 19 literal old-parser/M5-family differences separately, keep seven historical/current public-label differences open, and leave M5-FA-023 for B2 adjudication. The 62-row P4-derived register remains reconstructed, and the remaining 152 historical rows receive no inferred modern family.
+
+No canonical data, parser, reader, app, DB, migration or deployment change is authorised by this decision. B2 remains OPEN, B6 PARTIAL, G-02 FAIL, M5 NOT ACCEPTED and M6 CLOSED.
