@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-26 (Senior Session 11)
+
+- **J-SOURCE-003 READY:** IGOD West Bengal Statutory / Autonomous Bodies category, https://igod.gov.in/sg/WB/E051/organizations. The evidence index surfaced 18 results as a discovery lead; the junior must reproduce the live denominator.
+- **Working branch:** `work/junior-m5-J-SOURCE-003`, created from and verified at exact starting SHA `6278e65f4ea61181cd89db4b814994b060aa8af4` on `jobs/m5-primary-recovery`.
+- **Task packet:** recorded in `docs/project-control/JUNIOR_TASKS.md`; work register status READY. Scope is only the E051 category, with comparison against the 268-row corpus and accepted J-SOURCE-001/J-SOURCE-002 evidence. No canonical changes or re-audit of prior batches.
+- **M5 blockers unchanged:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 remains OPEN / NOT ACCEPTED; M6 remains CLOSED.
+- **B0 owner decision:** no owner-approved replacement-crosswalk method is recorded. The original 214-authority artefact/sanitized Git bundle or explicit owner approval for a replacement plan is still required.
+- **Next owner action:** provide the J-SOURCE-003 execution prompt to the junior console. Junior status may reach SUBMITTED only; senior retains acceptance authority.
+
 ## Latest verified update — 2026-11-26 (Senior Session 10)
 
 - **Verified development merge checkpoint:** `jobs/m5-primary-recovery` received J-SOURCE-002 PR #4 at merge commit `ddfc33119c7bf4c5dc5d22316a4944a926067172`; PR head was `ff782d6e5697e03a50f07d6ae75e19c516b416ee`, based on `59eb99052120d5fd9cf8aacbb11376bb45b88cb2`.
