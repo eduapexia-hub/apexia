@@ -142,6 +142,14 @@ Project-control updates were completed in this review branch: B0/B1/B2/B5 work r
 ## Session 18 follow-through — evidence preservation and final bookkeeping
 
 - The exact junior recovery tree was copied into this senior review branch as an immutable evidence snapshot. Source commit: `9405dd946a91817b1274475d127448eba754c621`; exact prefix copied: `docs/project-control/evidence/research-recovery-20261124/`; 120 blob files, 9,684,508 bytes, zero path collisions. The copy reused the exact Git blob SHAs and did not edit or reserialize the files. Senior-copy commit: `4496c392d0761d2b3c952672cc9dbb9ad40ce483`.
-- The senior evidence/controls were added on `senior/m5-b0-recovered-baseline-review`, based on `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`. This branch remains separate and has not been merged or deployed.
+- The senior evidence/controls were authored on `senior/m5-b0-recovered-baseline-review`, based on `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`, then merged into the development branch via PR #6 at `d566cc0e131516f15b9daa64260b0355e2167b5a`. PR #7 separately copied the original outer handoff ZIP into development and merged at `e353c70107c4ac6c09a49a9698e434b992dad515`. Neither PR targets `main` or deploys.
 - Additional control updates: `docs/m5/M5_CARRY_FORWARD.md` appends the 2026-11-27 CF-M5-07 recovery finding while preserving the 13+2 dispute register; `docs/m5/M5_DECISIONS.md` appends AD-M5-16. B0 historic source-recovery is completed with qualifications, while B2 and B6 remain open/partial.
 - The evidence snapshot was preserved separately from its review overlay; original junior commit history was not cherry-picked, and no original package files were overwritten.
+
+
+## Post-merge verification — 2026-11-27
+
+- PR #6 merged into `jobs/m5-primary-recovery` at `d566cc0e131516f15b9daa64260b0355e2167b5a`.
+- Post-merge tree audit identified that the 120-file unpacked handoff folder had been copied but the separately stored outer ZIP at `docs/project-control/evidence/research-recovery-20261124.zip` had not yet been copied (it is a sibling of the folder). The exact original blob was preserved in PR #7; blob SHA `ece4e3319d260a6042824e47d23b0df22887d893`, size 5,585,596 bytes. PR #7 merged at `e353c70107c4ac6c09a49a9698e434b992dad515`.
+- Final recursive development-tree check: outer ZIP present; all 120 files under the unpacked handoff folder present (9,684,508 bytes); senior review present; tree not truncated.
+- No workflow runs or combined CI status entries were returned for merge commit `e353c701...`; no Cloudflare build/preview/production or test pass is claimed. No app/runtime/canonical data change.
