@@ -195,3 +195,15 @@
 - **Population boundary:** 11 private, one deemed and six under-department universities remain separate. Next B1 batch is the six under-department universities.
 - **Tests/changes:** no application tests; no canonical data or code changes; evidence and project-control documentation only.
 - **M5:** B0 BLOCKED; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED.
+
+
+## 2026-11-26 — Senior Session 15: B1 departmental universities and B2 identity conflict
+
+- **Starting development HEAD:** `80f72b1696f0e15dc5be214ce3255e75bb8814e5` on `jobs/m5-primary-recovery`.
+- **WBSCHE source:** official directory lists six universities under departmental purview: BCKV, WBUAFS, WBNUJS, UBKV, WBUHS and Aliah University. None has a matching record in the current 268-row authority JSON.
+- **First-party routes:** BCKV recruitment index (403 but official-domain indexed notices); WBUAFS employment routes on `wbuafscl.ac.in` and `wbuafs.ac.in`; NUJS Careers index (direct timeout); UBKV Recruitment page (direct); WBUHS current `.ac.in` notices (WBSCHE `.org` under construction); Aliah Recruitment page (direct). Details and current/cancelled/third-party distinctions are in B1 Batch 02 report.
+- **B2 conflict:** `M5-FA-023` labels `msduniv.ac.in` as MAKAUT. An official PDF on that host identifies Murshidabad University; MAKAUT's first-party site is `makautwb.ac.in`. The 268 corpus has separate `makaut` and `murshidabad-university` records with no hosts/URLs, plus the MAKAUT-labelled `msduniv-ac-in` row. The 62-row assignment slug match is syntactic only. See `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
+- **B0 correction:** appended a post-audit correction to `RECOVERY_AUDIT.md` to clarify that M5-FA-023 invalidates interpreting all 62 slug matches as verified identity matches.
+- **Changes:** created B1 Batch 02 report and B2 Conflict 001 report; updated B0 audit addendum, B1/B2 work register rows, blockers, decisions (D-PC-023), evidence index, roadmap, current state and session log. No canonical data, app code, readers, database or migrations changed.
+- **Tests:** no application tests run; evidence/documentation sprint only.
+- **Next:** continue B1 source-universe discovery; maintain the six under-department institutions as a separate population; keep M5-FA-023 unresolved until B0/B2 row-level adjudication.
