@@ -109,3 +109,8 @@ No application code, canonical data, shared contract, database, migration, reade
 - [ ] Review the date/time discrepancy and decide whether a refreshed capture is required.
 - [ ] Re-run the CSV/manifest/hash validator and verify only allowlisted files changed.
 - [ ] Record senior disposition separately; no acceptance is claimed here.
+
+
+## Senior review disposition — 2026-11-26
+
+**Status: ACCEPTED_WITH_QUALIFICATIONS.** PR #5 was merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. The original CSV, capture manifest and junior report remain an immutable submission snapshot. Senior identity adjudication, independent structural/hash validation, additional first-party route findings and unresolved limitations are recorded in [`SENIOR_REVIEW.md`](SENIOR_REVIEW.md). This acceptance is limited to the 18 direct IGOD E051 entries and does not close B1 or M5.
