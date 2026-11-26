@@ -19,8 +19,8 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | ID | Workstream | Required outcome | Status |
 |---|---|---|---|
 | R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
-| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | NOT STARTED — DISCOVERY LEADS ONLY |
-| R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover missing 214 crosswalk or obtain owner-approved replacement | BLOCKED / PARTIAL |
+| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | IN PROGRESS — J-SOURCE-001 accepted for 53 departments only; J-SOURCE-002 is the next bounded Boards/Undertakings task; full universe remains incomplete |
+| R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover missing 214 crosswalk or obtain owner-approved replacement | BLOCKED / PARTIAL — B0 awaits original artefact or explicit owner approval for a replacement method |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |
 | R4 | Competitive-examination inventory | One record per distinct exam/recruitment route, post, cycle and stage as appropriate, with official source references | PARTIAL — 35 EXISTING RECORDS, NOT OFFICIALLY SOURCED |
 | R5 | Official syllabus handoff | Preserve official scheme/syllabus documents and map stage → paper → subject → topic/subtopic for the separate syllabus engine | NOT STARTED — EXISTING SUBJECT TEXT UNVERIFIED |
@@ -136,3 +136,29 @@ The existing yellow/gold and warm-cream token system is owner-locked. Keep it. T
 ## Priority rule
 
 Prefer work that removes a high-severity uncertainty or unlocks several dependent workstreams. Never prioritise row volume over source quality. When a source cannot be verified, record a truthful state and the smallest next action.
+
+## 2026-11-26 — Session 08 status and legacy carry-forward map
+
+### Current dependency checkpoint
+- B0 is BLOCKED because the original 214-authority parser/family crosswalk could not be recovered from accessible repository histories or Library sources. Do not use the 62-row P4 reconstruction as a replacement without explicit owner approval.
+- B1 continues in bounded, non-overlapping official-directory batches. J-SOURCE-001 is accepted only for the 53 department entries. J-SOURCE-002 is ready for the IGOD Boards/Undertakings category.
+- B2 cannot be adjudicated globally until the 268/145/62 populations are reconciled with provenance; portions of B1 discovery can proceed independently.
+- B4 remains PARTIAL; B5 OPEN; B6 PARTIAL despite additional captures; B7 OPEN; B8 BLOCKED. B9 and B10 are terminal gates, not substitutes for upstream prerequisites.
+- Current-head Cloudflare Pages preview verification is PASS on 8943cfb4. This does not pass the M5 regression gate and is not production deployment evidence.
+
+### Legacy 23-Nov A–P directive — carry-forward mapping
+The older M5 final execution directive is not silently dropped. These additional obligations must be mapped to current work and evidenced before their corresponding workstream can be claimed complete:
+
+| Legacy requirement group | Current workstream | Session 08 status |
+|---|---|---|
+| 62-assignment reconciliation, 13 family and 2 listing adjudications | R2 / B0–B2 | OPEN / BLOCKED; original provenance missing |
+| All 62 host outcomes, reader evidence and pagination across WordPress/custom/S3WaaS/NIC | R6 / B6 | PARTIAL; new captures are evidence only |
+| Archive snapshot/live-route reconciliation (historical 89/93/96 counts), third-method treatment of live-failed hosts and freshness | R6 / B6 | NOT RECONCILED in this session |
+| Historical 127 titleless and 1,180 unclassified populations; classification error analysis | R7 / B7 | NOT REVERIFIED; frozen representative sample and denominator required |
+| Stage 1/Stage 2 totals, duplicate/idempotency and publication-state checks | R8 / R9 | BLOCKED pending contract and persistence design |
+| Quota/cadence feasibility and resource arithmetic | R9 | NOT REVERIFIED; determine whether retained as M5 design evidence or superseded by approved scope |
+| Break-it matrix, M4 .mjs regressions and T12 decision/evidence | R9 | NOT RUN/REVIEWED against current candidate in this session |
+| Branch-preview and user-visible smoke checks | R9 | Preview check PASS on 8943cfb4; smoke checks NOT RUN |
+| Separate M6 proposal/branch after accepted M5 | R11 / B11 | DEFERRED; M6 remains closed |
+
+This is a continuity map, not a new acceptance standard. Keep each legacy item open until evidence is reviewed or the owner explicitly accepts a scope exception. Do not expand or reduce scope unilaterally.

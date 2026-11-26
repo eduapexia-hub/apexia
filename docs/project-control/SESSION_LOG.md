@@ -102,3 +102,17 @@
 
 
 **Final branch bookkeeping note — 2026-11-26:** The latest verified branch HEAD before this final control-record sync was `87921da8882603c0b4670a8bb69719b48ed970a3`; that commit retained the restored full project tree and the session-07 records. This sync updates only the four project-control records to point at that verified predecessor. The live development branch ref must be checked at the beginning of the next session; do not infer its final SHA from this note.
+
+## 2026-11-26 — Senior Session 08: live state, audit and crosswalk recovery
+- **Starting repository state:** jobs/m5-primary-recovery at 8943cfb4f375066f7242d681bbcf06dee228958b; main/M4 reference 39f0929b5b389dfee6036e9c20e69b67d5449327; audit branch 55924701ece555411c59841dba9770cd59bc0558; PR #1 OPEN / UNMERGED.
+- **Project records recovered:** README, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, JUNIOR_TASKS, BLOCKERS, DECISIONS, EVIDENCE_INDEX, ACCEPTANCE_GATES, SESSION_LOG and session-reports README plus sessions 06 and 07.
+- **Audit review:** independent dossier reports and both registers reviewed. Coverage register has 62 rows; findings register has 23 findings, all OPEN at audit snapshot. Distinct populations remain 268 identities / 145 P4 hosts / 62 reconstructed assignments.
+- **B9/B10/B11:** these are final integration, owner-acceptance and M6 authorization entries; B0–B8 are nine unfinished upstream work packages. B9 depends on B3–B8 and cannot substitute for them.
+- **B0:** original 214 parser/family crosswalk not recovered. Relevant remote trees, pre-truncation tree, main/M4 and selected branches inspected; historical workspace archive unavailable in this runtime and no original JSON/Git bundle surfaced in Library. B0 remains BLOCKED; no replacement inferred.
+- **Cloudflare:** latest-head Pages check on 8943cfb4 passed and has commit/branch preview URLs. PC-B-008 closed for branch-preview verification only; production not verified.
+- **New captures:** commits 31b756d, 2f77228 and c9ae801 and their manifests/selected HTML inspected. Evidence only: WBMSC page candidate improved; WBCSC pagination still partial; Siliguri/Anagraha remain robots-blocked; SHG capture is historical; BMC P4 route remains civic content; WordPress captures provide route/REST evidence but not end-to-end proof.
+- **Junior:** J-SOURCE-001 remains accepted only for 53 department entries. J-SOURCE-002 is the next independent source-discovery slice: IGOD Boards/Undertakings plus WB Government Corporations/Boards cross-check and 268-row comparison.
+- **Legacy directive:** began A–P carry-forward mapping to R2/R6/R7/R8/R9. No legacy requirement silently dropped; scope exceptions require owner approval.
+- **Testing:** no app code changed; no M5 suite run on 8943cfb4; historical 211-test result remains on 5a63b1ec only.
+- **Supabase:** no connection needed in this session; notify owner before B8 read-only deployed catalog/migration inspection.
+- **Next:** junior executes J-SOURCE-002 within allowlist; senior continues B0 artifact recovery and independently reviews source evidence; B9 remains gated by B3–B8.

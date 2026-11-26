@@ -29,3 +29,7 @@
 6. A junior's submission cannot pass a gate without independent senior review.
 7. M5 acceptance requires a separate explicit owner decision, recorded durably.
 8. M6 cannot start until M5 is accepted and the owner separately authorises it.
+
+## Legacy M5 directive reconciliation
+
+The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups (62-assignment terminal outcomes, archive/live-failure reconciliation, historical titleless/unclassified audits, Stage 1/2 counts, quota/cadence feasibility, break-it matrix, M4 .mjs regressions, T12 evidence and preview smoke tests). These are being mapped to G-02 through G-11 / R2, R6, R7, R8 and R9 in MASTER_ROADMAP.md. They are not silently treated as dropped; nor do they create a unilateral scope change. Any deferral or exception requires explicit owner approval. A branch-preview build pass alone does not pass G-10 or G-11.

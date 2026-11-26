@@ -174,3 +174,76 @@ Keep the existing three-path allowlist. Do not change canonical authority/exam/s
 
 
 **Senior review (third independent review, 2026-11-26) — ACCEPTED WITH QUALIFICATIONS:** Reviewed submitted head `a64cb23860363abd62a551e3d98867dd57876695` against `jobs/m5-primary-recovery@7ba45ffb681274c33c03ea5b232cf0dc980c4703`. Confirmed exactly three changed paths, 53 CSV rows × 18 columns, no duplicate rows, complete required field population except the two intentionally unlinked department URLs and four intentionally empty NO_MATCH slugs, valid HTTPS routes, no whitespace defects, no ellipses in evidence excerpts, and reproduced match/role/evidence counts. The 49-row WB A↔B table and its 36/9/3/1 arithmetic are present; Food Processing is correctly shown in both WB indexes, absent from IGOD, and already present in the 268-row corpus. The eight route rows are recorded with issuer distinctions and historical limits. Senior-side corrections were applied to CID temporal wording and S&T&BT issuer attribution; see revision-3 README §0 and the CSV notes. Residual limits remain explicit: four NO_MATCH candidates are not approved for canonical addition; two IGOD entries have no hyperlink; ten rows remain BLOCKED, three UNVERIFIED, Minorities Affairs remains time-bounded, Finance CDX evidence needs refresh, and the raw 60-capture local bundle is not included in the PR. This acceptance is for the bounded discovery register only, not the full source universe or M5. GitHub's Cloudflare Workers and Pages app reported a failed build for PR #3 (bot comment #7168400663); the senior did not bypass or suppress the check. PR #3 was merged normally at `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`; the unresolved build failure is tracked separately under PC-B-008.
+
+## Task packet — J-SOURCE-002
+
+### Identity and control
+- **Task ID:** J-SOURCE-002
+- **Title:** West Bengal IGOD Boards / Undertakings — official identity and recruitment-route discovery
+- **Assigned junior:** Owner-selected junior session; identity to be recorded when started
+- **Senior owner/reviewer:** Apexia Senior Project Controller
+- **Priority:** P0 — continues B1 discovery beyond the accepted 53-department slice
+- **Status:** READY — 2026-11-26
+- **Working branch:** work/junior-m5-J-SOURCE-002
+- **Exact starting SHA:** 8943cfb4f375066f7242d681bbcf06dee228958b (branch created from this SHA)
+- **Dependencies:** PC-001 complete; independent of B0 recovery. Do not attempt B2 canonical adjudication.
+- **Background:** J-SOURCE-001 was accepted only for its bounded 53-department register. IGOD's separate Boards / Undertakings directory surfaced 21 results in the senior's 2026-11-26 preflight. This task is evidence discovery only, not full source-universe acceptance.
+
+### Objective and scope
+Reopen the IGOD West Bengal Boards / Undertakings category, reproduce the live entry count and capture every directory entry and its exact linked official-site destination. Compare against the Corporations/Boards section of the WB Government directories page and the 268-row authority identity corpus. For each entry record identity match, route and recruitment role only where first-party evidence supports it. If the live count differs from 21, capture the complete live set and explain the delta. Do not force 21 entries to equal 21 unique authorities.
+
+### Starting sources
+1. IGOD — West Bengal Boards / Undertakings: https://igod.gov.in/sg/WB/E011/organizations
+2. WB Government — Government Directories (Corporations/Boards section): https://wb.gov.in/government-directories.aspx
+3. Existing corpus: public/data/jobs/authorities.json and authorities.csv at the task base SHA.
+4. J-SOURCE-001 accepted department register: docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv and README (use for overlap checks only).
+5. Current project-control source-of-truth and role definitions.
+
+### Repository / branch rules
+- Repository: eduapexia-hub/apexia
+- Base branch: jobs/m5-primary-recovery
+- Working branch: work/junior-m5-J-SOURCE-002 (already created from exact SHA 8943cfb4f375066f7242d681bbcf06dee228958b)
+- Before editing, verify the task branch still points to that SHA. Read the latest task packet from the development branch. If either differs, stop and ask the senior for a refreshed base. Do not merge, force-push, rewrite history or deploy.
+
+### Permitted output paths only
+1. docs/project-control/evidence/J-SOURCE-002/BOARD_UNDERTAKING_DISCOVERY.csv
+2. docs/project-control/evidence/J-SOURCE-002/README.md
+3. docs/project-control/evidence/J-SOURCE-002/captures/** (material public HTML/JSON captures and one manifest containing URLs, status, capture time/method and SHA-256)
+4. One dated junior report: docs/project-control/session-reports/SESSION-YYYY-MM-DD-NN-junior-J-SOURCE-002.md
+
+Do not edit JUNIOR_TASKS.md, WORK_REGISTER.csv, session-reports/README.md or other project-control files on the task branch; the senior updates the authoritative queue and archive index during review. The junior must still report SUBMITTED with the required submission details.
+
+### Protected / prohibited areas
+Do not edit canonical authority/exam/relations data, generated public pages, docs/m5/**, docs/f1/**, docs/audits/**, reader/parser code, shared contracts, build configuration, styles, database files/migrations, another task's output, or any project-control record outside the allowlist. Do not edit J-SOURCE-001. Do not add/rename/delete canonical authorities, assign source families, certify readers, infer conducting roles, change the 28/240 split, or claim source-universe completeness. No secrets, credentials, login, forms, CAPTCHA bypass, proxies, TLS bypass, aggressive retries, or off-origin redirect bypass.
+
+### Required research method
+1. Record check/capture date and time in Asia/Kolkata. Reopen the IGOD page and reproduce the live count; capture all current directory labels and link destinations.
+2. Inspect only the Corporations/Boards section of the WB Government directory; list exact overlaps, distinct entries and unresolved matches. Do not expand to unrelated categories.
+3. Follow each IGOD-provided official link. Record original URL, redirect chain, final URL and host. Preserve www/non-www and alternate domains.
+4. Match against the 268-row corpus only by exact name, explicit alias or evidenced host. Use exact slug only where supported; otherwise POSSIBLE, AMBIGUOUS or NO_MATCH.
+5. Inspect a shallow set of first-party Careers/Recruitment/Jobs/Vacancies/Employment/Notice/Advertisement pages. Preserve route URLs and exact page excerpts. Search snippets or secondary sources may discover a route but cannot prove identity or recruitment role.
+6. Distinguish CONDUCTS_COMPETITIVE_EXAM, DIRECT_RECRUITMENT, PUBLISHES_RECRUITMENT_NOTICE, APPLICATION_HOST_ONLY, NO_EVIDENCE_IN_REVIEWED_PATHS and ROLE_UNVERIFIED. Do not infer absence from a limited review.
+7. Record inaccessible pages, robots blocks, timeouts, stale links, vendor redirects, aliases and uncertainty. Capture raw material pages and SHA-256 where feasible. Do not OCR PDFs or collect unnecessary personal data.
+
+### CSV schema
+Use exactly this 18-column J-SOURCE-001 schema in the same order:
+directory_source,directory_category,directory_entry_name,directory_entry_url,listed_official_site_url,observed_canonical_url,observed_host,authority_slug_match,match_type,official_recruitment_route_url,observed_role,evidence_status,evidence_capture_date,evidence_page_or_section,evidence_excerpt,reviewed_paths,unresolved_issue,reviewer_notes
+
+Allowed match_type: EXACT, ALIAS, POSSIBLE, NO_MATCH, AMBIGUOUS.
+Allowed observed_role: CONDUCTS_COMPETITIVE_EXAM, DIRECT_RECRUITMENT, PUBLISHES_RECRUITMENT_NOTICE, APPLICATION_HOST_ONLY, NO_EVIDENCE_IN_REVIEWED_PATHS, ROLE_UNVERIFIED.
+Allowed evidence_status: VERIFIED, PARTIALLY_VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED, NOT_APPLICABLE.
+Use one row per IGOD directory entry. Put WB Government-only entries in a separate README table rather than mixing them into the IGOD denominator.
+
+### Validation / definition of done
+- Reproduce the current IGOD count; all listed IGOD entries represented exactly once.
+- Directory captures, destination URLs, redirects, date/time and checksums are retained.
+- WB Government Corporations/Boards cross-check has exact overlap/difference counts and ambiguity notes.
+- CSV parses as RFC 4180, exact header/order, no duplicate identical rows, clear denominator and evidence state per row.
+- Every identity match, route and role has first-party evidence or remains explicitly unresolved.
+- README records methods, source URLs, counts, matches, roles, evidence status totals, inaccessible/unvisited cases and limitations.
+- Run an exact CSV structural validation command and report result; no application tests are required because code changes are prohibited.
+- Commit only allowlisted files on the task branch and open a PR to jobs/m5-primary-recovery; do not merge.
+- Submit exact start/result SHAs, branch/PR, changed files, source URLs, capture hashes, validation, conflicts and a senior review checklist. Junior status cannot exceed SUBMITTED.
+
+### Escalation
+Stop and ask the senior if the directory count cannot be reproduced, a linked destination is vendor/third-party or ambiguous, official sources conflict about ownership, a new canonical slug is required, a source-family/parser decision is needed, or the task would exceed Boards / Undertakings.

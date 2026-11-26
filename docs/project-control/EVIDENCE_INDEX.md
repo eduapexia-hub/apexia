@@ -74,3 +74,34 @@ These are current discovery links for the bounded J-SOURCE-001 assignment. The s
 | WB Government department index B | https://wb.gov.in/government-departments-page.aspx | Page surfaced with a separately structured department list | Capture every row and reconcile names/combined portfolios |
 
 No counts from the two WB pages are asserted here. No role, recruitment route, identity match or official-site destination is adjudicated by this preflight.
+
+## 2026-11-26 — Latest verified repository and evidence additions
+
+### Latest development branch / Cloudflare
+- Development branch at start of Session 08: 8943cfb4f375066f7242d681bbcf06dee228958b.
+- Cloudflare Pages check on that exact commit: completed successfully, title “Deployed successfully”: https://github.com/eduapexia-hub/apexia/commit/8943cfb4f375066f7242d681bbcf06dee228958b/checks
+- Commit preview: https://513bfe61.apexiawb.pages.dev
+- Branch preview: https://jobs-m5-primary-recovery.apexiawb.pages.dev
+- Scope: branch preview only; production status is not established.
+
+### New direct public GET capture evidence
+| Commit / run | Evidence path | Session 08 observation |
+|---|---|---|
+| 31b756d697f177649cda2f92e04b21a0a748569d / run 45691273613 | docs/m5/evidence/custom_host_captures/run-45691273613-fa005/ | Bidhannagar P4 route is a civic/property-tax notice page; separate Notice navigation route remains unverified |
+| 2f77228c4f647cf16b56bfe9b9afc61a2b02763c / run 45691273691 | docs/m5/evidence/custom_host_captures/run-45691273691/ | WBCSC and WBMSC pages captured; SHG historical archive; Siliguri robots cross-origin redirect blocked |
+| c9ae801533360a35e7af7c514c67ab5137b71501 / run 45691273663 | docs/m5/evidence/wordpress_host_captures/run-45691273663/ | Seven WordPress assignments probed; includes robots, route, and public REST index/type captures where permitted |
+
+Capture manifests:
+- docs/m5/evidence/custom_host_captures/run-45691273613-fa005/manifest.json
+- docs/m5/evidence/custom_host_captures/run-45691273691/manifest.json
+- docs/m5/evidence/wordpress_host_captures/run-45691273663/manifest.json
+
+These commits contain evidence only; they do not certify reader profiles, family assignments, complete pagination or Stage 1 publication.
+
+### Further official directory discovery leads (checked 2026-11-26)
+| Directory | URL | Surfaced result / role | Limitation |
+|---|---|---|---|
+| IGOD — West Bengal Boards / Undertakings | https://igod.gov.in/sg/WB/E011/organizations | 21 results surfaced | Junior must reproduce live count, capture every row and verify first-party destinations |
+| WB Government — Government Directories | https://wb.gov.in/government-directories.aspx | Includes Corporations/Boards section | Category and entry overlap with IGOD must be reconciled; not a complete authority count |
+
+J-SOURCE-002 is the bounded follow-up discovery task and must not modify the canonical 268-row identity file.

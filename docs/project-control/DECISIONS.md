@@ -141,3 +141,22 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Recovery:** `858688166dc12d9c9418cc809422f5a920951f14`; root package and app tree restored. Cloudflare Pages check PASSED on this commit. Python-reader and three capture checks also passed.
 - **Subsequent capture automation:** `31b756d` (Bidhannagar capture), `2f77228` (four custom-host captures), and `c9ae801` (WordPress host captures) are subsequent evidence-only commits. Latest head check remains in progress.
 - **Status:** ACTIVE — ENOENT repaired; close PC-B-008 after latest head Cloudflare check succeeds.
+
+## 2026-11-26 — Senior verification notes (Session 08)
+
+### D-PC-016 — B9/B10/B11 are terminal control gates, not the only remaining work
+- **Status:** Senior verification note; no scope change.
+- **Evidence:** Live work register at 8943cfb4 records B0–B8 as six OPEN, two PARTIAL and one BLOCKED packages; B9 OPEN, B10 NOT_STARTED and B11 DEFERRED. B9 depends on B3–B8.
+- **Decision:** Report B9 and B10 as the final M5 control gates and B11 as the separate M6 authorization bridge, while explicitly stating that nine upstream B0–B8 packages remain unfinished. Do not describe “two tasks left” as the whole remaining workload.
+- **Authority:** Interpretation of current work records only; not owner acceptance or scope change.
+
+### D-PC-017 — Do not replace the missing 214-authority crosswalk by inference
+- **Status:** BLOCKED pending source recovery or owner approval.
+- **Evidence:** The original 214-row parser/family file was absent from the audited tree and was not found in inspected current development, main/M4, pre-truncation or selected retained work trees. The historical archive path is unavailable in this session; no original JSON/Git bundle was accessible from the Library.
+- **Decision:** Keep B0 blocked. Preserve 268, 145 and 62 as separate populations. Do not infer family assignments from target totals or promote the reconstructed 62-row P4 register to an authoritative replacement.
+- **Smallest next action:** Recover original data/authorities.json or a sanitized Git object bundle, or obtain separate owner approval for a replacement crosswalk method.
+
+### D-PC-018 — Preserve legacy A–P M5 execution requirements until individually reconciled
+- **Status:** Carry-forward review OPEN; no unilateral scope reduction or expansion.
+- **Evidence:** The 23-Nov-2026 APEXIA_M5_FINAL_EXECUTION_DIRECTIVE in the connected Library defines additional A–P evidence requirements not itemised one-for-one in the current B0–B11 register. No current owner-approved decision explicitly drops every such item.
+- **Decision:** Map legacy requirements to R2/R6/R7/R8/R9 and verify their evidence state. Any actual scope reduction, deferral or exception requires owner approval. See MASTER_ROADMAP.md and Session 08 report.

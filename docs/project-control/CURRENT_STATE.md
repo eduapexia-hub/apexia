@@ -1,5 +1,19 @@
 # Apexia Jobs — Current State
 
+## Latest verified update — 2026-11-26 (Senior Session 08)
+
+- Verified development HEAD at session start: 8943cfb4f375066f7242d681bbcf06dee228958b on jobs/m5-primary-recovery. Re-read the live branch ref after this documentation commit and before any new task.
+- Cloudflare Pages latest-head check on 8943cfb4 completed successfully (“Deployed successfully”). Commit preview: https://513bfe61.apexiawb.pages.dev; branch preview: https://jobs-m5-primary-recovery.apexiawb.pages.dev. Branch preview only; production not established.
+- PR #1 remains OPEN / UNMERGED at audit head 55924701ece555411c59841dba9770cd59bc0558, based on 362ca5939d7d1e3e086837abc5cf0c3972450c0c; audit branch untouched.
+- J-SOURCE-001 is ACCEPTED WITH QUALIFICATIONS for its 53-department register only, not the full source universe.
+- B0 is BLOCKED: original 214-authority parser/family crosswalk was not recovered from inspected repository trees or accessible Library sources; referenced old workspace archive is unavailable in this runtime.
+- B1 continues in bounded directory batches; J-SOURCE-002 is READY for IGOD Boards / Undertakings (21 results surfaced; junior must reproduce live count).
+- B6: newer capture commits add evidence only; no new custom reader or end-to-end publication is certified.
+- M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- No M5 regression suite was run on 8943cfb4 in this session. Historical 211-test result remains tied to 5a63b1ec.
+- Supabase is not needed yet; read-only deployed-schema inspection is required before B8. No database change is authorised.
+
+
 **As of:** 2026-11-26  
 **State:** M5 IN PROGRESS — NOT ACCEPTED  
 **Control-centre bootstrap:** PR #2 MERGED; project-control centre is live on the development branch.
