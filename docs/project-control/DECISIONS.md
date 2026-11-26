@@ -160,3 +160,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Status:** Carry-forward review OPEN; no unilateral scope reduction or expansion.
 - **Evidence:** The 23-Nov-2026 APEXIA_M5_FINAL_EXECUTION_DIRECTIVE in the connected Library defines additional A–P evidence requirements not itemised one-for-one in the current B0–B11 register. No current owner-approved decision explicitly drops every such item.
 - **Decision:** Map legacy requirements to R2/R6/R7/R8/R9 and verify their evidence state. Any actual scope reduction, deferral or exception requires owner approval. See MASTER_ROADMAP.md and Session 08 report.
+
+
+### D-PC-019 — Accept J-SOURCE-002 with qualifications; keep WBIDC and WBIIDC distinct
+- **Date:** 2026-11-26
+- **Authority:** Senior independent review of PR #4 plus first-party Government/organization sources; no owner scope change.
+- **Decision:** Accept J-SOURCE-002 for its bounded 21 direct IGOD Boards / Undertakings entries and archived 18-link WB Government cross-check only. No source-universe completeness claim and no canonical data changes.
+- **Identity adjudication:** WBIDC and WBIIDC are distinct. The Government of WB Silpa Sathi Help Desk lists separate WBIDC and WBIIDC service entries with different dealing officers; the WBIIDC official profile identifies WBIIDC as a statutory organization; WBIDC's first-party memorandum identifies `www.wbidc.com` as West Bengal Industrial Development Corporation Ltd. Therefore `wbidc-com` is not a WBIIDC alias. The junior's WBIIDC AMBIGUOUS-to-corpus label is superseded by NO_MATCH for the current 268-row corpus snapshot. The original junior CSV remains an immutable submission snapshot; the senior overlay is controlling for future reconciliation.
+- **Directory conflict:** the archived WB Government directory row labelled WBIIDC but linking to `www.wbidc.com` is internally inconsistent. Keep it as one conflicted directory record; do not assign it as a canonical host for either organization until a live directory capture or source correction resolves it.
+- **Other boundaries:** WBTC's linked page verifies a WBTC-branded government portal but does not collapse `wbtconline.in` into the `wbtc.co.in` corporate-host record. Sabooj Sathi remains a nested scheme child outside the 21 direct-card denominator. Three route findings remain historical; WBKVIB's PDF was not opened. Eleven original destination failures remain non-negative findings; the senior profile check partially verifies WBIIDC identity only.
+- **Evidence:** `docs/project-control/evidence/J-SOURCE-002/SENIOR_REVIEW.md`; https://trainingss.wb.gov.in/helpdesk ; https://wbiidc.wb.gov.in/profile ; https://www.wbidc.com/assets/doing_business/Memorandum.pdf ; https://wbtconline.in/home .
+- **Status:** ACTIVE for future source reconciliation; no canonical row or source-family assignment made. B1 remains OPEN; B0 remains BLOCKED; M5 remains OPEN / NOT ACCEPTED.
