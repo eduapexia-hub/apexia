@@ -219,3 +219,14 @@
 - **Repository changes:** added Session 16 report; updated CURRENT_STATE, WORK_REGISTER B0 row and BLOCKERS note. No canonical data, assignments, family, aliases, source URLs, roles, exam/syllabus data, application code, reader/parser, database or deployment changes.
 - **M5:** B1 remains IN_PROGRESS; B2 OPEN; B0 BLOCKED; remaining B3–B8 statuses unchanged; B9 remains gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
 - **Next:** owner attaches `research-recovery-20261124.zip` and prompt if separate. Senior first verifies exact archive SHA and inventory, then conducts row-level provenance and conflict review.
+
+
+## 2026-11-26 — Senior Session 17: B0 external recovery link retrieval check
+
+- **Starting development HEAD:** `6ee557a563fa951298172a3382d9b7dfa025c724`, confirmed from live branch ref `refs/heads/jobs/m5-primary-recovery`.
+- **Owner input:** direct ZIP URL `https://8766-ibperpyuasgd8ztf6t0g6.e2b.app/research-recovery-20261124.zip`; owner-provided expected SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`. Claimed package populations: 214 historical rows, 54 audit rows, AB0/BB0, original ZIPs, 25 candidate additions and syllabus research.
+- **Retrieval attempts:** `curl -fL --retry 2 --connect-timeout 20` failed with curl exit 6 / hostname resolution failure; direct container download failed; direct web open returned cache miss; exact-host web search returned no results; local destination directory remained empty. No ZIP bytes or senior prompt were received.
+- **Integrity status:** owner-provided SHA-256 is recorded but **not verified**. ZIP integrity, inventory, nested archives and all contents are unreviewed. Owner's estimate that around 40 of 54 audit rows may be validated remains an unverified estimate; denominator and criteria have not been inspected.
+- **Decision:** B0 remains BLOCKED due to inaccessible artifact and pending provenance review. This is not a negative finding about the junior's work. Three missing CAG files remain unresolved unless delivered inside the actual archive. Preserve 214, 54, 25 and syllabus sets separately from the existing 268/145/62 populations.
+- **Changes:** Session 17 report and continuity records updated. No canonical data, source URL, host, family, role, alias, exam/syllabus, application, reader/parser, database, migration or deployment changes. No app tests. No junior task or rework issued.
+- **Next:** owner attaches exact `research-recovery-20261124.zip` directly in chat; include `SENIOR_REVIEW_PROMPT.md` separately only if absent from the ZIP. Senior verifies hash, ZIP integrity and manifest before row-level review.
