@@ -185,3 +185,12 @@ The senior independently searched all 19 reachable GitHub branch trees and relev
 ### B1 Batch 01 — WBSCHE State Universities (2026-11-26, Senior Session 14)
 
 Senior matched the 31 WBSCHE-listed State Universities to the 31 current Apexia `state university` records. Twenty-eight records have `source_url = null`; three already have URLs. All 31 directory-linked website candidates and route/source qualifications are recorded in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md`. Recruitment routes were verified or partially verified for CBPBU, Hindi University, RRGU, Bankura, Jadavpur and Darjeeling Hills. WBSCHE's RRGU link `rrgu.org` is unsafe/repurposed; Jadavpur and Darjeeling domain mismatches remain unresolved. No canonical data changed. B1 remains IN_PROGRESS; next batch is the six universities under departmental purview.
+
+
+### B1 Batch 02 — six universities under departmental purview (2026-11-26, Senior Session 15)
+
+WBSCHE lists BCKV, WBUAFS, WBNUJS, UBKV, WBUHS and Aliah University separately from the 31 State Universities. None has a matching record in the current 268-row corpus. First-party recruitment/employment routes were verified or partially verified for all six; domain/retrieval qualifications are documented in the B1 Batch 02 report. This is a source-universe gap, not permission to add canonical records before B0/B2 reconciliation.
+
+### B2 high-priority identity conflict — M5-FA-023
+
+The P4-derived assignment M5-FA-023 maps `msduniv.ac.in` to MAKAUT, but first-party evidence on that domain identifies Murshidabad University. The 268-row corpus separately contains MAKAUT and Murshidabad University rows without URLs/hosts, plus a third MAKAUT-labelled `msduniv-ac-in` row. The 62-row slug matches are therefore syntactic only, not verified real-world identity. Preserve the conflict; do not edit canonical or assignment data until B0 provenance and B2 adjudication are complete. Evidence: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
