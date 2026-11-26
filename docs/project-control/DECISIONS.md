@@ -195,3 +195,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Do not fabricate or promote a replacement 214-authority crosswalk. Keep B0 BLOCKED until the original source/provenance is recovered or the owner explicitly approves a separately labelled replacement with row-level evidence, conflict decisions and reversal paths.
 - **Nuance:** The M5_PROGRESS_REPORT's Option B is a labelled 62-assignment reconstruction and does not recover or replace the 214-authority parser crosswalk.
 - **Impact:** B2 global reconciliation remains open; B1 source discovery can proceed independently. No canonical data or family assignments changed.
+
+
+## D-PC-022 — Record B1 university directory discovery as evidence only
+
+- **Date:** 2026-11-26
+- **Source:** WBSCHE official universities directory, `https://wbsche.wb.gov.in/universities`, a statutory body under the Department of Higher Education, Government of West Bengal.
+- **Finding:** WBSCHE lists 31 State Universities, matching the 31 `state university` records in the current 268-row authority corpus. Twenty-eight records have no current `source_url`; three already have one. The directory provides a linked website candidate for all 31.
+- **Senior evidence:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md` records all 31 links, existing URLs, recruitment-route evidence, domain discrepancies and retrieval limitations.
+- **Critical source-integrity decision:** do not use WBSCHE's `rrgu.org` link; it currently serves unrelated spam-like content. The existing `ranirashmonigreenuniversity.ac.in` site is the current first-party candidate. Keep Jadavpur and Darjeeling domain mismatches unresolved; Hindi University legacy/current cross-link is recorded.
+- **Disposition:** B1 batch accepted as discovery evidence only. No canonical `source_url`, host, alias, role, family or exam-conducting field changed. Employer/publisher is not the same as competitive-exam conducting authority.
+- **Next:** six universities under departmental purview; keep private/deemed populations separate. B1 remains IN_PROGRESS; B0 remains BLOCKED; B2 remains OPEN.
