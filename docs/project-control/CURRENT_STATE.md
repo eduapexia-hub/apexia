@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-26 (Senior Session 16)
+
+- **Development HEAD at Session 16 start:** `ebd789039da8d156bdf23fa5004d9aef6dc35b05` on `jobs/m5-primary-recovery`.
+- **Owner-reported B0 package:** `/var/tmp/apexia_scratch/junior-J-SOURCE-003/docs/project-control/evidence/research-recovery-20261124.zip`; reportedly contains 214-row historical recovery, a separate 54-row audit, AB0/BB0 review, original ZIPs, 25 candidate additions and syllabus research. The exact path and archive are not mounted or available through this session's conversation Files or Library. `SENIOR_REVIEW_PROMPT.md` is also unavailable.
+- **Older Library package checked:** `APEXIA_M5_RECONCILIATION_PACKAGE.zip` is a distinct 40,883-byte archive containing a 37 KB five-commit `jobs/m5-readers` documentation delta bundle. Its head commit `1c7276b...` changes only three `docs/m5` documentation files; the original 214-row file and crosswalk artifacts are absent at that ref. It is not the newly reported research-recovery package and is not a B0 substitute.
+- **B0 decision:** BLOCKED pending delivery and provenance review of the actual new package. This is an access limitation, not a negative finding about the junior's work. Keep 214 recovery, 54 audit, AB0/BB0, 25 additions and syllabus research as distinct populations. Three missing CAG files remain missing and must not be fabricated.
+- **No B0 promotion:** no artifact was copied, merged, uploaded or accepted; no canonical authority, P4 assignment, family, source_url, alias, role, exam or syllabus record changed.
+- **Other M5 state unchanged:** B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN/gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next owner action:** attach the exact `research-recovery-20261124.zip` in the chat (and `SENIOR_REVIEW_PROMPT.md` separately if it is not inside the ZIP). Senior review then begins with archive hash and full inventory before row-level adjudication.
+
 ## Latest verified update — 2026-11-26 (Senior Session 15)
 
 - **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `80f72b1696f0e15dc5be214ce3255e75bb8814e5`.
