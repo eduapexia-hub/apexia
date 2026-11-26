@@ -1,0 +1,101 @@
+{
+ "generatedBy": "registers.py",
+ "source": "WebsitesTotalJobs__Volume_5.pdf",
+ "cutOff": "18 November 2026",
+ "roleCodes": {
+  "R1": "Exam / recruitment authority — formally conducts or administers a selection process.",
+  "R2": "Recruitment authority with outsourced test delivery — the authority owns the process; the vendor only provides technology and logistics.",
+  "R3": "Employer using another authority — the employer has the vacancies, another body selects.",
+  "R4": "Employer with a non-exam / direct selection route — interview, merit, project, contract, re-employment, deputation or document-based.",
+  "R5": "Vacancy / notice / referral portal — publishes or routes vacancies, is not the selector.",
+  "R6": "Multi-role body — more than one role depending on the post.",
+  "R7": "Unresolved / insufficient official evidence."
+ },
+ "coreAuthoritiesClaimed": 11,
+ "coreAuthorities": [
+  "PSCWB",
+  "WBPRB",
+  "WBCSSC",
+  "WBBPE",
+  "Madrasah Service Commission",
+  "College Service Commission",
+  "WBHRB",
+  "WB Municipal Service Commission",
+  "High Court / district judiciary route",
+  "PRD / DLSC / WBPRMS",
+  "WBPHIDCL for its own competitive contract recruitment"
+ ],
+ "currentWindows": [
+  {
+   "id": "CUR-001",
+   "body": "Health online portal / Rampurhat HD",
+   "post": "Medical Officer NUHM and related district health posts shown on portal",
+   "window": "Open from 13 Nov 2026 until 26 Nov 2026",
+   "route": "Contractual district health route; post-wise method notice-specific",
+   "status": "Open",
+   "sourceHost": "hr.wbhealth.gov.in"
+  },
+  {
+   "id": "CUR-002",
+   "body": "DHFWS Birbhum / CMOH Birbhum",
+   "post": "Contractual NHM posts",
+   "window": "Online applications from 06 Nov 2026 to 27 Nov 2026",
+   "route": "Contractual recruitment under NHM",
+   "status": "Open",
+   "sourceHost": "birbhum.gov.in"
+  },
+  {
+   "id": "CUR-003",
+   "body": "Darjeeling Hills University",
+   "post": "Research Assistant / Research Intern project posts",
+   "window": "Portal opened 04 Nov 2026; physical receipt deadline 21 Nov 2026",
+   "route": "Application, screening, selection interview on 28 Nov 2026",
+   "status": "Open",
+   "sourceHost": null
+  },
+  {
+   "id": "CUR-004",
+   "body": "WBSEDCL",
+   "post": "AM HR&A, AM F&A, JE Electrical — CBT score-card / final answer-key display",
+   "window": "Display from 17 Nov 2026 to 23 Nov 2026",
+   "route": "CBT already conducted on 27 Jan 2026",
+   "status": "Active process, not a new vacancy",
+   "sourceHost": "wbsedcl.in"
+  }
+ ],
+ "unresolved": [
+  {
+   "id": "UNR-001",
+   "body": "West Bengal Co-operative Service Commission / WEBCSC",
+   "verified": "Co-operation Department lists it as a statutory parastatal; the WBCS Act provides for a Co-operative Service Commission.",
+   "unresolved": "Current live recruitment portal and current official recruitment notices could not be conclusively established.",
+   "nextAction": "Recheck the official WEBCSC portal and current Co-operation Department notices; verify whether recruitment is live and identify the authoritative application URL.",
+   "sourceHost": "webcsc.org"
+  }
+ ],
+ "verification": {
+  "curIdsInSource": [
+   "CUR-001",
+   "CUR-002",
+   "CUR-003",
+   "CUR-004"
+  ],
+  "curIdsEmitted": [
+   "CUR-001",
+   "CUR-002",
+   "CUR-003",
+   "CUR-004"
+  ],
+  "unrIdsInSource": [
+   "UNR-001"
+  ],
+  "unrIdsEmitted": [
+   "UNR-001"
+  ],
+  "idsInSourceNotEmitted": [],
+  "emittedNotInSource": [],
+  "coreAuthorityCountMatches": true
+ },
+ "sourceBoundaryNote": "The supplied Volume 5 text ends part-way through the unresolved register (after the WEBCSC entry). No missing rows, evidence URLs or additional unresolved candidates have been invented.",
+ "publishingRule": "Nothing in currentWindows may be published from this register. It is seed material: each entry is re-read from its live source at M5 and published only if the authenticity gate passes."
+}

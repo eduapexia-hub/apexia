@@ -1,0 +1,242 @@
+{
+ "anandadhara.wb.gov.in": {
+  "host": "anandadhara.wb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "anandadhara.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "calcuttahighcourt.gov.in": {
+  "host": "calcuttahighcourt.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "calcuttahighcourt.gov.in/Notices/recruiment-notice",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "chdsw.gov.in": {
+  "host": "chdsw.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "chdsw.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": null,
+  "bytes": 0,
+  "state": "RELAY-NO-BODY"
+ },
+ "employmentbankwb.gov.in": {
+  "host": "employmentbankwb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "employmentbankwb.gov.in/view_advertisement.php",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "food.wb.gov.in": {
+  "host": "food.wb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "food.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "hda.gov.in": {
+  "host": "hda.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "hda.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 200,
+  "bytes": 0,
+  "state": "RELAY-NO-BODY"
+ },
+ "housing.wb.gov.in": {
+  "host": "housing.wb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "housing.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "icdspsbdn.in": {
+  "host": "icdspsbdn.in",
+  "verdict": "INDIA-OK",
+  "target": "icdspsbdn.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "labour.wb.gov.in": {
+  "host": "labour.wb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "labour.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "par.wb.gov.in": {
+  "host": "par.wb.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "par.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "textilesdirectorate.wb.gov.in": {
+  "host": "textilesdirectorate.wb.gov.in",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "textilesdirectorate.wb.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wb.gov.in": {
+  "host": "wb.gov.in",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "wb.gov.in/government-directories.aspx",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbceo.in": {
+  "host": "wbceo.in",
+  "verdict": "INDIA-OK",
+  "target": "wbceo.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 302,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbconsumers.gov.in": {
+  "host": "wbconsumers.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "wbconsumers.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wberc.gov.in": {
+  "host": "wberc.gov.in",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "wberc.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbhealth.gov.in": {
+  "host": "wbhealth.gov.in",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "www.wbhealth.gov.in/Inner/RecruitmentsDetails",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbpdcl.co.in": {
+  "host": "wbpdcl.co.in",
+  "verdict": "INDIA-OK",
+  "target": "wbpdcl.co.in/careers",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbpwd.gov.in": {
+  "host": "wbpwd.gov.in",
+  "verdict": "INDIA-OK",
+  "target": "wbpwd.gov.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbspmg.wb.gov.in": {
+  "host": "wbspmg.wb.gov.in",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "wbspmg.wb.gov.in/SiteController/content/recruitment",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbsschelpdesk.com": {
+  "host": "wbsschelpdesk.com",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "wbsschelpdesk.com/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wbswc.in": {
+  "host": "wbswc.in",
+  "verdict": "INDIA-OK",
+  "target": "wbswc.in/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "webcsc.org": {
+  "host": "webcsc.org",
+  "verdict": "INDIA-OK",
+  "target": "webcsc.org/",
+  "redirect": "",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "webel-india.com": {
+  "host": "webel-india.com",
+  "verdict": "INDIA-OK-PLAIN-HTTP",
+  "target": "webel-india.com/",
+  "redirect": "https://www.webel.in",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ },
+ "wtl.co.in": {
+  "host": "wtl.co.in",
+  "verdict": "INDIA-OK",
+  "target": "wtl.co.in/",
+  "redirect": "https://wtl.co.in/",
+  "probe": "Mumbai",
+  "httpStatus": 301,
+  "bytes": 0,
+  "state": "RELAY-REDIRECT-ONLY"
+ }
+}

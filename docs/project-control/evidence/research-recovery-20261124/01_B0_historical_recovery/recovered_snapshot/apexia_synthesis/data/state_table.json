@@ -1,0 +1,6655 @@
+{
+ "total": 214,
+ "byConclusion": {
+  "OK": 106,
+  "SLOW": 1,
+  "HTTP_PROBLEM": 2,
+  "NXDOMAIN": 9,
+  "TLS_PROBLEM": 90,
+  "NO_ADDRESS": 4,
+  "DNS_PROBLEM": 2
+ },
+ "byPublicLabel": {
+  "Official": 207,
+  "Retired domain": 6,
+  "Successor named in notice": 1
+ },
+ "answering": 107,
+ "workerAnswered": 0,
+ "rows": [
+  {
+   "host": "wbgdrb.in",
+   "name": "Group-D Recruitment Board domain variant",
+   "category": "commissions",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbgdrb.applythrunet.co.in",
+   "name": "WBGDRB online application portal (ApplyThruNet)",
+   "category": "commissions",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "mscwbonline.applythrunet.co.in",
+   "name": "WBMSC online application portal (ApplyThruNet)",
+   "category": "commissions",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "pscwbapplication.in",
+   "name": "WBPSC online application portal",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbgdrb.org",
+   "name": "West Bengal Group-D Recruitment Board",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "mscwb.org",
+   "name": "West Bengal Municipal Service Commission",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 11,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:40Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "portal.wbsec.org",
+   "name": "West Bengal State Election Commission",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:41Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "portal.wbme.org",
+   "name": "West Bengal State Election Commission (alternate portal name in corpus)",
+   "category": "commissions",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:41Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "anagrasarkalyan.gov.in",
+   "name": "Backward Classes Welfare Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:34:43Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "icdswbportal.org",
+   "name": "Directorate of ICDS, West Bengal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:35:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbiwd.magicoweb.com",
+   "name": "Irrigation & Waterways Department recruitment rules (vendor host)",
+   "category": "departments",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:37:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbminorityaffairs.in",
+   "name": "Minority Affairs and Madrasah Education Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:37:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": "HTTP_521",
+    "status": 521,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "icdsrecruitmentpsbdn.in",
+   "name": "Paschim Bardhaman ICDS recruitment site (second host)",
+   "category": "departments",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:38:03Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbphed.gov.in",
+   "name": "Public Health Engineering Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:38:04Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "sundarbanaffairswb.in",
+   "name": "Sundarban Affairs Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:38:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "alipurduar.gov.in",
+   "name": "Alipurduar district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:13Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "bankura.gov.in",
+   "name": "Bankura district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:14Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "birbhum.gov.in",
+   "name": "Birbhum district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:15Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "coochbehar.gov.in",
+   "name": "Cooch Behar district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:15Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "ddinajpur.nic.in",
+   "name": "Dakshin Dinajpur district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:16Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "darjeeling.gov.in",
+   "name": "Darjeeling district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:17Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hooghly.nic.in",
+   "name": "Hooghly district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:17Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "howrah.gov.in",
+   "name": "Howrah district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:19Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "jalpaiguri.gov.in",
+   "name": "Jalpaiguri district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:20Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "jhargram.gov.in",
+   "name": "Jhargram district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kalimpong.gov.in",
+   "name": "Kalimpong district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kolkatacollectorate.wb.gov.in",
+   "name": "Kolkata Collectorate",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:22Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "nadia.gov.in",
+   "name": "Nadia district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "paschimbardhaman.gov.in",
+   "name": "Paschim Bardhaman district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:25Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "paschimmedinipur.gov.in",
+   "name": "Paschim Medinipur district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:26Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "purbabardhaman.nic.in",
+   "name": "Purba Bardhaman district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:27Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "purbamedinipur.gov.in",
+   "name": "Purba Medinipur district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:30Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "purulia.gov.in",
+   "name": "Purulia district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:30Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "s24pgs.in",
+   "name": "South 24 Parganas alternate recruitment site",
+   "category": "districts",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:34Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "s24pgs.gov.in",
+   "name": "South 24 Parganas district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:35Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "uttardinajpur.gov.in",
+   "name": "Uttar Dinajpur district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:37Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbmsc.co.in",
+   "name": "Madrasah Service Commission domain variant",
+   "category": "education",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:40Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "msduniv.ac.in",
+   "name": "Maulana Abul Kalam Azad University of Technology (formerly WBUT)",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:39:42Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "scertwb.org",
+   "name": "State Council of Educational Research and Training, West Bengal",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:23Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbpeonline.com",
+   "name": "WBBPE online application portal",
+   "category": "education",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:27Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbcsconline.in",
+   "name": "WBCSC online application portal",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 7,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:28Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsschelpdesk.com",
+   "name": "WBSSC candidate helpdesk",
+   "category": "education",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "SLOW",
+   "publicWord": "Reading now (slow today)",
+   "pass": 3,
+   "at": "2026-11-19T16:40:31Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "westbengalssc.org",
+   "name": "WBSSC domain variant seen in the corpus",
+   "category": "education",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:32Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbme.org",
+   "name": "West Bengal Board of Madrasah Education",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:32Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbeprimary.org",
+   "name": "West Bengal Board of Primary Education (alternate domain)",
+   "category": "education",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 1,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:34Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbpe.org",
+   "name": "West Bengal Board of Primary Education (legacy domain)",
+   "category": "education",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 8,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:36Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "westbengalssc.com",
+   "name": "West Bengal Central School Service Commission",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 12,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:36Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "old.westbengalssc.com",
+   "name": "West Bengal Central School Service Commission (old site)",
+   "category": "education",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 2,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:37Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbcsc.org.in",
+   "name": "West Bengal College Service Commission",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 8,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbjeeb.in",
+   "name": "West Bengal Joint Entrance Examinations Board",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:40Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbjeeb.nic.in",
+   "name": "West Bengal Joint Entrance Examinations Board (NIC domain)",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:40Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbmsc.com",
+   "name": "West Bengal Madrasah Service Commission",
+   "category": "education",
+   "corpusStatus": "merger-pending",
+   "publicLabel": "Successor named in notice",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:44Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webscte.co.in",
+   "name": "West Bengal State Council of Technical and Vocational Education and Skill Development",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:45Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hr.wbhealth.gov.in",
+   "name": "Health Department online application portal",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:45Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "north24parganashealth.org",
+   "name": "North 24 Parganas district health recruitment site",
+   "category": "health",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:46Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhealthprotal.org",
+   "name": "WBHRB public site seen online (unusual spelling)",
+   "category": "health",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:47Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hrb.wb.gov.in",
+   "name": "West Bengal Health Recruitment Board",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:47Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhrb.in",
+   "name": "West Bengal Health Recruitment Board (alternate domain)",
+   "category": "health",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:50Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbmsc.gov.in",
+   "name": "West Bengal Medical Services Corporation Ltd",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbmsclrecruitment.in",
+   "name": "West Bengal Medical Services Corporation Ltd — recruitment",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsapcs.wbhealth.gov.in",
+   "name": "West Bengal State AIDS Prevention & Control Society",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:52Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "citycivilcourtcalcutta.dcourts.gov.in",
+   "name": "City Civil Court, Calcutta",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:52Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "dlsasouth24pgns.org",
+   "name": "District Legal Services Authority, South 24 Parganas",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:54Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "ecourts.gov.in",
+   "name": "eCourts Services — West Bengal",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:40:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "westbengal.nalsa.gov.in",
+   "name": "West Bengal State Legal Services Authority (NALSA portal)",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:00Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "igod.gov.in",
+   "name": "National Integrated Government Online Directory — West Bengal",
+   "category": "master",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "westbengal.s3waas.gov.in",
+   "name": "West Bengal district portal (S3WaaS)",
+   "category": "master",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:34Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtenders.gov.in",
+   "name": "West Bengal eProcurement (tenders) portal",
+   "category": "master",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:36Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "bmcwbgov.in",
+   "name": "Bidhannagar Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:42Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.org.in",
+   "name": "Chandernagore Municipal Corporation notice page",
+   "category": "municipal",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:44Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "durgapurmunicipalcorporation.org",
+   "name": "Durgapur Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:46Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "myhmc.in",
+   "name": "Howrah Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:49Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "siligurismc.in",
+   "name": "Siliguri Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:53Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "sudawb.org",
+   "name": "State Urban Development Agency, West Bengal",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:41:57Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wburbanservices.org",
+   "name": "Urban Development & Municipal Affairs Department portal",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:42:02Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "chc.formflix.org",
+   "name": "Calcutta High Court Recruitment Cell — application portal",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:42:06Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "meels.wb.gov.in",
+   "name": "Department of Mass Education Extension and Library Services",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:42:10Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "msme.gov.in",
+   "name": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+   "category": "other",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:42:47Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbxpress.com",
+   "name": "WBXpress — West Bengal government news portal",
+   "category": "other",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbllroa.in",
+   "name": "West Bengal land and land reforms host named by the corpus",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:08Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbldc.in",
+   "name": "West Bengal Livestock Development Corporation Ltd",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:08Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "srlmmis.in",
+   "name": "State Rural Livelihoods Mission (Anandadhara) — digital services",
+   "category": "panchayat",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:23Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbprms.in",
+   "name": "West Bengal Panchayat Recruitment Management System",
+   "category": "panchayat",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbprb.applythrunet.co.in",
+   "name": "WBPRB online application portal (ApplyThruNet)",
+   "category": "police",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:26Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "dpl.net.in",
+   "name": "Durgapur Projects Ltd",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:43:59Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsedcl.in",
+   "name": "West Bengal State Electricity Distribution Company Ltd",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 7,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:17Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsetcl.in",
+   "name": "West Bengal State Electricity Transmission Company Ltd",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 7,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:19Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "shg.wbscl.in",
+   "name": "Self-Help Group / Swanirbhar (WBSCL)",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:20Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wsmscsl.com",
+   "name": "Webel Support / manpower support portal",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbfdc.com",
+   "name": "West Bengal Forest Development Corporation Ltd",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbfdc.net",
+   "name": "West Bengal Forest Development Corporation Ltd (alternate domain)",
+   "category": "psu",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:26Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhousingboard.in",
+   "name": "West Bengal Housing Board",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:27Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhidcoltd.com",
+   "name": "West Bengal Housing Infrastructure Development Corporation (HIDCO)",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:28Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbidc.com",
+   "name": "West Bengal Industrial Development Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:31Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbmdfc.org",
+   "name": "West Bengal Minorities Development & Finance Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:35Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsidcl.in",
+   "name": "West Bengal Small Industries Development Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:35Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbstcb.bank.in",
+   "name": "West Bengal State Co-operative Bank Ltd",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:35Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbsfdcltd.com",
+   "name": "West Bengal State Food & Dairy Development Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "warehousingwb.com",
+   "name": "West Bengal State Warehousing Corporation (site)",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:49Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtidcl.com",
+   "name": "West Bengal Transport Infrastructure Development Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtdcc.org",
+   "name": "West Bengal Tribal Development Co-operative Corporation Ltd",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:52Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "calcuttatramways.com",
+   "name": "Calcutta Tramways Company",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "nbstc.in",
+   "name": "North Bengal State Transport Corporation",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "sbstconline.co.in",
+   "name": "South Bengal State Transport Corporation",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtdcl.wbtourismgov.in",
+   "name": "West Bengal Tourism Development Corporation (tourism domain)",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtdcl.com",
+   "name": "West Bengal Tourism Development Corporation Ltd",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:56Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtconline.in",
+   "name": "West Bengal Transport Corporation (online portal)",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "OK",
+   "publicWord": "Reading now",
+   "pass": 3,
+   "at": "2026-11-19T16:44:57Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": true
+   },
+   "worker": {
+    "result": null,
+    "status": null,
+    "title": null,
+    "at": null
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbceo.in",
+   "name": "Chief Electoral Officer, West Bengal",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "HTTP_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webcsc.org.in",
+   "name": "Co-operative Service Commission domain variant",
+   "category": "commissions",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "psc.wb.gov.in",
+   "name": "Public Service Commission, West Bengal",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 13,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpsc.gov.in",
+   "name": "Public Service Commission, West Bengal (legacy domain)",
+   "category": "commissions",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 5,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webcsc.org",
+   "name": "West Bengal Co-operative Service Commission",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhrc.wb.gov.in",
+   "name": "West Bengal Human Rights Commission",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbic.wb.gov.in",
+   "name": "West Bengal Information Commission",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpcb.gov.in",
+   "name": "West Bengal Pollution Control Board",
+   "category": "commissions",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "NO_ADDRESS",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:41Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "adibasikalyan.gov.in",
+   "name": "Adibasi Kalyan (tribal welfare) portal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:41Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "agrimarketing.wb.gov.in",
+   "name": "Agricultural Marketing Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:41Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "ard.wb.gov.in",
+   "name": "Animal Resources Development Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:43Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "banglarbhumi.gov.in",
+   "name": "Banglarbhumi — land records portal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:34:44Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "chdsw.gov.in",
+   "name": "Child Development and Social Welfare host",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:04Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbdmd.gov.in",
+   "name": "Civil Defence, West Bengal (Disaster Management Department)",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "cooperation.wb.gov.in",
+   "name": "Co-operation Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:46Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbconsumers.gov.in",
+   "name": "Consumer Affairs Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:47Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbfisheries.wb.gov.in",
+   "name": "Department of Fisheries",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:49Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "itewb.gov.in",
+   "name": "Department of Information Technology and Electronics",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:49Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbcorrectionalservices.gov.in",
+   "name": "Directorate of Correctional Services (Prisons)",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:50Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "textilesdirectorate.wb.gov.in",
+   "name": "Directorate of Textiles",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:52Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "employmentbankwb.gov.in",
+   "name": "Employment Bank, West Bengal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:35:57Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "finance.wb.gov.in",
+   "name": "Finance Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:00Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "food.wb.gov.in",
+   "name": "Food & Supplies Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:13Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "forest.wb.gov.in",
+   "name": "Forest Department (department domain)",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:14Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "westbengalforest.gov.in",
+   "name": "Forest Department, West Bengal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "home.wb.gov.in",
+   "name": "Home Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:56Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "housing.wb.gov.in",
+   "name": "Housing Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "rhe.wb.gov.in",
+   "name": "Housing Department (RHE wing)",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbindustries.gov.in",
+   "name": "Industries Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbiwd.gov.in",
+   "name": "Irrigation & Waterways Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:36:59Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wblabour.gov.in",
+   "name": "Labour Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:37:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "labour.wb.gov.in",
+   "name": "Labour Department (alternate domain)",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:37:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "law.wb.gov.in",
+   "name": "Law Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:37:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbnorthbengaldev.gov.in",
+   "name": "North Bengal Development Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:37:22Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "icdspsbdn.in",
+   "name": "Paschim Bardhaman ICDS recruitment site",
+   "category": "departments",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "HTTP_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:03Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": true,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpwd.gov.in",
+   "name": "Public Works Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "excise.wb.gov.in",
+   "name": "State Excise Directorate",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbspmg.wb.gov.in",
+   "name": "State Mission for Clean Ganga, West Bengal",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:06Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "tetsd.wb.gov.in",
+   "name": "Technical Education, Training & Skill Development Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtourism.gov.in",
+   "name": "Tourism Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:08Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "transport.wb.gov.in",
+   "name": "Transport Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:08Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbwridd.gov.in",
+   "name": "Water Resources Investigation & Development Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:15Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbagrimarketingboard.gov.in",
+   "name": "West Bengal Agricultural Marketing Board",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:16Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbfes.gov.in",
+   "name": "West Bengal Fire & Emergency Services",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:29Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wcdsw.wb.gov.in",
+   "name": "Women & Child Development & Social Welfare recruitment notices",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:38:29Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbcdwdsw.gov.in",
+   "name": "Women and Child Development & Social Welfare Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "DNS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:12Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbyouthservices.gov.in",
+   "name": "Youth Services Department",
+   "category": "departments",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:13Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "coochbeharwb.in",
+   "name": "Cooch Behar ICDS recruitment site",
+   "category": "districts",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:16Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "dakshindinajpur.gov.in",
+   "name": "Dakshin Dinajpur district (alternate domain)",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:17Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hooghly.gov.in",
+   "name": "Hooghly district (alternate domain)",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:18Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kolkata.gov.in",
+   "name": "Kolkata district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:22Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "malda.gov.in",
+   "name": "Malda district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:22Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "murshidabad.gov.in",
+   "name": "Murshidabad district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:23Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "north24parganas.gov.in",
+   "name": "North 24 Parganas district",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "purbabardhaman.gov.in",
+   "name": "Purba Bardhaman district (alternate domain)",
+   "category": "districts",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:28Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "banglarshiksha.wb.gov.in",
+   "name": "Banglar Shiksha — school education portal",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "banglaruchchashiksha.wb.gov.in",
+   "name": "Banglar Uchchashiksha — higher education portal",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhed.gov.in",
+   "name": "Department of Higher Education",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "banglarshiksha.gov.in",
+   "name": "School Education Department",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:39:43Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "sctvesd.wb.gov.in",
+   "name": "Technical and Vocational Education and Skill Development Department",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbpe.wb.gov.in",
+   "name": "West Bengal Board of Primary Education",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 7,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:33Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbprimaryeducation.org",
+   "name": "West Bengal Board of Primary Education (legacy domain)",
+   "category": "education",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 4,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "NO_ADDRESS",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:36Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbbse.wb.gov.in",
+   "name": "West Bengal Board of Secondary Education",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:36Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbchse.ac.in",
+   "name": "West Bengal Council of Higher Secondary Education",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:39Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbchse.nic.in",
+   "name": "West Bengal Council of Higher Secondary Education (NIC domain)",
+   "category": "education",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbhealth.gov.in",
+   "name": "Department of Health & Family Welfare",
+   "category": "health",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:45Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "dcourts.gov.in",
+   "name": "District Courts of West Bengal (new domain)",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NO_ADDRESS",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:54Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "districts.ecourts.gov.in",
+   "name": "District Courts — West Bengal district selector",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:54Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "calcuttahighcourt.gov.in",
+   "name": "High Court at Calcutta",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:56Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbja.wb.gov.in",
+   "name": "West Bengal Judicial Academy",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:57Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "name": "West Bengal State Legal Services Authority",
+   "category": "judiciary",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:40:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wb.gov.in",
+   "name": "Government of West Bengal — state portal",
+   "category": "master",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 8,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:02Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "silpasathi.wb.gov.in",
+   "name": "Silpa Sathi — state single-window portal",
+   "category": "master",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:09Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "amc.wb.gov.in",
+   "name": "Asansol Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:38Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.in",
+   "name": "Chandernagore Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:44Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hda.gov.in",
+   "name": "Haldia Development Authority",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:48Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "hmcgov.in",
+   "name": "Howrah Municipal Corporation (older site)",
+   "category": "municipal",
+   "corpusStatus": "legacy",
+   "publicLabel": "Retired domain",
+   "files": 1,
+   "confidence": "legacy",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:50Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kmda.wb.gov.in",
+   "name": "Kolkata Metropolitan Development Authority",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kmcgov.in",
+   "name": "Kolkata Municipal Corporation",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "NO_ADDRESS",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:41:53Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "udma.wb.gov.in",
+   "name": "Urban Development & Municipal Affairs Department",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:00Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "ulbhrms.wb.gov.in",
+   "name": "Urban Local Bodies HRMS portal",
+   "category": "municipal",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:03Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "applythrunet.co.in",
+   "name": "ApplyThruNet (vendor platform used by WBPRB, WBMSC and WBGDRB)",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 3,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:04Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_523",
+    "status": 523,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbfpih.gov.in",
+   "name": "Department of Food Processing Industries and Horticulture",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:07Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpspm.gov.in",
+   "name": "Department of Planning, Statistics and Programme Monitoring",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:13Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "dstbt.bangla.gov.in",
+   "name": "Department of Science & Technology and Biotechnology",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:13Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "icad.wb.gov.in",
+   "name": "Information & Cultural Affairs Department",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:18Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "nres.wb.gov.in",
+   "name": "Non-Conventional & Renewable Energy Sources Department",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:50Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpad.gov.in",
+   "name": "Parliamentary Affairs Department",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:51Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "par.wb.gov.in",
+   "name": "Personnel & Administrative Reforms Department",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:55Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "peir.wb.gov.in",
+   "name": "Public Enterprises & Industrial Reconstruction Department",
+   "category": "other",
+   "corpusStatus": "declared",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:42:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "anandadhara.wb.gov.in",
+   "name": "Anandadhara — West Bengal State Rural Livelihoods Mission",
+   "category": "panchayat",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:10Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:39:24.396Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "prd.wb.gov.in",
+   "name": "Panchayats & Rural Development Department",
+   "category": "panchayat",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 4,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:11Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbprd.gov.in",
+   "name": "Panchayats & Rural Development Department (alternate domain)",
+   "category": "panchayat",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:11Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbprd.wb.gov.in",
+   "name": "Panchayats & Rural Development Department (older site)",
+   "category": "panchayat",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:15Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "kolkatapolice.gov.in",
+   "name": "Kolkata Police",
+   "category": "police",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 5,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:25Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:40:05.664Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpolice.gov.in",
+   "name": "West Bengal Police",
+   "category": "police",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 7,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:27Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "prb.wb.gov.in",
+   "name": "West Bengal Police Recruitment Board",
+   "category": "police",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 13,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:43:58Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "power.wb.gov.in",
+   "name": "Power Department",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:00Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:40:46.960Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wberc.gov.in",
+   "name": "West Bengal Electricity Regulatory Commission",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:03Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbpdcl.co.in",
+   "name": "West Bengal Power Development Corporation Ltd",
+   "category": "power",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 6,
+   "confidence": "A",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:05Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webel-india.com",
+   "name": "Webel (alternate domain)",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:20Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wtl.co.in",
+   "name": "Webel Technology Ltd",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 2,
+   "confidence": "B",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:21Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webeltechnology.co.in",
+   "name": "Webel Technology Ltd (career menu site)",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "DNS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:23Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "webel.in",
+   "name": "Webel — West Bengal Electronics Industry Development Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:24Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_522",
+    "status": 522,
+    "title": "",
+    "at": "2026-11-19T16:42:50.998Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbcadb.com",
+   "name": "West Bengal Co-operative Agriculture & Rural Development Bank",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "NXDOMAIN",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:24Z",
+   "layers": {
+    "dns": false,
+    "tcp443": false,
+    "tcp80": false,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "HTTP_530",
+    "status": 530,
+    "title": "",
+    "at": "2026-11-19T16:41:28.186Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbswc.in",
+   "name": "West Bengal State Warehousing Corporation",
+   "category": "psu",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:39Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  },
+  {
+   "host": "wbtc.co.in",
+   "name": "West Bengal Transport Corporation",
+   "category": "transport",
+   "corpusStatus": "active",
+   "publicLabel": "Official",
+   "files": 1,
+   "confidence": "C",
+   "provenance": "corpus",
+   "conclusion": "TLS_PROBLEM",
+   "publicWord": "Apexia could not read this portal today",
+   "pass": 3,
+   "at": "2026-11-19T16:44:57Z",
+   "layers": {
+    "dns": true,
+    "tcp443": true,
+    "tcp80": true,
+    "tls": false,
+    "http": false
+   },
+   "worker": {
+    "result": "UNREACHABLE_FROM_CLOUDFLARE",
+    "status": null,
+    "title": null,
+    "at": "2026-11-19T16:42:09.778Z"
+   },
+   "witness": {
+    "crt": null,
+    "wayback": null
+   }
+  }
+ ]
+}

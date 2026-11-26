@@ -1,0 +1,732 @@
+===== PAGE 1 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 1
+West Bengal Government Recruitment Directory — Volume 5
+Consolidated Master Register, Route Map and CSV-Ready Directory
+Research cut-off / verification date: 18 November 2026
+Status: Consolidation of Volumes 1–4 into a single usable register. This is still not claimed to be 100% exhaustive for every small institution, municipality, PSU subsidiary, university project cell or
+block-level office, but it is a consolidated, evidence-backed map of the main verified recruitment authorities, employer portals, vacancy publishers and unresolved areas found so far.
+1. Read this first — how to use this consolidated directory
+The most important practical distinction is:
+• A website may publish a vacancy but not conduct the examination.
+• An employer may appoint the candidate but another authority may conduct the selection.
+• Some recruitment is exam-based, some is interview/project/contractual, and some portals are only referral or notice boards.
+The Government of West Bengal official portal provides the baseline list of departments and district/local government links, while the official district portal and IGOD confirm 23 district website entries.
+These are used here as the directory baseline, not as proof that each linked office conducts recruitment.
+2. Consolidated role classifications
+Code
+Meaning
+Practical interpretation
+R1
+Exam / recruitment authority
+Formally conducts or administers a selection process.
+R2
+Recruitment authority with outsourced test delivery
+Authority owns the process; vendor only provides technology/logistics.
+R3
+Employer using another authority
+Employer has vacancies/appointments, but another body selects.
+R4
+Employer with non-exam / direct selection route
+Interview, merit, project, contract, re-employment, deputation or document-based route.
+R5
+Vacancy / notice / referral portal
+Publishes or routes vacancies but is not itself the selection authority.
+R6
+Multi-role body
+More than one role depending on post.
+R7
+Unresolved / insufficient official evidence
+Official status may be verified, but recruitment role or live portal could not be fully established.
+
+===== PAGE 2 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 2
+3. Executive counts after Volumes 1–5
+These are directory counts, not legal counts of every possible recruiting body in West Bengal.
+Category
+Consolidated count
+Notes
+Core statewide / specialised recruitment authorities verified
+11
+PSCWB, WBPRB, WBCSSC, WBBPE, Madrasah Service Commission, College
+Service Commission, WBHRB, WB Municipal Service Commission, High Court /
+district judiciary route, PRD/DLSC/WBPRMS, WBPHIDCL for its own competitive
+contract recruitment.
+Major employer / recruiting-department routes verified
+15+
+Health, UDMA, PRD, Fire, Power, Housing/RERA, university employers, district
+health, PSU/corporation employers.
+State/district/local vacancy or notice portals verified
+8+
+wb.gov.in, district websites, Health online portal, Employment Bank/Rojgar, UDMA
+recruitment page, SUDA, eCourts district pages, WBPRMS.
+Universities reconciled against official state-university baseline
+31 state universities + 6 specialised universities
+Recruitment-page depth varies by university. WBSCHE and Banglar Uchchashiksha
+give the baseline counts/lists.
+Districts checked at official-directory level
+23
+District portal and IGOD both confirm 23 district entries.
+SPSE / corporation baselines checked
+Multiple overlapping registers
+Finance BP-7, PE&IR SPSE list and IGOD are overlapping but not identical registers.
+Unresolved important candidates
+6+
+WEBCSC live recruitment portal, WBPDCL recruitment page, WB State Seed
+Corporation recruitment page, WBHB direct recruitment page, some PE&IR SPSEs,
+some newer university recruitment archives.
+4. Consolidated master register
+4.1 Core examination / recruitment authorities
+ID
+Organisation / portal
+Role
+Parent / status
+Posts / sectors evidenced
+Selection method evidenced
+Evidence keys
+WB-REC-001
+Public Service Commission, West
+Bengal / PSCWB
+R1
+State Public Service Commission
+WBCS, Miscellaneous Services,
+Audit & Accounts, Judicial Service,
+departmental/technical/specialist
+posts, Fire Operator route
+historically
+Preliminary / screening, main/final
+written, OMR/MCQ, personality
+test, interview,
+professional/departmental exams;
+Fire Operator process included
+written, PMT/endurance and
+personality test in PSC pages
+S-PSC-1 to S-PSC-5
+WB-REC-002
+West Bengal Police Recruitment
+Board / WBPRB
+R1/R6
+Police recruitment board under
+Home/Police ecosystem
+WBP Constable, WBP SI, Kolkata
+Police Constable/Lady Constable,
+Kolkata Police SI/Sergeant,
+Warder/Female Warder, Civil
+Defence Agragami, Excise SI,
+historical Forest Guard
+Written/preliminary written, PMT,
+PET, final written/combined
+competitive exam,
+personality/interview
+S-WBPRB-1 to S-WBPRB-5
+
+===== PAGE 3 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 3
+ID
+Organisation / portal
+Role
+Parent / status
+Posts / sectors evidenced
+Selection method evidenced
+Evidence keys
+WB-REC-003
+West Bengal Central School
+Service Commission / WBCSSC /
+WBSSC
+R1/R6
+School Education recruitment
+commission
+Assistant Teacher Classes IX–X
+and XI–XII in
+government-aided/sponsored
+secondary/higher-secondary
+schools; non-teaching modules
+visible
+OMR written test, educational
+qualification/experience evaluation,
+oral interview, lecture
+demonstration
+S-WBSSC-1
+WB-REC-004
+West Bengal Board of Primary
+Education / WBBPE
+R1/R6
+Autonomous primary-education
+authority
+Primary TET; primary teacher
+recruitment; special education
+teacher recruitment
+TET; interview/viva-voce; aptitude
+test; document verification
+S-WBBPE-1
+WB-REC-005
+West Bengal Madrasah Service
+Commission
+R1
+Statutory madrasah recruitment
+commission
+Teachers, Headmaster/Headmistre
+ss/Superintendent, Clerk, Librarian
+and other non-teaching staff in
+non-government aided madrasahs
+TET, preliminary test for
+non-teaching staff, main
+MCQ-OMR exam, computer
+typing/proficiency for Clerk,
+interview, verification
+S-WBMSC-MAD-1
+WB-REC-006
+West Bengal College Service
+Commission / WBCSC
+R1/R6
+College service commission
+Assistant Professor, Principal,
+Librarian in government-aided
+colleges; SET eligibility function
+SET/NET/SLET eligibility route;
+interview/shortlisting/counselling for
+appointment processes
+S-WBCSC-1
+WB-REC-007
+West Bengal Health Recruitment
+Board / WBHRB
+R1/R6
+H&FW Department recruitment
+board
+Direct recruitment to
+permanent/temporary posts where
+appointing authority is H&FW
+Department or subordinate
+authority
+Selection/recommendation;
+interview call-letter and notice
+system verified; stage varies by
+advertisement
+S-WBHRB-1
+WB-REC-008
+West Bengal Municipal Service
+Commission / WBMSC Municipal
+R1
+Urban local-body / UDMA
+recruitment commission
+ULBs, municipal corporations,
+municipalities, development
+authorities, UDMA organisations;
+example: Computer Assistant
+under 13 development authorities
+Advertisement-specific; WBMSC
+recruitment examinations,
+written/OMR, personality/CET
+where specified
+S-MUN-1 to S-MUN-4
+WB-REC-009
+West Bengal Co-operative Service
+Commission / WEBCSC
+R7, statutory body verified
+Co-operation sector statutory
+parastatal
+Co-operative sector posts under
+WBCS Act/Rules
+Written examination + interview is
+prescribed generally for direct
+recruitment in co-operative-society
+rules, but live WEBCSC
+recruitment portal remained
+unresolved in this audit
+S-COOP-1 to S-COOP-4
+WB-REC-010
+Calcutta High Court / District
+Judiciary route
+R1/R6
+Judiciary; not executive department
+District Judge Entry Level, district
+court staff, stenographers, LDC,
+Group-D, DLSA/LADCS/PLV
+routes
+Judicial service exams; district
+court written exams,
+typing/shorthand/computer tests,
+viva/personality, panels; some
+contractual/legal-aid routes
+S-JUD-1 to S-JUD-5
+WB-REC-011
+Panchayats & Rural Development
+Department / DLSC / WBPRMS
+R1/R5/R6
+PRD Department and District Level
+Selection Committees
+Gram Panchayat, Panchayat
+Samiti, Zilla Parishad / Mahakuma
+Parishad establishment posts
+DLSC route; written exam,
+practical/computer test and viva
+evidenced historically; current
+WBPRMS notice-specific
+S-PRD-1 to S-PRD-3
+WB-REC-012
+WBPHIDCL
+R6
+State police-housing/infrastructure
+corporation
+Assistant Engineer and
+Sub-Assistant Engineer contract
+posts, Civil/Electrical
+Combined Competitive
+Examination: written MCQ exam
+and interview; final WAM based on
+60% written and 40% interview
+S-WBPHIDCL-1 to S-WBPHIDCL-3
+
+===== PAGE 4 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 4
+4.2 Employer / department routes using another authority
+ID
+Employer / department
+Role
+Selection authority / portal used
+Posts / sector
+Practical note
+Evidence
+WB-EMP-001
+Fire & Emergency Services
+Department
+R3
+PSCWB in reviewed Fire Operator
+process
+Fire Operator
+Employer department; PSC pages
+show written, PMT/endurance and
+interview/personality schedules for
+Fire Operator recruitment
+S-PSC-4, S-PSC-5
+WB-EMP-002
+Health & Family Welfare Department
+R3/R6
+WBHRB for direct recruitment;
+DHFWS/CMOH for district
+contractual routes
+Medical, paramedical, nursing,
+technical, district health contractual
+posts
+WBHRB route must not be confused
+with district NHM/NUHM/NAM
+contractual recruitment
+S-WBHRB-1, S-HEALTH-1 to
+S-HEALTH-4
+WB-EMP-003
+Urban Development & Municipal
+Affairs Department / UDMA
+R3/R5/R6
+WB Municipal Service Commission
+for covered recruitment
+ULB, municipal, development
+authority and UDMA organisation
+posts
+UDMA’s 2025 order reiterates
+recruitment through WBMSC for
+ULBs and development authorities
+S-MUN-1, S-MUN-2
+WB-EMP-004
+Municipal corporations /
+municipalities / NAAs
+R3/R6
+WBMSC for regular covered posts;
+local/SUDA/KMC/SMC for
+scheme/contractual posts
+Regular ULB establishment posts;
+HHW, NUHM, Health Officer, NULM,
+re-employment
+Regular establishment route and
+contractual/scheme route must be
+separated
+S-MUN-1 to S-MUN-6
+WB-EMP-005
+Development Authorities under
+UDMA
+R3/R6
+WBMSC for Group A/B/C direct
+recruitment; local Selection
+Committee for Group D under DA
+Rules
+DA technical/admin posts; Computer
+Assistant
+Development Authority Rules 2019
+distinguish WBMSC direct
+recruitment and Group-D Selection
+Committee route
+S-MUN-3, S-MUN-4
+WB-EMP-006
+Panchayat bodies
+R3/R6
+DLSC / PRD / WBPRMS
+GP, PS, ZP establishment posts
+DLSCs fill vacancies in three-tier
+panchayat institutions according to
+extant recruitment rules
+S-PRD-1
+WB-EMP-007
+Aided / sponsored schools
+R3
+WBSSC for
+secondary/higher-secondary;
+WBBPE for primary
+Teachers and related school posts
+Schools are employment locations;
+commission/board route controls
+selection
+S-WBSSC-1, S-WBBPE-1
+WB-EMP-008
+Aided madrasahs
+R3
+WB Madrasah Service Commission
+Teachers, HM/HM/Superintendent,
+Clerk, Librarian
+Commission prepares
+selection/recommendation lists
+under rules
+S-WBMSC-MAD-1
+WB-EMP-009
+State-aided colleges
+R3
+WBCSC
+Assistant Professor, Librarian,
+Principal
+WBCSC route is different from
+university-own recruitment
+S-WBCSC-1
+WB-EMP-010
+State universities
+R4/R6
+Own university recruitment pages /
+selection committees
+Faculty, officers, guest faculty,
+project staff, contractual staff
+Usually shortlisting/interview/project
+routes; not the WBCSC
+aided-college route
+S-UNI-1, S-UNI-2
+WB-EMP-011
+Specialised universities
+R4/R6
+Own university notices
+Agriculture, animal/fishery, health,
+law, Aliah and other specialised
+university posts
+Recruitment method is
+institution-specific
+S-UNI-2
+WB-EMP-012
+Power-sector companies
+R4/R6
+Own company career pages
+WBSEDCL, WBSETCL,
+WBPDCL/DPL etc.
+WBSEDCL uses CBT for some
+regular posts; WBSETCL notices
+include contract/apprentice/interview
+routes; WBPDCL remained
+unresolved
+S-POWER-1 to S-POWER-4
+WB-EMP-013
+Housing / WBRERA / WBREAT
+R4/R5/R6
+Housing Department / statutory
+appointment route
+WBRERA Member, WBREAT
+Judicial Member
+Application/document/Selection
+Committee route; not mass
+competitive exam in reviewed notice
+S-HOUS-1, S-HOUS-2
+
+===== PAGE 5 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 5
+4.3 Vacancy / notice / referral portals
+ID
+Portal
+Role
+What it actually does
+What it does not prove
+Evidence
+WB-PORT-001
+Government of West Bengal portal
+R5
+Department, district/local-government,
+circulars and directories baseline
+Does not itself conduct exams
+S-GOV-1 to S-GOV-3
+WB-PORT-002
+West Bengal district portal / S3WaaS district
+websites
+R5/R6
+Official district notice/recruitment pages for
+23 districts
+A district website posting a notice does not
+automatically mean the district website is the
+selection authority
+S-DIST-1, S-DIST-2
+WB-PORT-003
+Health online recruitment portal
+R5/R6
+Online applications for district health
+contractual posts
+Does not make all posts WBHRB posts
+S-HEALTH-2 to S-HEALTH-4
+WB-PORT-004
+Employment Bank / Rojgar Seva
+R5
+Jobseeker/employer registration, job search,
+employer posting/referral functions
+Not a state exam authority
+S-EMPBANK-1, S-EMPBANK-2
+WB-PORT-005
+UDMA recruitment/circular pages
+R5/R6
+Publishes UDMA, SUDA, municipal, SPMG,
+AMRUT and related notices
+Does not itself select candidates unless
+notice says so
+S-MUN-1, S-MUN-5
+WB-PORT-006
+SUDA employment page
+R5/R6
+Publishes urban scheme employment
+notices such as Health Officer, HHW,
+Entomologist
+Often publisher/scheme node, not universal
+exam body
+S-MUN-5
+WB-PORT-007
+eCourts district court pages
+R5/R6
+District court recruitment notices, panels, test
+notices
+Judicial recruitment category, not executive
+government department recruitment
+S-JUD-1 to S-JUD-5
+WB-PORT-008
+WBPRMS
+R5/R6
+Panchayat recruitment-management portal
+Must be read with PRD/DLSC notices and
+rules
+S-PRD-2
+5. Sector-wise route map for aspirants
+Aspirant’s target
+Where vacancy usually originates
+Where to check/apply
+Who conducts selection
+Usual selection route
+WBCS / state civil services
+State cadre vacancies
+PSCWB
+PSCWB
+Preliminary → Main → Personality Test. WBCS
+2024 scheme uses objective Preliminary, Main
+papers and Personality Test; 2025 scheme
+changes are separately notified.
+Miscellaneous Services / many state posts
+Departments through PSC
+PSCWB
+PSCWB
+Preliminary screening → Final written →
+Personality/personality-type test where
+prescribed. PSC syllabus page lists
+Miscellaneous Services and other schemes.
+Civil Judge Junior Division / WB Judicial Service
+Judicial service
+PSCWB
+PSCWB
+Preliminary objective → Final written →
+Personality Test; final merit is based on Final
+Examination plus Personality Test.
+
+===== PAGE 6 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 6
+Aspirant’s target
+Where vacancy usually originates
+Where to check/apply
+Who conducts selection
+Usual selection route
+District Judge / district judiciary
+High Court / judicial establishment
+Calcutta High Court / district judiciary
+High Court / Selection Board / district recruitment
+committees
+OMR/written/viva for District Judge route; district
+staff may use written,
+stenography/typing/computer and viva.
+Police constable / SI
+West Bengal Police / Kolkata Police
+WBPRB
+WBPRB
+Written/preliminary written, PMT, PET, final
+written/combined exam, interview/personality
+depending on post.
+Correctional / Civil Defence / Excise uniformed
+streams
+Concerned department
+WBPRB when entrusted
+WBPRB
+Warder, Civil Defence Agragami and Excise SI
+routes use written/physical/interview
+combinations when officially entrusted to
+WBPRB.
+Secondary / higher-secondary aided school
+teacher
+Aided/sponsored schools
+WBSSC / WBCSSC portal
+WBCSSC
+OMR written → academic/experience evaluation
+→ oral interview → lecture demonstration.
+Primary teacher
+Primary school system
+WBBPE
+WBBPE
+TET plus interview/viva and aptitude test, with
+document verification.
+Madrasah teacher / non-teaching
+Non-government aided madrasahs
+WB Madrasah Service Commission
+WBMSC Madrasah
+TET/preliminary/main MCQ-OMR/computer
+typing or proficiency/interview/verification
+depending on post.
+Aided college Assistant Professor / Librarian /
+Principal
+State-aided colleges
+WBCSC
+WBCSC
+SET/NET/SLET eligibility where applicable;
+interview/shortlisting/counselling for appointment
+process.
+Health permanent / temporary departmental posts
+Health & Family Welfare Department
+WBHRB
+WBHRB
+WBHRB selects/recommends for direct
+recruitment to H&FW posts within its remit.
+District contractual health jobs
+CMOH/DHFWS/District Health Samiti
+Health online portal and district websites
+DHFWS/CMOH/DLSC/health authority
+Contractual recruitment; stages vary: written,
+computer, interview, demonstration, merit,
+document verification.
+Municipal / ULB regular posts
+ULBs, municipal corporations, DAs, UDMA
+bodies
+WBMSC Municipal
+WBMSC Municipal
+WBMSC route for personnel in
+ULBs/development authorities where covered by
+law/order.
+Development Authority posts
+Development Authorities
+WBMSC or authority notice
+WBMSC for Group A/B/C direct recruitment; DA
+Selection Committee for Group D
+DA Rules 2019 distinguish WBMSC and local
+Selection Committee routes.
+Panchayat posts
+GP/PS/ZP/Mahakuma Parishad
+WBPRMS / PRD / DLSC notices
+DLSC / recruitment committee
+DLSC route; written/practical/computer/viva
+depending on rules/notice.
+State university posts
+Individual university
+University recruitment page
+University selection committee
+Mostly
+application/shortlisting/interview/walk-in/project
+routes; each university notice controls.
+Power utilities
+WBSEDCL/WBSETCL/WBPDCL/DPL etc.
+Company career page
+Company
+WBSEDCL CBT route verified for AM/JE process;
+WBSETCL shows contract, apprentice and
+interview routes.
+Government-company / PSU contract posts
+PSU/corporation
+Company recruitment page
+Company / selection committee
+Varies: written test, interview, contract, walk-in,
+merit, document verification; tenders are not
+candidate recruitment.
+
+===== PAGE 7 =====
+West Bengal Government Recruitment Directory — Volume 5
+Page 7
+6. Current vacancies / active windows verified in this consolidation
+Cut-off date: 18 November 2026.
+Only entries with an official application window extending beyond or including 18 November 2026 are labelled currently open.
+ID
+Organisation / portal
+Post / process
+Application window / deadline
+Selection route
+Status on 18 Nov 2026
+Evidence
+CUR-001
+Health online portal / Rampurhat HD
+Medical Officer NUHM and related
+district health posts shown on portal
+Open from 13 Nov 2026 until 26 Nov
+2026
+Contractual district health route;
+post-wise method notice-specific
+Open
+CUR-002
+DHFWS Birbhum / CMOH Birbhum
+Contractual NHM posts
+Online applications from 06 Nov 2026
+to 27 Nov 2026
+Contractual recruitment under NHM
+Open
+CUR-003
+Darjeeling Hills University
+Research Assistant / Research Intern
+project posts
+Portal opened 04 Nov 2026; physical
+receipt deadline 21 Nov 2026
+Application → screening → selection
+interview on 28 Nov 2026
+Open
+CUR-004
+WBSEDCL
+AM HR&A, AM F&A, JE Electrical
+CBT score-card/final answer-key
+display
+Display from 17 Nov 2026 to 23 Nov
+2026
+CBT process already conducted on
+27 Jan 2026
+Active process, not new vacancy
+7. Consolidated unresolved register
+ID
+Candidate
+What is verified
+What remains unresolved
+Next audit action
+UNR-001
+West Bengal Co-operative Service Commission /
+WEBCSC
+Co-operation Department lists it as a statutory
+parastatal; WBCS Act provides for a Co-operative
+Service Commission.
+Current live recruitment portal and current official
+recruitment notices could not be conclusively
+established in the supplied audit text.
+Recheck the official WEBCSC portal and current
+Co-operation Department notices; verify whether
+recruitment is live and identify the authoritative
+application URL.
+Source-text boundary note: The supplied Volume 5 text ended part-way through the unresolved register (after the WEBCSC entry). No missing rows, evidence URLs, or additional unresolved
+candidates have been invented in this PDF.

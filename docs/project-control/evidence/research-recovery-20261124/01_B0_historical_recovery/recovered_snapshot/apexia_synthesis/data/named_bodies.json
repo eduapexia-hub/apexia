@@ -1,0 +1,196 @@
+{
+ "generatedBy": "named_bodies.py",
+ "source": "WebsitesTotalJobs__Volume_3.pdf",
+ "corpusClaim": "The WBSCHE official universities page lists 31 state universities",
+ "extracted": 31,
+ "claimMatches": true,
+ "note": "These bodies are named by the corpus with no URL. They are NOT part of the 214-host universe and are never counted as reachable. They appear in the product as 'named, URL not yet confirmed'.",
+ "bodies": [
+  {
+   "name": "University of Calcutta",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Jadavpur University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Rabindra Bharati University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Presidency University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "West Bengal State University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "University of Kalyani",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Vidyasagar University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "University of Burdwan",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Bankura University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Sidho Kanho Birsha University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Kazi Nazrul University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "University of Gour Banga",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "University of North Bengal",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Cooch Behar Panchanan Barma University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Diamond Harbour Women’s University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Sanskrit College & University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Raiganj University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "MAKAUT",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Rani Rashmoni Green University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Netaji Subhas Open University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Baba Saheb Ambedkar Education University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Harichand Guruchand University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Hindi University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Kanyashree University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Murshidabad University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Biswa Bangla Biswabidyalay",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Mahatma Gandhi University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Sadhu Ramchand Murmu University of Jhargram",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Dakshin Dinajpur University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Alipurduar University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  },
+  {
+   "name": "Darjeeling Hills University",
+   "kind": "state university",
+   "url": null,
+   "status": "named, URL not yet confirmed"
+  }
+ ]
+}

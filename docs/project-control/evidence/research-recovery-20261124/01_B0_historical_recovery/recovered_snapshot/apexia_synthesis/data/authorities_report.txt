@@ -1,0 +1,96 @@
+APEXIA · AUTHORITY TABLE — RECONCILIATION REPORT
+Derived by gen_authorities.py. Every number below is computed, not typed.
+
+hosts measured in the corpus (universe.json) : 214
+curated rows                                 : 214
+universe hosts with no row                   : 0
+rows not present in the universe             : 0
+validation problems                          : 0
+
+BY CATEGORY (sums to the row count)
+  commissions      16
+  departments      46
+  districts        29
+  police            4
+  health            9
+  education        27
+  municipal        15
+  panchayat         6
+  judiciary         9
+  psu              20
+  transport         7
+  power             6
+  master            5
+  other            15
+  TOTAL           214
+
+BY DOMAIN AUTHENTICITY (the publishing axis, amendment B1)
+  O1a      0
+  O1b      0
+  O2       0
+  X        0
+
+BY CORPUS CONFIDENCE (labels evidence strength only; never gates publishing)
+  A         62
+  B         40
+  C        106
+  legacy     6
+
+BY LIFECYCLE STATUS
+  active           173
+  legacy             6
+  dissolved          0
+  merger-pending     1
+  temp               0
+  unverified         0
+
+BY WATCH CADENCE (every host has one, including 'none')
+  HOT     12
+  WARM    41
+  COOL   116
+  COLD     4
+  none    41
+
+WATCHABLE DEEP LINKS (URLs the watchdog can poll)
+  total watch URLs: 95
+  hosts with >=1   : 80
+  hosts with none  : 134
+
+CONTACT BLOCK COVERAGE (owner answer Q12: official pages only)
+  postal addresses carried from the corpus : 4
+  phone numbers in the corpus             : 0  (none exist; none invented)
+  email addresses in the corpus           : 0  (none exist; none invented)
+
+NAMES
+  name stated word-for-word in the corpus : 152
+  name resolution (C9)                    : corpus-text 156, host-expansion 50, official-site 7, directory-mirror 1
+  name expanded from the domain (flagged) : 62
+
+CONFIDENCE: AUTHORED vs MEASURED
+  disagreements (authored value ignored, measured value kept): 23
+    wbmsc.com: authored B, measured A (files=6)
+    wbprb.applythrunet.co.in: authored B, measured A (files=5)
+    mscwbonline.applythrunet.co.in: authored B, measured A (files=3)
+    wbbpeonline.com: authored B, measured A (files=5)
+    applythrunet.co.in: authored B, measured A (files=3)
+    wbhrb.in: authored B, measured A (files=5)
+    old.westbengalssc.com: authored B, measured legacy (files=2)
+    wbpsc.gov.in: authored B, measured legacy (files=5)
+    wbbpe.org: authored A, measured legacy (files=8)
+    wbbprimaryeducation.org: authored B, measured legacy (files=4)
+    wbbeprimary.org: authored C, measured legacy (files=1)
+    westbengal.s3waas.gov.in: authored B, measured A (files=3)
+    anagrasarkalyan.gov.in: authored B, measured A (files=3)
+    wbfes.gov.in: authored B, measured A (files=3)
+    wbtourism.gov.in: authored C, measured B (files=2)
+    wbphed.gov.in: authored B, measured A (files=3)
+    ecourts.gov.in: authored B, measured A (files=3)
+    dcourts.gov.in: authored B, measured C (files=1)
+    hmcgov.in: authored C, measured legacy (files=1)
+    wbswc.in: authored B, measured C (files=1)
+    wbfdc.com: authored B, measured A (files=3)
+    wbhidcoltd.com: authored B, measured A (files=3)
+    wbtdcl.com: authored B, measured A (files=3)
+
+VALIDATION PROBLEMS
+  none

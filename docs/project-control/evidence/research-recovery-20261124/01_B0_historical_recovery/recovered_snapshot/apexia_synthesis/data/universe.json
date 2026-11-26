@@ -1,0 +1,3314 @@
+{
+ "generated_from": "/home/user/apexia_synthesis/corpus/txt",
+ "fileCount": 20,
+ "files": {
+  "1stSearch__Adhoc.pdf.txt": {
+   "hosts": 3
+  },
+  "1stSearch__CSV.pdf.txt": {
+   "hosts": 0
+  },
+  "1stSearch__WebsiteLists.txt": {
+   "hosts": 58
+  },
+  "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt": {
+   "hosts": 6
+  },
+  "2search__CSV.txt": {
+   "hosts": 0
+  },
+  "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt": {
+   "hosts": 5
+  },
+  "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt": {
+   "hosts": 5
+  },
+  "Ecosystem__EcosystemA.pdf.txt": {
+   "hosts": 19
+  },
+  "Ecosystem__EcosystemB.pdf.txt": {
+   "hosts": 34
+  },
+  "Ecosystem__EcosystemC.pdf.txt": {
+   "hosts": 61
+  },
+  "Ecosystem__Ecosystem_D.pdf.txt": {
+   "hosts": 5
+  },
+  "Test_recruitment__A.txt": {
+   "hosts": 62
+  },
+  "Test_recruitment__B_Best_.pdf.txt": {
+   "hosts": 29
+  },
+  "WebsitesTotalJobs__BestOne.txt": {
+   "hosts": 94
+  },
+  "WebsitesTotalJobs__Nice.txt": {
+   "hosts": 134
+  },
+  "WebsitesTotalJobs__Volume_1.pdf.txt": {
+   "hosts": 3
+  },
+  "WebsitesTotalJobs__Volume_2.pdf.txt": {
+   "hosts": 1
+  },
+  "WebsitesTotalJobs__Volume_3.pdf.txt": {
+   "hosts": 1
+  },
+  "WebsitesTotalJobs__Volume_4.pdf.txt": {
+   "hosts": 1
+  },
+  "WebsitesTotalJobs__Volume_5.pdf.txt": {
+   "hosts": 1
+  }
+ },
+ "hostCount": 214,
+ "hosts": [
+  {
+   "host": "adibasikalyan.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://adibasikalyan.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "agrimarketing.wb.gov.in",
+   "site": "agrimarketing.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://agrimarketing.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "alipurduar.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://alipurduar.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "amc.wb.gov.in",
+   "site": "amc.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://amc.wb.gov.in/Portal_Home.aspx"
+   ],
+   "urlCount": 1,
+   "paths": [
+    "/Portal_Home.aspx"
+   ]
+  },
+  {
+   "host": "anagrasarkalyan.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://anagrasarkalyan.gov.in",
+    "https://anagrasarkalyan.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "anandadhara.wb.gov.in",
+   "site": "anandadhara.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://anandadhara.wb.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "applythrunet.co.in",
+   "site": "co.in",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "ard.wb.gov.in",
+   "site": "ard.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://ard.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "banglarbhumi.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://banglarbhumi.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "banglarshiksha.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "banglarshiksha.wb.gov.in",
+   "site": "banglarshiksha.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://banglarshiksha.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "banglaruchchashiksha.wb.gov.in",
+   "site": "banglaruchchashiksha.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://banglaruchchashiksha.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "bankura.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://bankura.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "birbhum.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://birbhum.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "bmcwbgov.in",
+   "site": "bmcwbgov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.bmcwbgov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "calcuttahighcourt.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://www.calcuttahighcourt.gov.in/",
+    "https://www.calcuttahighcourt.gov.in/Notices/recruiment-notice",
+    "https://www.calcuttahighcourt.gov.in/Notices/recruiment-noticeDistrict",
+    "https://www.calcuttahighcourt.gov.in/index.php/Notices/district-recruiment-noticeeCourts"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/Notices/recruiment-noticeDistrict",
+    "/index.php/Notices/district-recruiment-noticeeCourts",
+    "/Notices/recruiment-notice"
+   ]
+  },
+  {
+   "host": "calcuttatramways.com",
+   "site": "calcuttatramways.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.calcuttatramways.com",
+    "https://www.calcuttatramways.com/career/Examination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/career/Examination"
+   ]
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.in",
+   "site": "chandernagoremunicipalcorporation.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.chandernagoremunicipalcorporation.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.org.in",
+   "site": "org.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://chandernagoremunicipalcorporation.org.in/notice.php"
+   ],
+   "urlCount": 1,
+   "paths": [
+    "/notice.php"
+   ]
+  },
+  {
+   "host": "chc.formflix.org",
+   "site": "formflix.org",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "chdsw.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://chdsw.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "citycivilcourtcalcutta.dcourts.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "coochbehar.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://coochbehar.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "coochbeharwb.in",
+   "site": "coochbeharwb.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://coochbeharwb.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "cooperation.wb.gov.in",
+   "site": "cooperation.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://cooperation.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "dakshindinajpur.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "darjeeling.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://darjeeling.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "dcourts.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Volume_4.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "ddinajpur.nic.in",
+   "site": "nic.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://ddinajpur.nic.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "districts.ecourts.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "dlsasouth24pgns.org",
+   "site": "dlsasouth24pgns.org",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "dpl.net.in",
+   "site": "net.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://dpl.net.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "dstbt.bangla.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://dstbt.bangla.gov.in",
+    "https://dstbt.bangla.gov.in/",
+    "https://dstbt.bangla.gov.in/st_coun.phpExamination"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/st_coun.phpExamination"
+   ]
+  },
+  {
+   "host": "durgapurmunicipalcorporation.org",
+   "site": "durgapurmunicipalcorporation.org",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://durgapurmunicipalcorporation.org/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "ecourts.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb",
+    "https://ecourts.gov.in/ecourts2.0/?p=dist_court/wbPosts"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/ecourts2.0/"
+   ]
+  },
+  {
+   "host": "employmentbankwb.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://employmentbankwb.gov.in/",
+    "https://employmentbankwb.gov.in/view_advertisement.php",
+    "https://www.employmentbankwb.gov.in/"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/view_advertisement.php"
+   ]
+  },
+  {
+   "host": "excise.wb.gov.in",
+   "site": "excise.wb.gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "finance.wb.gov.in",
+   "site": "finance.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://finance.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "food.wb.gov.in",
+   "site": "food.wb.gov.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://food.wb.gov.in/",
+    "https://food.wb.gov.in/fsr/home.aspx"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/fsr/home.aspx"
+   ]
+  },
+  {
+   "host": "forest.wb.gov.in",
+   "site": "forest.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.forest.wb.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "hda.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.hda.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "hmcgov.in",
+   "site": "hmcgov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.hmcgov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "home.wb.gov.in",
+   "site": "home.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://home.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "hooghly.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "hooghly.nic.in",
+   "site": "nic.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://hooghly.nic.in",
+    "https://hooghly.nic.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "housing.wb.gov.in",
+   "site": "housing.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://housing.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "howrah.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://howrah.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "hr.wbhealth.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt",
+    "WebsitesTotalJobs__Volume_2.pdf.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://hr.wbhealth.gov.in",
+    "https://hr.wbhealth.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "hrb.wb.gov.in",
+   "site": "hrb.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Ecosystem__Ecosystem_D.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://www.hrb.wb.gov.in",
+    "https://www.hrb.wb.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "icad.wb.gov.in",
+   "site": "icad.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://icad.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "icdspsbdn.in",
+   "site": "icdspsbdn.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://icdspsbdn.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "icdsrecruitmentpsbdn.in",
+   "site": "icdsrecruitmentpsbdn.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://icdsrecruitmentpsbdn.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "icdswbportal.org",
+   "site": "icdswbportal.org",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://icdswbportal.org/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "igod.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://igod.gov.in/sg/WB/categories",
+    "https://igod.gov.in/sg/WB/categoriesThe"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/sg/WB/categoriesThe",
+    "/sg/WB/categories"
+   ]
+  },
+  {
+   "host": "itewb.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://itewb.gov.in",
+    "https://www.itewb.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "jalpaiguri.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://jalpaiguri.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "jhargram.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://jhargram.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "kalimpong.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://kalimpong.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "kmcgov.in",
+   "site": "kmcgov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://www.kmcgov.in",
+    "https://www.kmcgov.in/",
+    "https://www.kmcgov.in/KMCPortal/jsp/KMCPortalHome1.jsp",
+    "https://www.kmcgov.in/KMCPortal/jsp/KMCRecruitment",
+    "https://www.kmcgov.in/KMCPortal/jsp/KMCRecruitment.jsp"
+   ],
+   "urlCount": 7,
+   "paths": [
+    "/KMCPortal/jsp/Recruitment2015",
+    "/KMCPortal/jsp/KMCRecruitment",
+    "/KMCPortal/jsp/KMCResult2015.jspExamination",
+    "/KMCPortal/jsp/KMCPortalHome1.jsp",
+    "/KMCPortal/jsp/KMCRecruitment.jsp"
+   ]
+  },
+  {
+   "host": "kmda.wb.gov.in",
+   "site": "kmda.wb.gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://kmda.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "kolkata.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "kolkatacollectorate.wb.gov.in",
+   "site": "kolkatacollectorate.wb.gov.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://kolkatacollectorate.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "kolkatapolice.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://kolkatapolice.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "labour.wb.gov.in",
+   "site": "labour.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "law.wb.gov.in",
+   "site": "law.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://law.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "malda.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://malda.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "meels.wb.gov.in",
+   "site": "meels.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://meels.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "mscwb.org",
+   "site": "mscwb.org",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+    "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 11,
+   "urls": [
+    "https://mscwb.org",
+    "https://mscwb.org/home/emp_noticeExamination",
+    "https://mscwb.org/home/examinationExamination",
+    "https://www.mscwb.org",
+    "https://www.mscwb.org/"
+   ],
+   "urlCount": 5,
+   "paths": [
+    "/home/emp_noticeExamination",
+    "/home/examinationExamination"
+   ]
+  },
+  {
+   "host": "mscwbonline.applythrunet.co.in",
+   "site": "co.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://mscwbonline.applythrunet.co.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "msduniv.ac.in",
+   "site": "ac.in",
+   "sources": [
+    "WebsitesTotalJobs__Volume_3.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "msme.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://msme.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "murshidabad.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://murshidabad.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "myhmc.in",
+   "site": "myhmc.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.myhmc.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "nadia.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://nadia.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "nbstc.in",
+   "site": "nbstc.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "north24parganas.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://north24parganas.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "north24parganashealth.org",
+   "site": "north24parganashealth.org",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://north24parganashealth.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "nres.wb.gov.in",
+   "site": "nres.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://nres.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "old.westbengalssc.com",
+   "site": "westbengalssc.com",
+   "sources": [
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://old.westbengalssc.com/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "par.wb.gov.in",
+   "site": "par.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://par.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "paschimbardhaman.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://paschimbardhaman.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "paschimmedinipur.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://paschimmedinipur.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "peir.wb.gov.in",
+   "site": "peir.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://peir.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "portal.wbme.org",
+   "site": "wbme.org",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "portal.wbsec.org",
+   "site": "wbsec.org",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://portal.wbsec.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "power.wb.gov.in",
+   "site": "power.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://power.wb.gov.in/",
+    "https://power.wb.gov.in/recruitment/"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/recruitment/"
+   ]
+  },
+  {
+   "host": "prb.wb.gov.in",
+   "site": "prb.wb.gov.in",
+   "sources": [
+    "1stSearch__Adhoc.pdf.txt",
+    "1stSearch__WebsiteLists.txt",
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+    "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Ecosystem__Ecosystem_D.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 13,
+   "urls": [
+    "https://prb.wb.gov.in",
+    "https://prb.wb.gov.in/",
+    "https://prb.wb.gov.in/recruitments",
+    "https://prb.wb.gov.in/recruitmentsWest"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/recruitments",
+    "/recruitmentsWest"
+   ]
+  },
+  {
+   "host": "prd.wb.gov.in",
+   "site": "prd.wb.gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://prd.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "psc.wb.gov.in",
+   "site": "psc.wb.gov.in",
+   "sources": [
+    "1stSearch__Adhoc.pdf.txt",
+    "1stSearch__WebsiteLists.txt",
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+    "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Ecosystem__Ecosystem_D.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 13,
+   "urls": [
+    "https://psc.wb.gov.in",
+    "https://psc.wb.gov.in/",
+    "https://psc.wb.gov.in/advertisement.jspSyllabus/scheme",
+    "https://psc.wb.gov.in/notification_announcement.jsp",
+    "https://psc.wb.gov.in/notification_announcement.jspAddress"
+   ],
+   "urlCount": 8,
+   "paths": [
+    "/notification_announcement.jspAddress",
+    "/advertisement.jspSyllabus/scheme",
+    "/syllabus.jspWritten",
+    "/written_test.jspPosts",
+    "/advertisement.jsp",
+    "/notification_announcement.jsp"
+   ]
+  },
+  {
+   "host": "pscwbapplication.in",
+   "site": "pscwbapplication.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://pscwbapplication.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "purbabardhaman.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "purbabardhaman.nic.in",
+   "site": "nic.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://purbabardhaman.nic.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "purbamedinipur.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://purbamedinipur.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "purulia.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://purulia.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "rhe.wb.gov.in",
+   "site": "rhe.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "s24pgs.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://s24pgs.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "s24pgs.in",
+   "site": "s24pgs.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://s24pgs.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "sbstconline.co.in",
+   "site": "co.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "scertwb.org",
+   "site": "scertwb.org",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://scertwb.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "sctvesd.wb.gov.in",
+   "site": "sctvesd.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://sctvesd.wb.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "shg.wbscl.in",
+   "site": "wbscl.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "siligurismc.in",
+   "site": "siligurismc.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.siligurismc.in/",
+    "https://www.siligurismc.in/recruitments.php"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/recruitments.php"
+   ]
+  },
+  {
+   "host": "silpasathi.wb.gov.in",
+   "site": "silpasathi.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "srlmmis.in",
+   "site": "srlmmis.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.srlmmis.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "sudawb.org",
+   "site": "sudawb.org",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://sudawb.org",
+    "https://sudawb.org/",
+    "https://sudawb.org/Emp-ArchiveExamination",
+    "https://sudawb.org/Emp-NoticeEmployment",
+    "https://www.sudawb.org/onlineapplication_em"
+   ],
+   "urlCount": 5,
+   "paths": [
+    "/Emp-NoticeEmployment",
+    "/Emp-ArchiveExamination",
+    "/onlineapplication_em"
+   ]
+  },
+  {
+   "host": "sundarbanaffairswb.in",
+   "site": "sundarbanaffairswb.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.sundarbanaffairswb.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "tetsd.wb.gov.in",
+   "site": "tetsd.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://tetsd.wb.gov.in/",
+    "https://tetsd.wb.gov.in/rojgar_sewa/",
+    "https://tetsd.wb.gov.in/tetsd/"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/rojgar_sewa/",
+    "/tetsd/"
+   ]
+  },
+  {
+   "host": "textilesdirectorate.wb.gov.in",
+   "site": "textilesdirectorate.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "transport.wb.gov.in",
+   "site": "transport.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://transport.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "udma.wb.gov.in",
+   "site": "udma.wb.gov.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://udma.wb.gov.in/",
+    "https://udma.wb.gov.in/Main/corporation_information",
+    "https://udma.wb.gov.in/Main/urban_local_bodies",
+    "https://udma.wb.gov.in/index.php/Main/development_authorites",
+    "https://udma.wb.gov.in/public/recruitment"
+   ],
+   "urlCount": 5,
+   "paths": [
+    "/public/recruitment",
+    "/Main/corporation_information",
+    "/Main/urban_local_bodies",
+    "/index.php/Main/development_authorites"
+   ]
+  },
+  {
+   "host": "ulbhrms.wb.gov.in",
+   "site": "ulbhrms.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://ulbhrms.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "uttardinajpur.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [
+    "https://uttardinajpur.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "warehousingwb.com",
+   "site": "warehousingwb.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://warehousingwb.com",
+    "https://warehousingwb.com/documents/job-opportunities/Vacancy",
+    "https://warehousingwb.com/vacancy/Examination"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/documents/job-opportunities/Vacancy",
+    "/vacancy/Examination"
+   ]
+  },
+  {
+   "host": "wb.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt",
+    "WebsitesTotalJobs__Volume_1.pdf.txt",
+    "WebsitesTotalJobs__Volume_5.pdf.txt"
+   ],
+   "sourceCount": 8,
+   "urls": [
+    "https://wb.gov.in/",
+    "https://wb.gov.in/documents-notification.aspx",
+    "https://wb.gov.in/government-directories.aspx"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/government-directories.aspx",
+    "/documents-notification.aspx"
+   ]
+  },
+  {
+   "host": "wbagrimarketingboard.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbagrimarketingboard.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbbeprimary.org",
+   "site": "wbbeprimary.org",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbbeprimary.org/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbbme.org",
+   "site": "wbbme.org",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbbpe.org",
+   "site": "wbbpe.org",
+   "sources": [
+    "1stSearch__Adhoc.pdf.txt",
+    "1stSearch__WebsiteLists.txt",
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+    "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 8,
+   "urls": [
+    "https://www.wbbpe.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbbpe.wb.gov.in",
+   "site": "wbbpe.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 7,
+   "urls": [
+    "https://wbbpe.wb.gov.in",
+    "https://wbbpe.wb.gov.in/",
+    "https://wbbpe.wb.gov.in/pages/notice.aspxOnline"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/pages/notice.aspxOnline"
+   ]
+  },
+  {
+   "host": "wbbpeonline.com",
+   "site": "wbbpeonline.com",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://www.wbbpeonline.com",
+    "https://www.wbbpeonline.com/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbbprimaryeducation.org",
+   "site": "wbbprimaryeducation.org",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 4,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbbse.wb.gov.in",
+   "site": "wbbse.wb.gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbbse.wb.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbcadb.com",
+   "site": "wbcadb.com",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbcdwdsw.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbcdwdsw.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbceo.in",
+   "site": "wbceo.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbchse.ac.in",
+   "site": "ac.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbchse.nic.in",
+   "site": "nic.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbchse.nic.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbconsumers.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbconsumers.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbcorrectionalservices.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbcorrectionalservices.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbcsc.org.in",
+   "site": "org.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 8,
+   "urls": [
+    "https://wbcsc.org.in/wbcsc/Default.aspx",
+    "https://wbcsc.org.in/wbcsc/NoticeBoard.aspxExamination",
+    "https://wbcsc.org.in/wbcsc/Online",
+    "https://www.wbcsc.org.in/",
+    "https://www.wbcsc.org.in/wbcsc/AssistantProfessor/Librarian"
+   ],
+   "urlCount": 8,
+   "paths": [
+    "/wbcsc/Online",
+    "/wbcsc/NoticeBoard.aspxExamination",
+    "/wbcsc/AssistantProfessor/Librarian",
+    "/wbcsc/AsstProfLib.aspxOnline",
+    "/wbcsc/SETNotice.aspxSET",
+    "/wbcsc/setsyllabus.aspxPosts",
+    "/wbcsc/Default.aspx"
+   ]
+  },
+  {
+   "host": "wbcsconline.in",
+   "site": "wbcsconline.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Ecosystem__Ecosystem_D.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 7,
+   "urls": [
+    "https://www.wbcsconline.in",
+    "https://www.wbcsconline.in/",
+    "https://www.wbcsconline.in/Candidate/Index.aspx",
+    "https://www.wbcsconline.in/Candidate/Index.aspxSET"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/Candidate/Index.aspxSET",
+    "/Candidate/Index.aspx"
+   ]
+  },
+  {
+   "host": "wbdmd.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbdmd.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wberc.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbfdc.com",
+   "site": "wbfdc.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://www.wbfdc.com",
+    "https://www.wbfdc.com/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbfdc.net",
+   "site": "wbfdc.net",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbfes.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://wbfes.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbfisheries.wb.gov.in",
+   "site": "wbfisheries.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbfisheries.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbfpih.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbfpih.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbgdrb.applythrunet.co.in",
+   "site": "co.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbgdrb.applythrunet.co.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbgdrb.in",
+   "site": "wbgdrb.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbgdrb.org",
+   "site": "wbgdrb.org",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbgdrb.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbhealth.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://www.wbhealth.gov.in/",
+    "https://www.wbhealth.gov.in/Inner/RecruitmentsDetails",
+    "https://www.wbhealth.gov.in/Inner/RecruitmentsDetailsOnline"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/Inner/RecruitmentsDetailsOnline",
+    "/Inner/RecruitmentsDetails"
+   ]
+  },
+  {
+   "host": "wbhealthprotal.org",
+   "site": "wbhealthprotal.org",
+   "sources": [
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbhealthprotal.org/",
+    "https://www.wbhealthprotal.org/about-usWest"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/about-usWest"
+   ]
+  },
+  {
+   "host": "wbhed.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbhidcoltd.com",
+   "site": "wbhidcoltd.com",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://www.wbhidcoltd.com"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbhousingboard.in",
+   "site": "wbhousingboard.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbhousingboard.in",
+    "https://www.wbhousingboard.in/home/notice_circular_orderExamination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/home/notice_circular_orderExamination"
+   ]
+  },
+  {
+   "host": "wbhrb.in",
+   "site": "wbhrb.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbhrc.wb.gov.in",
+   "site": "wbhrc.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbic.wb.gov.in",
+   "site": "wbic.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbidc.com",
+   "site": "wbidc.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbidc.com",
+    "https://www.wbidc.com/",
+    "https://www.wbidc.com/home/recruitmentExamination"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/home/recruitmentExamination"
+   ]
+  },
+  {
+   "host": "wbindustries.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbindustries.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbiwd.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbiwd.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbiwd.magicoweb.com",
+   "site": "magicoweb.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbiwd.magicoweb.com",
+    "https://wbiwd.magicoweb.com/Recruitment_RulesExamination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/Recruitment_RulesExamination"
+   ]
+  },
+  {
+   "host": "wbja.wb.gov.in",
+   "site": "wbja.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbja.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbjeeb.in",
+   "site": "wbjeeb.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbjeeb.nic.in",
+   "site": "nic.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wblabour.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wblabour.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbldc.in",
+   "site": "wbldc.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbldc.in",
+    "https://wbldc.in/employment-initiatives/Examination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/employment-initiatives/Examination"
+   ]
+  },
+  {
+   "host": "wbllroa.in",
+   "site": "wbllroa.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbllroa.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbmdfc.org",
+   "site": "wbmdfc.org",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbmdfc.org/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbminorityaffairs.in",
+   "site": "wbminorityaffairs.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbminorityaffairs.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbmsc.co.in",
+   "site": "co.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbmsc.com",
+   "site": "wbmsc.com",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://www.wbmsc.com/",
+    "https://www.wbmsc.com/hm7/index.phpPosts"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/hm7/index.phpPosts"
+   ]
+  },
+  {
+   "host": "wbmsc.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbmsc.gov.in/",
+    "https://www.wbmsc.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbmsclrecruitment.in",
+   "site": "wbmsclrecruitment.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbmsclrecruitment.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbnorthbengaldev.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbnorthbengaldev.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbpad.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbpad.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbpcb.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://www.wbpcb.gov.in",
+    "https://www.wbpcb.gov.in/",
+    "https://www.wbpcb.gov.in/noticesExamination"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/noticesExamination"
+   ]
+  },
+  {
+   "host": "wbpdcl.co.in",
+   "site": "co.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://wbpdcl.co.in",
+    "https://wbpdcl.co.in/",
+    "https://wbpdcl.co.in/career-notification-resultExamination",
+    "https://wbpdcl.co.in/careersResult"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/careersResult",
+    "/career-notification-resultExamination"
+   ]
+  },
+  {
+   "host": "wbphed.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://wbphed.gov.in",
+    "https://www.wbphed.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbpolice.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 7,
+   "urls": [
+    "https://wbpolice.gov.in",
+    "https://wbpolice.gov.in/",
+    "https://wbpolice.gov.in/WBP/Common/WBP_RecruitmentNew.aspxPosts",
+    "https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/WBP/Common/WBP_RecruitmentNew.aspxPosts",
+    "/wbp/common/WBP_RecruitmentNew.aspx"
+   ]
+  },
+  {
+   "host": "wbprb.applythrunet.co.in",
+   "site": "co.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://wbprb.applythrunet.co.in",
+    "https://wbprb.applythrunet.co.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbprd.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbprd.wb.gov.in",
+   "site": "wbprd.wb.gov.in",
+   "sources": [
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbprd.wb.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbprms.in",
+   "site": "wbprms.in",
+   "sources": [
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://wbprms.in",
+    "https://wbprms.in/",
+    "https://wbprms.in/authentication/signupPost",
+    "https://wbprms.in/notice/postlist",
+    "https://wbprms.in/notice/postlistExamination"
+   ],
+   "urlCount": 6,
+   "paths": [
+    "/authentication/signupPost",
+    "/notice/postlistExamination",
+    "/notice/postlistPosts",
+    "/notice/postlist"
+   ]
+  },
+  {
+   "host": "wbpsc.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbpspm.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbpspm.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbpwd.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbpwd.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbsapcs.wbhealth.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbsedcl.in",
+   "site": "wbsedcl.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 7,
+   "urls": [
+    "https://www.wbsedcl.in",
+    "https://www.wbsedcl.in/",
+    "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html",
+    "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.htmlExamination"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/irj/go/km/docs/internet/new_website/careers.htmlExamination",
+    "/irj/go/km/docs/internet/new_website/careers.html"
+   ]
+  },
+  {
+   "host": "wbsetcl.in",
+   "site": "wbsetcl.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 7,
+   "urls": [
+    "https://www.wbsetcl.in",
+    "https://www.wbsetcl.in/",
+    "https://www.wbsetcl.in/career.phpExamination",
+    "https://www.wbsetcl.in/hr_matter.php"
+   ],
+   "urlCount": 4,
+   "paths": [
+    "/career.phpExamination",
+    "/hr_matter.php"
+   ]
+  },
+  {
+   "host": "wbsfdcltd.com",
+   "site": "wbsfdcltd.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbsfdcltd.com",
+    "https://wbsfdcltd.com/recruitmentsExamination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/recruitmentsExamination"
+   ]
+  },
+  {
+   "host": "wbsidcl.in",
+   "site": "wbsidcl.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbsidcl.in",
+    "https://www.wbsidcl.in/index.php/others/downloads/notice-circularExamination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/index.php/others/downloads/notice-circularExamination"
+   ]
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbslsa.bangla.gov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbspmg.wb.gov.in",
+   "site": "wbspmg.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbspmg.wb.gov.in/SiteController/content/recruitment"
+   ],
+   "urlCount": 1,
+   "paths": [
+    "/SiteController/content/recruitment"
+   ]
+  },
+  {
+   "host": "wbsschelpdesk.com",
+   "site": "wbsschelpdesk.com",
+   "sources": [
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbsschelpdesk.com/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbstcb.bank.in",
+   "site": "bank.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbswc.in",
+   "site": "wbswc.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbswc.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbtc.co.in",
+   "site": "co.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbtconline.in",
+   "site": "wbtconline.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbtconline.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbtdcc.org",
+   "site": "wbtdcc.org",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbtdcl.com",
+   "site": "wbtdcl.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://www.wbtdcl.com",
+    "https://www.wbtdcl.com/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbtdcl.wbtourismgov.in",
+   "site": "wbtourismgov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wbtdcl.wbtourismgov.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wbtenders.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbtidcl.com",
+   "site": "wbtidcl.com",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://wbtidcl.com",
+    "https://wbtidcl.com/careers/Examination"
+   ],
+   "urlCount": 2,
+   "paths": [
+    "/careers/Examination"
+   ]
+  },
+  {
+   "host": "wbtourism.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbtourism.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wburbanservices.org",
+   "site": "wburbanservices.org",
+   "sources": [
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbwridd.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wbwridd.gov.in",
+    "https://www.wbwridd.gov.in/"
+   ],
+   "urlCount": 2,
+   "paths": []
+  },
+  {
+   "host": "wbxpress.com",
+   "site": "wbxpress.com",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "wbyouthservices.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.wbyouthservices.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wcdsw.wb.gov.in",
+   "site": "wcdsw.wb.gov.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://wcdsw.wb.gov.in/",
+    "https://wcdsw.wb.gov.in/dsw/",
+    "https://wcdsw.wb.gov.in/notice/recruitment_notice"
+   ],
+   "urlCount": 3,
+   "paths": [
+    "/notice/recruitment_notice",
+    "/dsw/"
+   ]
+  },
+  {
+   "host": "webcsc.org",
+   "site": "webcsc.org",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Volume_1.pdf.txt"
+   ],
+   "sourceCount": 6,
+   "urls": [
+    "https://webcsc.org"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "webcsc.org.in",
+   "site": "org.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.webcsc.org.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "webel-india.com",
+   "site": "webel-india.com",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://webel-india.com/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "webel.in",
+   "site": "webel.in",
+   "sources": [
+    "1stSearch__WebsiteLists.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [],
+   "urlCount": 0,
+   "paths": []
+  },
+  {
+   "host": "webeltechnology.co.in",
+   "site": "co.in",
+   "sources": [
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://webeltechnology.co.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "webscte.co.in",
+   "site": "co.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://webscte.co.in"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "westbengal.nalsa.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 5,
+   "urls": [
+    "https://westbengal.nalsa.gov.in",
+    "https://westbengal.nalsa.gov.in/",
+    "https://westbengal.nalsa.gov.in/recruitments/",
+    "https://westbengal.nalsa.gov.in/recruitments/Examination",
+    "https://westbengal.nalsa.gov.in/recruitments/Posts"
+   ],
+   "urlCount": 5,
+   "paths": [
+    "/recruitments/Examination",
+    "/recruitments/Posts",
+    "/recruitments/"
+   ]
+  },
+  {
+   "host": "westbengal.s3waas.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 3,
+   "urls": [
+    "https://westbengal.s3waas.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "westbengalforest.gov.in",
+   "site": "gov.in",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.westbengalforest.gov.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "westbengalssc.com",
+   "site": "westbengalssc.com",
+   "sources": [
+    "1stSearch__WebsiteLists.txt",
+    "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+    "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+    "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+    "Ecosystem__EcosystemA.pdf.txt",
+    "Ecosystem__EcosystemB.pdf.txt",
+    "Ecosystem__EcosystemC.pdf.txt",
+    "Ecosystem__Ecosystem_D.pdf.txt",
+    "Test_recruitment__A.txt",
+    "Test_recruitment__B_Best_.pdf.txt",
+    "WebsitesTotalJobs__BestOne.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 12,
+   "urls": [
+    "https://www.westbengalssc.com",
+    "https://www.westbengalssc.com/",
+    "https://www.westbengalssc.com/otr/answerkey/Examination",
+    "https://www.westbengalssc.com/otr/recruitment/",
+    "https://www.westbengalssc.com/otr/recruitment/Related/old/helpdeskdomains"
+   ],
+   "urlCount": 6,
+   "paths": [
+    "/otr/recruitment/",
+    "/otrgrpcd/recruitment/Answer",
+    "/otr/answerkey/Examination",
+    "/otr/recruitment/Related/old/helpdeskdomains"
+   ]
+  },
+  {
+   "host": "westbengalssc.org",
+   "site": "westbengalssc.org",
+   "sources": [
+    "Ecosystem__EcosystemB.pdf.txt"
+   ],
+   "sourceCount": 1,
+   "urls": [
+    "https://www.westbengalssc.org/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wsmscsl.com",
+   "site": "wsmscsl.com",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wsmscsl.com/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  },
+  {
+   "host": "wtl.co.in",
+   "site": "co.in",
+   "sources": [
+    "Test_recruitment__A.txt",
+    "WebsitesTotalJobs__Nice.txt"
+   ],
+   "sourceCount": 2,
+   "urls": [
+    "https://www.wtl.co.in/"
+   ],
+   "urlCount": 1,
+   "paths": []
+  }
+ ],
+ "droppedArtifacts": [
+  "hrb.wb",
+  "prb.wb.gov",
+  "psc.wb.gov",
+  "wb.gov"
+ ],
+ "sourceCountHistogram": {
+  "1": 108,
+  "2": 41,
+  "3": 13,
+  "4": 25,
+  "5": 9,
+  "6": 6,
+  "7": 5,
+  "8": 3,
+  "11": 1,
+  "12": 1,
+  "13": 2
+ }
+}

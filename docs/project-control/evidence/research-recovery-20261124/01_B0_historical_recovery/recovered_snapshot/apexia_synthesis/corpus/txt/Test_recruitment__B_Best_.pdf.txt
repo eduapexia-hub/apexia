@@ -1,0 +1,495 @@
+===== PAGE 1 =====
+REFERENCE DIRECTORY & OFFICIAL PORTAL AUDIT
+West Bengal Government Recruitment Websites
+Directory — Volume 1 / Verified Core Map
+Research cut-off / verification date: 17 November 2026
+Important audit note: I cannot honestly certify “not a single website missing” in one response because
+West Bengal recruitment is highly decentralised: districts, ICDS projects, DHFWS/CMOH offices, courts,
+municipalities, universities and PSUs sometimes issue their own temporary portals or one-time application
+links. What I can do responsibly is give you a source-backed, updateable master map and clearly mark
+what is verified, what is only a notice/referral portal, and what still needs a second pass. This is Volume 1,
+covering the official baseline directories + principal state recruitment/exam authorities + major
+recurring recruitment portals. A complete final audit would require continuation into district-by-district,
+PSU-by-PSU, university-by-university and municipality-by-municipality records.
+PART 1 — Scope, method and definitions
+Scope used in this volume
+Included:
+West Bengal state departments, commissions, boards, recruitment portals and state-public-sector
+bodies.
+Aided/regulated school, madrasah and college recruitment where state statutory bodies control
+selection.
+District, panchayat, municipal, health, ICDS and judicial recruitment sources where official evidence
+was found.
+State PSUs and autonomous bodies where official recruitment/career evidence was found.
+Excluded from the main directory:
+Ordinary Central Government recruitment located in West Bengal, such as Railways, SSC CGL,
+UPSC, central banks, defence, central PSUs and central autonomous bodies, unless officially
+recruiting for a West Bengal state employer.
+Private job portals, coaching sites, Telegram channels, YouTube channels and newspaper summaries.
+Key classification rules
+Code
+Meaning
+R1
+Exam/recruitment authority that conducts or administers tests/stages.
+R2
+Recruitment authority where test delivery/application technology is outsourced, but authority
+remains official body.
+R3
+Employer/recruiting department that uses another authority.
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 1 of 9
+
+===== PAGE 2 =====
+Code
+Meaning
+R4
+Employer with no competitive written/CBT/OMR test evidenced for the specific process reviewed;
+may use interview, merit, document verification, deputation or contractual engagement.
+R5
+Vacancy notice/referral/application gateway only.
+R6
+Multi-role body: exam authority for some posts, employer or notice portal for others.
+R7
+Unclear/unverified from sources reviewed.
+“Exam-conducting” here means an authority shown by an official rule/notice/page to run or administer a
+written exam, CBT, OMR test, preliminary/main exam, skill/practical/typing test, physical test,
+interview/viva, lecture demonstration, aptitude test or similar assessed recruitment stage.
+PART 2 — Official baseline directories checked
+The Government of West Bengal official directory is the primary baseline for departments, districts,
+education links and corporations/boards; it lists 50+ department links, all district links and several
+corporation/board links, but it is not recruitment-specific and was last updated on 30 April 2022. The
+newer S3WaaS district portal gives current district website links including Kolkata Collectorate.
+Key official baseline URLs:
+https://wb.gov.in/ https://wb.gov.in/government-directories.aspx 
+https://westbengal.s3waas.gov.in/ https://igod.gov.in/sg/WB/categories
+The official Government of West Bengal directory is useful but imperfect: it still shows an old PSC link at
+one place, while PSC itself says its official site has migrated to https://psc.wb.gov.in/ . Therefore,
+domain verification must be cross-checked against current institutional pages, not directory presence
+alone.
+PART 3 — Executive overview for Volume 1
+Verified count in this volume only
+Metric
+Count
+Unique organisations / official portals mapped in Volume 1
+20
+Major R1/R2/R6 exam or recruitment authorities identified
+13
+Major R3 employer/referral ecosystems identified
+7
+R4 non-exam / interview / merit / contract pathways identified
+9
+R5 notice/referral/application portals identified
+12
+District websites identified from official district portal
+23
+District-court / special-court jurisdictions listed by eCourts
+24
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 2 of 9
+
+===== PAGE 3 =====
+These counts are not a final all-West-Bengal count. They are the verified core-map count for this
+volume.
+PART 4 — Master directory of verified core recruitment authorities and
+portals
+WB-REC-001 — Public Service Commission, West Bengal / WBPSC
+Field
+Details
+Role
+R1 / R6 — constitutional state recruitment and examination authority; also
+conducts departmental/promotional examinations.
+Official homepage
+https://psc.wb.gov.in/
+Advertisement page
+https://psc.wb.gov.in/advertisement.jsp
+Syllabus/scheme page
+https://psc.wb.gov.in/syllabus.jsp
+Written test page
+https://psc.wb.gov.in/written_test.jsp
+Posts / job families
+evidenced
+WBCS Executive etc.; Clerkship; Judicial Service; Miscellaneous Services; Food
+& Supplies SI; departmental exams; instructors in Govt ITIs; librarians; multiple
+department-specific Group A/B/C posts.
+Selection stages
+evidenced
+Preliminary exam, main exam, written objective/conventional papers,
+computer/typing test for Clerkship, practical tests for technical instructor posts,
+interview/personality test, recommendations.
+Employer chain
+Employer departments send vacancies; PSC conducts
+selection/recommendation; appointing department issues appointment.
+Key evidence
+PSC role page says PSC conducts examinations for civil services/posts under
+State Government and advises on recruitment methods; WBCS scheme shows
+preliminary, main and personality test; Clerkship scheme shows Part-I objective,
+Part-II written and computer/typing assessment.
+Status
+Active; verified 17 Nov 2026.
+Important boundary: After dissolution of the West Bengal Staff Selection Commission, direct recruitment to
+Group B/C posts, except posts under WBHRB, WBPRB and Kolkata Police Recruitment Board categories
+mentioned in the 2017 notification, was assigned to PSC West Bengal with effect from 1 September 2017.
+WB-REC-002 — West Bengal Police Recruitment Board / WBPRB
+Field
+Details
+Role
+R1 / R6 — official recruitment authority for police and several uniformed
+services.
+Official homepage
+https://prb.wb.gov.in/
+Recruitment page
+https://prb.wb.gov.in/recruitments
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 3 of 9
+
+===== PAGE 4 =====
+Field
+Details
+Application portal
+https://wbprb.applythrunet.co.in/
+Related official notice host
+https://wbpolice.gov.in/WBP/Common/WBP_RecruitmentNew.aspx
+Posts / job families
+evidenced
+West Bengal Police Constable; SI/Sub-Inspectress; Kolkata Police
+Constable/Lady Constable; Kolkata Police SI/Sergeant; Warder/Female Warder,
+Correctional Administration; EFR Rifleman; Excise Constable; Civil Defence
+staff/Agragami; other uniformed services.
+Selection stages
+evidenced
+Written/Preliminary written, PMT, PET, final written, interview, document
+verification, answer key, final merit.
+Key evidence
+WBPRB says it was formed by Government of West Bengal in July 2010 and
+later given recruitment responsibility for Kolkata Police, Wireless, Excise,
+Correctional Administration, Forest, Disaster Management & Civil Defence staff;
+Constable notice shows written exam → PMT → PET → interview; Kolkata
+Police notice shows preliminary written → PMT/PET → final written → interview.
+Status
+Active; verified 17 Nov 2026.
+WB-REC-003 — West Bengal Central School Service Commission / WBSSC
+Field
+Details
+Role
+R1 / R6 — statutory school recruitment authority for aided/sponsored
+secondary/higher-secondary schools; application portal for SLST processes.
+Official homepage / portal
+https://www.westbengalssc.com/
+OTR / recruitment portal
+https://www.westbengalssc.com/otr/recruitment/
+Related/old/helpdesk
+domains seen in official
+context
+https://old.westbengalssc.com/ , https://wbsschelpdesk.com/
+Posts / job families
+evidenced
+Assistant Teacher Classes IX-X and XI-XII; Special Educator; Non-Teaching
+Staff; Headmaster/Headmistress historically and in helpdesk references.
+Selection stages
+evidenced
+OMR-based written test, educational qualification marks, prior teaching
+experience, oral interview and lecture demonstration for Assistant Teacher under
+2025 rules.
+Key evidence
+WBSSC recruitment portal states Assistant Teacher selection stages; 2025
+Gazette rules define SLST and set marks for written examination, academics,
+prior teaching experience, oral interview and lecture demonstration.
+Status
+Active; verified 17 Nov 2026.
+WB-REC-004 — West Bengal Board of Primary Education / WBBPE
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 4 of 9
+
+===== PAGE 5 =====
+Field
+Details
+Role
+R1 / R6 — TET authority and recommending body for Assistant Teachers in
+primary schools.
+Official homepage
+https://wbbpe.wb.gov.in/
+Notice page
+https://wbbpe.wb.gov.in/pages/notice.aspx
+Online application portals
+used
+https://www.wbbpeonline.com/ , historical/linked portals as named in
+official notices.
+Posts / job families
+evidenced
+Primary TET; Assistant Teacher in Govt.-aided / Govt.-sponsored / Junior Basic
+Primary Schools; Special Education Teacher in primary schools.
+Selection stages
+evidenced
+TET, interview/viva-voce and aptitude test for primary teacher recruitment;
+notices also show admit cards, results, answer keys and interview/viva phases.
+Key evidence
+WBBPE functions page says it holds TET for Classes I-V and recommends
+candidates for Assistant Teacher posts across the state; 2025 recruitment notice
+invited online applications for 13,421 Assistant Teacher posts; older recruitment
+rules/notice show viva/interview and aptitude test after eligibility scrutiny.
+Status
+Active; verified 17 Nov 2026.
+Domain change warning: WBBPE officially notified that www.wbbpe.org and
+www.wbbprimaryeducation.org were discontinued from 26 May 2025 and replaced by
+https://wbbpe.wb.gov.in/ .
+WB-REC-005 — West Bengal Madrasah Service Commission / WBMSC
+Field
+Details
+Role
+R1 — recruitment authority for teaching and non-teaching staff in non-
+government aided madrasahs.
+Official homepage
+https://www.wbmsc.com/
+Example application sub-
+portal
+https://www.wbmsc.com/hm7/index.php
+Posts / job families
+evidenced
+Assistant Teacher, Headmaster/Headmistress/Superintendent, Clerk, Librarian
+and other teaching/non-teaching madrasah posts.
+Selection stages
+evidenced
+TET for primary/upper-primary madrasah teacher categories; preliminary test for
+non-teaching staff; main MCQ-OMR examination; computer typing/proficiency for
+Clerk; interview; verification.
+Key evidence
+2023 Madrasah Service Commission rules state SLST may include TET,
+preliminary test, main MCQ-OMR exam, computer typing/proficiency, interview
+and verification; 2026 notice says WBMSC would hold recruitment for
+Headmaster/Headmistress/Superintendent, Clerk and Librarian posts in non-
+government aided madrasahs.
+Status
+Active/periodic; verified 17 Nov 2026.
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 5 of 9
+
+===== PAGE 6 =====
+WB-REC-006 — West Bengal College Service Commission / WBCSC
+Field
+Details
+Role
+R1 / R6 — selects/recommends Assistant Professors, Librarians and Principals
+to Government-aided colleges; conducts WB SET.
+Official homepage
+https://www.wbcsc.org.in/wbcsc/
+Assistant
+Professor/Librarian page
+https://www.wbcsc.org.in/wbcsc/AsstProfLib.aspx
+Online application portal
+https://www.wbcsconline.in/Candidate/Index.aspx
+SET page
+https://www.wbcsc.org.in/wbcsc/SETNotice.aspx
+SET syllabus
+https://www.wbcsc.org.in/wbcsc/setsyllabus.aspx
+Posts / job families
+evidenced
+Assistant Professor in state-aided general degree colleges; Librarian; Principal;
+SET eligibility test for Assistant Professor eligibility in West Bengal.
+Selection stages
+evidenced
+Assistant Professor selection/recommendation under regulations,
+interview/counselling/merit panels; SET written eligibility test; no general written
+recruitment exam for Assistant Professor evidenced in the notices reviewed.
+Key evidence
+WBCSC site says its main functions are to select/recommend Assistant
+Professors, Librarians and Principals to Government-aided colleges and conduct
+SET; 2026 Assistant Professor advertisement covers Government-aided General
+Degree Colleges; SET pages show SET notices, syllabi and answer-key/result
+workflow.
+Status
+Active; verified 17 Nov 2026.
+WB-REC-007 — West Bengal Municipal Service Commission / WBMSC-Municipal
+Field
+Details
+Role
+R1 — direct recruitment authority for Urban Local Bodies, municipal
+corporations, municipalities, notified area authorities, industrial township
+authorities, development authorities and organisations under UDMA where
+applicable.
+Official homepage
+https://www.mscwb.org/
+Online application portal
+https://mscwbonline.applythrunet.co.in/
+Posts / job families
+evidenced
+Sub-Assistant Engineer, Junior Assistant Planner, Investigator, Draftsman,
+Surveyor, Work Assistant, LDC, Accounts/Audit, Cashier, Computer Assistant
+and other ULB/development authority posts.
+Selection stages
+evidenced
+OMR written test; Computer Efficiency Test for some posts; Personality Test;
+document verification.
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 6 of 9
+
+===== PAGE 7 =====
+Field
+Details
+Key evidence
+WB Municipal Service Commission rules say its duty is to conduct examinations
+where necessary for posts in ULBs, development authorities and UDMA
+organisations; 2025 advertisement shows written test, CET where applicable and
+personality test.
+Status
+Active; verified 17 Nov 2026.
+Employer chain: UDMA’s 2025 order reiterates that recruitments in ULBs, development authorities and UDMA
+organisations shall be made through WB Municipal Service Commission, with requisitions routed through
+Director of Local Bodies or UDMA as applicable.
+WB-REC-008 — Panchayats & Rural Development recruitment system / DLSC / WBPRMS
+Field
+Details
+Role
+R1/R3/R5 depending on layer — District Level Selection Committees
+conduct/oversee Panchayat recruitment; WBPRMS is the state application/notice
+portal.
+Department homepage
+https://prd.wb.gov.in/
+Older P&RD site
+https://wbprd.wb.gov.in/
+Recruitment portal
+https://wbprms.in/notice/postlist
+Posts / job families
+evidenced
+Gram Panchayat, Panchayat Samiti, Zilla Parishad and Siliguri Mahakuma
+Parishad posts; exact posts vary by DLSC notice.
+Selection stages
+evidenced
+Not fully established from the portal alone; recruitment must follow extant
+recruitment rules and DLSC orders.
+Key evidence
+WBPRMS identifies itself as West Bengal Panchayat Recruitment Management
+System under the Department of Panchayats & Rural Development; 2024 P&RD
+notification directed DLSCs to fill 6,652 vacancies in three-tier Panchayat bodies
+and Siliguri Mahakuma Parishad under extant rules.
+Status
+Portal active; no ongoing recruitment drives shown on WBPRMS page at
+verification time.
+WB-REC-009 — West Bengal Health Recruitment Board / WBHRB
+Field
+Details
+Role
+R1/R6 — selects and recommends candidates for direct recruitment to posts
+under Health & Family Welfare where Government/authority subordinate to
+Governor is appointing authority.
+Official website found
+https://www.wbhealthprotal.org/
+About page
+https://www.wbhealthprotal.org/about-us
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 7 of 9
+
+===== PAGE 8 =====
+Field
+Details
+Posts / job families
+evidenced
+Doctors, lecturers, dental surgeon/clinical tutor/demonstrator, nursing college
+faculty and other regular health cadre posts advertised by WBHRB.
+Selection stages
+evidenced
+Interview/call-letter/notice based processes found; written/CBT not broadly
+established for every post from sources reviewed.
+Key evidence
+WBHRB about page says it is responsible for selecting and recommending
+candidates for direct recruitment to permanent or temporary posts for which
+appointing authority is the Government in H&FW or authority subordinate to
+Governor.
+Caveat
+The domain spelling wbhealthprotal.org is unusual but the site itself
+displays “Only Official Website”; older wbhrb.in appears in search results as
+historical/older. Treat only current notices from the active official page as
+authoritative.
+Status
+Active/periodic; verified 17 Nov 2026.
+WB-REC-010 — Department of Health & Family Welfare online recruitment / DHFWS / NHM
+district engagements
+Field
+Details
+Role
+R4/R5/R6 — department and district health societies publish/receive applications
+for contractual/scheme posts; not the same as WBHRB regular cadre
+recruitment.
+Main health site
+recruitment page
+https://www.wbhealth.gov.in/Inner/RecruitmentsDetails
+Online application portal
+https://hr.wbhealth.gov.in/
+Posts / job families
+evidenced
+NHM/NUHM/RBSK/NTEP/NAM/XV Finance Commission posts, Medical Officer,
+Staff Nurse, Pharmacist, CHA, Public Health Manager, Block Programme
+Coordinator ASHA and district/scheme posts.
+Selection stages
+evidenced
+Varies by notice: online application, eligibility scrutiny, merit/scoring, interview,
+document verification; some notices only state competent authority decision and
+subsequent stages.
+Key evidence
+hr.wbhealth.gov.in lists live application windows for district/scheme posts;
+official recruitment notice directs applicants to hr.wbhealth.gov.in and
+wbhealth.gov.in/Inner/RecruitmentsDetails .
+Status
+Active; verified 17 Nov 2026.
+WB-REC-011 — Calcutta High Court and district courts / judiciary recruitment
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 8 of 9
+
+===== PAGE 9 =====
+Field
+Details
+Role
+R1/R6 — judicial recruitment category, not an executive department recruitment
+stream.
+Calcutta High Court
+homepage
+https://www.calcuttahighcourt.gov.in/
+High Court recruitment
+notices
+https://www.calcuttahighcourt.gov.in/Notices/recruiment-notice
+District recruitment
+notices
+https://www.calcuttahighcourt.gov.in/index.php/Notices/district-
+recruiment-notice
+eCourts West Bengal
+district selector
+https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb
+Posts / job families
+evidenced
+High Court LDA, translator, Bengali Mohurrir, Steno/PA, software developer, peon,
+district court stenographer, Group-D, court staff, promotional examinations,
+contractual posts.
+Selection stages
+evidenced
+Preliminary screening test, written test, competitive written test, typing/computer
+tests, viva-voce, interview, document verification depending on post.
+Key evidence
+Calcutta High Court recruitment page lists written tests and recruitment notices;
+eCourts lists West Bengal district court sites and says individual district websites
+carry recruitment announcements.
+Status
+Active/periodic; verified 17 Nov 2026.
+WB-REC-012 — West Bengal State Legal Services Authority / DLSA recruitment
+Field
+Details
+Role
+R4/R6 — legal services authority recruitment/engagement, including contractual,
+deputation, PLV and law clerk-type processes.
+Homepage
+https://westbengal.nalsa.gov.in/
+Recruitment page
+https://westbengal.nalsa.gov.in/recruitments/
+Posts / job families
+evidenced
+Law Clerk-cum-Research Assistant, Accountant on contract in DLSA, Para-Legal
+Volunteer / Adhikar Mitra, NALSA deputation circulars.
+Selection stages
+evidenced
+Interview, walk-in interview, shortlist for interview; deputation for some posts.
+Key evidence
+WBSLSA recruitment page lists law clerk result, interview schedule, walk-in
+interview notices and deputation circulars; PLV notice shows shortlisted
+candidates for interview.
+Status
+Active/periodic; verified 17 Nov 2026.
+West Bengal Government Recruitment Websites Directory — Volume 1
+Page 9 of 9

@@ -1,0 +1,283 @@
+﻿Below is a **best-current official/sub-official checklist** for West Bengal Government job/recruitment websites, checked on **17 November 2026**. I’m including permanent official portals **plus official application sub-portals** that are used by notices. One warning: West Bengal departments/districts sometimes create **temporary one-recruitment-only application domains**, so no static list can guarantee future temporary domains; treat a non-`.gov.in/.nic.in` site as valid **only if it is named inside an official notice**.
+
+
+## 1) Master official directories / umbrella job sources
+
+
+These are the first places to monitor so you don’t miss department, district, board, corporation or local-body vacancies. The Government of West Bengal directory lists official department, district and corporation/board sites; the S3WaaS district portal lists all district websites. 
+
+
+| Purpose | Official website |
+|---|---|
+| Government of West Bengal main portal | `https://wb.gov.in/` |
+| GoWB all-government-sites / directory | `https://wb.gov.in/government-directories.aspx` |
+| GoWB notifications page | `https://wb.gov.in/documents-notification.aspx` |
+| West Bengal district portal | `https://westbengal.s3waas.gov.in/` |
+| Employment Bank, Labour Department | `https://www.employmentbankwb.gov.in/` |
+| Employment Bank advertisements | `https://employmentbankwb.gov.in/view_advertisement.php` |
+| National Integrated Government Online Directory — West Bengal | `https://igod.gov.in/sg/WB/categories` |
+
+
+## 2) Main West Bengal recruitment boards / commissions
+
+
+| Body / use | Official website(s) |
+|---|---|
+| Public Service Commission, West Bengal — WBCS, Clerkship, Miscellaneous, Judicial Service, department posts | `https://psc.wb.gov.in/` |
+| WBPSC advertisements | `https://www.psc.wb.gov.in/advertisement.jsp` |
+| WBPSC notification/announcement page | `https://psc.wb.gov.in/notification_announcement.jsp` |
+| West Bengal Police Recruitment Board | `https://prb.wb.gov.in/` |
+| WBPRB recruitments page | `https://prb.wb.gov.in/recruitments` |
+| WBPRB application sub-portal | `https://wbprb.applythrunet.co.in/` |
+| West Bengal Police recruitment page | `https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx` |
+| Kolkata Police website, used for KP recruitment notices | `https://kolkatapolice.gov.in/` |
+| West Bengal Health Recruitment Board / WBHRB public site seen online | `https://www.wbhealthprotal.org/` |
+| Health & Family Welfare Department recruitment notices | `https://www.wbhealth.gov.in/Inner/RecruitmentsDetails` |
+| Health Department online application portal | `https://hr.wbhealth.gov.in/` |
+| West Bengal School Service Commission | `https://www.westbengalssc.com/` |
+| WBSSC online recruitment / OTR | `https://www.westbengalssc.com/otr/recruitment/` |
+| WBSSC old site used in notices/results | `https://old.westbengalssc.com/` |
+| WBSSC helpdesk site used in notices/results | `https://wbsschelpdesk.com/` |
+| West Bengal Board of Primary Education | `https://wbbpe.wb.gov.in/` |
+| West Bengal Madrasah Service Commission | `https://www.wbmsc.com/` |
+| West Bengal College Service Commission | `https://wbcsc.org.in/wbcsc/Default.aspx` |
+| WBCSC online portal | `https://www.wbcsconline.in/Candidate/Index.aspx` |
+| West Bengal Municipal Service Commission | `https://www.mscwb.org/` |
+| WBMSC online application sub-portal | `https://mscwbonline.applythrunet.co.in/` |
+
+
+WBPSC’s current official site is `psc.wb.gov.in`; WBPSC itself announced migration to that domain. WBPRB and West Bengal Police both publish recruitment updates, admit-card/result links and application links. WBSSC notices have used `westbengalssc.com`, `old.westbengalssc.com` and `wbsschelpdesk.com`; WBBPE formally replaced old primary-board sites with `wbbpe.wb.gov.in`. 
+
+
+## 3) Sector / department recruitment portals
+
+
+| Department / sector | Official / sub-official recruitment website |
+|---|---|
+| Panchayat & Rural Development Department | `https://prd.wb.gov.in/` |
+| P&RD old/alternate department website | `https://wbprd.wb.gov.in/` |
+| West Bengal Panchayat Recruitment Management System | `https://wbprms.in/notice/postlist` |
+| Urban Development & Municipal Affairs recruitment | `https://udma.wb.gov.in/public/recruitment` |
+| State Urban Development Agency | `https://sudawb.org/` |
+| SUDA application example used by UDMA notices | `https://www.sudawb.org/onlineapplication_em` |
+| State Mission for Clean Ganga, WB — recruitment | `https://wbspmg.wb.gov.in/SiteController/content/recruitment` |
+| Food & Supplies recruitment portal | `https://food.wb.gov.in/fsr/home.aspx` |
+| Food & Supplies Department | `https://food.wb.gov.in/` |
+| Women & Child Development & Social Welfare recruitment notices | `https://wcdsw.wb.gov.in/notice/recruitment_notice` |
+| Directorate of ICDS, West Bengal | `https://icdswbportal.org/` |
+| Social Welfare Directorate | `https://wcdsw.wb.gov.in/dsw/` |
+| Technical Education / Rojgar Sewa | `https://tetsd.wb.gov.in/rojgar_sewa/` |
+| Technical Education, Training & Skill Development | `https://tetsd.wb.gov.in/tetsd/` |
+| Power Department recruitment | `https://power.wb.gov.in/recruitment/` |
+| WBSEDCL careers | `https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html` |
+| WBSETCL | `https://www.wbsetcl.in/` |
+| WBSETCL HR/career matters | `https://www.wbsetcl.in/hr_matter.php` |
+| WBPDCL | `https://wbpdcl.co.in/` |
+| WBMSCL recruitment | `https://wbmsclrecruitment.in/` |
+| WBMSCL main site | `https://www.wbmsc.gov.in/` |
+| Webel Technology Ltd. / WTL official site | `https://www.wtl.co.in/` |
+| Webel Technology old/current career menu site | `https://webeltechnology.co.in/` |
+| Webel Support job/manpower support portal | `https://www.wsmscsl.com/` |
+
+
+P&RD uses both its department site and the WBPRMS recruitment-management portal; UDMA publishes recruitment notices and sometimes points to SUDA/mission sub-portals; Health Department district/NHM notices point candidates to `wbhealth.gov.in` and `hr.wbhealth.gov.in`; Food & Supplies has a dedicated recruitment notice page; WCDSW/ICDS notices and district ICDS portals are used for Anganwadi and related recruitments; the Power Department/WBSEDCL/WBSETCL/WBPDCL publish their own recruitment/career notices. 
+
+
+## 4) Judiciary / courts / legal services recruitment
+
+
+| Body | Official website |
+|---|---|
+| Calcutta High Court main site | `https://www.calcuttahighcourt.gov.in/` |
+| Calcutta High Court recruitment notices | `https://www.calcuttahighcourt.gov.in/Notices/recruiment-notice` |
+| eCourts West Bengal district-court selector | `https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb` |
+| West Bengal State Legal Services Authority | `https://westbengal.nalsa.gov.in/` |
+| WBSLSA recruitments | `https://westbengal.nalsa.gov.in/recruitments/` |
+
+
+The eCourts West Bengal page lists the official district court sites for Bankura, Purba Bardhaman, Birbhum, Cooch Behar, Darjeeling, East/Purba Medinipur, Hooghly, Howrah, Jalpaiguri, Malda, Murshidabad, Nadia, North 24 Parganas, North/Uttar Dinajpur, Purulia, South 24 Parganas, South/Dakshin Dinajpur, West/Paschim Medinipur, Kolkata courts, Kalimpong, Paschim Bardhaman and Jhargram. 
+
+
+## 5) All district websites — essential for DM office, DHFWS/NHM, ICDS, ASHA, data-entry, contractual, district-court-linked notices
+
+
+The official West Bengal district portal lists these district sites. Use each site’s **Notices → Recruitment** section. 
+
+
+| District | Official website |
+|---|---|
+| Alipurduar | `https://alipurduar.gov.in/` |
+| Bankura | `https://bankura.gov.in/` |
+| Birbhum | `https://birbhum.gov.in/` |
+| Cooch Behar | `https://coochbehar.gov.in/` |
+| Dakshin Dinajpur | `https://ddinajpur.nic.in/` |
+| Darjeeling | `https://darjeeling.gov.in/` |
+| Hooghly | `https://hooghly.nic.in/` |
+| Howrah | `https://howrah.gov.in/` |
+| Jalpaiguri | `https://jalpaiguri.gov.in/` |
+| Jhargram | `https://jhargram.gov.in/` |
+| Kalimpong | `https://kalimpong.gov.in/` |
+| Kolkata Collectorate | `https://kolkatacollectorate.wb.gov.in/` |
+| Malda | `https://malda.gov.in/` |
+| Murshidabad | `https://murshidabad.gov.in/` |
+| Nadia | `https://nadia.gov.in/` |
+| North 24 Parganas | `https://north24parganas.gov.in/` |
+| Paschim Bardhaman | `https://paschimbardhaman.gov.in/` |
+| Paschim Medinipur | `https://paschimmedinipur.gov.in/` |
+| Purba Bardhaman | `https://purbabardhaman.nic.in/` |
+| Purba Medinipur | `https://purbamedinipur.gov.in/` |
+| Purulia | `https://purulia.gov.in/` |
+| South 24 Parganas | `https://s24pgs.gov.in/` |
+| Uttar Dinajpur | `https://uttardinajpur.gov.in/` |
+
+
+## 6) Municipal / urban local-body recruitment websites
+
+
+| Body / category | Official website |
+|---|---|
+| UDMA recruitment notices | `https://udma.wb.gov.in/public/recruitment` |
+| UDMA municipal corporation info | `https://udma.wb.gov.in/Main/corporation_information` |
+| UDMA urban local bodies list | `https://udma.wb.gov.in/Main/urban_local_bodies` |
+| UDMA development authorities list | `https://udma.wb.gov.in/index.php/Main/development_authorites` |
+| West Bengal Municipal Service Commission | `https://www.mscwb.org/` |
+| WBMSC online application portal | `https://mscwbonline.applythrunet.co.in/` |
+| Kolkata Municipal Corporation | `https://www.kmcgov.in/` |
+| KMC recruitment / result / training section | `https://www.kmcgov.in/KMCPortal/jsp/KMCPortalHome1.jsp` |
+| KMC online recruitment form portal | `https://www.kmcgov.in/KMCPortal/jsp/KMCRecruitment.jsp` |
+| Asansol Municipal Corporation | `https://amc.wb.gov.in/Portal_Home.aspx` |
+| Bidhannagar Municipal Corporation | `https://www.bmcwbgov.in/` |
+| Chandernagore Municipal Corporation | `https://www.chandernagoremunicipalcorporation.in/` |
+| Chandernagore notice page seen online | `https://chandernagoremunicipalcorporation.org.in/notice.php` |
+| Durgapur Municipal Corporation | `https://durgapurmunicipalcorporation.org/` |
+| Howrah Municipal Corporation | `https://www.myhmc.in/` |
+| Howrah older/alternate official site reference | `https://www.hmcgov.in/` |
+| Siliguri Municipal Corporation | `https://www.siligurismc.in/` |
+| Siliguri recruitment page | `https://www.siligurismc.in/recruitments.php` |
+| ULB HRMS / salary-HR portal | `https://ulbhrms.wb.gov.in/` |
+
+
+UDMA lists the seven municipal corporations and publishes state-level municipal recruitment notices; individual corporations such as KMC, Bidhannagar and Siliguri also publish recruitment/contractual engagement notices on their own sites. 
+
+
+## 7) Department websites from the official GoWB directory that can carry ad-hoc recruitment notices
+
+
+For “not missing anything,” also check the official department sites below, because contractual/consultant/temporary engagement notices sometimes appear directly on department websites rather than through PSC/board portals. These are from the Government of West Bengal official directory. 
+
+
+```text
+https://agrimarketing.wb.gov.in/
+https://wbagrimarketingboard.gov.in/
+https://ard.wb.gov.in/
+https://anagrasarkalyan.gov.in/
+https://wbconsumers.gov.in/
+https://cooperation.wb.gov.in/
+https://wbcorrectionalservices.gov.in/
+https://wbdmd.gov.in/
+https://www.wbpcb.gov.in/
+https://finance.wb.gov.in/
+https://wbfes.gov.in/
+https://wbfisheries.wb.gov.in/
+https://food.wb.gov.in/
+https://www.wbfpih.gov.in/
+https://www.westbengalforest.gov.in/
+https://www.wbhealth.gov.in/
+https://banglaruchchashiksha.wb.gov.in/
+https://home.wb.gov.in/
+https://housing.wb.gov.in/
+https://wbindustries.gov.in/
+https://icad.wb.gov.in/
+https://www.itewb.gov.in/
+https://www.wbiwd.gov.in/
+https://wbja.wb.gov.in/
+https://www.wblabour.gov.in/
+https://banglarbhumi.gov.in/
+https://law.wb.gov.in/
+https://meels.wb.gov.in/
+https://msme.gov.in/
+https://www.wbminorityaffairs.in/
+https://udma.wb.gov.in/
+https://nres.wb.gov.in/
+https://wbnorthbengaldev.gov.in/
+https://prd.wb.gov.in/
+https://wbpad.gov.in/
+https://par.wb.gov.in/
+https://www.wbpspm.gov.in/
+https://power.wb.gov.in/
+https://peir.wb.gov.in/
+https://www.wbphed.gov.in/
+https://wbpwd.gov.in/
+https://banglarshiksha.wb.gov.in/
+https://dstbt.bangla.gov.in/
+https://www.sundarbanaffairswb.in/
+https://tetsd.wb.gov.in/
+https://www.wbtourism.gov.in/
+https://transport.wb.gov.in/
+https://adibasikalyan.gov.in/
+https://www.wbwridd.gov.in/
+https://wcdsw.wb.gov.in/
+https://www.wbyouthservices.gov.in/
+```
+
+
+## 8) Boards / corporations / undertakings — official career/notice sources
+
+
+The official GoWB directory and IGOD list West Bengal corporations/boards/undertakings; many publish vacancies directly under “Career,” “Recruitment,” “Notice,” or “Tender/EOI.” 
+
+
+```text
+https://www.wbsedcl.in/
+https://www.wbsetcl.in/
+https://wbpdcl.co.in/
+https://power.wb.gov.in/recruitment/
+https://webel-india.com/
+https://www.wtl.co.in/
+https://webeltechnology.co.in/
+https://www.wbmsc.gov.in/
+https://wbmsclrecruitment.in/
+https://kmda.wb.gov.in/
+https://www.hda.gov.in/
+https://www.wbidc.com/
+https://www.wbpcb.gov.in/
+https://www.wbmdfc.org/
+https://www.wbfdc.com/
+https://www.wbidc.com/
+https://www.wbsedcl.in/
+https://www.wbsetcl.in/
+https://dpl.net.in/
+https://www.kmcgov.in/
+https://www.wbtdcl.com/
+```
+
+
+## 9) Temporary / district-specific official application portals
+
+
+These are **not universal permanent portals**, but they have been used in official district/department notices. Use them only when the relevant official notice explicitly names them.
+
+
+```text
+https://icdspsbdn.in/
+https://icdsrecruitmentpsbdn.in/
+https://coochbeharwb.in/
+https://wbprms.in/
+https://hr.wbhealth.gov.in/
+https://mscwbonline.applythrunet.co.in/
+https://wbprb.applythrunet.co.in/
+https://www.westbengalssc.com/otr/recruitment/
+https://www.wbcsconline.in/
+```
+
+
+For example, Paschim Bardhaman ICDS notices have used `icdspsbdn.in`, and Cooch Behar ICDS notices have directed candidates to `coochbeharwb.in`; these should be trusted only when cross-checked against the relevant district/department notice. 
+
+
+## 10) Important “do not get fooled” notes
+
+
+- **WBPSC:** use `https://psc.wb.gov.in/`; older `wbpsc.gov.in` was migrated away by official announcement.   
+- **WBBPE:** old sites `www.wbbpe.org` and `www.wbbprimaryeducation.org` were discontinued and replaced by `https://wbbpe.wb.gov.in` from 26 May 2025.   
+- **General West Bengal Staff Selection Commission:** it was dissolved effective 1 September 2017; selection for direct recruitment to Group B/C posts, except posts under Health Recruitment Board, Police Recruitment Board and Kolkata Police Recruitment Board, was assigned to PSC West Bengal. This is separate from the **School Service Commission** at `westbengalssc.com`.   
+- Any job-news site, Telegram channel, YouTube channel, coaching site, or private “WB jobs” aggregator is **not official** unless it links back to one of the official notices above.

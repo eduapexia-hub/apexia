@@ -1,0 +1,777 @@
+{
+ "wbceo.in": {
+  "available": true,
+  "timestamp": "20240610223103",
+  "url": "http://web.archive.org/web/20240610223103/https://wbceo.in/",
+  "status": "200",
+  "host": "wbceo.in"
+ },
+ "webcsc.org.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "webcsc.org.in"
+ },
+ "wbpsc.gov.in": {
+  "available": true,
+  "timestamp": "20240625190628",
+  "url": "http://web.archive.org/web/20240625190628/https://wbpsc.gov.in/",
+  "status": "200",
+  "host": "wbpsc.gov.in"
+ },
+ "webcsc.org": {
+  "available": true,
+  "timestamp": "20220901182858",
+  "url": "http://web.archive.org/web/20220901182858/https://webcsc.org/",
+  "status": "200",
+  "host": "webcsc.org"
+ },
+ "wbhrc.wb.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "wbhrc.wb.gov.in"
+ },
+ "wbic.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260612180632",
+  "url": "http://web.archive.org/web/20260612180632/https://www.wbic.wb.gov.in/",
+  "status": "200",
+  "host": "wbic.wb.gov.in"
+ },
+ "wbpcb.gov.in": {
+  "available": true,
+  "timestamp": "20260811203446",
+  "url": "http://web.archive.org/web/20260811203446/https://www.wbpcb.gov.in/",
+  "status": "200",
+  "host": "wbpcb.gov.in"
+ },
+ "adibasikalyan.gov.in": {
+  "available": true,
+  "timestamp": "20260601195318",
+  "url": "http://web.archive.org/web/20260601195318/https://adibasikalyan.gov.in/",
+  "status": "200",
+  "host": "adibasikalyan.gov.in"
+ },
+ "agrimarketing.wb.gov.in": {
+  "available": true,
+  "timestamp": "20251118100659",
+  "url": "http://web.archive.org/web/20251118100659/https://agrimarketing.wb.gov.in/",
+  "status": "200",
+  "host": "agrimarketing.wb.gov.in"
+ },
+ "ard.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260513182130",
+  "url": "http://web.archive.org/web/20260513182130/https://ard.wb.gov.in/",
+  "status": "200",
+  "host": "ard.wb.gov.in"
+ },
+ "banglarbhumi.gov.in": {
+  "available": true,
+  "timestamp": "20260831160321",
+  "url": "http://web.archive.org/web/20260831160321/https://www.banglarbhumi.gov.in/",
+  "status": "200",
+  "host": "banglarbhumi.gov.in"
+ },
+ "chdsw.gov.in": {
+  "available": true,
+  "timestamp": "20230816193323",
+  "url": "http://web.archive.org/web/20230816193323/http://chdsw.gov.in/",
+  "status": "200",
+  "host": "chdsw.gov.in"
+ },
+ "wbdmd.gov.in": {
+  "available": true,
+  "timestamp": "20180924141943",
+  "url": "http://web.archive.org/web/20180924141943/http://wbdmd.gov.in:80/",
+  "status": "200",
+  "host": "wbdmd.gov.in"
+ },
+ "cooperation.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260611162445",
+  "url": "http://web.archive.org/web/20260611162445/https://cooperation.wb.gov.in/",
+  "status": "200",
+  "host": "cooperation.wb.gov.in"
+ },
+ "wbconsumers.gov.in": {
+  "available": true,
+  "timestamp": "20260808121746",
+  "url": "http://web.archive.org/web/20260808121746/https://www.wbconsumers.gov.in/",
+  "status": "200",
+  "host": "wbconsumers.gov.in"
+ },
+ "itewb.gov.in": {
+  "available": true,
+  "timestamp": "20260808010927",
+  "url": "http://web.archive.org/web/20260808010927/https://itewb.gov.in/",
+  "status": "200",
+  "host": "itewb.gov.in"
+ },
+ "wbcorrectionalservices.gov.in": {
+  "available": true,
+  "timestamp": "20250212204237",
+  "url": "http://web.archive.org/web/20250212204237/http://wbcorrectionalservices.gov.in/",
+  "status": "200",
+  "host": "wbcorrectionalservices.gov.in"
+ },
+ "textilesdirectorate.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260211001558",
+  "url": "http://web.archive.org/web/20260211001558/https://textilesdirectorate.wb.gov.in/",
+  "status": "200",
+  "host": "textilesdirectorate.wb.gov.in"
+ },
+ "employmentbankwb.gov.in": {
+  "available": true,
+  "timestamp": "20260720160012",
+  "url": "http://web.archive.org/web/20260720160012/https://employmentbankwb.gov.in/",
+  "status": "200",
+  "host": "employmentbankwb.gov.in"
+ },
+ "finance.wb.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "finance.wb.gov.in"
+ },
+ "food.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260813062921",
+  "url": "http://web.archive.org/web/20260813062921/https://food.wb.gov.in/",
+  "status": "200",
+  "host": "food.wb.gov.in"
+ },
+ "forest.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260617063211",
+  "url": "http://web.archive.org/web/20260617063211/https://forest.wb.gov.in/",
+  "status": "200",
+  "host": "forest.wb.gov.in"
+ },
+ "westbengalforest.gov.in": {
+  "available": true,
+  "timestamp": "20250420072608",
+  "url": "http://web.archive.org/web/20250420072608/https://westbengalforest.gov.in/",
+  "status": "200",
+  "host": "westbengalforest.gov.in"
+ },
+ "home.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260618144858",
+  "url": "http://web.archive.org/web/20260618144858/https://home.wb.gov.in/",
+  "status": "200",
+  "host": "home.wb.gov.in"
+ },
+ "housing.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260812052652",
+  "url": "http://web.archive.org/web/20260812052652/https://housing.wb.gov.in/",
+  "status": "200",
+  "host": "housing.wb.gov.in"
+ },
+ "rhe.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260613150424",
+  "url": "http://web.archive.org/web/20260613150424/https://rhe.wb.gov.in/",
+  "status": "200",
+  "host": "rhe.wb.gov.in"
+ },
+ "wbindustries.gov.in": {
+  "available": true,
+  "timestamp": "20260812235355",
+  "url": "http://web.archive.org/web/20260812235355/https://wbindustries.gov.in/",
+  "status": "200",
+  "host": "wbindustries.gov.in"
+ },
+ "wbiwd.gov.in": {
+  "available": true,
+  "timestamp": "20260519184728",
+  "url": "http://web.archive.org/web/20260519184728/https://wbiwd.gov.in/",
+  "status": "200",
+  "host": "wbiwd.gov.in"
+ },
+ "wblabour.gov.in": {
+  "available": true,
+  "timestamp": "20250502132827",
+  "url": "http://web.archive.org/web/20250502132827/https://www.wblabour.gov.in/",
+  "status": "200",
+  "host": "wblabour.gov.in"
+ },
+ "labour.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260810191154",
+  "url": "http://web.archive.org/web/20260810191154/https://labour.wb.gov.in/",
+  "status": "200",
+  "host": "labour.wb.gov.in"
+ },
+ "law.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260609055045",
+  "url": "http://web.archive.org/web/20260609055045/https://law.wb.gov.in/",
+  "status": "200",
+  "host": "law.wb.gov.in"
+ },
+ "wbnorthbengaldev.gov.in": {
+  "available": true,
+  "timestamp": "20250502043720",
+  "url": "http://web.archive.org/web/20250502043720/https://wbnorthbengaldev.gov.in/",
+  "status": "200",
+  "host": "wbnorthbengaldev.gov.in"
+ },
+ "icdspsbdn.in": {
+  "available": true,
+  "timestamp": "20251117224730",
+  "url": "http://web.archive.org/web/20251117224730/http://icdspsbdn.in/",
+  "status": "200",
+  "host": "icdspsbdn.in"
+ },
+ "wbpwd.gov.in": {
+  "available": true,
+  "timestamp": "20260411040450",
+  "url": "http://web.archive.org/web/20260411040450/https://wbpwd.gov.in/",
+  "status": "200",
+  "host": "wbpwd.gov.in"
+ },
+ "excise.wb.gov.in": {
+  "available": true,
+  "timestamp": "20180902004225",
+  "url": "http://web.archive.org/web/20180902004225/https://excise.wb.gov.in/",
+  "status": "200",
+  "host": "excise.wb.gov.in"
+ },
+ "wbspmg.wb.gov.in": {
+  "available": true,
+  "timestamp": "20251206095441",
+  "url": "http://web.archive.org/web/20251206095441/https://wbspmg.wb.gov.in/",
+  "status": "200",
+  "host": "wbspmg.wb.gov.in"
+ },
+ "tetsd.wb.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "tetsd.wb.gov.in"
+ },
+ "wbtourism.gov.in": {
+  "available": true,
+  "timestamp": "20260911052944",
+  "url": "http://web.archive.org/web/20260911052944/https://www.wbtourism.gov.in/",
+  "status": "200",
+  "host": "wbtourism.gov.in"
+ },
+ "transport.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260815170933",
+  "url": "http://web.archive.org/web/20260815170933/https://transport.wb.gov.in/",
+  "status": "200",
+  "host": "transport.wb.gov.in"
+ },
+ "wbwridd.gov.in": {
+  "available": true,
+  "timestamp": "20260521200230",
+  "url": "http://web.archive.org/web/20260521200230/https://www.wbwridd.gov.in/",
+  "status": "200",
+  "host": "wbwridd.gov.in"
+ },
+ "wbagrimarketingboard.gov.in": {
+  "available": true,
+  "timestamp": "20260109035057",
+  "url": "http://web.archive.org/web/20260109035057/https://wbagrimarketingboard.gov.in/",
+  "status": "200",
+  "host": "wbagrimarketingboard.gov.in"
+ },
+ "wbfes.gov.in": {
+  "available": true,
+  "timestamp": "20260422225219",
+  "url": "http://web.archive.org/web/20260422225219/https://wbfes.gov.in/",
+  "status": "200",
+  "host": "wbfes.gov.in"
+ },
+ "wcdsw.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260701110456",
+  "url": "http://web.archive.org/web/20260701110456/https://wcdsw.wb.gov.in/",
+  "status": "200",
+  "host": "wcdsw.wb.gov.in"
+ },
+ "wbcdwdsw.gov.in": {
+  "available": true,
+  "timestamp": "20240820065010",
+  "url": "http://web.archive.org/web/20240820065010/http://wbcdwdsw.gov.in/",
+  "status": "200",
+  "host": "wbcdwdsw.gov.in"
+ },
+ "wbyouthservices.gov.in": {
+  "available": true,
+  "timestamp": "20251217053325",
+  "url": "http://web.archive.org/web/20251217053325/https://www.wbyouthservices.gov.in/",
+  "status": "200",
+  "host": "wbyouthservices.gov.in"
+ },
+ "coochbeharwb.in": {
+  "available": true,
+  "timestamp": "20250921141240",
+  "url": "http://web.archive.org/web/20250921141240/https://coochbeharwb.in/",
+  "status": "200",
+  "host": "coochbeharwb.in"
+ },
+ "dakshindinajpur.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "dakshindinajpur.gov.in"
+ },
+ "hooghly.gov.in": {
+  "available": true,
+  "timestamp": "20220628113203",
+  "url": "http://web.archive.org/web/20220628113203/https://hooghly.gov.in",
+  "status": "200",
+  "host": "hooghly.gov.in"
+ },
+ "kolkata.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "kolkata.gov.in"
+ },
+ "malda.gov.in": {
+  "available": true,
+  "timestamp": "20261103061624",
+  "url": "http://web.archive.org/web/20261103061624/https://malda.gov.in/",
+  "status": "200",
+  "host": "malda.gov.in"
+ },
+ "murshidabad.gov.in": {
+  "available": true,
+  "timestamp": "20261017010427",
+  "url": "http://web.archive.org/web/20261017010427/https://murshidabad.gov.in/",
+  "status": "200",
+  "host": "murshidabad.gov.in"
+ },
+ "purbabardhaman.gov.in": {
+  "available": true,
+  "timestamp": "20260322011611",
+  "url": "http://web.archive.org/web/20260322011611/http://purbabardhaman.gov.in/",
+  "status": "200",
+  "host": "purbabardhaman.gov.in"
+ },
+ "banglarshiksha.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260514071744",
+  "url": "http://web.archive.org/web/20260514071744/https://banglarshiksha.wb.gov.in/",
+  "status": "200",
+  "host": "banglarshiksha.wb.gov.in"
+ },
+ "banglaruchchashiksha.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260731221119",
+  "url": "http://web.archive.org/web/20260731221119/https://banglaruchchashiksha.wb.gov.in/",
+  "status": "200",
+  "host": "banglaruchchashiksha.wb.gov.in"
+ },
+ "wbhed.gov.in": {
+  "available": true,
+  "timestamp": "20230515175149",
+  "url": "http://web.archive.org/web/20230515175149/https://wbhed.gov.in/",
+  "status": "200",
+  "host": "wbhed.gov.in"
+ },
+ "banglarshiksha.gov.in": {
+  "available": true,
+  "timestamp": "20250615020827",
+  "url": "http://web.archive.org/web/20250615020827/https://banglarshiksha.gov.in/",
+  "status": "200",
+  "host": "banglarshiksha.gov.in"
+ },
+ "sctvesd.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260504075944",
+  "url": "http://web.archive.org/web/20260504075944/https://sctvesd.wb.gov.in/",
+  "status": "200",
+  "host": "sctvesd.wb.gov.in"
+ },
+ "wbsschelpdesk.com": {
+  "available": true,
+  "timestamp": "20151020011038",
+  "url": "http://web.archive.org/web/20151020011038/http://wbsschelpdesk.com:80/",
+  "status": "200",
+  "host": "wbsschelpdesk.com"
+ },
+ "wbbpe.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260519115957",
+  "url": "http://web.archive.org/web/20260519115957/https://wbbpe.wb.gov.in/",
+  "status": "200",
+  "host": "wbbpe.wb.gov.in"
+ },
+ "wbbpe.org": {
+  "available": true,
+  "timestamp": "20261103193251",
+  "url": "http://web.archive.org/web/20261103193251/https://wbbpe.org/",
+  "status": "200",
+  "host": "wbbpe.org"
+ },
+ "wbbprimaryeducation.org": {
+  "available": true,
+  "timestamp": "20250917085000",
+  "url": "http://web.archive.org/web/20250917085000/https://wbbprimaryeducation.org/",
+  "status": "200",
+  "host": "wbbprimaryeducation.org"
+ },
+ "wbchse.ac.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "wbchse.ac.in"
+ },
+ "wbchse.nic.in": {
+  "available": true,
+  "timestamp": "20240921101853",
+  "url": "http://web.archive.org/web/20240921101853/https://wbchse.nic.in/",
+  "status": "200",
+  "host": "wbchse.nic.in"
+ },
+ "wbhealth.gov.in": {
+  "available": true,
+  "timestamp": "20230830223636",
+  "url": "http://web.archive.org/web/20230830223636/https://www.wbhealth.gov.in/",
+  "status": "200",
+  "host": "wbhealth.gov.in"
+ },
+ "hrb.wb.gov.in": {
+  "available": true,
+  "timestamp": "20250430004411",
+  "url": "http://web.archive.org/web/20250430004411/https://www.hrb.wb.gov.in/",
+  "status": "200",
+  "host": "hrb.wb.gov.in"
+ },
+ "wbhrb.in": {
+  "available": true,
+  "timestamp": "20251003232859",
+  "url": "http://web.archive.org/web/20251003232859/https://www.wbhrb.in/",
+  "status": "200",
+  "host": "wbhrb.in"
+ },
+ "dcourts.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "dcourts.gov.in"
+ },
+ "districts.ecourts.gov.in": {
+  "available": true,
+  "timestamp": "20240913125103",
+  "url": "http://web.archive.org/web/20240913125103/https://districts.ecourts.gov.in/",
+  "status": "200",
+  "host": "districts.ecourts.gov.in"
+ },
+ "calcuttahighcourt.gov.in": {
+  "available": true,
+  "timestamp": "20260824232147",
+  "url": "http://web.archive.org/web/20260824232147/https://www.calcuttahighcourt.gov.in/",
+  "status": "200",
+  "host": "calcuttahighcourt.gov.in"
+ },
+ "wbja.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260609172314",
+  "url": "http://web.archive.org/web/20260609172314/https://wbja.wb.gov.in/",
+  "status": "200",
+  "host": "wbja.wb.gov.in"
+ },
+ "wbslsa.bangla.gov.in": {
+  "available": true,
+  "timestamp": "20250915133133",
+  "url": "http://web.archive.org/web/20250915133133/https://wbslsa.bangla.gov.in/",
+  "status": "200",
+  "host": "wbslsa.bangla.gov.in"
+ },
+ "wb.gov.in": {
+  "available": true,
+  "timestamp": "20260911185000",
+  "url": "http://web.archive.org/web/20260911185000/https://wb.gov.in/",
+  "status": "200",
+  "host": "wb.gov.in"
+ },
+ "silpasathi.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260818052920",
+  "url": "http://web.archive.org/web/20260818052920/https://silpasathi.wb.gov.in/",
+  "status": "200",
+  "host": "silpasathi.wb.gov.in"
+ },
+ "amc.wb.gov.in": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "amc.wb.gov.in"
+ },
+ "chandernagoremunicipalcorporation.in": {
+  "available": true,
+  "timestamp": "20250911045419",
+  "url": "http://web.archive.org/web/20250911045419/https://chandernagoremunicipalcorporation.in/",
+  "status": "200",
+  "host": "chandernagoremunicipalcorporation.in"
+ },
+ "hda.gov.in": {
+  "available": true,
+  "timestamp": "20260809201759",
+  "url": "http://web.archive.org/web/20260809201759/http://www.hda.gov.in/",
+  "status": "200",
+  "host": "hda.gov.in"
+ },
+ "myhmc.in": {
+  "available": true,
+  "timestamp": "20260219230826",
+  "url": "http://web.archive.org/web/20260219230826/https://www.myhmc.in/",
+  "status": "200",
+  "host": "myhmc.in"
+ },
+ "hmcgov.in": {
+  "available": true,
+  "timestamp": "20260513002515",
+  "url": "http://web.archive.org/web/20260513002515/http://www.hmcgov.in/",
+  "status": "200",
+  "host": "hmcgov.in"
+ },
+ "kmda.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260831060406",
+  "url": "http://web.archive.org/web/20260831060406/https://kmda.wb.gov.in/",
+  "status": "200",
+  "host": "kmda.wb.gov.in"
+ },
+ "kmcgov.in": {
+  "available": true,
+  "timestamp": "20261106121204",
+  "url": "http://web.archive.org/web/20261106121204/https://www.kmcgov.in/",
+  "status": "200",
+  "host": "kmcgov.in"
+ },
+ "udma.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260613001929",
+  "url": "http://web.archive.org/web/20260613001929/https://udma.wb.gov.in/",
+  "status": "200",
+  "host": "udma.wb.gov.in"
+ },
+ "ulbhrms.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260812113823",
+  "url": "http://web.archive.org/web/20260812113823/https://ulbhrms.wb.gov.in/",
+  "status": "200",
+  "host": "ulbhrms.wb.gov.in"
+ },
+ "applythrunet.co.in": {
+  "available": true,
+  "timestamp": "20251118004512",
+  "url": "http://web.archive.org/web/20251118004512/http://applythrunet.co.in/",
+  "status": "200",
+  "host": "applythrunet.co.in"
+ },
+ "chc.formflix.org": {
+  "available": true,
+  "timestamp": "20260511055944",
+  "url": "http://web.archive.org/web/20260511055944/https://chc.formflix.org/",
+  "status": "200",
+  "host": "chc.formflix.org"
+ },
+ "wbfpih.gov.in": {
+  "available": true,
+  "timestamp": "20231213132839",
+  "url": "http://web.archive.org/web/20231213132839/https://wbfpih.gov.in/",
+  "status": "200",
+  "host": "wbfpih.gov.in"
+ },
+ "wbpspm.gov.in": {
+  "available": true,
+  "timestamp": "20260608074958",
+  "url": "http://web.archive.org/web/20260608074958/https://www.wbpspm.gov.in/",
+  "status": "200",
+  "host": "wbpspm.gov.in"
+ },
+ "dstbt.bangla.gov.in": {
+  "available": true,
+  "timestamp": "20260820060339",
+  "url": "http://web.archive.org/web/20260820060339/https://dstbt.bangla.gov.in/",
+  "status": "200",
+  "host": "dstbt.bangla.gov.in"
+ },
+ "icad.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260710235754",
+  "url": "http://web.archive.org/web/20260710235754/https://icad.wb.gov.in/",
+  "status": "200",
+  "host": "icad.wb.gov.in"
+ },
+ "msme.gov.in": {
+  "available": true,
+  "timestamp": "20261017125846",
+  "url": "http://web.archive.org/web/20261017125846/https://www.msme.gov.in/",
+  "status": "200",
+  "host": "msme.gov.in"
+ },
+ "nres.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260415104901",
+  "url": "http://web.archive.org/web/20260415104901/https://nres.wb.gov.in/",
+  "status": "200",
+  "host": "nres.wb.gov.in"
+ },
+ "wbpad.gov.in": {
+  "available": true,
+  "timestamp": "20250419041920",
+  "url": "http://web.archive.org/web/20250419041920/https://wbpad.gov.in/",
+  "status": "200",
+  "host": "wbpad.gov.in"
+ },
+ "par.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260614075628",
+  "url": "http://web.archive.org/web/20260614075628/https://par.wb.gov.in/",
+  "status": "200",
+  "host": "par.wb.gov.in"
+ },
+ "peir.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260810174202",
+  "url": "http://web.archive.org/web/20260810174202/https://peir.wb.gov.in/",
+  "status": "200",
+  "host": "peir.wb.gov.in"
+ },
+ "anandadhara.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260512194356",
+  "url": "http://web.archive.org/web/20260512194356/https://anandadhara.wb.gov.in/",
+  "status": "200",
+  "host": "anandadhara.wb.gov.in"
+ },
+ "prd.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260819054036",
+  "url": "http://web.archive.org/web/20260819054036/https://prd.wb.gov.in/",
+  "status": "200",
+  "host": "prd.wb.gov.in"
+ },
+ "wbprd.gov.in": {
+  "available": true,
+  "timestamp": "20250426181645",
+  "url": "http://web.archive.org/web/20250426181645/https://wbprd.gov.in/",
+  "status": "200",
+  "host": "wbprd.gov.in"
+ },
+ "wbprd.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260809130317",
+  "url": "http://web.archive.org/web/20260809130317/https://wbprd.wb.gov.in/",
+  "status": "200",
+  "host": "wbprd.wb.gov.in"
+ },
+ "kolkatapolice.gov.in": {
+  "available": true,
+  "timestamp": "20260911170912",
+  "url": "http://web.archive.org/web/20260911170912/https://kolkatapolice.gov.in/",
+  "status": "200",
+  "host": "kolkatapolice.gov.in"
+ },
+ "wbpolice.gov.in": {
+  "available": true,
+  "timestamp": "20260911064949",
+  "url": "http://web.archive.org/web/20260911064949/https://wbpolice.gov.in/",
+  "status": "200",
+  "host": "wbpolice.gov.in"
+ },
+ "prb.wb.gov.in": {
+  "available": true,
+  "timestamp": "20260910132053",
+  "url": "http://web.archive.org/web/20260910132053/https://prb.wb.gov.in/",
+  "status": "200",
+  "host": "prb.wb.gov.in"
+ },
+ "power.wb.gov.in": {
+  "available": false,
+  "error": "HTTPError",
+  "host": "power.wb.gov.in"
+ },
+ "wberc.gov.in": {
+  "available": true,
+  "timestamp": "20260423015601",
+  "url": "http://web.archive.org/web/20260423015601/https://wberc.gov.in/",
+  "status": "200",
+  "host": "wberc.gov.in"
+ },
+ "wbpdcl.co.in": {
+  "available": true,
+  "timestamp": "20250423114215",
+  "url": "http://web.archive.org/web/20250423114215/https://www.wbpdcl.co.in/",
+  "status": "200",
+  "host": "wbpdcl.co.in"
+ },
+ "webel-india.com": {
+  "available": true,
+  "timestamp": "20230401134933",
+  "url": "http://web.archive.org/web/20230401134933/https://webel-india.com/",
+  "status": "200",
+  "host": "webel-india.com"
+ },
+ "wtl.co.in": {
+  "available": true,
+  "timestamp": "20260715185825",
+  "url": "http://web.archive.org/web/20260715185825/https://wtl.co.in/",
+  "status": "200",
+  "host": "wtl.co.in"
+ },
+ "webeltechnology.co.in": {
+  "available": true,
+  "timestamp": "20250302172550",
+  "url": "http://web.archive.org/web/20250302172550/http://www.webeltechnology.co.in/",
+  "status": "200",
+  "host": "webeltechnology.co.in"
+ },
+ "webel.in": {
+  "available": true,
+  "timestamp": "20260809104200",
+  "url": "http://web.archive.org/web/20260809104200/https://webel.in/",
+  "status": "200",
+  "host": "webel.in"
+ },
+ "wbcadb.com": {
+  "available": false,
+  "timestamp": null,
+  "url": null,
+  "status": null,
+  "host": "wbcadb.com"
+ },
+ "wbswc.in": {
+  "available": true,
+  "timestamp": "20250327205908",
+  "url": "http://web.archive.org/web/20250327205908/https://wbswc.in/",
+  "status": "200",
+  "host": "wbswc.in"
+ },
+ "wbtdcl.com": {
+  "available": true,
+  "timestamp": "20241214014803",
+  "url": "http://web.archive.org/web/20241214014803/https://www.wbtdcl.com/",
+  "status": "200",
+  "host": "wbtdcl.com"
+ },
+ "wbtc.co.in": {
+  "available": true,
+  "timestamp": "20231213195537",
+  "url": "http://web.archive.org/web/20231213195537/https://wbtc.co.in/",
+  "status": "200",
+  "host": "wbtc.co.in"
+ }
+}

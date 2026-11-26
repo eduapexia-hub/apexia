@@ -1,0 +1,1000 @@
+{
+ "generatedBy": "exams.py",
+ "sourceRows": 56,
+ "rowsPerFile": {
+  "2search__CSV.txt": 24,
+  "1stSearch__CSV.pdf.txt": 32
+ },
+ "canonicalExams": 35,
+ "unmappedRows": [],
+ "exams": [
+  {
+   "key": "clerkship",
+   "name": "Clerkship Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Lower Division Assistant (LDA); Lower Division Clerk (LDC) across State Secretariat, Directorates, and District Offices.",
+    "Lower Division Assistant, Lower Division \nClerk"
+   ],
+   "stages": [
+    "Part-I (Objective) -> Part-II (Descriptive) -> Computer Typing Test",
+    "Part 1 (Objective), Part 2 (Descriptive), Computer Typing"
+   ],
+   "subjects": [
+    "Part-I: English, General Studies, Arithmetic. Part-II: Group-A (English drafting/translation), Group-B (Bengali/Hindi/Urdu/Nepali drafting/translation).",
+    "Part 1: English, Gen \nStudies, Arithmetic. Part 2: English Drafting/Translation, Language Drafting/Translation."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 6,
+     "title": "Clerkship Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 3,
+     "title": "Clerkship Examination"
+    }
+   ]
+  },
+  {
+   "key": "coop-bank",
+   "name": "Co-operative Bank & Society Recruitment",
+   "conductedBy": "WEBCSC",
+   "parentExam": null,
+   "variants": [
+    "WEBCSC"
+   ],
+   "posts": [
+    "Clerk-cum-Typist; Assistant Manager; Supervisor; Field Officer.",
+    "Clerk, Assistant Manager"
+   ],
+   "stages": [
+    "Online Written Exam -> Interview",
+    "Written \nExam, Interview"
+   ],
+   "subjects": [
+    "Quantitative Aptitude, Reasoning, English, General Awareness (Banking & Co-operative laws), Computer Knowledge, Bengali.”",
+    "English, Bengali, GK, Quantitative Aptitude, Reasoning, Accountancy \n(For Managers)."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 24,
+     "title": "Co-operative Bank & Society Recruitment"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 32,
+     "title": "Cooperative Bank Clerk/Manager"
+    }
+   ]
+  },
+  {
+   "key": "municipal-mazdoor",
+   "name": "Conservancy Mazdoor (Municipalities)",
+   "conductedBy": "WBMSC",
+   "parentExam": "wbmsc-services",
+   "variants": [],
+   "posts": [
+    "Mazdoor, Paribesh Bandhu"
+   ],
+   "stages": [
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "Basic General Knowledge, Reading Comprehension, Basic Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 25,
+     "title": "Conservancy Mazdoor"
+    }
+   ]
+  },
+  {
+   "key": "excise-constable",
+   "name": "Excise Constable Examination",
+   "conductedBy": "WBPRB",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Excise Constable (including Lady Excise Constable) under Finance Department.",
+    "Excise Constable"
+   ],
+   "stages": [
+    "Prelims -> PMT/PET -> Final Written Test -> Interview",
+    "Written Exam, PMT/PET, \nInterview"
+   ],
+   "subjects": [
+    "Prelims: Bengali/Nepali, General Knowledge & Reasoning. Final: General Awareness, English, Elementary Mathematics, Reasoning.",
+    "General Knowledge, Arithmetic, Reasoning, English, Bengali."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 15,
+     "title": "Excise Constable Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 17,
+     "title": "Excise Constable"
+    }
+   ]
+  },
+  {
+   "key": "fire-operator",
+   "name": "Fire Operator Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Fire Operator under West Bengal Fire & Emergency Services.",
+    "Fire Operator in WB Fire Services"
+   ],
+   "stages": [
+    "Written Test -> Physical Measurement/Endurance Test -> Interview",
+    "Written Exam, PMT/PET, \nInterview"
+   ],
+   "subjects": [
+    "Written: English, General Studies, Arithmetic.",
+    "English, Bengali, General Knowledge, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 11,
+     "title": "Fire Operator Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 9,
+     "title": "Fire Operator"
+    }
+   ]
+  },
+  {
+   "key": "municipal-fso",
+   "name": "Food Safety Officer (Municipalities)",
+   "conductedBy": "WBMSC",
+   "parentExam": "wbmsc-services",
+   "variants": [],
+   "posts": [
+    "Food Safety Inspector"
+   ],
+   "stages": [
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "Food Technology, Agricultural Science, General Knowledge."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 26,
+     "title": "Food Safety Officer"
+    }
+   ]
+  },
+  {
+   "key": "gp-ps",
+   "name": "Gram Panchayat and Panchayat Samiti Recruitment",
+   "conductedBy": "DLSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Executive Assistant; Nirman Sahayak; Sahayak; Samiti Education Officer; Gram Panchayat Karmee; Accounts Clerk."
+   ],
+   "stages": [
+    "Written Exam -> Interview / Practical Test (IT/Typing)"
+   ],
+   "subjects": [
+    "English, Bengali, Arithmetic, General Knowledge. (Nirman Sahayak requires Civil Engineering syllabus; Executive Assistant requires Computer proficiency)."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 20,
+     "title": "Gram Panchayat and Panchayat Samiti Recruitment"
+    }
+   ]
+  },
+  {
+   "key": "wssc-group-cd",
+   "name": "Group C and Group D Recruitment (Schools)",
+   "conductedBy": "WBSSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Clerks (Group C); Peons, Night Guards, Matrons (Group D) in State-aided schools."
+   ],
+   "stages": [
+    "Written Test -> Interview (Personality Test)"
+   ],
+   "subjects": [
+    "General Knowledge, Current Affairs, General English (for Group C only), Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 19,
+     "title": "Group C and Group D Recruitment (Schools)"
+    }
+   ]
+  },
+  {
+   "key": "hc-groupd",
+   "name": "Group D / Process Server (High Court & District Courts)",
+   "conductedBy": "High Court",
+   "parentExam": "hc-clerical",
+   "variants": [],
+   "posts": [
+    "Peon, Process Server"
+   ],
+   "stages": [
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "Basic GK, Arithmetic, English, Bengali."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 28,
+     "title": "Group D / Process Server"
+    }
+   ]
+  },
+  {
+   "key": "hrb-services",
+   "name": "Health Services Recruitment (Competitive Exams & Merit)",
+   "conductedBy": "WBHRB",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Staff Nurse (Grade II); Medical Officer; Pharmacist; Homoeopathic Medical Officer; Physiotherapist."
+   ],
+   "stages": [
+    "Written Exam (if applications are high) -> Interview / Document Verification"
+   ],
+   "subjects": [
+    "Syllabus strictly bound to relevant Medical, Nursing, or Pharmacy degrees/diplomas + General Knowledge."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 22,
+     "title": "Health Services Recruitment (Competitive Exams & Merit)"
+    }
+   ]
+  },
+  {
+   "key": "icds-supervisor",
+   "name": "ICDS Supervisor Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Supervisor in Integrated Child Development Services (ICDS) under Dept of Women & Child Development.",
+    "ICDS Supervisor"
+   ],
+   "stages": [
+    "Prelims -> Mains -> Interview",
+    "Prelims, Mains, \nInterview"
+   ],
+   "subjects": [
+    "Prelims: General Knowledge, Arithmetic, Test of Reasoning. Mains: English, Mother Tongue, General Studies & Current Affairs, Arithmetic.",
+    "Prelims: GK, Arithmetic, Reasoning. Mains: English, Language, Gen \nStudies, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 8,
+     "title": "ICDS Supervisor Examination (Female Candidates Only)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 5,
+     "title": "ICDS Supervisor (Female)"
+    }
+   ]
+  },
+  {
+   "key": "jail-warder",
+   "name": "Jail Warder Examination",
+   "conductedBy": "WBPRB",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Warder; Female Warder in the Department of Correctional Administration.",
+    "Warder, Female Warder"
+   ],
+   "stages": [
+    "Written Test -> PMT/PET -> Interview",
+    "Written Exam, PMT/PET, \nInterview"
+   ],
+   "subjects": [
+    "General Awareness, English, Elementary Mathematics, Reasoning, Computer Literacy.",
+    "General Awareness, English, Elementary Mathematics, Reasoning, \nComputer Literacy."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 16,
+     "title": "Jail Warder Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 18,
+     "title": "Jail Warder"
+    }
+   ]
+  },
+  {
+   "key": "hc-clerical",
+   "name": "Judicial Clerical & Group D Recruitment (High Court & District Courts)",
+   "conductedBy": "High Court",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Lower Division Clerk (LDC); Typist; Copyist; Process Server; Peon; Night Guard."
+   ],
+   "stages": [
+    "Written Exam -> Typing/Skill Test (for LDC/Typist) -> Interview"
+   ],
+   "subjects": [
+    "English (Objective & Descriptive), Arithmetic, General Knowledge, Computer Proficiency, Typing Speed Test."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 23,
+     "title": "Judicial Clerical & Group D Recruitment"
+    }
+   ]
+  },
+  {
+   "key": "municipal-ja",
+   "name": "Junior Assistant / LDC (Municipalities)",
+   "conductedBy": "WBMSC",
+   "parentExam": "wbmsc-services",
+   "variants": [],
+   "posts": [
+    "Clerk under Municipalities"
+   ],
+   "stages": [
+    "Written Exam, Typing \nTest"
+   ],
+   "subjects": [
+    "General Knowledge, English, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 24,
+     "title": "Junior Assistant / LDC"
+    }
+   ]
+  },
+  {
+   "key": "power-je",
+   "name": "Junior Engineer (WBSEDCL / WBSETCL)",
+   "conductedBy": "WBSEDCL/WBSETCL",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Junior Engineer (Elec/Civil)"
+   ],
+   "stages": [
+    "Written \nExam, Interview"
+   ],
+   "subjects": [
+    "Core Engineering Subject, GK, Reasoning, English."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 31,
+     "title": "Junior Engineer"
+    }
+   ]
+  },
+  {
+   "key": "kps",
+   "name": "Krishi Prayukti Sahayak (KPS)",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Krishi Prayukti Sahayak (Agriculture Department).",
+    "Agricultural Assistant"
+   ],
+   "stages": [
+    "Written Test -> Interview",
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "General Studies, English, Arithmetic.",
+    "Agriculture Science, General Knowledge, English, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 12,
+     "title": "Krishi Prayukti Sahayak (KPS)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 10,
+     "title": "Krishi Prayukti Sahayak (KPS)"
+    }
+   ]
+  },
+  {
+   "key": "hc-ldc",
+   "name": "LDC / Typist (High Court & District Courts)",
+   "conductedBy": "High Court",
+   "parentExam": "hc-clerical",
+   "variants": [],
+   "posts": [
+    "Clerk in District & High Courts"
+   ],
+   "stages": [
+    "Written Exam, \nTyping Test"
+   ],
+   "subjects": [
+    "English, Language, Arithmetic, GK, Computer Typing."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 27,
+     "title": "LDC / Typist"
+    }
+   ]
+  },
+  {
+   "key": "misc-services",
+   "name": "Miscellaneous Services Recruitment Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Assistant Child Development Project Officer; Disaster Management Officer; Block Youth Officer; Inspector of Backward Classes Welfare; Assistant Agricultural Marketing Officer; Auditor of Co-operative Societies; Investigator.",
+    "Block Welfare Officer, Consumer Welfare Officer, \nInspector of BCW"
+   ],
+   "stages": [
+    "Prelims -> Mains -> Interview",
+    "Prelims, Mains, Interview"
+   ],
+   "subjects": [
+    "Prelims: General Studies, Arithmetic. Mains: Paper-I (English), Paper-II (Bengali/Hindi/Urdu/Nepali/Santhali), Paper-III (General Studies & Arithmetic).",
+    "Prelims: Gen Studies, Arithmetic. Mains: \nEnglish, Language, Gen Studies, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 5,
+     "title": "Miscellaneous Services Recruitment Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 2,
+     "title": "Miscellaneous Services"
+    }
+   ]
+  },
+  {
+   "key": "mvi",
+   "name": "Motor Vehicles Inspector Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "MVI (Technical & Non-Technical)"
+   ],
+   "stages": [
+    "Written \nExam, Interview"
+   ],
+   "subjects": [
+    "Non-Tech: GS, Arithmetic. Tech: Automobile/Mech Engineering."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 8,
+     "title": "Motor Vehicles Inspector (MVI)"
+    }
+   ]
+  },
+  {
+   "key": "wbmsc-services",
+   "name": "Municipal Services Recruitment (WBMSC)",
+   "conductedBy": "WBMSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Sub-Overseer; Conservancy Mazdoor; Junior Assistant; Clerks; Sub-Assistant Engineer (Civil/Mechanical/Electrical); Assistant Engineer."
+   ],
+   "stages": [
+    "Written Exam -> Personality Test / Interview"
+   ],
+   "subjects": [
+    "General Knowledge, English, Arithmetic. For Engineering posts: Domain-specific engineering and technical syllabus."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 21,
+     "title": "Municipal Services Recruitment"
+    }
+   ]
+  },
+  {
+   "key": "power-oe",
+   "name": "Office Executive (WBSEDCL / WBSETCL)",
+   "conductedBy": "WBSEDCL/WBSETCL",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Office Executive"
+   ],
+   "stages": [
+    "Written Exam, \nComputer Test, Interview"
+   ],
+   "subjects": [
+    "GK, English, Arithmetic, Reasoning, Computer Knowledge."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 30,
+     "title": "Office Executive"
+    }
+   ]
+  },
+  {
+   "key": "slst",
+   "name": "SLST (State Level Selection Test)",
+   "conductedBy": "WBSSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Assistant Teacher (Class \n9-12)"
+   ],
+   "stages": [
+    "PT, Subject Paper, Interview"
+   ],
+   "subjects": [
+    "PT: GK, Current Affairs, English, Arithmetic. \nMains: Subject Expertise, Pedagogy."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 21,
+     "title": "SLST (State Level Selection Test)"
+    }
+   ]
+  },
+  {
+   "key": "set",
+   "name": "State Eligibility Test (SET)",
+   "conductedBy": "WBCSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Assistant Professor (Colleges)"
+   ],
+   "stages": [
+    "Written Exam \n(Paper I & II)"
+   ],
+   "subjects": [
+    "Paper 1: Teaching/Research Aptitude. Paper 2: Core Subject."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 22,
+     "title": "State Eligibility Test (SET)"
+    }
+   ]
+  },
+  {
+   "key": "hc-steno",
+   "name": "Stenographer (High Court & District Courts)",
+   "conductedBy": "High Court",
+   "parentExam": "hc-clerical",
+   "variants": [],
+   "posts": [
+    "Stenographer"
+   ],
+   "stages": [
+    "Written Exam, Skill Test"
+   ],
+   "subjects": [
+    "English, \nGK, Shorthand Dictation, Computer Typing."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 29,
+     "title": "Stenographer"
+    }
+   ]
+  },
+  {
+   "key": "municipal-sae",
+   "name": "Sub-Assistant Engineer (Municipalities / KMC)",
+   "conductedBy": "WBMSC",
+   "parentExam": "wbmsc-services",
+   "variants": [],
+   "posts": [
+    "Sub-Assistant Engineer"
+   ],
+   "stages": [
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "Core Engineering Discipline, General Knowledge."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 23,
+     "title": "SAE (Municipalities/KMC)"
+    }
+   ]
+  },
+  {
+   "key": "sae-psc",
+   "name": "Sub-Assistant Engineer Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Junior Engineer (Civil, Mech, Elec)"
+   ],
+   "stages": [
+    "Written \nExam, Interview"
+   ],
+   "subjects": [
+    "Core Engineering Discipline, General Knowledge, English."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 7,
+     "title": "Sub-Assistant Engineer (SAE)"
+    }
+   ]
+  },
+  {
+   "key": "food-si",
+   "name": "Sub-Inspector in Subordinate Food & Supplies Service (Food SI)",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Sub-Inspector (Food & Supplies Department).",
+    "Sub-Inspector of Food & Supplies"
+   ],
+   "stages": [
+    "Written Test -> Personality Test",
+    "Written \nExam, Interview"
+   ],
+   "subjects": [
+    "Written: General Studies (Science, Current Affairs, History, Geography), Arithmetic (Madhyamik standard).",
+    "General Studies, Arithmetic."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 7,
+     "title": "Sub-Inspector in Sub-ordinate Food & Supplies Service (Food SI)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 4,
+     "title": "Food Sub-Inspector (Food SI)"
+    }
+   ]
+  },
+  {
+   "key": "upper-primary-tet",
+   "name": "Upper Primary TET",
+   "conductedBy": "WBSSC",
+   "parentExam": null,
+   "variants": [
+    "SPLIT: corpus row covers Upper Primary TET and SLST"
+   ],
+   "posts": [
+    "Upper Primary Teacher (V-VIII); Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII).",
+    "Upper Primary Teacher (Class 5-8)"
+   ],
+   "stages": [
+    "Written Exam -> Interview",
+    "Written Exam, \nCounseling"
+   ],
+   "subjects": [
+    "TET: Pedagogy, Languages, Math/Science or Social Studies. SLST: Subject-Specific exams (e.g., Physics, History, Bengali at UG/PG levels).",
+    "Child Development & Pedagogy, Language I, Language II, Math & \nScience OR Social Studies."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 18,
+     "title": "Upper Primary TET & SLST (State Level Selection Test)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 20,
+     "title": "Upper Primary TET"
+    }
+   ]
+  },
+  {
+   "key": "primary-tet",
+   "name": "WB Primary Teacher Eligibility Test (TET)",
+   "conductedBy": "WBBPE",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Primary School Teacher (Classes I to IV).",
+    "Primary Teacher (Class 1-4)"
+   ],
+   "stages": [
+    "Written Exam (TET) -> Interview / Viva-Voce -> Aptitude Test",
+    "Written Exam, Interview/\nCounseling"
+   ],
+   "subjects": [
+    "Child Development & Pedagogy, Language-I (Bengali/Hindi/Urdu/Nepali), Language-II (English), Mathematics, Environmental Studies.",
+    "Child Development & Pedagogy, Language I, Language II, Math, EVS."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 17,
+     "title": "WB Primary Teacher Eligibility Test (TET)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 19,
+     "title": "Primary TET"
+    }
+   ]
+  },
+  {
+   "key": "wbcs",
+   "name": "WBCS (Executive) Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [
+    "Group A",
+    "Group B",
+    "Group C",
+    "Group D",
+    "single row, all groups"
+   ],
+   "posts": [
+    "West Bengal Civil Service (Exe.); Assistant Commissioner of Revenue; West Bengal Co-operative Service; West Bengal Labour Service; West Bengal Food and Supplies Service; West Bengal Employment Service.",
+    "West Bengal Police Service (WBPS - DSP rank).",
+    "Superintendent of District Correctional Home; Joint BDO; Deputy Assistant Director of Consumer Affairs; Junior Social Welfare Service; Subordinate Land Revenue Service; Assistant Commercial Tax Officer; Registrar/Asst. Registrar of Consumer Disputes.",
+    "Inspector of Co-operative Societies; Panchayat Development Officer; Rehabilitation Officer.",
+    "BDO, DSP, Commercial Tax Officer, Joint \nBDO, etc."
+   ],
+   "stages": [
+    "Prelims -> Mains -> Personality Test",
+    "Prelims, Mains, Interview"
+   ],
+   "subjects": [
+    "Prelims: English, General Science, Current Events, Indian History, Indian Geography, Indian Polity & Economy, Indian National Movement, Mental Ability. Mains: Language, English, GS-I, GS-II, Constitution & Economy, Arithmetic & Reasoning, Optional Subject.",
+    "Same as WBCS Group A (requires specific physical standards).",
+    "Same as WBCS Group A & B, but NO Optional Subject required in Mains.",
+    "Same as WBCS Group C (No Optional Subject).",
+    "Prelims: English, Gen. Science, Current Events, \nHistory, Geography, Polity, Economy, Mental Ability. Mains: Language, English, GS I, \nGS II, GS III, GS IV, Optional Subject."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 1,
+     "title": "WBCS (Executive) Examination - Group A"
+    },
+    {
+     "file": "2search__CSV.txt",
+     "row": 2,
+     "title": "WBCS (Executive) Examination - Group B"
+    },
+    {
+     "file": "2search__CSV.txt",
+     "row": 3,
+     "title": "WBCS (Executive) Examination - Group C"
+    },
+    {
+     "file": "2search__CSV.txt",
+     "row": 4,
+     "title": "WBCS (Executive) Examination - Group D"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 1,
+     "title": "WBCS (Executive) Examination"
+    }
+   ]
+  },
+  {
+   "key": "prb-constable",
+   "name": "WBP / KP Constable Examination",
+   "conductedBy": "WBPRB",
+   "parentExam": null,
+   "variants": [
+    "WBP + KP",
+    "WBP",
+    "KP"
+   ],
+   "posts": [
+    "Police Constable; Lady Constable in West Bengal Police & Kolkata Police.",
+    "Police Constable",
+    "KP Constable"
+   ],
+   "stages": [
+    "Written Exam -> PMT/PET -> Interview",
+    "Single Written Exam, \nPMT/PET, Interview",
+    "Written Exam, PMT/PET, \nInterview"
+   ],
+   "subjects": [
+    "General Awareness & General Knowledge, Elementary Mathematics, Reasoning, English.",
+    "General Awareness, Elementary Mathematics, Reasoning, \nEnglish.",
+    "General Knowledge, Elementary Mathematics, Reasoning, Basic English."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 14,
+     "title": "WBP / KP Constable Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 13,
+     "title": "WBP Constable / Lady Constable"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 15,
+     "title": "Kolkata Police (KP) Constable"
+    }
+   ]
+  },
+  {
+   "key": "prb-si",
+   "name": "WBP / KP Sub-Inspector Examination",
+   "conductedBy": "WBPRB",
+   "parentExam": null,
+   "variants": [
+    "WBP + KP",
+    "WBP",
+    "KP"
+   ],
+   "posts": [
+    "Sub-Inspector of Police (Unarmed Branch); Sub-Inspector of Police (Armed Branch); Lady Sub-Inspector.",
+    "Police Sub-Inspector",
+    "KP Sub-Inspector, Sergeant"
+   ],
+   "stages": [
+    "Prelims -> PMT/PET -> Final Combined Competitive Exam -> Interview",
+    "Prelims, PMT/PET, Mains, \nInterview",
+    "Prelims, PMT/PET, \nMains, Interview"
+   ],
+   "subjects": [
+    "Prelims: General Studies, Logical & Analytical Reasoning, Arithmetic. Final: Paper-I (GS & Arithmetic), Paper-II (English), Paper-III (Bengali/Hindi/Urdu/Nepali).",
+    "Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, Language.",
+    "Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, \nLanguage."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 13,
+     "title": "WBP / KP Sub-Inspector (SI) Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 14,
+     "title": "WBP Sub-Inspector (SI)"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 16,
+     "title": "Kolkata Police (KP) SI"
+    }
+   ]
+  },
+  {
+   "key": "audit-accounts",
+   "name": "West Bengal Audit and Accounts Service Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Audit and Accounts Officer in Finance Department.",
+    "Accounts Officer, Audit Officer"
+   ],
+   "stages": [
+    "Prelims -> Mains -> Interview",
+    "Prelims, Mains, \nInterview"
+   ],
+   "subjects": [
+    "Prelims: English, GK, Business Math, Accountancy, Economics. Mains: English, Regional Language, General Knowledge, Business Math/Statistics, Accountancy, Auditing, Taxation, Economics/Business Studies.",
+    "Business Math, Accountancy, Taxation, GK, English, Economics."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 9,
+     "title": "West Bengal Audit and Accounts Service Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 6,
+     "title": "Audit & Accounts Service"
+    }
+   ]
+  },
+  {
+   "key": "forest-service",
+   "name": "West Bengal Forest Service Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Forest Ranger, Deputy Conservator"
+   ],
+   "stages": [
+    "Written Exam, \nInterview"
+   ],
+   "subjects": [
+    "English, GK, Math, Science/Forestry Subjects."
+   ],
+   "sourceRows": [
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 12,
+     "title": "Forest Service"
+    }
+   ]
+  },
+  {
+   "key": "judicial-service",
+   "name": "West Bengal Judicial Service Examination",
+   "conductedBy": "WBPSC",
+   "parentExam": null,
+   "variants": [],
+   "posts": [
+    "Civil Judge (Junior Division).",
+    "Civil Judge (Junior Division)"
+   ],
+   "stages": [
+    "Prelims -> Mains -> Interview",
+    "Prelims, \nMains, Interview"
+   ],
+   "subjects": [
+    "English Composition, GK, Current Affairs, Reasoning, Substantive Law, Procedural Law (IPC, CrPC, CPC, Evidence Act, Contract Act, Torts, Transfer of Property).",
+    "English, GK, Current Affairs, Civil Law, Criminal Law, Property Law, \nContract Law."
+   ],
+   "sourceRows": [
+    {
+     "file": "2search__CSV.txt",
+     "row": 10,
+     "title": "West Bengal Judicial Service Examination"
+    },
+    {
+     "file": "1stSearch__CSV.pdf.txt",
+     "row": 11,
+     "title": "West Bengal Judicial Service"
+    }
+   ]
+  }
+ ]
+}
