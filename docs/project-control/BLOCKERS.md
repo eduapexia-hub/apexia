@@ -86,3 +86,11 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - This invalidates treating all 62 slug matches as verified identity matches. It is a syntactic match only; M5-FA-023 needs B2 adjudication.
 - Conflict record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`; B0 recovery audit contains a post-audit correction.
 - **No canonical changes:** do not edit the 268-row authority JSON, 62-row assignment CSV, host or family fields until B0 provenance and B2 row-level adjudication are complete.
+
+
+## Additional verification — 2026-11-26 (Senior Session 16)
+
+- Owner reports that a new B0 recovery handoff exists at `/var/tmp/apexia_scratch/junior-J-SOURCE-003/docs/project-control/evidence/research-recovery-20261124.zip`, described as containing a 214-row historical recovery, separate 54-row audit, AB0/BB0 review, original ZIPs, 25 candidate additions and syllabus research.
+- The exact folder, ZIP and `SENIOR_REVIEW_PROMPT.md` are not present in this session's mounted runtime, conversation uploads or accessible Library. They are also not present at the same path in the current GitHub development tree.
+- The only accessible Library ZIP is the older `APEXIA_M5_RECONCILIATION_PACKAGE.zip`; its 37 KB bundle contains only a five-commit `jobs/m5-readers` documentation delta and does not contain `data/authorities.json`, `crosswalk_v2`, `family_reconciliation`, `adjudication_register`, `host_profiles` or `db_watch_config` at its head. It is not a substitute for the newly reported handoff.
+- B0 remains BLOCKED pending delivery and senior validation of the actual new package. This is an access limitation, not a rejection of the junior's reported recovery. Keep the 214-row recovery, 54-row audit, AB0/BB0 review, 25 additions and syllabus research as separate evidence populations. The three missing CAG files remain explicitly missing; no substitutes are invented.
