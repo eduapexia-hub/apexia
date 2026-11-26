@@ -44,6 +44,7 @@ Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
 |---|---|---|
+| [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — recover historical B0 source; review B1/B5 additions | Accepted the historical 214-row parser baseline with qualifications; 14 core hashes and 214/214 current corpus match verified; retained detailed family/identity, 54 audit, B1 additions, syllabus and CAG limits. |
 | [SESSION-2026-11-26-17-senior-B0-external-recovery-link-retrieval-check.md](SESSION-2026-11-26-17-senior-B0-external-recovery-link-retrieval-check.md) | Senior — B0 external recovery link intake | Tried the owner-supplied ZIP URL and curl route; hostname resolution/download failed, so the expected hash and recovery contents remain unverified; B0 stays blocked pending direct file upload. |
 | [SESSION-2026-11-26-15-senior-B1-department-universities-and-B2-conflict.md](SESSION-2026-11-26-15-senior-B1-department-universities-and-B2-conflict.md) | Senior — six departmental universities and MAKAUT/Murshidabad conflict | Found six departmental universities absent from 268 records; verified/partially verified first-party recruitment routes; identified M5-FA-023 host/identity mismatch; no canonical edits. |
 | [SESSION-2026-11-26-14-senior-B1-WBSCHE-universities.md](SESSION-2026-11-26-14-senior-B1-WBSCHE-universities.md) | Senior — B1 WBSCHE state-university source discovery | Matched 31 state-university records to WBSCHE directory; identified 28 missing URL candidates; verified/partially verified recruitment routes; flagged unsafe RRGU link and domain mismatches; no canonical edits. |
@@ -80,3 +81,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md](SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md) | Senior — B0 recovery handoff access check | Checked the owner-reported new handoff path, conversation uploads, Library and GitHub; distinguished the older 37 KB M5 documentation bundle from the new package; kept B0 BLOCKED pending accessible files and independent verification. |
+
+
+## New reports — 2026-11-27 (Session 18)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — B0 historical baseline review and B1/B5 intake | Accepted the recovered 214 historical parser register with qualifications; separated 54 non-corpus audit, 25 judiciary/Board leads and 21 syllabus-source leads; B2/CF-M5-07 remains open and no canonical data changed. |
