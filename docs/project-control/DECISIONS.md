@@ -217,3 +217,22 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** record as HIGH-CONFIDENCE IDENTITY/HOST MISMATCH CANDIDATE. Preserve the current canonical and P4 values; do not reassign M5-FA-023, alter source family or edit authority data until B0 provenance and B2 row-level adjudication are complete.
 - **Correction:** the 62-row CSV's 62 slug matches are syntactic only, not validated real-world identity matches. B0 recovery audit now contains an addendum clarifying M5-FA-023.
 - **Evidence:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`; `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
+
+
+## D-PC-024 — Accept recovered historical 214-row parser baseline; close B0 source-recovery blocker with qualifications
+
+- **Date:** 2026-11-27.
+- **Authority:** Senior independent review of `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621`; exact current development baseline `dc34a04ebebd4bb651974a77edcc022ad2509623` was read before opening the senior review branch.
+- **Recovered source:** `docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/authorities.json` plus its generator, source seeds, name-resolution data, measured universe, source-routing and corpus manifests. It contains 214 rows with historical parser values custom=101, nic=91 and s3waas=22.
+- **Independent reconciliation:** 214/214 unique hosts and slugs; exact 214/214 match against current `origin=corpus` records on host, slug, name, recovered `entry` vs current `source_url`, and lifecycle status. Fourteen core files independently SHA-256 matched the recovery source manifest.
+- **Integrity qualification:** the original 443 MB workspace ZIP was not included; its archive hash and CRC result remain claims in the source manifest. The 14 core extracted files have independently verified per-file hashes; the generator replay has not been rerun by senior.
+- **Decision:** ACCEPTED_WITH_QUALIFICATIONS for the historical source-recovery deliverable. B0's prior BLOCKED state due to missing historical artifact is closed; B0 status is COMPLETED WITH QUALIFICATIONS. The recovered file is immutable evidence only and is not copied into current canonical `authorities.json`.
+- **Explicit residuals:** CF-M5-07 remains OPEN for 13 family + 2 listing decisions; 19 literal old-parser/M5-family differences are a separate taxonomy-comparison denominator; seven historical public labels differ from present canonical labels; M5-FA-023 remains a high-priority identity conflict; only 62 P4-derived M5 assignment rows have detailed later reader-family assignments. Do not infer families for the other 152 historic hosts. G-02 remains FAIL, B2 remains OPEN and B6 remains PARTIAL.
+- **54-row audit:** accepted as a separate audit exactly reconciling to 54 non-corpus current records. It is not a 54-site verification; 31 named-no-URL rows and 19 UDMA directory-membership rows remain unverified as standalone sites.
+- **B1:** 25 new exact-host evidence candidates accepted for discovery only (22 district judiciary, two special courts, one WBKVIB). No canonical additions. B1 remains IN_PROGRESS.
+- **B5:** 21 syllabus-source rows accepted as starter leads only; B5 remains OPEN.
+- **AB0/BB0:** preserve as research/design proposals only; no code/data integration, execution, deployment, schema or persistence change.
+- **Missing CAG files:** still absent, with exact names unknown; no substitutes.
+- **Supersession:** this decision supersedes only the old B0 BLOCKED status in D-PC-017/D-PC-021 because the historical 214 source is now recovered. It does not supersede their safety rules against inferring families, changing canonical data or force-matching 268/145/62 populations.
+- **Evidence:** `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md`; `docs/project-control/evidence/B1-SOURCE-UNIVERSE-ADDITIONS/JUDICIARY-WBKVIB-2026-11-24.md`; `docs/project-control/evidence/B5-SYLLABUS-SOURCE-STARTER/2026-11-24-public-source-starter.md`; Senior Session 18 report.
+- **No implementation change:** no canonical data, family, route, reader, app, database, migration, Cloudflare or production changes.
