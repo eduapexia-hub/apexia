@@ -152,3 +152,19 @@ The statement in Section 5.2 that all 62 reconstructed assignment slugs match ro
 - MAKAUT's first-party source is `makautwb.ac.in`.
 
 Therefore the 62/268 slug matches must not be described as verified identity matches. At least M5-FA-023 requires B2 adjudication. The detailed issue is `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`. No canonical data or assignment was changed. This reinforces, rather than resolves, the B0/B2 reconciliation blocker.
+
+
+## Superseding decision — 2026-11-27 (Senior Session 18; independently rechecked Session 19)
+
+The BLOCKED conclusion in Sections 8–9 above records the result of the earlier recovery investigation and remains preserved as historical evidence. It is **superseded for the historical-source-artifact question only** by the subsequent recovered handoff and formal senior decision:
+
+- Junior recovery evidence was submitted on `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621`.
+- Senior review: `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md`.
+- PR #6 merged the senior review/evidence into the development branch at `d566cc0e131516f15b9daa64260b0355e2167b5a`; PR #7 preserved the original outer ZIP at `e353c70107c4ac6c09a49a9698e434b992dad515`.
+- The recovered historical JSON contains 214 rows with parser values; its 214 unique hosts/slugs reconcile to the current 214 `origin=corpus` rows by host, slug, name, historical entry vs current source_url, and lifecycle status.
+- Senior independently verified 14 core extracted-file SHA-256 values against the recovery source manifest. Session 19 repeated those 14 checks and again found all 14 matched.
+- The original 443,860,271-byte workspace archive itself is not in the handoff. Its whole-archive SHA-256 and ZIP CRC remain manifest-reported, not independently recomputed. The senior did not rerun the historical generator.
+
+**Current B0 disposition: COMPLETED WITH QUALIFICATIONS for historical 214-row source recovery.** The old statement “B0 remains BLOCKED” no longer applies to recovery of the missing historical artifact.
+
+This does **not** close the modern authority/site/host/route/family/reader relationship crosswalk. CF-M5-07 remains OPEN; the 13 family + 2 listing adjudications, 19 literal old-parser/M5-family differences, seven public-label differences and M5-FA-023 identity conflict remain open. B2 remains OPEN, B6 PARTIAL and G-02 FAIL. Do not infer operational reader families for the other 152 historical corpus hosts. No canonical data was changed by this superseding decision.

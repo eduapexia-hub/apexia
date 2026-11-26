@@ -255,3 +255,17 @@
 - Final development-tree check: all 120 unpacked recovery files (9,684,508 bytes) and the original outer ZIP are present; senior review and B1/B5 overlays are present; recursive tree not truncated.
 - Combined status is empty and no PR-triggered workflow runs were returned for the merge commit. No Cloudflare build, preview, deployment or test pass is claimed.
 - Final verified development HEAD before this log update: `e353c70107c4ac6c09a49a9698e434b992dad515`.
+
+
+## 2026-11-27 — Senior Session 19: B0 recovery recheck and B1 transition
+
+- **Verified starting development HEAD:** `e57f0e9febc27aba69b74f7e1823795984926ec0` on `jobs/m5-primary-recovery`.
+- **Merge verification:** PR #6 merged at `d566cc0e131516f15b9daa64260b0355e2167b5a`; PR #7 merged at `e353c70107c4ac6c09a49a9698e434b992dad515`. The latter preserves the original 5,585,596-byte outer ZIP as Git blob `ece4e3319d260a6042824e47d23b0df22887d893`. The current tree contains the 120-file/9,684,508-byte unpacked recovery evidence and outer ZIP.
+- **B0 independent verification:** recovered historical JSON contains 214 rows, 214 unique hosts/slugs and all parser fields populated (custom 101, NIC 91, S3WaaS 22). Compared to the 214 current `origin=corpus` rows by slug: 214/214 host, slug, name, historical entry vs current source_url, and lifecycle-status matches; zero mismatches. Historical CSV contains 214 rows × 28 columns.
+- **Hashes:** recomputed SHA-256 for 14 core extracted files against `recovery_source_manifest.json`; all 14 match. The 443,860,271-byte original source workspace ZIP is not in the handoff; its whole-archive hash/CRC remains manifest-reported, not independently checked. The historical generator was not rerun by senior.
+- **B0 decision:** CONFIRMED COMPLETED WITH QUALIFICATIONS for historical source recovery only. The earlier blocked-search reports remain preserved as historical; Session 19 adds a supersession note rather than rewriting them.
+- **Residuals:** CF-M5-07 remains OPEN; 13 family + 2 listing adjudications, 19 literal historic-parser/M5-family differences, seven public-label differences and M5-FA-023 remain for B2/B6. B2 OPEN, B6 PARTIAL, G-02 FAIL.
+- **Population guardrail:** current 268 = 214 corpus + 40 named-no-URL + 14 research-added. The 54-row audit is not 54 verified sites; the 25 B1 host candidates are separate evidence-only additions. The arithmetic total 293 must not be reported as 293 verified unique websites.
+- **B1:** IN_PROGRESS and senior-owned. Consolidate accepted source batches and continue non-duplicative discovery with source-backed organisation/host deduplication. No junior tasks or rework issued.
+- **No application/canonical/DB/deployment change:** this session involved read-only repository/file validation and documentation updates only. No application tests, generator replay, Supabase access or deployment is claimed.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.

@@ -1,3 +1,18 @@
+## Latest verified update — 2026-11-27 (Senior Session 19)
+
+- **Verified starting development HEAD:** `jobs/m5-primary-recovery@e57f0e9febc27aba69b74f7e1823795984926ec0`. This is the live branch ref read before this documentation-only continuity update.
+- **PR #6:** CLOSED / MERGED at `d566cc0e131516f15b9daa64260b0355e2167b5a`; senior review and historical B0/B1/B5 evidence were integrated.
+- **PR #7:** CLOSED / MERGED at `e353c70107c4ac6c09a49a9698e434b992dad515`; the exact outer handoff ZIP is preserved as Git blob `ece4e3319d260a6042824e47d23b0df22887d893`.
+- **Post-merge continuity:** four later commits up to the verified starting HEAD are documentation/control updates. The complete development tree contains the 120-file recovered evidence folder (9,684,508 bytes) and the 5,585,596-byte outer ZIP; recursive tree not truncated.
+- **B0 status:** HISTORICAL SOURCE-RECOVERY **COMPLETED WITH QUALIFICATIONS**. This status is confirmed by merged PR #6/#7, the senior review, current work register and D-PC-024.
+- **Independent B0 verification in Session 19:** recovered JSON 214/214 unique hosts and slugs; 214/214 current `origin=corpus` row matches on host, slug, name, historical entry vs current source_url, and lifecycle status; zero mismatches over those five comparisons. All 214 parser fields populated (custom 101 / NIC 91 / S3WaaS 22). CSV has 214 data rows × 28 fields. Fourteen core extracted-file SHA-256 values independently recomputed and all matched the recovery manifest.
+- **Integrity qualification:** original 443,860,271-byte source workspace ZIP is not included; its whole-archive checksum/CRC remains manifest-reported, not independently re-run. Senior did not rerun the historical generator.
+- **B0 boundary:** the historical source-artifact recovery blocker is closed. CF-M5-07 remains OPEN for 13 family + 2 listing adjudications, 19 separate literal historical-parser/M5-family differences, seven public-label differences and M5-FA-023. B2 remains OPEN, B6 PARTIAL and G-02 FAIL.
+- **Catalogue counts:** 268 current authority records = 214 corpus + 40 named-no-URL + 14 research-added. The separate 54-row audit is not 54 verified websites. The 25 additional B1 candidates are evidence-only; no 293 verified-website claim is supported.
+- **B1:** IN_PROGRESS and senior-owned. Accepted discovery slices remain bounded; consolidate/deduplicate by evidence-backed identity and host before reporting aggregate counts. No new junior assignments or rework.
+- **M5 package:** B0 COMPLETED WITH QUALIFICATIONS; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN / gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Non-changes:** no canonical data, source URLs, aliases, roles, parser/family labels, exam/syllabus content, reader/app code, database, migration, Cloudflare configuration or production data changed in Session 19. No application tests or deployment are claimed.
+
 ## Post-merge verification — 2026-11-27 (Senior Session 18)
 
 - **Development HEAD:** `jobs/m5-primary-recovery@e353c70107c4ac6c09a49a9698e434b992dad515`.

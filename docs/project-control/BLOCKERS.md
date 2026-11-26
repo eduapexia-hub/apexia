@@ -114,3 +114,13 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - **AB0/BB0:** preserve as research/design only; do not copy code, deploy or write data. AB0 conflicts with static export and B8 security/persistence boundary; BB0 needs XSS/URL hardening, full integrity manifests and source/view consistency work before any public placement.
 - **CAG:** three referenced files remain absent; exact filenames are not in the submission. No substitutions.
 - No canonical data, source URLs, host, family, aliases, roles, exams, syllabus data, parser/reader code, DB, migrations, app or deployment changed in Session 18.
+
+
+## Senior Session 19 — B0 blocker supersession and residual boundary (2026-11-27)
+
+- The earlier Sessions 13, 16 and 17 records stating that the original 214-row artifact was unavailable were accurate at their timestamps. They are preserved as historical records, not current status.
+- PR #6 merged the senior evidence review and B0 recovery decision; PR #7 separately merged the exact original outer handoff ZIP. The current development tree contains the full 120-file recovery snapshot and outer ZIP.
+- B0 is now **COMPLETED WITH QUALIFICATIONS** for historical 214-row source recovery. Session 19 independently rechecked 214/214 current `origin=corpus` matches across host, slug, name, entry/source_url and status, plus 14/14 core source-manifest hashes.
+- The original 443 MB workspace archive itself is not included; its whole-archive SHA-256 and ZIP CRC remain manifest-reported. The generator was not rerun by senior. These qualifications remain open provenance limitations, but do not reinstate the missing-artifact blocker.
+- **CF-M5-07 remains OPEN** for the modern identity/observed-family/reader/route crosswalk. Retain the 13 family + 2 listing decisions, 19 literal historical-parser/M5-family differences, seven historical/current public-label differences and M5-FA-023 conflict as separate unresolved items. G-02 remains FAIL, B2 OPEN and B6 PARTIAL.
+- B1 remains IN_PROGRESS: continue senior-owned official-source discovery, deduplicate against accepted evidence and canonical populations, and do not convert name-only, directory-only or archived candidates into verified sites.

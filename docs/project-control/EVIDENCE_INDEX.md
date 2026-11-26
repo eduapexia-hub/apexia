@@ -239,3 +239,20 @@ All B1 observations are discovery evidence only. Do not promote candidate URLs i
 | Senior PR #7 | https://github.com/eduapexia-hub/apexia/pull/7 | Merged into `jobs/m5-primary-recovery` at `e353c70107c4ac6c09a49a9698e434b992dad515`; adds original outer ZIP alongside unpacked handoff |
 
 The recursive development tree after PR #7 was complete (not truncated), with the outer ZIP, all 120 unpacked recovery files and senior review overlays present. The merged commits returned no combined CI status entries and no PR-triggered workflow runs; no Cloudflare/production deployment or app test is inferred.
+
+
+## Senior Session 19 — independent B0 recovery verification and B1 transition (2026-11-27)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Live development starting HEAD | https://github.com/eduapexia-hub/apexia/commit/e57f0e9febc27aba69b74f7e1823795984926ec0 | Exact branch state inspected at the start of Session 19 |
+| PR #6 — senior B0/B1/B5 review and integration | https://github.com/eduapexia-hub/apexia/pull/6 | Merged senior decision and evidence/control integration; merge `d566cc0e131516f15b9daa64260b0355e2167b5a` |
+| PR #7 — original outer recovery ZIP | https://github.com/eduapexia-hub/apexia/pull/7 | Merged exact original ZIP blob `ece4e3319d260a6042824e47d23b0df22887d893`; merge `e353c70107c4ac6c09a49a9698e434b992dad515` |
+| Recovered historical authority register | `docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/authorities.json` | 214 unique historical authority/host rows with complete legacy parser values; exact 214/214 field comparisons against current corpus subset |
+| Current authority catalogue | `public/data/jobs/authorities.json` | 268 rows partitioned 214 corpus / 40 named-no-URL / 14 research-added |
+| Historical CSV export | `docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/historical_214_parser_register.csv` | 214 data rows × 28 columns |
+| Recovery source manifest | `docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovery_source_manifest.json` | 14 core extracted-file SHA-256 values independently recomputed and matched in Session 19; original 443 MB archive checksum/CRC remain manifest-reported |
+| Senior B0 review | `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md` | Formal B0 historical-source recovery acceptance with qualifications and the explicit residual identity/family/route limitations |
+| Session 19 report | `docs/project-control/session-reports/SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md` | Repository/merge verification, independent row/hash results, catalogue population interpretation, no-changes and B1 handover |
+
+**Decision boundary:** B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. This does not close CF-M5-07, B2, B6 or G-02. B1 remains IN_PROGRESS. Do not treat 268 catalogue records, 25 discovery candidates, or their arithmetic sum as a verified unique-website/recruiter total.

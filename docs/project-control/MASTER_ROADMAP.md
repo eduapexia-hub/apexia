@@ -20,7 +20,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 |---|---|---|---|
 | R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
 | R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | IN PROGRESS — J-SOURCE-001 accepted for 53 departments and J-SOURCE-002 accepted with qualifications for 21 direct Boards/Undertakings entries; further official-source categories remain unresearched and the full universe is incomplete |
-| R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover missing 214 crosswalk or obtain owner-approved replacement | BLOCKED / PARTIAL — B0 awaits original artefact or explicit owner approval for a replacement method |
+| R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover historical source and adjudicate modern relationships | PARTIAL / OPEN — historical 214-row parser source recovered with qualifications (B0 complete); modern identity/host/route/family/reader mapping remains open under B2/CF-M5-07 and B6 |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |
 | R4 | Competitive-examination inventory | One record per distinct exam/recruitment route, post, cycle and stage as appropriate, with official source references | PARTIAL — 35 EXISTING RECORDS, NOT OFFICIALLY SOURCED |
 | R5 | Official syllabus handoff | Preserve official scheme/syllabus documents and map stage → paper → subject → topic/subtopic for the separate syllabus engine | NOT STARTED — EXISTING SUBJECT TEXT UNVERIFIED |
@@ -217,3 +217,11 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 - Keep AB0/BB0 as design/evidence only. No code copy, SQL migration, database write, Worker/Cron or deployment.
 - B3/B4/B5/B6/B7/B8 remain separate work packages. B9 remains gated by B3–B8, B10 requires explicit owner acceptance, and M6 remains CLOSED.
 
+
+
+## Latest verification update — 2026-11-27 (Senior Session 19)
+
+- B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. The recovered 214-row historical parser baseline and its generator/seeds/manifests are preserved as immutable evidence. Session 19 independently confirmed 214/214 current corpus row matches across five fields and 14/14 core file hash matches.
+- The old blocked-search reports remain in the append-only archive as historical evidence. The B0 recovery audit contains a dated supersession note; the historical blocked conclusion is not silently deleted.
+- This completion does not resolve CF-M5-07/B2/B6: 13+2 disputes, 19 literal legacy-parser/M5-family differences, seven historical/current label differences and M5-FA-023 remain open. G-02 remains FAIL.
+- B1 remains IN_PROGRESS and is the active senior-owned workstream. Accepted bounded batches are evidence inputs, not a summed website denominator. Continue source-category discovery and deduplication by real organisation/site/route identity; do not present 293 as a verified website count.
