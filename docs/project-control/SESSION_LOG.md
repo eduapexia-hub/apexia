@@ -167,3 +167,16 @@
 - **Cloudflare:** PR bot reported success for junior head preview; no status checks returned for merge commit `56d85cd...`; no production claim.
 - **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
 - **Next:** senior-only B0 recovery sprint; re-read detailed audit B0 findings and legacy A–P directive; search for original 214 crosswalk/Git bundle; no inferred replacement; keep B0 blocked if not recovered; continue B1 senior discovery and independent work where dependencies permit.
+
+
+## 2026-11-26 — Senior Session 13: B0 original crosswalk recovery investigation
+
+- **Starting development HEAD:** `65e85f341ff9f808dc6dc26e37f4f76798256495` on `jobs/m5-primary-recovery`.
+- **Scope:** B0 recovery of historical `data/authorities.json` (214 records with parser/family provenance) and associated crosswalk, family reconciliation, adjudication, host-profile and watch-config artifacts.
+- **Sources read:** current M5_BASELINE, M5_CARRY_FORWARD CF-M5-07, M5_DECISIONS AD-M5-02/05/12, NEXT_RUN, M5_FAMILY_ASSIGNMENTS.csv, P4_PARSE_READINESS, build_register.py, M5_ASSIGNMENT_OVERLAYS.json, Library M5_PROGRESS_REPORT.pdf, M5 final execution directive snippets, independent audit F-002/R-002/B0 roadmap.
+- **GitHub recovery search:** 19 reachable branch refs enumerated; all 19 recursive trees fetched untruncated. No original `data/authorities.json`, crosswalk_v2, family_reconciliation, adjudication_register, db_watch_config, host_profiles, register_62_reconstructed, .bundle/.pack/.idx or `jobs/m5-readers` branch found. Path-history checks for six key missing paths on current development and five paths across five core refs returned zero commits.
+- **Surviving current data:** 268-row authority JSON, no parser field; P4 historical 145-host snapshot; 62-row P4-derived assignment CSV, 23 columns, 62 unique IDs/slugs/hosts, all 62 slugs match current 268 corpus, no authority_id/corpus_id; family totals 25/7/14/14/2; all shared_host flags false. These counts do not prove population equivalence or family authority.
+- **Historical local report:** Library M5_PROGRESS_REPORT.pdf describes local/unpushed `jobs/m5-readers@54ea50b` recovery chain and says original .git/bundles/reflogs absent. Its 62-row Option B reconstruction is not the missing 214 source and is not replacement approval.
+- **Decision:** B0 remains BLOCKED. No replacement crosswalk, new IDs, family mapping or canonical data changes made. See `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md` and D-PC-021.
+- **Dependencies:** B2 global 268/145/62 reconciliation remains open and cannot close while B0 is unresolved. B1 official-source discovery can proceed independently.
+- **Next:** senior-only B1 source-universe discovery beyond the accepted IGOD E051 slice. Keep candidates in a separate evidence inventory and do not modify canonical records.
