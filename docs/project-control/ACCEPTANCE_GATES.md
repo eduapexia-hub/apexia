@@ -1,5 +1,10 @@
 # M5 Acceptance Gates
 
+## Latest B1 evidence update — 2026-11-26 (Senior Session 14)
+
+WBSCHE's directory identifies 31 State Universities matching the current 31-record Apexia state-university category. Twenty-eight have missing `source_url` values; directory-linked candidates and route/source qualifications are recorded in the B1 Batch 01 report. This is a discovery result only: no canonical URLs/hosts/roles were changed, and it does not close source-universe completeness gate G-01. The RRGU directory link is unsafe/repurposed; Jadavpur and Darjeeling domain relationships remain unresolved. B1 remains IN_PROGRESS; B0 remains BLOCKED; B2 remains OPEN; M5 remains NOT ACCEPTED.
+
+
 ## Latest B0 recovery update — 2026-11-26 (Senior Session 13)
 
 B0 remains BLOCKED: the original 214-authority parser crosswalk and associated provenance artifacts were not found in the 19 reachable GitHub branch trees or the relevant path histories. The 62-row P4-derived assignment CSV is not a substitute. Gates A and B remain OPEN/FAIL for closure; the 13 family and 2 listing disagreements are not adjudicated. B2 global population reconciliation remains OPEN. No replacement was created and no canonical data changed. Evidence: `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md`.
