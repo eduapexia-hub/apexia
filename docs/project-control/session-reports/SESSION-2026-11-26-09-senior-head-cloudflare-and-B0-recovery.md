@@ -37,11 +37,10 @@ Fetched complete recursive Git trees; GitHub reported `truncated=false` for each
 |---|---|---:|
 | Development HEAD | `9aadc4be55508d1cceb81b0e65bf730b6f68601d` | 2,772 |
 | Accepted M4 / main | `39f0929b5b389dfee6036e9c20e69b67d5449327` | 2,514 |
-| Intact pre-truncation recovery tree | `0239c14c597f840345b99b0e5b6e6b6b` | 2,720 |
+| Intact pre-truncation recovery tree | `0239c14c597f840345b99c860277a2b4395ecb97` | 2,720 |
 | Immutable audit tree | `55924701ece555411c59841dba9770cd59bc0558` | 2,721 |
 | M0 skeleton | `fd4f229e049e81f4c5da1c3d3aba4bed4cd3c9f4` | 2,519 |
 
-The pre-truncation SHA above is `0239c14c597f840345b99c860277a2b4395ecb97`; the table's abbreviated string is only a formatting typo and the full SHA is stated here.
 
 The searches included the expected old path/name and likely crosswalk/parser/family/authority naming variants. No original 214-row crosswalk or `data/authorities.json` path was found in these trees.
 
