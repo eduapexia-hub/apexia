@@ -15,11 +15,11 @@ The directory page returned a rendered-text extraction, not raw HTML. A separate
 ## Files
 
 - `STATUTORY_AUTONOMOUS_DISCOVERY.csv` — one row per direct result, exact 18-column task schema.
-- `captures/igod-e051-organizations.md` — full 18-card result text returned by Arena `fetch_page`.
-- `captures/destination-*.md`, `captures/route-*.md` — material first-party page/route excerpts returned by the tool. These are rendered-text captures, not raw origin HTML.
+- `captures/igod-e051-organizations.json` — full 18-card result text returned by Arena `fetch_page`, stored as a JSON text capture.
+- `captures/destination-*.json`, `captures/route-*.json` — material first-party page/route excerpts returned by the tool, stored as JSON records containing rendered Markdown text. These are not raw origin HTML.
 - `captures/manifest.json` — source/final URLs where exposed, retrieval method, tool/error status, task date, file paths and SHA-256 hashes of retained local captures. The web-fetch tool does not expose HTTP headers or exact retrieval timestamps; those fields are left unknown and the reason is recorded rather than invented.
 
-Every SHA-256 in the manifest covers the retained local Markdown capture, **not** raw origin response bytes. The manifest includes the tool's exact failed-fetch text and a TLS-verified local request failure. No login, forms, CAPTCHA, off-origin redirect, proxy, or TLS bypass was used.
+Every SHA-256 in the manifest covers a retained local JSON capture file, **not** raw origin response bytes. The JSON files preserve the tool-rendered text as material page captures. The manifest includes the tool's exact failed-fetch text and a TLS-verified local request failure. No login, forms, CAPTCHA, off-origin redirect, proxy, or TLS bypass was used.
 
 ## Method and sources reviewed
 

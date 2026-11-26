@@ -33,11 +33,11 @@ The J-SOURCE-003 task branch was freshly cloned to avoid unrelated staged state 
 - Remote branch tip was rechecked immediately before the evidence push and still equaled the exact assigned start SHA.
 - Evidence commit parent is the exact assigned starting SHA; no rebase or history rewrite occurred.
 
-Evidence commit `e1b45f9063790684382dc5ffdd64e23a384cd5ee` contains only the allowed J-SOURCE-003 evidence folder (11 files). This report is a separate follow-up allowlisted report commit after that evidence/result SHA. The report does not claim its own Git object SHA; the live PR head is verified separately in the final handover.
+Evidence commit `e1b45f9063790684382dc5ffdd64e23a384cd5ee` added the initial J-SOURCE-003 evidence bundle using only allowlisted paths. Subsequent allowlisted follow-up commits converted the retained material captures from Markdown notes to JSON capture records (to comply with the task packet's HTML/JSON capture constraint), finalized the dated report and normalized report whitespace. The evidence/result SHA remains the evidence commit above; the final PR head is verified separately in the final handover.
 
 ## 4. Live directory and denominator
 
-The official IGOD page was reopened using Arena `fetch_page`, which returned **18 Results** and 18 direct cards. All 18 appear exactly once, in page order, in the CSV and the retained rendered-text capture `docs/project-control/evidence/J-SOURCE-003/captures/igod-e051-organizations.md`. The sixteenth card, “Veterinary Council, West Bengal”, has no linked destination. No nested child category was displayed in the returned content.
+The official IGOD page was reopened using Arena `fetch_page`, which returned **18 Results** and 18 direct cards. All 18 appear exactly once, in page order, in the CSV and the retained JSON rendered-text capture `docs/project-control/evidence/J-SOURCE-003/captures/igod-e051-organizations.json`. The sixteenth card, “Veterinary Council, West Bengal”, has no linked destination. No nested child category was displayed in the returned content.
 
 Direct listed destinations and current fetch outcome:
 
@@ -104,7 +104,7 @@ Official source URLs reviewed:
 - NKDA IGOD-linked URL: https://www.nkdamar.org/ (tool returned `https://nkdamar.org/`)
 - Purba Medinipur District Police: https://www.purbamedinipurpolice.gov.in/
 
-Arena `fetch_page` supplies rendered Markdown and does not disclose HTTP response headers/status or precise timestamps. Those captures are saved as material page excerpts with SHA-256 values for the retained local Markdown, not as byte-for-byte raw HTML hashes. A local Python `requests` GET to the IGOD URL with `verify=True`, timeout `(5,8)`, redirects disabled and one attempt failed with `SSLCertVerificationError: certificate verify failed: unable to get local issuer certificate`. No TLS bypass, proxy or retry was used; the exact error is recorded in the manifest.
+Arena `fetch_page` supplies rendered Markdown and does not disclose HTTP response headers/status or precise timestamps. Those excerpts are stored in JSON capture records with SHA-256 values for the retained local JSON files, not as byte-for-byte raw HTML hashes. A local Python `requests` GET to the IGOD URL with `verify=True`, timeout `(5,8)`, redirects disabled and one attempt failed with `SSLCertVerificationError: certificate verify failed: unable to get local issuer certificate`. No TLS bypass, proxy or retry was used; the exact error is recorded in the manifest.
 
 The manifest has 23 records: the directory fetch, all 18 direct results (5 content returns, 12 tool errors, one no-link), three first-party route fetches, and the local TLS-verification failure. It records source/request/final URLs where exposed, method, tool/error status, path, timestamp limitation and SHA-256.
 
@@ -114,19 +114,19 @@ The governing system date is 2026-11-24, so the report filename and evidence cap
 
 ## 8. Work performed and changed files
 
-Evidence commit `e1b45f9063790684382dc5ffdd64e23a384cd5ee` added only:
+The final PR tree contains the following allowlisted deliverables. Evidence commit `e1b45f9063790684382dc5ffdd64e23a384cd5ee` created the CSV, README and initial capture bundle; follow-up commits converted the material page captures to JSON and added this dated report.
 
 - `docs/project-control/evidence/J-SOURCE-003/STATUTORY_AUTONOMOUS_DISCOVERY.csv`
 - `docs/project-control/evidence/J-SOURCE-003/README.md`
 - `docs/project-control/evidence/J-SOURCE-003/captures/manifest.json`
-- `docs/project-control/evidence/J-SOURCE-003/captures/igod-e051-organizations.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-01-adda-home.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-05-ipgmer-home.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-05-ipgmer-notice-tender.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-10-mr-bangur-notice.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-12-nkda-home.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/destination-13-purba-medinipur-police-home.md`
-- `docs/project-control/evidence/J-SOURCE-003/captures/route-01-adda-recruitment.md`
+- `docs/project-control/evidence/J-SOURCE-003/captures/igod-e051-organizations.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-01-adda-home.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-05-ipgmer-home.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-05-ipgmer-notice-tender.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-10-mr-bangur-notice.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-12-nkda-home.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/destination-13-purba-medinipur-police-home.json`
+- `docs/project-control/evidence/J-SOURCE-003/captures/route-01-adda-recruitment.json`
 
 This dated report is the sole additional allowed path. No senior-owned archive index or project-control register was edited.
 
@@ -148,7 +148,7 @@ with (root/'STATUTORY_AUTONOMOUS_DISCOVERY.csv').open(encoding='utf-8-sig',newli
 assert header==expected and len(rows)==18 and all(len(r)==18 for r in rows)
 assert len({tuple(r[c] for c in expected) for r in rows})==18 and len({r['directory_entry_name'] for r in rows})==18
 assert all(r[k] in allowed[k] for r in rows for k in allowed)
-cap=(root/'captures/igod-e051-organizations.md').read_text()
+cap=json.loads((root/'captures/igod-e051-organizations.json').read_text())['rendered_text']
 listed=[]
 for line in cap.splitlines():
  m=re.match(r'^\d+\. (.+?) — (.+)$',line)
@@ -160,8 +160,10 @@ assert [(e['name'],e['listed_official_site_url']) for e in m['entries']]==[(r['d
 assert len({r['record_id'] for r in m['records']})==len(m['records'])
 for r in m['records']:
  if r.get('file_path'):
-  p=Path(r['file_path']); assert p.is_file() and p.is_relative_to(root/'captures')
+  p=Path(r['file_path']); assert p.is_file() and p.is_relative_to(root/'captures') and p.suffix=='.json'
   assert hashlib.sha256(p.read_bytes()).hexdigest()==r['sha256']
+  if p.name!='manifest.json': assert 'rendered_text' in json.loads(p.read_text())
+assert not list((root/'captures').glob('*.md'))
 assert m['entry_destination_attempt_counts']=={'successful_fetches':5,'tool_fetch_errors':12,'no_link_not_attempted':1}
 assert m['tool_fetch_error_breakdown']=={'Failed to fetch page (HTTP 500)':9,'Failed to fetch page':3}
 assert Counter(r['match_type'] for r in rows)==Counter({'NO_MATCH':13,'EXACT':4,'POSSIBLE':1})
@@ -195,11 +197,11 @@ PASS: RFC 4180 parse; exact 18-column header/order; 18 rows; all row widths 18; 
 PASS: 18 unique direct result labels and exact listed URLs match retained IGOD result capture; no missing/extra rows.
 PASS: match_type, observed_role, evidence_status enums valid; counts reconcile to README.
 PASS: manifest lists 18 direct results; direct URL/label mapping agrees with CSV; destination outcomes = 5 success, 12 tool errors, 1 no-link.
-PASS: SHA-256 verified for 9 retained capture references; files remain inside captures/.
+PASS: SHA-256 verified for 9 retained JSON capture references; files remain inside captures/.
 PASS: comparison source shapes = authority corpus 268, J-SOURCE-001 53, J-SOURCE-002 21; zero exact normalized-name/listed-host overlap with either accepted register.
 ```
 
-The identical validator was rerun against the committed evidence tree at PR head `0859ded1beb6d4d1e0f584ee79ee7f6867bdf7ee` after Markdown whitespace normalization; it returned the same six PASS lines above. No evidence files changed afterward. `git -c core.whitespace=cr-at-eol diff --cached --check` passed, treating RFC 4180 CRLF as line endings. No application tests were required or run because no code changed.
+The exact command above was rerun on the task worktree based on PR head `76d35eecc10e79149b17e07667ab15d01b84b31b`, after converting every material page capture to JSON and updating the README. It returned the same six PASS lines. No evidence files changed after that verification; the validated follow-up files are included in the next allowlisted commit. `git -c core.whitespace=cr-at-eol diff --cached --check` passed, treating RFC 4180 CRLF as line endings. No application tests were required or run because no code changed.
 
 ## 10. Risks, blockers and senior review checklist
 
@@ -209,7 +211,7 @@ The identical validator was rerun against the committed evidence tree at PR head
 - ADDA's retrieved page contains spam-like injected text; senior should review whether PARTIALLY_VERIFIED is appropriate.
 - Purba Medinipur's first-party page links files hosted on a third-party object-storage hostname. Those files were not followed or treated as first-party evidence.
 - Exact capture wall-clock is unavailable and platform/system dates conflict. Senior should decide whether a refreshed capture is needed before acceptance.
-- Tool-rendered Markdown is retained instead of raw HTML because local TLS-verified retrieval failed. No bypass was attempted.
+- Tool-rendered Markdown text is retained inside JSON captures instead of raw HTML because local TLS-verified retrieval failed. No bypass was attempted.
 
 Senior checklist: independently confirm the 18-card denominator; inspect CSV/manifest and hashes; review 4 exact corpus matches and NKDA possible match; review ADDA direct-recruitment status and source integrity; review three notice-publication rows; keep all 12 failures and the unlinked card unresolved; confirm only allowlisted files changed; record a separate senior disposition.
 
