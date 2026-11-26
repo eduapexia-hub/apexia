@@ -55,3 +55,15 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - The original 12 tool-fetch errors remain in the submission manifest as unresolved/non-negative. Some have supplemental route evidence, but no raw capture was added; other sources remain inaccessible or unlinked.
 - NKDA identity is adjudicated in the senior overlay; no canonical host/family assignment or canonical data change was made.
 - **B0 remains BLOCKED** pending recovery of the original 214-authority crosswalk/sanitized Git bundle or explicit owner approval of a separately documented replacement method. The 268/145/62 populations remain distinct. No junior work is queued under the owner's current direction.
+
+
+## B0 recovery audit — 2026-11-26 (Senior Session 13)
+
+- **Result:** BLOCKED; no original 214-authority source/crosswalk recovered.
+- Senior scanned all 19 reachable GitHub branch trees (all untruncated); no `data/authorities.json`, `crosswalk_v2`, `family_reconciliation`, `adjudication_register`, `db_watch_config`, `host_profiles`, Git bundle/pack, or `jobs/m5-readers` branch was found.
+- Relevant GitHub path-history queries on the current development branch and four other key refs returned zero commits for the original data/crosswalk paths.
+- Current 268-row canonical JSON has no parser field. The current 62-row `M5_FAMILY_ASSIGNMENTS.csv` is a P4-derived reconstruction with 62 slug matches, but has no authority_id/corpus_id and does not adjudicate the 13 family / 2 listing conflicts.
+- The Library M5_PROGRESS_REPORT describes an unpushed local `jobs/m5-readers@54ea50b` recovery chain and says original .git/bundles/reflogs were not found in that workspace. Its 62-row Option B reconstruction is not the original 214-authority crosswalk and is not a replacement approval.
+- Full methods and evidence: `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md`.
+- **Unblocking condition:** recover the original file/provenance-verifiable Git bundle, or obtain explicit owner approval for a separately labelled 214-row replacement with every conflict evidenced and reversible. No replacement was created.
+- B2 remains OPEN but cannot be closed while B0 is unresolved. Continue B1 official-source discovery independently; do not change canonical data or family fields.
