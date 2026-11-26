@@ -246,3 +246,12 @@
 - **CAG files:** three files still absent; exact names not in the submitted handoff. No substitutes.
 - **Files created:** B0 senior review, B1 judiciary/WBKVIB report, B5 syllabus starter report and this Session 18 report. Updated work register, blockers, current state, decisions and acceptance gates. No tests, no generator replay, no database, app, reader, migration, Cloudflare or production changes.
 - **Next:** B1 continues senior-only with non-duplicative official-source populations; B2/B6 adjudicate identity/family/route data; B5 versions and extracts official syllabus sources. M5 remains NOT ACCEPTED; M6 CLOSED.
+
+
+### Senior Session 18 post-merge verification
+
+- PR #6 merged senior evidence review and control updates into `jobs/m5-primary-recovery` at `d566cc0e131516f15b9daa64260b0355e2167b5a`.
+- A post-merge recursive tree audit found the outer 5,585,596-byte ZIP was a sibling of the unpacked folder and had not been copied in PR #6. PR #7 copied its exact original Git blob SHA `ece4e3319d260a6042824e47d23b0df22887d893` to `docs/project-control/evidence/research-recovery-20261124.zip` and merged at `e353c70107c4ac6c09a49a9698e434b992dad515`.
+- Final development-tree check: all 120 unpacked recovery files (9,684,508 bytes) and the original outer ZIP are present; senior review and B1/B5 overlays are present; recursive tree not truncated.
+- Combined status is empty and no PR-triggered workflow runs were returned for the merge commit. No Cloudflare build, preview, deployment or test pass is claimed.
+- Final verified development HEAD before this log update: `e353c70107c4ac6c09a49a9698e434b992dad515`.
