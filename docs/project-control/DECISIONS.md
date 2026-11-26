@@ -206,3 +206,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Critical source-integrity decision:** do not use WBSCHE's `rrgu.org` link; it currently serves unrelated spam-like content. The existing `ranirashmonigreenuniversity.ac.in` site is the current first-party candidate. Keep Jadavpur and Darjeeling domain mismatches unresolved; Hindi University legacy/current cross-link is recorded.
 - **Disposition:** B1 batch accepted as discovery evidence only. No canonical `source_url`, host, alias, role, family or exam-conducting field changed. Employer/publisher is not the same as competitive-exam conducting authority.
 - **Next:** six universities under departmental purview; keep private/deemed populations separate. B1 remains IN_PROGRESS; B0 remains BLOCKED; B2 remains OPEN.
+
+
+## D-PC-023 — Record six departmental universities and M5-FA-023 identity conflict
+
+- **Date:** 2026-11-26
+- **Source:** WBSCHE official universities directory and first-party university recruitment/source pages.
+- **B1 finding:** six universities under departmental purview (BCKV, WBUAFS, WBNUJS, UBKV, WBUHS, Aliah) are absent from the current 268-row authority corpus. First-party recruitment routes are verified or partially verified for all six; domain/retrieval qualifications are documented in B1 Batch 02.
+- **B2 finding:** `M5-FA-023` maps `msduniv.ac.in` to a MAKAUT-labelled record, but an official Murshidabad University PDF hosted on that domain identifies Murshidabad University. The 268-row corpus separately has `makaut` and `murshidabad-university` records with no source URLs/hosts. MAKAUT's first-party website is `makautwb.ac.in`.
+- **Decision:** record as HIGH-CONFIDENCE IDENTITY/HOST MISMATCH CANDIDATE. Preserve the current canonical and P4 values; do not reassign M5-FA-023, alter source family or edit authority data until B0 provenance and B2 row-level adjudication are complete.
+- **Correction:** the 62-row CSV's 62 slug matches are syntactic only, not validated real-world identity matches. B0 recovery audit now contains an addendum clarifying M5-FA-023.
+- **Evidence:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`; `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
