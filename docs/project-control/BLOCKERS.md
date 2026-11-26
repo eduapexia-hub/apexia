@@ -67,3 +67,13 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - Full methods and evidence: `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md`.
 - **Unblocking condition:** recover the original file/provenance-verifiable Git bundle, or obtain explicit owner approval for a separately labelled 214-row replacement with every conflict evidenced and reversible. No replacement was created.
 - B2 remains OPEN but cannot be closed while B0 is unresolved. Continue B1 official-source discovery independently; do not change canonical data or family fields.
+
+
+## B1 source discovery — Batch 01 (2026-11-26)
+
+- WBSCHE's statutory university directory lists 31 State Universities; the current Apexia `state university` category also has 31 records. Twenty-eight current records have `source_url = null`; three already have source URLs.
+- Senior recorded all 31 WBSCHE-linked website candidates in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md`. This is discovery evidence only; no canonical URL/host/role change was made.
+- **Source-integrity warning:** WBSCHE's RRGU link `rrgu.org` currently serves unrelated spam-like content; do not use. The existing `ranirashmonigreenuniversity.ac.in` site is the current first-party candidate.
+- Jadavpur (`jaduniv.ac.in` vs `jadavpuruniversity.in`) and Darjeeling Hills (`dhuniv.in` vs `dhu.edu.in`) domain relationships remain unresolved. Hindi University's legacy `.org.in` site cross-links to the current `.ac.in` site.
+- Recruitment route evidence is strong for CBPBU and Hindi University, supported on the current site for RRGU, and partial for Bankura/Jadavpur/Darjeeling Hills. Do not infer that universities conduct competitive examinations from employer notices.
+- B1 remains IN_PROGRESS. The next source batch is the six universities under departmental purview; private and deemed universities remain separate populations.
