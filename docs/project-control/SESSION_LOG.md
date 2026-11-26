@@ -230,3 +230,19 @@
 - **Decision:** B0 remains BLOCKED due to inaccessible artifact and pending provenance review. This is not a negative finding about the junior's work. Three missing CAG files remain unresolved unless delivered inside the actual archive. Preserve 214, 54, 25 and syllabus sets separately from the existing 268/145/62 populations.
 - **Changes:** Session 17 report and continuity records updated. No canonical data, source URL, host, family, role, alias, exam/syllabus, application, reader/parser, database, migration or deployment changes. No app tests. No junior task or rework issued.
 - **Next:** owner attaches exact `research-recovery-20261124.zip` directly in chat; include `SENIOR_REVIEW_PROMPT.md` separately only if absent from the ZIP. Senior verifies hash, ZIP integrity and manifest before row-level review.
+
+
+## 2026-11-27 — Senior Session 18: B0 historical baseline recovery acceptance and B1/B5 review
+
+- **Development base:** `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`, verified from the live branch ref before creating `senior/m5-b0-recovered-baseline-review`.
+- **Junior evidence submission:** `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621`, based on the existing J-SOURCE-003 submission branch. The full recursive tree was available and untruncated. It added the 5.59 MB handoff ZIP and unpacked recovery folder; no application changes.
+- **B0 result:** historical 214 parser register ACCEPTED WITH QUALIFICATIONS; B0's historic-source-recovery work item is completed. Recovered JSON 214 unique hosts/slugs; exact 214/214 match to the current `origin=corpus` cohort on host, slug, name, entry/source_url and lifecycle status. Fourteen core extracted files independently SHA-256 matched `recovery_source_manifest.json`.
+- **Integrity qualifications:** source manifest cites a 443 MB workspace ZIP with its SHA-256 and successful CRC test, but the source archive was not included and those whole-archive claims were not independently recomputed. The generator replay was not rerun by senior. No current canonical data was updated.
+- **Residuals:** CF-M5-07/B2 remains OPEN for 13 family +2 listing decisions; 19 literal historical parser/M5 family differences (separate denominator); seven historical public-label differences; M5-FA-023 identity conflict. G-02 remains FAIL; 62 P4 rows remain reconstructed; do not infer modern reader family for the other 152 historic authorities.
+- **54 audit:** 54/54 exact non-corpus slug match. 31 named-no-URL and 19 UDMA-membership-only rows are not verified sites; 40 is not a validated-site count.
+- **B1:** accepted 25 exact-host leads for discovery only (22 district judiciary, two special courts, one WBKVIB). City Civil is already in the 268 set; no canonical additions. Court sites are not automatically 25 recruiting authorities or 25 live vacancies.
+- **B5:** accepted 21 syllabus-source rows as starter leads only; B5 OPEN.
+- **AB0/BB0:** design/evidence only; no integration/deployment. AB0 conflicts with static-export/B8 security model; BB0 requires HTML/URL hardening, full integrity manifests and view-consistency testing before public exposure.
+- **CAG files:** three files still absent; exact names not in the submitted handoff. No substitutes.
+- **Files created:** B0 senior review, B1 judiciary/WBKVIB report, B5 syllabus starter report and this Session 18 report. Updated work register, blockers, current state, decisions and acceptance gates. No tests, no generator replay, no database, app, reader, migration, Cloudflare or production changes.
+- **Next:** B1 continues senior-only with non-duplicative official-source populations; B2/B6 adjudicate identity/family/route data; B5 versions and extracts official syllabus sources. M5 remains NOT ACCEPTED; M6 CLOSED.
