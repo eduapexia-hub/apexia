@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-26 (Senior Session 13)
+
+- **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `65e85f341ff9f808dc6dc26e37f4f76798256495`. B0 recovery audit and control-record commits after that SHA are documentation/evidence-only; each new session must read the live branch ref before work.
+- **B0 result:** BLOCKED. Senior scanned all 19 reachable GitHub branch trees (all untruncated); the original `data/authorities.json` (214 parser records), `crosswalk_v2`, `family_reconciliation`, `adjudication_register`, `db_watch_config`, `host_profiles`, and Git bundle/pack artifacts were not found. The reported `jobs/m5-readers` branch is absent; the M5 progress report describes its local recovery chain as unpushed.
+- **Surviving populations:** current `public/data/jobs/authorities.json` has 268 records and no parser field; P4 has 145 historical hosts; `M5_FAMILY_ASSIGNMENTS.csv` has 62 P4-derived assignments, 62 unique authority slugs that match the 268 corpus, and no authority_id/corpus_id. The 62-row register is not a substitute for the 214 crosswalk.
+- **B0 decision:** no replacement was created. B0 remains blocked pending original provenance or explicit owner approval for a separately labelled 214-row replacement with every conflict visible. The M5 progress report's Option B is a 62-assignment reconstruction, not replacement of the 214 source.
+- **B1:** continue senior-only official-source discovery independently; J-SOURCE-003 is one accepted E051 directory slice, not source-universe closure.
+- **B2:** remains OPEN; global 268/145/62 reconciliation cannot close while B0 is unresolved.
+- **M5 status:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN and gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Evidence:** `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md`. No canonical data, family assignment, application, reader/parser, database or migration changes in this sprint.
+- **Next:** begin the next B1 source-universe discovery batch using official directories and direct authority sources; keep the candidate inventory separate from canonical data.
+
 ## Latest verified update — 2026-11-26 (Senior Session 12)
 
 - **Verified development branch / HEAD:** `jobs/m5-primary-recovery` at `56d85cd127a41dfea307d94be6c065db01cd7056`, verified after PR #5 merge and before this control-record synchronization.
