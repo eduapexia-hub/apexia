@@ -183,7 +183,7 @@ Keep the existing three-path allowlist. Do not change canonical authority/exam/s
 - **Assigned junior:** Owner-selected junior session; identity to be recorded when started
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — continues B1 discovery beyond the accepted 53-department slice
-- **Status:** READY — 2026-11-26
+- **Status:** ACCEPTED_WITH_QUALIFICATIONS — 2026-11-26
 - **Working branch:** work/junior-m5-J-SOURCE-002
 - **Exact starting SHA:** 8943cfb4f375066f7242d681bbcf06dee228958b (branch created from this SHA)
 - **Dependencies:** PC-001 complete; independent of B0 recovery. Do not attempt B2 canonical adjudication.
@@ -247,3 +247,13 @@ Use one row per IGOD directory entry. Put WB Government-only entries in a separa
 
 ### Escalation
 Stop and ask the senior if the directory count cannot be reproduced, a linked destination is vendor/third-party or ambiguous, official sources conflict about ownership, a new canonical slug is required, a source-family/parser decision is needed, or the task would exceed Boards / Undertakings.
+
+
+### Senior review and acceptance — 2026-11-26
+- **Final status:** ACCEPTED_WITH_QUALIFICATIONS for the bounded 21-entry IGOD Boards / Undertakings evidence batch.
+- **PR:** [#4](https://github.com/eduapexia-hub/apexia/pull/4), merged at `ddfc33119c7bf4c5dc5d22316a4944a926067172`; junior head `ff782d6e5697e03a50f07d6ae75e19c516b416ee`.
+- **Review record:** `docs/project-control/evidence/J-SOURCE-002/SENIOR_REVIEW.md` and the senior review comment on PR #4.
+- **Acceptance boundary:** 21 direct IGOD entries, archived 18-link WB Corporations/Boards cross-check, destination attempts, three historical route findings and retained captures only. No source-universe completeness claim; B1 remains OPEN.
+- **Qualifications:** WB directory snapshot is stale and its live page was unavailable; 11 direct capture attempts remain recorded as failures, not negative findings; WBKVIB PDF not opened; WBTC portal/corporation distinction retained; nested Sabooj Sathi excluded from direct denominator; capture/session date anchor remains unresolved.
+- **Senior adjudication:** WBIDC and WBIIDC are distinct. The submitted WBIIDC AMBIGUOUS-to-corpus label is superseded by the senior NO_MATCH adjudication in SENIOR_REVIEW.md; the archived WB directory row remains internally conflicted (WBIIDC label / WBIDC URL).
+- **No junior rework required.** No canonical data, source-family, reader, parser, application, database or deployment change was authorised.
