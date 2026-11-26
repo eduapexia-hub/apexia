@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-26 (Senior Session 17)
+
+- **Development branch HEAD at session start:** `6ee557a563fa951298172a3382d9b7dfa025c724`, read from the live Git ref.
+- **New owner-supplied recovery URL:** https://8766-ibperpyuasgd8ztf6t0g6.e2b.app/research-recovery-20261124.zip. Owner supplied expected SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7` and described the archive as containing the 214-row historical corpus, separate 54-row audit, AB0/BB0 review, original ZIPs, 25 candidate additions and syllabus research.
+- **Retrieval outcome:** shell curl failed with DNS resolution error (curl exit 6: could not resolve host); direct container download failed; direct web fetch returned cache miss; exact-host search returned no results. No archive bytes or `SENIOR_REVIEW_PROMPT.md` were received. The expected SHA-256 is **not verified**; no unzip or content review occurred.
+- **B0 decision:** remains **BLOCKED — owner-reported package inaccessible / not yet reviewed**. This is an access limitation, not a negative finding about the junior's work. Do not infer the 54-row audit's validated numerator from the owner's estimate, or promote the 214 corpus, 25 additions, AB0/BB0 or syllabus material before inspection. Three previously reported missing CAG files remain unresolved unless present in the actual archive.
+- **Population boundaries:** retain 268 current authority identities, 145 historical P4 hosts and 62 reconstructed P4-derived assignments as distinct. The claimed 214, 54 and 25 package populations remain unverified and distinct.
+- **No canonical changes:** no authority/host/source_url/identity/family/role/alias, exam/syllabus, reader/parser, application, database, migration or deployment changes. No tests were run; no junior task/rework was issued.
+- **M5 status unchanged:** B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN/gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next owner action:** attach the exact `research-recovery-20261124.zip` directly in chat (plus `SENIOR_REVIEW_PROMPT.md` only if separate). Senior will verify the provided checksum and archive integrity before reviewing contents.
+
 ## Latest verified update — 2026-11-26 (Senior Session 16)
 
 - **Development HEAD at Session 16 start:** `ebd789039da8d156bdf23fa5004d9aef6dc35b05` on `jobs/m5-primary-recovery`.
