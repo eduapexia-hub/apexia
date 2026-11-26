@@ -1,3 +1,13 @@
+## Post-merge verification — 2026-11-27 (Senior Session 18)
+
+- **Development HEAD:** `jobs/m5-primary-recovery@e353c70107c4ac6c09a49a9698e434b992dad515`.
+- **PR #6:** merged into `jobs/m5-primary-recovery` at `d566cc0e131516f15b9daa64260b0355e2167b5a`; senior B0/B1/B5 reviews and control updates are now on the active development branch.
+- **PR #7:** merged into `jobs/m5-primary-recovery` at `e353c70107c4ac6c09a49a9698e434b992dad515`; preserves the exact outer 5,585,596-byte upload ZIP at `docs/project-control/evidence/research-recovery-20261124.zip`, blob SHA `ece4e3319d260a6042824e47d23b0df22887d893`.
+- **Recovered folder verification:** all 120 files under `docs/project-control/evidence/research-recovery-20261124/` are present in the merged development tree (9,684,508 bytes); the senior review overlay and B1/B5 evidence reports are present. Recursive tree was not truncated.
+- **CI / deployment:** the merged commit has no combined status entries and zero PR-triggered workflow runs returned. No Cloudflare preview, production deployment or application test pass is claimed.
+- **Milestone status:** B0 historical-source-recovery COMPLETED WITH QUALIFICATIONS; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN/gated; B10 NOT_STARTED; B11 DEFERRED. G-02 remains FAIL; M5 NOT ACCEPTED; M6 CLOSED.
+- **Non-changes:** no canonical data, app, reader/parser, database, migration or runtime deployment modified.
+
 ## Latest verified update — 2026-11-27 (Senior Session 18)
 
 - **Development baseline re-read before review branch creation:** `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`.
