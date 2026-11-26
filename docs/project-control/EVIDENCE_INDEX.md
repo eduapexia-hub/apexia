@@ -196,3 +196,20 @@ B0 remains BLOCKED. No replacement crosswalk was created and no canonical data w
 | Baba Saheb Ambedkar Education University | https://bsaeu.in/ | First-party current notices; no recruitment route established in reviewed content |
 
 All B1 observations are discovery evidence only. Do not promote candidate URLs into canonical data until B0/B2 identity and source-population reconciliation permits it.
+
+
+## B1 Batch 02 / B2 Conflict 001 — departmental universities and MAKAUT/Murshidabad (2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| WBSCHE university directory | https://wbsche.wb.gov.in/universities | Six universities under departmental purview, separate from 31 State Universities |
+| B1 Batch 02 report | `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md` | Six absent authority candidates, first-party routes, host discrepancies and MAKAUT/Murshidabad mismatch |
+| BCKV recruitment | https://www.bckv.edu.in/index.php/en/notice-board-en/recruitment | Official-domain recruitment index; direct open returned 403 |
+| WBUAFS employment | https://wbuafscl.ac.in/category/employment/ | First-party employment list; 2026 project/JRF/Field Worker notices; third-party AMUL notice distinguished |
+| WBNUJS careers | https://www.nujs.edu/home/careers/ | Official Careers/Internships index; direct open timed out |
+| UBKV recruitment | https://www.ubkv.ac.in/recruitment/ | First-party recruitment page with 2026 research/project/guest lecturer posts |
+| WBUHS current notices | https://wbuhs.ac.in/notice-and-circular/page/2/ | Current `.ac.in` site and 2026 recruitment/selection notices; WBSCHE `.org` link under construction |
+| Aliah recruitment | https://aliah.ac.in/recruitment-new | First-party recruitment page with 2026 visiting faculty/project/clinical tutor notices |
+| MAKAUT first-party site | https://www.makautwb.ac.in/ | Official MAKAUT identity and 2026 recruitment notices |
+| Murshidabad University PDF | https://msduniv.ac.in/Pdf/Admission/Important%20Dates2.pdf | First-party 2024 notice identifies Murshidabad University and `msduniv.ac.in` as its website |
+| B2 Conflict 001 | `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md` | High-confidence identity/host mismatch candidate affecting M5-FA-023; no canonical change |
