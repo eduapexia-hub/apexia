@@ -180,3 +180,8 @@ J-SOURCE-003 is ACCEPTED_WITH_QUALIFICATIONS for the 18 direct IGOD E051 Statuto
 ### B0 recovery audit complete — 2026-11-26 (Senior Session 13)
 
 The senior independently searched all 19 reachable GitHub branch trees and relevant path histories. The original 214-authority `data/authorities.json` and associated crosswalk/adjudication artifacts were not found; the separate `jobs/m5-readers` recovery chain described in the 23 November PDF was local/unpushed and is not a reachable GitHub branch. The current 62-row P4 register maps by slug to 268 current authority identities but remains a reconstruction with no authority_id/corpus_id and unresolved family/listing conflicts. No replacement was created. B0 remains BLOCKED pending original provenance or explicit owner approval for a separately labelled 214-row replacement. Continue B1 official-source discovery independently; B2 remains open and cannot be closed while B0 is unresolved.
+
+
+### B1 Batch 01 — WBSCHE State Universities (2026-11-26, Senior Session 14)
+
+Senior matched the 31 WBSCHE-listed State Universities to the 31 current Apexia `state university` records. Twenty-eight records have `source_url = null`; three already have URLs. All 31 directory-linked website candidates and route/source qualifications are recorded in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md`. Recruitment routes were verified or partially verified for CBPBU, Hindi University, RRGU, Bankura, Jadavpur and Darjeeling Hills. WBSCHE's RRGU link `rrgu.org` is unsafe/repurposed; Jadavpur and Darjeeling domain mismatches remain unresolved. No canonical data changed. B1 remains IN_PROGRESS; next batch is the six universities under departmental purview.
