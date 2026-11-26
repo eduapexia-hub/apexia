@@ -180,3 +180,18 @@
 - **Decision:** B0 remains BLOCKED. No replacement crosswalk, new IDs, family mapping or canonical data changes made. See `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md` and D-PC-021.
 - **Dependencies:** B2 global 268/145/62 reconciliation remains open and cannot close while B0 is unresolved. B1 official-source discovery can proceed independently.
 - **Next:** senior-only B1 source-universe discovery beyond the accepted IGOD E051 slice. Keep candidates in a separate evidence inventory and do not modify canonical records.
+
+
+## 2026-11-26 — Senior Session 14: B1 WBSCHE State University source discovery
+
+- **Starting development HEAD:** `7fdcb7c9b130ac23b3b74ed4c1308f1f9f3b9a1e` on `jobs/m5-primary-recovery`.
+- **Owner direction:** senior-only B0–B8 execution; short sprints; no further junior assignments/rework.
+- **Primary source:** WBSCHE official universities directory `https://wbsche.wb.gov.in/universities`, identifying 31 State Universities, 11 Private Universities, 1 Deemed-to-be University and 6 universities under departmental purview.
+- **Corpus comparison:** current `public/data/jobs/authorities.json` contains 31 `state university` records; 28 have `source_url=null`, three already have source URLs (Alipurduar, Rabindra Bharati, Rani Rashmoni Green). All 31 retain `origin=named-no-URL` as historical provenance; this is not overwritten.
+- **B1 output:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md` records all 31 WBSCHE-linked website candidates, existing URLs, recruitment route evidence, host discrepancies and unverified rows. No canonical URL/host/role changes.
+- **Recruitment routes:** CBPBU `/recruitment.php` lists 2026 project staff/JRF notices; Hindi University `.ac.in/category/recruitment/` lists 2026 employment notices; RRGU `.ac.in` homepage exposes Career and 2025/2026 employment notices; Bankura official archive has 2026 recruitment entries; Jadavpur's `.in` recruitment archive has 2026 notices but domain mismatch remains; Darjeeling Hills `.edu.in/notices/` has 2026 recruitment/engagement notices but WBSCHE-listed `.dhuniv.in` relationship remains unresolved.
+- **Source-integrity issue:** WBSCHE's RRGU `rrgu.org` link currently serves unrelated spam-like content. Existing `ranirashmonigreenuniversity.ac.in` site is the current first-party candidate; never use the `.org` link.
+- **Other limitations:** Alipurduar homepage exposes Job Openings but detailed route could not be fetched; DDU homepage menu exposes Recruitment but listing not inspected; BSAEU reviewed homepage has no verified recruitment route; HGU returned 502; DHWU returned 403. These are not source-negative findings.
+- **Population boundary:** 11 private, one deemed and six under-department universities remain separate. Next B1 batch is the six under-department universities.
+- **Tests/changes:** no application tests; no canonical data or code changes; evidence and project-control documentation only.
+- **M5:** B0 BLOCKED; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED.
