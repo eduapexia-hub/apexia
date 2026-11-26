@@ -161,3 +161,19 @@ This batch is independent of B0 and does not close the official-source universe.
 | Kolkata Traffic Police | https://kolkatatrafficpolice.gov.in/ | Inspected homepage; no recruitment route established in reviewed content |
 
 Senior follow-up sources are browser/search observations, not byte-for-byte raw captures and are not retroactively added to the junior manifest. Original fetch failures remain preserved.
+
+
+## B0 — original 214-authority crosswalk recovery (2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| B0 recovery audit | `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md` | Branch-tree scan, path-history checks, current source populations, missing artifacts and B0 blocker decision |
+| Current canonical authority data | `public/data/jobs/authorities.json` | 268 identities; no parser field; current source_url/host null counts |
+| P4 readiness snapshot | `docs/m5/evidence/register_source/P4_PARSE_READINESS.md` | Historical 145-host population: 62 parseable, 46 no-answer, 21 list-not-found, 16 needs-browser |
+| Reconstructed assignment register | `docs/m5/M5_FAMILY_ASSIGNMENTS.csv` | 62 P4-derived assignments; unique slugs/hosts; no authority_id/corpus_id |
+| Reconstruction builder and overlay | `docs/m5/evidence/register_source/build_register.py`; `M5_ASSIGNMENT_OVERLAYS.json` | Deterministic P4+268 reconstruction; overlay limited to reader/evidence fields |
+| M5 baseline and carry-forward | `docs/m5/M5_BASELINE.md`; `docs/m5/M5_CARRY_FORWARD.md` CF-M5-07 | Historical 214 parser population and unresolved family/listing disagreement |
+| Historical M5 progress report | Library file `M5_PROGRESS_REPORT.pdf`, report date 2026-11-23 | Separate local/unpushed `jobs/m5-readers@54ea50b` recovery chain; original .git/bundle absence reported |
+| Independent audit finding | `docs/audits/M5-independent-audit/03_DETAILED_TECHNICAL_FINDINGS.md` F-002; `10_RISK_AND_BLOCKER_REGISTER.md` R-002; `11_REMEDIATION_AND_RECOMMENDED_ROADMAP.md` B0 | Critical missing 214-authority crosswalk and owner approval requirement for replacement |
+
+B0 remains BLOCKED. No replacement crosswalk was created and no canonical data was changed.
