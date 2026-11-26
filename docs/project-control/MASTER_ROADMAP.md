@@ -166,3 +166,7 @@ This is a continuity map, not a new acceptance standard. Keep each legacy item o
 
 ### R1 update — 2026-11-26
 J-SOURCE-002 is accepted with qualifications for its 21 direct IGOD Boards / Undertakings entries only. It does not close R1. The next B1 batch must use a distinct directory population and cross-check against J-SOURCE-001, J-SOURCE-002 and the 268-row identity corpus without adding canonical rows. B0 remains separately blocked; B2 must not infer the missing 214-row crosswalk.
+
+
+### R1 next batch activated — 2026-11-26
+J-SOURCE-003 is READY on `work/junior-m5-J-SOURCE-003`, based on exact development SHA `6278e65f4ea61181cd89db4b814994b060aa8af4`. Scope is limited to the IGOD West Bengal Statutory / Autonomous Bodies category (`E051`) and comparison against the accepted J-SOURCE-001/J-SOURCE-002 batches plus the 268-row corpus. No canonical changes are authorised. B1 remains IN PROGRESS; B0 remains BLOCKED and is not a dependency for this bounded discovery batch.
