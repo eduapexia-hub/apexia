@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-26 (Senior Session 14)
+
+- **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `7fdcb7c9b130ac23b3b74ed4c1308f1f9f3b9a1e`. B1 evidence/control-record commits after this SHA are documentation-only; next session must read the live ref.
+- **B1 Batch 01:** WBSCHE's official directory lists 31 State Universities, matching the 31 current Apexia `state university` records. Twenty-eight have `source_url = null`; three already have source URLs. All 31 directory-linked candidates are documented in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md`.
+- **Recruitment-route findings:** CBPBU and Hindi University first-party recruitment pages verified; current RRGU site has Career/employment notices; Bankura, Jadavpur and Darjeeling Hills have partial recruitment evidence. Alipurduar and DDU expose recruitment navigation but detailed routes remain unverified.
+- **Source-integrity warnings:** WBSCHE's RRGU link `rrgu.org` currently serves unrelated spam-like content; do not use. The existing `ranirashmonigreenuniversity.ac.in` is the current first-party candidate. Jadavpur (`jaduniv.ac.in` vs `jadavpuruniversity.in`) and Darjeeling Hills (`dhuniv.in` vs `dhu.edu.in`) domain relationships remain unresolved. Hindi University's legacy `.org.in` site cross-links to current `.ac.in` recruitment content.
+- **Population boundaries:** WBSCHE separately lists 11 private universities, one deemed university and six under departmental purview. These are not part of the 31-state-university denominator; six departmental universities are the next B1 batch.
+- **No canonical edits:** no source_url, host, alias, role, family or exam-conducting field changed. Directory links are candidates/evidence, not automatic canonical updates.
+- **M5 status:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN and gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** B1 Batch 02 — six universities under departmental purview; reconcile against the 268-row corpus and keep this population separate from the 31 state universities. Continue senior-only; no junior tasks.
+
 ## Latest verified update — 2026-11-26 (Senior Session 13)
 
 - **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `65e85f341ff9f808dc6dc26e37f4f76798256495`. B0 recovery audit and control-record commits after that SHA are documentation/evidence-only; each new session must read the live branch ref before work.
