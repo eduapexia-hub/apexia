@@ -171,3 +171,16 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Other boundaries:** WBTC's linked page verifies a WBTC-branded government portal but does not collapse `wbtconline.in` into the `wbtc.co.in` corporate-host record. Sabooj Sathi remains a nested scheme child outside the 21 direct-card denominator. Three route findings remain historical; WBKVIB's PDF was not opened. Eleven original destination failures remain non-negative findings; the senior profile check partially verifies WBIIDC identity only.
 - **Evidence:** `docs/project-control/evidence/J-SOURCE-002/SENIOR_REVIEW.md`; https://trainingss.wb.gov.in/helpdesk ; https://wbiidc.wb.gov.in/profile ; https://www.wbidc.com/assets/doing_business/Memorandum.pdf ; https://wbtconline.in/home .
 - **Status:** ACTIVE for future source reconciliation; no canonical row or source-family assignment made. B1 remains OPEN; B0 remains BLOCKED; M5 remains OPEN / NOT ACCEPTED.
+
+
+## D-PC-020 — Accept J-SOURCE-003 with qualifications and merge PR #5
+
+- **Date:** 2026-11-26
+- **Authority:** Senior independent review following the owner's instruction to take direct responsibility for M5 B0–B8 and avoid further junior rework/assignments.
+- **Submission:** J-SOURCE-003, PR #5, junior head `ce08d9326e0c5654d41ce9b4e6109ac0bec96e70`, assigned base `6278e65f4ea61181cd89db4b814994b060aa8af4`.
+- **Independent verification:** 18-row/18-column CSV and unique direct-entry denominator; manifest reconciled; all nine capture SHA-256 references verified; 268-row corpus inspected and all five referenced slugs exist. No canonical data or application files changed.
+- **Senior adjudication:** NKDA first-party site confirms the existing `newtown-kolkata-development-authority` corpus candidate is the same named authority despite spacing. Additional first-party route evidence was found for several destinations whose junior fetch attempts failed; the original failures remain unresolved/non-negative. Employer, publisher, application portal and exam-conducting authority remain distinct.
+- **Decision:** ACCEPTED_WITH_QUALIFICATIONS for the 18 direct IGOD E051 entries only. Original CSV/captures/report remain an immutable submission snapshot; `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md` is the controlling senior supplement. No canonical row, host, alias, source-family, reader or exam-conducting assignment is changed.
+- **Merge:** PR #5 CLOSED / MERGED at `56d85cd127a41dfea307d94be6c065db01cd7056`. Senior comment [#7189554354](https://github.com/eduapexia-hub/apexia/pull/5#issuecomment-7189554354). PR #1 remains OPEN / UNMERGED and the audit branch is unchanged.
+- **Qualifications:** 12 fetch-tool errors remain in the original manifest; Veterinary Council remains unlinked; date/time and raw-capture limitations remain explicit; no post-merge Cloudflare check or production deployment is claimed.
+- **Status:** ACTIVE for future source reconciliation; B1 remains OPEN; B0 remains BLOCKED; M5 remains OPEN / NOT ACCEPTED; M6 remains CLOSED.
