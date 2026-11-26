@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-26 (Senior Session 10)
+
+- **Verified development merge checkpoint:** `jobs/m5-primary-recovery` received J-SOURCE-002 PR #4 at merge commit `ddfc33119c7bf4c5dc5d22316a4944a926067172`; PR head was `ff782d6e5697e03a50f07d6ae75e19c516b416ee`, based on `59eb99052120d5fd9cf8aacbb11376bb45b88cb2`.
+- **J-SOURCE-002:** ACCEPTED_WITH_QUALIFICATIONS for 21 direct IGOD Boards / Undertakings entries and the bounded archived WB Corporations/Boards cross-check only. The 21-row CSV and extracted JSON labels align 21/21. See `docs/project-control/evidence/J-SOURCE-002/SENIOR_REVIEW.md`. B1 remains OPEN; source-universe completeness is not established.
+- **Senior identity finding:** WBIDC and WBIIDC are distinct. The archived WB directory row labelled WBIIDC but linked to `www.wbidc.com` remains conflicted. Do not merge identities or assign that link as a canonical host. The junior CSV remains an immutable submission snapshot; the senior addendum controls future reconciliation.
+- **Other evidence boundaries:** WBTC portal and corporation host remain distinct pending B2; Sabooj Sathi remains a nested scheme child outside the 21 direct cards; three recruitment/notice findings are historical; 11 original destination failures are not negative findings. WBIIDC identity has separate senior browser evidence, but its recruitment role remains unreviewed.
+- **Cloudflare:** PR branch preview for exact junior head `ff782d6...` reported SUCCESS at https://work-junior-m5-j-source-002.apexiawb.pages.dev. No status/workflow result was returned for merge commit `ddfc331...`; production is not verified or claimed.
+- **B-package status remains:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN but gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED.
+- **B0 owner action:** no owner-approved replacement method is recorded. Recover the original 214-authority crosswalk/sanitized Git bundle or obtain explicit owner approval for a separately documented replacement plan. The 268, 145 and 62 populations remain distinct.
+- **Legacy M5 A–P directive:** remains a carry-forward obligation; no unilateral scope reduction. M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **No implementation or production changes:** this session integrated evidence and updated documentation only. No canonical data, parser/reader code, app code, database, migration or production deployment changed.
+
 ## Latest verified update — 2026-11-26 (Senior Session 09)
 
 - Verified live development branch `jobs/m5-primary-recovery` at HEAD `9aadc4be55508d1cceb81b0e65bf730b6f68601d`.
