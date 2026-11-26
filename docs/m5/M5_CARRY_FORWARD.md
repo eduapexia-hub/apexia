@@ -59,3 +59,13 @@ Closed in earlier milestones, recorded for completeness: LEAD_ORDERS W8–W10 hi
 - M5-FA-005 is now represented as `P4_ROUTE_CONTENT_SCOPE_MISMATCH`; its original P4 URL is preserved in `p4_listing_url_raw`, while the effective `listing_url` is blank.
 - Capture run 45579037204 and audit `docs/m5/evidence/custom_host_captures/run-45579037204-fa005/CAPTURE_AUDIT.md` provide the source-bound evidence. The separate navigation link `/index.php/important-links/notice` is still unverified.
 - CI run 45579528522 passed compileall and all 211 offline M5 tests on commit `5a63b1ec60efd0ba5731af57358a314fe0cf5a8f`.
+
+
+### 2026-11-27 senior recovery decision — CF-M5-07
+
+- The historical 214-row parser register is now recovered at `docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/authorities.json`; its generator, seed modules, name-resolution data, measured host universe, source-routing and corpus manifests are preserved in the same immutable evidence folder.
+- Senior verified exact 214/214 host, slug, name, historical entry URL vs current `source_url`, and lifecycle-status equality against the 214 current `origin=corpus` rows. Fourteen core extracted files independently matched their `recovery_source_manifest.json` SHA-256. Original 443 MB archive hash/CRC remain manifest-reported, not independently recomputed.
+- B0's original-source-recovery deliverable is now COMPLETED WITH QUALIFICATIONS; the old statement that the original artifact is missing is superseded. This does **not** close CF-M5-07's detailed modern family/route/identity reconciliation.
+- Preserve three layers separately: historical parser declaration (`custom` 101 / `nic` 91 / `s3waas` 22), observed platform/page family (P4 evidence: S3WaaS, WordPress, custom-HTML, custom-ASP/JSP, NIC portal), and operational reader disposition (verified/partial/blocked/non-reader/not-assessed plus fixtures, tests and pagination proof).
+- Residuals: keep the previous 13 family + 2 listing adjudications open; separately record 19 literal historic-parser/M5-family label differences among the 62; separately keep seven historic/current public-label differences; M5-FA-023 remains a high-priority identity conflict. Do not auto-map labels or infer modern reader family for the 152 historic hosts without later M5 assignments.
+- No canonical authority data, assignment family, host, URL, alias, role or reader code changed. B2 remains OPEN and B6 PARTIAL; G-02 remains FAIL until the complete relationship crosswalk is adjudicated.
