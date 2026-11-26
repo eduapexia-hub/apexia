@@ -122,3 +122,14 @@ J-SOURCE-002 is the bounded follow-up discovery task and must not modify the can
 | WBTC official portal | https://wbtconline.in/home | Portal page identifies West Bengal Transport Corporation as a Government of West Bengal undertaking; checked 2026-11-26 |
 
 The official sources above support the senior identity distinction only. They do not authorize canonical data changes or source-family assignments.
+
+
+## J-SOURCE-003 — Statutory / Autonomous Bodies (READY 2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| IGOD Statutory / Autonomous Bodies discovery lead | https://igod.gov.in/sg/WB/E051/organizations | Surfaced 18 results in the 2026-11-26 discovery index; junior must reproduce the live count and capture the exact current set |
+| Task packet | `docs/project-control/JUNIOR_TASKS.md` — J-SOURCE-003 | Bounded scope, exact starting SHA, allowlist, schema, evidence and acceptance rules |
+| Junior working branch | `work/junior-m5-J-SOURCE-003` at `6278e65f4ea61181cd89db4b814994b060aa8af4` | Isolated execution base; no canonical or shared-contract changes permitted |
+
+This batch is independent of B0 and does not close the official-source universe. It must compare with J-SOURCE-001, J-SOURCE-002 and the 268-row corpus without re-auditing or editing those accepted submissions.
