@@ -1,0 +1,13 @@
+{
+  "source_url": "https://www.ipgmer.gov.in/",
+  "requested_url": "https://www.ipgmer.gov.in/",
+  "final_url": "https://ipgmer.gov.in/",
+  "retrieval_method": "Arena fetch_page; one public request; no retry",
+  "tool_status": "success",
+  "tool_error": null,
+  "page_title": "IPGMER SSKM Hospital Kolkata West Bengal India",
+  "capture_date_asia_kolkata": "2026-11-24",
+  "capture_time_asia_kolkata": null,
+  "capture_format": "Arena fetch_page rendered Markdown excerpt preserved as JSON text; not raw origin HTML",
+  "rendered_text": "# IPGME&R destination capture (tool-rendered text excerpt)\n\n- IGOD-listed URL: https://www.ipgmer.gov.in/\n- Arena `fetch_page` result URL: https://ipgmer.gov.in/ (tool does not expose redirect chain or HTTP headers).\n- Tool result: success; page title “IPGMER SSKM Hospital Kolkata West Bengal India”; homepage output is chunked (2 total); this file preserves relevant chunk 0 text.\n- Task/session date used: 2026-11-24 Asia/Kolkata; exact wall-clock unavailable (README date caveat).\n\n## Material excerpts\n\nThe home page identifies the institute as “Institute of Post Graduate Medical Education and Research - SSKM Hospital”. Under “Notice/Tender” it links to https://ipgmer.gov.in/notice_tender. The homepage lists “Result of the interview of Associate / Project Associate - Notice dated 23.11.2026” and links “Notice/Tender”. The separate first-party route capture preserves several recruitment advertisement/application examples.\n\nNo competitive-exam-conducting role is established by these reviewed pages.\n"
+}

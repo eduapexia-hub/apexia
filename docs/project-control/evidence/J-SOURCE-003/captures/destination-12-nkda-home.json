@@ -1,0 +1,13 @@
+{
+  "source_url": "https://www.nkdamar.org/",
+  "requested_url": "https://www.nkdamar.org/",
+  "final_url": "https://nkdamar.org/",
+  "retrieval_method": "Arena fetch_page; one public request; no retry",
+  "tool_status": "success",
+  "tool_error": null,
+  "page_title": "New Town Kolkata Development Authority | NKDA",
+  "capture_date_asia_kolkata": "2026-11-24",
+  "capture_time_asia_kolkata": null,
+  "capture_format": "Arena fetch_page rendered Markdown excerpt preserved as JSON text; not raw origin HTML",
+  "rendered_text": "# NKDA destination capture (tool-rendered text excerpt)\n\n- IGOD-listed URL: https://www.nkdamar.org/\n- Arena `fetch_page` result URL: https://nkdamar.org/ (tool does not expose the redirect chain or HTTP headers).\n- Arena `fetch_page` result: success; page title “New Town Kolkata Development Authority | NKDA”; page is chunked (6 total); this file preserves the relevant first-chunk excerpt only.\n- Task/session date used: 2026-11-24 Asia/Kolkata; precise wall-clock is unavailable (README caveat).\n\n## Material excerpt\n\nThe returned page title identifies NKDA as “New Town Kolkata Development Authority”. The page has a section headed “NKDA Departments/Services”, navigation to facilities and news/tender items. No recruitment/career/jobs route was visible in the reviewed first chunk. This is a limited-path non-finding, not evidence that the authority does not recruit.\n"
+}
