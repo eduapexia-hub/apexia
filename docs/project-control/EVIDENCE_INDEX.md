@@ -7,7 +7,7 @@ This index is a navigation aid. Historical findings remain in their immutable so
 | Evidence | Location / URL | Supports |
 |---|---|---|
 | Live M5 development branch | https://github.com/eduapexia-hub/apexia/tree/jobs/m5-primary-recovery | Development files and exact current branch |
-| Current M5 HEAD | https://github.com/eduapexia-hub/apexia/commit/362ca5939d7d1e3e086837abc5cf0c3972450c0c | Verified development snapshot |
+| Current M5 HEAD | https://github.com/eduapexia-hub/apexia/commit/ddfc33119c7bf4c5dc5d22316a4944a926067172 | Verified development HEAD at the J-SOURCE-002 merge checkpoint (2026-11-26); later Session 10 control updates are recorded in the session archive |
 | Independent M5 audit PR | https://github.com/eduapexia-hub/apexia/pull/1 | Immutable audit dossier; open/unmerged at bootstrap |
 | Audit README | `docs/audits/M5-independent-audit/README.md` at `55924701ece555411c59841dba9770cd59bc0558` | Population distinction and overall verdict |
 | Audit detailed findings | `docs/audits/M5-independent-audit/03_DETAILED_TECHNICAL_FINDINGS.md` | 23 findings including source-universe and exam provenance gaps |
@@ -105,3 +105,20 @@ These commits contain evidence only; they do not certify reader profiles, family
 | WB Government — Government Directories | https://wb.gov.in/government-directories.aspx | Includes Corporations/Boards section | Category and entry overlap with IGOD must be reconciled; not a complete authority count |
 
 J-SOURCE-002 is the bounded follow-up discovery task and must not modify the canonical 268-row identity file.
+
+
+## J-SOURCE-002 — Boards / Undertakings (reviewed 2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Merged junior evidence PR | https://github.com/eduapexia-hub/apexia/pull/4 | 21-entry bounded IGOD Boards / Undertakings submission; merged at `ddfc33119c7bf4c5dc5d22316a4944a926067172` |
+| Junior evidence README | `docs/project-control/evidence/J-SOURCE-002/README.md` | Method, denominator, destination outcomes, route findings and limitations |
+| Junior CSV | `docs/project-control/evidence/J-SOURCE-002/BOARD_UNDERTAKING_DISCOVERY.csv` | 21 direct IGOD entries; original submission snapshot; senior WBIIDC adjudication is in the separate review addendum |
+| Capture manifest | `docs/project-control/evidence/J-SOURCE-002/captures/manifest.json` | 15 retained capture records, request outcomes, timestamps and hashes |
+| Senior review | `docs/project-control/evidence/J-SOURCE-002/SENIOR_REVIEW.md` | Acceptance boundary, WBIIDC/WBIDC adjudication, WBTC distinction, date caveat and residuals |
+| WBIIDC official profile | https://wbiidc.wb.gov.in/profile | Statutory WBIIDC identity; checked 2026-11-26, page last updated 2026-04-18 |
+| Government of WB Silpa Sathi Help Desk | https://trainingss.wb.gov.in/helpdesk | Separate WBIDC and WBIIDC service entries and different officers; checked 2026-11-26 |
+| WBIDC first-party memorandum | https://www.wbidc.com/assets/doing_business/Memorandum.pdf | Identifies `www.wbidc.com` as West Bengal Industrial Development Corporation Ltd.; document dated 2017-08-17 |
+| WBTC official portal | https://wbtconline.in/home | Portal page identifies West Bengal Transport Corporation as a Government of West Bengal undertaking; checked 2026-11-26 |
+
+The official sources above support the senior identity distinction only. They do not authorize canonical data changes or source-family assignments.
