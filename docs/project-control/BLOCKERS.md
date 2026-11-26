@@ -46,3 +46,12 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - The WB Government directory live page was not recovered in the junior task; the 2026-08-20 archive replay carries a 30-April-2022 last-updated footer. Keep the WBIDC/WBIIDC label–URL conflict visible; no canonical host assignment is made.
 - Eleven direct destination attempts in the junior manifest remain recorded as unsuccessful; they are not negative recruitment findings. A separate senior browser check verifies WBIIDC identity only; its recruitment role remains unreviewed.
 - B0 remains BLOCKED. No owner-approved replacement-crosswalk method is recorded. Do not promote the 62-row reconstruction or infer the missing 214-row parser/family crosswalk.
+
+
+## Session 12 source-discovery update — 2026-11-26
+
+- J-SOURCE-003 / PR #5 is accepted with qualifications and merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. This closes only the bounded 18-entry E051 submission, not PC-B-001/R1/B1.
+- Senior browser/search review recovered first-party recruitment/notice route evidence for several destinations whose junior fetch attempts failed. Exact URLs, evidence scope and retrieval limitations are in `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md`.
+- The original 12 tool-fetch errors remain in the submission manifest as unresolved/non-negative. Some have supplemental route evidence, but no raw capture was added; other sources remain inaccessible or unlinked.
+- NKDA identity is adjudicated in the senior overlay; no canonical host/family assignment or canonical data change was made.
+- **B0 remains BLOCKED** pending recovery of the original 214-authority crosswalk/sanitized Git bundle or explicit owner approval of a separately documented replacement method. The 268/145/62 populations remain distinct. No junior work is queued under the owner's current direction.
