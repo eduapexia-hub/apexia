@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-26 (Senior Session 15)
+
+- **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `80f72b1696f0e15dc5be214ce3255e75bb8814e5`.
+- **B1 Batch 02:** WBSCHE's six universities under departmental purview (BCKV, WBUAFS, WBNUJS, UBKV, WBUHS, Aliah) are all absent from the current 268-row authority corpus. First-party recruitment/employment routes are verified or partially verified for all six; source and domain limitations are documented in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`.
+- **High-priority B2 conflict:** `M5-FA-023` maps `msduniv.ac.in` to MAKAUT, but an official Murshidabad University PDF on that domain identifies Murshidabad University. Current corpus separately has `makaut` and `murshidabad-university` rows without host/source URL, plus a MAKAUT-labelled `msduniv-ac-in` row. MAKAUT's first-party site is `makautwb.ac.in`. Conflict record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
+- **B0 audit correction:** the 62/268 slug matches previously reported are syntactic only, not validated real-world identity; M5-FA-023 is a known mismatch. The B0 recovery audit now has an addendum.
+- **No canonical changes:** no authority JSON, P4 assignment, host, family, source_url, alias or role changed. No app/reader/parser/DB/migration change.
+- **M5 status:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN with high-priority identity conflict; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN and gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** continue B1 source-universe discovery in further statutory/departmental populations and keep B2 conflicts in the evidence register; do not force reconciliation until B0 is resolved.
+
 ## Latest verified update — 2026-11-26 (Senior Session 14)
 
 - **Starting verified development HEAD:** `jobs/m5-primary-recovery` at `7fdcb7c9b130ac23b3b74ed4c1308f1f9f3b9a1e`. B1 evidence/control-record commits after this SHA are documentation-only; next session must read the live ref.
