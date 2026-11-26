@@ -94,3 +94,11 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - The exact folder, ZIP and `SENIOR_REVIEW_PROMPT.md` are not present in this session's mounted runtime, conversation uploads or accessible Library. They are also not present at the same path in the current GitHub development tree.
 - The only accessible Library ZIP is the older `APEXIA_M5_RECONCILIATION_PACKAGE.zip`; its 37 KB bundle contains only a five-commit `jobs/m5-readers` documentation delta and does not contain `data/authorities.json`, `crosswalk_v2`, `family_reconciliation`, `adjudication_register`, `host_profiles` or `db_watch_config` at its head. It is not a substitute for the newly reported handoff.
 - B0 remains BLOCKED pending delivery and senior validation of the actual new package. This is an access limitation, not a rejection of the junior's reported recovery. Keep the 214-row recovery, 54-row audit, AB0/BB0 review, 25 additions and syllabus research as separate evidence populations. The three missing CAG files remain explicitly missing; no substitutes are invented.
+
+
+## Additional verification — 2026-11-26 (Senior Session 17)
+
+- Owner supplied a direct ZIP URL for the locally created `research-recovery-20261124.zip` and expected SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`.
+- Retrieval failed from this session: shell curl returned exit 6 (could not resolve host `8766-ibperpyuasgd8ztf6t0g6.e2b.app`), the container download route failed, and direct web fetch returned a cache-miss error. No bytes were received; the supplied SHA-256 is not verified.
+- The claimed 214-row corpus, 54-row audit (including the owner's estimated validated count), AB0/BB0, original ZIPs, 25 candidate additions and syllabus research remain uninspected. Do not treat any claimed count as verified or merge any population. Three missing CAG files remain unresolved unless the actual archive contains them.
+- **B0 / CF-M5-07 remains BLOCKED for evidence access and provenance review, not rejected.** Smallest next action: owner attaches the exact ZIP directly in chat, with `SENIOR_REVIEW_PROMPT.md` separately only if it is not inside the ZIP. Senior then verifies SHA-256 and archive integrity before content review.
