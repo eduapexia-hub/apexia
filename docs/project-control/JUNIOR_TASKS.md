@@ -340,3 +340,13 @@ Allowed `evidence_status`: VERIFIED, PARTIALLY_VERIFIED, UNVERIFIED, CONTRADICTE
 
 ### Escalation
 Stop and ask the senior if the live count cannot be reproduced, a destination is vendor/third-party or ambiguous, official sources conflict about ownership, a new canonical slug or family assignment appears necessary, or the task would exceed the Statutory / Autonomous Bodies category. Do not ask the owner to resolve routine technical questions; escalate to the senior.
+
+
+## Senior review and acceptance — J-SOURCE-003 (2026-11-26)
+
+- **Final status:** ACCEPTED_WITH_QUALIFICATIONS for the bounded 18-entry IGOD E051 Statutory / Autonomous Bodies evidence batch.
+- **PR:** [#5](https://github.com/eduapexia-hub/apexia/pull/5), merged at `56d85cd127a41dfea307d94be6c065db01cd7056`; junior head `ce08d9326e0c5654d41ce9b4e6109ac0bec96e70`; assigned start `6278e65f4ea61181cd89db4b814994b060aa8af4`.
+- **Senior review:** `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md`; senior disposition comment [#7189554354](https://github.com/eduapexia-hub/apexia/pull/5#issuecomment-7189554354).
+- **Independent checks:** 18 rows × 18 columns; all 9 capture SHA-256 references match; 23 manifest records; 18 directory entries; all five referenced corpus slugs exist. No canonical data changes.
+- **Qualifications:** 12 original destination fetch-tool errors remain unresolved/non-negative; Veterinary Council has no IGOD destination; exact capture time/date discrepancy remains disclosed; JSON captures are rendered text, not raw HTML. Senior follow-up sources and NKDA identity adjudication are recorded separately in `SENIOR_REVIEW.md`.
+- **No junior rework requested.** Under the owner's current direction, the senior will own subsequent B0–B8 execution; no further junior assignment is to be issued unless the owner later changes this instruction.
