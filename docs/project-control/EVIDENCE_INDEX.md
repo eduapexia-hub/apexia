@@ -177,3 +177,22 @@ Senior follow-up sources are browser/search observations, not byte-for-byte raw 
 | Independent audit finding | `docs/audits/M5-independent-audit/03_DETAILED_TECHNICAL_FINDINGS.md` F-002; `10_RISK_AND_BLOCKER_REGISTER.md` R-002; `11_REMEDIATION_AND_RECOMMENDED_ROADMAP.md` B0 | Critical missing 214-authority crosswalk and owner approval requirement for replacement |
 
 B0 remains BLOCKED. No replacement crosswalk was created and no canonical data was changed.
+
+
+## B1 — WBSCHE State University source discovery, Batch 01 (2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| WBSCHE official university directory | https://wbsche.wb.gov.in/universities | Statutory Council list of 31 State Universities, 11 private, 1 deemed and 6 universities under departmental purview |
+| B1 batch report | `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md` | 31-record name/link cross-check; 28 missing source_url candidates; current URL exceptions; source-integrity and domain warnings; recruitment route status |
+| Cooch Behar recruitment | https://www.cbpbu.ac.in/recruitment.php | First-party recruitment table; 2026 project staff and JRF posts |
+| Hindi University recruitment | https://www.hindiuniv.ac.in/category/recruitment/ | First-party recruitment/announcement list; 2026 Office Executive, Registrar/OSD and Finance Officer notices |
+| Bankura University recruitment | https://www.bankurauniv.ac.in/view-details-announcement-pages/11 | Official-domain recruitment archive; 2026 special-lecturer walk-in notices |
+| Jadavpur University recruitment candidate | https://jadavpuruniversity.in/type-notifications/recruitment/ | Current recruitment archive; domain relationship to WBSCHE's `jaduniv.ac.in` link remains unverified |
+| Darjeeling Hills University candidate | https://dhu.edu.in/notices/ | 2026 Research Assistant/Intern, Visiting Lecturer and Controller of Examinations engagement notices; WBSCHE-listed `dhuniv.in` relationship unresolved |
+| Rani Rashmoni Green University current site | https://ranirashmonigreenuniversity.ac.in/ | Current university identity, Career link and employment/re-employment notices; WBSCHE `rrgu.org` link is unsafe/repurposed |
+| Alipurduar University | https://alipurduaruniversity.ac.in/ | Existing canonical URL; homepage exposes Job Openings menu, detailed route not fetched |
+| Dakshin Dinajpur University | https://dduniv.ac.in/ | Homepage menu exposes Notices & Circulars → Recruitment; detailed route not inspected |
+| Baba Saheb Ambedkar Education University | https://bsaeu.in/ | First-party current notices; no recruitment route established in reviewed content |
+
+All B1 observations are discovery evidence only. Do not promote candidate URLs into canonical data until B0/B2 identity and source-population reconciliation permits it.
