@@ -152,3 +152,18 @@
 - **Control updates:** J-SOURCE-003 task packet added to `JUNIOR_TASKS.md` and `WORK_REGISTER.csv` as READY. Task packet commit `668ba986be37b852204d7d83931c75151fd85650`; work-register commit `ed0bf3d40a982ab3f89504e5fcf19e8a62176374`.
 - **M5:** B0 remains BLOCKED; B1 remains OPEN / IN PROGRESS; B2–B8 statuses unchanged; B9 remains gated by B3–B8. No owner approval to replace the missing 214-row crosswalk is recorded.
 - **Next:** owner supplies the self-contained J-SOURCE-003 prompt to the junior console. Junior executes only the task packet and returns SUBMITTED; senior independently reviews before acceptance.
+
+
+## 2026-11-26 — Senior Session 12: independent J-SOURCE-003 review and merge
+
+- **Starting development HEAD:** `758463b532968362398e862b6e4d6033641a2dd2` on `jobs/m5-primary-recovery`.
+- **Owner direction:** senior assumes B0–B8; no further junior assignments/rework; short sequential sprints; project-control and session archive must remain current.
+- **Context:** master protocol v84173 and session archive requirement; archive README; senior reports 10 and 11; junior J-SOURCE-003 report; current project-control; J-SOURCE-002 senior review; independent M5 audit dossier at `audit/m5-independent-dossier@55924701ece555411c59841dba9770cd59bc0558`.
+- **PR #5:** junior head `ce08d9326e0c5654d41ce9b4e6109ac0bec96e70`, assigned start `6278e65f4ea61181cd89db4b814994b060aa8af4`; 12 allowlisted evidence/report paths only. PR #5 accepted with qualifications and merged at `56d85cd127a41dfea307d94be6c065db01cd7056`; live branch ref read back at the merge SHA.
+- **Independent validation:** CSV 18×18, 18 unique labels; manifest 23 records/18 directory entries; all nine capture SHA-256 references match; match/role/evidence counts reconcile; all five referenced slugs exist in the 268-row authority corpus.
+- **Senior follow-up:** independent browser/search evidence for Jalpaiguri, Barasat, Bidhannagar, Murshidabad, KMDA, West Bengal Police, Kolkata Police, Purba Medinipur, ADDA, IPGME&R, M. R. Bangur and NKDA. Bankura surfaced PDF belongs to District Judge/Recruitment Committee, not Police. Veterinary Council remains unlinked. Source URLs and limitations are in `SENIOR_REVIEW.md`.
+- **Adjudications:** NKDA candidate is the same named authority despite spacing; no canonical host/family assignment. ADDA prior spam-like content not reproduced on fresh senior retrieval but retained as a time-bounded concern. Employer, publisher, exam authority and application host remain distinct.
+- **Qualifications:** 12 original tool errors remain unresolved/non-negative; one no-link; exact capture time unavailable and 24/26 November date discrepancy remains; JSON captures are rendered text, not raw HTML. No canonical data, application, reader/parser, DB or migration changes.
+- **Cloudflare:** PR bot reported success for junior head preview; no status checks returned for merge commit `56d85cd...`; no production claim.
+- **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** senior-only B0 recovery sprint; re-read detailed audit B0 findings and legacy A–P directive; search for original 214 crosswalk/Git bundle; no inferred replacement; keep B0 blocked if not recovered; continue B1 senior discovery and independent work where dependencies permit.
