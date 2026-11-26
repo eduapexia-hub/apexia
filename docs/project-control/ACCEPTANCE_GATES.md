@@ -1,5 +1,10 @@
 # M5 Acceptance Gates
 
+## Latest B1/B2 evidence update — 2026-11-26 (Senior Session 15)
+
+WBSCHE's six universities under departmental purview are absent from the 268-row authority corpus. First-party employment/recruitment routes and domain limitations are documented in B1 Batch 02. B2 has a high-priority identity conflict: M5-FA-023 maps `msduniv.ac.in` to MAKAUT, but official evidence identifies Murshidabad University. The 62-row slug matches are syntactic only. No canonical data changed. B0 remains BLOCKED; B1 remains IN_PROGRESS; B2 remains OPEN. No M5 acceptance gate is closed by this evidence.
+
+
 ## Latest B1 evidence update — 2026-11-26 (Senior Session 14)
 
 WBSCHE's directory identifies 31 State Universities matching the current 31-record Apexia state-university category. Twenty-eight have missing `source_url` values; directory-linked candidates and route/source qualifications are recorded in the B1 Batch 01 report. This is a discovery result only: no canonical URLs/hosts/roles were changed, and it does not close source-universe completeness gate G-01. The RRGU directory link is unsafe/repurposed; Jadavpur and Darjeeling domain relationships remain unresolved. B1 remains IN_PROGRESS; B0 remains BLOCKED; B2 remains OPEN; M5 remains NOT ACCEPTED.
