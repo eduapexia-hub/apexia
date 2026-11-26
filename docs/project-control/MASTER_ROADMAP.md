@@ -175,3 +175,8 @@ J-SOURCE-003 is READY on `work/junior-m5-J-SOURCE-003`, based on exact developme
 ### R1 senior review complete — 2026-11-26 (Session 12)
 
 J-SOURCE-003 is ACCEPTED_WITH_QUALIFICATIONS for the 18 direct IGOD E051 Statutory / Autonomous Bodies entries; PR #5 merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. The senior review overlay records NKDA identity adjudication, supplemental official-route evidence and all unresolved fetch/date/source-integrity limitations. This is one bounded directory population and does not close R1/B1. The original 12 fetch-tool errors remain non-negative unresolved outcomes; no canonical data or family assignments changed. Under the owner's current direction, B0–B8 execution is senior-owned and no new junior assignments/rework are issued.
+
+
+### B0 recovery audit complete — 2026-11-26 (Senior Session 13)
+
+The senior independently searched all 19 reachable GitHub branch trees and relevant path histories. The original 214-authority `data/authorities.json` and associated crosswalk/adjudication artifacts were not found; the separate `jobs/m5-readers` recovery chain described in the 23 November PDF was local/unpushed and is not a reachable GitHub branch. The current 62-row P4 register maps by slug to 268 current authority identities but remains a reconstruction with no authority_id/corpus_id and unresolved family/listing conflicts. No replacement was created. B0 remains BLOCKED pending original provenance or explicit owner approval for a separately labelled 214-row replacement. Continue B1 official-source discovery independently; B2 remains open and cannot be closed while B0 is unresolved.
