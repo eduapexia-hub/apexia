@@ -1,11 +1,17 @@
-## Latest verified update — 2026-11-26 (Senior Session 11)
+## Latest verified update — 2026-11-26 (Senior Session 12)
 
-- **J-SOURCE-003 READY:** IGOD West Bengal Statutory / Autonomous Bodies category, https://igod.gov.in/sg/WB/E051/organizations. The evidence index surfaced 18 results as a discovery lead; the junior must reproduce the live denominator.
-- **Working branch:** `work/junior-m5-J-SOURCE-003`, created from and verified at exact starting SHA `6278e65f4ea61181cd89db4b814994b060aa8af4` on `jobs/m5-primary-recovery`.
-- **Task packet:** recorded in `docs/project-control/JUNIOR_TASKS.md`; work register status READY. Scope is only the E051 category, with comparison against the 268-row corpus and accepted J-SOURCE-001/J-SOURCE-002 evidence. No canonical changes or re-audit of prior batches.
-- **M5 blockers unchanged:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 remains OPEN / NOT ACCEPTED; M6 remains CLOSED.
-- **B0 owner decision:** no owner-approved replacement-crosswalk method is recorded. The original 214-authority artefact/sanitized Git bundle or explicit owner approval for a replacement plan is still required.
-- **Next owner action:** provide the J-SOURCE-003 execution prompt to the junior console. Junior status may reach SUBMITTED only; senior retains acceptance authority.
+- **Verified development branch / HEAD:** `jobs/m5-primary-recovery` at `56d85cd127a41dfea307d94be6c065db01cd7056`, verified after PR #5 merge and before this control-record synchronization.
+- **J-SOURCE-003:** PR #5 merged at `56d85cd127a41dfea307d94be6c065db01cd7056`; accepted with qualifications for the 18 direct IGOD E051 Statutory / Autonomous Bodies entries only. Senior review: `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md`.
+- **Independent checks:** exact 18-column CSV, 18 rows, 18 unique names; all nine capture SHA-256 references match; manifest denominator/outcomes reconcile; all five referenced corpus slugs exist. No canonical data changed.
+- **Senior source follow-up:** separate browser/search checks recovered route evidence for Jalpaiguri, Barasat, Bidhannagar, Murshidabad, KMDA, West Bengal Police, Kolkata Police, Purba Medinipur Police, ADDA, IPGME&R, M. R. Bangur Hospital and NKDA. These are supplemental observations, not raw capture files. The original 12 tool errors remain recorded as unresolved; the unlinked Veterinary Council entry remains unlinked.
+- **NKDA adjudication:** the first-party NKDA site explicitly identifies New Town Kolkata Development Authority; the existing corpus candidate is treated as the same identity for future B2 reconciliation. No canonical host or family assignment was made.
+- **Owner direction:** senior-only execution for B0–B8. No further junior assignments or rework tasks are to be issued. Existing junior submissions remain historical evidence and are accepted only after senior review.
+- **M5 package status:** B0 BLOCKED; B1 OPEN / IN PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN and gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **B0 constraint:** original 214-authority parser/family crosswalk or sanitized Git bundle remains unrecovered. No owner-approved replacement method is recorded. Keep 268 authority identities, 145 P4 hosts and 62 reconstructed assignments distinct.
+- **Cloudflare:** PR bot reported a successful preview for junior head `ce08d932...`; no status checks were returned for merge SHA `56d85cd...`. Post-merge build and production deployment are not verified or claimed.
+- **Next senior sprint:** independently continue B0 original-artifact recovery and reconcile the historical references; if still unavailable, retain BLOCKED and proceed with B1/safe independent work without inventing a replacement.
+- **Changes this sprint:** evidence PR merge and documentation/evidence continuity updates only; no app, reader/parser, database, migration or production changes; no application test suite run.
+
 
 ## Latest verified update — 2026-11-26 (Senior Session 10)
 
