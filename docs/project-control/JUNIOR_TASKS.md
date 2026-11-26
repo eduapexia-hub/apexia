@@ -257,3 +257,86 @@ Stop and ask the senior if the directory count cannot be reproduced, a linked de
 - **Qualifications:** WB directory snapshot is stale and its live page was unavailable; 11 direct capture attempts remain recorded as failures, not negative findings; WBKVIB PDF not opened; WBTC portal/corporation distinction retained; nested Sabooj Sathi excluded from direct denominator; capture/session date anchor remains unresolved.
 - **Senior adjudication:** WBIDC and WBIIDC are distinct. The submitted WBIIDC AMBIGUOUS-to-corpus label is superseded by the senior NO_MATCH adjudication in SENIOR_REVIEW.md; the archived WB directory row remains internally conflicted (WBIIDC label / WBIDC URL).
 - **No junior rework required.** No canonical data, source-family, reader, parser, application, database or deployment change was authorised.
+
+
+## Task packet — J-SOURCE-003
+
+### Identity and control
+- **Task ID:** J-SOURCE-003
+- **Title:** West Bengal IGOD Statutory / Autonomous Bodies — official identity and recruitment-route discovery
+- **Assigned junior:** Owner-selected junior session; identity to be recorded when started
+- **Senior owner/reviewer:** Apexia Senior Project Controller
+- **Priority:** P0 — continues B1 official-source discovery into a distinct IGOD category
+- **Status:** READY — 2026-11-26
+- **Working branch:** `work/junior-m5-J-SOURCE-003`
+- **Exact starting SHA:** `6278e65f4ea61181cd89db4b814994b060aa8af4` (branch created directly from this SHA)
+- **Base branch:** `jobs/m5-primary-recovery`
+- **Dependencies:** PC-001 complete; J-SOURCE-001 accepted with qualifications for 53 department entries; J-SOURCE-002 accepted with qualifications for 21 direct Boards / Undertakings entries. Independent of B0; do not attempt B2 canonical adjudication.
+
+### Objective and scope
+Reopen the IGOD West Bengal **Statutory / Autonomous Bodies** category at https://igod.gov.in/sg/WB/E051/organizations. The evidence index recorded 18 results as a discovery lead on 2026-11-26; reproduce the live count and capture every direct directory entry exactly once, including entries without a linked official-site destination. Follow each IGOD-provided link using safe public methods, inspect a shallow first-party recruitment/notice route where accessible, and compare identities against:
+1. the 268-row `public/data/jobs/authorities.json` corpus at the exact task base;
+2. the accepted J-SOURCE-001 53-row department register;
+3. the accepted J-SOURCE-002 21-row Boards / Undertakings register and its senior review addendum.
+
+This task is **only** the IGOD Statutory / Autonomous Bodies category. Do not re-open or re-audit J-SOURCE-001 or J-SOURCE-002. Use them only for overlap comparison and avoid duplicate work. Do not expand into WB Government directory categories, districts, municipalities, universities or other IGOD categories. Those require separate senior task packets.
+
+### Starting sources
+1. IGOD — West Bengal Statutory / Autonomous Bodies: https://igod.gov.in/sg/WB/E051/organizations
+2. Authority identity corpus: `public/data/jobs/authorities.json` (268 rows at base SHA).
+3. Accepted J-SOURCE-001: `docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv` and README.
+4. Accepted J-SOURCE-002: `docs/project-control/evidence/J-SOURCE-002/BOARD_UNDERTAKING_DISCOVERY.csv`, README and `SENIOR_REVIEW.md`.
+5. Current project-control source-of-truth, decisions and role definitions.
+
+### Repository / branch rules
+- Repository: `eduapexia-hub/apexia`
+- Base branch: `jobs/m5-primary-recovery`
+- Working branch: `work/junior-m5-J-SOURCE-003`
+- Exact branch start SHA: `6278e65f4ea61181cd89db4b814994b060aa8af4`
+- The branch was created from the exact SHA above. Verify repository, branch, SHA and working tree before editing. If the branch does not point to the exact SHA, stop and ask the senior for a refreshed packet.
+- Do not merge, force-push, rewrite history, retarget the PR or deploy.
+- Junior must not update the control centre, task register or session archive index; the senior owns those records.
+
+### Permitted output paths only
+1. `docs/project-control/evidence/J-SOURCE-003/STATUTORY_AUTONOMOUS_DISCOVERY.csv`
+2. `docs/project-control/evidence/J-SOURCE-003/README.md`
+3. `docs/project-control/evidence/J-SOURCE-003/captures/**` (material public HTML/JSON captures and one manifest containing URLs, status, capture time/method and SHA-256)
+4. One dated junior report: `docs/project-control/session-reports/SESSION-YYYY-MM-DD-NN-junior-J-SOURCE-003.md`
+
+No other paths are permitted.
+
+### Protected / prohibited areas
+Do not edit canonical authority/exam/relations data, `public/data/jobs/authorities.json`, `authorities.csv`, J-SOURCE-001, J-SOURCE-002, `docs/m5/**`, `docs/f1/**`, `docs/audits/**`, reader/parser code, shared contracts, build configuration, styles, database files/migrations, Cloudflare settings or other task outputs. Do not add, rename or delete canonical authorities; do not assign source families, reader profiles or parser families; do not change the 28/240 split; do not claim source-universe completeness. No secrets, credentials, login, forms, CAPTCHA bypass, proxies, TLS bypass, aggressive retries or off-origin redirect bypass.
+
+### Required research method
+1. Record date/time in Asia/Kolkata. Reopen the IGOD page and reproduce the live result count. Capture all direct card labels and exact linked destinations.
+2. Use one row per direct IGOD result. Capture nested child entries separately; do not silently add descendants to the direct-card denominator.
+3. Follow each IGOD-provided destination. Record original URL, redirect chain, final URL and host. Preserve www/non-www and alternate domains.
+4. Compare against the 268-row corpus and the two accepted bounded registers only by exact name, explicit alias or evidenced host. Use EXACT, ALIAS, POSSIBLE, AMBIGUOUS or NO_MATCH; do not force a match from similar wording alone.
+5. Inspect a shallow set of first-party Careers/Recruitment/Jobs/Vacancies/Employment/Notice/Advertisement pages. Preserve exact page URL and excerpt. Search snippets and secondary sources may discover a route but cannot prove identity or role.
+6. Distinguish CONDUCTS_COMPETITIVE_EXAM, DIRECT_RECRUITMENT, PUBLISHES_RECRUITMENT_NOTICE, APPLICATION_HOST_ONLY, NO_EVIDENCE_IN_REVIEWED_PATHS and ROLE_UNVERIFIED. Do not infer absence from a limited review.
+7. Keep recruitment roles separate from exam-conducting roles where one row can represent only one primary code; record supported secondary roles in README notes.
+8. Record inaccessible pages, robots blocks, timeouts, stale links, vendor redirects, aliases and uncertainty. Capture raw material pages and SHA-256 where feasible. If a safe first-party retrieval fails, preserve the exact error; do not treat failure as negative evidence.
+9. Do not retry the identical request repeatedly. Use only distinct safe methods that preserve normal TLS verification and access controls.
+
+### CSV schema
+Use exactly this 18-column schema, in this order:
+`directory_source,directory_category,directory_entry_name,directory_entry_url,listed_official_site_url,observed_canonical_url,observed_host,authority_slug_match,match_type,official_recruitment_route_url,observed_role,evidence_status,evidence_capture_date,evidence_page_or_section,evidence_excerpt,reviewed_paths,unresolved_issue,reviewer_notes`
+
+Allowed `match_type`: EXACT, ALIAS, POSSIBLE, NO_MATCH, AMBIGUOUS.  
+Allowed `observed_role`: CONDUCTS_COMPETITIVE_EXAM, DIRECT_RECRUITMENT, PUBLISHES_RECRUITMENT_NOTICE, APPLICATION_HOST_ONLY, NO_EVIDENCE_IN_REVIEWED_PATHS, ROLE_UNVERIFIED.  
+Allowed `evidence_status`: VERIFIED, PARTIALLY_VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED, NOT_APPLICABLE.
+
+### Validation / definition of done
+- Reproduce the live IGOD count; every direct result appears exactly once; nested children are separate.
+- CSV parses as RFC 4180 with exact 18-column header/order, consistent row widths, no duplicate identical rows and valid enums.
+- Every identity match, route and role has first-party evidence or remains explicitly unresolved.
+- The three existing accepted source batches are used for overlap comparison only; do not rewrite them or claim they form a complete universe.
+- Capture manifest includes source URL, final URL, method, timestamp, HTTP/error status, file path and SHA-256 where available.
+- README records method, sources, denominator, comparison counts, role/evidence totals, inaccessible routes, unresolved conflicts and limitations.
+- Run an exact offline CSV/manifest validation command and report its full output. No application tests are required because code changes are prohibited.
+- Commit only allowlisted paths on the task branch and open a PR to `jobs/m5-primary-recovery`; do not merge.
+- Submit exact start/result SHAs, branch/PR, changed files, source URLs, capture hashes, validation results, conflicts and a senior review checklist. Junior status cannot exceed SUBMITTED.
+
+### Escalation
+Stop and ask the senior if the live count cannot be reproduced, a destination is vendor/third-party or ambiguous, official sources conflict about ownership, a new canonical slug or family assignment appears necessary, or the task would exceed the Statutory / Autonomous Bodies category. Do not ask the owner to resolve routine technical questions; escalate to the senior.
