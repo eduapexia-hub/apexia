@@ -184,3 +184,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Merge:** PR #5 CLOSED / MERGED at `56d85cd127a41dfea307d94be6c065db01cd7056`. Senior comment [#7189554354](https://github.com/eduapexia-hub/apexia/pull/5#issuecomment-7189554354). PR #1 remains OPEN / UNMERGED and the audit branch is unchanged.
 - **Qualifications:** 12 fetch-tool errors remain in the original manifest; Veterinary Council remains unlinked; date/time and raw-capture limitations remain explicit; no post-merge Cloudflare check or production deployment is claimed.
 - **Status:** ACTIVE for future source reconciliation; B1 remains OPEN; B0 remains BLOCKED; M5 remains OPEN / NOT ACCEPTED; M6 remains CLOSED.
+
+
+## D-PC-021 — B0 original 214-authority crosswalk not recovered; preserve blocker
+
+- **Date:** 2026-11-26
+- **Scope:** B0 recovery investigation; historical `data/authorities.json` (214 parser records) and associated crosswalk/reconciliation/adjudication artifacts.
+- **Evidence:** `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md`; current development tree and 18 other reachable branch trees inspected; all untruncated; path-history queries returned zero commits for the missing source/crosswalk paths on five key refs; Library M5 progress report says its separate `jobs/m5-readers` recovery chain was local/unpushed and original .git/bundles/reflogs were absent.
+- **Surviving evidence:** 268-row current authority JSON without parser field; 145-host historical P4 snapshot; 62-row P4-derived assignment CSV with 62 matching authority slugs but no authority_id/corpus_id and reconstructed family values. These populations are not interchangeable.
+- **Decision:** Do not fabricate or promote a replacement 214-authority crosswalk. Keep B0 BLOCKED until the original source/provenance is recovered or the owner explicitly approves a separately labelled replacement with row-level evidence, conflict decisions and reversal paths.
+- **Nuance:** The M5_PROGRESS_REPORT's Option B is a labelled 62-assignment reconstruction and does not recover or replace the 214-authority parser crosswalk.
+- **Impact:** B2 global reconciliation remains open; B1 source discovery can proceed independently. No canonical data or family assignments changed.
