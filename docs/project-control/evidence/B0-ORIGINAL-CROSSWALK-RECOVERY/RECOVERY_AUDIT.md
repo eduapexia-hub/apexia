@@ -141,3 +141,14 @@ Until one of these occurs:
 ## 9. Next safe work
 
 Continue B1 official-source universe discovery as a separate evidence-only inventory. Use the accepted J-SOURCE-003 E051 batch as one completed directory slice, discover other official source populations independently, keep candidates separate from canonical data, and preserve employer/publisher/exam-conducting/application roles. Do not make canonical edits until B0/B2 authority reconciliation is permitted and evidenced.
+
+
+## Post-audit correction — 2026-11-26 (Senior Session 15)
+
+The statement in Section 5.2 that all 62 reconstructed assignment slugs match rows in the 268-row authority corpus is a **syntactic slug match only**, not proof of correct real-world identity. A high-confidence mismatch has now been found:
+- `M5-FA-023` uses `authority_slug = msduniv-ac-in` and labels the entity MAKAUT;
+- first-party evidence on `msduniv.ac.in` identifies Murshidabad University, not MAKAUT;
+- the 268-row corpus separately contains `makaut` and `murshidabad-university` rows, both without host/source URL;
+- MAKAUT's first-party source is `makautwb.ac.in`.
+
+Therefore the 62/268 slug matches must not be described as verified identity matches. At least M5-FA-023 requires B2 adjudication. The detailed issue is `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`. No canonical data or assignment was changed. This reinforces, rather than resolves, the B0/B2 reconciliation blocker.
