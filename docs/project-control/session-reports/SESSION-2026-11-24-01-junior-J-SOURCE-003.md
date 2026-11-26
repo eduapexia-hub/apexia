@@ -70,7 +70,7 @@ The 12 failures are fetch-tool outcomes, not verified origin HTTP results, and r
 
 Against `public/data/jobs/authorities.json` (268 rows at the exact task base):
 
-- **EXACT — 4:** ADDA (`asansol-durgapur-development-authority`, exact name); KMDA (`kmda-wb-gov-in`, exact name and IGOD-linked host); Kolkata Police (`kolkatapolice-gov-in`, exact name and linked host); West Bengal Police (`wbpolice-gov-in`, exact name and linked host).
+- **EXACT — 4:** ADDA (`asansol-durgapur-development-authority`; the core authority name is exact after removing IGOD's appended `, West Bengal` jurisdiction suffix, and no host is assigned); KMDA (`kmda-wb-gov-in`, exact name and IGOD-linked host); Kolkata Police (`kolkatapolice-gov-in`, exact name and linked host); West Bengal Police (`wbpolice-gov-in`, exact name and linked host).
 - **POSSIBLE — 1:** NKDA may correspond to `newtown-kolkata-development-authority`; “New Town” vs “Newtown” differs and the corpus record has no host. No exact alias is asserted.
 - **NO_MATCH — 13:** no exact name, explicit alias or evidenced host match established for the remaining rows. This is not a claim of non-existence.
 
@@ -169,13 +169,35 @@ assert m['tool_fetch_error_breakdown']=={'Failed to fetch page (HTTP 500)':9,'Fa
 assert Counter(r['match_type'] for r in rows)==Counter({'NO_MATCH':13,'EXACT':4,'POSSIBLE':1})
 assert Counter(r['observed_role'] for r in rows)==Counter({'ROLE_UNVERIFIED':13,'DIRECT_RECRUITMENT':1,'PUBLISHES_RECRUITMENT_NOTICE':3,'NO_EVIDENCE_IN_REVIEWED_PATHS':1})
 assert Counter(r['evidence_status'] for r in rows)==Counter({'UNVERIFIED':13,'VERIFIED':3,'PARTIALLY_VERIFIED':2})
-assert len(json.loads(Path('public/data/jobs/authorities.json').read_text()))==268
+authority_rows=json.loads(Path('public/data/jobs/authorities.json').read_text()); assert len(authority_rows)==268
 
 def nn(s): return re.sub(r'[^a-z0-9]','',s.casefold())
+def core(s):
+ s=re.sub(r',?\s*west bengal\s*$','',s.strip(),flags=re.I)
+ return ' '.join(re.sub(r'[^a-z0-9]+',' ',s.casefold()).split())
 def h(s):
  if not s:return ''
  if '://' not in s:s='https://'+s
  return (urlparse(s).hostname or '').lower().removeprefix('www.')
+by_slug={x['slug']:x for x in authority_rows}
+by_core={core(x['name']):x for x in authority_rows}
+by_host={}
+for x in authority_rows:
+ for key in ('host','source_url'):
+  host=h(x.get(key,''))
+  if host: by_host.setdefault(host,set()).add(x['slug'])
+for r in rows:
+ host=h(r['listed_official_site_url']); core_match=by_core.get(core(r['directory_entry_name']))
+ host_matches=by_host.get(host,set()) if host else set()
+ if r['match_type']=='EXACT':
+  assert r['authority_slug_match'] in by_slug
+  assert (core_match and core_match['slug']==r['authority_slug_match']) or r['authority_slug_match'] in host_matches
+ elif r['match_type']=='NO_MATCH':
+  assert not core_match and not host_matches
+ elif r['match_type']=='POSSIBLE':
+  assert r['authority_slug_match'] in by_slug
+  assert not (core_match and core_match['slug']==r['authority_slug_match']) and r['authority_slug_match'] not in host_matches
+print('PASS: corpus identity match decisions independently checked; EXACT core-name/host evidence, NO_MATCH exclusions, and NKDA POSSIBLE disposition reconcile.')
 for path,n in [('docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv',53),('docs/project-control/evidence/J-SOURCE-002/BOARD_UNDERTAKING_DISCOVERY.csv',21)]:
  prior=list(csv.DictReader(Path(path).open(encoding='utf-8-sig',newline=''))); assert len(prior)==n
  names={nn(x['directory_entry_name']) for x in prior}; hosts={h(x.get(k,'')) for x in prior for k in ('listed_official_site_url','observed_canonical_url','observed_host')} - {''}
@@ -193,6 +215,7 @@ PY
 Full output:
 
 ```text
+PASS: corpus identity match decisions independently checked; EXACT core-name/host evidence, NO_MATCH exclusions, and NKDA POSSIBLE disposition reconcile.
 PASS: RFC 4180 parse; exact 18-column header/order; 18 rows; all row widths 18; no exact duplicate rows.
 PASS: 18 unique direct result labels and exact listed URLs match retained IGOD result capture; no missing/extra rows.
 PASS: match_type, observed_role, evidence_status enums valid; counts reconcile to README.
@@ -201,7 +224,9 @@ PASS: SHA-256 verified for 9 retained JSON capture references; files remain insi
 PASS: comparison source shapes = authority corpus 268, J-SOURCE-001 53, J-SOURCE-002 21; zero exact normalized-name/listed-host overlap with either accepted register.
 ```
 
-The exact command above was rerun on the task worktree based on PR head `76d35eecc10e79149b17e07667ab15d01b84b31b`, after converting every material page capture to JSON and updating the README. It returned the same six PASS lines. No evidence files changed after that verification; the validated follow-up files are included in the next allowlisted commit. `git -c core.whitespace=cr-at-eol diff --cached --check` passed, treating RFC 4180 CRLF as line endings. No application tests were required or run because no code changed.
+A supplemental evidence-text check confirmed the cited role/identity excerpts are present in the seven retained JSON page/route captures for ADDA, IPGME&R, M. R. Bangur Hospital, NKDA and Purba Medinipur Police; it also confirmed the off-origin link uses `digitaloceanspaces.com`. No linked PDF was opened.
+
+For this second-pass review, the live IGOD page was reopened once and again returned the same 18 cards in the same order. The exact validator above was rerun on the final task worktree based on PR head `1103cda68da13812ede4e8d137da06c3c3afb5d8`, after adding an explicit identity-match check that strips the directory's trailing `, West Bengal` jurisdiction label while preserving internal word spacing. It returned the seven PASS lines above. This resolves a strict-name-check false alarm for ADDA: the corpus core name is exact; no host was assigned. NKDA remains POSSIBLE because “New Town” vs “Newtown” is a distinct spelling form and its corpus row has no host. No evidence files changed after that validator run; only report verification text may advance the branch. `git -c core.whitespace=cr-at-eol diff --cached --check` passed previously, treating RFC 4180 CRLF as line endings; it will be rerun on the final follow-up diff. No application tests were required or run because no code changed.
 
 ## 10. Risks, blockers and senior review checklist
 

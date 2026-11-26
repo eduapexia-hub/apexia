@@ -53,7 +53,7 @@ The remaining linked destination URLs and per-URL retrieval errors are itemized 
 
 | Match type | Rows | Notes |
 |---|---:|---|
-| EXACT | 4 | ADDA (`asansol-durgapur-development-authority`, exact name); KMDA (`kmda-wb-gov-in`, exact name/linked host); Kolkata Police (`kolkatapolice-gov-in`, exact name/linked host); West Bengal Police (`wbpolice-gov-in`, exact name/linked host). |
+| EXACT | 4 | ADDA (`asansol-durgapur-development-authority`; exact core name after removing IGOD's appended `, West Bengal` jurisdiction suffix; no host assignment); KMDA (`kmda-wb-gov-in`, exact name/linked host); Kolkata Police (`kolkatapolice-gov-in`, exact name/linked host); West Bengal Police (`wbpolice-gov-in`, exact name/linked host). |
 | POSSIBLE | 1 | NKDA may correspond to `newtown-kolkata-development-authority`; “New Town” vs “Newtown” differs, and the corpus record has no host. No exact alias is asserted. |
 | NO_MATCH | 13 | No exact name, explicit alias, or evidenced host match was established for the remaining rows. This is a bounded corpus comparison, not a claim those bodies do not exist. |
 
