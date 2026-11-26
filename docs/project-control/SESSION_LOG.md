@@ -141,3 +141,14 @@
 - **Changes:** session review addendum and project-control records updated; no canonical authority/exam data, app code, reader/parser code, database, migration or production config changed.
 - **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. Legacy A–P directive remains a carry-forward obligation. M5 NOT ACCEPTED; M6 CLOSED.
 - **Next:** continue bounded B1 source discovery; B0 can move only with the original crosswalk/sanitized Git bundle or explicit owner approval of a separately documented replacement plan. No J-SOURCE-002 junior rework required.
+
+
+## 2026-11-26 — Senior Session 11: activate J-SOURCE-003
+
+- **Development base verified before activation:** `6278e65f4ea61181cd89db4b814994b060aa8af4` on `jobs/m5-primary-recovery` (Session 10 senior review report commit).
+- **Task branch created:** `work/junior-m5-J-SOURCE-003`, created directly from exact SHA `6278e65f4ea61181cd89db4b814994b060aa8af4`; branch head verified at the same SHA.
+- **Task:** IGOD West Bengal Statutory / Autonomous Bodies category, source URL https://igod.gov.in/sg/WB/E051/organizations. The 18-result count is a discovery lead, not an assumed live denominator; junior must reproduce it.
+- **Boundaries:** compare against the 268-row authority corpus, accepted J-SOURCE-001 (53 departments) and J-SOURCE-002 (21 Boards / Undertakings) only. No re-audit of those batches, no WB Government directory expansion, no canonical data, source-family, reader/parser, app, DB or deployment changes.
+- **Control updates:** J-SOURCE-003 task packet added to `JUNIOR_TASKS.md` and `WORK_REGISTER.csv` as READY. Task packet commit `668ba986be37b852204d7d83931c75151fd85650`; work-register commit `ed0bf3d40a982ab3f89504e5fcf19e8a62176374`.
+- **M5:** B0 remains BLOCKED; B1 remains OPEN / IN PROGRESS; B2–B8 statuses unchanged; B9 remains gated by B3–B8. No owner approval to replace the missing 214-row crosswalk is recorded.
+- **Next:** owner supplies the self-contained J-SOURCE-003 prompt to the junior console. Junior executes only the task packet and returns SUBMITTED; senior independently reviews before acceptance.
