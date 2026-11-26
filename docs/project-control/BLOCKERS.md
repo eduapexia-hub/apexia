@@ -38,3 +38,11 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - The old workspace archive path cited by M5 progress records was not accessible in this runtime; mounted /mnt/data contained no archive/bundle. Library search/continuation surfaced prompts, directives, progress records and the reconciliation script, but not the archive, original JSON or Git bundle.
 - B0 owner action: provide the original crosswalk or a sanitised original Git bundle/object archive, or explicitly approve a separate replacement-crosswalk plan. No inferred replacement is permitted.
 - Cloudflare check run 139765201979 is completed SUCCESS for exact HEAD 9aadc4be55508d1cceb81b0e65bf730b6f68601d; it is preview/build evidence, not production or M5 acceptance.
+
+
+## Additional verification — 2026-11-26 (Senior Session 10)
+
+- J-SOURCE-002 / PR #4 is merged and accepted with qualifications for one bounded 21-entry IGOD Boards / Undertakings batch. This reduces one discovery gap but does not close PC-B-001 / F-021; the full West Bengal official-source universe remains incomplete.
+- The WB Government directory live page was not recovered in the junior task; the 2026-08-20 archive replay carries a 30-April-2022 last-updated footer. Keep the WBIDC/WBIIDC label–URL conflict visible; no canonical host assignment is made.
+- Eleven direct destination attempts in the junior manifest remain recorded as unsuccessful; they are not negative recruitment findings. A separate senior browser check verifies WBIIDC identity only; its recruitment role remains unreviewed.
+- B0 remains BLOCKED. No owner-approved replacement-crosswalk method is recorded. Do not promote the 62-row reconstruction or infer the missing 214-row parser/family crosswalk.
