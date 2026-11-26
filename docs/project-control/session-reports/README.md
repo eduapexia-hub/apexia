@@ -52,3 +52,11 @@ Newest reports appear first. This index is updated with each new report.
 | [SESSION-2026-11-25-04-senior-independent-review-J-SOURCE-001.md](SESSION-2026-11-25-04-senior-independent-review-J-SOURCE-001.md) | Senior — independent J-SOURCE-001 review | Reviewed PR #3; CSV structure and scope passed, but evidence/recruitment-role and directory reconciliation issues require rework; task not accepted. |
 | [SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md](SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md) | Senior — post-merge verification and task activation | Verified PR #2 merge and live branch SHA; confirmed PR #1 untouched; refreshed control records and activated J-SOURCE-001; official directory preflight recorded. |
 | [SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md](SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md) | Senior — mobile owner guidance and continuity archive | PR merge instructions, owner archive request, report rules, junior submission expectations and next actions. |
+
+
+## New reports — 2026-11-26
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-26-10-senior-independent-review-J-SOURCE-002.md](SESSION-2026-11-26-10-senior-independent-review-J-SOURCE-002.md) | Senior — independent review, adjudication and integration of J-SOURCE-002 | Reviewed all 19 PR paths, independently checked the 21-row register and official routes, adjudicated WBIDC/WBIIDC, merged PR #4, updated project control and preserved M5 blockers. |
+| [SESSION-2026-11-24-01-junior-J-SOURCE-002.md](SESSION-2026-11-24-01-junior-J-SOURCE-002.md) | Junior — J-SOURCE-002 bounded source discovery | Captured 21 direct IGOD Boards / Undertakings entries, 18 archived WB directory links, destination outcomes and three historical recruitment/notice route pointers; submitted for senior review. |
