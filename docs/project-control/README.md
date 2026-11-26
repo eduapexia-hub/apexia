@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-26 (Senior Session 13; B0 recovery audit completed; original 214-authority crosswalk not recovered; B0 remains BLOCKED)
+**Last verified:** 2026-11-26 (Senior Session 14; B1 Batch 01 WBSCHE state-university discovery recorded; no canonical data changed)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
