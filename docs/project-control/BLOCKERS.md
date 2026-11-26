@@ -77,3 +77,12 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - Jadavpur (`jaduniv.ac.in` vs `jadavpuruniversity.in`) and Darjeeling Hills (`dhuniv.in` vs `dhu.edu.in`) domain relationships remain unresolved. Hindi University's legacy `.org.in` site cross-links to the current `.ac.in` site.
 - Recruitment route evidence is strong for CBPBU and Hindi University, supported on the current site for RRGU, and partial for Bankura/Jadavpur/Darjeeling Hills. Do not infer that universities conduct competitive examinations from employer notices.
 - B1 remains IN_PROGRESS. The next source batch is the six universities under departmental purview; private and deemed universities remain separate populations.
+
+
+## B1 Batch 02 / B2 identity conflict — 2026-11-26 (Senior Session 15)
+
+- WBSCHE lists six universities under departmental purview; none of the six has a matching authority record in the current 268-row corpus. The first-party source routes and current evidence status are in `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`.
+- **High-priority B2 conflict:** `M5-FA-023` maps `msduniv.ac.in` to MAKAUT, but an official PDF hosted on that domain identifies Murshidabad University and gives the domain as its website. The corpus has separate `makaut` and `murshidabad-university` records with no host/source URL, plus a third MAKAUT-labelled `msduniv-ac-in` record. MAKAUT's first-party site is `makautwb.ac.in`.
+- This invalidates treating all 62 slug matches as verified identity matches. It is a syntactic match only; M5-FA-023 needs B2 adjudication.
+- Conflict record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`; B0 recovery audit contains a post-audit correction.
+- **No canonical changes:** do not edit the 268-row authority JSON, 62-row assignment CSV, host or family fields until B0 provenance and B2 row-level adjudication are complete.
