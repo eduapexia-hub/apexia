@@ -194,3 +194,26 @@ WBSCHE lists BCKV, WBUAFS, WBNUJS, UBKV, WBUHS and Aliah University separately f
 ### B2 high-priority identity conflict — M5-FA-023
 
 The P4-derived assignment M5-FA-023 maps `msduniv.ac.in` to MAKAUT, but first-party evidence on that domain identifies Murshidabad University. The 268-row corpus separately contains MAKAUT and Murshidabad University rows without URLs/hosts, plus a third MAKAUT-labelled `msduniv-ac-in` row. The 62-row slug matches are therefore syntactic only, not verified real-world identity. Preserve the conflict; do not edit canonical or assignment data until B0 provenance and B2 adjudication are complete. Evidence: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
+
+
+## Latest roadmap update — 2026-11-27 (Senior Session 18)
+
+### B0 — historical baseline recovery
+The recovered 214-row historical parser baseline is accepted with qualifications. It exactly maps to the 214 current `origin=corpus` rows on host, slug, name, entry/source_url and lifecycle fields; fourteen core recovered files match the source manifest's SHA-256 values. The original 443 MB source ZIP itself was not included, so its whole-archive hash/CRC remain manifest-reported. B0's historical source-recovery deliverable is COMPLETED WITH QUALIFICATIONS.
+
+Do not equate that result with a completed modern family/route crosswalk. CF-M5-07 retains 13 family + 2 listing decisions; the recovered 3-value historic parser and later 4-value M5 family labels differ literally on 19 of the 62 P4-derived rows; seven public-label values differ; M5-FA-023 remains a high-priority identity conflict. B2 stays OPEN; B6 stays PARTIAL; G-02 stays FAIL.
+
+### B1 — continue independent source universe discovery
+B1 remains IN_PROGRESS and senior-owned. Accepted batches remain bounded: 53 IGOD departments, 21 IGOD boards/undertakings, 18 IGOD statutory/autonomous bodies, WBSCHE 31 state universities and six departmental universities. Add the new 24 court hosts (22 district + two special courts) and one WBKVIB site as evidence-only discovery. City Civil Court was already in the 268 catalogue. These sites must be reconciled by identity and recruitment role before canonical integration; no current vacancy or recruiter claim from website existence alone.
+
+The separate 54-row non-corpus audit maps 54/54 to existing non-corpus records; 31 are name-only candidates and 19 are UDMA membership-only candidates. It is not a new 54-site set. Keep that denominator separate from the 25 additions.
+
+### B5 — syllabus research starter
+Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. Continue issuer/session/version checks and extract published hierarchy with source page/file references. B5 remains OPEN; the source list is not a complete syllabus tree and does not close topic gaps for the 35 current exam rows.
+
+### Guardrails and sequencing
+- No junior assignments or junior rework; senior owns B0–B8.
+- Do not edit canonical authorities, source URLs, aliases, roles, parser/family labels, exams or syllabus content until row-level B2 decisions and the relevant gates pass.
+- Keep AB0/BB0 as design/evidence only. No code copy, SQL migration, database write, Worker/Cron or deployment.
+- B3/B4/B5/B6/B7/B8 remain separate work packages. B9 remains gated by B3–B8, B10 requires explicit owner acceptance, and M6 remains CLOSED.
+
