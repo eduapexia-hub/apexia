@@ -227,3 +227,15 @@ All B1 observations are discovery evidence only. Do not promote candidate URLs i
 | Senior review branch | https://github.com/eduapexia-hub/apexia/tree/senior/m5-b0-recovered-baseline-review | Evidence-only senior review/control update, based on development SHA `dc34a04ebebd4bb651974a77edcc022ad2509623` |
 
 **Decision boundary:** B0 is completed with qualifications for historical source recovery only. G-02/CF-M5-07, B2 and B6 remain open for detailed identity/host/route/family reconciliation. The 54 audit is not 54 verified sites; the 25 B1 leads are not 25 confirmed active recruiters; the 21 syllabus records are not a complete syllabus corpus. No canonical catalogue, app, reader, database or deployment change was made.
+
+
+### Post-merge preservation verification — 2026-11-27
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Original uploaded recovery archive | `docs/project-control/evidence/research-recovery-20261124.zip` | Exact 5,585,596-byte Git blob copied from junior source commit `9405dd946a91817b1274475d127448eba754c621`; blob SHA-256 is not claimed here (Git blob SHA is `ece4e3319d260a6042824e47d23b0df22887d893`) |
+| Unpacked recovery snapshot | `docs/project-control/evidence/research-recovery-20261124/` | 120 preserved files / 9,684,508 bytes; exact Git blobs retained; contains recovered historical 214 register, generator/seeds, separate 54 audit, AB0/BB0 and B1/B5 lead files |
+| Senior PR #6 | https://github.com/eduapexia-hub/apexia/pull/6 | Merged into `jobs/m5-primary-recovery` at `d566cc0e131516f15b9daa64260b0355e2167b5a`; senior historical B0 decision and B1/B5 evidence integration |
+| Senior PR #7 | https://github.com/eduapexia-hub/apexia/pull/7 | Merged into `jobs/m5-primary-recovery` at `e353c70107c4ac6c09a49a9698e434b992dad515`; adds original outer ZIP alongside unpacked handoff |
+
+The recursive development tree after PR #7 was complete (not truncated), with the outer ZIP, all 120 unpacked recovery files and senior review overlays present. The merged commits returned no combined CI status entries and no PR-triggered workflow runs; no Cloudflare/production deployment or app test is inferred.
