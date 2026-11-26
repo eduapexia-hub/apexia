@@ -1,3 +1,18 @@
+## Latest verified update — 2026-11-27 (Senior Session 18)
+
+- **Development baseline re-read before review branch creation:** `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`.
+- **Senior review branch:** `senior/m5-b0-recovered-baseline-review`, created from that exact SHA. Session 18 updates are evidence/control documentation only; no application or canonical data changes.
+- **Junior B0 recovery submission:** `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621`. Complete commit tree inspected; recovered 214-row parser source, source generator/seeds, manifests, separate 54 audit, AB0/BB0 review, 25 addition CSV and 21 syllabus-source rows reviewed.
+- **B0 decision:** HISTORICAL SOURCE-RECOVERY DELIVERABLE **COMPLETED WITH QUALIFICATIONS**. Recovered historical 214-row parser register exactly reconciles to all 214 current `origin=corpus` records by host, slug, name, entry/source_url and lifecycle status. Fourteen core extracted files independently matched SHA-256 in the recovery source manifest. The original 443 MB workspace archive is not in the handoff, so its whole-archive checksum/CRC remains manifest-reported, not independently rechecked.
+- **B0 boundary:** this closes the missing historical source-artifact recovery task only. It does not close global G-02 or CF-M5-07. Outstanding: 13 family + 2 listing adjudications; 19 literal old-parser/M5-family label differences (separate denominator); seven historical/current public-label differences; M5-FA-023 MAKAUT/Murshidabad identity conflict; 214-host current reader-family/route mapping. No canonical parser/family/host/source_url edits were made.
+- **54-row audit:** exact 54/54 slug match to current non-corpus records. It is not 54 verified sites: 31 named-no-URL rows have name evidence only and 19 development-authority rows have UDMA membership evidence only; the remaining four have individual partial evidence. Do not describe the 40 named-no-URL count as validated sites.
+- **B1 additions:** 25 exact-host additions to the evidence inventory (22 district judiciary, two special courts, one WBKVIB). eCourts directory lists 25 courts including City Civil Court already in current corpus, leaving 24 new court hosts. Accepted for B1 discovery only; no canonical additions or current-vacancy claims.
+- **B5 starter:** 21 public syllabus-source rows accepted as research leads only; they do not form a comprehensive syllabus corpus, and document session/version extraction is still required.
+- **AB0/BB0:** retained as design/research only, not integrated or deployed. AB0 conflicts with the existing static export and B8 security/persistence boundaries; BB0 requires HTML/URL security hardening, complete integrity checks and view-consistency review before any public use.
+- **CAG:** three previously referenced files remain missing; exact names were not provided. No substitutions created.
+- **Current M5 package status:** B0 COMPLETED WITH QUALIFICATIONS; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 OPEN/gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** continue B1 senior-only, adding the 25 judiciary/Board sites to the discovery ledger and continuing only non-duplicative official populations. B2/B6 separately adjudicate the detailed identity/family/route crosswalk. No junior tasks.
+
 ## Latest verified update — 2026-11-26 (Senior Session 17)
 
 - **Development branch HEAD at session start:** `6ee557a563fa951298172a3382d9b7dfa025c724`, read from the live Git ref.
