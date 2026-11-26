@@ -133,3 +133,31 @@ The official sources above support the senior identity distinction only. They do
 | Junior working branch | `work/junior-m5-J-SOURCE-003` at `6278e65f4ea61181cd89db4b814994b060aa8af4` | Isolated execution base; no canonical or shared-contract changes permitted |
 
 This batch is independent of B0 and does not close the official-source universe. It must compare with J-SOURCE-001, J-SOURCE-002 and the 268-row corpus without re-auditing or editing those accepted submissions.
+
+
+## J-SOURCE-003 — Statutory / Autonomous Bodies (reviewed and merged 2026-11-26)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Merged junior evidence PR | https://github.com/eduapexia-hub/apexia/pull/5 | Bounded 18-entry IGOD E051 submission; merged at `56d85cd127a41dfea307d94be6c065db01cd7056` |
+| Junior evidence README | `docs/project-control/evidence/J-SOURCE-003/README.md` | Original method, denominator, destination outcomes, route findings and limitations |
+| Junior CSV | `docs/project-control/evidence/J-SOURCE-003/STATUTORY_AUTONOMOUS_DISCOVERY.csv` | Immutable 18-row submission snapshot; no canonical changes |
+| Capture manifest | `docs/project-control/evidence/J-SOURCE-003/captures/manifest.json` | 23 records; 5 fetch successes, 12 tool errors, 1 unlinked card; date/time limitation |
+| Senior review | `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md` | Independent schema/hash checks, NKDA identity adjudication, supplemental first-party route evidence and unresolved limitations |
+| IGOD E051 directory | https://igod.gov.in/sg/WB/E051/organizations | 18 direct Statutory / Autonomous Bodies entries checked 2026-11-26 |
+| ADDA recruitment notice | https://addaonline.in/memo-no-addadgpestt1102199302025495-dated-13-04-2025/ | Historical direct contractual recruitment for two Junior Assistant Planners |
+| IPGME&R notice route | https://ipgmer.gov.in/notice_tender | First-party advertisements, applications and interview results |
+| M. R. Bangur notice route | https://mrbangurhospital.org/notice.php | First-party Recruitment category and Senior Resident advertisement |
+| Jalpaiguri Police | https://jalpaiguripolice.wb.gov.in/ | Contractual employment notice dated 19.11.2026; linked PDF not retrieved by senior browser |
+| Barasat Police District | https://barasatpolice.wb.gov.in/Notices | Recruitment-publication entry dated 07-01-2026; linked PDF not retrieved |
+| Bidhannagar Police | https://bidhannagarcitypolice.gov.in/orders.php | Indexed employment/publication entry for five Senior Legal Consultants; direct open returned 502 |
+| Murshidabad Police | https://murshidabadpolice.wb.gov.in/ | Indexed engagement notice for three Senior Legal Consultants; direct open timed out |
+| KMDA | https://kmda.wb.gov.in/ | Indexed recruitment notices for SMCG/WBSPMG; publisher/employer distinction required |
+| West Bengal Police recruitment | https://wbpolice.gov.in/wbp/common/WBP_RecruitmentNew.aspx | Recruitment listing; direct page open timed out |
+| Kolkata Police RTI | https://kolkatapolice.gov.in/wp-content/uploads/2024/04/RTI_22042024.pdf | Official statement that recruitment information is available on the site |
+| Purba Medinipur Karmabandhu notice | https://purbamedinipurpolice.ams3.digitaloceanspaces.com/2026/06/Memo-No.-3348-2.pdf | District Police contractual engagement notice; off-origin DigitalOcean hosting |
+| NKDA | https://nkdamar.org/ | First-party authority name supports corpus identity adjudication |
+| WBSCHE notifications | https://wbsche.wb.gov.in/notification | Inspected notification page; no recruitment role established |
+| Kolkata Traffic Police | https://kolkatatrafficpolice.gov.in/ | Inspected homepage; no recruitment route established in reviewed content |
+
+Senior follow-up sources are browser/search observations, not byte-for-byte raw captures and are not retroactively added to the junior manifest. Original fetch failures remain preserved.
