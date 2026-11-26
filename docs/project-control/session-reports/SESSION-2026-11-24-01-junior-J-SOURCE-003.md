@@ -199,7 +199,7 @@ PASS: SHA-256 verified for 9 retained capture references; files remain inside ca
 PASS: comparison source shapes = authority corpus 268, J-SOURCE-001 53, J-SOURCE-002 21; zero exact normalized-name/listed-host overlap with either accepted register.
 ```
 
-`git -c core.whitespace=cr-at-eol diff --cached --check` also passed, treating RFC 4180 CRLF as line endings. No application tests were required or run because no code changed.
+The identical validator was rerun against the committed evidence tree at PR head `0859ded1beb6d4d1e0f584ee79ee7f6867bdf7ee` after Markdown whitespace normalization; it returned the same six PASS lines above. No evidence files changed afterward. `git -c core.whitespace=cr-at-eol diff --cached --check` passed, treating RFC 4180 CRLF as line endings. No application tests were required or run because no code changed.
 
 ## 10. Risks, blockers and senior review checklist
 
