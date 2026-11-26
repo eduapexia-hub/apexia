@@ -116,3 +116,14 @@
 - **Testing:** no app code changed; no M5 suite run on 8943cfb4; historical 211-test result remains on 5a63b1ec only.
 - **Supabase:** no connection needed in this session; notify owner before B8 read-only deployed catalog/migration inspection.
 - **Next:** junior executes J-SOURCE-002 within allowlist; senior continues B0 artifact recovery and independently reviews source evidence; B9 remains gated by B3–B8.
+
+
+## 2026-11-26 — Senior Session 09: current-head Cloudflare and B0 recovery
+
+- **Starting HEAD:** `9aadc4be55508d1cceb81b0e65bf730b6f68601d` on `jobs/m5-primary-recovery`.
+- **Cloudflare:** exact-head check run `139765201979` / suite `123853667922` completed SUCCESS at 2026-11-26 07:45:20 UTC (“Deployed successfully”). Commit preview `https://6cfc81fa.apexiawb.pages.dev`; branch preview `https://jobs-m5-primary-recovery.apexiawb.pages.dev`. This is preview/build evidence only; production and route-level smoke checks are not established.
+- **B0 recovery:** recursively inspected five complete Git trees (development, main/M4, pre-truncation, audit and M0 skeleton); no original 214-authority parser/family crosswalk was found. Current 268 catalogue and 62-row P4-derived reconstruction are not substitutes. Fresh Library continuation and mounted-runtime check found no original JSON, archive tar or Git bundle. B0 remains BLOCKED.
+- **Owner action:** provide original `data/authorities.json` or sanitised original Git bundle/object archive, or separately approve a replacement-crosswalk plan.
+- **Junior queue:** J-SOURCE-002 remains READY, independent of B0, on `work/junior-m5-J-SOURCE-002@8943cfb4f375066f7242d681bbcf06dee228958b`. The two commits between that base and current development HEAD affect only project-control/continuity records, not its allowlisted evidence outputs. Owner should issue the bounded prompt; junior submits only; senior independently reviews.
+- **No implementation/tests/DB writes:** this session was read-only inspection plus project-control bookkeeping; no app tests or Supabase action. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** junior J-SOURCE-002 execution, then independent senior review; B0 recovery remains separately blocked.

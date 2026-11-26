@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-26 (Senior Session 09)
+
+- Verified live development branch `jobs/m5-primary-recovery` at HEAD `9aadc4be55508d1cceb81b0e65bf730b6f68601d`.
+- Cloudflare Pages check on this exact HEAD is COMPLETED / SUCCESS (check run `139765201979`, completed `2026-11-26T07:45:20Z`): “Deployed successfully”. Commit preview: https://6cfc81fa.apexiawb.pages.dev ; branch preview: https://jobs-m5-primary-recovery.apexiawb.pages.dev . This is preview/build evidence only; production deployment and route-level smoke tests are not established.
+- PR #1 remains OPEN / UNMERGED at audit head `55924701ece555411c59841dba9770cd59bc0558`; the audit branch remains untouched.
+- J-SOURCE-001 remains accepted with qualifications for its bounded 53-department register only. J-SOURCE-002 remains READY on its existing branch at exact start SHA `8943cfb4f375066f7242d681bbcf06dee228958b`.
+- B0 remains BLOCKED after fresh five-tree and Library/mounted-runtime searches. The original 214-authority crosswalk and cited preserved archive/Git bundle were not available. The 62-row P4 reconstruction is not a substitute.
+- B1 continues; J-SOURCE-002 is independent of B0 and can proceed within its allowlist. B2 canonical adjudication remains gated by B0/B1 evidence.
+- M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED. Supabase is not needed before B8; no database access or writes occurred.
+
 # Apexia Jobs — Current State
 
 ## Latest verified update — 2026-11-26 (Senior Session 08)
@@ -147,3 +157,11 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - **Automated M5 evidence commits after recovery:** `31b756d697f177649cda2f92e04b21a0a748569d` captured Bidhannagar Municipal Corporation (run 45691273613); `2f77228c4f647cf16b56bfe9b9afc61a2b02763c` captured four custom-host listing sources (run 45691273691); `c9ae801533360a35e7af7c514c67ab5137b71501` added WordPress host source captures (run 45691273663). These are evidence-capture commits, not application-code edits.
 - **Current head:** `c9ae801533360a35e7af7c514c67ab5137b71501`; latest Cloudflare Pages check is IN_PROGRESS. Verify the latest head before calling PC-B-008 closed.
 - **Supabase:** not needed for this Cloudflare repair. It is required before WP-M5.6 persistence, which remains blocked pending read-only deployed schema/migration inventory plus owner-approved Stage 1/Stage 2 contract. Supabase OAuth integration is available but was not connected in this session. Connect it before WP-M5.6, preferably read-only/least privilege; connection alone never authorises writes.
+
+
+## Senior Session 09 verification — 2026-11-26
+
+- Exact development HEAD: `9aadc4be55508d1cceb81b0e65bf730b6f68601d`; Cloudflare Pages check run `139765201979` SUCCESS with commit and branch preview URLs recorded above.
+- B0 search results: no original crosswalk found in five recursively inspected Git trees; related in-tree materials are the 268-row current catalogue and explicitly reconstructed 62-row M5/P4 files. The referenced local workspace archive and original Git bundle were unavailable in this runtime and were not found in the connected Library search.
+- Owner input needed for B0: original `data/authorities.json` / sanitised object archive, or explicit approval to prepare a replacement-crosswalk plan.
+- J-SOURCE-002 remains READY; its branch is unchanged at `8943cfb4f375066f7242d681bbcf06dee228958b` and it is independent of B0. Await owner-issued junior prompt and then senior review of its submission.
