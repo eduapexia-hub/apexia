@@ -170,3 +170,8 @@ J-SOURCE-002 is accepted with qualifications for its 21 direct IGOD Boards / Und
 
 ### R1 next batch activated — 2026-11-26
 J-SOURCE-003 is READY on `work/junior-m5-J-SOURCE-003`, based on exact development SHA `6278e65f4ea61181cd89db4b814994b060aa8af4`. Scope is limited to the IGOD West Bengal Statutory / Autonomous Bodies category (`E051`) and comparison against the accepted J-SOURCE-001/J-SOURCE-002 batches plus the 268-row corpus. No canonical changes are authorised. B1 remains IN PROGRESS; B0 remains BLOCKED and is not a dependency for this bounded discovery batch.
+
+
+### R1 senior review complete — 2026-11-26 (Session 12)
+
+J-SOURCE-003 is ACCEPTED_WITH_QUALIFICATIONS for the 18 direct IGOD E051 Statutory / Autonomous Bodies entries; PR #5 merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. The senior review overlay records NKDA identity adjudication, supplemental official-route evidence and all unresolved fetch/date/source-integrity limitations. This is one bounded directory population and does not close R1/B1. The original 12 fetch-tool errors remain non-negative unresolved outcomes; no canonical data or family assignments changed. Under the owner's current direction, B0–B8 execution is senior-owned and no new junior assignments/rework are issued.
