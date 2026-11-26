@@ -127,3 +127,17 @@
 - **Junior queue:** J-SOURCE-002 remains READY, independent of B0, on `work/junior-m5-J-SOURCE-002@8943cfb4f375066f7242d681bbcf06dee228958b`. The two commits between that base and current development HEAD affect only project-control/continuity records, not its allowlisted evidence outputs. Owner should issue the bounded prompt; junior submits only; senior independently reviews.
 - **No implementation/tests/DB writes:** this session was read-only inspection plus project-control bookkeeping; no app tests or Supabase action. M5 NOT ACCEPTED; M6 CLOSED.
 - **Next:** junior J-SOURCE-002 execution, then independent senior review; B0 recovery remains separately blocked.
+
+
+## 2026-11-26 — Senior Session 10: independent J-SOURCE-002 review and integration
+
+- **Starting development HEAD:** `59eb99052120d5fd9cf8aacbb11376bb45b88cb2` on `jobs/m5-primary-recovery`.
+- **Junior submission:** PR #4, branch `work/junior-m5-J-SOURCE-002`, final head `ff782d6e5697e03a50f07d6ae75e19c516b416ee`; exact starting SHA `8943cfb4f375066f7242d681bbcf06dee228958b`.
+- **Independent review:** 21-row/18-column CSV parsed; all 21 names matched the 21 extracted IGOD entries; retained route captures inspected; official sources independently checked for WBIDC/WBIIDC and WBTC. Junior-reported RFC4180/hash validator PASS retained as a junior result; senior did not rerun the full Python/hash validator in a local checkout.
+- **Senior adjudication:** WBIDC and WBIIDC are distinct; the archived WB directory row labelled WBIIDC but linking to `www.wbidc.com` remains a conflicted directory record. WBIIDC is NO_MATCH against the current 268-row corpus; the junior CSV is preserved as the original submission snapshot and the senior overlay is controlling for future reconciliation. WBTC portal/corporation distinction remains; Sabooj Sathi remains outside the direct 21 denominator.
+- **Route findings:** WBJEEB OSD (2025), WBKVIB retired-employee contractual selection (2026; PDF not opened), and WBSAPCS pCoE/ART MCH notice (2024) are historical; none proves a current open application.
+- **Merge:** PR #4 merged into development branch at `ddfc33119c7bf4c5dc5d22316a4944a926067172`. PR #4 comment records senior review. Formal GitHub APPROVE was rejected because the connected identity is also the PR author; no separate approval is claimed.
+- **Cloudflare:** branch preview for `ff782d6...` reported successful at https://work-junior-m5-j-source-002.apexiawb.pages.dev. No status check/workflow run was returned for merge commit `ddfc331...`; no production deployment is claimed.
+- **Changes:** session review addendum and project-control records updated; no canonical authority/exam data, app code, reader/parser code, database, migration or production config changed.
+- **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. Legacy A–P directive remains a carry-forward obligation. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** continue bounded B1 source discovery; B0 can move only with the original crosswalk/sanitized Git bundle or explicit owner approval of a separately documented replacement plan. No J-SOURCE-002 junior rework required.
