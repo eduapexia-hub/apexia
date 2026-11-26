@@ -1,0 +1,2082 @@
+{
+ "commission": [
+  {
+   "host": "prb.wb.gov.in",
+   "sources": 10,
+   "urls": [
+    "https://prb.wb.gov.in",
+    "https://prb.wb.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/recruitments"
+   ]
+  },
+  {
+   "host": "psc.wb.gov.in",
+   "sources": 10,
+   "urls": [
+    "https://psc.wb.gov.in",
+    "https://psc.wb.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/advertisement.jsp",
+    "/notification_announcement.jsp",
+    "/syllabus.jsp"
+   ]
+  },
+  {
+   "host": "westbengalssc.com",
+   "sources": 9,
+   "urls": [
+    "http://www.westbengalssc.com",
+    "https://www.westbengalssc.com"
+   ],
+   "paths": [
+    "/",
+    "/otr/answerkey/",
+    "/otr/recruitment/",
+    "/otrgrpcd/recruitment/"
+   ]
+  },
+  {
+   "host": "mscwb.org",
+   "sources": 8,
+   "urls": [
+    "https://mscwb.org",
+    "https://mscwb.org/home/emp_notice"
+   ],
+   "paths": [
+    "/",
+    "/home/emp_notice",
+    "/home/examination"
+   ]
+  },
+  {
+   "host": "wbcsc.org.in",
+   "sources": 6,
+   "urls": [
+    "https://wbcsc.org.in/wbcsc/",
+    "https://wbcsc.org.in/wbcsc/default.aspx"
+   ],
+   "paths": [
+    "/wbcsc/",
+    "/wbcsc/AsstProfLib.aspx",
+    "/wbcsc/Default.aspx",
+    "/wbcsc/NoticeBoard.aspx"
+   ]
+  },
+  {
+   "host": "wbcsconline.in",
+   "sources": 6,
+   "urls": [
+    "https://www.wbcsconline.in",
+    "https://www.wbcsconline.in/"
+   ],
+   "paths": [
+    "/",
+    "/Candidate/Index.aspx"
+   ]
+  },
+  {
+   "host": "wbbpe.org",
+   "sources": 5,
+   "urls": [
+    "https://www.wbbpe.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbbpe.wb.gov.in",
+   "sources": 5,
+   "urls": [
+    "https://wbbpe.wb.gov.in",
+    "https://wbbpe.wb.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/pages/notice.aspx"
+   ]
+  },
+  {
+   "host": "wbmsc.com",
+   "sources": 5,
+   "urls": [
+    "https://www.wbmsc.com/",
+    "https://www.wbmsc.com/hm7/index.php"
+   ],
+   "paths": [
+    "/",
+    "/hm7/index.php"
+   ]
+  },
+  {
+   "host": "wbprms.in",
+   "sources": 5,
+   "urls": [
+    "https://wbprms.in",
+    "https://wbprms.in/"
+   ],
+   "paths": [
+    "/",
+    "/authentication/signup",
+    "/notice/postlist"
+   ]
+  },
+  {
+   "host": "hrb.wb.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://www.hrb.wb.gov.in",
+    "https://www.hrb.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbbpeonline.com",
+   "sources": 4,
+   "urls": [
+    "https://www.wbbpeonline.com",
+    "https://www.wbbpeonline.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "webcsc.org",
+   "sources": 4,
+   "urls": [
+    "https://webcsc.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbbprimaryeducation.org",
+   "sources": 3,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "old.westbengalssc.com",
+   "sources": 2,
+   "urls": [
+    "https://old.westbengalssc.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "pscwbapplication.in",
+   "sources": 2,
+   "urls": [
+    "https://pscwbapplication.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbgdrb.org",
+   "sources": 2,
+   "urls": [
+    "https://www.wbgdrb.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbhrb.in",
+   "sources": 2,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbsschelpdesk.com",
+   "sources": 2,
+   "urls": [
+    "https://wbsschelpdesk.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  }
+ ],
+ "education": [
+  {
+   "host": "wbsedcl.in",
+   "sources": 5,
+   "urls": [
+    "https://www.wbsedcl.in",
+    "https://www.wbsedcl.in/"
+   ],
+   "paths": [
+    "/",
+    "/irj/go/km/docs/internet/new_we",
+    "/irj/go/km/docs/internet/new_website/careers.html"
+   ]
+  },
+  {
+   "host": "wbsetcl.in",
+   "sources": 5,
+   "urls": [
+    "https://www.wbsetcl.in",
+    "https://www.wbsetcl.in/"
+   ],
+   "paths": [
+    "/",
+    "/career.php",
+    "/hr_matter.php"
+   ]
+  },
+  {
+   "host": "portal.wbsec.org",
+   "sources": 2,
+   "urls": [
+    "https://portal.wbsec.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "scertwb.org",
+   "sources": 2,
+   "urls": [
+    "https://scertwb.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbbse.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbbse.wb.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "webscte.co.in",
+   "sources": 2,
+   "urls": [
+    "https://webscte.co.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "banglarshiksha.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "banglarshiksha.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://banglarshiksha.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "banglaruchchashiksha.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://banglaruchchashiksha.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "portal.wbme.org",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbbme.org",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbbpe.wb.g",
+   "sources": 1,
+   "urls": [
+    "https://wbbpe.wb.g"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbchse.ac.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbchse.nic.in",
+   "sources": 1,
+   "urls": [
+    "https://wbchse.nic.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbcsc",
+   "sources": 1,
+   "urls": [
+    "https://www.wbcsc"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbhed.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbjeeb.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbjeeb.nic.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbsedc",
+   "sources": 1,
+   "urls": [
+    "https://www.wbsedc"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbsetc",
+   "sources": 1,
+   "urls": [
+    "https://www.wbsetc"
+   ],
+   "paths": []
+  },
+  {
+   "host": "webcsc.org.in",
+   "sources": 1,
+   "urls": [
+    "https://www.webcsc.org.in"
+   ],
+   "paths": []
+  }
+ ],
+ "police": [
+  {
+   "host": "wbpolice.gov.in",
+   "sources": 6,
+   "urls": [
+    "https://wbpolice.gov.in",
+    "https://wbpolice.gov.in/wbp/common/wbp_recruitmentnew.aspx"
+   ],
+   "paths": [
+    "/WBP/Common/WBP_RecruitmentNew.aspx",
+    "/wbp/common/WBP_RecruitmentNew.aspx"
+   ]
+  },
+  {
+   "host": "wbprb.applythrunet.co.in",
+   "sources": 5,
+   "urls": [
+    "https://wbprb.applythrunet.co.in",
+    "https://wbprb.applythrunet.co.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "kolkatapolice.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://kolkatapolice.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbfes.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://wbfes.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbcorrectionalservices.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbcorrectionalservices.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbdmd.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbdmd.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "excise.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "prb.wb.gov",
+   "sources": 1,
+   "urls": [
+    "https://prb.wb.gov"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbpolice.g",
+   "sources": 1,
+   "urls": [
+    "https://wbpolice.g"
+   ],
+   "paths": []
+  }
+ ],
+ "health": [
+  {
+   "host": "wbhealth.gov.in",
+   "sources": 5,
+   "urls": [
+    "https://www.wbhealth.gov.in/",
+    "https://www.wbhealth.gov.in/inner/recruitmentsdetails"
+   ],
+   "paths": [
+    "/",
+    "/Inner/RecruitmentsDetails"
+   ]
+  },
+  {
+   "host": "hr.wbhealth.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://hr.wbhealth.gov.in",
+    "https://hr.wbhealth.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "icdswbportal.org",
+   "sources": 2,
+   "urls": [
+    "https://icdswbportal.org/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbhealthprotal.org",
+   "sources": 2,
+   "urls": [
+    "https://www.wbhealthprotal.org/",
+    "https://www.wbhealthprotal.org/about-us"
+   ],
+   "paths": [
+    "/",
+    "/about-us"
+   ]
+  },
+  {
+   "host": "hrb.wb",
+   "sources": 1,
+   "urls": [
+    "https://www.hrb.wb"
+   ],
+   "paths": []
+  },
+  {
+   "host": "icdspsbdn.in",
+   "sources": 1,
+   "urls": [
+    "https://icdspsbdn.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "icdsrecruitmentpsbdn.in",
+   "sources": 1,
+   "urls": [
+    "https://icdsrecruitmentpsbdn.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "north24parganashealth.org",
+   "sources": 1,
+   "urls": [
+    "https://north24parganashealth.org"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbsapcs.wbhealth.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  }
+ ],
+ "panchayat": [
+  {
+   "host": "prd.wb.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://prd.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "anandadhara.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://anandadhara.wb.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbprd.gov.in",
+   "sources": 2,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbprd.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbprd.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "nres.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://nres.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  }
+ ],
+ "department": [
+  {
+   "host": "anagrasarkalyan.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://anagrasarkalyan.gov.in",
+    "https://anagrasarkalyan.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbpcb.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://www.wbpcb.gov.in",
+    "https://www.wbpcb.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/notices"
+   ]
+  },
+  {
+   "host": "wbphed.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://wbphed.gov.in",
+    "https://www.wbphed.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "dstbt.bangla.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://dstbt.bangla.gov.in",
+    "https://dstbt.bangla.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/st_coun.php"
+   ]
+  },
+  {
+   "host": "food.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://food.wb.gov.in/",
+    "https://food.wb.gov.in/fsr/home.aspx"
+   ],
+   "paths": [
+    "/",
+    "/fsr/home.aspx"
+   ]
+  },
+  {
+   "host": "itewb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://itewb.gov.in",
+    "https://www.itewb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbcdwdsw.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wbcdwdsw.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbfisheries.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbfisheries.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbiwd.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wbiwd.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbmsc.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://wbmsc.gov.in/",
+    "https://www.wbmsc.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbpsc.gov.in",
+   "sources": 2,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbwridd.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wbwridd.gov.in",
+    "https://www.wbwridd.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "westbengalforest.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://www.westbengalforest.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wtl.co.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wtl.co.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "adibasikalyan.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://adibasikalyan.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "agrimarketing.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://agrimarketing.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "applythrunet.co.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "ard.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://ard.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "chdsw.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://chdsw.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "cooperation.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://cooperation.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "finance.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://finance.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "forest.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.forest.wb.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "home.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://home.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "icad.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://icad.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "labour.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "meels.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://meels.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "msme.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://msme.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "par.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://par.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "peir.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://peir.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "rhe.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "sctvesd.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://sctvesd.wb.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "tetsd.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://tetsd.wb.gov.in/",
+    "https://tetsd.wb.gov.in/rojgar_sewa/"
+   ],
+   "paths": [
+    "/",
+    "/rojgar_sewa/",
+    "/tetsd/"
+   ]
+  },
+  {
+   "host": "textilesdirectorate.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbagrimarketingboard.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbagrimarketingboard.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbconsumers.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbconsumers.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbfpih.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbfpih.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbgdrb.applythrunet.co.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbgdrb.applythrunet.co.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbhrc.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbic.wb.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbindustries.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbindustries.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbja.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbja.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wblabour.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wblabour.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbnorthbengaldev.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbnorthbengaldev.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbpad.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbpad.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbpspm.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbpspm.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbpwd.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbpwd.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbslsa.bangla.gov.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbspmg.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbspmg.wb.gov.in/sitecontroller/content/recruitment"
+   ],
+   "paths": [
+    "/SiteController/content/recruitment"
+   ]
+  },
+  {
+   "host": "wbtc.co.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbyouthservices.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbyouthservices.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wcdsw.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://wcdsw.wb.gov.in/",
+    "https://wcdsw.wb.gov.in/dsw/"
+   ],
+   "paths": [
+    "/",
+    "/dsw/",
+    "/notice/recruitment_notice"
+   ]
+  },
+  {
+   "host": "webeltechnology.co.in",
+   "sources": 1,
+   "urls": [
+    "https://webeltechnology.co.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  }
+ ],
+ "municipal": [
+  {
+   "host": "kmcgov.in",
+   "sources": 5,
+   "urls": [
+    "https://www.kmcgov.in",
+    "https://www.kmcgov.in/"
+   ],
+   "paths": [
+    "/",
+    "/KMCPortal/jsp/KMCPortalHome1.jsp",
+    "/KMCPortal/jsp/KMCRecruitment",
+    "/KMCPortal/jsp/KMCRecruitment.jsp"
+   ]
+  },
+  {
+   "host": "sudawb.org",
+   "sources": 4,
+   "urls": [
+    "https://sudawb.org",
+    "https://sudawb.org/"
+   ],
+   "paths": [
+    "/",
+    "/Emp-Archive",
+    "/Emp-Notice",
+    "/onlineapplication_em"
+   ]
+  },
+  {
+   "host": "mscwbonline.applythrunet.co.in",
+   "sources": 3,
+   "urls": [
+    "https://mscwbonline.applythrunet.co.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbhidcoltd.com",
+   "sources": 3,
+   "urls": [
+    "https://www.wbhidcoltd.com"
+   ],
+   "paths": []
+  },
+  {
+   "host": "kmda.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://kmda.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "myhmc.in",
+   "sources": 2,
+   "urls": [
+    "https://www.myhmc.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "udma.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://udma.wb.gov.in/",
+    "https://udma.wb.gov.in/index.php/main/development_authorites"
+   ],
+   "paths": [
+    "/",
+    "/Main/corporation_information",
+    "/Main/urban_local_bodies",
+    "/index.php/Main/development_authorites"
+   ]
+  },
+  {
+   "host": "warehousingwb.com",
+   "sources": 2,
+   "urls": [
+    "https://warehousingwb.com",
+    "https://warehousingwb.com/documents/job-"
+   ],
+   "paths": [
+    "/documents/job-",
+    "/vacancy/"
+   ]
+  },
+  {
+   "host": "wbhousingboard.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wbhousingboard.in",
+    "https://www.wbhousingboard.in/home/notice_circular_o"
+   ],
+   "paths": [
+    "/home/notice_circular_o"
+   ]
+  },
+  {
+   "host": "amc.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://amc.wb.gov.in/portal_home.aspx"
+   ],
+   "paths": [
+    "/Portal_Home.aspx"
+   ]
+  },
+  {
+   "host": "bmcwbgov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.bmcwbgov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.in",
+   "sources": 1,
+   "urls": [
+    "https://www.chandernagoremunicipalcorporation.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "chandernagoremunicipalcorporation.org.in",
+   "sources": 1,
+   "urls": [
+    "https://chandernagoremunicipalcorporation.org.in/notice.php"
+   ],
+   "paths": [
+    "/notice.php"
+   ]
+  },
+  {
+   "host": "durgapurmunicipalcorporation.org",
+   "sources": 1,
+   "urls": [
+    "https://durgapurmunicipalcorporation.org/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "hda.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.hda.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "hmcgov.in",
+   "sources": 1,
+   "urls": [
+    "https://www.hmcgov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "housing.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://housing.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "mscwb",
+   "sources": 1,
+   "urls": [
+    "https://www.mscwb"
+   ],
+   "paths": []
+  },
+  {
+   "host": "siligurismc.in",
+   "sources": 1,
+   "urls": [
+    "https://www.siligurismc.in/",
+    "https://www.siligurismc.in/recruitments.php"
+   ],
+   "paths": [
+    "/",
+    "/recruitments.php"
+   ]
+  },
+  {
+   "host": "ulbhrms.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://ulbhrms.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wburbanservices.org",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  }
+ ],
+ "power": [
+  {
+   "host": "wbpdcl.co.in",
+   "sources": 5,
+   "urls": [
+    "https://wbpdcl.co.in",
+    "https://wbpdcl.co.in/"
+   ],
+   "paths": [
+    "/",
+    "/career-notification-result",
+    "/careers"
+   ]
+  },
+  {
+   "host": "power.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://power.wb.gov.in/",
+    "https://power.wb.gov.in/recruitment/"
+   ],
+   "paths": [
+    "/",
+    "/recruitment/"
+   ]
+  },
+  {
+   "host": "wberc.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbpdcl",
+   "sources": 1,
+   "urls": [
+    "https://www.wbpdcl"
+   ],
+   "paths": []
+  }
+ ],
+ "other": [
+  {
+   "host": "wsmscsl.com",
+   "sources": 2,
+   "urls": [
+    "https://www.wsmscsl.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "coochbeharwb.in",
+   "sources": 1,
+   "urls": [
+    "https://coochbeharwb.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "dlsasouth24pgns.org",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "kolkatapol",
+   "sources": 1,
+   "urls": [
+    "https://kolkatapol"
+   ],
+   "paths": []
+  },
+  {
+   "host": "psc.wb.gov",
+   "sources": 1,
+   "urls": [
+    "https://psc.wb.gov"
+   ],
+   "paths": []
+  },
+  {
+   "host": "s24pgs.in",
+   "sources": 1,
+   "urls": [
+    "https://s24pgs.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "srlmmis.in",
+   "sources": 1,
+   "urls": [
+    "https://www.srlmmis.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "sundarbanaffairswb.in",
+   "sources": 1,
+   "urls": [
+    "https://www.sundarbanaffairswb.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbbeprimar",
+   "sources": 1,
+   "urls": [
+    "https://wbbeprimar"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbiwd.magicoweb.com",
+   "sources": 1,
+   "urls": [
+    "https://wbiwd.magicoweb.com",
+    "https://wbiwd.magicoweb.com/recruitment_rules"
+   ],
+   "paths": [
+    "/Recruitment_Rules"
+   ]
+  },
+  {
+   "host": "wbldc.in",
+   "sources": 1,
+   "urls": [
+    "https://wbldc.in",
+    "https://wbldc.in/employment-initiatives/"
+   ],
+   "paths": [
+    "/employment-initiatives/"
+   ]
+  },
+  {
+   "host": "wbllroa.in",
+   "sources": 1,
+   "urls": [
+    "https://wbllroa.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbminorityaffairs.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbminorityaffairs.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbmsc",
+   "sources": 1,
+   "urls": [
+    "https://www.wbmsc"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbmsclrecruitment.in",
+   "sources": 1,
+   "urls": [
+    "https://wbmsclrecruitment.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbsfdcltd.com",
+   "sources": 1,
+   "urls": [
+    "https://wbsfdcltd.com",
+    "https://wbsfdcltd.com/recruitments"
+   ],
+   "paths": [
+    "/recruitments"
+   ]
+  },
+  {
+   "host": "wbsidcl.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbsidcl.in",
+    "https://www.wbsidcl.in/index.php/others/downloads/noti"
+   ],
+   "paths": [
+    "/index.php/others/downloads/noti"
+   ]
+  },
+  {
+   "host": "wbswc.in",
+   "sources": 1,
+   "urls": [
+    "https://wbswc.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "wbtconline.in",
+   "sources": 1,
+   "urls": [
+    "https://www.wbtconline.in"
+   ],
+   "paths": []
+  },
+  {
+   "host": "webel-india.com",
+   "sources": 1,
+   "urls": [
+    "https://webel-india.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "webel.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "westbe",
+   "sources": 1,
+   "urls": [
+    "https://www.westbe"
+   ],
+   "paths": []
+  }
+ ],
+ "judiciary": [
+  {
+   "host": "calcuttahighcourt.gov.in",
+   "sources": 5,
+   "urls": [
+    "https://www.calcuttahighcourt.gov.in/",
+    "https://www.calcuttahighcourt.gov.in/index.php/notices/district-"
+   ],
+   "paths": [
+    "/",
+    "/Notices/recruiment-notice",
+    "/index.php/Notices/district-"
+   ]
+  },
+  {
+   "host": "westbengal.nalsa.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://westbengal.nalsa.gov.in",
+    "https://westbengal.nalsa.gov.in/"
+   ],
+   "paths": [
+    "/",
+    "/recruitments/"
+   ]
+  },
+  {
+   "host": "ecourts.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb"
+   ],
+   "paths": [
+    "/ecourts2.0/?p=dist_court/wb"
+   ]
+  },
+  {
+   "host": "citycivilcourtcalcutta.dcourts.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "law.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://law.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  }
+ ],
+ "master": [
+  {
+   "host": "wb.gov.in",
+   "sources": 5,
+   "urls": [
+    "https://wb.gov.in/",
+    "https://wb.gov.in/documents-notification.aspx"
+   ],
+   "paths": [
+    "/",
+    "/documents-notification.aspx",
+    "/government-directories.aspx"
+   ]
+  },
+  {
+   "host": "employmentbankwb.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://employmentbankwb.gov.in/",
+    "https://employmentbankwb.gov.in/view_advertisement.php"
+   ],
+   "paths": [
+    "/",
+    "/view_advertisement.php"
+   ]
+  },
+  {
+   "host": "igod.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://igod.gov.in/sg/wb/categories"
+   ],
+   "paths": [
+    "/sg/WB/categories"
+   ]
+  },
+  {
+   "host": "westbengal.s3waas.gov.in",
+   "sources": 3,
+   "urls": [
+    "https://westbengal.s3waas.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "banglarbhumi.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://banglarbhumi.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbceo.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbtenders.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  }
+ ],
+ "district": [
+  {
+   "host": "alipurduar.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://alipurduar.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "bankura.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://bankura.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "birbhum.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://birbhum.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "coochbehar.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://coochbehar.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "darjeeling.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://darjeeling.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "hooghly.nic.in",
+   "sources": 4,
+   "urls": [
+    "https://hooghly.nic.in",
+    "https://hooghly.nic.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "howrah.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://howrah.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "jalpaiguri.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://jalpaiguri.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "jhargram.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://jhargram.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "kalimpong.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://kalimpong.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "malda.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://malda.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "murshidabad.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://murshidabad.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "nadia.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://nadia.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "north24parganas.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://north24parganas.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "paschimbardhaman.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://paschimbardhaman.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "paschimmedinipur.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://paschimmedinipur.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "purbamedinipur.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://purbamedinipur.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "purulia.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://purulia.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "s24pgs.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://s24pgs.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "uttardinajpur.gov.in",
+   "sources": 4,
+   "urls": [
+    "https://uttardinajpur.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "ddinajpur.nic.in",
+   "sources": 3,
+   "urls": [
+    "https://ddinajpur.nic.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "purbabardhaman.nic.in",
+   "sources": 3,
+   "urls": [
+    "https://purbabardhaman.nic.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "kolkata.gov.in",
+   "sources": 2,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "kolkatacollectorate.wb.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://kolkatacollectorate.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "dakshindinajpur.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "hooghly.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "purbabardhaman.gov.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  }
+ ],
+ "psu": [
+  {
+   "host": "wbfdc.com",
+   "sources": 3,
+   "urls": [
+    "https://www.wbfdc.com",
+    "https://www.wbfdc.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbidc.com",
+   "sources": 2,
+   "urls": [
+    "https://www.wbidc.com",
+    "https://www.wbidc.com/"
+   ],
+   "paths": [
+    "/",
+    "/home/recruitment"
+   ]
+  },
+  {
+   "host": "dpl.net.in",
+   "sources": 1,
+   "urls": [
+    "https://dpl.net.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "shg.wbscl.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbcadb.com",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbfdc.net",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbmdfc.org",
+   "sources": 1,
+   "urls": [
+    "https://www.wbmdfc.org/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbstcb.bank.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "wbtdcc.org",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  }
+ ],
+ "transport": [
+  {
+   "host": "wbtdcl.com",
+   "sources": 3,
+   "urls": [
+    "https://www.wbtdcl.com",
+    "https://www.wbtdcl.com/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "calcuttatramways.com",
+   "sources": 2,
+   "urls": [
+    "https://www.calcuttatramways.com",
+    "https://www.calcuttatramways.com/career/"
+   ],
+   "paths": [
+    "/career/"
+   ]
+  },
+  {
+   "host": "wbtidcl.com",
+   "sources": 2,
+   "urls": [
+    "https://wbtidcl.com",
+    "https://wbtidcl.com/careers/"
+   ],
+   "paths": [
+    "/careers/"
+   ]
+  },
+  {
+   "host": "wbtourism.gov.in",
+   "sources": 2,
+   "urls": [
+    "https://www.wbtourism.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "nbstc.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "sbstconline.co.in",
+   "sources": 1,
+   "urls": [],
+   "paths": []
+  },
+  {
+   "host": "transport.wb.gov.in",
+   "sources": 1,
+   "urls": [
+    "https://transport.wb.gov.in/"
+   ],
+   "paths": [
+    "/"
+   ]
+  },
+  {
+   "host": "wbtdcl.wbtourismgov.in",
+   "sources": 1,
+   "urls": [
+    "https://wbtdcl.wbtourismgov.in"
+   ],
+   "paths": []
+  }
+ ]
+}

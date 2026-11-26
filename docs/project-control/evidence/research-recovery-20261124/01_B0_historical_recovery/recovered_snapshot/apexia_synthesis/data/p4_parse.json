@@ -1,0 +1,3035 @@
+{
+ "webcsc.org.in": {
+  "host": "webcsc.org.in",
+  "at": "2026-11-19T17:51:53Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "pscwbapplication.in": {
+  "host": "pscwbapplication.in",
+  "at": "2026-11-19T17:51:53Z",
+  "listingUrl": "https://pscwbapplication.in/",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "GEO-PHYSICAL ASSISTANT,WATER RESOURCES INVESTIGATION AND DEVELOPMENT,STATE WATER INVESTIGATION, GOVT. OF W.B.(Advertisement No. 38/2019)",
+    "href": "http://pscwb.ucanapply.com/",
+    "dateText": ""
+   },
+   {
+    "title": "MISCELLANEOUS SERVICES RECRUITMENT EXAMINATION, 2018(ADVT NO. 29/2017)",
+    "href": "https://pscwb.ucanapply.com/Result/?app-id=UElZMDAwMDAwMg==",
+    "dateText": ""
+   },
+   {
+    "title": "Competitive Examination for Recruitment to the post of Sub-Inspector in the Subordinate Food & Supplies Service, Grade-III, under Food & Sup",
+    "href": "https://wbpsc.ucanapply.com/download-hallticket?app_id=UElZMDAwMDAwMQ==",
+    "dateText": ""
+   },
+   {
+    "title": "FOR LATEST ADVERTISMENT OR ANNOUNCEMENT PLEASE VISIT MAIN WEBSITE.",
+    "href": "https://psc.wb.gov.in/index.jsp",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbhrc.wb.gov.in": {
+  "host": "wbhrc.wb.gov.in",
+  "at": "2026-11-19T17:51:53Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "mscwb.org": {
+  "host": "mscwb.org",
+  "at": "2026-11-19T17:51:53Z",
+  "listingUrl": "https://mscwb.org/Recruitment",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [],
+  "state": "NEEDS-BROWSER"
+ },
+ "wbgdrb.org": {
+  "host": "wbgdrb.org",
+  "at": "2026-11-19T17:51:53Z",
+  "listingUrl": "https://www.wbgdrb.org/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Advertisement",
+    "href": "https://www.wbgdrb.org/urls/advertisement.html",
+    "dateText": ""
+   },
+   {
+    "title": "Revised Recruitment Rule",
+    "href": "https://www.wbgdrb.org/urls/recruitment%20rules.html",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbgdrb.applythrunet.co.in": {
+  "host": "wbgdrb.applythrunet.co.in",
+  "at": "2026-11-19T17:51:53Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "portal.wbsec.org": {
+  "host": "portal.wbsec.org",
+  "at": "2026-11-19T17:51:53Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "mscwbonline.applythrunet.co.in": {
+  "host": "mscwbonline.applythrunet.co.in",
+  "at": "2026-11-19T17:51:53Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "portal.wbme.org": {
+  "host": "portal.wbme.org",
+  "at": "2026-11-19T17:51:54Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbgdrb.in": {
+  "host": "wbgdrb.in",
+  "at": "2026-11-19T17:51:53Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [
+   {
+    "href": "https://www.wbgdrb.in/rrb-ntpc-graduate-recruitment/",
+    "text": "RRB NTPC Graduate Recruitment 2026: 3548 Vacancies, Apply by November 6"
+   },
+   {
+    "href": "https://www.wbgdrb.in/mphc-stenographer-recruitment/",
+    "text": "MPHC Stenographer Recruitment 2026: Notification Out for 418 Posts, Apply by October 27"
+   },
+   {
+    "href": "https://www.wbgdrb.in/tnpsc-group-4-recruitment/",
+    "text": "TNPSC Group 4 Recruitment 2026, Apply for 6574 Vacancies by 5 November"
+   },
+   {
+    "href": "https://www.wbgdrb.in/category/career/",
+    "text": "Career"
+   },
+   {
+    "href": "https://www.wbgdrb.in/apssb-recruitment/",
+    "text": "APSSB Recruitment 2026: Apply for 217 Posts from 21 October"
+   }
+  ],
+  "listingUrl": "https://www.wbgdrb.in/rrb-ntpc-graduate-recruitment/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "NICL AO Recruitment 2026: Applications Open for 321 Posts, Apply by October 28",
+    "href": "https://www.wbgdrb.in/nicl-ao-recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "MPHC Stenographer Recruitment 2026: Notification Out for 418 Posts, Apply by October 27",
+    "href": "https://www.wbgdrb.in/mphc-stenographer-recruitment/",
+    "dateText": "1 January 2027"
+   },
+   {
+    "title": "Punjab Court Clerk Recruitment 2026 for 1270 Posts, Apply Online before 4 November",
+    "href": "https://www.wbgdrb.in/punjab-court-clerk-recruitment/",
+    "dateText": "26 for 1270"
+   },
+   {
+    "title": "CEN 06/2026",
+    "href": "https://www.wbgdrb.in/tag/cen-06-2026/",
+    "dateText": "86-4.687"
+   },
+   {
+    "title": "Goods Train Manager",
+    "href": "https://www.wbgdrb.in/tag/goods-train-manager/",
+    "dateText": "87-12.284"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "icdswbportal.org": {
+  "host": "icdswbportal.org",
+  "at": "2026-11-19T17:51:55Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [
+   {
+    "href": "https://icdswbportal.org/employment-login",
+    "text": "Employment Login"
+   },
+   {
+    "href": "https://icdswbportal.org/notice_pdf/view/TXc9PQ%3d%3d.html",
+    "text": "Public Information Officer ICDS Directorate"
+   },
+   {
+    "href": "https://icdswbportal.org/notice/whats_new.html",
+    "text": "Read more"
+   },
+   {
+    "href": "https://icdswbportal.org/notice/official_notice",
+    "text": "Read more"
+   }
+  ],
+  "listingUrl": "https://icdswbportal.org/employment-login",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbpcb.gov.in": {
+  "host": "wbpcb.gov.in",
+  "at": "2026-11-19T17:51:53Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "anagrasarkalyan.gov.in": {
+  "host": "anagrasarkalyan.gov.in",
+  "at": "2026-11-19T17:51:54Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [
+   {
+    "href": "https://anagrasarkalyan.gov.in/side_menu/eyJpdiI6IjRPY0daYldVdUNuTjlaeGhCRGZET0E9PSIsInZhbHVlIjoidG1Qb2RUa2NFRHhaYmpFeU1ZK3gzQT09IiwibWFjIjoiYjE2ZDY5MjUzYWU4YjMyMWZjMzQyNzQzYWUzZDZmNzdkY2M4MzZjNjUwYzNlNjliY2M1Njk4MmJjYmJlY2E3OCIsInRhZyI6IiJ9",
+    "text": "The Self Employment Scheme for Rehabilitation of Manual Scavengers >"
+   },
+   {
+    "href": "https://anagrasarkalyan.gov.in/download/eyJpdiI6Ik05eG9ZSlFZUmsyZ082WlVMUmlzeUE9PSIsInZhbHVlIjoiU1JjbHJ6VVkzOTkvdmwrak9LZ0lseklXVGZrM2VRYmhjZkNBWUgyWWYwbUdJcUtPWXl0VGhQRmZUSmZxYkQzRSIsIm1hYyI6IjE3ZTM2Y2I3YTcxMjY3ODQ5MWFiODljZjI3NmNhZDc0NjE4ZWI5MDY3ODgwMjgyYjZiMmZmM2ViZmQwOGJlOTIiLCJ0YWciOiIifQ==",
+    "text": "Acceptance of OBC-NCL certificates issued by the Competent Authority of West Bengal in connection with recruitment of Ra"
+   },
+   {
+    "href": "https://anagrasarkalyan.gov.in/all_notice",
+    "text": "View more . . ."
+   }
+  ],
+  "listingUrl": "https://anagrasarkalyan.gov.in/side_menu/eyJpdiI6IjRPY0daYldVdUNuTjlaeGhCRGZET0E9PSIsInZhbHVlIjoidG1Qb2RUa2NFRHhaYmpFeU1ZK3gzQT09IiwibWFjIjoiYjE2ZDY5MjUzYWU4YjMyMWZjMzQyNzQzYWUzZDZmNzdkY2M4MzZjNjUwYzNlNjliY2M1Njk4MmJjYmJlY2E3OCIsInRhZyI6IiJ9",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Download",
+    "href": "http://anagrasarkalyan.gov.in/documnts/07-07-2017-09-24-25.pdf",
+    "dateText": "07-07-2017"
+   },
+   {
+    "title": "Download",
+    "href": "http://anagrasarkalyan.gov.in/documnts/07-07-2017-09-29-02.pdf",
+    "dateText": "07-07-2017"
+   },
+   {
+    "title": "Download",
+    "href": "http://anagrasarkalyan.gov.in/documnts/07-07-2017-09-24-54.pdf",
+    "dateText": "07-07-2017"
+   },
+   {
+    "title": "Download",
+    "href": "http://anagrasarkalyan.gov.in/documnts/07-07-2017-09-29-22.pdf",
+    "dateText": "07-07-2017"
+   },
+   {
+    "title": "Download",
+    "href": "http://anagrasarkalyan.gov.in/documnts/07-07-2017-09-25-24.pdf",
+    "dateText": "07-07-2017"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbceo.in": {
+  "host": "wbceo.in",
+  "at": "2026-11-19T17:51:53Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "chdsw.gov.in": {
+  "host": "chdsw.gov.in",
+  "at": "2026-11-19T17:51:54Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "textilesdirectorate.wb.gov.in": {
+  "host": "textilesdirectorate.wb.gov.in",
+  "at": "2026-11-19T17:51:55Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbconsumers.gov.in": {
+  "host": "wbconsumers.gov.in",
+  "at": "2026-11-19T17:51:55Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "icdspsbdn.in": {
+  "host": "icdspsbdn.in",
+  "at": "2026-11-19T17:52:37Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbiwd.magicoweb.com": {
+  "host": "wbiwd.magicoweb.com",
+  "at": "2026-11-19T17:52:35Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://wbiwd.magicoweb.com/Recruitment_Rules?language=en",
+    "text": "Recruitment Rules"
+   },
+   {
+    "href": "https://wbiwd.magicoweb.com/coming_soon?language=en",
+    "text": "Archive Tender Notice"
+   },
+   {
+    "href": "https://wbiwd.magicoweb.com/etenders_and_notices?language=en",
+    "text": "e-Tenders &amp; Notices"
+   },
+   {
+    "href": "https://wbiwd.magicoweb.com/noti_fications?language=en",
+    "text": "Notifications"
+   }
+  ],
+  "listingUrl": "https://wbiwd.magicoweb.com/Recruitment_Rules?language=en",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Annual Flood Report",
+    "href": "https://wbiwd.magicoweb.com/coming_soon?language=en",
+    "dateText": "82.72.180"
+   },
+   {
+    "title": "e-Library",
+    "href": "http://182.72.180.206:8080/unisolARC/",
+    "dateText": "82.72.180"
+   },
+   {
+    "title": "Guidelines",
+    "href": "https://wbiwd.magicoweb.com/Guidelines?language=en",
+    "dateText": "82.72.180"
+   },
+   {
+    "title": "Irrigation Code",
+    "href": "https://wbiwd.magicoweb.com/Irrigation_Code?language=en",
+    "dateText": "82.72.180"
+   },
+   {
+    "title": "Recruitment Rules",
+    "href": "https://wbiwd.magicoweb.com/Recruitment_Rules?language=en",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbminorityaffairs.in": {
+  "host": "wbminorityaffairs.in",
+  "at": "2026-11-19T17:52:37Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "http://wbminorityaffairs.in/",
+    "text": "Notices &amp; Notifications"
+   },
+   {
+    "href": "javascript:void(0)",
+    "text": "View All Notices \u2192"
+   }
+  ],
+  "listingUrl": "http://wbminorityaffairs.in/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "View All Notices \u2192",
+    "href": "javascript:void(0)",
+    "dateText": "01 Oct 2026"
+   },
+   {
+    "title": "Notices &amp; Notifications",
+    "href": "http://wbminorityaffairs.in/",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "food.wb.gov.in": {
+  "host": "food.wb.gov.in",
+  "at": "2026-11-19T17:52:14Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "webcsc.org": {
+  "host": "webcsc.org",
+  "at": "2026-11-19T17:51:53Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "employmentbankwb.gov.in": {
+  "host": "employmentbankwb.gov.in",
+  "at": "2026-11-19T17:51:59Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "housing.wb.gov.in": {
+  "host": "housing.wb.gov.in",
+  "at": "2026-11-19T17:52:22Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "labour.wb.gov.in": {
+  "host": "labour.wb.gov.in",
+  "at": "2026-11-19T17:52:36Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbcdwdsw.gov.in": {
+  "host": "wbcdwdsw.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "alipurduar.gov.in": {
+  "host": "alipurduar.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "listingUrl": "https://alipurduar.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Accommodation",
+    "href": "https://alipurduar.gov.in/accmmodation/",
+    "dateText": "25/06/2025"
+   },
+   {
+    "title": "Certified Tourist Guide List",
+    "href": "https://cdn.s3waas.gov.in/s33636638817772e42b59d74cff571fbb3/uploads/2025/06/2025062349.pdf",
+    "dateText": "25/06/2025"
+   },
+   {
+    "title": "General Election to West Bengal Legislative Assembly, 2026",
+    "href": "https://alipurduar.gov.in/general-election-to-west-bengal-legislative-assembly-2026/",
+    "dateText": "26/03/1774"
+   },
+   {
+    "title": "New address of the Office of the Chief Electoral Officer, West Bengal",
+    "href": "https://cdn.s3waas.gov.in/s33636638817772e42b59d74cff571fbb3/uploads/2026/03/17746845903024.pdf",
+    "dateText": "26/03/1774"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://alipurduar.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "bankura.gov.in": {
+  "host": "bankura.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "listingUrl": "https://bankura.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09ac\u09be\u0981\u0995\u09c1\u09a1\u09bc\u09be BANKURA",
+    "href": "https://bankura.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "RECRUITMENTS",
+    "href": "https://bankura.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "Announcements",
+    "href": "https://bankura.gov.in/notice_category/announcements/",
+    "dateText": "26/09/1788"
+   },
+   {
+    "title": "District Disaster Management Plan (2026-2027)",
+    "href": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/09/17883405829560.pdf",
+    "dateText": "26/09/1788"
+   },
+   {
+    "title": "District Environment Plan (2026-2027)",
+    "href": "https://cdn.s3waas.gov.in/s38e82ab7243b7c66d768f1b8ce1c967eb/uploads/2026/09/17896287726778.pdf",
+    "dateText": "26/09/1788"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "coochbeharwb.in": {
+  "host": "coochbeharwb.in",
+  "at": "2026-11-19T17:53:19Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "birbhum.gov.in": {
+  "host": "birbhum.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "listingUrl": "https://birbhum.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09ac\u09c0\u09b0\u09ad\u09c2\u09ae BIRBHUM",
+    "href": "https://birbhum.gov.in/",
+    "dateText": "26/06/1781"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "17/07/2017"
+   },
+   {
+    "title": "Election Notice",
+    "href": "https://birbhum.gov.in/election-notice/",
+    "dateText": "24/11/2024"
+   },
+   {
+    "title": "BLO LIST",
+    "href": "https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2024/11/2024111890.pdf",
+    "dateText": "24/11/2024"
+   },
+   {
+    "title": "MAPS of ACs",
+    "href": "https://birbhum.gov.in/maps-of-acs/",
+    "dateText": "24/11/2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "dakshindinajpur.gov.in": {
+  "host": "dakshindinajpur.gov.in",
+  "at": "2026-11-19T17:53:19Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbphed.gov.in": {
+  "host": "wbphed.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "icdsrecruitmentpsbdn.in": {
+  "host": "icdsrecruitmentpsbdn.in",
+  "at": "2026-11-19T17:53:18Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://icdsrecruitmentpsbdn.in/notifications.php",
+    "text": "Notifications"
+   },
+   {
+    "href": "https://icdsrecruitmentpsbdn.in/register.php",
+    "text": "Anganwadi Worker (Direct Vacancy)"
+   },
+   {
+    "href": "https://icdsrecruitmentpsbdn.in/notifications/Disability_Scribe.pdf",
+    "text": "Downlaod Appendix-I"
+   }
+  ],
+  "listingUrl": "https://icdsrecruitmentpsbdn.in/notifications.php",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Anganwadi Worker (Direct Vacancy)",
+    "href": "https://icdsrecruitmentpsbdn.in/register.php",
+    "dateText": ""
+   },
+   {
+    "title": "Anganwadi Helper (Direct Vacancy)",
+    "href": "https://icdsrecruitmentpsbdn.in/register.php",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "coochbehar.gov.in": {
+  "host": "coochbehar.gov.in",
+  "at": "2026-11-19T17:53:19Z",
+  "listingUrl": "https://coochbehar.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://coochbehar.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (2 MB)",
+    "href": "https://cdn.s3waas.gov.in/s3fbd7939d674997cdb4692d34de8633c4/uploads/2026/10/17931883726951.pdf",
+    "dateText": "27/10/2026"
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "19.11.202"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "19.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "darjeeling.gov.in": {
+  "host": "darjeeling.gov.in",
+  "at": "2026-11-19T17:53:19Z",
+  "listingUrl": "https://darjeeling.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09a6\u09be\u09b0\u09cd\u099c\u09bf\u09b2\u09bf\u0982 | \u0926\u093e\u0930\u094d\u091c\u093f\u0932\u093f\u0902\u0917 Darjeeling",
+    "href": "https://darjeeling.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://darjeeling.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (294 KB)",
+    "href": "https://cdn.s3waas.gov.in/s322fb0cee7e1f3bde58293de743871417/uploads/2026/10/17909206734185.pdf",
+    "dateText": "16/09/2026"
+   },
+   {
+    "title": "HINDI NOTICE _ TRIBAL ONE ACT DRAMA 2026-27 (1) (306 KB)",
+    "href": "https://cdn.s3waas.gov.in/s322fb0cee7e1f3bde58293de743871417/uploads/2026/10/17909206876949.pdf",
+    "dateText": "26/10/1790"
+   },
+   {
+    "title": "GUIDELINE -_ TRIBAL ONE ACT DRAMA 2026-27 (1) (2 MB)",
+    "href": "https://cdn.s3waas.gov.in/s322fb0cee7e1f3bde58293de743871417/uploads/2026/10/17909207103810.pdf",
+    "dateText": "26/10/1790"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "ddinajpur.nic.in": {
+  "host": "ddinajpur.nic.in",
+  "at": "2026-11-19T17:53:19Z",
+  "listingUrl": "https://ddinajpur.nic.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u09a6\u09bf\u09a8\u09be\u099c\u09aa\u09c1\u09b0 Dakshin Dinajpur",
+    "href": "https://ddinajpur.nic.in/",
+    "dateText": "26/09/1789"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "26/11/1793"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://ddinajpur.nic.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "19.11.202"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "19.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "jalpaiguri.gov.in": {
+  "host": "jalpaiguri.gov.in",
+  "at": "2026-11-19T17:53:20Z",
+  "listingUrl": "https://jalpaiguri.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u099c\u09b2\u09aa\u09be\u0987\u0997\u09c1\u09a1\u09bc\u09bf Jalpaiguri",
+    "href": "https://jalpaiguri.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Election",
+    "href": "https://jalpaiguri.gov.in/election/",
+    "dateText": "26/03/1774"
+   },
+   {
+    "title": "New address of the Office of the Chief Electoral Officer, West Bengal",
+    "href": "https://cdn.s3waas.gov.in/s3fccb60fb512d13df5083790d64c4d5dd/uploads/2026/03/17746792067680.pdf",
+    "dateText": "26/03/1774"
+   },
+   {
+    "title": "Election Section Details",
+    "href": "https://jalpaiguri.gov.in/election/",
+    "dateText": "26/03/1774"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://jalpaiguri.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "howrah.gov.in": {
+  "host": "howrah.gov.in",
+  "at": "2026-11-19T17:53:20Z",
+  "listingUrl": "https://howrah.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09b9\u09be\u0993\u09a1\u09bc\u09be Howrah",
+    "href": "https://howrah.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://howrah.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (21 KB)",
+    "href": "https://cdn.s3waas.gov.in/s353e3a7161e428b65688f14b84d61c610/uploads/2026/11/17949819801799.pdf",
+    "dateText": "17/11/2026"
+   },
+   {
+    "title": "View (207 KB)",
+    "href": "https://cdn.s3waas.gov.in/s353e3a7161e428b65688f14b84d61c610/uploads/2025/11/17624331224675.pdf",
+    "dateText": "06/11/2025"
+   },
+   {
+    "title": "View (201 KB)",
+    "href": "https://cdn.s3waas.gov.in/s353e3a7161e428b65688f14b84d61c610/uploads/2025/10/17606906559059.pdf",
+    "dateText": "15/10/2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "kolkata.gov.in": {
+  "host": "kolkata.gov.in",
+  "at": "2026-11-19T17:53:21Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "hooghly.nic.in": {
+  "host": "hooghly.nic.in",
+  "at": "2026-11-19T17:53:20Z",
+  "listingUrl": "https://hooghly.nic.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09b9\u09c1\u0997\u09b2\u09c0 \u099c\u09c7\u09b2\u09be District of HOOGHLY",
+    "href": "https://hooghly.nic.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "21/05/2021"
+   },
+   {
+    "title": "Demography",
+    "href": "https://hooghly.nic.in/demography/",
+    "dateText": "24/08/2024"
+   },
+   {
+    "title": "District environment Plan",
+    "href": "https://cdn.s3waas.gov.in/s3aff1621254f7c1be92f64550478c56e6/uploads/2024/08/2024082995.pdf",
+    "dateText": "24/08/2024"
+   },
+   {
+    "title": "Handmade in Hooghly",
+    "href": "https://hooghly.nic.in/handmade-in-hooghly/",
+    "dateText": "24/08/2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "jhargram.gov.in": {
+  "host": "jhargram.gov.in",
+  "at": "2026-11-19T17:53:20Z",
+  "listingUrl": "https://jhargram.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u099d\u09be\u09dc\u0997\u09cd\u09b0\u09be\u09ae Jhargram",
+    "href": "https://jhargram.gov.in/",
+    "dateText": "18/04/2018"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "19/04/2019"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://jhargram.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "Bangla Sahayata Kendra",
+    "href": "https://jhargram.gov.in/bangla-sahayata-kendra/",
+    "dateText": "21/09/2021"
+   },
+   {
+    "title": "BSK Directory",
+    "href": "https://cdn.s3waas.gov.in/s3aeb3135b436aa55373822c010763dd54/uploads/2021/09/2021091627.pdf",
+    "dateText": "21/09/2021"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "kalimpong.gov.in": {
+  "host": "kalimpong.gov.in",
+  "at": "2026-11-19T17:53:20Z",
+  "listingUrl": "https://kalimpong.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u0915\u093e\u0932\u093f\u092e\u094d\u092a\u094b\u0902\u0917 \u091c\u093f\u0932\u093e Kalimpong District",
+    "href": "https://kalimpong.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "26/10/1791"
+   },
+   {
+    "title": "ELECTION INFO",
+    "href": "https://kalimpong.gov.in/election/election-info/",
+    "dateText": "25/05/2025"
+   },
+   {
+    "title": "Three New Initiatives by ECI",
+    "href": "https://cdn.s3waas.gov.in/s368053af2923e00204c3ca7c6a3150cf7/uploads/2025/05/2025050271.pdf",
+    "dateText": "25/05/2025"
+   },
+   {
+    "title": "BLO e-patrika Volume-16 &#8211; Hindi Version",
+    "href": "https://cdn.s3waas.gov.in/s368053af2923e00204c3ca7c6a3150cf7/uploads/2025/05/2025050535.pdf",
+    "dateText": "25/05/2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "paschimbardhaman.gov.in": {
+  "host": "paschimbardhaman.gov.in",
+  "at": "2026-11-19T17:53:21Z",
+  "listingUrl": "https://paschimbardhaman.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09aa\u09b6\u09cd\u099a\u09bf\u09ae \u09ac\u09b0\u09cd\u09a7\u09ae\u09be\u09a8 Paschim Bardhaman",
+    "href": "https://paschimbardhaman.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://paschimbardhaman.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "13.11.202"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "13.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "nadia.gov.in": {
+  "host": "nadia.gov.in",
+  "at": "2026-11-19T17:53:21Z",
+  "listingUrl": "https://nadia.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09a8\u09a6\u09c0\u09df\u09be Nadia",
+    "href": "https://nadia.gov.in/",
+    "dateText": "26/06/1782"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://nadia.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "Notice Board",
+    "href": "https://nadia.gov.in/notice_category/notice-board/",
+    "dateText": ""
+   },
+   {
+    "title": "View (259 KB)",
+    "href": "https://cdn.s3waas.gov.in/s33c7781a36bcd6cf08c11a970fbe0e2a6/uploads/2024/12/2024120435.pdf",
+    "dateText": "04/12/2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "paschimmedinipur.gov.in": {
+  "host": "paschimmedinipur.gov.in",
+  "at": "2026-11-19T17:53:21Z",
+  "listingUrl": "https://paschimmedinipur.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://paschimmedinipur.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "17.11.202"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "17.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "purbabardhaman.nic.in": {
+  "host": "purbabardhaman.nic.in",
+  "at": "2026-11-19T17:53:21Z",
+  "listingUrl": "https://purbabardhaman.nic.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "26/06/1781"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://purbabardhaman.nic.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "Notice Board",
+    "href": "https://purbabardhaman.nic.in/notice_category/notice-board/",
+    "dateText": ""
+   },
+   {
+    "title": "View (4 MB)",
+    "href": "https://cdn.s3waas.gov.in/s3cf67355a3333e6e143439161adc2d82e/uploads/2026/11/17936200527940.pdf",
+    "dateText": "02/11/2026"
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "19.11.202"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "kolkatacollectorate.wb.gov.in": {
+  "host": "kolkatacollectorate.wb.gov.in",
+  "at": "2026-11-19T17:53:21Z",
+  "homeStatus": 200,
+  "family": "s3waas",
+  "candidates": [
+   {
+    "href": "https://kolkatacollectorate.wb.gov.in/notices/",
+    "text": "Notices"
+   }
+  ],
+  "listingUrl": "https://kolkatacollectorate.wb.gov.in/notices/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Cancellation of Proforma A1 in respect of Md. Shahid (239 KB)",
+    "href": "https://cdn.s3waas.gov.in/s35487315b1286f907165907aa8fc96619/uploads/2026/10/17918893666570.pdf",
+    "dateText": "26/10/1791"
+   },
+   {
+    "title": "Internal Complaint Committee under POSH Act, 2013 (557 KB)",
+    "href": "https://cdn.s3waas.gov.in/s35487315b1286f907165907aa8fc96619/uploads/2026/08/17873103357767.pdf",
+    "dateText": "26/10/1791"
+   },
+   {
+    "title": "Quotation for supply of 1 no Samsung 5g smartphone (316 kb)",
+    "href": "https://cdn.s3waas.gov.in/s35487315b1286f907165907aa8fc96619/uploads/2026/06/17819729575218.pdf",
+    "dateText": "26/08/1787"
+   },
+   {
+    "title": "Quotation for AMC of 9 no. CCTV (345 KB)",
+    "href": "https://cdn.s3waas.gov.in/s35487315b1286f907165907aa8fc96619/uploads/2026/06/17818483458771.pdf",
+    "dateText": "26/06/1781"
+   },
+   {
+    "title": "Notice inviting quotation for items for Yoga day 2026 (244 KB)",
+    "href": "https://cdn.s3waas.gov.in/s35487315b1286f907165907aa8fc96619/uploads/2026/06/17816091062114.pdf",
+    "dateText": "26/06/1781"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "sundarbanaffairswb.in": {
+  "host": "sundarbanaffairswb.in",
+  "at": "2026-11-19T17:53:18Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://sundarbanaffairswb.in/home/notice",
+    "text": "Notification"
+   },
+   {
+    "href": "https://sundarbanaffairswb.in/files/contents/notification__61_sa_11019_dt_09_02_2026.pdf",
+    "text": "Notification for SPIO"
+   },
+   {
+    "href": "https://sundarbanaffairswb.in/files/contents/496_sa_appellate_authority.pdf",
+    "text": "Notification For Appellate Authority"
+   }
+  ],
+  "listingUrl": "https://sundarbanaffairswb.in/home/notice",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbpwd.gov.in": {
+  "host": "wbpwd.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbspmg.wb.gov.in": {
+  "host": "wbspmg.wb.gov.in",
+  "at": "2026-11-19T17:53:18Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbmsc.co.in": {
+  "host": "wbmsc.co.in",
+  "at": "2026-11-19T17:54:21Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "uttardinajpur.gov.in": {
+  "host": "uttardinajpur.gov.in",
+  "at": "2026-11-19T17:54:21Z",
+  "listingUrl": "https://uttardinajpur.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://uttardinajpur.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "Govt. Notices",
+    "href": "https://uttardinajpur.gov.in/notice_category/govt-notice/",
+    "dateText": ""
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "04.11.202"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "04.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "purbamedinipur.gov.in": {
+  "host": "purbamedinipur.gov.in",
+  "at": "2026-11-19T17:54:21Z",
+  "listingUrl": "https://purbamedinipur.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://purbamedinipur.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (2 MB)",
+    "href": "https://cdn.s3waas.gov.in/s373278a4a86960eeb576a8fd4c9ec6997/uploads/2026/11/17945545094329.pdf",
+    "dateText": "07/11/2026"
+   },
+   {
+    "title": "View (4 MB)",
+    "href": "https://cdn.s3waas.gov.in/s373278a4a86960eeb576a8fd4c9ec6997/uploads/2026/11/17936879761632.pdf",
+    "dateText": "03/11/2026"
+   },
+   {
+    "title": "View (1 MB)",
+    "href": "https://cdn.s3waas.gov.in/s373278a4a86960eeb576a8fd4c9ec6997/uploads/2026/11/17936886545447.pdf",
+    "dateText": "03/11/2026"
+   },
+   {
+    "title": "View (789 KB)",
+    "href": "https://cdn.s3waas.gov.in/s373278a4a86960eeb576a8fd4c9ec6997/uploads/2026/11/17936013991892.pdf",
+    "dateText": "6.11.2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "purulia.gov.in": {
+  "host": "purulia.gov.in",
+  "at": "2026-11-19T17:54:21Z",
+  "listingUrl": "https://purulia.gov.in/notice_category/recruitment/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09aa\u09c1\u09b0\u09c1\u09b2\u09bf\u09df\u09be Purulia",
+    "href": "https://purulia.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://purulia.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (1 MB)",
+    "href": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950713429012.pdf",
+    "dateText": "17.11.2026"
+   },
+   {
+    "title": "View (2 MB)",
+    "href": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17950685237664.pdf",
+    "dateText": "26.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "s24pgs.gov.in": {
+  "host": "s24pgs.gov.in",
+  "at": "2026-11-19T17:54:21Z",
+  "listingUrl": "https://s24pgs.gov.in/recruitment",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u099a\u09ac\u09cd\u09ac\u09bf\u09b6 \u09aa\u09b0\u0997\u09a3\u09be \u099c\u09c7\u09b2\u09be South 24 Parganas",
+    "href": "https://s24pgs.gov.in/",
+    "dateText": "26/05/1778"
+   },
+   {
+    "title": "Menu Toggle",
+    "href": "javascript:void(0);",
+    "dateText": "23/08/2023"
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://s24pgs.gov.in/notice_category/recruitment/",
+    "dateText": ""
+   },
+   {
+    "title": "View (1,001 KB)",
+    "href": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/01/17689929543762.pdf",
+    "dateText": "23/01/2026"
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "21.01.202"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "scertwb.org": {
+  "host": "scertwb.org",
+  "at": "2026-11-19T17:54:21Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [
+   {
+    "href": "https://scertwb.org/notifications/",
+    "text": "Notice"
+   },
+   {
+    "href": "https://scertwb.org/recruitment-rules/",
+    "text": "Recruitment Rules"
+   },
+   {
+    "href": "https://www.scertwb.org/wp-content/uploads/2025/11/Memo-No.-1957-dated-17.11.2025.pdf",
+    "text": "Tender Notice NEW"
+   },
+   {
+    "href": "http://www.scertwb.org/wp-content/uploads/2024/12/Memo-No.-1617-dated-20.12.2024-NOTICE-INVITING-QUOTATION.pdf",
+    "text": "Notice Inviting Quotation NEW"
+   },
+   {
+    "href": "http://www.scertwb.org/notifications/",
+    "text": "View All"
+   }
+  ],
+  "listingUrl": "https://scertwb.org/notifications/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Recruitment Rules",
+    "href": "https://scertwb.org/recruitment-rules/",
+    "dateText": ""
+   },
+   {
+    "title": "E-Library",
+    "href": "http://125.22.75.155:8080/krc/",
+    "dateText": "25.22.75"
+   },
+   {
+    "title": "Our Publications",
+    "href": "https://scertwb.org/our-publications/",
+    "dateText": "25.22.75"
+   },
+   {
+    "title": "Tender Notice NEW",
+    "href": "https://www.scertwb.org/wp-content/uploads/2025/11/Memo-No.-1957-dated-17.11.2025.pdf",
+    "dateText": "17.11.2025"
+   },
+   {
+    "title": "Notice Inviting Quotation NEW",
+    "href": "http://www.scertwb.org/wp-content/uploads/2024/12/Memo-No.-1617-dated-20.12.2024-NOTICE-INVITING-QUOTATION.pdf",
+    "dateText": "17.11.2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "msduniv.ac.in": {
+  "host": "msduniv.ac.in",
+  "at": "2026-11-19T17:54:21Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://msduniv.ac.in/Results-notice.aspx",
+    "text": "Results Notice"
+   },
+   {
+    "href": "https://www.msduniv.ac.in/Notice/daaa9ff072a2497b82faa33329972345.pdf",
+    "text": "NOTICE - UG 1st Semester Review Result Distribution New"
+   },
+   {
+    "href": "https://www.msduniv.ac.in/Notice/c46aa1d80043487ca7b59947f7a8be9a.pdf",
+    "text": "NOTICE - Results published PG-2nd Semester Examination 2026"
+   },
+   {
+    "href": "https://www.msduniv.ac.in/Notice/76a1fb0c49644c24a7eb6780fb9bdac3.pdf",
+    "text": "Notice - Review Results of PG 4th Semester"
+   },
+   {
+    "href": "https://www.msduniv.ac.in/Notice/36551954f1394f4bbad8ad3a84dbcfaa.pdf",
+    "text": "Notice - Results published UG Santali- 4th Semester (2024-28)"
+   }
+  ],
+  "listingUrl": "https://msduniv.ac.in/Results-notice.aspx",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "General Notice",
+    "href": "https://msduniv.ac.in/General-notice.aspx",
+    "dateText": ""
+   },
+   {
+    "title": "Examination Notice",
+    "href": "https://msduniv.ac.in/Examination-notice.aspx",
+    "dateText": ""
+   },
+   {
+    "title": "Results Notice",
+    "href": "https://msduniv.ac.in/Results-notice.aspx",
+    "dateText": ""
+   },
+   {
+    "title": "Tender Notice",
+    "href": "https://msduniv.ac.in/Tender.aspx",
+    "dateText": ""
+   },
+   {
+    "title": "Govt. Notice",
+    "href": "https://msduniv.ac.in/Govt-notice.aspx",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbbpe.org": {
+  "host": "wbbpe.org",
+  "at": "2026-11-19T17:54:23Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "s24pgs.in": {
+  "host": "s24pgs.in",
+  "at": "2026-11-19T17:54:21Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbbprimaryeducation.org": {
+  "host": "wbbprimaryeducation.org",
+  "at": "2026-11-19T17:54:23Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbbpeonline.com": {
+  "host": "wbbpeonline.com",
+  "at": "2026-11-19T17:54:21Z",
+  "listingUrl": "https://www.wbbpeonline.com/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [],
+  "state": "NEEDS-BROWSER"
+ },
+ "wbcsconline.in": {
+  "host": "wbcsconline.in",
+  "at": "2026-11-19T17:54:22Z",
+  "listingUrl": "https://www.wbcsconline.in/Candidate/Index.aspx",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "NOTIFICATIONS FOR QUESTION PAPERS, ANSWER KEYS & JUMBLING FORMULA (SET 2018), DATED: 20.12.2018 -Click here to download",
+    "href": "https://www.wbcsconline.in/Documents/NOTICE/NOTIFICATION_20122018_ANSWER KEY FEEDBACK.PDF",
+    "dateText": "20.12.2018"
+   },
+   {
+    "title": "Download",
+    "href": "https://www.wbcsconline.in/UploadDocument/Notice/08/NoticeAdvt2020.pdf",
+    "dateText": "31.12.2021"
+   },
+   {
+    "title": "Download",
+    "href": "https://www.wbcsconline.in/UploadDocument/Notice/756/REQUISITION%20GDC-TTC.pdf",
+    "dateText": "01.07.2026"
+   },
+   {
+    "title": "Download",
+    "href": "https://www.wbcsconline.in/UploadDocument/Notice/755/Notification.pdf",
+    "dateText": "20.06.2026"
+   },
+   {
+    "title": "Download",
+    "href": "https://www.wbcsconline.in/UploadDocument/Notice/754/Notice20062026.pdf",
+    "dateText": "18.06.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbchse.ac.in": {
+  "host": "wbchse.ac.in",
+  "at": "2026-11-19T17:54:24Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbjeeb.in": {
+  "host": "wbjeeb.in",
+  "at": "2026-11-19T17:54:24Z",
+  "listingUrl": "https://wbjeeb.in/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "--> Notifications as issued by various Institutions regarding the filling up of residual vacancies of UG courses of Engineering, Pharmacy et",
+    "href": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/10/20261015498880941.pdf",
+    "dateText": "26/10/2026"
+   },
+   {
+    "title": "--> Seat Allotment Result of Round 3 for JECA Counselling 2026",
+    "href": "https://admissions.nic.in/Wbjeeb/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc/atI4W7u6T2Q/jXKzKKRVYFEB98km7CXJKWaP3AY0nLzrooVps57HCbzqJXZqgY0g==",
+    "dateText": "12.10.2026"
+   },
+   {
+    "title": "--> Notification on Special Vacancy Allocation by Upgradation(R5) under DCAP\u20132026",
+    "href": "https://wbjeeb.in/wp-content/uploads/2026/10/Notice_Phase2_SpecialRound_Round5.pdf",
+    "dateText": "26/09/2026"
+   },
+   {
+    "title": "--> Revised Schedule of JECA-2026 Counselling",
+    "href": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/09/20260925361368815.pdf",
+    "dateText": "26/09/2026"
+   },
+   {
+    "title": "--> Counselling Notification of JECA-2026",
+    "href": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/09/202609201636580367.pdf",
+    "dateText": "26/09/2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbcsc.org.in": {
+  "host": "wbcsc.org.in",
+  "at": "2026-11-19T17:54:24Z",
+  "listingUrl": "https://wbcsc.org.in/wbcsc/NoticeBoard.aspx",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "NOTICE : REQUISITION FOR THE POST OF ASSISTANT PROFESSOR IN GOVT.-AIDED GENERAL DEGREE & TEACHERS' TRAINING COLLEGES",
+    "href": "https://wbcsc.org.in/wbcsc/PDFDOC/ASSISTANT%20PROFESSOR%20NOTICE%20FOR%20REQUISITION%20GDCTTC14072026.pdf",
+    "dateText": "14/07/2026"
+   },
+   {
+    "title": "REVISED REQUISITION FOR THE POST OF ASSISTANT PROFESSOR",
+    "href": "https://wbcsc.org.in/wbcsc/PDFDOC/ASSISTANT%20PROFESSOR%20NOTICE%20FOR%20REQUISITION%20REVISED%2015012026.pdf",
+    "dateText": "15/01/2026"
+   },
+   {
+    "title": "NOTICE : REQUISITION FOR THE POST OF ASSISTANT PROFESSOR",
+    "href": "https://wbcsc.org.in/wbcsc/PDFDOC/REQUISITION%20NOTIFICATION%20FOR%20ASST%20PROFESSOR%2007012026.pdf",
+    "dateText": "07/01/2026"
+   },
+   {
+    "title": "FEEDBACK NOTICE ON VACANCY STATUS FOR THE POST OF LIBRARIAN (ADVT. NO. 1/2024)",
+    "href": "https://wbcsc.org.in/wbcsc/PDFDOC/VACANCY_NOTICE_LIBRARIAN17012025.pdf",
+    "dateText": "17/01/2025"
+   },
+   {
+    "title": "NOTICE : REQUISITION FOR THE POST OF PRINCIPAL",
+    "href": "https://wbcsc.org.in/wbcsc/PDFDOC/PRINCIPAL_REQUSITION_NOTICE_10062024.pdf",
+    "dateText": "10/06/2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "westbengalssc.com": {
+  "host": "westbengalssc.com",
+  "at": "2026-11-19T17:54:23Z",
+  "listingUrl": "https://www.westbengalssc.com/otr/recruitment/",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "Online Payment Without Login for NTS",
+    "href": "https://www.westbengalssc.com/otrgrpcd/paymentForm/",
+    "dateText": "09.03.2026"
+   },
+   {
+    "title": "Download Admit Card Without Login (For Group-D Only)",
+    "href": "https://www.westbengalssc.com/admitWlGroupD/searchResult/",
+    "dateText": "09.03.2026"
+   },
+   {
+    "title": "NOTICE dated 07.03.2026 on debarring from appearing in exam dated 08.03.2026 icw 1st SLST(NTS), 2025.",
+    "href": "https://www.westbengalssc.com/otr/downloads/notice/NOTICE dated 07_03_26 on debarring from appearing in exam dated 08_03_26_mrgd.pdf",
+    "dateText": "07.03.2026"
+   },
+   {
+    "title": "Notice dated 12.10.2026 regarding Publication of Revised Priliminary List of candidates for Interview for selection to the posts of Assitant",
+    "href": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+    "dateText": "21.01.2026"
+   },
+   {
+    "title": "Substitute vacancy for ARABIC(PG) and SOCIOLOGY(PG) for 1st Phase(Part-III) Counselling to be held on 20.04.26 as per WBBSE letter Admin/213",
+    "href": "https://www.westbengalssc.com/otr/downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_17.04.2026.pdf",
+    "dateText": "17.04.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbmsc.com": {
+  "host": "wbmsc.com",
+  "at": "2026-11-19T17:54:24Z",
+  "listingUrl": "https://wbmsc.com/hm7/index.php",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [],
+  "state": "NEEDS-BROWSER"
+ },
+ "wbjeeb.nic.in": {
+  "host": "wbjeeb.nic.in",
+  "at": "2026-11-19T17:54:24Z",
+  "listingUrl": "https://wbjeeb.nic.in/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "/ --> West Bengal Joint Entrance Examinations Board Examinations, Admission and eCounselling Services for Session 2026",
+    "href": "https://wbjeeb.nic.in",
+    "dateText": "22/02/2022"
+   },
+   {
+    "title": "National Informatics Centre",
+    "href": "http://www.nic.in/",
+    "dateText": "12.11.2026"
+   },
+   {
+    "title": "Ministry of Electronics & Information Technology",
+    "href": "http://meity.gov.in/",
+    "dateText": "12.11.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "westbengalssc.org": {
+  "host": "westbengalssc.org",
+  "at": "2026-11-19T17:54:22Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbbme.org": {
+  "host": "wbbme.org",
+  "at": "2026-11-19T17:54:22Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [
+   {
+    "href": "https://wbbme.org/notice/high-madrasah-alim-and-fazil-examination-result-2021/",
+    "text": "Important Notice : High Madrasah, Alim and Fazil Examination Result &#8211; 2021"
+   },
+   {
+    "href": "https://results.wbbme.org/",
+    "text": "RESULT 2026"
+   },
+   {
+    "href": "https://wbbme.org/pps-ppr-result/",
+    "text": "PPS / PPR Result"
+   },
+   {
+    "href": "https://wbbme.org/all-notice/",
+    "text": "Notice"
+   },
+   {
+    "href": "https://wbbme.org/wp-content/uploads/2021/07/Notice-for-the-all-the-Heads.pdf",
+    "text": "Notice : Distribute the Admit cards, Marksheet &amp; Certificates of High Madrasah / Alim / Fazil Examination to the par"
+   }
+  ],
+  "listingUrl": "https://wbbme.org/notice/high-madrasah-alim-and-fazil-examination-result-2021/",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "old.westbengalssc.com": {
+  "host": "old.westbengalssc.com",
+  "at": "2026-11-19T17:54:23Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://old.westbengalssc.com/download/notice/notice for PEWE Counseling.pdf",
+    "text": "Click here to view / Download the Notice (vide ORDER NO. 692-SL/5S-202/2022(Part) DATED 19.05.2022) for Counseling under"
+   },
+   {
+    "href": "https://old.westbengalssc.com/download/notice/NOTICE_CANCELLATION_SANTHALI_RECRUITMENT.jpeg",
+    "text": "Public Notice For Cancellation of Previous Notification in c/w Special Recruitment Drive Selection Test, 2019"
+   },
+   {
+    "href": "https://old.westbengalssc.com/download/notice/Final Vacancy- Upper Primary-11.11.2019.pdf",
+    "text": "Public notice for publishing Tentative and Final List of Vacancies in c/w 1st SLST, 2016 (Upper-Primary Level Except Phy"
+   },
+   {
+    "href": "https://old.westbengalssc.com/download/notice/Notice_1st SLST-Physical & Work Education (XI-XII)-Final Panel (10perc Para-teacher)-30.04.2019.pdf",
+    "text": "Public Notice for publishing Final Result (10% Para-Teacher) in c/w 1st SLST, 2016 (Physical Education and Work Educatio"
+   },
+   {
+    "href": "https://old.westbengalssc.com/download/notice/Advertisement Notification for Special Education Teacher Sec 08.08.25.pdf",
+    "text": "Click here to view the notice."
+   }
+  ],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbbeprimary.org": {
+  "host": "wbbeprimary.org",
+  "at": "2026-11-19T17:54:23Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/Notification%20for%20State%20Wide%20Merit%20List%20as%20on%2023.11.2021.pdf",
+    "text": "The Statewide medium and category wise Merit List of TET-2014 Qualified and Trained candidates against 478 vacancies as "
+   },
+   {
+    "href": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/notice221019.pdf",
+    "text": "RECRUITMENT NOTIFICATION FOR ONLINE APPLICATIONS ARE INVITED FROM 130 (ONE HUNDRED THIRTY) ELIGIBLE WRIT PETITIONERS WHO"
+   },
+   {
+    "href": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/Notification%20of%20publication%20of%20the%20result%20TET-2017.pdf",
+    "text": "NOTIFICATION OF PUBLICATION OF THE RESULT OF THE TEACHER ELIGIBILITY TEST (TET) (PRIMARY I TO V)-2017-EXAMINATION, HELD "
+   },
+   {
+    "href": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/Notice%20for%20Publication%20of%20result_Part-I%2c%202019-2021.pdf",
+    "text": "NOTIFICATION FOR PUBLICATION OF THE RESULT OF D. El. Ed. PART-I EXAMINATION, HELD ONLINE FOR THE SESSION 2019-2021 (REGU"
+   },
+   {
+    "href": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/Notification%20with%20schedule.pdf",
+    "text": "NOTIFICATION FOR STATE LEVEL COUNSELLING OF ALL CATEGORIES OF CANDIDATES EMPANELLED \u2018FOR COUNSELLING\u2019 FOR APPOINTMENT AS"
+   }
+  ],
+  "listingUrl": "https://wbbeprimary.org/homehtml/WBBPE_NOTICE/Notification%20for%20State%20Wide%20Merit%20List%20as%20on%2023.11.2021.pdf",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "webscte.co.in": {
+  "host": "webscte.co.in",
+  "at": "2026-11-19T17:54:25Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://webscte.co.in/assets/pdf_2020/Counseling%20Notice%20-%20Special%20Online%20Counseling.pdf",
+    "text": "Notification"
+   },
+   {
+    "href": "https://webscte.co.in/assets/pdf_2020/Notice%20-%20Special%20Online%20Counselling.pdf",
+    "text": "Notification-2"
+   },
+   {
+    "href": "https://webscte.co.in/pdf_2020/Notice - Merit List Publication.pdf",
+    "text": "Notification"
+   },
+   {
+    "href": "https://webscte.co.in/assets/pdf_2024/Notice - 3rd & 4th Spot Counselling.pdf",
+    "text": "Notification for 3rd & 4th Spot Counselling (2024-25) Last Date of Choice Filling is 30.06.2024 -->"
+   },
+   {
+    "href": "https://webscte.co.in/assets/pdf_2024/Notice - Spot Counselling.pdf",
+    "text": "Notification regarding Important Notes for Spot Counselling Last Date of Choice Filling is 30.06.2024 -->"
+   }
+  ],
+  "listingUrl": "https://webscte.co.in/assets/pdf_2020/Counseling%20Notice%20-%20Special%20Online%20Counseling.pdf",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbsschelpdesk.com": {
+  "host": "wbsschelpdesk.com",
+  "at": "2026-11-19T17:54:22Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbhealth.gov.in": {
+  "host": "wbhealth.gov.in",
+  "at": "2026-11-19T17:54:25Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbmsclrecruitment.in": {
+  "host": "wbmsclrecruitment.in",
+  "at": "2026-11-19T17:55:28Z",
+  "listingUrl": "https://wbmsclrecruitment.in/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Apply for DEO posts",
+    "href": "https://applynew.wbmsclrecruitment.in/signin",
+    "dateText": "20.06.2024"
+   },
+   {
+    "title": "Apply for DEO posts [Notification No: No . HFW-27011/247/2021-NHM SEC-Dept. of H&FW/3775 ]",
+    "href": "https://wbmsclrecruitment.in/DEO_Advt._20.06.2024.pdf",
+    "dateText": "20.06.2024"
+   },
+   {
+    "title": "Apply for BME posts",
+    "href": "https://newrecruit.wbmsclrecruitment.in/user/",
+    "dateText": "20.06.2024"
+   },
+   {
+    "title": "Call letter for BIO MEDICAL ENGINEER (FIRST PHASE )",
+    "href": "https://wbmsclrecruitment.in/first_phase.html",
+    "dateText": "29.10.2025"
+   },
+   {
+    "title": "Recruitment Notice for Bio Medical Engineers in WBMSCL",
+    "href": "https://wbmsclrecruitment.in/NOTICE_29.10.2025.pdf",
+    "dateText": "29.10.2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbhealthprotal.org": {
+  "host": "wbhealthprotal.org",
+  "at": "2026-11-19T17:55:28Z",
+  "listingUrl": "https://www.wbhealthprotal.org/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Notice (Memo No.: 1162/HFW-25017(11)/3/2022-MA SEC-Dept. of H&FW Dated: 10.07.2024) for the post of Medical Officer (General Duty)- GDMO (Sp",
+    "href": "https://www.wbhealthprotal.org/uploads/notices/notice_668e75fbbfb79.pdf",
+    "dateText": "10.07.2024"
+   },
+   {
+    "title": "NOTICE (Memo No.: 1126/HFW-53024/40/2023-HRB SEC-Dept. of H&FW Date: 05.07.2024) for the post of Senior Lecturer, Govt. Colleges of Nursing ",
+    "href": "https://www.wbhealthprotal.org/uploads/notices/notice_6687d09bf1743.pdf",
+    "dateText": "10.07.2024"
+   },
+   {
+    "title": "NOTICE (Memo No.: 1124/HFW-53024/39/2023-HRB SEC-Dept. of H&FW Date: 05.07.2024) for the post of Reader, Govt. Colleges of Nursing (By Direc",
+    "href": "https://www.wbhealthprotal.org/uploads/notices/notice_6687d04f023b1.pdf",
+    "dateText": "29.12.2023"
+   },
+   {
+    "title": "NOTICE (Memo No.: 1122/HFW-53024/38/2023-HRB SEC-Dept. of H&FW Date: 05.07.2024) for the post of Professor, Govt. Colleges of Nursing (By Di",
+    "href": "https://www.wbhealthprotal.org/uploads/notices/notice_6687cfeab0b7f.pdf",
+    "dateText": "05.07.2024"
+   },
+   {
+    "title": "NOTICE (Memo No.: 1120/HFW-53024/11/2024-HRB SEC-Dept. of H&FW Dated 05.07.2024) for the post of Homoeopathic Medical Officer under WBHHS [A",
+    "href": "https://www.wbhealthprotal.org/uploads/notices/notice_6687b08d00e60.pdf",
+    "dateText": "29.12.2023"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "dcourts.gov.in": {
+  "host": "dcourts.gov.in",
+  "at": "2026-11-19T17:55:30Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "hrb.wb.gov.in": {
+  "host": "hrb.wb.gov.in",
+  "at": "2026-11-19T17:55:28Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "citycivilcourtcalcutta.dcourts.gov.in": {
+  "host": "citycivilcourtcalcutta.dcourts.gov.in",
+  "at": "2026-11-19T17:55:29Z",
+  "listingUrl": "https://citycivilcourtcalcutta.dcourts.gov.in/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "Circular Notices",
+    "href": "https://citycivilcourtcalcutta.dcourts.gov.in/document-category/circular-notices/",
+    "dateText": ""
+   },
+   {
+    "title": "Recruitments",
+    "href": "https://citycivilcourtcalcutta.dcourts.gov.in/notice-category/recruitments/",
+    "dateText": ""
+   },
+   {
+    "title": "Important Notification in connection with personality cum computer ability test for the post of LDA New",
+    "href": "https://citycivilcourtcalcutta.dcourts.gov.in/notice/important-notification-in-connection-with-personality-cum-computer-ability-test-for-the-post-of-lda/",
+    "dateText": "01-01-2021"
+   },
+   {
+    "title": "Combined Draft Gradation List of Gr.-D staff as 01/01/2021(Now Group-C in view of the Gazette Notification dated 06/07/2021 New",
+    "href": "https://citycivilcourtcalcutta.dcourts.gov.in/document/combined-draft-gradation-list-of-gr-d-staff-as-01-01-2021now-group-c-in-view-of-the-gazette-notification-dated-06-07-2021-2/",
+    "dateText": "01-01-2021"
+   },
+   {
+    "title": "Link for application of Recruitment 2024",
+    "href": "https://myapplonline.in.net/ccc/",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "dlsasouth24pgns.org": {
+  "host": "dlsasouth24pgns.org",
+  "at": "2026-11-19T17:55:30Z",
+  "listingUrl": "https://dlsasouth24pgns.org/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "NOTICE INVITING TENDER FOR PURCHASING A XEROX MACHINE",
+    "href": "https://dlsasouth24pgns.org/pdf/20260807174115210.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "Advertisement notification with prescribed pro-forma inviting application for contractual engagement as Accountant in the office of District",
+    "href": "https://dlsasouth24pgns.org/pdf/20260224163819550.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "Advertisement notification with prescribed pro-forma inviting application for contractual engagement as Accountant in the office of District",
+    "href": "https://dlsasouth24pgns.org/pdf/20260224163753804.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "Notice inviting application for engagement as full time Legal Aid Lawyer in the Office of Legal Aid Defense Counsel System of Murshidabad Di",
+    "href": "https://dlsasouth24pgns.org/pdf/Avvitesement no 02 of 2025.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "Prayer for displaying Notice inviting application for engagement as full time Legal Aid Lawyer in the Office of Legal Aid Defense Counsel Sy",
+    "href": "https://dlsasouth24pgns.org/pdf/4066 ii.pdf",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "hr.wbhealth.gov.in": {
+  "host": "hr.wbhealth.gov.in",
+  "at": "2026-11-19T17:55:28Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbsapcs.wbhealth.gov.in": {
+  "host": "wbsapcs.wbhealth.gov.in",
+  "at": "2026-11-19T17:55:28Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "ecourts.gov.in": {
+  "host": "ecourts.gov.in",
+  "at": "2026-11-19T17:55:31Z",
+  "listingUrl": "https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb",
+  "via": "corpus watch URL",
+  "family": "nic-portal",
+  "samples": [
+   {
+    "title": "National Informatics Centre (NIC)",
+    "href": "http://www.nic.in/",
+    "dateText": "11 April 2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "westbengal.nalsa.gov.in": {
+  "host": "westbengal.nalsa.gov.in",
+  "at": "2026-11-19T17:55:31Z",
+  "listingUrl": "https://westbengal.nalsa.gov.in/recruitments/",
+  "via": "corpus watch URL",
+  "family": "s3waas",
+  "samples": [
+   {
+    "title": "\u09aa\u09b6\u09cd\u099a\u09bf\u09ae\u09ac\u0999\u09cd\u0997 \u09b0\u09be\u099c\u09cd\u09af \u0986\u0987\u09a8\u09bf \u09aa\u09b0\u09bf\u09b7\u09c7\u09ac\u09be \u0995\u09b0\u09cd\u09a4\u09c3\u09aa\u0995\u09cd\u09b7 West Bengal State Legal Services Authority",
+    "href": "https://westbengal.nalsa.gov.in/",
+    "dateText": "25/09/2025"
+   },
+   {
+    "title": "Recruitments",
+    "href": "https://westbengal.nalsa.gov.in/recruitments/",
+    "dateText": ""
+   },
+   {
+    "title": "Share on Facebook",
+    "href": "https://www.facebook.com/sharer/sharer.php?u=https://westbengal.nalsa.gov.in/recruitments/&t=Recruitments",
+    "dateText": "0-3.24"
+   },
+   {
+    "title": "Share on Linkedin",
+    "href": "http://www.linkedin.com/sharing/share-offsite/?url=https://westbengal.nalsa.gov.in/recruitments/&mini=true",
+    "dateText": "04-0.896"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "igod.gov.in": {
+  "host": "igod.gov.in",
+  "at": "2026-11-19T17:55:32Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [
+   {
+    "href": "https://igod.gov.in/sector/11/organizations",
+    "text": "Employment &amp; Labour"
+   }
+  ],
+  "listingUrl": "https://igod.gov.in/sector/11/organizations",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "westbengal.s3waas.gov.in": {
+  "host": "westbengal.s3waas.gov.in",
+  "at": "2026-11-19T17:55:32Z",
+  "homeStatus": 200,
+  "family": "s3waas",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbtenders.gov.in": {
+  "host": "wbtenders.gov.in",
+  "at": "2026-11-19T17:55:33Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "chandernagoremunicipalcorporation.org.in": {
+  "host": "chandernagoremunicipalcorporation.org.in",
+  "at": "2026-11-19T17:55:33Z",
+  "listingUrl": "https://chandernagoremunicipalcorporation.org.in/notice.php",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "Employment Notice Attention !",
+    "href": "https://chandernagoremunicipalcorporation.org.in/Employment notice.pdf",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "bmcwbgov.in": {
+  "host": "bmcwbgov.in",
+  "at": "2026-11-19T17:55:33Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://bmcwbgov.in/index.php/important-links/notice",
+    "text": "Notice"
+   },
+   {
+    "href": "https://bmcwbgov.in/index.php/11-hot-news/52-notice",
+    "text": "Dear Citizens, Property Tax Demand Notice for the financial year 2026-27 has been generated and is made available on 13."
+   },
+   {
+    "href": "https://bmcwbgov.in/images/pdf/Final-Bye-law-notice-bengali.pdf",
+    "text": "2. Notice in Bengali for Final BYE LAWS 2025 of Bidhannagar Municipal Corporation under Solid Waste Management(S.W.M)"
+   },
+   {
+    "href": "https://bmcwbgov.in/images/pdf/Final-bye-law-notice-english.pdf",
+    "text": "3. Notice in English for Final BYE LAWS 2025 of Bidhannagar Municipal Corporation under Solid Waste Management(S.W.M)"
+   },
+   {
+    "href": "https://bmcwbgov.in/images/pdf/notice-on-tax-enhancement.pdf",
+    "text": "NOTICE ON ENHANCEMENT OF PROPERTY TAX"
+   }
+  ],
+  "listingUrl": "https://bmcwbgov.in/index.php/11-hot-news/52-notice",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Dear Citizens, Property Tax Demand Notice for the financial year 2026-27 has been generated and is made available on 13.04.2026. Online paym",
+    "href": "https://bmcwbgov.in/index.php/11-hot-news/52-notice",
+    "dateText": "13.04.2026"
+   },
+   {
+    "title": "Introduction of online General Permission System",
+    "href": "https://bmcwbgov.in/index.php/introduction-of-online-general-permission-system",
+    "dateText": "16.04.2026"
+   },
+   {
+    "title": "Self Declaration Form for Assessment",
+    "href": "https://bmcwbgov.in/images/pdf/Self_Declration_Format.pdf",
+    "dateText": "13.04.2026"
+   },
+   {
+    "title": "2. Notice in Bengali for Final BYE LAWS 2025 of Bidhannagar Municipal Corporation under Solid Waste Management(S.W.M)",
+    "href": "https://bmcwbgov.in/images/pdf/Final-Bye-law-notice-bengali.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "3. Notice in English for Final BYE LAWS 2025 of Bidhannagar Municipal Corporation under Solid Waste Management(S.W.M)",
+    "href": "https://bmcwbgov.in/images/pdf/Final-bye-law-notice-english.pdf",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "myhmc.in": {
+  "host": "myhmc.in",
+  "at": "2026-11-19T17:55:37Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "hmcgov.in": {
+  "host": "hmcgov.in",
+  "at": "2026-11-19T17:55:38Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "kmcgov.in": {
+  "host": "kmcgov.in",
+  "at": "2026-11-19T17:55:38Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbmsc.gov.in": {
+  "host": "wbmsc.gov.in",
+  "at": "2026-11-19T17:55:28Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://wbmsc.gov.in/recruitment-notice.php",
+    "text": "Recruitment result for the post of Bio-Medical Engineer (Contractual)in WBMSCL."
+   },
+   {
+    "href": "https://wbmsclrecruitment.in/",
+    "text": "Recruitment Notice for Various Post."
+   },
+   {
+    "href": "https://wbmsc.gov.in/notice.php",
+    "text": "Warning Recruitment"
+   },
+   {
+    "href": "https://wbmsc.gov.in/tender.php",
+    "text": "SHORT NOTICE INVITING TENDER FOR Emergent erection of pandal, stage and allied works for the Doctor\ufffds day celebration at"
+   }
+  ],
+  "listingUrl": "https://wbmsc.gov.in/recruitment-notice.php",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Recruitment Notice",
+    "href": "https://wbmsc.gov.in/recruitment-notice.php",
+    "dateText": ""
+   },
+   {
+    "title": "Recruitment Notice for Various Post.",
+    "href": "https://wbmsclrecruitment.in/",
+    "dateText": ""
+   },
+   {
+    "title": "Interview Call list for the post of AE(Civil), SAE(Civil),SAE(Electrical)",
+    "href": "https://wbmsc.gov.in/recruitment/wbmsc-recruitment-3555.pdf",
+    "dateText": "07/22/1192"
+   },
+   {
+    "title": "Notice regarding recruitment test for AE/SAE",
+    "href": "https://wbmsc.gov.in/recruitment/wbmsc-recruitment-2740.pdf",
+    "dateText": "07/22/1192"
+   },
+   {
+    "title": "List of selected candidates for the post of Bio-Medical Engineer",
+    "href": "https://wbmsc.gov.in/recruitment/wbmsc-recruitment-9616.pdf",
+    "dateText": "07/22/1192"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "durgapurmunicipalcorporation.org": {
+  "host": "durgapurmunicipalcorporation.org",
+  "at": "2026-11-19T17:55:34Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://durgapurmunicipalcorporation.org/recruitment.php",
+    "text": "Recruitment"
+   },
+   {
+    "href": "https://durgapurmunicipalcorporation.org/news/admin/uploads/02ff1_Recruitment-of-Honorarium-of-Health-Workers-2025.pdf",
+    "text": "Recruitment of Honorarium of Health Workers 2025"
+   },
+   {
+    "href": "https://durgapurmunicipalcorporation.org/citizen.html",
+    "text": "Citizen Engagement Newsletter Download Newsletter Your Opinion Send Your Valuable Opinion Grievance Redressal Online Ser"
+   },
+   {
+    "href": "https://durgapurmunicipalcorporation.org/Applications/Opinion_Poll_OP/Forms/OPF00002/OPF00002_05.php",
+    "text": "View Result"
+   },
+   {
+    "href": "https://durgapurmunicipalcorporation.org/opinion_result.html",
+    "text": "View Result"
+   }
+  ],
+  "listingUrl": "https://durgapurmunicipalcorporation.org/news/admin/uploads/02ff1_Recruitment-of-Honorarium-of-Health-Workers-2025.pdf",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbhrb.in": {
+  "host": "wbhrb.in",
+  "at": "2026-11-19T17:55:28Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "north24parganashealth.org": {
+  "host": "north24parganashealth.org",
+  "at": "2026-11-19T17:55:28Z",
+  "homeStatus": 200,
+  "family": "nic-portal",
+  "candidates": [
+   {
+    "href": "https://north24parganashealth.org/uploads/document-upload/17717804628126.pdf",
+    "text": "Recruitment Notification of Child Health-NRC under NHM&nbsp; 22/02/2026"
+   },
+   {
+    "href": "https://north24parganashealth.org/uploads/document-upload/17717803576723.pdf",
+    "text": "Recruitment Notification of Specialist under NUHM&nbsp; 22/02/2026"
+   },
+   {
+    "href": "https://north24parganashealth.org/uploads/document-upload/17717801275778.pdf",
+    "text": "Recruitment Notification of FRU Specialist under NHM&nbsp; 22/02/2026"
+   },
+   {
+    "href": "https://north24parganashealth.org/uploads/document-upload/17715950262600.pdf",
+    "text": "Corrigendum for Recruitment Notification of Ayush Doctor (Homoeopathy &amp; Ayurveda)&nbsp; 20/02/2026"
+   },
+   {
+    "href": "https://north24parganashealth.org/uploads/document-upload/17714863041933.pdf",
+    "text": "Recruitment Notification for various posts under (NPHCE) NHM&nbsp; 19/02/2026"
+   }
+  ],
+  "listingUrl": "https://north24parganashealth.org/uploads/document-upload/17717804628126.pdf",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "hda.gov.in": {
+  "host": "hda.gov.in",
+  "at": "2026-11-19T17:55:35Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wb.gov.in": {
+  "host": "wb.gov.in",
+  "at": "2026-11-19T17:55:31Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "calcuttahighcourt.gov.in": {
+  "host": "calcuttahighcourt.gov.in",
+  "at": "2026-11-19T17:55:31Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbpspm.gov.in": {
+  "host": "wbpspm.gov.in",
+  "at": "2026-11-19T17:56:34Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbxpress.com": {
+  "host": "wbxpress.com",
+  "at": "2026-11-19T17:56:34Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wburbanservices.org": {
+  "host": "wburbanservices.org",
+  "at": "2026-11-19T17:56:34Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "javascript:void(0)",
+    "text": "Notices"
+   }
+  ],
+  "state": "LIST-NOT-FOUND"
+ },
+ "msme.gov.in": {
+  "host": "msme.gov.in",
+  "at": "2026-11-19T17:56:34Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbllroa.in": {
+  "host": "wbllroa.in",
+  "at": "2026-11-19T17:56:34Z",
+  "homeStatus": 200,
+  "family": "wordpress",
+  "candidates": [
+   {
+    "href": "https://wbllroa.in/compendium-on-govt-orders-notifications-2/",
+    "text": "Compendium on Govt Orders &#038; Notifications"
+   },
+   {
+    "href": "https://wbllroa.in/notifications/",
+    "text": "Notifications"
+   }
+  ],
+  "listingUrl": "https://wbllroa.in/compendium-on-govt-orders-notifications-2/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Gradation List of RO",
+    "href": "https://wbllroa.in/wp-content/uploads/2021/10/Gradation-List-of-RO.pdf",
+    "dateText": "01.04.2022"
+   },
+   {
+    "title": "Gradation List of RO as on 01.04.2022",
+    "href": "https://wbllroa.in/wp-content/uploads/2022/04/Gradation-List-of-RO-as-on-01.04.2022.pdf",
+    "dateText": "01.04.2022"
+   },
+   {
+    "title": "SRO-I GL as on 01.01.2019",
+    "href": "https://wbllroa.in/wp-content/uploads/2021/10/SRO-I-GL-as-on-01.01.2019.pdf",
+    "dateText": "01.04.2022"
+   },
+   {
+    "title": "Gradation List of S.R.O II as on 1.1.18",
+    "href": "https://wbllroa.in/wp-content/uploads/2021/10/Gradation_SRO-II_010118.pdf",
+    "dateText": "01.01.2019"
+   },
+   {
+    "title": "Gradation List SRO I 2022",
+    "href": "https://wbllroa.in/wp-content/uploads/2023/09/Gradation-List-SRO-I-2022.pdf",
+    "dateText": "1.1.18"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbldc.in": {
+  "host": "wbldc.in",
+  "at": "2026-11-19T17:56:35Z",
+  "listingUrl": "https://wbldc.in/employment-initiatives/",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [],
+  "state": "NEEDS-BROWSER"
+ },
+ "chc.formflix.org": {
+  "host": "chc.formflix.org",
+  "at": "2026-11-19T17:56:34Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "sudawb.org": {
+  "host": "sudawb.org",
+  "at": "2026-11-19T17:56:34Z",
+  "listingUrl": "https://sudawb.org/Emp-Notice",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "Admin Login",
+    "href": "https://www.sudawb.org/onlineapplication_em/",
+    "dateText": "19-11-2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "srlmmis.in": {
+  "host": "srlmmis.in",
+  "at": "2026-11-19T17:56:35Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbprms.in": {
+  "host": "wbprms.in",
+  "at": "2026-11-19T17:56:35Z",
+  "listingUrl": "https://wbprms.in/notice/postlist",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [],
+  "state": "NEEDS-BROWSER"
+ },
+ "meels.wb.gov.in": {
+  "host": "meels.wb.gov.in",
+  "at": "2026-11-19T17:56:34Z",
+  "homeStatus": 200,
+  "family": "s3waas",
+  "candidates": [
+   {
+    "href": "https://meels.wb.gov.in/advertisements/",
+    "text": "Advertisements"
+   }
+  ],
+  "listingUrl": "https://meels.wb.gov.in/advertisements/",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Department of Mass Education Extension and Library Services",
+    "href": "https://meels.wb.gov.in/",
+    "dateText": "26/05/2026"
+   },
+   {
+    "title": "Advertisements",
+    "href": "https://meels.wb.gov.in/advertisements/",
+    "dateText": ""
+   },
+   {
+    "title": "Implementation of an Adult Literacy Programme",
+    "href": "https://cdnbbsr.s3waas.gov.in/s39f44e956e3a2b7b5598c625fcc802c36/uploads/2025/12/202512161978676966.pdf",
+    "dateText": "25/12/2025"
+   },
+   {
+    "title": "Notification",
+    "href": "https://cdnbbsr.s3waas.gov.in/s39f44e956e3a2b7b5598c625fcc802c36/uploads/2025/08/202508221674190973.pdf",
+    "dateText": "25/08/2025"
+   },
+   {
+    "title": "Application",
+    "href": "https://cdnbbsr.s3waas.gov.in/s39f44e956e3a2b7b5598c625fcc802c36/uploads/2025/08/20250822681458101.pdf",
+    "dateText": "25/08/2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "siligurismc.in": {
+  "host": "siligurismc.in",
+  "at": "2026-11-19T17:56:34Z",
+  "listingUrl": "https://siligurismc.in/recruitments.php",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "Public Notices",
+    "href": "https://siligurismc.in/public-notices.php",
+    "dateText": ""
+   },
+   {
+    "title": "Recruitments",
+    "href": "https://siligurismc.in/recruitments.php",
+    "dateText": ""
+   },
+   {
+    "title": "Recruitments",
+    "href": "https://siligurismc.in/recruitments.php",
+    "dateText": ""
+   },
+   {
+    "title": "Admit cards of the eligible candidates to the post of SAE CIVIL under Siliguri Municipal Corporation ( Interview Date -22-09-2025)( Roll No.",
+    "href": "https://siligurismc.in/news-announcement.php",
+    "dateText": "22-09-2025"
+   },
+   {
+    "title": "Read More",
+    "href": "https://siligurismc.in/news-announcement.php",
+    "dateText": "22-09-2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbprb.applythrunet.co.in": {
+  "host": "wbprb.applythrunet.co.in",
+  "at": "2026-11-19T17:56:36Z",
+  "listingUrl": "https://wbprb.applythrunet.co.in/",
+  "via": "corpus watch URL",
+  "family": "custom-asp-jsp",
+  "samples": [
+   {
+    "title": "Click here to Download Admit Card FOR PRELIMINARY EXAMINATION FOR THE POST OF SUB-INSPECTOR/LADY SUB-INSPECTOR (UB) AND SUB-INSPECTOR (AB) I",
+    "href": "https://wbprbsi.applythrunet.co.in/GetAdmitWT_SILSI24.aspx",
+    "dateText": "28/09/2025"
+   },
+   {
+    "title": "Willing candidates who appeared in the Preliminary Examination for recruitment to the post of Sub-Inspector (Unarmed and Armed Branch) in We",
+    "href": "https://wbprbsi.applythrunet.co.in/GetCategoryChangeSILSI24.aspx",
+    "dateText": "28/09/2025"
+   },
+   {
+    "title": "Click here to Download Admit Card FOR PHYSICAL MEASUREMENT TEST (PMT) & PHYSICAL EFFICIENCY TEST (PET) FOR THE POST OF SUB-INSPECTOR (UNARME",
+    "href": "https://wbprbwarder.applythrunet.co.in/GetAdmitPMTPET_SILSI24.aspx",
+    "dateText": "30/10/2025"
+   },
+   {
+    "title": "Willing candidates who appeared in the Written Examination for recruitment to the post of CONSTABLES IN WEST BENGAL POLICE - 2024 held on 30",
+    "href": "https://wbprbwarder.applythrunet.co.in/GetCategoryChangeCons24.aspx",
+    "dateText": "30.11.2025"
+   },
+   {
+    "title": "Click here to Download Admit Card FOR FINAL COMBINED COMPETITIVE EXAMINATION FOR THE POST OF SUB-INSPECTOR/SUB INSPECTRESS (UNARMED BRANCH),",
+    "href": "http://wbprbsi.applythrunet.co.in/GetAdmitFWE_KPSILSISER23.aspx",
+    "dateText": "12/12/2025"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbsetcl.in": {
+  "host": "wbsetcl.in",
+  "at": "2026-11-19T17:56:36Z",
+  "listingUrl": "https://www.wbsetcl.in/career.php",
+  "via": "corpus watch URL",
+  "family": "nic-portal",
+  "samples": [
+   {
+    "title": "Circular/Notice",
+    "href": "https://www.wbsetcl.in/investor_cicular.php",
+    "dateText": ""
+   },
+   {
+    "title": "Shutdown Notices",
+    "href": "https://www.wbsetcl.in/shutdown.php",
+    "dateText": ""
+   },
+   {
+    "title": "Detailed Notification",
+    "href": "https://www.wbsetcl.in/career/REC_2026_03_EMPLOYMENT NOTIFICATION.pdf",
+    "dateText": "09.06.2026"
+   },
+   {
+    "title": "Click here for the Application Format for Chief Medical Officer",
+    "href": "https://www.wbsetcl.in/career/APPLICATION FORM_CMO_ 2026_09.06.2026.pdf",
+    "dateText": "09.06.2026"
+   },
+   {
+    "title": "Click here for the Application Format for the post of Special Officer (Security)",
+    "href": "https://www.wbsetcl.in/career/APPLICATION FORM_2026 SO(Security).pdf",
+    "dateText": "09.06.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbsedcl.in": {
+  "host": "wbsedcl.in",
+  "at": "2026-11-19T17:56:36Z",
+  "listingUrl": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "RECRUITMENT OF DIRECTOR (GENERATION)",
+    "href": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Director(Generation) WBSEDCL Advertisement_09_06.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "Notice for Go-Live of Score Card and Final Answer Key w.r.t Computer Based Test (CBT) conducted on 27.01.2026",
+    "href": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Signed Copy of Website Notice_17_11.pdf",
+    "dateText": "27.01.2026"
+   },
+   {
+    "title": "Online Application Portal Login/Re-login",
+    "href": "https://cdn3.digialm.com//EForms/configuredHtml/32902/95673/login.html",
+    "dateText": "27.01.2026"
+   },
+   {
+    "title": "Notice for Go-Live of Objection Management Link w.r.t Computer Based Test conducted on 27.01.2026",
+    "href": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Notice for Go-Live of Objection Management Link w.r.t Computer Based Test conducted on 27.01.2026.pdf",
+    "dateText": "27.01.2026"
+   },
+   {
+    "title": "Notice for Mock Test Link for Computer Based Test under Notification No. MPP/2025/04 Dt. 24/11/2025",
+    "href": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/AA (5)_19_01.pdf",
+    "dateText": "27.01.2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "dpl.net.in": {
+  "host": "dpl.net.in",
+  "at": "2026-11-19T17:56:36Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://dpl.net.in/tender-details/eyJpdiI6Im80eDRmY0V3a3ZkQW5jTlJUVEE5ZEE9PSIsInZhbHVlIjoiTGJxbmhHbzdEK1p2V1M2N016VUtQUT09IiwibWFjIjoiMjE5NDEyMWVhOWYzYzY1ZGNiYWFlNzM2ODFmNmRjMWRlYWZlYjQwOWMyMTA0MjA1ZjA5ZTAxZDgzMTkyYWUwYiIsInRhZyI6IiJ9",
+    "text": "Notice Inviting Tender for the job of Engagement of an agency for revamping of Conveyors 101 A, B to 107 A, B, except 10"
+   },
+   {
+    "href": "https://dpl.net.in/recruitment/12",
+    "text": "Corrigendum Advertisement no DPL/Recruitment/2025/03"
+   },
+   {
+    "href": "https://dpl.net.in/mfca-notification-and-calculation",
+    "text": "MFCA (Notification and Calculation)"
+   },
+   {
+    "href": "https://dpl.net.in/recruitment",
+    "text": "Recruitment"
+   },
+   {
+    "href": "https://dpl.net.in/orders-notification-and-circulars",
+    "text": "Orders, Notification and Circulars"
+   }
+  ],
+  "listingUrl": "https://dpl.net.in/tender-details/eyJpdiI6Im80eDRmY0V3a3ZkQW5jTlJUVEE5ZEE9PSIsInZhbHVlIjoiTGJxbmhHbzdEK1p2V1M2N016VUtQUT09IiwibWFjIjoiMjE5NDEyMWVhOWYzYzY1ZGNiYWFlNzM2ODFmNmRjMWRlYWZlYjQwOWMyMTA0MjA1ZjA5ZTAxZDgzMTkyYWUwYiIsInRhZyI6IiJ9",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://dpl.net.in/recruitment",
+    "dateText": ""
+   },
+   {
+    "title": "Click Here for More Details....",
+    "href": "https://wbtenders.gov.in/nicgep/app?component=$DirectLink&amp;page=Pub...",
+    "dateText": "17/11/2026"
+   },
+   {
+    "title": "The Durgapur Projects Ltd",
+    "href": "javascript:void(0)",
+    "dateText": "24-06-11"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "shg.wbscl.in": {
+  "host": "shg.wbscl.in",
+  "at": "2026-11-19T17:56:37Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://shg.wbscl.in/home/recruitments",
+    "text": "Recruitment Notice"
+   },
+   {
+    "href": "https://shg.wbscl.in/home/notification",
+    "text": "Notifications"
+   },
+   {
+    "href": "https://shg.wbscl.in/home/download/a0Y0R2lGdUJEYXA0SXRZSWZHUFA0TVJYQjRvVnFVTktTUUFBVG5qV213aXZGWUlWVUlHL3luNjJSTHRWNGtpZDJIUGp5bjllbTViUWZCU3ZaaVBSaXc9PQ==",
+    "text": "Notice for New Empanelment"
+   },
+   {
+    "href": "https://shg.wbscl.in/home/empanellment_notice",
+    "text": "Notice for New Empanelment"
+   },
+   {
+    "href": "https://shg.wbscl.in/home/download/RCswempGaDFyQmp5b1kzd2wzQ3EyMVEwaWpiTm1Bb0FTb0VRZmRxQjVvVXY3R1ZRT0FXZU90TkdWN3llTkszbVRVMlFVVVo1ejdwUTh2aXcvZ2hTeDQ2aExSSU9lQ1RtWFpSSDRmVkd6dlJYNkNqbTJHWEZSbFArNUExZzBxRys=",
+    "text": "Corrigendum Notice in respect of E-Tender for Selection of agency for Social Media Management (Facebook, Instagram, YouT"
+   }
+  ],
+  "listingUrl": "https://shg.wbscl.in/home/recruitments",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Recruitment Notice",
+    "href": "https://shg.wbscl.in/home/recruitments",
+    "dateText": ""
+   },
+   {
+    "title": "Notice for New Empanelment",
+    "href": "https://shg.wbscl.in/home/download/bmVoYWxyZVlvUmhjUDJlODFGTEJGc0t2RFlXblFCT2FrNnZTNzRqQ2lRZVlXdzA0RWVabjZMUlJsZ05raVRZQng4NmE3Sk9WRkhJZENFcDhkOUszcEE9PQ==",
+    "dateText": ""
+   },
+   {
+    "title": "Notice for New Empanelment",
+    "href": "https://shg.wbscl.in/home/empanellment_notice",
+    "dateText": ""
+   },
+   {
+    "title": "Corrigendum Notice in respect of E-Tender for Selection of agency for Social Media Management (Facebook, Instagram, YouTube) in respect of S",
+    "href": "https://shg.wbscl.in/home/download/RCswempGaDFyQmp5b1kzd2wzQ3EyMVEwaWpiTm1Bb0FTb0VRZmRxQjVvVXY3R1ZRT0FXZU90TkdWN3llTkszbVRVMlFVVVo1ejdwUTh2aXcvZ2hTeDQ2aExSSU9lQ1RtWFpSSDRmVkd6dlJYNkNqbTJHWEZSbFArNUExZzBxRys=",
+    "dateText": ""
+   },
+   {
+    "title": "3 (Three) nos. of E-Tender and 1 (One) no. of Normal Tender are invited for selection of eligible agency having proper credential in connect",
+    "href": "https://shg.wbscl.in/home/download/WUpDeU9VbmpRMXErQlNFb000L2NHM29YSUcxMUkrbkM0WGw0SmpEZW55a1dGTUI5S2xEQUMwNlZRa1NUcUJnQUh4N2hFVTI3NmZTREs4U3dTeUMrNGRUSHM0U21Sd0Q3THlNa1VwSnVicWl2ek5sQjZjTExvVlg0b25xemtQZUo=",
+    "dateText": "20.01.2023"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wsmscsl.com": {
+  "host": "wsmscsl.com",
+  "at": "2026-11-19T17:56:38Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://wsmscsl.com/career",
+    "text": "Apply For a Job Now"
+   }
+  ],
+  "listingUrl": "https://wsmscsl.com/career",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "webeltechnology.co.in": {
+  "host": "webeltechnology.co.in",
+  "at": "2026-11-19T17:56:39Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "par.wb.gov.in": {
+  "host": "par.wb.gov.in",
+  "at": "2026-11-19T17:56:34Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "anandadhara.wb.gov.in": {
+  "host": "anandadhara.wb.gov.in",
+  "at": "2026-11-19T17:56:35Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wberc.gov.in": {
+  "host": "wberc.gov.in",
+  "at": "2026-11-19T17:56:36Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "webel-india.com": {
+  "host": "webel-india.com",
+  "at": "2026-11-19T17:56:37Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wtl.co.in": {
+  "host": "wtl.co.in",
+  "at": "2026-11-19T17:56:38Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbpdcl.co.in": {
+  "host": "wbpdcl.co.in",
+  "at": "2026-11-19T17:56:36Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbcadb.com": {
+  "host": "wbcadb.com",
+  "at": "2026-11-19T17:57:39Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "wbsidcl.in": {
+  "host": "wbsidcl.in",
+  "at": "2026-11-19T17:57:39Z",
+  "listingUrl": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Notice / Circular",
+    "href": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular",
+    "dateText": ""
+   },
+   {
+    "title": "Recruitment",
+    "href": "https://www.wbsidcl.in/index.php/recruitment",
+    "dateText": ""
+   },
+   {
+    "title": "NIQ for Printer Cartridge Rate contract",
+    "href": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/277-niq-rate-contract",
+    "dateText": "11 May 2026"
+   },
+   {
+    "title": "Rate contract on it peripherals",
+    "href": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/276-tender-notice",
+    "dateText": "11 May 2026"
+   },
+   {
+    "title": "RFP for SHG Mall at Pascim Burdwan 2nd Call",
+    "href": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/268-rfp-for-entrepreneur-hub-at-paschim-burdwan",
+    "dateText": "21 April 2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbhousingboard.in": {
+  "host": "wbhousingboard.in",
+  "at": "2026-11-19T17:57:39Z",
+  "listingUrl": "https://www.wbhousingboard.in/home/notice_circular_order",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Feedback",
+    "href": "https://www.wbhousingboard.in/home/feedback",
+    "dateText": "16.03.2026"
+   },
+   {
+    "title": "Contacts",
+    "href": "https://www.wbhousingboard.in/home/contacts",
+    "dateText": "16.03.2026"
+   },
+   {
+    "title": "Notice/Order/Circular",
+    "href": "https://www.wbhousingboard.in/home/notice_circular_order",
+    "dateText": ""
+   },
+   {
+    "title": "Notice/Order/Circular",
+    "href": "https://www.wbhousingboard.in/home/notice_circular_order",
+    "dateText": ""
+   },
+   {
+    "title": "Notification for Cancellation of Notification No. 172/HC/HB-2E-26/ 2020 Dated - 09.09.2020",
+    "href": "https://www.wbhousingboard.in/home/notice_circular_order/download/40_hc_hb_03082022.pdf",
+    "dateText": "11/03/24"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbidc.com": {
+  "host": "wbidc.com",
+  "at": "2026-11-19T17:57:39Z",
+  "listingUrl": "https://www.wbidc.com/home/recruitment",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Recruitment",
+    "href": "https://www.wbidc.com/home/recruitment",
+    "dateText": ""
+   },
+   {
+    "title": "View PDF",
+    "href": "https://www.wbidc.com/assets/pdf/recruitment/recruitment_pdf15656862311.pdf",
+    "dateText": "23.06.2017"
+   },
+   {
+    "title": "View PDF",
+    "href": "https://www.wbidc.com/assets/pdf/recruitment/recruitment_pdf1565686472.pdf",
+    "dateText": "23.06.2017"
+   },
+   {
+    "title": "View PDF",
+    "href": "https://www.wbidc.com/assets/pdf/recruitment/recruitment_pdf1565686855.pdf",
+    "dateText": "06.11.2015"
+   },
+   {
+    "title": "View PDF",
+    "href": "https://www.wbidc.com/assets/pdf/recruitment/recruitment_pdf1565687166.pdf",
+    "dateText": "06.11.2015"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbfdc.net": {
+  "host": "wbfdc.net",
+  "at": "2026-11-19T17:57:39Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbsfdcltd.com": {
+  "host": "wbsfdcltd.com",
+  "at": "2026-11-19T17:57:39Z",
+  "listingUrl": "https://wbsfdcltd.com/recruitments",
+  "via": "corpus watch URL",
+  "family": "custom-html",
+  "samples": [
+   {
+    "title": "Recruitments",
+    "href": "https://wbsfdcltd.com/recruitments",
+    "dateText": ""
+   },
+   {
+    "title": "PUBLIC NOTICE",
+    "href": "javascript:void(0);",
+    "dateText": ""
+   },
+   {
+    "title": "Download",
+    "href": "https://wbsfdcltd.com/public/recruitments/Rank list of appeared candidates.pdf",
+    "dateText": "18/02/2026"
+   },
+   {
+    "title": "Download",
+    "href": "https://wbsfdcltd.com/public/recruitments/Walk in Interview for the Post of Company Secretary New.pdf",
+    "dateText": "29/01/2026"
+   },
+   {
+    "title": "Download",
+    "href": "https://wbsfdcltd.com/public/recruitments/Walk in Interview for the Post of Company Secretary.pdf",
+    "dateText": "07/01/2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbstcb.bank.in": {
+  "host": "wbstcb.bank.in",
+  "at": "2026-11-19T17:57:39Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://wbstcb.bank.in/pages/audited_financial_results_of_wbscb",
+    "text": "Audited Financial Results of WBSCB"
+   },
+   {
+    "href": "https://wbstcb.bank.in/notices",
+    "text": "Notices"
+   },
+   {
+    "href": "https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury",
+    "text": "E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Int"
+   },
+   {
+    "href": "https://wbstcb.bank.in/whatsnew/188/tender",
+    "text": "E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Int"
+   },
+   {
+    "href": "https://wbstcb.bank.in/storage/tender_pdf/${tender.notice_document}",
+    "text": "Download"
+   }
+  ],
+  "listingUrl": "https://wbstcb.bank.in/pages/audited_financial_results_of_wbscb",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Interest (Enforcement) ",
+    "href": "https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury",
+    "dateText": ""
+   },
+   {
+    "title": "E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Interest (Enforcement) ",
+    "href": "https://wbstcb.bank.in/whatsnew/188/tender",
+    "dateText": ""
+   },
+   {
+    "title": "E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Interest (Enforcement) ",
+    "href": "https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury",
+    "dateText": ""
+   },
+   {
+    "title": "Audited Annual Accounts 2024-25",
+    "href": "https://wbstcb.com/storage/files/audited_financial_pdf/Audited-Annual-Consolidated_2024-25-with-All-Schedule_Final.pdf",
+    "dateText": "10-06-2024"
+   },
+   {
+    "title": "Abridged Financial Position of 2024-25",
+    "href": "https://wbstcb.com/storage/files/audited_financial_pdf/WESTBENGAL-STATE-COPE-12-X-20-4.pdf",
+    "dateText": "10-06-2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "calcuttatramways.com": {
+  "host": "calcuttatramways.com",
+  "at": "2026-11-19T17:57:41Z",
+  "listingUrl": "https://www.calcuttatramways.com/career/",
+  "via": "corpus watch URL",
+  "family": "wordpress",
+  "samples": [
+   {
+    "title": "The Company intends to recruit 220 Contractual Bus Drivers (no work, no pay basis)",
+    "href": "https://www.calcuttatramways.com/wp-content/uploads/2019/02/NI_Application_Form_Contractual_Bus_Driver.pdf",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "nbstc.in": {
+  "host": "nbstc.in",
+  "at": "2026-11-19T17:57:41Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://nbstc.in/notice.php",
+    "text": "Notice"
+   },
+   {
+    "href": "javascript:(0);",
+    "text": "Notice No : NIQ"
+   },
+   {
+    "href": "https://nbstc.in/uploads/notice/Notice1882202346Kalchini.pdf",
+    "text": "Download"
+   },
+   {
+    "href": "https://nbstc.in/uploads/notice/Notice1289236250Kalchini.pdf",
+    "text": "Download"
+   },
+   {
+    "href": "https://nbstc.in/uploads/notice/Notice1167759064Kalchini.pdf",
+    "text": "Download"
+   }
+  ],
+  "listingUrl": "https://nbstc.in/notice.php",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbtidcl.com": {
+  "host": "wbtidcl.com",
+  "at": "2026-11-19T17:57:40Z",
+  "listingUrl": "https://wbtidcl.com/careers/",
+  "via": "corpus watch URL",
+  "family": "wordpress",
+  "samples": [
+   {
+    "title": "033 2442-9081",
+    "href": "tel:033 2442-9081",
+    "dateText": "33 2422 9082"
+   },
+   {
+    "title": "033 2442-9082",
+    "href": "tel:033 2442-9082",
+    "dateText": "33 2422 9082"
+   },
+   {
+    "title": "033-2422-9082",
+    "href": "fax:033 2422 9082",
+    "dateText": "33 2422 9082"
+   },
+   {
+    "title": "wbtidc@gmail.com",
+    "href": "mailto:wbtidc@gmail.com",
+    "dateText": "33 2422 9082"
+   },
+   {
+    "title": "Download PDF",
+    "href": "https://wbtidcl.com/wp-content/uploads/2026/08/Scan-documents.pdf",
+    "dateText": "27/08/2026"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbtdcl.wbtourismgov.in": {
+  "host": "wbtdcl.wbtourismgov.in",
+  "at": "2026-11-19T17:57:42Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbfdc.com": {
+  "host": "wbfdc.com",
+  "at": "2026-11-19T17:57:39Z",
+  "homeStatus": 200,
+  "family": "custom-asp-jsp",
+  "candidates": [
+   {
+    "href": "https://wbfdc.com/uploads/notification_files/GI Notice _NEWS Paper.pdf",
+    "text": "NEWSPAPER NOTIFICATION REGARDING G.I. REGISTRATION OF SUNDARBAN HONEY BY WEST BENGAL FOREST DEVELOPMENT CORPORATION LIMI"
+   },
+   {
+    "href": "https://wbfdc.com/notification.php",
+    "text": "Notification"
+   },
+   {
+    "href": "https://wbfdc.com/uploads/notification_files/GI Certificate.pdf",
+    "text": "CERTIFICATE OF G.I. REGISTRATION OF SUNDARBAN HONEY BY WEST BENGAL FOREST DEVELOPMENT CORPORATION LIMITED Dt. 30-04-2024"
+   },
+   {
+    "href": "https://wbfdc.com/uploads/notification_files/Mouban Honey Sale Centres under WBFDCL.pdf",
+    "text": "MOUBAN HONEY SALE CENTRES UNDER WBFDCL Dt. 23-02-2024"
+   },
+   {
+    "href": "https://wbfdc.com/uploads/notification_files/Mouban Honey.pdf",
+    "text": "All intending bulk purchasers of GI (Geographical Indications) Registered Natural Sunderban Honey are requested to submi"
+   }
+  ],
+  "listingUrl": "https://wbfdc.com/notification.php",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "PDF Download",
+    "href": "https://wbfdc.com/uploads/notification_files/GI Notice _NEWS Paper.pdf",
+    "dateText": "30-04-202"
+   },
+   {
+    "title": "PDF Download",
+    "href": "https://wbfdc.com/uploads/notification_files/Mouban Honey Sale Centres under WBFDCL.pdf",
+    "dateText": "23-02-2024"
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbtdcc.org": {
+  "host": "wbtdcc.org",
+  "at": "2026-11-19T17:57:40Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://wbtdcc.org/WBTDCC/Page/notice",
+    "text": "Notices & Circulars"
+   },
+   {
+    "href": "https://wbtdcc.org/OLD_WBTDCC/app/webroot/notice_file/file1773226641.pdf",
+    "text": "View"
+   },
+   {
+    "href": "https://wbtdcc.org/OLD_WBTDCC/app/webroot/notice_file/file1784792085.pdf",
+    "text": "View"
+   },
+   {
+    "href": "https://wbtdcc.org/OLD_WBTDCC/app/webroot/notice_file/file1793960697.pdf",
+    "text": "View"
+   },
+   {
+    "href": "https://wbtdcc.org/OLD_WBTDCC/app/webroot/notice_file/file1791959889.pdf",
+    "text": "View"
+   }
+  ],
+  "listingUrl": "https://wbtdcc.org/WBTDCC/Page/notice",
+  "via": "home page navigation",
+  "samples": [
+   {
+    "title": "Notices & Circulars",
+    "href": "https://wbtdcc.org/WBTDCC/Page/notice",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "warehousingwb.com": {
+  "host": "warehousingwb.com",
+  "at": "2026-11-19T17:57:40Z",
+  "listingUrl": "https://warehousingwb.com/vacancy/",
+  "via": "corpus watch URL",
+  "family": "wordpress",
+  "samples": [
+   {
+    "title": "List of candidates called for appearing in the Mains Examination of recruitment for the post of Clerk cum DEO, 2018-19",
+    "href": "https://warehousingwb.com/wp-content/uploads/2019/01/selected-cadidates-for-mains-exam-deo.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "List of candidates called for computer test of the recruitment examination for Clerk cum DEO, 2018-19",
+    "href": "http://warehousingwb.com/recruitment/computertest-deo.pdf",
+    "dateText": ""
+   },
+   {
+    "title": "List of candidates called for computer test of the recruitment examination for Godown Incharge/Superintendent, 2018-19 List of candidates fo",
+    "href": "http://warehousingwb.com/recruitment/computertest-supdt.pdf",
+    "dateText": ""
+   }
+  ],
+  "state": "LIST-PARSEABLE"
+ },
+ "wbtdcl.com": {
+  "host": "wbtdcl.com",
+  "at": "2026-11-19T17:57:43Z",
+  "state": "NO-ANSWER-HERE"
+ },
+ "sbstconline.co.in": {
+  "host": "sbstconline.co.in",
+  "at": "2026-11-19T17:57:42Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbtconline.in": {
+  "host": "wbtconline.in",
+  "at": "2026-11-19T17:57:43Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbhidcoltd.com": {
+  "host": "wbhidcoltd.com",
+  "at": "2026-11-19T17:57:39Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [
+   {
+    "href": "https://www.wbhidcoltd.com/assets/frontend/pdf/HIGC_Lottery_Result.pdf",
+    "text": "HIGC (TYPE-I) Result"
+   },
+   {
+    "href": "https://www.wbhidcoltd.com/assets/frontend/pdf/MIGC-I(TYPE-I).pdf",
+    "text": "MIGC-I(TYPE-I) Result"
+   },
+   {
+    "href": "https://www.wbhidcoltd.com/assets/frontend/pdf/MIGC-I(TYPE-II).pdf",
+    "text": "MIGC-I(TYPE-II) Result"
+   },
+   {
+    "href": "https://www.wbhidcoltd.com/assets/frontend/pdf/MIGC-II(TYPE-I).pdf",
+    "text": "MIGC-II(TYPE-I) Result"
+   },
+   {
+    "href": "https://wbhidcoltd.com/</?=base_url();?>assets/frontend/pdf/MIGC-I(TYPE-I)bb.pdf",
+    "text": "MIGC-I(TYPE-I) Result"
+   }
+  ],
+  "listingUrl": "https://www.wbhidcoltd.com/assets/frontend/pdf/HIGC_Lottery_Result.pdf",
+  "via": "home page navigation (no items extracted)",
+  "state": "NEEDS-BROWSER",
+  "samples": []
+ },
+ "wbmdfc.org": {
+  "host": "wbmdfc.org",
+  "at": "2026-11-19T17:57:39Z",
+  "homeStatus": 200,
+  "family": "custom-html",
+  "candidates": [],
+  "state": "LIST-NOT-FOUND"
+ },
+ "wbswc.in": {
+  "host": "wbswc.in",
+  "at": "2026-11-19T17:57:40Z",
+  "state": "NO-ANSWER-HERE"
+ }
+}

@@ -1,0 +1,905 @@
+{
+ "registers": {
+  "WB-REC": {
+   "title": "core recruitment authorities (Volume 5)",
+   "members": [
+    "PSCWB",
+    "WBPRB",
+    "WBCSSC",
+    "WBBPE",
+    "Madrasah Service Commission",
+    "College Service Commission",
+    "WBHRB",
+    "WB Municipal Service Commission",
+    "High Court / district judiciary route",
+    "PRD / DLSC / WBPRMS",
+    "WBPHIDCL for its own competitive contract recruitment"
+   ]
+  },
+  "WB-UNI": {
+   "title": "state universities named with no URL (Volume 3)",
+   "members": [
+    "University of Calcutta",
+    "Jadavpur University",
+    "Rabindra Bharati University",
+    "Presidency University",
+    "West Bengal State University",
+    "University of Kalyani",
+    "Vidyasagar University",
+    "University of Burdwan",
+    "Bankura University",
+    "Sidho Kanho Birsha University",
+    "Kazi Nazrul University",
+    "University of Gour Banga",
+    "University of North Bengal",
+    "Cooch Behar Panchanan Barma University",
+    "Diamond Harbour Women’s University",
+    "Sanskrit College & University",
+    "Raiganj University",
+    "MAKAUT",
+    "Rani Rashmoni Green University",
+    "Netaji Subhas Open University",
+    "Baba Saheb Ambedkar Education University",
+    "Harichand Guruchand University",
+    "Hindi University",
+    "Kanyashree University",
+    "Murshidabad University",
+    "Biswa Bangla Biswabidyalay",
+    "Mahatma Gandhi University",
+    "Sadhu Ramchand Murmu University of Jhargram",
+    "Dakshin Dinajpur University",
+    "Alipurduar University",
+    "Darjeeling Hills University"
+   ]
+  },
+  "WB-MUN": {
+   "title": "municipal corporations (Volume 4)",
+   "total": 7,
+   "members": [
+    "Bidhannagar Municipal Corporation",
+    "Chandannagore Municipal Corporation",
+    "Asansol Municipal Corporation",
+    "Durgapur Municipal Corporation",
+    "Howrah Municipal Corporation",
+    "Kolkata Municipal Corporation",
+    "Siliguri Municipal Corporation"
+   ]
+  },
+  "WB-DA": {
+   "title": "development authorities (Volume 4)",
+   "total": 21,
+   "members": [
+    "Asansol Durgapur Development Authority",
+    "Burdwan Development Authority",
+    "Digha Sankarpur Development Authority",
+    "Haldia Development Authority",
+    "Kolkata Metropolitan Development Authority",
+    "Midnapore Kharagpur Development Authority",
+    "Newtown Kolkata Development Authority",
+    "Siliguri Jalpaiguri Development Authority"
+   ]
+  }
+ },
+ "volumes": {
+  "Volume 3": {
+   "sections": 6,
+   "bodies": 51,
+   "perSection": [
+    {
+     "section": "1. What Volume 3 adds",
+     "bodies": 12
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "bodies": 25
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "bodies": 6
+    },
+    {
+     "section": "5. Specialised university audit",
+     "bodies": 4
+    },
+    {
+     "section": "6. SPSE / corporation / undertaking audit",
+     "bodies": 4
+    }
+   ],
+   "rows": [
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "West Bengal State Council",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Rani Rashmoni Green University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Harichand Guruchand University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Hindi University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Kanyashree University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Murshidabad University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Mahatma Gandhi University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Sadhu Ramchand Murmu University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Dakshin Dinajpur University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Alipurduar University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Darjeeling Hills University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "1. What Volume 3 adds",
+     "name": "Aliah University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Jadavpur University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Rabindra Bharati University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Presidency University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "West Bengal State University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Vidyasagar University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Bankura University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Sidho Kanho Birsha University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Kazi Nazrul University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Cooch Behar Panchanan Barma University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Raiganj University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Rani Rashmoni Green University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Netaji Subhas Open University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Baba Saheb Ambedkar Education University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Harichand Guruchand University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Hindi University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Kanyashree University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Murshidabad University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Mahatma Gandhi University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Sadhu Ramchand Murmu University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Dakshin Dinajpur University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Alipurduar University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Darjeeling Hills University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "ID University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Recruitment Notification-Kanyashree University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. University audit — state universities under Higher Education ecosystem",
+     "name": "Murshidabad Maharaja Krishnanath University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Jadavpur University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Kazi Nazrul University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Baba Saheb Ambedkar Education University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Classification University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Hindi University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "4. Detailed university entries added in Volume 3",
+     "name": "Darjeeling Hills University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "5. Specialised university audit",
+     "name": "West Bengal University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Specialised university audit",
+     "name": "West Bengal National University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Specialised university audit",
+     "name": "Aliah University. ID University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Specialised university audit",
+     "name": "Aliah University",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. SPSE / corporation / undertaking audit",
+     "name": "WB Housing Board",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. SPSE / corporation / undertaking audit",
+     "name": "WB State Seed Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. SPSE / corporation / undertaking audit",
+     "name": "WB State Beverages Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. SPSE / corporation / undertaking audit",
+     "name": "WB State Warehousing Corporation",
+     "status": "named-no-URL",
+     "host": null
+    }
+   ]
+  },
+  "Volume 4": {
+   "sections": 10,
+   "bodies": 39,
+   "perSection": [
+    {
+     "section": "1. Volume 4 executive findings",
+     "bodies": 2
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "bodies": 10
+    },
+    {
+     "section": "3. Development Authorities",
+     "bodies": 9
+    },
+    {
+     "section": "4. SUDA and municipal health / scheme recruitment",
+     "bodies": 2
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "bodies": 8
+    },
+    {
+     "section": "6. Remaining PSU / statutory body / corporation additions",
+     "bodies": 3
+    },
+    {
+     "section": "7. Housing, RERA and appellate statutory bodies",
+     "bodies": 2
+    },
+    {
+     "section": "9. Outstanding verification gaps carried forward",
+     "bodies": 2
+    },
+    {
+     "section": "10. Volume 4 conclusion",
+     "bodies": 1
+    }
+   ],
+   "rows": [
+    {
+     "section": "1. Volume 4 executive findings",
+     "name": "Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "1. Volume 4 executive findings",
+     "name": "Siliguri Municipal Corporation",
+     "status": "row",
+     "host": "siligurismc.in"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Municipal Corporations",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "West Bengal Municipal Service Commission",
+     "status": "row",
+     "host": "mscwb.org"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Siliguri. Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Classification Asansol Municipal Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Bidhannagar Municipal Corporation",
+     "status": "row",
+     "host": "bmcwbgov.in"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Chandannagore Municipal Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Durgapur Municipal Corporation",
+     "status": "row",
+     "host": "durgapurmunicipalcorporation.org"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Howrah Municipal Corporation",
+     "status": "row",
+     "host": "myhmc.in"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Kolkata Municipal Corporation",
+     "status": "row",
+     "host": "kmcgov.in"
+    },
+    {
+     "section": "2. Urban Local Bodies and WBMSC route",
+     "name": "Siliguri Municipal Corporation",
+     "status": "row",
+     "host": "siligurismc.in"
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Asansol Durgapur Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Burdwan Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Digha Sankarpur Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Haldia Development Authority",
+     "status": "row",
+     "host": "hda.gov.in"
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Kolkata Metropolitan Development Authority",
+     "status": "row",
+     "host": "kmda.wb.gov.in"
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Midnapore Kharagpur Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Newtown Kolkata Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Siliguri Jalpaiguri Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Development Authorities",
+     "name": "Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. SUDA and municipal health / scheme recruitment",
+     "name": "Kolkata Municipal Corporation",
+     "status": "row",
+     "host": "kmcgov.in"
+    },
+    {
+     "section": "4. SUDA and municipal health / scheme recruitment",
+     "name": "Siliguri Municipal Corporation",
+     "status": "row",
+     "host": "siligurismc.in"
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "Kolkata City Civil Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "Kolkata City Sessions Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "Presidency Small Causes Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "Calcutta High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "Fast Track Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "City Civil Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. District judiciary audit expansion",
+     "name": "West Bengal District Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. Remaining PSU / statutory body / corporation additions",
+     "name": "West Bengal Green Energy Development Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. Remaining PSU / statutory body / corporation additions",
+     "name": "West Bengal Housing Infrastructure Development Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. Remaining PSU / statutory body / corporation additions",
+     "name": "West Bengal Health Infrastructure Development Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "7. Housing, RERA and appellate statutory bodies",
+     "name": "West Bengal Housing Board",
+     "status": "row",
+     "host": "wbhousingboard.in"
+    },
+    {
+     "section": "7. Housing, RERA and appellate statutory bodies",
+     "name": "West Bengal Real Estate Regulatory Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "9. Outstanding verification gaps carried forward",
+     "name": "Howrah Municipal Corporations",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "9. Outstanding verification gaps carried forward",
+     "name": "Presidency Small Causes Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "10. Volume 4 conclusion",
+     "name": "Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    }
+   ]
+  },
+  "Volume 5": {
+   "sections": 7,
+   "bodies": 30,
+   "perSection": [
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "bodies": 5
+    },
+    {
+     "section": "4. Consolidated master register",
+     "bodies": 16
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "bodies": 6
+    },
+    {
+     "section": "6. Current vacancies / active windows verified in this consolidation",
+     "bodies": 1
+    },
+    {
+     "section": "7. Consolidated unresolved register",
+     "bodies": 2
+    }
+   ],
+   "rows": [
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "name": "Madrasah Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "name": "College Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "name": "WB Municipal Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "name": "High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "3. Executive counts after Volumes 1–5",
+     "name": "WB State Seed Corporation",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Police Recruitment Board",
+     "status": "row",
+     "host": "prb.wb.gov.in"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Central School Service Commission",
+     "status": "row",
+     "host": "westbengalssc.com"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Board",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Madrasah Service Commission",
+     "status": "row",
+     "host": "wbmsc.com"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal College Service Commission",
+     "status": "row",
+     "host": "wbcsc.org.in"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Health Recruitment Board",
+     "status": "row",
+     "host": "hrb.wb.gov.in"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Municipal Service Commission",
+     "status": "row",
+     "host": "mscwb.org"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "West Bengal Co-operative Service Commission",
+     "status": "row",
+     "host": "webcsc.org"
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Calcutta High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Panchayat Samiti",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Zilla Parishad",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Mahakuma Parishad",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "WB Municipal Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Computer Assistant Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "WB Madrasah Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "4. Consolidated master register",
+     "name": "Librarian Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "Calcutta High Court",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "Selection Board",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "WB Madrasah Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "Development Authority",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "5. Sector-wise route map for aspirants",
+     "name": "Mahakuma Parishad",
+     "status": "named-no-URL",
+     "host": null
+    },
+    {
+     "section": "6. Current vacancies / active windows verified in this consolidation",
+     "name": "Darjeeling Hills University",
+     "status": "row",
+     "host": null
+    },
+    {
+     "section": "7. Consolidated unresolved register",
+     "name": "West Bengal Co-operative Service Commission",
+     "status": "row",
+     "host": "webcsc.org"
+    },
+    {
+     "section": "7. Consolidated unresolved register",
+     "name": "Co-operative Service Commission",
+     "status": "named-no-URL",
+     "host": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+issuer,programme_or_scope,source_url,published_hierarchy,public_evidence_status,notes
+WBCHSE,Agriculture XI-XII,https://wbchse.wb.gov.in/?jet_download=22878,Class > Semester > Subject > Unit > Topic/Subtopic; theory/practical hours and marks,Official source surfaced via web search,Record current academic session and retain project/practical components
+WBCHSE,History XI-XII,https://wbchse.wb.gov.in/wp-content/uploads/2024/04/HIST_PDF.pdf,Class > Semester > Unit > Topic/Subtopic; hours/marks,Official PDF,Version year 2024; verify active session
+WBCHSE,Business Studies XI-XII,https://wbchse.wb.gov.in/wp-content/uploads/2026/07/BSTD.pdf,Class > Semester > Unit > Topic/Subtopic; hours/marks,Official PDF,Version 2026; preserve session
+WBCHSE,Mathematics XI-XII,https://wbchse.wb.gov.in/wp-content/uploads/2024/03/MATH_FINAL.pdf,Class > Semester > Unit > numbered topic/subtopic,Official PDF,Version year 2024; verify active session
+WBCHSE,Chemistry XI-XII,https://wbchse.wb.gov.in/wp-content/uploads/2024/03/CHEM_FINAL.pdf,Class > Semester > Unit > topic/subtopic,Official PDF,Version year 2024; verify active session
+WBCHSE,Philosophy XI-XII,https://wbchse.wb.gov.in/wp-content/uploads/2024/05/PHIL_syll.pdf,Class > Semester > Unit > topic,Official PDF,Version year 2024; verify active session
+WBCHSE,Computer Applications XI-XII,https://wbchse.wb.gov.in/?jet_download=37629,Class > Semester > Course code > Unit > topic/subtopic; practical elements,Official source surfaced via web search,Preserve theory/practical distinction and session
+WBCHSE,Revision notice across subjects,https://wbchse.wb.gov.in/?jet_download=37602,Subject > Class > Semester > Unit/topic change,Official change notice,Store as delta; do not treat as complete base syllabus
+BCKV,BSc Agriculture Semester I,http://bckv.edu.in/images/students/Syllabus-1st-Sem.pdf,Programme > Semester > Course code/title > Theory/Practical > topics,Official PDF,Retain academic year/version
+BCKV,UG Agronomy,https://bckv.edu.in/images/syllabus/Agronomy_ug.pdf,Programme > Course > Semester > theory/practical > topic,Official PDF,Retain academic year/version
+BCKV,PG Agronomy,https://bckv.edu.in/images/syllabus/Agronomy_pg.pdf,Programme > Course > Semester > Unit > topic/subtopic,Official PDF,Retain academic year/version
+UBKV,BSc Agriculture,https://www.ubkv.ac.in/bsc-agriculture/,Programme > Semester > Course code/title > credit,Official page,Course-level syllabus index; extract detailed syllabus files separately
+UBKV,BSc Horticulture,https://www.ubkv.ac.in/bsc-horticulture/,Programme > Semester > Course code/title > credit,Official page,Course-level syllabus index; extract detailed syllabus files separately
+WBUAFS,Aquatic Animal Health,https://wbuafs.ac.in/aquatic-animal-health/,Faculty/Department > Programme level > Course code/title > Unit,Official department page,Public course list and unit information; variable detail
+WBUAFS,Course offerings,https://wbuafs.ac.in/course-offer/,Faculty > Programme > Course title/duration,Official university page,Course index rather than full syllabus
+WBUHS,BSc Medical Microbiology,https://wbuhs.ac.in/wp-content/uploads/2021/09/Syllabus-for-B.Sc-Medical-Microbiology_after-correction-2.pdf,Programme > Course code > topics/subtopics/practicals,Official PDF,2021; verify version status
+WBUHS,PhD course-work,https://wbuhs.ac.in/phd/phd-course-work-guideline,Programme > Course > topics,Official university page,Preserve doctoral level distinction
+WB SCT&VE SD,Diploma syllabus,https://sctvesd.wb.gov.in/syllabus/syllabus/download_uploaded_pdf/s5/a1d0c6e83f027327d8461063f4ac58a6,Branch > Semester > Course > Unit > numbered topic/subtopic,Official council-hosted PDF,Retain branch and revised-year metadata
+NUJS,Undergraduate BA LLB,https://www.nujs.edu/home/academics/undergraduate-programme5-year-b-a-ll-bhons/,Programme > Year > Semester > Course,Official programme page,More detailed course syllabus may require regulations/course-specific files
+Aliah University,Bengali UG,https://www.aliah.ac.in/department/cms-page.php?key=bengali&page_key=ug2,Programme > Semester > syllabus file/course,Official department page,Version/session must be recorded
+Aliah University,Statistics BSc,https://aliah.ac.in/upload/media/06-03-24_1709748239.pdf,Programme > Semester > Course code > Unit > topic/subtopic/practical,Official university PDF,Document 2024; confirm currentness

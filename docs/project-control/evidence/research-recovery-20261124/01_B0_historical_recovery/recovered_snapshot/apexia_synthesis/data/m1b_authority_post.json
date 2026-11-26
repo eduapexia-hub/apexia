@@ -1,0 +1,762 @@
+[
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "lower-division-assistant-lda"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "lower-division-assistant-lda"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "lower-division-clerk-ldc"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "lower-division-clerk-ldc"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "lower-division-clerk-ldc"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "lower-division-clerk-ldc"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "clerk-cum-typist"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "assistant-manager"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "supervisor"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "field-officer"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "clerk"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "clerk"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "clerk"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "clerk"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "clerk"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "mazdoor"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "paribesh-bandhu"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "excise-constable-including-lady-excise-constable"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "fire-operator"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "fire-operator"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "fire-operator-in-wb-fire-services"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "fire-operator-in-wb-fire-services"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "food-safety-inspector"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "executive-assistant"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "executive-assistant"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "nirman-sahayak"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "nirman-sahayak"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "sahayak"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "sahayak"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "samiti-education-officer"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "samiti-education-officer"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "gram-panchayat-karmee"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "gram-panchayat-karmee"
+ },
+ {
+  "authority_slug": "dlsasouth24pgns-org",
+  "post_slug": "accounts-clerk"
+ },
+ {
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "post_slug": "accounts-clerk"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "peons"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "night-guards"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "night-guards"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "night-guards"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "night-guards"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "matrons-group-d-in-state-aided-schools"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "matrons-group-d-in-state-aided-schools"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "process-server"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "process-server"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "process-server"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "process-server"
+ },
+ {
+  "authority_slug": "hrb-wb-gov-in",
+  "post_slug": "staff-nurse-grade-ii"
+ },
+ {
+  "authority_slug": "wbhrb-in",
+  "post_slug": "staff-nurse-grade-ii"
+ },
+ {
+  "authority_slug": "hrb-wb-gov-in",
+  "post_slug": "medical-officer"
+ },
+ {
+  "authority_slug": "wbhrb-in",
+  "post_slug": "medical-officer"
+ },
+ {
+  "authority_slug": "hrb-wb-gov-in",
+  "post_slug": "pharmacist"
+ },
+ {
+  "authority_slug": "wbhrb-in",
+  "post_slug": "pharmacist"
+ },
+ {
+  "authority_slug": "hrb-wb-gov-in",
+  "post_slug": "homoeopathic-medical-officer"
+ },
+ {
+  "authority_slug": "wbhrb-in",
+  "post_slug": "homoeopathic-medical-officer"
+ },
+ {
+  "authority_slug": "hrb-wb-gov-in",
+  "post_slug": "physiotherapist"
+ },
+ {
+  "authority_slug": "wbhrb-in",
+  "post_slug": "physiotherapist"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "supervisor-in-integrated-child-development-services-icds"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "supervisor-in-integrated-child-development-services-icds"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "icds-supervisor"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "icds-supervisor"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "warder"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "female-warder"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "typist"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "typist"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "copyist"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "copyist"
+ },
+ {
+  "authority_slug": "wberc-gov-in",
+  "post_slug": "junior-engineer-elec-civil"
+ },
+ {
+  "authority_slug": "wbsedcl-in",
+  "post_slug": "junior-engineer-elec-civil"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "junior-engineer-elec-civil"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "junior-engineer-elec-civil"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "krishi-prayukti-sahayak-agriculture-department"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "krishi-prayukti-sahayak-agriculture-department"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "agricultural-assistant"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "agricultural-assistant"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "clerk-in-district-high-courts"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "clerk-in-district-high-courts"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "assistant-child-development-project-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "assistant-child-development-project-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "disaster-management-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "disaster-management-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "block-youth-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "block-youth-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "inspector-of-backward-classes-welfare"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "inspector-of-backward-classes-welfare"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "assistant-agricultural-marketing-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "assistant-agricultural-marketing-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "auditor-of-co-operative-societies"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "auditor-of-co-operative-societies"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "investigator"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "investigator"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "block-welfare-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "block-welfare-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "consumer-welfare-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "consumer-welfare-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "inspector-of-bcw"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "inspector-of-bcw"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "mvi-technical-non-technical"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "mvi-technical-non-technical"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "sub-overseer"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "conservancy-mazdoor"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "junior-assistant"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "sub-assistant-engineer-civil-mechanical-electrical"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "sub-assistant-engineer-civil-mechanical-electrical"
+ },
+ {
+  "authority_slug": "mscwb-org",
+  "post_slug": "assistant-engineer"
+ },
+ {
+  "authority_slug": "wberc-gov-in",
+  "post_slug": "office-executive"
+ },
+ {
+  "authority_slug": "wbsedcl-in",
+  "post_slug": "office-executive"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "assistant-teacher-class-9-12"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "assistant-teacher-class-9-12"
+ },
+ {
+  "authority_slug": "wbcsc-org-in",
+  "post_slug": "assistant-professor-colleges"
+ },
+ {
+  "authority_slug": "chc-formflix-org",
+  "post_slug": "stenographer"
+ },
+ {
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "post_slug": "stenographer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "mech"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "mech"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "elec"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "elec"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "sub-inspector-food-supplies-department"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "sub-inspector-food-supplies-department"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "sub-inspector-of-food-supplies"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "sub-inspector-of-food-supplies"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "upper-primary-teacher-v-viii"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "upper-primary-teacher-v-viii"
+ },
+ {
+  "authority_slug": "westbengalssc-com",
+  "post_slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii"
+ },
+ {
+  "authority_slug": "old-westbengalssc-com",
+  "post_slug": "assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii"
+ },
+ {
+  "authority_slug": "wbbpe-wb-gov-in",
+  "post_slug": "primary-school-teacher-classes-i-to-iv"
+ },
+ {
+  "authority_slug": "wbbeprimary-org",
+  "post_slug": "primary-school-teacher-classes-i-to-iv"
+ },
+ {
+  "authority_slug": "wbbpe-wb-gov-in",
+  "post_slug": "primary-teacher-class-1-4"
+ },
+ {
+  "authority_slug": "wbbeprimary-org",
+  "post_slug": "primary-teacher-class-1-4"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-civil-service-exe"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-civil-service-exe"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "assistant-commissioner-of-revenue"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "assistant-commissioner-of-revenue"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-co-operative-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-co-operative-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-labour-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-labour-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-food-and-supplies-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-food-and-supplies-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-employment-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-employment-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "west-bengal-police-service-wbps-dsp-rank"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "west-bengal-police-service-wbps-dsp-rank"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "superintendent-of-district-correctional-home"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "superintendent-of-district-correctional-home"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "joint-bdo"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "joint-bdo"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "deputy-assistant-director-of-consumer-affairs"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "deputy-assistant-director-of-consumer-affairs"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "junior-social-welfare-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "junior-social-welfare-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "subordinate-land-revenue-service"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "subordinate-land-revenue-service"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "assistant-commercial-tax-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "assistant-commercial-tax-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "registrar-asst-registrar-of-consumer-disputes"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "registrar-asst-registrar-of-consumer-disputes"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "inspector-of-co-operative-societies"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "inspector-of-co-operative-societies"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "panchayat-development-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "panchayat-development-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "rehabilitation-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "rehabilitation-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "commercial-tax-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "commercial-tax-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "joint-bdo-etc"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "joint-bdo-etc"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "police-constable"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "lady-constable-in-west-bengal-police-kolkata-police"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "kp-constable"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "sub-inspector-of-police-unarmed-branch"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "lady-sub-inspector"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "police-sub-inspector"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "kp-sub-inspector"
+ },
+ {
+  "authority_slug": "prb-wb-gov-in",
+  "post_slug": "sergeant"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "audit-and-accounts-officer-in-finance-department"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "audit-and-accounts-officer-in-finance-department"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "accounts-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "accounts-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "audit-officer"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "audit-officer"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "forest-ranger"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "forest-ranger"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "deputy-conservator"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "deputy-conservator"
+ },
+ {
+  "authority_slug": "psc-wb-gov-in",
+  "post_slug": "civil-judge-junior-division"
+ },
+ {
+  "authority_slug": "wbpsc-gov-in",
+  "post_slug": "civil-judge-junior-division"
+ }
+]

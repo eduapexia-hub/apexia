@@ -1,0 +1,2125 @@
+{
+ "adibasikalyan.gov.in": {
+  "host": "adibasikalyan.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15248
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15290
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15236
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "agrimarketing.wb.gov.in": {
+  "host": "agrimarketing.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15047
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15229
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "amc.wb.gov.in": {
+  "host": "amc.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15244
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "anandadhara.wb.gov.in": {
+  "host": "anandadhara.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15252
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15244
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15247
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "applythrunet.co.in": {
+  "host": "applythrunet.co.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15048
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15045
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "ard.wb.gov.in": {
+  "host": "ard.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15232
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "banglarbhumi.gov.in": {
+  "host": "banglarbhumi.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15259
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 16239
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15251
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "banglarshiksha.gov.in": {
+  "host": "banglarshiksha.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15298
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15244
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "banglarshiksha.wb.gov.in": {
+  "host": "banglarshiksha.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15256
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15242
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15038
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "banglaruchchashiksha.wb.gov.in": {
+  "host": "banglaruchchashiksha.wb.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15242
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15239
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "calcuttahighcourt.gov.in": {
+  "host": "calcuttahighcourt.gov.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15268
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "chandernagoremunicipalcorporation.in": {
+  "host": "chandernagoremunicipalcorporation.in",
+  "at": "2026-11-19T17:30:51Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15063
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15069
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "chdsw.gov.in": {
+  "host": "chdsw.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15260
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15462
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15244
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "cooperation.wb.gov.in": {
+  "host": "cooperation.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15229
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15255
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15242
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "districts.ecourts.gov.in": {
+  "host": "districts.ecourts.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15235
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15017
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15014
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "dstbt.bangla.gov.in": {
+  "host": "dstbt.bangla.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15251
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15015
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15252
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "employmentbankwb.gov.in": {
+  "host": "employmentbankwb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15194
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15091
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15168
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "excise.wb.gov.in": {
+  "host": "excise.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15224
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15242
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "finance.wb.gov.in": {
+  "host": "finance.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15012
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15004
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "food.wb.gov.in": {
+  "host": "food.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15236
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15240
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "forest.wb.gov.in": {
+  "host": "forest.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15252
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15238
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15236
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "hda.gov.in": {
+  "host": "hda.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15244
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15270
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15256
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "home.wb.gov.in": {
+  "host": "home.wb.gov.in",
+  "at": "2026-11-19T17:31:37Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15234
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15253
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "hooghly.gov.in": {
+  "host": "hooghly.gov.in",
+  "at": "2026-11-19T17:31:38Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15308
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15292
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "housing.wb.gov.in": {
+  "host": "housing.wb.gov.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15242
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15246
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "icad.wb.gov.in": {
+  "host": "icad.wb.gov.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15011
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15235
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "icdspsbdn.in": {
+  "host": "icdspsbdn.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": true,
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "notAfter": "Jan 17 05:37:52 2027 GMT",
+    "ms": 171
+   },
+   "1_http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 221
+   },
+   "2_legacy_tls": {
+    "ok": true,
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "notAfter": null,
+    "ms": 134
+   }
+  },
+  "transport": "legacy-tls",
+  "status": "READ-OK-LEGACY-TLS"
+ },
+ "itewb.gov.in": {
+  "host": "itewb.gov.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15287
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15230
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15250
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "kmda.wb.gov.in": {
+  "host": "kmda.wb.gov.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15235
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15231
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "kolkatapolice.gov.in": {
+  "host": "kolkatapolice.gov.in",
+  "at": "2026-11-19T17:32:22Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15244
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15007
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "labour.wb.gov.in": {
+  "host": "labour.wb.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15242
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "law.wb.gov.in": {
+  "host": "law.wb.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15222
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "malda.gov.in": {
+  "host": "malda.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15251
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15258
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "murshidabad.gov.in": {
+  "host": "murshidabad.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15246
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15303
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15003
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "north24parganas.gov.in": {
+  "host": "north24parganas.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15254
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15247
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "nres.wb.gov.in": {
+  "host": "nres.wb.gov.in",
+  "at": "2026-11-19T17:32:23Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15017
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15260
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "par.wb.gov.in": {
+  "host": "par.wb.gov.in",
+  "at": "2026-11-19T17:32:24Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15242
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15220
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "peir.wb.gov.in": {
+  "host": "peir.wb.gov.in",
+  "at": "2026-11-19T17:33:08Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15254
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "power.wb.gov.in": {
+  "host": "power.wb.gov.in",
+  "at": "2026-11-19T17:33:08Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15260
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15236
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15236
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "prb.wb.gov.in": {
+  "host": "prb.wb.gov.in",
+  "at": "2026-11-19T17:33:08Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15266
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15246
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15018
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "prd.wb.gov.in": {
+  "host": "prd.wb.gov.in",
+  "at": "2026-11-19T17:33:08Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15234
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15244
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "psc.wb.gov.in": {
+  "host": "psc.wb.gov.in",
+  "at": "2026-11-19T17:33:08Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15235
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15019
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "purbabardhaman.gov.in": {
+  "host": "purbabardhaman.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15291
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15263
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "rhe.wb.gov.in": {
+  "host": "rhe.wb.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15288
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15245
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "sctvesd.wb.gov.in": {
+  "host": "sctvesd.wb.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15236
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15245
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "silpasathi.wb.gov.in": {
+  "host": "silpasathi.wb.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15239
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15264
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "tetsd.wb.gov.in": {
+  "host": "tetsd.wb.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15038
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "textilesdirectorate.wb.gov.in": {
+  "host": "textilesdirectorate.wb.gov.in",
+  "at": "2026-11-19T17:33:09Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15238
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "transport.wb.gov.in": {
+  "host": "transport.wb.gov.in",
+  "at": "2026-11-19T17:33:10Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15250
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15255
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15230
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "udma.wb.gov.in": {
+  "host": "udma.wb.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15251
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15231
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "ulbhrms.wb.gov.in": {
+  "host": "ulbhrms.wb.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15252
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15238
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15250
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wb.gov.in": {
+  "host": "wb.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15279
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15246
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15222
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "wbagrimarketingboard.gov.in": {
+  "host": "wbagrimarketingboard.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15251
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15257
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbbpe.wb.gov.in": {
+  "host": "wbbpe.wb.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15293
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15014
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbbse.wb.gov.in": {
+  "host": "wbbse.wb.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15243
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15252
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbceo.in": {
+  "host": "wbceo.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": true,
+    "version": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES256-SHA384",
+    "notAfter": "Dec 11 23:59:59 2026 GMT",
+    "ms": 659
+   },
+   "1_http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 16094
+   },
+   "2_legacy_tls": {
+    "ok": true,
+    "version": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES256-SHA384",
+    "notAfter": null,
+    "ms": 686
+   }
+  },
+  "transport": "legacy-tls",
+  "status": "READ-OK-LEGACY-TLS"
+ },
+ "wbchse.nic.in": {
+  "host": "wbchse.nic.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15250
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbconsumers.gov.in": {
+  "host": "wbconsumers.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15290
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15243
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15255
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "wbcorrectionalservices.gov.in": {
+  "host": "wbcorrectionalservices.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15262
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15243
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15271
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbdmd.gov.in": {
+  "host": "wbdmd.gov.in",
+  "at": "2026-11-19T17:33:54Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15257
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15249
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15267
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wberc.gov.in": {
+  "host": "wberc.gov.in",
+  "at": "2026-11-19T17:33:55Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15256
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15250
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15060
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "wbfes.gov.in": {
+  "host": "wbfes.gov.in",
+  "at": "2026-11-19T17:34:12Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15267
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15264
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15258
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbfisheries.wb.gov.in": {
+  "host": "wbfisheries.wb.gov.in",
+  "at": "2026-11-19T17:34:39Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15243
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15261
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbfpih.gov.in": {
+  "host": "wbfpih.gov.in",
+  "at": "2026-11-19T17:34:39Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15091
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15026
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbhealth.gov.in": {
+  "host": "wbhealth.gov.in",
+  "at": "2026-11-19T17:34:39Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15323
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15340
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15326
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "wbhed.gov.in": {
+  "host": "wbhed.gov.in",
+  "at": "2026-11-19T17:34:39Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15259
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15234
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15253
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbic.wb.gov.in": {
+  "host": "wbic.wb.gov.in",
+  "at": "2026-11-19T17:34:39Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15236
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbindustries.gov.in": {
+  "host": "wbindustries.gov.in",
+  "at": "2026-11-19T17:34:40Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15247
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbiwd.gov.in": {
+  "host": "wbiwd.gov.in",
+  "at": "2026-11-19T17:34:40Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15289
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15284
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15253
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbja.wb.gov.in": {
+  "host": "wbja.wb.gov.in",
+  "at": "2026-11-19T17:34:40Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15254
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15238
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15246
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wblabour.gov.in": {
+  "host": "wblabour.gov.in",
+  "at": "2026-11-19T17:34:40Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15254
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15258
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15014
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbnorthbengaldev.gov.in": {
+  "host": "wbnorthbengaldev.gov.in",
+  "at": "2026-11-19T17:34:40Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15257
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15254
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15238
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbpad.gov.in": {
+  "host": "wbpad.gov.in",
+  "at": "2026-11-19T17:34:41Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15090
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15181
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15090
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbpdcl.co.in": {
+  "host": "wbpdcl.co.in",
+  "at": "2026-11-19T17:34:58Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15061
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15025
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15049
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "wbpolice.gov.in": {
+  "host": "wbpolice.gov.in",
+  "at": "2026-11-19T17:35:24Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15245
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15259
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbprd.gov.in": {
+  "host": "wbprd.gov.in",
+  "at": "2026-11-19T17:35:25Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15289
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15290
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbprd.wb.gov.in": {
+  "host": "wbprd.wb.gov.in",
+  "at": "2026-11-19T17:35:25Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15238
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15017
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15239
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbpsc.gov.in": {
+  "host": "wbpsc.gov.in",
+  "at": "2026-11-19T17:35:25Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15255
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15448
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15226
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbpwd.gov.in": {
+  "host": "wbpwd.gov.in",
+  "at": "2026-11-19T17:35:25Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15263
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15241
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "wbslsa.bangla.gov.in": {
+  "host": "wbslsa.bangla.gov.in",
+  "at": "2026-11-19T17:35:25Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TLS",
+    "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)",
+    "ms": 486
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TLS",
+    "detail": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)",
+    "ms": 483
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "RemoteDisconnected",
+    "ms": 480
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbspmg.wb.gov.in": {
+  "host": "wbspmg.wb.gov.in",
+  "at": "2026-11-19T17:35:26Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15240
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15237
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15251
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "wbsschelpdesk.com": {
+  "host": "wbsschelpdesk.com",
+  "at": "2026-11-19T17:35:26Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": true,
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "notAfter": "Jan 25 04:33:05 2027 GMT",
+    "ms": 156
+   },
+   "1_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15227
+   },
+   "2_legacy_tls": {
+    "ok": true,
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "notAfter": null,
+    "ms": 193
+   }
+  },
+  "transport": "legacy-tls",
+  "status": "READ-OK-LEGACY-TLS"
+ },
+ "wbswc.in": {
+  "host": "wbswc.in",
+  "at": "2026-11-19T17:35:26Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15063
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15036
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15068
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "wbtc.co.in": {
+  "host": "wbtc.co.in",
+  "at": "2026-11-19T17:35:26Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15032
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15029
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15020
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbtourism.gov.in": {
+  "host": "wbtourism.gov.in",
+  "at": "2026-11-19T17:35:26Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15258
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15253
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15240
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "wbwridd.gov.in": {
+  "host": "wbwridd.gov.in",
+  "at": "2026-11-19T17:35:27Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15262
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15251
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15245
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wbyouthservices.gov.in": {
+  "host": "wbyouthservices.gov.in",
+  "at": "2026-11-19T17:35:41Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15255
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15272
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15241
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wcdsw.wb.gov.in": {
+  "host": "wcdsw.wb.gov.in",
+  "at": "2026-11-19T17:35:43Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15241
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15242
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15237
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "webcsc.org": {
+  "host": "webcsc.org",
+  "at": "2026-11-19T17:36:10Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15051
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15087
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15065
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ },
+ "webel-india.com": {
+  "host": "webel-india.com",
+  "at": "2026-11-19T17:36:10Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15098
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15012
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "URLError",
+    "ms": 15292
+   }
+  },
+  "status": "INDIA-ONLY-OK-PLAIN-HTTP",
+  "transport": "india-probe-plain"
+ },
+ "webel.in": {
+  "host": "webel.in",
+  "at": "2026-11-19T17:36:11Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15034
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15023
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15035
+   }
+  },
+  "status": "INDIA-REACHABLE-LEGACY-TLS",
+  "transport": "india-probe"
+ },
+ "westbengalforest.gov.in": {
+  "host": "westbengalforest.gov.in",
+  "at": "2026-11-19T17:36:11Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15272
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15252
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15241
+   }
+  },
+  "status": "UNREACHABLE-FROM-BOTH"
+ },
+ "wtl.co.in": {
+  "host": "wtl.co.in",
+  "at": "2026-11-19T17:36:11Z",
+  "rungs": {
+   "1_default_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15087
+   },
+   "2_legacy_tls": {
+    "ok": false,
+    "err": "TIMEOUT",
+    "ms": 15119
+   },
+   "4_plain_http": {
+    "ok": false,
+    "err": "TimeoutError",
+    "ms": 15017
+   }
+  },
+  "status": "INDIA-ONLY-OK",
+  "transport": "india-probe"
+ }
+}
