@@ -1,6 +1,6 @@
 # J-SOURCE-002 — West Bengal IGOD Boards / Undertakings
 
-**State:** research submission prepared for independent senior review; no acceptance implied.  
+**State:** senior reviewed and accepted with qualifications for the bounded 21-entry discovery batch. The original junior submission snapshot is preserved; see [Senior Review Addendum](SENIOR_REVIEW.md) for controlling adjudications.  
 **Base branch:** `jobs/m5-primary-recovery` @ `59eb99052120d5fd9cf8aacbb11376bb45b88cb2`  
 **Working branch:** `work/junior-m5-J-SOURCE-002`, starting SHA `8943cfb4f375066f7242d681bbcf06dee228958b`  
 **Scope:** the IGOD West Bengal Boards / Undertakings page, the Corporations/Boards section of the WB Government Directories page, the 268-row authority identity corpus for comparison only, and the accepted J-SOURCE-001 53-row department register for overlap comparison only. This is **not** a claim that the West Bengal source universe is complete.
@@ -290,3 +290,8 @@ OVERALL: PASS
 7. Decide identity questions in §8 before any canonical or source-family action; no such action is in this submission.
 
 Junior state is **SUBMITTED only**. This report and PR request review, not merge or acceptance. No file outside the assigned J-SOURCE-002 allowlist was changed.
+
+
+## Senior review addendum
+
+The bounded submission was accepted with qualifications after PR #4 was merged. The original CSV and capture manifest remain the junior's submission snapshot; senior adjudications that supersede a submitted match label or resolve an identity distinction are recorded separately in [SENIOR_REVIEW.md](SENIOR_REVIEW.md). No canonical authority data or source-family assignment was changed. B1 and M5 remain open.
