@@ -19,7 +19,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | ID | Workstream | Required outcome | Status |
 |---|---|---|---|
 | R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
-| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | IN PROGRESS — J-SOURCE-001 accepted for 53 departments only; J-SOURCE-002 is the next bounded Boards/Undertakings task; full universe remains incomplete |
+| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | IN PROGRESS — J-SOURCE-001 accepted for 53 departments and J-SOURCE-002 accepted with qualifications for 21 direct Boards/Undertakings entries; further official-source categories remain unresearched and the full universe is incomplete |
 | R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover missing 214 crosswalk or obtain owner-approved replacement | BLOCKED / PARTIAL — B0 awaits original artefact or explicit owner approval for a replacement method |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |
 | R4 | Competitive-examination inventory | One record per distinct exam/recruitment route, post, cycle and stage as appropriate, with official source references | PARTIAL — 35 EXISTING RECORDS, NOT OFFICIALLY SOURCED |
@@ -162,3 +162,7 @@ The older M5 final execution directive is not silently dropped. These additional
 | Separate M6 proposal/branch after accepted M5 | R11 / B11 | DEFERRED; M6 remains closed |
 
 This is a continuity map, not a new acceptance standard. Keep each legacy item open until evidence is reviewed or the owner explicitly accepts a scope exception. Do not expand or reduce scope unilaterally.
+
+
+### R1 update — 2026-11-26
+J-SOURCE-002 is accepted with qualifications for its 21 direct IGOD Boards / Undertakings entries only. It does not close R1. The next B1 batch must use a distinct directory population and cross-check against J-SOURCE-001, J-SOURCE-002 and the 268-row identity corpus without adding canonical rows. B0 remains separately blocked; B2 must not infer the missing 214-row crosswalk.
