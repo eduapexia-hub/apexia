@@ -1,0 +1,486 @@
+{
+  "task_id": "J-SOURCE-002",
+  "repo": "eduapexia-hub/apexia",
+  "branch": "work/junior-m5-J-SOURCE-002",
+  "starting_sha": "8943cfb4f375066f7242d681bbcf06dee228958b",
+  "development_sha_at_preflight": "59eb99052120d5fd9cf8aacbb11376bb45b88cb2",
+  "timezone": "Asia/Kolkata (+05:30)",
+  "clock_note": "Capture scripts recorded the sandbox local clock as 2026-11-26. This conflicts with the session date anchor used for the dated report; values are preserved verbatim, not backdated. Senior should reconcile the runtime clock before treating the date as authoritative.",
+  "top_level_igod": {
+    "url": "https://igod.gov.in/sg/WB/E011/organizations",
+    "capture_path": "igod_wb_boards_organizations.html",
+    "retrieved_at": "2026-11-26T13:46:52.126409+05:30",
+    "method": "Python urllib HTTPS with normal certificate verification (augmented public CA bundle); GET; no cookies or credentials",
+    "http_status": 200,
+    "final_url": "https://igod.gov.in/sg/WB/E011/organizations",
+    "redirect_chain": [],
+    "displayed_results": 21,
+    "direct_parent_cards_extracted": 21,
+    "linked_official_site_destinations": 18,
+    "no_link_entries": 3,
+    "raw_sha256": "d2c8b83c598452f687d752929fdce801b694342cad182f52794698b7b25d1f4f"
+  },
+  "igod_nested_child": {
+    "parent_entry": "West Bengal SC, ST & OBC Development and Finance Corporation, West Bengal",
+    "category": "Others (1)",
+    "listing_url": "https://igod.gov.in/organization/3564/OTHR/list_all",
+    "capture_path": "igod_scst_others.html",
+    "retrieved_at": "2026-11-26T13:51:07.408151+05:30",
+    "http_status": 200,
+    "child_label": "Sabooj Sathi (Bi-cycle Distribution Scheme), West Bengal",
+    "child_site": "https://wbsaboojsathi.gov.in",
+    "child_site_attempt": {
+      "retrieved_at": "2026-11-26T13:52:16.138558+05:30",
+      "status": "TLS handshake timeout",
+      "redirect_chain": []
+    },
+    "treatment": "Not counted as a direct result and not added to the 21-row CSV; surfaced separately for senior scope adjudication."
+  },
+  "wb_government_directories": {
+    "live_url": "https://wb.gov.in/government-directories.aspx",
+    "live_attempts": [
+      {
+        "date": "2026-11-26",
+        "method": "urllib HTTPS with certificate verification",
+        "result": "TLS handshake timeout; no HTTP response; exact timestamp not retained by the initial probe."
+      },
+      {
+        "date": "2026-11-26",
+        "method": "Arena fetch_page",
+        "result": "Failed to fetch page."
+      },
+      {
+        "date": "2026-11-26",
+        "method": "urllib HTTP (no TLS bypass)",
+        "result": "Timeout; no redirect or response observed; exact timestamp not retained."
+      }
+    ],
+    "archive_index_url": "https://web.archive.org/cdx/search/cdx?url=wb.gov.in/government-directories.aspx&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=digest",
+    "archive_index_capture": "wb_government_directories_cdx.json",
+    "http_status": 200,
+    "bytes": 15510,
+    "cdx_latest_timestamp": "20260820060418",
+    "latest_snapshot_url": "https://web.archive.org/web/20260820060418/https://wb.gov.in/government-directories.aspx",
+    "snapshot_path": "wb_government_directories_20260820_replay.html",
+    "snapshot_retrieved_at": "2026-11-26T13:47:48.285605+05:30",
+    "snapshot_http_status": 200,
+    "snapshot_sha256": "09a09fdbd9846e5e6786380e39491f16b7ecc34d6dc31a97c0658b4fa86d622d",
+    "visible_page_last_updated": "Saturday, 30th April 2022",
+    "section_anchor_count": 18,
+    "limitation": "Archived content is time-bounded and stale by its own footer; it is not a live 2026 WB directory capture."
+  },
+  "igod_destination_attempts": [
+    {
+      "order": 1,
+      "name": "Board of Primary Education, West Bengal",
+      "url": "",
+      "status": "NO_LINK",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 2,
+      "name": "Haldia Petrochemicals Limited (HPL), Kolkata, West Bengal",
+      "url": "",
+      "status": "NO_LINK",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 3,
+      "name": "Siliguri Jalpaiguri Development Authority (SJDA), West Bengal",
+      "url": "https://www.sjda.org",
+      "retrieved_at": "2026-11-26T13:48:29.446861+05:30",
+      "final_url": "https://www.sjda.org",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 146428,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/03_siliguri_jalpaiguri_development_authority_sjda_west_ben.html",
+      "sha256": "15e6f5ad4e4725f7b6cba5ab6861365e33f7424c56b9603f9354a8ff15d07be0"
+    },
+    {
+      "order": 4,
+      "name": "State Load Despatch Center (SLDC), Howrah, West Bengal",
+      "url": "https://www.wbsldc.in",
+      "retrieved_at": "2026-11-26T13:48:29.447651+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 5,
+      "name": "The West Bengal Power Development Corporation Limited (WBPDCL), West Bengal",
+      "url": "https://www.wbpdcl.co.in",
+      "retrieved_at": "2026-11-26T13:48:29.448129+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 6,
+      "name": "West Bengal Biodiversity Board (WBBB), West Bengal",
+      "url": "https://wbbb.wb.gov.in",
+      "retrieved_at": "2026-11-26T13:48:30.944047+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 7,
+      "name": "West Bengal Board of Secondary Education (WBBSE), West Bengal",
+      "url": "https://wbbse.wb.gov.in",
+      "retrieved_at": "2026-11-26T13:48:51.500372+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 8,
+      "name": "West Bengal Electronics Industry Development Corporation Limited (WEBEL), West Bengal",
+      "url": "https://www.webel.in",
+      "retrieved_at": "2026-11-26T13:48:51.543072+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 9,
+      "name": "West Bengal Forest Development Corporation Ltd. (WBDFC), Kolkata, West Bengal",
+      "url": "https://www.wbfdc.com",
+      "retrieved_at": "2026-11-26T13:48:53.195813+05:30",
+      "final_url": "https://www.wbfdc.com",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 584791,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/09_west_bengal_forest_development_corporation_ltd_wbdfc_ko.html",
+      "sha256": "ffda9e44cfeb4b6bb34dedf915c74dc6b31ffaf1c31d16b7b6c6fe1de8812fc4"
+    },
+    {
+      "order": 10,
+      "name": "West Bengal Highway Development Corporation Limited (WBHDCL), West Bengal",
+      "url": "https://wbhdcl.gov.in",
+      "retrieved_at": "2026-11-26T13:48:59.014926+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 11,
+      "name": "West Bengal Housing Infrastructure Development Corporation Limited, (WBHIDCO), West Bengal",
+      "url": "https://www.wbhidcoltd.com",
+      "retrieved_at": "2026-11-26T13:49:01.668435+05:30",
+      "final_url": "https://www.wbhidcoltd.com",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 82290,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/11_west_bengal_housing_infrastructure_development_corporat.html",
+      "sha256": "0ef29f90dbb9dd26f11105e10ddb7a564347eec11d0260bc3aaa718e50e902be"
+    },
+    {
+      "order": 12,
+      "name": "West Bengal Industrial Development Corporation (WBIDC), West Bengal",
+      "url": "",
+      "status": "NO_LINK",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 13,
+      "name": "West Bengal Industrial Infrastructure Development Corporation (WBIIDC), West Bengal",
+      "url": "https://wbiidc.wb.gov.in",
+      "retrieved_at": "2026-11-26T13:49:03.656599+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 14,
+      "name": "West Bengal Joint Entrance Examinations Board, West Bengal",
+      "url": "https://wbjeeb.in",
+      "retrieved_at": "2026-11-26T13:49:13.594169+05:30",
+      "final_url": "https://wbjeeb.in",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 225250,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/14_west_bengal_joint_entrance_examinations_board_west_beng.html",
+      "sha256": "57a1aaa8ce6c8eb1c6d4622aed9f4aeaffbc181ba5b4c587d1a1ab50dcf1420c"
+    },
+    {
+      "order": 15,
+      "name": "West Bengal Khadi & Village Industries Board, West Bengal",
+      "url": "https://www.wbkvib.org.in",
+      "retrieved_at": "2026-11-26T13:49:13.750898+05:30",
+      "final_url": "https://www.wbkvib.org.in/khadi/index.html",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 83589,
+      "status": "FETCHED",
+      "redirect_chain": [
+        {
+          "from": "https://www.wbkvib.org.in",
+          "status": 302,
+          "to": "https://www.wbkvib.org.in/khadi/index.html"
+        }
+      ],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/15_west_bengal_khadi_village_industries_board_west_bengal.html",
+      "sha256": "e30626aad6a72f795f63dc46e6bc455b64606d9b99e55ffa90df35861e0bb837"
+    },
+    {
+      "order": 16,
+      "name": "West Bengal Pollution Control Board (WBPCB), West Bengal",
+      "url": "https://www.wbpcb.gov.in",
+      "retrieved_at": "2026-11-26T13:49:13.857757+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 17,
+      "name": "West Bengal SC, ST & OBC Development and Finance Corporation, West Bengal",
+      "url": "https://wbbcdev.gov.in",
+      "retrieved_at": "2026-11-26T13:49:18.133556+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 18,
+      "name": "West Bengal State AIDS Prevention & Control Society, Kolkata, West Bengal",
+      "url": "https://wbsapcs.wbhealth.gov.in",
+      "retrieved_at": "2026-11-26T13:49:23.862095+05:30",
+      "final_url": "https://wbsapcs.wbhealth.gov.in",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 180169,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/18_west_bengal_state_aids_prevention_control_society_kolka.html",
+      "sha256": "a2fb852e7d17cd97930a042fb91232b268a9c82f4ef8d90bc02907537c264c0e"
+    },
+    {
+      "order": 19,
+      "name": "West Bengal Taxation Tribunal",
+      "url": "https://wbtt.wb.gov.in",
+      "retrieved_at": "2026-11-26T13:49:25.894975+05:30",
+      "status": "URL_ERROR",
+      "error": "URLError(TimeoutError('_ssl.c:1018: The handshake operation timed out'))",
+      "redirect_chain": [],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 20,
+      "name": "West Bengal Tourism Development Corporation Ltd., West Bengal",
+      "url": "https://www.wbtdcl.com",
+      "retrieved_at": "2026-11-26T13:49:40.394490+05:30",
+      "status": "CROSS_HOST_REDIRECT_STOPPED",
+      "error": "StopCrossHostRedirect('Cross-host redirect stopped before following: www.wbtdcl.com -> wbtdcl.wbtourismgov.in')",
+      "redirect_chain": [
+        {
+          "from": "https://www.wbtdcl.com",
+          "status": 301,
+          "to": "https://wbtdcl.wbtourismgov.in/home"
+        }
+      ],
+      "saved_path": "",
+      "sha256": ""
+    },
+    {
+      "order": 21,
+      "name": "West Bengal Transport Corporation, West Bengal",
+      "url": "https://wbtconline.in/home",
+      "retrieved_at": "2026-11-26T13:49:40.666389+05:30",
+      "final_url": "https://wbtconline.in/home",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 144746,
+      "status": "FETCHED",
+      "redirect_chain": [],
+      "saved_path": "docs/project-control/evidence/J-SOURCE-002/captures/21_west_bengal_transport_corporation_west_bengal.html",
+      "sha256": "e88e97870f342cb1d08d1d2d91643f7b5f9ce6be1bf76c33904d1ab82dcac9ee"
+    }
+  ],
+  "supplemental_first_party_route_fetches": [
+    {
+      "key": "igod_scst_others",
+      "original_url": "https://igod.gov.in/organization/3564/OTHR/list_all",
+      "final_url": "https://igod.gov.in/organization/3564/OTHR/list_all",
+      "redirect_chain": [],
+      "retrieved_at": "2026-11-26T13:51:07.408151+05:30",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 485,
+      "sha256": "12bbdbcf17c40a24ac064d4ef140a5b77888c85b04fcd0891fe4c3eba8d8947d",
+      "path": "docs/project-control/evidence/J-SOURCE-002/captures/igod_scst_others.html",
+      "status": "FETCHED"
+    },
+    {
+      "key": "wbjeeb_employment",
+      "original_url": "https://wbjeeb.in/employment/",
+      "final_url": "https://wbjeeb.in/employment/",
+      "redirect_chain": [],
+      "retrieved_at": "2026-11-26T13:51:08.434201+05:30",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 129070,
+      "sha256": "ed462c2d2398354e8512ff9890e6c56c37cf03143459f4af1bf5a37ad49412aa",
+      "path": "docs/project-control/evidence/J-SOURCE-002/captures/wbjeeb_employment.html",
+      "status": "FETCHED"
+    },
+    {
+      "key": "wbkvib_notices_tenders",
+      "original_url": "https://www.wbkvib.org.in/khadi/index.php/homepage/notices-tenders.html",
+      "final_url": "https://www.wbkvib.org.in/khadi/index.php/homepage/notices-tenders.html",
+      "redirect_chain": [],
+      "retrieved_at": "2026-11-26T13:51:11.576070+05:30",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 477825,
+      "sha256": "fe40a0869a542828fe498da3b4dcf05a5733c1cb74a9b562379f443a7b54ee3c",
+      "path": "docs/project-control/evidence/J-SOURCE-002/captures/wbkvib_notices_tenders.html",
+      "status": "FETCHED"
+    },
+    {
+      "key": "wbsapcs_requirements",
+      "original_url": "https://wbsapcs.wbhealth.gov.in/requirements/",
+      "final_url": "https://wbsapcs.wbhealth.gov.in/requirements/",
+      "redirect_chain": [],
+      "retrieved_at": "2026-11-26T13:53:32.108216+05:30",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 127449,
+      "sha256": "219065436d63997ebf35320f9cdf00a5bbe24b0fe9073719d09ff356590db101",
+      "path": "docs/project-control/evidence/J-SOURCE-002/captures/wbsapcs_requirements.html",
+      "status": "FETCHED"
+    },
+    {
+      "key": "wbtdcl_redirect_target",
+      "original_url": "https://wbtdcl.wbtourismgov.in/home",
+      "retrieved_at": "2026-11-26T13:54:46.172630+05:30",
+      "status": "HTTP_404",
+      "redirect_chain": [],
+      "note": "Destination was the observed HTTP 301 Location from https://www.wbtdcl.com; no further alternate route was tried."
+    }
+  ],
+  "capture_files": [
+    {
+      "path": "03_siliguri_jalpaiguri_development_authority_sjda_west_ben.html",
+      "kind": "raw public response",
+      "bytes": 146428,
+      "sha256": "15e6f5ad4e4725f7b6cba5ab6861365e33f7424c56b9603f9354a8ff15d07be0"
+    },
+    {
+      "path": "09_west_bengal_forest_development_corporation_ltd_wbdfc_ko.html",
+      "kind": "raw public response",
+      "bytes": 584791,
+      "sha256": "ffda9e44cfeb4b6bb34dedf915c74dc6b31ffaf1c31d16b7b6c6fe1de8812fc4"
+    },
+    {
+      "path": "11_west_bengal_housing_infrastructure_development_corporat.html",
+      "kind": "raw public response",
+      "bytes": 82290,
+      "sha256": "0ef29f90dbb9dd26f11105e10ddb7a564347eec11d0260bc3aaa718e50e902be"
+    },
+    {
+      "path": "14_west_bengal_joint_entrance_examinations_board_west_beng.html",
+      "kind": "raw public response",
+      "bytes": 225250,
+      "sha256": "57a1aaa8ce6c8eb1c6d4622aed9f4aeaffbc181ba5b4c587d1a1ab50dcf1420c"
+    },
+    {
+      "path": "15_west_bengal_khadi_village_industries_board_west_bengal.html",
+      "kind": "raw public response",
+      "bytes": 83589,
+      "sha256": "e30626aad6a72f795f63dc46e6bc455b64606d9b99e55ffa90df35861e0bb837"
+    },
+    {
+      "path": "18_west_bengal_state_aids_prevention_control_society_kolka.html",
+      "kind": "raw public response",
+      "bytes": 180169,
+      "sha256": "a2fb852e7d17cd97930a042fb91232b268a9c82f4ef8d90bc02907537c264c0e"
+    },
+    {
+      "path": "21_west_bengal_transport_corporation_west_bengal.html",
+      "kind": "raw public response",
+      "bytes": 144746,
+      "sha256": "e88e97870f342cb1d08d1d2d91643f7b5f9ce6be1bf76c33904d1ab82dcac9ee"
+    },
+    {
+      "path": "igod_entries_extracted.json",
+      "kind": "derived extraction",
+      "bytes": 3741,
+      "sha256": "413359d5821e9b6d8d1efae4eb867a9ea48bce576dc14cbf096328e8ae8e26ab"
+    },
+    {
+      "path": "igod_scst_others.html",
+      "kind": "raw public response",
+      "bytes": 485,
+      "sha256": "12bbdbcf17c40a24ac064d4ef140a5b77888c85b04fcd0891fe4c3eba8d8947d"
+    },
+    {
+      "path": "igod_wb_boards_organizations.html",
+      "kind": "raw public response",
+      "bytes": 43188,
+      "sha256": "d2c8b83c598452f687d752929fdce801b694342cad182f52794698b7b25d1f4f"
+    },
+    {
+      "path": "wb_government_directories_20260820_replay.html",
+      "kind": "raw public response",
+      "bytes": 112420,
+      "sha256": "09a09fdbd9846e5e6786380e39491f16b7ecc34d6dc31a97c0658b4fa86d622d"
+    },
+    {
+      "path": "wb_government_directories_cdx.json",
+      "kind": "raw public response",
+      "bytes": 15510,
+      "sha256": "52f98c91312ef193820fe67ddcd8b178e5c18714df1c3fe1b05a7f5d8a0cf530"
+    },
+    {
+      "path": "wbjeeb_employment.html",
+      "kind": "raw public response",
+      "bytes": 129070,
+      "sha256": "ed462c2d2398354e8512ff9890e6c56c37cf03143459f4af1bf5a37ad49412aa"
+    },
+    {
+      "path": "wbkvib_notices_tenders.html",
+      "kind": "raw public response",
+      "bytes": 477825,
+      "sha256": "fe40a0869a542828fe498da3b4dcf05a5733c1cb74a9b562379f443a7b54ee3c"
+    },
+    {
+      "path": "wbsapcs_requirements.html",
+      "kind": "raw public response",
+      "bytes": 127449,
+      "sha256": "219065436d63997ebf35320f9cdf00a5bbe24b0fe9073719d09ff356590db101"
+    }
+  ]
+}
