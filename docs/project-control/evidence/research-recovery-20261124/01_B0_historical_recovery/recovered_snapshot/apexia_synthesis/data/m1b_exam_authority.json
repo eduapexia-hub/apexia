@@ -1,0 +1,297 @@
+[
+ {
+  "exam_slug": "clerkship",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "clerkship",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "coop-bank",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "municipal-mazdoor",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "excise-constable",
+  "authority_slug": "prb-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "fire-operator",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "fire-operator",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "municipal-fso",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "gp-ps",
+  "authority_slug": "dlsasouth24pgns-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "gp-ps",
+  "authority_slug": "wbslsa-bangla-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "wssc-group-cd",
+  "authority_slug": "westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "wssc-group-cd",
+  "authority_slug": "old-westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-groupd",
+  "authority_slug": "chc-formflix-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-groupd",
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hrb-services",
+  "authority_slug": "hrb-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hrb-services",
+  "authority_slug": "wbhrb-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "icds-supervisor",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "icds-supervisor",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "jail-warder",
+  "authority_slug": "prb-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-clerical",
+  "authority_slug": "chc-formflix-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-clerical",
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "municipal-ja",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "power-je",
+  "authority_slug": "wberc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "power-je",
+  "authority_slug": "wbsedcl-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "kps",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "kps",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-ldc",
+  "authority_slug": "chc-formflix-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-ldc",
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "misc-services",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "misc-services",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "mvi",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "mvi",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "wbmsc-services",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "power-oe",
+  "authority_slug": "wberc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "power-oe",
+  "authority_slug": "wbsedcl-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "slst",
+  "authority_slug": "westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "slst",
+  "authority_slug": "old-westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "set",
+  "authority_slug": "wbcsc-org-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-steno",
+  "authority_slug": "chc-formflix-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "hc-steno",
+  "authority_slug": "calcuttahighcourt-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "municipal-sae",
+  "authority_slug": "mscwb-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "sae-psc",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "sae-psc",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "food-si",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "food-si",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "upper-primary-tet",
+  "authority_slug": "westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "upper-primary-tet",
+  "authority_slug": "old-westbengalssc-com",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "primary-tet",
+  "authority_slug": "wbbpe-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "primary-tet",
+  "authority_slug": "wbbeprimary-org",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "wbcs",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "wbcs",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "prb-constable",
+  "authority_slug": "prb-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "prb-si",
+  "authority_slug": "prb-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "audit-accounts",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "audit-accounts",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "forest-service",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "forest-service",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "judicial-service",
+  "authority_slug": "psc-wb-gov-in",
+  "role": "conducting"
+ },
+ {
+  "exam_slug": "judicial-service",
+  "authority_slug": "wbpsc-gov-in",
+  "role": "conducting"
+ }
+]

@@ -1,0 +1,508 @@
+{
+ "generatedBy": "name_resolutions (hand-curated, C9)",
+ "count": 62,
+ "vocabulary": [
+  "official-site",
+  "corpus-text",
+  "directory-mirror",
+  "host-expansion"
+ ],
+ "rows": [
+  {
+   "host": "adibasikalyan.gov.in",
+   "previousName": "Adibasi Kalyan (tribal welfare) portal",
+   "name": "Adibasi Kalyan (tribal welfare) portal",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Host label expands to the department's name; no page was readable from here to confirm the exact wording."
+  },
+  {
+   "host": "agrimarketing.wb.gov.in",
+   "previousName": "Agricultural Marketing Department",
+   "name": "Agricultural Marketing Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "ard.wb.gov.in",
+   "previousName": "Animal Resources Development Department",
+   "name": "Animal Resources Development Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "banglarshiksha.wb.gov.in",
+   "previousName": "Banglar Shiksha — school education portal",
+   "name": "Banglar Shiksha — school education portal",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State portal named in the corpus; the label is the portal's name."
+  },
+  {
+   "host": "banglaruchchashiksha.wb.gov.in",
+   "previousName": "Banglar Uchchashiksha — higher education portal",
+   "name": "Banglar Uchchashiksha — higher education portal",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State portal named in the corpus; the label is the portal's name."
+  },
+  {
+   "host": "chc.formflix.org",
+   "previousName": "Unexplained host named once in the corpus",
+   "name": "Calcutta High Court Recruitment Cell — application portal",
+   "method": "corpus-text",
+   "evidenceUrl": "Ecosystem__EcosystemA.pdf",
+   "evidenceText": "The corpus row reads '… Court at Calcutta — Recruitment Cell … calcuttahighcourt.gov.in (Application portal via chc.formflix.org)'."
+  },
+  {
+   "host": "chdsw.gov.in",
+   "previousName": "Child Development and Social Welfare host",
+   "name": "Child Development and Social Welfare host",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Host label; no page readable from here."
+  },
+  {
+   "host": "cooperation.wb.gov.in",
+   "previousName": "Co-operation Department",
+   "name": "Co-operation Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "dakshindinajpur.gov.in",
+   "previousName": "Dakshin Dinajpur district (alternate domain)",
+   "name": "Dakshin Dinajpur district (alternate domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District host; the label is the district name."
+  },
+  {
+   "host": "dpl.net.in",
+   "previousName": "Durgapur Projects Ltd",
+   "name": "Durgapur Projects Ltd",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State PSU host; the label is the company name."
+  },
+  {
+   "host": "dstbt.bangla.gov.in",
+   "previousName": "Name not stated in the corpus (dstbt.bangla.gov.in)",
+   "name": "Department of Science & Technology and Biotechnology",
+   "method": "corpus-text",
+   "evidenceUrl": "Ecosystem__EcosystemC.pdf",
+   "evidenceText": "The corpus row states it: 'Department of Science & Technology and Biotechnology, Government of West Bengal Official Website https://dstbt.bangla.gov.in/st_coun.php'. Confirmed by the site title 'Department of Science and Technology and Biotechnology, West Bengal'."
+  },
+  {
+   "host": "finance.wb.gov.in",
+   "previousName": "Finance Department",
+   "name": "Finance Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "hda.gov.in",
+   "previousName": "Haldia Development Authority",
+   "name": "Haldia Development Authority",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Authority host; the label is the authority name."
+  },
+  {
+   "host": "home.wb.gov.in",
+   "previousName": "Home Department",
+   "name": "Home Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "hooghly.gov.in",
+   "previousName": "Hooghly district (alternate domain)",
+   "name": "Hooghly district (alternate domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District host; the label is the district name."
+  },
+  {
+   "host": "housing.wb.gov.in",
+   "previousName": "Housing Department",
+   "name": "Housing Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "icad.wb.gov.in",
+   "previousName": "Name not stated in the corpus (icad.wb.gov.in)",
+   "name": "Information & Cultural Affairs Department",
+   "method": "official-site",
+   "evidenceUrl": "https://icad.wb.gov.in/directorates/culture.php",
+   "evidenceText": "Portal banner reads 'Welcome to West Bengal I & C A Dept. Portal — Information and Cultural Affairs Department'."
+  },
+  {
+   "host": "icdsrecruitmentpsbdn.in",
+   "previousName": "Paschim Bardhaman ICDS recruitment site (second host)",
+   "name": "Paschim Bardhaman ICDS recruitment site (second host)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District ICDS host named in the corpus; the label states the district."
+  },
+  {
+   "host": "itewb.gov.in",
+   "previousName": "Department of Information Technology and Electronics",
+   "name": "Department of Information Technology and Electronics",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "law.wb.gov.in",
+   "previousName": "Law Department",
+   "name": "Law Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "meels.wb.gov.in",
+   "previousName": "Name not stated in the corpus (meels.wb.gov.in)",
+   "name": "Department of Mass Education Extension and Library Services",
+   "method": "official-site",
+   "evidenceUrl": "https://meels.wb.gov.in/contact-us/",
+   "evidenceText": "Page heading reads: 'Department of Mass Education Extension and Library Services, Government of West Bengal, Bikash Bhavan, East Block, 5th floor, Salt Lake'."
+  },
+  {
+   "host": "msduniv.ac.in",
+   "previousName": "Maulana Abul Kalam Azad University of Technology (formerly WBUT)",
+   "name": "Maulana Abul Kalam Azad University of Technology (formerly WBUT)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State university host; the label is the university name."
+  },
+  {
+   "host": "msme.gov.in",
+   "previousName": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+   "name": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Central ministry host named in the corpus; the label is the ministry name."
+  },
+  {
+   "host": "north24parganashealth.org",
+   "previousName": "North 24 Parganas district health recruitment site",
+   "name": "North 24 Parganas district health recruitment site",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District health host named in the corpus; the label states the district."
+  },
+  {
+   "host": "nres.wb.gov.in",
+   "previousName": "Name not stated in the corpus (nres.wb.gov.in)",
+   "name": "Non-Conventional & Renewable Energy Sources Department",
+   "method": "official-site",
+   "evidenceUrl": "https://nres.wb.gov.in/objectives",
+   "evidenceText": "Page states the department was created 'by bifurcation of the erstwhile Power & NES Department' by Home & Hill Affairs notification 858-Home(Cons)/R2R(Cons)-08/2016 dated 15/11/2019."
+  },
+  {
+   "host": "par.wb.gov.in",
+   "previousName": "Name not stated in the corpus (par.wb.gov.in)",
+   "name": "Personnel & Administrative Reforms Department",
+   "method": "official-site",
+   "evidenceUrl": "https://par.wb.gov.in/about.php",
+   "evidenceText": "Page title: 'Personnel & Administrative Reforms Department'; the corpus also names it as the departments list route."
+  },
+  {
+   "host": "peir.wb.gov.in",
+   "previousName": "Name not stated in the corpus (peir.wb.gov.in)",
+   "name": "Public Enterprises & Industrial Reconstruction Department",
+   "method": "official-site",
+   "evidenceUrl": "https://peir.wb.gov.in/screen-reader",
+   "evidenceText": "The site's own page reads 'Public Enterprises & Industrial Reconstruction Department - https://peir.wb.gov.in'."
+  },
+  {
+   "host": "purbabardhaman.gov.in",
+   "previousName": "Purba Bardhaman district (alternate domain)",
+   "name": "Purba Bardhaman district (alternate domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District host; the label is the district name."
+  },
+  {
+   "host": "s24pgs.in",
+   "previousName": "South 24 Parganas alternate recruitment site",
+   "name": "South 24 Parganas alternate recruitment site",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "District host named in the corpus; the label states the district."
+  },
+  {
+   "host": "sctvesd.wb.gov.in",
+   "previousName": "Technical and Vocational Education and Skill Development Department",
+   "name": "Technical and Vocational Education and Skill Development Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "srlmmis.in",
+   "previousName": "State Rural Livelihoods Mission MIS",
+   "name": "State Rural Livelihoods Mission (Anandadhara) — digital services",
+   "method": "corpus-text",
+   "evidenceUrl": "Ecosystem__EcosystemC.pdf",
+   "evidenceText": "The corpus row for Anandadhara lists 'Digital Services https://www.srlmmis.in' beside 'Official Website https://anandadhara.wb.gov.in'."
+  },
+  {
+   "host": "sundarbanaffairswb.in",
+   "previousName": "Sundarban Affairs Department",
+   "name": "Sundarban Affairs Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "transport.wb.gov.in",
+   "previousName": "Transport Department",
+   "name": "Transport Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbagrimarketingboard.gov.in",
+   "previousName": "West Bengal Agricultural Marketing Board",
+   "name": "West Bengal Agricultural Marketing Board",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Board host; the label is the board name."
+  },
+  {
+   "host": "wbchse.nic.in",
+   "previousName": "West Bengal Council of Higher Secondary Education (NIC domain)",
+   "name": "West Bengal Council of Higher Secondary Education (NIC domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Council host on the NIC domain; the label is the council name."
+  },
+  {
+   "host": "wbconsumers.gov.in",
+   "previousName": "Consumer Affairs Department",
+   "name": "Consumer Affairs Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbfpih.gov.in",
+   "previousName": "Name not stated in the corpus (wbfpih.gov.in)",
+   "name": "Department of Food Processing Industries and Horticulture",
+   "method": "official-site",
+   "evidenceUrl": "https://birbhum.gov.in/horticulture/",
+   "evidenceText": "A Government of West Bengal district page names it in full and gives the site: 'Department of Food Processing Industries and Horticulture, Government of West Bengal … website address to contact: https://www.wbfpih.gov.in'."
+  },
+  {
+   "host": "wbgdrb.applythrunet.co.in",
+   "previousName": "WBGDRB online application portal (ApplyThruNet)",
+   "name": "WBGDRB online application portal (ApplyThruNet)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Vendor application sub-portal named in the corpus; the label states the buyer and the vendor."
+  },
+  {
+   "host": "wbgdrb.in",
+   "previousName": "Group-D Recruitment Board domain variant",
+   "name": "Group-D Recruitment Board domain variant",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Domain variant named once in the corpus; the label is the board name."
+  },
+  {
+   "host": "wbidc.com",
+   "previousName": "West Bengal Industrial Development Corporation",
+   "name": "West Bengal Industrial Development Corporation",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbindustries.gov.in",
+   "previousName": "Industries Department",
+   "name": "Industries Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbiwd.magicoweb.com",
+   "previousName": "Irrigation & Waterways Department recruitment rules (vendor host)",
+   "name": "Irrigation & Waterways Department recruitment rules (vendor host)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Vendor-hosted copy of the department's rules, named in the corpus."
+  },
+  {
+   "host": "wbja.wb.gov.in",
+   "previousName": "West Bengal Judicial Academy",
+   "name": "West Bengal Judicial Academy",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Academy host; the label is the academy name."
+  },
+  {
+   "host": "wbldc.in",
+   "previousName": "Name not stated in the corpus (wbldc.in)",
+   "name": "West Bengal Livestock Development Corporation Ltd",
+   "method": "corpus-text",
+   "evidenceUrl": "Ecosystem__EcosystemC.pdf",
+   "evidenceText": "The corpus row places the host under 'Parent Department/Authority Animal Resources Development Department, Government of West Bengal Official Website https://wbldc.in Employment Page https://wbldc.in/employment-initiatives/'."
+  },
+  {
+   "host": "wbllroa.in",
+   "previousName": "West Bengal land and land reforms host named by the corpus",
+   "name": "West Bengal land and land reforms host named by the corpus",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Host named without a name in the corpus; the label stays neutral rather than guessing an expansion."
+  },
+  {
+   "host": "wbmdfc.org",
+   "previousName": "West Bengal Minorities Development & Finance Corporation",
+   "name": "West Bengal Minorities Development & Finance Corporation",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbminorityaffairs.in",
+   "previousName": "Minority Affairs and Madrasah Education Department",
+   "name": "Minority Affairs and Madrasah Education Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbmsc.co.in",
+   "previousName": "Madrasah Service Commission domain variant",
+   "name": "Madrasah Service Commission domain variant",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Domain variant named once in the corpus; the label is the commission name."
+  },
+  {
+   "host": "wbnorthbengaldev.gov.in",
+   "previousName": "North Bengal Development Department",
+   "name": "North Bengal Development Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbpad.gov.in",
+   "previousName": "Name not stated in the corpus (wbpad.gov.in)",
+   "name": "Parliamentary Affairs Department",
+   "method": "directory-mirror",
+   "evidenceUrl": "https://wbxpress.com/west-bengal/",
+   "evidenceText": "A mirror of the 53-department list maps '34. Parliamentary Affairs → https://wbpad.gov.in/'. The acronym matches. PRIMARY CONFIRMATION PENDING: wbpad.gov.in itself has not been read from this egress. Name shown as stated; nothing about the site is claimed."
+  },
+  {
+   "host": "wbpspm.gov.in",
+   "previousName": "Name not stated in the corpus (wbpspm.gov.in)",
+   "name": "Department of Planning, Statistics and Programme Monitoring",
+   "method": "official-site",
+   "evidenceUrl": "http://www.wbpspm.gov.in/",
+   "evidenceText": "Site footer: 'Department Of Planning & Statistics, Govt. Of West Bengal'; the title is 'Department of Planning, Statistics and Programme Monitoring', matching https://planning.wb.gov.in/department-of-planning-and-statistics."
+  },
+  {
+   "host": "wbpwd.gov.in",
+   "previousName": "Public Works Department",
+   "name": "Public Works Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbsfdcltd.com",
+   "previousName": "West Bengal State Food & Dairy Development Corporation",
+   "name": "West Bengal State Food & Dairy Development Corporation",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbsidcl.in",
+   "previousName": "West Bengal Small Industries Development Corporation",
+   "name": "West Bengal Small Industries Development Corporation",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbslsa.bangla.gov.in",
+   "previousName": "West Bengal State Legal Services Authority",
+   "name": "West Bengal State Legal Services Authority",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Authority host; the label is the authority name."
+  },
+  {
+   "host": "wbtconline.in",
+   "previousName": "West Bengal Transport Corporation (online portal)",
+   "name": "West Bengal Transport Corporation (online portal)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbtdcl.wbtourismgov.in",
+   "previousName": "West Bengal Tourism Development Corporation (tourism domain)",
+   "name": "West Bengal Tourism Development Corporation (tourism domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State corporation host; the label is the corporation name."
+  },
+  {
+   "host": "wbwridd.gov.in",
+   "previousName": "Water Resources Investigation & Development Department",
+   "name": "Water Resources Investigation & Development Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "wbyouthservices.gov.in",
+   "previousName": "Youth Services Department",
+   "name": "Youth Services Department",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "State department host; the label is the department name."
+  },
+  {
+   "host": "webcsc.org.in",
+   "previousName": "Co-operative Service Commission domain variant",
+   "name": "Co-operative Service Commission domain variant",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Domain variant named once in the corpus; the label is the commission name."
+  },
+  {
+   "host": "webel-india.com",
+   "previousName": "Webel (alternate domain)",
+   "name": "Webel (alternate domain)",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Alternate host of Webel named in the corpus; the label is the company name."
+  },
+  {
+   "host": "westbengalssc.org",
+   "previousName": "WBSSC domain variant seen in the corpus",
+   "name": "WBSSC domain variant seen in the corpus",
+   "method": "host-expansion",
+   "evidenceUrl": "",
+   "evidenceText": "Domain variant named once in the corpus; the label is the commission name."
+  }
+ ]
+}

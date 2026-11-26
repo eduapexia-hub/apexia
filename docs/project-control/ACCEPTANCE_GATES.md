@@ -1,5 +1,14 @@
 # M5 Acceptance Gates
 
+## Latest B0 recovery / B1 additions update — 2026-11-27 (Senior Session 18)
+
+The recovered historical 214-row parser baseline is ACCEPTED WITH QUALIFICATIONS. It matches all 214 current `origin=corpus` rows on host, slug, name, entry/source_url and lifecycle status; 14 core extracted source files independently match the supplied SHA-256 manifest. B0's historical source-recovery deliverable is now COMPLETED WITH QUALIFICATIONS, not BLOCKED for missing artifact.
+
+This does **not** pass G-02 or CF-M5-07: 13 family + 2 listing decisions, 19 literal old-parser/M5-family label differences (separate denominator), seven historical/current public-label differences and M5-FA-023 remain open. The 214 historical parser field is not operational reader proof, and the 62-row P4-derived assignment register remains reconstructed. G-02 stays FAIL and B2/B6 stay open/partial.
+
+The separate 54-row audit maps exactly to the 54 current non-corpus records but is not 54 verified websites. Twenty-five new exact-host candidates (22 district-court sites, two special-court sites, one WBKVIB site) are accepted for B1 discovery only. Twenty-one public syllabus-source rows are accepted as B5 starter leads only. No canonical data changed. M5 NOT ACCEPTED; M6 CLOSED.
+
+
 ## Latest B1/B2 evidence update — 2026-11-26 (Senior Session 15)
 
 WBSCHE's six universities under departmental purview are absent from the 268-row authority corpus. First-party employment/recruitment routes and domain limitations are documented in B1 Batch 02. B2 has a high-priority identity conflict: M5-FA-023 maps `msduniv.ac.in` to MAKAUT, but official evidence identifies Murshidabad University. The 62-row slug matches are syntactic only. No canonical data changed. B0 remains BLOCKED; B1 remains IN_PROGRESS; B2 remains OPEN. No M5 acceptance gate is closed by this evidence.
@@ -26,7 +35,7 @@ J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 ent
 | Gate | Required evidence | Current status | Reason / next action |
 |---|---|---|---|
 | G-01 Scope and authority population | Approved in-scope source universe; 268/145/62 reconciliation; exclusions and denominator | PARTIAL / FAIL FOR COMPLETENESS CLAIM | Independent source-universe discovery is not complete; original crosswalk missing |
-| G-02 Canonical source identity | Authority ↔ host ↔ source route crosswalk with aliases, shared-host and conflicts | FAIL | Original 214 parser/family crosswalk missing; 13 family and 2 listing adjudications unresolved |
+| G-02 Canonical source identity | Authority ↔ host ↔ source route crosswalk with aliases, shared-host and conflicts | FAIL | Historical 214 parser baseline recovered with qualifications; detailed 214/145/62 identity, alias and route crosswalk still incomplete; 13 family + 2 listing decisions, 19 literal old-parser/M5-family differences, seven public-label differences and M5-FA-023 unresolved |
 | G-03 Official recruitment-source coverage | Evidence-backed route/disposition for all in-scope bodies and source families | FAIL | 62 assignments reconstructed; only partial reader/source evidence; 83 historical non-parseable hosts need disposition |
 | G-04 Reader family correctness | Each applicable route has correct evidence-backed family/profile or explicit non-reader state | PARTIAL | Four WP profiles; 5 custom dispositions (no end-to-end custom reader); NIC 2 uninspected; S3WaaS issues |
 | G-05 Pagination and archive completeness | First and later pages, stop conditions, duplicates, errors, declared-total reconciliation | PARTIAL / FAIL FOR GLOBAL COMPLETENESS | WBCSC ASP.NET pagination incomplete; Bankura 42-page discrepancy; Alipurduar conflict; all-family coverage absent |

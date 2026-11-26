@@ -1,0 +1,227 @@
+{
+ "files": [
+  {
+   "id": "1LiBdEaU4oeCFucyzNGkv-DRu1CWc72Ic",
+   "folder": "1stSearch",
+   "name": "Adhoc.pdf",
+   "txt": "1stSearch__Adhoc.pdf.txt",
+   "kind": "pdf",
+   "bytes": 32334,
+   "sha256": "b889ac29df8d3829c8b28ce1b20acbab222ba85667a6dc009f7c443d4c39e818",
+   "words": 154,
+   "pages": 1
+  },
+  {
+   "id": "1OzO0bUAKoGBYQRUi2eMqG9tu8R7DqxWf",
+   "folder": "1stSearch",
+   "name": "CSV.pdf",
+   "txt": "1stSearch__CSV.pdf.txt",
+   "kind": "pdf",
+   "bytes": 46646,
+   "sha256": "7b4db7e7a4d6faf2fb9006cfda46e8f3c785abbac4a970e1658836a900d2d3bf",
+   "words": 511,
+   "pages": 2
+  },
+  {
+   "id": "169SDgOILIosQ6PA47mZSpvUy-WBIzs5PB38Q4_UHLcE",
+   "folder": "1stSearch",
+   "name": "WebsiteLists",
+   "txt": "1stSearch__WebsiteLists.txt",
+   "kind": "doc",
+   "bytes": 7614,
+   "sha256": "21a537f44fc497e85d03913573f7ff4e29d2782b05d83392627bce217fdfb257",
+   "words": 922,
+   "pages": 0
+  },
+  {
+   "id": "1RKDaGqn1PZKnylXz98CrpSx0IB1Fhjf4",
+   "folder": "1stSearch",
+   "name": "West Bengal Government Competitive Exams List.md",
+   "txt": "1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+   "kind": "md",
+   "bytes": 17317,
+   "sha256": "6a9e679fa30ce13faddb646cbd95cde6cd77e164ef516321669b41ee8a2218b3",
+   "words": 2139,
+   "pages": 0
+  },
+  {
+   "id": "1I_cqIx0p94hols-RBYXC4w_7K0zYwQ1PprfVmhwfBC4",
+   "folder": "2search",
+   "name": "CSV",
+   "txt": "2search__CSV.txt",
+   "kind": "doc",
+   "bytes": 8065,
+   "sha256": "42481f2c86648a17402a1c69b876ed62e044da9a3fd0b88b8baf2052076c05a6",
+   "words": 882,
+   "pages": 0
+  },
+  {
+   "id": "1JSXIlg5BXqHRfiApL2KVZjePRtUNrY3M",
+   "folder": "2search",
+   "name": "West Bengal Government Competitive Examinations Directory.pdf",
+   "txt": "2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+   "kind": "pdf",
+   "bytes": 232946,
+   "sha256": "97640f4fd573713cff9fff3d5fda288669c113be2d3544cff0a04049b5ad5ef7",
+   "words": 2224,
+   "pages": 8
+  },
+  {
+   "id": "197qERp-N9qjRwygQxxBX0a3AtO2M9_nY",
+   "folder": "2search",
+   "name": "West Bengal Government Competitive Exams Directory.md",
+   "txt": "2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+   "kind": "md",
+   "bytes": 19883,
+   "sha256": "c584bca95362c153d0b122a379e08b3e9ab18178e26c3048bbc3a59f233572c6",
+   "words": 2498,
+   "pages": 0
+  },
+  {
+   "id": "1JN--8i5oV6pI7Y0qxJ9Z7V66PRK_CvDH",
+   "folder": "Ecosystem",
+   "name": "Ecosystem D.pdf",
+   "txt": "Ecosystem__Ecosystem_D.pdf.txt",
+   "kind": "pdf",
+   "bytes": 133117,
+   "sha256": "9d3ac53102840e8330e9beb82ced76499e62dacd4e54b4ba8a6b27ab73acf015",
+   "words": 694,
+   "pages": 3
+  },
+  {
+   "id": "1rq7osO4V3XjEjunsX4cxORyL6GNVvn4T",
+   "folder": "Ecosystem",
+   "name": "EcosystemA.pdf",
+   "txt": "Ecosystem__EcosystemA.pdf.txt",
+   "kind": "pdf",
+   "bytes": 326555,
+   "sha256": "2a650b9b72b43674c7ed0158b24cff16baa1d9bb06a4e3d30a93308420211379",
+   "words": 1741,
+   "pages": 6
+  },
+  {
+   "id": "14woMdGvnaHXQpLoME3A3CRCBg8zENmAJ",
+   "folder": "Ecosystem",
+   "name": "EcosystemB.pdf",
+   "txt": "Ecosystem__EcosystemB.pdf.txt",
+   "kind": "pdf",
+   "bytes": 337792,
+   "sha256": "111530394b90f7ccc79e4975adcff3e7343a7f96d481d3aad0f43063c05ce318",
+   "words": 2310,
+   "pages": 9
+  },
+  {
+   "id": "1nV5On2x8benkgVVQ_dxKTgO2CEkx__vo",
+   "folder": "Ecosystem",
+   "name": "EcosystemC.pdf",
+   "txt": "Ecosystem__EcosystemC.pdf.txt",
+   "kind": "pdf",
+   "bytes": 306708,
+   "sha256": "02e9b0fcef5bb6550fd445b580a580a94f082eab6062ff281ad7335382ebdf63",
+   "words": 7168,
+   "pages": 39
+  },
+  {
+   "id": "14zmoG509KjaAcz9YQEpnXCW2lmDLc5gxsCyrTcvAMv0",
+   "folder": "Test+recruitment",
+   "name": "A",
+   "txt": "Test_recruitment__A.txt",
+   "kind": "doc",
+   "bytes": 20355,
+   "sha256": "4630d413f2a231f1b59febb0f9223d07e9f6efbfcbb262c7ba700f2576916b89",
+   "words": 2710,
+   "pages": 0
+  },
+  {
+   "id": "1FCNmNaVCx5az0646CPeBSILVZe426-NH",
+   "folder": "Test+recruitment",
+   "name": "B(Best).pdf",
+   "txt": "Test_recruitment__B_Best_.pdf.txt",
+   "kind": "pdf",
+   "bytes": 257916,
+   "sha256": "58b8351a64ddaf416e88361f3df4b6762409783ea7d288fa5c0ea83678d6f53d",
+   "words": 2443,
+   "pages": 9
+  },
+  {
+   "id": "1XzawtTVjXzFW6YdVK1n7qhYO_sJAHx4gFAcIWVi7m_Q",
+   "folder": "WebsitesTotalJobs",
+   "name": "BestOne",
+   "txt": "WebsitesTotalJobs__BestOne.txt",
+   "kind": "doc",
+   "bytes": 14394,
+   "sha256": "063a94ae5a73551a917b326b2d5b112b8e7a3acc10c3f832e258530155e5a444",
+   "words": 2143,
+   "pages": 0
+  },
+  {
+   "id": "16soWKKGiMLlSlPvtJYfy-vtsZ5kRm2RpVgN3hc_cP-0",
+   "folder": "WebsitesTotalJobs",
+   "name": "Nice",
+   "txt": "WebsitesTotalJobs__Nice.txt",
+   "kind": "doc",
+   "bytes": 15103,
+   "sha256": "72591acade128ca522a4ec9f1dea99e221ef19070857e4b47a0aa61df6d549b9",
+   "words": 1551,
+   "pages": 0
+  },
+  {
+   "id": "1Hu6VdZ3HrfAETTz9MryiW4LaPF7hK01j",
+   "folder": "WebsitesTotalJobs",
+   "name": "Volume 1.pdf",
+   "txt": "WebsitesTotalJobs__Volume_1.pdf.txt",
+   "kind": "pdf",
+   "bytes": 293395,
+   "sha256": "b68a202b6bf99b3b88e4fc019bb28b3fa9e142d4fdc8d03169b411f018747625",
+   "words": 5585,
+   "pages": 22
+  },
+  {
+   "id": "1pJ8id576Q5gaXEMjXp1ssIo9FVl4SCoX",
+   "folder": "WebsitesTotalJobs",
+   "name": "Volume_2.pdf",
+   "txt": "WebsitesTotalJobs__Volume_2.pdf.txt",
+   "kind": "pdf",
+   "bytes": 107376,
+   "sha256": "5bafa3430d316b0ab4f7f1e6fb7b1767b1ec210a3e90bb658c12358ef9f7880b",
+   "words": 4711,
+   "pages": 12
+  },
+  {
+   "id": "1DKzamWxsqCMem5bh_Ho9gPzySIFrro-L",
+   "folder": "WebsitesTotalJobs",
+   "name": "Volume_3.pdf",
+   "txt": "WebsitesTotalJobs__Volume_3.pdf.txt",
+   "kind": "pdf",
+   "bytes": 46013,
+   "sha256": "936ac7a49ca3452c146deb75b298c7e5b1d0ec605dcca78d67eb7b9af8eb706e",
+   "words": 2406,
+   "pages": 5
+  },
+  {
+   "id": "16K6PVEzsp842OhiY62ZJn8u5Cb3Z7egh",
+   "folder": "WebsitesTotalJobs",
+   "name": "Volume_4.pdf",
+   "txt": "WebsitesTotalJobs__Volume_4.pdf.txt",
+   "kind": "pdf",
+   "bytes": 55335,
+   "sha256": "5d9482dd95f80a51150ffaa2077dccee9026721db3128e521f4da6d8f4c1a1e8",
+   "words": 3298,
+   "pages": 9
+  },
+  {
+   "id": "1rkuBIjw1YeX3emirsc1N_M_vcBMNDkoZ",
+   "folder": "WebsitesTotalJobs",
+   "name": "Volume_5.pdf",
+   "txt": "WebsitesTotalJobs__Volume_5.pdf.txt",
+   "kind": "pdf",
+   "bytes": 51084,
+   "sha256": "57c0c2e4105be82405c49c51cc2117d035a8aa8274ea4059c000009ce34369e7",
+   "words": 2534,
+   "pages": 7
+  }
+ ],
+ "total_files": 20,
+ "total_words": 48624,
+ "root_folder": "1puLKe7Dy3rJMVS5X6kknq4UxqVkxagsm"
+}

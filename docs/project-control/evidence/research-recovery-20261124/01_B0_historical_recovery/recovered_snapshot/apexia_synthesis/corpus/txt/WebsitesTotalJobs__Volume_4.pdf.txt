@@ -1,0 +1,675 @@
+===== PAGE 1 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 1
+West Bengal Government Recruitment Directory —
+Volume 4
+Municipal / Development Authority / District Judiciary / Remaining PSU-Corporation Audit
+Addendum
+Research cut-off / verification date for Volume 4: 18 November 2026
+Continuation from Volumes 1–3.
+Focus of this volume: urban local bodies, development authorities, district court establishments, housing/regulatory bodies and
+remaining PSU/corporation gaps.
+Important correction to maintain: this volume does not replace the earlier classification. It refines it. In particular, many
+regular ULB / development-authority posts are routed through the West Bengal Municipal Service Commission, while
+many scheme, health, contractual, re-employment or walk-in posts are still seen on ULB/SUDA/KMC/municipal pages.
+These two routes must not be merged.
+1. Volume 4 executive findings
+Area
+Verified finding
+Classification consequence
+Urban Local Bodies
+UDMA’s 2025 order reiterates that recruitment of personnel
+in municipal corporations, municipalities, notified area
+authorities, industrial township authorities, development
+authorities and UDMA organisations shall be through
+WBMSC.
+Regular establishment recruitment: WBMSC Municipal =
+R1; ULBs/development authorities = R3
+employers/requiring bodies.
+Development Authorities
+UDMA lists 21 development authorities; Development
+Authority Recruitment Rules, 2019 say Group A/B/C direct
+recruitment is through WBMSC, while Group D is through a
+development-authority Selection Committee with State
+concurrence.
+WBMSC route for Group A/B/C; local selection
+committee route for Group D / excluded
+contractual-project categories.
+Municipal contractual / scheme
+posts
+KMC, SUDA and Siliguri Municipal Corporation pages show
+health, NUHM, HHW, contractual, walk-in and
+re-employment notices.
+These are R4/R6 local or scheme-based processes, not
+automatically WBMSC competitive recruitment.
+District Judiciary
+eCourts official West Bengal page lists 25 district/special
+court websites, including 22 district sites plus Kolkata City
+Civil, City Sessions, Presidency Small Causes and newer
+district units.
+District court pages are judicial R5 notice portals and
+R1/R6 recruitment authorities per notice.
+District court selection stages
+Official district court notices show written exams,
+shorthand/typewriting/computer tests, viva/personality tests,
+document scrutiny and panels.
+Judicial staff recruitment often includes tests;
+PLV/LADCS/contract/re-employment notices may be
+interview/merit/engagement based.
+Remaining PSUs/corporations
+WBGEDCL, WBREDA and WBPHIDCL have verified
+recruitment/career pages. WBPHIDCL has a written
+examination + interview route for AE/SAE contract
+recruitment.
+Add these as R4/R6, with WBPHIDCL also functioning as
+an exam-administering employer for its own posts.
+Housing / RERA
+Housing Department links WBHB, WBRERA and WBREAT;
+WBRERA/WBREAT member recruitment is through
+Housing Department notice and Selection Committee route,
+not a mass competitive exam.
+R4/R6 statutory-office selection route,
+document/application based.
+
+===== PAGE 2 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 2
+2. Urban Local Bodies and WBMSC route
+WB-MUN-001 — Urban Development & Municipal Affairs Department / ULB recruitment
+routing
+Field
+Details
+Stable ID
+WB-MUN-001
+Organisation
+Department of Urban Development & Municipal Affairs, Government of West Bengal
+Role
+R3/R5/R6 — parent department, policy/routing authority, notice publisher; not itself the examination authority for
+WBMSC-covered direct recruitment.
+Bodies covered
+Municipal Corporations, Municipalities, Notified Area Authorities, Industrial Township Authorities, Development
+Authorities and UDMA organisations.
+Core rule verified
+The 2025 UDMA order reiterates that recruitments in ULBs and development authorities shall be made through
+West Bengal Municipal Service Commission; municipalities/NAA send requisitions through Director of Local
+Bodies, while municipal corporations and development authorities send requisitions through UDMA.
+Legal foundation
+West Bengal Municipal Service Commission Act, 2018 establishes WBMSC and makes it the selecting body for
+direct recruitment to prescribed categories of posts and services in ULBs and UDMA organisations, except posts
+required through PSCWB, exempted categories or State-excluded categories.
+Classification caution
+UDMA/WBMSC centralisation does not mean every contractual, scheme, health, walk-in, re-employment or
+project notice on a municipal website is a WBMSC exam. Those must be classified notice-by-notice.
+2.1 Municipal corporations verified under UDMA list
+UDMA’s official municipal-corporation page/list identifies the following seven municipal corporations: Asansol, Bidhannagar,
+Chandannagore, Durgapur, Howrah, Kolkata and Siliguri.
+Corporation
+Regular establishment recruitment
+route
+Direct / local notices found in Volume 4
+Classification
+Asansol Municipal
+Corporation
+WBMSC route where covered by
+UDMA/WBMSC Act/order
+Individual official recruitment page not fully
+verified in this pass.
+R3; individual site pending.
+Bidhannagar Municipal
+Corporation
+WBMSC route for regular posts
+SUDA homepage lists HHW recruitment notice
+for Bidhannagar MC.
+R3 for regular posts; R4/R5 for
+HHW notice route.
+Chandannagore Municipal
+Corporation
+WBMSC route for regular posts
+SUDA homepage lists HHW notice for
+Chandannagore Municipality/Corporation area.
+R3/R4 depending on notice.
+Durgapur Municipal
+Corporation
+WBMSC route for regular posts
+Individual official recruitment page not fully
+verified in this pass.
+R3; pending individual audit.
+Howrah Municipal
+Corporation
+WBMSC route for regular posts
+Individual official recruitment page not fully
+verified in this pass.
+R3; pending individual audit.
+Kolkata Municipal
+Corporation / KMC
+WBMSC route for regular KMC posts;
+WBMSC advertisement exists for
+Conservancy Mazdoor under KMC.
+KMC also maintains its own
+recruitment/application and contractual health
+recruitment pages.
+R6 — employer/requiring body
+for WBMSC posts; direct
+contractual employer for some
+health/scheme posts.
+Siliguri Municipal Corporation
+/ SMC
+WBMSC route for regular posts where
+covered; UDMA/WBMSC order applies.
+SMC recruitment page lists HHW, NUHM,
+driver, Group-D, Health Officer, SAE Civil,
+Borough Officer and contractual posts,
+including viva/admit-card/panel references.
+R6 — regular-post employer
+under WBMSC route plus local
+contractual/scheme recruiter.
+2.2 Municipality / NAA layer
+UDMA’s official Municipality Information page lists municipalities and contact details, beginning with Alipurduar, Arambagh,
+Ashoknagar Kalyangarh, Baduria, Baidyabati, Bally, Balurghat, Bankura, Bansberia, Baranagar, Barasat, Barrackpore and many
+others.
+Classification rule for all municipalities / NAAs in the directory:
+Post type
+Correct route classification
+Regular establishment posts falling under
+WBMSC Act/UDMA order
+Municipality/NAA = R3 employer/requiring body; WBMSC Municipal = R1 selection authority.
+Health Officer / HHW / NUHM / NULM /
+scheme contractual notices
+Usually R4/R6 direct or scheme-based engagement, often published by SUDA or the local ULB; selection
+method depends on notice.
+
+===== PAGE 3 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 3
+Post type
+Correct route classification
+Retired-officer re-employment /
+consultants
+R4, usually interview/document/suitability based unless the notice specifies a test.
+Tendered manpower / agency supply
+Not candidate recruitment; classify as procurement/vendor route.
+3. Development Authorities
+WB-DA-001 — Development Authorities under UDMA
+Field
+Details
+Stable ID
+WB-DA-001
+Role
+R3/R6 — development-authority employers/requiring bodies; WBMSC for many direct recruitment posts; local
+selection committee for Group-D under 2019 rules.
+Official list
+UDMA lists 21 development authorities, including Asansol Durgapur Development Authority, Burdwan
+Development Authority, Digha Sankarpur Development Authority, Haldia Development Authority, Kolkata
+Metropolitan Development Authority, Midnapore Kharagpur Development Authority, Newtown Kolkata
+Development Authority, Siliguri Jalpaiguri Development Authority and others.
+Recruitment rule
+Development Authority Recruitment and Promotion Rules, 2019 apply to development authority
+officers/employees except casual/work-charged, contractual and project/scheme persons; Group A/B/C direct
+recruitment is through WBMSC, while Group D direct recruitment is through a Selection Committee constituted by
+the authority with State concurrence.
+Appointing authority
+The Chief Executive Officer or Executive Officer is the appointing authority under the Development Authority
+rules; formal appointment follows recommendation by WBMSC, Selection Committee, UDMA or deputation route
+as applicable.
+Evidence of WBMSC recruitment
+WBMSC Advertisement No. 02 of 2026 invited applications for Computer Assistant under 13 development
+authorities; the notice says application is through WBMSC official website and refers to UDMA
+approval/requisition.
+Development Authority selection-chain map
+Post family
+Employer / requiring body
+Application portal
+Selection authority
+Stages evidenced
+Computer Assistant under
+13 development
+authorities
+Concerned development
+authorities via UDMA
+WBMSC / applythrunet
+application document
+WBMSC
+Method/syllabus to be notified
+later; notice anticipates
+examination/venue/admit-card
+process.
+Group A/B/C
+development-authority
+posts under 2019 rules
+Development authority
+Usually WBMSC when direct
+recruitment
+WBMSC
+Direct recruitment through
+WBMSC; post-specific scheme
+by advertisement.
+Group D
+development-authority
+posts
+Development authority
+Authority notice, if any
+Selection Committee with
+State concurrence
+Direct recruitment by Selection
+Committee; stages
+notice-specific.
+Contractual/project/schem
+e persons
+Development
+authority/project office
+Local/department notice
+Employer/project authority
+Excluded from 2019 rules;
+classify notice-by-notice.
+
+===== PAGE 4 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 4
+4. SUDA and municipal health / scheme recruitment
+WB-MUN-003 — State Urban Development Agency / SUDA
+Field
+Details
+Stable ID
+WB-MUN-003
+Role
+R5/R6 — state urban-scheme notice board and sometimes scheme recruiting/engagement body.
+Official evidence
+SUDA employment page lists municipal Health Officer engagements for Balurghat, Purulia, Konnagar, Siliguri
+MC, Kamarhati, Kaliyaganj, Bally, Nabadwip, Chakdah, Kalna and Bansberia, plus Entomologist recruitment.
+Wider archive
+SUDA homepage lists many HHW, Health Officer, Community Organizer, DA-cum-DEO and municipal health
+notices across municipalities and municipal corporations.
+Classification
+SUDA is often a publisher / scheme node, not automatically the appointing or examination authority. Each
+notice should identify whether the appointing body is SUDA, the ULB, NUHM/NULM mission unit or another
+office.
+WB-MUN-004 — Kolkata Municipal Corporation direct contractual route
+Field
+Details
+Stable ID
+WB-MUN-004
+Role
+R6 — employer/requiring body for WBMSC-covered posts; direct/scheme contractual recruiter for some posts.
+Official recruitment/application page
+KMC recruitment application page includes “Recruitment” as an online service and a declaration that the
+appointment applied for is “purely contractual” and dependent on mission-programme funding.
+Contractual recruitment archive
+KMC recruitment page lists walk-in interviews and contractual engagements for specialists, medical officers,
+Assistant Analyst, Lab Assistant, HHW, Pharmacist, Staff Nurse, Community Health Assistant and other
+health/NUHM-related posts.
+WBMSC example for KMC
+WBMSC Advertisement No. 04 of 2025 invited applications for Conservancy Mazdoor under Kolkata Municipal
+Corporation through WBMSC’s website.
+Classification
+Do not classify KMC as only one thing. Regular KMC direct recruitment can be WBMSC-routed; contractual
+health/mission posts may be KMC/Kolkata City NUHM direct engagement.
+WB-MUN-005 — Siliguri Municipal Corporation direct / scheme notices
+Field
+Details
+Stable ID
+WB-MUN-005
+Role
+R6 — ULB employer/requiring body; direct contractual/scheme recruitment publisher.
+Official recruitment page
+SMC recruitment page lists HHW, NUHM, PTMO/RMO/Nursing Staff, Drivers, Group-D, Health Officer, Borough
+Officer, SAE Civil, NULM Accountant/DEO/MTH and other notices.
+Stages evidenced
+The SMC page includes references to admit cards, viva-voce lists, field driving test admit cards and panels,
+meaning methods vary by post: interview/viva, driving test, written/viva and document/panel processes.
+Classification
+R6 — ULB employer and local notice publisher; regular ULB establishment posts still need WBMSC route check
+under UDMA order.
+
+===== PAGE 5 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 5
+5. District judiciary audit expansion
+WB-JUD-002 — eCourts West Bengal district-court portal baseline
+Field
+Details
+Stable ID
+WB-JUD-002
+Role
+R5/R6 — official district-court website directory and court recruitment notice portals.
+Official source
+eCourts West Bengal official page lists 25 district/special court websites, including Bankura, Purba Bardhaman,
+Birbhum, Cooch Behar, Darjeeling, Purba Medinipur, Hooghly, Howrah, Jalpaiguri, Malda, Murshidabad, Nadia,
+North 24 Parganas, Uttar Dinajpur, Purulia, South 24 Parganas, Dakshin Dinajpur, Paschim Medinipur, Kolkata
+City Civil Court, Kolkata City Sessions Court, Presidency Small Causes Court, Kalimpong, Paschim Bardhaman,
+Jhargram and Alipurduar.
+URL migration evidence
+Calcutta High Court notice states old district court URLs were discontinued and new dcourts.gov.in websites
+went live from 20 July 2023.
+Classification
+Judicial recruitment category, not ordinary executive government department recruitment.
+5.1 District court recruitment matrix
+Status meaning:
+• “Current page checked” = recruitment category page opened.
+• “Archive checked” = past-notices page opened.
+• “Active notice/panel visible” = page contains an item whose display end date extends beyond 18 November 2026 or an active
+panel/result display; this does not always mean applications are open.
+Court unit
+Official court site verified
+Recruitment status in Volume 4
+Evidence
+Alipurduar
+Yes
+Current recruitment page checked; menu and
+recruitment category verified.
+Bankura
+Yes
+Current page checked; no current notice
+visible; archive has staff recruitment,
+Karmabandhu and written-test items.
+Birbhum
+Yes
+Archive checked; DLSA and staff recruitment
+items found.
+Cooch Behar
+Yes
+Current recruitment page checked; no current
+notice visible in extracted page.
+Darjeeling
+Yes
+Current recruitment page checked.
+Purba Bardhaman
+Yes
+Current recruitment page checked.
+Purba Medinipur
+Yes
+Archive checked; staff recruitment
+exam/admit-card/deferred exam notices found.
+Hooghly
+Yes
+Current page checked; no current notice visible
+in extracted page.
+Howrah
+Yes
+Active recruitment/panel display found: final
+marks tabulation for Karmabandhu shown with
+display end 29/06/2027.
+Jalpaiguri
+Yes via eCourts list
+Current/past recruitment page timed out in tool;
+official district court site still listed by eCourts.
+Jhargram
+Yes
+Current recruitment page checked.
+Kalimpong
+Yes
+Recruitment archive checked earlier: PLV,
+Karmabandhu, English Stenographer and other
+notices found.
+Malda
+Yes
+Current page checked; archive has DLSA,
+LADC, English Stenographer, viva and
+computer/personality-test merit-list items.
+Murshidabad
+Yes
+Current page checked.
+Nadia
+Yes
+Current page checked.
+North 24 Parganas
+Yes
+Current page checked.
+
+===== PAGE 6 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 6
+Court unit
+Official court site verified
+Recruitment status in Volume 4
+Evidence
+Uttar Dinajpur / North
+Dinajpur
+Yes
+Current page checked; High Court page
+separately lists Fast Track Court contractual
+recruitment.
+Purulia
+Yes
+Current page checked; no current notice visible
+in extracted page.
+South 24 Parganas
+Yes
+Current page checked.
+Dakshin Dinajpur
+Yes
+Current page checked; recruitment table
+present in extracted page.
+Paschim Medinipur
+Yes
+Current page checked.
+Kolkata City Civil Court
+Yes
+Archive checked; DLSA Accountant, PLV,
+DEO, Group-D, Stenographer and
+personality-test/panel notices found.
+Kolkata City Sessions Court
+Yes
+Current page checked.
+Presidency Small Causes
+Court, Calcutta
+Listed by eCourts
+Page timed out in this pass; official listing
+verified.
+Paschim Bardhaman
+Yes
+Current page has multiple active
+recruitment-result/panel/order notices for
+English Stenographer and related recruitment
+process.
+5.2 Judicial selection-stage evidence
+Post / process
+Court / authority
+Selection stages evidenced
+Evidence
+English Stenographer /
+Group-D, City Civil Court
+District Recruitment Committee, City
+Civil Court, Calcutta
+English Stenographer: General English paper,
+dictation/transcription, typing, personality test,
+computer operation; Group-D: written MCQ
+exam, then personality test and panel.
+LDC / English Stenographer /
+Process Server / Group-D
+District court staff recruitment example
+Notices apply West Bengal District Court
+service recruitment framework; District
+Recruitment Committee may fix qualifying
+marks.
+Malda LADC / DEO / Office
+Peon / English Stenographer
+Malda Judgeship / DLSA
+Archive shows computer test and
+personality-test merit lists, viva notices and
+stenographer exam notices.
+WBPHIDCL-like court
+support / contractual /
+re-employment items
+Several district court archives
+Walk-in, contractual re-employment and
+DLSA/PLV/LADCS engagement notices exist
+separately from regular court staff exam
+processes.
+6. Remaining PSU / statutory body / corporation additions
+WB-PSU-023 — West Bengal Green Energy Development Corporation Ltd. / WBGEDCL
+Field
+Details
+Role
+R4/R6 — state green-energy corporation employer and recruitment notice publisher.
+Parent / sector
+Non-Conventional and Renewable Energy Sources / green energy sector.
+Recruitment evidence
+WBGEDCL Career & Notices page lists Recruitment Circular No. 01/2026/WBGEDCL, contractual DPR-PMU
+recruitment, final selection lists and 2025 recruitment circulars.
+Selection route
+Contractual recruitment; notice-level selection method requires PDF extraction.
+Current status as of cut-off
+2026 application deadline visible as 19 January 2026; no open candidate application window verified on 18
+November 2026.
+Classification
+Direct employer recruitment; not a statewide examination authority.
+
+===== PAGE 7 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 7
+WB-PSU-024 — West Bengal Renewable Energy Development Agency / WBREDA
+Field
+Details
+Role
+R4/R5/R6 — renewable-energy agency, employment-notice publisher and tendering authority.
+Official status
+WBREDA official site describes it as an organisation under the Department of Non-Conventional and Renewable
+Energy Sources, Government of West Bengal, and the State Nodal Agency for implementation of
+non-conventional energy programmes.
+Recruitment evidence
+Employment Notice archive lists Accounts Officer and Superintending Engineer recruitment/engagement notices.
+Tender distinction
+WBREDA also publishes many tenders, such as rooftop solar tenders.
+WB-PSU-025 — West Bengal Housing Infrastructure Development Corporation Ltd. /
+WBHIDCO
+Field
+Details
+Role
+R4/R6 — housing/infrastructure corporation and employer/recruitment notice publisher.
+Recruitment evidence
+Recruitment/career notices are to be checked separately from project tenders and consultant/agency
+procurement.
+Classification
+Direct employer route; selection method and current status must be taken from the individual notice.
+WB-PSU-026 — West Bengal Health Infrastructure Development Corporation Ltd. /
+WBPHIDCL
+Field
+Details
+Role
+R4/R6 — health-infrastructure corporation and direct employer/recruitment notice publisher.
+Recruitment evidence
+Assistant Engineer / Sub-Assistant Engineer contractual recruitment includes written examination followed by
+interview.
+Selection route
+Employer-administered written examination + interview for the cited AE/SAE contract recruitment; do not assume
+the same stages for every post.
+Classification
+Direct employer recruitment; not a general statewide examination authority.
+7. Housing, RERA and appellate statutory bodies
+WB-HSG-001 — Housing Department linked bodies
+Field
+Details
+Role
+R3/R5 — parent department and official notice/link hub for housing statutory bodies.
+Linked bodies
+West Bengal Housing Board (WBHB), West Bengal Real Estate Regulatory Authority (WBRERA), West Bengal
+Real Estate Appellate Tribunal (WBREAT).
+Recruitment distinction
+Housing Department links and notices may support member/office appointments; these should not be treated as
+mass competitive recruitment unless an individual notice specifies an examination.
+WB-HSG-002 — WBRERA / WBREAT member and office appointments
+Field
+Details
+Role
+R4/R6 — statutory/regulatory bodies with selection/appointment processes.
+Selection route
+Housing Department notice and Selection Committee route for member appointments, based on prescribed
+eligibility and application/document scrutiny.
+Exam status
+No general competitive examination route established by the material in this volume.
+Classification
+Statutory appointment / selection process; keep separate from ordinary staff recruitment and from WBMSC
+routes.
+
+===== PAGE 8 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 8
+8. Recruitment-route classification rules reinforced by Volume 4
+Route
+Meaning
+Typical examples in this volume
+Directory treatment
+R1
+Competitive examination / formal
+selection authority
+WBMSC regular ULB recruitment; WBMSC
+development-authority Group A/B/C; district
+court written-test recruitments; WBPHIDCL
+AE/SAE written test.
+Keep as exam/selection
+authority or exam-administering
+employer.
+R3
+Employer / requiring body / parent
+administrative authority
+UDMA; municipalities; municipal corporations;
+development authorities; Housing Department.
+Record as
+employer/requisitioning body,
+not automatically as exam
+authority.
+R4
+Direct employer / contractual / statutory
+selection route
+KMC contractual health recruitment;
+SUDA-linked engagements;
+WBGEDCL/WBREDA/WBPHIDCL direct
+recruitment; WBRERA/WBREAT
+appointments.
+Record separately; inspect each
+notice for exam/interview/merit
+route.
+R5
+Official notice portal / archive / publishing
+authority
+UDMA, SUDA, eCourts district sites,
+corporation career pages.
+Track for alerts; do not infer
+selection method from portal
+status alone.
+R6
+Recruiting / appointing / local selection
+body
+KMC, SMC, development authorities, district
+recruitment committees, corporations.
+Record the actual
+appointing/selection authority
+notice-by-notice.
+9. Outstanding verification gaps carried forward
+1. Complete individual recruitment-page verification for Asansol, Durgapur and Howrah Municipal Corporations.
+2. Extract the full 21-development-authority list and map each authority’s own recruitment/archive page.
+3. Confirm the exact current WBMSC application and syllabus/exam-stage documents for every live advertisement, including
+Advertisement No. 02 of 2026 for Computer Assistant.
+4. Extract the selection method from each SUDA HHW / Health Officer / Entomologist notice rather than inferring a common
+process.
+5. Recheck all 25 district/special court recruitment pages for newly uploaded notices, especially Jalpaiguri and Presidency Small
+Causes Court where page access was incomplete.
+6. Separate regular district judiciary establishment posts from DLSA/LADCS/PLV/Karmabandhu/contractual engagements in the
+master database.
+7. Extract WBPHIDCL AE/SAE written-exam scheme, syllabus, marks, qualifying criteria and interview weightage from the
+original notice/PDF.
+8. Extract WBGEDCL and WBREDA employment notice PDFs to determine whether selection is written test, interview, merit, or
+mixed.
+9. Audit WBHB, WBRERA and WBREAT career/notice pages for staff recruitment versus statutory member appointments.
+10. Verify whether any remaining housing, urban infrastructure, industrial township or municipal statutory body has a separate
+recurring recruitment portal not yet captured.
+10. Volume 4 conclusion
+Volume 4 strengthens the directory’s coverage of the municipal, development-authority, district judiciary,
+housing/regulatory and remaining PSU/corporation recruitment ecosystem.
+The most important operational distinction is:
+• Regular municipal and many development-authority posts: route through WBMSC where covered by the Act, UDMA order
+and Development Authority Rules.
+• Group-D development-authority posts: may use the authority’s Selection Committee with State concurrence under the
+2019 rules.
+
+===== PAGE 9 =====
+West Bengal Government Recruitment Directory • Volume 4
+Page 9
+• Municipal health/scheme/contractual/walk-in posts: often appear on KMC, SUDA, SMC or local ULB pages and must be
+treated as separate notice-specific recruitment routes.
+• District judiciary: use the official eCourts district-court portals; selection stages vary by post and can include written,
+shorthand, typing, computer, viva/personality and panel stages.
+• PSUs/statutory bodies: WBGEDCL, WBREDA, WBPHIDCL, WBHB, WBRERA and WBREAT require separate
+employer/appointment-route tracking; their notices must not be mistaken for statewide mass-exam authorities.
+Directory status: Volume 4 is an audit addendum, not a declaration that every organisation or recruitment page has been
+exhaustively verified. The outstanding gaps above should remain visible in the master directory until closed.

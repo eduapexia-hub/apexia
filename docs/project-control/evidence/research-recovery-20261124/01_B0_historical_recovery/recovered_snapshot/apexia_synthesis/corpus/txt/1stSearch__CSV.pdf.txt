@@ -1,0 +1,80 @@
+===== PAGE 1 =====
+Recruiting_Body,Exam_Name,Associated_Posts,Exam_Stages,Syllabus_and_Subjects 
+"WBPSC","WBCS (Executive) Examination","BDO, DSP, Commercial Tax Officer, Joint 
+BDO, etc.","Prelims, Mains, Interview","Prelims: English, Gen. Science, Current Events, 
+History, Geography, Polity, Economy, Mental Ability. Mains: Language, English, GS I, 
+GS II, GS III, GS IV, Optional Subject." 
+"WBPSC","Miscellaneous Services","Block Welfare Officer, Consumer Welfare Officer, 
+Inspector of BCW","Prelims, Mains, Interview","Prelims: Gen Studies, Arithmetic. Mains: 
+English, Language, Gen Studies, Arithmetic." 
+"WBPSC","Clerkship Examination","Lower Division Assistant, Lower Division 
+Clerk","Part 1 (Objective), Part 2 (Descriptive), Computer Typing","Part 1: English, Gen 
+Studies, Arithmetic. Part 2: English Drafting/Translation, Language Drafting/Translation." 
+"WBPSC","Food Sub-Inspector (Food SI)","Sub-Inspector of Food & Supplies","Written 
+Exam, Interview","General Studies, Arithmetic." 
+"WBPSC","ICDS Supervisor (Female)","ICDS Supervisor","Prelims, Mains, 
+Interview","Prelims: GK, Arithmetic, Reasoning. Mains: English, Language, Gen 
+Studies, Arithmetic." 
+"WBPSC","Audit & Accounts Service","Accounts Officer, Audit Officer","Prelims, Mains, 
+Interview","Business Math, Accountancy, Taxation, GK, English, Economics." 
+"WBPSC","Sub-Assistant Engineer (SAE)","Junior Engineer (Civil, Mech, Elec)","Written 
+Exam, Interview","Core Engineering Discipline, General Knowledge, English." 
+"WBPSC","Motor Vehicles Inspector (MVI)","MVI (Technical & Non-Technical)","Written 
+Exam, Interview","Non-Tech: GS, Arithmetic. Tech: Automobile/Mech Engineering." 
+"WBPSC","Fire Operator","Fire Operator in WB Fire Services","Written Exam, PMT/PET, 
+Interview","English, Bengali, General Knowledge, Arithmetic." 
+"WBPSC","Krishi Prayukti Sahayak (KPS)","Agricultural Assistant","Written Exam, 
+Interview","Agriculture Science, General Knowledge, English, Arithmetic." 
+"WBPSC","West Bengal Judicial Service","Civil Judge (Junior Division)","Prelims, 
+Mains, Interview","English, GK, Current Affairs, Civil Law, Criminal Law, Property Law, 
+Contract Law." 
+"WBPSC","Forest Service","Forest Ranger, Deputy Conservator","Written Exam, 
+Interview","English, GK, Math, Science/Forestry Subjects." 
+"WBPRB","WBP Constable / Lady Constable","Police Constable","Single Written Exam, 
+PMT/PET, Interview","General Awareness, Elementary Mathematics, Reasoning, 
+English." 
+"WBPRB","WBP Sub-Inspector (SI)","Police Sub-Inspector","Prelims, PMT/PET, Mains, 
+Interview","Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, Language." 
+"WBPRB","Kolkata Police (KP) Constable","KP Constable","Written Exam, PMT/PET, 
+Interview","General Knowledge, Elementary Mathematics, Reasoning, Basic English." 
+
+===== PAGE 2 =====
+"WBPRB","Kolkata Police (KP) SI","KP Sub-Inspector, Sergeant","Prelims, PMT/PET, 
+Mains, Interview","Prelims: GK, Math, Reasoning. Mains: Gen Studies, English, 
+Language." 
+"WBPRB","Excise Constable","Excise Constable","Written Exam, PMT/PET, 
+Interview","General Knowledge, Arithmetic, Reasoning, English, Bengali." 
+"WBPRB","Jail Warder","Warder, Female Warder","Written Exam, PMT/PET, 
+Interview","General Awareness, English, Elementary Mathematics, Reasoning, 
+Computer Literacy." 
+"WBBPE","Primary TET","Primary Teacher (Class 1-4)","Written Exam, Interview/
+Counseling","Child Development & Pedagogy, Language I, Language II, Math, EVS." 
+"WBSSC","Upper Primary TET","Upper Primary Teacher (Class 5-8)","Written Exam, 
+Counseling","Child Development & Pedagogy, Language I, Language II, Math & 
+Science OR Social Studies." 
+"WBSSC / MSC","SLST (State Level Selection Test)","Assistant Teacher (Class 
+9-12)","PT, Subject Paper, Interview","PT: GK, Current Affairs, English, Arithmetic. 
+Mains: Subject Expertise, Pedagogy." 
+"WBCSC","State Eligibility Test (SET)","Assistant Professor (Colleges)","Written Exam 
+(Paper I & II)","Paper 1: Teaching/Research Aptitude. Paper 2: Core Subject." 
+"WBMSC","SAE (Municipalities/KMC)","Sub-Assistant Engineer","Written Exam, 
+Interview","Core Engineering Discipline, General Knowledge." 
+"WBMSC","Junior Assistant / LDC","Clerk under Municipalities","Written Exam, Typing 
+Test","General Knowledge, English, Arithmetic." 
+"WBMSC","Conservancy Mazdoor","Mazdoor, Paribesh Bandhu","Written Exam, 
+Interview","Basic General Knowledge, Reading Comprehension, Basic Arithmetic." 
+"WBMSC","Food Safety Officer","Food Safety Inspector","Written Exam, 
+Interview","Food Technology, Agricultural Science, General Knowledge." 
+"District/High Court","LDC / Typist","Clerk in District & High Courts","Written Exam, 
+Typing Test","English, Language, Arithmetic, GK, Computer Typing." 
+"District/High Court","Group D / Process Server","Peon, Process Server","Written Exam, 
+Interview","Basic GK, Arithmetic, English, Bengali." 
+"District/High Court","Stenographer","Stenographer","Written Exam, Skill Test","English, 
+GK, Shorthand Dictation, Computer Typing." 
+"WBSEDCL / WBSETCL","Office Executive","Office Executive","Written Exam, 
+Computer Test, Interview","GK, English, Arithmetic, Reasoning, Computer Knowledge." 
+"WBSEDCL / WBSETCL","Junior Engineer","Junior Engineer (Elec/Civil)","Written 
+Exam, Interview","Core Engineering Subject, GK, Reasoning, English." 
+"WEBCSC","Cooperative Bank Clerk/Manager","Clerk, Assistant Manager","Written 
+Exam, Interview","English, Bengali, GK, Quantitative Aptitude, Reasoning, Accountancy 
+(For Managers)." 

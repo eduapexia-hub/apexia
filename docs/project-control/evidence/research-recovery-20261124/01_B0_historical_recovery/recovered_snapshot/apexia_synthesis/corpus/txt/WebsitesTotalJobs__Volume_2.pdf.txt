@@ -1,0 +1,933 @@
+===== PAGE 1 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 1
+West Bengal Government Recruitment
+Directory — Volume 2 / District, Local,
+University, PSU and Special-Stream Audit
+Expansion
+Research cut-off / verification date: 18 November 2026 Continuation from Volume 1: IDs used here continue the
+directory. This volume expands the audit into district recruitment notice boards, panchayat recruitment, district
+judiciary, university employer recruitment, selected PSUs/corporations and special recruitment streams routed
+through WBPRB/PSC/municipal authorities.
+Important honesty note: This is still not the final exhaustive directory. It adds many verified official sources, but a
+third pass is still required for every individual municipality, every state university, every SPSE and every district
+court website.
+VOLUME 2 — SUMMARY OF NEW FINDINGS
+High-value additions in this volume
+Area
+New verified finding
+District recruitment
+Official district websites are important R5 notice boards and sometimes R4 local contractual recruiting 
+offices. They host health, social welfare, DRDC/DMMU, BCW, child-protection, district legal/judicial, 
+agriculture and scheme-based notices.
+Panchayat recruitment
+WBPRMS is verified as the Panchayat & Rural Development Department’s recruitment-management 
+portal, but it showed 0 ongoing recruitment drives during this pass. Older PRD recruitment schemes show 
+written, practical/computer and viva routes for GP/PS/ZP posts.
+District courts
+Calcutta High Court maintains a separate Recruitment — District Judiciary page; district court staff 
+recruitment uses examinations/tests/viva depending on post, while some Fast Track Court posts use 
+contractual/re-employment routes.
+Universities
+State universities frequently recruit directly through their own portals. Reviewed university notices mostly 
+show interview/walk-in/shortlisting routes rather than a statewide common exam.
+Health contractual jobs
+District Health & Family Welfare Samiti / CMOH recruitments are routed through district notices and the 
+Health online recruitment portal; stages vary by notice and include written tests, computer tests, 
+interviews, demonstrations, document verification and merit panels.
+Police-related special streams
+WBPRB is not limited to ordinary police constables/SIs; official evidence shows WBPRB also handled
+Warder/Female Warder, Excise SI, Civil Defence Agragami and historical Forest Guard recruitment streams.
+PSUs/corporations
+WBMSCL, WBIDC, WBSEDCL, WBSETCL and other public bodies run their own recruitment/career routes; 
+some use tests, some interviews, and some only publish outsourcing/tender notices that should not be 
+treated as government jobs.
+
+===== PAGE 2 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 2
+PART A — New / expanded master-register entries
+WB-REC-015 — District recruitment notice boards / district
+administration websites
+Field
+Details
+Institutional role
+R5 / R6 — district notice board; sometimes local recruiting office depending on notice.
+Legal / administrative status
+District administration under Government of West Bengal.
+Official source base
+Government of West Bengal district directory lists official district websites for all 23 districts, including
+North 24 Parganas, South 24 Parganas, Bankura, Birbhum, Cooch Behar, Dakshin Dinajpur, Darjeeling,
+Hooghly, Howrah, Jalpaiguri, Jhargram, Kalimpong, Kolkata/KMC, Malda, Murshidabad, Nadia, Paschim
+Bardhaman, Purba Bardhaman, Paschim Medinipur, Purba Medinipur, Purulia, Uttar Dinajpur and
+Alipurduar.
+What the websites do
+Publish district-level notices, recruitment notices, panels, exam schedules, interview schedules,
+contractual engagement notices, health notices, scheme staff notices, tenders and announcements.
+What they are not
+They are not a single common recruitment authority. Each notice must be traced to the issuing office: 
+CMOH/DHFWS, District Magistrate, DRDC/DMMU, DCPU, BCW/TD office, BDO, SDO, Zilla Parishad, 
+court/judiciary office, etc.
+Selection stages found
+Written tests, computer tests, interviews, demonstrations, viva voce, document verification, merit panels,
+contractual engagement, re-employment and walk-in interviews.
+Confidence
+High for role as official district notice sources; post-wise selection depends on individual notices.
+Classification rule: A district website entry is treated as R5 unless the particular notice proves the District
+Magistrate, CMOH, DLSC, DCPU, DRDC/DMMU or another district office is the recruiting/selection authority.
+WB-REC-016 — West Bengal Panchayat Recruitment
+Management System / WBPRMS
+Field
+Details
+Institutional role
+R5/R6 — application/recruitment-management portal for Panchayats & Rural Development Department; 
+not necessarily the final appointing authority.
+Parent department
+Department of Panchayats & Rural Development, Government of West Bengal.
+Official portal evidence
+WBPRMS identifies itself as “West Bengal Panchayat Recruitment Management System” and “A Smart 
+Panchayat Initiative by Department of Panchayats & Rural Development, Government of West Bengal.” It 
+also states the site is maintained by Webel Technology Limited.
+Current status on cut-off
+Portal showed 0 ongoing recruitment drives and 0 total vacancies in the visible job-search dashboard 
+during this pass.
+Posts / job families
+Gram Panchayat, Panchayat Samiti and Zilla Parishad establishment posts such as Executive Assistant,
+Nirman Sahayak, Gram Panchayat Secretary, Sahayak and Gram Panchayat Karmee are evidenced in PRD
+rules/notifications.
+Selection stages evidenced
+Older PRD recruitment notice for GP/PS/ZP posts shows written examination, practical/computer test
+where applicable, and viva-voce. For example, Gram Panchayat Secretary had written examination,
+computer test and viva-voce marks.
+Appointing authority evidence
+PRD rules identify appointing authorities for Gram Panchayat employees and state that appointments are
+subject to recommendations of the recruitment committee / competent authority as provided in the rules.
+Caveat
+Current 2026 recruitment stages could not be confirmed from an active WBPRMS advertisement because
+no ongoing drive was visible.
+Confidence
+High for portal identity and historical post/stage pattern; medium for current-process details.
+
+===== PAGE 3 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 3
+WB-REC-017 — District Health & Family Welfare Samiti /
+CMOH contractual recruitment route
+Field
+Details
+Institutional role
+R4/R6 — district-level health employer/recruiter for contractual NHM/NUHM/XV-FC/NAM/NTEP/RBSK and 
+related posts; application gateway may be the Health online recruitment portal.
+Parent sector
+Department of Health & Family Welfare, Government of West Bengal.
+Application portal
+Health Department online application portal at hr.wbhealth.gov.in lists district/programme-wise posts, 
+registration dates, payment dates and applicant login. On the cut-off pass, it listed live applications for 
+Rampurhat Health District, Birbhum, Purba Medinipur and other district/programme posts.
+District notice evidence
+District pages and Health portal notices show DHFWS/CMOH recruitment notices for Purulia, Birbhum,
+Purba Medinipur, Jhargram and others.
+Selection stages evidenced
+Vary by post. Examples found: written test, computer test, interview, demonstration, document
+verification, merit/panel publication, and contractual engagement. North 24 Parganas district notice
+archive refers to computer test, written test and document verification for NHM/NUHM/XV-FC posts.
+Current open examples
+See “Current vacancies/open processes” section below.
+Caveat
+Health contractual recruitments are not identical to WBHRB recruitment. WBHRB handles direct 
+recruitment/recommendation for posts within its statutory remit, while DHFWS/CMOH notices are district 
+contractual/project engagements unless a notice says otherwise.
+Confidence
+High for portal/district route; post-wise stage requires notice-by-notice extraction.
+WB-REC-018 — Calcutta High Court: District Judiciary
+recruitment channel
+Field
+Details
+Institutional role
+R1/R5/R6 — High Court judicial recruitment notice publisher and selection authority/administrator for 
+district judiciary posts and judicial service processes.
+Category label
+Judicial public recruitment, not ordinary executive state department recruitment.
+Official page
+Calcutta High Court has a dedicated “Recruitment — District Judiciary” notices page. It listed 2026 and
+2025 district judiciary items including Fast Track Court contractual posts, Jhargram stenographer
+recruitment, Paper-II typing test notices and qualification lists.
+Posts evidenced
+District Judge Entry Level, English Stenographer Grade II/III, Lower Division Clerk, Process Server,
+Peon/Group-D, district court contractual/re-employment posts.
+Selection stages evidenced
+For district court staff, official notices show written examinations, shorthand/typewriting tests, computer
+tests, viva/interview and document verification depending on post. Bankura district court notice shows
+post-wise mode of examination for Stenographer, LDC, Process Server and Group-D.
+District Judge route
+High Court recruitment notices and promotion pages refer to District Judge Entry Level recruitment and
+three-channel recruitment processes.
+Caveat
+Civil Judge Junior Division / West Bengal Judicial Service examination is handled through PSCWB; District
+Judge Entry Level and district court staff notices are High Court/district judiciary streams.
+Confidence
+High.
+
+===== PAGE 4 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 4
+WB-REC-019 — WBPRB special recruitment streams beyond
+ordinary police posts
+Field
+Details
+Institutional role
+R1/R6 — recruitment board for police and other uniformed / related state posts when entrusted.
+Additional streams verified in this
+volume
+Warder/Female Warder in Correctional Administration; Excise SI/Lady SI; Civil Defence WBNVF Agragami;
+historical Forest Guard recruitment.
+Warder/Female Warder
+WBPRB recruitment page lists recruitment to Warders/Female Warders in the Department of Correctional
+Administration. The detailed notice shows competitive written examination → PMT/PET qualifying →
+interview, followed by character verification.
+Excise SI/Lady SI
+Official WB Police/WBPRB document states Excise SI/Lady SI recruitment is through preliminary written
+examination, PMT, PET, final combined competitive examination and personality test conducted by
+WBPRB.
+Civil Defence Agragami
+Official notice for WBNVF Agragami under Civil Defence shows PMT/PET followed by final competitive
+written examination and interview, with the written test either OMR or CBT depending on administrative
+factors.
+Forest Guard historical route
+WBPRB notice confirms a written test for Forest Guard under the Directorate of Forests, followed by
+PST/PET, with results/admit cards published via West Bengal Police and Forest Directorate sites.
+Caveat
+These streams prove that WBPRB can be entrusted with non-police-department posts, but they do not 
+prove that WBPRB currently handles every future forest, excise, correctional or civil-defence recruitment. 
+Each notice must be checked.
+Confidence
+High for the listed streams.
+WB-REC-020 — State university direct recruitment route
+Field
+Details
+Institutional role
+R4/R6 — universities as autonomous/state-aided employers; some posts are recruited directly through 
+university portals, while aided-college faculty recruitment is routed through WBCSC.
+Official university baseline
+West Bengal State Council of Higher Education lists state universities and other universities under the
+Higher Education ecosystem. Banglar Uchchashiksha lists 31 state-aided universities and 6 specialised
+universities under relevant departments.
+Selection pattern found
+Reviewed notices show online applications, shortlisting, interview/walk-in interview, academic eligibility,
+project-position selection and contractual appointment routes.
+Boundary
+Do not confuse state university own recruitment with WBCSC recruitment for state-aided colleges.
+Confidence
+High for sampled universities; full university-by-university audit remains pending.
+PART B — University recruitment sub-directory, sampled
+official entries
+WB-UNI-001 — University of Kalyani
+Field
+Details
+Role
+R4/R6 — university employer and own recruitment portal
+Official recruitment page
+University of Kalyani recruitment page lists active and expired recruitment notices. On the cut-off pass it
+showed active 2026 notices including Director, DODL; project assistant; coaches; research assistant; and
+earlier expired teaching, Deputy Librarian, Medical Officer and other substantive posts.
+Application route
+Kalyani University Management System / recruitment portal accepts recruitment applications.
+Selection method evidence
+General instructions state that fulfilment of minimum qualifications does not guarantee an interview and
+that the University may decide how many candidates are called for interview.
+Current open example
+Director, Directorate of Open and Distance Learning, published 04/11/2026, expiry 27/11/2026, active on
+the recruitment page.
+Classification
+Mostly interview/shortlisting based in reviewed notices; no statewide written competitive exam evidenced
+in sampled notices.
+
+===== PAGE 5 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 5
+WB-UNI-002 — Presidency University, Kolkata
+Field
+Details
+Role
+R4/R6 — university employer and own online recruitment route
+Official recruitment/announcement
+page
+Presidency University announcement page lists faculty advertisements for Professor, Associate Professor
+and Assistant Professor posts in 2026.
+Selection method evidence
+Faculty advertisement for Performing Arts states online application, shortlisting if applications are large,
+and physical interview before the Selection Committee.
+Project positions
+Presidency also publishes project/research-position notices with interview/walk-in interview routes, e.g.
+Project Intern interview on 13/10/2026.
+Classification
+University direct recruitment; interview/shortlisting route in reviewed notices.
+WB-UNI-003 — Rabindra Bharati University
+Field
+Details
+Role
+R4/R6 — university employer; recruitment notice publisher
+Official recruitment archive
+RBU recruitment page lists 2026 recruitment notices, including cancellation notices, theatre repertory
+applications, coaches, museum trainees, technical assistants and Deputy Registrar notice.
+Status evidence
+RBU homepage identifies the site as the official website and includes Recruitments section.
+Important 2026 note
+RBU cancelled earlier non-teaching and teaching recruitment notifications in November 2026, per official
+press releases.
+Classification
+Direct university recruitment; many notices are non-exam/interview/engagement type, but post-wise
+notices must be inspected before final stage classification.
+WB-UNI-004 — West Bengal State University
+Field
+Details
+Role
+R4/R6 — university employer and notice publisher
+Official evidence
+WBSU homepage shows recent notices including “Walk-in Interview for Guest Teacher recruitment in the
+Dept of Zoology.”
+Current open example
+Guest Teacher, Zoology: walk-in interview on 30/11/2026 at 12 noon; eligibility includes PhD and full-time
+SACT in Zoology; preference for histopathology skill.
+Boundary
+WBSU also has a placement cell for student campus recruitment; those student-placement notices are not
+government employment recruitment.
+Classification
+Direct walk-in/interview route for reviewed Guest Teacher post.
+WB-UNI-005 — Vidyasagar University
+Field
+Details
+Role
+R4/R6 — university employer and career notice publisher
+Official careers page
+Vidyasagar University has a Careers notice category listing university recruitment notices and outside
+forwarded employment notices.
+University recruitment evidence
+Careers page listed Employment Notification VU/R/Advt./03/2026 for Medical Officer, Assistant Registrar,
+Training and Placement Officer and Assistant Professor, published 01/10/2026 and expired 27/10/2026.
+Boundary
+The same page also forwards outside notices such as UPSC/IIIDEM/BEE items; those are R5 forwarded 
+notices, not Vidyasagar University recruitments.
+Classification
+Multi-role: employer for its own posts; referral publisher for outside notices.
+
+===== PAGE 6 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 6
+WB-UNI-006 — MAKAUT, West Bengal
+Field
+Details
+Role
+R4/R6 — university employer and vacancy publisher
+Official page evidence
+MAKAUT homepage contains a Vacancies section with recruitment notices for Project Associate-I, Training 
+& Placement Officer, student internship walk-in interview, contractual Faculty of Law and JRF posts.
+Selection route
+Post-wise notices required for detailed stages; visible listing indicates direct applications, walk-in interview
+and contractual/project routes.
+Classification
+University direct recruitment / engagement; no common state exam evidenced in the visible listing.
+WB-UNI-007 — University of Calcutta
+Field
+Details
+Role
+R4/R6 — university employer and notice publisher
+Official evidence
+University of Calcutta news page listed 2026 recruitment/project notices, including SVICEM interview for
+various posts, Project Assistant, JRF/SRF/Project Engineer and walk-in interview for Senior Graphic
+Designer.
+Classification
+Direct notice/interview/project recruitment in reviewed notices.
+Caveat
+A separate complete Calcutta University recruitment archive requires further extraction because
+recruitment notices are embedded in monthly news pages.
+PART C — PSU / corporation expansion
+WB-PSU-001 — West Bengal Medical Services Corporation
+Limited / WBMSCL
+Field
+Details
+Role
+R6 — state-owned company employer and recruitment authority for its own posts
+Status
+Official site states WBMSCL is wholly owned by Government of West Bengal; recruitment page is
+maintained under WBMSCL.
+Recruitment page
+WBMSCL recruitment notices include Bio-Medical Engineer, AE(Civil), SAE(Civil), SAE(Electrical), DEO,
+Consultant and other contractual posts.
+Application portal
+WBMSCL recruitment portal lists call letters, recruitment notices and applications for Bio-Medical Engineer
+and other posts.
+Selection stages evidenced
+WBMSCL notices include “recruitment test,” “selection test,” interview call lists, call letters and
+selected-candidate lists.
+Classification
+Multi-role: employer, application portal owner/user and selection authority for its own contractual posts.
+WB-PSU-002 — West Bengal Industrial Development
+Corporation Limited / WBIDC
+Field
+Details
+Role
+R4/R6 — state corporation employer; direct recruitment/contract engagement
+Status
+WBIDC recruitment documents describe WBIDC as the premier agency of Government of West Bengal for
+promotion of industrial investments.
+Posts evidenced
+General Manager, Company Secretary, Advisor Engineering, Receptionist-cum-Telephone Operator.
+Selection method
+Reviewed notices show shortlisting and interview; Company Secretary notice says only shortlisted
+candidates will be communicated for interview and no TA/DA will be paid.
+Classification
+Direct employer recruitment; interview/shortlisting route in reviewed notices.
+
+===== PAGE 7 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 7
+WB-PSU-003 — North Bengal State Transport Corporation /
+NBSTC
+Field
+Details
+Role
+R5/R7 in this pass
+Official status / site
+NBSTC official site describes the corporation’s public transport operations and has tender and notice
+pages.
+Evidence found
+Tender page includes outsourcing/manpower-service tenders, e.g. selection of an agency for supply of
+manpower services for driving and conducting staff.
+Classification caution
+A tender to select a manpower agency is not a direct government recruitment advertisement for 
+candidates. It belongs in outsourced/vendor arrangement notes unless a candidate-facing official 
+recruitment notice is issued.
+Status
+Direct NBSTC recruitment page not verified in this pass.
+WB-PSU-004 — West Bengal Transport Infrastructure
+Development Corporation / WBTIDCL
+Field
+Details
+Role
+R4/R5 — transport-sector corporation / departmental vacancy notice source
+Parent source
+Transport Department official website carries WBTIDCL contractual engagement notices.
+Selection method evidence
+WBTIDCL notice evidence includes walk-in interview / contractual engagement for different posts/positions.
+Classification
+Contractual engagement / interview route in reviewed older notices; not a standing exam authority.
+WB-PSU-005 — West Bengal Forest Development Corporation
+Limited / WBFDCL
+Field
+Details
+Role
+R5/R7 for recruitment; tendering authority for contracts
+Status
+WBFDCL official site states the corporation came into existence in 1974 and operates forest-produce,
+eco-tourism and related activities.
+Evidence found
+Site has extensive tender/quotation pages, including selection of agencies/contractors for works, auditors,
+consultancy and services.
+Recruitment evidence
+No current candidate-facing direct recruitment notice was verified in this pass.
+Classification caution
+Contractor/agency selection through tender is not the same as recruitment to government/PSU
+employment.
+PART D — District-wise recruitment matrix, Volume 2 audit
+status
+Legend
+• Checked-current = current recruitment page/homepage checked in this pass.
+• Checked-archive = archive/past recruitment page checked.
+• Open item found = at least one notice appears open as of 18 November 2026.
+• No current item visible = current category showed none; archive may still have historical notices.
+• Partial = only district-level portal checked, not every block/ULB/ZP/court page.
+
+===== PAGE 8 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 8
+District
+Official district site
+source
+Recruitment evidence found in Volume 2
+Status
+Alipurduar
+Listed in GoWB district
+directory.
+Past recruitment page includes SSM, DCPU/JJB/SAA and CMOH
+walk-in notices.
+Checked-archive;
+partial.
+Bankura
+Listed in GoWB district
+directory.
+Current recruitment page shows Additional Inspector BCW&TD 
+open 02/11/2026–26/11/2026 and other panels.
+Checked-current; open
+item found.
+Birbhum
+Listed in GoWB district
+directory.
+Recruitment archive includes CMOH/DHFWS notices and 2026
+cancellation/recruitment notices; health portal also lists Birbhum
+live NHM posts.
+Checked-current/portal;
+open health items
+found.
+Cooch Behar
+Listed in GoWB district
+directory.
+Recruitment page exists but last updated 2022; district
+archive/announcements show CMOH written test, contractual
+clerk walk-in and health recruitment examples.
+Checked; recruitment
+notices partly in
+announcements.
+Dakshin Dinajpur
+Listed in GoWB district
+directory.
+Past recruitment page includes DHFWS, guest teacher, hospital
+and DLSA accountant walk-in notices.
+Checked-archive;
+partial.
+Darjeeling
+Listed in GoWB district
+directory.
+Current recruitment page includes GTA/DHFWS pharmacy-course
+notice and BCW/TD hostel/panel notices.
+Checked-current;
+partial.
+Hooghly
+Listed in GoWB district
+directory.
+Current recruitment category showed no matched notice; archive
+includes NRLM facility centre, retired-employee contractual
+engagement, phlebotomist, house staff and Karmabandhu walk-in
+examples.
+Checked-current and
+archive; no current
+recruitment visible.
+Howrah
+Listed in GoWB district
+directory.
+Archive includes DRP, community auditor, DMMU cancellation;
+homepage shows Utkarsh Bangla selection/score-list items.
+Checked; mostly
+historical/panel items.
+Jalpaiguri
+Listed in GoWB district
+directory.
+Archive includes stamp vendor walk-in at Circuit Bench, Mission
+Vatsalya contractual posts and prosecutor/deputation notices.
+Checked-archive;
+partial.
+Jhargram
+Listed in GoWB district
+directory.
+Current recruitment page includes RBSK CMOH recruitment
+ending 19/11/2026 and ATMA contractual merit lists.
+Checked-current; open
+item found.
+Kalimpong
+Listed in GoWB district
+directory.
+Recruitment/current and archive show Special Public Prosecutor
+panel, NHM engagement orders, SBM(G) posts, case worker,
+DLSA/PLV and exam/computer/viva references.
+Checked-current/archive;
+ partial.
+Kolkata / KMC
+GoWB district directory
+links Kolkata to KMC site.
+KMC/municipal recruitment is often routed via WB Municipal
+Service Commission for direct recruitment; individual KMC
+recruitment page not fully audited in this volume. UDMA/WBMSC
+law-route applies where covered.
+Partial; requires
+KMC-specific pass.
+Malda
+Listed in GoWB district
+directory.
+Current recruitment page shows Temporary Muslim Marriage
+Registrar notice open 30/10/2026–11/12/2026; archive shows
+DMMU DRP/BRP, hostel staff, SAA, DDRC, CHO panels.
+Checked-current/archive;
+ open item found.
+Murshidabad
+Listed in GoWB district
+directory.
+Homepage shows cancellation of District Health & FW Samity 
+recruitment; detailed current recruitment category not fully 
+extracted.
+Partial.
+Nadia
+Listed in GoWB district
+directory.
+Current recruitment page shows GP Tax Collector contractual
+notice, panels, and archive shows DHFWS panels, CHO
+examination, Karmabandhu and DCPU/CWSN notices.
+Checked-current/archive;
+ partial.
+North 24 Parganas
+Listed in GoWB district
+directory.
+Current recruitment category showed no matched notice; archive
+shows NHM/NUHM/XV-FC written test, computer test and
+document-verification notices.
+Checked-current/archive;
+ no current item visible.
+Paschim Bardhaman
+Listed in GoWB district
+directory.
+Current recruitment category showed no matched notice; archive
+shows CMOH/DHFWS recruitment cancellation and CWC/JJB
+selection notice.
+Checked-current/archive;
+no current recruitment
+visible.
+Paschim Medinipur
+Listed in GoWB district
+directory.
+Archive includes MIMUL recruitment, DMMU written exams,
+CCI/JJB staff recruitment and viva notices; homepage current
+recruitment displayed no post at the moment checked.
+Checked-current/archive;
+ partial.
+Purba Bardhaman
+Listed in GoWB district
+directory.
+Current recruitment page shows appointment of selected
+candidates under VRDL/16th FC, open 02/11/2026–20/11/2026.
+Checked-current; active
+appointment notice.
+Purba Medinipur
+Listed in GoWB district
+directory.
+Current recruitment page shows NHM/NUHM and NACP staff
+recruitment notices running into 30/11/2026.
+Checked-current; open
+item found.
+Purulia
+Listed in GoWB district
+directory.
+Current page shows CMOH/Samiti/990 health recruitment open
+05/11/2026–19/11/2026; Bengali page confirms the same.
+Checked-current; open
+item found.
+South 24 Parganas
+Listed in GoWB district
+directory.
+Archive includes South 24 Parganas NHM/WBSAP/CS contractual
+recruitment and CHO written test notices.
+Checked-archive;
+current category not
+fully extracted.
+Uttar Dinajpur
+Listed in GoWB district
+directory.
+Current recruitment category showed no matched notice; archive
+includes retired staff, land acquisition contractual engagement,
+Uttar Dinajpur Judgeship contractual recruitment, and CHO
+document verification/interview.
+Checked-current/archive;
+ no current item visible.
+
+===== PAGE 9 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 9
+PART E — Selection-route examples added in Volume 2
+Route ID
+Employer /
+notifying office
+Application / notice
+portal
+Selection authority
+Stages evidenced
+Classification
+V2-SR-001
+Gram Panchayat /
+Panchayat Samiti /
+Zilla Parishad
+establishment posts
+PRD / WBPRMS / DLSC
+notices
+DLSC / recruitment
+committee /
+competent appointing
+authority
+Written exam → practical/compute
+r test where applicable →
+viva-voce → recommendation/appo
+intment
+R1/R6 for DLSC/PR
+D route; R5 for
+portal.
+V2-SR-002
+DHFWS/CMOH district
+health contractual
+posts
+Health portal +
+district notice pages
+DHFWS/CMOH /
+District Health
+authority
+Varies: written test, computer
+test, interview, demonstration,
+DV, merit panel
+R4/R6; contractual.
+V2-SR-003
+District court staff
+Calcutta High Court
+district judiciary page
+/ district court
+websites
+District Judge/High
+Court recruitment
+authority
+Written exam, type/shorthand/com
+puter test, viva/interview, DV
+depending on post
+Judicial R1/R6.
+V2-SR-004
+Warder/Female
+Warder, Correctional
+Administration
+WBPRB
+WBPRB
+Competitive written exam →
+PMT/PET qualifying → interview →
+character verification
+R1.
+V2-SR-005
+Excise SI/Lady SI
+WBPRB/WB Police
+WBPRB
+Preliminary written → PMT → PET
+→ final combined competitive
+exam → personality test
+R1.
+V2-SR-006
+WBNVF Agragami,
+Civil Defence
+WBPRB
+WBPRB
+PMT/PET → written OMR/CBT →
+interview
+R1.
+V2-SR-007
+University teaching/fac
+ulty posts
+University portal
+University selection
+committee
+Eligibility/shortlisting → interview
+R4/R6.
+V2-SR-008
+University project
+posts
+University news/recruit
+ment page
+Principal Investigator /
+university
+Email/application →
+interview/walk-in interview → DV
+R4, usually
+temporary/project.
+V2-SR-009
+WBMSCL contractual
+engineering/biomedica
+l posts
+WBMSCL recruitment
+page / recruitment
+portal
+WBMSCL
+Recruitment/selection test and/or
+interview; selected list
+R6.
+V2-SR-010
+WBIDC management/p
+rofessional posts
+WBIDC recruitment
+notices
+WBIDC
+Shortlisting → interview
+R4.
+PART F — Current vacancies/open recruitment windows
+verified in Volume 2
+Cut-off: 18 November 2026. Only notices with visible dates extending beyond or including 18 November 2026 are
+labelled open.
+Organisation / portal
+Post / process
+Dates visible
+Status on 18 Nov
+2026
+Evidence
+Bankura District
+Additional Inspector, 
+BCW&TD, purely contractual
+02/11/2026–26/11/2026
+Open
+Malda District
+Temporary Muslim Marriage
+Registrar, Bhutni
+30/10/2026–11/12/2026
+Open
+Purulia CMOH / DHFWS
+Contractual health posts
+under CMOH/Samiti/990
+05/11/2026–19/11/2026
+Open until 19 Nov
+Jhargram CMOH
+RBSK posts under CMOH
+Jhargram
+30/10/2026–19/11/2026
+Open until 19 Nov
+Purba Medinipur DHFWS
+NHM/NUHM/NACP staff
+recruitment
+03/11/2026–30/11/2026
+Open
+Health online portal
+Rampurhat Health District
+Medical Officer / RBSK /
+XV-FC / GDMO etc.
+Applications 13/11/2026–26/11/2
+026; registration/payment to
+23/11/2026
+Open
+Health online portal
+Purba Medinipur NAM Yoga
+Instructor / MPW
+Applications to 04/12/2026;
+registration/payment to
+03/12/2026
+Open
+University of Kalyani
+Director, DODL
+Published 04/11/2026; expiry
+27/11/2026
+Open
+
+===== PAGE 10 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 10
+Organisation / portal
+Post / process
+Dates visible
+Status on 18 Nov
+2026
+Evidence
+West Bengal State
+University
+Guest Teacher, Zoology
+Walk-in interview 30/11/2026
+Open/upcoming
+interview
+Darjeeling District
+BCW/TD Tribal One Act
+Drama competition notice
+16/09/2026–31/03/2027
+Not employment
+recruitment; open
+cultural/competition
+notice
+PART G — Important classification corrections
+1. District websites are not exam authorities by default
+A district site may host a “Recruitment” category, but that does not mean the district website conducts exams.
+Example: district pages host CMOH, DHFWS, DMMU, DCPU, BCW, legal services, district court and scheme notices.
+Each notice has to be classified by issuing authority and selection method.
+2. Health Department contractual recruitment is separate
+from WBHRB
+WBHRB is a state-level health recruitment board for direct recruitment to posts within its remit. District
+CMOH/DHFWS contractual recruitment under NHM/NUHM/NAM/XV-FC is a separate district/project route using
+district notices and the Health online portal.
+3. University recruitment is not the same as College Service
+Commission recruitment
+WBCSC handles Assistant Professor/Principal/Librarian recruitment for state-aided colleges in its statutory domain.
+State universities also recruit their own teachers, officers, project staff and contractual staff through their own
+portals.
+4. Tenders are not candidate recruitment
+NBSTC and WBFDCL publish many tenders for outsourcing or agency selection. These are procurement processes,
+not government job recruitment for candidates, unless the notice itself invites individual employment applications.
+5. WBPRB has a broader delegated role than ordinary police
+recruitment
+Official WBPRB records show delegated recruitment for Correctional Administration Warders, Excise SI/Lady SI, Civil
+Defence Agragami and historical Forest Guard processes. This does not automatically mean WBPRB handles all
+future recruitment in those sectors.
+PART H — Source-register additions for Volume 2
+District and local government
+1. Government of West Bengal district directory listing 23 official district websites.
+2. Bankura district recruitment page.
+3. Birbhum district recruitment archive and current district health references.
+4. Cooch Behar district recruitment/announcement evidence.
+
+===== PAGE 11 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 11
+5. Darjeeling district recruitment page.
+6. Hooghly recruitment page/archive.
+7. Howrah recruitment archive/homepage.
+8. Jalpaiguri recruitment archive.
+9. Jhargram recruitment page.
+10. Kalimpong recruitment/archive/homepage.
+11. Malda recruitment page/archive.
+12. Nadia recruitment page/archive.
+13. Purba Bardhaman, Purba Medinipur, Paschim Medinipur and Purulia recruitment sources.
+14. Dakshin Dinajpur, Uttar Dinajpur and South 24 Parganas recruitment archives.
+Panchayat and local government
+15. WBPRMS portal.
+16. PRD panchayat employee rules and DLSC-style recruitment notice.
+17. UDMA municipal recruitment order and WBMSC Act evidence.
+Judiciary
+18. Calcutta High Court district judiciary recruitment page.
+19. District court staff examination examples.
+Police / correctional / civil defence / forest / excise
+20. WBPRB recruitment page and special streams.
+21. Warder/Female Warder selection stages.
+22. Excise SI selection stages.
+23. Civil Defence Agragami selection stages.
+24. Forest Guard historical WBPRB process.
+Universities
+25. WBSCHE / Banglar Uchchashiksha university lists.
+26. University of Kalyani recruitment page and instructions.
+27. Presidency University announcements and faculty advertisement.
+28. Rabindra Bharati University recruitment archive and cancellation press release.
+29. West Bengal State University notice / Guest Teacher walk-in.
+30. Vidyasagar University careers page.
+31. MAKAUT vacancies section.
+32. University of Calcutta news/recruitment notices.
+PSUs / corporations
+33. WBMSCL recruitment page and recruitment portal.
+34. WBIDC recruitment notices.
+35. NBSTC official site and tender evidence.
+36. Transport Department / WBTIDCL notice evidence.
+37. WBFDCL official site and tender pages.
+
+===== PAGE 12 =====
+West Bengal Government Recruitment Directory — Volume 2
+Page 12
+PART I — Volume 2 completeness assessment
+Completed in Volume 2
+• Added official district website baseline and checked recruitment/current/archive evidence across all 23 districts at
+least at the district-portal level.
+• Added WBPRMS and PRD panchayat recruitment rule/notice evidence.
+• Expanded WBPRB beyond police into correctional, excise, civil defence and forest examples.
+• Added district judiciary recruitment channel and district court staff-stage evidence.
+• Added sampled direct university recruitment entries.
+• Added sampled PSU/corporation recruitment entries.
+• Separated tenders/outsourcing from direct recruitment.
+Still outstanding for Volume 3
+1. Individual Zilla Parishad websites and district-level panchayat recruitment notices need deeper extraction.
+2. Every district court establishment page needs separate inspection beyond High Court aggregate notices.
+3. Every municipal corporation and municipality site needs checking, even though UDMA/WBMSC central routing is
+legally important.
+4. State universities not yet individually audited: University of Burdwan, North Bengal University, Gour Banga,
+Sidho-Kanho-Birsha University, Bankura University, Raiganj University, Cooch Behar Panchanan Barma University,
+Diamond Harbour Women’s University, Sanskrit College and University, WBUTTEPA, specialised universities and
+others.
+5. All SPSEs in the Finance Department SPSE list still need a company-by-company recruitment-page audit.
+6. WEBCSC and WBPDCL still need second-pass access verification.
+Completeness rating after Volume 2
+• Major statewide recruitment authorities: High.
+• District portal-level coverage: Moderate to high.
+• District sub-office / block / ZP / court-level coverage: Moderate.
+• Universities: Moderate for sampled universities; limited for all-university completeness.
+• PSUs / corporations: Limited to moderate.
+Next recommended Volume 3: A structured state university + SPSE/corporation audit, with one row for each
+university and one row for each SPSE listed in the Finance/PEIR records, marking: official site, recruitment page,
+current notices, selection method, and unresolved/broken.

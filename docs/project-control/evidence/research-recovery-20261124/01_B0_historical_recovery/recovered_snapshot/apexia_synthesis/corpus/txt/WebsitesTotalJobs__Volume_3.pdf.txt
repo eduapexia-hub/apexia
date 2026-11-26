@@ -1,0 +1,572 @@
+===== PAGE 1 =====
+West Bengal Government Recruitment Directory — Volume 3
+Page 1
+West Bengal Government Recruitment Directory —
+Volume 3
+State Universities, Specialised Universities, SPSEs / Corporations / Government
+Undertakings Audit
+Research cut-off / verification date: 18 November 2026
+Continuation from Volumes 1–2.
+Status of this volume: This is a third verified pass, focused on state universities, specialised universities and state public-sector
+undertakings/corporations. It is not yet a final exhaustive directory of every West Bengal public-sector employer, because some
+newly created universities and several SPSEs have limited or hard-to-locate recruitment archives.
+1. What Volume 3 adds
+This volume adds four important layers:
+1. All 31 state universities listed by West Bengal State Council of Higher Education / Higher Education sources, including newer
+universities such as Rani Rashmoni Green University, Harichand Guruchand University, Hindi University, Kanyashree University,
+Murshidabad University, Biswa Bangla Biswabidyalay, Mahatma Gandhi University, Sadhu Ramchand Murmu University of Jhargram,
+Dakshin Dinajpur University, Alipurduar University and Darjeeling Hills University. The WBSCHE universities page lists 31 state
+universities and 6 specialised universities under departmental purview.
+2. Specialised universities under other departments, including agricultural, animal/fishery, health, law and Aliah University
+recruitment routes.
+3. SPSE / corporation baseline reconciliation using Finance Department Budget Publication No. 7, PE&IR SPSE list and IGOD
+boards/undertakings directory. Finance BP-7 lists 22 SPSEs/corporations for financial results; PE&IR separately lists 10 SPSEs under
+its administrative control; IGOD lists 21 West Bengal boards/undertakings. These are overlapping but not identical registers, so this
+volume does not collapse them into one “complete PSU list.”
+4. Classification correction for universities and corporations: most reviewed university / PSU recruitments are employer-direct
+interview, walk-in, shortlisting, contractual, re-employment or project-post routes, not statewide competitive examinations.
+However, some corporations conduct CBT/written tests for regular posts, e.g. WBSEDCL’s CBT process.
+2. Key classification conclusions from Volume 3
+Area
+Main finding
+Classification consequence
+State universities
+Universities publish their own recruitment / manpower / notice pages;
+common routes are walk-in interview, shortlisting, contractual
+appointment, re-employment, guest faculty, project staff and interview.
+Usually R4/R6 employer-direct recruitment, not
+centralised commission recruitment.
+Aided colleges
+Still separate from university recruitment; aided-college Assistant
+Professor / Librarian / Principal recruitment remains WBCSC route
+from Volume 1.
+Do not confuse state-university posts with college-service
+posts.
+Specialised universities
+Agriculture, health, animal/fishery, law and Aliah have their own
+recruitment notice pages or archives.
+Employer-direct, project, contractual, walk-in or academic
+selection routes.
+Power-sector SPSEs
+WBSEDCL/WBSETCL/DPL have verified recruitment/career pages;
+WBSEDCL uses CBT for some regular posts; WBSETCL and DPL
+show interview/contract/apprentice routes.
+R6 multi-role employers.
+Urban/housing/infrastructure
+corporations
+WBHIDCO, WBSIDCL, WBIDC etc. publish direct
+recruitment/contract/re-employment notices.
+Usually R4/R6, not exam authorities.
+Tender/manpower-agency notices
+NBSTC, Tantuja, WBSFPHDCL and others publish tenders for
+manpower agencies.
+These are procurement/vendor processes, not direct
+government job recruitment, unless the notice invites
+individual candidates.
+3. University audit — state universities under Higher Education ecosystem
+3.1 Baseline university register
+The current WBSCHE official universities page lists the following 31 state universities: University of Calcutta, Jadavpur University,
+Rabindra Bharati University, Presidency University, West Bengal State University, University of Kalyani, Vidyasagar University,
+
+===== PAGE 2 =====
+West Bengal Government Recruitment Directory — Volume 3
+Page 2
+University of Burdwan, Bankura University, Sidho Kanho Birsha University, Kazi Nazrul University, University of Gour Banga,
+University of North Bengal, Cooch Behar Panchanan Barma University, Diamond Harbour Women’s University, Sanskrit College &
+University, Raiganj University, MAKAUT, Rani Rashmoni Green University, Netaji Subhas Open University, Baba Saheb Ambedkar
+Education University, Harichand Guruchand University, Hindi University, Kanyashree University, Murshidabad University, Biswa
+Bangla Biswabidyalay, Mahatma Gandhi University, Sadhu Ramchand Murmu University of Jhargram, Dakshin Dinajpur University,
+Alipurduar University and Darjeeling Hills University.
+3.2 State university recruitment matrix
+Legend:
+• R4 = employer with non-exam / interview / merit / document / contract route evidenced.
+• R6 = multi-role body, e.g. employer + recruitment notice publisher + admission/exam body.
+• R7 = official status verified, but recruitment process not established in this pass.
+ID
+University
+Official recruitment / manpower
+evidence found
+Selection route evidenced
+Role
+WB-UNI-001
+University of Kalyani
+Active recruitment page and
+management-system application route
+were covered in Volume 2.
+Shortlisting/interview route in reviewed notices.
+R4/R6
+WB-UNI-002
+Presidency University
+Faculty and project-position
+announcements covered in Volume 2.
+Shortlisting/interview; project interviews.
+R4/R6
+WB-UNI-003
+Rabindra Bharati
+University
+Recruitment archive covered in Volume 2.
+Post-wise direct university recruitment;
+cancellations noted.
+R4/R6
+WB-UNI-004
+West Bengal State
+University
+Guest Teacher walk-in notice covered in
+Volume 2.
+Walk-in interview.
+R4
+WB-UNI-005
+Vidyasagar University
+Careers page covered in Volume 2.
+University employer + forwarded external
+notices.
+R6
+WB-UNI-006
+MAKAUT
+Vacancy section covered in Volume 2.
+Contract/project/walk-in route in visible notices.
+R4/R6
+WB-UNI-007
+University of Calcutta
+Monthly news/recruitment notices covered
+in Volume 2.
+Project/walk-in/direct university notices.
+R4/R6
+WB-UNI-008
+Jadavpur University
+Recruitment archive lists 2026 employment
+notifications for Registrar, Finance Officer,
+faculty posts, Information Scientist, Guest
+Faculty and project posts.
+Formal application for officers/faculty; walk-in
+interviews for guest/project posts; project posts
+clearly temporary.
+R4/R6
+WB-UNI-009
+University of Burdwan
+CDOE recruitment notice dated 09.01.2026
+invited Assistant Professor and Assistant
+Librarian contractual posts.
+Direct university / CDOE contractual
+appointment; detailed selection stage not fully
+extracted beyond application notice.
+R4/R6
+WB-UNI-010
+University of North Bengal
+Recruitment notifications page exists with
+categories for faculty, administrative,
+research/JRF, other openings, corrigenda
+and cancellations.
+Post-wise route not classified in this pass;
+university recruitment portal verified.
+R6
+WB-UNI-011
+University of Gour Banga
+Recruitment page exists; 2026 project-staff
+advertisement found; page also forwards
+UPSC direct-recruitment notices, which are
+outside state-university recruitment.
+University project staff by direct
+application/interview; also acts as R5 forwarder
+for external notices.
+R6
+WB-UNI-012
+Kazi Nazrul University
+Recruitment page lists Guest Faculty,
+Assistant Professor contractual, Research
+Fellow, Project Associate, Student Intern
+and Junior Research Fellow notices in
+2025–2026.
+Walk-in/interview/contract/project route; no
+university-wide written competitive exam
+evidenced.
+R4/R6
+WB-UNI-013
+Netaji Subhas Open
+University
+Official recruitment page lists 04.08.2026
+Project Assistant engagement; NSOU UGC
+disclosure shows university status and
+official website.
+Project engagement; selection details not fully
+extracted.
+R4/R6
+WB-UNI-014
+Cooch Behar Panchanan
+Barma University
+Recruitment page lists 2026 employment
+notification, project-staff walk-in and
+JRF/project notices.
+Walk-in/project/direct university recruitment.
+R4/R6
+WB-UNI-015
+Diamond Harbour
+Women’s University
+Older official recruitment document found;
+no current 2026 recruitment page fully
+extracted in this pass.
+Unclear for current cycle; historical employer
+recruitment evidenced.
+R7/R4 historical
+WB-UNI-016
+Bankura University
+Recruitment page lists Special Lecturer
+walk-ins, Project Associate, Project
+Research Assistant, Officer/NTS, Plumber,
+Caretaker and contractual sweeper notices.
+Walk-in/interview/contract/project route.
+R4/R6
+
+===== PAGE 3 =====
+West Bengal Government Recruitment Directory — Volume 3
+Page 3
+ID
+University
+Official recruitment / manpower
+evidence found
+Selection route evidenced
+Role
+WB-UNI-017
+Raiganj University
+Homepage and recruitment section show
+“Recruitment for one Project Assistant,”
+roster and reservation-policy items.
+Project recruitment; detailed stages not
+extracted.
+R4/R6
+WB-UNI-018
+Baba Saheb Ambedkar
+Education University /
+erstwhile WBUTTEPA
+Official site lists walk-in interviews for
+Assistant Professor / Professor / OSD and
+PhD admission; B.Ed admission portal
+separately exists.
+Walk-in interviews for university posts;
+centralised admission/counselling for B.Ed is an
+academic admission process, not employment
+recruitment.
+R4/R6
+WB-UNI-019
+Sanskrit College and
+University
+Recruitment page and homepage list Guest
+Teacher interview notifications for several
+subjects in July 2026 and contractual
+Finance Officer.
+Interview / guest-teacher engagement /
+contractual engagement.
+R4/R6
+WB-UNI-020
+Sidho Kanho Birsha
+University
+District public-utility page verifies official
+website; direct official recruitment page was
+not reliably accessible, but third-party
+discovery pointed to official SKBU domain.
+Official recruitment process not classified
+here.
+R7 pending official recruitment notice extraction.
+R7
+WB-UNI-021
+Rani Rashmoni Green
+University
+Official site lists “Application for Various
+Contractual posts,” 2026 administrative
+re-employment notification and earlier
+walk-in interview notices.
+Contractual / re-employment / walk-in route.
+R4/R6
+WB-UNI-022
+Harichand Guruchand
+University
+Official university PDFs verify website and
+notices; no current recruitment notice found
+in this pass.
+Recruitment route not established from official
+sources reviewed.
+R7
+WB-UNI-023
+Hindi University
+Official site has recruitment section; 2026
+Registrar employment notification uses
+walk-in interview for contractual
+re-employment.
+Walk-in interview by selection committee;
+contractual/re-employment.
+R4/R6
+WB-UNI-024
+Kanyashree University
+Notification page lists “Recruitment
+Notification-Kanyashree University” dated
+06.06.2026; Act source verifies state-aided
+unitary status.
+Detailed stages not extracted; recruitment notice
+exists.
+R4/R6 pending
+details
+WB-UNI-025
+Murshidabad University /
+Murshidabad Maharaja
+Krishnanath University
+Official domain msduniv.ac.in PDF
+invited Guest Teachers in 2024; 2026
+amendment act source indicates
+institutional name change.
+Guest-teacher direct university recruitment;
+current 2026 route needs second pass.
+R4/R7
+WB-UNI-026
+Biswa Bangla
+Biswabidyalay
+Official notification page shows office
+orders and contractual/acting
+registrar/controller appointments, but no
+candidate-facing 2026 recruitment notice
+was verified.
+Recruitment not established; administrative
+appointments/charges evidenced.
+R7
+WB-UNI-027
+Mahatma Gandhi
+University, Purba
+Medinipur
+Homepage lists walk-in interviews for
+different posts on contractual
+re-employment basis and later interview
+rescheduling.
+Walk-in interview / contractual re-employment.
+R4/R6
+WB-UNI-028
+Sadhu Ramchand Murmu
+University of Jhargram
+Manpower page lists 13.06.2026 walk-in
+interviews for different posts; January 2026
+PDF shows Deputy Registrar and similar
+re-employment posts.
+Walk-in interview, contractual/re-employment.
+R4/R6
+WB-UNI-029
+Dakshin Dinajpur
+University
+Official site has recruitment category under
+Notices & Circulars; no specific job notice
+extracted in this pass.
+R7 pending notice-level extraction.
+R7
+WB-UNI-030
+Alipurduar University
+Official website verified; visible notice
+categories did not show a recruitment
+category in the extracted page.
+R7 pending deeper site search.
+R7
+WB-UNI-031
+Darjeeling Hills University
+2026 page lists Guest Faculty, Controller of
+Examinations, Research Assistant /
+Research Intern advertisements; official
+PDF gives open 04.11.2026–21.11.2026
+application window for Research
+Assistant/Intern.
+Screening of applications → selection interview;
+temporary project posts; no application fee.
+R4/R6
+Key citations for table rows: Jadavpur University recruitment archive; University of North Bengal recruitment page; Kazi Nazrul
+University recruitment page; NSOU recruitment page; CBPBU recruitment page; Bankura University recruitment page; BSAEU site;
+Sanskrit College recruitment page; RRGU site; Hindi University notification; Kanyashree University notification page; MGU homepage;
+SRMUJ manpower page; Dakshin Dinajpur University site; Alipurduar University site; Darjeeling Hills University official PDF.
+
+===== PAGE 4 =====
+West Bengal Government Recruitment Directory — Volume 3
+Page 4
+4. Detailed university entries added in Volume 3
+WB-UNI-008 — Jadavpur University
+Field
+Details
+Role
+R4/R6 — state university employer and recruitment-notice publisher
+Official evidence
+Recruitment archive lists 2026 Registrar, Finance Officer, faculty, Information
+Scientist, Guest Faculty and project recruitment notices.
+Selection route
+For reviewed project/guest faculty notices, selection is walk-in/interview or
+application + interview. For example, project-assistant notices state walk-in
+interview and production of original documents at interview.
+Boundary
+Campus placement / student recruitment is not government employment
+recruitment.
+Classification
+R4/R6, not a statewide exam authority.
+WB-UNI-012 — Kazi Nazrul University
+Field
+Details
+Role
+R4/R6 — university employer
+Official evidence
+Recruitment page lists 2026 guest faculty, Assistant Professor contractual,
+research fellow, casual employee, intern and JRF notices.
+Selection route
+Reviewed notices are guest faculty / contractual / project routes.
+Classification
+No university-wide written competitive exam was evidenced in the official
+recruitment page reviewed.
+WB-UNI-018 — Baba Saheb Ambedkar Education University
+Field
+Details
+Role
+R4/R6 — university employer; also academic admission/counselling
+authority for teacher-education programmes
+Status
+Formerly WBUTTEPA; official site says it was established under West Bengal Act
+XXI of 2014 and is now Baba Saheb Ambedkar Education University.
+Recruitment evidence
+Official notices list walk-in interviews for Assistant Professor / Professor / OSD on
+full-time contractual basis.
+Non-employment boundary
+B.Ed/M.Ed centralised admission portals and counselling notices are academic
+admission processes, not government employment recruitment.
+Classification
+University direct recruitment/engagement; interview-based in reviewed notices.
+WB-UNI-023 — Hindi University
+Field
+Details
+Role
+R4/R6 — university employer and recruitment publisher
+Evidence
+Official recruitment section lists 2026 employment notices; the Registrar notice
+dated 30.10.2026 provides walk-in interview for Registrar on contractual
+re-employment basis.
+Selection route
+Walk-in interview by a constituted Selection Committee; contractual /
+re-employment.
+Current status
+Registrar interview date was 13.11.2026, so it had closed by the 18.11.2026
+cut-off.
+WB-UNI-031 — Darjeeling Hills University
+Field
+Details
+Role
+R4/R6 — university employer; active project recruitment source
+
+===== PAGE 5 =====
+West Bengal Government Recruitment Directory — Volume 3
+Page 5
+Field
+Details
+Evidence
+Official 2026 archive lists recruitment notifications for Guest Faculty, Controller of
+Examinations, Research Assistant and Research Intern posts.
+Current open process on cut-off
+Research Assistant / Research Intern advertisement DHU/ADV/2026/003-1 opened
+on 04.11.2026 and closes on 21.11.2026; screening notification is scheduled for
+23.11.2026 and selection interviews for 28.11.2026.
+Selection stages
+Application → screening → selection interview; no application fee.
+Classification
+Currently open R4 project recruitment as of 18.11.2026.
+5. Specialised university audit
+The WBSCHE page lists specialised universities under departmental purview: Bidhan Chandra Krishi Viswavidyalaya, West Bengal
+University of Animal and Fishery Sciences, West Bengal National University of Juridical Sciences, Uttar Banga Krishi Viswavidyalaya,
+West Bengal University of Health Sciences and Aliah University.
+ID
+University
+Parent / sector
+Recruitment evidence
+Selection route
+Role
+WB-SUNI-001
+Bidhan Chandra Krishi
+Viswavidyalaya / BCKV
+Agriculture
+BCKV circular page includes
+recruitment/CAS notices; official PDFs
+show walk-in interview/project
+recruitment examples.
+Walk-in/project/di
+rect university
+processes in
+sampled notices.
+R4/R6
+WB-SUNI-002
+Uttar Banga Krishi
+Viswavidyalaya / UBKV
+Agriculture
+Recruitment page lists 2026 walk-in
+interviews for Young Professional,
+Project Fellow, Project Assistant and
+Research Scholar posts.
+Walk-in interview;
+temporary/project
+posts.
+R4/R6
+WB-SUNI-003
+West Bengal University of
+Animal and Fishery Sciences
+/ WBUAFS
+Animal Resources / Fishery
+Order page shows cancellation of
+recruitment notifications for posts
+under KVKs; home page verifies
+university establishment under 1995
+Act.
+Current detailed
+selection route
+unresolved;
+historical
+recruitment
+notices exist.
+R7/R6
+WB-SUNI-004
+West Bengal University of
+Health Sciences / WBUHS
+Health & Family Welfare
+Homepage and notices show
+contractual nursing faculty recruitment
+and interview notices.
+Contractual
+interview route in
+reviewed notices.
+R4/R6
+WB-SUNI-005
+West Bengal National
+University of Juridical
+Sciences / WBNUJS
+Law / judicial-legal education
+Official recruitment page was not
+clearly retrievable in this pass;
+third-party discovery suggests
+historical recruitment but not used as
+proof.
+R7 pending
+official notice
+extraction.
+R7
+WB-SUNI-006
+Aliah University
+Minority / higher education specialised
+university
+Recruitment page lists 2026 walk-in
+interviews for Visiting Faculty, Junior
+Project Fellow, Clinical Tutor and
+Legal Retainer, plus online
+recruitment portal.
+Walk-in / visiting
+faculty / project /
+temporary
+engagement
+routes.
+R4/R6
+6. SPSE / corporation / undertaking audit
+6.1 Official baseline registers reconciled
+Finance Department BP-7 list
+Finance Department Budget Publication No. 7 for 2026–27 lists 22 state public-sector undertakings/corporations for financial-result
+reporting, including WBSEDCL, WBSETCL, WBPDCL, DPL, WBMSCL, WBIDC, WBHIDCO-linked entities, WB Housing Board, WB
+State Seed Corporation, WB State Beverages Corporation, WB State Warehousing Corporation, Manjusha, Tantuja and WBSIDCL.
+PE&IR list
+The Public Enterprises & Industrial Reconstruction Department separately lists 10 SPSEs under its control, including Saraswaty Press
+and WBTBCL, Durgapur Chemicals, Neo Pipes, NISCO, Lily Products, Krishna Silicate, Carter Pooler, WBPAPL, IPP and Darjeeling
+Ropeways.
+IGOD boards/undertakings
+IGOD lists a separate set of West Bengal boards/undertakings, including WBPDCL, WEBEL, WBHIDCO, WBIDC, WBIIDC, WBHDCL,
+WBTDC, WBTC, SJDA and others.

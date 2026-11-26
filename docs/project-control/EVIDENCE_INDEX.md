@@ -213,3 +213,17 @@ All B1 observations are discovery evidence only. Do not promote candidate URLs i
 | MAKAUT first-party site | https://www.makautwb.ac.in/ | Official MAKAUT identity and 2026 recruitment notices |
 | Murshidabad University PDF | https://msduniv.ac.in/Pdf/Admission/Important%20Dates2.pdf | First-party 2024 notice identifies Murshidabad University and `msduniv.ac.in` as its website |
 | B2 Conflict 001 | `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md` | High-confidence identity/host mismatch candidate affecting M5-FA-023; no canonical change |
+
+
+## Senior Session 18 — recovered B0 historical baseline and B1/B5 evidence (2026-11-27)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Junior recovery submission | `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621` | 214-row recovered historical parser register, generator/seeds/source manifest, separate 54-row non-corpus audit, AB0/BB0 review, 25 official site candidates and 21 syllabus source rows |
+| Senior B0 decision | `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md` | B0 historical source-recovery deliverable accepted with qualifications; exact 214/214 current corpus comparison, core file hashes, 7 label differences, 19 modern-family literal differences and residual CF-M5-07 decisions |
+| B1 judiciary / WBKVIB discovery | `docs/project-control/evidence/B1-SOURCE-UNIVERSE-ADDITIONS/JUDICIARY-WBKVIB-2026-11-24.md` | 24 new court hosts plus 1 Board host; official source population and no-canonical-write boundaries |
+| B5 syllabus starter review | `docs/project-control/evidence/B5-SYLLABUS-SOURCE-STARTER/2026-11-24-public-source-starter.md` | 21 official-source leads; currentness and hierarchy extraction requirements |
+| Senior Session 18 report | `docs/project-control/session-reports/SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md` | Findings, status decisions, provenance limits, non-changes and next sequence |
+| Senior review branch | https://github.com/eduapexia-hub/apexia/tree/senior/m5-b0-recovered-baseline-review | Evidence-only senior review/control update, based on development SHA `dc34a04ebebd4bb651974a77edcc022ad2509623` |
+
+**Decision boundary:** B0 is completed with qualifications for historical source recovery only. G-02/CF-M5-07, B2 and B6 remain open for detailed identity/host/route/family reconciliation. The 54 audit is not 54 verified sites; the 25 B1 leads are not 25 confirmed active recruiters; the 21 syllabus records are not a complete syllabus corpus. No canonical catalogue, app, reader, database or deployment change was made.

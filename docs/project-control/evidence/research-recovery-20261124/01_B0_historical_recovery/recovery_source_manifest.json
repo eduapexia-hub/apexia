@@ -1,0 +1,636 @@
+{
+  "purpose": "Selective, read-only recovery of relevant historical job-corpus files from a preserved workspace ZIP. Credential PDFs and unrelated private files were not extracted.",
+  "source_archive": "/var/tmp/apexia_scratch/drive_dump/workspace-01a20d08-4441-7443-a9de-306e8309c93b.zip",
+  "source_archive_bytes": 443860271,
+  "source_archive_sha256": "d48e26bf2a7091a208e1b7cf39fc954f018fc82f267f0171282fa6aeda8fc7a9",
+  "zip_testzip": "None (CRC integrity check passed)",
+  "zip_entries": 14081,
+  "selected_files": 89,
+  "extracted_at_local": "2026-11-24 Asia/Calcutta",
+  "files": [
+    {
+      "archive_member": "APEXIA_JOBS_HANDOVER_FULL.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/APEXIA_JOBS_HANDOVER_FULL.md",
+      "bytes": 33421,
+      "sha256": "1aa4e922e6c4a595f187c1513192d4c0572322c21a7605f4643a215982e706bd",
+      "zip_crc": 3682546213
+    },
+    {
+      "archive_member": "APEXIA_JOBS_HANDOVER_TO_DATE.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/APEXIA_JOBS_HANDOVER_TO_DATE.md",
+      "bytes": 50071,
+      "sha256": "219db26f81a6bc9ffc95a1dfde1ad75626016554563c560886d0f32f159d1490",
+      "zip_crc": 3368189576
+    },
+    {
+      "archive_member": "APEXIA_MASTER_HANDOVER.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/APEXIA_MASTER_HANDOVER.md",
+      "bytes": 53273,
+      "sha256": "843833fa70796e0bf541c78b9a8db9c03bde0929ea7d0de3b0d938de52727739",
+      "zip_crc": 800631611
+    },
+    {
+      "archive_member": "START_HERE.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/START_HERE.md",
+      "bytes": 5013,
+      "sha256": "c44ac8eb47c02ca574f6a46a4c2638c458450dbaa829434ca3eb0c56ed784f3e",
+      "zip_crc": 2612739130
+    },
+    {
+      "archive_member": "apexia_synthesis/00_FILE_MANIFEST.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/00_FILE_MANIFEST.md",
+      "bytes": 4762,
+      "sha256": "c7d9c575ff0422638803286cc44aeab5693155a2a34eed50525bfd2b55167627",
+      "zip_crc": 1100324610
+    },
+    {
+      "archive_member": "apexia_synthesis/01_SOURCE_ANALYSIS.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/01_SOURCE_ANALYSIS.md",
+      "bytes": 10338,
+      "sha256": "93463e76f0e24fc40d210a415ac358888b3fbffe341162dfe3ff8fdf7121c4fb",
+      "zip_crc": 40694370
+    },
+    {
+      "archive_member": "apexia_synthesis/02_IDEA_LEDGER.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/02_IDEA_LEDGER.md",
+      "bytes": 16005,
+      "sha256": "03284f8e51f8592380f3423abecd50e68e625119dc5dcdb15cd7f8a6871037ab",
+      "zip_crc": 1964972569
+    },
+    {
+      "archive_member": "apexia_synthesis/03_COMPARISON_MATRIX.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/03_COMPARISON_MATRIX.md",
+      "bytes": 10365,
+      "sha256": "64462d77395682cec9399cdc0f78c4d804d46570ca2ffbcc7ba3c29df40baab3",
+      "zip_crc": 4145156788
+    },
+    {
+      "archive_member": "apexia_synthesis/04_MASTER_DESIGN_BRIEF.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/04_MASTER_DESIGN_BRIEF.md",
+      "bytes": 27620,
+      "sha256": "0b2c6c02e5bb31049248bfecd9ac987cb6bae7fd69e8e4776a90c61934b7c9b6",
+      "zip_crc": 3937176863
+    },
+    {
+      "archive_member": "apexia_synthesis/05_GRAND_BLUEPRINT_JOBS.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/05_GRAND_BLUEPRINT_JOBS.md",
+      "bytes": 26935,
+      "sha256": "cb2de801f5ac208019bf3862b9d0797431d74aab1e651026f9a5b9d0e279af71",
+      "zip_crc": 4015782628
+    },
+    {
+      "archive_member": "apexia_synthesis/MASTER_BLUEPRINT_JOBS_v2.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/MASTER_BLUEPRINT_JOBS_v2.md",
+      "bytes": 13574,
+      "sha256": "72535c672e0bc7b7a56374f734278f6cdadf8e50bfa2649b9b464c9be1a27c6f",
+      "zip_crc": 3227024410
+    },
+    {
+      "archive_member": "apexia_synthesis/CORPUS_COVERAGE.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/CORPUS_COVERAGE.md",
+      "bytes": 10523,
+      "sha256": "6179792cad80c86cfffae41cdf3466863ae93602c46b43f91a2f8816fd0ae1bd",
+      "zip_crc": 409309313
+    },
+    {
+      "archive_member": "apexia_synthesis/M1A_REGISTERS.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/M1A_REGISTERS.md",
+      "bytes": 4066,
+      "sha256": "e8511f5639f98aea1180233bd67716bbcc6b9fa5d4cd460fada5a423125fa8d0",
+      "zip_crc": 984930359
+    },
+    {
+      "archive_member": "apexia_synthesis/M1_COMPLETE_REPORT.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/M1_COMPLETE_REPORT.md",
+      "bytes": 8289,
+      "sha256": "2d3205d74a81bcbb74a6a74f238b10062e6f22315b544e46dcd302099efa766f",
+      "zip_crc": 1255140080
+    },
+    {
+      "archive_member": "apexia_synthesis/M1_COMPLETENESS.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/M1_COMPLETENESS.md",
+      "bytes": 2610,
+      "sha256": "aae2d94ab76616d21f85985cdf39d897e30b6bb2c317645b4baa9f4ae16afbd7",
+      "zip_crc": 409128974
+    },
+    {
+      "archive_member": "apexia_synthesis/M0_CLOSE_REPORT.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/M0_CLOSE_REPORT.md",
+      "bytes": 13320,
+      "sha256": "63e7a382215a111b87b265cde37e81245388108a98c71587fb9173bbab7cca5a",
+      "zip_crc": 1905083305
+    },
+    {
+      "archive_member": "apexia_synthesis/P4_PARSE_READINESS.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/P4_PARSE_READINESS.md",
+      "bytes": 32893,
+      "sha256": "4e5d635dac4311aca2e9d22db6c272fefb5af721f195f6fca0eb3587f0ec8ab8",
+      "zip_crc": 1746226737
+    },
+    {
+      "archive_member": "apexia_synthesis/STATE_TABLE.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/STATE_TABLE.md",
+      "bytes": 15250,
+      "sha256": "db90c83ddb19cc30e746b351ca77793c346fa9d761e7c256d62faad44d918823",
+      "zip_crc": 2773651086
+    },
+    {
+      "archive_member": "apexia_synthesis/UNIVERSE_RECONCILIATION.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/UNIVERSE_RECONCILIATION.md",
+      "bytes": 8093,
+      "sha256": "1f319f7c2e39a548f2676108e56169f046647ee75c69ae60ac9f3a2132868a78",
+      "zip_crc": 3644233533
+    },
+    {
+      "archive_member": "apexia_synthesis/W1_STATUS_TRUTH.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/W1_STATUS_TRUTH.md",
+      "bytes": 3664,
+      "sha256": "d48b35fa80766056763cf82dda717c2ffd6eb021163e9e055aa948fcdd31272a",
+      "zip_crc": 1760209831
+    },
+    {
+      "archive_member": "apexia_synthesis/WAVE_STATE.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/WAVE_STATE.md",
+      "bytes": 19241,
+      "sha256": "b280b728f3d307a9427b23a9b9c157a38164265812ff80d9d47c1f0007a80538",
+      "zip_crc": 670533068
+    },
+    {
+      "archive_member": "apexia_synthesis/data/authorities.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/authorities.json",
+      "bytes": 247614,
+      "sha256": "14cafd6566535cfb0bb5aa563c4328b8c502407d9f79ed65ec4a0c7ac8ff3c27",
+      "zip_crc": 640711457
+    },
+    {
+      "archive_member": "apexia_synthesis/data/authorities_report.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/authorities_report.txt",
+      "bytes": 3280,
+      "sha256": "e91a8e8a6ecc8091adb0a7ed63f3675b76732fbbf235939661f6f12fbeb3831a",
+      "zip_crc": 2754432111
+    },
+    {
+      "archive_member": "apexia_synthesis/data/authorities_merged.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/authorities_merged.json",
+      "bytes": 31164,
+      "sha256": "89a649d911d076f047d24e087f294641c421f05e110a5f60e044581be786c85b",
+      "zip_crc": 3660798428
+    },
+    {
+      "archive_member": "apexia_synthesis/data/source-routing.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/source-routing.json",
+      "bytes": 248594,
+      "sha256": "aa79430da2f32243a611674c9c8bfbbd11a2fabf4eb6513643787020ba1034c2",
+      "zip_crc": 3885490739
+    },
+    {
+      "archive_member": "apexia_synthesis/data/p4_parse.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/p4_parse.json",
+      "bytes": 96555,
+      "sha256": "101e006cc3197a8f8ef36519a2920c245c53f2f0860c8c61719498c229dd4663",
+      "zip_crc": 3755568518
+    },
+    {
+      "archive_member": "apexia_synthesis/data/state_table.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/state_table.json",
+      "bytes": 139481,
+      "sha256": "00cd399421ead454bee15c3dfd23fbf1e085be7686f9c83a588092140d674465",
+      "zip_crc": 3382174816
+    },
+    {
+      "archive_member": "apexia_synthesis/data/universe.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/universe.json",
+      "bytes": 68598,
+      "sha256": "f4f9dbb6a18f670a3937695e1517817e5b82bf1e8f5d505386bf7c85c8868334",
+      "zip_crc": 935105716
+    },
+    {
+      "archive_member": "apexia_synthesis/data/string_inventory.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/string_inventory.json",
+      "bytes": 20419,
+      "sha256": "4ef4ddc77e56c7468435cd587e91c199925ba058415ca4ca297579179845c8e9",
+      "zip_crc": 3179780982
+    },
+    {
+      "archive_member": "apexia_synthesis/data/string_ledger.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/string_ledger.json",
+      "bytes": 215246,
+      "sha256": "9beef056f1df8e654094d2f9c71634270264c4b3b9dafa9e8842df5826ce8bb2",
+      "zip_crc": 3041363117
+    },
+    {
+      "archive_member": "apexia_synthesis/data/registers.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/registers.json",
+      "bytes": 3908,
+      "sha256": "b37b81d46e213655fa950df9ad3f14a82f8f1e329fcd2af3227179cad90cc86c",
+      "zip_crc": 1065657753
+    },
+    {
+      "archive_member": "apexia_synthesis/data/registers_m1.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/registers_m1.json",
+      "bytes": 24557,
+      "sha256": "d4916a28fedbe8f674a5a1ecb87aabc27506e01f61ab241cd9051aa9a88230e4",
+      "zip_crc": 2284954828
+    },
+    {
+      "archive_member": "apexia_synthesis/data/exams.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/exams.json",
+      "bytes": 26498,
+      "sha256": "46bea00cc1cd1adcfed94ddc4d4001d1acc41e1b97fda061f0ed8bcc97fdc274",
+      "zip_crc": 953427978
+    },
+    {
+      "archive_member": "apexia_synthesis/data/p4_india.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/p4_india.json",
+      "bytes": 5482,
+      "sha256": "c1cd9be69a1c08a19af65fda2dfffeef8a3204712c14e36da21738b978436770",
+      "zip_crc": 2464158745
+    },
+    {
+      "archive_member": "apexia_synthesis/data/p3_tls.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/p3_tls.json",
+      "bytes": 39317,
+      "sha256": "fa3c9a508f2112f1b9a6d151c11c55b43e231b3e6d35e62c45c8bf636819c9f8",
+      "zip_crc": 2616564497
+    },
+    {
+      "archive_member": "apexia_synthesis/data/archive_cover.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/data/archive_cover.json",
+      "bytes": 22292,
+      "sha256": "f3f114bc8338c00d717c36519631c12d72de3ab2ca91f80934a67057ae23c66f",
+      "zip_crc": 1404200569
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/manifest.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/manifest.json",
+      "bytes": 6464,
+      "sha256": "3cbf4f942146a26e9e22d11a9f5b38753f1a6b66ed9d10f69083b69b38c322f7",
+      "zip_crc": 393661680
+    },
+    {
+      "archive_member": "apexia_kit/tools/gen_authorities.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/gen_authorities.py",
+      "bytes": 13725,
+      "sha256": "6ee2f8d4a69111336debe285a0818d4267146a247684832566e18207d509cd18",
+      "zip_crc": 4286200977
+    },
+    {
+      "archive_member": "apexia_kit/tools/seed_commission.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/seed_commission.py",
+      "bytes": 18844,
+      "sha256": "6f5018585bc7dc9c11543e370ff3cd639ce44a9240a9f66a6ea37c4197cc2692",
+      "zip_crc": 1098898757
+    },
+    {
+      "archive_member": "apexia_kit/tools/seed_districts.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/seed_districts.py",
+      "bytes": 10974,
+      "sha256": "00fb9d036c24c73b920b7667568b5645b3b927b737e05c801d6aac216c540138",
+      "zip_crc": 564024901
+    },
+    {
+      "archive_member": "apexia_kit/tools/seed_departments.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/seed_departments.py",
+      "bytes": 15988,
+      "sha256": "27f55f02963444fb3435c671e8c4e8c29f8f76f346a2a9ed58355c1dae69efdb",
+      "zip_crc": 1360017892
+    },
+    {
+      "archive_member": "apexia_kit/tools/seed_bodies.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/seed_bodies.py",
+      "bytes": 29743,
+      "sha256": "ad009e80b8c345ab02c68d97a8667d646f9b8f48f063d8ce2a182cc5eb414144",
+      "zip_crc": 2066354252
+    },
+    {
+      "archive_member": "apexia_kit/tools/universe.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/universe.py",
+      "bytes": 8331,
+      "sha256": "c651d58d74fa206b117e6bdfc4b269b081c01828cdfeb322e8dd792984bfb457",
+      "zip_crc": 2554560450
+    },
+    {
+      "archive_member": "apexia_kit/tools/p4_parse.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/p4_parse.py",
+      "bytes": 8787,
+      "sha256": "a5494badf6dcc15f9e850f1c1ec81cd6a3a4bb34d44e97359c99cbdfd38cfa87",
+      "zip_crc": 2826648305
+    },
+    {
+      "archive_member": "apexia_kit/tools/parser_s3waas.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/parser_s3waas.py",
+      "bytes": 4341,
+      "sha256": "f08dd173dc170a71bb2bb09090b917df26bdb16f61e4276d1c3bc392accf6602",
+      "zip_crc": 2956479164
+    },
+    {
+      "archive_member": "apexia_kit/tools/reach_lab.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/reach_lab.py",
+      "bytes": 10386,
+      "sha256": "9e5fc310e3984c85b85ddfbbb27e18078d7b797ab1a2e6c1d892189c3b953ff7",
+      "zip_crc": 798735263
+    },
+    {
+      "archive_member": "apexia_kit/tools/state_table.py",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/tools/state_table.py",
+      "bytes": 8028,
+      "sha256": "e36cbea1f57b79eb0f52eda5f26028091037d5d298a540867e2ddb7d2b63ba9a",
+      "zip_crc": 3061825736
+    },
+    {
+      "archive_member": "apexia_kit/data/name_resolutions.json",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_kit/data/name_resolutions.json",
+      "bytes": 20418,
+      "sha256": "36e56cc2b512f9e3db3875267b924c1c7d9ce866dd9413d9ebb7144135c51775",
+      "zip_crc": 2390180783
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/A",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/A",
+      "bytes": 20355,
+      "sha256": "4630d413f2a231f1b59febb0f9223d07e9f6efbfcbb262c7ba700f2576916b89",
+      "zip_crc": 3024444663
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Adhoc.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Adhoc.pdf",
+      "bytes": 32334,
+      "sha256": "b889ac29df8d3829c8b28ce1b20acbab222ba85667a6dc009f7c443d4c39e818",
+      "zip_crc": 2944396919
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/B_Best_.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/B_Best_.pdf",
+      "bytes": 257916,
+      "sha256": "58b8351a64ddaf416e88361f3df4b6762409783ea7d288fa5c0ea83678d6f53d",
+      "zip_crc": 2701169892
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/BestOne",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/BestOne",
+      "bytes": 14394,
+      "sha256": "063a94ae5a73551a917b326b2d5b112b8e7a3acc10c3f832e258530155e5a444",
+      "zip_crc": 3892724026
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/CSV",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/CSV",
+      "bytes": 8065,
+      "sha256": "42481f2c86648a17402a1c69b876ed62e044da9a3fd0b88b8baf2052076c05a6",
+      "zip_crc": 606373790
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/CSV.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/CSV.pdf",
+      "bytes": 46646,
+      "sha256": "7b4db7e7a4d6faf2fb9006cfda46e8f3c785abbac4a970e1658836a900d2d3bf",
+      "zip_crc": 1827999022
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/EcosystemA.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/EcosystemA.pdf",
+      "bytes": 326555,
+      "sha256": "2a650b9b72b43674c7ed0158b24cff16baa1d9bb06a4e3d30a93308420211379",
+      "zip_crc": 1249432577
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/EcosystemB.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/EcosystemB.pdf",
+      "bytes": 337792,
+      "sha256": "111530394b90f7ccc79e4975adcff3e7343a7f96d481d3aad0f43063c05ce318",
+      "zip_crc": 2671352648
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/EcosystemC.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/EcosystemC.pdf",
+      "bytes": 306708,
+      "sha256": "02e9b0fcef5bb6550fd445b580a580a94f082eab6062ff281ad7335382ebdf63",
+      "zip_crc": 3413174492
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Ecosystem_D.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Ecosystem_D.pdf",
+      "bytes": 133117,
+      "sha256": "9d3ac53102840e8330e9beb82ced76499e62dacd4e54b4ba8a6b27ab73acf015",
+      "zip_crc": 3995989918
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Nice",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Nice",
+      "bytes": 15103,
+      "sha256": "72591acade128ca522a4ec9f1dea99e221ef19070857e4b47a0aa61df6d549b9",
+      "zip_crc": 1628827230
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Volume_1.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Volume_1.pdf",
+      "bytes": 293395,
+      "sha256": "b68a202b6bf99b3b88e4fc019bb28b3fa9e142d4fdc8d03169b411f018747625",
+      "zip_crc": 2781746071
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Volume_2.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Volume_2.pdf",
+      "bytes": 107376,
+      "sha256": "5bafa3430d316b0ab4f7f1e6fb7b1767b1ec210a3e90bb658c12358ef9f7880b",
+      "zip_crc": 271604763
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Volume_3.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Volume_3.pdf",
+      "bytes": 46013,
+      "sha256": "936ac7a49ca3452c146deb75b298c7e5b1d0ec605dcca78d67eb7b9af8eb706e",
+      "zip_crc": 574529253
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Volume_4.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Volume_4.pdf",
+      "bytes": 55335,
+      "sha256": "5d9482dd95f80a51150ffaa2077dccee9026721db3128e521f4da6d8f4c1a1e8",
+      "zip_crc": 2855514513
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/Volume_5.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/Volume_5.pdf",
+      "bytes": 51084,
+      "sha256": "57c0c2e4105be82405c49c51cc2117d035a8aa8274ea4059c000009ce34369e7",
+      "zip_crc": 1051233584
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/WebsiteLists",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/WebsiteLists",
+      "bytes": 7614,
+      "sha256": "21a537f44fc497e85d03913573f7ff4e29d2782b05d83392627bce217fdfb257",
+      "zip_crc": 3426582058
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Examinations_Directory.pdf",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Examinations_Directory.pdf",
+      "bytes": 232946,
+      "sha256": "97640f4fd573713cff9fff3d5fda288669c113be2d3544cff0a04049b5ad5ef7",
+      "zip_crc": 3922705062
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Exams_Directory.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Exams_Directory.md",
+      "bytes": 19883,
+      "sha256": "c584bca95362c153d0b122a379e08b3e9ab18178e26c3048bbc3a59f233572c6",
+      "zip_crc": 1930422401
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Exams_List.md",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/raw/West_Bengal_Government_Competitive_Exams_List.md",
+      "bytes": 17317,
+      "sha256": "6a9e679fa30ce13faddb646cbd95cde6cd77e164ef516321669b41ee8a2218b3",
+      "zip_crc": 107346999
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/1stSearch__Adhoc.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/1stSearch__Adhoc.pdf.txt",
+      "bytes": 1069,
+      "sha256": "8c4c547855e77c04d60fe76b3f2a051f5674f9482f68b494849b5759706c2598",
+      "zip_crc": 3454491206
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/1stSearch__CSV.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/1stSearch__CSV.pdf.txt",
+      "bytes": 5504,
+      "sha256": "08ad489c42c35b744f40a9aa489b1c857e3e24899d9dda32ecc6e2ff27b089a6",
+      "zip_crc": 2665436963
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/1stSearch__WebsiteLists.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/1stSearch__WebsiteLists.txt",
+      "bytes": 7614,
+      "sha256": "21a537f44fc497e85d03913573f7ff4e29d2782b05d83392627bce217fdfb257",
+      "zip_crc": 3426582058
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/1stSearch__West_Bengal_Government_Competitive_Exams_List.md.txt",
+      "bytes": 17317,
+      "sha256": "6a9e679fa30ce13faddb646cbd95cde6cd77e164ef516321669b41ee8a2218b3",
+      "zip_crc": 107346999
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/2search__CSV.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/2search__CSV.txt",
+      "bytes": 8065,
+      "sha256": "42481f2c86648a17402a1c69b876ed62e044da9a3fd0b88b8baf2052076c05a6",
+      "zip_crc": 606373790
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/2search__West_Bengal_Government_Competitive_Examinations_Directory.pdf.txt",
+      "bytes": 17594,
+      "sha256": "cf995144b6e2c0e51f7976108902fd9c4bb5ef0f6ea0ea6fbb71cb2d62e29d05",
+      "zip_crc": 3785463144
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/2search__West_Bengal_Government_Competitive_Exams_Directory.md.txt",
+      "bytes": 19883,
+      "sha256": "c584bca95362c153d0b122a379e08b3e9ab18178e26c3048bbc3a59f233572c6",
+      "zip_crc": 1930422401
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Ecosystem__EcosystemA.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Ecosystem__EcosystemA.pdf.txt",
+      "bytes": 13139,
+      "sha256": "c70d63290dfc661d0787bf183a9c6099a97f0bb26fc05daab71679fedf2b3c7e",
+      "zip_crc": 2532613165
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Ecosystem__EcosystemB.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Ecosystem__EcosystemB.pdf.txt",
+      "bytes": 18730,
+      "sha256": "2addba2815ce87eaee0decd05b9e7a57915a7f98b600fda879f8f7ade015c1af",
+      "zip_crc": 4272794263
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Ecosystem__EcosystemC.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Ecosystem__EcosystemC.pdf.txt",
+      "bytes": 58798,
+      "sha256": "37bbdfcbc657b011d3616c5741988a89699a9237166788c92c35268130939d6d",
+      "zip_crc": 528396638
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Ecosystem__Ecosystem_D.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Ecosystem__Ecosystem_D.pdf.txt",
+      "bytes": 5223,
+      "sha256": "e41219fde0ed374b4e9fd667ecd5dc67ccb01f5674a3d191d42c9eeb79219777",
+      "zip_crc": 3785358265
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Test_recruitment__A.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Test_recruitment__A.txt",
+      "bytes": 20355,
+      "sha256": "4630d413f2a231f1b59febb0f9223d07e9f6efbfcbb262c7ba700f2576916b89",
+      "zip_crc": 3024444663
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/Test_recruitment__B_Best_.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/Test_recruitment__B_Best_.pdf.txt",
+      "bytes": 19827,
+      "sha256": "45858c3c06b72049673380896d3ac5833c2f8f4cb5ff4216057d3668a128b9bf",
+      "zip_crc": 2387522841
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__BestOne.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__BestOne.txt",
+      "bytes": 14394,
+      "sha256": "063a94ae5a73551a917b326b2d5b112b8e7a3acc10c3f832e258530155e5a444",
+      "zip_crc": 3892724026
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Nice.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Nice.txt",
+      "bytes": 15103,
+      "sha256": "72591acade128ca522a4ec9f1dea99e221ef19070857e4b47a0aa61df6d549b9",
+      "zip_crc": 1628827230
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_1.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_1.pdf.txt",
+      "bytes": 41509,
+      "sha256": "419f7d35f5fe57fbd50f6c89e71ac753ad1fb0761389ccc95b49a5b414e01229",
+      "zip_crc": 1727840983
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_2.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_2.pdf.txt",
+      "bytes": 36841,
+      "sha256": "a132cef1138094aea093b7efeb4377ae5c3bba72992401de8c378d45162e84dc",
+      "zip_crc": 4158730308
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_3.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_3.pdf.txt",
+      "bytes": 19468,
+      "sha256": "897f9745bf17e7c8cc3fe07717d6d7bed17b40568e2f2d7c612b502f33fd2f38",
+      "zip_crc": 663895893
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_4.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_4.pdf.txt",
+      "bytes": 25715,
+      "sha256": "90b82e8495768438667151b554bc06a27468ae3b4ccbe48461da2adcbffbf125",
+      "zip_crc": 3916612115
+    },
+    {
+      "archive_member": "apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_5.pdf.txt",
+      "restored_path": "/home/user/B0_Historical_Recovery/recovered_snapshot/apexia_synthesis/corpus/txt/WebsitesTotalJobs__Volume_5.pdf.txt",
+      "bytes": 19789,
+      "sha256": "968a240a8f2eb9d04d7c7ce947f5b15e8178fc93063e1b76c4a413b5a6ed350e",
+      "zip_crc": 1920577477
+    },
+    {
+      "archive_member": "external workspace file: /var/tmp/apexia_scratch/junior-J-SOURCE-003/docs/m5/M5_FAMILY_ASSIGNMENTS.csv",
+      "restored_path": "/home/user/B0_Historical_Recovery/comparison/current_M5_reconstruction/M5_FAMILY_ASSIGNMENTS.csv",
+      "bytes": 34906,
+      "sha256": "effe9f3143c0ec6c555e0a6a17d7d60cf87d63d103a4166ae73aa28420447785",
+      "zip_crc": null,
+      "evidence_note": "Current M5 reconstruction; not part of the historical 214-row source archive."
+    }
+  ]
+}
