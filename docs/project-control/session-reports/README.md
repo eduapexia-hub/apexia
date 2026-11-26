@@ -44,6 +44,8 @@ Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
 |---|---|---|
+| [SESSION-2026-11-26-13-senior-B0-crosswalk-recovery.md](SESSION-2026-11-26-13-senior-B0-crosswalk-recovery.md) | Senior — B0 original 214-authority crosswalk recovery | Scanned 19 reachable GitHub branch trees and key path histories; original source/artifacts not recovered; 62-row P4 register remains reconstructed; B0 stays blocked; next work is senior-only B1 source discovery. |
+|---|---|---|
 | [SESSION-2026-11-26-12-senior-review-J-SOURCE-003-and-M5-continuity.md](SESSION-2026-11-26-12-senior-review-J-SOURCE-003-and-M5-continuity.md) | Senior — independent J-SOURCE-003 review, merge and M5 continuity | Accepted and merged PR #5 with qualifications; independently verified 18-row structure and nine capture hashes; supplemented source evidence; B0 remains blocked; senior-only B0–B8 execution begins next. |
 | [SESSION-2026-11-24-01-junior-J-SOURCE-003.md](SESSION-2026-11-24-01-junior-J-SOURCE-003.md) | Junior — J-SOURCE-003 bounded source discovery | Captured 18 direct IGOD Statutory / Autonomous Bodies entries, destination outcomes, route leads and limitations; submitted and later accepted with qualifications in senior review. |
 | [SESSION-2026-11-26-09-senior-head-cloudflare-and-B0-recovery.md](SESSION-2026-11-26-09-senior-head-cloudflare-and-B0-recovery.md) | Senior — latest-head/Cloudflare verification and B0 recovery | Verified current HEAD and successful Cloudflare Pages preview check; repeated five-tree and Library recovery search; B0 remains blocked; J-SOURCE-002 confirmed READY as the next independent junior task. |
