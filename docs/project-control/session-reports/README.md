@@ -72,3 +72,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-26-11-senior-activation-J-SOURCE-003.md](SESSION-2026-11-26-11-senior-activation-J-SOURCE-003.md) | Senior — activate J-SOURCE-003 | Created the bounded Statutory / Autonomous Bodies task packet and isolated junior branch from the verified development SHA; B0 remains blocked and B1 continues. |
+
+
+## New reports — 2026-11-26 (Session 16)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md](SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md) | Senior — B0 recovery handoff access check | Checked the owner-reported new handoff path, conversation uploads, Library and GitHub; distinguished the older 37 KB M5 documentation bundle from the new package; kept B0 BLOCKED pending accessible files and independent verification. |
