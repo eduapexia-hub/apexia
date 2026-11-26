@@ -1,13 +1,13 @@
 # Junior Session — J-SOURCE-003 West Bengal Statutory / Autonomous Bodies
 
-**Session ID:** 2026-11-24-01  
-**Date/timezone:** 2026-11-24, Asia/Kolkata per governing system date; exact fetch-tool wall-clock is unavailable. The sandbox clock returned 2026-11-26 during the session; this discrepancy is disclosed below.  
-**Agent role:** Junior research / evidence submission; senior acceptance authority retained  
-**Repository:** `eduapexia-hub/apexia`  
-**Task branch:** `work/junior-m5-J-SOURCE-003`  
-**Exact starting SHA:** `6278e65f4ea61181cd89db4b814994b060aa8af4` (verified clean before edits)  
-**Evidence/result commit SHA:** `e1b45f9063790684382dc5ffdd64e23a384cd5ee`  
-**PR:** [#5 — J-SOURCE-003: West Bengal statutory/autonomous discovery](https://github.com/eduapexia-hub/apexia/pull/5), targets `jobs/m5-primary-recovery`; open and unmerged when opened.  
+**Session ID:** 2026-11-24-01
+**Date/timezone:** 2026-11-24, Asia/Kolkata per governing system date; exact fetch-tool wall-clock is unavailable. The sandbox clock returned 2026-11-26 during the session; this discrepancy is disclosed below.
+**Agent role:** Junior research / evidence submission; senior acceptance authority retained
+**Repository:** `eduapexia-hub/apexia`
+**Task branch:** `work/junior-m5-J-SOURCE-003`
+**Exact starting SHA:** `6278e65f4ea61181cd89db4b814994b060aa8af4` (verified clean before edits)
+**Evidence/result commit SHA:** `e1b45f9063790684382dc5ffdd64e23a384cd5ee`
+**PR:** [#5 — J-SOURCE-003: West Bengal statutory/autonomous discovery](https://github.com/eduapexia-hub/apexia/pull/5), targets `jobs/m5-primary-recovery`; open and unmerged when opened.
 **Junior status:** SUBMITTED for senior review only; not accepted.
 
 ## 1. User request and scope
