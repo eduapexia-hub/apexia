@@ -255,12 +255,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 | Senior B0 review | `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md` | Formal B0 historical-source recovery acceptance with qualifications and the explicit residual identity/family/route limitations |
 | Session 19 report | `docs/project-control/session-reports/SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md` | Repository/merge verification, independent row/hash results, catalogue population interpretation, no-changes and B1 handover |
 
-**Decision boundary:** B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. This does not close CF-M5-07, B2, B6 or G-02. B1 remains IN_PROGRESS. Do not treat 268 catalogue records, 25 discovery candidates, or their arithmetic sum as a verified unique-website/recruiter total.
+**Decision boundary:** B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. This does not close CF-M5-07, B2, B6 or G-02. B1/R1 remains PARTIAL / OPEN under PC-B-001 and PC-B-005. Do not treat 268 catalogue records, 25 discovery candidates, or their arithmetic sum as a verified unique-website/recruiter total.
 
 
 ## B1 source-universe evidence — Senior Session 21 (2026-11-27)
 
-- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_MASTER_SOURCE_UNIVERSE_LEDGER.csv` — 495-row consolidated source-observation ledger with original source payloads.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_MASTER_SOURCE_UNIVERSE_LEDGER.csv` — 495-row consolidated source-observation ledger; source IDs and source-evidence filenames point to the full source CSVs.
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_KNOWN_GAPS_AND_SCOPE_DISPOSITIONS.csv` — open source-index, route, identity and scope gaps.
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_MASTER_SOURCE_UNIVERSE_LEDGER_README.md` — counts, crosswalk, stage status and acceptance boundary.
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.5_CANDIDATE_IDENTITY_CROSSWALK.csv` and `B1.5_SHARED_HOST_ALIAS_AND_ENTITY_REGISTER.csv` — exact/alias matches, shared hosts, duplicates and non-merges.
