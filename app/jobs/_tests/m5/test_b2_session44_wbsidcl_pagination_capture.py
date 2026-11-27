@@ -11,7 +11,7 @@ class B2Session44WBSIDCLCaptureTests(unittest.TestCase):
     def test_pages_one_to_three_are_exact_same_origin_routes(self):
         assignment = build_assignment()
         self.assertEqual(assignment["id"], "M5-FA-057")
-        self.assertEqual(len(assignment["routes"]), 7)
+        self.assertEqual(len(assignment["routes"]), 9)
         self.assertEqual([r["url"] for r in assignment["routes"]], [
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular",
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular?start=10",
@@ -20,6 +20,8 @@ class B2Session44WBSIDCLCaptureTests(unittest.TestCase):
             "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf",
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/150-corrigendum-on-02-03-2025",
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/112-technical-advisor-electrical",
+            "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf",
+            "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf",
         ])
         self.assertTrue(all(r["url"].startswith("https://www.wbsidcl.in/") for r in assignment["routes"]))
 
@@ -38,7 +40,7 @@ class B2Session44WBSIDCLCaptureTests(unittest.TestCase):
                 return holder["runner"]
             doc=run(pathlib.Path(directory),runner_class=factory)
             self.assertIs(holder["runner"].calls[0][1],False)
-            self.assertEqual(len(doc["capture"]["routes"]),7)
+            self.assertEqual(len(doc["capture"]["routes"]),9)
             self.assertEqual(doc["canonical_or_assignment_changes"],"NONE")
 
 if __name__ == "__main__":
