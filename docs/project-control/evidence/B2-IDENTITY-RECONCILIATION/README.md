@@ -378,3 +378,16 @@ Key findings:
 - Rabindra Bharati University: first-party recruitment archive confirmed; 06-Nov-2026 teaching and non-teaching cancellation releases must override stale historical vacancy rows.
 
 The original 13 family + 2 listing row-level records remain unrecovered. Aggregate WAVE_STATE counts are preserved; the deeper scan harness has no verified execution result/report and is not counted as recovery. R-001/R-002 remain BLOCKED. B2 remains OPEN / NOT ACCEPTED; B3 not started.
+
+
+## Senior Session 34 — six UDMA/municipal identity adjudications (2026-11-28)
+
+Cumulative source-first review now covers **32/54** non-corpus identity rows (Session 31: 14; Session 32: 6; Session 33: 6; Session 34: 6), leaving **22 open**. Session 34's addendum is B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION34.csv.
+
+- UDMA's official roster lists 21 Development Authorities; the 13-Jun-2016 order authorizes Municipal Service Commission selection of personnel for all DAs under UDMA, subject to statutory scope.
+- ADDA's first-party site carries a verified but expired 2025 Junior Assistant Planner notice; the homepage also renders unrelated casino/SEO text, recorded as a content-integrity warning. No fraud conclusion is drawn.
+- Burdwan DA has a dedicated first-party Recruitment page, but its content is dynamically loading and no rows were captured.
+- Chandannagore's 2025 notice was for seven purely temporary contractual teachers at its municipal school; application closed 30-Jun-2025. It is not a current general Corporation staff vacancy.
+- Bakreswar, Birsingha and Changra Bandha DA identities are supported by UDMA roster/creation/activity records; no individual host or direct recruitment feed is invented.
+
+The original 13 family + 2 listing row-level IDs and provenance remain unrecovered. The WBSSC Group-D revisionNote reference in AB0 HANDOFF.md is treated as a separate B0 lead, not mapped to the 13+2 population. B2 remains OPEN / NOT ACCEPTED; B3 not started.
