@@ -1,3 +1,15 @@
+## Senior Session 41 — M5-FA-055 family evidence adjudication (2026-11-28)
+
+- Added `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION41.csv` for M5-FA-055, preserving the immutable Session 30 record.
+- Session 39 captured first-party `www.wbsetcl.in/career.php` and the REC/2026/04 PDF. Current page source identifies WBSETCL as a Government of West Bengal Enterprise (CIN U40101WB2007SGC113474), uses PHP routes and a custom `table#example` notice structure, and shows no WordPress/S3WaaS/Drupal/Joomla/ASP.NET/JSP signature or NIC developer footer in the captured HTML.
+- Current page-rendering family is evidence-supported as custom PHP/HTML; this aligns with historical parser `custom`. The P4 `nic` label remains historical metadata and is not accepted as a current platform family. Hosting provider remains unverified.
+- The WBSETCL table reader remains a tested candidate only; no production dispatch, accepted reader assignment or pagination-complete claim. The external DigiAlm form remains unverified.
+- No canonical host or assignment change; `wbsetcl.in` vs `www.wbsetcl.in` remains preserved.
+- This is one evidence-adjudicated row within the 19 historical-parser/P4 family differences, not closure of the full 19-row population.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 40 — expanded historical 13+2 recovery audit (2026-11-28)
 
 - Repository-wide tree audit found four ZIP files. Session 40 added the 5,585,596-byte sibling archive `docs/project-control/evidence/research-recovery-20261124.zip` (Git blob `ece4e3319d260a6042824e47d23b0df22887d893`, SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`) to the prior three-archive scan.
