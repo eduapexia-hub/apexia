@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WBSSC Teacher and Non-Teacher Recruitment</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+	<!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        /* Custom Styles */
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../images/banner.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            margin-bottom: 30px;
+        }
+        
+        .marquee-container {
+            overflow: hidden;
+            background-color: var(--light-color);
+            padding: 10px 0;
+            margin-bottom: 30px;
+        }
+        
+        .marquee {
+            white-space: nowrap;
+            animation: marquee 20s linear infinite;
+        }
+        
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        .card {
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .announcement-section {
+            background-color: var(--light-color);
+            padding: 40px 0;
+            margin: 40px 0;
+        }
+		
+		/* FAQ Section */
+		.faq-section {
+            background-color: var(--light-color);
+            padding: 10px 0;
+            margin: 10px 0;
+        }
+		
+		.faq-item {
+            margin-bottom: 15px;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 15px;
+            background: #f8f9fa;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .faq-answer {
+            padding: 15px;
+            background: white;
+            display: none;
+        }
+        .faq-question.active + .faq-answer {
+            display: block;
+        }
+		
+		.faq-question {
+            padding: 15px;
+            background: #f8f9fa;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-question .dropdown-icon {
+            transition: transform 0.3s ease;
+        }
+        .faq-question.active .dropdown-icon {
+            transform: rotate(180deg);
+        }
+		
+		/* FAQ Ends */
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--primary-color);
+        }
+		/* New styles after Special Edu launch*/
+		 .portal-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            max-width: 1000px;
+            width: 100%;
+        }
+        .portal-header {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .portal-body {
+            padding: 40px;
+        }
+        .option-card {
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            height: 100%;
+        }
+        .option-card:hover {
+            transform: translateY(-5px);
+            border-color: #3498db;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .option-card.selected {
+            border-color: #3498db;
+            background-color: #f8f9fa;
+        }
+        .btn-portal {
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-login {
+            background: #2c3e50;
+            color: white;
+        }
+        .btn-login:hover {
+            background: #1a2530;
+            color: white;
+        }
+        .btn-register {
+            background: #3498db;
+            color: white;
+        }
+        .btn-register:hover {
+            background: #2980b9;
+            color: white;
+        }
+        .modal-content {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        .accent {
+            color: #3498db;
+        }
+    </style>
+	<style>
+        .news-ticker-container {
+            /* background: linear-gradient(90deg, #1a237e 0%, #283593 100%);*/
+		    background: #000000;
+            color: black;
+            padding: 10px 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .ticker-label {
+            background: #ff6d00;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 14px;
+            display: inline-block;
+            margin-right: 20px;
+            white-space: nowrap;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        .news-ticker {
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            width: 100%;
+            position: relative;
+        }
+        
+        .ticker-content {
+            display: flex;
+            animation: ticker-scroll 40s linear infinite;
+            padding-left: 100%;
+        }
+        
+        .ticker-content:hover {
+            animation-play-state: paused;
+        }
+        
+        .ticker-item {
+            white-space: nowrap;
+            padding: 0 25px;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        
+        .ticker-item:after {
+            content: "::";
+            position: absolute;
+            right: -5px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 16px;
+        }
+        
+        .ticker-item:last-child:after {
+            display: none;
+        }
+        
+        .ticker-date {
+            font-size: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 2px 8px;
+            border-radius: 12px;
+            margin-right: 10px;
+        }
+        
+        .breaking-news {
+            color: #ff8a65;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        
+        .ticker-controls {
+            display: flex;
+            margin-left: 20px;
+        }
+        
+        .ticker-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .ticker-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.1);
+        }
+        
+        @keyframes ticker-scroll {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .ticker-label {
+                font-size: 12px;
+                padding: 4px 12px;
+                margin-right: 15px;
+            }
+            
+            .ticker-item {
+                padding: 0 15px;
+                font-size: 14px;
+            }
+            
+            .ticker-date {
+                font-size: 11px;
+            }
+        }
+    </style>
+	<style>
+        .phone-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 3rem 0;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .phone-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .phone-card:hover {
+            transform: translateY(-5px);
+            border-color: #0d6efd;
+            box-shadow: 0 10px 25px rgba(13, 110, 253, 0.15);
+        }
+        
+        .phone-icon {
+            font-size: 2.5rem;
+            color: #0d6efd;
+            margin-bottom: 1rem;
+        }
+        
+        .phone-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #212529;
+            margin-bottom: 0.5rem;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .phone-label {
+            color: #6c757d;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+        
+        .copy-btn {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .copy-btn:hover {
+            background: #0b5ed7;
+            transform: scale(1.05);
+        }
+        
+        .copy-btn.copied {
+            background: #198754;
+        }
+        
+        .section-title {
+            position: relative;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: #0d6efd;
+            border-radius: 2px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+            color: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+		/* Horizontal Form */
+		.compact-form {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .form-row-horizontal {
+            align-items: center;
+        }
+        .dropdown-menu {
+            min-width: 300px;
+        }
+        .dropdown-item {
+            padding: 10px 15px;
+            border-left: 3px solid transparent;
+        }
+        .dropdown-item:hover, .dropdown-item:focus {
+            border-left-color: #0d6efd;
+            background-color: #f8f9fa;
+        }
+        .url-description {
+            font-size: 0.8rem;
+            color: #6c757d;
+            display: block;
+        }
+        .selected-url-display {
+            font-size: 0.85rem;
+            color: #495057;
+        }
+        .selected-url-badge {
+            font-size: 0.75rem;
+        }
+        @media (max-width: 768px) {
+            .form-row-horizontal {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .form-group-horizontal {
+                margin-bottom: 10px;
+            }
+            .btn-submit {
+                width: 100%;
+            }
+        }
+    </style>
+	<style>
+        /* Blinking animation */
+        .blink {
+            animation: blink-animation 1.5s infinite;
+            font-weight: bold;
+        }
+        
+        @keyframes blink-animation {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+        
+        /* Different colors for each notice */
+        .blink-red {
+            color: #dc3545;
+            background-color: #fff3f3;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #dc3545;
+        }
+        
+        .blink-blue {
+            color: #0d6efd;
+            background-color: #f0f7ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #0d6efd;
+        }
+        
+        .blink-green {
+            color: #198754;
+            background-color: #f1f8f5;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #198754;
+        }
+        
+        /* Container styling */
+        .notice-container {
+            max-width: inherit;
+            margin: 30px auto;
+        }
+        
+        /* Hover effect to pause blinking */
+        .blink:hover {
+            animation: none;
+            opacity: 1;
+            transform: scale(1.02);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        
+        /* Warning icon styling */
+        .warning-icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+    </style>
+	<script type="text/javascript" language="javascript">
+	// Prevents back navigation
+	
+		history.pushState(null, null, document.URL);
+		window.addEventListener('popstate', function() {
+			history.pushState(null, null, document.URL);
+		});
+	</script>
+</head>
+<body>
+    <!-- 1. Responsive Top Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <img src="../images/wbssc_logo_new.jpg" alt="WBSSC Logo" width="70" height="60" class="d-inline-block align-top me-2">
+            <a class="navbar-brand" href="#" style="font-size:24px; font-weight:bold;">The West Bengal School Service Commission</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../otrgrpcd/register/">Apply Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-outline-primary me-2" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Register</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+	
+	<!-- 3. Banner Section -->
+    <section class="banner text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">West Bengal School Service Commission</h1>
+            <p class="lead mb-5">Recruitment of Teachers for Government-Aided Schools</p>
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a class="btn btn-primary btn-lg" href="https://old.westbengalssc.com">Old Website</a>
+                <!--<a class="btn btn-outline-light btn-lg" href="../../otrgrpcd/register/">Apply Now</a>-->
+                <a class="btn btn-light btn-lg" href="../knowCandidateID">Forgot Candidate ID</a>
+				<a class="btn btn-success btn-lg" href="../answerkey/">Answer Keys</a>
+				<a class="btn btn-danger btn-lg" href="https://westbengalssc.com/resultVerif0912/search/">Result for Oral Interview and Lecture Demonstration (XI-XII)</a>
+				<a class="btn btn-info btn-lg" href="https://westbengalssc.com/resultVerif0912/search0910/">Result for Oral Interview and Lecture Demonstration (IX-X)</a>
+				<a class="btn btn-danger btn-lg" href="https://westbengalssc.com/ptintimationletter1112/search/">Intimation Letter for Oral Interview and Lecture Demonstration (XI-XII)</a>
+				<a class="btn btn-success btn-lg" href="https://westbengalssc.com/resultGrpC/">Result for Preliminary Interview (Group-Clerk)</a>
+				<a class="btn btn-danger btn-lg" href="https://westbengalssc.com/resultGrpD/">Result for Preliminary Interview (Group-D)</a>
+				<!--<a class="btn btn-info btn-lg" href="https://wbsschelpdesk.com/info/downloads/nts/How%20to%20apply%20NTS_latest.pdf">How to Apply for NTS</a>-->
+				<!--<a class="btn btn-primary btn-lg" href="../../otrgrpcd/paymentForm/">Online Payment Without Login for NTS</a>-->
+				<!--<a class="btn btn-success btn-lg" href="../../admitWlGroupD/searchResult/">Download Admit Card Without Login (For Group-D Only)</a>-->
+            </div>
+        </div>
+    </section>
+	
+	<!-- 2. News Ticker -->
+	<!-- Closed on 09.03.2026 -->
+			<!--<div class="news-ticker" style="background:#000000 !important; padding:2px 0 !important;">
+            <span class="ticker-label"><i class="bi bi-megaphone"></i> CONTROL ROOM NUMBERS</span>
+            
+            <div class="ticker-content">
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    <span class="breaking-news">BREAKING:</span> W.B. Central School Service Commission : 033-23214550/ 9051176400/ 9051176500
+                </div>
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    WBRSSC, Eastern Region : 9239646361
+                </div>
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    WBRSSC, Northern Region : 9064806833/ 9641496100
+                </div>
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    <span class="breaking-news">BREAKING:</span> WBRSSC, Southern Region : 6289143054
+                </div>
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    WBRSSC, Western Region : 6294124059/ 9434182373/ 9474723837
+                </div>
+                <div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    WBRSSC, South-Eastern Region : 9681683667
+                </div>
+				<div class="ticker-item" style="font-weight:bold !important; color:#FFFFFF !important;">
+                    <span class="breaking-news">BREAKING:</span> WBCSSC and WBRSSC Control Room will be operational on 01.03.2026 and 08.03.2026 from 8:00 A.M. till the completion of the examination process
+                </div>
+            </div>
+            
+            <div class="ticker-controls">
+                <button class="ticker-btn" id="ticker-pause">
+                    <i class="bi bi-pause-fill"></i>
+                </button>
+                <button class="ticker-btn" id="ticker-play" style="display: none;">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+            </div>
+        </div>-->
+
+    <!-- 4. Marquee Section -->
+    <div class="marquee-container">
+        <div class="marquee">
+			<!-- 17.09.2025 --> 
+			<!--<span class="fw-bold me-5"><i class="fas fa-star me-2"></i>
+			CANDIDATES FROM NORTHERN REGION CALLED FOR INTERVIEW CUM LECTURE DEMONSTRATION [CLASS LEVEL XI-XII (AT)] COMMENCING FROM 16.12.2025 ARE REQUESTED TO RE-DOWNLOAD THEIR INTIMATION LETTERS AS THERE WERE ERRORS IN SOME INTIMATION LETTERS DUE TO A TECHNICAL GLITCH. <img src="../images/new-blinking-new-blinking-without-background.gif" alt="NEW GIF" height="50" width="50">
+			</span>		-->
+			
+			<!--<span class="fw-bold me-5"><i class="fas fa-star me-2"></i>
+			Footwear restriction [no shoes are allowed; only slippers/flat sandals are permitted inside the venue for 1st SLST(NTS), 2025 examinations] must be strictly compiled with. <img src="../images/new-blinking-new-blinking-without-background.gif" alt="NEW GIF" height="50" width="50"> 
+			</span>-->
+			
+			<span class="fw-bold me-5"><i class="fas fa-star me-2"></i>
+			FOR NOTICES AND INFORMATION IN C/W 2ND SLST (AT), 2025, PLEASE REFER TO OUR OLD WEBSITE.			
+			</span>   
+			
+			<!--<span class="fw-bold me-5"><i class="fas fa-star me-2"></i>
+			CANDIDATES OF 2ND SLST (AT), 2025, CLASS LEVEL IX-X , ARE INFORMED THAT THE VERIFICATION INTIMATION LETTERS FOR SEVEN SUBJECTS, [VIZ; HISTORY, GEOGRAPHY, MATHEMATICS, HINDI, URDU, TELUGU AND NEPALI] HAVE BEEN UPLOADED TODAY (19.03.2026).			
+			</span> --> 
+			<span class="fw-bold me-5"><i class="fas fa-star me-2"></i>
+			CANDIDATES OF 2ND SLST (AT), 2025, CLASS LEVEL IX-X , ARE INFORMED THAT THE VERIFICATION (EXCEPT NORTHERN REGION) INTIMATION LETTERS FOR ONE SUBJECT, [VIZ; BENGALI] HAVE BEEN UPLOADED TODAY (10.04.2026).	
+			</span>     
+		</div>
+    </div>
+	
+	<!-- Blinking Text Section -->
+	<!--<div class="container notice-container">-->
+        <!-- Header -->
+        <!--<div class="text-center mb-4">
+            <h1 class="display-6 fw-bold text-danger">
+                ⚠️ IMPORTANT EXAMINATION NOTICES ⚠️
+            </h1>
+            <p class="text-muted">Please read all instructions carefully</p>
+        </div>-->
+        
+        <!-- Notice 1: Footwear Restriction -->
+        <!--<div class="mb-4 blink blink-red">
+            <div class="d-flex align-items-center">
+                <span class="warning-icon">👟❌</span>
+                <div>
+                    <strong>FOOTWEAR RESTRICTION:</strong> 
+                    <span class="blink-text">No shoes are allowed; only slippers/flat sandals are permitted inside the venue for 1st SLST(NTS), 2025 examinations. This restriction must be strictly complied with.</span>
+                </div>
+            </div>
+        </div>-->
+        
+        <!-- Notice 2: Instructions & Guidelines -->
+        <!--<div class="mb-4 blink blink-blue">
+            <div class="d-flex align-items-center">
+                <span class="warning-icon">📋✅</span>
+                <div>
+                    <strong>IMPORTANT:</strong> 
+                    <span class="blink-text">PLEASE GO THROUGH THE INSTRUCTIONS IN THE ADMIT CARD AS WELL AS OUR NOTIFICATIONS & STRICTLY FOLLOW ALL GUIDELINES.</span>
+                </div>
+            </div>
+        </div>-->
+        
+        <!-- Notice 3: Gate Closing Time -->
+        <!--<div class="mb-4 blink blink-green">
+            <div class="d-flex align-items-center">
+                <span class="warning-icon">⏰🚪</span>
+                <div>
+                    <strong>1st SLST (NTS), 2025:</strong> 
+                    <span class="blink-text">IMPORTANT - VENUE GATE WILL CLOSE AT 11:45 SHARP. NO ENTRY WILL BE ALLOWED AFTER 11:45 AM.</span>
+                </div>
+            </div>
+        </div>-->
+        
+        <!-- Additional styling options note -->
+        <!--<div class="alert alert-info mt-4" role="alert">
+            <small>
+                💡 <strong>Note:</strong> Hover over any notice to pause the blinking effect for easier reading.
+            </small>
+        </div>-->
+    <!--</div>-->
+    
+    <!-- Alternative: Separate blinking animation for each line -->
+	<!-- Closed on 09.03.2026-->
+    <!--<div class="container notice-container mt-5">        
+        <div class="card p-4 bg-dark text-white">
+			 <div class="mb-3">
+                <span class="badge bg-danger me-2">IMPORTANT NOTICE</span>
+                <span class="blink" style="animation: blink-animation 1s infinite; color: #ff9999;"><a href="../downloads/notice/NOTICE dated 07_03_26 on debarring from appearing in exam dated 08_03_26_mrgd.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">NOTICE dated 07.03.2026 on debarring from appearing in exam dated 08.03.2026 icw 1st SLST(NTS), 2025.</a></span><img src="../images/new-blinking-new-blinking-without-background.gif" alt="NEW GIF" height="50" width="50">
+            </div>
+			
+            <div class="mb-3">
+                <span class="badge bg-danger me-2">RESTRICTION</span>
+                <span class="blink" style="animation: blink-animation 1s infinite; color: #ff9999;">Footwear restriction [no shoes are allowed; only slippers/flat sandals are permitted inside the venue for 1st SLST(NTS), 2025 examinations] must be strictly complied with.</span>
+            </div>
+            
+            <div class="mb-3">
+                <span class="badge bg-warning text-dark me-2">READ CAREFULLY</span>
+                <span class="blink" style="animation: blink-animation 1.2s infinite; color: #ffd966;">PLEASE GO THROUGH THE INSTRUCTIONS IN THE ADMIT CARD AS WELL AS OUR NOTIFICATIONS &amp; STRICTLY FOLLOW ALL GUIDELINES.</span>
+            </div>
+            
+            <div class="mb-3">
+                <span class="badge bg-success me-2">DEADLINE</span>
+                <span class="blink" style="animation: blink-animation 1.4s infinite; color: #99ff99;">1st SLST (NTS), 2025 : IMPORTANT - VENUE GATE WILL CLOSE AT 11:45 SHARP. NO ENTRY WILL BE ALLOWED AFTER 11:45 AM.</span>
+            </div>
+        </div>
+    </div>-->
+	
+		<!-- Update Section -->
+		   <section id="update">
+		   <!-- 21.01.2026 -->
+		   		<div class="container py-5">
+				  <div class="alert alert-warning" role="alert">
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 12.10.2026 regarding Publication of Revised Priliminary List of candidates for Interview for selection to the posts of Assitant Teachers icw 2nd SLST(AT), 2025 for Class Level IX-X.</strong> </a><img src="../images/new-blinking-new-blinking-without-background.gif" alt="NEW GIF" height="50" width="50"><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_17.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for ARABIC(PG) and SOCIOLOGY(PG) for  1st Phase(Part-III) Counselling to be held on 20.04.26 as per WBBSE letter 
+Admin/2139 Dated 17.04.26 icw 2nd SLST(AT), 2025 for Class Level XI-XII</strong> </a><!--<img src="../images/new-blinking-new-blinking-without-background.gif" alt="NEW GIF" height="50" width="50">--><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_MATHEMATICS_41_30.03.2026_10.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for Mathematics(PG) for counselling to be held on and from 13.04.26 as per WBBSE letter 
+Admin/2116-B Dated 30.03.26 and Admin/2137 Dated 10.04.26</strong> </a><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_2_27.03.2026_30.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter 
+Admin/2116-B Dated 30.03.26</strong> </a><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_30_07.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter 
+Admin/2132 Dated 07.04.26</strong> </a><br/>
+
+<i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_GEOGRAPHY_17_06.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for Geography(PG) for counselling to be held on and from 08.04.26 as per WBBSE letter 
+Admin/2130 Dated 06.04.26</strong> </a><br/>
+
+				   <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_HISTORY_06.04.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for History(PG) for counselling to be held on and from 06.04.26 as per WBBSE letter 
+Admin/2130 Dated 06.04.26</strong> </a><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_POLITICAL_SCIENCE_30.03.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy for Political Science(PG) for counselling to be held on and from 01.04.26 as per WBBSE letter 
+Admin/2116-B Dated 30.03.26</strong> </a><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_250326.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy in different subjects for counselling to be held on and from 27.03.26 as per WBBSE letter 
+Admin/2114 Dated 25.03.26</strong> </a><br/>
+
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_240326.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy in different subjects for counselling to be held on and from 25.03.26 as per WBBSE letter 
+Admin/2110-B Dated 24.03.26</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112 _SUBSTITUTE_230326.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Substitute vacancy in different subjects for counselling to be held on and from 24.03.26 as per WBBSE letter 110/Sec/Appt. Cell-B/26 dated 23.03.26</strong> </a><br/>
+			  
+				  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Notice For Downloading Intimation Letters for Counselling - XI-XII Phase-1 Part-II Memo No 608 dt 19.03.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 19.03.2026 regarding Publication of Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/MeritList_1112_counselling_1P_PARTII.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Click here to Download Combined Merit List for 1st Phase(Part-II) Counselling icw 2nd SLST(AT), 2025 for Class Level XI-XII.</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../../intimationletter1112/" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Download Intimation Letter for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII</strong> </a><br/>
+			  
+				  <i class="fa-solid fa-arrow-right"></i> <a href="https://westbengalssc.com/resultVerif0912/search0910/" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Download Intimtion Letter for Verification of Documents (in continuation of our earlier notification vide Memo No : 532/7016/CSSC/ESTT/2026 Dated : 09.03.2026) icw 2nd SLST(AT), 2025 [Class Level - IX-X]</strong> </a><br/>
+			  
+				  	<i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/FINAL_VACANCY_DETAILS_1112_p1_part2.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>List of Final Vacancies uploaded on 18.03.2026 for Class level XI-XII (As received from WBBSE) regarding Counselling 1st Phase (Part-II) icw 2nd SLST(AT), 2025</strong> </a><br/>
+			  
+			  		<i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Notice-dated-18.03.2026-schedule-1st-phase(Part-II)-counselling-2nd-SLST-2025 (AT)-XI-XII.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 18.03.2026 for publication of schedule for 1st phase (Part II) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII</strong> </a><br/>
+			  
+			  	
+				  	<i class="fa-solid fa-arrow-right"></i> <a href="https://westbengalssc.com/resultVerif0912/search0910/" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>REVISED PRELIMINARY INTERVIEW LIST AFTER CATEGORY UPDATION IN COMPLIANCE WITH HON'BLE HIGH COURT IN MAT 2115 OF 2025, AND MAT 2196 OF 2025 UNDER 2ND SLST ASSISTANT TEACHER(CLASS LEVEL - IX-X), 2025</strong> </a><br/>
+			  
+					<i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/ScheduleCounselling_Verification_Interview_2nd SLST_AT2025_09_March_2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 09.03.2026 regarding Tentative Schedule for Counselling (XI-XII) and Verifcation/Interview (Classes IX-X) icw 2nd SLST(AT), 2025</strong> </a><br/>
+			  
+					<i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Notice Counselling Phase 1 Part I in cw 2nd SLST-AT 2025 class level XI-XII-17.02.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 17.02.2026 for publication of schedule for 1st phase (Part I) counselling of 2nd SLST, 2025 (AT), for Class Level XI-XII</strong> </a><br/>
+			  
+					   <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Public Notice - Scribe Form - 1st SLST-NTS 2025 Dated - 17022026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice dated 16.02.2026 for availing Scribe facility to eligible candidates icw 1st SLST (NTS), 2025 for the post of Clerk and Group-D.</strong> </a><br/>
+			  		  
+			  		 <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Scribe Form - NTS - 2025.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Download Scribe Form in c/w 1st SLST(NTS), 2025 for the post of Clerk and Group-D.</strong> </a><br/>
+			  
+			  
+					  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/Notice_21.01.26.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Notice for Publication of Provisional Panel and Waiting List in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/panelnwaitlist/FINAL_PANEL_SLST2_1112_REVISED.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Provisional Panel in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/panelnwaitlist/WAITING_LIST_SLST2_1112_REVISED.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Provisional Waitlist in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII</strong> </a><br/>
+			  
+			  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/rejectionlist/rejection_list_post_interview_lect demo_1112_21.01.2026.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>List of Candidates who were called for interview cum Lecture Demostration but not Empanelled/Waitlisted due to various reasons in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII</strong> </a></div>
+				</div>
+				
+				
+				<div class="container py-5">
+					<div class="alert alert-warning" role="alert">
+					  <i class="fa-solid fa-arrow-right"></i> <a href="../downloads/notice/INTERVIEW-CUM-LECT-DEMO-CENTRAL-REGION-2ND-SLST(AT)-2025-XI-XII.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+			  <strong>Schedule for Interview and Lecture Demonstration at the new premises of central commission in c/w 2nd SLST(AT), 2025 for CLASS LEVEL XI-XII</strong> </a></div>
+				</div>
+			</section>
+			
+	<!-- 6. Control Room Section -->
+	<!-- Closed on 09.03.2026 -->
+	<!--<section class="announcement-section">
+	<div class="container my-5" style="font-weight:bold !important;">
+		<div class="row justify-content-center">
+			<div class="col-lg-10">
+				<div class="highlight-box text-center">
+					<h2><i class="bi bi-telephone-fill me-2"></i> Control Room Numbers</h2>
+					<p class="mb-0">WBCSSC and WBRSSC Control Room will be operational on 01.03.2026 and 08.03.2026 from 8:00 A.M. till the completion of the examination process</p>
+				</div>
+				<div class="phone-section">
+									
+					<div class="row g-4">
+					
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBCSSC, Central Region</h5>
+								<div class="phone-number">033-23214550</div>
+								<button class="copy-btn" onClick="copyNumber(this, '03323214550')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+					
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBCSSC, Central Region</h5>
+								<div class="phone-number">9051176400</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9051176400')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBCSSC, Central Region</h5>
+								<div class="phone-number">9051176500</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9051176500')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Eastern Region</h5>
+								<div class="phone-number">9239646361</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9239646361')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Northern Region</h5>
+								<div class="phone-number">9064806833</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9064806833')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Northern Region</h5>
+								<div class="phone-number">9641496100</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9641496100')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Southern Region</h5>
+								<div class="phone-number">6289143054</div>
+								<button class="copy-btn" onClick="copyNumber(this, '6289143054')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Western Region</h5>
+								<div class="phone-number">6294124059</div>
+								<button class="copy-btn" onClick="copyNumber(this, '6294124059')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Western Region</h5>
+								<div class="phone-number">9434182373</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9434182373')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, Western Region</h5>
+								<div class="phone-number">9474723837</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9474723837')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+					
+						<div class="col-md-6 col-lg-4">
+							<div class="phone-card">
+								<div class="phone-icon">
+									<i class="bi bi-headset"></i>
+								</div>
+								<h5 class="phone-label">WBRSSC, South-Eastern Region</h5>
+								<div class="phone-number">9681683667</div>
+								<button class="copy-btn" onClick="copyNumber(this, '9681683667')">
+									<i class="bi bi-clipboard"></i> Copy Number
+								</button>
+							</div>
+						</div>
+						
+						
+					</div>
+				</div>
+			</section>-->
+			
+	<!-- SLST Login Diversion Section -->
+	<div class="portal-card" style="margin:0 auto !important;">
+        <div class="portal-header">
+            <h1 class="logo">SLST <span class="accent">Candidate Portal</span></h1>
+            <p class="lead mt-3">Select your examination type to continue</p>
+        </div>
+        
+        <div class="portal-body">
+            <div class="row text-center">
+                <div class="col-md-6 mb-4">
+                    <div class="option-card p-4" data-option="slst-at">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-journal-text display-4 text-primary"></i>
+                        </div>
+                        <h3>2nd SLST(AT) 2025</h3>
+                        <p class="text-muted">Assistant Teacher Examination</p>
+                        <div class="description mt-3">
+                            <p>For candidates applying for assistant teacher positions in secondary and higher secondary schools.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4">
+                    <div class="option-card p-4" data-option="slst-spl-edu">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-mortarboard display-4 text-primary"></i>
+                        </div>
+                        <h3>1st SLST(SPL EDU) 2025</h3>
+                        <p class="text-muted">Special Educator Examination</p>
+                        <div class="description mt-3">
+                            <p>For candidates applying for special educator teacher positions in secondary and higher secondary schools.</p>
+                        </div>
+                    </div>
+                </div>
+				
+				<div class="col-md-6 mb-4">
+                    <div class="option-card p-4" data-option="slst-spl-edu">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-mortarboard display-4 text-primary"></i>
+                        </div>
+                        <h3>1st SLST(NTS) 2025</h3>
+                        <p class="text-muted">Non-Teaching Staff</p>
+                        <div class="description mt-3">
+                            <p>For candidates applying for Non-Teaching Staff positions in secondary and higher secondary schools.</p>
+                        </div>
+                    </div>
+                </div>
+				
+            </div>
+            
+            <div class="action-buttons d-flex justify-content-center gap-3 mt-4">
+                <button class="btn btn-portal btn-login" data-bs-toggle="modal" data-bs-target="#loginModal">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                </button>
+                <button class="btn btn-portal btn-register" data-bs-toggle="modal" data-bs-target="#registerModal">
+                    <i class="bi bi-pencil-square me-2"></i>Register
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="loginModalLabel">Select Login Type</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <p>Please select the examination type you want to login for:</p>
+                    <div class="d-grid gap-3 mt-4">
+                        <a href="../../otr/login/" class="btn btn-outline-primary py-3 fw-bold">2nd SLST(AT) 2025 Login</a>
+                        <a href="../../otrspledu/login/" class="btn btn-outline-primary py-3 fw-bold">1st SLST(SPL EDU) 2025 Login</a>
+						<a href="../../otrgrpcd/login/" class="btn btn-outline-primary py-3 fw-bold">1st SLST(NTS) 2025 Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-info text-white">
+                    <h5 class="modal-title" id="registerModalLabel">Select Registration Type</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center p-4">
+                    <!--<p>Please select the examination type you want to register for:</p>-->
+					<p style="font-weight:bold; font-size:14px; color:#00CC66;">Do you already have Candidate ID for Assistant Teacher or Special Educator Post? You can login using that Candidate ID for Non-Teaching Staff also.
+					<a href="../../otrgrpcd/login/" class="btn btn-lg btn-danger">Login</a><br>
+					OR
+					</p>
+                    <div class="d-grid gap-3 mt-4">
+                        <!--<a href="../../otr/register/" class="btn btn-outline-info py-3 fw-bold">2nd SLST(AT) 2025 Registration</a>
+                        <a href="../../otrspledu/register/" class="btn btn-outline-info py-3 fw-bold">1st SLST(SPL EDU) 2025 Registration</a>-->
+						<a href="../../otrgrpcd/register/" class="btn btn-outline-info py-3 fw-bold">1st SLST(NTS) 2025 Registration</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+	
+	<!-- Update Section -->
+   <section id="update">
+   		<div class="container py-5">
+			<div class="alert alert-warning" role="alert">
+			  <strong>List of indicative vacancies (As received from WBBSE) in c/w 2nd SLST(AT), 2025 for Recruitment of Assistant Teachers (Classes IX-X and XI-XII). &nbsp;</strong><br><br>
+			 <i class="fa-solid fa-arrow-right"></i> <a href="https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant Teacher(IX-X) Category wise_13_June_2025.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+	  <strong>Click here to view the vacancies of Classes IX - X   </strong></a><br>
+	 <i class="fa-solid fa-arrow-right"></i> <a href="https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant Teacher(XI-XII) Category wise_13_June_2025.pdf" style="color: #009900; font-size:16px; font-weight:bold;" target="_blank">   
+	  <strong>Click here to view the vacancies of Classes  XI- XII </strong></a>
+			</div>
+		</div>
+	</section>
+	
+	<!-- 7. FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 mb-8">
+                    <div class="card">
+                        <div class="card-body">
+							<div class="row justify-content-center">
+								<div class="col-lg-8">
+									<h2 class="text-center mb-5">Frequently Asked Questions (FAQ)</h2>
+									<h4 class="text-center mb-5" align="center">Ref: 2nd SLST(AT), 2025 Examination  </h4>
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+											<strong>How can I apply for 2nd SLST(AT), 2025 Examination ? </strong>   <!---   1  -->                          
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+									</div>
+										<div class="faq-answer">
+										  <p>To apply for 2nd SLST(AT), 2025 Examination, a candidate must:</p>
+											<ul>
+												<li><strong>Register :</strong> Visit the official website: www.westbengalssc.com and register using a valid email ID and mobile number (The phone number and email id should be kept valid till the conclusion of the recruitment process). </li>
+												<li>Candidates are requested to use the latest browser and high speed internet connection.</li>
+												<li><strong>Fill the Application Form :</strong> Enter personal, academic, and professional details as required.</BR></br>
+				If you are a candidate of 1st SLST(AT), 2016, please enter your roll number of 1st SLST(AT), 2016, IX-X or XI-XII, as the case may be, for age relaxation (if applicable for you) in terms of order in Civil Appeal No. 4800 of 2024 dated 3rd April, 2025 read with order dated 17th April, 2025 in M.A. No. 709 of 2025.</li>
+												</BR> <strong>Note: </strong> If the candidate has obtained score in a grading system, it  is the responsibility of the candidate to validate the conversion formula as per his claim.
+												<li><strong>Upload photo with signature :</strong> The file size must be within 30 KB - 60 KB (only .JPG).
+												<img src="../images/passport_faq.jpg"  height="120px" width="100px"alt="Passport_size Photo with Signature"> </li> </BR>
+												<li><strong>Pay Application Fee :</strong> Pay the application fees only through online modes such as debit/credit cards, net banking, or UPI etc.</li>							   <p>
+													  <table border="1" cellspacing="0" cellpadding="0">
+														  <tr>
+															<td width="35" valign="top"><p align="center"><strong>Sl no</strong> </p></td>
+															<td width="164" valign="top"><p><strong>Post Name</strong> </p></td>
+															<td width="110" valign="top"><p align="center"><strong>General, EWS &amp;&nbsp;    OBC</strong><br />
+																	<strong>Candidates</strong></p></td>
+															<td width="126" valign="top"><p><strong>&nbsp;&nbsp;&nbsp; SC/ST/PH</strong><br />
+																	<strong>&nbsp;&nbsp; Candidates</strong></p></td>
+														  </tr>
+														  <tr>
+															<td width="35" valign="top"><p align="center">1.</p></td>
+															<td width="164" valign="top"><p><strong>AT (IX &amp; X /    SECONDARY)</strong> </p></td>
+															<td width="110" valign="top"><p align="center"><strong>Rs.500/-</strong> </p></td>
+															<td width="126" valign="top"><p align="center"><strong>Rs.200/-</strong> </p></td>
+														  </tr>
+														  <tr>
+															<td width="35" valign="top"><p align="center">2.</p></td>
+															<td width="164" valign="top"><p><strong>AT(XI&amp;XII/HIGHER    SECONDARY)</strong> </p></td>
+															<td width="110" valign="top"><p align="center"><strong>Rs.500/-</strong> </p></td>
+															<td width="126" valign="top"><p align="center"><strong>Rs.200/-</strong> </p></td>
+														  </tr>
+													  </table>
+												   </p>
+												<li><strong>Final Submission & Print-out :</strong> After verifying all details, submit the application form and take a printout for future reference.</li>
+											</ul>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>Who  can apply for 2nd SLST(AT), 2025 Examination ? </strong>  <!---   2   --> 
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<ul>
+												<li>Any citizen of India only may apply for the post of Teachers i.e., Assistant Teachers (Classes IX & X) and Assistant Teachers (Classes XI & XII) in Government Aided / Sponsored Secondary / Higher Secondary Schools.</li>
+												<li>Eligible candidates with the Minimum qualification laid down in the Rules, 2025 may apply online only (and by no other mode) through the official website of The West Bengal School Service Commission (i.e., <a href="https://www.westbengalssc.com"  style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank"><strong>https://www.westbengalssc.com </strong></a>).</li>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>What will be the whole process for 2nd SLST (AT), 2025 Examination?</strong><!---   3  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>The selection process consists of the following stages:</p>
+											<ul>
+												<li>OMR based Written test</li>
+												<li>Evaluation of educational qualification and prior teaching experience.</li>
+												<li>Oral interview.</li>
+												<li>Lecture demonstration.</li>
+											</ul>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>Please provide some details of Written Examination.</strong><!---   4  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>The written examination of <strong>  2nd SLST (AT), 2025 </strong> have:</p>
+											<ul>
+												<li>Multiple Choice Question (MCQ)-based written Examination.</li>
+												<li>The paper consists of 60 questions of 1 mark each, with a duration of 1 hour 30 mins. For PH candidates 20 minutes of additional time will be provided.</li>
+												<li>No negative markings will be applicable.</li>
+												<li>Candidates can retain a duplicate copy of OMR they have written.</li>
+												<li>Model answers will be uploaded as per Rule, 2025.</li>
+												
+											</ul>
+									  </div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+											   <i class="fas fa-question-circle me-2"></i> 
+												<strong>What is the total Score Calculation for IX-X and XI-XII of 2nd SLST (AT), 2025 Examination ?</strong><!---5 -->                            </span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>Selection to the post of Assistant Teacher for Classes IX-X and XI-XII shall be made on the basis of marks obtained in written examination, educational qualification, prior teaching experience, oral interview and lecture demonstration, determined by the Central Commission, in the following manner:</p>
+											<ul>
+												<li>Written Examination (OMR-based) :  60 marks.</li>
+												<li>Academics.</li>
+												<ol type="a">
+													<li>Educational Qualification :  10 marks.</li>
+													<p>
+													[Based on marks of Graduation or Post Graduation in the subject for which applied, whichever is higher( Only for IX-X), according to the following formula:</br>
+													<table border="1" cellspacing="0" cellpadding="0">
+														  <tr>
+															<td width="179" valign="top"><p><strong>Percentage    obtained</strong><strong> </strong></p></td>
+															<td width="146" valign="top"><p><strong>Merit    Score</strong><strong> </strong></p></td>
+														  </tr>
+														  <tr>
+															<td width="179" valign="top"><p>60% and above </p></td>
+															<td width="146" valign="top"><p>10 marks </p></td>
+														  </tr>
+														  <tr>
+															<td width="179" valign="top"><p>Below 60% to 50% </p></td>
+															<td width="146" valign="top"><p>8 marks </p></td>
+														  </tr>
+														  <tr>
+															<td width="179" valign="top"><p>Below 50% </p></td>
+															<td width="146" valign="top"><p>6 marks </p></td>
+														  </tr>
+													</table>
+													</br>
+													<strong>No rounding off of percentage is allowed</strong>]
+													</p>
+													<li>Prior Teaching Experience :  10 marks. &nbsp;&nbsp;&nbsp;</BR></BR>[At the secondary level in a government or government aided or government sponsored school, calculated on the basis of 2 marks for each year of service in a substantive post.</li>
+													<li>Oral Interview :  10 marks.</li>
+													<li>Lecture demonstration :  10 marks.</li>
+												</ol>
+											</ul>
+										</div>
+									</div>
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>How can I apply for marks in the Experience parameter?</strong> <!---   6 (A)   -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>During application, you will be asked whether you want to claim credit for Experience. If you choose �yes,� please fill in certain details (like date of initial joining and school name, DISE code of the relevant institution and teacher ID).
+												 </p>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>Where can I get the detailed Rule, 2025?</strong> <!---   7   -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											 <p style="text-align:center; margin-top:10px; line-height:15px;">  
+				  <a href="../downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf" style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank">   
+				  <strong>Click here to view the Rule, 2025</strong></a>&nbsp;&nbsp;&nbsp; 
+				  </p>   
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>In which ratio the candidates be called for the Interview-cum-Lecture Demonstration will ?</strong><!---  8  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">      
+										<p>                      
+											The Central Commission shall prepare and publish in its website a preliminary list with details of the candidates to be called for interview, subject to verification of credentials and eligibility, category-wise on the basis of preliminary merit score as defined in Rule 2(l) (k) in the ratio of 1.6:1 of final vacancies, that is, 1.6 times as many candidates as there are final vacancies, as far as practicable. If there is more than one candidate at the last score (cut-off score), all such candidates will be called. A candidate has to obtain the cut-off marks for being merit listed in the relevant category.
+											</p>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<p>
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+											   <strong>What will be the schedule of 2nd SLST(AT), 2025 Examination?</strong>    <!--- 9  -->							   
+											</span>
+											</p>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+											
+										</div>
+										<div class="faq-answer">
+											<p>The schedule for 2nd SLST(AT), 2025 Examination:</p>
+											<ul>
+												<li>Submission of Online Application:-  Opening:� 16th June,  2025 (5 PM).</li>
+												<li>Closing: � 14th July,  2025 (5 PM).</li>
+												<li>Last Date of Receipt of Application Fee: � 14th July, 2025 (11.59 PM).</li>
+												<li>Fees must be paid online (Please refer to the Information Brochure). </li>
+											</ul>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+											   <strong>When will the written Examination held?</strong> <!---  10  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>Tentative Time of the Written Examination:-The written Examination will be held in the first week of September, 2025.
+											The exact date/s will be notified later. </p>
+										</div>
+									</div>
+																						
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>What are the eligibility criteria (educational qualification including professional qualifications) for 2nd SLST, 2025 of selection of Assistant Teachers for Classes IX - X. and XI - XII.</strong>            <!---   11  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>Pls refer to Schedule : I (A & B) of the West Bengal School Service Commission (Selection for Appointment to the Posts of Assistant Teachers for Upper Primary Level of Classes [except Work Education and Physical Education], Classes IX-X and Classes XI-XII)  <a href="../downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf" style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank">   
+				  <strong>Rules, 2025</strong></a>. Age relaxation will be given to SC/ST/OBC/PH candidates and also such candidates who are eligible for age relaxation in terms of the directions contained in the judgment and order of the Hon�ble Supreme Court in Civil Appeal No. 4800 of 2024 dated 3rd April, 2025 read with order dated 17th April, 2025 in M.A. No. 709 of 2025					
+											</p>
+										</div>
+									</div>
+													
+													
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+											   <strong>How long the Panel will be Valid?</strong> <!---   12      -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>Each Panel and Waiting List shall remain valid for 1(one) year from the date of the first counselling.
+				The Central Commission, may, however, with prior approval of the State Government, by a written order, extend the validity of each panel for a maximum period of 6 (six) months after the expiry of the one year period.
+											</p>
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+											   <strong>Where can I get the syllabus and subject equivalence for the examination, 2nd SLST(AT), 2025?</strong> <!---   13  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>The WBSSC will publish the official syllabus and subject equivalence on its website soon. Please refer to the official syllabus for the specific subject and class level for which you are applying.								</p>
+									  </div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+				
+												<i class="fas fa-question-circle me-2"></i> 
+											  <strong>Where can I find more information about 2nd SLST (AT), 2025?</strong> <!---  14    -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>Official Website:
+												The West Bengal Central School Service Commission website is the primary source for official notifications and information. (i.e., <a href="https://www.westbengalssc.com"  style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank"><strong>https://www.westbengalssc.com </strong></a>).
+											</p>	
+										</div>
+									</div>
+													
+														
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>What are the indicative vacancy count for 2nd SLST (AT), 2025?</strong> <!---   15  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											 List of indicative vacancies (As received from WBBSE) in c/w 2nd SLST(AT), 2025 for Recruitment of Assistant Teachers (Classes IX-X and XI-XII).
+											<p style="text-align:center; margin-top:10px; line-height:15px;">  
+				  <a href="https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant Teacher(IX-X) Category wise_13_June_2025.pdf" style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank">   
+				  <strong>Click here to view the vacancies of Classes IX - X   </strong></a>&nbsp;&nbsp;&nbsp; 
+				  </p> 
+				  
+				  <p style="text-align:center; margin-top:10px; line-height:15px;">  
+				  <a href="https://old.westbengalssc.com/sscorg/wbssc/download/notice/Assistant Teacher(XI-XII) Category wise_13_June_2025.pdf" style="color: #0000FF; font-size:16px; font-weight:bold;" target="_blank">   
+				  <strong>Click here to view the vacancies of Classes  XI- XII </strong></a>&nbsp;&nbsp;&nbsp; 
+				 </p> 							
+										</div>
+									</div>
+									
+									
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>What will be the salary structure?</strong> <!---   16     -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p> Scale of Pay : As per extant State Government  norms.
+											</p>
+										</div>
+									</div>					
+														
+									<div class="faq-item">
+										<div class="faq-question" onClick="toggleFAQ(this)">
+											<span>
+												<i class="fas fa-question-circle me-2"></i> 
+												<strong>Can I appear if I am yet ineligible but expect to attain the requisite eligibility after 14.07.25 ?</strong> 							<!---   18  -->
+											</span>
+											<span class="dropdown-icon">
+												<i class="fas fa-chevron-down"></i>
+											</span>
+										</div>
+										<div class="faq-answer">
+											<p>No, a candidate has to attain the all qualification on or before 14.07.25 and also mention it in the application form. </p>                            
+										</div>
+									</div>
+				
+									
+								</div>
+							</div>
+						<!-- FAQ -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+	</section>
+    
+
+    <!-- 6. Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>WBSSC</h5>
+                    <p>
+					The West Bengal School Service Commission Act, 1997 (West Bengal Act IV 1997) enacted by Notification No. 936-L dated 1.4.1997 	came into force with effect from 01.11.1997 for the purpose of recruitment of Assistant Teacher and Headmaster/ Headmistress in recognized Non-Government aided Schools in West Bengal and presently the recruitment processes are guided by the West Bengal School Service Commission (Selection of Persons for Appointment to the Post of Teacher) Rules, 2007.
+					</p>
+                    <!--<div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>-->
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Commission</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Acts &amp; Rules</a></li>
+                        <li><a href="#">Tender</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Recruitment</a></li>
+                        <li><a href="#">Right To Information</a></li>
+						<li><a href="privacypolicy.jsp">Privacy Policy</a></li>
+                        <li><a href="termsofsercice.jsp">termsofsercice.jsp</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Acharya Sadan, 11&amp;11/1, Block-EE, Sector-II, Bidhannagar-700091, W.B.</li>
+                        <li><i class="fas fa-phone me-2"></i> (033) 2321-4550</li>
+                        <li><i class="fas fa-envelope me-2"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1b6c79686878787e756f697a775b7c767a727735787476">[email&#160;protected]</a></li>
+                        <li><i class="fas fa-clock me-2"></i> Mon-Fri: 10:15 AM - 5:15 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-4">
+            <div class="text-center">
+                <p>&copy; 2025 The West Bengal School Service Commission. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+   <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>-->
+	<!-- Bootstrap 5 JS -->
+    <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>-->
+	
+	<!-- Bootstrap JS and Popper.js -->
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+    <!-- Custom JS for FAQ Toggle -->
+    <script>
+        function toggleFAQ(element) {
+            // Toggle active class on clicked element
+            element.classList.toggle("active");
+            
+            // Get the associated answer element
+            const answer = element.nextElementSibling;
+            
+            // Toggle display of answer
+            if (element.classList.contains("active")) {
+                answer.style.display = "block";
+            } else {
+                answer.style.display = "none";
+            }
+        }
+    </script>
+	<!-- Additional Scripts for Special Edu section -->
+	<!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>-->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Option selection functionality
+            const optionCards = document.querySelectorAll('.option-card');
+            
+            optionCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    optionCards.forEach(c => c.classList.remove('selected'));
+                    this.classList.add('selected');
+                });
+            });
+            
+            // Store selection when clicking login/register
+            const loginBtn = document.querySelector('.btn-login');
+            const registerBtn = document.querySelector('.btn-register');
+            
+            loginBtn.addEventListener('click', function() {
+                const selectedOption = document.querySelector('.option-card.selected');
+                if (!selectedOption) {
+                    alert('Please select an examination type first');
+                    return false;
+                }
+            });
+            
+            registerBtn.addEventListener('click', function() {
+                const selectedOption = document.querySelector('.option-card.selected');
+                if (!selectedOption) {
+                    alert('Please select an examination type first');
+                    return false;
+                }
+            });
+        });
+    </script>
+	<!-- Custom JavaScript for Ticker Controls -->
+	<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tickerContent = document.querySelector('.ticker-content');
+        const pauseButton = document.getElementById('ticker-pause');
+        const playButton = document.getElementById('ticker-play');
+        
+        // Pause ticker on button click
+        pauseButton.addEventListener('click', function() {
+            tickerContent.style.animationPlayState = 'paused';
+            pauseButton.style.display = 'none';
+            playButton.style.display = 'flex';
+        });
+        
+        // Play ticker on button click
+        playButton.addEventListener('click', function() {
+            tickerContent.style.animationPlayState = 'running';
+            playButton.style.display = 'none';
+            pauseButton.style.display = 'flex';
+        });
+        
+        // Pause ticker on hover (already in CSS) and show controls
+        tickerContent.addEventListener('mouseenter', function() {
+            pauseButton.style.opacity = '1';
+            playButton.style.opacity = '1';
+        });
+        
+        tickerContent.addEventListener('mouseleave', function() {
+            pauseButton.style.opacity = '0.8';
+            playButton.style.opacity = '0.8';
+        });
+    });
+	</script>
+	<!-- Copy to Clipboard Functionality -->
+	<script>
+		function copyNumber(button, number) {
+			// Copy to clipboard
+			navigator.clipboard.writeText(number).then(function() {
+				// Change button text and style temporarily
+				const originalText = button.innerHTML;
+				button.innerHTML = '<i class="bi bi-check"></i> Copied!';
+				button.classList.add('copied');
+				
+				// Revert after 2 seconds
+				setTimeout(function() {
+					button.innerHTML = originalText;
+					button.classList.remove('copied');
+				}, 2000);
+			}).catch(function(err) {
+				console.error('Could not copy text: ', err);
+				alert('Failed to copy number. Please try again.');
+			});
+		}
+		
+		// Direct call functionality
+		document.querySelectorAll('.phone-number').forEach(element => {
+			element.addEventListener('click', function() {
+				const number = this.textContent.trim();
+				if (confirm(`Do you want to call ?`)) {
+					window.location.href = `tel:`;
+				}
+			});
+		});
+	</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"46fc822666fd4e32af4cc8c1bd276bb9","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
