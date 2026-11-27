@@ -103,7 +103,7 @@ Created `B1.6_MASTER_SOURCE_UNIVERSE_LEDGER.csv` with **495 source observations*
 - 105 secondary IGOD observations;
 - four PEIR minority-share JVs.
 
-Each row preserves the original source record JSON and adds normalized identity, route, host, crosswalk, evidence and disposition fields. Created `B1.6_KNOWN_GAPS_AND_SCOPE_DISPOSITIONS.csv` and the final master-ledger README.
+Each row preserves its original source record ID and source-evidence filename; full source-specific fields remain in the linked source CSVs. The master ledger adds normalized identity, route, host, crosswalk, evidence and disposition fields. Created `B1.6_KNOWN_GAPS_AND_SCOPE_DISPOSITIONS.csv` and the final master-ledger README.
 
 ## 8. Final B1/R1 status
 
