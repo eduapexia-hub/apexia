@@ -47,14 +47,31 @@ The ledger contains **154 source-observation rows**. This is a count of source-l
 4. The court batch's exact-host comparison does not settle court committee, recruiting authority, employer, notice issuer or application destination.
 5. No aggregate unique authority/site/recruiter count is published from these rows.
 
-## Next work
+## B1.1–B1.6 stage disposition — 27 November 2026
 
-- B1.2: build a coverage matrix across all official source categories and identify source categories not represented by the six accepted batches.
-- B1.3: collect row-level records from the newly identified official categories without duplicating accepted batches.
-- B1.4/B1.5: validate organisation/site/route identity and exact official routes, then adjudicate duplicate/alias/shared-host relationships in the appropriate senior reconciliation layer.
-- B1.6: publish a denominator-safe source-universe closure assessment with unresolved gaps and explicit non-claims.
+The detailed stage outputs are present on the B1 evidence branch. Do not use the earlier planning text below as an active queue.
+
+| Stage | Deliverable | Verified branch disposition |
+|---|---|---|
+| B1.1 | Consolidate accepted discovery batches | COMPLETE — 154 prior source observations |
+| B1.2 | Official source-category coverage matrix | COMPLETE — source denominators and index conflicts documented |
+| B1.3 | Expand official-index populations and secondary IGOD triage | COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS — 232 primary candidates plus 105 secondary observations |
+| B1.4 | Verify shared official identities and recruitment routes | COMPLETE WITH ROUTE QUALIFICATIONS — 15 shared-route observations plus 40 PSU/SPSE route observations |
+| B1.5 | Candidate identity, alias, shared-host and duplicate reconciliation | COMPLETE FIRST-PASS — 31 exact, 15 curated aliases, 186 unresolved primary candidates |
+| B1.6 | Master ledger and known-gap disposition | COMPLETE — 495 source observations and 12 explicit gap rows |
+
+The 495 rows are source observations, not unique authorities, websites, employers or active recruiters. The 154 + 232 + 105 + 4 population arithmetic is retained only as a provenance grouping; cross-population duplicates are explicitly represented and must not be summed into a unique-entity claim.
+
+## Current limits and next decision
+
+B1 evidence-stage outputs are consolidated, but B1/R1 remains PARTIAL / OPEN. PC-B-001 remains open for 8 unenumerated IGOD Academy/Institution results, 18 unenumerated IGOD Others results, dynamic P&RD lower-tier selectors, the non-exhaustive Finance PSU index and unresolved identity adjudications (186 primary and 44 secondary observations). PC-B-005 remains an owner decision on central-government employers/institutions in West Bengal.
+
+B1.3 and B1.4 are not a canonical-data import. No authority rows, application code, parser/reader, database, migration, Cloudflare configuration or deployment are changed by this evidence package. The B1.4 route matrix deliberately distinguishes a verified source route from a route that is inaccessible to the retrieval tool, historical, shared, identity-only or unresolved.
+
+The next dependent work is B2/B3/B4/B6 and other separately controlled M5 workstreams; do not treat this README as authority to start them or to merge the B1 evidence PR. Owner review and approval are required before integration.
 
 ## Files
+s
 
 - `B1_SOURCE_UNIVERSE_LEDGER.csv` — normalized row-level evidence consolidation.
 - `README.md` — method, boundaries and handoff.
