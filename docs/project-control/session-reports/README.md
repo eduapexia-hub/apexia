@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 38)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md](SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md) | Senior — B2 family/platform and route recheck | Eleven P4-only records rechecked; no platform family/reader promotions; discovered WBSETCL REC/2026/04 with 202 vacancies and a 25-Nov–15-Dec-2026 application window; B2 remains IN_PROGRESS / NOT ACCEPTED. |
+
 ## New reports — 2026-11-28 (Session 37)
 
 | Report | Agent / task | Summary |
