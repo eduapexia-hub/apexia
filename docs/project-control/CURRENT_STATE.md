@@ -1,3 +1,15 @@
+## Senior Session 42 — WBSETCL reader row and pagination census (2026-11-28)
+
+- Preserved the complete Session 39 first-party career page as a full-page fixture with source/run/hash provenance.
+- `table#example` has 19 `tr` tags: one blank header, 18 nonempty notice rows, 17 unique Employment Notification references and one unnumbered Director (Operations) advertisement. All 18 nonempty rows are in the initial HTML.
+- Page initializes DataTables 2.0.0 with `new DataTable('#example', { select: true })`; no AJAX or serverSide configuration observed for this table. This supports client-side pagination over static HTML rows; UI interaction was not performed.
+- Updated isolated `wbsetcl_reader.py` to preserve the unnumbered recruitment row, separate row warnings from errors, count all 18 rows, and record pagination evidence. Application window remains unset from listing data.
+- Added Session 42 row-level reader completeness CSV and full-page fixture. Reader remains a tested candidate only; no production dispatch, accepted reader assignment, canonical or assignment change.
+- Session 42 CI pending. Session 41 validation remains PASS (221 tests).
+- B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 41 — M5-FA-055 family evidence adjudication (2026-11-28)
 
 - Added `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION41.csv` for M5-FA-055, preserving the immutable Session 30 record.
