@@ -356,3 +356,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 
 - `evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md` — ten CSV row-count/key-uniqueness and field reconciliation results; route and hostless partition corrections.
 - Recovered historic B0 package is available in current branch at `evidence/research-recovery-20261124/01_B0_historical_recovery/`. Availability finding supersedes older branch-level unavailability statements; exact original 13 + 2 dispute IDs/definitions remain unrecovered from inspected files.
+
+## B2 Session 27 — WBBPE extra-host risk recheck
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md` records a first-party migration notice for the retired WBBPE hosts and two additional lookalike/content hosts observed during research. Neither extra host has current first-party linkage/ownership or recruitment-route authority; they remain unverified candidates, not official hosts. Alias row B1-ALIAS-001 was updated; no canonical promotion.
