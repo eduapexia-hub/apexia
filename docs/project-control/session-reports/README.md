@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-11-28-37-senior-B2-final-ten-noncorpus-identities.md](SESSION-2026-11-28-37-senior-B2-final-ten-noncorpus-identities.md) | Senior — B2 final ten non-corpus identity adjudications | Added ten source-backed identity/host/route/lifecycle records; official MSCWB advertisements and first-party authority/university notices reviewed; 54/54 unique canonical-key evidence reviews after Kalyani mapping; no canonical changes; B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
+| [SESSION-2026-11-28-37-senior-B2-final-ten-noncorpus-identities.md](SESSION-2026-11-28-37-senior-B2-final-ten-noncorpus-identities.md) | Senior — B2 final ten non-corpus identity adjudications | Added ten source-backed identity/host/route/lifecycle records; official MSCWB advertisements and first-party authority/university notices reviewed; 54/54 unique canonical-key evidence reviews after Kalyani mapping; GitHub Actions run 46068587844 attempt 2 PASS on candidate SHA 5afbbcbd80dfe70b3d6ad3097829154e11db06e6 (20 CSVs/1,756 rows, 215 offline tests, route/reader/family/identity checks); no canonical changes; B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
 
 | [SESSION-2026-11-28-36-senior-B2-noncorpus-identity-and-route-adjudication.md](SESSION-2026-11-28-36-senior-B2-noncorpus-identity-and-route-adjudication.md) | Senior — B2 six-row non-corpus identity and route adjudication | Reviewed CEO West Bengal portal, FSDA, GBDA, JDA, Calcutta High Court District Judiciary and WBPHIDCL; recorded GBDA domain/content-integrity conflict; 44/54 reviewed, 10 remain. B2 remains IN_PROGRESS / NOT ACCEPTED; no canonical changes. |
 
