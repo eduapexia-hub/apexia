@@ -1,3 +1,6 @@
+## University recruitment-route mapping progress — Session 24
+- Added 28-row route register for hostless universities: 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partial, 13 route/host items open. RBU was excluded from the hostless-only register; Kanyashree University was correctly included. Route URLs integrated into host map and 50-row hostless crosswalk. Not exhaustive capture/pagination; no canonical changes.
+---
 ## University host mapping progress — Session 24
 - Added 28-row WBSCHE directory host map for the hostless university records and integrated it into the 50-row hostless register. Validation: 50 unique hostless slugs, 28 directory host candidates, 20 separate B1 candidate-name links, 2 with neither mapping. Host candidates are not recruitment-route verification; no canonical host/source URLs were populated.
 - Conflict 001 addendum: WBSCHE lists MAKAUT `makautwb.ac.in` and Murshidabad University `murshidabaduniversity.ac.in`; MAKAUT career route confirms notices. Recommend reassignment of `msduniv.ac.in` away from MAKAUT pending direct Murshidabad recapture and owner-approved canonical stage. No canonical change.
