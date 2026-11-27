@@ -423,3 +423,10 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Created 19-row family and 44-row route adjudication registers; unique ID checks pass. 28/44 route rows remain unfetched; 11/19 family rows are P4-label-only.
 - No canonical, assignment, reader, app, DB, migration, security, deployment or production changes; no juniors; no B3.
 - B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN.
+
+
+### Session 30 ending checkpoint
+
+- Evidence commit: `9c4c13701a93c70cb1b8ea6bafe7de3a20115408`; residual/control commit: `2db9a50145c95879a6e460c991f763d9b1e6e519`; archive/report commit: `2948e52d49b377430e6bb481c17c7e1f9426d11a`; final checkpoint commit follows.
+- Row-level validation re-fetched from GitHub: 19/19 family rows unique and mapped to source family discrepancy rows; 44/44 route rows unique and mapped to source route discrepancy rows.
+- Historical 13+2 remains unrecovered; binary workbook/ZIP leads remain unparsed. No canonical changes, no juniors, no B3.
