@@ -1,3 +1,9 @@
+## Latest B2 evidence update — Senior Session 43 (2026-11-28)
+
+M5-FA-062 P4 route /otr/recruitment/ is confirmed as the official WBSSC teacher/non-teacher recruitment landing page, distinct from the historical root/general entry. Final robots-first capture run 46071108560: robots 200; listing 200/81,233 bytes; 21-Jan-2026 panel/waiting-list PDF and 17-Feb-2026 scribe-form PDF both 200 and complete; 12-Oct-2026 revised preliminary list 200 but 4,997,376 bytes exceeded 2 MiB cap and was not saved. External old.westbengalssc.com and wbsschelpdesk.com not fetched. Teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles kept distinct; selected notices are post-application stages, not open-vacancy evidence. One row-level route disposition added; no canonical/assignment change.
+
+GitHub Actions [validation run 46071343383](https://github.com/eduapexia-hub/apexia/actions/runs/46071343383) passed on candidate SHA `b369747d0f1821f7efb8bc6f74659928fc0940f5`: 225 offline tests, 20 CSVs/1,756 rows, final integrity, route capture, four WP profiles, Session 39–43 evidence checks and identity continuity 54/54. Bounded validation only. B2 IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
 ## Latest B2 evidence update — Senior Session 42 (2026-11-28)
 
 WBSETCL career page full-page capture confirms table#example has 19 tr tags: one blank header and 18 nonempty notice rows, with 17 unique Employment Notification references and one unnumbered Director (Operations) advertisement. DataTables 2.0.0 initializes with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in initial HTML, supporting client-side pagination for the captured snapshot; UI interaction and terminal-page runtime remain untested. Isolated reader candidate updated; application window is never inferred from listing publication date. No production/assignment/canonical change.
