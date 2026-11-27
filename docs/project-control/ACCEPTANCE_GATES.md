@@ -70,3 +70,11 @@ The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups
 ## Senior Session 23 — B1 phase seal versus global acceptance gates (2026-11-27)
 
 The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is now **COMPLETE WITH QUALIFICATIONS** as a bounded evidence phase. This does **not** pass G-01: the global source universe remains non-exhaustive, PC-B-001 and PC-B-005 remain open, the 268/145/62 identity reconciliation is still a separate B2/CF-M5-07 dependency, and no exhaustive recruitment-site coverage is claimed. G-02 through G-13 are unchanged. M5 remains NOT ACCEPTED; M6 remains CLOSED. B2 is next but NOT STARTED in Session 23, per owner instruction.
+
+## Senior Session 25 — B2 independent evidence checkpoint (2026-11-27)
+
+B2 remains **IN_PROGRESS / NOT ACCEPTED**. Independent checks revalidated 268 unique canonical slugs, 214/214 historic key-field matches, 54/54 non-corpus B0 audit matches, 145/145 P4 host-to-canonical matches, and 62/62 assignment slug/host/name concordance. 46 unique B1 candidate matches create 51 canonical associations; five candidates are multi-mapped. 24 alias groups have row-level B2 synthesis; 186 primary and 44 secondary unmatched candidates remain carry-forward.
+
+Route count correction: 44 route rows independently normalize to 36 different, one equivalent and seven missing-current-route; all 44 status values match. Session 24 '43 normalized' is superseded. Conflict 001 is high-confidence identity/host mismatch and route adjudication, but no canonical change was applied.
+
+Exact original 13-family + 2-listing dispute IDs/definitions remain unrecovered; 19 family and 44 route discrepancy denominators remain separate. G-02 remains FAIL; M5 NOT ACCEPTED; M6 CLOSED. No B3.
