@@ -1,3 +1,19 @@
+## Senior Session 32 — independent Session 31 route review checkpoint (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Starting SHA:** 62782ad6c404df7baf7a156314470c290d17f25a
+- **Evidence review commit:** 28e2f565b6900ed146933e24dd9ce3b1541ea004
+- **Session report commit:** 78967bef5fab287c65092c23546ff122c7715cad
+- **PR #10:** open, draft, unmerged; base `jobs/m5-primary-recovery`.
+- **Route review:** independently inspected all nine Session 31 captured HTML bodies and extracted embedded anchors. Three recruitment/employment profiles confirmed (SUDA, WBSETCL, WBSSC); a separate WBSIDCL recruitment route exists but is not the captured P4 Notice/Circular route. WBTDCC is a mixed notice board with historical/cancelled recruitment items. ICDS is trial-mode; WBFDCL and WBSTCB captured routes are non-recruitment; IWD is a rules/reference page on a qualified vendor host.
+- **Current notice evidence:** WBSETCL REC/2026/04 is dated 25-Nov-2026 with application deadline 15-Dec-2026. SUDA list contains employment notices whose last dates run through 10-Apr-2026; no current open vacancy confirmed. WBSIDCL Recruitment page's 2026 engagement deadline 04-Nov-2026 had passed. WBTDCC JE engagement was cancelled; WBSTCB Cooperative Intern notice is from 2024.
+- **Pagination/route qualifications:** WBSIDCL Notice/Circular exposes three pages; complete population not reconciled. SUDA archive, WBSETCL www/apex host relationship, WBSSC old/new cycle route split and WBTDCC notice lifecycle remain open. No route/reader promotion.
+- **Evidence:** `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_ROUTE_REVIEW.md`.
+- **No canonical/host/alias/assignment/reader/app/database/security/deployment/production changes; no junior work.**
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 31 — B2 historical recovery, route capture and validation checkpoint (2026-11-28)
 
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27
