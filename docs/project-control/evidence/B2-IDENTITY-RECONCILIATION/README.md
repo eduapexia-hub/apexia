@@ -235,3 +235,6 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - Official notice: `https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf` names `wbbpe.org` and `wbbprimaryeducation.org` as discontinued/replaced by `wbbpe.wb.gov.in`.
 - Additional pages observed: `https://wbbeprimary.org/` and `https://wbbprimary.org/`; both display Board naming/contact and older notice content. They are distinct spelling candidates not named in the migration notice; official linkage, ownership, redirect and recruitment-route status remain unverified. Possible mirror/clone/impersonation risk is recorded without asserting fraud.
 - Source note: `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`; alias group `B1-ALIAS-001` updated, MEDIUM confidence retained. No canonical change.
+
+### Session 27 HMC source recheck
+- Evidence note: `B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md`. Current `myhmc.in` verified through Howrah District official pages and an HMC-issued 2025 recruitment corrigendum. Old `hmcgov.in` is retained as historical/legacy candidate only; formal migration/redirect remains unverified. Public-label row updated with qualified confidence; no canonical change.
