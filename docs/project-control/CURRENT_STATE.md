@@ -1,3 +1,16 @@
+## Senior Session 38 — family/platform and recruitment-route recheck (2026-11-28)
+
+- Added `B2_ROW_LEVEL_FAMILY_PLATFORM_RECHECK_SESSION38.csv`: 11 unique row-level rechecks for every P4-only case in the Session 31 family/reader addendum.
+- Source-first checks covered City Civil Court Calcutta, Dakshin Dinajpur, eCourts, Hooghly, Kolkata Collectorate, MEELS, Purba Bardhaman, both WBJEEB hosts, WBSETCL and WBSLSA.
+- Key result: hosting by NIC, S3WaaS CDN attachments and URL suffixes are not accepted as proof of the site's runtime platform family. All historical P4 family labels remain unpromoted; no new reader contract or pagination-complete claim.
+- Current route observations: Dakshin Dinajpur, Hooghly and Purba Bardhaman recruitment categories were empty at capture; Kolkata Collectorate and MEELS are mixed notice/advertisement archives; WBSLSA is a multi-employer recruitment publisher; WBJEEB .in has an employment archive while its linked .nic.in host is exam/admission oriented.
+- **Material new job-source evidence:** WBSETCL first-party Career page lists REC/2026/04 dated 25-Nov-2026 for 202 vacancies across five post types. Official 14-page notification confirms online registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. DigiAlm application endpoint returned 403; form runtime is not verified.
+- All 11 rows have 16 columns, unique assignment IDs, evidence sources, next actions and `canonical_or_assignment_change=NONE`.
+- No canonical, host, source URL, family, assignment, reader, application, DB/schema, security, deployment or production changes.
+- Historical 13+2 remains unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 37 — final ten non-corpus identity adjudications (2026-11-28)
 
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains open/draft/unmerged; no new PR.
