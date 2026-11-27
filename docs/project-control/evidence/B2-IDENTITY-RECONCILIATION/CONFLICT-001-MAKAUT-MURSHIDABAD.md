@@ -82,3 +82,28 @@ This directory mapping plus the existing first-party evidence preserved in §3/�
 - `msduniv.ac.in` historic/current relationship: HIGH-CONFIDENCE candidate, direct re-capture pending.
 - Recruitment route on `msduniv.ac.in/Results-notice.aspx`: UNVERIFIED.
 - Canonical JSON/assignment changes: NONE.
+
+
+## Senior Session 25 — first-party current-host and recruitment-route re-capture (27 November 2026)
+
+**Disposition upgraded:** HIGH-CONFIDENCE IDENTITY/HOST MISMATCH CONFIRMED; canonical correction remains deferred.
+
+### Direct current evidence
+
+- WBSCHE's current state-university directory lists **MAKAUT** with `www.makautwb.ac.in` (line 34) and **Murshidabad University** separately with `www.murshidabaduniversity.ac.in` (line 41): https://wbsche.wb.gov.in/universities.
+- The current official page `https://msduniv.ac.in/General-notice.aspx` is titled **Murshidabad Maharaja Krishnath University, Berhampore** and exposes a General Notice list. Its 19 November 2026 entry is a walk-in interview for Guest Teachers; the page also lists selected Guest Teachers. The current site is therefore an official Murshidabad notice/recruitment host, not a MAKAUT host. (Browser capture opened 27 November 2026.)
+- A 17 November 2026 registrar notice hosted at `msduniv.ac.in` identifies Murshidabad Maharaja Krishnath University, lists the Berhampore address and `www.msduniv.ac.in`, and reports selected Guest Teachers against recruitment advertisements: https://msduniv.ac.in/Notice/677ea436b4414692a9cccd09dc72be7f.pdf.
+- A 30 September 2024 official recruitment notice on the same host identifies Murshidabad University and directs applications to `hrd@msduniv.ac.in`: https://msduniv.ac.in/Pop-up/Applications%20are%20invited%20from%20the%20eligible%20candidates%20for%20the%20post%20of%20Guest%20Teachers%20in%20the%20Department.pdf.
+- MAKAUT's current first-party `https://makautwb.ac.in/page.php?id=211` is titled **Career at MAKAUT,WB** and publishes multiple vacancy/recruitment notices, including Training Placement Officer with a 4 December 2026 deadline and Project Associate I; the page identifies the university as Maulana Abul Kalam Azad University of Technology, formerly WBUT.
+
+### Senior identity adjudication
+
+1. `msduniv.ac.in` is a **current official host of Murshidabad Maharaja Krishnath University**, and the General Notice route is a verified recruitment-notice candidate. It is not MAKAUT.
+2. MAKAUT's current directory-linked official host is `makautwb.ac.in`; its career route is `/page.php?id=211`.
+3. Murshidabad's directory-listed host `murshidabaduniversity.ac.in` and its current notice host `msduniv.ac.in` should both be preserved as distinct source/host observations until redirects/canonical headers and official alias status are captured. Do not prematurely select one host or drop the other.
+4. M5-FA-023 currently points to `https://msduniv.ac.in/Results-notice.aspx`. The site's navigation separates **Results Notice** from **General Notice**; the latter contains recruitment notices. Recommend replacing the recruitment route candidate with `https://msduniv.ac.in/General-notice.aspx` while preserving the old P4 route as historical evidence. The `custom-asp-jsp` family observation is not adjudicated by this identity finding.
+5. Recommended reversible canonical action: reassign the host-based `msduniv-ac-in` record to Murshidabad University identity (or merge into `murshidabad-university` with `msduniv.ac.in` retained as a host alias), and populate MAKAUT's canonical `makaut` row with `makautwb.ac.in`. Preserve old slugs/assignment history and snapshot all affected rows before change.
+
+### Status and boundary
+
+This is now a **high-confidence identity/host and route adjudication** supported by current first-party pages and the official WBSCHE directory. The earlier Session 24 direct-recapture limitation is superseded by the current-page and PDF evidence above. No canonical JSON, assignment CSV, source family, host profile, reader, application, DB, migration, Cloudflare or production change was applied. Implementation remains deferred to the B2 final canonical-change gate and independent review; reversal path is the snapshot restore described in §5.
