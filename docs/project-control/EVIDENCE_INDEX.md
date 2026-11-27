@@ -308,3 +308,5 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - MAKAUT/Murshidabad B2 evidence addendum: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
 
 - University recruitment-route register (28 hostless university identities; 13 direct routes verified, 1 partial, 13 open): `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv`.
+
+- Shared Municipal Service Commission route map (19 hostless DAs + Chandannagore): `B2_SHARED_WBMSC_ROUTE_20.csv`; high-severity acronym collision report: `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (municipal `mscwb.org` / application portal vs distinct Madrasah `wbmsc.com`).
