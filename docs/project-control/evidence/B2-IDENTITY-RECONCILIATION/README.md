@@ -1,22 +1,20 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 38 rechecked all eleven P4-only family/platform records. No current platform-family promotions were made; no reader/pagination acceptance. Session 37 non-corpus evidence-review coverage remains 54/54 after the Kalyani key mapping. This is not full legal identity, host, route or reader closure.  
+**Status:** IN PROGRESS — Session 39 adds a robots-first WBSETCL career/PDF capture and an isolated source-specific reader candidate. Session 37 non-corpus evidence-review coverage remains 54/54; Session 38 rechecked eleven P4-only family/platform records with zero promotions. This is not full legal identity, host, route, reader or pagination closure.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 38 (2026-11-28)
+## Latest checkpoint — Senior Session 39 (2026-11-28)
 
-- Added 11 row-level platform/route rechecks for M5-FA-008, 011, 014, 015, 021, 022, 028, 047, 048, 055 and 061.
-- NIC hosting, S3WaaS CDN assets and URL suffixes are explicitly not treated as proof of runtime family. All P4 labels remain historical metadata; no new family or reader acceptance.
-- District recruitment categories at Dakshin Dinajpur, Hooghly and Purba Bardhaman were empty at capture; archives remain to inspect.
-- Kolkata Collectorate and MEELS are mixed notices/advertisements, not automatically recruitment feeds. WBSLSA is a multi-employer recruitment publisher. WBJEEB .in has an employment index; the linked .nic.in host is exam/admission oriented.
-- WBSETCL REC/2026/04 is a source-grounded current recruitment notice for 202 vacancies across five post types; registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. Third-party DigiAlm form returned 403 and is not runtime-verified.
-- All 11 rows have 16 columns, unique assignment IDs, sources/next actions and no canonical/assignment changes.
-- GitHub Actions [run 46069051845](https://github.com/eduapexia-hub/apexia/actions/runs/46069051845) PASS on candidate SHA `586ffa550d4a710900bf17f97bfe6e7ee60ef6bc`: 20 CSVs/1,756 rows; final integrity; 215 offline tests; 28-row route-capture integrity; four WordPress profiles; 15-row family/reader + Session 38 platform checks (11 rows, 0 promotions); project-control; Session 31–37 identity continuity (54/54). Bounded structural/regression PASS only.
-- Validation receipt commit / ending branch HEAD: `e21019d800fd03a0414a76c46813864badf54b82`.
+- WBSETCL capture run 46069277159 PASS; robots 404 explicitly interpreted as no published rules by existing runner policy; no bypass.
+- Career page 200/66,006 bytes/SHA-256 5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b; REC/2026/04 PDF 200/632,086 bytes/SHA-256 148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8.
+- Official notice: 202 vacancies across five post types; registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. DigiAlm external form not fetched; separate fetch 403.
+- Host distinction wbsetcl.in vs www.wbsetcl.in preserved; no alias or canonical changes.
+- Isolated candidate reader wbsetcl_reader.py + exact table fixture/provenance and four tests; no production dispatch, accepted reader profile or pagination claim.
+- GitHub Actions run 46069481201 PASS on candidate SHA d8c6d54df0d1e475951cfa03ebfd401181e527b9: 221 offline tests, 20 CSVs/1,756 rows, final integrity, route capture, WP profiles, Session 38 family rechecks and Session 39 capture integrity, 54/54 non-corpus continuity. Bounded structural/regression/capture PASS only.
 - Original 13+2 disputes remain unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 remains IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
