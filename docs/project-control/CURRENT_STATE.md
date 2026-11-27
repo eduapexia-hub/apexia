@@ -13,7 +13,7 @@ The shared route register is `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: all 21 UDMA-lis
 - High-severity acronym collision: Municipal Service Commission advertised official host `www.mscwb.org`, application portal `mscwbonline.applythrunet.co.in`; `wbmsc.com` is the separate Madrasah Service Commission. Added Conflict 002. Direct municipal commission site capture pending. No canonical edits.
 ---
 ## University recruitment-route mapping progress — Session 24
-- Added 28-row route register for hostless universities: 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partial, 13 route/host items open. RBU was excluded from the hostless-only register; Kanyashree University was correctly included. Route URLs integrated into host map and 50-row hostless crosswalk. Not exhaustive capture/pagination; no canonical changes.
+- Added 28-row route register for hostless universities: 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partial, 13 route items open and 1 separate domain/content integrity concern. RBU was excluded from the hostless-only register; Kanyashree University was correctly included. Route URLs integrated into host map and 50-row hostless crosswalk. Not exhaustive capture/pagination; no canonical changes.
 ---
 ## University host mapping progress — Session 24
 - Added 28-row WBSCHE directory host map for the hostless university records and integrated it into the 50-row hostless register. Validation: 50 unique hostless slugs, 28 directory host candidates, 20 separate B1 candidate-name links, 2 with neither mapping. Host candidates are not recruitment-route verification; no canonical host/source URLs were populated.
