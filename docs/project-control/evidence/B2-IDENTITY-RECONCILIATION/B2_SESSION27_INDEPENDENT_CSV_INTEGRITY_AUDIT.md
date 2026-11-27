@@ -78,3 +78,20 @@ Earlier project-control notes that the package/source was unavailable are **supe
 **NOT RUN — repository-local validation script, app/unit/integration suite, reader runtime, pagination, build, deployment or production checks.**
 
 No canonical data, assignment family/host/URL, application code, reader code, database/schema/migration, Cloudflare or production change was made. B3 was not started. M6 remains closed.
+
+
+## 8. Supplemental CSV-width and disposition-status checks
+
+A second quote-aware parse of seven high-value registers checked row-width consistency and counted disposition values:
+
+| Register | Columns | Rows | Width errors | Status distribution |
+|---|---:|---:|---:|---|
+| Canonical 268 audit | 26 | 268 | 0 | 268 NOT INDEPENDENTLY ADJUDICATED |
+| B1 crosswalk | 40 | 268 | 0 | 213 historical matches with qualifications; 54 non-corpus host/route unverified; 1 high-priority identity conflict |
+| Historical 214 validation | 22 | 214 | 0 | 214 exact 5-field matches (blank/null normalized) |
+| Alias review | 16 | 24 | 0 | 18 evidence carried forward/no new capture; 6 distinct source-recheck dispositions |
+| Multi-match | 12 | 5 | 0 | 3 qualified entity relationship; 1 strong link with portal authorization qualified; 1 open domain/route relationship |
+| Public-label register | 13 | 7 | 0 | 4 VERIFIED; 2 PARTIALLY VERIFIED; 1 UNVERIFIED |
+| Hostless 50 register | 22 | 50 | 0 | 20 B1 name-match/individual host not established; 28 university host candidates/recheck pending; 2 route candidates/direct capture open |
+
+The crosswalk status distribution does not upgrade legal identity: the 213 historical continuity matches are qualified structural matches; 54 non-corpus rows retain host/route uncertainty; one high-priority conflict is singled out. The canonical structural audit explicitly marks all 268 records NOT INDEPENDENTLY ADJUDICATED for legal identity/source relationship.
