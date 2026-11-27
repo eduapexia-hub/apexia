@@ -90,7 +90,60 @@ def main():
     except Exception as exc:
         control_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     control_checks["result"] = "PASS" if not control_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS"
+    wordpress_checks = {"result": "FAIL", "profiles": [], "failures": []}
+    try:
+        sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
+        from wp_profiles import get_verified_html_profile
+        from wp_html import discover_listing
+        wp_run = ROOT / "docs/m5/evidence/wordpress_host_captures/run-45691273663"
+        wp_manifest = json.loads((wp_run / "manifest.json").read_text(encoding="utf-8"))
+        by_id = {x["assignment_id"]: x for x in wp_manifest["assignments"]}
+        profile_targets = {
+            "M5-FA-006": ("calcuttatramways.com", "https://www.calcuttatramways.com/career/", 1),
+            "M5-FA-032": ("scertwb.org", "https://scertwb.org/notifications/", 8),
+            "M5-FA-037": ("warehousingwb.com", "https://warehousingwb.com/documents/job-opportunities/", 26),
+            "M5-FA-060": ("wbtidcl.com", "https://wbtidcl.com/careers/", 4),
+        }
+        for aid, (host, listing_url, expected_count) in profile_targets.items():
+            assignment = by_id.get(aid)
+            profile = get_verified_html_profile(host)
+            if not assignment or not profile or profile.get("profile_state") != "VERIFIED":
+                wordpress_checks["failures"].append(f"{aid}: missing manifest assignment or verified HTML profile")
+                continue
+            route = next((r for r in assignment.get("routes", []) if (r.get("url") or r.get("requested_url")) == listing_url), None)
+            if not route or route.get("state") != "FETCHED" or route.get("http_status") != 200:
+                wordpress_checks["failures"].append(f"{aid}: latest source route is not a fetched HTTP 200")
+                continue
+            body_path = wp_run / route["body_path"]
+            html = body_path.read_text(encoding="utf-8", errors="replace")
+            options = profile["reader_options"]
+            result = discover_listing(listing_url, lambda _url, value=html: (200, value), **options)
+            item_count = len(result.get("items", []))
+            if result.get("state") != "ITEMS" or not result.get("pagination_complete") or item_count != expected_count or result.get("row_errors"):
+                wordpress_checks["failures"].append(f"{aid}: latest HTML profile parse not complete; state={result.get('state')}, items={item_count}, expected={expected_count}, pagination_complete={result.get('pagination_complete')}, row_errors={len(result.get('row_errors', []))}")
+            types_path = wp_run / assignment["slug"] / "wp-public-types.json"
+            types_data = json.loads(types_path.read_text(encoding="utf-8"))
+            public_types = [
+                {"slug": slug, "rest_base": item.get("rest_base"), "name": item.get("name")}
+                for slug, item in types_data.items()
+                if isinstance(item, dict) and item.get("rest_namespace") == "wp/v2" and item.get("rest_base")
+            ]
+            job_like_types = [x for x in public_types if re.search(r"job|career|recruit|vacan|employ", x["slug"] + " " + str(x["name"]), re.I)]
+            wordpress_checks["profiles"].append({
+                "assignment_id": aid, "host": host, "profile_id": next(iter(options.values())).get("profile_id"),
+                "latest_route_sha256": route.get("body_sha256"), "latest_route_http_status": route.get("http_status"),
+                "html_reader_state": result.get("state"), "html_reader_items": item_count,
+                "pagination_complete": result.get("pagination_complete"), "row_errors": len(result.get("row_errors", [])),
+                "public_wp_v2_type_count": len(public_types), "job_like_custom_types": job_like_types,
+                "rest_interpretation": "No job-specific custom WP v2 type was exposed; the verified reader contract is the source-specific HTML profile, not a WP REST job feed."
+            })
+        if len(wordpress_checks["profiles"]) != 4:
+            wordpress_checks["failures"].append(f"expected 4 WordPress profile checks, got {len(wordpress_checks['profiles'])}")
+        wordpress_checks["result"] = "PASS" if not wordpress_checks["failures"] else "FAIL"
+    except Exception as exc:
+        wordpress_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    wordpress_checks["result"] = "PASS" if not wordpress_checks["failures"] else "FAIL"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
         "# B2 Session 31 — reproducible validation results", "",
@@ -112,11 +165,16 @@ def main():
               f"- Counts: {json.dumps(control_checks.get('counts', {}), sort_keys=True)}"]
     if control_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in control_checks["failures"]]
+    lines += ["", "### Four WordPress HTML reader profiles against latest captured pages", f"- Result: {wordpress_checks['result']}"]
+    for profile in wordpress_checks["profiles"]:
+        lines.append(f"- {json.dumps(profile, sort_keys=True)}")
+    if wordpress_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in wordpress_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
