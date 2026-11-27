@@ -1,3 +1,17 @@
+## Senior Session 33 — historical dispute recovery and identity adjudication checkpoint (2026-11-28)
+
+- **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 remains open, draft and unmerged.
+- **Starting SHA:** 5bb1ef745c67ba6534d859cac9e3c77feaae16e8
+- **Evidence checkpoint before report/control archive updates:** e134be8942ede586b9c61e81adf616d79995dc1f
+- **Historical 13+2:** original row-level IDs, definitions, compared values and source pointers remain unrecovered. Aggregate WAVE_STATE counts only (13 family: 8 AGENT_DECISION / 5 OPEN; 2 listing: both AGENT_DECISION). A deeper read-only scan harness was added, but no execution result/report was independently verified; it is not counted as recovered evidence. R-001/R-002 remain BLOCKED.
+- **Non-corpus identity:** Session 33 added six source-first rows (HGU, Hindi University, MGU, Murshidabad University, NSOU, RBU). Cumulative 26/54 reviewed, 28 remain. Structural check: 26 unique IDs across Sessions 31-33, no overlap; 54-row crosswalk unchanged; six new rows all NONE for canonical/assignment change.
+- **High-value identity refinement:** HGU's WBHED-listed .com URL now redirects off-domain while the first-party .ac.in site is live; MGU .org.in is first-party-linked for achievement content, not proven alias; Murshidabad's current first-party Registrar PDF confirms msduniv.ac.in identity and a current Guest Teacher notice route. Conflict 001 strengthened; canonical/assignment correction remains owner-approval gated.
+- **Other route evidence:** Hindi University recruitment category and 2026 retired-officer notices; NSOU 2026 project-recruitment archive; RBU 2026 engagements plus explicit 06-Nov-2026 cancellations of older teaching/non-teaching recruitment notices.
+- **No canonical/host/alias/assignment/public-label/source URL/route/reader/app/database/security/deployment/production changes; no junior work.**
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 32 — independent Session 31 route review checkpoint (2026-11-28)
 
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
