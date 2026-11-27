@@ -320,3 +320,5 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Full 145-host P4 structural reconciliation: `B2_P4_145_HOST_RECONCILIATION.csv` (145 unique; 145 exact single canonical and historic host matches; 62 parseable/assignments, 83 nonparseable but structurally linked).
 
 - Family taxonomy comparison (P4 platform vs historical parser vs M5 reader): `B2_FAMILY_TAXONOMY_RECONCILIATION.md`.
+
+- Canonical population structural accounting (268/268; 214 historic + 54 B0 non-corpus; source/identity adjudication still open): `B2_CANONICAL_POPULATION_RECONCILIATION.md`.
