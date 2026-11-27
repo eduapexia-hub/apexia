@@ -55,3 +55,30 @@ B2 must:
 5. Keep the 268/145/62 populations separate until the complete crosswalk and all other conflicts are adjudicated.
 
 **Prohibited now:** do not edit `authorities.json`, `M5_FAMILY_ASSIGNMENTS.csv`, source-family assignments, host profiles or application code. B0 remains BLOCKED; B2 remains OPEN.
+
+
+## B2 Session 24 evidence addendum — directory host cross-check
+
+**Disposition:** HIGH-CONFIDENCE MISASSIGNMENT CANDIDATE; canonical change deferred/prohibited in this evidence branch.
+
+The official WBSCHE university directory independently lists:
+- **MAKAUT:** `makautwb.ac.in` (https://www.makautwb.ac.in/)
+- **Murshidabad University:** `murshidabaduniversity.ac.in` (https://www.murshidabaduniversity.ac.in/)
+
+WBSCHE source: https://wbsche.wb.gov.in/universities (state-university entries and their website links). The current first-party MAKAUT careers page is https://makautwb.ac.in/page.php?id=211 and lists recruitment notices, confirming a distinct MAKAUT employment route.
+
+This directory mapping plus the existing first-party evidence preserved in §3/§4 strengthens the conclusion that `msduniv.ac.in` is not MAKAUT's current official host and is associated with Murshidabad University. Direct current retrieval of the Murshidabad host/PDF failed in this session, so that specific domain lifecycle has not been re-captured independently. The P4 listing path `Results-notice.aspx` is not by itself evidence of a recruitment feed.
+
+### Recommended reversible mapping (evidence decision; no canonical edit)
+1. Treat `makautwb.ac.in` as MAKAUT's current official host and `/page.php?id=211` as its verified recruitment/careers route.
+2. Treat `murshidabaduniversity.ac.in` as Murshidabad University's directory-listed current host.
+3. Keep `msduniv.ac.in` as a Murshidabad University historical/alternate-host candidate, not as MAKAUT. Preserve the old `msduniv-ac.in` canonical row and `M5-FA-023` assignment for provenance until the owner-approved canonical reconciliation stage; do not auto-delete or merge.
+4. Re-capture the current Murshidabad site and its recruitment/notice route with a permitted method before finalizing lifecycle and reader disposition.
+
+### Evidence state
+- WBSCHE directory host linkage: VERIFIED DIRECTORY EVIDENCE.
+- MAKAUT first-party website and careers route: VERIFIED FIRST-PARTY EVIDENCE.
+- Murshidabad current official host: DIRECTORY-LINKED; direct fetch failed in this session.
+- `msduniv.ac.in` historic/current relationship: HIGH-CONFIDENCE candidate, direct re-capture pending.
+- Recruitment route on `msduniv.ac.in/Results-notice.aspx`: UNVERIFIED.
+- Canonical JSON/assignment changes: NONE.
