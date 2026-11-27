@@ -177,3 +177,8 @@ This session continued on the existing senior B2 branch and draft PR #10. A seco
 - No canonical authorities, assignment data, source-family/reader code, app, DB, schema/migration, Cloudflare or production changes. No app tests/build/deployment claimed. B3 not started; M6 closed.
 
 **Continuation branch:** `senior/m5-b2-identity-reconciliation-2026-11-27` (draft PR #10, unmerged). A temporary second branch was created during branch-name recovery; its independent data artifacts were copied into this existing B2 branch. No second PR was opened.
+
+
+### B1 candidate crosswalk — multi-match finding
+
+Independent association analysis of the 232-row B1.5 crosswalk found **46 unique candidate observations mapped to 51 canonical-row associations**: 41 candidates map to one canonical row, while five map to two rows each. The five are `B1-CAND-175` (WBSWC, exact), `B1-CAND-177` (Forest Development Corporation, curated alias), `B1-CAND-180` (Medical Services Corporation main + recruitment hosts, curated alias), `B1-CAND-196` (Tourism Development Corporation, exact), and `B1-CAND-227` (WBSSC current + old host, curated alias). This is a relationship/host-role ambiguity. It is not a count of five new authorities and does not authorize merging host records. Row-level dispositions are in `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`; conflict ID `B2-CONFLICT-019` was added to the independent conflict register.
