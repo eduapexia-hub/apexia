@@ -1,3 +1,6 @@
+## Family taxonomy reconciliation — Session 24
+- Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`: 145 P4 platform vs historic parser comparisons (17 exact, 82 nonblank taxonomy differences, 46 missing P4 family labels); 62 assignments family_p4 exact to P4 readiness; M5 reader vs historic 43 exact/19 differences; M5 reader vs P4 platform 25 exact/37 literal differences. These are different taxonomy dimensions; no bulk mapping or defect claim.
+---
 ## Full P4 145-host reconciliation — Session 24
 - Added `B2_P4_145_HOST_RECONCILIATION.csv`: 145 unique P4 hosts; 145/145 match exactly one canonical and one historic host. 62 LIST-PARSEABLE hosts correspond to 62 assignments; remaining 83 nonparseable states (46 no-answer, 21 list-not-found, 16 needs-browser) still structurally link by host. This is structural crosswalk, not legal identity/route/reader validation.
 ---
