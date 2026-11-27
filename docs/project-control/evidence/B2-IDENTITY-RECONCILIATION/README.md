@@ -13,9 +13,10 @@
 - NIC hosting, S3WaaS CDN assets and URL suffixes are explicitly not treated as proof of runtime family. All P4 labels remain historical metadata; no new family or reader acceptance.
 - District recruitment categories at Dakshin Dinajpur, Hooghly and Purba Bardhaman were empty at capture; archives remain to inspect.
 - Kolkata Collectorate and MEELS are mixed notices/advertisements, not automatically recruitment feeds. WBSLSA is a multi-employer recruitment publisher. WBJEEB .in has an employment index; the linked .nic.in host is exam/admission oriented.
-- WBSETCL first-party Career page and official REC/2026/04 PDF establish 202 vacancies across five post types; online registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. Third-party DigiAlm form returned 403 and is not runtime-verified.
+- WBSETCL REC/2026/04 is a source-grounded current recruitment notice for 202 vacancies across five post types; registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. Third-party DigiAlm form returned 403 and is not runtime-verified.
 - All 11 rows have 16 columns, unique assignment IDs, sources/next actions and no canonical/assignment changes.
-- Session 37 validation remains PASS on candidate SHA `5afbbcbd80dfe70b3d6ad3097829154e11db06e6`; Session 38 has not yet run CI.
+- GitHub Actions [run 46069051845](https://github.com/eduapexia-hub/apexia/actions/runs/46069051845) PASS on candidate SHA `586ffa550d4a710900bf17f97bfe6e7ee60ef6bc`: 20 CSVs/1,756 rows; final integrity; 215 offline tests; 28-row route-capture integrity; four WordPress profiles; 15-row family/reader + Session 38 platform checks (11 rows, 0 promotions); project-control; Session 31–37 identity continuity (54/54). Bounded structural/regression PASS only.
+- Validation receipt commit / ending branch HEAD: `e21019d800fd03a0414a76c46813864badf54b82`.
 - Original 13+2 disputes remain unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 remains IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
