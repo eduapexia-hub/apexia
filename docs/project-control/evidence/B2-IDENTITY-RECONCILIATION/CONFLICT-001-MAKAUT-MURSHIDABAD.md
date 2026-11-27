@@ -119,3 +119,20 @@ This is now a **high-confidence identity/host and route adjudication** supported
 - `msduniv.ac.in` is evidenced as Murshidabad University, not MAKAUT; General Notice is the recruitment-relevant route. The P4 Results Notice path is a separate lane.
 
 Preserve canonical and assignment values until owner approval of a reversible correction. Retain both Murshidabad host observations until alias/redirect evidence exists. No source-family change is implied.
+
+
+## Senior Session 33 — fresh current notice and dual-directory host evidence (28 November 2026)
+
+**Evidence refinement only; no canonical or assignment change.**
+
+- The West Bengal Higher Education directory lists **Murshidabad Maharaja Krishnanath University** with msduniv.ac.in; the WBSCHE directory separately lists **Murshidabad University** with murshidabaduniversity.ac.in. The directories support the same university identity under the short and formal names but do not establish a redirect or alias relationship between the two hosts.
+- The current first-party General Notice route remains https://msduniv.ac.in/General-notice.aspx. Its Registrar-issued notification Ref. MU(R)/21/D/1230/26, dated 19-Nov-2026, is hosted at https://msduniv.ac.in/Notice/b16d99fa83ea42968f193cb2479a6efc.pdf. It names Murshidabad Maharaja Krishnanath University, Berhampore; gives the www.msduniv.ac.in website and Registrar contact; and invites Guest Teachers for Bengali, Sociology and Political Science. Walk-in dates: Sociology 01-Dec-2026, Political Science 30-Nov-2026, Bengali 14-Dec-2026. This is direct, current, first-party identity and recruitment-route evidence.
+- The notice is for temporary Guest Teacher engagement, not permanent recruitment. Its existence confirms route ownership and content classification, not any future selection outcome.
+- MAKAUT remains separately identified at makautwb.ac.in; no evidence in this Session 33 review links msduniv.ac.in to MAKAUT.
+
+### Updated confidence and unresolved boundary
+
+- msduniv.ac.in as a current Murshidabad University host and General Notice recruitment route: **HIGH confidence**.
+- MAKAUT's distinct current host makautwb.ac.in: **HIGH confidence**.
+- Relationship between msduniv.ac.in and WBSCHE-listed murshidabaduniversity.ac.in: **UNRESOLVED** (same identity is supported by separate government directory entries; redirect/alias status is not).
+- M5-FA-023 canonical/assignment correction remains owner-approval gated. Preserve the original msduniv-ac-in row and P4 assignment as historical evidence; no change to authorities.json, M5_FAMILY_ASSIGNMENTS.csv, host profiles, reader routes or runtime.
