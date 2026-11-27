@@ -1,0 +1,68 @@
+# B2 Session 29 — Post-edit CSV integrity validation receipt
+
+**Audit date:** 2026-11-28 (Asia/Kolkata)  
+**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
+**Exact audited SHA:** `a816ec055fc4503321784de80240a43f15cc49cb`  
+**Audit method:** independent quote-aware CSV parsing of files fetched from the exact GitHub branch state, executed in the connected tool environment.  
+**Scope:** B2 evidence-register integrity and the Session 28 cross-register checks only.
+
+## Result
+
+<badge>PASS — 0 failures</badge>
+
+- **20 CSV registers**
+- **1,756 data rows**
+- All expected row counts matched.
+- All row widths were consistent within each file.
+- All designated primary-key fields were present and nonblank.
+- All designated primary keys were unique.
+- All cross-register counts and status partitions matched the previously specified expectations.
+
+## Register row counts and key uniqueness
+
+| Register | Rows | Unique key |
+|---|---:|---:|
+| B2_CANONICAL_268_STRUCTURAL_AUDIT.csv | 268 | slug |
+| B2_P4_145_HOST_RECONCILIATION.csv | 145 | p4_host |
+| B2_P4_62_ASSIGNMENT_CROSSWALK.csv | 62 | assignment_id |
+| B2_INDEPENDENT_214_HISTORICAL_VALIDATION.csv | 214 | slug |
+| B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv | 54 | slug |
+| B2_INDEPENDENT_62_ASSIGNMENT_AUDIT.csv | 62 | assignment_id |
+| B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv | 44 | discrepancy_id |
+| B2_INDEPENDENT_268_B1_CANDIDATE_CROSSWALK.csv | 268 | authority_slug |
+| B2_UNRESOLVED_186_PRIMARY_CANDIDATES.csv | 186 | candidate_id |
+| B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv | 5 | candidate_id |
+| B2_24_ALIAS_HOST_REVIEW.csv | 24 | group_id |
+| B2_HOSTLESS_50_RECONCILIATION.csv | 50 | slug |
+| B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv | 28 | canonical_slug |
+| B2_SHARED_MUNICIPAL_ROUTE_22.csv | 22 | canonical_slug |
+| B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv | 28 | slug |
+| B2_DISCREPANCY_REGISTER.csv | 70 | discrepancy_id |
+| B2_PUBLIC_LABEL_ADJUDICATION.csv | 7 | slug |
+| B2_CONFLICT_REGISTER_INDEPENDENT.csv | 20 | conflict_id |
+| B2_INDEPENDENT_145_P4_HOST_RECHECK.csv | 145 | p4_host |
+| B2_NONCORPUS_54_RECONCILIATION.csv | 54 | slug |
+| **Total** | **1,756** | **All unique** |
+
+## Cross-register comparison results
+
+- Historical host/name/normalized URL/status: **214/214** each.
+- Historical public-label comparison: **207/214**.
+- Independent P4 host comparison: **145/145**.
+- Assignment slug/host/name: **62/62** each.
+- Route recheck/register status: **44/44**.
+- Discrepancy categories: **19** parser taxonomy + **44** listing route + **7** public label.
+- Route normalization: **36** normalized different + **1** equivalent + **7** no current route.
+- Hostless partition: **28** university-directory candidates + **20** B1 candidate associations + **2** neither.
+- Alias confidence: **19 HIGH / 4 MEDIUM / 1 LOW**.
+- Public-label evidence: **4 VERIFIED / 2 PARTIALLY_VERIFIED / 1 UNVERIFIED**.
+
+## Method and limitations
+
+The parser handled quoted fields, escaped double quotes, commas inside quoted values and record boundaries. It checked every CSV's expected data-row count, consistent row width, required key column, blank keys and duplicate keys. The cross-register checks independently recomputed the counts listed above.
+
+This is a fresh post-edit audit after the Session 29 alias/residual CSV changes. It supersedes the Session 28 validation result for the edited B2 CSV population.
+
+**Not claimed:** execution of the committed Python validator, app build, reader runtime, live pagination/archive completeness, CI, database/schema validation, deployment, production validation or the full M5 regression suite. The 211-test historical result remains tied to its earlier SHA and is not attributed to this B2 candidate.
+
+This PASS is an integrity result, not legal-identity adjudication, recruitment-route acceptance, reader-family acceptance, G-02 closure, B2 milestone acceptance or M5 acceptance. The original 13-family + 2-listing dispute population remains blocked and separate from the 19/44 discrepancy populations. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 has not started.

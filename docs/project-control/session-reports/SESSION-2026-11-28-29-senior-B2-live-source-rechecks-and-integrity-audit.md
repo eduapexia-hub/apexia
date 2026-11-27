@@ -70,3 +70,8 @@ The Session 28 20-register CSV PASS is not silently reused after CSV edits. A fr
 - PR #10: open, draft, unmerged.
 
 This session advances the evidence record but does not seal B2 or authorise B3.
+
+
+### Session 29 post-edit validation supplement
+
+After the alias/residual CSV edits were committed, I fetched all 20 B2 registers from the branch and independently re-ran the quote-aware row-count, width, key-presence, nonblank-key, key-uniqueness and cross-register checks. Exact audited SHA: `a816ec055fc4503321784de80240a43f15cc49cb`. Result: **PASS — 20 files / 1,756 rows / zero failures**. Receipt: `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`. This is a JavaScript-based connected-tool audit, not execution of the Python reproduction script. No app/reader/CI/database/deployment/full M5 regression test was run. The subsequent control-record commit is documentation-only; the CSV files were not changed by it.

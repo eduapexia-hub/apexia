@@ -304,3 +304,8 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 ## 6. Validation boundary
 
 These checks do not complete adjudication of all 268 identities, 50 hostless rows, 42 source-URL gaps, 24 alias groups or 44 route deltas. The original 13-family + 2-listing dispute IDs/definitions remain unrecovered and distinct from the 19 family/44 route populations. No canonical authority, assignment, source route, reader/family, app, DB, migration, security, Cloudflare, deployment or production data was changed. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed.
+
+
+## Senior Session 29 — post-edit validation receipt
+
+The four alias-review row updates and residual-register updates were re-audited after commit. Independent quote-aware parsing of all 20 CSV registers at SHA `a816ec055fc4503321784de80240a43f15cc49cb` passed expected row counts, widths, nonblank unique keys and all cross-register checks: 1,756 rows, zero failures. Full register-by-register details are in `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`. The Python reproduction script remains unexecuted locally; no app/reader/CI/database/deployment tests are claimed. This does not close B2/G-02.

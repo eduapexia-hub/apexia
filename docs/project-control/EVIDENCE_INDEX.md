@@ -379,3 +379,8 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `B2_SESSION29_SOURCE_RECHECK.md` — dated first-party rechecks for MAKAUT/Murshidabad, WBTDCL, WBCSC, WBMSC and WBSEC.
 - Updated `B2_24_ALIAS_HOST_REVIEW.csv` rows B1-ALIAS-005/008/009/012; residual register R-014/R-015/R-018/R-019; Conflict 001/002 reports.
 - Evidence commit: `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36` on B2 branch. No canonical/assignment/reader/app/database/security/deployment/production change.
+
+
+## B2 Session 29 — post-edit integrity audit
+
+- `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md` — fresh quote-aware audit of all 20 B2 CSV registers after Session 29 edits; 1,756 rows, expected counts/widths/keys/cross-register comparisons passed with zero failures at SHA `a816ec055fc4503321784de80240a43f15cc49cb`. Python reproduction script and app/reader/CI/DB/deployment tests not claimed.
