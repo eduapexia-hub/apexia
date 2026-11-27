@@ -1,6 +1,6 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 42 confirms the WBSETCL career page's 18 nonempty rows are present in initial HTML (17 unique references + one unnumbered Director Operations ad), with DataTables 2.0.0 client-side pagination and no AJAX/serverSide config observed. The source-specific reader remains candidate-only; no production or assignment change. Sessions 37–41 remain as recorded below.  
+**Status:** IN PROGRESS — Session 42 confirms the WBSETCL career page's 18 nonempty rows are present in initial HTML (17 unique references + one unnumbered Director Operations ad), with DataTables 2.0.0 client-side pagination and no AJAX/serverSide config observed. The source-specific reader remains candidate-only; no production or assignment change.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
@@ -11,10 +11,12 @@
 
 - Full captured WBSETCL career page fixture retained with provenance.
 - table#example: 19 tr tags, one blank header, 18 nonempty notice rows; 17 unique Employment Notification references; one unnumbered Director (Operations) advertisement preserved without invented ID/date.
-- DataTables 2.0.0 initialized with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in the initial HTML; client-side pagination evidence, UI not interacted.
+- DataTables 2.0.0 initialized with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in initial HTML; client-side pagination evidence, UI not interacted.
 - wbsetcl_reader.py updated to preserve unnumbered recruitment, count refs/rows and expose pagination state; listing date is never treated as application deadline.
 - Session42 row-level reader census added. Candidate only; not production-integrated; no accepted reader or canonical/assignment change.
-- Session 42 CI pending; Session 41 validation PASS on 221 tests.
+- Final GitHub Actions [run 46070648204](https://github.com/eduapexia-hub/apexia/actions/runs/46070648204) PASS on candidate SHA `01df7e436d05c98352b19253b4e9da907bb0ddbe`: 223 offline tests; 20 CSVs/1,756 rows; final integrity; route capture; four WP profiles; Session 38/41 family checks; Session39 capture integrity; Session42 reader output 18/17/1 and client-side pagination; identity continuity 54/54. Bounded validation only.
+- First attempt 46070411028 failed two reader assertions; both defects corrected and final PASS recorded.
+- Validation receipt commit: `4dc276e3635fb66f188d54fda267ca585701852f`.
 - B2 remains IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
