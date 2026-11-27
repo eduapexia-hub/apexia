@@ -1,8 +1,8 @@
-# B2 Session 31 + Sessions 35–38 — reproducible validation results
+# B2 Session 31 + Sessions 35–39 — reproducible validation results
 
-- Candidate SHA tested: 586ffa550d4a710900bf17f97bfe6e7ee60ef6bc
+- Candidate SHA tested: d8c6d54df0d1e475951cfa03ebfd401181e527b9
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.270s
+Ran 221 tests in 0.284s
 
 OK
 
@@ -140,6 +140,10 @@ OK
 ### Non-corpus identity batches and Sessions 35–37 key/identity reconciliation
 - Result: PASS
 - Counts: {"audit_rows": 54, "canonical_or_assignment_changes": 0, "cumulative_reviewed": 54, "historical_batches": {"SESSION31": 14, "SESSION32": 6, "SESSION33": 6, "SESSION34": 6}, "prior_unique_canonical_keys_after_kalyani_mapping": 32, "prior_unique_raw_keys": 32, "reconciliation_rows": 54, "remaining_noncorpus_rows": 0, "session35_rows": 6, "session36_rows": 6, "session37_rows": 10}
+
+### Session 39 WBSETCL robots-first capture integrity
+- Result: PASS
+- Counts: {"career_body_sha256": "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b", "external_application_portal_fetched": false, "fetched_complete_routes": 2, "pdf_body_sha256": "148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8", "pdf_bytes": 632086, "robots_http_status": 404, "routes": 2}
 
 Overall result: PASS
 
