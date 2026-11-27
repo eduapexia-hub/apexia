@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 39)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-39-senior-B2-WBSETCL-capture-and-reader.md](SESSION-2026-11-28-39-senior-B2-WBSETCL-capture-and-reader.md) | Senior — WBSETCL robots-first capture and reader candidate | Captured career page + REC/2026/04 PDF with robots-first policy; both first-party routes 200/complete and SHA-pinned; 202 vacancies / 25-Nov–15-Dec-2026; isolated parser candidate + 4 tests; 221 offline tests PASS; no production/assignment change. |
+
 ## New reports — 2026-11-28 (Session 38)
 
 | Report | Agent / task | Summary |
