@@ -1,3 +1,14 @@
+## Senior Session 29 — final verified ending checkpoint (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Ending SHA:** `08552e1e5c1ebc103fcbe488688516382c067967`
+- **PR #10:** open, draft, unmerged.
+- **Latest evidence:** MAKAUT/Murshidabad mismatch evidence-adjudicated; four alias groups rechecked; WBMSC public-label/availability distinction updated.
+- **Latest CSV audit:** PASS at exact data SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`; 20 registers / 1,756 rows / zero failures. Additional population checks recorded in `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`. Later commits changed documentation only and did not alter the audited CSV population.
+- **Not run:** Python reproduction script, app build, reader runtime, live pagination/archive, CI, database/schema, deployment/production or full M5 regression.
+- **No canonical/assignment/reader/app/database/security/deployment/production changes. No juniors.**
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
 ## Senior Session 29 — ending checkpoint (2026-11-28)
 
 - **Ending verified branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`

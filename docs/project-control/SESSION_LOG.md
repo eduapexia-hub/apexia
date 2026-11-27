@@ -406,3 +406,10 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Evidence commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; project-control/archive commit `a816ec055fc4503321784de80240a43f15cc49cb`; validation receipt commit `59dca746bdb1b1588f28ad8f9ed3b78ab79d46b9`.
 - Fresh post-edit CSV audit: 20 files / 1,756 rows / zero failures at data SHA `a816ec055fc4503321784de80240a43f15cc49cb`. Later commits did not modify CSV registers.
 - B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed. No juniors, canonical changes or deployment/production changes.
+
+
+## 2026-11-28 — Senior Session 29 final ending checkpoint
+
+- Branch `senior/m5-b2-identity-reconciliation-2026-11-27`; ending SHA `08552e1e5c1ebc103fcbe488688516382c067967`; PR #10 open/draft/unmerged.
+- Latest CSV audit: PASS at data SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`; 20 registers / 1,756 rows / zero failures. Later commits changed only documentation.
+- B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed. No juniors or canonical changes.
