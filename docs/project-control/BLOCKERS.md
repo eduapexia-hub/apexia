@@ -180,3 +180,11 @@ All 268 canonical records are structurally accounted: 214 corpus exact to histor
 ## Senior Session 28 — B2 final disposition
 
 The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Original 13-family + 2-listing dispute IDs/definitions remain unrecovered; legal identity, host, route, family and alias adjudication remains incomplete. No exception is waived. B2 closeout documentation is complete but formal B2 acceptance is withheld; B2 remains IN_PROGRESS / NOT ACCEPTED and G-02/CF-M5-07 remains FAIL/OPEN. M5 is NOT ACCEPTED. B3 is not ready and has not started. No owner-approved exception, canonical promotion, reader/app, database/migration, deployment or production change.
+
+
+## Additional verification — 2026-11-28 (Senior Session 29)
+
+- Conflict 001 identity/host/route mismatch is now evidence-adjudicated using current WBSCHE, MAKAUT and Murshidabad first-party sources; canonical correction remains owner-approval gated.
+- Alias rows B1-ALIAS-005/008/009/012 were rechecked. WBTDCL host alias/recruitment role remains open; webcsc.org.in is unverified; Madrasah Commission .com root has an availability exception and .co.in alias remains unverified; WBSEC portals are distinct service endpoints.
+- B2 evidence commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; control/archive commit `a816ec055fc4503321784de80240a43f15cc49cb`.
+- Original 13+2 disputes, full 268 legal identity adjudication, residual hostless/URL-less routes and reader-family/test obligations remain open. No canonical changes; B3 not started.

@@ -81,3 +81,8 @@ Exact original 13-family + 2-listing dispute IDs/definitions remain unrecovered;
 
 ## Senior Session 28 — B2 final closeout disposition (2026-11-27)
 The B2 closeout package and 20-register independent CSV audit passed (1,756 rows; zero shape/key/comparison failures). Qualified comparisons remain: historic host/name/normalized URL/status 214/214; public-label 207/214; P4 host 145/145; assignment slug/host/name 62/62; route status/register 44/44. Discrepancies remain 19 family, 44 route, 7 public label; route outcomes 36 normalized-different, 1 equivalent, 7 missing. Original 13-family + 2-listing IDs/definitions remain unrecovered; legal identity/route/family adjudication is incomplete. **G-02 remains FAIL; B2 remains IN_PROGRESS/NOT ACCEPTED; M5 remains NOT ACCEPTED.** No owner-accepted exception. B3 not ready/not started; M6 closed. No canonical or application changes.
+
+
+## Senior Session 29 — B2 gate recheck (2026-11-28)
+
+G-02 / CF-M5-07 remains FAIL / OPEN. Session 29 confirmed the MAKAUT/Murshidabad identity/host/route mismatch at evidence level and updated four alias dispositions. This does not resolve the original 13-family + 2-listing dispute population, the full 268-row legal identity/route adjudication, all hostless/URL-less records, reader-family dispositions or final M5 regression. No gate is downgraded. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed.

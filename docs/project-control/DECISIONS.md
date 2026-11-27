@@ -284,3 +284,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Complete the B2 closeout package and residual register, but withhold formal B2 acceptance. Keep B2 IN_PROGRESS / NOT ACCEPTED, G-02/CF-M5-07 FAIL/OPEN, M5 NOT ACCEPTED and B3 blocked. No residual exception is owner-accepted. No canonical/application/reader/DB/deployment change.
 - **Evidence:** B2 Session 28 acceptance report, residual register and validation results/script.
 - **Status:** ACTIVE; owner review required.
+
+
+## D-PC-032 — Session 29 evidence recheck and post-edit integrity result
+
+- **Date:** 2026-11-28
+- **Authority:** Owner authorised B2 continuation only; no waiver or canonical-data change approval.
+- **Finding:** Current official-source rechecks confirmed the MAKAUT/Murshidabad mismatch and refined four alias/portal dispositions. A fresh quote-aware audit of all 20 B2 CSVs after Session 29 edits passed expected row counts, widths, nonblank unique keys and the previously specified cross-register comparisons (1,756 rows; zero failures).
+- **Decision:** Retain evidence-level updates and report the exact audit method/result. Do not change canonical authorities, assignments, routes or families without the required separate owner approval. Keep B2 IN_PROGRESS / NOT ACCEPTED; B3 blocked.
+- **Evidence:** `B2_SESSION29_SOURCE_RECHECK.md`; `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`; commits `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36` and `a816ec055fc4503321784de80240a43f15cc49cb`.
+- **Status:** ACTIVE.
