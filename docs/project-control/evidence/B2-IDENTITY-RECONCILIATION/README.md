@@ -230,3 +230,8 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - Ten key registers independently quote-parsed with expected row counts and zero duplicate keys in tested primary-key columns; seven high-value registers also had zero row-width errors.
 - B1 crosswalk dispositions: 213 historical continuity rows with qualifications, 54 non-corpus rows with host/route unverified, and one high-priority identity conflict. This does not mean 268 legal identities independently verified; the canonical structural audit marks all 268 NOT INDEPENDENTLY ADJUDICATED.
 - Alias review has 24 rows/16 columns, zero width errors; five multi-match dispositions have 12 columns/zero width errors; public-label 7 statuses (4 verified/2 partial/1 unverified); hostless register 50 rows (20 B1 name links, 28 university directory candidates, 2 route candidates with direct capture open). Details are in the Session 27 audit report.
+
+### Session 27 source-recheck addendum — WBBPE alias group
+- Official notice: `https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf` names `wbbpe.org` and `wbbprimaryeducation.org` as discontinued/replaced by `wbbpe.wb.gov.in`.
+- Additional pages observed: `https://wbbeprimary.org/` and `https://wbbprimary.org/`; both display Board naming/contact and older notice content. They are distinct spelling candidates not named in the migration notice; official linkage, ownership, redirect and recruitment-route status remain unverified. Possible mirror/clone/impersonation risk is recorded without asserting fraud.
+- Source note: `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`; alias group `B1-ALIAS-001` updated, MEDIUM confidence retained. No canonical change.
