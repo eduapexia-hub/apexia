@@ -370,3 +370,8 @@ Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurall
 - Public-label review reaffirmed seven row dispositions; HMC evidence strengthened with district link and 2025 recruitment PDF; formal hmcgov.in migration notice not found.
 - Updated B2 README, independent conflict register, work register, current state, blockers, roadmap, evidence index, archive/session log and acceptance-gate documentation; PR #10 body updated.
 - No junior tasks, no app tests/build/deployment, no canonical/app/reader/DB/migration changes. B2 still IN_PROGRESS; B3 not started; M6 closed.
+### Session 25 follow-up — alias CSV repair and multi-match source details
+
+- The first generated B2 alias review was found by shape validation to have inconsistent row widths and blank B1 confidence. It was rebuilt from the original B1.5 register: **24/24 rows, 16 columns, B1 confidence preserved (18/5/1), B2 confidence corrected to 19/4/1**. Earlier B2 18/5/1 count is superseded.
+- Five multi-match candidate relationships were source-rechecked: WBSWC official main site links the service host; WBFDCL two sites identify the same corporation with distinct functions; WBMSCL portal linkage remains qualified; WBTDCL pages inaccessible; WBSSC old host is exam-specific. Evidence and reversal paths are in the row-level file.
+- Revalidated all supplemental CSV shapes and counts: 268/214/62/186/24/1/20/5/44/54/145 rows, with no row-width errors.
