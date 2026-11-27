@@ -183,6 +183,52 @@ def main():
     except Exception as exc:
         family_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
+    wbsetcl_capture_checks = {"result": "FAIL", "failures": []}
+    try:
+        capture_path = EVIDENCE / "route-captures/session39-wbsetcl/run-46069277159/manifest.json"
+        capture_doc = json.loads(capture_path.read_text(encoding="utf-8"))
+        capture = capture_doc.get("capture", {})
+        robots = capture.get("robots", {})
+        routes = capture.get("routes", [])
+        if capture_doc.get("schema") != "m5-b2-session39-wbsetcl-capture/1":
+            wbsetcl_capture_checks["failures"].append("Session 39 WBSETCL capture schema mismatch")
+        if capture_doc.get("canonical_or_assignment_changes") != "NONE":
+            wbsetcl_capture_checks["failures"].append("Session 39 WBSETCL capture changed canonical/assignment data")
+        if capture_doc.get("third_party_application_portal") != "NOT_FETCHED; external DigiAlm origin deliberately excluded":
+            wbsetcl_capture_checks["failures"].append("Session 39 must not fetch the external DigiAlm application origin")
+        if capture_doc.get("wordpress_api_probes") != "DISABLED" or capture.get("wordpress_api_index") is not None:
+            wbsetcl_capture_checks["failures"].append("Session 39 must keep WordPress API probes disabled")
+        if robots.get("requested_url") != "https://www.wbsetcl.in/robots.txt" or robots.get("http_status") != 404:
+            wbsetcl_capture_checks["failures"].append("Session 39 robots-first response must preserve the recorded 404")
+        if len(routes) != 2 or {r.get("route_id") for r in routes} != {"career-listing", "rec-2026-04-notification"}:
+            wbsetcl_capture_checks["failures"].append("Session 39 must capture exactly the two declared first-party routes")
+        for route in routes:
+            if route.get("state") != "FETCHED" or route.get("http_status") != 200 or route.get("body_capture_state") != "COMPLETE":
+                wbsetcl_capture_checks["failures"].append(f"Session 39 route not fully captured: {route.get('route_id')}")
+            if route.get("robots_decision") != "ROBOTS_NOT_FOUND_NO_RULES":
+                wbsetcl_capture_checks["failures"].append(f"Session 39 route lacks explicit robots 404 decision: {route.get('route_id')}")
+            if not route.get("body_sha256"):
+                wbsetcl_capture_checks["failures"].append(f"Session 39 route lacks body hash: {route.get('route_id')}")
+            if not route.get("final_url", "").startswith("https://www.wbsetcl.in/"):
+                wbsetcl_capture_checks["failures"].append(f"Session 39 route left the approved first-party origin: {route.get('route_id')}")
+        career = next((r for r in routes if r.get("route_id") == "career-listing"), {})
+        pdf = next((r for r in routes if r.get("route_id") == "rec-2026-04-notification"), {})
+        if career.get("body_sha256") != "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b":
+            wbsetcl_capture_checks["failures"].append("Session 39 career body hash differs from captured reference")
+        if pdf.get("body_sha256") != "148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8":
+            wbsetcl_capture_checks["failures"].append("Session 39 PDF body hash differs from captured reference")
+        if pdf.get("safe_response_headers", {}).get("content-type") != "application/pdf" or pdf.get("body_length_bytes") != 632086:
+            wbsetcl_capture_checks["failures"].append("Session 39 PDF content type/size mismatch")
+        wbsetcl_capture_checks["counts"] = {
+            "robots_http_status": robots.get("http_status"), "routes": len(routes),
+            "fetched_complete_routes": sum(r.get("state") == "FETCHED" and r.get("body_capture_state") == "COMPLETE" for r in routes),
+            "career_body_sha256": career.get("body_sha256"), "pdf_body_sha256": pdf.get("body_sha256"),
+            "pdf_bytes": pdf.get("body_length_bytes"), "external_application_portal_fetched": False,
+        }
+        wbsetcl_capture_checks["result"] = "PASS" if not wbsetcl_capture_checks["failures"] else "FAIL"
+    except Exception as exc:
+        wbsetcl_capture_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    wbsetcl_capture_checks["result"] = "PASS" if not wbsetcl_capture_checks["failures"] else "FAIL"
     noncorpus_checks = {"result": "FAIL", "failures": []}
     try:
         crosswalk_rows = read_csv(EVIDENCE / "B2_NONCORPUS_54_RECONCILIATION.csv")
@@ -310,13 +356,13 @@ def main():
     except Exception as exc:
         noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–38 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–39 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -345,11 +391,15 @@ def main():
               f"- Counts: {json.dumps(noncorpus_checks.get('counts', {}), sort_keys=True)}"]
     if noncorpus_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in noncorpus_checks["failures"]]
+    lines += ["", "### Session 39 WBSETCL robots-first capture integrity", f"- Result: {wbsetcl_capture_checks['result']}",
+              f"- Counts: {json.dumps(wbsetcl_capture_checks.get('counts', {}), sort_keys=True)}"]
+    if wbsetcl_capture_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in wbsetcl_capture_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
