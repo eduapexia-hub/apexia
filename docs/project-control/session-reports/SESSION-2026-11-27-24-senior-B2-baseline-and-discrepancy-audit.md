@@ -87,3 +87,7 @@ The earlier session text incorrectly stated that the 145-host P4 population was 
 
 ## Public-label source adjudication progress
 Added `B2_PUBLIC_LABEL_ADJUDICATION.csv` (7 rows) with source URLs, evidence statuses, recommended dispositions, confidence and reversal conditions. Initial outcomes: WBPSC migration and two WBBPE legacy-host discontinuation cases are source-verified; WBMSC current host is first-party verified but merger/successor semantics remain unresolved; old WBSSC is exam-cycle-specific; HMC old/current host relationship is partially verified; `wbbeprimary.org` is unverified because it is not named in the Board's discontinuation notice. No canonical label, status, host or URL changes were made.
+
+
+## Hostless-record crosswalk progress
+Created `B2_HOSTLESS_50_RECONCILIATION.csv` for all 50 canonical hostless records. 20 match B1.3 candidate rows through exact normalized-name crosswalks; 30 have no B1 crosswalk match. The 20 exact name matches remain host/identity-unverified and are not promoted; candidate evidence is qualified as shared UDMA/WBMSC route or official directory lead, not proof of an individual website or vacancy. No canonical additions or edits.
