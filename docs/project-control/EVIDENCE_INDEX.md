@@ -1,3 +1,6 @@
+## Session 36 — 2026-11-28
+- `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION36.csv` — six source-first adjudications; CEO West Bengal portal migration/role, FSDA/GBDA/JDA authority identity and route scope, GBDA domain/content-integrity conflict, High Court district-judiciary route, and WBPHIDCL recruitment route. All canonical/assignment changes NONE.
+
 ## B2 — Senior Session 32 route review (2026-11-28)
 
 - Independent review of all nine Session 31 P4 route captures: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_ROUTE_REVIEW.md`
