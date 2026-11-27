@@ -19,7 +19,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | ID | Workstream | Required outcome | Status |
 |---|---|---|---|
 | R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
-| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | IN PROGRESS — J-SOURCE-001 accepted for 53 departments and J-SOURCE-002 accepted with qualifications for 21 direct Boards/Undertakings entries; further official-source categories remain unresearched and the full universe is incomplete |
+| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | B1 PHASE COMPLETE WITH QUALIFICATIONS (owner-directed 2026-11-27); 495 source observations consolidated and 13 gaps registered. Global R1 completeness remains PARTIAL / OPEN: PC-B-001 residual source/identity gaps and PC-B-005 central-government scope remain open. No exhaustive coverage claim. |
 | R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover historical source and adjudicate modern relationships | PARTIAL / OPEN — historical 214-row parser source recovered with qualifications (B0 complete); modern identity/host/route/family/reader mapping remains open under B2/CF-M5-07 and B6 |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |
 | R4 | Competitive-examination inventory | One record per distinct exam/recruitment route, post, cycle and stage as appropriate, with official source references | PARTIAL — 35 EXISTING RECORDS, NOT OFFICIALLY SOURCED |
@@ -141,7 +141,7 @@ Prefer work that removes a high-severity uncertainty or unlocks several dependen
 
 ### Current dependency checkpoint
 - B0 is BLOCKED because the original 214-authority parser/family crosswalk could not be recovered from accessible repository histories or Library sources. Do not use the 62-row P4 reconstruction as a replacement without explicit owner approval.
-- B1 continues in bounded, non-overlapping official-directory batches. J-SOURCE-001 is accepted only for the 53 department entries. J-SOURCE-002 is ready for the IGOD Boards/Undertakings category.
+- B1.1–B1.6 evidence phase is now SEALED COMPLETE WITH QUALIFICATIONS by owner instruction on 2026-11-27. PC-B-001 and PC-B-005 remain open and unwaived; global R1 completeness is still partial.
 - B2 cannot be adjudicated globally until the 268/145/62 populations are reconciled with provenance; portions of B1 discovery can proceed independently.
 - B4 remains PARTIAL; B5 OPEN; B6 PARTIAL despite additional captures; B7 OPEN; B8 BLOCKED. B9 and B10 are terminal gates, not substitutes for upstream prerequisites.
 - Current-head Cloudflare Pages preview verification is PASS on 8943cfb4. This does not pass the M5 regression gate and is not production deployment evidence.
@@ -203,8 +203,8 @@ The recovered 214-row historical parser baseline is accepted with qualifications
 
 Do not equate that result with a completed modern family/route crosswalk. CF-M5-07 retains 13 family + 2 listing decisions; the recovered 3-value historic parser and later 4-value M5 family labels differ literally on 19 of the 62 P4-derived rows; seven public-label values differ; M5-FA-023 remains a high-priority identity conflict. B2 stays OPEN; B6 stays PARTIAL; G-02 stays FAIL.
 
-### B1 — continue independent source universe discovery
-B1 remains IN_PROGRESS and senior-owned. Accepted batches remain bounded: 53 IGOD departments, 21 IGOD boards/undertakings, 18 IGOD statutory/autonomous bodies, WBSCHE 31 state universities and six departmental universities. Add the new 24 court hosts (22 district + two special courts) and one WBKVIB site as evidence-only discovery. City Civil Court was already in the 268 catalogue. These sites must be reconciled by identity and recruitment role before canonical integration; no current vacancy or recruiter claim from website existence alone.
+### Historical B1 discovery plan — superseded by Senior Session 23
+At the time of the earlier sessions, B1 remained IN_PROGRESS and senior-owned. The bounded batches listed here were subsequently consolidated into the 495-observation B1.6 master ledger and formally sealed with qualifications in Senior Session 23. No current vacancy or recruiter claim is inferred from website existence alone.
 
 The separate 54-row non-corpus audit maps 54/54 to existing non-corpus records; 31 are name-only candidates and 19 are UDMA membership-only candidates. It is not a new 54-site set. Keep that denominator separate from the 25 additions.
 
@@ -224,4 +224,14 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 - B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. The recovered 214-row historical parser baseline and its generator/seeds/manifests are preserved as immutable evidence. Session 19 independently confirmed 214/214 current corpus row matches across five fields and 14/14 core file hash matches.
 - The old blocked-search reports remain in the append-only archive as historical evidence. The B0 recovery audit contains a dated supersession note; the historical blocked conclusion is not silently deleted.
 - This completion does not resolve CF-M5-07/B2/B6: 13+2 disputes, 19 literal legacy-parser/M5-family differences, seven historical/current label differences and M5-FA-023 remain open. G-02 remains FAIL.
-- B1 remains IN_PROGRESS and is the active senior-owned workstream. Accepted bounded batches are evidence inputs, not a summed website denominator. Continue source-category discovery and deduplication by real organisation/site/route identity; do not present 293 as a verified website count.
+- **Historical status before Session 23:** B1 was IN_PROGRESS and senior-owned. This line is superseded by the Session 23 B1 phase seal. The 495 observations remain evidence inputs, not a summed website denominator; do not present 495 as a verified website count.
+
+
+**R1 / B1 update (pre-Session 23 snapshot, 2026-11-27):** B1.1–B1.6 evidence stages were complete and consolidated in a 495-observation master ledger. R1 remains PARTIAL / OPEN under PC-B-001: 8 IGOD Academy/Institution and 18 IGOD Others results are not individually exposed in the static capture; P&RD lower-tier selectors remain unenumerated; Finance's 29 SPU entries are not a complete PSU census; and 186 primary plus 44 secondary observations still require identity adjudication. PC-B-005 central-government scope remains an owner decision. No canonical data was added and no exhaustive coverage claim is made.
+
+
+### R1 / B1 formal phase closeout — 2026-11-27 (Senior Session 23)
+
+B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
+
+The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.

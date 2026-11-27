@@ -269,3 +269,44 @@
 - **B1:** IN_PROGRESS and senior-owned. Consolidate accepted source batches and continue non-duplicative discovery with source-backed organisation/host deduplication. No junior tasks or rework issued.
 - **No application/canonical/DB/deployment change:** this session involved read-only repository/file validation and documentation updates only. No application tests, generator replay, Supabase access or deployment is claimed.
 - **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+## 2026-11-27 — Senior Session 21: B1 source-universe development and final assessment
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Evidence branch:** `senior/m5-b1-source-universe`.
+- **Stages:** B1.1 COMPLETE; B1.2 COMPLETE; B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1.5 COMPLETE FIRST-PASS; B1.6 COMPLETE.
+- **Master ledger:** 495 source observations (154 prior accepted, 232 new official-index candidates, 105 secondary IGOD observations, four PEIR minority-share JVs). These are not unique employers/websites.
+- **Crosswalk:** 232 candidates =31 exact matches,15 curated aliases,186 no exact/curated alias; 105 secondary observations =31 current catalogue matches,25 duplicate new candidates,5 duplicate prior evidence,44 no exact match.
+- **Route verification:** shared routes for WBMSC/UDMA, P&RD/WBPRMS, WBPSC, WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC and WBERC; separate 40-row PSU/SPSE matrix; six PEIR SPSEs under winding-up excluded from active recruiter count; four minority-share JVs separated.
+- **B1/R1 status:** PARTIAL / OPEN; PC-B-001 remains OPEN (26 IGOD rows not individually exposed, P&RD lower-tier selectors, non-exhaustive PSU index, unresolved identities). PC-B-005 central-government scope remains owner decision. Do not claim exhaustive source coverage.
+- **M5/M6:** B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **Changes:** documentation/evidence-only on isolated senior branch. No canonical authority JSON, app code, parser/reader, database, migration, Cloudflare config, build or deployment changed. No tests or deployment claimed. No junior involvement.
+- **Next:** owner review of PR; decide whether central-government institutions/jobs in West Bengal are in product scope. Do not merge without approval.
+
+
+## 2026-11-27 — Senior Session 22: B1.3 completion and B1.4 independent route verification
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Session branch:** `senior/m5-b1-3-4-verification-2026-11-27`, created from the existing `senior/m5-b1-source-universe` evidence branch. After verification, the original evidence branch was fast-forwarded with an exact expected-head check to the Session 22 report commit, updating PR #9; no merge to development.
+- **B1.3 validation:** primary candidate CSV 232×20; secondary IGOD triage 105×24; B1.6 master ledger 495×20; crosswalk 232×16; known-gap register 12×6. RFC4180-aware structural validation found consistent widths and no duplicate IDs across checked registers.
+- **B1.4 validation:** shared-route map 15×12; PSU/SPSE route matrix 40×14. WBMSC application root returned 404; the WBMSC-branded Webel-hosted `/login.aspx` landing page was opened and the route map was corrected to that URL, with cached-content freshness caveat. The earlier `ApplicationDoc/02of2026.pdf` evidence URL also returned 404 and was replaced with readable Advertisement 09 of 2025 PDF; its application deadline (31-10-2025) is expired and is not represented as a current vacancy. P&RD homepage link to WBPRMS was confirmed; WBPRMS direct page still has no readable lines, so route remains PARTIALLY_VERIFIED.
+- **Control CSV note:** normalized the B1 work-register row to the 11-column header after removing a duplicate trailing date. A separate pre-existing PC-001 row still has 12 values against the 11-column header and was left unchanged as outside B1 scope.
+- **Other links:** WBPSC, WBPHIDCL, WBSIDCL, WBSEDCL, WBSETCL, Saraswaty Press and WBAIC historical recruitment sources were readable. UDMA recruitment page is search-indexed but direct fetch inconsistent; other timeouts/403/406/no-readable-lines are not classified as dead links.
+- **Control updates:** corrected stale B1 evidence README and B1.3 next-stage handoff; updated B1.4 route map/report; updated CURRENT_STATE and B1 work register; added Session 22 report and index entry; updated PR #9 branch in place through fast-forward only, without merging to development.
+- **Boundaries:** no canonical data, application code, reader/parser, database, migration, Cloudflare config, build or deployment changes. No application tests. B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1/R1 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+- **Stop point:** B1.4. No B1.5/B1.6 work was started in this session. Owner review/approval is required before merge.
+
+
+## 2026-11-27 — Senior Session 23: B1 formal closeout and integrity audit
+
+- **Owner instruction:** audit all B1.1–B1.6, correct remaining defects, formally seal B1 and stop before B2.
+- **Disposition:** B1.1–B1.6 evidence phase SEALED as COMPLETE WITH QUALIFICATIONS. Global R1 source completeness remains PARTIAL / OPEN; PC-B-001 and PC-B-005 remain open and unwaived; G-01 remains NOT PASSED.
+- **Counts:** 154 prior source observations +232 primary official-index candidates +105 secondary IGOD observations +4 minority-share JVs =495 source observations. Supporting registers: 15 shared routes; 40 PSU/SPSE route observations; 232 candidate crosswalk rows; 24 alias/shared-host/non-merge rows; 13 known gaps.
+- **B1.1 integrity:** RFC4180 parse found one malformed 19-field row in the raw 53-row J-SOURCE-001 CSV. Raw file preserved; corrected 53×18 working copy added. The affected B1.1 and B1.6 issue/note fields corrected. All 495 master-ledger source-evidence pointers now reference their specific batch evidence files.
+- **B1.2/B1.3 denominator audit:** UDMA's 121 municipality/NAA candidates are a cross-index union: 119 current English-page rows, 120 legacy English-route rows including Tamralipta, plus Old Malda on UDMA's Bengali directory. P&RD shows 20 static names, while PIB/eGramSwaraj reports 23 Zila Panchayat equivalents, 345 Block Panchayat equivalents and 3,339 Gram Panchayat equivalents. IGOD Academies page remains 33 declared /25 visible; Others remains 42 declared /24 visible; 26 rows remain unexposed.
+- **B1.4:** 15 shared routes and 40 PSU/SPSE observations checked. WBMSC root and stale 02of2026.pdf references repaired to observed /login.aspx and readable historical 09of2025.pdf. Direct route checks confirmed UDMA, WBPSC, WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC and Clinical Establishment pages; P&RD/WBPRMS and several hosts retain reader limitations, not dead-link conclusions.
+- **B1.5:** 232-row crosswalk matches 232 candidate IDs: 31 exact, 15 curated aliases, 186 unmatched. Secondary triage: 31 exact catalogue matches, 25 duplicates of B1.3 candidates, five duplicates of earlier WBSCHE rows, 44 unmatched. Unmatched identities remain carry-forward, not canonical additions.
+- **B1.6:** 495-row ledger structurally valid and unique; 13-row gap register retained. Corrected B1 work register status; normalized the pre-existing PC-001 row so WORK_REGISTER.csv now conforms to its 11-column header.
+- **GitHub:** updated PR #9 with source, control and closeout corrections; documentation/evidence-only. Owner authorized integration after final independent validation. No canonical/application/database/deployment changes. No application tests/build claimed.
+- **Stop point:** B2 remains OPEN / NOT STARTED. No B2 task or identity adjudication performed in Session 23. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.

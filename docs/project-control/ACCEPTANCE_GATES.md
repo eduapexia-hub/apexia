@@ -62,3 +62,11 @@ J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 ent
 ## Legacy M5 directive reconciliation
 
 The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups (62-assignment terminal outcomes, archive/live-failure reconciliation, historical titleless/unclassified audits, Stage 1/2 counts, quota/cadence feasibility, break-it matrix, M4 .mjs regressions, T12 evidence and preview smoke tests). These are being mapped to G-02 through G-11 / R2, R6, R7, R8 and R9 in MASTER_ROADMAP.md. They are not silently treated as dropped; nor do they create a unilateral scope change. Any deferral or exception requires explicit owner approval. A branch-preview build pass alone does not pass G-10 or G-11.
+
+
+**G-01 / R1 update (2026-11-27):** B1.1–B1.6 evidence stages are complete, with a 495-observation ledger, source-route map and identity/alias crosswalk. G-01 remains **NOT PASSED**: PC-B-001 and PC-B-005 remain open, 26 IGOD results are unenumerated, the dynamic Panchayat lower tiers and full PSU census are not established, and the 268/145/62 reconciliation remains a separate B2/CF-M5-07 dependency. No exhaustive recruitment-site coverage is claimed.
+
+
+## Senior Session 23 — B1 phase seal versus global acceptance gates (2026-11-27)
+
+The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is now **COMPLETE WITH QUALIFICATIONS** as a bounded evidence phase. This does **not** pass G-01: the global source universe remains non-exhaustive, PC-B-001 and PC-B-005 remain open, the 268/145/62 identity reconciliation is still a separate B2/CF-M5-07 dependency, and no exhaustive recruitment-site coverage is claimed. G-02 through G-13 are unchanged. M5 remains NOT ACCEPTED; M6 remains CLOSED. B2 is next but NOT STARTED in Session 23, per owner instruction.

@@ -236,3 +236,24 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Supersession:** this decision supersedes only the old B0 BLOCKED status in D-PC-017/D-PC-021 because the historical 214 source is now recovered. It does not supersede their safety rules against inferring families, changing canonical data or force-matching 268/145/62 populations.
 - **Evidence:** `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md`; `docs/project-control/evidence/B1-SOURCE-UNIVERSE-ADDITIONS/JUDICIARY-WBKVIB-2026-11-24.md`; `docs/project-control/evidence/B5-SYLLABUS-SOURCE-STARTER/2026-11-24-public-source-starter.md`; Senior Session 18 report.
 - **No implementation change:** no canonical data, family, route, reader, app, database, migration, Cloudflare or production changes.
+
+
+## D-PC-025 — B1 evidence-stage completion with R1 kept partial/open
+
+- **Date:** 2026-11-27
+- **Decision owner:** Senior project controller (evidence disposition only; owner scope approval not assumed)
+- **Decision:** Accept the completion of B1.1–B1.6 as evidence-consolidation and route-discovery deliverables. Keep B1/R1 status PARTIAL / OPEN and PC-B-001 OPEN because the IGOD static category pages expose 26 fewer named rows than their published counts, P&RD lower-tier selectors are not enumerated, Finance's PSU list is non-exhaustive, and 186 primary plus 44 secondary identity crosswalks remain open. Keep PC-B-005 OPEN until the owner decides central-government scope.
+- **Controls:** No canonical authority JSON additions/edits, no application code, no database/migration or deployment. Four PEIR minority-share JVs remain outside the State-owned PSU count. Six winding-up SPSEs are excluded from active recruiter count.
+- **Evidence:** B1.6 master ledger, gap register, shared route map, PSU/SPSE matrix and Session 21 report.
+- **Rationale:** Do not misrepresent source-observation counts as unique employers or claim exhaustive coverage when known source-index and scope gaps remain.
+
+
+## D-PC-026 — Owner-authorised B1 evidence-phase seal with qualifications
+
+- **Date:** 2026-11-27
+- **Decision authority:** Owner instruction in the current session, following request for a thorough audit of all B1.1–B1.6 subsections and formal closure before B2.
+- **Decision:** Formally seal the bounded B1.1–B1.6 evidence phase as **COMPLETE WITH QUALIFICATIONS**. Accept the deliverables as a coherent, provenance-backed evidence package: 154 prior observations; 232 primary official-index candidates; 105 secondary IGOD observations; 15 shared recruitment-route observations; 40 PSU/SPSE route observations; 232-row first-pass crosswalk; 24-row alias/shared-host/non-merge register; 495-row master source-observation ledger; and 13-row known-gap register. Include Session 23 corrections to the J-SOURCE-001 row shape, source-evidence pointers, UDMA cross-index provenance, Panchayat denominators and project-control CSV shape.
+- **Qualification / non-waiver:** This decision closes the B1 evidence phase only. It does not claim an exhaustive West Bengal source universe and does not waive PC-B-001 or PC-B-005. The 26 unexposed IGOD rows, incomplete P&RD hierarchy, non-exhaustive PSU list, unmatched identity observations and central-government scope decision remain open. G-01 remains NOT PASSED.
+- **Next-workstream boundary:** B2 is the next dependent workstream but remains OPEN / NOT STARTED. This decision does not authorise B2 execution in this session, canonical data changes, application changes, database/migration writes, deployment, M5 acceptance or M6.
+- **Integration authority:** Owner instruction authorises merging the documentation/evidence-only B1 PR #9 into the canonical development branch after final independent validation. No application/canonical-data paths are part of this PR.
+- **Evidence:** B1.1–B1.6 ledger package; Session 21/22 reports; Senior Session 23 closeout report; normalized J-SOURCE-001 derivative; updated project-control records.

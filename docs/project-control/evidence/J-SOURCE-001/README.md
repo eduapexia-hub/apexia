@@ -906,3 +906,10 @@ OVERALL: PASS
 ## 11. Confirmation of scope
 
 No file outside the three permitted paths was modified by this submission. The current base branch `7ba45ffb` contains only `docs/project-control/**`; `public/data/jobs/authorities.json`, `authorities.csv`, `exams.json`, `relations.json`, `docs/m5/**`, `docs/f1/**` and all reader/parser code, contracts and build scripts were removed by the senior's base commit, **not** by this submission. They were read at base `0239c14c` and are untouched there. No canonical identity decision was made beyond reading existing records, no source family assigned, no exam record created, and the 28/240 split was not altered.
+
+
+## Senior Session 23 — CSV normalization correction (2026-11-27)
+
+An independent RFC4180 parse of the currently committed `DEPARTMENT_DISCOVERY.csv` found **53 data rows but one malformed 19-field row** (CSV row 44, Science and Technology and Biotechnology Department) against the declared 18-column schema. The unquoted comma in the final unresolved-issue sentence split the text between `unresolved_issue` and `reviewer_notes`. The Section 8.1 “Actual output” above is therefore stale relative to the currently committed raw CSV blob and is not reproducible against that blob.
+
+The original `DEPARTMENT_DISCOVERY.csv` is preserved unchanged as historical source evidence. A corrected working copy, `DEPARTMENT_DISCOVERY_NORMALIZED.csv`, now has 53 data rows and exactly 18 fields per row. Only the affected row was normalized: the split sentence was rejoined in `unresolved_issue`, and the original `PUBLISHES` reviewer note was restored to `reviewer_notes`. No source observation, role, match, route, evidence excerpt or disposition was added or removed. Downstream structured B1 ledgers use the normalized copy; the raw source path remains retained in the B1.1 provenance ledger.
