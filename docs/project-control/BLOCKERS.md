@@ -165,3 +165,14 @@ P4 platform-family labels, historic parser enums and M5 reader families are dist
 
 ### Canonical population structural accounting — Session 24
 All 268 canonical records are structurally accounted: 214 corpus exact to historical name/host/source URL/status and 54 non-corpus exact to B0 audit. Public-label 207/214 exact; seven differences retained. This does not independently adjudicate legal identity, current host ownership or source routes; these remain open in B2.
+
+## Senior Session 25 — B2 identity/reconciliation blockers (2026-11-27)
+
+- The exact original **13 family + 2 listing dispute IDs and definitions** remain unrecovered. Do not map them to the 19 parser-taxonomy or 44 route-difference denominators.
+- 44 route rows: independently validated 36 normalized differences, one normalized-equivalent pair, seven missing current routes. The prior 43-normalized count is superseded. Route candidates still require first-party source capture; differences are not automatically defects.
+- 186 B1 primary and 44 secondary unmatched observations remain carry-forward; do not promote them as new canonical authorities.
+- Host/route evidence remains incomplete for 50 hostless and 42 source_url-less canonical rows, including 38 candidate URL leads in the 54 non-corpus register that remain unverified.
+- Five candidate-to-two-canonical multi-match relationships: four source-rechecked with qualified dispositions; WBTDCL host evidence remains inaccessible. Preserve all host records and routes until evidence supports reversible changes.
+- 24 alias/shared-host groups reviewed; medium/low-confidence alternate hosts, portal authorization, redirects and some direct captures remain open.
+- Conflict 001 is high-confidence identity/route mismatch; proposed canonical correction is deferred until B2 final evidence and independent review.
+- B2 remains IN_PROGRESS; no canonical/app/reader/DB/migration/deployment changes. B3 remains locked; M6 closed.
