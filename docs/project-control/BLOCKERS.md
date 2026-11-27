@@ -130,3 +130,11 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 
 - **PC-B-001 / F-021 remains OPEN.** B1.1–B1.6 evidence stages produced a 495-observation master ledger, route map, PSU/SPSE matrix and identity/alias crosswalk. Remaining gaps: eight IGOD Academy/Institution and 18 IGOD Others results not individually exposed in the static capture; dynamic P&RD lower-tier Panchayat selectors; Finance's 29-entry SPU list is not exhaustive; 186 primary and 44 secondary observations still need identity adjudication. Do not claim all West Bengal government recruitment websites are covered.
 - **PC-B-005 remains OPEN.** Four PEIR minority-share JVs (10–26% Government share) are recorded separately. Central-government employers/institutions in West Bengal remain outside the state-government denominator pending explicit owner scope approval.
+
+
+## Senior Session 23 — B1 phase closeout does not waive residual blockers (2026-11-27)
+
+- **B1 phase:** formally SEALED as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. This closes the bounded B1.1–B1.6 evidence deliverables only.
+- **PC-B-001 remains OPEN:** 8 IGOD Academy/Institution and 18 IGOD Others results remain unexposed in static captures; P&RD has 20 visible names versus official 23 Zila Panchayat equivalents, 345 Block Panchayat equivalents and 3,339 Gram Panchayat equivalents; Finance's 29 SPU entries are not a complete PSU census; 186 primary and 44 secondary observations remain unmatched. The UDMA 121 candidate rows are a cross-index union (119 current English-page rows, 120 legacy English-page rows including Tamralipta, plus Old Malda on the Bengali directory), not one current roster. Thirteen explicit gap rows preserve these limitations.
+- **PC-B-005 remains OPEN:** central-government employers/institutions in West Bengal remain a separate scope lane pending an owner decision. The B1 seal does not silently include or exclude this lane.
+- These residuals are carried forward, not waived. They do not prevent the owner-authorised closure of the B1 evidence phase; they continue to qualify global R1 completeness and G-01. B2 has not started.
