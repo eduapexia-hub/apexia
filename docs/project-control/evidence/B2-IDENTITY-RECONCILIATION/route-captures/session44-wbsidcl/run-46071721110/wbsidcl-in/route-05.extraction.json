@@ -10,10 +10,10 @@
   "ocr_performed": false,
   "ocr_engine": null,
   "network_access": false,
-  "extracted_at_utc": "2026-11-27T22:02:55.691162+00:00",
+  "extracted_at_utc": "2026-11-27T22:04:47.249246+00:00",
   "limitations": [
     "Text extraction only; no OCR.",
     "PDF text extraction does not establish current vacancy status.",
-    "Source page says attachment last modified 04-05-25; the notice lifecycle/deadline must be read from the extracted document."
+    "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
   ]
 }
