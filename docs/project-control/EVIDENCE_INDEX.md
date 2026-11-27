@@ -346,3 +346,7 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `B2-IDENTITY-RECONCILIATION/B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` — 36 normalized-different / 1 equivalent / 7 missing-current-route; 44/44 register-status match.
 - `B2-IDENTITY-RECONCILIATION/B2_24_ALIAS_HOST_REVIEW.csv` — repaired 24-row/16-column review, source B1 confidence preserved, B2 confidence 19 HIGH / 4 MEDIUM / 1 LOW.
 - `B2-IDENTITY-RECONCILIATION/B2_CONFLICT_REGISTER_INDEPENDENT.csv` — 20 unique conflict rows including multi-match and route-count correction.
+
+## B2 Session 26 — source recheck of two hostless route records
+
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv` — source recheck for High Court/district judiciary recruitment route and WBPHIDCL recruitment; candidate hosts/routes identified with direct-fetch limitations; no canonical promotion.
