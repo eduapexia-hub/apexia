@@ -116,3 +116,7 @@ Independent parsing of the 22-row route register confirms 19 Development Authori
 
 ## Shared route population correction
 The shared route register was expanded and renamed to `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: 21 DAs from the official UDMA directory + Chandannagore Municipal Corporation. Of 21 DAs, 13 are named in the 2026 ad and 8 are not (Asansol Durgapur, Birsingha, Digha Sankarpur, Haldia, KMDA, Midnapore Kharagpur, Newtown Kolkata, Siliguri Jalpaiguri). Two of the eight (Haldia/KMDA) already have canonical hosts; six remain hostless. This supersedes the earlier 19-DA-only route-register description and the 6-not-in-ad count. Original 20-row file removed.
+
+
+## Non-corpus 54-row crosswalk progress
+Created `B2_NONCORPUS_54_RECONCILIATION.csv`, matching 54 canonical non-corpus records (40 named-no-URL and 14 research-added) to the recovered B0 audit. Structural checks: 54/54 exact slug/name/origin/host/source URL comparison. 38/54 have candidate URL leads in the B0 evidence; those remain unverified discovery leads. Historical provenance, evidence sources, row-note gaps and next verification steps are preserved. A validation pass found the initial generator referenced the wrong CSV header for candidate URL(s); the field mapping was corrected and the current register rechecked before acceptance.
