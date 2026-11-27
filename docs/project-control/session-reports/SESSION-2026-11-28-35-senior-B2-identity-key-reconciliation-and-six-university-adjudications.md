@@ -48,3 +48,20 @@ A separate quote-aware structural receipt is recorded in `B2_SESSION35_VALIDATIO
 - M6: CLOSED.
 
 Next senior work: continue the remaining 16 identities; continue 19 family and 44 route adjudications; recover the original 13+2 evidence or request an explicit owner decision on replacement scope. No canonical corrections or acceptance exceptions are made.
+
+
+## 6. Full B2 integrity and offline regression checkpoint
+
+The existing GitHub Actions workflow was extended to validate Sessions 31–35, including the Kalyani key alias and six new Session 35 rows. Run [46066194768](https://github.com/eduapexia-hub/apexia/actions/runs/46066194768) completed SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf`. The workflow's evidence commit is `d80c2a2ea69dc285e04d31cb49f67c14f66be996`.
+
+Results:
+- B2 CSV integrity validator: PASS (20 CSV files, 1,756 data rows, no failures).
+- B2 final integrity validator: PASS (20 CSV files, 1,756 data rows, no failures).
+- M5 offline unit suite: PASS (215 tests).
+- 28-row route-capture integrity: PASS (9 fetched HTTP 200; 19 robots-policy skips; no boundary violations).
+- Project-control register integrity: PASS (24 residual rows; 17 work-register rows; B2 IN_PROGRESS).
+- Four WordPress HTML reader profiles: PASS; 1, 8, 26 and 4 parsed items respectively, complete pagination, zero row errors.
+- 15-row family/reader addendum: PASS (4 verified HTML profiles, 11 P4-only rows; one captured P4 route remains family-unresolved).
+- Session 31–35 non-corpus identity continuity: PASS (54/54 reconciliation/audit keys; 32 prior unique canonical keys after Kalyani mapping; six new unique Session 35 rows; 38 reviewed, 16 remaining; zero canonical/assignment changes).
+
+The run's overall result is PASS. This is structural, route-capture and offline regression evidence only; it does not resolve the original 13+2 historical disputes, adjudicate all 268 legal identities, prove complete route pagination/classifier accuracy or satisfy M5 acceptance. End-of-session control/evidence checkpoint before this final report refresh: `d80c2a2ea69dc285e04d31cb49f67c14f66be996`.
