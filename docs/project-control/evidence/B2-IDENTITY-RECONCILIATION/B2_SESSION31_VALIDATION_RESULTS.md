@@ -1,6 +1,6 @@
 # B2 Session 31 — reproducible validation results
 
-- Candidate SHA tested: 004a049c1108600f90f5e8bf33746d6b61f00052
+- Candidate SHA tested: 817f51ab4ce97751b345941d56c980b7337c8141
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.310s
+Ran 215 tests in 0.293s
 
 OK
 
@@ -127,10 +127,12 @@ OK
 - Counts: {"b2_status": "IN_PROGRESS", "residual_rows": 24, "work_register_rows": 17}
 
 ### Four WordPress HTML reader profiles against latest captured pages
-- Result: FAIL
-- Failures:
-  - NameError: name 're' is not defined
+- Result: PASS
+- {"assignment_id": "M5-FA-006", "host": "calcuttatramways.com", "html_reader_items": 1, "html_reader_state": "ITEMS", "job_like_custom_types": [], "latest_route_http_status": 200, "latest_route_sha256": "10c19c56f861f3a86241aaa666f9e61f423c4aa3ddd20353652a8dba4670f3a3", "pagination_complete": true, "profile_id": "CTC-CAREER-CONTRACTUAL-BUS-DRIVER-LINK-GROUP-2026-11-25", "public_wp_v2_type_count": 15, "rest_interpretation": "No job-specific custom WP v2 type was exposed; the verified reader contract is the source-specific HTML profile, not a WP REST job feed.", "row_errors": 0}
+- {"assignment_id": "M5-FA-032", "host": "scertwb.org", "html_reader_items": 8, "html_reader_state": "ITEMS", "job_like_custom_types": [], "latest_route_http_status": 200, "latest_route_sha256": "fd9154bc4ddc396332f96df8c843e9479457e26cee47334bd0bbefc7000ef9b1", "pagination_complete": true, "profile_id": "SCERTWB-NOTIFICATIONS-TABLE-2026-11-25", "public_wp_v2_type_count": 15, "rest_interpretation": "No job-specific custom WP v2 type was exposed; the verified reader contract is the source-specific HTML profile, not a WP REST job feed.", "row_errors": 0}
+- {"assignment_id": "M5-FA-037", "host": "warehousingwb.com", "html_reader_items": 26, "html_reader_state": "ITEMS", "job_like_custom_types": [], "latest_route_http_status": 200, "latest_route_sha256": "32094bef8196dc0aafb6a2df5e5d34d4074288cf00807d807cb9c951aef3bac7", "pagination_complete": true, "profile_id": "WBSWC-JOB-OPPORTUNITIES-TABLE-2026-11-25", "public_wp_v2_type_count": 11, "rest_interpretation": "No job-specific custom WP v2 type was exposed; the verified reader contract is the source-specific HTML profile, not a WP REST job feed.", "row_errors": 0}
+- {"assignment_id": "M5-FA-060", "host": "wbtidcl.com", "html_reader_items": 4, "html_reader_state": "ITEMS", "job_like_custom_types": [], "latest_route_http_status": 200, "latest_route_sha256": "15d42ba4aa54a3352cab847d06aac4bf94624156e7f038eb440738feae888ad7", "pagination_complete": true, "profile_id": "WBTIDCL-CAREERS-TABLE-2026-11-25", "public_wp_v2_type_count": 15, "rest_interpretation": "No job-specific custom WP v2 type was exposed; the verified reader contract is the source-specific HTML profile, not a WP REST job feed.", "row_errors": 0}
 
-Overall result: FAIL
+Overall result: PASS
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
