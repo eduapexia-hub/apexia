@@ -1,3 +1,4 @@
+    "route-13.bin": ("451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861", "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf"),
 #!/usr/bin/env python3
 """Extract searchable text from the captured WBSIDCL Consultant Task Force PDF.
 
