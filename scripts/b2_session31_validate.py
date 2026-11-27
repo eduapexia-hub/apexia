@@ -248,14 +248,40 @@ def main():
         cumulative = set(mapped_prior) | set(new_keys) | set(session36_keys)
         remaining = cross_ids - cumulative
         if len(cumulative) != 44 or len(remaining) != 10:
-            noncorpus_checks["failures"].append(f"expected 44 reviewed and 10 remaining, got {len(cumulative)} and {len(remaining)}")
+            noncorpus_checks["failures"].append(f"expected 44 reviewed and 10 remaining before Session 37, got {len(cumulative)} and {len(remaining)}")
+        session37 = read_csv(EVIDENCE / "B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION37.csv")
+        session37_keys = [r.get("slug", "") for r in session37]
+        expected_session37 = {
+            "gazoldoba-development-authority", "midnapore-kharagpur-development-authority",
+            "mohabani-development-authority", "mukutmanipur-development-authority",
+            "newtown-kolkata-development-authority", "patharchapuri-development-authority",
+            "sadhu-ramchand-murmu-university-of-jhargram",
+            "siliguri-jalpaiguri-development-authority", "tarapith-rampurhat-development-authority",
+            "tarkeshwar-development-authority"
+        }
+        if len(session37) != 10 or set(session37_keys) != expected_session37 or len(set(session37_keys)) != 10:
+            noncorpus_checks["failures"].append("Session 37 must contain the ten declared unique remaining identities")
+        if any(k not in cross_ids for k in session37_keys):
+            noncorpus_checks["failures"].append("Session 37 contains a slug outside the 54-row population")
+        if set(session37_keys) & cumulative:
+            noncorpus_checks["failures"].append("Session 37 rows overlap previously reviewed canonical identities")
+        if any(r.get("canonical_or_assignment_change") != "NONE" for r in session37):
+            noncorpus_checks["failures"].append("Session 37 breached the no-canonical/assignment-change boundary")
+        if any(not r.get("evidence_sources") or not r.get("primary_evidence") or not r.get("next_action") for r in session37):
+            noncorpus_checks["failures"].append("Session 37 row lacks evidence or next action")
+        if any(None in r or any(v is None for v in r.values()) for r in session37):
+            noncorpus_checks["failures"].append("Session 37 contains malformed CSV row width")
+        cumulative = cumulative | set(session37_keys)
+        remaining = cross_ids - cumulative
+        if len(cumulative) != 54 or remaining:
+            noncorpus_checks["failures"].append(f"expected 54 reviewed and 0 remaining after Session 37, got {len(cumulative)} and {len(remaining)}")
         noncorpus_checks["counts"] = {
             "reconciliation_rows": len(crosswalk_rows), "audit_rows": len(audit_rows),
             "historical_batches": batch_counts, "prior_unique_raw_keys": len(set(prior_keys)),
             "prior_unique_canonical_keys_after_kalyani_mapping": len(set(mapped_prior)),
-            "session35_rows": len(session35), "session36_rows": len(session36), "cumulative_reviewed": len(cumulative),
-            "remaining_noncorpus_rows": len(remaining),
-            "canonical_or_assignment_changes": sum(r.get("canonical_or_assignment_change") != "NONE" for r in session35 + session36)
+            "session35_rows": len(session35), "session36_rows": len(session36), "session37_rows": len(session37),
+            "cumulative_reviewed": len(cumulative), "remaining_noncorpus_rows": len(remaining),
+            "canonical_or_assignment_changes": sum(r.get("canonical_or_assignment_change") != "NONE" for r in session35 + session36 + session37)
         }
         noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
     except Exception as exc:
@@ -264,10 +290,10 @@ def main():
     all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–36 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–37 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-36 non-corpus identity continuity and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -292,7 +318,7 @@ def main():
               f"- Counts: {json.dumps(family_checks.get('counts', {}), sort_keys=True)}"]
     if family_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in family_checks["failures"]]
-    lines += ["", "### Non-corpus identity batches and Sessions 35–36 key/identity reconciliation", f"- Result: {noncorpus_checks['result']}",
+    lines += ["", "### Non-corpus identity batches and Sessions 35–37 key/identity reconciliation", f"- Result: {noncorpus_checks['result']}",
               f"- Counts: {json.dumps(noncorpus_checks.get('counts', {}), sort_keys=True)}"]
     if noncorpus_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in noncorpus_checks["failures"]]
