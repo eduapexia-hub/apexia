@@ -176,3 +176,7 @@ All 268 canonical records are structurally accounted: 214 corpus exact to histor
 - 24 alias/shared-host groups reviewed; medium/low-confidence alternate hosts, portal authorization, redirects and some direct captures remain open.
 - Conflict 001 is high-confidence identity/route mismatch; proposed canonical correction is deferred until B2 final evidence and independent review.
 - B2 remains IN_PROGRESS; no canonical/app/reader/DB/migration/deployment changes. B3 remains locked; M6 closed.
+
+## Senior Session 28 — B2 final disposition
+
+The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Original 13-family + 2-listing dispute IDs/definitions remain unrecovered; legal identity, host, route, family and alias adjudication remains incomplete. No exception is waived. B2 closeout documentation is complete but formal B2 acceptance is withheld; B2 remains IN_PROGRESS / NOT ACCEPTED and G-02/CF-M5-07 remains FAIL/OPEN. M5 is NOT ACCEPTED. B3 is not ready and has not started. No owner-approved exception, canonical promotion, reader/app, database/migration, deployment or production change.

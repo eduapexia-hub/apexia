@@ -241,3 +241,11 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 
 ### Session 27 university-route recheck
 - Evidence note: `B2_UNIVERSITY_ROUTE_RECHECK_SESSION27.md`. Updated five routes: Jadavpur direct recruitment archive verified; Sanskrit College first-party recruitment content partial; DHU direct recruitment notices verified; SRMUJ recruitment evidence verified on alternate `.ac.in` host with directory `.org` alias open; DDU route remains open after direct page inspection. Tally now 16 direct verified (one host-qualified), 2 partial, 9 open, 1 integrity concern.
+
+## Senior Session 28 — final audit and acceptance disposition (2026-11-27)
+
+- Closeout package and independent CSV integrity audit completed. Twenty CSV registers (1,756 rows) passed expected row counts, consistent row widths, nonblank unique key checks and cross-register checks with zero failures. See B2_FINAL_REPRODUCIBLE_VALIDATION_RESULTS.md and validate_b2_final_integrity.py.
+- Historic checks: 214/214 host, name, normalized URL and status matches; public-label 207/214. P4 host 145/145. Assignment slug/host/name 62/62. Route register 44/44. Discrepancies partition 19 family + 44 route + 7 public-label. Routes normalize to 36 different, 1 equivalent, 7 missing. Hostless partition 28 directory candidates, 20 B1 candidate associations, 2 neither.
+- Bounded recovery search across current/earlier B2 materials, control/session files, audit dossier and Library did not recover original 13-family + 2-listing dispute IDs/definitions. They remain separate from 19/44 populations. No inferred adjudications or canonical promotions.
+- **Formal B2 acceptance withheld.** B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed. Residual exceptions are proposed/open, not owner-accepted.
+- No canonical, assignment, reader/app, DB/schema/migration, security, deployment or production changes; no juniors; PR #10 remains open draft.

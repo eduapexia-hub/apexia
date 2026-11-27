@@ -111,3 +111,11 @@ Newest reports appear first. This index is updated with each new report.
 | 2026-11-27 | Session 27 | Senior | B2 continuation / independent CSV audit + WBBPE extra-host recheck | Historical recovery availability correction, ten CSV audits, source recheck and continuity updates | `SESSION-2026-11-27-27-senior-B2-continuation-independent-audit.md` | B2 IN_PROGRESS; no B3; M6 closed |
 
 | 2026-11-27 | Session 27 | Senior | B2 continuation / independent CSV audit, WBBPE and HMC host rechecks, university recruitment-route rechecks | Historical package availability correction; ten CSV audits; five-university route recheck; qualified host/route updates | `SESSION-2026-11-27-27-senior-B2-continuation-independent-audit.md` | B2 IN_PROGRESS; no B3; M6 closed |
+
+
+## New reports — 2026-11-27 (Session 28)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-27-28-senior-B2-final-audit-and-acceptance-disposition.md](SESSION-2026-11-27-28-senior-B2-final-audit-and-acceptance-disposition.md) | Senior — B2 final audit/acceptance disposition | Independently quote-aware audited 20 CSVs (1,756 rows), rechecked bounded 13+2 source recovery, added residual register and reproducibility script. Formal B2 acceptance withheld; B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
+
+- **Senior Session 28 — B2 final closeout disposition:** CSV integrity audit PASS; original 13+2 dispute IDs/definitions remain unrecovered and identity/route/family adjudication incomplete. No exception owner-accepted. B3 remains blocked/not started; M6 closed.

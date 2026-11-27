@@ -275,3 +275,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Do not count these as five new authorities and do not automatically merge the ten host records. Resolve entity/host/route role separately; retain all evidence and use reversible merges only after official host/link/redirect proof.
 - **Evidence:** `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`; `B2_CONFLICT_REGISTER_INDEPENDENT.csv`; B1.5 candidate crosswalk.
 - **Status:** ACTIVE — four relationships source-rechecked with qualifications; WBTDCL remains open.
+
+## D-PC-030 — B2 final closeout audit does not grant acceptance
+
+- **Date:** 2026-11-27
+- **Authority:** Senior B2 final independent audit; owner authorised continuation, not an exception waiver or M5 acceptance.
+- **Finding:** Twenty B2 CSVs / 1,756 rows passed independent shape/key/cross-register checks. Original 13-family + 2-listing dispute IDs/definitions remain unrecovered; legal identity, host, route and family adjudication is incomplete.
+- **Decision:** Complete the B2 closeout package and residual register, but withhold formal B2 acceptance. Keep B2 IN_PROGRESS / NOT ACCEPTED, G-02/CF-M5-07 FAIL/OPEN, M5 NOT ACCEPTED and B3 blocked. No residual exception is owner-accepted. No canonical/application/reader/DB/deployment change.
+- **Evidence:** B2 Session 28 acceptance report, residual register and validation results/script.
+- **Status:** ACTIVE; owner review required.
