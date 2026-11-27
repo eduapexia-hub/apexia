@@ -136,4 +136,4 @@ All 24 B1.5 groups have row-level B2 synthesis in `B2_24_ALIAS_HOST_REVIEW.csv`:
 5. Re-run all validations on the final B2 branch head and produce final B2 gate recommendation. No B3.
 
 
-**Session 25 alias-review correction:** row-shape validation found the first generated review omitted B1 confidence values and had inconsistent widths. The CSV was rebuilt from the source B1.5 register with all 24 rows/16 columns, B1 confidence preserved, and complete B2 research fields. Corrected B2 confidence distribution: **19 HIGH / 4 MEDIUM / 1 LOW**; the earlier 18/5/1 count is superseded.
+**Session 25 alias-review correction:** row-shape validation found the first generated review omitted B1 confidence values and had inconsistent widths. The CSV was rebuilt from the source B1.5 register with all 24 rows/16 columns, original B1 confidence preserved (**18 HIGH / 5 MEDIUM / 1 LOW**), and complete B2 research fields. Corrected B2 confidence distribution: **19 HIGH / 4 MEDIUM / 1 LOW**; the earlier B2 18/5/1 count is superseded.
