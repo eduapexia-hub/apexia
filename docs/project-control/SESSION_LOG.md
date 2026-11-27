@@ -484,3 +484,15 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Structural validation: Session 31=14 rows (legacy 15-column format); Sessions 32,33,34=6 rows each (13 columns each); 32 unique IDs across batches, zero overlap; 54-row crosswalk intact; 22 remaining.
 - No canonical, assignment, host, alias, reader, app, database, security, deployment or production changes; no junior work; B3 not started; M6 closed.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED.
+
+
+## 2026-11-28 — Senior Session 35: B2 identity-key reconciliation and six university adjudications
+
+- Continued existing B2 branch and PR #10; no new branch or PR. Repair commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`.
+- Repaired malformed context excerpt join in `scripts/b2_historical_deep_scan.py`. GitHub Actions run 46065625731 SUCCESS on exact SHA (Python 3.13; 3 archives; 33 candidate paths; 403 matching lines; 5 contexts; 0 errors). Original 13+2 dispute row IDs/definitions remain unrecovered; R-001/R-002 BLOCKED.
+- Reconciled Session 32 key `kalyani-university` to canonical crosswalk key `university-of-kalyani` by exact display name/category plus first-party and WBSCHE evidence; prior CSV and canonical ID preserved.
+- Added six source-first identity rows: University of Gour Banga, Vidyasagar, Raiganj, West Bengal State, Rani Rashmoni Green and Sidho-Kanho-Birsha. Cumulative 38/54 unique canonical-key reviews; 16 remain.
+- Limitations retained: UGB direct fetch 403; Vidyasagar Oct-2026 employment notice expired; Raiganj/WBSU government-directory host conflicts; WBSU 86-page mixed archive not fully paginated; RRGU domains unresolved; SKBU recruitment route not established.
+- Added quote-aware Session 35 structural receipt; 54/54 population keys match; Sessions 31–34 = 32 unique raw keys; Kalyani mapping yields 32 canonical keys; Session 35 adds six new; cumulative 38 reviewed / 16 open; all six canonical/assignment changes NONE.
+- Updated control centre and B2 evidence records. No canonical/assignment/host/route/reader/app/database/security/deployment/production changes; no juniors.
+- Disposition: B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
