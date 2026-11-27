@@ -97,7 +97,7 @@ def main():
                "route_capture_integrity": route_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
-    return 0
+    return 0 if all_pass else 1
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -1,4 +1,4 @@
-name: B2 Session 31 integrity and regression validation
+name: B2 Session 31 checks
 
 on:
   push:
@@ -11,12 +11,8 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: b2-session31-validation
-  cancel-in-progress: false
-
 jobs:
-  validate:
+  b2_checks:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -27,7 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Run B2 integrity validators and M5 offline tests
+      - name: Run B2 integrity and offline regression checks
+        id: checks
+        continue-on-error: true
         run: python scripts/b2_session31_validate.py
       - name: Commit validation evidence to B2 branch only
         shell: bash
@@ -42,5 +40,6 @@ jobs:
             git commit -m "B2: record Session 31 integrity and regression validation"
             git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
           fi
-      - name: Require all recorded checks to pass
-        run: grep -q "Overall result: PASS" docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION31_VALIDATION_RESULTS.md
+      - name: Fail if any recorded check failed
+        if: steps.checks.outcome == 'failure'
+        run: exit 1
