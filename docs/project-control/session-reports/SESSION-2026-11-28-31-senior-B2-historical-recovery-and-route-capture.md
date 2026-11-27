@@ -6,7 +6,7 @@
 - Repository: eduapexia-hub/apexia
 - Branch: senior/m5-b2-identity-reconciliation-2026-11-27
 - Starting SHA: c1a346f182b6bd3bf3533a326240dd7c08bc47b5
-- Initial validation candidate SHA: 15f552c4f965bee57b980b6faeb1ac7edc566987 (run 46058300898). Final validation candidate SHA: 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664 (run 46058600493); validation receipt commit: 8eea9007dab596d3ed4b68e5415cc8762e0a8766. Later report/archive edits are documentation-only.
+- Initial validation candidate SHA: 15f552c4f965bee57b980b6faeb1ac7edc566987 (run 46058300898). Final validation candidate SHA: 0ce70c098d20c2a53e805334094646dc1a8c5fbb (run 46059254100); validation receipt commit: 137679156a743964fa203906ae118d048d007ce6. Later report/archive edits are documentation-only.
 - PR #10: open, draft, unmerged; its head matched the B2 branch at the final validation checkpoint.
 
 ## 1. Scope and continuity
@@ -85,14 +85,16 @@ The 19-row family register remains distinct. Of its 11 P4-label-only rows, only 
 
 ## 5. Reproducible validation
 
-Final GitHub Actions run 46058600493 completed successfully on candidate SHA 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664 (the earlier run 46058300898 also passed the initial validator/test set):
+Final GitHub Actions run 46059254100 completed successfully on candidate SHA 0ce70c098d20c2a53e805334094646dc1a8c5fbb (earlier runs 46058300898 and 46058600493 also passed the initial validator/test set):
 
 - validate_b2_csv_integrity.py — PASS, exit 0.
 - validate_b2_final_integrity.py — PASS, 20 CSV files / 1,756 rows / zero failures.
 - M5 offline unit suite — PASS, 215 tests / zero failures.
 - 28-row route-capture integrity — PASS: exact ID set, 9 response hashes/body paths, 19 skipped, no canonical/assignment change.
+- Four WordPress HTML reader profiles — PASS against latest captures: 1 / 8 / 26 / 4 items, complete pagination, zero row errors; no job-specific custom WP v2 types.
+- 15-row family/reader addendum — PASS: 4 verified HTML reader profiles and 11 P4-only family rows; M5-FA-055 remains platform-family unresolved.
 
-The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register and WORK_REGISTER B2 status. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
+The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register, WORK_REGISTER B2 status and the 15-row family/reader addendum. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
 
 ## 6. Changes and non-changes
 
@@ -107,7 +109,7 @@ B2 remains IN_PROGRESS / NOT ACCEPTED. G-02 / CF-M5-07 remains FAIL / OPEN. M5 i
 Next senior actions:
 1. Inspect and independently verify the nine captured notice/link sets, exact route ownership and pagination before any route promotion.
 2. Find alternative permitted official evidence for the 19 robots-blocked candidates; never bypass robots.
-3. Continue the 11 P4-only family cases and four WordPress reader-contract qualifications; do not infer reader acceptance from HTML captures.
+3. Four WordPress HTML reader contracts are verified; preserve them as HTML profiles, do not claim REST job feeds. Continue the 11 P4-only family cases; only M5-FA-055 has a route capture and its platform family remains unresolved.
 4. Continue all 268 row-level legal identity, host, alias, shared-host and route adjudications, with the 54 non-corpus records and 186 B1 candidates kept as separate populations.
 5. Obtain the original 13+2 row-level source artifact or explicit owner-approved replacement scope; keep R-001/R-002 blocked meanwhile.
 6. Run final acceptance review on the exact final candidate SHA before any B2 closure recommendation.
