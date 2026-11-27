@@ -1,0 +1,2 @@
+duplicate_group_id,normalized_name,row_count,authority_slugs,hosts,origins,current_statuses,current_public_labels,b2_disposition
+"B2-DUP-NAME-001","west bengal board of primary education (legacy domain)","2","wbbprimaryeducation-org;wbbpe-org","wbbprimaryeducation.org;wbbpe.org","corpus;corpus","legacy;legacy","Official;Official","IDENTITY_GROUP_RECOGNIZED; PRESERVE_HOST_RECORDS; DO_NOT_DEDUP_BY_NAME_ONLY"
