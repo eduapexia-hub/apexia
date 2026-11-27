@@ -1,5 +1,10 @@
 # M5 Acceptance Gates
 
+## Latest B2 evidence update — Senior Session 35 (2026-11-28)
+
+B2 remains IN_PROGRESS / NOT ACCEPTED. Existing B2 branch/PR #10 continues. The historical deep-scan syntax repair is verified on commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b` (Actions run 46065625731 SUCCESS). The 54-row non-corpus review count is corrected by mapping Session 32 key `kalyani-university` to canonical `university-of-kalyani`; six additional source-first university reviews bring the cumulative total to 38/54 with 16 open. No canonical or assignment changes. Original 13+2 row-level historical dispute records remain unrecovered; G-02 remains FAIL, CF-M5-07 remains OPEN, M5 NOT ACCEPTED, B3 NOT STARTED and M6 CLOSED. The Session 35 structural receipt does not pass a global acceptance gate.
+
+
 ## Latest B0 recovery / B1 additions update — 2026-11-27 (Senior Session 18)
 
 The recovered historical 214-row parser baseline is ACCEPTED WITH QUALIFICATIONS. It matches all 214 current `origin=corpus` rows on host, slug, name, entry/source_url and lifecycle status; 14 core extracted source files independently match the supplied SHA-256 manifest. B0's historical source-recovery deliverable is now COMPLETED WITH QUALIFICATIONS, not BLOCKED for missing artifact.
