@@ -46,8 +46,8 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
             ocr_pages = []
             for page_no, image_path in enumerate(images, start=1):
                 result = subprocess.run(["tesseract", str(image_path), "stdout", "--psm", "6"], check=True, capture_output=True, text=True)
-                ocr_pages.append(f"--- OCR PAGE {page_no} ---\\n{result.stdout.strip()}")
-            text = "\\n\\n".join(ocr_pages)
+                ocr_pages.append(f"--- OCR PAGE {page_no} ---\n{result.stdout.strip()}")
+            text = "\n\n".join(ocr_pages)
             ocr_performed = True
     meta = {
         "schema": "m5-b2-session44-pdf-text-extraction/1",
