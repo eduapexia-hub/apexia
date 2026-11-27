@@ -257,3 +257,21 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Next-workstream boundary:** B2 is the next dependent workstream but remains OPEN / NOT STARTED. This decision does not authorise B2 execution in this session, canonical data changes, application changes, database/migration writes, deployment, M5 acceptance or M6.
 - **Integration authority:** PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after the owner-authorised exact-head check (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). The diff contained no application/canonical-data paths. GitHub rejected an APPROVE review from the PR author account (self-approval is disallowed); no review threads existed, and the owner explicitly authorised integration.
 - **Evidence:** B1.1–B1.6 ledger package; Session 21/22 reports; Senior Session 23 closeout report; normalized J-SOURCE-001 derivative; updated project-control records.
+
+## D-PC-028 — Correct B2 route-difference normalization count
+
+- **Date:** 2026-11-27
+- **Authority:** Senior independent audit of the existing 44-row B2 discrepancy register.
+- **Finding:** The 44 route-difference rows normalize to 36 different, 1 equivalent and 7 missing-current-route. Independent normalization matched the register status for 44/44. Session 24's '43 normalized' summary is wrong and superseded.
+- **Decision:** Report 36 normalized differences, 1 equivalent route pair and 7 unavailable comparisons. Keep missing routes separate; route deltas do not prove defects.
+- **Evidence:** `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv`; `B2-CONFLICT-020`.
+- **Status:** VERIFIED.
+
+## D-PC-029 — Preserve five multi-match B1 candidate host relationships
+
+- **Date:** 2026-11-27
+- **Authority:** Senior independent candidate-to-canonical association analysis and targeted first-party source rechecks.
+- **Finding:** 46 unique matched B1 candidate IDs create 51 canonical associations; five candidates map to two canonical records each (two exact-name, three curated alias).
+- **Decision:** Do not count these as five new authorities and do not automatically merge the ten host records. Resolve entity/host/route role separately; retain all evidence and use reversible merges only after official host/link/redirect proof.
+- **Evidence:** `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`; `B2_CONFLICT_REGISTER_INDEPENDENT.csv`; B1.5 candidate crosswalk.
+- **Status:** ACTIVE — four relationships source-rechecked with qualifications; WBTDCL remains open.
