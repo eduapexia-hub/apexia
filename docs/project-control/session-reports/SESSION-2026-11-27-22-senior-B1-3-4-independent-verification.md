@@ -8,7 +8,7 @@
 - **Development base verified by branch comparison:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`
 - **Prior B1 evidence branch:** `senior/m5-b1-source-universe` (PR #9; not merged)
 - **Session branch:** `senior/m5-b1-3-4-verification-2026-11-27`
-- **End-of-work project-control commit before this report/index archive commit:** `82e775065e662fe75301bdf9ae97c58ede35c679`
+- **Core B1 work-register commit:** `82e775065e662fe75301bdf9ae97c58ede35c679`; the report/index were initially committed at `e7c12da7262b63a5dec8d560f81f2eb8e14fa362`, then follow-up link/CSV/control corrections were committed through `b73cab37850f35ccb92c7d14a4c330ce0e06553f`.
 
 ## 1. Owner instruction and scope boundary
 
@@ -49,7 +49,7 @@ The 15-row route map separates the organisation/source owner, notice publisher, 
 ### Confirmed route evidence
 
 - **WBMSC / UDMA:** UDMA Order No. 127(Law)/UDMA-15011(16)/191/2024-LS-MA dated 3 March 2025 supports the shared statutory route for prescribed ULB/Development Authority recruitment, subject to statutory exceptions. UDMA's Recruitment Notices page is search-indexed with dated notice rows; direct retrieval by the web reader was inconsistent (404/timeout), so no alternate route was guessed.
-- **WBMSC application portal link repair:** the vendor-hosted root URL `https://mscwbonline.applythrunet.co.in` returned 404 on direct open. The `/login.aspx` landing page was opened and displays West Bengal Municipal Service Commission branding and Webel Technology Ltd facilitation. The route map's application URL was corrected to `https://mscwbonline.applythrunet.co.in/login.aspx`. Its latest readable page capture is cached/dated, so this is a verified landing-page reference, not a guarantee of present-time service availability.
+- **WBMSC application portal link repair:** the vendor-hosted root URL `https://mscwbonline.applythrunet.co.in` returned 404 on direct open. The `/login.aspx` landing page was opened and displays West Bengal Municipal Service Commission branding and Webel Technology Ltd facilitation. The route map's application URL was corrected to `https://mscwbonline.applythrunet.co.in/login.aspx`. Its latest readable page capture is cached/dated, so this is an observed landing-page reference, not a guarantee of present-time service availability. The earlier evidence URL `ApplicationDoc/02of2026.pdf` also returned 404; it was replaced with the readable Commission Advertisement 09 of 2025 PDF (`https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf`), which identifies `www.mscwb.org` and records a 31 October 2025 application deadline. That advertisement is historical, not a current vacancy.
 - **P&RD / WBPRMS:** the P&RD homepage was opened and its “Registration in Panchayat Recruitment Portal” link was found pointing to `https://wbprms.in`. The indexed WBPRMS page identifies itself as a Department of Panchayats & Rural Development, Government of West Bengal initiative and shows zero ongoing drives/posts/vacancies in that snapshot. Direct portal open still returned no readable lines. The route therefore remains **PARTIALLY_VERIFIED**; the zero-drive snapshot is transient and does not prove absence of recruitment.
 - **Other readable official routes:** WBPSC notifications, WBPHIDCL recruitments, WBSIDCL recruitment, WBSEDCL careers, WBSETCL careers, Saraswaty Press appointments and the WBAIC historical recruitment PDF were readable in the current check.
 - **Retrieval limitations:** direct fetch timeouts, 403/406 responses, no-readable-lines responses or search-tool inaccessibility for WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC, DPL and other official hosts are not classified as broken links without evidence. WBPSC current site is `psc.wb.gov.in`; the official migration notice says the old `wbpsc.gov.in` host no longer exists.
@@ -75,7 +75,7 @@ No canonical authority JSON, application source, parser/reader, database/schema/
 - CSV structural validation: PASS for consistent row widths and no duplicate IDs across the checked evidence registers.
 - No application lint, typecheck, unit/integration test or production build was run because no application code changed.
 - No deployment, Cloudflare preview, production state, Supabase schema or live database write is claimed.
-- Direct URL failures are distinguished from actual broken links. Only the WBMSC application root reference was replaced, with a specific observed login landing page and cache-freshness qualification.
+- Direct URL failures are distinguished from actual broken links. The WBMSC application root and the stale `02of2026.pdf` notice reference were replaced with the observed `/login.aspx` landing page and readable `09of2025.pdf` historical advertisement; both retain cache/expiry qualifications.
 
 ## 7. Open gaps and blockers
 
