@@ -1,0 +1,5 @@
+candidate_id,entity_name,government_share,official_index_url,scope_disposition,route_and_identity_notes
+"PEIR-JV-01","EMT Megatherm Pvt. Ltd.","26%","https://peir.wb.gov.in/administration-of-JV-companies","MINORITY_GOVERNMENT_SHARE_JV_NOT_STATE_OWNED_PSU","No separate recruitment route verified; keep separate from state-owned PSU count."
+"PEIR-JV-02","West Bengal Agro-Textiles Corporation Ltd.","26%","https://peir.wb.gov.in/administration-of-JV-companies","MINORITY_GOVERNMENT_SHARE_JV_NOT_STATE_OWNED_PSU","Do not merge with West Bengal Agro Industries Corporation Limited; different legal names and relationship."
+"PEIR-JV-03","West Bengal Chemical Industries Ltd.","26%","https://peir.wb.gov.in/administration-of-JV-companies","MINORITY_GOVERNMENT_SHARE_JV_NOT_STATE_OWNED_PSU","No separate recruitment route verified; government share is 26%."
+"PEIR-JV-04","Apollo Zipper India Limited (operates Lalit Great Eastern Hotels)","10%","https://peir.wb.gov.in/administration-of-JV-companies","MINORITY_GOVERNMENT_SHARE_JV_NOT_STATE_OWNED_PSU","No separate recruitment route verified; government share is 10%."
