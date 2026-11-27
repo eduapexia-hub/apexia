@@ -327,3 +327,14 @@ After the WBMSC public-label evidence refinement, the full 20-register quote-awa
 - `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv` provides 19 row-level dispositions. Four WordPress HTML profiles do not prove WordPress REST reader acceptance; blocked/unassessed/non-recruitment rows remain qualified.
 - `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv` provides 44 row-level route dispositions: 28 P4 candidates not fetched, 16 qualified evidence-specific states. Historical 13+2 is not substituted by 19/44.
 - No canonical/assignment/family/route/reader changes; B2 remains IN_PROGRESS / NOT ACCEPTED.
+
+
+## Senior Session 31 — historical recovery and P4 route capture (2026-11-28)
+
+- Parsed four preserved B0 Excel workbooks and three ZIP archives. The WAVE_STATE checkpoint recovers aggregate 13-family / 2-listing decision counts; the original family_reconciliation/adjudication_register/host_profiles/db_watch_config files and original row-level IDs/values remain missing. R-001/R-002 and B2-CONFLICT-010/011 remain open.
+- Robots-first capture run 46057763348 checked all 28 previously unfetched P4 candidates. Nine route GETs returned HTTP 200; 19 were skipped because robots returned 204/403 or disallowed the path. Nine content dispositions and 19 blocked dispositions are in B2_ROW_LEVEL_ROUTE_CAPTURE_ADJUDICATION_SESSION31.csv. Raw evidence and hashes are in route-captures/run-46057763348/.
+- The 9 captures include SUDA, WBSETCL and WBSSC recruitment-listing candidates; other captured pages are trial-mode, rules-reference, mixed notice or non-recruitment content. Pagination and route ownership remain to be reviewed. No route or reader was promoted.
+- All 268 canonical identity rows remain NOT INDEPENDENTLY ADJUDICATED. The 186 unmatched B1 primary observations remain separate and unadjudicated.
+- Validation run 46058300898 passed both B2 CSV validators (20 files / 1,756 rows / zero failures), 215 M5 offline unit tests and 28-row route-capture integrity.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed. No canonical, assignment, app, reader, DB, security, deployment or production changes; no junior involvement.
+

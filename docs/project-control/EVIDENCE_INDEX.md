@@ -397,3 +397,12 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv` — 19 family discrepancy rows with separate family/reader dispositions.
 - `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv` — 44 route-delta rows with route/recruitment/identity dispositions and next actions.
 - `docs/project-control/session-reports/SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md` — session record.
+
+
+## B2 Session 31 — historical recovery, route capture and validation (2026-11-28)
+
+- B2_SESSION31_B0_BINARY_RECOVERY_SCAN.md — four workbooks and three ZIP archives parsed; WAVE_STATE aggregate 13+2 summary recovered, but original row-level source files/IDs remain missing.
+- B2_ROW_LEVEL_ROUTE_CAPTURE_ADJUDICATION_SESSION31.csv — 28 P4 candidates; 9 robots-permitted route captures with hashes and row-level content dispositions; 19 routes skipped under fail-closed robots policy.
+- route-captures/run-46057763348/manifest.json and saved response/robots bodies — exact request results, response hashes and capture limitations.
+- B2_SESSION31_VALIDATION_RESULTS.md — two B2 CSV validators PASS (20 files / 1,756 rows), 215 M5 offline unit tests PASS, and route-capture integrity PASS.
+- SESSION-2026-11-28-31-senior-B2-historical-recovery-and-route-capture.md — full senior session report. Successful validation Actions run: https://github.com/eduapexia-hub/apexia/actions/runs/46058300898.
