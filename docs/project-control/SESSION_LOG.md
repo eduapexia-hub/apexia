@@ -325,3 +325,6 @@
 
 ### Session 24 P4 denominator correction
 After checking the recovered P4 readiness source directly, corrected the initial interim denominator: P4 has 145 hosts checked (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER); only the 62 parseable hosts form the current assignment CSV. The 145-host population was recovered, not missing. README, Session 24 report, current state and work register corrected. Keep 145 readiness rows and 62 assignments distinct.
+
+### Session 24 public-label source adjudication progress
+Created `B2_PUBLIC_LABEL_ADJUDICATION.csv` with seven label-delta rows, official-source URLs, evidence status, recommended dispositions, confidence and reversal conditions. Verified WBPSC migration; WBBPE discontinued two legacy hosts; current WBMSC site is official (merger/successor semantics unresolved). Old WBSSC is exam-cycle-specific; HMC old/current host link is partially verified; `wbbeprimary.org` remains unverified because it is not named in the WBBPE discontinuation notice. No canonical label/status/host/source URL changes.
