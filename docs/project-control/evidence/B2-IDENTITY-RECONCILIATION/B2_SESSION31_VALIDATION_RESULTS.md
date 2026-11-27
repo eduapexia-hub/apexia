@@ -1,8 +1,8 @@
-# B2 Session 31 + Sessions 35–39 — reproducible validation results
+# B2 Session 31 + Sessions 35–41 — reproducible validation results
 
-- Candidate SHA tested: d8c6d54df0d1e475951cfa03ebfd401181e527b9
+- Candidate SHA tested: 27c9203fdd692084e374b4bc92dfda3182c26c43
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 221 tests in 0.284s
+Ran 221 tests in 0.437s
 
 OK
 
@@ -135,7 +135,7 @@ OK
 
 ### 15-row family/reader addendum + Session 38 platform recheck integrity
 - Result: PASS
-- Counts: {"p4_only_rows": 11, "p4_route_captured_family_unresolved": 1, "rows": 15, "session38_family_promotions": 0, "session38_platform_rows": 11, "verified_html_profiles": 4}
+- Counts: {"p4_only_rows": 11, "p4_route_captured_family_unresolved": 1, "rows": 15, "session38_family_promotions": 0, "session38_platform_rows": 11, "session41_assignment_changes": 0, "session41_family_rows": 1, "verified_html_profiles": 4}
 
 ### Non-corpus identity batches and Sessions 35–37 key/identity reconciliation
 - Result: PASS
