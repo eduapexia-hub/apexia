@@ -1,8 +1,8 @@
-# B2 Session 31 + Sessions 35–36 — reproducible validation results
+# B2 Session 31 + Sessions 35–37 — reproducible validation results
 
-- Candidate SHA tested: 06f6342b1f8f5caf40d8189e6951cfba5c8313db
+- Candidate SHA tested: 5afbbcbd80dfe70b3d6ad3097829154e11db06e6
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-36 non-corpus identity continuity and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.216s
+Ran 215 tests in 0.219s
 
 OK
 
@@ -137,9 +137,9 @@ OK
 - Result: PASS
 - Counts: {"p4_only_rows": 11, "p4_route_captured_family_unresolved": 1, "rows": 15, "verified_html_profiles": 4}
 
-### Non-corpus identity batches and Sessions 35–36 key/identity reconciliation
+### Non-corpus identity batches and Sessions 35–37 key/identity reconciliation
 - Result: PASS
-- Counts: {"audit_rows": 54, "canonical_or_assignment_changes": 0, "cumulative_reviewed": 44, "historical_batches": {"SESSION31": 14, "SESSION32": 6, "SESSION33": 6, "SESSION34": 6}, "prior_unique_canonical_keys_after_kalyani_mapping": 32, "prior_unique_raw_keys": 32, "reconciliation_rows": 54, "remaining_noncorpus_rows": 10, "session35_rows": 6, "session36_rows": 6}
+- Counts: {"audit_rows": 54, "canonical_or_assignment_changes": 0, "cumulative_reviewed": 54, "historical_batches": {"SESSION31": 14, "SESSION32": 6, "SESSION33": 6, "SESSION34": 6}, "prior_unique_canonical_keys_after_kalyani_mapping": 32, "prior_unique_raw_keys": 32, "reconciliation_rows": 54, "remaining_noncorpus_rows": 0, "session35_rows": 6, "session36_rows": 6, "session37_rows": 10}
 
 Overall result: PASS
 
