@@ -1,23 +1,22 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 42 confirms the WBSETCL career page's 18 nonempty rows are present in initial HTML (17 unique references + one unnumbered Director Operations ad), with DataTables 2.0.0 client-side pagination and no AJAX/serverSide config observed. The source-specific reader remains candidate-only; no production or assignment change.  
+**Status:** IN PROGRESS — Session 43 confirms M5-FA-062 P4 path is the official WBSSC recruitment landing page, distinct from the historical root/general entry route. Four robots-checked first-party routes returned HTTP 200; two selected PDFs captured fully; one 4.997 MB PDF exceeded the 2 MiB cap and was not saved. Teacher/non-teacher 2025 cycles are preserved separately; old-site/helpdesk external hosts were not fetched.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 42 (2026-11-28)
+## Latest checkpoint — Senior Session 43 (2026-11-28)
 
-- Full captured WBSETCL career page fixture retained with provenance.
-- table#example: 19 tr tags, one blank header, 18 nonempty notice rows; 17 unique Employment Notification references; one unnumbered Director (Operations) advertisement preserved without invented ID/date.
-- DataTables 2.0.0 initialized with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in initial HTML; client-side pagination evidence, UI not interacted.
-- wbsetcl_reader.py updated to preserve unnumbered recruitment, count refs/rows and expose pagination state; listing date is never treated as application deadline.
-- Session42 row-level reader census added. Candidate only; not production-integrated; no accepted reader or canonical/assignment change.
-- Final GitHub Actions [run 46070648204](https://github.com/eduapexia-hub/apexia/actions/runs/46070648204) PASS on candidate SHA `01df7e436d05c98352b19253b4e9da907bb0ddbe`: 223 offline tests; 20 CSVs/1,756 rows; final integrity; route capture; four WP profiles; Session 38/41 family checks; Session39 capture integrity; Session42 reader output 18/17/1 and client-side pagination; identity continuity 54/54. Bounded validation only.
-- First attempt 46070411028 failed two reader assertions; both defects corrected and final PASS recorded.
-- Validation receipt commit: `4dc276e3635fb66f188d54fda267ca585701852f`.
-- B2 remains IN_PROGRESS / NOT ACCEPTED.
+- P4 route `/otr/recruitment/` confirmed as recruitment landing page; root retained as general entry; role split, not alias.
+- robots.txt 200/2,676 bytes/SHA 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add; page 200/81,233 bytes/SHA cf8de7cc76b6d838ce84801b6cba8ab50b53c44c226348482489a594cfb70323.
+- 21-Jan-2026 provisional panel/waiting list PDF and 17-Feb-2026 scribe-form PDF captured completely; 12-Oct-2026 revised preliminary list 200 but 4,997,376 bytes >2 MiB cap, body not saved.
+- old.westbengalssc.com and wbsschelpdesk.com remain excluded; no external fetch/application submission.
+- Teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles are separate. Notices reviewed are post-application panel/exam stages, not open-vacancy evidence.
+- Added one row-level M5-FA-062 route disposition; no canonical/assignment change.
+- Final validation [run 46071343383](https://github.com/eduapexia-hub/apexia/actions/runs/46071343383) PASS on candidate SHA `b369747d0f1821f7efb8bc6f74659928fc0940f5`: 225 tests; 20 CSVs/1,756 rows; final integrity; route capture; WP profiles; Session 39–43 checks; identity continuity 54/54. Bounded validation only.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
