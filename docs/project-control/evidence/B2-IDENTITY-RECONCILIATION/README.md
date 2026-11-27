@@ -194,3 +194,12 @@ The five multi-match cases now have source-specific B2 dispositions in `B2_5_MUL
 - **WBSSC:** the current official recruitment page expressly directs 2nd SLST(AT) 2025 candidates to the old host for notices/information. Keep the legacy host exam-cycle scoped.
 
 The 24-row alias review confidence totals remain 18 HIGH / 5 MEDIUM / 1 LOW, but status notes now distinguish confirmed core host relationships from unresolved host/redirect/portal details. No host record was deleted or merged.
+### Route-difference count correction — Session 25
+
+An independent URL normalizer (lowercase host, remove `www`, ignore scheme, trim trailing path slashes, preserve query) was applied to all 44 `LISTING_ROUTE_LITERAL_DIFFERENCE` rows. It matches the register's `route_norm_diff` values on all 44 rows:
+
+- **36 normalized-different** URLs;
+- **1 normalized-equivalent** URL pair (raw strings differ);
+- **7 no-current-route** rows (comparison unavailable).
+
+Session 24's `43 normalized` summary is incorrect and is superseded by this result. Do not count missing current routes as normalized differences. Row-level output: `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv`; conflict `B2-CONFLICT-020` records the correction.
