@@ -84,3 +84,7 @@ Reversal requires primary evidence changing statutory scope, the official Commis
 
 ## 6. Non-changes
 No canonical authorities, source-route configuration, reader, parser, application code, DB/schema/migration, security, Cloudflare or production changes. B2 evidence only; B3 not started.
+
+
+## Session 24 register validation
+The linked `B2_SHARED_WBMSC_ROUTE_20.csv` was independently parsed and validated at 20 unique rows: 19 Development Authorities and one Chandannagore Municipal Corporation. The 2026 Advertisement No. 02 inclusion flag is **13/19 DAs**, with six DAs not named in that specific advertisement: Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. All six retain the legal shared-route scope under the order, but no specific vacancy ad is claimed for them in this pass. Name spellings are preserved, with explicit aliases for Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba.
