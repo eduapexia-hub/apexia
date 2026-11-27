@@ -1,11 +1,18 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — baseline assembled; Session 33 extends source adjudication to 26/54 non-corpus identities, with 28 remaining open.  
+**Status:** IN PROGRESS — baseline assembled; Session 35 extends source adjudication to 38/54 unique canonical-key non-corpus identities, with 16 remaining open.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
+
+## Latest checkpoint — Senior Session 35 (2026-11-28)
+
+- Historical scan syntax repair verified by Actions run 46065625731 on commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`: 3 archives, 33 candidate paths, 403 matches, 5 contexts, 0 errors. Original 13+2 row-level source records remain absent.
+- Session 32 Kalyani key `kalyani-university` mapped to canonical key `university-of-kalyani` by exact name/category and first-party/WBSCHE evidence; prior row retained unchanged.
+- Six Session 35 source-first identity rows added; cumulative 38/54 unique canonical-key reviews, 16 open. No canonical/assignment changes.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
