@@ -15,7 +15,7 @@ No canonical catalogue, P4 assignment, source family, application, reader/parser
 ## 2. Source populations — keep denominators separate
 - Canonical catalogue: **268** authority rows (214 origin=corpus, 40 named-no-URL, 14 research-added).
 - Recovered historical parser register: **214** rows.
-- P4 readiness snapshot and reconstructed M5 assignment register: **62** hosts/rows on this development HEAD. **The current inspected P4 readiness file is 62 rows; do not silently substitute a previously mentioned 145-host population.** If a 145-row source snapshot is located, it will be separately versioned and compared.
+- P4 readiness snapshot: **145 hosts checked** (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER). The reconstructed M5 assignment register contains only the **62 LIST-PARSEABLE** hosts. These denominators are distinct and status-qualified.
 - B1 primary identity candidate crosswalk: **232** observations.
 - B1 secondary IGOD triage: **105** observations.
 - B1 master ledger: **495** observations (not 495 sites or authorities).
@@ -75,7 +75,7 @@ For each material record/conflict: stable record IDs; old/current source values;
 2. Locate/recover original definitions and row IDs for the 13 family + 2 listing adjudications.
 3. Reconcile remaining 50 hostless/42 URL-less canonical rows, starting with university/development-authority candidates, against B1 sources and first-party directories.
 4. Reconcile shared-host/vendor/application/alias groups; distinguish employer, authority, recruitment publisher, exam conductor and application vendor.
-5. Compare the 145-host reference population only if its source is recovered; current checked P4 readiness file contains 62 hosts.
+5. Keep all 145 P4 readiness outcomes in the population; only 62 LIST-PARSEABLE hosts have the current reconstructed M5 assignments.
 6. Keep reader profile/pagination proof separate from identity and family labels.
 7. Independently validate registers and update continuity records before any B2 completion claim.
 
