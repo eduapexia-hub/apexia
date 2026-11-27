@@ -322,3 +322,6 @@
 - **B1.6:** 495-row ledger structurally valid and unique; 13-row gap register retained. Corrected B1 work register status; normalized the pre-existing PC-001 row so WORK_REGISTER.csv now conforms to its 11-column header.
 - **GitHub:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after owner authorization and exact-head check against 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b. Diff contained documentation/evidence and project-control paths only. GitHub rejected a formal APPROVE review from the PR author account (self-approval disallowed); no review threads existed. No canonical/application/database/deployment changes. No application tests/build claimed.
 - **Stop point:** B2 remains OPEN / NOT STARTED. No B2 task or identity adjudication performed in Session 23. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+### Session 24 P4 denominator correction
+After checking the recovered P4 readiness source directly, corrected the initial interim denominator: P4 has 145 hosts checked (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER); only the 62 parseable hosts form the current assignment CSV. The 145-host population was recovered, not missing. README, Session 24 report, current state and work register corrected. Keep 145 readiness rows and 62 assignments distinct.
