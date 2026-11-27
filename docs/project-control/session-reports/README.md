@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 42)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-42-senior-B2-WBSETCL-reader-completeness.md](SESSION-2026-11-28-42-senior-B2-WBSETCL-reader-completeness.md) | Senior — WBSETCL reader row/pagination census | Exact page fixture confirms 18 static rows, 17 unique notice references and one unnumbered recruitment ad; DataTables 2.0.0 client-side pagination, no AJAX/serverSide config observed; reader candidate remains unaccepted. |
+
 ## New reports — 2026-11-28 (Session 41)
 
 | Report | Agent / task | Summary |
