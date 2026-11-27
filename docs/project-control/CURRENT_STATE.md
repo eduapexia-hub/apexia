@@ -374,3 +374,17 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - B1/R1 remains PARTIAL / OPEN. PC-B-001 remains OPEN due 26 IGOD results not individually enumerated, dynamic Panchayat Samiti/Gram Panchayat selectors, non-exhaustive PSU index and 186 primary +44 secondary unresolved identity crosswalks.
 - PC-B-005 remains an owner decision: whether to include central-government employers/institutions located in or recruiting for West Bengal.
 - No canonical authority JSON or application code changes. B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+## Senior Session 25 — B2 continuation and corrected route audit (2026-11-27)
+
+B2 remains IN_PROGRESS on the existing senior branch `senior/m5-b2-identity-reconciliation-2026-11-27` and draft PR #10. Independent senior rechecks validate 268/268 unique canonical slugs, 214/214 historical key-field matches (blank/null normalized), 54/54 non-corpus rows against the B0 audit, 145/145 P4 host-to-canonical mappings, and 62/62 M5 assignment slug/host/name concordance. All 62 assignments are the P4 LIST-PARSEABLE subset; 83 P4 rows are other readiness states.
+
+Session 25 found 46 unique B1 candidate matches mapped to 51 canonical associations; five candidates map to two canonical rows each. The five multi-match cases have separate role/host dispositions; no canonical rows were merged. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level B2 synthesis (18 high, five medium, one low).
+
+**Route-difference correction:** 44 route rows normalize to 36 different, one equivalent, and seven missing-current-route. The Session 24 '43 normalized' summary is superseded. Independent recheck matches the register status on all 44 rows.
+
+Conflict 001 is now high-confidence: `msduniv.ac.in` is a current Murshidabad University host and `General-notice.aspx` is a recruitment-notice route candidate; MAKAUT is at `makautwb.ac.in`. M5-FA-023 is misattributed and its Results-notice route is not a recruitment index. Canonical changes remain deferred; original rows/hosts/history must be preserved.
+
+Seven public-label adjudications remain in the existing register; WBPSC migration and two WBBPE legacy discontinuations are confirmed, wbbeprimary.org remains unverified, WBSSC old host is exam-specific, wbmsc.com is current official, and hmcgov.in is likely legacy with formal migration proof absent.
+
+The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No canonical data, application, reader, DB, schema/migration, Cloudflare or production changes. No tests/build/deployment claimed. No junior involvement. B3 not started; M5 NOT ACCEPTED; M6 CLOSED.
