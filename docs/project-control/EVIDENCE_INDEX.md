@@ -338,3 +338,11 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `B2_CONFLICT_REGISTER_INDEPENDENT.csv` — independent conflict register, including B2-CONFLICT-019 multi-match and B2-CONFLICT-020 route-count correction.
 - Updated `CONFLICT-001-MAKAUT-MURSHIDABAD.md` — current official host/recruitment-route adjudication.
 - `session-reports/SESSION-2026-11-27-25-senior-B2-independent-recheck-and-conflict-adjudication.md` — full Session 25 report.
+### Session 25 additional source-recheck and validation artifacts
+
+- `B2-IDENTITY-RECONCILIATION/B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv` — five multi-match candidates with source-specific entity/host-role findings.
+- `B2-IDENTITY-RECONCILIATION/B2_INDEPENDENT_145_P4_HOST_RECHECK.csv` — independent 145-host canonical join.
+- `B2-IDENTITY-RECONCILIATION/B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv` — independent B0 row-audit join for all 54 non-corpus rows.
+- `B2-IDENTITY-RECONCILIATION/B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` — 36 normalized-different / 1 equivalent / 7 missing-current-route; 44/44 register-status match.
+- `B2-IDENTITY-RECONCILIATION/B2_24_ALIAS_HOST_REVIEW.csv` — repaired 24-row/16-column review, source B1 confidence preserved, B2 confidence 19 HIGH / 4 MEDIUM / 1 LOW.
+- `B2-IDENTITY-RECONCILIATION/B2_CONFLICT_REGISTER_INDEPENDENT.csv` — 20 unique conflict rows including multi-match and route-count correction.
