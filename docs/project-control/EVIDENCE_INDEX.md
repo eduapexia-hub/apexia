@@ -322,3 +322,19 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Family taxonomy comparison (P4 platform vs historical parser vs M5 reader): `B2_FAMILY_TAXONOMY_RECONCILIATION.md`.
 
 - Canonical population structural accounting (268/268; 214 historic + 54 B0 non-corpus; source/identity adjudication still open): `B2_CANONICAL_POPULATION_RECONCILIATION.md`.
+
+## B2 Session 25 independent rechecks and adjudications
+
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_INDEPENDENT_268_B1_CANDIDATE_CROSSWALK.csv` — 268-row canonical crosswalk with B1 candidate associations.
+- `B2_INDEPENDENT_214_HISTORICAL_VALIDATION.csv` — independent 214-row historic field validation.
+- `B2_INDEPENDENT_62_ASSIGNMENT_AUDIT.csv` — independent assignment/canonical slug-host-name recheck.
+- `B2_INDEPENDENT_145_P4_HOST_RECHECK.csv` — independent P4 host-to-canonical recheck.
+- `B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv` — independent 54-row B0 non-corpus join.
+- `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` — route normalization and corrected 36/1/7 counts.
+- `B2_UNRESOLVED_186_PRIMARY_CANDIDATES.csv` — primary B1 unmatched candidates carried forward.
+- `B2_24_ALIAS_HOST_REVIEW.csv` — row-level alias/shared-host/non-merge review.
+- `B2_DUPLICATE_NAME_GROUPS.csv` — duplicate normalized-name group (WBBPE host records).
+- `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv` — five candidates mapping to two canonical rows, source rechecks and qualified dispositions.
+- `B2_CONFLICT_REGISTER_INDEPENDENT.csv` — independent conflict register, including B2-CONFLICT-019 multi-match and B2-CONFLICT-020 route-count correction.
+- Updated `CONFLICT-001-MAKAUT-MURSHIDABAD.md` — current official host/recruitment-route adjudication.
+- `session-reports/SESSION-2026-11-27-25-senior-B2-independent-recheck-and-conflict-adjudication.md` — full Session 25 report.
