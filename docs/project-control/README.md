@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-27 (Senior Session 19 — B0 recovery rechecked; B1 active)
+**Last verified:** 2026-11-27 (Senior Session 23 — B1 evidence phase sealed COMPLETE WITH QUALIFICATIONS; B2 not started)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -78,3 +78,6 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 - `MASTER_ROADMAP.md` — dependency-aware work plan.
 - `JUNIOR_TASKS.md` — assignments and submission lifecycle.
 - `evidence/source-discovery/README.md` — official directory discovery leads and limitations.
+
+
+**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. B2 is next but has not been started.
