@@ -1,3 +1,5 @@
+| [SESSION-2026-11-28-36-senior-B2-noncorpus-identity-and-route-adjudication.md](SESSION-2026-11-28-36-senior-B2-noncorpus-identity-and-route-adjudication.md) | Senior — B2 six-row non-corpus identity and route adjudication | Reviewed CEO West Bengal portal, FSDA, GBDA, JDA, Calcutta High Court District Judiciary and WBPHIDCL; recorded GBDA domain/content-integrity conflict; 44/54 reviewed, 10 remain. B2 remains IN_PROGRESS / NOT ACCEPTED; no canonical changes. |
+
 # Apexia Jobs — Session Reports Archive
 
 This folder is the cumulative, append-only session-report archive for Apexia Jobs.
