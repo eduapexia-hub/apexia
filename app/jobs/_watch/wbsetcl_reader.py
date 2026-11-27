@@ -8,7 +8,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin
 
 NOTICE_RE = re.compile(r"Employment\s+Notification\s*:\s*([A-Z0-9/._-]+)", re.I)
 DATE_RE = re.compile(r"Dated\s*:\s*(\d{2}\.\d{2}\.\d{4})", re.I)
@@ -101,6 +101,8 @@ def read_listing(html: str, listing_url: str) -> dict:
     for index, row in enumerate(parser.rows, start=1):
         event = _norm("".join(row["event_parts"]))
         title = _norm("".join(row["title_parts"]))
+        if not event and not title and not row["links"]:
+            continue
         notice_match = NOTICE_RE.search(event)
         date_match = DATE_RE.search(event)
         raw_date = date_match.group(1) if date_match else None
