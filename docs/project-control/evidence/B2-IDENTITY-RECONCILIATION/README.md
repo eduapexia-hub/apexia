@@ -193,7 +193,7 @@ The five multi-match cases now have source-specific B2 dispositions in `B2_5_MUL
 - **WBTDCL:** `wbtdcl.com` and `wbtdcl.wbtourismgov.in` remain inaccessible/readability-limited in this pass; exact-name candidate relationship is open pending official host capture.
 - **WBSSC:** the current official recruitment page expressly directs 2nd SLST(AT) 2025 candidates to the old host for notices/information. Keep the legacy host exam-cycle scoped.
 
-The 24-row alias review confidence totals remain 18 HIGH / 5 MEDIUM / 1 LOW, but status notes now distinguish confirmed core host relationships from unresolved host/redirect/portal details. No host record was deleted or merged.
+The 24-row alias review confidence totals remain 19 HIGH / 4 MEDIUM / 1 LOW, but status notes now distinguish confirmed core host relationships from unresolved host/redirect/portal details. No host record was deleted or merged.
 ### Route-difference count correction — Session 25
 
 An independent URL normalizer (lowercase host, remove `www`, ignore scheme, trim trailing path slashes, preserve query) was applied to all 44 `LISTING_ROUTE_LITERAL_DIFFERENCE` rows. It matches the register's `route_norm_diff` values on all 44 rows:
@@ -208,3 +208,5 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - `B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv` independently joins all 54 non-corpus records to the recovered B0 row audit. The set is 54/54; it identifies 50 hostless (37 named-no-URL, 13 research-added) and four non-corpus rows with recorded hosts.
 - `B2_INDEPENDENT_145_P4_HOST_RECHECK.csv` independently parses 145 P4 host rows and matches 145/145 to canonical host records. This supplementary file does not replace the primary 145-row canonical/historic crosswalk.
 - `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` normalizes all 44 route-difference rows and matches the existing register's true/false/blank statuses 44/44.
+
+**Session 25 alias-review correction:** row-shape validation found the first generated review omitted B1 confidence values and had inconsistent widths. The CSV was rebuilt from the source B1.5 register with all 24 rows/16 columns, B1 confidence preserved, and complete B2 research fields. Corrected B2 confidence distribution: **19 HIGH / 4 MEDIUM / 1 LOW**; the earlier 18/5/1 count is superseded.
