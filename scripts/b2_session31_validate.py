@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run B2 CSV, route-capture integrity and M5 offline regression checks."""
 from __future__ import annotations
-import csv, json, pathlib, subprocess, sys
+import csv, json, pathlib, re, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION"
 RUN_ID = "46057763348"
