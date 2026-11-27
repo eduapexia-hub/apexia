@@ -1,3 +1,7 @@
+## Shared recruitment-route identity finding — Session 24
+- Added 20-row WBMSC Municipal Service Commission route map for 19 hostless Development Authorities + Chandannagore Municipal Corporation. UDMA Order 127(Law), 03-03-2025 and Act §7 support prescribed direct-recruitment route, subject to §7(3) exclusions; 2026 Ad #02 names 13 DAs. Authority hosts remain unverified.
+- High-severity acronym collision: Municipal Service Commission advertised official host `www.mscwb.org`, application portal `mscwbonline.applythrunet.co.in`; `wbmsc.com` is the separate Madrasah Service Commission. Added Conflict 002. Direct municipal commission site capture pending. No canonical edits.
+---
 ## University recruitment-route mapping progress — Session 24
 - Added 28-row route register for hostless universities: 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partial, 13 route/host items open. RBU was excluded from the hostless-only register; Kanyashree University was correctly included. Route URLs integrated into host map and 50-row hostless crosswalk. Not exhaustive capture/pagination; no canonical changes.
 ---
