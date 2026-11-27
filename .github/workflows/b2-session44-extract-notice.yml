@@ -55,6 +55,6 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extraction.json" 
+            --output-meta "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json" \
           git commit -m "B2 Session 44: add extracted text for consultant notice"
           git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
