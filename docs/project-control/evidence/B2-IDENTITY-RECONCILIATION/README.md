@@ -355,3 +355,11 @@ See `B2_SESSION32_ROUTE_REVIEW.md` for row-level dispositions, source URLs and n
 
 
 Session 32 also inspected selected linked notice documents and application destinations; see `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`. WBSETCL REC/2026/04 is confirmed as a current 202-vacancy notice (deadline 15-Dec-2026); SUDA notice PDFs confirm municipality-issued historical notices; WBSIDCL's separate recruitment notice is expired; WBSSC legacy PDF is cycle-specific requisition data; WBTDCC cancellation is supported by the first-party notice-board row, while its linked PDF was inaccessible. No reader/route promotion or canonical changes.
+
+
+## Senior Session 32 — six-row non-corpus university identity batch
+
+- Added `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv` and `B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`.
+- Six additional rows reviewed: Jadavpur University, University of Calcutta, University of Burdwan, University of Kalyani, University of North Bengal and Presidency University. Cumulative non-corpus evidence review is 20/54 (14 Session 31 + 6 Session 32); 34 remain open.
+- Jadavpur domain transition remains unresolved; Kalyani recruitment index exposes eight pages and explicit status/expiry/download fields; NBU has a university-maintained recruitment service subdomain; Presidency announcements include current recruitment advertisements; Calcutta/Burdwan host identity is supported but recruitment routes remain open.
+- No canonical host/source URL, alias, assignment, route or reader changes; no automated tests claimed.
