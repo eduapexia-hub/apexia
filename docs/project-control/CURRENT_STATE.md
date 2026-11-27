@@ -286,3 +286,11 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - B0 search results: no original crosswalk found in five recursively inspected Git trees; related in-tree materials are the 268-row current catalogue and explicitly reconstructed 62-row M5/P4 files. The referenced local workspace archive and original Git bundle were unavailable in this runtime and were not found in the connected Library search.
 - Owner input needed for B0: original `data/authorities.json` / sanitised object archive, or explicit approval to prepare a replacement-crosswalk plan.
 - J-SOURCE-002 remains READY; its branch is unchanged at `8943cfb4f375066f7242d681bbcf06dee228958b` and it is independent of B0. Await owner-issued junior prompt and then senior review of its submission.
+
+
+## B1 / R1 — Senior Session 21 update (2026-11-27)
+
+- B1.1–B1.6 evidence stages completed; consolidated 495 source observations (154 prior accepted, 232 new candidates, 105 secondary IGOD observations, four PEIR minority-share JVs).
+- B1/R1 remains PARTIAL / OPEN. PC-B-001 remains OPEN due 26 IGOD results not individually enumerated, dynamic Panchayat Samiti/Gram Panchayat selectors, non-exhaustive PSU index and 186 primary +44 secondary unresolved identity crosswalks.
+- PC-B-005 remains an owner decision: whether to include central-government employers/institutions located in or recruiting for West Bengal.
+- No canonical authority JSON or application code changes. B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
