@@ -159,7 +159,7 @@ This session continued on the existing senior B2 branch and draft PR #10. A seco
 
 ### Population-level independent validation
 
-- The 145 P4 hosts are unique and **145/145 map to exactly one current canonical host and one historical host**. The 62 parseable hosts are exactly the assignment subset; the other 83 P4 records are readiness states, not unassigned parseable readers.
+- The 145 P4 hosts are unique. Session 24's P4 crosswalk verified **145/145 map to exactly one current canonical host and one historical host**; Session 25 independently re-parsed and verified 145/145 canonical host mappings. The 62 parseable hosts are exactly the assignment subset; the other 83 P4 records are readiness states, not unassigned parseable readers.
 - Canonical origin: 214 corpus + 40 named-no-URL + 14 research-added = 268. Hostless: 50 (37 named-no-URL and 13 research-added); four non-corpus records have host values. All 54 non-corpus rows match the B0 audit by slug/name/origin/host/source URL. The 54-row existing reconciliation remains the primary record; this independent check is supplementary.
 - The 268-row snapshot has 218 non-empty unique hosts and 50 hostless records. Exact normalized display names are 267 across 268 rows; only the WBBPE legacy-domain group is duplicated.
 
