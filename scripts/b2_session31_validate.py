@@ -143,7 +143,24 @@ def main():
     except Exception as exc:
         wordpress_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     wordpress_checks["result"] = "PASS" if not wordpress_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS"
+    family_checks = {"result": "FAIL", "failures": []}
+    try:
+        family_rows = read_csv(EVIDENCE / "B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv")
+        family_ids = [r.get("record_id", "") for r in family_rows]
+        html_rows = [r for r in family_rows if r.get("adjudication_group") == "WORDPRESS_HTML_READER_CONTRACT"]
+        p4_rows = [r for r in family_rows if r.get("adjudication_group") == "P4_LABEL_ONLY_FAMILY_RECONCILIATION"]
+        if len(family_rows) != 15 or len(set(family_ids)) != 15: family_checks["failures"].append("family addendum must contain 15 unique rows")
+        if len(html_rows) != 4 or len(p4_rows) != 11: family_checks["failures"].append(f"expected 4 HTML profiles and 11 P4-only rows, got {len(html_rows)} and {len(p4_rows)}")
+        if any(r.get("session31_disposition") != "VERIFIED_HTML_PROFILE_READER; REST_JOB_FEED_NOT_ESTABLISHED" for r in html_rows): family_checks["failures"].append("one or more WordPress HTML reader dispositions are not verified/qualified")
+        if any(r.get("canonical_or_assignment_change") != "NONE" for r in family_rows): family_checks["failures"].append("family addendum contains a canonical/assignment change")
+        captured_p4 = [r for r in p4_rows if r.get("record_id") == "M5-FA-055"]
+        if len(captured_p4) != 1 or captured_p4[0].get("session31_disposition") != "ROUTE_CONTENT_CAPTURED_BUT_PLATFORM_FAMILY_UNRESOLVED": family_checks["failures"].append("M5-FA-055 route evidence must remain family-unresolved")
+        family_checks["counts"] = {"rows": len(family_rows), "verified_html_profiles": len(html_rows), "p4_only_rows": len(p4_rows), "p4_route_captured_family_unresolved": len(captured_p4)}
+        family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
+    except Exception as exc:
+        family_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
         "# B2 Session 31 — reproducible validation results", "",
@@ -170,11 +187,15 @@ def main():
         lines.append(f"- {json.dumps(profile, sort_keys=True)}")
     if wordpress_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in wordpress_checks["failures"]]
+    lines += ["", "### 15-row family/reader addendum integrity", f"- Result: {family_checks['result']}",
+              f"- Counts: {json.dumps(family_checks.get('counts', {}), sort_keys=True)}"]
+    if family_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in family_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
