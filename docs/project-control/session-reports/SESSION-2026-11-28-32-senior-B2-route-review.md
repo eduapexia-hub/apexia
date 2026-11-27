@@ -7,7 +7,7 @@
 - **Repository:** eduapexia-hub/apexia
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27
 - **Verified starting SHA:** 62782ad6c404df7baf7a156314470c290d17f25a
-- **Ending SHA:** To be filled after the Session 32 documentation commits are verified.
+- **Ending evidence/control checkpoint SHA:** `f684c5c6cf25272718965c1aeca3f334211029a2` (verified PR #10 head after the evidence addendum, B2 README, archive index, CURRENT_STATE, SESSION_LOG and EVIDENCE_INDEX updates; this report's final receipt update follows).
 - **PR #10:** open, draft, unmerged; base jobs/m5-primary-recovery.
 
 ## 1. Scope and continuity
