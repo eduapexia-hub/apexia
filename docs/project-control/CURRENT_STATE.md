@@ -1,3 +1,17 @@
+## Senior Session 35 — B2 identity-key reconciliation and six university adjudications (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains open/draft/unmerged; base `jobs/m5-primary-recovery`.
+- **Repair commit:** `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`; historical scan Actions run [46065625731](https://github.com/eduapexia-hub/apexia/actions/runs/46065625731) SUCCESS on exact SHA: 3 archive layers, 33 candidate paths, 403 matching lines, 5 contexts, 0 errors.
+- Repaired malformed contextual-excerpt join in `scripts/b2_historical_deep_scan.py`. Original 13 family + 2 listing dispute IDs/definitions/source values remain unrecovered; R-001/R-002 BLOCKED.
+- Reconciled Session 32 `kalyani-university` to canonical crosswalk key `university-of-kalyani` by exact display name/category plus first-party Kalyani recruitment page and WBSCHE directory. Prior evidence and canonical ID preserved; no canonical rewrite.
+- Added six source-first identity rows: University of Gour Banga, Vidyasagar University, Raiganj University, West Bengal State University, Rani Rashmoni Green University and Sidho-Kanho-Birsha University.
+- Cumulative unique canonical-key non-corpus reviews: 38/54; 16 remain. Exact-string comparison had overstated the pre-session open count by one.
+- Route/host limitations retained: UGB direct fetch 403; Vidyasagar's 01-Oct-2026 university employment notice expired 27-Oct; Raiganj and WBSU directory host conflicts; WBSU 86-page archive not fully paginated; RRGU multi-domain relationship unresolved; SKBU recruitment-specific route not established.
+- No canonical/host/source URL/public-label/assignment/route/reader/app/database/security/deployment/production changes; no juniors.
+- B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 34 — verified historical scan and UDMA identity adjudication checkpoint (2026-11-28)
 
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 remains open, draft and unmerged.
