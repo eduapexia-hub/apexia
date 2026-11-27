@@ -335,8 +335,10 @@ After the WBMSC public-label evidence refinement, the full 20-register quote-awa
 - Robots-first capture run 46057763348 checked all 28 previously unfetched P4 candidates. Nine route GETs returned HTTP 200; 19 were skipped because robots returned 204/403 or disallowed the path. Nine content dispositions and 19 blocked dispositions are in B2_ROW_LEVEL_ROUTE_CAPTURE_ADJUDICATION_SESSION31.csv. Raw evidence and hashes are in route-captures/run-46057763348/.
 - The 9 captures include SUDA, WBSETCL and WBSSC recruitment-listing candidates; other captured pages are trial-mode, rules-reference, mixed notice or non-recruitment content. Pagination and route ownership remain to be reviewed. No route or reader was promoted.
 - All 268 canonical identity rows remain NOT INDEPENDENTLY ADJUDICATED. The 186 unmatched B1 primary observations remain separate and unadjudicated.
-- Final validation run 46059254100 passed both B2 CSV validators (20 files / 1,756 rows / zero failures), 24/24 unique residual register rows, WORK_REGISTER B2 IN_PROGRESS, 215 M5 offline unit tests, 28-row route-capture integrity, four latest-capture WordPress HTML reader profiles (1/8/26/4 items) and the 15-row family/reader addendum. Eleven P4-only rows remain unresolved.
+- Final validation run 46059735819 passed both B2 CSV validators (20 files / 1,756 rows / zero failures), 24/24 unique residual register rows, WORK_REGISTER B2 IN_PROGRESS, 215 M5 offline unit tests, 28-row route-capture integrity, four latest-capture WordPress HTML reader profiles (1/8/26/4 items), the 15-row family/reader addendum and the six-row non-corpus identity addendum. Eleven P4-only rows and 48/54 non-corpus identity rows remain unresolved.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed. No canonical, assignment, app, reader, DB, security, deployment or production changes; no junior involvement.
 
 
 See B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv and B2_SESSION31_WORDPRESS_READER_CONTRACT_REVIEW.md for row-level reader/family outcomes.
+
+See B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md for the six-row identity/host evidence batch; no canonical host or source URL was changed.
