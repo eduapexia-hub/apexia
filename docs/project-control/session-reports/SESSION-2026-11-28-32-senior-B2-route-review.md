@@ -7,7 +7,7 @@
 - **Repository:** eduapexia-hub/apexia
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27
 - **Verified starting SHA:** 62782ad6c404df7baf7a156314470c290d17f25a
-- **Ending evidence/control checkpoint SHA:** `f684c5c6cf25272718965c1aeca3f334211029a2` (verified PR #10 head after the evidence addendum, B2 README, archive index, CURRENT_STATE, SESSION_LOG and EVIDENCE_INDEX updates; this report's final receipt update follows).
+- **Ending evidence/control checkpoint SHA:** `f754a5706da380b83a634e291c13a3cb3e37df56` (verified PR #10 head after the evidence addendum, B2 README, archive index, CURRENT_STATE, SESSION_LOG and EVIDENCE_INDEX updates; this report's final receipt update follows).
 - **PR #10:** open, draft, unmerged; base jobs/m5-primary-recovery.
 
 ## 1. Scope and continuity
@@ -93,3 +93,8 @@ Reviewed six additional non-corpus university rows: Jadavpur University, Univers
 Cumulative evidence-reviewed non-corpus rows are now 20/54 (14 from Session 31 plus six from this batch); 34 remain open. Key findings: Jadavpur's current first-party `jadavpuruniversity.in` versus WBSCHE/WBHED directory domains remains a domain-transition conflict; Kalyani's dedicated recruitment page exposes eight pages and structured status/expiry/download fields; NBU has a distinct university-maintained recruitment subdomain with category filters but unverified data completeness; Presidency's announcement route contains current recruitment advertisements; Calcutta and Burdwan identities/hosts are evidenced but dedicated recruitment routes remain unverified.
 
 No canonical host/source URL, alias, assignment, route or reader value was changed. The 54-row B0 crosswalk and Session 31 register remain unchanged. No automated tests were run for this research-only batch.
+
+
+## Session 32 structural validation receipt
+
+A quote-aware CSV parse of the Session 31 and Session 32 non-corpus identity addenda confirmed 14 + 6 = 20 rows, 20 unique slugs, and no overlap. The original 54-row B0 crosswalk remains at 54 rows; 34 records remain unreviewed. All six Session 32 rows explicitly carry `canonical_or_assignment_change=NONE`. The B2 WORK_REGISTER row remains `IN_PROGRESS` and records 20/54 reviewed. This is a focused structural check, not an automated test suite or full B2 CSV validator. No CI/workflow or M5 test suite was run in Session 32.
