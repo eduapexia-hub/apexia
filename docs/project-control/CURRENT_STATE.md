@@ -1,3 +1,6 @@
+## Full P4 145-host reconciliation — Session 24
+- Added `B2_P4_145_HOST_RECONCILIATION.csv`: 145 unique P4 hosts; 145/145 match exactly one canonical and one historic host. 62 LIST-PARSEABLE hosts correspond to 62 assignments; remaining 83 nonparseable states (46 no-answer, 21 list-not-found, 16 needs-browser) still structurally link by host. This is structural crosswalk, not legal identity/route/reader validation.
+---
 ## Non-corpus B0 crosswalk progress — Session 24
 - Added `B2_NONCORPUS_54_RECONCILIATION.csv`: all 54 canonical non-corpus records structurally matched to B0 audit (54/54 slug/name/origin/host/source URL exact); 38 candidate URL leads, still unverified. 40 named-no-URL + 14 research-added. A field mapping bug was detected and corrected; current register validated.
 ---
