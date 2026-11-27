@@ -352,3 +352,6 @@ Created `B2_NONCORPUS_54_RECONCILIATION.csv` linking 54 canonical non-corpus row
 
 ### Session 24 complete 145-host P4 structural crosswalk
 Created `B2_P4_145_HOST_RECONCILIATION.csv`. Independent parsing: 145 unique P4 hosts, 145/145 exact single canonical-host and historical-host matches; 62 parseable/assignment hosts, 83 nonparseable states still structurally linked (46 no-answer, 21 list-not-found, 16 needs-browser). Host mapping is structural only; identity/route/reader evidence remains separate. Added to README, session report, current state and evidence index.
+
+### Session 24 family taxonomy analysis
+Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`: 145 P4 vs historical parser labels (17 exact, 82 nonblank differences, 46 P4-family missing); 62 assignments `family_p4` exact to P4 readiness; M5 reader vs historic 43 exact/19 differences; M5 reader vs P4 platform 25 exact/37 literal differences. Different taxonomy dimensions; not defect counts and no bulk mapping. README/index/current state updated.
