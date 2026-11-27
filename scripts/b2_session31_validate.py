@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run B2 CSV, route-capture integrity and M5 offline regression checks."""
 from __future__ import annotations
-import csv, json, pathlib, re, subprocess, sys
+import csv, hashlib, json, pathlib, re, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION"
 RUN_ID = "46057763348"
@@ -250,6 +250,45 @@ def main():
     except Exception as exc:
         wbsetcl_capture_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     wbsetcl_capture_checks["result"] = "PASS" if not wbsetcl_capture_checks["failures"] else "FAIL"
+    wbsetcl_reader_checks = {"result": "FAIL", "failures": []}
+    try:
+        reader_rows = read_csv(EVIDENCE / "B2_ROW_LEVEL_WBSETCL_READER_COMPLETENESS_SESSION42.csv")
+        if len(reader_rows) != 1 or reader_rows[0].get("assignment_id") != "M5-FA-055":
+            wbsetcl_reader_checks["failures"].append("Session 42 must contain exactly one M5-FA-055 reader census row")
+        if reader_rows:
+            row = reader_rows[0]
+            expected = {
+                "html_tr_count": "19", "nonempty_notice_rows": "18", "notice_reference_count": "17",
+                "unnumbered_recruitment_rows": "1", "all_rows_in_initial_html": "YES; all 18 nonempty notice rows are present in initial captured HTML",
+                "datatable_version": "2.0.0", "ajax_configured_for_table": "NO_CONFIG_OBSERVED",
+                "server_side_configured_for_table": "NO_CONFIG_OBSERVED",
+            }
+            for key, value in expected.items():
+                if row.get(key) != value:
+                    wbsetcl_reader_checks["failures"].append(f"Session 42 {key} mismatch")
+            if row.get("canonical_or_assignment_change") != "NONE":
+                wbsetcl_reader_checks["failures"].append("Session 42 reader census changed canonical/assignment data")
+            if row.get("reader_status") != "TESTED_CANDIDATE; SOURCE_ROWS_COMPLETE_IN_INITIAL_HTML; NOT_PRODUCTION_ACCEPTED; UI_RUNTIME_NOT_TESTED":
+                wbsetcl_reader_checks["failures"].append("Session 42 reader must remain candidate-only")
+            if row.get("application_window_inference") != "NONE_FROM_LISTING; publication date is not application deadline; REC/2026/04 window comes only from its official PDF":
+                wbsetcl_reader_checks["failures"].append("Session 42 must not infer application window from listing date")
+            if "CLIENT_SIDE_DATATABLE" not in row.get("pagination_disposition", ""):
+                wbsetcl_reader_checks["failures"].append("Session 42 client-side pagination disposition missing")
+        fixture = ROOT / "app/jobs/_tests/m5/fixtures/wbsetcl_career_fullpage_session39.html"
+        fixture_meta = ROOT / "app/jobs/_tests/m5/fixtures/wbsetcl_career_fullpage_session39.meta.txt"
+        fixture_hash = hashlib.sha256(fixture.read_bytes()).hexdigest()
+        meta_text = fixture_meta.read_text(encoding="utf-8")
+        if fixture_hash != "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b" or "fixture_scope=complete captured first-party HTML response" not in meta_text:
+            wbsetcl_reader_checks["failures"].append("Session 42 full-page fixture provenance/hash mismatch")
+        wbsetcl_reader_checks["counts"] = {
+            "rows": len(reader_rows), "html_tr_count": 19, "notice_rows": 18,
+            "notice_references": 17, "unnumbered_recruitment_rows": 1,
+            "full_page_fixture_sha256": fixture_hash,
+        }
+        wbsetcl_reader_checks["result"] = "PASS" if not wbsetcl_reader_checks["failures"] else "FAIL"
+    except Exception as exc:
+        wbsetcl_reader_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    wbsetcl_reader_checks["result"] = "PASS" if not wbsetcl_reader_checks["failures"] else "FAIL"
     noncorpus_checks = {"result": "FAIL", "failures": []}
     try:
         crosswalk_rows = read_csv(EVIDENCE / "B2_NONCORPUS_54_RECONCILIATION.csv")
@@ -377,13 +416,13 @@ def main():
     except Exception as exc:
         noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS" and wbsetcl_reader_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–41 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–42 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -416,11 +455,15 @@ def main():
               f"- Counts: {json.dumps(wbsetcl_capture_checks.get('counts', {}), sort_keys=True)}"]
     if wbsetcl_capture_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in wbsetcl_capture_checks["failures"]]
+    lines += ["", "### Session 42 WBSETCL reader completeness integrity", f"- Result: {wbsetcl_reader_checks['result']}",
+              f"- Counts: {json.dumps(wbsetcl_reader_checks.get('counts', {}), sort_keys=True)}"]
+    if wbsetcl_reader_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in wbsetcl_reader_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "wbsetcl_reader_integrity": wbsetcl_reader_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
