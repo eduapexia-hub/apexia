@@ -235,3 +235,13 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
 
 The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.
+
+
+### B2 execution update — 2026-11-27 (Senior Session 24)
+
+B2 is now **IN PROGRESS** under owner-authorised senior-only execution. No junior work is involved and B3 is not started. The evidence branch `senior/m5-b2-identity-reconciliation-2026-11-27` is based on development HEAD `271595d05963fc1414fd3edf3afd3d057475b30e`; draft PR #10 is open and unmerged.
+
+Initial structural baseline: canonical 268; historical 214; current inspected P4 readiness/M5 assignments 62 (the referenced 145-host snapshot was not found in the inspected file/tree); 214/214 historical rows exact against current corpus on host/name/entry/source_url/status; 62/62 assignment hosts match canonical and historic. Deltas: 19 historic parser/M5 family differences, 44 historic-entry/P4 listing URL literal differences (43 after simple normalization), and seven historical/current public-label differences. 50 canonical records lack hosts and 42 lack source URLs. These are evidence targets, not automatically defects.
+
+
+B2 artifacts include the 268-row canonical structural audit, enriched 62-row assignment crosswalk, 70-row discrepancy register and README. The separate 13 family + 2 listing carry-forward adjudications remain open; original row definitions/IDs are not recovered. M5-FA-023 remains high priority. B2 will not close until identity, alias, host, route and family distinctions are evidenced and audited; no canonical edits have been made. M5 remains NOT ACCEPTED; M6 remains CLOSED.
