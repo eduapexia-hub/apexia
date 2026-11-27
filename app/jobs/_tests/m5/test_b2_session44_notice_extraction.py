@@ -23,6 +23,14 @@ class B2Session44NoticeExtractionTests(unittest.TestCase):
         self.assertGreater(len(text), 100)
         self.assertTrue(meta["ocr_performed"])
 
+    def test_retired_officers_2026_notice_pdf_hash_and_text(self):
+        pdf = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46073053845/wbsidcl-in/route-13.bin"
+        text, meta = extract_pdf(pdf)
+        self.assertEqual(meta["pdf_sha256"], "451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861")
+        self.assertIn("Investor Handholding", text)
+        self.assertIn("04.11.2026", text)
+        self.assertFalse(meta["ocr_performed"])
+
     def test_captured_consultant_attachment_hash_and_text(self):
         text, meta = extract_pdf(ROOT / DEFAULT_PDF)
         self.assertEqual(meta["pdf_sha256"], EXPECTED_SHA256)
