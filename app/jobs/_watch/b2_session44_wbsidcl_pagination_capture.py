@@ -22,6 +22,8 @@ ASSIGNMENT = {
         {"id": "consultant-task-force-attachment", "url": "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf", "role": "RECRUITMENT_NOTICE_ATTACHMENT"},
         {"id": "notice-corrigendum-2025", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/150-corrigendum-on-02-03-2025", "role": "NOTICE_CORRIGENDUM_DETAIL"},
         {"id": "technical-advisor-electrical-notice", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/112-technical-advisor-electrical", "role": "POTENTIAL_RECRUITMENT_DETAIL"},
+        {"id": "technical-advisor-electrical-attachment", "url": "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf", "role": "RECRUITMENT_NOTICE_ATTACHMENT"},
+        {"id": "notice-corrigendum-attachment", "url": "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf", "role": "CORRIGENDUM_ATTACHMENT"},
     ],
 }
 
