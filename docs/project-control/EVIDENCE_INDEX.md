@@ -430,6 +430,14 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `CONFLICT-001-MAKAUT-MURSHIDABAD.md` — fresh 19-Nov-2026 Murshidabad Registrar notice and dual-directory host evidence; identity/route mismatch strengthened; canonical/assignment correction remains owner-approval gated.
 - `B2_CONFLICT_REGISTER_INDEPENDENT.csv` — source pointers extended for Conflict 001.
 - `B2_RESIDUAL_UNCERTAINTY_AND_PROPOSED_EXCEPTION_REGISTER.csv` and `WORK_REGISTER.csv` — R-003 and B2 progress updated to 26/54, 28 open.
-- `scripts/b2_historical_deep_scan.py` and isolated workflow files — read-only recursive archive scan harness. Execution result and generated report were not independently verified in Session 33; no historical 13+2 recovery credit is claimed.
+- `scripts/b2_historical_deep_scan.py` and isolated workflow files — read-only recursive archive scan harness. Verified run 46063052170: 3 archive layers, 33 path leads, 403 matching lines, 0 errors. No original family_reconciliation/adjudication_register/db_watch_config/host_profiles artifact recovered. AB0 handoff references wbssc-group-d.revisionNote, but the note file is absent; do not map it to the 13+2 population.
 - Full report: `docs/project-control/session-reports/SESSION-2026-11-28-33-senior-B2-historical-recovery-and-identity-adjudication.md`.
 - No canonical/assignment/host/alias/reader changes; B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.
+
+
+## B2 Session 34 — UDMA/municipal identity adjudication (2026-11-28)
+
+- `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION34.csv` — six rows: ADDA, Bakreswar DA, Birsingha DA, Burdwan DA, Chandannagore MC and Changra Bandha DA. Cumulative 32/54 reviewed; 22 remain.
+- `SESSION-2026-11-28-34-senior-B2-historical-scan-and-UDMA-identity-adjudication.md` — UDMA shared MSC route, ADDA content-integrity warning and expired recruitment, BDA dynamic recruitment page, Chandannagore expired school-teacher notice.
+- `B2_SESSION33_HISTORICAL_DEEP_SCAN.md` — successful recursive archive scan inventory, 33 path leads, 403 matches, 0 errors; original 13+2 source artifacts still absent.
+- No canonical or assignment changes; B2 remains IN_PROGRESS / NOT ACCEPTED.
