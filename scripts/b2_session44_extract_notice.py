@@ -9,6 +9,8 @@ import datetime as dt
 import hashlib
 import json
 import pathlib
+import subprocess
+import tempfile
 from pypdf import PdfReader
 
 EXPECTED_PDFS = {
@@ -22,7 +24,7 @@ DEFAULT_PDF = pathlib.Path(
     "session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.bin"
 )
 
-def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, source_url: str | None = None) -> tuple[str, dict]:
+def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, source_url: str | None = None, use_ocr: bool = False) -> tuple[str, dict]:
     raw = pdf_path.read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
     expected, registered_url = EXPECTED_PDFS.get(pdf_path.name, (None, None))
@@ -35,6 +37,18 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
     reader = PdfReader(str(pdf_path), strict=False)
     pages = [page.extract_text() or "" for page in reader.pages]
     text = "\n\n".join(f"--- PAGE {i+1} ---\n{value}" for i, value in enumerate(pages))
+    ocr_performed = False
+    if use_ocr and len(text.strip()) < 100:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            prefix = pathlib.Path(temp_dir) / "page"
+            subprocess.run(["pdftoppm", "-png", "-r", "300", str(pdf_path), str(prefix)], check=True, capture_output=True)
+            images = sorted(pathlib.Path(temp_dir).glob("page-*.png"))
+            ocr_pages = []
+            for page_no, image_path in enumerate(images, start=1):
+                result = subprocess.run(["tesseract", str(image_path), "stdout", "--psm", "6"], check=True, capture_output=True, text=True)
+                ocr_pages.append(f"--- OCR PAGE {page_no} ---\\n{result.stdout.strip()}")
+            text = "\\n\\n".join(ocr_pages)
+            ocr_performed = True
     meta = {
         "schema": "m5-b2-session44-pdf-text-extraction/1",
         "source_capture_run": 46071721110,
@@ -44,7 +58,8 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
         "page_count": len(reader.pages),
         "extracted_text_characters": len(text),
         "extraction_library": "pypdf",
-        "ocr_performed": False,
+        "ocr_performed": ocr_performed,
+        "ocr_engine": "tesseract" if ocr_performed else None,
         "network_access": False,
         "extracted_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "limitations": [
@@ -60,10 +75,11 @@ def main(argv=None):
     parser.add_argument("--pdf", default=str(DEFAULT_PDF))
     parser.add_argument("--expected-sha")
     parser.add_argument("--source-url")
+    parser.add_argument("--ocr", action="store_true")
     parser.add_argument("--output-text", required=True)
     parser.add_argument("--output-meta", required=True)
     args = parser.parse_args(argv)
-    text, meta = extract_pdf(pathlib.Path(args.pdf), expected_sha256=args.expected_sha, source_url=args.source_url)
+    text, meta = extract_pdf(pathlib.Path(args.pdf), expected_sha256=args.expected_sha, source_url=args.source_url, use_ocr=args.ocr)
     pathlib.Path(args.output_text).write_text(text + "\n", encoding="utf-8")
     pathlib.Path(args.output_meta).write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(meta, indent=2))
