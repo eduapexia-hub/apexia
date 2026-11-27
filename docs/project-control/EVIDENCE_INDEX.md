@@ -441,3 +441,12 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `SESSION-2026-11-28-34-senior-B2-historical-scan-and-UDMA-identity-adjudication.md` — UDMA shared MSC route, ADDA content-integrity warning and expired recruitment, BDA dynamic recruitment page, Chandannagore expired school-teacher notice.
 - `B2_SESSION33_HISTORICAL_DEEP_SCAN.md` — successful recursive archive scan inventory, 33 path leads, 403 matches, 0 errors; original 13+2 source artifacts still absent.
 - No canonical or assignment changes; B2 remains IN_PROGRESS / NOT ACCEPTED.
+
+
+## B2 Session 35 — identity-key reconciliation and six university reviews (2026-11-28)
+
+- `B2_SESSION35_NONCORPUS_IDENTITY_KEY_RECONCILIATION.csv` — maps Session 32 key `kalyani-university` to canonical crosswalk key `university-of-kalyani`; prior evidence and canonical ID preserved.
+- `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION35.csv` — six source-first rows for University of Gour Banga, Vidyasagar University, Raiganj University, West Bengal State University, Rani Rashmoni Green University and Sidho-Kanho-Birsha University; host/route uncertainty retained.
+- `B2_SESSION35_VALIDATION_RESULTS.md` — quote-aware structural receipt: 54/54 crosswalk and independent audit keys match; 32 prior unique canonical-key reviews; six new unique rows; 38/54 reviewed; 16 remaining; zero canonical/assignment changes.
+- `SESSION-2026-11-28-35-senior-B2-identity-key-reconciliation-and-six-university-adjudications.md` — full session report and disposition.
+- Historical scan repair commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`; Actions run 46065625731 SUCCESS with 3 archives, 33 candidate paths, 403 matches, 5 contexts, 0 errors. Original 13+2 row-level records remain unrecovered.
