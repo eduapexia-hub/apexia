@@ -455,3 +455,20 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - No canonical, assignment, reader/app, database/schema/migration, security, deployment or production changes; no juniors; B3 not started; M6 closed.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN.
 
+
+
+## 2026-11-28 — Senior Session 33: historical recovery and identity adjudication (B2 only)
+
+- Started from verified B2 branch checkpoint 5bb1ef745c67ba6534d859cac9e3c77feaae16e8; continued existing PR #10 only.
+- Original 13 family + 2 listing row-level records remain unrecovered. Aggregate WAVE_STATE counts only: 13 family (8 AGENT_DECISION, 5 OPEN), 2 listing (both AGENT_DECISION). No IDs or replacement mappings invented. Added a deeper read-only archive scan harness; no generated report/verified execution result was available at freeze, so it is not counted as recovery evidence.
+- Added six source-first non-corpus identity rows: Harichand Guruchand University, Hindi University, Mahatma Gandhi University, Murshidabad University, Netaji Subhas Open University and Rabindra Bharati University. Cumulative 26/54 reviewed; 28 remain. Quote-aware parse: 14+6+6=26 unique IDs, zero overlap; 54-row crosswalk retained; all six Session 33 rows NONE for canonical/assignment changes.
+- HGU: first-party .ac.in host live; WBHED-listed .com URL redirected off-domain to unrelated commercial/gambling content; no alias/recruitment-route acceptance.
+- Hindi University: dedicated recruitment category and 2026 retired-officer/contractual notices verified; observed deadlines expired; 05-Nov withdrawal notice relation to July Registrar notice remains unresolved.
+- MGU: first-party .ac.in identity/recruitment page; .org.in linked from .ac.in for Achievement content and listed by WBHED; no blanket alias/redirect claim.
+- Murshidabad: first-party 19-Nov-2026 Registrar PDF confirms Murshidabad Maharaja Krishnanath University, msduniv.ac.in and Guest Teacher interviews 30-Nov/01-Dec/14-Dec; WBSCHE separately lists murshidabaduniversity.ac.in, alias relationship open. Conflict 001 and independent conflict register updated; M5-FA-023 correction remains owner-approval gated.
+- NSOU: first-party wbnsou.ac.in identity and dedicated 2026 project-recruitment page; project appointments distinguished from substantive staff recruitment.
+- RBU: first-party recruitment archive; 06-Nov-2026 cancellation releases for old teaching and non-teaching recruitment recorded separately from current temporary engagements.
+- Updated R-003 and WORK_REGISTER to 26/54 reviewed, 28 open; added Session 33 report/evidence index and B2 evidence README updates.
+- Structural validation only: 26 unique IDs, 13 columns for all Session 33 rows, no unterminated CSV quote, 54-row crosswalk retained, 28 remaining. No full test suite, app build, reader runtime, database, deployment or production checks run in Session 33.
+- No canonical, assignment, reader, app, database, security, deployment or production changes; no juniors; B3 not started; M6 closed.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED.
