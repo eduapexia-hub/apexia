@@ -153,3 +153,7 @@ The checked/recovered P4 readiness snapshot is 145 hosts total: 62 LIST-PARSEABL
 
 ### Expanded B2 checkpoint — Session 24
 B2 is IN_PROGRESS, not complete. Additional registers cover the 50 hostless rows (28 university directory hosts, 20 B1 name matches, two unmatched), 28 university recruitment routes (13 verified, one partial, 13 open), 54 non-corpus rows linked to B0 audit (38 candidate URL leads unverified), and 22 shared Municipal Service Commission routes (21 DAs + Chandannagore; 13/21 in 2026 Ad #02). Conflict 002 protects the Municipal vs Madrasah Commission domain/acronym distinction; Conflict 001 has directory-host evidence. No canonical edits. Draft PR #10 unmerged; no B3; M6 closed.
+
+
+### P4 structural join now closed — Session 24
+The 145-host P4 population is crosswalked: 145 unique hosts, 145/145 exact single matches to canonical and historical host records. The 62 parseable assignments align; all 83 nonparseable states also link by host. This is structural evidence only; authority identity/host ownership, route correctness and reader validation remain open.
