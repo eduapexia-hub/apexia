@@ -119,7 +119,7 @@ Added `B2_SHARED_MUNICIPAL_ROUTE_22.csv` and `CONFLICT-002-WBMSC-ACRONYM-COLLISI
 
 
 ### Shared route register validation
-Independent parse confirms 20 unique rows: 19 Development Authorities + Chandannagore Municipal Corporation. Advertisement No. 02/2026 specifically names **13/19** DAs; the six not named in that advertisement are Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. The legal shared route remains supported for prescribed recruitment scope, but specific current vacancies are not claimed for those six. The register retains the Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba name variants explicitly.
+Independent parse confirms 22 unique rows: all 21 Development Authorities + Chandannagore Municipal Corporation. Advertisement No. 02/2026 specifically names **13/21** DAs; the eight not named are Asansol Durgapur, Birsingha, Digha Sankarpur, Haldia, Kolkata Metropolitan Development Authority, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. Two of the eight already have canonical hosts (Haldia and KMDA); six are hostless. The legal shared route remains supported for prescribed recruitment scope, but specific current vacancies are not claimed for those eight. The register retains Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba variants.
 
 
 ### Shared route population correction
