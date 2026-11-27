@@ -6,7 +6,7 @@
 - Repository: eduapexia-hub/apexia
 - Branch: senior/m5-b2-identity-reconciliation-2026-11-27
 - Starting SHA: c1a346f182b6bd3bf3533a326240dd7c08bc47b5
-- Initial validation candidate SHA: 15f552c4f965bee57b980b6faeb1ac7edc566987 (run 46058300898). Final validation candidate SHA: a406fd779c0834a2f6271e936d99f03f394852ca (run 46059735819); validation receipt commit: dc721b27db207276b1d4c319569d0366e05a776b. Later report/archive edits are documentation-only.
+- Initial validation candidate SHA: 15f552c4f965bee57b980b6faeb1ac7edc566987 (run 46058300898). Final validation candidate SHA: 3ce66a3a01296463946b324ea51fe101eccbf23d (run 46060170354); validation receipt commit: 06d89a4b09a04f0811d98683bd0fabf6dbe3e852. Later report/archive edits are documentation-only.
 - PR #10: open, draft, unmerged; its head matched the B2 branch at the final validation checkpoint.
 
 ## 1. Scope and continuity
@@ -77,28 +77,35 @@ The other 19 candidates have no route-body evidence. Their robots outcomes are r
 
 ## 4. Identity/root adjudication status
 
-The 268-row structural audit still marks all 268 canonical_identity_status values NOT INDEPENDENTLY ADJUDICATED. The independent crosswalk separates 213 historical-row matches with qualifications, 54 non-corpus records and one high-priority identity conflict. Session 31 completed a first-party evidence batch for six of the 54 non-corpus records; 48 remain open. Four current primary hosts are strongly evidenced (BBB, DHU, DSDA, SSDA); BSAEU's current host and former-name/domain link are qualified; Sanskrit's current candidate returned 403 while UGC preserves a historical .org.in domain. A historical row match is not legal-identity or current-domain ownership proof.
+The 268-row structural audit still marks all 268 canonical_identity_status values NOT INDEPENDENTLY ADJUDICATED. The independent crosswalk separates 213 historical-row matches with qualifications, 54 non-corpus records and one high-priority identity conflict. Session 31 completed two evidence batches for 14 of the 54 non-corpus records; 40 remain open. Current hosts are strongly evidenced for Alipurduar, Bankura, BBB, CBPBU, DHU, DSDA and SSDA; KNU and MAKAUT have current-site vs historical-directory domain transitions; BSAEU's current host and former-name/domain link are qualified; Sanskrit's current candidate returned 403 while UGC preserves a historical .org.in domain; Dakshin Dinajpur's active dduniv.ac.in conflicts with the WBHED-listed dduniversity.in. A historical row match is not legal-identity or current-domain ownership proof.
 
 The 186 unresolved primary B1 observations remain a separate candidate population, not 186 new canonical authorities. All 186 have candidate_role_status NOT_ADJUDICATED. Categories: 121 municipalities/notified area authorities, 20 Zilla/Mahakuma Parishad, 17 PSU Finance, 11 PSU/PEIR, 12 directorates/commissionerates, 2 commissions/committees and 3 attached/subordinated offices. No canonical additions or merges were made.
 
 The 19-row family register remains distinct. Four WordPress HTML reader profiles were revalidated against latest capture run 45691273663: CTC 1 item, SCERTWB 8, WBSWC 26 and WBTIDCL 4; all returned ITEMS, complete pagination and zero row errors. Public WP v2 types exposed no job-specific custom type; generic posts/pages may still contain content, so no REST job-feed reader is claimed. Of the 11 P4-label-only rows, only M5-FA-055 overlaps the 28-route capture; its Career page was captured, but platform family remains unresolved. The other ten P4-only rows remain without direct family captures.
 
-## 5. Six-row non-corpus identity/host adjudication
+## 5. Fourteen-row non-corpus identity/host adjudication
 
-A source-first review was completed for six of the 54 non-corpus rows: Baba Saheb Ambedkar Education University, Biswa Bangla Biswabidyalay, Darjeeling Hills University, Digha Sankarpur Development Authority, Sanskrit College & University and Sriniketan Santiniketan Development Authority.
+Two source-first batches were completed for 14 of the 54 non-corpus records; 40 remain open. Detailed row-level outcomes and source URLs are in B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md.
 
-- Four current primary hosts are strongly evidenced: bbb.ac.in, dhu.edu.in, dsda.org.in and ssdabolpur.org.
-- BSAEU's current bsaeu.in site identifies the university and its former WBUTTEPA name; UGC 2019-20 lists the former name with wbuttepa.ac.in. No redirect/alias proof exists.
-- Sanskrit's current .ac.in site extract identifies the university and a 2026 guest-teacher interview, but direct fetch returned HTTP 403; UGC 2019-20 lists the historical .org.in domain. sansuniv.ac.in remains unverified.
-- SSDA's official .org site is linked by Birbhum District Government; the .in host is linked as an online payment service and is not promoted as an alias.
-- DSDA's first-party /notice page exposes 12-Oct-2026 walk-in interview notices for contractual Junior Engineer (Civil) and Assistant Engineer (Electrical); recruitment-route completeness remains open.
-- 48 of the 54 non-corpus records remain open. No canonical host/source URL, assignment or alias was written.
+**Batch 1 — six records:** Baba Saheb Ambedkar Education University, Biswa Bangla Biswabidyalay, Darjeeling Hills University, Digha Sankarpur Development Authority, Sanskrit College & University and Sriniketan Santiniketan Development Authority.
 
-Row-level outcomes: B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv. Detailed evidence: B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md.
+**Batch 2 — eight universities:** Alipurduar University, Bankura University, Kanyashree University, Kazi Nazrul University, MAKAUT, Cooch Behar Panchanan Barma University, Dakshin Dinajpur University and Diamond Harbour Women's University.
+
+Findings:
+- Current hosts are strongly evidenced for Alipurduar, Bankura, BBB, CBPBU, DHU, DSDA and SSDA through first-party pages and/or government directory/Act evidence.
+- KNU (knu.ac.in vs WBHED-listed knuedu.in) and MAKAUT (makautwb.ac.in vs WBHED-listed wbut.ac.in) show current-site versus historical-directory domain transitions; no redirect/alias was proven.
+- BSAEU's current bsaeu.in site identifies its former WBUTTEPA name; UGC 2019-20 lists the former name with wbuttepa.ac.in, but no redirect/alias was proven.
+- Sanskrit's current .ac.in site extract identifies the university and a 2026 guest-teacher interview, but direct fetch returned HTTP 403; UGC 2019-20 lists historical .org.in. sansuniv.ac.in remains unverified.
+- Dakshin Dinajpur has an active dduniv.ac.in site with Recruitment navigation, while WBHED lists dduniversity.in. No redirect/link was proven; retain as an open host conflict.
+- Kanyashree's .ac.in site is supported by current first-party indexed content but direct fetch timed out; its .in alternative remains unverified.
+- DHWU's dhwu.ac.in domain is supported by WBSCHE, India Science & Technology, the West Bengal Act and university prospectuses; homepage direct fetch returned 403, treated as an access limitation.
+- DSDA's /notice page includes 12-Oct-2026 contractual JE (Civil) and AE (Electrical) walk-in notices; route completeness/pagination remains open.
+- SSDA's .org site is the primary authority site; .in is linked for payment services and is not promoted as an alias.
+- No canonical host/source URL, assignment, alias or route promotion was made.
 
 ## 6. Reproducible validation
 
-Final GitHub Actions run 46059735819 completed successfully on candidate SHA a406fd779c0834a2f6271e936d99f03f394852ca (earlier runs 46058300898, 46058600493 and 46059254100 passed earlier validation layers):
+Final GitHub Actions run 46060170354 completed successfully on candidate SHA 3ce66a3a01296463946b324ea51fe101eccbf23d (earlier runs 46058300898, 46058600493, 46059254100 and 46059735819 passed earlier validation layers):
 
 - validate_b2_csv_integrity.py — PASS, exit 0.
 - validate_b2_final_integrity.py — PASS, 20 CSV files / 1,756 rows / zero failures.
@@ -106,9 +113,9 @@ Final GitHub Actions run 46059735819 completed successfully on candidate SHA a40
 - 28-row route-capture integrity — PASS: exact ID set, 9 response hashes/body paths, 19 skipped, no canonical/assignment change.
 - Four WordPress HTML reader profiles — PASS against latest captures: 1 / 8 / 26 / 4 items, complete pagination, zero row errors; no job-specific custom WP v2 types.
 - 15-row family/reader addendum — PASS: 4 verified HTML reader profiles and 11 P4-only family rows; M5-FA-055 remains platform-family unresolved.
-- Six-row non-corpus identity addendum — PASS: six unique rows, 54-row reconciliation and independent audit retained, 48 non-corpus rows remain.
+- Fourteen-row non-corpus identity addendum — PASS: 14 unique rows, 54-row reconciliation and independent audit retained, 40 non-corpus rows remain.
 
-The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register, WORK_REGISTER B2 status, 15-row family/reader addendum and six-row non-corpus identity addendum. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
+The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register, WORK_REGISTER B2 status, 15-row family/reader addendum and fourteen-row non-corpus identity addendum. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
 
 ## 6. Changes and non-changes
 

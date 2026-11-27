@@ -405,8 +405,8 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - B2_ROW_LEVEL_ROUTE_CAPTURE_ADJUDICATION_SESSION31.csv — 28 P4 candidates; 9 robots-permitted route captures with hashes and row-level content dispositions; 19 routes skipped under fail-closed robots policy.
 - route-captures/run-46057763348/manifest.json and saved response/robots bodies — exact request results, response hashes and capture limitations.
 - B2_SESSION31_VALIDATION_RESULTS.md — two B2 CSV validators PASS (20 files / 1,756 rows), 215 M5 offline unit tests PASS, and route-capture integrity PASS.
-- SESSION-2026-11-28-31-senior-B2-historical-recovery-and-route-capture.md — full senior session report. Final successful validation Actions run: https://github.com/eduapexia-hub/apexia/actions/runs/46059735819 (includes 24-row residual, WORK_REGISTER, four latest-capture WordPress HTML profiles, 15-row family/reader addendum and six-row non-corpus identity addendum checks).
+- SESSION-2026-11-28-31-senior-B2-historical-recovery-and-route-capture.md — full senior session report. Final successful validation Actions run: https://github.com/eduapexia-hub/apexia/actions/runs/46060170354 (includes 24-row residual, WORK_REGISTER, four latest-capture WordPress HTML profiles, 15-row family/reader addendum and 14-row non-corpus identity addendum checks).
 
 - B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv and B2_SESSION31_WORDPRESS_READER_CONTRACT_REVIEW.md — four verified HTML reader profiles; eleven P4-only family rows remain unresolved (M5-FA-055 route captured but family unresolved).
 
-- B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md — six source-backed non-corpus identity/host dispositions; 48/54 remain open.
+- B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md — 14 source-backed non-corpus identity/host dispositions; 40/54 remain open.
