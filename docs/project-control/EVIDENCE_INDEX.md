@@ -267,3 +267,18 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1_SHARED_RECRUITMENT_ROUTE_MAP.csv` and `B1.4_PSU_AND_SPSE_ROUTE_VERIFICATION.csv` — official shared routes and PSU/SPSE route status.
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.3_IGOD_SECONDARY_DIRECTORY_TRIAGE.csv` — 105 secondary directory observations and crosswalk dispositions.
 - `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.4_PEIR_JOINT_VENTURE_SCOPE_SUPPLEMENT.csv` — four minority-share JVs held outside the State-owned PSU count.
+
+
+## B1 formal closeout — Senior Session 23 (2026-11-27)
+
+- B1 evidence package: docs/project-control/evidence/B1-SOURCE-UNIVERSE-LEDGER/README.md
+- B1.1 consolidated observations: docs/project-control/evidence/B1-SOURCE-UNIVERSE-LEDGER/B1_SOURCE_UNIVERSE_LEDGER.csv
+- J-SOURCE-001 raw source: docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY.csv (preserved); normalized working copy: docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY_NORMALIZED.csv
+- B1.2 official source coverage matrix: docs/project-control/evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.2_OFFICIAL_SOURCE_COVERAGE_MATRIX.md and B1_OFFICIAL_SOURCE_COVERAGE_MATRIX.csv
+- B1.3 primary candidates and secondary IGOD triage: B1.3_NEW_OFFICIAL_INDEX_CANDIDATES.csv; B1.3_IGOD_SECONDARY_DIRECTORY_TRIAGE.csv and associated READMEs
+- B1.4 shared recruitment route map and PSU/SPSE route matrix: B1_SHARED_RECRUITMENT_ROUTE_MAP.csv; B1.4_PSU_AND_SPSE_ROUTE_VERIFICATION.csv; B1.4_SHARED_RECRUITMENT_ROUTE_VERIFICATION.md
+- B1.5 identity crosswalk and alias/shared-host/non-merge register: B1.5_CANDIDATE_IDENTITY_CROSSWALK.csv; B1.5_SHARED_HOST_ALIAS_AND_ENTITY_REGISTER.csv; B1.5_IDENTITY_DEDUP_AND_ALIAS_RECONCILIATION.md
+- B1.6 master ledger and known gaps: B1.6_MASTER_SOURCE_UNIVERSE_LEDGER.csv; B1.6_KNOWN_GAPS_AND_SCOPE_DISPOSITIONS.csv; B1.6_MASTER_SOURCE_UNIVERSE_LEDGER_README.md
+- Session 23 report: docs/project-control/session-reports/SESSION-2026-11-27-23-senior-B1-formal-closeout.md
+
+**Disposition:** B1 phase COMPLETE WITH QUALIFICATIONS; PC-B-001/PC-B-005 remain open; G-01 remains not passed; B2 not started.
