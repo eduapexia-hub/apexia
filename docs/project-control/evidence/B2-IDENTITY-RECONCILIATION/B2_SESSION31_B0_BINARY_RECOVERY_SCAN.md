@@ -67,6 +67,10 @@
 - docs/project-control/evidence/research-recovery-20261124/02_AB0_BB0_review/source_archives/AB0.zip — entries: 74; bytes: 346066; SHA-256: 9d1f5044b19be382688c112f2de3eff71d871f1af2a9616b06a6522c3bfe0be3
 - docs/project-control/evidence/research-recovery-20261124/02_AB0_BB0_review/source_archives/BB0.zip — entries: 99; bytes: 856269; SHA-256: 598ceae0e363a9cd8e8d2c15db152646871338540014345edb88fa52493bd22c
 
+## Archive members matching original CF-M5-07 artifact names
+
+- docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/B0_Historical_Recovery_Package.zip!/recovered_snapshot/apexia_synthesis/WAVE_STATE.md — 19241 bytes
+
 ## Matching source lines / workbook rows
 
 - docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/reference/Prior_Apexia_B0_Recovery_and_Website_Evidence_Bible.xlsx::AB0 Exams 38 row 33: wbssc-group-d | WBSSC Group D — 1st SLST NTS | 1st State Level Selection Test (Non-Teaching Staff) 2025 — Group D | wbssc | west-bengal | 1st NTS drive 2025 | indicative | WBSSC 1st SLST (NTS) 2025 — Group D scheme (disputed across aggregators) | https://westbengalssc.com | 2025 | Group D staff, government-aided schools |  | 0 | 0 | AB0 package content; not independently checked against official notifications.
