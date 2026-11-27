@@ -72,7 +72,25 @@ def main():
     except Exception as exc:
         route_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     route_checks["result"] = "PASS" if not route_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS"
+    control_checks = {"result": "FAIL", "failures": []}
+    try:
+        residual = read_csv(EVIDENCE / "B2_RESIDUAL_UNCERTAINTY_AND_PROPOSED_EXCEPTION_REGISTER.csv")
+        residual_ids = [r.get("id", "") for r in residual]
+        if len(residual) != 24: control_checks["failures"].append(f"expected 24 residual rows, got {len(residual)}")
+        if len(set(residual_ids)) != 24 or any(not x for x in residual_ids): control_checks["failures"].append("residual IDs are blank or non-unique")
+        residual_by_id = {r.get("id"): r for r in residual}
+        for rid, status in (("R-001", "BLOCKED"), ("R-002", "BLOCKED"), ("R-003", "NOT_ADJUDICATED"), ("R-010", "OPEN"), ("R-011", "OPEN")):
+            if residual_by_id.get(rid, {}).get("status") != status:
+                control_checks["failures"].append(f"{rid}: expected status {status}, got {residual_by_id.get(rid, {}).get('status')}")
+        work = read_csv(ROOT / "docs/project-control/WORK_REGISTER.csv")
+        b2 = [r for r in work if r.get("work_id") == "B2"]
+        if len(b2) != 1 or b2[0].get("status") != "IN_PROGRESS": control_checks["failures"].append("WORK_REGISTER must contain exactly one B2 row with IN_PROGRESS status")
+        control_checks["counts"] = {"residual_rows": len(residual), "work_register_rows": len(work), "b2_status": b2[0].get("status") if len(b2) == 1 else "MISSING_OR_DUPLICATE"}
+        control_checks["result"] = "PASS" if not control_checks["failures"] else "FAIL"
+    except Exception as exc:
+        control_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    control_checks["result"] = "PASS" if not control_checks["failures"] else "FAIL"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
         "# B2 Session 31 — reproducible validation results", "",
@@ -90,11 +108,15 @@ def main():
               f"- Counts: {json.dumps(route_checks.get('counts', {}), sort_keys=True)}"]
     if route_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in route_checks["failures"]]
+    lines += ["", "### Project-control register integrity", f"- Result: {control_checks['result']}",
+              f"- Counts: {json.dumps(control_checks.get('counts', {}), sort_keys=True)}"]
+    if control_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in control_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
