@@ -1,7 +1,7 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — initial baseline assembled, discrepancy register created, source adjudication underway.  
-**Date:** 2026-11-27 (Asia/Kolkata)  
+**Status:** IN PROGRESS — baseline assembled; Session 33 extends source adjudication to 26/54 non-corpus identities, with 28 remaining open.  
+**Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
@@ -363,3 +363,18 @@ Session 32 also inspected selected linked notice documents and application desti
 - Six additional rows reviewed: Jadavpur University, University of Calcutta, University of Burdwan, University of Kalyani, University of North Bengal and Presidency University. Cumulative non-corpus evidence review is 20/54 (14 Session 31 + 6 Session 32); 34 remain open.
 - Jadavpur domain transition remains unresolved; Kalyani recruitment index exposes eight pages and explicit status/expiry/download fields; NBU has a university-maintained recruitment service subdomain; Presidency announcements include current recruitment advertisements; Calcutta/Burdwan host identity is supported but recruitment routes remain open.
 - No canonical host/source URL, alias, assignment, route or reader changes; no automated tests claimed.
+
+
+## Senior Session 33 — historical recovery and six further identity adjudications (2026-11-28)
+
+Cumulative source-first review now covers **26/54** non-corpus identity rows (Session 31: 14; Session 32: 6; Session 33: 6), leaving **28 open**. Session 33's six-row addendum is B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION33.csv. All six rows retain NONE for canonical/assignment changes.
+
+Key findings:
+- Harichand Guruchand University: current first-party host candidate is harichandguruchanduniversity.ac.in. WBHED's listed .com URL redirected off-domain on 28-Nov-2026; no alias or recruitment route accepted.
+- Hindi University: dedicated recruitment category confirmed; 2026 notices include retired-officer and contractual engagements, with observed application dates passed.
+- Mahatma Gandhi University: mguwb.ac.in is the current first-party host candidate and recruitment route; mguwb.org.in is linked from the current site for Achievement content and listed by WBHED, but is not proven a blanket alias.
+- Murshidabad University: current first-party Registrar notice dated 19-Nov-2026 confirms msduniv.ac.in and Guest Teacher interviews. WBSCHE separately lists murshidabaduniversity.ac.in; redirect/alias status remains open. Conflict 001 updated, no canonical changes.
+- Netaji Subhas Open University: wbnsou.ac.in and the dedicated 2026 project-recruitment route confirmed; project appointments remain distinct from substantive recruitment.
+- Rabindra Bharati University: first-party recruitment archive confirmed; 06-Nov-2026 teaching and non-teaching cancellation releases must override stale historical vacancy rows.
+
+The original 13 family + 2 listing row-level records remain unrecovered. Aggregate WAVE_STATE counts are preserved; the deeper scan harness has no verified execution result/report and is not counted as recovery. R-001/R-002 remain BLOCKED. B2 remains OPEN / NOT ACCEPTED; B3 not started.
