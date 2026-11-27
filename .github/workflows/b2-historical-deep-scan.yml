@@ -1,13 +1,6 @@
 name: B2 deep historical dispute archive scan
 
 on:
-  pull_request:
-    branches:
-      - jobs/m5-primary-recovery
-    types: [opened, synchronize, reopened]
-    paths:
-      - "scripts/b2_historical_deep_scan.py"
-      - ".github/workflows/b2-historical-deep-scan.yml"
   push:
     branches:
       - senior/m5-b2-identity-reconciliation-2026-11-27
