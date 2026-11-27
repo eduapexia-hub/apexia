@@ -55,7 +55,7 @@ def xlsx_rows(data):
                 yield sh.attrib.get("name",member),ri," | ".join(vals)
 
 def main():
-    hits=[]; members=[]; archives=[]; errors=[]
+    hits=[]; contexts=[]; members=[]; archives=[]; errors=[]
     def scan(data,label,depth=0):
         if depth>4: return
         try:
@@ -80,9 +80,13 @@ def main():
                         except Exception as exc: errors.append(f"{full}: XLSX parse {type(exc).__name__}: {exc}")
                     elif Path(name).suffix.lower() in TEXT_EXT:
                         text=raw.decode("utf-8-sig","replace")
-                        for li,line in enumerate(text.splitlines(),1):
+                        text_lines=text.splitlines()
+                        for li,line in enumerate(text_lines,1):
                             if LINE_RE.search(line) and len(hits)<MAX_HITS:
                                 hits.append((f"{full}:{li}",line.strip()[:900]))
+                                if re.search(r"(HANDOFF|WAVE_STATE|RECOVERY)", name, re.I) and re.search(r"(revisionNote|AGENT_DECISION|family_reconciliation|adjudication_register|db_watch_config|host_profiles|13\\s*famil|2\\s*(?:listing|route))", line, re.I):
+                                    lo=max(1,li-8); hi=min(len(text_lines),li+8)
+                                    contexts.append((f"{full}:{lo}-{hi}", "\\n".join(f"{n}: {text_lines[n-1].strip()[:900]}" for n in range(lo,hi+1))))
         except BadZipFile as exc: errors.append(f"{label}: BAD ZIP: {exc}")
         except Exception as exc: errors.append(f"{label}: {type(exc).__name__}: {exc}")
     for p in sorted(BASE.rglob("*.zip")):
@@ -100,6 +104,12 @@ def main():
     lines += [f"- {p} — {n} bytes" for p,n in members] if members else ["- No matching member paths."]
     lines += ["","## Matching row/line evidence",""]
     lines += [f"- {where}: {line}" for where,line in hits] if hits else ["- No matching lines."]
+    lines += ["","## Critical context windows",""]
+    if contexts:
+        for where,block in contexts:
+            lines += [f"### {where}","",block,""]
+    else:
+        lines += ["- No context windows matched."]
     lines += ["","## Scan errors",""]
     lines += [f"- {e}" for e in errors] if errors else ["- None."]
     lines += [
@@ -112,7 +122,7 @@ def main():
     ]
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text("\n".join(lines),encoding="utf-8")
-    print(f"archives={len(archives)} path_leads={len(members)} hits={len(hits)} errors={len(errors)}")
+    print(f"archives={len(archives)} path_leads={len(members)} hits={len(hits)} contexts={len(contexts)} errors={len(errors)}")
     print(f"output_sha256={hashlib.sha256(OUT.read_bytes()).hexdigest()}")
 
 if __name__=="__main__": main()
