@@ -269,7 +269,7 @@ The 268-row canonical population is structurally accounted: 214 corpus records e
 
 B2 remains IN_PROGRESS. Independent crosswalks revalidated 268 unique canonical slugs; 214/214 historic host/name/entry-source/status matches (blank/null normalized); 54/54 non-corpus matches to B0 audit; 145/145 P4 hosts to canonical hosts; and 62/62 assignment slug/host/name concordance. The 62 assignments are exactly the P4 parseable subset; 83 other P4 records are nonparseable readiness states.
 
-Candidate association analysis: 46 unique B1 matches map to 51 canonical-row associations. Five candidate observations map to two canonical host records each; row-level role/host disposition is recorded and no merge is applied. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level review (18 high, five medium, one low).
+Candidate association analysis: 46 unique B1 matches map to 51 canonical-row associations. Five candidate observations map to two canonical host records each; row-level role/host disposition is recorded and no merge is applied. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level review (19 high, four medium, one low).
 
 Route discrepancy correction: 44 register rows normalize to 36 different, one equivalent and seven no-current-route; all 44 status values match independent normalization. Session 24's '43 normalized' count is superseded.
 
