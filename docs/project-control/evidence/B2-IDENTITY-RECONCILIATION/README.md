@@ -107,3 +107,7 @@ This map also provides current directory evidence for MAKAUT (`makautwb.ac.in`) 
 
 ### Hostless register integration correction — Session 24
 The 50-row hostless register now integrates the 28-row university directory map and the 20 separate B1 candidate crosswalk matches. Validation confirms **50 unique canonical slugs; 28 WBSCHE directory host candidates; 20 B1 candidate name links; 2 records with neither mapping**. These groups are disjoint. The 28 directory hosts are candidate host mappings, not 28 direct-site/recruitment-route validations. The 20 B1 candidates have no individual official host established. The two remaining unmapped identities are the High Court/district judiciary route and WBPHIDCL recruitment route.
+
+
+## University recruitment-route research — Session 24
+Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless universities (not the full state-university universe). **13** first-party recruitment/career/official-notice routes are verified, **1** Burdwan employment route is partial, and **13** route/host items remain open (including the Hindi University domain-integrity concern). Recruitment route URLs are integrated into the university host map and the 50-row hostless crosswalk. This is a route-discovery pass, not exhaustive capture/pagination or recruitment-role classification. Verified route pages can include mixed notices; the job reader/classifier must distinguish actual recruitment from non-job notices.
