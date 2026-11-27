@@ -1,3 +1,18 @@
+## 2026-11-28 — Senior Session 36: non-corpus identity and recruitment-route adjudication
+
+- Continued from Session 35 on the existing B2 branch and PR #10; no new branch/PR, no junior agents, no B3/M6 work.
+- Starting branch checkpoint: f3d2c9c2f1ab3d4693504801cd23fcc69a31db64. Session 36 evidence CSV added in commit 763a334d42c57149c63590bb1173ece84b838350.
+- Added six source-first rows for the CEO West Bengal portal, Furfura Sharif DA, Gangasagar Bakkhali DA, Jaigaon DA, the shared Calcutta High Court District Judiciary recruitment route, and WBPHIDCL's own recruitment route.
+- UDMA's 21-authority roster and authority-specific documents support identity/official contact for FSDA, GBDA and JDA. The UDMA order on recruitment through the Municipal Service Commission is a shared route subject to eligible post/statutory scope, not evidence of authority-owned vacancy pages.
+- GBDA's 2024 UDMA-hosted signed letter names gbdaonline.in as its website, but a fresh 28-Nov-2026 fetch redirected to unrelated online crash-gambling promotional content. Recorded a severe domain/content-integrity conflict; no ownership-compromise conclusion and no recruitment use pending authority confirmation.
+- CEO West Bengal's legacy nic.in page explicitly announces migration to ceowestbengal.wb.gov.in. Current first-party portal is electoral-services/office-notification focused; employment application role not established.
+- JDA's 2026 UDMA-specific notice is a land-use planning notice, not recruitment. AMDA's old PDF contains the distinct string idaonline.co.in; it does not validate jdaonline.co.in.
+- Calcutta High Court District Judiciary recruitment is a shared publishing index for multiple judgeships, not one employer/apply endpoint; first-page pagination and mixed notice lifecycle remain open.
+- WBPHIDCL's first-party recruitment category and Advertisement 03/2025 written/viva progression are evidenced; no live application window established.
+- All six rows record canonical_or_assignment_change=NONE. No canonical host, source URL, assignment, route, reader, application, database, security, deployment or production changes.
+- Cumulative non-corpus source-first identity review: 44/54; 10 remain. This remains an evidence-review count, not full legal identity acceptance.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN/NOT ADJUDICATED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
 ## 2026-11-28 — Senior Session 32: independent review of Session 31 route captures
 
 - Continued from verified B2 branch head `62782ad6c404df7baf7a156314470c290d17f25a`; PR #10 remains open/draft/unmerged.
