@@ -496,3 +496,8 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Added quote-aware Session 35 structural receipt; 54/54 population keys match; Sessions 31–34 = 32 unique raw keys; Kalyani mapping yields 32 canonical keys; Session 35 adds six new; cumulative 38 reviewed / 16 open; all six canonical/assignment changes NONE.
 - Updated control centre and B2 evidence records. No canonical/assignment/host/route/reader/app/database/security/deployment/production changes; no juniors.
 - Disposition: B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## Session 35 — extended validation result
+
+GitHub Actions run 46066194768 completed SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf`; evidence commit `d80c2a2ea69dc285e04d31cb49f67c14f66be996`. CSV integrity PASS (20 files/1,756 rows); final integrity PASS (20 files/1,756 rows); M5 offline unit suite PASS (215 tests); route capture PASS (28 rows, 9 fetched/19 robots-skipped); project-control PASS (24 residual rows, B2 IN_PROGRESS); four WordPress profiles PASS (1/8/26/4 items, complete pagination, zero row errors); 15-row family addendum PASS (4 HTML profiles, 11 P4-only); Sessions 31–35 identity continuity PASS (54/54 populations match, 38/54 reviewed, 16 remain, zero canonical/assignment changes). Overall workflow PASS is not M5 acceptance; original 13+2 historical dispute records remain unrecovered; B2 IN_PROGRESS / NOT ACCEPTED; B3 not started.
