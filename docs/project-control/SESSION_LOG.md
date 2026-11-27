@@ -1,3 +1,15 @@
+## 2026-11-27 — Senior Session 24: B2 baseline and discrepancy audit
+
+- Owner authorized B2 continuation as senior-only; no juniors; B3 not started.
+- Verified development base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`; created isolated senior branch `senior/m5-b2-identity-reconciliation-2026-11-27`; opened draft PR #10 (unmerged).
+- Parsed the 268 canonical records, recovered 214 historic parser rows, and 62 current P4/M5 assignment rows. Current inspected P4 readiness file is 62 hosts; the previously referenced 145-host population was not located and is not silently assumed.
+- Exact structural comparison: historic 214/214 join and equality on host/name/entry vs source_url/lifecycle status; assignment 62/62 join, 62/62 host match canonical and historic.
+- Recorded 19 literal historic-parser/M5-family differences; 44 literal historic-entry/P4 listing route deltas (43 after simple normalization); seven public-label differences; 50 hostless and 42 source_url-less canonical rows.
+- Added B2 canonical 268 structural audit, enriched 62 assignment crosswalk, 70-row discrepancy register (19 +44 +7), and B2 README with source population, caveats and next actions.
+- B1 alias register and official source references used as leads; label and route dispositions remain evidence-qualified. M5-FA-023 MAKAUT/Murshidabad stays unresolved.
+- Updated B2 work-register row to IN_PROGRESS and prepended current state. No canonical or app data/code, readers, DB/schema/migration, security, Cloudflare or production changes. No build/tests/deployment claimed; no junior work.
+- B2 remains OPEN. Next senior actions: primary-source identity/lifecycle review; recover the original 13+2 row definitions; adjudicate M5-FA-023; reconcile alias/vendor/shared-host records; triage 50 hostless and 42 URL-less rows; determine whether 145-host snapshot is a separate population. Stop before B3.
+---
 # Session Log
 
 ## 2026-11-25 — Senior bootstrap and foundation audit
