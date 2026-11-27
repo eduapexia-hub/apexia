@@ -19,7 +19,7 @@ The shared route register is `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: all 21 UDMA-lis
 ---
 ## Shared recruitment-route identity finding — Session 24
 - Added 22-row Municipal Service Commission shared-route map for all 21 UDMA-listed Development Authorities + Chandannagore. UDMA Order 127(Law), 03-03-2025 and Act §7 support prescribed direct-recruitment route, subject to §7(3) exclusions; 2026 Ad #02 names 13/21 DAs, with 8 not named. Authority hosts remain unverified.
-- High-severity acronym collision: Municipal Service Commission advertised official host `www.mscwb.org`, application portal `mscwbonline.applythrunet.co.in`; `wbmsc.com` is the separate Madrasah Service Commission. Added Conflict 002. Direct municipal commission site capture pending. No canonical edits.
+- High-severity three-body acronym/domain collision: Municipal Service Commission (`mscwb.org` / advertised `www.mscwb.org`), Medical Services Corporation (`wbmsc.gov.in`), Madrasah Service Commission (`wbmsc.com`). Municipal application portal `mscwbonline.applythrunet.co.in`. Added Conflict 002. Direct Municipal site/alias capture pending. No canonical edits.
 ---
 ## University recruitment-route mapping progress — Session 24
 - Added 28-row route register for hostless universities: 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partial, 13 route items open and 1 separate domain/content integrity concern. RBU was excluded from the hostless-only register; Kanyashree University was correctly included. Route URLs integrated into host map and 50-row hostless crosswalk. Not exhaustive capture/pagination; no canonical changes.
