@@ -1,19 +1,23 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — baseline assembled; Session 35 extends source adjudication to 38/54 unique canonical-key non-corpus identities, with 16 remaining open.  
+**Status:** IN PROGRESS — Session 37 completed source-first evidence review of the final ten non-corpus identities; cumulative unique canonical-key reviews are 54/54 after the Kalyani key mapping. This does not establish an individual official host/recruitment feed for every identity or complete legal adjudication of all 268 authorities.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 35 (2026-11-28)
+## Latest checkpoint — Senior Session 37 (2026-11-28)
 
-- Historical scan syntax repair verified by Actions run 46065625731 on commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`: 3 archives, 33 candidate paths, 403 matches, 5 contexts, 0 errors. Original 13+2 row-level source records remain absent.
-- Session 32 Kalyani key `kalyani-university` mapped to canonical key `university-of-kalyani` by exact name/category and first-party/WBSCHE evidence; prior row retained unchanged.
-- Six Session 35 source-first identity rows added; cumulative 38/54 unique canonical-key reviews, 16 open. No canonical/assignment changes.
-- GitHub Actions run 46066194768 SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf`: CSV integrity PASS (20 files/1,756 rows), final integrity PASS, 215 M5 offline tests PASS, 28-row route capture PASS, four WordPress profiles PASS, 15-row family addendum PASS, Session 31–35 identity continuity PASS. Evidence commit `d80c2a2ea69dc285e04d31cb49f67c14f66be996`. These checks do not resolve original 13+2 or pass M5 acceptance.
-- B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
+- Session 36 left ten canonical identities not yet reviewed in the 54-row non-corpus population.
+- Session 37 adds ten unique row-level evidence adjudications. Official WBMSC Advertisement 02/2026 lists 13 Development Authorities, including six names in the Session 37 batch; MKDA 17/2025, NKDA 09/2025 and PDA 10/2025 add further authority-specific route evidence.
+- SRMUJ first-party Manpower archive, SJDA first-party OurNews, TRDA first-party notice archive and TRDA Group-D notice provide direct employment-route evidence.
+- UDMA/MSCWB spelling variants “Gazoldoba/Gazaldoba” and “Tarkeshwar/Tarakeswar” are preserved as source variants; no canonical rename or alias merge.
+- Mukutmanipur candidate `mdaofficial.in` now returns a domain-expired notice and is not accepted as a current official host.
+- All ten Session 37 rows have 13 columns, source URLs, next actions and `canonical_or_assignment_change=NONE`.
+- Cumulative non-corpus evidence-review coverage: **54/54 unique canonical keys; 0 not-yet-reviewed** after applying the one Kalyani session-key mapping. This is not a claim that all 54 have standalone hosts/current vacancies or that all 268 legal identities are fully adjudicated.
+- The Session 37 extension to `scripts/b2_session31_validate.py` checks exact Session 37 membership, overlap, row shape, source completeness, no canonical changes and 54/54 continuity. Await the exact-SHA Actions result; do not reuse the historical Session 35 PASS as proof.
+- Original 13+2 historical dispute records remain unrecovered; R-001/R-002 BLOCKED. R-003 OPEN / NOT ADJUDICATED. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
