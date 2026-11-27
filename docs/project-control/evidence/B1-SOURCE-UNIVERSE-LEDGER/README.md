@@ -74,3 +74,19 @@ The next dependent work is B2/B3/B4/B6 and other separately controlled M5 workst
 
 - `B1_SOURCE_UNIVERSE_LEDGER.csv` — normalized row-level evidence consolidation.
 - `README.md` — method, boundaries and handoff.
+
+
+## Formal B1 phase closeout — 2026-11-27 (owner-directed, qualified)
+
+**B1.1–B1.6 evidence phase: COMPLETE WITH QUALIFICATIONS.** The owner explicitly instructed the senior controller to complete the full B1 audit and formally seal B1 so the next workstream can follow. The B1 evidence phase is therefore closed on the bounded deliverables listed above, with the residuals below carried forward rather than waived.
+
+- B1.1: 154 prior accepted source observations consolidated; the J-SOURCE-001 raw CSV is preserved, and a corrected 18-column working copy is available at docs/project-control/evidence/J-SOURCE-001/DEPARTMENT_DISCOVERY_NORMALIZED.csv.
+- B1.2: 26 official source/index families mapped; UDMA's 121 municipality/NAA candidates are a cross-index union (119 current English-page rows, 120 legacy English-route rows including Tamralipta, plus Old Malda on the Bengali UDMA directory), not a single current consolidated denominator. P&RD's 20 visible names are explicitly distinguished from the PIB/eGramSwaraj denominators of 23 Zila Panchayat equivalents, 345 Block Panchayat equivalents and 3,339 Gram Panchayat equivalents.
+- B1.3: 232 primary candidates and 105 secondary IGOD observations captured; 26 IGOD category rows remain unexposed in static pages.
+- B1.4: 15 shared-route observations and 40 PSU/SPSE route observations reviewed; identified WBMSC dead links corrected, while retrieval limitations remain qualified.
+- B1.5: first-pass crosswalk contains 31 exact matches, 15 curated aliases and 186 unmatched primary observations; 44 secondary observations remain unmatched. No canonical identities are created by this evidence phase.
+- B1.6: 495 source observations consolidated and 13 known gaps explicitly registered.
+
+**Important boundary:** this B1 phase closeout is not a claim that the entire West Bengal recruitment-source universe is exhaustive. PC-B-001 remains OPEN for hidden IGOD results, incomplete Panchayat enumeration, non-exhaustive PSU discovery and unresolved identities. PC-B-005 remains OPEN for the central-government scope decision. G-01 remains NOT PASSED for global source-universe completeness. The gaps are not waived and may be carried into later source/identity work.
+
+B2 is the next dependent workstream but **has not been started** in this session. No B2 identity adjudication, canonical catalogue write, application code, parser/reader, database/schema/migration, Cloudflare configuration, build or deployment was performed. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
