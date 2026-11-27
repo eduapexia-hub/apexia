@@ -141,7 +141,7 @@ Prefer work that removes a high-severity uncertainty or unlocks several dependen
 
 ### Current dependency checkpoint
 - B0 is BLOCKED because the original 214-authority parser/family crosswalk could not be recovered from accessible repository histories or Library sources. Do not use the 62-row P4 reconstruction as a replacement without explicit owner approval.
-- B1 continues in bounded, non-overlapping official-directory batches. J-SOURCE-001 is accepted only for the 53 department entries. J-SOURCE-002 is ready for the IGOD Boards/Undertakings category.
+- B1.1–B1.6 evidence phase is now SEALED COMPLETE WITH QUALIFICATIONS by owner instruction on 2026-11-27. PC-B-001 and PC-B-005 remain open and unwaived; global R1 completeness is still partial.
 - B2 cannot be adjudicated globally until the 268/145/62 populations are reconciled with provenance; portions of B1 discovery can proceed independently.
 - B4 remains PARTIAL; B5 OPEN; B6 PARTIAL despite additional captures; B7 OPEN; B8 BLOCKED. B9 and B10 are terminal gates, not substitutes for upstream prerequisites.
 - Current-head Cloudflare Pages preview verification is PASS on 8943cfb4. This does not pass the M5 regression gate and is not production deployment evidence.
