@@ -84,3 +84,12 @@ After the initial nine-route review, inspected the WBSETCL REC/2026/04 14-page P
 - WBTDCC first-party notice board marks the Junior Engineer engagement cancelled; linked cancellation PDF was not retrievable, so the board row and preserved HTML mapping are the evidence basis.
 
 No route/reader promotion, canonical/assignment changes, application interaction or production operation. Session 32 remains evidence-only; no tests run.
+
+
+## Supplemental non-corpus university identity batch — Session 32 continuation
+
+Reviewed six additional non-corpus university rows: Jadavpur University, University of Calcutta, University of Burdwan, University of Kalyani, University of North Bengal and Presidency University. Added `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv` and `B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`.
+
+Cumulative evidence-reviewed non-corpus rows are now 20/54 (14 from Session 31 plus six from this batch); 34 remain open. Key findings: Jadavpur's current first-party `jadavpuruniversity.in` versus WBSCHE/WBHED directory domains remains a domain-transition conflict; Kalyani's dedicated recruitment page exposes eight pages and structured status/expiry/download fields; NBU has a distinct university-maintained recruitment subdomain with category filters but unverified data completeness; Presidency's announcement route contains current recruitment advertisements; Calcutta and Burdwan identities/hosts are evidenced but dedicated recruitment routes remain unverified.
+
+No canonical host/source URL, alias, assignment, route or reader value was changed. The 54-row B0 crosswalk and Session 31 register remain unchanged. No automated tests were run for this research-only batch.
