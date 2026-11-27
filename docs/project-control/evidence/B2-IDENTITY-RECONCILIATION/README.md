@@ -71,3 +71,10 @@
 4. Resolve the MAKAUT/Murshidabad canonical identity/alias route plan, then determine whether canonical data correction is permitted after B2 evidence is complete.
 5. Continue a high-risk-first identity and host/route review for non-corpus rows; keep hostless records and B1 unmatched candidates visible.
 6. Independently revalidate final row-level dispositions and update project-control records. B3 must not start.
+
+
+## Additional B2 adjudication — M5-FA-023 and public-label lifecycle
+
+- `CONFLICT-001-ADJUDICATION.md` contains the high-confidence MAKAUT/Murshidabad identity decision, official domain evidence and proposed reversible canonical/route correction. `msduniv.ac.in` is Murshidabad University; MAKAUT is `makautwb.ac.in`; the recruitment notice route candidate on Murshidabad is `General-notice.aspx`, not the current assignment's `Results-notice.aspx`. Canonical changes remain unapplied.
+- `B2_7_PUBLIC_LABEL_ADJUDICATION.csv` adjudicates the seven historical/current label differences against first-party evidence. It confirms WBPSC migration and WBBPE discontinuation for `wbbpe.org` and `wbbprimaryeducation.org`; it does **not** extend the WBBPE notice to the similar-but-different `wbbeprimary.org` host. WBSSC's current official site still references the old host for a specific 2nd SLST(AT) 2025 cycle. `wbmsc.com` is confirmed a current official Madrasah Service Commission site. `hmcgov.in` is likely legacy, but formal migration proof remains absent; district-government pages now point to `myhmc.in`.
+- `B2_24_ALIAS_HOST_REVIEW.csv` is the row-level senior disposition for all 24 alias/shared-host/non-merge groups. It carries forward the first-party evidence in B1.5; this checkpoint does not claim 24 fresh live fetches. Medium/low confidence groups remain open.
