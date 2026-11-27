@@ -72,3 +72,7 @@ No canonical `authorities.json`, M5 assignment, family, host, URL, role, reader/
 ### Session 27 supplement — disposition/shape validation
 
 A supplemental quote-aware parse found zero row-width errors in the 268 crosswalk (40 columns), 214 historical audit (22), 24 alias review (16), 5 multi-match register (12), 7 public-label register (13) and 50 hostless register (22). B1 crosswalk disposition counts: 213 historical matches with qualifications; 54 non-corpus host/route unverified; 1 high-priority identity conflict. Canonical audit still marks 268/268 legal identity NOT independently adjudicated. Public-label statuses: 4 VERIFIED, 2 PARTIALLY_VERIFIED, 1 UNVERIFIED. Hostless status partition: 20 B1 name links, 28 university directory host candidates, 2 candidate-route rows awaiting direct capture. No inference/promotion.
+
+## Session 27 source recheck — WBBPE extra hosts
+
+The official WBBPE migration notice names `wbbpe.org` and `wbbprimaryeducation.org` as discontinued from 26 May 2025 and replaced by `wbbpe.wb.gov.in`. Additional indexed/opened pages on `wbbeprimary.org` and `wbbprimary.org` show WBBPE naming/contact and old notices but neither is named in the notice or independently linked from the current official .gov.in host. These are recorded as unverified duplicate-content/lookalike candidates; possible stale mirror/impersonation risk is noted without alleging fraud. Alias group B1-ALIAS-001 was updated; no canonical host/URL/recruitment route/public label changed. Detailed note: `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`.
