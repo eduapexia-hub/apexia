@@ -1,5 +1,11 @@
 ## Latest B2 evidence update — Senior Session 41 (2026-11-28)
 
+M5-FA-055 current first-party page capture supports a custom PHP/HTML page-rendering family and aligns with historical parser custom. The page identifies WBSETCL as a Government of West Bengal Enterprise (CIN U40101WB2007SGC113474), uses PHP routes and a custom table#example notice structure; no WordPress/S3WaaS/Drupal/Joomla/ASP.NET/JSP signature or NIC developer footer was observed. This does not prove hosting provider. P4 nic remains historical metadata and is not promoted. One row-level family evidence addendum added; Session 30 history preserved; no canonical/assignment change. Reader candidate remains unaccepted; pagination not tested. The 19 family differences remain an open population.
+
+GitHub Actions [run 46070109821](https://github.com/eduapexia-hub/apexia/actions/runs/46070109821) passed on candidate SHA `27c9203fdd692084e374b4bc92dfda3182c26c43`: 221 offline tests, 20 CSVs/1,756 rows, final integrity, route capture, four WP profiles, Session 38 platform recheck, Session 41 one-row family adjudication, Session 39 capture integrity and Session 31–37 identity continuity (54/54). Bounded validation only; B2 IN_PROGRESS / NOT ACCEPTED. R-001/R-002 BLOCKED; R-003 OPEN; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+## Latest B2 evidence update — Senior Session 41 (2026-11-28)
+
 M5-FA-055 current first-party page capture supports a custom PHP/HTML page-rendering family and aligns with historical parser custom. The page identifies WBSETCL as a Government of West Bengal Enterprise (CIN U40101WB2007SGC113474), uses PHP routes and a custom table#example notice structure; no WordPress/S3WaaS/Drupal/Joomla/ASP.NET/JSP signature or NIC developer footer was observed. This does not prove hosting provider. P4 nic remains historical metadata and is not promoted. One row-level family evidence addendum added; Session 30 history preserved; no canonical/assignment change. Reader candidate remains unaccepted; pagination not tested. The 19 family differences remain an open population. R-001/R-002 remain BLOCKED; R-003 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
 
 ## Latest B2 evidence update — Senior Session 40 (2026-11-28)
