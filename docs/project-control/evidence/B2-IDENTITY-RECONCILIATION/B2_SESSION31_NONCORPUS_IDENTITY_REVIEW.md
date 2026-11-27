@@ -24,3 +24,19 @@
 - No canonical host/source_url, assignment, family or route promotion is authorized by this addendum.
 
 Evidence access date: 2026-11-28. Detailed row-level evidence and next actions are in B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv.
+
+
+## Batch 2 — eight additional university identity/host rows
+
+The second batch reviews Alipurduar University, Bankura University, Kanyashree University, Kazi Nazrul University, MAKAUT, Cooch Behar Panchanan Barma University, Dakshin Dinajpur University and Diamond Harbour Women's University.
+
+- Alipurduar: first-party site and state Higher Education directory agree on alipurduaruniversity.ac.in; Job Openings navigation is a route lead, not a captured feed.
+- Bankura: bankurauniv.ac.in is supported by first-party page, West Bengal Act XIX of 2013, UGC recognition and state directory. The visible 22-Sep-2026 Special Lecturer walk-in is postponed, not an open vacancy.
+- Kanyashree: current first-party indexed content supports kanyashreeuniversity.ac.in; direct fetch timed out and the .in alternate is unverified.
+- Kazi Nazrul University: current knu.ac.in is active and exposes recruitment notices; WBHED still lists knuedu.in. No redirect/alias proof; preserve as a domain-transition conflict.
+- MAKAUT: current makautwb.ac.in identifies the institution as formerly WBUT and exposes current vacancies; WBHED still lists wbut.ac.in. No redirect/alias proof.
+- Cooch Behar Panchanan Barma University: cbpbu.ac.in is supported by first-party site and state directory; Recruitment navigation exists. www variant timed out.
+- Dakshin Dinajpur University: dduniv.ac.in is active and exposes Recruitment navigation, while WBHED lists dduniversity.in. No link/redirect between them; retain host conflict as PARTIAL.
+- Diamond Harbour Women's University: dhwu.ac.in is supported by WBSCHE, India Science & Technology, the West Bengal Act and university prospectuses; homepage direct fetch returned 403, treated as access limitation.
+
+The 14-row addendum now covers six first-batch and eight second-batch records. Forty of 54 non-corpus records remain open. No canonical host/source URL, assignment or alias was written.
