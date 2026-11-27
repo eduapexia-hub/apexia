@@ -456,23 +456,103 @@
 
 ### docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/B0_Historical_Recovery_Package.zip!/recovered_snapshot/apexia_synthesis/WAVE_STATE.md:124-140
 
-124: | FX15 R18 closure | OPEN | — | — |\n125: | FX16 exam-link audit | OPEN | — | — |\n126: | FX17 provenance unblock | OPEN | — | — |\n127: | FX18 status hygiene | OPEN | — | — |\n128: \n129: Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corpus; outside Jobs, R15 bars editing; lead decision). OI-FX13-2 NUMBERS mirror `apexia_synthesis/w1/NUMBERS.json` is overwritten by `gen_numbers.py`; the W1 baseline is kept at git `62bdb4a`. OI-FX13-3 `/jobs-skeleton` shows 0.0 KB cold-landing JS in assert-perf but 3,697 B gz live; FX14 to resolve.\n130: \n131: ## M5 checkpoint (in progress, branch jobs/m5-readers)\n132: - Reconciliation: 62 assignments, 62 unique hosts, expected families 25/7/28/2 (custom 14 ASP/JSP + 14 HTML); synthesis disagrees on 13; P4 vs DB listing URL disagrees on 2. Evidence: docs/m5/evidence/cf-m5-07/family_reconciliation*.json.\n133: - Shared contract, HTML profile reader (ASP.NET form no longer stripped as chrome), WordPress REST reader with live run evidence (docs/m5/evidence/wordpress/).\n134: - Profile assignment (docs/m5/evidence/cf-m5-07/host_profiles.json): table 19, file-anchor 23, wp-rest 5, UNRECOGNISED 10 (each with measured reason), no capture 5.\n135: - Archive set: watch config has 93 archive-route rows (not 89); 0 have listing_url; 4 also carry reader-relay (excluded as primary relay). Unverified against directive recalculation; open.\n136: - Tests: app/jobs/_tests/m5 32 passed.\n137: - Status: M5 NOT closed. Remaining: S3WaaS, NIC, discovery, Stage 1/2, archive, quota ledger, integration, final report.\n138: \n139: ## M5 checkpoint 2: S3WaaS batch (25 assignments) — commit on jobs/m5-readers\n140: - Shared reader contract: app/jobs/_watch/family_reader.py (profile choice from first page: table -> file-anchor -> empty; discovery.discover traversal; attachment domain check with evidenced official host s3waas.gov.in).
+124: | FX15 R18 closure | OPEN | — | — |
+125: | FX16 exam-link audit | OPEN | — | — |
+126: | FX17 provenance unblock | OPEN | — | — |
+127: | FX18 status hygiene | OPEN | — | — |
+128: 
+129: Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corpus; outside Jobs, R15 bars editing; lead decision). OI-FX13-2 NUMBERS mirror `apexia_synthesis/w1/NUMBERS.json` is overwritten by `gen_numbers.py`; the W1 baseline is kept at git `62bdb4a`. OI-FX13-3 `/jobs-skeleton` shows 0.0 KB cold-landing JS in assert-perf but 3,697 B gz live; FX14 to resolve.
+130: 
+131: ## M5 checkpoint (in progress, branch jobs/m5-readers)
+132: - Reconciliation: 62 assignments, 62 unique hosts, expected families 25/7/28/2 (custom 14 ASP/JSP + 14 HTML); synthesis disagrees on 13; P4 vs DB listing URL disagrees on 2. Evidence: docs/m5/evidence/cf-m5-07/family_reconciliation*.json.
+133: - Shared contract, HTML profile reader (ASP.NET form no longer stripped as chrome), WordPress REST reader with live run evidence (docs/m5/evidence/wordpress/).
+134: - Profile assignment (docs/m5/evidence/cf-m5-07/host_profiles.json): table 19, file-anchor 23, wp-rest 5, UNRECOGNISED 10 (each with measured reason), no capture 5.
+135: - Archive set: watch config has 93 archive-route rows (not 89); 0 have listing_url; 4 also carry reader-relay (excluded as primary relay). Unverified against directive recalculation; open.
+136: - Tests: app/jobs/_tests/m5 32 passed.
+137: - Status: M5 NOT closed. Remaining: S3WaaS, NIC, discovery, Stage 1/2, archive, quota ledger, integration, final report.
+138: 
+139: ## M5 checkpoint 2: S3WaaS batch (25 assignments) — commit on jobs/m5-readers
+140: - Shared reader contract: app/jobs/_watch/family_reader.py (profile choice from first page: table -> file-anchor -> empty; discovery.discover traversal; attachment domain check with evidenced official host s3waas.gov.in).
 
 ### docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/B0_Historical_Recovery_Package.zip!/recovered_snapshot/apexia_synthesis/WAVE_STATE.md:126-142
 
-126: | FX17 provenance unblock | OPEN | — | — |\n127: | FX18 status hygiene | OPEN | — | — |\n128: \n129: Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corpus; outside Jobs, R15 bars editing; lead decision). OI-FX13-2 NUMBERS mirror `apexia_synthesis/w1/NUMBERS.json` is overwritten by `gen_numbers.py`; the W1 baseline is kept at git `62bdb4a`. OI-FX13-3 `/jobs-skeleton` shows 0.0 KB cold-landing JS in assert-perf but 3,697 B gz live; FX14 to resolve.\n130: \n131: ## M5 checkpoint (in progress, branch jobs/m5-readers)\n132: - Reconciliation: 62 assignments, 62 unique hosts, expected families 25/7/28/2 (custom 14 ASP/JSP + 14 HTML); synthesis disagrees on 13; P4 vs DB listing URL disagrees on 2. Evidence: docs/m5/evidence/cf-m5-07/family_reconciliation*.json.\n133: - Shared contract, HTML profile reader (ASP.NET form no longer stripped as chrome), WordPress REST reader with live run evidence (docs/m5/evidence/wordpress/).\n134: - Profile assignment (docs/m5/evidence/cf-m5-07/host_profiles.json): table 19, file-anchor 23, wp-rest 5, UNRECOGNISED 10 (each with measured reason), no capture 5.\n135: - Archive set: watch config has 93 archive-route rows (not 89); 0 have listing_url; 4 also carry reader-relay (excluded as primary relay). Unverified against directive recalculation; open.\n136: - Tests: app/jobs/_tests/m5 32 passed.\n137: - Status: M5 NOT closed. Remaining: S3WaaS, NIC, discovery, Stage 1/2, archive, quota ledger, integration, final report.\n138: \n139: ## M5 checkpoint 2: S3WaaS batch (25 assignments) — commit on jobs/m5-readers\n140: - Shared reader contract: app/jobs/_watch/family_reader.py (profile choice from first page: table -> file-anchor -> empty; discovery.discover traversal; attachment domain check with evidenced official host s3waas.gov.in).\n141: - Live traversal (GET only, TLS verified, 1 s pause): docs/m5/evidence/s3waas/traverse_results.json; 40 pages hashed under docs/m5/evidence/s3waas/pages/.\n142: - Results: docs/m5/evidence/s3waas/reader_results.json; per-host record docs/m5/evidence/s3waas/s3waas_profiles.json (table 19, file-anchor 5, no profile 1).
+126: | FX17 provenance unblock | OPEN | — | — |
+127: | FX18 status hygiene | OPEN | — | — |
+128: 
+129: Open items: OI-FX13-1 `"5,893 posts"` on the site home `/` (sentence not in corpus; outside Jobs, R15 bars editing; lead decision). OI-FX13-2 NUMBERS mirror `apexia_synthesis/w1/NUMBERS.json` is overwritten by `gen_numbers.py`; the W1 baseline is kept at git `62bdb4a`. OI-FX13-3 `/jobs-skeleton` shows 0.0 KB cold-landing JS in assert-perf but 3,697 B gz live; FX14 to resolve.
+130: 
+131: ## M5 checkpoint (in progress, branch jobs/m5-readers)
+132: - Reconciliation: 62 assignments, 62 unique hosts, expected families 25/7/28/2 (custom 14 ASP/JSP + 14 HTML); synthesis disagrees on 13; P4 vs DB listing URL disagrees on 2. Evidence: docs/m5/evidence/cf-m5-07/family_reconciliation*.json.
+133: - Shared contract, HTML profile reader (ASP.NET form no longer stripped as chrome), WordPress REST reader with live run evidence (docs/m5/evidence/wordpress/).
+134: - Profile assignment (docs/m5/evidence/cf-m5-07/host_profiles.json): table 19, file-anchor 23, wp-rest 5, UNRECOGNISED 10 (each with measured reason), no capture 5.
+135: - Archive set: watch config has 93 archive-route rows (not 89); 0 have listing_url; 4 also carry reader-relay (excluded as primary relay). Unverified against directive recalculation; open.
+136: - Tests: app/jobs/_tests/m5 32 passed.
+137: - Status: M5 NOT closed. Remaining: S3WaaS, NIC, discovery, Stage 1/2, archive, quota ledger, integration, final report.
+138: 
+139: ## M5 checkpoint 2: S3WaaS batch (25 assignments) — commit on jobs/m5-readers
+140: - Shared reader contract: app/jobs/_watch/family_reader.py (profile choice from first page: table -> file-anchor -> empty; discovery.discover traversal; attachment domain check with evidenced official host s3waas.gov.in).
+141: - Live traversal (GET only, TLS verified, 1 s pause): docs/m5/evidence/s3waas/traverse_results.json; 40 pages hashed under docs/m5/evidence/s3waas/pages/.
+142: - Results: docs/m5/evidence/s3waas/reader_results.json; per-host record docs/m5/evidence/s3waas/s3waas_profiles.json (table 19, file-anchor 5, no profile 1).
 
 ### docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/B0_Historical_Recovery_Package.zip!/recovered_snapshot/apexia_synthesis/WAVE_STATE.md:162-178
 
-162: - Branch jobs/m5-readers; base fd4f229 (M4 closed); HEAD at this checkpoint recorded in the commit.\n163: - §5 WBJEEB: "no list" finding WITHDRAWN; /wbjee/ (4) + /current-events/ (10) read; merged 11 unique, 0 rejected attachments (docs/m5/evidence/s3waas/wbjeeb/).\n164: - §6 11 S3WaaS pagination: SOURCE_LIMITED_EVIDENCED x11 with three-method evidence (docs/m5/evidence/s3waas/pagination/). wbsedcl.in: READ_COMPLETE with LOOP recorded; 343 items.\n165: - Still open: §7 WordPress, §8 custom 8 + 127 titleless, §9 R4 third methods, §11 classification audit, §12 archive recheck, §13 quota recompute, §14 break-it, §16 artefacts, §18 push/preview. M5 NOT CLOSED. M6 not started.\n166: \n167: ## M5 continuation checkpoint B (2026-11-23)\n168: - Branch jobs/m5-readers, base HEAD 05ee8ee. M5 PARTIAL. Not pushed.\n169: - WBJEEB live re-test reproduces 11 unique items (sha256 of /wbjee/ unchanged).\n170: - 13 family + 2 listing disagreements adjudicated (adjudication_register.json; 8 AGENT_DECISION, 5 OPEN, 2 listing AGENT_DECISION).\n171: - anagrasarkalyan.gov.in: transient reachability (side_menu 200; homepage unreachable on 4 attempts) -> OPEN.\n172: - dpl.net.in and wbmsc.gov.in: TLS failures recorded; third method still owed.\n173: - Remaining priorities 3-10 not started.\n174: \n175: ## M5 final-execution checkpoint C (2026-11-23)\n176: - HEAD 5dc2a41 verified; M5 suite 114 passed; changed paths since fd4f229 all inside M5 areas.\n177: - M4/M2B checks: 10/12 pass; T8 environmental (stale port) fixed; T9 OPEN at baseline (recorded).\n178: - M5 PARTIAL. Not pushed. Production untouched.
+162: - Branch jobs/m5-readers; base fd4f229 (M4 closed); HEAD at this checkpoint recorded in the commit.
+163: - §5 WBJEEB: "no list" finding WITHDRAWN; /wbjee/ (4) + /current-events/ (10) read; merged 11 unique, 0 rejected attachments (docs/m5/evidence/s3waas/wbjeeb/).
+164: - §6 11 S3WaaS pagination: SOURCE_LIMITED_EVIDENCED x11 with three-method evidence (docs/m5/evidence/s3waas/pagination/). wbsedcl.in: READ_COMPLETE with LOOP recorded; 343 items.
+165: - Still open: §7 WordPress, §8 custom 8 + 127 titleless, §9 R4 third methods, §11 classification audit, §12 archive recheck, §13 quota recompute, §14 break-it, §16 artefacts, §18 push/preview. M5 NOT CLOSED. M6 not started.
+166: 
+167: ## M5 continuation checkpoint B (2026-11-23)
+168: - Branch jobs/m5-readers, base HEAD 05ee8ee. M5 PARTIAL. Not pushed.
+169: - WBJEEB live re-test reproduces 11 unique items (sha256 of /wbjee/ unchanged).
+170: - 13 family + 2 listing disagreements adjudicated (adjudication_register.json; 8 AGENT_DECISION, 5 OPEN, 2 listing AGENT_DECISION).
+171: - anagrasarkalyan.gov.in: transient reachability (side_menu 200; homepage unreachable on 4 attempts) -> OPEN.
+172: - dpl.net.in and wbmsc.gov.in: TLS failures recorded; third method still owed.
+173: - Remaining priorities 3-10 not started.
+174: 
+175: ## M5 final-execution checkpoint C (2026-11-23)
+176: - HEAD 5dc2a41 verified; M5 suite 114 passed; changed paths since fd4f229 all inside M5 areas.
+177: - M4/M2B checks: 10/12 pass; T8 environmental (stale port) fixed; T9 OPEN at baseline (recorded).
+178: - M5 PARTIAL. Not pushed. Production untouched.
 
 ### docs/project-control/evidence/research-recovery-20261124/02_AB0_BB0_review/source_archives/AB0.zip!/src/lib/jobs/b0/HANDOFF.md:198-214
 
-198: 5. Schedule the cron (§4). History is append-only; nothing is ever overwritten.\n199: \n200: ## 7. Contracts for the next milestones\n201: \n202: - **B1 (listing ingestion)** consumes `GET /api/jobs/b0/registry?includeState=1`.\n203: First B1 tasks: (a) confirm `PENDING_B1_BODIES` URLs and promote them into the\n204: registry with provenance; (b) attach official scheme PDFs for every exam tagged\n205: `indicative` / `numbers-pending` and fill the `null` numbers; (c) settle the\n206: WBSSC Group-D dispute documented in `wbssc-group-d.revisionNote`; (d) encode the\n207: WBCS-2025 revised scheme once the official PDF is attached (see `wbcs-exe.revisionNote`).\n208: - **M6 (syllabus engine)** consumes `m5_b0_exam_subjects` (one row per exam/stage/\n209: paper/subject with `topics` seeds). Expand topics there; do NOT re-scrape patterns.\n210: Gate: resolve `indicative` entries before building syllabi on them.\n211: - Adding a source: append to the correct registry file with full `provenance`,\n212: keep ids stable forever (they are primary keys and foreign keys), re-seed.\n213: `REGISTRY_ISSUES` must stay empty.\n214: 
+198: 5. Schedule the cron (§4). History is append-only; nothing is ever overwritten.
+199: 
+200: ## 7. Contracts for the next milestones
+201: 
+202: - **B1 (listing ingestion)** consumes `GET /api/jobs/b0/registry?includeState=1`.
+203: First B1 tasks: (a) confirm `PENDING_B1_BODIES` URLs and promote them into the
+204: registry with provenance; (b) attach official scheme PDFs for every exam tagged
+205: `indicative` / `numbers-pending` and fill the `null` numbers; (c) settle the
+206: WBSSC Group-D dispute documented in `wbssc-group-d.revisionNote`; (d) encode the
+207: WBCS-2025 revised scheme once the official PDF is attached (see `wbcs-exe.revisionNote`).
+208: - **M6 (syllabus engine)** consumes `m5_b0_exam_subjects` (one row per exam/stage/
+209: paper/subject with `topics` seeds). Expand topics there; do NOT re-scrape patterns.
+210: Gate: resolve `indicative` entries before building syllabi on them.
+211: - Adding a source: append to the correct registry file with full `provenance`,
+212: keep ids stable forever (they are primary keys and foreign keys), re-seed.
+213: `REGISTRY_ISSUES` must stay empty.
+214: 
 
 ### docs/project-control/evidence/research-recovery-20261124/02_AB0_BB0_review/source_archives/AB0.zip!/src/lib/jobs/b0/HANDOFF.md:199-215
 
-199: \n200: ## 7. Contracts for the next milestones\n201: \n202: - **B1 (listing ingestion)** consumes `GET /api/jobs/b0/registry?includeState=1`.\n203: First B1 tasks: (a) confirm `PENDING_B1_BODIES` URLs and promote them into the\n204: registry with provenance; (b) attach official scheme PDFs for every exam tagged\n205: `indicative` / `numbers-pending` and fill the `null` numbers; (c) settle the\n206: WBSSC Group-D dispute documented in `wbssc-group-d.revisionNote`; (d) encode the\n207: WBCS-2025 revised scheme once the official PDF is attached (see `wbcs-exe.revisionNote`).\n208: - **M6 (syllabus engine)** consumes `m5_b0_exam_subjects` (one row per exam/stage/\n209: paper/subject with `topics` seeds). Expand topics there; do NOT re-scrape patterns.\n210: Gate: resolve `indicative` entries before building syllabi on them.\n211: - Adding a source: append to the correct registry file with full `provenance`,\n212: keep ids stable forever (they are primary keys and foreign keys), re-seed.\n213: `REGISTRY_ISSUES` must stay empty.\n214: \n215: ## 8. What was validated in the sandbox
+199: 
+200: ## 7. Contracts for the next milestones
+201: 
+202: - **B1 (listing ingestion)** consumes `GET /api/jobs/b0/registry?includeState=1`.
+203: First B1 tasks: (a) confirm `PENDING_B1_BODIES` URLs and promote them into the
+204: registry with provenance; (b) attach official scheme PDFs for every exam tagged
+205: `indicative` / `numbers-pending` and fill the `null` numbers; (c) settle the
+206: WBSSC Group-D dispute documented in `wbssc-group-d.revisionNote`; (d) encode the
+207: WBCS-2025 revised scheme once the official PDF is attached (see `wbcs-exe.revisionNote`).
+208: - **M6 (syllabus engine)** consumes `m5_b0_exam_subjects` (one row per exam/stage/
+209: paper/subject with `topics` seeds). Expand topics there; do NOT re-scrape patterns.
+210: Gate: resolve `indicative` entries before building syllabi on them.
+211: - Adding a source: append to the correct registry file with full `provenance`,
+212: keep ids stable forever (they are primary keys and foreign keys), re-seed.
+213: `REGISTRY_ISSUES` must stay empty.
+214: 
+215: ## 8. What was validated in the sandbox
 
 
 ## Scan errors
