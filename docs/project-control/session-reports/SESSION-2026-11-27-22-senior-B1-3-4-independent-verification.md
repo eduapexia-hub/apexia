@@ -88,3 +88,8 @@ No canonical authority JSON, application source, parser/reader, database/schema/
 
 **Stop point reached: B1.4.** No B1.5/B1.6 work was started in this session; their existing Session 21 evidence files were only read to understand the prior handoff. The owner should review the updated documentation-only branch/PR before any merge. Do not merge to `jobs/m5-primary-recovery`, alter canonical data, deploy, or start M6 without the approvals required by the master protocol.
 
+
+
+### Project-control CSV note
+
+The B1 row in `WORK_REGISTER.csv` was normalized to the 11-column header after detecting a duplicate trailing date field. A separate pre-existing `PC-001` row still has 12 values against the 11-column header; it was left untouched because it is outside this B1 task and should be corrected in a dedicated control-record cleanup. This does not affect the B1 evidence CSV validation above.
