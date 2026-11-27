@@ -43,3 +43,25 @@ Added B2_ROW_LEVEL_WBSETCL_READER_COMPLETENESS_SESSION42.csv with one M5-FA-055 
 2. Inspect the remaining 18 notice attachment/result/corrigendum chains, without treating all historic rows as current vacancies.
 3. Keep application-window dates sourced from the individual notice PDFs, not the listing publication date.
 4. Continue other B2 family/route discrepancies and original 13+2 recovery.
+
+
+## 6. Validation
+
+The first Session 42 validator attempt (run 46070411028) failed two reader assertions: the unnumbered Director Operations row had event text but no standard Employment Notification reference, and the DataTables initializer regex was over-escaped. Both defects were corrected; the unnumbered row is now recorded as a warning, and the DataTables signature is parsed correctly. The earlier failed attempt remains part of the audit history.
+
+Final GitHub Actions [run 46070648204](https://github.com/eduapexia-hub/apexia/actions/runs/46070648204) passed on candidate SHA `01df7e436d05c98352b19253b4e9da907bb0ddbe`.
+
+- M5 offline suite: 223 tests PASS.
+- B2 CSV integrity: 20 files / 1,756 rows PASS.
+- Final integrity PASS.
+- Route capture integrity PASS.
+- Four WordPress HTML reader profiles PASS.
+- Session 38 platform recheck: 11 rows, zero promotions.
+- Session 41 family adjudication: one M5-FA-055 row, zero assignment changes.
+- Session 39 capture integrity: two first-party routes 200/complete; robots 404 policy recorded; no external application fetch.
+- Session 42 reader integrity: 18 parsed rows, 17 notice references, one unnumbered recruitment row; DataTables 2.0.0; all rows in initial HTML; no AJAX/serverSide config observed; full-page fixture SHA verified.
+- Non-corpus continuity: 54/54, zero remaining, zero canonical/assignment changes.
+
+Overall PASS is bounded structural/regression/reader-capture validation only. It does not establish production reader acceptance, UI runtime, full attachment lifecycle, legal identity for all 268 authorities or B2/M5 acceptance.
+
+Validation receipt commit: `4dc276e3635fb66f188d54fda267ca585701852f`.
