@@ -124,3 +124,7 @@ Created `B2_NONCORPUS_54_RECONCILIATION.csv`, matching 54 canonical non-corpus r
 
 ## Full 145-host P4 crosswalk — major finding
 Added `B2_P4_145_HOST_RECONCILIATION.csv`. Independent parsing confirms 145 unique P4 hosts; **all 145 match exactly one current canonical host and one recovered historical host**. The 62 LIST-PARSEABLE hosts match the 62 assignments. The remaining 83 statuses (46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER) also match canonical/historical hosts structurally. This closes the 145-host population crosswalk at structural level; it does not prove legal authority identity, source ownership, route correctness, reader correctness or live-host failure.
+
+
+## Family taxonomy reconciliation analysis
+Created `B2_FAMILY_TAXONOMY_RECONCILIATION.md`. The 145-host P4 platform-family labels compare to historical parser enum: 17 exact, 82 nonblank differences, 46 missing P4 family values. The 62 assignment rows have `family_p4` exact to readiness 62/62; M5 reader vs historic parser is 43 exact/19 differences; M5 reader vs P4 platform is 25 exact/37 literal differences. P4 platform, legacy parser and M5 reader labels are different taxonomy dimensions; these are not defect counts and no bulk remapping was applied.
