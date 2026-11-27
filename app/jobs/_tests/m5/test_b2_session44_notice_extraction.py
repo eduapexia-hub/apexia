@@ -15,6 +15,7 @@ class B2Session44NoticeExtractionTests(unittest.TestCase):
         self.assertGreater(meta["page_count"], 0)
         self.assertGreater(len(text), 100)
         self.assertTrue(meta["ocr_performed"])
+        self.assertTrue(any("OCR performed" in x for x in meta["limitations"]))
 
     def test_corrigendum_pdf_hash_and_text(self):
         pdf = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.bin"
@@ -24,6 +25,7 @@ class B2Session44NoticeExtractionTests(unittest.TestCase):
         self.assertGreater(meta["page_count"], 0)
         self.assertGreater(len(text), 100)
         self.assertTrue(meta["ocr_performed"])
+        self.assertTrue(any("OCR performed" in x for x in meta["limitations"]))
 
     def test_retired_officers_2026_notice_pdf_hash_and_text(self):
         pdf = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46073053845/wbsidcl-in/route-13.bin"
@@ -33,6 +35,7 @@ class B2Session44NoticeExtractionTests(unittest.TestCase):
         self.assertIn("Investor Handholding", text)
         self.assertIn("04.11.2026", text)
         self.assertFalse(meta["ocr_performed"])
+        self.assertTrue(any("no OCR" in x for x in meta["limitations"]))
 
     def test_captured_consultant_attachment_hash_and_text(self):
         text, meta = extract_pdf(ROOT / DEFAULT_PDF)
@@ -43,6 +46,7 @@ class B2Session44NoticeExtractionTests(unittest.TestCase):
         self.assertIn("Consultant", text)
         self.assertIn("MSME", text)
         self.assertFalse(meta["ocr_performed"])
+        self.assertTrue(any("no OCR" in x for x in meta["limitations"]))
         self.assertFalse(meta["network_access"])
 
 if __name__ == "__main__":
