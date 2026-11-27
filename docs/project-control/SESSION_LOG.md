@@ -283,3 +283,15 @@
 - **M5/M6:** B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
 - **Changes:** documentation/evidence-only on isolated senior branch. No canonical authority JSON, app code, parser/reader, database, migration, Cloudflare config, build or deployment changed. No tests or deployment claimed. No junior involvement.
 - **Next:** owner review of PR; decide whether central-government institutions/jobs in West Bengal are in product scope. Do not merge without approval.
+
+
+## 2026-11-27 — Senior Session 22: B1.3 completion and B1.4 independent route verification
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Session branch:** `senior/m5-b1-3-4-verification-2026-11-27`, created from the existing `senior/m5-b1-source-universe` evidence branch; no merge to development.
+- **B1.3 validation:** primary candidate CSV 232×20; secondary IGOD triage 105×24; B1.6 master ledger 495×20; crosswalk 232×16; known-gap register 12×6. RFC4180-aware structural validation found consistent widths and no duplicate IDs across checked registers.
+- **B1.4 validation:** shared-route map 15×12; PSU/SPSE route matrix 40×14. WBMSC application root returned 404; the WBMSC-branded Webel-hosted `/login.aspx` landing page was opened and the route map was corrected to that URL, with cached-content freshness caveat. P&RD homepage link to WBPRMS was confirmed; WBPRMS direct page still has no readable lines, so route remains PARTIALLY_VERIFIED.
+- **Other links:** WBPSC, WBPHIDCL, WBSIDCL, WBSEDCL, WBSETCL, Saraswaty Press and WBAIC historical recruitment sources were readable. UDMA recruitment page is search-indexed but direct fetch inconsistent; other timeouts/403/406/no-readable-lines are not classified as dead links.
+- **Control updates:** corrected stale B1 evidence README and B1.3 next-stage handoff; updated B1.4 route map/report; updated CURRENT_STATE and B1 work register; added Session 22 report and index entry.
+- **Boundaries:** no canonical data, application code, reader/parser, database, migration, Cloudflare config, build or deployment changes. No application tests. B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1/R1 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+- **Stop point:** B1.4. No B1.5/B1.6 work was started in this session. Owner review/approval is required before merge.
