@@ -1,0 +1,46 @@
+name: B2 Session 31 integrity and regression validation
+
+on:
+  push:
+    branches:
+      - senior/m5-b2-identity-reconciliation-2026-11-27
+    paths:
+      - "scripts/b2_session31_validate.py"
+      - ".github/workflows/b2-session31-validation.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2-session31-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run B2 integrity validators and M5 offline tests
+        run: python scripts/b2_session31_validate.py
+      - name: Commit validation evidence to B2 branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION31_VALIDATION_RESULTS.md
+          if git diff --cached --quiet; then
+            echo "No validation evidence changes."
+          else
+            git commit -m "B2: record Session 31 integrity and regression validation"
+            git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
+          fi
+      - name: Require all recorded checks to pass
+        run: grep -q "Overall result: PASS" docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION31_VALIDATION_RESULTS.md
