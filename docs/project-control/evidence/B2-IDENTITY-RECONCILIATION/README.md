@@ -136,3 +136,7 @@ Added `B2_P4_145_HOST_RECONCILIATION.csv` and independently parsed the complete 
 
 ## Family taxonomy reconciliation
 Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`. It separates P4 platform family, historical parser enum and M5 reader implementation family. On the 145-host population: 17 P4/historic labels exact, 82 nonblank taxonomy differences, 46 P4 family labels missing. On the 62 assignment rows: `family_p4` matches P4 readiness 62/62; M5 reader vs historic parser 43 exact/19 literal differences; M5 reader vs P4 platform 25 exact/37 literal differences. These comparisons are cross-dimension evidence, not defect counts; no family labels are bulk-mapped or canonical fields changed.
+
+
+## Canonical population accounting — structural closure
+Added `B2_CANONICAL_POPULATION_RECONCILIATION.md`. Current canonical population is 268/268 structurally accounted: 214 corpus rows exact to recovered historical parser data (name/host/source URL/status; public label 207 exact, 7 deltas) plus 54 non-corpus rows exact to B0 audit (40 named-no-URL +14 research-added). All 268 retain `NOT INDEPENDENTLY ADJUDICATED` for legal identity. This closes population bookkeeping only; B2 overall remains open.
