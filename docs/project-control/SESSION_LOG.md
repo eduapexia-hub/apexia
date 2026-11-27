@@ -349,3 +349,6 @@ Expanded and renamed route register to `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: 21 DA
 
 ### Session 24 non-corpus 54-row reconciliation
 Created `B2_NONCORPUS_54_RECONCILIATION.csv` linking 54 canonical non-corpus rows to B0 audit: 40 named-no-URL + 14 research-added, 54/54 exact slug/name/origin/host/source_url structural comparison. 38 have candidate URL leads (unverified). Candidate URL field mapping bug was detected and fixed; current register revalidated. Added to README, evidence index and current state.
+
+### Session 24 complete 145-host P4 structural crosswalk
+Created `B2_P4_145_HOST_RECONCILIATION.csv`. Independent parsing: 145 unique P4 hosts, 145/145 exact single canonical-host and historical-host matches; 62 parseable/assignment hosts, 83 nonparseable states still structurally linked (46 no-answer, 21 list-not-found, 16 needs-browser). Host mapping is structural only; identity/route/reader evidence remains separate. Added to README, session report, current state and evidence index.
