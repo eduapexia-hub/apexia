@@ -404,3 +404,6 @@ The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No c
 ### Session 27 — WBBPE extra-host recheck
 - Official 2025 WBBPE migration notice confirms `wbbpe.org` and `wbbprimaryeducation.org` were to be discontinued/replaced by `wbbpe.wb.gov.in`. Additional indexed/opened content was observed at `wbbeprimary.org` and `wbbprimary.org`; their domains are not named in the notice and no current first-party link/redirect/ownership proof was established. They are recorded as unverified duplicate-content/lookalike candidates with a possible stale mirror/impersonation risk flag (not a fraud allegation). Do not present as official/apply hosts. Alias row B1-ALIAS-001 updated; no canonical field promoted.
 - Evidence note: `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`.
+
+### Session 27 — HMC current-host/recruitment route recheck
+- Howrah District official services/public-utility pages link to `myhmc.in`; an HMC-issued Health Officer recruitment corrigendum hosted on `myhmc.in` further confirms the current recruitment/notice role. `hmcgov.in` lifecycle/redirect/formal migration remains unverified. Public-label disposition remains qualified: current host verified, legacy domain relationship MEDIUM. Evidence note `B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md`; no canonical change.
