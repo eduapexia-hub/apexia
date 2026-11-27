@@ -1,6 +1,6 @@
 # B2 Session 31 — reproducible validation results
 
-- Candidate SHA tested: 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664
+- Candidate SHA tested: 004a049c1108600f90f5e8bf33746d6b61f00052
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.489s
+Ran 215 tests in 0.310s
 
 OK
 
@@ -126,6 +126,11 @@ OK
 - Result: PASS
 - Counts: {"b2_status": "IN_PROGRESS", "residual_rows": 24, "work_register_rows": 17}
 
-Overall result: PASS
+### Four WordPress HTML reader profiles against latest captured pages
+- Result: FAIL
+- Failures:
+  - NameError: name 're' is not defined
+
+Overall result: FAIL
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
