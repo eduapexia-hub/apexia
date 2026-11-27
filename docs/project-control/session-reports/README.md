@@ -105,3 +105,6 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-27-26-senior-B2-relay-continuation-and-gap-analysis.md](SESSION-2026-11-27-26-senior-B2-relay-continuation-and-gap-analysis.md) | Senior — B2 relay continuation and renewed gap analysis | Recovered prior B2 state and confirmed primary branch/PR; reread control/evidence artifacts; documented current baselines, unresolved 13+2 source dispute, guardrails and next senior actions. B2 remains in progress; no B3. |
+
+
+| 2026-11-27 | Session 27 | Senior | B2 continuation / independent CSV integrity audit | Owner-authorised continuation; historical recovery package availability correction; ten CSVs audited; current-state and evidence index updates | `SESSION-2026-11-27-27-senior-B2-continuation-independent-audit.md` | B2 IN_PROGRESS; no B3; M6 closed |
