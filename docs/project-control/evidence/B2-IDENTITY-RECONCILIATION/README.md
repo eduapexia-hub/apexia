@@ -80,3 +80,7 @@ For each material record/conflict: stable record IDs; old/current source values;
 7. Independently validate registers and update continuity records before any B2 completion claim.
 
 **B2 remains OPEN.** No B3 work has started.
+
+
+### Session 24 data-count correction note
+The P4 readiness snapshot is a **145-host** check: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The 62-row M5 assignment CSV is only the parseable subset. This clarification supersedes the earlier interim wording that said the 145-host population had not been found.
