@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-28-32-senior-B2-route-review.md](SESSION-2026-11-28-32-senior-B2-route-review.md) | Senior — B2 independent review of nine Session 31 route captures | Three recruitment/employment route profiles confirmed (SUDA, WBSETCL, WBSSC); WBSIDCL recruitment path distinguished from its mixed notice route; WBTDCC historical/cancelled recruitment; trial/reference/non-recruitment routes separated. No promotion or canonical change. B2 remains IN_PROGRESS / NOT ACCEPTED. |
+
 | Session report | Role / focus | Summary |
 | [SESSION-2026-11-28-31-senior-B2-historical-recovery-and-route-capture.md](SESSION-2026-11-28-31-senior-B2-historical-recovery-and-route-capture.md) | Senior — B2 binary historical recovery, 28-route robots-first capture and validation | Recovered only aggregate 13+2 checkpoint; 9 route captures, 19 robots-skipped; four WordPress HTML profiles revalidated; 11 P4-only rows remain; 14 non-corpus identities reviewed (40 remain); 215 offline tests, 20 CSV/1,756-row validation, 24-row residual/work-register, 15-row family/reader and 14-row identity checks PASS. B2 remains IN_PROGRESS / NOT ACCEPTED. |
 | [SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md](SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md) | Senior — B2 historical 13+2 recovery and 19/44 row-level adjudication | Original 13+2 IDs remain unrecovered; added separate 19-family and 44-route row-level dispositions without substituting populations. B2 remains IN_PROGRESS / NOT ACCEPTED. |
