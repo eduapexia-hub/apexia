@@ -1,3 +1,16 @@
+## Senior Session 39 — WBSETCL robots-first capture and reader candidate (2026-11-28)
+
+- Added isolated robots-first capture runner, safety tests and workflow for M5-FA-055 WBSETCL; [capture run 46069277159](https://github.com/eduapexia-hub/apexia/actions/runs/46069277159) succeeded.
+- Fresh robots request to `https://www.wbsetcl.in/robots.txt` returned HTTP 404. Existing CaptureRunner policy records `ROBOTS_NOT_FOUND_NO_RULES`; no bypass. Only two first-party routes fetched: `career.php` (200, 66,006 bytes, SHA-256 `5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b`) and REC/2026/04 PDF (200, 632,086 bytes, complete, SHA-256 `148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8`).
+- PDF confirms 202 vacancies: STA 40, JE Electrical-II 100, Junior Surveyor 2, Office Executive 20, Linesman 40; online registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55.
+- External DigiAlm application URL was excluded from the capture; separate text fetch returned 403. No form submission or external-host fetch.
+- Canonical register host `wbsetcl.in` vs observed `www.wbsetcl.in` retained as a host distinction; no alias/canonical change.
+- Added isolated candidate parser `app/jobs/_watch/wbsetcl_reader.py`, exact table fixture/provenance and four tests. It parses table#example event/title/attachment rows, preserves publication date, separates detailed PDF/application link and leaves application window unset; unknown page remains UNRECOGNISED. Not integrated into production or accepted as a reader profile; pagination NOT_TESTED.
+- GitHub Actions [validation run 46069481201](https://github.com/eduapexia-hub/apexia/actions/runs/46069481201) PASS on exact candidate SHA `d8c6d54df0d1e475951cfa03ebfd401181e527b9`: 221 offline tests; 20 CSVs/1,756 rows; final integrity; route capture; WP profiles; Session 38 platform and Session 39 capture-manifest checks; identity continuity 54/54.
+- No canonical, assignment, production, DB/schema, security or deployment changes. B2 remains IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 38 — family/platform and recruitment-route recheck (2026-11-28)
 
 - Added `B2_ROW_LEVEL_FAMILY_PLATFORM_RECHECK_SESSION38.csv`: 11 unique row-level rechecks for every P4-only case in the Session 31 family/reader addendum.
