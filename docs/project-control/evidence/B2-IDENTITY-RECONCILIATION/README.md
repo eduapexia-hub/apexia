@@ -238,3 +238,6 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 
 ### Session 27 HMC source recheck
 - Evidence note: `B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md`. Current `myhmc.in` verified through Howrah District official pages and an HMC-issued 2025 recruitment corrigendum. Old `hmcgov.in` is retained as historical/legacy candidate only; formal migration/redirect remains unverified. Public-label row updated with qualified confidence; no canonical change.
+
+### Session 27 university-route recheck
+- Evidence note: `B2_UNIVERSITY_ROUTE_RECHECK_SESSION27.md`. Updated five routes: Jadavpur direct recruitment archive verified; Sanskrit College first-party recruitment content partial; DHU direct recruitment notices verified; SRMUJ recruitment evidence verified on alternate `.ac.in` host with directory `.org` alias open; DDU route remains open after direct page inspection. Tally now 16 direct verified (one host-qualified), 2 partial, 9 open, 1 integrity concern.
