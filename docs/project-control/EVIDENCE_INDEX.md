@@ -299,3 +299,5 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 
 ### P4 population clarification — Session 24
 Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 list-not-found, 16 needs-browser). The 62-row M5 assignment register is the parseable subset. This supersedes interim Session 24 wording that the 145 population was not located.
+
+- Public-label source adjudication register (7 historical/current label deltas, findings/confidence/reversal conditions): `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_PUBLIC_LABEL_ADJUDICATION.csv`.
