@@ -26,6 +26,8 @@ ASSIGNMENT = {
         {"id": "notice-corrigendum-attachment", "url": "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf", "role": "CORRIGENDUM_ATTACHMENT"},
         {"id": "website-recruitment-page", "url": "https://www.wbsidcl.in/index.php/recruitment", "role": "DEDICATED_RECRUITMENT_PAGE"},
         {"id": "downloads-recruitment-category", "url": "https://www.wbsidcl.in/index.php/others/downloads/recruitment", "role": "RECRUITMENT_DOWNLOADS_CATEGORY"},
+        {"id": "retired-officers-engagement-notice", "url": "https://www.wbsidcl.in/index.php/recruitment/421-sb2-4098b-26-27", "role": "RECRUITMENT_NOTICE_DETAIL"},
+        {"id": "retired-officers-engagement-attachment", "url": "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf", "role": "RECRUITMENT_NOTICE_ATTACHMENT"},
     ],
 }
 
