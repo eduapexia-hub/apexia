@@ -132,3 +132,7 @@ Added `B2_NONCORPUS_54_RECONCILIATION.csv`, linking all 54 canonical non-corpus 
 
 ## Full P4 145-host reconciliation — major baseline finding
 Added `B2_P4_145_HOST_RECONCILIATION.csv` and independently parsed the complete P4 readiness population. **145/145 unique P4 hosts match exactly one canonical host and one historical host; no duplicate P4 hostname and no unmatched host in this population.** The 62 LIST-PARSEABLE hosts are the 62 assignment rows. The other 83 are non-parseable states (46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER) but still structurally link by host to canonical and historical records. This materially closes the P4↔canonical/historical host crosswalk gap at structural level. It does **not** independently prove legal authority identity, host ownership, recruitment route correctness, parser correctness, or that a failed page is broken.
+
+
+## Family taxonomy reconciliation
+Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`. It separates P4 platform family, historical parser enum and M5 reader implementation family. On the 145-host population: 17 P4/historic labels exact, 82 nonblank taxonomy differences, 46 P4 family labels missing. On the 62 assignment rows: `family_p4` matches P4 readiness 62/62; M5 reader vs historic parser 43 exact/19 literal differences; M5 reader vs P4 platform 25 exact/37 literal differences. These comparisons are cross-dimension evidence, not defect counts; no family labels are bulk-mapped or canonical fields changed.
