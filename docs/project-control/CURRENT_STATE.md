@@ -379,7 +379,7 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 
 B2 remains IN_PROGRESS on the existing senior branch `senior/m5-b2-identity-reconciliation-2026-11-27` and draft PR #10. Independent senior rechecks validate 268/268 unique canonical slugs, 214/214 historical key-field matches (blank/null normalized), 54/54 non-corpus rows against the B0 audit, 145/145 P4 host-to-canonical mappings, and 62/62 M5 assignment slug/host/name concordance. All 62 assignments are the P4 LIST-PARSEABLE subset; 83 P4 rows are other readiness states.
 
-Session 25 found 46 unique B1 candidate matches mapped to 51 canonical associations; five candidates map to two canonical rows each. The five multi-match cases have separate role/host dispositions; no canonical rows were merged. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level B2 synthesis (18 high, five medium, one low).
+Session 25 found 46 unique B1 candidate matches mapped to 51 canonical associations; five candidates map to two canonical rows each. The five multi-match cases have separate role/host dispositions; no canonical rows were merged. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level B2 synthesis (19 high, four medium, one low).
 
 **Route-difference correction:** 44 route rows normalize to 36 different, one equivalent, and seven missing-current-route. The Session 24 '43 normalized' summary is superseded. Independent recheck matches the register status on all 44 rows.
 
