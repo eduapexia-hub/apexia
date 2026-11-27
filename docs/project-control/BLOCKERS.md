@@ -149,3 +149,7 @@ B2 baseline evidence branch `senior/m5-b2-identity-reconciliation-2026-11-27`, d
 
 ### P4 readiness population clarification — Session 24
 The checked/recovered P4 readiness snapshot is 145 hosts total: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The current 62-row assignment register is the parseable subset. The 145-host population was recovered; earlier interim wording to the contrary is superseded. The other 83 remain separate readiness states, not reader assignments.
+
+
+### Expanded B2 checkpoint — Session 24
+B2 is IN_PROGRESS, not complete. Additional registers cover the 50 hostless rows (28 university directory hosts, 20 B1 name matches, two unmatched), 28 university recruitment routes (13 verified, one partial, 13 open), 54 non-corpus rows linked to B0 audit (38 candidate URL leads unverified), and 22 shared Municipal Service Commission routes (21 DAs + Chandannagore; 13/21 in 2026 Ad #02). Conflict 002 protects the Municipal vs Madrasah Commission domain/acronym distinction; Conflict 001 has directory-host evidence. No canonical edits. Draft PR #10 unmerged; no B3; M6 closed.
