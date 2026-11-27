@@ -87,7 +87,7 @@ No canonical authorities, source-route configuration, reader, parser, applicatio
 
 
 ## Session 24 register validation
-The linked `B2_SHARED_MUNICIPAL_ROUTE_22.csv` was independently parsed and validated at 20 unique rows: 19 Development Authorities and one Chandannagore Municipal Corporation. The 2026 Advertisement No. 02 inclusion flag is **13/21 DAs**, with six DAs not named in that specific advertisement: Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. All six retain the legal shared-route scope under the order, but no specific vacancy ad is claimed for them in this pass. Name spellings are preserved, with explicit aliases for Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba.
+The linked `B2_SHARED_MUNICIPAL_ROUTE_22.csv` was independently parsed and validated at 22 unique rows: all 21 Development Authorities and one Chandannagore Municipal Corporation. The 2026 Advertisement No. 02 inclusion flag is **13/21 DAs**, with eight DAs not named: Asansol Durgapur, Birsingha, Digha Sankarpur, Haldia, Kolkata Metropolitan Development Authority, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. Haldia and KMDA already have canonical hosts; the other six are hostless. All eight retain legal shared-route scope under the order, but no specific vacancy ad is claimed for them in this pass. Name spellings are preserved, with aliases for Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba.
 
 
 ## Session 24 population correction — complete 21-DA list
