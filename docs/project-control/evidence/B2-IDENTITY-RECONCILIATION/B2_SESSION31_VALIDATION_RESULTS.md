@@ -1,6 +1,6 @@
 # B2 Session 31 — reproducible validation results
 
-- Candidate SHA tested: 15f552c4f965bee57b980b6faeb1ac7edc566987
+- Candidate SHA tested: 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,13 +114,17 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.450s
+Ran 215 tests in 0.489s
 
 OK
 
 ### 28-row route capture integrity
 - Result: PASS
 - Counts: {"candidate_rows": 28, "fetched": 9, "robots_skipped": 19, "robots_statuses": {"FETCHED:200": 6, "HTTP_ERROR:204": 17, "HTTP_ERROR:403": 1, "HTTP_ERROR:404": 4}, "route_statuses": {"FETCHED:200": 9, "SKIPPED_ROBOTS_POLICY:None": 19}}
+
+### Project-control register integrity
+- Result: PASS
+- Counts: {"b2_status": "IN_PROGRESS", "residual_rows": 24, "work_register_rows": 17}
 
 Overall result: PASS
 
