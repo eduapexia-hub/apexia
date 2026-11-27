@@ -385,3 +385,6 @@ Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurall
 
 ### Session 27 WBBPE additional-host research
 - Official migration notice and two extra lookalike/content-host observations documented in `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`; B1-ALIAS-001 updated with extra candidates, uncertainty, no-current-route warning and reversal evidence requirements. No canonical changes.
+
+
+Session 27 source recheck: Howrah District official links and HMC-issued 2025 recruitment corrigendum support current `myhmc.in` host/recruitment route; old `hmcgov.in` lifecycle/redirect remains unverified. Qualified public-label row updated and evidence note committed.
