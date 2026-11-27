@@ -392,3 +392,11 @@ The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No c
 ## B2 continuation checkpoint — Senior Session 26 (2026-11-27)
 - Recovered Sessions 24–25 and rechecked the two B0 non-corpus hostless WB-REC route members. High Court/district judiciary: official High Court recruitment index and Purba Medinipur district court page support a distributed recruitment route; candidate host families identified, district-specific route/application remains variable. WBPHIDCL: official indexed host/recruitment/news content identifies `wbphidcl.com` and recruitment advertisement 03/2025 flow; direct fetch timed out/HTTP 500. Evidence is in `B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv`.
 - These are candidate host/route findings, not canonical host/source URL promotions. Direct captures and route ownership verification remain open. B2 stays IN_PROGRESS; no app/canonical/reader/database changes; B3 not started; M6 closed.
+
+
+### Session 27 independent audit and historical recovery availability correction
+
+- Independent quote-aware parse of ten B2 CSV registers: row counts 268/214/54/145/62/44/70/50/24/5; all tested primary keys unique (0 duplicate keys).
+- Independent field checks: historic host/name/normalized URL/status 214/214; historic public labels 207/214; P4 host 145/145; M5 assignment slug/host/name 62/62 each; route recheck/register status 44/44. Discrepancies: 19 taxonomy, 44 routes, 7 labels; route outcomes 36 normalized-different, 1 equivalent, 7 missing-current-route. Hostless: 28 university directory candidates, 20 B1 candidate associations, 2 unmapped.
+- Fresh branch-tree inspection found the preserved historical recovery package at `evidence/research-recovery-20261124/01_B0_historical_recovery/` including the historical 214 register and B0 handoff. Prior “package unavailable” notes are superseded for availability, but the recovered coarse parser register does not recover original 13 family + 2 listing IDs/definitions.
+- Audit record: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md`. Session-level audit; no repository-local validator, CI, application build, reader runtime, pagination, deployment or production checks executed. B2 remains IN_PROGRESS; B3 not started; M6 closed.
