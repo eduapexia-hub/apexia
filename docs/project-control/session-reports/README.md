@@ -108,3 +108,4 @@ Newest reports appear first. This index is updated with each new report.
 
 
 | 2026-11-27 | Session 27 | Senior | B2 continuation / independent CSV integrity audit | Owner-authorised continuation; historical recovery package availability correction; ten CSVs audited; current-state and evidence index updates | `SESSION-2026-11-27-27-senior-B2-continuation-independent-audit.md` | B2 IN_PROGRESS; no B3; M6 closed |
+| 2026-11-27 | Session 27 | Senior | B2 continuation / independent CSV audit + WBBPE extra-host recheck | Historical recovery availability correction, ten CSV audits, source recheck and continuity updates | `SESSION-2026-11-27-27-senior-B2-continuation-independent-audit.md` | B2 IN_PROGRESS; no B3; M6 closed |
