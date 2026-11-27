@@ -382,3 +382,6 @@ Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurall
 - Independently quote-aware parsed ten B2 CSVs: rows 268/214/54/145/62/44/70/50/24/5; all tested keys unique. Field checks: historic host/name/normalized URL/status 214/214, public label 207/214; P4 host 145/145; assignment slug/host/name 62/62; route status 44/44. Route statuses 36 different/1 equivalent/7 missing; hostless partition 28 university candidate, 20 B1 associations, 2 unmapped.
 - Audit report committed at `evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md`. Session-level audit only; no repository-local validator, app test, reader runtime, pagination, build, deployment or production check executed.
 - Updated work register, current state and evidence index. B2 remains IN_PROGRESS; B3 not started; M6 closed.
+
+### Session 27 WBBPE additional-host research
+- Official migration notice and two extra lookalike/content-host observations documented in `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`; B1-ALIAS-001 updated with extra candidates, uncertainty, no-current-route warning and reversal evidence requirements. No canonical changes.
