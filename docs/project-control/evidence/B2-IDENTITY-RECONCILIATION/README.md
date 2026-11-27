@@ -352,3 +352,6 @@ See B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_
 - No route/reader promotion, canonical/host/alias/assignment change, app/runtime/DB/deployment change. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed.
 
 See `B2_SESSION32_ROUTE_REVIEW.md` for row-level dispositions, source URLs and next actions.
+
+
+Session 32 also inspected selected linked notice documents and application destinations; see `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`. WBSETCL REC/2026/04 is confirmed as a current 202-vacancy notice (deadline 15-Dec-2026); SUDA notice PDFs confirm municipality-issued historical notices; WBSIDCL's separate recruitment notice is expired; WBSSC legacy PDF is cycle-specific requisition data; WBTDCC cancellation is supported by the first-party notice-board row, while its linked PDF was inaccessible. No reader/route promotion or canonical changes.
