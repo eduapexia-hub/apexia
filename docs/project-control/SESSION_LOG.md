@@ -388,3 +388,6 @@ Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurall
 
 
 Session 27 source recheck: Howrah District official links and HMC-issued 2025 recruitment corrigendum support current `myhmc.in` host/recruitment route; old `hmcgov.in` lifecycle/redirect remains unverified. Qualified public-label row updated and evidence note committed.
+
+
+Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices and SRMUJ recruitment evidence verified; Sanskrit College first-party recruitment items partial; DDU direct route remains open. Updated 28-university route register now 16 direct verified (one host-qualified), 2 partial, 9 open, 1 integrity concern. SRMUJ `srcmuj.org` directory host versus first-party `srcmujhargram.ac.in` recruitment host remains alias unresolved. Source note committed.
