@@ -1,8 +1,8 @@
-# B2 Session 31 + Sessions 35–42 — reproducible validation results
+# B2 Session 31 + Sessions 35–43 — reproducible validation results
 
-- Candidate SHA tested: 01df7e436d05c98352b19253b4e9da907bb0ddbe
+- Candidate SHA tested: b369747d0f1821f7efb8bc6f74659928fc0940f5
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 223 tests in 0.458s
+Ran 225 tests in 0.329s
 
 OK
 
@@ -148,6 +148,10 @@ OK
 ### Session 42 WBSETCL reader completeness integrity
 - Result: PASS
 - Counts: {"full_page_fixture_sha256": "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b", "html_tr_count": 19, "notice_references": 17, "notice_rows": 18, "pagination_state": "CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIAL_HTML; AJAX_AND_SERVER_SIDE_NOT_OBSERVED; UI_NOT_INTERACTED", "parser_items": 18, "parser_notice_refs": 17, "parser_unreferenced": 1, "rows": 1, "unnumbered_recruitment_rows": 1}
+
+### Session 43 WBSSC route/capture integrity
+- Result: PASS
+- Counts: {"external_hosts_fetched": 0, "large_pdf_state": "TOO_LARGE_NOT_SAVED", "listing_bytes": 81233, "listing_links": 73, "panel_pdf_bytes": 45586, "robots_http_status": 200, "routes": 4, "scribe_pdf_bytes": 61186}
 
 Overall result: PASS
 
