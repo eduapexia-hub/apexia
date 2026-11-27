@@ -1,3 +1,6 @@
+## Hostless canonical reconciliation progress — Session 24
+- `B2_HOSTLESS_50_RECONCILIATION.csv` added: 50 canonical hostless records, 20 exact-name candidate crosswalk matches and 30 no B1 crosswalk matches. Candidate routes remain qualified; no host promotion or canonical edit.
+---
 ## Latest B2 progress — public-label adjudication (Senior Session 24)
 - Added source-backed seven-row `B2_PUBLIC_LABEL_ADJUDICATION.csv`. WBPSC migration and two WBBPE legacy host discontinuations are verified; WBMSC current site verified but merger/successor semantics unresolved; old WBSSC is exam-cycle-specific; HMC legacy/current relationship partially verified; `wbbeprimary.org` remains unverified.
 - Recommendations are evidence-only. No canonical public_label/status/host/source_url changes.
