@@ -92,3 +92,9 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — B0 historical baseline review and B1/B5 intake | Accepted the recovered 214 historical parser register with qualifications; separated 54 non-corpus audit, 25 judiciary/Board leads and 21 syllabus-source leads; B2/CF-M5-07 remains open and no canonical data changed. |
+
+## New reports — 2026-11-27 (Session 24)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-27-24-senior-B2-baseline-and-discrepancy-audit.md](SESSION-2026-11-27-24-senior-B2-baseline-and-discrepancy-audit.md) | Senior — B2 baseline and discrepancy audit | Activated senior-only B2; parsed 268 canonical, 214 historical, 62 current P4/M5 rows; created structural audits and discrepancy register; corrected 145-vs-62 snapshot caveat; opened draft PR #10; B2 remains open, no B3. |
