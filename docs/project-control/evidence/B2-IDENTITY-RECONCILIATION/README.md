@@ -128,3 +128,7 @@ The shared Municipal Service Commission register is now `B2_SHARED_MUNICIPAL_ROU
 
 ## Non-corpus 54-row audit crosswalk
 Added `B2_NONCORPUS_54_RECONCILIATION.csv`, linking all 54 canonical non-corpus rows (40 named-no-URL + 14 research-added) to the recovered B0 audit. Structural validation confirms 54/54 slug, name, origin, host and source URL comparisons match the B0 audit. The audit has candidate URL leads for **38/54**; these remain discovery leads, not verified official hosts. Row-level historical provenance, public evidence sources, note gaps and next verification steps are preserved. The first generator had a field-name mismatch that left candidate URLs blank; this was detected in validation and corrected before the current version was accepted.
+
+
+## Full P4 145-host reconciliation — major baseline finding
+Added `B2_P4_145_HOST_RECONCILIATION.csv` and independently parsed the complete P4 readiness population. **145/145 unique P4 hosts match exactly one canonical host and one historical host; no duplicate P4 hostname and no unmatched host in this population.** The 62 LIST-PARSEABLE hosts are the 62 assignment rows. The other 83 are non-parseable states (46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER) but still structurally link by host to canonical and historical records. This materially closes the P4↔canonical/historical host crosswalk gap at structural level. It does **not** independently prove legal authority identity, host ownership, recruitment route correctness, parser correctness, or that a failed page is broken.
