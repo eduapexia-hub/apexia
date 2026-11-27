@@ -236,3 +236,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Supersession:** this decision supersedes only the old B0 BLOCKED status in D-PC-017/D-PC-021 because the historical 214 source is now recovered. It does not supersede their safety rules against inferring families, changing canonical data or force-matching 268/145/62 populations.
 - **Evidence:** `docs/project-control/evidence/B0-RECOVERED-HISTORICAL-BASELINE/SENIOR_REVIEW.md`; `docs/project-control/evidence/B1-SOURCE-UNIVERSE-ADDITIONS/JUDICIARY-WBKVIB-2026-11-24.md`; `docs/project-control/evidence/B5-SYLLABUS-SOURCE-STARTER/2026-11-24-public-source-starter.md`; Senior Session 18 report.
 - **No implementation change:** no canonical data, family, route, reader, app, database, migration, Cloudflare or production changes.
+
+
+## D-PC-025 — B1 evidence-stage completion with R1 kept partial/open
+
+- **Date:** 2026-11-27
+- **Decision owner:** Senior project controller (evidence disposition only; owner scope approval not assumed)
+- **Decision:** Accept the completion of B1.1–B1.6 as evidence-consolidation and route-discovery deliverables. Keep B1/R1 status PARTIAL / OPEN and PC-B-001 OPEN because the IGOD static category pages expose 26 fewer named rows than their published counts, P&RD lower-tier selectors are not enumerated, Finance's PSU list is non-exhaustive, and 186 primary plus 44 secondary identity crosswalks remain open. Keep PC-B-005 OPEN until the owner decides central-government scope.
+- **Controls:** No canonical authority JSON additions/edits, no application code, no database/migration or deployment. Four PEIR minority-share JVs remain outside the State-owned PSU count. Six winding-up SPSEs are excluded from active recruiter count.
+- **Evidence:** B1.6 master ledger, gap register, shared route map, PSU/SPSE matrix and Session 21 report.
+- **Rationale:** Do not misrepresent source-observation counts as unique employers or claim exhaustive coverage when known source-index and scope gaps remain.
