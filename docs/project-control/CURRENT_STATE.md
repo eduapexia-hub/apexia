@@ -1,3 +1,12 @@
+## Senior Session 30 — historical recovery and row-level adjudication checkpoint (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Starting SHA:** `9c4c13701a93c70cb1b8ea6bafe7de3a20115408`
+- **New evidence:** 19-row family adjudication register and 44-row route adjudication register; both preserve original values/source pointers. Family outcomes: 4 observed WordPress HTML profiles (not reader acceptance), 1 robots-blocked, 1 route-scope mismatch, 1 non-recruitment archive, 1 robots timeout, 11 P4-label-only. Route outcomes: 28 P4 candidates not fetched; 16 qualified evidence-specific states.
+- **Historical 13+2:** still not recovered. Text-source/history search found only counts, no original IDs/definitions. Two B0 binary workbooks and ZIP packages are present but remain unparsed recovery leads.
+- **Validation:** 19/19 and 44/44 row counts and unique IDs. No original IDs invented. No canonical/assignment/reader/app/DB/security/deployment/production changes. No juniors.
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
 ## Senior Session 29 — final verified ending checkpoint (2026-11-28)
 
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`

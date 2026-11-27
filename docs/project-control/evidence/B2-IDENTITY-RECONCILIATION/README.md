@@ -319,3 +319,11 @@ The seven-row public-label register now records that the 10-03-2026 official rec
 ## Senior Session 29 — latest post-edit integrity audit
 
 After the WBMSC public-label evidence refinement, the full 20-register quote-aware audit was rerun at SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`. Result: PASS — 1,756 data rows, zero row-count/width/key/cross-register failures. Additional checks: canonical population 268 = 214/40/14; 50 hostless; 42 source-URL-less; zero duplicate normalized hosts; one duplicate normalized-name group; P4 145 states = 62/46/21/16; 62 assignments; hostless candidate groups are disjoint (28/20/2). Full receipt: `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`.
+
+
+## Senior Session 30 — historical recovery and row-level family/route adjudication (2026-11-28)
+
+- `B2_SESSION30_HISTORICAL_13_2_RECOVERY_AND_ROW_LEVEL_ADJUDICATION.md` records source paths inspected. Original 13+2 identifiers remain unrecovered; B0 binary workbooks/ZIPs are present but not parsed.
+- `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv` provides 19 row-level dispositions. Four WordPress HTML profiles do not prove WordPress REST reader acceptance; blocked/unassessed/non-recruitment rows remain qualified.
+- `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv` provides 44 row-level route dispositions: 28 P4 candidates not fetched, 16 qualified evidence-specific states. Historical 13+2 is not substituted by 19/44.
+- No canonical/assignment/family/route/reader changes; B2 remains IN_PROGRESS / NOT ACCEPTED.

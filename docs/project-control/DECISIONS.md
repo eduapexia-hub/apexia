@@ -294,3 +294,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Retain evidence-level updates and report the exact audit method/result. Do not change canonical authorities, assignments, routes or families without the required separate owner approval. Keep B2 IN_PROGRESS / NOT ACCEPTED; B3 blocked.
 - **Evidence:** `B2_SESSION29_SOURCE_RECHECK.md`; `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`; commits `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36` and `a816ec055fc4503321784de80240a43f15cc49cb`.
 - **Status:** ACTIVE.
+
+
+## D-PC-033 — Session 30 row-level family/route disposition without historical-scope substitution
+
+- **Date:** 2026-11-28
+- **Authority:** Owner authorised B2 continuation only; no canonical-change or exception waiver.
+- **Decision:** Create separate evidence-only registers for the 19 literal historical-parser/M5-family differences and 44 historical-entry/P4 route differences. Preserve each original row ID/value and mark unresolved/blocked evidence explicitly. Do not map these populations to the historical 13 family + 2 listing disputes.
+- **Findings:** 19 family rows: 4 observed WordPress HTML profiles (not WordPress REST reader acceptance), 1 robots blocked, 1 wrong route scope, 1 document archive, 1 robots timeout, 11 P4 label-only. 44 route rows: 28 P4 candidates not fetched, 16 qualified evidence-specific states. Historical 13+2 IDs remain unrecovered; B0 binary workbooks/ZIPs remain unparsed leads.
+- **Canonical policy:** No canonical, assignment, route or family values changed. M5-FA-023 correction remains separately owner-approval gated.
+- **Evidence:** `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv`, `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv`, `B2_SESSION30_HISTORICAL_13_2_RECOVERY_AND_ROW_LEVEL_ADJUDICATION.md`.
+- **Status:** ACTIVE; does not close CF-M5-07/G-02 or accept B2.
