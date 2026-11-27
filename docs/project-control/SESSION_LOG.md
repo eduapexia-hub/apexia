@@ -340,3 +340,6 @@ Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless univers
 
 ### Session 24 shared Municipal Service Commission route / acronym collision
 Added `B2_SHARED_WBMSC_ROUTE_20.csv` (19 hostless DAs + Chandannagore) and `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md`. UDMA Order 127(Law) and Act §7 confirm shared statutory route for prescribed recruitment categories with §7(3) exceptions; 2026 Advertisement 02 names 13 DAs. Commission site is stated as `www.mscwb.org`, application portal `mscwbonline.applythrunet.co.in`; `wbmsc.com` is the distinct Madrasah Service Commission. Direct capture of Municipal Commission main site remains pending. Authority hosts not promoted.
+
+### Session 24 shared route 13-of-19 coverage validation
+Validated 20 shared-route rows: 19 DAs + Chandannagore. Official 2026 Advertisement #02 names 13/19 DAs; six are legal-scope-only in this pass (Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata, Siliguri Jalpaiguri). Commission domain guard and route conflict report updated. Direct main-site capture remains pending; no canonical edits.
