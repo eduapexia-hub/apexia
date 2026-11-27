@@ -359,3 +359,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 
 ## B2 Session 27 — WBBPE extra-host risk recheck
 - `evidence/B2-IDENTITY-RECONCILIATION/B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md` records a first-party migration notice for the retired WBBPE hosts and two additional lookalike/content hosts observed during research. Neither extra host has current first-party linkage/ownership or recruitment-route authority; they remain unverified candidates, not official hosts. Alias row B1-ALIAS-001 was updated; no canonical promotion.
+
+## B2 Session 27 — HMC current host/recruitment route
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md` — Howrah District official pages link to `myhmc.in`; HMC-issued 2025 recruitment corrigendum on `myhmc.in` verifies current recruitment/notice host. `hmcgov.in` migration/redirect remains unverified.
