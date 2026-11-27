@@ -145,19 +145,19 @@ def read_listing(html: str, listing_url: str) -> dict:
             "application_window_state": "NOT_PARSED_FROM_LISTING",
             "source_url": listing_url,
         }
-        if not event:
-            result["row_warnings"].append({"row": index, "warning": "unnumbered notice row; preserve title and links without inventing a reference"})
+        if not notice_match:
+            result["row_warnings"].append({"row": index, "warning": "notice row has no standard Employment Notification reference; preserve title and links without inventing an ID"})
         if not title:
             result["row_errors"].append({"row": index, "error": "missing notice title"})
         if raw_date and published_date is None:
             result["row_errors"].append({"row": index, "error": "invalid publication date", "raw_date": raw_date})
         result["items"].append(item)
 
-    init_match = re.search(r"new\\s+DataTable\\(\\s*['\"]#example['\"]\\s*,\\s*\\{(?P<config>.*?)\\}\\s*\\)", html or "", re.I | re.S)
+    init_match = re.search(r"new\s+DataTable\(\s*['\"]#example['\"]\s*,\s*\{(?P<config>.*?)\}\s*\)", html or "", re.I | re.S)
     config = init_match.group("config") if init_match else ""
-    ajax_configured = bool(re.search(r"\\bajax\\s*:", config, re.I))
-    server_side_configured = bool(re.search(r"\\bserverSide\\s*:\\s*true", config, re.I))
-    version_match = re.search(r"cdn\\.datatables\\.net/([0-9.]+)/css/dataTables\\.dataTables\\.css", html or "", re.I)
+    ajax_configured = bool(re.search(r"\bajax\s*:", config, re.I))
+    server_side_configured = bool(re.search(r"\bserverSide\s*:\s*true", config, re.I))
+    version_match = re.search(r"cdn\.datatables\.net/([0-9.]+)/css/dataTables\.dataTables\.css", html or "", re.I)
     result["pagination_evidence"] = {
         "data_table_initialized_for_example": bool(init_match),
         "data_table_version": version_match.group(1) if version_match else None,
