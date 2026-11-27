@@ -79,3 +79,7 @@ M5-FA-023 still maps `msduniv.ac.in` to a MAKAUT-labelled record despite officia
 7. Run independent integrity checks on the evolving registers, update project controls and session report before further writes.
 
 **Stop point:** B2 is active and incomplete. B3 was not started.
+
+
+## Data-count correction addendum (same session, after recovery-file cross-check)
+The earlier session text incorrectly stated that the 145-host P4 population was not located. A direct inspection of the recovered P4 readiness snapshot shows **145 hosts checked**, comprising 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The current 62-row M5 assignment register is the parseable subset, not the total readiness population. This correction supersedes the erroneous 145-vs-62 statement elsewhere in this report. The population and per-host status are retained as distinct; the other 83 states are not reader assignments.
