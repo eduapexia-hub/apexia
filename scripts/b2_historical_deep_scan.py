@@ -86,7 +86,7 @@ def main():
                                 hits.append((f"{full}:{li}",line.strip()[:900]))
                                 if re.search(r"(HANDOFF|WAVE_STATE|RECOVERY)", name, re.I) and re.search(r"(revisionNote|AGENT_DECISION|family_reconciliation|adjudication_register|db_watch_config|host_profiles|13\\s*famil|2\\s*(?:listing|route))", line, re.I):
                                     lo=max(1,li-8); hi=min(len(text_lines),li+8)
-                                    contexts.append((f"{full}:{lo}-{hi}", "\\n".join(f"{n}: {text_lines[n-1].strip()[:900]}" for n in range(lo,hi+1))))
+                                    contexts.append((f"{full}:{lo}-{hi}", "\\nchr(10).join(f"{n}: {text_lines[n-1].strip()[:900]}" for n in range(lo,hi+1))))
         except BadZipFile as exc: errors.append(f"{label}: BAD ZIP: {exc}")
         except Exception as exc: errors.append(f"{label}: {type(exc).__name__}: {exc}")
     for p in sorted(BASE.rglob("*.zip")):
