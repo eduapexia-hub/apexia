@@ -350,3 +350,9 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 ## B2 Session 26 — source recheck of two hostless route records
 
 - `evidence/B2-IDENTITY-RECONCILIATION/B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv` — source recheck for High Court/district judiciary recruitment route and WBPHIDCL recruitment; candidate hosts/routes identified with direct-fetch limitations; no canonical promotion.
+
+
+## B2 Session 27 — independent integrity audit and recovered historical material
+
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md` — ten CSV row-count/key-uniqueness and field reconciliation results; route and hostless partition corrections.
+- Recovered historic B0 package is available in current branch at `evidence/research-recovery-20261124/01_B0_historical_recovery/`. Availability finding supersedes older branch-level unavailability statements; exact original 13 + 2 dispute IDs/definitions remain unrecovered from inspected files.
