@@ -391,3 +391,10 @@ Session 27 source recheck: Howrah District official links and HMC-issued 2025 re
 
 
 Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices and SRMUJ recruitment evidence verified; Sanskrit College first-party recruitment items partial; DDU direct route remains open. Updated 28-university route register now 16 direct verified (one host-qualified), 2 partial, 9 open, 1 integrity concern. SRMUJ `srcmuj.org` directory host versus first-party `srcmujhargram.ac.in` recruitment host remains alias unresolved. Source note committed.
+
+## 2026-11-28 — Senior Session 29 (B2 only)
+
+- Start: `73a4816da1ccc1292a04d53c3ace4d1adf69dbc6`; evidence commit: `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; branch `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 open/draft/unmerged.
+- Rechecked MAKAUT/Murshidabad and WBTDCL/WBCSC/WBMSC/WBSEC; updated B2 alias/residual/conflict evidence.
+- No canonical/assignment/reader/app/database/security/deployment/production changes; no junior work.
+- B2 IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.

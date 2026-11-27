@@ -43,6 +43,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-29-senior-B2-live-source-rechecks-and-integrity-audit.md](SESSION-2026-11-28-29-senior-B2-live-source-rechecks-and-integrity-audit.md) | Senior — B2 current official-source, identity and alias rechecks | Rechecked MAKAUT/Murshidabad and WBTDCL/WBCSC/WBMSC/WBSEC; updated four alias rows, residual dispositions and conflict reports. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
+
 | [SESSION-2026-11-27-23-senior-B1-formal-closeout.md](SESSION-2026-11-27-23-senior-B1-formal-closeout.md) | Senior — B1 formal closeout and integrity audit | Audited B1.1–B1.6; normalized malformed J-SOURCE-001 row without altering raw source; repaired provenance pointers and work-register CSV; reconciled UDMA/Panchayat denominators; rechecked IGOD visibility and routes; sealed B1 COMPLETE WITH QUALIFICATIONS, kept PC-B-001/005 open and stopped before B2. |
 | [SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md](SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md) | Senior — B1.3 completion and B1.4 independent route verification | Revalidated B1.3/1.4 registers, fixed the WBMSC application landing-page reference, confirmed P&RD-to-WBPRMS link and retained explicit source/route gaps; stopped at B1.4. |
 |---|---|---|

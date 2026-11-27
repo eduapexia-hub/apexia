@@ -1,3 +1,12 @@
+## Senior Session 29 — B2 live-source rechecks (2026-11-28)
+
+- Owner authorised continuation of B2 only. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; starting SHA `73a4816da1ccc1292a04d53c3ace4d1adf69dbc6`; evidence commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; PR #10 remains open/draft/unmerged.
+- Rechecked Conflict 001 using WBSCHE directory, MAKAUT Career and Murshidabad General Notice pages. Evidence-level identity/host/route mismatch is confirmed; canonical/assignment correction remains owner-approval gated.
+- Rechecked alias groups B1-ALIAS-005, 008, 009 and 012. WBTDCL entity attribution supported but host alias/recruitment role open; webcsc.org current Commission host and .org.in unverified; Madrasah Commission .com official-domain statement in 2026 notice but current root test-page exception and .co.in alias unverified; WBSEC .wbsec.org and .wbme.org are distinct service endpoints, not proven aliases.
+- Updated alias review, residual register, both conflict reports and B2 README; added `B2_SESSION29_SOURCE_RECHECK.md`.
+- No canonical data, assignments, source routes, readers/families, app, DB, migrations, security, deployment or production changes. No junior work.
+- Original 13-family + 2-listing IDs/definitions remain unrecovered. Full 268-row legal identity adjudication, residual hostless/URL-less records and reader-family/route obligations remain open. B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not ready/not started; M6 closed.
+
 ## Canonical population structural accounting — Session 24
 - Added `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 canonical records accounted; 214 corpus exact historical comparison, 54 non-corpus exact B0 audit crosswalk (40 named-no-URL + 14 research-added). Public-label exact 207/214 with 7 deltas. Legal authority identity remains NOT INDEPENDENTLY ADJUDICATED for all 268.
 ---

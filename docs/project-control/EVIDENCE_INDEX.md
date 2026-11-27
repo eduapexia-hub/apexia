@@ -372,3 +372,10 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - B2_FINAL_REPRODUCIBLE_VALIDATION_RESULTS.md — independent audit results for 20 CSVs / 1,756 rows; zero failures; limitations.
 - validate_b2_final_integrity.py — standard-library reproduction script (not locally executed in Session 28).
 - SESSION-2026-11-27-28-senior-B2-final-audit-and-acceptance-disposition.md — Session 28 report and stop boundary.
+
+
+## B2 Session 29 — current official-source rechecks (2026-11-28)
+
+- `B2_SESSION29_SOURCE_RECHECK.md` — dated first-party rechecks for MAKAUT/Murshidabad, WBTDCL, WBCSC, WBMSC and WBSEC.
+- Updated `B2_24_ALIAS_HOST_REVIEW.csv` rows B1-ALIAS-005/008/009/012; residual register R-014/R-015/R-018/R-019; Conflict 001/002 reports.
+- Evidence commit: `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36` on B2 branch. No canonical/assignment/reader/app/database/security/deployment/production change.
