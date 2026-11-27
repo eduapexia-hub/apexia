@@ -210,3 +210,9 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` normalizes all 44 route-difference rows and matches the existing register's true/false/blank statuses 44/44.
 
 **Session 25 alias-review correction:** row-shape validation found the first generated review omitted B1 confidence values and had inconsistent widths. The CSV was rebuilt from the source B1.5 register with all 24 rows/16 columns, original B1 confidence preserved (**18 HIGH / 5 MEDIUM / 1 LOW**), and complete B2 research fields. Corrected B2 confidence distribution: **19 HIGH / 4 MEDIUM / 1 LOW**; the earlier B2 18/5/1 count is superseded.
+
+### Session 26 — two previously hostless route records rechecked
+
+- `high-court-district-judiciary-route`: Official High Court district recruitment index and a district-court page establish a distributed district-judiciary recruitment route, with host candidates `calcuttahighcourt.gov.in` and district-specific `*.dcourts.gov.in`. District-level vacancies/application routes vary. High Court direct fetch timed out; no canonical promotion.
+- `wbphidcl-for-its-own-competitive-contract-recruitment`: First-party indexed pages identify `wbphidcl.com` / `www.wbphidcl.com`, a recruitment index, and advertisement 03/2025 recruitment/application/exam/admit-card content. Direct fetch timed out/HTTP 500; candidate host and route are identified but not promoted.
+- Row-level evidence and limitations: `B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv`. Both remain direct-capture-open and B2-qualified; this is not a host promotion or canonical change.
