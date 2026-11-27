@@ -7,6 +7,7 @@
 - WBSIDCL Notice/Circular exposes three pages; no full pagination completeness claim. SUDA archive, WBSETCL www/apex relationship, WBSSC cycle split and WBTDCC lifecycle require follow-up.
 - No route/reader promotion, canonical/host/alias/assignment changes, app/runtime/DB/security/deployment/production changes. No juniors. No tests run in Session 32; Session 31 validation remains historical evidence only.
 - Continued source-first identity adjudication for six more non-corpus university rows (Jadavpur, Calcutta, Burdwan, Kalyani, North Bengal, Presidency). Cumulative 20/54 reviewed, 34 open. Evidence CSV and memo: `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv`, `B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`. No canonical writes.
+- Quote-aware structural check passed: Session 31 14 rows + Session 32 6 rows = 20 unique slugs, no overlap; 54-row crosswalk unchanged; all six new rows have `canonical_or_assignment_change=NONE`; B2 WORK_REGISTER remains IN_PROGRESS. This is not a full B2 test/CI run.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
 ---
 
