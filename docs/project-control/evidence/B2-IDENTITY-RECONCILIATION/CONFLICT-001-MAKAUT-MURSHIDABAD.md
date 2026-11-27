@@ -1,7 +1,7 @@
 # B2 Conflict 001 — MAKAUT vs Murshidabad University Host Identity
 
 **Severity:** HIGH  
-**Status:** OPEN — senior evidence supports a mismatch; no canonical adjudication/change made  
+**Status:** EVIDENCE-LEVEL IDENTITY/HOST/ROUTE MISMATCH CONFIRMED; canonical correction pending explicit owner approval  
 **Discovered:** 2026-11-26 (Asia/Kolkata)  
 **Affected assignment:** `M5-FA-023`  
 **Primary evidence report:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-02-DEPARTMENT-UNIVERSITIES.md`
@@ -107,3 +107,15 @@ This directory mapping plus the existing first-party evidence preserved in §3/�
 ### Status and boundary
 
 This is now a **high-confidence identity/host and route adjudication** supported by current first-party pages and the official WBSCHE directory. The earlier Session 24 direct-recapture limitation is superseded by the current-page and PDF evidence above. No canonical JSON, assignment CSV, source family, host profile, reader, application, DB, migration, Cloudflare or production change was applied. Implementation remains deferred to the B2 final canonical-change gate and independent review; reversal path is the snapshot restore described in §5.
+
+
+## Senior Session 29 — current-source identity and route recheck (2026-11-28)
+
+**Evidence disposition:** identity/host/recruitment-route mismatch CONFIRMED; canonical correction remains pending explicit owner approval.
+
+- WBSCHE separately lists MAKAUT at `makautwb.ac.in` and Murshidabad University at `murshidabaduniversity.ac.in`: https://wbsche.wb.gov.in/universities.
+- MAKAUT first-party Career page lists recruitment notices, including a TPO notice with 04-12-2026 deadline: https://makautwb.ac.in/page.php?id=211.
+- Murshidabad General Notice page lists a 19-11-2026 Guest Teacher walk-in: https://msduniv.ac.in/General-notice.aspx.
+- `msduniv.ac.in` is evidenced as Murshidabad University, not MAKAUT; General Notice is the recruitment-relevant route. The P4 Results Notice path is a separate lane.
+
+Preserve canonical and assignment values until owner approval of a reversible correction. Retain both Murshidabad host observations until alias/redirect evidence exists. No source-family change is implied.

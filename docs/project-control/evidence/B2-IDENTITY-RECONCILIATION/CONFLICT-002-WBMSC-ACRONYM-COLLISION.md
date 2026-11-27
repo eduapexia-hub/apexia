@@ -1,7 +1,7 @@
 # B2 Conflict 002 — Municipal Service Commission vs Medical Services Corporation vs Madrasah Service Commission acronym/domain collision
 
 **Severity:** HIGH  
-**Status:** VERIFIED DOMAIN/IDENTITY DISTINCTION; shared-route evidence added; direct main-site capture pending  
+**Status:** DISTINCT LEGAL IDENTITIES VERIFIED; shared-route evidence retained; Madrasah main-host availability exception and alias uncertainty open  
 **Date discovered:** 2026-11-27 (Asia/Kolkata)  
 **Affected records:** all 21 Development Authorities + Chandannagore Municipal Corporation route records; canonical `wbmsc.com` (Madrasah Service Commission) and `wbmsc.gov.in` (Medical Services Corporation) identities  
 **Evidence register:** `B2_SHARED_MUNICIPAL_ROUTE_22.csv`
@@ -97,3 +97,13 @@ The shared route register has been expanded to the full 21 Development Authoriti
 
 ## Session 24 three-body acronym collision correction
 The B1.5 identity report explicitly identifies **three distinct bodies**: Municipal Service Commission (`mscwb.org` / advertised `www.mscwb.org`), Medical Services Corporation (`wbmsc.gov.in`), and Madrasah Service Commission (`wbmsc.com`). Conflict 002 now covers all three; the route CSV has separate alternate-domain and alias-status fields for the Municipal Commission. This supersedes the earlier two-body framing. Direct main-site capture/alias verification remains pending.
+
+
+## Senior Session 29 — Madrasah Commission host availability recheck (2026-11-28)
+
+- Official 10-03-2026 recruitment PDF at https://wbmsc.com/2026/notice_recruitment_hm_nt.pdf identifies the West Bengal Madrasah Service Commission and names www.wbmsc.com as its official website.
+- Direct current opening of www.wbmsc.com and wbmsc.co.in returned generic CentOS-WebPanel test pages.
+- A Commission verification letter is hosted at https://srv1.wbmsc.co.in/trf23/29717.pdf. This supports document-host use only, not alias or root-domain ownership.
+- Municipal Service Commission's shared statutory route remains grounded in UDMA Order 127(Law) and Advertisement 02/2026; Medical Services Corporation remains the separate wbmsc.gov.in identity. Do not merge or cross-assign.
+
+Disposition: distinct legal identities VERIFIED; advertised Madrasah domain identity supported by official PDF; current root availability exception and .co.in alias uncertainty remain open. No canonical or route changes.
