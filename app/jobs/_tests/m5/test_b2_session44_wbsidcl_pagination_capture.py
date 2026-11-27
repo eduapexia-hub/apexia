@@ -11,11 +11,12 @@ class B2Session44WBSIDCLCaptureTests(unittest.TestCase):
     def test_pages_one_to_three_are_exact_same_origin_routes(self):
         assignment = build_assignment()
         self.assertEqual(assignment["id"], "M5-FA-057")
-        self.assertEqual(len(assignment["routes"]), 3)
+        self.assertEqual(len(assignment["routes"]), 4)
         self.assertEqual([r["url"] for r in assignment["routes"]], [
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular",
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular?start=10",
             "https://www.wbsidcl.in/index.php/others/downloads/notice-circular?start=20",
+            "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/169-applications-are-hereby-invited-for-the-position-of-consultant-task-force-in-the-msme-t-department-government-of-west-bengal",
         ])
         self.assertTrue(all(r["url"].startswith("https://www.wbsidcl.in/") for r in assignment["routes"]))
 
@@ -34,7 +35,7 @@ class B2Session44WBSIDCLCaptureTests(unittest.TestCase):
                 return holder["runner"]
             doc=run(pathlib.Path(directory),runner_class=factory)
             self.assertIs(holder["runner"].calls[0][1],False)
-            self.assertEqual(len(doc["capture"]["routes"]),3)
+            self.assertEqual(len(doc["capture"]["routes"]),4)
             self.assertEqual(doc["canonical_or_assignment_changes"],"NONE")
 
 if __name__ == "__main__":
