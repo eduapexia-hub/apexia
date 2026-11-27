@@ -255,7 +255,7 @@ def main():
             "prior_unique_canonical_keys_after_kalyani_mapping": len(set(mapped_prior)),
             "session35_rows": len(session35), "session36_rows": len(session36), "cumulative_reviewed": len(cumulative),
             "remaining_noncorpus_rows": len(remaining),
-            "canonical_or_assignment_changes": sum(r.get("canonical_or_assignment_change") != "NONE" for r in session35)
+            "canonical_or_assignment_changes": sum(r.get("canonical_or_assignment_change") != "NONE" for r in session35 + session36)
         }
         noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
     except Exception as exc:
