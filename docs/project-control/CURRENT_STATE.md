@@ -388,3 +388,7 @@ Conflict 001 is now high-confidence: `msduniv.ac.in` is a current Murshidabad Un
 Seven public-label adjudications remain in the existing register; WBPSC migration and two WBBPE legacy discontinuations are confirmed, wbbeprimary.org remains unverified, WBSSC old host is exam-specific, wbmsc.com is current official, and hmcgov.in is likely legacy with formal migration proof absent.
 
 The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No canonical data, application, reader, DB, schema/migration, Cloudflare or production changes. No tests/build/deployment claimed. No junior involvement. B3 not started; M5 NOT ACCEPTED; M6 CLOSED.
+
+## B2 continuation checkpoint — Senior Session 26 (2026-11-27)
+- Recovered Sessions 24–25 and rechecked the two B0 non-corpus hostless WB-REC route members. High Court/district judiciary: official High Court recruitment index and Purba Medinipur district court page support a distributed recruitment route; candidate host families identified, district-specific route/application remains variable. WBPHIDCL: official indexed host/recruitment/news content identifies `wbphidcl.com` and recruitment advertisement 03/2025 flow; direct fetch timed out/HTTP 500. Evidence is in `B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv`.
+- These are candidate host/route findings, not canonical host/source URL promotions. Direct captures and route ownership verification remain open. B2 stays IN_PROGRESS; no app/canonical/reader/database changes; B3 not started; M6 closed.
