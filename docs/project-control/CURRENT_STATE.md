@@ -5,13 +5,15 @@
 - **Evidence review commit:** 28e2f565b6900ed146933e24dd9ce3b1541ea004
 - **Session report initial commit:** 78967bef5fab287c65092c23546ff122c7715cad; supplemental report commit: 3a3fe16f01fc766054922aaf62b52ee924b0b684
 - **Notice-link follow-up evidence commit:** 2195ded2daed2e01d3f2284217f983dcb0610338
+- **Non-corpus identity batch:** six additional university rows; evidence CSV commit `6e8aad83adddeabb2c5442631649c1a9b63abab2`; review memo commit `58e1acf1927590404909be815bbdae7567909cdc`; cumulative 20/54 reviewed, 34 open.
 - **Work-register update:** 22085685a7eee3b74a2a834506cec4f8a697156a
 - **PR #10:** open, draft, unmerged; base `jobs/m5-primary-recovery`.
 - **Route review:** independently inspected all nine Session 31 captured HTML bodies and extracted embedded anchors. Three recruitment/employment profiles confirmed (SUDA, WBSETCL, WBSSC); a separate WBSIDCL recruitment route exists but is not the captured P4 Notice/Circular route. WBTDCC is a mixed notice board with historical/cancelled recruitment items. ICDS is trial-mode; WBFDCL and WBSTCB captured routes are non-recruitment; IWD is a rules/reference page on a qualified vendor host.
 - **Current notice evidence:** WBSETCL REC/2026/04 is dated 25-Nov-2026 with application deadline 15-Dec-2026. SUDA list contains employment notices whose last dates run through 10-Apr-2026; no current open vacancy confirmed. WBSIDCL Recruitment page's 2026 engagement deadline 04-Nov-2026 had passed. WBTDCC JE engagement was cancelled; WBSTCB Cooperative Intern notice is from 2024.
 - **Pagination/route qualifications:** WBSIDCL Notice/Circular exposes three pages; complete population not reconciled. SUDA archive, WBSETCL www/apex host relationship, WBSSC old/new cycle route split and WBTDCC notice lifecycle remain open. No route/reader promotion.
-- **Evidence:** `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_ROUTE_REVIEW.md` and `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`.
+- **Evidence:** `B2_SESSION32_ROUTE_REVIEW.md`, `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md` and `B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`; row-level identity batch `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv`.
 - **Document-level refinement:** WBSETCL REC/2026/04 verified as 202 vacancies across five posts; application destination returned 403 to the review tool and was not tested. SUDA's inspected municipal PDFs are closed historical notices; WBSIDCL notice deadline passed; WBSSC legacy PDF is 2025-cycle requisition data; WBTDCC cancellation is evidenced by the first-party board row, while its attachment body was inaccessible.
+- **Non-corpus identity progress:** six additional university identities reviewed; cumulative 20/54 evidence-reviewed, 34 remain. Jadavpur domain transition remains unresolved; Kalyani eight-page recruitment index and NBU custom recruitment route identified; Presidency current recruitment announcements identified; Calcutta/Burdwan host identity evidenced but recruitment route unresolved.
 - **No canonical/host/alias/assignment/reader/app/database/security/deployment/production changes; no junior work.**
 - **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
 
