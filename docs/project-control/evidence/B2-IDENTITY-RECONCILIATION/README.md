@@ -1,6 +1,6 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 41 adds a row-level M5-FA-055 current-page family adjudication: custom PHP/HTML rendering is supported and aligns with historical parser custom; P4 NIC remains historical/unverified; no assignment or canonical change. Reader remains candidate-only; pagination not tested. Sessions 37–40 evidence remains as recorded below.  
+**Status:** IN PROGRESS — Session 41 adds a row-level M5-FA-055 current-page family adjudication: custom PHP/HTML rendering is supported and aligns with historical parser custom; P4 NIC remains historical/unverified; no assignment or canonical change. Reader remains candidate-only; pagination not tested.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
@@ -15,7 +15,9 @@
 - Added one row-level family evidence addendum; Session 30 historical CSV preserved; no canonical/assignment change.
 - Reader candidate remains unaccepted; pagination and terminal-page completeness untested; external DigiAlm form not fetched.
 - This is one evidence-adjudicated row within 19 family differences, not closure of the full population.
-- B2 IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN.
+- GitHub Actions run 46070109821 PASS on candidate SHA `27c9203fdd692084e374b4bc92dfda3182c26c43`: 221 offline tests; 20 CSVs/1,756 rows; final integrity; route capture; four WP profiles; Session 38 platform recheck; Session 41 one-row family validation; Session 39 capture integrity; Session 31–37 identity continuity 54/54. Bounded validation only.
+- Validation receipt commit: `d51bb7e4ca439387df93b69ef07b6a693b11992f`.
+- Original 13+2 disputes remain unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 remains IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
