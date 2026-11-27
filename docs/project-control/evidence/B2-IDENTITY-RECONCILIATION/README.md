@@ -216,3 +216,11 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - `high-court-district-judiciary-route`: Official High Court district recruitment index and a district-court page establish a distributed district-judiciary recruitment route, with host candidates `calcuttahighcourt.gov.in` and district-specific `*.dcourts.gov.in`. District-level vacancies/application routes vary. High Court direct fetch timed out; no canonical promotion.
 - `wbphidcl-for-its-own-competitive-contract-recruitment`: First-party indexed pages identify `wbphidcl.com` / `www.wbphidcl.com`, a recruitment index, and advertisement 03/2025 recruitment/application/exam/admit-card content. Direct fetch timed out/HTTP 500; candidate host and route are identified but not promoted.
 - Row-level evidence and limitations: `B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv`. Both remain direct-capture-open and B2-qualified; this is not a host promotion or canonical change.
+
+
+### Senior Session 27 — independent audit and historical recovery correction
+
+- Owner authorized senior-only B2 continuation. No juniors and no B3/M6 work.
+- Fresh branch inspection located preserved historical recovery materials in `evidence/research-recovery-20261124/01_B0_historical_recovery/`, including the 214-row historic parser CSV and handoff. Older availability statements are superseded; 13+2 original dispute IDs/definitions remain unrecovered.
+- Independently parsed ten registers: expected row counts 268/214/54/145/62/44/70/50/24/5; zero duplicate keys in the tested key columns. Field checks and corrected route outcomes are documented in the Session 27 audit report.
+- Added `B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md`; updated project-control work register, current state and evidence index. No canonical, assignment, reader/app, database, schema, migration, deployment or production change. No tests/build claimed.
