@@ -43,6 +43,7 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
+| [SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md](SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md) | Senior — B1.3 completion and B1.4 independent route verification | Revalidated B1.3/1.4 registers, fixed the WBMSC application landing-page reference, confirmed P&RD-to-WBPRMS link and retained explicit source/route gaps; stopped at B1.4. |
 |---|---|---|
 | [SESSION-2026-11-27-21-senior-B1-source-universe-final-assessment.md](SESSION-2026-11-27-21-senior-B1-source-universe-final-assessment.md) | Senior — B1 source-universe development and final assessment | Consolidates 495 source observations, shared recruitment routes, PSU/SPSE status, aliases and known gaps; B1.1–B1.6 evidence stages complete while R1 remains partial/open under PC-B-001 and PC-B-005. |
 | [SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md](SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md) | Senior — independent B0 recheck and B1 transition | Reverified PR #6/#7 merges, 214/214 recovered-to-corpus comparisons and all 14 core hashes; clarified B0 historical-recovery boundary, retained CF-M5-07/G-02 residuals and set B1 as active senior-owned work. |
