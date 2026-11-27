@@ -4,7 +4,7 @@
 **Status:** VERIFIED DOMAIN/IDENTITY DISTINCTION; shared-route evidence added; direct main-site capture pending  
 **Date discovered:** 2026-11-27 (Asia/Kolkata)  
 **Affected records:** 19 hostless development authorities + Chandannagore Municipal Corporation; also existing canonical `wbmsc.com` identity  
-**Evidence register:** `B2_SHARED_WBMSC_ROUTE_20.csv`
+**Evidence register:** `B2_SHARED_MUNICIPAL_ROUTE_22.csv`
 
 ## 1. The collision
 
@@ -49,7 +49,7 @@ The advertisement identifies the **West Bengal Municipal Service Commission** an
 12. Gazaldoba Development Authority
 13. Mohabani Development Authority
 
-The 13 are a **specific 2026 advertisement subset**, not the complete set of 19 hostless Development Authorities. Six others have legal shared-route scope evidence but no specific vacancy advertisement located in this pass. The candidate name spellings `Tarakeswar/Tarkeshwar`, `Changrabandha/Changra Bandha`, and `Gazaldoba/Gazoldoba` are retained as alias comparisons rather than silently normalized.
+The 13 are a **specific 2026 advertisement subset**, not the complete set of 19 hostless Development Authorities. Eight others have legal shared-route scope evidence but no specific vacancy advertisement located in this pass. The candidate name spellings `Tarakeswar/Tarkeshwar`, `Changrabandha/Changra Bandha`, and `Gazaldoba/Gazoldoba` are retained as alias comparisons rather than silently normalized.
 
 The online portal is branded as the Municipal Service Commission and is facilitated by Webel Technology. Treat it as an application system, not a government authority or the Commission's primary host.
 
@@ -87,7 +87,7 @@ No canonical authorities, source-route configuration, reader, parser, applicatio
 
 
 ## Session 24 register validation
-The linked `B2_SHARED_WBMSC_ROUTE_20.csv` was independently parsed and validated at 20 unique rows: 19 Development Authorities and one Chandannagore Municipal Corporation. The 2026 Advertisement No. 02 inclusion flag is **13/19 DAs**, with six DAs not named in that specific advertisement: Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. All six retain the legal shared-route scope under the order, but no specific vacancy ad is claimed for them in this pass. Name spellings are preserved, with explicit aliases for Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba.
+The linked `B2_SHARED_MUNICIPAL_ROUTE_22.csv` was independently parsed and validated at 20 unique rows: 19 Development Authorities and one Chandannagore Municipal Corporation. The 2026 Advertisement No. 02 inclusion flag is **13/21 DAs**, with six DAs not named in that specific advertisement: Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. All six retain the legal shared-route scope under the order, but no specific vacancy ad is claimed for them in this pass. Name spellings are preserved, with explicit aliases for Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba.
 
 
 ## Session 24 population correction — complete 21-DA list
