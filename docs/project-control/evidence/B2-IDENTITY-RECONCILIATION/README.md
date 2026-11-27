@@ -110,7 +110,7 @@ The 50-row hostless register now integrates the 28-row university directory map 
 
 
 ## University recruitment-route research — Session 24
-Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless universities (not the full state-university universe). **13** first-party recruitment/career/official-notice routes are verified, **1** Burdwan employment route is partial, and **13** route/host items remain open (including the Hindi University domain-integrity concern). Recruitment route URLs are integrated into the university host map and the 50-row hostless crosswalk. This is a route-discovery pass, not exhaustive capture/pagination or recruitment-role classification. Verified route pages can include mixed notices; the job reader/classifier must distinguish actual recruitment from non-job notices.
+Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless universities (not the full state-university universe). **13** first-party recruitment/career/official-notice routes are verified, **1** Burdwan employment route is partial, and **13** recruitment-route items remain open, plus one separate Hindi University domain/content integrity concern. Recruitment route URLs are integrated into the university host map and the 50-row hostless crosswalk. This is a route-discovery pass, not exhaustive capture/pagination or recruitment-role classification. Verified route pages can include mixed notices; the job reader/classifier must distinguish actual recruitment from non-job notices.
 
 
 ## Shared municipal recruitment route and acronym collision
