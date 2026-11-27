@@ -1,5 +1,11 @@
 ## Latest B2 evidence update — Senior Session 42 (2026-11-28)
 
+WBSETCL career page full-page capture confirms table#example has 19 tr tags: one blank header and 18 nonempty notice rows, with 17 unique Employment Notification references and one unnumbered Director (Operations) advertisement. DataTables 2.0.0 initializes with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in initial HTML, supporting client-side pagination for the captured snapshot; UI interaction and terminal-page runtime remain untested. Isolated reader candidate updated; application window is never inferred from listing publication date. No production/assignment/canonical change.
+
+Final GitHub Actions [run 46070648204](https://github.com/eduapexia-hub/apexia/actions/runs/46070648204) passed on candidate SHA `01df7e436d05c98352b19253b4e9da907bb0ddbe`: 223 offline tests, 20 CSVs/1,756 rows, final integrity, route capture, four WP profiles, Session 38/41 family checks, Session 39 capture integrity, Session 42 parser output and identity continuity 54/54. First attempt failed two assertions; defects corrected and final PASS recorded. Bounded validation only. B2 IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+## Latest B2 evidence update — Senior Session 42 (2026-11-28)
+
 WBSETCL career page full-page capture confirms table#example has 19 tr tags: one blank header and 18 nonempty notice rows, with 17 unique Employment Notification references and one unnumbered Director (Operations) advertisement. DataTables 2.0.0 initializes with select-only config; no AJAX/serverSide configuration observed. All 18 rows are in initial HTML, supporting client-side pagination for the captured snapshot; UI interaction and terminal-page runtime remain untested. Isolated reader candidate updated; application window is never inferred from listing publication date. No production/assignment/canonical change. Session 42 CI pending. B2 IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
 
 ## Latest B2 evidence update — Senior Session 41 (2026-11-28)
