@@ -224,3 +224,9 @@ Session 24's `43 normalized` summary is incorrect and is superseded by this resu
 - Fresh branch inspection located preserved historical recovery materials in `evidence/research-recovery-20261124/01_B0_historical_recovery/`, including the 214-row historic parser CSV and handoff. Older availability statements are superseded; 13+2 original dispute IDs/definitions remain unrecovered.
 - Independently parsed ten registers: expected row counts 268/214/54/145/62/44/70/50/24/5; zero duplicate keys in the tested key columns. Field checks and corrected route outcomes are documented in the Session 27 audit report.
 - Added `B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md`; updated project-control work register, current state and evidence index. No canonical, assignment, reader/app, database, schema, migration, deployment or production change. No tests/build claimed.
+
+### Session 27 — independent integrity/shape audit supplement
+
+- Ten key registers independently quote-parsed with expected row counts and zero duplicate keys in tested primary-key columns; seven high-value registers also had zero row-width errors.
+- B1 crosswalk dispositions: 213 historical continuity rows with qualifications, 54 non-corpus rows with host/route unverified, and one high-priority identity conflict. This does not mean 268 legal identities independently verified; the canonical structural audit marks all 268 NOT INDEPENDENTLY ADJUDICATED.
+- Alias review has 24 rows/16 columns, zero width errors; five multi-match dispositions have 12 columns/zero width errors; public-label 7 statuses (4 verified/2 partial/1 unverified); hostless register 50 rows (20 B1 name links, 28 university directory candidates, 2 route candidates with direct capture open). Details are in the Session 27 audit report.
