@@ -52,3 +52,24 @@ Added `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION43.csv` for M5-FA-062. It supersed
 4. Keep teacher and non-teacher cycle identifiers distinct and continue the 44-route adjudication register.
 
 B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 remain BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+
+## 7. Exact-SHA validation
+
+GitHub Actions [B2 Session 31 validation run 46071343383](https://github.com/eduapexia-hub/apexia/actions/runs/46071343383) passed on candidate SHA `b369747d0f1821f7efb8bc6f74659928fc0940f5`.
+
+- M5 offline suite: 225 tests PASS.
+- B2 CSV integrity: 20 files / 1,756 rows PASS.
+- Final integrity PASS.
+- 28-row route capture integrity PASS.
+- Four WordPress HTML reader profiles PASS.
+- Session 38 platform recheck: 11 rows, zero promotions.
+- Session 41 family evidence: one M5-FA-055 row, zero assignment changes.
+- Session 39 WBSETCL capture integrity PASS.
+- Session 42 WBSETCL reader census/hash/pagination integrity PASS.
+- Session 43 WBSSC route capture integrity PASS: robots 200; four routes robots-checked HTTP 200; listing 81,233 bytes/73 links; two PDFs fully captured; one 4,997,376-byte PDF explicitly not saved under 2 MiB cap; zero external hosts fetched.
+- Non-corpus continuity: 54/54, zero remaining, zero canonical/assignment changes.
+
+This is bounded structural/regression/capture validation only. It does not establish archive completeness, old-site/helpdesk identity, production reader acceptance or B2/M5 acceptance.
+
+Validation receipt commit: `4dc276e3635fb66f188d54fda267ca585701852f`.
