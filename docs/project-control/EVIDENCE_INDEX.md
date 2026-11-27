@@ -318,3 +318,5 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Non-corpus 54-row B0 audit reconciliation: `B2_NONCORPUS_54_RECONCILIATION.csv` (40 named-no-URL + 14 research-added; 54 exact structural links; 38 candidate URL leads, not verified hosts).
 
 - Full 145-host P4 structural reconciliation: `B2_P4_145_HOST_RECONCILIATION.csv` (145 unique; 145 exact single canonical and historic host matches; 62 parseable/assignments, 83 nonparseable but structurally linked).
+
+- Family taxonomy comparison (P4 platform vs historical parser vs M5 reader): `B2_FAMILY_TAXONOMY_RECONCILIATION.md`.
