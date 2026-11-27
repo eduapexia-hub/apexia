@@ -303,3 +303,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Public-label source adjudication register (7 historical/current label deltas, findings/confidence/reversal conditions): `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_PUBLIC_LABEL_ADJUDICATION.csv`.
 
 - Hostless canonical 50-row first-pass B1 crosswalk: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_HOSTLESS_50_RECONCILIATION.csv` (20 exact-name candidate links, 30 no crosswalk match; no host promotion).
+
+- Hostless university host map (28 WBSCHE directory-linked candidate hosts): `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv`; integrated 50-row hostless crosswalk now has 28 university host candidates, 20 B1 candidate-name links and 2 unmatched identities.
+- MAKAUT/Murshidabad B2 evidence addendum: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
