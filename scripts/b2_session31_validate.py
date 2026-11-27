@@ -174,7 +174,7 @@ def main():
         if any(x not in cross_ids for x in add_ids): noncorpus_checks["failures"].append("adjudication addendum contains a slug outside the 54-row population")
         if any(r.get("canonical_or_assignment_change") != "NONE" for r in noncorpus_rows): noncorpus_checks["failures"].append("non-corpus addendum contains a canonical/assignment change")
         if any(not r.get("evidence_sources") or not r.get("primary_evidence") for r in noncorpus_rows): noncorpus_checks["failures"].append("one or more non-corpus adjudications lack evidence pointers")
-        noncorpus_checks["counts"] = {"addendum_rows": len(nonc​​orpus_rows), "reconciliation_rows": len(crosswalk_rows), "audit_rows": len(audit_rows), "remaining_noncorpus_rows": len(cross_ids - set(add_ids))}
+        noncorpus_checks["counts"] = {"addendum_rows": len(noncorpus_rows), "reconciliation_rows": len(crosswalk_rows), "audit_rows": len(audit_rows), "remaining_noncorpus_rows": len(cross_ids - set(add_ids))}
         noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
     except Exception as exc:
         noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
