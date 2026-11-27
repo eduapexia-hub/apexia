@@ -1,3 +1,6 @@
+## Canonical population structural accounting — Session 24
+- Added `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 canonical records accounted; 214 corpus exact historical comparison, 54 non-corpus exact B0 audit crosswalk (40 named-no-URL + 14 research-added). Public-label exact 207/214 with 7 deltas. Legal authority identity remains NOT INDEPENDENTLY ADJUDICATED for all 268.
+---
 ## Family taxonomy reconciliation — Session 24
 - Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`: 145 P4 platform vs historic parser comparisons (17 exact, 82 nonblank taxonomy differences, 46 missing P4 family labels); 62 assignments family_p4 exact to P4 readiness; M5 reader vs historic 43 exact/19 differences; M5 reader vs P4 platform 25 exact/37 literal differences. These are different taxonomy dimensions; no bulk mapping or defect claim.
 ---
