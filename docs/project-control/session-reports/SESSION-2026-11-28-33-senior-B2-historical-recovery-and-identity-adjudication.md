@@ -7,6 +7,7 @@
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27
 - **Starting SHA:** 5bb1ef745c67ba6534d859cac9e3c77feaae16e8
 - **Evidence checkpoint SHA before report/control archive updates:** e134be8942ede586b9c61e81adf616d79995dc1f
+- **Post-report evidence-source hygiene correction:** b5e74fc18fcae735d363a1d0e84ba938376476ba (removed two unverified URL pointers from the Session 33 identity CSV; retained directly inspected first-party URLs only).
 - **PR:** #10 — https://github.com/eduapexia-hub/apexia/pull/10 (rechecked open, draft, unmerged)
 - **Scope boundary:** continue the existing B2 branch; no new branch, merge, B3 start, junior assignment or production/runtime change.
 
