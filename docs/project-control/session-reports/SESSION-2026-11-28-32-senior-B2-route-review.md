@@ -71,3 +71,16 @@ No automated test suite or workflow was run in this documentation/evidence revie
 ## 8. Handover
 
 Start the next senior session from the ending SHA recorded after this report is committed. Read this report and `B2_SESSION32_ROUTE_REVIEW.md`. Preserve all original capture files. Continue only the enumerated B2 evidence actions; do not promote routes or readers from this review alone.
+
+
+## Supplemental notice-link verification — Session 32 continuation
+
+After the initial nine-route review, inspected the WBSETCL REC/2026/04 14-page PDF, SUDA Balurghat and Kamarhati notice PDFs, WBSIDCL engagement PDF, WBSSC old-site category-wise requisition PDF, and the WBTDCC cancellation attachment mapping. Details are in `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`.
+
+- WBSETCL REC/2026/04 is a current 202-vacancy notice across five posts, dated 25-Nov-2026, with deadline 15-Dec-2026. The Digialm application destination returned HTTP 403 to the review tool; no application flow was tested.
+- SUDA's two inspected PDFs confirm actual municipal employer-issued notices (Balurghat, one post, deadline 10-Apr-2026; Kamarhati, one post, walk-in 23-Feb-2026). SUDA's page footer says updated 21-Nov-2026 but its listed deadlines end 10-Apr-2026; no live vacancy claim.
+- WBSIDCL's separate recruitment notice is for retired government officers and its 04-Nov-2026 deadline has passed.
+- WBSSC old-site attachment is WBBSE category-wise requisition data for the 2025 IX-X Assistant Teacher cycle, not a new vacancy notice.
+- WBTDCC first-party notice board marks the Junior Engineer engagement cancelled; linked cancellation PDF was not retrievable, so the board row and preserved HTML mapping are the evidence basis.
+
+No route/reader promotion, canonical/assignment changes, application interaction or production operation. Session 32 remains evidence-only; no tests run.
