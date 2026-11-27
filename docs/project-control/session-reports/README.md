@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md](SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md) | Senior — B2 family/platform and route recheck | Eleven P4-only records rechecked; no platform family/reader promotions; discovered WBSETCL REC/2026/04 with 202 vacancies and a 25-Nov–15-Dec-2026 application window; B2 remains IN_PROGRESS / NOT ACCEPTED. |
+| [SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md](SESSION-2026-11-28-38-senior-B2-family-platform-recheck.md) | Senior — B2 family/platform and route recheck | Eleven P4-only records rechecked; no platform family/reader promotions; discovered WBSETCL REC/2026/04 with 202 vacancies and a 25-Nov–15-Dec-2026 application window; GitHub Actions run 46069051845 PASS on candidate SHA 586ffa550d4a710900bf17f97bfe6e7ee60ef6bc (20 CSVs/1,756 rows; 215 offline tests; Session 38 11-row platform check); B2 remains IN_PROGRESS / NOT ACCEPTED. |
 
 ## New reports — 2026-11-28 (Session 37)
 
