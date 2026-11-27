@@ -1,3 +1,12 @@
+## B2 — Senior Session 32 route review (2026-11-28)
+
+- Independent review of all nine Session 31 P4 route captures: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_ROUTE_REVIEW.md`
+- Senior session record: `docs/project-control/session-reports/SESSION-2026-11-28-32-senior-B2-route-review.md`
+- Original HTML bodies and response hashes remain under `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/run-46057763348/` and are unchanged.
+
+**Boundary:** three recruitment/employment profiles confirmed, plus a distinct WBSIDCL recruitment route lead; no route or reader accepted. WBSIDCL notice pagination, SUDA archive, WBSETCL host relationship, WBSSC cycle split and WBTDCC lifecycle remain open. B2 remains active; no B3.
+---
+
 ## B2 — Senior Session 24 baseline (2026-11-27)
 
 - B2 README and population/method/status: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/README.md`
