@@ -1,0 +1,195 @@
+{
+  "schema": "m5-b2-session43-wbssc-capture/1",
+  "evidence_class": "DIRECT_PUBLIC_ROBOTS_FIRST_GET_CAPTURE",
+  "created_at_utc": "2026-11-27T21:33:08.468994+00:00",
+  "source_register": "M5-FA-062 / Session 31 route capture review",
+  "assignment": {
+    "id": "M5-FA-062",
+    "slug": "westbengalssc-com",
+    "host": "westbengalssc.com",
+    "root_url": "https://www.westbengalssc.com/",
+    "identity_warning": "Register host is westbengalssc.com; observed first-party route host is www.westbengalssc.com. Preserve distinction; no canonical alias change. Old-site and helpdesk hosts are external and excluded.",
+    "routes": [
+      {
+        "id": "p4-recruitment-listing",
+        "url": "https://www.westbengalssc.com/otr/recruitment/",
+        "role": "P4_RECRUITMENT_LANDING_PAGE"
+      },
+      {
+        "id": "revised-preliminary-list-ix-x",
+        "url": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+        "role": "OFFICIAL_NOTICE_PDF"
+      },
+      {
+        "id": "provisional-panel-waiting-list-xi-xii",
+        "url": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf",
+        "role": "OFFICIAL_NOTICE_PDF"
+      },
+      {
+        "id": "scribe-form-nts-2025",
+        "url": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf",
+        "role": "OFFICIAL_NOTICE_PDF"
+      }
+    ]
+  },
+  "runner": "existing app/jobs/_watch/wp_capture_probe.py CaptureRunner",
+  "tls_verification": "urllib_default_verification_enabled",
+  "proxy_policy": "environment_proxies_disabled",
+  "timeouts_seconds": 20,
+  "max_body_bytes": 2097152,
+  "minimum_interval_seconds_between_requests": 1.05,
+  "retry_policy": "one_attempt_per_url_no_retry",
+  "robots_policy": "robots.txt fetched first; 401/403 denied; unavailable/unknown fails closed; 404/410 treated as no published rules",
+  "wordpress_api_probes": "DISABLED",
+  "redirect_policy": "same_origin_only; cross_origin_redirect_blocked",
+  "external_hosts_not_fetched": [
+    "old.westbengalssc.com",
+    "wbsschelpdesk.com"
+  ],
+  "application_submission": "NOT_PERFORMED",
+  "canonical_or_assignment_changes": "NONE",
+  "capture": {
+    "assignment_id": "M5-FA-062",
+    "slug": "westbengalssc-com",
+    "canonical_host_from_register": "westbengalssc.com",
+    "root_url": "https://www.westbengalssc.com/",
+    "identity_warning": "Register host is westbengalssc.com; observed first-party route host is www.westbengalssc.com. Preserve distinction; no canonical alias change. Old-site and helpdesk hosts are external and excluded.",
+    "robots": {
+      "requested_url": "https://www.westbengalssc.com/robots.txt",
+      "http_status": 200,
+      "state": "FETCHED",
+      "error_type": null,
+      "error_detail": null,
+      "final_url": "https://www.westbengalssc.com/robots.txt",
+      "redirect_chain": [],
+      "safe_response_headers": {
+        "date": "Fri, 27 Nov 2026 21:33:03 GMT",
+        "content-type": "text/plain; charset=utf-8",
+        "content-length": "2676",
+        "cache-control": "max-age=300"
+      },
+      "body_path": "westbengalssc-com/robots.html",
+      "body_capture_state": "COMPLETE",
+      "body_length_bytes": 2676,
+      "body_sha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+      "captured_at_utc": "2026-11-27T21:33:03.843343+00:00",
+      "tls_verification": "urllib-default-verification-enabled",
+      "proxy_policy": "environment-proxies-disabled",
+      "attempts": 1
+    },
+    "robots_crawl_delay_seconds": null,
+    "routes": [
+      {
+        "requested_url": "https://www.westbengalssc.com/otr/recruitment/",
+        "http_status": 200,
+        "state": "FETCHED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.westbengalssc.com/otr/recruitment/",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:33:04 GMT",
+          "content-type": "text/html;charset=ISO-8859-1"
+        },
+        "body_path": "westbengalssc-com/route-01.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 81233,
+        "body_sha256": "e09cb35f333f00b16cc69f73272694fd08b16486cdc27e66f8d2f4f1df0b2593",
+        "captured_at_utc": "2026-11-27T21:33:05.592077+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "p4-recruitment-listing",
+        "role": "P4_RECRUITMENT_LANDING_PAGE",
+        "robots_decision": "ROBOTS_RULE_CHECKED"
+      },
+      {
+        "requested_url": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+        "http_status": 200,
+        "state": "FETCHED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:33:05 GMT",
+          "content-type": "application/pdf",
+          "content-length": "4997376",
+          "last-modified": "Mon, 12 Oct 2026 18:17:26 GMT",
+          "accept-ranges": "bytes",
+          "cache-control": "no-store"
+        },
+        "body_path": null,
+        "body_capture_state": "TOO_LARGE_NOT_SAVED",
+        "body_length_bytes": null,
+        "body_sha256": null,
+        "captured_at_utc": "2026-11-27T21:33:05.645835+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "revised-preliminary-list-ix-x",
+        "role": "OFFICIAL_NOTICE_PDF",
+        "robots_decision": "ROBOTS_RULE_CHECKED"
+      },
+      {
+        "requested_url": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf",
+        "http_status": 404,
+        "state": "HTTP_ERROR",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:33:07 GMT",
+          "content-type": "text/html",
+          "cache-control": "no-store"
+        },
+        "body_path": "westbengalssc-com/route-03.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 435,
+        "body_sha256": "9be16c8ab16ebc487c6b935fe8b0e96c81bd554e6e49d9d49e0a813ded419ebd",
+        "captured_at_utc": "2026-11-27T21:33:07.436929+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "provisional-panel-waiting-list-xi-xii",
+        "role": "OFFICIAL_NOTICE_PDF",
+        "robots_decision": "ROBOTS_RULE_CHECKED"
+      },
+      {
+        "requested_url": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf",
+        "http_status": 404,
+        "state": "HTTP_ERROR",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:33:08 GMT",
+          "content-type": "text/html",
+          "cache-control": "no-store"
+        },
+        "body_path": "westbengalssc-com/route-04.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 435,
+        "body_sha256": "9be16c8ab16ebc487c6b935fe8b0e96c81bd554e6e49d9d49e0a813ded419ebd",
+        "captured_at_utc": "2026-11-27T21:33:08.468832+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "scribe-form-nts-2025",
+        "role": "OFFICIAL_NOTICE_PDF",
+        "robots_decision": "ROBOTS_RULE_CHECKED"
+      }
+    ],
+    "wordpress_api_index": null,
+    "wordpress_rest_types": null
+  },
+  "limitations": [
+    "Selected notices are not a complete archive or pagination crawl.",
+    "A fetched PDF is evidence of a notice document, not proof of a currently open vacancy.",
+    "Old-site and helpdesk external hosts are deliberately excluded.",
+    "No authentication, cookies, form submission, CAPTCHA, TLS bypass, proxy or retry.",
+    "No WordPress API probes or application submissions."
+  ]
+}
