@@ -18,6 +18,7 @@ ASSIGNMENT = {
         {"id": "notice-board-page-1", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular", "role": "NOTICE_BOARD_PAGE_1"},
         {"id": "notice-board-page-2", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular?start=10", "role": "NOTICE_BOARD_PAGE_2"},
         {"id": "notice-board-page-3", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular?start=20", "role": "NOTICE_BOARD_PAGE_3"},
+        {"id": "consultant-task-force-notice", "url": "https://www.wbsidcl.in/index.php/others/downloads/notice-circular/169-applications-are-hereby-invited-for-the-position-of-consultant-task-force-in-the-msme-t-department-government-of-west-bengal", "role": "RECRUITMENT_NOTICE_DETAIL"},
     ],
 }
 
