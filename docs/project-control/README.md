@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-27 (Senior Session 23 — B1 evidence phase sealed COMPLETE WITH QUALIFICATIONS; B2 not started)
+**Last verified:** 2026-11-28 (Senior Session 35 — B2 continuation; historical scan repair verified; 38/54 non-corpus identities evidence-reviewed; B2 remains IN_PROGRESS / NOT ACCEPTED)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -82,4 +82,4 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 
 **Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. B2 is next but has not been started.
 
-**B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07. B2 remains not started.
+**B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07. **B2:** active on `senior/m5-b2-identity-reconciliation-2026-11-27`, PR #10 open/draft/unmerged; Session 35 continues existing work. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
