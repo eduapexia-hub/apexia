@@ -14,10 +14,10 @@ import tempfile
 from pypdf import PdfReader
 
 EXPECTED_PDFS = {
-    "route-05.bin": ("81f54dd9af9e4c870b36f1ee8be805b67ee47783a66fd304d7ae867f74b15bdf", "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf"),
-    "route-08.bin": ("c4e6937e3bf9628914ede5ec804a4546af6e353c6c39d9e604a9df87f56a5d84", "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf"),
-    "route-09.bin": ("7fecea6e7fed1bb341218569fa507241caa0c09536cb38a5af4acb134c94e997", "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf"),
-    "route-13.bin": ("451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861", "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf"),
+    "route-05.bin": ("81f54dd9af9e4c870b36f1ee8be805b67ee47783a66fd304d7ae867f74b15bdf", "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf", 46071721110),
+    "route-08.bin": ("c4e6937e3bf9628914ede5ec804a4546af6e353c6c39d9e604a9df87f56a5d84", "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf", 46072156865),
+    "route-09.bin": ("7fecea6e7fed1bb341218569fa507241caa0c09536cb38a5af4acb134c94e997", "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf", 46072156865),
+    "route-13.bin": ("451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861", "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf", 46073053845),
 }
 EXPECTED_SHA256 = EXPECTED_PDFS["route-05.bin"][0]
 DEFAULT_PDF = pathlib.Path(
@@ -28,7 +28,7 @@ DEFAULT_PDF = pathlib.Path(
 def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, source_url: str | None = None, use_ocr: bool = False) -> tuple[str, dict]:
     raw = pdf_path.read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
-    expected, registered_url = EXPECTED_PDFS.get(pdf_path.name, (None, None))
+    expected, registered_url, source_capture_run = EXPECTED_PDFS.get(pdf_path.name, (None, None, None))
     expected = expected_sha256 or expected
     if expected is None or digest != expected:
         raise ValueError(f"Captured PDF hash mismatch/unregistered file: {digest}")
@@ -52,7 +52,7 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
             ocr_performed = True
     meta = {
         "schema": "m5-b2-session44-pdf-text-extraction/1",
-        "source_capture_run": 46071721110,
+        "source_capture_run": source_capture_run,
         "source_url": source_url,
         "pdf_sha256": digest,
         "pdf_bytes": len(raw),
@@ -66,7 +66,7 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
         "limitations": [
             "Text extraction only; no OCR.",
             "PDF text extraction does not establish current vacancy status.",
-            "Source page says attachment last modified 04-05-25; the notice lifecycle/deadline must be read from the extracted document.",
+            "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice.",
         ],
     }
     return text, meta
