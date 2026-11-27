@@ -1,8 +1,8 @@
-# B2 Session 31 — reproducible validation results
+# B2 Session 31 + Session 35 — reproducible validation results
 
-- Candidate SHA tested: 3ce66a3a01296463946b324ea51fe101eccbf23d
+- Candidate SHA tested: 4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-35 non-corpus identity continuity and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.452s
+Ran 215 tests in 0.436s
 
 OK
 
@@ -137,9 +137,9 @@ OK
 - Result: PASS
 - Counts: {"p4_only_rows": 11, "p4_route_captured_family_unresolved": 1, "rows": 15, "verified_html_profiles": 4}
 
-### Fourteen-row non-corpus identity batch
+### Non-corpus identity batches and Session 35 key reconciliation
 - Result: PASS
-- Counts: {"addendum_rows": 14, "audit_rows": 54, "reconciliation_rows": 54, "remaining_noncorpus_rows": 40}
+- Counts: {"audit_rows": 54, "canonical_or_assignment_changes": 0, "cumulative_reviewed": 38, "historical_batches": {"SESSION31": 14, "SESSION32": 6, "SESSION33": 6, "SESSION34": 6}, "prior_unique_canonical_keys_after_kalyani_mapping": 32, "prior_unique_raw_keys": 32, "reconciliation_rows": 54, "remaining_noncorpus_rows": 16, "session35_rows": 6}
 
 Overall result: PASS
 
