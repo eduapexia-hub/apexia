@@ -1,0 +1,19 @@
+{
+  "schema": "m5-b2-session44-pdf-text-extraction/1",
+  "source_capture_run": 46071721110,
+  "source_url": "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf",
+  "pdf_sha256": "7fecea6e7fed1bb341218569fa507241caa0c09536cb38a5af4acb134c94e997",
+  "pdf_bytes": 323901,
+  "page_count": 1,
+  "extracted_text_characters": 1170,
+  "extraction_library": "pypdf",
+  "ocr_performed": true,
+  "ocr_engine": "tesseract",
+  "network_access": false,
+  "extracted_at_utc": "2026-11-27T22:03:20.463246+00:00",
+  "limitations": [
+    "Text extraction only; no OCR.",
+    "PDF text extraction does not establish current vacancy status.",
+    "Source page says attachment last modified 04-05-25; the notice lifecycle/deadline must be read from the extracted document."
+  ]
+}
