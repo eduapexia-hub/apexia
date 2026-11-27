@@ -1,0 +1,81 @@
+# Apexia Jobs — Senior Session 24: B2 identity reconciliation baseline and discrepancy audit
+
+- **Session ID:** 2026-11-27-24
+- **Date/timezone:** 27 November 2026, Asia/Kolkata
+- **Role:** Senior project controller / lead developer / identity reconciliation auditor
+- **Owner instruction:** continue B2 only; no junior involvement; stop before B3
+- **Repository:** eduapexia-hub/apexia
+- **Development base:** jobs/m5-primary-recovery @ 271595d05963fc1414fd3edf3afd3d057475b30e
+- **Evidence branch:** senior/m5-b2-identity-reconciliation-2026-11-27
+- **PR:** #10 (draft, evidence/control only)
+
+## 1. Scope and safety
+B2 was activated after the owner expressly authorised senior-only continuation. This session established a reproducible structural baseline across canonical authority identities, recovered historical parser records and the P4-derived M5 assignments. It did not change canonical data or application state. B3 was not started; M6 remains closed.
+
+## 2. Source populations recovered and independently parsed
+- Current `public/data/jobs/authorities.json`: 268 records (214 origin=corpus, 40 named-no-URL, 14 research-added).
+- Recovered historical parser register: 214 records.
+- Current inspected `docs/m5/evidence/register_source/P4_PARSE_READINESS.md`: 62 host entries, not 145. The current P4-derived `M5_FAMILY_ASSIGNMENTS.csv` is 62 rows. A distinct 145-host population was not located in this snapshot and must not be assumed equivalent.
+- B1 candidate identity crosswalk: 232 rows.
+- B0 non-corpus audit: 54 rows.
+- B1 source observation ledger: 495 rows (observations, not websites).
+
+## 3. Structural reconciliation metrics
+- 214/214 historic rows join to current corpus by slug.
+- Exact equality for canonical/historic host, name, entry/source_url and lifecycle status: 214/214 each.
+- 62/62 assignment rows join to canonical by slug.
+- 62/62 P4 assignment hosts match canonical hosts and 62/62 match historical hosts.
+- 19/62 literal legacy-parser vs M5-family differences.
+- 44/62 literal historic entry vs P4 listing URL differences; 43 remain different after simple protocol/www/trailing-slash normalization.
+- Seven historic/current public-label differences in the 214 corpus.
+- Current 268 records have 50 missing hosts and 42 missing source URLs.
+- Current snapshot has no duplicate normalized hosts and one duplicate normalized-name group (two WBBPE legacy-domain records).
+- B1 crosswalk: 31 exact matches, 15 curated aliases, 186 unmatched; unresolved is not equivalent to a new legal entity.
+
+## 4. Artifacts added / updated
+- `B2_CANONICAL_268_STRUCTURAL_AUDIT.csv` — 268-row record-level comparisons, including historic values, P4/M5 assignment fields and identity caveat.
+- `B2_P4_62_ASSIGNMENT_CROSSWALK.csv` — enriched 62-row assignment-to-canonical/historical crosswalk.
+- `B2_DISCREPANCY_REGISTER.csv` — 19 parser taxonomy differences, 44 route deltas and 7 historic/current public-label differences (70 rows).
+- `README.md` — scope, counts, interpretation, source leads and next work.
+
+## 5. Seven public-label deltas — evidence leads
+- WBPSC legacy host: official migration notice identifies `psc.wb.gov.in` as current and says `wbpsc.gov.in` no longer exists.
+- WBBPE old domains: Board notice states `wbbpe.org` and `wbbprimaryeducation.org` to be discontinued from 26 May 2025 and replaced by `wbbpe.wb.gov.in`. `wbbeprimary.org` remains an additional alternate record and needs route-specific linkage.
+- Old WBSSC site: current commission route references `old.westbengalssc.com` for a particular examination cycle, so a blanket lifecycle label is inappropriate.
+- `wbmsc.com`: first-party site identifies the West Bengal Madrasah Service Commission. Keep it distinct from the Municipal Service Commission and Medical Services Corporation acronym collisions.
+- `hmcgov.in`: historical Howrah Municipal Corporation site; current Howrah district/UDMA pages link to `myhmc.in`. More direct redirect and notice-route evidence is still needed.
+Official-source URLs are included in the B2 README and discrepancy register; source evidence is time-bounded.
+
+## 6. Discrepancy definitions and limitations
+- The 19 parser-family differences are a literal comparison of historic parser values to M5 family values. They are not automatically defects; broad legacy parser labels and modern reader families differ in taxonomy.
+- The 13 family + 2 listing adjudications remain a separate carry-forward denominator. Their original row IDs/definitions were not located in the inspected project-control files. Do not map them to the 19/44 groups without provenance.
+- The 44 route differences compare historic entry/root URLs to P4-derived listing URLs; they include intentional listing routes, blank routes caused by truncation/robots or scope rejection, and other differences. Route deltas are not automatically wrong.
+- Public-label comparison was made against the canonical catalogue, not the P4 assignment CSV (which does not contain a public-label field).
+
+## 7. High-priority unresolved identity conflict
+M5-FA-023 still maps `msduniv.ac.in` to a MAKAUT-labelled record despite official Murshidabad University evidence on that host. MAKAUT's first-party host is `makautwb.ac.in`. The evidence report remains open; no canonical/assignment change was made.
+
+## 8. Validation
+- Source CSVs were parsed independently in-session and row populations reconciled.
+- Generated baseline CSVs contain 268 and 62 rows respectively.
+- Discrepancy register population: 70 records (19 + 44 + 7), stable IDs retained for assignment/history references.
+- No canonical data, P4 assignment, application source, reader/parser, DB/schema/migration, security, Cloudflare or production changes.
+- No app build, unit/integration tests or deployment claimed (documentation/evidence-only).
+- No junior task or junior involvement.
+
+## 9. Git integration
+- Created senior evidence branch from exact verified development HEAD `271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Added/updated three baseline artifacts and discrepancy register.
+- Draft PR #10 opened: https://github.com/eduapexia-hub/apexia/pull/10
+- PR #10 targets `jobs/m5-primary-recovery`, remains DRAFT and unmerged. Head SHA will be re-read during later B2 verification.
+
+## 10. Next senior-only B2 work
+1. Continue official-source investigation and adjudicate the seven label deltas with route/lifecycle-specific evidence and reversal paths.
+2. Resolve or formally retain M5-FA-023 with a documented authority-host-route disposition.
+3. Recover the original row IDs/definitions for the 13 family + 2 listing decisions.
+4. Work through remaining 50 hostless / 42 URL-less canonical rows using B1 candidate evidence and official source directories, prioritising identity confidence.
+5. Reconcile shared-host, alias, vendor, application and non-merge groups; do not collapse legal entities.
+6. Determine whether the referenced 145-host population is a separate snapshot; current checked P4 file is 62 rows.
+7. Run independent integrity checks on the evolving registers, update project controls and session report before further writes.
+
+**Stop point:** B2 is active and incomplete. B3 was not started.
