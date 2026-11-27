@@ -57,3 +57,6 @@ B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT 
 ### Ending checkpoint
 
 Evidence commit `9c4c13701a93c70cb1b8ea6bafe7de3a20115408`; residual/control commit `2db9a50145c95879a6e460c991f763d9b1e6e519`; archive/report commit `2948e52d49b377430e6bb481c17c7e1f9426d11a`; final ending checkpoint commit follows. Row-level validation: 19/19 family and 44/44 route rows unique and mapped to source discrepancy categories. Historical 13+2 remains unrecovered; binary workbook/ZIP leads unparsed. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.
+
+
+**Final verified ending SHA:** `bc5ffe63c6126279e5b985e76c1c1b0419493fa0`. PR #10 remains open/draft/unmerged.
