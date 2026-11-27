@@ -51,3 +51,8 @@
 ## 6. Validation boundary
 
 These checks do not complete adjudication of all 268 identities, 50 hostless rows, 42 source-URL gaps, 24 alias groups or 44 route deltas. The original 13-family + 2-listing dispute IDs/definitions remain unrecovered and distinct from the 19 family/44 route populations. No canonical authority, assignment, source route, reader/family, app, DB, migration, security, Cloudflare, deployment or production data was changed. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed.
+
+
+### WBMSC public-label register refinement
+
+The `B2_PUBLIC_LABEL_ADJUDICATION.csv` WBMSC row was refined to separate the Official domain identity (supported by the 10-03-2026 Commission recruitment PDF naming www.wbmsc.com) from the current root availability exception (generic server test page on 2026-11-28). The Commission document on srv1.wbmsc.co.in is not treated as proof that wbmsc.co.in is an alias. The label's evidence status remains VERIFIED for the stated identity claim; operational availability and merger/successor semantics remain qualified.

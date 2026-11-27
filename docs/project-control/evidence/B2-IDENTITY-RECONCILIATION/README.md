@@ -309,3 +309,8 @@ These checks do not complete adjudication of all 268 identities, 50 hostless row
 ## Senior Session 29 — post-edit validation receipt
 
 The four alias-review row updates and residual-register updates were re-audited after commit. Independent quote-aware parsing of all 20 CSV registers at SHA `a816ec055fc4503321784de80240a43f15cc49cb` passed expected row counts, widths, nonblank unique keys and all cross-register checks: 1,756 rows, zero failures. Full register-by-register details are in `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`. The Python reproduction script remains unexecuted locally; no app/reader/CI/database/deployment tests are claimed. This does not close B2/G-02.
+
+
+### Session 29 public-label refinement — WBMSC
+
+The seven-row public-label register now records that the 10-03-2026 official recruitment PDF identifies `www.wbmsc.com` as the Madrasah Service Commission's official website, while direct root checks on 2026-11-28 returned generic CentOS-WebPanel test pages. `srv1.wbmsc.co.in` hosts a Commission verification document, but this does not establish the .co.in root as an alias. Retain the evidence-backed Official identity label with a separate current-availability exception; keep merger-pending status and alias uncertainty open. No canonical host or route change.
