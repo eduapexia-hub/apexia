@@ -124,3 +124,7 @@ Independent parse confirms 20 unique rows: 19 Development Authorities + Chandann
 
 ### Shared route population correction
 The shared Municipal Service Commission register is now `B2_SHARED_MUNICIPAL_ROUTE_22.csv` and covers **all 21 Development Authorities in the official UDMA directory plus Chandannagore Municipal Corporation (22 rows)**. Of 21 DAs, 13 appear in Advertisement #02/2026 and 8 do not; two of those eight (Haldia and KMDA) have canonical hosts, while six remain hostless. This supersedes earlier interim descriptions of a 19-DA-only register and 6 not-in-ad count. The 19 hostless DAs are a subset of the full 21. The original 20-row file is removed.
+
+
+## Non-corpus 54-row audit crosswalk
+Added `B2_NONCORPUS_54_RECONCILIATION.csv`, linking all 54 canonical non-corpus rows (40 named-no-URL + 14 research-added) to the recovered B0 audit. Structural validation confirms 54/54 slug, name, origin, host and source URL comparisons match the B0 audit. The audit has candidate URL leads for **38/54**; these remain discovery leads, not verified official hosts. Row-level historical provenance, public evidence sources, note gaps and next verification steps are preserved. The first generator had a field-name mismatch that left candidate URLs blank; this was detected in validation and corrected before the current version was accepted.
