@@ -2,7 +2,7 @@
 
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27
 - **Starting SHA:** c1a346f182b6bd3bf3533a326240dd7c08bc47b5
-- **Final validation candidate SHA:** 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664; successful validation receipt commit: 8eea9007dab596d3ed4b68e5415cc8762e0a8766. Subsequent report/archive edits are documentation-only.
+- **Final validation candidate SHA:** 3ce66a3a01296463946b324ea51fe101eccbf23d; successful validation receipt commit: 06d89a4b09a04f0811d98683bd0fabf6dbe3e852. Subsequent report/archive edits are documentation-only.
 - **PR #10:** open, draft, unmerged; PR head matched the B2 branch.
 - **Historical recovery:** four workbooks and three ZIP archives parsed. Recovered WAVE_STATE aggregate checkpoint: 13 family disputes (8 AGENT_DECISION, 5 OPEN) and 2 listing decisions (AGENT_DECISION). Original row-level family_reconciliation/adjudication_register/host_profiles/db_watch_config artifacts remain absent; original 13+2 IDs/values/definitions remain unrecovered. B2-CONFLICT-010/011 and residual R-001/R-002 updated; still blocked.
 - **Route capture:** 28 robots checks / 37 total requests; 9 exact-route HTTP 200 captures; 19 fail-closed skips (17 robots HTTP 204 unavailable, 1 HTTP 403, 1 path disallowed). Nine observations include three recruitment-listing candidates (SUDA, WBSETCL, WBSSC), plus trial-mode, reference-only, mixed and non-recruitment cases. No pagination crawl or route promotion. Row-level addendum: B2_ROW_LEVEL_ROUTE_CAPTURE_ADJUDICATION_SESSION31.csv.

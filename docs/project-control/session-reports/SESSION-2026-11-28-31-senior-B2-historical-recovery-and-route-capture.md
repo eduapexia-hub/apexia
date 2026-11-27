@@ -117,13 +117,13 @@ Final GitHub Actions run 46060170354 completed successfully on candidate SHA 3ce
 
 The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register, WORK_REGISTER B2 status, 15-row family/reader addendum and fourteen-row non-corpus identity addendum. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
 
-## 6. Changes and non-changes
+## 7. Changes and non-changes
 
 Added the read-only B0 binary scan script/workflow, robots-first P4 route capture wrapper/workflow and offline tests, 28-row route capture addendum, historical conflict/residual updates, and validation script/workflow/receipt. Updated continuity records.
 
 No canonical authorities, P4 assignments, reader implementations, app/runtime logic, database/schema/migrations, security/Cloudflare settings, deployment or production state were changed. No junior agent was involved.
 
-## 7. Ending disposition and next work
+## 8. Ending disposition and next work
 
 B2 remains IN_PROGRESS / NOT ACCEPTED. G-02 / CF-M5-07 remains FAIL / OPEN. M5 is NOT ACCEPTED. B3 is NOT READY / NOT STARTED. M6 remains CLOSED.
 

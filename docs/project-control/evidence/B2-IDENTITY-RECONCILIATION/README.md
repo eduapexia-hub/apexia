@@ -341,4 +341,4 @@ After the WBMSC public-label evidence refinement, the full 20-register quote-awa
 
 See B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv and B2_SESSION31_WORDPRESS_READER_CONTRACT_REVIEW.md for row-level reader/family outcomes.
 
-See B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md for the six-row identity/host evidence batch; no canonical host or source URL was changed.
+See B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md for the 14-row identity/host evidence batch; no canonical host or source URL was changed.
