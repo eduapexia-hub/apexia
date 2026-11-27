@@ -156,3 +156,14 @@ Sources:
 ## 8. Final disposition
 
 **B2 remains IN_PROGRESS / NOT ACCEPTED.** G-02 / CF-M5-07 remain FAIL / OPEN. M5 remains NOT ACCEPTED. B3 remains NOT READY / NOT STARTED. M6 remains CLOSED. PR #10 remains draft and unmerged. No junior work or production changes.
+
+
+## Post-report update — verified archive scan follow-through (2026-11-28)
+
+The deep archive scan completed successfully in GitHub Actions run 46063052170 after this report was first committed. It scanned three archive layers (B0_Historical_Recovery_Package.zip, AB0.zip and BB0.zip), enumerated 33 candidate artifact/member paths, produced 403 matching lines and recorded zero scan errors. The full output is B2_SESSION33_HISTORICAL_DEEP_SCAN.md, including archive sizes and SHA-256 hashes.
+
+The scan confirms that the original family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json artifacts are absent from the scanned archives. The preserved WAVE_STATE aggregate remains the only source for the 13 family + 2 listing counts; the original row-level IDs, compared values and provenance were not recovered.
+
+A separate B0 lead was found in AB0.zip!/src/lib/jobs/b0/HANDOFF.md lines 206-207: it refers to a WBSSC Group-D dispute documented in wbssc-group-d.revisionNote. The referenced note itself is absent from the scanned archive members and exact-path checks in selected B0/B2 branches did not recover it. The handoff places this issue under B0 registry/B1 preparation; it is not established as one of the 13 M5 family disagreements and is not mapped to the 13+2 population.
+
+This scan is discovery evidence only. R-001/R-002 remain BLOCKED; no replacement IDs or mappings are inferred.
