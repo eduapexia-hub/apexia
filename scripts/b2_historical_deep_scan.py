@@ -12,7 +12,7 @@ TEXT_EXT = {".md", ".csv", ".json", ".txt", ".html", ".htm", ".xml", ".py", ".ym
 PATH_RE = re.compile(r"(family|listing|reconcil|adjudicat|watch|m5|handoff|revision|decision|wave_state)", re.I)
 LINE_RE = re.compile(
     r"(revisionNote|AGENT_DECISION|family_reconciliation|adjudication_register|db_watch_config|host_profiles|"
-    r"13\\s*famil(?:y|ies)|2\\s*(?:listing|route)|"
+    r"13\s*famil(?:y|ies)|2\s*(?:listing|route)|"
     r"(?:family|parser).{0,50}(?:disput|decision|expected|actual|old|new)|"
     r"(?:disput|decision).{0,50}(?:family|parser|listing|route)|"
     r"(?:P4|DB).{0,40}(?:listing|route|url)|(?:listing|route|url).{0,40}(?:P4|DB))", re.I
