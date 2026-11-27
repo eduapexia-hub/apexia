@@ -337,3 +337,6 @@ Added `B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv` from the official WBSCHE director
 
 ### Session 24 university recruitment routes
 Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless university identities; corrected scope by removing Rabindra Bharati (already hosted) and adding Kanyashree University. 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partially verified, 13 open. Route URLs integrated into host map and hostless crosswalk. Not exhaustive pagination/capture; no canonical host/route changes.
+
+### Session 24 shared Municipal Service Commission route / acronym collision
+Added `B2_SHARED_WBMSC_ROUTE_20.csv` (19 hostless DAs + Chandannagore) and `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md`. UDMA Order 127(Law) and Act §7 confirm shared statutory route for prescribed recruitment categories with §7(3) exceptions; 2026 Advertisement 02 names 13 DAs. Commission site is stated as `www.mscwb.org`, application portal `mscwbonline.applythrunet.co.in`; `wbmsc.com` is the distinct Madrasah Service Commission. Direct capture of Municipal Commission main site remains pending. Authority hosts not promoted.
