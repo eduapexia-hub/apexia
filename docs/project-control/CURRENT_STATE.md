@@ -3,9 +3,9 @@
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
 - **Starting SHA:** 62782ad6c404df7baf7a156314470c290d17f25a
 - **Evidence review commit:** 28e2f565b6900ed146933e24dd9ce3b1541ea004
-- **Session report initial commit:** 78967bef5fab287c65092c23546ff122c7715cad; supplemental report commit: 3a3fe16f01fc766054922aaf62b52ee924b0b684
+- **Session report initial commit:** 78967bef5fab287c65092c23546ff122c7715cad; supplemental report commit: 3a3fe16f01fc766054922aaf62b52ee924b0b684; final structural-validation receipt commit: 4e5adca35d2a2b8da9653147bd562927d2b4a8c5
 - **Notice-link follow-up evidence commit:** 2195ded2daed2e01d3f2284217f983dcb0610338
-- **Non-corpus identity batch:** six additional university rows; evidence CSV commit `6e8aad83adddeabb2c5442631649c1a9b63abab2`; review memo commit `58e1acf1927590404909be815bbdae7567909cdc`; cumulative 20/54 reviewed, 34 open.
+- **Non-corpus identity batch:** six additional university rows; evidence CSV commit `6e8aad83adddeabb2c5442631649c1a9b63abab2`; review memo commit `58e1acf1927590404909be815bbdae7567909cdc`; cumulative 20/54 reviewed, 34 open. Quote-aware structural check: 14 + 6 = 20 unique IDs, no overlap; 54-row crosswalk retained; six rows all `NONE` for canonical/assignment changes; WORK_REGISTER remains B2 IN_PROGRESS. This is not a full B2 validator or test suite.
 - **Work-register update:** 22085685a7eee3b74a2a834506cec4f8a697156a
 - **PR #10:** open, draft, unmerged; base `jobs/m5-primary-recovery`.
 - **Route review:** independently inspected all nine Session 31 captured HTML bodies and extracted embedded anchors. Three recruitment/employment profiles confirmed (SUDA, WBSETCL, WBSSC); a separate WBSIDCL recruitment route exists but is not the captured P4 Notice/Circular route. WBTDCC is a mixed notice board with historical/cancelled recruitment items. ICDS is trial-mode; WBFDCL and WBSTCB captured routes are non-recruitment; IWD is a rules/reference page on a qualified vendor host.
