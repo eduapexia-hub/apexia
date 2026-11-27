@@ -96,3 +96,10 @@ These are evidence recommendations only. No public_label/status/URL canonical fi
 
 ## Hostless canonical rows — first-pass B1 crosswalk (Session 24)
 Added `B2_HOSTLESS_50_RECONCILIATION.csv` containing all 50 canonical records without a host. **20** link to B1.3 candidates through exact normalized-name crosswalks; **30** have no B1 crosswalk match in this register. The 20 are still identity/host-unverified: candidate official-directory and shared recruitment-route evidence does not establish each authority's individual website or current vacancy. In particular, 19 of the exact matches are development-authority identities and one is Chandannagore Municipal Corporation; the UDMA/WBMSC shared-route evidence is preserved without inventing hosts. This is a first-pass join, not canonical repair or legal-identity adjudication.
+
+
+## Hostless university mapping — official directory reconciliation
+Added `B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv` with 28 hostless canonical university identities mapped to website links listed by the West Bengal State Council of Higher Education (WBSCHE) directory. These are **official-directory host candidates**, not 28 first-party pages fully re-captured or 28 recruitment routes verified. Direct site rechecks are qualified; a few surfaced/verified routes are noted in the register. The hostless 50-row crosswalk now integrates this university mapping and the separate 20 B1 candidate crosswalk links: 28 university directory host candidates + 20 B1 name-crosswalk candidates, with 2 remaining hostless identities (High Court/district judiciary route and WBPHIDCL) not matched in either source register. No canonical host/source URL is populated.
+
+WBSCHE source directory: https://wbsche.wb.gov.in/universities
+This map also provides current directory evidence for MAKAUT (`makautwb.ac.in`) and Murshidabad University (`murshidabaduniversity.ac.in`), supporting the existing M5-FA-023 host/identity conflict. It strengthens the recommended separation but does not by itself establish the historical `msduniv.ac.in` host's full lifecycle or recruitment route.
