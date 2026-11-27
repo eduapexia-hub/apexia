@@ -407,3 +407,7 @@ The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No c
 
 ### Session 27 — HMC current-host/recruitment route recheck
 - Howrah District official services/public-utility pages link to `myhmc.in`; an HMC-issued Health Officer recruitment corrigendum hosted on `myhmc.in` further confirms the current recruitment/notice role. `hmcgov.in` lifecycle/redirect/formal migration remains unverified. Public-label disposition remains qualified: current host verified, legacy domain relationship MEDIUM. Evidence note `B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md`; no canonical change.
+
+### Session 27 — university route and host alias rechecks
+- Rechecked five universities: Jadavpur dedicated recruitment archive verified; Sanskrit College recruitment items on first-party homepage (dedicated route not captured, partial); DHU first-party notices recruitment verified; SRMUJ first-party recruitment evidence on `srcmujhargram.ac.in` with alias relationship to directory-linked `srcmuj.org` unresolved; Dakshin Dinajpur University indexed Recruitment nav label but direct capture did not expose route/content, remains open.
+- University route register tally supersedes earlier 13 verified/1 partial/13 open: 16 direct-route verified (one with host qualification), 2 partial, 9 open, 1 integrity concern. Note `B2_UNIVERSITY_ROUTE_RECHECK_SESSION27.md`; no canonical host promotion.
