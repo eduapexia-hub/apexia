@@ -10,9 +10,9 @@
   "ocr_performed": true,
   "ocr_engine": "tesseract",
   "network_access": false,
-  "extracted_at_utc": "2026-11-27T22:06:09.492060+00:00",
+  "extracted_at_utc": "2026-11-27T22:07:34.566192+00:00",
   "limitations": [
-    "Text extraction only; no OCR.",
+    "OCR performed with Tesseract on rendered pages; recognition errors are possible.",
     "PDF text extraction does not establish current vacancy status.",
     "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
   ]
