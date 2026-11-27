@@ -1,19 +1,20 @@
-# B2 Conflict 002 — Municipal Service Commission vs Madrasah Service Commission acronym/domain collision
+# B2 Conflict 002 — Municipal Service Commission vs Medical Services Corporation vs Madrasah Service Commission acronym/domain collision
 
 **Severity:** HIGH  
 **Status:** VERIFIED DOMAIN/IDENTITY DISTINCTION; shared-route evidence added; direct main-site capture pending  
 **Date discovered:** 2026-11-27 (Asia/Kolkata)  
-**Affected records:** 19 hostless development authorities + Chandannagore Municipal Corporation; also existing canonical `wbmsc.com` identity  
+**Affected records:** all 21 Development Authorities + Chandannagore Municipal Corporation route records; canonical `wbmsc.com` (Madrasah Service Commission) and `wbmsc.gov.in` (Medical Services Corporation) identities  
 **Evidence register:** `B2_SHARED_MUNICIPAL_ROUTE_22.csv`
 
 ## 1. The collision
 
-The abbreviation **WBMSC** is used for two different public bodies in West Bengal:
+The acronym/domain strings are collision-prone across **three distinct bodies**:
 
-- **West Bengal Municipal Service Commission** — website stated in its recruitment advertisements: `www.mscwb.org`; online registration/application portal: `mscwbonline.applythrunet.co.in`.
-- **West Bengal Madrasah Service Commission** — first-party site: `www.wbmsc.com`.
+- **West Bengal Municipal Service Commission** — the Commission's 2026 recruitment advertisement states `www.mscwb.org`; the B1.5 identity register also lists `mscwb.org` as its domain candidate. The online application portal is `mscwbonline.applythrunet.co.in`. Direct capture of both main-site hosts and confirmation of the alias relationship remain pending.
+- **West Bengal Medical Services Corporation Ltd (WBMSCL)** — canonical host `wbmsc.gov.in`; a corporation/employer, not the Municipal Service Commission.
+- **West Bengal Madrasah Service Commission** — first-party site `www.wbmsc.com` / `wbmsc.com`; a distinct recruiting commission.
 
-Do not link the Municipal Service Commission to `wbmsc.com`. The latter is a distinct Madrasah recruitment body. The existing `wbmsc.com` canonical record must retain its Madrasah identity; the Municipal Commission is a separate authority/route.
+Do not merge any of these three. The Municipal Service Commission route must not be assigned to `wbmsc.com` or `wbmsc.gov.in`. The existing `wbmsc.com` and `wbmsc.gov.in` canonical records retain their own identities; Municipal Commission is a separate authority/recruiting route.
 
 ## 2. Primary-source recruitment-route evidence
 
@@ -51,7 +52,7 @@ The advertisement identifies the **West Bengal Municipal Service Commission** an
 
 The 13 are a **specific 2026 advertisement subset**, not the complete set of 19 hostless Development Authorities. Eight others have legal shared-route scope evidence but no specific vacancy advertisement located in this pass. The candidate name spellings `Tarakeswar/Tarkeshwar`, `Changrabandha/Changra Bandha`, and `Gazaldoba/Gazoldoba` are retained as alias comparisons rather than silently normalized.
 
-The online portal is branded as the Municipal Service Commission and is facilitated by Webel Technology. Treat it as an application system, not a government authority or the Commission's primary host.
+The online portal is branded as the Municipal Service Commission and is facilitated by Webel Technology. Treat it as an application system, not a government authority or the Commission's primary host. The official advertisement's `www.mscwb.org` and the B1.5 `mscwb.org` domain candidate are recorded separately; their alias relationship is not independently verified.
 
 ## 3. Identity / route disposition
 
@@ -92,3 +93,7 @@ The linked `B2_SHARED_MUNICIPAL_ROUTE_22.csv` was independently parsed and valid
 
 ## Session 24 population correction — complete 21-DA list
 The shared route register has been expanded to the full 21 Development Authorities shown in the official UDMA directory, plus Chandannagore Municipal Corporation (**22 rows**). Of the 21 DAs, **13** are named in Advertisement No. 02/2026 and **8** are not: Asansol Durgapur, Birsingha, Digha Sankarpur, Haldia, Kolkata Metropolitan Development Authority, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. Two of the eight (Haldia and Kolkata Metropolitan Development Authority) already have canonical hosts; the remaining six are hostless. This supersedes the prior §3/§4 wording that limited the register to 19 hostless DAs and described only six not in the ad. The 19 hostless DAs remain a subset of the full 21. Current register path: `B2_SHARED_MUNICIPAL_ROUTE_22.csv`.
+
+
+## Session 24 three-body acronym collision correction
+The B1.5 identity report explicitly identifies **three distinct bodies**: Municipal Service Commission (`mscwb.org` / advertised `www.mscwb.org`), Medical Services Corporation (`wbmsc.gov.in`), and Madrasah Service Commission (`wbmsc.com`). Conflict 002 now covers all three; the route CSV has separate alternate-domain and alias-status fields for the Municipal Commission. This supersedes the earlier two-body framing. Direct main-site capture/alias verification remains pending.
