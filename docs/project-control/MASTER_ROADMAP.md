@@ -260,3 +260,7 @@ The complete 145-host P4 readiness population has now been crosswalked: 145 uniq
 
 ### Family taxonomy result — Session 24
 P4 platform family, historical parser enum and M5 reader family are separate dimensions. The 145-host snapshot shows 17 exact P4/historic labels, 82 nonblank taxonomy differences and 46 missing P4 labels; 62 assignment `family_p4` values match readiness 62/62. Literal M5/historic and M5/P4 comparisons are documented, not treated as defect counts. See `B2_FAMILY_TAXONOMY_RECONCILIATION.md` before any mapping or reader-family change.
+
+
+### Canonical population accounting — Session 24
+The 268-row canonical population is structurally accounted: 214 corpus records exact against recovered historical data (name/host/source URL/status; public label 207 exact and seven differences) plus 54 non-corpus records exact to the recovered B0 audit (40 named-no-URL, 14 research-added). All records remain not independently adjudicated for legal identity. See `B2_CANONICAL_POPULATION_RECONCILIATION.md`; B2 remains open for source-first identity/host/route adjudication.
