@@ -355,3 +355,6 @@ Created `B2_P4_145_HOST_RECONCILIATION.csv`. Independent parsing: 145 unique P4 
 
 ### Session 24 family taxonomy analysis
 Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`: 145 P4 vs historical parser labels (17 exact, 82 nonblank differences, 46 P4-family missing); 62 assignments `family_p4` exact to P4 readiness; M5 reader vs historic 43 exact/19 differences; M5 reader vs P4 platform 25 exact/37 literal differences. Different taxonomy dimensions; not defect counts and no bulk mapping. README/index/current state updated.
+
+### Session 24 canonical population structural accounting
+Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurally accounted; 214 corpus exact to historical data on name/host/source URL/status (public-label 207 exact, 7 differences) and 54 non-corpus exact to B0 audit (40 named-no-URL +14 research-added). All 268 remain not independently adjudicated for legal identity. README/index/current state/report updated.
