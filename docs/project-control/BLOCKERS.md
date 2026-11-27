@@ -157,3 +157,7 @@ B2 is IN_PROGRESS, not complete. Additional registers cover the 50 hostless rows
 
 ### P4 structural join now closed — Session 24
 The 145-host P4 population is crosswalked: 145 unique hosts, 145/145 exact single matches to canonical and historical host records. The 62 parseable assignments align; all 83 nonparseable states also link by host. This is structural evidence only; authority identity/host ownership, route correctness and reader validation remain open.
+
+
+### Family taxonomy mapping still open — Session 24
+P4 platform-family labels, historic parser enums and M5 reader families are distinct dimensions. 145-host comparison: 17 exact, 82 nonblank differences, 46 missing P4-family labels. Assignment `family_p4` matches P4 readiness 62/62. Do not bulk-map or treat literal differences as defects; source captures and a versioned mapping are still required for downstream conversion. See `B2_FAMILY_TAXONOMY_RECONCILIATION.md`.
