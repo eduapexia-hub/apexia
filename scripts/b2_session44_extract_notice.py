@@ -1,4 +1,3 @@
-    "route-13.bin": ("451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861", "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf"),
 #!/usr/bin/env python3
 """Extract searchable text from the captured WBSIDCL Consultant Task Force PDF.
 
@@ -18,6 +17,7 @@ EXPECTED_PDFS = {
     "route-05.bin": ("81f54dd9af9e4c870b36f1ee8be805b67ee47783a66fd304d7ae867f74b15bdf", "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf"),
     "route-08.bin": ("c4e6937e3bf9628914ede5ec804a4546af6e353c6c39d9e604a9df87f56a5d84", "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf"),
     "route-09.bin": ("7fecea6e7fed1bb341218569fa507241caa0c09536cb38a5af4acb134c94e997", "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf"),
+    "route-13.bin": ("451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861", "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf"),
 }
 EXPECTED_SHA256 = EXPECTED_PDFS["route-05.bin"][0]
 DEFAULT_PDF = pathlib.Path(
