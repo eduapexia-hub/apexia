@@ -1,3 +1,7 @@
+## Latest B2 evidence update — Senior Session 37 (2026-11-28)
+
+B2 remains IN_PROGRESS / NOT ACCEPTED. Session 37 adds source-backed row-level adjudications for the final ten identities in the 54-row non-corpus population. Cumulative evidence-review coverage is 54/54 unique canonical keys after the Session 35 Kalyani alias mapping; 0 remain not-yet-reviewed in this 54-row subset. This is not a claim of standalone-host completeness, active recruitment coverage or legal identity adjudication of all 268 authorities. Official WBMSC Advertisement 02/2026 names 13 Development Authorities; MKDA 17/2025, NKDA 09/2025 and PDA 10/2025 provide additional authority-specific recruitment evidence. SRMUJ, SJDA and TRDA first-party employment routes are recorded. Gazoldoba/Gazaldoba and Tarkeshwar/Tarakeswar spelling variants remain unresolved without canonical changes; Mukutmanipur candidate mdaofficial.in is expired. All ten rows record no canonical/assignment change. The Session 37 validator now enforces exact 54/54 continuity; GitHub Actions on the exact candidate SHA remains to be independently checked. Original 13+2 historical disputes remain unrecovered; R-001/R-002 BLOCKED, R-003 OPEN, G-02 FAIL, CF-M5-07 OPEN. M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
 # M5 Acceptance Gates
 
 ## Latest B2 evidence update — Senior Session 35 (2026-11-28)
