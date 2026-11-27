@@ -2,6 +2,8 @@
 
 - Independent review of all nine Session 31 P4 route captures: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_ROUTE_REVIEW.md`
 - Notice-link and document follow-up: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`
+- Six-row non-corpus university identity adjudication CSV: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv`
+- Six-row university identity review memo: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`
 - Senior session record: `docs/project-control/session-reports/SESSION-2026-11-28-32-senior-B2-route-review.md`
 - Original HTML bodies and response hashes remain under `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/run-46057763348/` and are unchanged.
 
