@@ -1,10 +1,23 @@
+## Senior Session 34 — verified historical scan and UDMA identity adjudication checkpoint (2026-11-28)
+
+- **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 remains open, draft and unmerged.
+- **Historical archive scan:** GitHub Actions run 46063052170 succeeded; 3 archive layers, 33 candidate paths, 403 matching lines, 0 errors. The scan confirms that the original family_reconciliation/adjudication_register/db_watch_config/host_profiles files are absent from the scanned archives. AB0 handoff references wbssc-group-d.revisionNote, but the note file itself was not recovered; treat it as a separate B0 lead, not as one of the 13 M5 family disputes.
+- **Original 13+2:** original row-level IDs, definitions, compared values and source pointers remain unrecovered. Aggregate WAVE_STATE counts only (13 family: 8 AGENT_DECISION / 5 OPEN; 2 listing: both AGENT_DECISION). R-001/R-002 remain BLOCKED.
+- **Non-corpus identity:** Session 34 added six source-first UDMA/municipal identity reviews (ADDA, Bakreswar DA, Birsingha DA, Burdwan DA, Chandannagore MC, Changra Bandha DA). Cumulative 32/54 reviewed, 22 remain. Structural check: 32 unique IDs across Sessions 31-34, no overlap; 54-row crosswalk unchanged; six new rows all NONE for canonical/assignment change.
+- **Key route findings:** UDMA roster lists 21 Development Authorities; 2016 UDMA order supports MSC personnel selection for DAs. ADDA's 2025 Junior Assistant Planner notice expired; homepage has off-topic casino/SEO content-integrity warning. Burdwan DA has a dedicated Recruitment page but it renders Loading with no captured rows. Chandannagore's seven temporary school-teacher posts expired in 2025 and are not general Corporation recruitment.
+- **Earlier Session 33 identity refinements:** HGU .com directory pointer redirects off-domain while .ac.in first-party site is live; MGU .org.in is first-party-linked for Achievement content, not proven blanket alias; Murshidabad first-party Registrar notice confirms msduniv.ac.in and current Guest Teacher route. Conflict 001 remains owner-approval gated.
+- **No canonical/host/alias/assignment/public-label/source URL/route/reader/app/database/security/deployment/production changes; no junior work.**
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 33 — historical dispute recovery and identity adjudication checkpoint (2026-11-28)
 
 - **Branch:** senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 remains open, draft and unmerged.
 - **Starting SHA:** 5bb1ef745c67ba6534d859cac9e3c77feaae16e8
 - **Evidence checkpoint before report/control archive updates:** e134be8942ede586b9c61e81adf616d79995dc1f
 - **Post-report source URL hygiene correction:** b5e74fc18fcae735d363a1d0e84ba938376476ba (removed unverified URL pointers from the Session 33 identity CSV; first-party inspected URLs retained).
-- **Historical 13+2:** original row-level IDs, definitions, compared values and source pointers remain unrecovered. Aggregate WAVE_STATE counts only (13 family: 8 AGENT_DECISION / 5 OPEN; 2 listing: both AGENT_DECISION). A deeper read-only scan harness was added, but no execution result/report was independently verified; it is not counted as recovered evidence. R-001/R-002 remain BLOCKED.
+- **Historical 13+2:** original row-level IDs, definitions, compared values and source pointers remain unrecovered. Aggregate WAVE_STATE counts only (13 family: 8 AGENT_DECISION / 5 OPEN; 2 listing: both AGENT_DECISION). The scan completed successfully (3 archive layers, 33 candidate paths, 403 matching lines, 0 errors); no original 13+2 row-level records were recovered. AB0 references a separate WBSSC Group-D revision note, but the note file is absent from the archives and is not mapped to the 13+2 population. R-001/R-002 remain BLOCKED.
 - **Non-corpus identity:** Session 33 added six source-first rows (HGU, Hindi University, MGU, Murshidabad University, NSOU, RBU). Cumulative 26/54 reviewed, 28 remain. Structural check: 26 unique IDs across Sessions 31-33, no overlap; 54-row crosswalk unchanged; six new rows all NONE for canonical/assignment change.
 - **High-value identity refinement:** HGU's WBHED-listed .com URL now redirects off-domain while the first-party .ac.in site is live; MGU .org.in is first-party-linked for achievement content, not proven alias; Murshidabad's current first-party Registrar PDF confirms msduniv.ac.in identity and a current Guest Teacher notice route. Conflict 001 strengthened; canonical/assignment correction remains owner-approval gated.
 - **Other route evidence:** Hindi University recruitment category and 2026 retired-officer notices; NSOU 2026 project-recruitment archive; RBU 2026 engagements plus explicit 06-Nov-2026 cancellations of older teaching/non-teaching recruitment notices.
