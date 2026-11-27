@@ -399,3 +399,8 @@ Cumulative source-first review now covers **32/54** non-corpus identity rows (Se
 - Bakreswar, Birsingha and Changra Bandha DA identities are supported by UDMA roster/creation/activity records; no individual host or direct recruitment feed is invented.
 
 The original 13 family + 2 listing row-level IDs and provenance remain unrecovered. The WBSSC Group-D revisionNote reference in AB0 HANDOFF.md is treated as a separate B0 lead, not mapped to the 13+2 population. B2 remains OPEN / NOT ACCEPTED; B3 not started.
+
+
+## Session 36 — six additional source-first reviews
+
+`B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION36.csv` records six additional non-corpus rows. Cumulative review count is 44/54, leaving 10. The GBDA domain conflict is explicitly blocked from current host/recruitment use pending authority confirmation. The CEO office site is not treated as an employment application portal; JDA planning notices are not recruitment; the Calcutta High Court District Judiciary route is a multi-judgeship index; WBPHIDCL's own recruitment category is distinct. No canonical or assignment changes.
