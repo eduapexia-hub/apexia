@@ -1,0 +1,6 @@
+source_url=https://www.wbsetcl.in/career.php
+capture_run_id=46069277159
+capture_commit=705ba14ee491cfcf05f8a4269f0ede5a879ab171
+captured_body_sha256=5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b
+fixture_scope=complete captured first-party HTML response, byte-for-byte source content
+captured_at_utc=2026-11-27T21:17:17.248558+00:00
