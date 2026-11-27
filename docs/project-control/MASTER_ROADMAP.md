@@ -245,3 +245,6 @@ Initial structural baseline: canonical 268; historical 214; current inspected P4
 
 
 B2 artifacts include the 268-row canonical structural audit, enriched 62-row assignment crosswalk, 70-row discrepancy register and README. The separate 13 family + 2 listing carry-forward adjudications remain open; original row definitions/IDs are not recovered. M5-FA-023 remains high priority. B2 will not close until identity, alias, host, route and family distinctions are evidenced and audited; no canonical edits have been made. M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+**P4 population correction — Session 24:** The recovered P4 readiness file confirms 145 hosts checked (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER). The 62 assignment rows are the parseable subset; the 145 population was recovered. This supersedes Session 24's interim note that the 145 snapshot was not located.
