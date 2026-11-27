@@ -1,3 +1,14 @@
+## 2026-11-28 — Senior Session 32: independent review of Session 31 route captures
+
+- Continued from verified B2 branch head `62782ad6c404df7baf7a156314470c290d17f25a`; PR #10 remains open/draft/unmerged.
+- Read Session Reports archive instructions, Session 31 report and current B2/project-control records. Inspected all nine preserved route HTML bodies, extracted embedded anchors and independently checked official public route variants on 2026-11-28.
+- Added `B2_SESSION32_ROUTE_REVIEW.md` and the Session 32 report. Three recruitment/employment profiles confirmed (SUDA, WBSETCL, WBSSC); WBSIDCL's separate recruitment route was distinguished from its captured P4 mixed Notice/Circular route; WBTDCC retained as mixed notice/history with cancellation; ICDS trial-mode; WBFDCL/WBSTCB captured routes non-recruitment; IWD recruitment-rules reference only.
+- WBSETCL REC/2026/04 current at review date (dated 25-Nov-2026, deadline 15-Dec-2026). SUDA employment notice dates end 10-Apr-2026; WBSIDCL recruitment notice deadline 04-Nov-2026 passed; WBSTCB intern notice is 2024; WBTDCC contractual JE engagement explicitly cancelled.
+- WBSIDCL Notice/Circular exposes three pages; no full pagination completeness claim. SUDA archive, WBSETCL www/apex relationship, WBSSC cycle split and WBTDCC lifecycle require follow-up.
+- No route/reader promotion, canonical/host/alias/assignment changes, app/runtime/DB/security/deployment/production changes. No juniors. No tests run in Session 32; Session 31 validation remains historical evidence only.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+---
+
 ## 2026-11-27 — Senior Session 24: B2 baseline and discrepancy audit
 
 - Owner authorized B2 continuation as senior-only; no juniors; B3 not started.
