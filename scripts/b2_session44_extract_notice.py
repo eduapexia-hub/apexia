@@ -42,7 +42,7 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
     if use_ocr and len(text.strip()) < 100:
         with tempfile.TemporaryDirectory() as temp_dir:
             prefix = pathlib.Path(temp_dir) / "page"
-            subprocess.run(["pdftoppm", "-png", "-r", "300", str(pdf_path), str(prefix)], check=True, capture_output=True)
+            subprocess.run(["pdftoppm", "-png", "-r", "200", str(pdf_path), str(prefix)], check=True, capture_output=True)
             images = sorted(pathlib.Path(temp_dir).glob("page-*.png"))
             ocr_pages = []
             for page_no, image_path in enumerate(images, start=1):
