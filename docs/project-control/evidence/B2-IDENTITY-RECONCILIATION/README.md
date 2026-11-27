@@ -182,3 +182,15 @@ This session continued on the existing senior B2 branch and draft PR #10. A seco
 ### B1 candidate crosswalk — multi-match finding
 
 Independent association analysis of the 232-row B1.5 crosswalk found **46 unique candidate observations mapped to 51 canonical-row associations**: 41 candidates map to one canonical row, while five map to two rows each. The five are `B1-CAND-175` (WBSWC, exact), `B1-CAND-177` (Forest Development Corporation, curated alias), `B1-CAND-180` (Medical Services Corporation main + recruitment hosts, curated alias), `B1-CAND-196` (Tourism Development Corporation, exact), and `B1-CAND-227` (WBSSC current + old host, curated alias). This is a relationship/host-role ambiguity. It is not a count of five new authorities and does not authorize merging host records. Row-level dispositions are in `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`; conflict ID `B2-CONFLICT-019` was added to the independent conflict register.
+
+### Five multi-match candidates — source-rechecked
+
+The five multi-match cases now have source-specific B2 dispositions in `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`: 
+
+- **WBSWC:** `warehousingwb.com` is the official main site and links `wbswc.in` as a Hire Godown Space service route. The `.in` page itself is unreadable to this browser; relationship/role is confirmed by the first-party link, not redirect equivalence.
+- **WBFDCL:** both `wbfdc.com` and `wbfdc.net` are currently readable and identify West Bengal Forest Development Corporation Ltd. The `.com` host publishes notices/tenders; `.net` serves booking/resort functions and shares corporation headquarters/contact details. Same entity; distinct host functions.
+- **WBMSCL:** the main `wbmsc.gov.in` recruitment site and `wbmsclrecruitment.in` portal are both branded as the same corporation and publish matching recruitment/call-letter/application material. The readable main page did not expose a direct cross-link to the portal; portal authorization remains qualified.
+- **WBTDCL:** `wbtdcl.com` and `wbtdcl.wbtourismgov.in` remain inaccessible/readability-limited in this pass; exact-name candidate relationship is open pending official host capture.
+- **WBSSC:** the current official recruitment page expressly directs 2nd SLST(AT) 2025 candidates to the old host for notices/information. Keep the legacy host exam-cycle scoped.
+
+The 24-row alias review confidence totals remain 18 HIGH / 5 MEDIUM / 1 LOW, but status notes now distinguish confirmed core host relationships from unresolved host/redirect/portal details. No host record was deleted or merged.
