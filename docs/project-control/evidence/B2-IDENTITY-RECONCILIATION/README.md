@@ -1,21 +1,21 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 40 expanded the historical dispute archive scan to include the repository-level 5.59 MB wrapper ZIP. It contains copies of the same three nested archives and did not recover the original row-level 13+2 records. Session 37 non-corpus review remains 54/54; Session 38 rechecked eleven P4-only family/platform records; Session 39 captured WBSETCL first-party routes and tested an isolated reader candidate.  
+**Status:** IN PROGRESS — Session 41 adds a row-level M5-FA-055 current-page family adjudication: custom PHP/HTML rendering is supported and aligns with historical parser custom; P4 NIC remains historical/unverified; no assignment or canonical change. Reader remains candidate-only; pagination not tested. Sessions 37–40 evidence remains as recorded below.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 40 (2026-11-28)
+## Latest checkpoint — Senior Session 41 (2026-11-28)
 
-- Added the sibling archive `research-recovery-20261124.zip` to the historical scan; the archive has 120 entries and SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`.
-- It is an outer wrapper containing the same B0 Historical Recovery Package, AB0.zip and BB0.zip already scanned. Seven archive layers, 73 candidate paths, 800 matching lines (scanner cap), zero errors.
-- Original row-level 13+2 records remain unrecovered. The Recovery Ledger explicitly marks the original JSON files NOT FOUND; AB0 HANDOFF references two revisionNote files absent from all checked ZIPs/branches.
-- WAVE_STATE contains only aggregate 13-family / 2-listing counts, not row-level original IDs, compared values, source pointers and decisions.
-- Source manifest records a 443,860,271-byte original workspace ZIP (SHA-256 d48e26bf2a7091a208e1b7cf39fc954f018fc82f267f0171282fa6aeda8fc7a9, 14,081 entries) from which only 89 files were selectively extracted. That original ZIP is not in the repository or ChatGPT Library; Google Drive connector is admin-disabled.
-- R-001/R-002 remain BLOCKED; R-003 OPEN. No replacement scope applied without owner approval.
-- B2 IN_PROGRESS / NOT ACCEPTED.
+- M5-FA-055 current captured page identifies WBSETCL as Government of West Bengal Enterprise, CIN U40101WB2007SGC113474, and exposes PHP routes plus custom notice table#example.
+- No WordPress/S3WaaS/Drupal/Joomla/ASP.NET/JSP signature or NIC developer footer observed in captured HTML. This supports current custom PHP/HTML rendering; it does not establish hosting provider.
+- Historical parser custom aligns; P4 nic label remains historical metadata and is not promoted as current platform family.
+- Added one row-level family evidence addendum; Session 30 historical CSV preserved; no canonical/assignment change.
+- Reader candidate remains unaccepted; pagination and terminal-page completeness untested; external DigiAlm form not fetched.
+- This is one evidence-adjudicated row within 19 family differences, not closure of the full population.
+- B2 IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
