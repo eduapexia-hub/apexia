@@ -1,3 +1,18 @@
+## Senior Session 36 — B2 six-row non-corpus identity and route adjudication (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; existing PR #10 remains open/draft/unmerged; no new PR.
+- **Starting SHA:** `f3d2c9c2f1ab3d4693504801cd23fcc69a31db64`; Session 36 six-row evidence CSV commit: `763a334d42c57149c63590bb1173ece84b838350`.
+- Added `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION36.csv`: CEO West Bengal portal, Furfura Sharif DA, Gangasagar Bakkhali DA, Jaigaon DA, Calcutta High Court District Judiciary route, and WBPHIDCL own recruitment.
+- UDMA roster confirms the 21 Development Authorities and current listed contacts; 03-Mar-2025 UDMA order supports shared Municipal Service Commission recruitment for eligible ULB/DA personnel. It is not an individual vacancy feed.
+- GBDA domain conflict: 2024 UDMA-hosted signed letter names gbdaonline.in, but fresh 28-Nov-2026 open redirects to unrelated online crash-gambling promotions. Severe content-integrity issue; ownership compromise not established; block current host/recruitment use pending authority confirmation.
+- CEO legacy nic.in page explicitly announces move to ceowestbengal.wb.gov.in; current site is an electoral-service/office-notification portal. Employment-application role is not established.
+- JDA-specific 2026 UDMA circular is a land-use planning notice, not recruitment; jdaonline.co.in remains unverified. High Court district route is a shared judgeship index with mixed notices and pagination; WBPHIDCL first-party Recruitment route and 2025 cycle progression confirmed, but no current open application established.
+- Cumulative non-corpus evidence reviews: **44/54; 10 remain**. This does not complete legal identity adjudication of all 268 records.
+- No canonical, host, source URL, assignment, route, reader, app, database, security, deployment or production changes; no juniors.
+- Historical 13+2 dispute IDs remain unrecovered; R-001/R-002 BLOCKED. R-003 OPEN / NOT ADJUDICATED; G-02/CF-M5-07 FAIL/OPEN. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 35 — B2 identity-key reconciliation and six university adjudications (2026-11-28)
 
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains open/draft/unmerged; base `jobs/m5-primary-recovery`.
