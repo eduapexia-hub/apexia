@@ -58,17 +58,17 @@ The detailed stage outputs are present on the B1 evidence branch. Do not use the
 | B1.3 | Expand official-index populations and secondary IGOD triage | COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS — 232 primary candidates plus 105 secondary observations |
 | B1.4 | Verify shared official identities and recruitment routes | COMPLETE WITH ROUTE QUALIFICATIONS — 15 shared-route observations plus 40 PSU/SPSE route observations |
 | B1.5 | Candidate identity, alias, shared-host and duplicate reconciliation | COMPLETE FIRST-PASS — 31 exact, 15 curated aliases, 186 unresolved primary candidates |
-| B1.6 | Master ledger and known-gap disposition | COMPLETE — 495 source observations and 12 explicit gap rows |
+| B1.6 | Master ledger and known-gap disposition | COMPLETE — 495 source observations and 13 explicit gap rows |
 
 The 495 rows are source observations, not unique authorities, websites, employers or active recruiters. The 154 + 232 + 105 + 4 population arithmetic is retained only as a provenance grouping; cross-population duplicates are explicitly represented and must not be summed into a unique-entity claim.
 
 ## Current limits and next decision
 
-B1 evidence-stage outputs are consolidated, but B1/R1 remains PARTIAL / OPEN. PC-B-001 remains open for 8 unenumerated IGOD Academy/Institution results, 18 unenumerated IGOD Others results, dynamic P&RD lower-tier selectors, the non-exhaustive Finance PSU index and unresolved identity adjudications (186 primary and 44 secondary observations). PC-B-005 remains an owner decision on central-government employers/institutions in West Bengal.
+B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's 2026-11-27 instruction. Global R1/source-universe completeness remains PARTIAL / OPEN: PC-B-001 remains open for 8 unenumerated IGOD Academy/Institution results, 18 unenumerated IGOD Others results, P&RD lower-tier and district-equivalent reconciliation, the non-exhaustive Finance PSU index and unresolved identity adjudications (186 primary and 44 secondary observations). PC-B-005 remains an owner decision on central-government employers/institutions in West Bengal.
 
 B1.3 and B1.4 are not a canonical-data import. No authority rows, application code, parser/reader, database, migration, Cloudflare configuration or deployment are changed by this evidence package. The B1.4 route matrix deliberately distinguishes a verified source route from a route that is inaccessible to the retrieval tool, historical, shared, identity-only or unresolved.
 
-The next dependent work is B2/B3/B4/B6 and other separately controlled M5 workstreams; do not treat this README as authority to start them or to merge the B1 evidence PR. Owner review and approval are required before integration.
+B2 is the next dependent workstream, but it has NOT STARTED in Session 23 in accordance with the owner's explicit stop instruction. B3/B4/B6 and other M5 workstreams remain separately controlled. The owner has authorised integration of the documentation/evidence-only B1 PR; that approval does not authorise canonical data changes, application changes, deployment, M5 acceptance or B2 execution.
 
 ## Files
 
