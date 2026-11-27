@@ -51,6 +51,10 @@ Session 31 left eleven P4-label-only family cases without direct platform/reader
 - WBSETCL DigiAlm form (403 in this review): https://cdn.digialm.com/EForms/configuredHtml/33192/102617/6NAPMxbM4AHVLXvEDl/Index.html
 - WBSLSA: https://westbengal.nalsa.gov.in/ ; https://westbengal.nalsa.gov.in/recruitments/
 
+## Validation
+
+GitHub Actions [run 46069051845](https://github.com/eduapexia-hub/apexia/actions/runs/46069051845) passed on exact candidate SHA `586ffa550d4a710900bf17f97bfe6e7ee60ef6bc`. Results: B2 CSV integrity PASS (20 CSV files / 1,756 rows); final integrity PASS; M5 offline unit suite 215/215 PASS; 28-row route-capture integrity PASS (9 fetched / 19 robots-policy skips); four WordPress HTML profile checks PASS; 15-row family/reader addendum plus Session 38 platform recheck PASS (11 unique rows, 0 family promotions); project-control integrity PASS; Sessions 31–37 identity continuity PASS (54/54, 0 remaining, 0 canonical/assignment changes). This is bounded structural/regression validation, not B2/M5 acceptance.
+
 ## Disposition
 
 - Eleven unique rechecks recorded, one per P4-only case in the Session 31 family/reader addendum.
@@ -62,6 +66,12 @@ Session 31 left eleven P4-label-only family cases without direct platform/reader
 - No canonical, host, source URL, family, assignment, reader, application, DB/schema, security, deployment or production changes.
 - Original 13+2 remains unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. The 19 family and 44 route discrepancy populations remain separate.
 - B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+## Ending checkpoint
+
+- Candidate SHA tested: `586ffa550d4a710900bf17f97bfe6e7ee60ef6bc`.
+- Validation receipt commit / ending branch HEAD: `e21019d800fd03a0414a76c46813864badf54b82`.
+- Existing PR #10 remains open/draft/unmerged; no merge or production deployment.
 
 ## Next senior actions
 
