@@ -1,3 +1,14 @@
+## Senior Session 29 — ending checkpoint (2026-11-28)
+
+- **Ending verified branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Ending SHA:** `59dca746bdb1b1588f28ad8f9ed3b78ab79d46b9`
+- **PR:** #10 open, draft, unmerged.
+- **Evidence changes:** source/alias/conflict/residual commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; control/archive commit `a816ec055fc4503321784de80240a43f15cc49cb`; post-edit CSV validation receipt commit `59dca746bdb1b1588f28ad8f9ed3b78ab79d46b9`.
+- **Fresh data audit:** 20 CSV registers / 1,756 rows; expected row counts, consistent widths, nonblank unique keys and cross-register checks PASS with zero failures. Exact audited data SHA: `a816ec055fc4503321784de80240a43f15cc49cb`. Later commits only updated control/session/validation documentation; no B2 CSV changed after the audited SHA.
+- **Unrun checks:** Python reproduction script, app build, reader runtime, live pagination/archive, CI, DB/schema, deployment/production and full M5 regression are not claimed.
+- **No canonical, assignment, reader/app, database, security, deployment or production changes. No juniors.**
+- **Disposition:** B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
 ## Senior Session 29 — B2 live-source rechecks (2026-11-28)
 
 - Owner authorised continuation of B2 only. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; starting SHA `73a4816da1ccc1292a04d53c3ace4d1adf69dbc6`; evidence commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; PR #10 remains open/draft/unmerged.
