@@ -2,7 +2,7 @@
 The shared route register is `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: all 21 UDMA-listed Development Authorities + Chandannagore (22 rows). 13/21 DAs are in 2026 Ad #02; 8 are not, including Haldia and KMDA (both canonically hosted) and six hostless DAs. Supersedes interim 19-DA-only register/count. Original 20-row file removed.
 ---
 ## Shared route and acronym collision validated — Session 24
-- 20-row route register structurally verified: 19 hostless Development Authorities + Chandannagore Municipal Corporation. Official UDMA Order 127(Law) and WBMSC Act §7 support shared Municipal Service Commission route for prescribed recruitment; §7(3) exclusions remain. 2026 Ad #02 names 13/19 DAs; six not named in that specific ad (Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata, Siliguri Jalpaiguri).
+- 22-row route register structurally verified: 19 hostless Development Authorities + Chandannagore Municipal Corporation. Official UDMA Order 127(Law) and WBMSC Act §7 support shared Municipal Service Commission route for prescribed recruitment; §7(3) exclusions remain. 2026 Ad #02 names 13/21 DAs; six not named in that specific ad (Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata, Siliguri Jalpaiguri).
 - Commission acronym collision: Municipal Service Commission's advertised site is `www.mscwb.org` and application portal is `mscwbonline.applythrunet.co.in`; `wbmsc.com` is Madrasah Service Commission. Direct main-site capture pending. Alias spellings recorded. No canonical edits.
 ---
 ## Shared recruitment-route identity finding — Session 24
