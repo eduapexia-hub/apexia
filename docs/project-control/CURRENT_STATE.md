@@ -6,7 +6,8 @@
 - The WBSETCL table reader remains a tested candidate only; no production dispatch, accepted reader assignment or pagination-complete claim. The external DigiAlm form remains unverified.
 - No canonical host or assignment change; `wbsetcl.in` vs `www.wbsetcl.in` remains preserved.
 - This is one evidence-adjudicated row within the 19 historical-parser/P4 family differences, not closure of the full 19-row population.
-- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+- GitHub Actions [run 46070109821](https://github.com/eduapexia-hub/apexia/actions/runs/46070109821) PASS on candidate SHA `27c9203fdd692084e374b4bc92dfda3182c26c43`: 221 tests; 20 CSVs/1,756 rows; final integrity; route capture; WP profiles; Session 38 platform recheck; Session 41 one-row family adjudication; Session 39 capture integrity; identity continuity 54/54. Bounded structural/regression PASS only.
+- No canonical, assignment, production, DB/schema, security or deployment changes. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
 
 ---
 
