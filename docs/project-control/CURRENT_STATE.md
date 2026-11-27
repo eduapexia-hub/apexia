@@ -5,7 +5,9 @@
 - Page initializes DataTables 2.0.0 with `new DataTable('#example', { select: true })`; no AJAX or serverSide configuration observed for this table. This supports client-side pagination over static HTML rows; UI interaction was not performed.
 - Updated isolated `wbsetcl_reader.py` to preserve the unnumbered recruitment row, separate row warnings from errors, count all 18 rows, and record pagination evidence. Application window remains unset from listing data.
 - Added Session 42 row-level reader completeness CSV and full-page fixture. Reader remains a tested candidate only; no production dispatch, accepted reader assignment, canonical or assignment change.
-- Session 42 CI pending. Session 41 validation remains PASS (221 tests).
+- **Final GitHub Actions validation PASS:** [run 46070648204](https://github.com/eduapexia-hub/apexia/actions/runs/46070648204) on candidate SHA `01df7e436d05c98352b19253b4e9da907bb0ddbe`: 223 tests; 20 CSVs/1,756 rows; final integrity; route capture; four WP profiles; Session 38/41 family checks; Session 39 capture integrity; Session 42 parser output (18 rows/17 refs/1 unnumbered, client-side pagination); identity continuity 54/54. Bounded validation only.
+- Initial run 46070411028 failed two assertions; parser warning and regex defects were corrected and final run passed. Failure retained in audit history.
+- Validation receipt commit: `4dc276e3635fb66f188d54fda267ca585701852f`.
 - B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
 
 ---
