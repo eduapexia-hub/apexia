@@ -44,3 +44,22 @@ Added B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION41.csv with the single M5-FA-055 r
 ## 5. Remaining action
 
 The 19 historical-parser/P4 family differences remain a 19-row population; this is one evidence-adjudicated row, not a blanket taxonomy mapping. The exact meaning of P4 nic vs custom page-rendering family must be reconciled under the accepted taxonomy, and pagination evidence is still required before reader acceptance. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 remain BLOCKED; R-003 OPEN; B3 NOT STARTED; M6 CLOSED.
+
+
+## 6. Validation
+
+GitHub Actions [B2 Session 31 validation run 46070109821](https://github.com/eduapexia-hub/apexia/actions/runs/46070109821) succeeded on candidate SHA `27c9203fdd692084e374b4bc92dfda3182c26c43`.
+
+- Offline M5 suite: 221 tests PASS.
+- B2 CSV integrity: 20 files / 1,756 rows PASS.
+- Final integrity PASS.
+- Route capture integrity PASS.
+- Four WordPress HTML reader profiles PASS.
+- Session 38 platform recheck: 11 rows, zero family promotions.
+- Session 41 family evidence addendum: exactly one M5-FA-055 row; original custom/nic discrepancy preserved; current source evidence/hash checked; zero canonical/assignment changes.
+- Session 39 WBSETCL capture integrity PASS.
+- Non-corpus identity continuity PASS: 54/54, zero remaining, zero canonical/assignment changes.
+
+This is bounded structural/regression validation only. It does not establish B2/M5 acceptance, reader pagination completeness, hosting provider, or full closure of the 19 family discrepancies.
+
+Validation receipt commit: `d51bb7e4ca439387df93b69ef07b6a693b11992f`.
