@@ -156,6 +156,29 @@ def main():
         captured_p4 = [r for r in p4_rows if r.get("record_id") == "M5-FA-055"]
         if len(captured_p4) != 1 or captured_p4[0].get("session31_disposition") != "ROUTE_CONTENT_CAPTURED_BUT_PLATFORM_FAMILY_UNRESOLVED": family_checks["failures"].append("M5-FA-055 route evidence must remain family-unresolved")
         family_checks["counts"] = {"rows": len(family_rows), "verified_html_profiles": len(html_rows), "p4_only_rows": len(p4_rows), "p4_route_captured_family_unresolved": len(captured_p4)}
+        platform_rows = read_csv(EVIDENCE / "B2_ROW_LEVEL_FAMILY_PLATFORM_RECHECK_SESSION38.csv")
+        platform_ids = [r.get("assignment_id", "") for r in platform_rows]
+        expected_platform_ids = {"M5-FA-008", "M5-FA-011", "M5-FA-014", "M5-FA-015", "M5-FA-021", "M5-FA-022", "M5-FA-028", "M5-FA-047", "M5-FA-048", "M5-FA-055", "M5-FA-061"}
+        p4_ids = {r.get("record_id", "") for r in p4_rows}
+        if len(platform_rows) != 11 or set(platform_ids) != expected_platform_ids or len(set(platform_ids)) != 11:
+            family_checks["failures"].append("Session 38 must contain the eleven declared unique P4-only family rows")
+        if set(platform_ids) != p4_ids:
+            family_checks["failures"].append("Session 38 assignment IDs must exactly match the eleven P4-only rows from Session 31")
+        if any(None in r or any(v is None for v in r.values()) for r in platform_rows):
+            family_checks["failures"].append("Session 38 contains malformed CSV row width")
+        if any(not r.get("evidence_sources") or not r.get("source_identity_evidence") or not r.get("next_action") for r in platform_rows):
+            family_checks["failures"].append("Session 38 row lacks source evidence or next action")
+        if any(r.get("canonical_or_assignment_change") != "NONE" for r in platform_rows):
+            family_checks["failures"].append("Session 38 contains a canonical/assignment change")
+        if any("VERIFIED_CURRENT_PLATFORM_FAMILY" in r.get("platform_family_disposition", "") for r in platform_rows):
+            family_checks["failures"].append("Session 38 must not promote a runtime platform family without source/runtime evidence")
+        if any(r.get("p4_family_label") != next((x.get("p4_family_label") for x in p4_rows if x.get("record_id") == r.get("assignment_id")), None) for r in platform_rows):
+            family_checks["failures"].append("Session 38 must preserve each original P4 family label")
+        wbsetcl = next((r for r in platform_rows if r.get("assignment_id") == "M5-FA-055"), {})
+        if "REC/2026/04" not in wbsetcl.get("source_identity_evidence", "") or "15-Dec-2026" not in wbsetcl.get("recruitment_route_disposition", ""):
+            family_checks["failures"].append("Session 38 WBSETCL route must preserve the official REC/2026/04 date window")
+        family_checks["counts"]["session38_platform_rows"] = len(platform_rows)
+        family_checks["counts"]["session38_family_promotions"] = sum("VERIFIED_CURRENT_PLATFORM_FAMILY" in r.get("platform_family_disposition", "") for r in platform_rows)
         family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
     except Exception as exc:
         family_checks["failures"].append(f"{type(exc).__name__}: {exc}")
@@ -290,10 +313,10 @@ def main():
     all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–37 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–38 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -314,7 +337,7 @@ def main():
         lines.append(f"- {json.dumps(profile, sort_keys=True)}")
     if wordpress_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in wordpress_checks["failures"]]
-    lines += ["", "### 15-row family/reader addendum integrity", f"- Result: {family_checks['result']}",
+    lines += ["", "### 15-row family/reader addendum + Session 38 platform recheck integrity", f"- Result: {family_checks['result']}",
               f"- Counts: {json.dumps(family_checks.get('counts', {}), sort_keys=True)}"]
     if family_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in family_checks["failures"]]
