@@ -1,3 +1,16 @@
+## Latest verified update — 2026-11-27 (Senior Session 24: B2 activated; baseline audit)
+
+- Owner expressly authorised senior-led B2 continuation; no junior involvement. B2 only; B3 not started; M6 remains CLOSED.
+- Evidence branch `senior/m5-b2-identity-reconciliation-2026-11-27` created from development HEAD `271595d05963fc1414fd3edf3afd3d057475b30e`; draft PR #10 opened, unmerged.
+- Structural baseline: 268 current authorities (214 corpus, 40 named-no-URL, 14 research-added); 214 historic parser records; 62 current P4 readiness/M5 assignment rows (not 145 in the inspected file); 232 B1 candidates; 54 separate B0 non-corpus audit.
+- Historic 214/214 exact slug joins and exact host/name/entry-vs-source_url/status comparisons; 62/62 assignment hosts match canonical and historical hosts. Structural joins are not legal identity adjudications.
+- Discrepancies: 19 legacy parser/M5-family literal differences; 44 historical entry/P4 listing URL literal differences (43 after simple normalization); 7 historical/current public-label differences. Separate carry-forward 13 family + 2 listing adjudications remain unresolved; original row IDs/definitions not recovered.
+- Canonical catalogue gaps: 50 hostless; 42 source_url-less. Current snapshot has no duplicate normalized host and one duplicated normalized-name group (WBBPE legacy-domain records). B1 232 crosswalk remains 31 exact/15 curated alias/186 unmatched.
+- Created/updated B2 baseline registers and README. Session 24 report is archived. No canonical, assignment, app, reader/parser, DB/schema/migration, security, Cloudflare or production changes. No app tests/build/deploy claimed.
+- B2 remains IN_PROGRESS / OPEN. Next: source-backed adjudication, MAKAUT/Murshidabad, seven labels, 13+2 conflict recovery, hostless/URL-less and alias/shared-host cases. No B3.
+
+---
+
 ## Latest verified update — 2026-11-27 (Senior Session 23: formal B1 phase closeout)
 
 - **B1 phase:** B1.1–B1.6 formally SEALED as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction in this session. This is a bounded evidence-phase closeout, not a claim that the entire R1 source universe is exhaustive.
