@@ -472,3 +472,15 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Structural validation only: 26 unique IDs, 13 columns for all Session 33 rows, no unterminated CSV quote, 54-row crosswalk retained, 28 remaining. No full test suite, app build, reader runtime, database, deployment or production checks run in Session 33.
 - No canonical, assignment, reader, app, database, security, deployment or production changes; no juniors; B3 not started; M6 closed.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED.
+
+
+## 2026-11-28 — Senior Session 34: verified historical scan and UDMA identity adjudication (B2 only)
+
+- The deep read-only archive scan completed successfully in GitHub Actions run 46063052170: three archive layers (B0 package, AB0.zip, BB0.zip), 33 candidate artifact/member paths, 403 matching lines, zero errors. Archive hashes and matching evidence are recorded in B2_SESSION33_HISTORICAL_DEEP_SCAN.md.
+- The scan confirms the original family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json files are absent from the three scanned archives. WAVE_STATE preserves only the 13 family + 2 listing aggregate. Original row IDs, compared values and source pointers remain unrecovered.
+- New B0 lead: AB0 HANDOFF.md lines 206-207 refer to wbssc-group-d.revisionNote. The referenced note file is absent from scanned archive members and was not found in exact-path checks across selected B0/B2 branches. The handoff places it under B0 registry/B1 preparation; it is not mapped to the 13 M5 family disagreements.
+- Added six source-first identity rows for Asansol Durgapur Development Authority, Bakreswar DA, Birsingha DA, Burdwan DA, Chandannagore Municipal Corporation and Changra Bandha DA. Cumulative 32/54 reviewed; 22 remain. UDMA's current roster lists 21 DAs; its 2016 order authorizes MSC personnel selection for all DAs. Burdwan has a dedicated but dynamically loaded Recruitment route; ADDA has an expired 2025 Junior Assistant Planner notice and an off-topic casino/SEO content-integrity warning; Chandannagore's seven-post 2025 school-teacher notice is expired.
+- Updated R-003 and WORK_REGISTER to 32/54 reviewed, 22 open; added Session 34 report and source evidence.
+- Structural validation: Session 31=14 rows (legacy 15-column format); Sessions 32,33,34=6 rows each (13 columns each); 32 unique IDs across batches, zero overlap; 54-row crosswalk intact; 22 remaining.
+- No canonical, assignment, host, alias, reader, app, database, security, deployment or production changes; no junior work; B3 not started; M6 closed.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED.
