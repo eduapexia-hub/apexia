@@ -1,3 +1,19 @@
+## Senior Session 37 — final ten non-corpus identity adjudications (2026-11-28)
+
+- **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains open/draft/unmerged; no new PR.
+- **Starting SHA:** `6fea49b9b0960b30879c5f6b81f094431b7ae2cc`.
+- Added `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION37.csv`: final ten non-corpus identities (nine Development Authorities and Sadhu Ramchand Murmu University of Jhargram), with 13-column row-level identity/host/route/lifecycle dispositions and source URLs.
+- Official WBMSC Advertisement 02/2026 identifies 13 Development Authorities, including Gazaldoba, Mohabani, Mukutmanipur, Patharchapuri, Tarakeswar and Tarapith Rampurhat for Computer Assistant recruitment. UDMA directory uses “Gazoldoba” and “Tarkeshwar”; source spelling variants are retained without canonical rename/alias promotion.
+- Additional official recruitment evidence: MKDA MSCWB Advertisement 17/2025; NKDA Advertisement 09/2025; PDA Advertisement 10/2025; TRDA's own 2025 Group-D notice; SRMUJ first-party Manpower notice; SJDA first-party OurNews employment notice.
+- Mukutmanipur candidate `mdaofficial.in` now displays a domain-expired notice; it is not accepted as a current official host. No standalone host is invented for hostless Development Authorities.
+- Cumulative unique canonical identities reviewed in the 54-row non-corpus population: **54/54** after Kalyani alias mapping; remaining not-yet-reviewed identities: **0**. This is evidence-review coverage only, not proof that all 54 have individual hosts or active recruitment routes, and not legal identity adjudication of all 268 canonical authorities.
+- All ten Session 37 rows record `canonical_or_assignment_change=NONE`; no canonical data, assignments, host/source URLs, public labels or reader assignments changed.
+- Validator `scripts/b2_session31_validate.py` extended to enforce Session 37 population, no-overlap, row-width/source completeness and 54/54 cumulative continuity. GitHub Actions exact-SHA result is pending verification; no PASS claimed until the run is visible.
+- Historical 13 family + 2 listing dispute records remain unrecovered; R-001/R-002 BLOCKED. R-003 OPEN / NOT ADJUDICATED. G-02/CF-M5-07 remain FAIL/OPEN. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+- No juniors; no B3; no production/database/security/deployment changes.
+
+---
+
 ## Senior Session 36 — B2 six-row non-corpus identity and route adjudication (2026-11-28)
 
 - **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; existing PR #10 remains open/draft/unmerged; no new PR.
