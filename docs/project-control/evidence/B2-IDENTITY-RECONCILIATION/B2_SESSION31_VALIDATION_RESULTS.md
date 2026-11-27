@@ -1,6 +1,6 @@
 # B2 Session 31 + Sessions 35–42 — reproducible validation results
 
-- Candidate SHA tested: e410d76505797697ad2ea7107f9923cedb6fe6a7
+- Candidate SHA tested: 01df7e436d05c98352b19253b4e9da907bb0ddbe
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -70,8 +70,29 @@
 
 ### M5 offline unit suite
 - Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
-- Exit code: 1
+- Exit code: 0
 
+test_scert_stage1_keeps_published_date_out_of_application_window_fields (test_wp_html.SourceGroundedTableProfileTests.test_scert_stage1_keeps_published_date_out_of_application_window_fields) ... ok
+test_scert_table_uses_subject_not_view_link_as_title (test_wp_html.SourceGroundedTableProfileTests.test_scert_table_uses_subject_not_view_link_as_title) ... ok
+test_table_page_without_terminal_evidence_stays_incomplete (test_wp_html.SourceGroundedTableProfileTests.test_table_page_without_terminal_evidence_stays_incomplete) ... ok
+test_table_profile_does_not_follow_an_unapproved_external_attachment_host (test_wp_html.SourceGroundedTableProfileTests.test_table_profile_does_not_follow_an_unapproved_external_attachment_host) ... ok
+test_wbswc_fixture_matches_captured_body_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_fixture_matches_captured_body_hash) ... ok
+test_wbswc_job_opportunities_table_maps_summary_date_and_pdf (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_job_opportunities_table_maps_summary_date_and_pdf) ... ok
+test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline) ... ok
+test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash) ... ok
+test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments) ... ok
+test_cross_origin_final_redirect_is_recorded_and_not_parsed (test_wp_rest.CollectionTests.test_cross_origin_final_redirect_is_recorded_and_not_parsed) ... ok
+test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns (test_wp_rest.CollectionTests.test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns) ... ok
+test_cross_origin_media_relation_is_never_fetched (test_wp_rest.CollectionTests.test_cross_origin_media_relation_is_never_fetched) ... ok
+test_cross_origin_next_is_not_followed (test_wp_rest.CollectionTests.test_cross_origin_next_is_not_followed) ... ok
+test_duplicate_ids_are_counted (test_wp_rest.CollectionTests.test_duplicate_ids_are_counted) ... ok
+test_empty_collection (test_wp_rest.CollectionTests.test_empty_collection) ... ok
+test_empty_media_page_follows_source_next_link (test_wp_rest.CollectionTests.test_empty_media_page_follows_source_next_link) ... ok
+test_empty_media_page_with_declared_remaining_pages_is_partial (test_wp_rest.CollectionTests.test_empty_media_page_with_declared_remaining_pages_is_partial) ... ok
+test_empty_media_relation_is_a_complete_empty_relation (test_wp_rest.CollectionTests.test_empty_media_relation_is_a_complete_empty_relation) ... ok
+test_invalid_api_root_fails_closed_without_network_call (test_wp_rest.CollectionTests.test_invalid_api_root_fails_closed_without_network_call) ... ok
+test_malformed_media_object_without_source_url_is_not_a_file (test_wp_rest.CollectionTests.test_malformed_media_object_without_source_url_is_not_a_file) ... ok
+test_media_next_link_cannot_exceed_previously_declared_total_pages (test_wp_rest.CollectionTests.test_media_next_link_cannot_exceed_previously_declared_total_pages) ... ok
 test_media_relation_http_denial_marks_reader_partial (test_wp_rest.CollectionTests.test_media_relation_http_denial_marks_reader_partial) ... ok
 test_media_relation_pagination_collects_every_page (test_wp_rest.CollectionTests.test_media_relation_pagination_collects_every_page) ... ok
 test_media_relation_pagination_without_terminal_evidence_is_partial (test_wp_rest.CollectionTests.test_media_relation_pagination_without_terminal_evidence_is_partial) ... ok
@@ -92,31 +113,10 @@ test_custom_type_uses_rest_base_and_excludes_private (test_wp_rest.DiscoveryTest
 test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malformed_api_index_is_not_empty) ... ok
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
-======================================================================
-FAIL: test_captured_career_table_is_recognised_without_dropping_unreferenced_row (test_wbsetcl_reader.WBSETCLCareerReaderTests.test_captured_career_table_is_recognised_without_dropping_unreferenced_row)
 ----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_wbsetcl_reader.py", line 26, in test_captured_career_table_is_recognised_without_dropping_unreferenced_row
-    self.assertEqual(len(result["row_warnings"]), 1)
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 0 != 1
+Ran 223 tests in 0.458s
 
-======================================================================
-FAIL: test_full_page_confirms_client_side_static_table_pagination (test_wbsetcl_reader.WBSETCLCareerReaderTests.test_full_page_confirms_client_side_static_table_pagination)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_wbsetcl_reader.py", line 64, in test_full_page_confirms_client_side_static_table_pagination
-    self.assertEqual(result["pagination_state"], PAGINATION_STATE)
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'UNVERIFIED' != 'CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIA[56 chars]CTED'
-- UNVERIFIED
-+ CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIAL_HTML; AJAX_AND_SERVER_SIDE_NOT_OBSERVED; UI_NOT_INTERACTED
-
-
-----------------------------------------------------------------------
-Ran 223 tests in 0.472s
-
-FAILED (failures=2)
+OK
 
 ### 28-row route capture integrity
 - Result: PASS
@@ -147,8 +147,8 @@ FAILED (failures=2)
 
 ### Session 42 WBSETCL reader completeness integrity
 - Result: PASS
-- Counts: {"full_page_fixture_sha256": "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b", "html_tr_count": 19, "notice_references": 17, "notice_rows": 18, "rows": 1, "unnumbered_recruitment_rows": 1}
+- Counts: {"full_page_fixture_sha256": "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b", "html_tr_count": 19, "notice_references": 17, "notice_rows": 18, "pagination_state": "CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIAL_HTML; AJAX_AND_SERVER_SIDE_NOT_OBSERVED; UI_NOT_INTERACTED", "parser_items": 18, "parser_notice_refs": 17, "parser_unreferenced": 1, "rows": 1, "unnumbered_recruitment_rows": 1}
 
-Overall result: FAIL
+Overall result: PASS
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
