@@ -103,3 +103,7 @@ Added `B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv` with 28 hostless canonical univer
 
 WBSCHE source directory: https://wbsche.wb.gov.in/universities
 This map also provides current directory evidence for MAKAUT (`makautwb.ac.in`) and Murshidabad University (`murshidabaduniversity.ac.in`), supporting the existing M5-FA-023 host/identity conflict. It strengthens the recommended separation but does not by itself establish the historical `msduniv.ac.in` host's full lifecycle or recruitment route.
+
+
+### Hostless register integration correction — Session 24
+The 50-row hostless register now integrates the 28-row university directory map and the 20 separate B1 candidate crosswalk matches. Validation confirms **50 unique canonical slugs; 28 WBSCHE directory host candidates; 20 B1 candidate name links; 2 records with neither mapping**. These groups are disjoint. The 28 directory hosts are candidate host mappings, not 28 direct-site/recruitment-route validations. The 20 B1 candidates have no individual official host established. The two remaining unmapped identities are the High Court/district judiciary route and WBPHIDCL recruitment route.
