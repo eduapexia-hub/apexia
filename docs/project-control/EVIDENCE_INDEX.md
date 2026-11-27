@@ -450,3 +450,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - `B2_SESSION35_VALIDATION_RESULTS.md` — quote-aware structural receipt: 54/54 crosswalk and independent audit keys match; 32 prior unique canonical-key reviews; six new unique rows; 38/54 reviewed; 16 remaining; zero canonical/assignment changes.
 - `SESSION-2026-11-28-35-senior-B2-identity-key-reconciliation-and-six-university-adjudications.md` — full session report and disposition.
 - Historical scan repair commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`; Actions run 46065625731 SUCCESS with 3 archives, 33 candidate paths, 403 matches, 5 contexts, 0 errors. Original 13+2 row-level records remain unrecovered.
+
+
+- Session 35 extended validation receipt: `B2_SESSION35_VALIDATION_RESULTS.md`; GitHub Actions run 46066194768 SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf` (20 CSV files/1,756 rows, 215 offline tests, route capture, four WordPress profiles, family addendum and Session 31–35 identity continuity all PASS). Evidence commit `d80c2a2ea69dc285e04d31cb49f67c14f66be996`.
