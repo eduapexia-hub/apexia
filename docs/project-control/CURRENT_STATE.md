@@ -1,3 +1,15 @@
+## Senior Session 43 — WBSSC recruitment route and cycle adjudication (2026-11-28)
+
+- Session 30's historical entry route `https://www.westbengalssc.com/` and P4 route `https://www.westbengalssc.com/otr/recruitment/` are different roles: general entry vs official recruitment landing page. P4 route confirmed; both retained; no alias/canonical change.
+- Final robots-first capture [run 46071108560](https://github.com/eduapexia-hub/apexia/actions/runs/46071108560) succeeded. robots.txt HTTP 200 / 2,676 bytes / SHA `3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add`; recruitment route HTTP 200 / 81,233 bytes / SHA `cf8de7cc76b6d838ce84801b6cba8ab50b53c44c226348482489a594cfb70323`.
+- Selected first-party PDFs: 21-Jan-2026 provisional panel/waiting list (45,586 bytes; SHA `fbfa465682fbdf8058fcd4e6d637a2aadedc1a19758e248137534375d7256f6c`) and 17-Feb-2026 scribe form (61,186 bytes; SHA `db8402ce6b03e8d00b7472903c08bb7bc5ef95d2919f86a4f964d7fddccde8d6`) captured completely. 12-Oct-2026 revised preliminary list returned HTTP 200 but 4,997,376 bytes exceeded the 2 MiB cap; body not saved.
+- External `old.westbengalssc.com` and `wbsschelpdesk.com` were not fetched; no application submission. The page contains teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles; the selected notices are post-application panel/exam logistics, not open vacancy evidence.
+- Added one row-level M5-FA-062 route disposition: P4 route confirmed as recruitment landing page; root retained as general entry; role split, not alias; no assignment change.
+- Final validation [run 46071343383](https://github.com/eduapexia-hub/apexia/actions/runs/46071343383) PASS on candidate SHA `b369747d0f1821f7efb8bc6f74659928fc0940f5`: 225 tests; 20 CSVs/1,756 rows; final integrity; route capture; WP profiles; Session 39–43 evidence checks; identity continuity 54/54. Bounded validation only.
+- B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 42 — WBSETCL reader row and pagination census (2026-11-28)
 
 - Preserved the complete Session 39 first-party career page as a full-page fixture with source/run/hash provenance.
