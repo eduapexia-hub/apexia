@@ -123,7 +123,7 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - B0 is now **COMPLETED WITH QUALIFICATIONS** for historical 214-row source recovery. Session 19 independently rechecked 214/214 current `origin=corpus` matches across host, slug, name, entry/source_url and status, plus 14/14 core source-manifest hashes.
 - The original 443 MB workspace archive itself is not included; its whole-archive SHA-256 and ZIP CRC remain manifest-reported. The generator was not rerun by senior. These qualifications remain open provenance limitations, but do not reinstate the missing-artifact blocker.
 - **CF-M5-07 remains OPEN** for the modern identity/observed-family/reader/route crosswalk. Retain the 13 family + 2 listing decisions, 19 literal historical-parser/M5-family differences, seven historical/current public-label differences and M5-FA-023 conflict as separate unresolved items. G-02 remains FAIL, B2 OPEN and B6 PARTIAL.
-- B1 remains IN_PROGRESS: continue senior-owned official-source discovery, deduplicate against accepted evidence and canonical populations, and do not convert name-only, directory-only or archived candidates into verified sites.
+- B1/R1 is PARTIAL / OPEN after B1.1–B1.6 evidence-stage completion; see Senior Session 21 update below. Continue only the explicitly open source-index, identity and scope gaps; do not convert name-only, directory-only or archived candidates into verified sites.
 
 
 ## Senior Session 21 — B1/R1 evidence update (2026-11-27)
