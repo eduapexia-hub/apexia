@@ -55,8 +55,8 @@ The online portal is branded as the Municipal Service Commission and is facilita
 
 ## 3. Identity / route disposition
 
-- 19 hostless Development Authority identities have exact normalized-name B1 crosswalk rows and are included in the shared-route register.
-- 13 of those are named in Advertisement No. 02 of 2026; six are not in that advertisement.
+- All 21 UDMA-listed Development Authorities are included in the shared-route register; 19 are hostless and two have canonical hosts.
+- 13 of the 21 are named in Advertisement No. 02 of 2026; eight are not in that advertisement.
 - Chandannagore Municipal Corporation is included as a twentieth route record with the Municipal Corporation → UDMA → Commission requisition channel.
 - Their individual authority hosts remain unverified. Do not create host URLs from the shared UDMA directory or the application portal.
 - The common recruitment body is the **West Bengal Municipal Service Commission**, not the Madrasah Service Commission.
