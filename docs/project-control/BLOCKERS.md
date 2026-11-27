@@ -161,3 +161,7 @@ The 145-host P4 population is crosswalked: 145 unique hosts, 145/145 exact singl
 
 ### Family taxonomy mapping still open — Session 24
 P4 platform-family labels, historic parser enums and M5 reader families are distinct dimensions. 145-host comparison: 17 exact, 82 nonblank differences, 46 missing P4-family labels. Assignment `family_p4` matches P4 readiness 62/62. Do not bulk-map or treat literal differences as defects; source captures and a versioned mapping are still required for downstream conversion. See `B2_FAMILY_TAXONOMY_RECONCILIATION.md`.
+
+
+### Canonical population structural accounting — Session 24
+All 268 canonical records are structurally accounted: 214 corpus exact to historical name/host/source URL/status and 54 non-corpus exact to B0 audit. Public-label 207/214 exact; seven differences retained. This does not independently adjudicate legal identity, current host ownership or source routes; these remain open in B2.
