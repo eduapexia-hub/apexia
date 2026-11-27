@@ -264,3 +264,15 @@ P4 platform family, historical parser enum and M5 reader family are separate dim
 
 ### Canonical population accounting — Session 24
 The 268-row canonical population is structurally accounted: 214 corpus records exact against recovered historical data (name/host/source URL/status; public label 207 exact and seven differences) plus 54 non-corpus records exact to the recovered B0 audit (40 named-no-URL, 14 research-added). All records remain not independently adjudicated for legal identity. See `B2_CANONICAL_POPULATION_RECONCILIATION.md`; B2 remains open for source-first identity/host/route adjudication.
+
+### Senior Session 25 — B2 independent recheck and adjudication checkpoint (2026-11-27)
+
+B2 remains IN_PROGRESS. Independent crosswalks revalidated 268 unique canonical slugs; 214/214 historic host/name/entry-source/status matches (blank/null normalized); 54/54 non-corpus matches to B0 audit; 145/145 P4 hosts to canonical hosts; and 62/62 assignment slug/host/name concordance. The 62 assignments are exactly the P4 parseable subset; 83 other P4 records are nonparseable readiness states.
+
+Candidate association analysis: 46 unique B1 matches map to 51 canonical-row associations. Five candidate observations map to two canonical host records each; row-level role/host disposition is recorded and no merge is applied. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level review (18 high, five medium, one low).
+
+Route discrepancy correction: 44 register rows normalize to 36 different, one equivalent and seven no-current-route; all 44 status values match independent normalization. Session 24's '43 normalized' count is superseded.
+
+Conflict 001 upgraded to high-confidence identity/host mismatch with current official source capture: `msduniv.ac.in` is Murshidabad University and its General Notice page includes recruitment notices; MAKAUT is separately linked to `makautwb.ac.in`. M5-FA-023's Results-notice route is not the recruitment index. Canonical changes remain deferred.
+
+Exact 13-family + 2-listing dispute IDs/definitions remain unrecovered; 19 family and 44 route deltas remain separate populations. No canonical/app/reader/DB/migration/deployment change; PR #10 remains draft/unmerged; B3 not started; M6 closed.
