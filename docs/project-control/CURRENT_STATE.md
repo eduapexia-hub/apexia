@@ -1,3 +1,8 @@
+## P4 denominator clarification — Senior Session 24 (2026-11-27)
+
+The recovered P4 readiness snapshot contains **145 hosts checked**: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The reconstructed M5 assignment CSV has 62 rows because it covers the parseable subset. This supersedes the incorrect Session 24 interim statement that the 145-host population was not located. All 145 statuses remain a distinct denominator; the other 83 are not reader assignments.
+
+---
 ## Latest verified update — 2026-11-27 (Senior Session 24: B2 activated; baseline audit)
 
 - Owner expressly authorised senior-led B2 continuation; no junior involvement. B2 only; B3 not started; M6 remains CLOSED.
