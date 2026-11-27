@@ -356,7 +356,7 @@ def main():
                 wbssc_capture_checks["failures"].append("Session 43 route row does not match captured listing hash")
         page_path = EVIDENCE / "route-captures/session43-wbssc/run-46071108560/westbengalssc-com/route-01.html"
         page_text = page_path.read_bytes().decode("iso-8859-1")
-        page_links = len(re.findall(r"<a\\b", page_text, re.I))
+        page_links = len(re.findall(r"<a\b", page_text, re.I))
         if "WBSSC Teacher and Non-Teacher Recruitment" not in page_text or page_links != 73:
             wbssc_capture_checks["failures"].append("Session 43 WBSSC listing title/link census mismatch")
         wbssc_capture_checks["counts"] = {
