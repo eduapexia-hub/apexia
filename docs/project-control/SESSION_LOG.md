@@ -343,3 +343,6 @@ Added `B2_SHARED_WBMSC_ROUTE_20.csv` (19 hostless DAs + Chandannagore) and `CONF
 
 ### Session 24 shared route 13-of-19 coverage validation
 Validated 20 shared-route rows: 19 DAs + Chandannagore. Official 2026 Advertisement #02 names 13/19 DAs; six are legal-scope-only in this pass (Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata, Siliguri Jalpaiguri). Commission domain guard and route conflict report updated. Direct main-site capture remains pending; no canonical edits.
+
+### Session 24 shared route population correction
+Expanded and renamed route register to `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: 21 DAs from official UDMA directory + Chandannagore (22 rows). 13/21 in Ad #02; 8 not, including Haldia/KMDA (already hosted) and six hostless. Earlier 19-DA-only count superseded. Original 20-row file deleted.
