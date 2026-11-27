@@ -19,7 +19,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | ID | Workstream | Required outcome | Status |
 |---|---|---|---|
 | R0 | Project control and continuity | Permanent records, task governance, acceptance gates | COMPLETE — PR #2 merged; ongoing maintenance is part of every session |
-| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | PARTIAL / OPEN — B1.1–B1.6 evidence stages complete; 495 source observations consolidated. PC-B-001 remains open for 26 unenumerated IGOD results, dynamic P&RD lower tiers, non-exhaustive PSU index and unresolved identity crosswalks; PC-B-005 central-government scope requires owner decision. No exhaustive coverage claim. |
+| R1 | Official source universe | Independently sourced master inventory of West Bengal departments, districts, municipalities, boards, commissions, statutory/autonomous bodies, PSUs, universities, public institutions and relevant recruitment portals | B1 PHASE COMPLETE WITH QUALIFICATIONS (owner-directed 2026-11-27); 495 source observations consolidated and 13 gaps registered. Global R1 completeness remains PARTIAL / OPEN: PC-B-001 residual source/identity gaps and PC-B-005 central-government scope remain open. No exhaustive coverage claim. |
 | R2 | Authority / host / route reconciliation | Distinct identities, aliases, shared hosts and evidence-backed route-to-authority mapping; recover historical source and adjudicate modern relationships | PARTIAL / OPEN — historical 214-row parser source recovered with qualifications (B0 complete); modern identity/host/route/family/reader mapping remains open under B2/CF-M5-07 and B6 |
 | R3 | Recruitment-role classification | For each body/route, evidence whether it conducts exams, directly recruits, publishes notices, accepts applications or has no verified recruitment role | NOT STARTED |
 | R4 | Competitive-examination inventory | One record per distinct exam/recruitment route, post, cycle and stage as appropriate, with official source references | PARTIAL — 35 EXISTING RECORDS, NOT OFFICIALLY SOURCED |
@@ -228,3 +228,10 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 
 
 **R1 / B1 update (2026-11-27):** B1.1–B1.6 evidence stages are complete and consolidated in a 495-observation master ledger. R1 remains PARTIAL / OPEN under PC-B-001: 8 IGOD Academy/Institution and 18 IGOD Others results are not individually exposed in the static capture; P&RD lower-tier selectors remain unenumerated; Finance's 29 SPU entries are not a complete PSU census; and 186 primary plus 44 secondary observations still require identity adjudication. PC-B-005 central-government scope remains an owner decision. No canonical data was added and no exhaustive coverage claim is made.
+
+
+### R1 / B1 formal phase closeout — 2026-11-27 (Senior Session 23)
+
+B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
+
+The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.
