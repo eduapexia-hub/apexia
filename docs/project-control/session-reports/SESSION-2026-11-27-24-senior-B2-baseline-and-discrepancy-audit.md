@@ -91,3 +91,7 @@ Added `B2_PUBLIC_LABEL_ADJUDICATION.csv` (7 rows) with source URLs, evidence sta
 
 ## Hostless-record crosswalk progress
 Created `B2_HOSTLESS_50_RECONCILIATION.csv` for all 50 canonical hostless records. 20 match B1.3 candidate rows through exact normalized-name crosswalks; 30 have no B1 crosswalk match. The 20 exact name matches remain host/identity-unverified and are not promoted; candidate evidence is qualified as shared UDMA/WBMSC route or official directory lead, not proof of an individual website or vacancy. No canonical additions or edits.
+
+
+## Hostless 50-row crosswalk added
+Added `B2_HOSTLESS_50_RECONCILIATION.csv`: 50 canonical hostless records; 20 have exact-normalized-name crosswalk links to B1.3 candidates, 30 have no crosswalk match. Candidate evidence is not proof of a host or legal identity; no canonical records were changed. The README, work register, current state, session log, evidence index and PR description now include this artifact.
