@@ -137,3 +137,8 @@ All 24 B1.5 groups have row-level B2 synthesis in `B2_24_ALIAS_HOST_REVIEW.csv`:
 
 
 **Session 25 alias-review correction:** row-shape validation found the first generated review omitted B1 confidence values and had inconsistent widths. The CSV was rebuilt from the source B1.5 register with all 24 rows/16 columns, original B1 confidence preserved (**18 HIGH / 5 MEDIUM / 1 LOW**), and complete B2 research fields. Corrected B2 confidence distribution: **19 HIGH / 4 MEDIUM / 1 LOW**; the earlier B2 18/5/1 count is superseded.
+## Session 25 follow-up validation correction
+
+The 24-row alias review was repaired after shape validation. The first generated copy omitted source B1 confidence and had inconsistent row widths; the corrected file is 24/24 rows ×16 columns, with B1 confidence preserved at 18 HIGH / 5 MEDIUM / 1 LOW and B2 confidence at **19 HIGH / 4 MEDIUM / 1 LOW**. The previous B2 18/5/1 count is superseded.
+
+Additional source rechecks are reflected in the multi-match file: WBSWC official main-site link establishes the service-host relationship; WBFDCL .com/.net identify the same corporation with distinct roles; WBMSCL recruitment portal linkage remains qualified; WBTDCL remains inaccessible; WBSSC old host is exam-cycle scoped. The supplementary CSVs were all revalidated for row counts and consistent column widths.
