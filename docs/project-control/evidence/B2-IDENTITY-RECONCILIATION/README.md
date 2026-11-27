@@ -203,3 +203,8 @@ An independent URL normalizer (lowercase host, remove `www`, ignore scheme, trim
 - **7 no-current-route** rows (comparison unavailable).
 
 Session 24's `43 normalized` summary is incorrect and is superseded by this result. Do not count missing current routes as normalized differences. Row-level output: `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv`; conflict `B2-CONFLICT-020` records the correction.
+### Independent non-corpus and P4 recheck files
+
+- `B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv` independently joins all 54 non-corpus records to the recovered B0 row audit. The set is 54/54; it identifies 50 hostless (37 named-no-URL, 13 research-added) and four non-corpus rows with recorded hosts.
+- `B2_INDEPENDENT_145_P4_HOST_RECHECK.csv` independently parses 145 P4 host rows and matches 145/145 to canonical host records. This supplementary file does not replace the primary 145-row canonical/historic crosswalk.
+- `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv` normalizes all 44 route-difference rows and matches the existing register's true/false/blank statuses 44/44.
