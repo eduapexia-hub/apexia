@@ -103,7 +103,7 @@ Added a B2 evidence addendum to Conflict 001: official WBSCHE directory lists MA
 
 
 ## University recruitment route research progress
-Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless universities, with exact directory-linked host candidates, route URL, evidence status and notes. After population correction (Rabindra Bharati is not hostless; Kanyashree is), 13 first-party recruitment/career/notice routes are verified, 1 Burdwan employment route is partially verified, and 13 route/host items remain open. The route links were integrated into the host map and 50-row hostless crosswalk. This is discovery evidence only; not exhaustive capture/pagination or recruitment-role adjudication. Hindi University is flagged for domain/content integrity concerns rather than used as a recruitment source.
+Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless universities, with exact directory-linked host candidates, route URL, evidence status and notes. After population correction (Rabindra Bharati is not hostless; Kanyashree is), 13 first-party recruitment/career/notice routes are verified, 1 Burdwan employment route is partially verified, and 13 recruitment-route items remain open, plus one separate Hindi University domain/content integrity concern. The route links were integrated into the host map and 50-row hostless crosswalk. This is discovery evidence only; not exhaustive capture/pagination or recruitment-role adjudication. Hindi University is flagged for domain/content integrity concerns rather than used as a recruitment source.
 
 
 ## Shared municipal recruitment route and acronym-collision finding
