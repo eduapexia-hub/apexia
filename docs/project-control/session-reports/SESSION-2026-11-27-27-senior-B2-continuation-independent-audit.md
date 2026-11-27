@@ -76,3 +76,6 @@ A supplemental quote-aware parse found zero row-width errors in the 268 crosswal
 ## Session 27 source recheck — WBBPE extra hosts
 
 The official WBBPE migration notice names `wbbpe.org` and `wbbprimaryeducation.org` as discontinued from 26 May 2025 and replaced by `wbbpe.wb.gov.in`. Additional indexed/opened pages on `wbbeprimary.org` and `wbbprimary.org` show WBBPE naming/contact and old notices but neither is named in the notice or independently linked from the current official .gov.in host. These are recorded as unverified duplicate-content/lookalike candidates; possible stale mirror/impersonation risk is noted without alleging fraud. Alias group B1-ALIAS-001 was updated; no canonical host/URL/recruitment route/public label changed. Detailed note: `B2_WBBPE_LOOKALIKE_HOST_RECHECK_SESSION27.md`.
+
+
+Session 27 source recheck: Howrah District official links and HMC-issued 2025 recruitment corrigendum support current `myhmc.in` host/recruitment route; old `hmcgov.in` lifecycle/redirect remains unverified. Qualified public-label row updated and evidence note committed.
