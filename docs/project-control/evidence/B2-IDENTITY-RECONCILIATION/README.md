@@ -140,3 +140,40 @@ Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`. It separates P4 platform family, h
 
 ## Canonical population accounting — structural closure
 Added `B2_CANONICAL_POPULATION_RECONCILIATION.md`. Current canonical population is 268/268 structurally accounted: 214 corpus rows exact to recovered historical parser data (name/host/source URL/status; public label 207 exact, 7 deltas) plus 54 non-corpus rows exact to B0 audit (40 named-no-URL +14 research-added). All 268 retain `NOT INDEPENDENTLY ADJUDICATED` for legal identity. This closes population bookkeeping only; B2 overall remains open.
+
+
+## Senior Session 25 — independent crosswalk recheck and row-level B2 supplements
+
+This session continued on the existing senior B2 branch and draft PR #10. A second independent parse/reconciliation was run; it was not used to overwrite Session 24's primary registers.
+
+
+### Independent population checks
+
+- `B2_INDEPENDENT_268_B1_CANDIDATE_CROSSWALK.csv`: 268 rows/268 unique slugs; adds B1 candidate IDs/names/match types to each canonical row. This is an identity-observation crosswalk, not legal-identity proof.
+- `B2_INDEPENDENT_214_HISTORICAL_VALIDATION.csv`: 214/214 historical rows independently match current corpus by host/name/entry-source URL/status; blank/null entry values were normalized as equivalent for comparison. Public-label values remain a separate 7-row difference set.
+- `B2_INDEPENDENT_62_ASSIGNMENT_AUDIT.csv`: 62/62 assignments independently match canonical slug/host/name. All 62 assignment hosts are in the 145-host P4 LIST-PARSEABLE subset. This is structural concordance, not a first-party identity or reader-family validation.
+- `B2_UNRESOLVED_186_PRIMARY_CANDIDATES.csv`: the 186 B1 primary unmatched observations isolated for carry-forward; they are not new canonical entities.
+- `B2_24_ALIAS_HOST_REVIEW.csv`: all 24 B1.5 alias/shared-host/non-merge groups synthesized row-by-row. 18 high-confidence relationship dispositions, five medium-confidence candidates, one low-confidence alternate. It carries forward B1 evidence; it does not claim 24 fresh live source captures. Unverified host/redirect claims remain open.
+- `B2_DUPLICATE_NAME_GROUPS.csv`: one duplicate normalized-name group, two WBBPE legacy-host records. Keep host-level evidence/history; never deduplicate only by display name.
+- `B2_CONFLICT_REGISTER_INDEPENDENT.csv`: independent conflict summary across identity, label, family, route, shared-host, alias and unresolved-candidate issues.
+
+### Population-level independent validation
+
+- The 145 P4 hosts are unique and **145/145 map to exactly one current canonical host and one historical host**. The 62 parseable hosts are exactly the assignment subset; the other 83 P4 records are readiness states, not unassigned parseable readers.
+- Canonical origin: 214 corpus + 40 named-no-URL + 14 research-added = 268. Hostless: 50 (37 named-no-URL and 13 research-added); four non-corpus records have host values. All 54 non-corpus rows match the B0 audit by slug/name/origin/host/source URL. The 54-row existing reconciliation remains the primary record; this independent check is supplementary.
+- The 268-row snapshot has 218 non-empty unique hosts and 50 hostless records. Exact normalized display names are 267 across 268 rows; only the WBBPE legacy-domain group is duplicated.
+
+### Session 25 official-source adjudication updates
+
+- **Conflict 001 is upgraded to HIGH-CONFIDENCE IDENTITY/HOST MISMATCH CONFIRMED.** WBSCHE lists MAKAUT at `makautwb.ac.in` and Murshidabad University separately at `murshidabaduniversity.ac.in`. The current first-party `msduniv.ac.in/General-notice.aspx` page identifies Murshidabad Maharaja Krishnath University and shows a 19-Nov-2026 Guest Teacher walk-in notice. A 17-Nov-2026 official registrar PDF hosted at `msduniv.ac.in` confirms university identity/host. MAKAUT's current career page lists current vacancies. The current M5-FA-023 results-notice route is not a recruitment listing; `General-notice.aspx` is the verified recruitment-notice route candidate. See updated Conflict 001.
+- Public-label adjudication remains seven rows. WBPSC migration and the two WBBPE discontinued hosts are confirmed; `wbbeprimary.org` remains unverified; WBSSC's old host is exam-specific; WBMSC's current official site is confirmed; `hmcgov.in` is likely legacy because official district and 2025 recruitment evidence link to `myhmc.in`, but formal migration proof is still absent.
+
+### B2 remains incomplete
+
+- The exact original **13 family + 2 listing dispute IDs/definitions** remain unrecovered. They are not mapped to the 19 literal family-label or 44 route deltas.
+- 186 primary and 44 secondary unmatched candidate observations remain B1 carry-forward.
+- Host ownership/route evidence remains incomplete for the 50 hostless and 42 source_url-less records; 28 directory-linked university hosts are candidate mappings, not all recruitment routes verified.
+- The 24 alias groups have a row-level synthesis, but medium/low confidence hosts/redirects and all direct captures remain open.
+- No canonical authorities, assignment data, source-family/reader code, app, DB, schema/migration, Cloudflare or production changes. No app tests/build/deployment claimed. B3 not started; M6 closed.
+
+**Continuation branch:** `senior/m5-b2-identity-reconciliation-2026-11-27` (draft PR #10, unmerged). A temporary second branch was created during branch-name recovery; its independent data artifacts were copied into this existing B2 branch. No second PR was opened.
