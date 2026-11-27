@@ -1,3 +1,16 @@
+## Senior Session 40 — expanded historical 13+2 recovery audit (2026-11-28)
+
+- Repository-wide tree audit found four ZIP files. Session 40 added the 5,585,596-byte sibling archive `docs/project-control/evidence/research-recovery-20261124.zip` (Git blob `ece4e3319d260a6042824e47d23b0df22887d893`, SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`) to the prior three-archive scan.
+- [GitHub Actions run 46069703033](https://github.com/eduapexia-hub/apexia/actions/runs/46069703033) PASS; expanded recursive scan produced 7 archive layers, 73 path leads, 800 matching lines (cap reached), 0 errors.
+- The extra archive is an outer wrapper containing the same B0 Historical Recovery Package, AB0.zip and BB0.zip already in the scan base; it is not a fourth independent original source.
+- No original row-level 13+2 dispute artifacts were found. Recovery Ledger says `family_reconciliation.json`, `adjudication_register.json`, `db_watch_config.json`, `host_profiles.json` NOT FOUND. AB0 handoff references `wbssc-group-d.revisionNote` and `wbcs-exe.revisionNote`, but neither file is present in the four ZIPs or checked branches.
+- WAVE_STATE preserves aggregate counts only: 13 family (8 AGENT_DECISION, 5 OPEN) and 2 listing (both AGENT_DECISION). It does not provide the original row IDs, compared values, source pointers and decisions.
+- The manifest identifies a prior original workspace archive of 443,860,271 bytes, SHA-256 `d48e26bf2a7091a208e1b7cf39fc954f018fc82f267f0171282fa6aeda8fc7a9`, 14,081 entries, of which only 89 files were selectively extracted. That original ZIP is absent from all checked GitHub branches and the ChatGPT Library. Google Drive connector is disabled by administrator in this environment.
+- R-001/R-002 remain BLOCKED; R-003 OPEN / NOT ADJUDICATED. No replacement methodology or scope exception applied without owner approval.
+- No canonical, assignment, route, reader, database, security, deployment or production changes. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Senior Session 39 — WBSETCL robots-first capture and reader candidate (2026-11-28)
 
 - Added isolated robots-first capture runner, safety tests and workflow for M5-FA-055 WBSETCL; [capture run 46069277159](https://github.com/eduapexia-hub/apexia/actions/runs/46069277159) succeeded.
