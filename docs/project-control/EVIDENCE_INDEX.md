@@ -314,3 +314,5 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Shared WBMSC Municipal recruitment route: `B2_SHARED_MUNICIPAL_ROUTE_22.csv` (22 rows; 21 DAs + Chandannagore; 13 of 21 in 2026 Ad #02); `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (Municipal Commission domain vs distinct Madrasah Commission).
 
 - Population clarification: shared route register covers all 21 official UDMA-listed DAs plus Chandannagore (22 rows); 13/21 are named in 2026 Ad #02, eight not named (two hosted; six hostless).
+
+- Non-corpus 54-row B0 audit reconciliation: `B2_NONCORPUS_54_RECONCILIATION.csv` (40 named-no-URL + 14 research-added; 54 exact structural links; 38 candidate URL leads, not verified hosts).
