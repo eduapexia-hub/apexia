@@ -29,7 +29,10 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install pinned offline extraction dependency
-        run: python -m pip install pypdf==5.3.0
+        run: |
+          python -m pip install pypdf==5.3.0
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr
       - name: Extract captured PDF text and validate provenance
         run: |
           python -m unittest app/jobs/_tests/m5/test_b2_session44_notice_extraction.py -v
@@ -39,17 +42,20 @@ jobs:
           python scripts/b2_session44_extract_notice.py \
             --pdf "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.bin" \
             --output-text "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extracted.txt" \
-            --output-meta "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json"
+            --output-meta "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json" \\
+            --ocr
           python scripts/b2_session44_extract_notice.py \
             --pdf "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.bin" \
             --output-text "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extracted.txt" \
-            --output-meta "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extraction.json"
+            --output-meta "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extraction.json" \\
+            --ocr
       - name: Commit extracted text evidence to B2 branch only
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extraction.json"
+          git add "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46071721110/wbsidcl-in/route-05.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-08.extraction.json" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extracted.txt" "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/route-captures/session44-wbsidcl/run-46072156865/wbsidcl-in/route-09.extraction.json" \\
+            --ocr
           git commit -m "B2 Session 44: add extracted text for consultant notice"
           git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
