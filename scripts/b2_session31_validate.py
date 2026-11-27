@@ -307,6 +307,68 @@ def main():
     except Exception as exc:
         wbsetcl_reader_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     wbsetcl_reader_checks["result"] = "PASS" if not wbsetcl_reader_checks["failures"] else "FAIL"
+    wbssc_capture_checks = {"result": "FAIL", "failures": []}
+    try:
+        wbssc_manifest_path = EVIDENCE / "route-captures/session43-wbssc/run-46071108560/manifest.json"
+        wbssc_doc = json.loads(wbssc_manifest_path.read_text(encoding="utf-8"))
+        capture = wbssc_doc.get("capture", {})
+        robots = capture.get("robots", {})
+        routes = capture.get("routes", [])
+        if wbssc_doc.get("schema") != "m5-b2-session43-wbssc-capture/1":
+            wbssc_capture_checks["failures"].append("Session 43 WBSSC capture schema mismatch")
+        if wbssc_doc.get("canonical_or_assignment_changes") != "NONE" or wbssc_doc.get("application_submission") != "NOT_PERFORMED":
+            wbssc_capture_checks["failures"].append("Session 43 must not change assignments or submit applications")
+        if wbssc_doc.get("wordpress_api_probes") != "DISABLED":
+            wbssc_capture_checks["failures"].append("Session 43 WordPress API probes must remain disabled")
+        if robots.get("http_status") != 200 or robots.get("body_capture_state") != "COMPLETE" or robots.get("body_sha256") != "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add":
+            wbssc_capture_checks["failures"].append("Session 43 robots.txt response/hash mismatch")
+        if len(routes) != 4 or {r.get("route_id") for r in routes} != {"p4-recruitment-listing", "revised-preliminary-list-ix-x", "provisional-panel-waiting-list-xi-xii", "scribe-form-nts-2025"}:
+            wbssc_capture_checks["failures"].append("Session 43 route inventory mismatch")
+        for route in routes:
+            if route.get("state") != "FETCHED" or route.get("http_status") != 200 or route.get("robots_decision") != "ROBOTS_RULE_CHECKED":
+                wbssc_capture_checks["failures"].append(f"Session 43 route not robots-checked HTTP 200: {route.get('route_id')}")
+            if not route.get("final_url", "").startswith("https://www.westbengalssc.com/"):
+                wbssc_capture_checks["failures"].append(f"Session 43 route left the approved first-party origin: {route.get('route_id')}")
+        listing = next((r for r in routes if r.get("route_id") == "p4-recruitment-listing"), {})
+        large_pdf = next((r for r in routes if r.get("route_id") == "revised-preliminary-list-ix-x"), {})
+        panel_pdf = next((r for r in routes if r.get("route_id") == "provisional-panel-waiting-list-xi-xii"), {})
+        scribe_pdf = next((r for r in routes if r.get("route_id") == "scribe-form-nts-2025"), {})
+        if listing.get("body_capture_state") != "COMPLETE" or listing.get("body_sha256") != "cf8de7cc76b6d838ce84801b6cba8ab50b53c44c226348482489a594cfb70323" or listing.get("body_length_bytes") != 81233:
+            wbssc_capture_checks["failures"].append("Session 43 WBSSC recruitment listing body hash/size mismatch")
+        if large_pdf.get("body_capture_state") != "TOO_LARGE_NOT_SAVED" or large_pdf.get("safe_response_headers", {}).get("content-length") != "4997376":
+            wbssc_capture_checks["failures"].append("Session 43 >2 MiB PDF must remain explicitly too-large/not-saved")
+        if panel_pdf.get("body_capture_state") != "COMPLETE" or panel_pdf.get("body_sha256") != "fbfa465682fbdf8058fcd4e6d637a2aadedc1a19758e248137534375d7256f6c":
+            wbssc_capture_checks["failures"].append("Session 43 panel/waiting-list PDF hash mismatch")
+        if scribe_pdf.get("body_capture_state") != "COMPLETE" or scribe_pdf.get("body_sha256") != "db8402ce6b03e8d00b7472903c08bb7bc5ef95d2919f86a4f964d7fddccde8d6":
+            wbssc_capture_checks["failures"].append("Session 43 scribe PDF hash mismatch")
+        if wbssc_doc.get("external_hosts_not_fetched") != ["old.westbengalssc.com", "wbsschelpdesk.com"]:
+            wbssc_capture_checks["failures"].append("Session 43 external old-site/helpdesk hosts must remain excluded")
+        route_rows = read_csv(EVIDENCE / "B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION43.csv")
+        if len(route_rows) != 1 or route_rows[0].get("record_id") != "M5-FA-062":
+            wbssc_capture_checks["failures"].append("Session 43 must contain exactly one M5-FA-062 route adjudication")
+        if route_rows:
+            rr = route_rows[0]
+            if "P4_LISTING_ROUTE_CONFIRMED" not in rr.get("route_adjudication", "") or "ROLE_SPLIT_NOT_ALIAS" not in rr.get("route_adjudication", ""):
+                wbssc_capture_checks["failures"].append("Session 43 WBSSC route-role split disposition missing")
+            if rr.get("canonical_or_assignment_change") != "NONE":
+                wbssc_capture_checks["failures"].append("Session 43 WBSSC route adjudication changed canonical/assignment data")
+            if rr.get("listing_body_sha256") != listing.get("body_sha256"):
+                wbssc_capture_checks["failures"].append("Session 43 route row does not match captured listing hash")
+        page_path = EVIDENCE / "route-captures/session43-wbssc/run-46071108560/westbengalssc-com/route-01.html"
+        page_text = page_path.read_bytes().decode("iso-8859-1")
+        page_links = len(re.findall(r"<a\\b", page_text, re.I))
+        if "WBSSC Teacher and Non-Teacher Recruitment" not in page_text or page_links != 73:
+            wbssc_capture_checks["failures"].append("Session 43 WBSSC listing title/link census mismatch")
+        wbssc_capture_checks["counts"] = {
+            "robots_http_status": robots.get("http_status"), "routes": len(routes),
+            "listing_bytes": listing.get("body_length_bytes"), "listing_links": page_links,
+            "panel_pdf_bytes": panel_pdf.get("body_length_bytes"), "scribe_pdf_bytes": scribe_pdf.get("body_length_bytes"),
+            "large_pdf_state": large_pdf.get("body_capture_state"), "external_hosts_fetched": 0,
+        }
+        wbssc_capture_checks["result"] = "PASS" if not wbssc_capture_checks["failures"] else "FAIL"
+    except Exception as exc:
+        wbssc_capture_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    wbssc_capture_checks["result"] = "PASS" if not wbssc_capture_checks["failures"] else "FAIL"
     noncorpus_checks = {"result": "FAIL", "failures": []}
     try:
         crosswalk_rows = read_csv(EVIDENCE / "B2_NONCORPUS_54_RECONCILIATION.csv")
@@ -434,13 +496,13 @@ def main():
     except Exception as exc:
         noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS" and wbsetcl_reader_checks["result"] == "PASS"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS" and wbsetcl_reader_checks["result"] == "PASS" and wbssc_capture_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–42 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–43 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -477,11 +539,15 @@ def main():
               f"- Counts: {json.dumps(wbsetcl_reader_checks.get('counts', {}), sort_keys=True)}"]
     if wbsetcl_reader_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in wbsetcl_reader_checks["failures"]]
+    lines += ["", "### Session 43 WBSSC route/capture integrity", f"- Result: {wbssc_capture_checks['result']}",
+              f"- Counts: {json.dumps(wbssc_capture_checks.get('counts', {}), sort_keys=True)}"]
+    if wbssc_capture_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in wbssc_capture_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "wbsetcl_reader_integrity": wbsetcl_reader_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "wbsetcl_reader_integrity": wbsetcl_reader_checks, "wbssc_capture_integrity": wbssc_capture_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
