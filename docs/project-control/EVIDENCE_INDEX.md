@@ -422,3 +422,14 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv and B2_SESSION31_WORDPRESS_READER_CONTRACT_REVIEW.md — four verified HTML reader profiles; eleven P4-only family rows remain unresolved (M5-FA-055 route captured but family unresolved).
 
 - B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md — 14 source-backed non-corpus identity/host dispositions; 40/54 remain open.
+
+
+## B2 Session 33 — historical recovery and identity adjudication (2026-11-28)
+
+- `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION33.csv` — six source-first rows for Harichand Guruchand University, Hindi University, Mahatma Gandhi University, Murshidabad University, Netaji Subhas Open University and Rabindra Bharati University. Cumulative 26/54 reviewed; 28 remain.
+- `CONFLICT-001-MAKAUT-MURSHIDABAD.md` — fresh 19-Nov-2026 Murshidabad Registrar notice and dual-directory host evidence; identity/route mismatch strengthened; canonical/assignment correction remains owner-approval gated.
+- `B2_CONFLICT_REGISTER_INDEPENDENT.csv` — source pointers extended for Conflict 001.
+- `B2_RESIDUAL_UNCERTAINTY_AND_PROPOSED_EXCEPTION_REGISTER.csv` and `WORK_REGISTER.csv` — R-003 and B2 progress updated to 26/54, 28 open.
+- `scripts/b2_historical_deep_scan.py` and isolated workflow files — read-only recursive archive scan harness. Execution result and generated report were not independently verified in Session 33; no historical 13+2 recovery credit is claimed.
+- Full report: `docs/project-control/session-reports/SESSION-2026-11-28-33-senior-B2-historical-recovery-and-identity-adjudication.md`.
+- No canonical/assignment/host/alias/reader changes; B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.
