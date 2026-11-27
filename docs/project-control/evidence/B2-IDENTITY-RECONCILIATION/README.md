@@ -1,24 +1,22 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 37 completed source-first evidence review of the final ten non-corpus identities; cumulative unique canonical-key reviews are 54/54 after the Kalyani key mapping. This does not establish an individual official host/recruitment feed for every identity or complete legal adjudication of all 268 authorities.  
+**Status:** IN PROGRESS — Session 38 rechecked all eleven P4-only family/platform records. No current platform-family promotions were made; no reader/pagination acceptance. Session 37 non-corpus evidence-review coverage remains 54/54 after the Kalyani key mapping. This is not full legal identity, host, route or reader closure.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 37 (2026-11-28)
+## Latest checkpoint — Senior Session 38 (2026-11-28)
 
-- Session 36 left ten canonical identities not yet reviewed in the 54-row non-corpus population. Session 37 added ten unique source-backed row-level identity/host/route/lifecycle adjudications.
-- Official WBMSC Advertisement 02/2026 lists 13 Development Authorities, including six names in the Session 37 batch; MKDA 17/2025, NKDA 09/2025 and PDA 10/2025 add further authority-specific recruitment-route evidence.
-- SRMUJ first-party Manpower archive, SJDA first-party OurNews, TRDA first-party Notice archive and TRDA Group-D notice provide direct employment-route evidence.
-- UDMA/MSCWB spelling variants “Gazoldoba/Gazaldoba” and “Tarkeshwar/Tarakeswar” are preserved as source variants; no canonical rename or alias merge.
-- Mukutmanipur candidate `mdaofficial.in` now returns a domain-expired notice and is not accepted as a current official host.
-- All ten Session 37 rows have 13 columns, source URLs, next actions and `canonical_or_assignment_change=NONE`.
-- Cumulative non-corpus evidence-review coverage: **54/54 unique canonical keys; 0 not-yet-reviewed** after applying the one Kalyani session-key mapping. This is not a claim that all 54 have standalone hosts/current vacancies or that all 268 legal identities are fully adjudicated.
-- GitHub Actions [run 46068587844](https://github.com/eduapexia-hub/apexia/actions/runs/46068587844), attempt 2, PASS on candidate SHA `5afbbcbd80dfe70b3d6ad3097829154e11db06e6`: 20 CSVs/1,756 rows; final integrity; 215 offline tests; 28-row route-capture integrity; four WordPress profiles; 15-row family/reader addendum; project-control; Session 31–37 identity continuity (54/54, zero remaining, zero canonical/assignment changes). Scope is bounded structural/regression validation, not B2/M5 acceptance.
-- Validation receipt commit / ending branch HEAD: `0046e6cc0a950c58d13a2456ed5ee93fc7c6f0ee`.
-- Original 13+2 historical dispute records remain unrecovered; R-001/R-002 BLOCKED. R-003 OPEN / NOT ADJUDICATED. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3.
+- Added 11 row-level platform/route rechecks for M5-FA-008, 011, 014, 015, 021, 022, 028, 047, 048, 055 and 061.
+- NIC hosting, S3WaaS CDN assets and URL suffixes are explicitly not treated as proof of runtime family. All P4 labels remain historical metadata; no new family or reader acceptance.
+- District recruitment categories at Dakshin Dinajpur, Hooghly and Purba Bardhaman were empty at capture; archives remain to inspect.
+- Kolkata Collectorate and MEELS are mixed notices/advertisements, not automatically recruitment feeds. WBSLSA is a multi-employer recruitment publisher. WBJEEB .in has an employment index; the linked .nic.in host is exam/admission oriented.
+- WBSETCL first-party Career page and official REC/2026/04 PDF establish 202 vacancies across five post types; online registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. Third-party DigiAlm form returned 403 and is not runtime-verified.
+- All 11 rows have 16 columns, unique assignment IDs, sources/next actions and no canonical/assignment changes.
+- Session 37 validation remains PASS on candidate SHA `5afbbcbd80dfe70b3d6ad3097829154e11db06e6`; Session 38 has not yet run CI.
+- Original 13+2 disputes remain unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 remains IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
