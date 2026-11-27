@@ -38,7 +38,15 @@ No canonical catalogue, assignment, reader/parser, app, DB/schema/migration, Clo
 - Started renewed source recovery for the 13+2 dispute population.
 - No tests or runtime application validation performed at this checkpoint; the work is research/control-focused.
 
-## 6. Next actions
+## 6. Additional source recheck performed
+
+Two hostless WB-REC records were rechecked using official-source indexed pages and direct-page inspection where available:
+- **High Court / district judiciary route:** Calcutta High Court official district recruitment index and Purba Medinipur official district court page expose recruitment routes. The district-court page shows Recruitment, district employment notifications, and a district-specific application link; this supports a distributed judgeship route rather than a single generic apply portal. Direct High Court fetch timed out; direct district page was read. Candidate hosts/routes are documented without canonical promotion.
+- **WBPHIDCL:** First-party indexed corporate/recruitment/news pages identify the domain and recruitment content including Advertisement 03/2025, application, written exam notice and admit card. Direct fetch timed out/HTTP 500; candidate host/route identified but direct capture remains open.
+- Created `B2_HOSTLESS_TWO_ROUTE_SOURCE_RECHECK.csv` and updated the hostless 50-row crosswalk, B2 README, evidence index and current state. No canonical field was changed.
+
+
+## 7. Next actions
 1. Recover the original 13 family + 2 listing IDs/definitions from historical source files, if possible.
 2. Triage unresolved identity/host/route records into evidence-backed statuses without promoting uncertain candidates.
 3. Reconcile hostless university routes and shared municipal route scope without conflating directory, notice-publisher and employer roles.
