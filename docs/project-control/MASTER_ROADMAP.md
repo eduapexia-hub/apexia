@@ -256,3 +256,7 @@ B2 remains **IN_PROGRESS**. Additional senior-only registers now cover all 50 ho
 
 ### P4 crosswalk result — Session 24
 The complete 145-host P4 readiness population has now been crosswalked: 145 unique P4 hosts, 145/145 exact single matches to current canonical hosts and recovered historic hosts. The 62 LIST-PARSEABLE rows align with the 62 assignments; 83 nonparseable rows (46 no-answer, 21 list-not-found, 16 needs-browser) also link structurally by host. This closes the P4 population-to-canonical/historic structural join, not source ownership, authority identity, recruitment-route correctness or reader validity.
+
+
+### Family taxonomy result — Session 24
+P4 platform family, historical parser enum and M5 reader family are separate dimensions. The 145-host snapshot shows 17 exact P4/historic labels, 82 nonblank taxonomy differences and 46 missing P4 labels; 62 assignment `family_p4` values match readiness 62/62. Literal M5/historic and M5/P4 comparisons are documented, not treated as defect counts. See `B2_FAMILY_TAXONOMY_RECONCILIATION.md` before any mapping or reader-family change.
