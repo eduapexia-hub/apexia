@@ -80,3 +80,8 @@ After the alias/residual CSV edits were committed, I fetched all 20 B2 registers
 ### Final checkpoint and validation
 
 Ending branch SHA: `59dca746bdb1b1588f28ad8f9ed3b78ab79d46b9`. PR #10 remains open/draft/unmerged. Post-edit independent CSV audit passed 20 registers / 1,756 rows / zero failures at SHA `a816ec055fc4503321784de80240a43f15cc49cb`; subsequent commits updated documentation only and did not change CSV registers. Python reproduction script, application/reader/CI/database/deployment/production/full M5 regression checks were not run. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.
+
+
+### Latest post-edit audit supplement
+
+The WBMSC public-label row was refined after the first Session 29 audit, so the full 20-register validation was run again at exact SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`. It passed 20 CSVs / 1,756 rows / zero failures, including cross-register comparisons and an additional hostless-candidate non-overlap check. Canonical population checks: 268 = 214 corpus + 40 named-no-URL + 14 research-added; 50 hostless; 42 source-URL-less; no duplicate normalized hosts; one duplicate normalized-name group. P4: 145 hosts = 62 LIST-PARSEABLE + 46 NO-ANSWER-HERE + 21 LIST-NOT-FOUND + 16 NEEDS-BROWSER; 62 assignment-present. See the validation receipt. Python reproduction script, app/reader/CI/DB/deployment/full M5 regression remain unexecuted.

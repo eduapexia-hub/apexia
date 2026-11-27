@@ -384,3 +384,8 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 ## B2 Session 29 — post-edit integrity audit
 
 - `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md` — fresh quote-aware audit of all 20 B2 CSV registers after Session 29 edits; 1,756 rows, expected counts/widths/keys/cross-register comparisons passed with zero failures at SHA `a816ec055fc4503321784de80240a43f15cc49cb`. Python reproduction script and app/reader/CI/DB/deployment tests not claimed.
+
+
+## B2 Session 29 — final post-edit integrity audit
+
+- `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md` — full 20-register quote-aware audit after WBMSC public-label refinement; exact SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`; 1,756 rows; zero failures; includes hostless overlap and canonical/P4 population checks.

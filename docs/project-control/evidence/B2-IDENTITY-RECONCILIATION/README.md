@@ -314,3 +314,8 @@ The four alias-review row updates and residual-register updates were re-audited 
 ### Session 29 public-label refinement — WBMSC
 
 The seven-row public-label register now records that the 10-03-2026 official recruitment PDF identifies `www.wbmsc.com` as the Madrasah Service Commission's official website, while direct root checks on 2026-11-28 returned generic CentOS-WebPanel test pages. `srv1.wbmsc.co.in` hosts a Commission verification document, but this does not establish the .co.in root as an alias. Retain the evidence-backed Official identity label with a separate current-availability exception; keep merger-pending status and alias uncertainty open. No canonical host or route change.
+
+
+## Senior Session 29 — latest post-edit integrity audit
+
+After the WBMSC public-label evidence refinement, the full 20-register quote-aware audit was rerun at SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`. Result: PASS — 1,756 data rows, zero row-count/width/key/cross-register failures. Additional checks: canonical population 268 = 214/40/14; 50 hostless; 42 source-URL-less; zero duplicate normalized hosts; one duplicate normalized-name group; P4 145 states = 62/46/21/16; 62 assignments; hostless candidate groups are disjoint (28/20/2). Full receipt: `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`.
