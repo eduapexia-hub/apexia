@@ -90,6 +90,13 @@ No PASS is claimed until GitHub Actions reports the exact candidate SHA as succe
 
 No canonical data, P4 assignments, host/source URLs, public labels, reader/parser, application, database/schema, security, DNS, Cloudflare, deployment or production changes. No juniors. No new branch or PR. B3 remains NOT READY / NOT STARTED; M6 remains CLOSED.
 
-## 8. Next action
+## 8. Ending checkpoint
+
+- Validation candidate SHA: `5afbbcbd80dfe70b3d6ad3097829154e11db06e6`.
+- Validation workflow commit: `0046e6cc0a950c58d13a2456ed5ee93fc7c6f0ee`.
+- Ending branch HEAD verified: `0046e6cc0a950c58d13a2456ed5ee93fc7c6f0ee`.
+- Existing PR #10 remains open/draft/unmerged; no merge or production deployment.
+
+## 9. Next action
 
 After the Session 37 CSV is committed, extend the deterministic identity validator, run the exact-SHA GitHub Actions checks and independently inspect the receipt. Then continue with historical 13+2 recovery and family/route adjudication; do not represent the 54/54 non-corpus evidence-review count as B2 acceptance.
