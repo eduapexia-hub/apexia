@@ -124,3 +124,9 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - The original 443 MB workspace archive itself is not included; its whole-archive SHA-256 and ZIP CRC remain manifest-reported. The generator was not rerun by senior. These qualifications remain open provenance limitations, but do not reinstate the missing-artifact blocker.
 - **CF-M5-07 remains OPEN** for the modern identity/observed-family/reader/route crosswalk. Retain the 13 family + 2 listing decisions, 19 literal historical-parser/M5-family differences, seven historical/current public-label differences and M5-FA-023 conflict as separate unresolved items. G-02 remains FAIL, B2 OPEN and B6 PARTIAL.
 - B1 remains IN_PROGRESS: continue senior-owned official-source discovery, deduplicate against accepted evidence and canonical populations, and do not convert name-only, directory-only or archived candidates into verified sites.
+
+
+## Senior Session 21 — B1/R1 evidence update (2026-11-27)
+
+- **PC-B-001 / F-021 remains OPEN.** B1.1–B1.6 evidence stages produced a 495-observation master ledger, route map, PSU/SPSE matrix and identity/alias crosswalk. Remaining gaps: eight IGOD Academy/Institution and 18 IGOD Others results not individually exposed in the static capture; dynamic P&RD lower-tier Panchayat selectors; Finance's 29-entry SPU list is not exhaustive; 186 primary and 44 secondary observations still need identity adjudication. Do not claim all West Bengal government recruitment websites are covered.
+- **PC-B-005 remains OPEN.** Four PEIR minority-share JVs (10–26% Government share) are recorded separately. Central-government employers/institutions in West Bengal remain outside the state-government denominator pending explicit owner scope approval.
