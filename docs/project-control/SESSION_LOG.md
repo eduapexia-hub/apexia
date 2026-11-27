@@ -334,3 +334,6 @@ Added `B2_HOSTLESS_50_RECONCILIATION.csv`. All 50 hostless canonical records are
 
 ### Session 24 official university host map and M5-FA-023 follow-up
 Added `B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv` from the official WBSCHE directory and integrated it into `B2_HOSTLESS_50_RECONCILIATION.csv`. Validation: 50 unique hostless rows, 28 university directory host candidates, 20 B1 candidate-name links, 2 unmatched (High Court/district judiciary route and WBPHIDCL). No canonical host/source URLs were populated. Conflict 001 addendum records the WBSCHE host distinction between MAKAUT `makautwb.ac.in` and Murshidabad University `murshidabaduniversity.ac.in`, plus MAKAUT career evidence; direct Murshidabad re-capture remains pending. Recommendation is reversible and canonical edits remain prohibited.
+
+### Session 24 university recruitment routes
+Added `B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv` for the 28 hostless university identities; corrected scope by removing Rabindra Bharati (already hosted) and adding Kanyashree University. 13 first-party recruitment/career/notice routes verified, 1 Burdwan employment route partially verified, 13 open. Route URLs integrated into host map and hostless crosswalk. Not exhaustive pagination/capture; no canonical host/route changes.
