@@ -120,3 +120,7 @@ The shared route register was expanded and renamed to `B2_SHARED_MUNICIPAL_ROUTE
 
 ## Non-corpus 54-row crosswalk progress
 Created `B2_NONCORPUS_54_RECONCILIATION.csv`, matching 54 canonical non-corpus records (40 named-no-URL and 14 research-added) to the recovered B0 audit. Structural checks: 54/54 exact slug/name/origin/host/source URL comparison. 38/54 have candidate URL leads in the B0 evidence; those remain unverified discovery leads. Historical provenance, evidence sources, row-note gaps and next verification steps are preserved. A validation pass found the initial generator referenced the wrong CSV header for candidate URL(s); the field mapping was corrected and the current register rechecked before acceptance.
+
+
+## Full 145-host P4 crosswalk — major finding
+Added `B2_P4_145_HOST_RECONCILIATION.csv`. Independent parsing confirms 145 unique P4 hosts; **all 145 match exactly one current canonical host and one recovered historical host**. The 62 LIST-PARSEABLE hosts match the 62 assignments. The remaining 83 statuses (46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER) also match canonical/historical hosts structurally. This closes the 145-host population crosswalk at structural level; it does not prove legal authority identity, source ownership, route correctness, reader correctness or live-host failure.
