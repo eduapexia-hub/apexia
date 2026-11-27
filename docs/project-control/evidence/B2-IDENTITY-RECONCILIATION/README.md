@@ -1,70 +1,82 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — baseline assembled; no canonical adjudication or edits made.
-**Date:** 2026-11-27 (Asia/Kolkata)
-**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
-**Base development HEAD:** `271595d05963fc1414fd3edf3afd3d057475b30e`
-**Role:** Senior-only identity, authority/host/source-route reconciliation
+**Status:** IN PROGRESS — initial baseline assembled, discrepancy register created, source adjudication underway.  
+**Date:** 2026-11-27 (Asia/Kolkata)  
+**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
+**Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
+**Senior-only:** no junior task, execution, or review dependency.  
+**Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Purpose and boundary
-This package starts B2 by establishing a reproducible row-level baseline across the current canonical authority dataset, the recovered historical 214-row parser register, and the later 62-row reconstructed P4/M5 assignment register. A structural match (including slug equality) is not proof of legal identity, website ownership, recruitment responsibility, or source-route correctness. B2 is evidence and adjudication only; no canonical/application/database changes are permitted by this package.
+## 1. Purpose and boundary
+B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
 
-## Source populations and provenance
-- Canonical authority dataset: 268 rows; source blob SHA `49b08381ec2af26409c3714860d9a094c4295b2d`.
-- Recovered historical parser register: 214 rows; source blob SHA `5057047797c99ea94deb96b181477a06933c9a9f`.
-- Reconstructed P4/M5 family assignment register: 62 rows; source blob SHA `6ffaa3996fdaaef6b1bf226bd21db36b4a3d81f1`.
-- B1 candidate identity crosswalk: 232 rows; discovery evidence only.
-- Separate B0 non-corpus audit: 54 rows; not a verified-sites count.
+No canonical catalogue, P4 assignment, source family, application, reader/parser, database, schema/migration, security, Cloudflare or production changes are made in this evidence branch.
 
-## Automated structural comparison
-```json
-{
-  "canonicalTotal": 268,
-  "historical214": 214,
-  "matchedHistoricBySlug": 214,
-  "hostExact": 214,
-  "hostDifferent": 0,
-  "nameExact": 214,
-  "nameDifferent": 0,
-  "entryExact": 214,
-  "entryDifferent": 0,
-  "statusExact": 214,
-  "statusDifferent": 0,
-  "assignmentCount": 62,
-  "assignmentSlugMatches": 62,
-  "assignmentHostExact": 62,
-  "assignmentHostDifferent": 0,
-  "missingHosts": 50,
-  "missingSourceURLs": 42,
-  "nonCorpus": 54,
-  "candidateRows": 232,
-  "audit54Rows": 54
-}
-```
-The 214-row historical file is compared to canonical records by slug. Host/name/source-entry/lifecycle comparisons are reported separately. Assignment rows are linked by authority_slug and independently compare the assignment host with the current canonical host. The register retains both historical and current values; it does not overwrite either.
+## 2. Source populations — keep denominators separate
+- Canonical catalogue: **268** authority rows (214 origin=corpus, 40 named-no-URL, 14 research-added).
+- Recovered historical parser register: **214** rows.
+- P4 readiness snapshot and reconstructed M5 assignment register: **62** hosts/rows on this development HEAD. **The current inspected P4 readiness file is 62 rows; do not silently substitute a previously mentioned 145-host population.** If a 145-row source snapshot is located, it will be separately versioned and compared.
+- B1 primary identity candidate crosswalk: **232** observations.
+- B1 secondary IGOD triage: **105** observations.
+- B1 master ledger: **495** observations (not 495 sites or authorities).
+- Separate B0 non-corpus audit: **54** records; not 54 verified sites.
 
-## Interpretation
-- Historical parser register: recovered source baseline only; parser enum is legacy metadata, not proof of operational reader completion.
-- P4/M5 assignment: reconstructed from P4 and its evidence; profile/family/route states remain independently qualified.
-- 268 canonical authorities: exact identity, lifecycle, host and source URL are not treated as adjudicated merely because fields match.
-- The B1 candidate crosswalk and 54-row non-corpus audit remain separate evidence populations; counts must not be summed as websites or authorities.
-- Missing hosts/source URLs are gaps to classify, not automatically invalid records.
+## 3. Baseline comparison result
+| Comparison | Result | Interpretation |
+|---|---:|---|
+| Historical 214 rows join to current 214 corpus by slug | 214/214 | Structural match |
+| Host, name, entry/source URL, lifecycle status equality | 214/214 each | Exact values, not identity adjudication |
+| 62 P4/M5 assignment rows join by slug | 62/62 | Structural join |
+| P4 assignment host vs canonical host | 62/62 exact | Host equality alone does not prove authority/route relationship |
+| P4 assignment host vs historical host | 62/62 exact | Host equality |
+| Historical parser vs M5 family literal difference | **19/62** | Taxonomy differences; separate from the earlier 13 family + 2 listing adjudication denominator |
+| Historical entry URL vs P4 listing URL literal difference | **44/62** | Route deltas; not automatically defects |
+| Same route delta after simple protocol/www/trailing-slash normalization | **43/62** | Normalized comparison still differs |
+| Historical/current public-label differences | **7** | Lifecycle/public-label adjudication required |
 
-## B2 adjudication criteria
-Each identity/host/route conflict must have: record IDs; both source values; primary-source evidence and URL; observed date; source owner/relationship; confidence; competing hypotheses; disposition; effect on catalogue/reader/route; reversal path; and reviewer. Where evidence is insufficient, disposition remains OPEN/UNVERIFIED/BLOCKED.
+The row-level values and comparisons are preserved in:
+- `B2_CANONICAL_268_STRUCTURAL_AUDIT.csv` (268 rows);
+- `B2_P4_62_ASSIGNMENT_CROSSWALK.csv` (62 rows);
+- `B2_DISCREPANCY_REGISTER.csv` (19 parser differences + 44 route deltas + 7 public-label differences = 70 rows).
 
-## Initial high-priority conflict
-M5-FA-023 (`msduniv.ac.in`) remains a high-priority identity/host conflict between the MAKAUT label and first-party Murshidabad University evidence. Preserve current canonical and assignment values until independently adjudicated. A B2 conflict register is being expanded rather than resolved by slug.
+## 4. Seven public-label differences — high-priority source follow-up
+1. `wbpsc.gov.in` — PSC migration notice says the current site is `psc.wb.gov.in`, and legacy URL no longer exists.
+2. `wbbeprimary.org`, `wbbpe.org`, `wbbprimaryeducation.org` — WBBPE's 23 May 2025 notice says `wbbpe.org` and `wbbprimaryeducation.org` would be discontinued from 26 May 2025 and replaced by `wbbpe.wb.gov.in`; retain historical links as historical, not official-current.
+3. `old.westbengalssc.com` — current commission site refers to this old site for a specific exam-cycle information lane; blanket retired/current label requires route- and cycle-specific treatment.
+4. `wbmsc.com` — first-party site is the West Bengal Madrasah Service Commission; this is a distinct commission and must not be merged with Municipal Service Commission or Medical Services Corporation because the acronym collides.
+5. `hmcgov.in` — older Howrah Municipal Corporation domain; current district/UDMA links point to `myhmc.in`. Historical/canonical role requires further redirect and notice-route checks.
 
-## Non-changes
-No `public/data/jobs/authorities.json`, `docs/m5/M5_FAMILY_ASSIGNMENTS.csv`, application code, source-family configuration, reader/parser, DB/schema/migration, security, Cloudflare or production changes. No junior task or junior involvement. No B3 work.
+Evidence leads (first-party/public official sources):
+- PSC migration announcement: https://psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement
+- WBBPE discontinuation notice: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf
+- WBBPE current host: https://wbbpe.wb.gov.in/
+- WBSSC current recruitment route: https://www.westbengalssc.com/otr/recruitment/
+- WBMSC first-party site: https://www.wbmsc.com/
+- Howrah District current HMC link: https://howrah.gov.in/public-utility/howrah-municipal-corporation/
 
-## Next senior actions
-1. Reconcile exact historical parser vs canonical values and preserve row-level deltas.
-2. Reconcile 62 assignment rows against canonical and historic host/name identity.
-3. Recover the 145-row P4 host readiness population and match by host/route without assuming identity.
-4. Inspect the 13 family/2 listing disputed cases, 19 taxonomy differences and 7 public-label differences as separate denominators; avoid conflation.
-5. Investigate unresolved official identity/host/route conflicts, prioritize high impact and complete a disposition register.
-6. Run independent structural checks on all outputs and update control/session documentation as B2 advances.
+## 5. Taxonomy and route deltas
+- The **19** literal legacy parser/M5 family differences have row IDs in the discrepancy register. They must not be automatically fixed. Some represent broad historical parser enums versus finer reader/platform families (e.g. WordPress), some may represent real platform conflicts, and some are unverified.
+- The **13 family + 2 listing** legacy adjudication denominator is preserved as a separate unresolved control. Its original row list/definition was not found in the current inspected project-control tree. Do not equate it with 19 parser differences or assume it is a subset until source records are recovered.
+- **44** literal historical-entry/P4 listing-route deltas (43 after simple normalization) include root-home versus recruitment-route differences, rejected/truncated routes and captured route qualifications. Route changes are not automatically errors. The evidence register preserves old/current values and source dispositions.
+- Public-label mismatch count is seven, not zero. Do not compare historical labels against assignment CSV (it has no public-label field).
 
-**B2 remains OPEN.** This baseline is not B2 completion, M5 acceptance or authorization for B3.
+## 6. Identity and alias work
+- Current 268 records: 50 missing host; 42 missing source URL. These are classification targets—not automatically defects.
+- Current snapshot has no repeated normalized hostnames; it has one duplicate normalized-name group (two WBBPE legacy-domain records). Alias register already has 24 evidence groups including shared vendor/application hosts, parent host, same-entity candidates and explicit non-merges.
+- B1 crosswalk 232: 31 exact, 15 curated alias, 186 unresolved; no exact/curated alias match does not prove a new legal entity.
+- Keep 54 non-corpus audit separate. Named-no-URL and research-added records are not automatically websites/recruiters.
+- High-priority conflict M5-FA-023 remains: `msduniv.ac.in` is associated in P4 assignment with MAKAUT, but first-party domain evidence identifies Murshidabad University. MAKAUT's first-party host is `makautwb.ac.in`. Preserve original values pending a documented, reversible adjudication.
+
+## 7. Adjudication method
+For each material record/conflict: stable record IDs; old/current source values; primary-source URL and observed date; authority/host ownership evidence; route ownership and recruitment-role distinction; competing hypotheses; confidence; disposition; downstream impact; and reversal path. Distinguish VERIFIED, PARTIALLY VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED and NOT APPLICABLE. No missing-data inference or forced merges.
+
+## 8. Next senior actions
+1. Continue source-backed adjudication of the seven label differences and high-priority MAKAUT/Murshidabad identity conflict.
+2. Locate/recover original definitions and row IDs for the 13 family + 2 listing adjudications.
+3. Reconcile remaining 50 hostless/42 URL-less canonical rows, starting with university/development-authority candidates, against B1 sources and first-party directories.
+4. Reconcile shared-host/vendor/application/alias groups; distinguish employer, authority, recruitment publisher, exam conductor and application vendor.
+5. Compare the 145-host reference population only if its source is recovered; current checked P4 readiness file contains 62 hosts.
+6. Keep reader profile/pagination proof separate from identity and family labels.
+7. Independently validate registers and update continuity records before any B2 completion claim.
+
+**B2 remains OPEN.** No B3 work has started.
