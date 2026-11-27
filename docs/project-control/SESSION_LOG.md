@@ -6,6 +6,7 @@
 - WBSETCL REC/2026/04 current at review date (dated 25-Nov-2026, deadline 15-Dec-2026); 14-page PDF confirms five posts and 202 vacancies. Its Digialm application destination returned 403 to the review tool; no application flow was tested. SUDA PDF inspection confirms two municipal-issued notices (both closed); page footer updated 21-Nov-2026 but displayed last dates end 10-Apr-2026. WBSIDCL recruitment notice deadline 04-Nov-2026 passed; WBSSC legacy PDF is WBBSE requisition data for 2025 cycle; WBTDCC contractual JE engagement explicitly cancelled (board row evidence; attachment body inaccessible). Details: `B2_SESSION32_NOTICE_LINK_FOLLOWUP.md`.
 - WBSIDCL Notice/Circular exposes three pages; no full pagination completeness claim. SUDA archive, WBSETCL www/apex relationship, WBSSC cycle split and WBTDCC lifecycle require follow-up.
 - No route/reader promotion, canonical/host/alias/assignment changes, app/runtime/DB/security/deployment/production changes. No juniors. No tests run in Session 32; Session 31 validation remains historical evidence only.
+- Continued source-first identity adjudication for six more non-corpus university rows (Jadavpur, Calcutta, Burdwan, Kalyani, North Bengal, Presidency). Cumulative 20/54 reviewed, 34 open. Evidence CSV and memo: `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION32.csv`, `B2_SESSION32_NONCORPUS_UNIVERSITY_IDENTITY_REVIEW.md`. No canonical writes.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
 ---
 
