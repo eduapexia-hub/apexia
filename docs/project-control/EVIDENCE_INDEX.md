@@ -362,3 +362,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 
 ## B2 Session 27 — HMC current host/recruitment route
 - `evidence/B2-IDENTITY-RECONCILIATION/B2_HMC_CURRENT_HOST_ROUTE_RECHECK_SESSION27.md` — Howrah District official pages link to `myhmc.in`; HMC-issued 2025 recruitment corrigendum on `myhmc.in` verifies current recruitment/notice host. `hmcgov.in` migration/redirect remains unverified.
+
+## B2 Session 27 — university recruitment route rechecks
+- `evidence/B2-IDENTITY-RECONCILIATION/B2_UNIVERSITY_ROUTE_RECHECK_SESSION27.md` records Jadavpur, Sanskrit College, DHU, SRMUJ and Dakshin Dinajpur route rechecks. University route register tally updated to 16 direct verified (one host-qualified), 2 partial, 9 open, 1 integrity concern. SRMUJ `.org` directory host vs `.ac.in` first-party recruitment host remains alias-unresolved; no canonical promotion.
