@@ -389,3 +389,11 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 ## B2 Session 29 — final post-edit integrity audit
 
 - `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md` — full 20-register quote-aware audit after WBMSC public-label refinement; exact SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`; 1,756 rows; zero failures; includes hostless overlap and canonical/P4 population checks.
+
+
+## B2 Session 30 — historical 13+2 recovery and row-level adjudication
+
+- `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION30_HISTORICAL_13_2_RECOVERY_AND_ROW_LEVEL_ADJUDICATION.md` — source paths inspected and recovery result; original 13+2 identifiers remain unrecovered; B0 binary workbook/ZIP leads remain unparsed.
+- `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv` — 19 family discrepancy rows with separate family/reader dispositions.
+- `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv` — 44 route-delta rows with route/recruitment/identity dispositions and next actions.
+- `docs/project-control/session-reports/SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md` — session record.

@@ -188,3 +188,11 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - Alias rows B1-ALIAS-005/008/009/012 were rechecked. WBTDCL host alias/recruitment role remains open; webcsc.org.in is unverified; Madrasah Commission .com root has an availability exception and .co.in alias remains unverified; WBSEC portals are distinct service endpoints.
 - B2 evidence commit `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36`; control/archive commit `a816ec055fc4503321784de80240a43f15cc49cb`.
 - Original 13+2 disputes, full 268 legal identity adjudication, residual hostless/URL-less routes and reader-family/test obligations remain open. No canonical changes; B3 not started.
+
+
+## Session 30 — B2 historical dispute and row-level adjudication update (2026-11-28)
+
+- **CF-M5-07 / G-02 remains FAIL / OPEN.** Original 13 family + 2 listing IDs/definitions/source values remain unrecovered. Text history/B0 senior review records only counts; two binary B0 workbooks and ZIP packages are present but not parsed. Next: inspect preserved files or request original source artifact / owner-approved replacement scope.
+- **19 family deltas:** row-level register separates four observed WordPress HTML profiles from reader acceptance and preserves blocked, scope-mismatch, archive and P4-only rows. Eleven rows still have only P4 family labels.
+- **44 route deltas:** row-level register has 28 unfetched P4 candidates and 16 qualified evidence-specific states. Mixed notices/advertisements and partial pagination are not accepted as complete recruitment feeds.
+- **No scope substitution:** 19/44 do not replace 13+2. No canonical/assignment changes. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.

@@ -413,3 +413,13 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 - Branch `senior/m5-b2-identity-reconciliation-2026-11-27`; ending SHA `08552e1e5c1ebc103fcbe488688516382c067967`; PR #10 open/draft/unmerged.
 - Latest CSV audit: PASS at data SHA `e9c72a784c3cae8829d0afd47705a3e57cfa3d6e`; 20 registers / 1,756 rows / zero failures. Later commits changed only documentation.
 - B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed. No juniors or canonical changes.
+
+
+## 2026-11-28 — Senior Session 30: historical 13+2 recovery and row-level adjudication
+
+- Started at B2 branch `e143aa7a54286c3fdef0e3b916f9bbf69453b81e`; owner-approved B2-only continuation; PR #10 open/draft/unmerged.
+- Recovered master prompt and re-read archive/current control/B0/B2 records. Inspected M5 carry-forward history and immutable audit/alternate B2 branch.
+- Original 13 family + 2 listing IDs/definitions not found in inspected text evidence; B0 binary workbooks/ZIP packages remain unparsed recovery leads. No inferred replacement IDs.
+- Created 19-row family and 44-row route adjudication registers; unique ID checks pass. 28/44 route rows remain unfetched; 11/19 family rows are P4-label-only.
+- No canonical, assignment, reader, app, DB, migration, security, deployment or production changes; no juniors; no B3.
+- B2 IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN.

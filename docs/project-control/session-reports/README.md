@@ -43,6 +43,7 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 Newest reports appear first. This index is updated with each new report.
 
 | Session report | Role / focus | Summary |
+| [SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md](SESSION-2026-11-28-30-senior-B2-historical-dispute-and-row-level-adjudication.md) | Senior — B2 historical 13+2 recovery and 19/44 row-level adjudication | Original 13+2 IDs remain unrecovered; added separate 19-family and 44-route row-level dispositions without substituting populations. B2 remains IN_PROGRESS / NOT ACCEPTED. |
 |---|---|---|
 | [SESSION-2026-11-28-29-senior-B2-live-source-rechecks-and-integrity-audit.md](SESSION-2026-11-28-29-senior-B2-live-source-rechecks-and-integrity-audit.md) | Senior — B2 current official-source, identity and alias rechecks | Rechecked MAKAUT/Murshidabad and WBTDCL/WBCSC/WBMSC/WBSEC; updated four alias rows, residual dispositions and conflict reports. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
 
