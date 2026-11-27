@@ -331,3 +331,6 @@ Created `B2_PUBLIC_LABEL_ADJUDICATION.csv` with seven label-delta rows, official
 
 ### Session 24 hostless 50-row crosswalk progress
 Added `B2_HOSTLESS_50_RECONCILIATION.csv`. All 50 hostless canonical records are represented: 20 have exact-normalized-name B1.3 crosswalk links, 30 have no B1 crosswalk match. Candidate official directory/shared recruitment route evidence is retained, but no host or legal identity is promoted. Register added to the B2 README, evidence index, work register and draft PR #10.
+
+### Session 24 official university host map and M5-FA-023 follow-up
+Added `B2_HOSTLESS_28_UNIVERSITY_HOST_MAP.csv` from the official WBSCHE directory and integrated it into `B2_HOSTLESS_50_RECONCILIATION.csv`. Validation: 50 unique hostless rows, 28 university directory host candidates, 20 B1 candidate-name links, 2 unmatched (High Court/district judiciary route and WBPHIDCL). No canonical host/source URLs were populated. Conflict 001 addendum records the WBSCHE host distinction between MAKAUT `makautwb.ac.in` and Murshidabad University `murshidabaduniversity.ac.in`, plus MAKAUT career evidence; direct Murshidabad re-capture remains pending. Recommendation is reversible and canonical edits remain prohibited.
