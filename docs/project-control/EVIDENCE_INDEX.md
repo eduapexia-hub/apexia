@@ -256,3 +256,14 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 | Session 19 report | `docs/project-control/session-reports/SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md` | Repository/merge verification, independent row/hash results, catalogue population interpretation, no-changes and B1 handover |
 
 **Decision boundary:** B0 historical-source recovery is COMPLETED WITH QUALIFICATIONS. This does not close CF-M5-07, B2, B6 or G-02. B1 remains IN_PROGRESS. Do not treat 268 catalogue records, 25 discovery candidates, or their arithmetic sum as a verified unique-website/recruiter total.
+
+
+## B1 source-universe evidence — Senior Session 21 (2026-11-27)
+
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_MASTER_SOURCE_UNIVERSE_LEDGER.csv` — 495-row consolidated source-observation ledger with original source payloads.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_KNOWN_GAPS_AND_SCOPE_DISPOSITIONS.csv` — open source-index, route, identity and scope gaps.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.6_MASTER_SOURCE_UNIVERSE_LEDGER_README.md` — counts, crosswalk, stage status and acceptance boundary.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.5_CANDIDATE_IDENTITY_CROSSWALK.csv` and `B1.5_SHARED_HOST_ALIAS_AND_ENTITY_REGISTER.csv` — exact/alias matches, shared hosts, duplicates and non-merges.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1_SHARED_RECRUITMENT_ROUTE_MAP.csv` and `B1.4_PSU_AND_SPSE_ROUTE_VERIFICATION.csv` — official shared routes and PSU/SPSE route status.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.3_IGOD_SECONDARY_DIRECTORY_TRIAGE.csv` — 105 secondary directory observations and crosswalk dispositions.
+- `evidence/B1-SOURCE-UNIVERSE-LEDGER/B1.4_PEIR_JOINT_VENTURE_SCOPE_SUPPLEMENT.csv` — four minority-share JVs held outside the State-owned PSU count.
