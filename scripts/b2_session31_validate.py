@@ -179,6 +179,27 @@ def main():
             family_checks["failures"].append("Session 38 WBSETCL route must preserve the official REC/2026/04 date window")
         family_checks["counts"]["session38_platform_rows"] = len(platform_rows)
         family_checks["counts"]["session38_family_promotions"] = sum("VERIFIED_CURRENT_PLATFORM_FAMILY" in r.get("platform_family_disposition", "") for r in platform_rows)
+        session41 = read_csv(EVIDENCE / "B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION41.csv")
+        if len(session41) != 1 or session41[0].get("record_id") != "M5-FA-055":
+            family_checks["failures"].append("Session 41 must contain exactly one M5-FA-055 family evidence row")
+        if session41:
+            adjudication = session41[0]
+            if adjudication.get("historical_parser") != "custom" or adjudication.get("p4_m5_family_label") != "nic":
+                family_checks["failures"].append("Session 41 must preserve the original custom/nic discrepancy")
+            if not all(x in adjudication.get("current_platform_evidence", "") for x in ["career.php", "table#example", "U40101WB2007SGC113474"]):
+                family_checks["failures"].append("Session 41 lacks direct captured WBSETCL page identity/structure evidence")
+            if "CURRENT_PAGE_RENDERING_CUSTOM_PHP_HTML_SUPPORTED" not in adjudication.get("family_adjudication", ""):
+                family_checks["failures"].append("Session 41 current custom PHP/HTML disposition missing")
+            if "P4_NIC_LABEL_NOT_SUPPORTED_AS_CURRENT_PAGE_PLATFORM" not in adjudication.get("family_adjudication", ""):
+                family_checks["failures"].append("Session 41 must preserve P4 NIC as historical/unconfirmed, not silently promote it")
+            if adjudication.get("capture_sha256") != "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b":
+                family_checks["failures"].append("Session 41 capture hash does not match Session 39 career body")
+            if "TESTED_SOURCE_SPECIFIC_CANDIDATE_ONLY" not in adjudication.get("reader_disposition", "") or "PAGINATION_NOT_TESTED" not in adjudication.get("reader_disposition", ""):
+                family_checks["failures"].append("Session 41 reader disposition must remain candidate-only with pagination open")
+            if adjudication.get("canonical_or_assignment_change") != "NONE":
+                family_checks["failures"].append("Session 41 contains a canonical/assignment change")
+        family_checks["counts"]["session41_family_rows"] = len(session41)
+        family_checks["counts"]["session41_assignment_changes"] = sum(r.get("canonical_or_assignment_change") != "NONE" for r in session41)
         family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
     except Exception as exc:
         family_checks["failures"].append(f"{type(exc).__name__}: {exc}")
@@ -359,10 +380,10 @@ def main():
     all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–39 — reproducible validation results", "",
+        "# B2 Session 31 + Sessions 35–41 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication and M5 offline unit tests.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
