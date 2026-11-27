@@ -160,7 +160,26 @@ def main():
     except Exception as exc:
         family_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     family_checks["result"] = "PASS" if not family_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS"
+    noncorpus_checks = {"result": "FAIL", "failures": []}
+    try:
+        noncorpus_rows = read_csv(EVIDENCE / "B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv")
+        crosswalk_rows = read_csv(EVIDENCE / "B2_NONCORPUS_54_RECONCILIATION.csv")
+        audit_rows = read_csv(EVIDENCE / "B2_INDEPENDENT_54_NONCORPUS_AUDIT.csv")
+        add_ids = [r.get("slug", "") for r in noncorpus_rows]
+        cross_ids = {r.get("slug", "") for r in crosswalk_rows}
+        audit_ids = {r.get("slug", "") for r in audit_rows}
+        if len(noncorpus_rows) != 6 or len(set(add_ids)) != 6: noncorpus_checks["failures"].append("non-corpus adjudication addendum must contain six unique rows")
+        if len(crosswalk_rows) != 54 or len(audit_rows) != 54: noncorpus_checks["failures"].append("non-corpus source registers must each retain 54 rows")
+        if cross_ids != audit_ids: noncorpus_checks["failures"].append("54-row reconciliation and independent audit slug sets differ")
+        if any(x not in cross_ids for x in add_ids): noncorpus_checks["failures"].append("adjudication addendum contains a slug outside the 54-row population")
+        if any(r.get("canonical_or_assignment_change") != "NONE" for r in noncorpus_rows): noncorpus_checks["failures"].append("non-corpus addendum contains a canonical/assignment change")
+        if any(not r.get("evidence_sources") or not r.get("primary_evidence") for r in noncorpus_rows): noncorpus_checks["failures"].append("one or more non-corpus adjudications lack evidence pointers")
+        noncorpus_checks["counts"] = {"addendum_rows": len(nonc​​orpus_rows), "reconciliation_rows": len(crosswalk_rows), "audit_rows": len(audit_rows), "remaining_noncorpus_rows": len(cross_ids - set(add_ids))}
+        noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
+    except Exception as exc:
+        noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
+    noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
+    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
         "# B2 Session 31 — reproducible validation results", "",
@@ -191,11 +210,15 @@ def main():
               f"- Counts: {json.dumps(family_checks.get('counts', {}), sort_keys=True)}"]
     if family_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in family_checks["failures"]]
+    lines += ["", "### Six-row non-corpus identity batch", f"- Result: {noncorpus_checks['result']}",
+              f"- Counts: {json.dumps(noncorpus_checks.get('counts', {}), sort_keys=True)}"]
+    if noncorpus_checks["failures"]:
+        lines += ["- Failures:"] + [f"  - {x}" for x in noncorpus_checks["failures"]]
     lines += ["", f"Overall result: {'PASS' if all_pass else 'FAIL'}", "",
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
