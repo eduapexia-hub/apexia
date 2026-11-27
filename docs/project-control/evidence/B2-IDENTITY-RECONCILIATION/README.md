@@ -342,3 +342,13 @@ After the WBMSC public-label evidence refinement, the full 20-register quote-awa
 See B2_ROW_LEVEL_FAMILY_READER_ADJUDICATION_SESSION31.csv and B2_SESSION31_WORDPRESS_READER_CONTRACT_REVIEW.md for row-level reader/family outcomes.
 
 See B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION31.csv and B2_SESSION31_NONCORPUS_IDENTITY_REVIEW.md for the 14-row identity/host evidence batch; no canonical host or source URL was changed.
+
+
+## Senior Session 32 — independent review of Session 31 route captures
+
+- Added `B2_SESSION32_ROUTE_REVIEW.md`: independently inspected all nine preserved HTML bodies and embedded links, then checked public official pages on 2026-11-28.
+- Three recruitment/employment route profiles are evidenced (SUDA, WBSETCL, WBSSC); WBSIDCL has a distinct recruitment page separate from the P4 mixed notice/circular route. WBTDCC is a mixed notice board with historic/cancelled recruitment records. ICDS is explicitly trial-mode; WBFDCL and WBSTCB captured routes are non-recruitment; IWD is a rules/reference page on a qualified vendor host.
+- WBSIDCL notice/circular controls expose three pages; no full pagination completeness claim. SUDA archive, WBSETCL host/cycle, WBSSC old/new cycle routes and WBTDCC cancellation/history remain follow-up items.
+- No route/reader promotion, canonical/host/alias/assignment change, app/runtime/DB/deployment change. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; B3 not started; M6 closed.
+
+See `B2_SESSION32_ROUTE_REVIEW.md` for row-level dispositions, source URLs and next actions.
