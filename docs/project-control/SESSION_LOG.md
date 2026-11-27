@@ -346,3 +346,6 @@ Validated 20 shared-route rows: 19 DAs + Chandannagore. Official 2026 Advertisem
 
 ### Session 24 shared route population correction
 Expanded and renamed route register to `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: 21 DAs from official UDMA directory + Chandannagore (22 rows). 13/21 in Ad #02; 8 not, including Haldia/KMDA (already hosted) and six hostless. Earlier 19-DA-only count superseded. Original 20-row file deleted.
+
+### Session 24 non-corpus 54-row reconciliation
+Created `B2_NONCORPUS_54_RECONCILIATION.csv` linking 54 canonical non-corpus rows to B0 audit: 40 named-no-URL + 14 research-added, 54/54 exact slug/name/origin/host/source_url structural comparison. 38 have candidate URL leads (unverified). Candidate URL field mapping bug was detected and fixed; current register revalidated. Added to README, evidence index and current state.
