@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-11-28-41-senior-B2-WBSETCL-family-adjudication.md](SESSION-2026-11-28-41-senior-B2-WBSETCL-family-adjudication.md) | Senior — M5-FA-055 family evidence adjudication | Current WBSETCL page source supports custom PHP/HTML and aligns with historical parser custom; P4 NIC label retained as historical/unverified; no assignment change; reader candidate remains unaccepted. |
+| [SESSION-2026-11-28-41-senior-B2-WBSETCL-family-adjudication.md](SESSION-2026-11-28-41-senior-B2-WBSETCL-family-adjudication.md) | Senior — M5-FA-055 family evidence adjudication | Current WBSETCL page source supports custom PHP/HTML and aligns with historical parser custom; P4 NIC label retained as historical/unverified; no assignment change; reader candidate remains unaccepted; GitHub Actions run 46070109821 PASS on candidate SHA 27c9203fdd692084e374b4bc92dfda3182c26c43 (221 tests; Session 41 row validation). |
 
 ## New reports — 2026-11-28 (Session 40)
 
