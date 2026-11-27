@@ -1,21 +1,21 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 39 adds a robots-first WBSETCL career/PDF capture and an isolated source-specific reader candidate. Session 37 non-corpus evidence-review coverage remains 54/54; Session 38 rechecked eleven P4-only family/platform records with zero promotions. This is not full legal identity, host, route, reader or pagination closure.  
+**Status:** IN PROGRESS — Session 40 expanded the historical dispute archive scan to include the repository-level 5.59 MB wrapper ZIP. It contains copies of the same three nested archives and did not recover the original row-level 13+2 records. Session 37 non-corpus review remains 54/54; Session 38 rechecked eleven P4-only family/platform records; Session 39 captured WBSETCL first-party routes and tested an isolated reader candidate.  
 **Date:** 2026-11-28 (Asia/Kolkata)  
 **Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
 **Senior-only:** no junior task, execution, or review dependency.  
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 39 (2026-11-28)
+## Latest checkpoint — Senior Session 40 (2026-11-28)
 
-- WBSETCL capture run 46069277159 PASS; robots 404 explicitly interpreted as no published rules by existing runner policy; no bypass.
-- Career page 200/66,006 bytes/SHA-256 5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b; REC/2026/04 PDF 200/632,086 bytes/SHA-256 148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8.
-- Official notice: 202 vacancies across five post types; registration 25-Nov-2026 11:00 to 15-Dec-2026 23:55. DigiAlm external form not fetched; separate fetch 403.
-- Host distinction wbsetcl.in vs www.wbsetcl.in preserved; no alias or canonical changes.
-- Isolated candidate reader wbsetcl_reader.py + exact table fixture/provenance and four tests; no production dispatch, accepted reader profile or pagination claim.
-- GitHub Actions run 46069481201 PASS on candidate SHA d8c6d54df0d1e475951cfa03ebfd401181e527b9: 221 offline tests, 20 CSVs/1,756 rows, final integrity, route capture, WP profiles, Session 38 family rechecks and Session 39 capture integrity, 54/54 non-corpus continuity. Bounded structural/regression/capture PASS only.
-- Original 13+2 disputes remain unrecovered; R-001/R-002 BLOCKED; R-003 OPEN. B2 remains IN_PROGRESS / NOT ACCEPTED.
+- Added the sibling archive `research-recovery-20261124.zip` to the historical scan; the archive has 120 entries and SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`.
+- It is an outer wrapper containing the same B0 Historical Recovery Package, AB0.zip and BB0.zip already scanned. Seven archive layers, 73 candidate paths, 800 matching lines (scanner cap), zero errors.
+- Original row-level 13+2 records remain unrecovered. The Recovery Ledger explicitly marks the original JSON files NOT FOUND; AB0 HANDOFF references two revisionNote files absent from all checked ZIPs/branches.
+- WAVE_STATE contains only aggregate 13-family / 2-listing counts, not row-level original IDs, compared values, source pointers and decisions.
+- Source manifest records a 443,860,271-byte original workspace ZIP (SHA-256 d48e26bf2a7091a208e1b7cf39fc954f018fc82f267f0171282fa6aeda8fc7a9, 14,081 entries) from which only 89 files were selectively extracted. That original ZIP is not in the repository or ChatGPT Library; Google Drive connector is admin-disabled.
+- R-001/R-002 remain BLOCKED; R-003 OPEN. No replacement scope applied without owner approval.
+- B2 IN_PROGRESS / NOT ACCEPTED.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
