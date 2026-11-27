@@ -1,3 +1,14 @@
+## B2 — Senior Session 24 baseline (2026-11-27)
+
+- B2 README and population/method/status: `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/README.md`
+- 268-row canonical structural audit: `B2_CANONICAL_268_STRUCTURAL_AUDIT.csv`
+- Enriched 62-row P4/M5 assignment crosswalk: `B2_P4_62_ASSIGNMENT_CROSSWALK.csv`
+- 70-row discrepancy register (19 historic parser/M5-family deltas; 44 historic entry/P4 listing URL deltas; 7 historic/current public-label deltas): `B2_DISCREPANCY_REGISTER.csv`
+- Session 24 report: `docs/project-control/session-reports/SESSION-2026-11-27-24-senior-B2-baseline-and-discrepancy-audit.md`
+- Draft PR #10: senior-only B2 evidence baseline; branch `senior/m5-b2-identity-reconciliation-2026-11-27`, base `jobs/m5-primary-recovery`, unmerged.
+
+**Boundary:** current checked P4 readiness snapshot is 62 hosts, not the separately referenced 145 population (not located). Structural joins are not legal-identity adjudications. The 13 family + 2 listing carry-forward decisions are separate and their original row IDs/definitions remain unrecovered. B2 active/open; B3 not started; M6 closed.
+---
 # Evidence Index
 
 This index is a navigation aid. Historical findings remain in their immutable source documents; new source records must point to the exact evidence and date.
