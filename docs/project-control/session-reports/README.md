@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 40)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-40-senior-B2-expanded-historical-recovery.md](SESSION-2026-11-28-40-senior-B2-expanded-historical-recovery.md) | Senior — expanded historical 13+2 recovery audit | Scanned previously omitted 5.59 MB wrapper archive; it duplicates the three known nested archives; no original row-level 13+2 artifacts found. The 443.86 MB original workspace ZIP is absent from repo/Library; R-001/R-002 remain blocked pending source or owner-approved replacement. |
+
 ## New reports — 2026-11-28 (Session 39)
 
 | Report | Agent / task | Summary |
