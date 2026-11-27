@@ -168,7 +168,7 @@ def main():
         add_ids = [r.get("slug", "") for r in noncorpus_rows]
         cross_ids = {r.get("slug", "") for r in crosswalk_rows}
         audit_ids = {r.get("slug", "") for r in audit_rows}
-        if len(noncorpus_rows) != 6 or len(set(add_ids)) != 6: noncorpus_checks["failures"].append("non-corpus adjudication addendum must contain fourteen unique rows")
+        if len(noncorpus_rows) != 14 or len(set(add_ids)) != 14: noncorpus_checks["failures"].append("non-corpus adjudication addendum must contain fourteen unique rows")
         if len(crosswalk_rows) != 54 or len(audit_rows) != 54: noncorpus_checks["failures"].append("non-corpus source registers must each retain 54 rows")
         if cross_ids != audit_ids: noncorpus_checks["failures"].append("54-row reconciliation and independent audit slug sets differ")
         if any(x not in cross_ids for x in add_ids): noncorpus_checks["failures"].append("adjudication addendum contains a slug outside the 54-row population")
@@ -210,7 +210,7 @@ def main():
               f"- Counts: {json.dumps(family_checks.get('counts', {}), sort_keys=True)}"]
     if family_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in family_checks["failures"]]
-    lines += ["", "### Six-row non-corpus identity batch", f"- Result: {noncorpus_checks['result']}",
+    lines += ["", "### Fourteen-row non-corpus identity batch", f"- Result: {noncorpus_checks['result']}",
               f"- Counts: {json.dumps(noncorpus_checks.get('counts', {}), sort_keys=True)}"]
     if noncorpus_checks["failures"]:
         lines += ["- Failures:"] + [f"  - {x}" for x in noncorpus_checks["failures"]]
