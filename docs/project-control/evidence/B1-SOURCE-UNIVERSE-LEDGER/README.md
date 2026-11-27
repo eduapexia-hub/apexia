@@ -71,7 +71,6 @@ B1.3 and B1.4 are not a canonical-data import. No authority rows, application co
 The next dependent work is B2/B3/B4/B6 and other separately controlled M5 workstreams; do not treat this README as authority to start them or to merge the B1 evidence PR. Owner review and approval are required before integration.
 
 ## Files
-s
 
 - `B1_SOURCE_UNIVERSE_LEDGER.csv` — normalized row-level evidence consolidation.
 - `README.md` — method, boundaries and handoff.
