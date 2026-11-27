@@ -375,3 +375,10 @@ Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurall
 - The first generated B2 alias review was found by shape validation to have inconsistent row widths and blank B1 confidence. It was rebuilt from the original B1.5 register: **24/24 rows, 16 columns, B1 confidence preserved (18/5/1), B2 confidence corrected to 19/4/1**. Earlier B2 18/5/1 count is superseded.
 - Five multi-match candidate relationships were source-rechecked: WBSWC official main site links the service host; WBFDCL two sites identify the same corporation with distinct functions; WBMSCL portal linkage remains qualified; WBTDCL pages inaccessible; WBSSC old host is exam-specific. Evidence and reversal paths are in the row-level file.
 - Revalidated all supplemental CSV shapes and counts: 268/214/62/186/24/1/20/5/44/54/145 rows, with no row-width errors.
+
+## Senior Session 27 — B2 continuation and independent CSV audit (2026-11-27)
+- Owner authorization to continue B2 received. Existing branch and PR #10 retained; no new PR or junior agents/tasks.
+- Fresh tree inspection found the preserved historical B0 recovery package in the current B2 branch, including the 214-row parser register and B0 handoff. Prior package-unavailable statements are corrected for availability; recovered evidence does not itself resolve the separate 13 family + 2 listing dispute IDs/definitions.
+- Independently quote-aware parsed ten B2 CSVs: rows 268/214/54/145/62/44/70/50/24/5; all tested keys unique. Field checks: historic host/name/normalized URL/status 214/214, public label 207/214; P4 host 145/145; assignment slug/host/name 62/62; route status 44/44. Route statuses 36 different/1 equivalent/7 missing; hostless partition 28 university candidate, 20 B1 associations, 2 unmapped.
+- Audit report committed at `evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION27_INDEPENDENT_CSV_INTEGRITY_AUDIT.md`. Session-level audit only; no repository-local validator, app test, reader runtime, pagination, build, deployment or production check executed.
+- Updated work register, current state and evidence index. B2 remains IN_PROGRESS; B3 not started; M6 closed.
