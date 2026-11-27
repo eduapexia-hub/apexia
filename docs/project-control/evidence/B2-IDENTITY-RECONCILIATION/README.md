@@ -84,3 +84,11 @@ For each material record/conflict: stable record IDs; old/current source values;
 
 ### Session 24 data-count correction note
 The P4 readiness snapshot is a **145-host** check: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER. The 62-row M5 assignment CSV is only the parseable subset. This clarification supersedes the earlier interim wording that said the 145-host population had not been found.
+
+
+## Public-label adjudication register added — Session 24
+A seven-row source-linked decision register now exists at `B2_PUBLIC_LABEL_ADJUDICATION.csv`. It separates the label delta from current lifecycle state and records findings, recommendations, confidence, primary-source URLs and reversal conditions.
+- **VERIFIED:** WBPSC migration; WBBPE discontinuation of `wbbpe.org` and `wbbprimaryeducation.org`; current WBMSC official host.
+- **PARTIALLY VERIFIED:** old WBSSC host is referenced for an exam-specific notice lane; Howrah's old `hmcgov.in` vs current `myhmc.in` route relationship.
+- **UNVERIFIED:** `wbbeprimary.org` is not named in the WBBPE discontinuation notice, so it cannot be grouped automatically with the other WBBPE legacy domains.
+These are evidence recommendations only. No public_label/status/URL canonical fields were changed. The WBMSC merger/successor meaning remains unresolved even though the first-party site is confirmed as the active Madrasah Service Commission.
