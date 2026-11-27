@@ -1,12 +1,13 @@
 ## Latest verified update — 2026-11-27 (Senior Session 22: B1.3/B1.4 independent recheck)
 
-- **B1 evidence branch:** `senior/m5-b1-3-4-verification-2026-11-27` is a documentation/evidence-only continuation branch from `senior/m5-b1-source-universe`. The prior B1 evidence branch remains unmerged; no merge or production action is claimed.
+- **B1 evidence branch:** `senior/m5-b1-source-universe` was fast-forwarded to the Session 22 evidence/control updates at `e7c12da7262b63a5dec8d560f81f2eb8e14fa362`, updating PR #9. The branch remains unmerged to `jobs/m5-primary-recovery`; no production action is claimed.
 - **B1.3:** independently checked the 232-row primary candidate CSV and 105-row secondary IGOD triage CSV for RFC4180 shape, stable IDs, duplicate IDs and consistent column counts. All rows have consistent widths; no duplicate row IDs were found. The 26 static IGOD index-visibility gaps and dynamic P&RD lower tiers remain explicit.
 - **B1.4:** independently checked the 15-row shared recruitment-route map and 40-row PSU/SPSE route matrix. Fixed the WBMSC application route from the root URL (direct 404) to the verified Webel-hosted `/login.aspx` landing page. Reconfirmed P&RD homepage link to WBPRMS; retained PARTIALLY_VERIFIED due limited direct portal readability and incomplete lower-tier coverage.
 - **Other route checks:** WBPSC notifications, WBPHIDCL recruitments, WBSIDCL recruitment, WBSEDCL careers, WBSETCL careers, Saraswaty Press appointments and the WBAIC historical recruitment PDF were readable. UDMA recruitment content is search-indexed but direct fetch is inconsistent; this is not asserted to be a dead URL. Access errors/timeouts on other hosts remain non-negative unresolved retrieval outcomes.
 - **B1.1–B1.6 evidence-stage statuses remain as recorded in Session 21:** B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS. B1/R1 remains PARTIAL / OPEN under PC-B-001 and PC-B-005.
 - **Non-changes:** no canonical authority data, application code, parser/reader, database, schema, migration, Cloudflare configuration, build or deployment changed. No application tests or deployment are claimed. No junior involvement.
 - **M5/M6:** M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
 ## Latest verified update — 2026-11-27 (Senior Session 19)
 
 - **Verified starting development HEAD:** `jobs/m5-primary-recovery@e57f0e9febc27aba69b74f7e1823795984926ec0`. This is the live branch ref read before this documentation-only continuity update.
