@@ -9,14 +9,15 @@
 
 ## Latest checkpoint — Senior Session 37 (2026-11-28)
 
-- Session 36 left ten canonical identities not yet reviewed in the 54-row non-corpus population.
-- Session 37 adds ten unique row-level evidence adjudications. Official WBMSC Advertisement 02/2026 lists 13 Development Authorities, including six names in the Session 37 batch; MKDA 17/2025, NKDA 09/2025 and PDA 10/2025 add further authority-specific route evidence.
-- SRMUJ first-party Manpower archive, SJDA first-party OurNews, TRDA first-party notice archive and TRDA Group-D notice provide direct employment-route evidence.
+- Session 36 left ten canonical identities not yet reviewed in the 54-row non-corpus population. Session 37 added ten unique source-backed row-level identity/host/route/lifecycle adjudications.
+- Official WBMSC Advertisement 02/2026 lists 13 Development Authorities, including six names in the Session 37 batch; MKDA 17/2025, NKDA 09/2025 and PDA 10/2025 add further authority-specific recruitment-route evidence.
+- SRMUJ first-party Manpower archive, SJDA first-party OurNews, TRDA first-party Notice archive and TRDA Group-D notice provide direct employment-route evidence.
 - UDMA/MSCWB spelling variants “Gazoldoba/Gazaldoba” and “Tarkeshwar/Tarakeswar” are preserved as source variants; no canonical rename or alias merge.
 - Mukutmanipur candidate `mdaofficial.in` now returns a domain-expired notice and is not accepted as a current official host.
 - All ten Session 37 rows have 13 columns, source URLs, next actions and `canonical_or_assignment_change=NONE`.
 - Cumulative non-corpus evidence-review coverage: **54/54 unique canonical keys; 0 not-yet-reviewed** after applying the one Kalyani session-key mapping. This is not a claim that all 54 have standalone hosts/current vacancies or that all 268 legal identities are fully adjudicated.
-- The Session 37 extension to `scripts/b2_session31_validate.py` checks exact Session 37 membership, overlap, row shape, source completeness, no canonical changes and 54/54 continuity. Await the exact-SHA Actions result; do not reuse the historical Session 35 PASS as proof.
+- GitHub Actions [run 46068587844](https://github.com/eduapexia-hub/apexia/actions/runs/46068587844), attempt 2, PASS on candidate SHA `5afbbcbd80dfe70b3d6ad3097829154e11db06e6`: 20 CSVs/1,756 rows; final integrity; 215 offline tests; 28-row route-capture integrity; four WordPress profiles; 15-row family/reader addendum; project-control; Session 31–37 identity continuity (54/54, zero remaining, zero canonical/assignment changes). Scope is bounded structural/regression validation, not B2/M5 acceptance.
+- Validation receipt commit / ending branch HEAD: `0046e6cc0a950c58d13a2456ed5ee93fc7c6f0ee`.
 - Original 13+2 historical dispute records remain unrecovered; R-001/R-002 BLOCKED. R-003 OPEN / NOT ADJUDICATED. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3.
 
 ## 1. Purpose and boundary
