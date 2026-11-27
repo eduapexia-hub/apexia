@@ -22,6 +22,7 @@ EXPECTED = {
     "B2_INDEPENDENT_145_P4_HOST_RECHECK.csv": (145, "p4_host"),
     "B2_INDEPENDENT_62_ASSIGNMENT_AUDIT.csv": (62, "assignment_id"),
     "B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv": (44, "discrepancy_id"),
+    "B2_INDEPENDENT_268_B1_CANDIDATE_CROSSWALK.csv": (268, "authority_slug"),
     "B2_DISCREPANCY_REGISTER.csv": (70, "discrepancy_id"),
     "B2_HOSTLESS_50_RECONCILIATION.csv": (50, "slug"),
     "B2_24_ALIAS_HOST_REVIEW.csv": (24, "group_id"),
