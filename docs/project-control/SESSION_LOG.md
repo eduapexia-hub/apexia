@@ -328,3 +328,6 @@ After checking the recovered P4 readiness source directly, corrected the initial
 
 ### Session 24 public-label source adjudication progress
 Created `B2_PUBLIC_LABEL_ADJUDICATION.csv` with seven label-delta rows, official-source URLs, evidence status, recommended dispositions, confidence and reversal conditions. Verified WBPSC migration; WBBPE discontinued two legacy hosts; current WBMSC site is official (merger/successor semantics unresolved). Old WBSSC is exam-cycle-specific; HMC old/current host link is partially verified; `wbbeprimary.org` remains unverified because it is not named in the WBBPE discontinuation notice. No canonical label/status/host/source URL changes.
+
+### Session 24 hostless 50-row crosswalk progress
+Added `B2_HOSTLESS_50_RECONCILIATION.csv`. All 50 hostless canonical records are represented: 20 have exact-normalized-name B1.3 crosswalk links, 30 have no B1 crosswalk match. Candidate official directory/shared recruitment route evidence is retained, but no host or legal identity is promoted. Register added to the B2 README, evidence index, work register and draft PR #10.
