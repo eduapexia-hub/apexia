@@ -12,6 +12,7 @@
 - Historical scan syntax repair verified by Actions run 46065625731 on commit `e74cf4fdc928d1c1f7f75da01e247d152c864c8b`: 3 archives, 33 candidate paths, 403 matches, 5 contexts, 0 errors. Original 13+2 row-level source records remain absent.
 - Session 32 Kalyani key `kalyani-university` mapped to canonical key `university-of-kalyani` by exact name/category and first-party/WBSCHE evidence; prior row retained unchanged.
 - Six Session 35 source-first identity rows added; cumulative 38/54 unique canonical-key reviews, 16 open. No canonical/assignment changes.
+- GitHub Actions run 46066194768 SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf`: CSV integrity PASS (20 files/1,756 rows), final integrity PASS, 215 M5 offline tests PASS, 28-row route capture PASS, four WordPress profiles PASS, 15-row family addendum PASS, Session 31–35 identity continuity PASS. Evidence commit `d80c2a2ea69dc285e04d31cb49f67c14f66be996`. These checks do not resolve original 13+2 or pass M5 acceptance.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
 
 ## 1. Purpose and boundary
