@@ -64,7 +64,7 @@ def extract_pdf(pdf_path: pathlib.Path, expected_sha256: str | None = None, sour
         "network_access": False,
         "extracted_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "limitations": [
-            "Text extraction only; no OCR.",
+            "OCR performed with Tesseract on rendered pages; recognition errors are possible." if ocr_performed else "Embedded PDF text extraction; no OCR.",
             "PDF text extraction does not establish current vacancy status.",
             "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice.",
         ],
