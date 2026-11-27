@@ -248,3 +248,7 @@ B2 artifacts include the 268-row canonical structural audit, enriched 62-row ass
 
 
 **P4 population correction — Session 24:** The recovered P4 readiness file confirms 145 hosts checked (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER). The 62 assignment rows are the parseable subset; the 145 population was recovered. This supersedes Session 24's interim note that the 145 snapshot was not located.
+
+
+### B2 expanded evidence checkpoint — Senior Session 24
+B2 remains **IN_PROGRESS**. Additional senior-only registers now cover all 50 hostless canonical records (28 WBSCHE university host candidates; 20 B1 candidate-name matches; two unmatched), all 28 hostless university recruitment routes (13 direct routes verified, one partial, 13 open), 54 non-corpus records structurally linked to the recovered B0 audit (38 candidate URL leads remain unverified), and a 22-row shared Municipal Service Commission route register covering all 21 UDMA-listed Development Authorities plus Chandannagore Municipal Corporation. The 2026 Ad #02 specifically names 13/21 DAs; eight are not named in that advertisement (two hosted and six hostless). Conflict 002 prevents confusion between Municipal Service Commission (`www.mscwb.org`) and Madrasah Service Commission (`wbmsc.com`). Conflict 001 has a directory-host evidence addendum. No canonical host/source/route edits; no application/reader/DB/security/deployment changes. PR #10 remains draft/unmerged; B3 not started; M6 closed.
