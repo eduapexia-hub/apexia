@@ -120,3 +120,7 @@ Added `B2_SHARED_WBMSC_ROUTE_20.csv` and `CONFLICT-002-WBMSC-ACRONYM-COLLISION.m
 
 ### Shared route register validation
 Independent parse confirms 20 unique rows: 19 Development Authorities + Chandannagore Municipal Corporation. Advertisement No. 02/2026 specifically names **13/19** DAs; the six not named in that advertisement are Asansol Durgapur, Birsingha, Digha Sankarpur, Midnapore Kharagpur, Newtown Kolkata and Siliguri Jalpaiguri. The legal shared route remains supported for prescribed recruitment scope, but specific current vacancies are not claimed for those six. The register retains the Tarakeswar/Tarkeshwar, Changrabandha/Changra Bandha and Gazaldoba/Gazoldoba name variants explicitly.
+
+
+### Shared route population correction
+The shared Municipal Service Commission register is now `B2_SHARED_MUNICIPAL_ROUTE_22.csv` and covers **all 21 Development Authorities in the official UDMA directory plus Chandannagore Municipal Corporation (22 rows)**. Of 21 DAs, 13 appear in Advertisement #02/2026 and 8 do not; two of those eight (Haldia and KMDA) have canonical hosts, while six remain hostless. This supersedes earlier interim descriptions of a 19-DA-only register and 6 not-in-ad count. The 19 hostless DAs are a subset of the full 21. The original 20-row file is removed.
