@@ -309,6 +309,8 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 
 - University recruitment-route register (28 hostless university identities; 13 direct routes verified, 1 partial, 13 open): `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_UNIVERSITY_RECRUITMENT_ROUTE_REGISTER.csv`.
 
-- Shared Municipal Service Commission route map (19 hostless DAs + Chandannagore): `B2_SHARED_WBMSC_ROUTE_20.csv`; high-severity acronym collision report: `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (municipal `mscwb.org` / application portal vs distinct Madrasah `wbmsc.com`).
+- Shared Municipal Service Commission route map (19 hostless DAs + Chandannagore): `B2_SHARED_MUNICIPAL_ROUTE_22.csv`; high-severity acronym collision report: `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (municipal `mscwb.org` / application portal vs distinct Madrasah `wbmsc.com`).
 
-- Shared WBMSC Municipal recruitment route: `B2_SHARED_WBMSC_ROUTE_20.csv` (20 rows; 19 DAs + Chandannagore; 13 of 19 in 2026 Ad #02); `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (Municipal Commission domain vs distinct Madrasah Commission).
+- Shared WBMSC Municipal recruitment route: `B2_SHARED_MUNICIPAL_ROUTE_22.csv` (22 rows; 21 DAs + Chandannagore; 13 of 21 in 2026 Ad #02); `CONFLICT-002-WBMSC-ACRONYM-COLLISION.md` (Municipal Commission domain vs distinct Madrasah Commission).
+
+- Population clarification: shared route register covers all 21 official UDMA-listed DAs plus Chandannagore (22 rows); 13/21 are named in 2026 Ad #02, eight not named (two hosted; six hostless).
