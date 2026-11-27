@@ -20,7 +20,7 @@ ASSIGNMENT = {
     ),
     "routes": [
         {"id": "p4-recruitment-listing", "url": "https://www.westbengalssc.com/otr/recruitment/", "role": "P4_RECRUITMENT_LANDING_PAGE"},
-        {"id": "revised-preliminary-list-ix-x", "url": "https://www.westbengalssc.com/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf", "role": "OFFICIAL_NOTICE_PDF"},
+        {"id": "revised-preliminary-list-ix-x", "url": "https://www.westbengalssc.com/otr/downloads/notice/Notice_RevisedPriliminaryList_IX-X_2ndSLSTAT2025_12_Oct_2026_merged.pdf", "role": "OFFICIAL_NOTICE_PDF"},
         {"id": "provisional-panel-waiting-list-xi-xii", "url": "https://www.westbengalssc.com/downloads/notice/Notice_21.01.26.pdf", "role": "OFFICIAL_NOTICE_PDF"},
         {"id": "scribe-form-nts-2025", "url": "https://www.westbengalssc.com/downloads/notice/Public%20Notice%20-%20Scribe%20Form%20-%201st%20SLST-NTS%202025%20Dated%20-%2017022026.pdf", "role": "OFFICIAL_NOTICE_PDF"},
     ],
