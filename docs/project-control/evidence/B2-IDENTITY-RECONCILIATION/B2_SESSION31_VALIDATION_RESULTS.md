@@ -1,6 +1,6 @@
 # B2 Session 31 — reproducible validation results
 
-- Candidate SHA tested: 45ef83074cde1c08a4169f3d658589c710dca299
+- Candidate SHA tested: 3ce66a3a01296463946b324ea51fe101eccbf23d
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 215 tests in 0.292s
+Ran 215 tests in 0.452s
 
 OK
 
@@ -137,12 +137,10 @@ OK
 - Result: PASS
 - Counts: {"p4_only_rows": 11, "p4_route_captured_family_unresolved": 1, "rows": 15, "verified_html_profiles": 4}
 
-### Six-row non-corpus identity batch
-- Result: FAIL
+### Fourteen-row non-corpus identity batch
+- Result: PASS
 - Counts: {"addendum_rows": 14, "audit_rows": 54, "reconciliation_rows": 54, "remaining_noncorpus_rows": 40}
-- Failures:
-  - non-corpus adjudication addendum must contain fourteen unique rows
 
-Overall result: FAIL
+Overall result: PASS
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
