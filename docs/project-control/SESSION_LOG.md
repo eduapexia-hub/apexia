@@ -358,3 +358,15 @@ Added `B2_FAMILY_TAXONOMY_RECONCILIATION.md`: 145 P4 vs historical parser labels
 
 ### Session 24 canonical population structural accounting
 Created `B2_CANONICAL_POPULATION_RECONCILIATION.md`: 268/268 records structurally accounted; 214 corpus exact to historical data on name/host/source URL/status (public-label 207 exact, 7 differences) and 54 non-corpus exact to B0 audit (40 named-no-URL +14 research-added). All 268 remain not independently adjudicated for legal identity. README/index/current state/report updated.
+
+## Senior Session 25 — B2 continuation (2026-11-27)
+
+- Recovered the correct existing B2 branch and draft PR #10 after initial branch-name mismatch; copied independent recheck artifacts into that branch. No second PR opened.
+- Independently validated 268 unique slugs; 214 historic key-field matches; 54/54 non-corpus B0 row audit matches; 145/145 P4 host-to-canonical matches; 62/62 assignment slug/host/name matches.
+- Reparsed 44 route-difference rows and corrected count: 36 normalized-different, one normalized-equivalent, seven no current route. Prior Session24 '43 normalized' summary superseded; independent statuses match the discrepancy register 44/44.
+- B1 crosswalk analysis: 46 unique candidate IDs mapped to 51 canonical associations; five multi-match candidates. Four relationships have source-rechecked qualified dispositions; WBTDCL remains open. No canonical merges.
+- Added 24-row alias review (18 high/5 medium/1 low) and supplementary crosswalk, 186-unresolved, duplicate-name, conflict, assignment, historical, P4, non-corpus and route recheck artifacts.
+- Conflict 001 upgraded to high-confidence identity/host mismatch: current Murshidabad official notices and WBSCHE directory support; General-notice.aspx recruitment route candidate; MAKAUT official career page confirms makautwb.ac.in. No canonical or assignment edit.
+- Public-label review reaffirmed seven row dispositions; HMC evidence strengthened with district link and 2025 recruitment PDF; formal hmcgov.in migration notice not found.
+- Updated B2 README, independent conflict register, work register, current state, blockers, roadmap, evidence index, archive/session log and acceptance-gate documentation; PR #10 body updated.
+- No junior tasks, no app tests/build/deployment, no canonical/app/reader/DB/migration changes. B2 still IN_PROGRESS; B3 not started; M6 closed.
