@@ -269,3 +269,17 @@
 - **B1:** IN_PROGRESS and senior-owned. Consolidate accepted source batches and continue non-duplicative discovery with source-backed organisation/host deduplication. No junior tasks or rework issued.
 - **No application/canonical/DB/deployment change:** this session involved read-only repository/file validation and documentation updates only. No application tests, generator replay, Supabase access or deployment is claimed.
 - **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+## 2026-11-27 — Senior Session 21: B1 source-universe development and final assessment
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Evidence branch:** `senior/m5-b1-source-universe`.
+- **Stages:** B1.1 COMPLETE; B1.2 COMPLETE; B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1.5 COMPLETE FIRST-PASS; B1.6 COMPLETE.
+- **Master ledger:** 495 source observations (154 prior accepted, 232 new official-index candidates, 105 secondary IGOD observations, four PEIR minority-share JVs). These are not unique employers/websites.
+- **Crosswalk:** 232 candidates =31 exact matches,15 curated aliases,186 no exact/curated alias; 105 secondary observations =31 current catalogue matches,25 duplicate new candidates,5 duplicate prior evidence,44 no exact match.
+- **Route verification:** shared routes for WBMSC/UDMA, P&RD/WBPRMS, WBPSC, WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC and WBERC; separate 40-row PSU/SPSE matrix; six PEIR SPSEs under winding-up excluded from active recruiter count; four minority-share JVs separated.
+- **B1/R1 status:** PARTIAL / OPEN; PC-B-001 remains OPEN (26 IGOD rows not individually exposed, P&RD lower-tier selectors, non-exhaustive PSU index, unresolved identities). PC-B-005 central-government scope remains owner decision. Do not claim exhaustive source coverage.
+- **M5/M6:** B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **Changes:** documentation/evidence-only on isolated senior branch. No canonical authority JSON, app code, parser/reader, database, migration, Cloudflare config, build or deployment changed. No tests or deployment claimed. No junior involvement.
+- **Next:** owner review of PR; decide whether central-government institutions/jobs in West Bengal are in product scope. Do not merge without approval.
