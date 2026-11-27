@@ -92,7 +92,9 @@ def read_listing(html: str, listing_url: str) -> dict:
         "reason": "",
         "items": [],
         "row_errors": [],
-        "pagination_state": "NOT_TESTED",
+        "row_warnings": [],
+        "pagination_state": "UNVERIFIED",
+        "pagination_evidence": {},
     }
     if not parser.rows:
         result["reason"] = "table#example with direct notice rows was not found"
@@ -126,7 +128,8 @@ def read_listing(html: str, listing_url: str) -> dict:
 
         detail = next((x["url"] for x in attachments if x["role"] == "DETAILED_NOTIFICATION"), None)
         application = next((x["url"] for x in attachments if x["role"] == "APPLICATION_PORTAL"), None)
-        notice_type = "RECRUITMENT" if notice_match and re.search(r"recruit|employment|engagement", title, re.I) else "UNCLASSIFIED"
+        recruitment_text = event + " " + title
+        notice_type = "RECRUITMENT" if re.search(r"recruit|employment|engagement|advertisement\s+for\s+post|appointment", recruitment_text, re.I) else "UNCLASSIFIED"
 
         item = {
             "notice_reference": notice_match.group(1) if notice_match else None,
@@ -143,13 +146,30 @@ def read_listing(html: str, listing_url: str) -> dict:
             "source_url": listing_url,
         }
         if not event:
-            result["row_errors"].append({"row": index, "error": "missing event/notice text"})
+            result["row_warnings"].append({"row": index, "warning": "unnumbered notice row; preserve title and links without inventing a reference"})
         if not title:
             result["row_errors"].append({"row": index, "error": "missing notice title"})
         if raw_date and published_date is None:
             result["row_errors"].append({"row": index, "error": "invalid publication date", "raw_date": raw_date})
         result["items"].append(item)
 
+    init_match = re.search(r"new\\s+DataTable\\(\\s*['\"]#example['\"]\\s*,\\s*\\{(?P<config>.*?)\\}\\s*\\)", html or "", re.I | re.S)
+    config = init_match.group("config") if init_match else ""
+    ajax_configured = bool(re.search(r"\\bajax\\s*:", config, re.I))
+    server_side_configured = bool(re.search(r"\\bserverSide\\s*:\\s*true", config, re.I))
+    version_match = re.search(r"cdn\\.datatables\\.net/([0-9.]+)/css/dataTables\\.dataTables\\.css", html or "", re.I)
+    result["pagination_evidence"] = {
+        "data_table_initialized_for_example": bool(init_match),
+        "data_table_version": version_match.group(1) if version_match else None,
+        "ajax_configured_for_example": ajax_configured,
+        "server_side_configured_for_example": server_side_configured,
+        "all_items_present_in_initial_html": len(result["items"]),
+        "ui_interaction_performed": False,
+    }
+    if init_match and not ajax_configured and not server_side_configured and result["items"]:
+        result["pagination_state"] = "CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIAL_HTML; AJAX_AND_SERVER_SIDE_NOT_OBSERVED; UI_NOT_INTERACTED"
+    result["notice_reference_count"] = sum(bool(x["notice_reference"]) for x in result["items"])
+    result["unreferenced_notice_count"] = sum(not bool(x["notice_reference"]) for x in result["items"])
     result["state"] = "ITEMS" if result["items"] else "UNRECOGNISED"
-    result["reason"] = f"{len(result['items'])} notice row(s) read; {len(result['row_errors'])} row error(s)"
+    result["reason"] = f"{len(result['items'])} notice row(s) read; {len(result['row_errors'])} row error(s); {len(result['row_warnings'])} row warning(s)"
     return result
