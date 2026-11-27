@@ -1,0 +1,46 @@
+# Senior Session 41 — M5-FA-055 family evidence adjudication
+
+- Date: 2026-11-28 (Asia/Kolkata)
+- Repository: eduapexia-hub/apexia
+- Branch: senior/m5-b2-identity-reconciliation-2026-11-27
+- Starting checkpoint: Session 39 WBSETCL capture and reader candidate.
+- Existing PR #10 remains open/draft/unmerged.
+- Scope: B2 only; no canonical/assignment/production changes.
+
+## 1. Original discrepancy
+
+Session 30 row M5-FA-055 recorded historical parser family = custom, P4/M5 family label = nic, prior evidence path P4_PARSE_READINESS.md, profile unresolved, and decision P4_LABEL_ONLY_NO_DIRECT_CAPTURE. Session 39 supplied the first robots-first current page capture and an isolated table reader candidate.
+
+## 2. Direct current evidence
+
+The captured first-party career page at https://www.wbsetcl.in/career.php:
+- identifies West Bengal State Electricity Transmission Company Limited as a Government of West Bengal Enterprise;
+- displays CIN U40101WB2007SGC113474;
+- uses first-party PHP routes such as index.php, career.php, tender.php, technical_information.php, annual_report.php and organisation_structure.php;
+- uses Bootstrap 5.2.3 and a custom notice table (table#example; rows under td.marq2; p.event for notice reference/date; b for title; links for notice/application attachments);
+- contains no observed WordPress wp-content/wp-json, Drupal/Joomla generator, S3WaaS signature, ASP.NET .aspx or JSP signature, and no NIC developer/hosting footer in the captured HTML.
+
+This supports the current page-rendering family as custom PHP/HTML and aligns with the historical parser value custom. It does not establish the site's hosting provider or the original meaning of the P4 nic label. The P4 value is retained as historical metadata; no canonical family field or assignment was changed.
+
+## 3. Reader evidence
+
+The source-specific WBSETCL_CAREER_TABLE_V1 candidate was added and tested against an exact table#example fixture from the captured page. It preserves notice reference/title/publication date and separates detailed notification from the external application portal. It does not infer application windows from listing dates and does not fetch external DigiAlm.
+
+Reader disposition remains candidate-only:
+- no production dispatch or accepted reader assignment;
+- pagination/terminal-page completeness not tested;
+- application portal runtime not verified;
+- no canonical host change (register wbsetcl.in vs observed www.wbsetcl.in).
+
+## 4. Row-level disposition
+
+Added B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION41.csv with the single M5-FA-055 row. It supersedes the Session 30 "no direct capture" evidence state for this record but does not overwrite the Session 30 historical CSV. It records:
+- current custom PHP/HTML page rendering supported;
+- historical parser custom aligned;
+- P4 nic label not supported as a current page-platform label by the captured source;
+- hosting provider unknown;
+- no canonical or assignment change.
+
+## 5. Remaining action
+
+The 19 historical-parser/P4 family differences remain a 19-row population; this is one evidence-adjudicated row, not a blanket taxonomy mapping. The exact meaning of P4 nic vs custom page-rendering family must be reconciled under the accepted taxonomy, and pagination evidence is still required before reader acceptance. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 remain BLOCKED; R-003 OPEN; B3 NOT STARTED; M6 CLOSED.
