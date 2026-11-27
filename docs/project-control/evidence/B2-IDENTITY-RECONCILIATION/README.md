@@ -92,3 +92,7 @@ A seven-row source-linked decision register now exists at `B2_PUBLIC_LABEL_ADJUD
 - **PARTIALLY VERIFIED:** old WBSSC host is referenced for an exam-specific notice lane; Howrah's old `hmcgov.in` vs current `myhmc.in` route relationship.
 - **UNVERIFIED:** `wbbeprimary.org` is not named in the WBBPE discontinuation notice, so it cannot be grouped automatically with the other WBBPE legacy domains.
 These are evidence recommendations only. No public_label/status/URL canonical fields were changed. The WBMSC merger/successor meaning remains unresolved even though the first-party site is confirmed as the active Madrasah Service Commission.
+
+
+## Hostless canonical rows — first-pass B1 crosswalk (Session 24)
+Added `B2_HOSTLESS_50_RECONCILIATION.csv` containing all 50 canonical records without a host. **20** link to B1.3 candidates through exact normalized-name crosswalks; **30** have no B1 crosswalk match in this register. The 20 are still identity/host-unverified: candidate official-directory and shared recruitment-route evidence does not establish each authority's individual website or current vacancy. In particular, 19 of the exact matches are development-authority identities and one is Chandannagore Municipal Corporation; the UDMA/WBMSC shared-route evidence is preserved without inventing hosts. This is a first-pass join, not canonical repair or legal-identity adjudication.
