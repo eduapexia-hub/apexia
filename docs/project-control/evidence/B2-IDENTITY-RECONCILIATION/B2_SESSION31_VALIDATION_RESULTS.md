@@ -1,0 +1,127 @@
+# B2 Session 31 — reproducible validation results
+
+- Candidate SHA tested: 15f552c4f965bee57b980b6faeb1ac7edc566987
+- Date: 2026-11-28 (Asia/Kolkata)
+- Scope: B2 evidence CSV integrity, new 28-row route capture addendum, and M5 offline unit tests.
+- No canonical data, assignments, application data, database, security or deployment state was changed.
+
+## Results
+
+### B2 CSV integrity validator
+- Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/validate_b2_csv_integrity.py
+- Exit code: 0
+
+      "blank_keys": 0,
+      "duplicate_keys": 0,
+      "malformed_rows": []
+    },
+    "B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv": {
+      "rows": 5,
+      "expected_rows": 5,
+      "columns": 12,
+      "key": "candidate_id",
+      "unique_keys": 5,
+      "blank_keys": 0,
+      "duplicate_keys": 0,
+      "malformed_rows": []
+    }
+  },
+  "field_comparisons": {
+    "historic_host_match": 214,
+    "historic_name_match": 214,
+    "historic_url_normalized_match": 214,
+    "historic_status_match": 214,
+    "historic_public_label_match": 207,
+    "p4_host_match": 145,
+    "assignment_slug_match": 62,
+    "assignment_host_match": 62,
+    "assignment_name_match": 62,
+    "route_register_match": 44
+  },
+  "discrepancy_counts": {
+    "PARSER_TAXONOMY_DIFFERENCE": 19,
+    "LISTING_ROUTE_LITERAL_DIFFERENCE": 44,
+    "PUBLIC_LABEL_DIFFERENCE": 7
+  },
+  "route_status_counts": {
+    "NORMALIZED_DIFFERENT": 36,
+    "NO_CURRENT_ROUTE": 7,
+    "NORMALIZED_EQUIVALENT": 1
+  },
+  "hostless_partition": {
+    "university_candidates": 28,
+    "b1_candidate_links": 20,
+    "neither": 2
+  },
+  "failures": [],
+  "result": "PASS"
+}
+
+### B2 final integrity validator
+- Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/validate_b2_final_integrity.py
+- Exit code: 0
+
+{
+  "csv_files": 20,
+  "data_rows": 1756,
+  "failures": [],
+  "result": "PASS"
+}
+
+### M5 offline unit suite
+- Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
+- Exit code: 0
+
+test_scert_stage1_keeps_published_date_out_of_application_window_fields (test_wp_html.SourceGroundedTableProfileTests.test_scert_stage1_keeps_published_date_out_of_application_window_fields) ... ok
+test_scert_table_uses_subject_not_view_link_as_title (test_wp_html.SourceGroundedTableProfileTests.test_scert_table_uses_subject_not_view_link_as_title) ... ok
+test_table_page_without_terminal_evidence_stays_incomplete (test_wp_html.SourceGroundedTableProfileTests.test_table_page_without_terminal_evidence_stays_incomplete) ... ok
+test_table_profile_does_not_follow_an_unapproved_external_attachment_host (test_wp_html.SourceGroundedTableProfileTests.test_table_profile_does_not_follow_an_unapproved_external_attachment_host) ... ok
+test_wbswc_fixture_matches_captured_body_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_fixture_matches_captured_body_hash) ... ok
+test_wbswc_job_opportunities_table_maps_summary_date_and_pdf (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_job_opportunities_table_maps_summary_date_and_pdf) ... ok
+test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline) ... ok
+test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash) ... ok
+test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments) ... ok
+test_cross_origin_final_redirect_is_recorded_and_not_parsed (test_wp_rest.CollectionTests.test_cross_origin_final_redirect_is_recorded_and_not_parsed) ... ok
+test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns (test_wp_rest.CollectionTests.test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns) ... ok
+test_cross_origin_media_relation_is_never_fetched (test_wp_rest.CollectionTests.test_cross_origin_media_relation_is_never_fetched) ... ok
+test_cross_origin_next_is_not_followed (test_wp_rest.CollectionTests.test_cross_origin_next_is_not_followed) ... ok
+test_duplicate_ids_are_counted (test_wp_rest.CollectionTests.test_duplicate_ids_are_counted) ... ok
+test_empty_collection (test_wp_rest.CollectionTests.test_empty_collection) ... ok
+test_empty_media_page_follows_source_next_link (test_wp_rest.CollectionTests.test_empty_media_page_follows_source_next_link) ... ok
+test_empty_media_page_with_declared_remaining_pages_is_partial (test_wp_rest.CollectionTests.test_empty_media_page_with_declared_remaining_pages_is_partial) ... ok
+test_empty_media_relation_is_a_complete_empty_relation (test_wp_rest.CollectionTests.test_empty_media_relation_is_a_complete_empty_relation) ... ok
+test_invalid_api_root_fails_closed_without_network_call (test_wp_rest.CollectionTests.test_invalid_api_root_fails_closed_without_network_call) ... ok
+test_malformed_media_object_without_source_url_is_not_a_file (test_wp_rest.CollectionTests.test_malformed_media_object_without_source_url_is_not_a_file) ... ok
+test_media_next_link_cannot_exceed_previously_declared_total_pages (test_wp_rest.CollectionTests.test_media_next_link_cannot_exceed_previously_declared_total_pages) ... ok
+test_media_relation_http_denial_marks_reader_partial (test_wp_rest.CollectionTests.test_media_relation_http_denial_marks_reader_partial) ... ok
+test_media_relation_pagination_collects_every_page (test_wp_rest.CollectionTests.test_media_relation_pagination_collects_every_page) ... ok
+test_media_relation_pagination_without_terminal_evidence_is_partial (test_wp_rest.CollectionTests.test_media_relation_pagination_without_terminal_evidence_is_partial) ... ok
+test_media_relation_resolves_actual_source_urls (test_wp_rest.CollectionTests.test_media_relation_resolves_actual_source_urls) ... ok
+test_media_total_pages_is_retained_when_later_page_omits_header (test_wp_rest.CollectionTests.test_media_total_pages_is_retained_when_later_page_omits_header) ... ok
+test_missing_pagination_metadata_is_partial (test_wp_rest.CollectionTests.test_missing_pagination_metadata_is_partial) ... ok
+test_multi_page_and_all_attachments (test_wp_rest.CollectionTests.test_multi_page_and_all_attachments) ... ok
+test_non_list_existing_attachments_fails_closed_without_exception (test_wp_rest.CollectionTests.test_non_list_existing_attachments_fails_closed_without_exception) ... ok
+test_rel_next_chain_completes_without_wp_pagination_headers (test_wp_rest.CollectionTests.test_rel_next_chain_completes_without_wp_pagination_headers) ... ok
+test_resolver_does_not_mutate_input_result (test_wp_rest.CollectionTests.test_resolver_does_not_mutate_input_result) ... ok
+test_rest_error_and_bad_shape_are_not_empty (test_wp_rest.CollectionTests.test_rest_error_and_bad_shape_are_not_empty) ... ok
+test_stage1_adapter_preserves_raw_wordpress_record_and_uses_real_contract (test_wp_rest.CollectionTests.test_stage1_adapter_preserves_raw_wordpress_record_and_uses_real_contract) ... ok
+test_total_pages_without_next_link_is_partial_and_not_guessed (test_wp_rest.CollectionTests.test_total_pages_without_next_link_is_partial_and_not_guessed) ... ok
+test_unresolved_media_relation_blocks_stage1_publication (test_wp_rest.CollectionTests.test_unresolved_media_relation_blocks_stage1_publication) ... ok
+test_403_is_restricted_not_empty (test_wp_rest.DiscoveryTests.test_403_is_restricted_not_empty) ... ok
+test_advertised_api_root (test_wp_rest.DiscoveryTests.test_advertised_api_root) ... ok
+test_custom_type_uses_rest_base_and_excludes_private (test_wp_rest.DiscoveryTests.test_custom_type_uses_rest_base_and_excludes_private) ... ok
+test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malformed_api_index_is_not_empty) ... ok
+test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
+
+----------------------------------------------------------------------
+Ran 215 tests in 0.450s
+
+OK
+
+### 28-row route capture integrity
+- Result: PASS
+- Counts: {"candidate_rows": 28, "fetched": 9, "robots_skipped": 19, "robots_statuses": {"FETCHED:200": 6, "HTTP_ERROR:204": 17, "HTTP_ERROR:403": 1, "HTTP_ERROR:404": 4}, "route_statuses": {"FETCHED:200": 9, "SKIPPED_ROBOTS_POLICY:None": 19}}
+
+Overall result: PASS
+
+A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
