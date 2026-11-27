@@ -65,7 +65,7 @@ def xlsx_summary(data: bytes, label: str):
         return [f"ERROR parsing {label}: {type(exc).__name__}: {exc}"]
     return out
 
-def scan_zip_bytes(data: bytes, label: str, depth: int, hits: list, archives: list, sheets: list):
+def scan_zip_bytes(data: bytes, label: str, depth: int, hits: list, archives: list, sheets: list, members: list):
     if depth > 3:
         return
     try:
@@ -75,10 +75,12 @@ def scan_zip_bytes(data: bytes, label: str, depth: int, hits: list, archives: li
             for info in infos:
                 name = info.filename
                 lower = name.lower()
+                if re.search(r'(family_reconciliation|adjudication_register|host_profiles|db_watch_config|crosswalk_v2|cf-m5-07|wave_state)', lower):
+                    members.append((label, name, info.file_size))
                 if info.is_dir():
                     continue
                 if lower.endswith(".zip") and info.file_size <= 20_000_000 and depth < 3:
-                    scan_zip_bytes(z.read(info), f"{label}!/{name}", depth + 1, hits, archives, sheets)
+                    scan_zip_bytes(z.read(info), f"{label}!/{name}", depth + 1, hits, archives, sheets, members)
                     continue
                 if lower.endswith(".xlsx") and info.file_size <= 10_000_000:
                     for sh in xlsx_summary(z.read(info), f"{label}!/{name}"):
@@ -108,7 +110,7 @@ def main():
     args = ap.parse_args()
     workbooks = sorted(BASE.rglob("*.xlsx"))
     zipfiles = sorted(BASE.rglob("*.zip"))
-    workbook_results, all_hits, archives = [], [], []
+    workbook_results, all_hits, archives, members = [], [], [], []
     for path in workbooks:
         data = path.read_bytes()
         shs = xlsx_summary(data, str(path))
@@ -122,7 +124,7 @@ def main():
                 if any(p.search(line) for p in PATTERNS) and len(all_hits) < MAX_HITS:
                     all_hits.append((f"{path}::{name} row {ri}", line[:420]))
     for path in zipfiles:
-        scan_zip_bytes(path.read_bytes(), str(path), 0, all_hits, archives, [])
+        scan_zip_bytes(path.read_bytes(), str(path), 0, all_hits, archives, [], members)
     lines = [
         "# B2 Session 31 — B0 binary recovery scan", "",
         "- Date: 2026-11-28 (Asia/Kolkata)",
@@ -145,6 +147,12 @@ def main():
         label, count, size, digest, *err = item
         suffix = f"; {err[0]}" if err else ""
         lines.append(f"- {label} — entries: {count}; bytes: {size}; SHA-256: {digest}{suffix}")
+    lines += ["", "## Archive members matching original CF-M5-07 artifact names", ""]
+    if members:
+        for archive, member, size in members:
+            lines.append(f"- {archive}!/{member} — {size} bytes")
+    else:
+        lines.append("- No archive members matched the historical reconciliation/adjudication artifact names.")
     lines += ["", "## Matching source lines / workbook rows", ""]
     if all_hits:
         for where, line in all_hits:
