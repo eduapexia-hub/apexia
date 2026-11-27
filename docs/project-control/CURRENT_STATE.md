@@ -1,3 +1,6 @@
+## Non-corpus B0 crosswalk progress — Session 24
+- Added `B2_NONCORPUS_54_RECONCILIATION.csv`: all 54 canonical non-corpus records structurally matched to B0 audit (54/54 slug/name/origin/host/source URL exact); 38 candidate URL leads, still unverified. 40 named-no-URL + 14 research-added. A field mapping bug was detected and corrected; current register validated.
+---
 ## Shared route population correction — Session 24
 The shared route register is `B2_SHARED_MUNICIPAL_ROUTE_22.csv`: all 21 UDMA-listed Development Authorities + Chandannagore (22 rows). 13/21 DAs are in 2026 Ad #02; 8 are not, including Haldia and KMDA (both canonically hosted) and six hostless DAs. Supersedes interim 19-DA-only register/count. Original 20-row file removed.
 ---
