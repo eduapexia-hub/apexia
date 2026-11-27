@@ -280,10 +280,28 @@ def main():
         meta_text = fixture_meta.read_text(encoding="utf-8")
         if fixture_hash != "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b" or "fixture_scope=complete captured first-party HTML response" not in meta_text:
             wbsetcl_reader_checks["failures"].append("Session 42 full-page fixture provenance/hash mismatch")
+        sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
+        from wbsetcl_reader import read_listing
+        parsed_listing = read_listing(fixture.read_text(encoding="utf-8"), "https://www.wbsetcl.in/career.php")
+        if parsed_listing.get("state") != "ITEMS" or len(parsed_listing.get("items", [])) != 18:
+            wbsetcl_reader_checks["failures"].append("Session 42 parser must return all 18 nonempty static rows")
+        if parsed_listing.get("notice_reference_count") != 17 or parsed_listing.get("unreferenced_notice_count") != 1:
+            wbsetcl_reader_checks["failures"].append("Session 42 parser notice reference census mismatch")
+        if parsed_listing.get("pagination_state") != "CLIENT_SIDE_DATATABLE; ALL_ROWS_IN_INITIAL_HTML; AJAX_AND_SERVER_SIDE_NOT_OBSERVED; UI_NOT_INTERACTED":
+            wbsetcl_reader_checks["failures"].append("Session 42 parser pagination disposition mismatch")
+        if parsed_listing.get("pagination_evidence", {}).get("data_table_version") != "2.0.0":
+            wbsetcl_reader_checks["failures"].append("Session 42 parser DataTables version mismatch")
+        if parsed_listing.get("pagination_evidence", {}).get("ajax_configured_for_example") or parsed_listing.get("pagination_evidence", {}).get("server_side_configured_for_example"):
+            wbsetcl_reader_checks["failures"].append("Session 42 parser observed unexpected AJAX/serverSide configuration")
+        if len(parsed_listing.get("row_warnings", [])) != 1 or parsed_listing.get("row_errors"):
+            wbsetcl_reader_checks["failures"].append("Session 42 parser must preserve one unnumbered row warning and no parse errors")
+        unnumbered = next((x for x in parsed_listing.get("items", []) if "DIRECTOR (OPERATIONS)" in x.get("title", "").upper()), {})
+        if unnumbered.get("notice_type") != "RECRUITMENT" or unnumbered.get("notice_reference") is not None:
+            wbsetcl_reader_checks["failures"].append("Session 42 parser must preserve unnumbered Director Operations recruitment without inventing ID")
         wbsetcl_reader_checks["counts"] = {
             "rows": len(reader_rows), "html_tr_count": 19, "notice_rows": 18,
             "notice_references": 17, "unnumbered_recruitment_rows": 1,
-            "full_page_fixture_sha256": fixture_hash,
+            "full_page_fixture_sha256": fixture_hash, "parser_items": len(parsed_listing.get("items", [])), "parser_notice_refs": parsed_listing.get("notice_reference_count"), "parser_unreferenced": parsed_listing.get("unreferenced_notice_count"), "pagination_state": parsed_listing.get("pagination_state"),
         }
         wbsetcl_reader_checks["result"] = "PASS" if not wbsetcl_reader_checks["failures"] else "FAIL"
     except Exception as exc:
