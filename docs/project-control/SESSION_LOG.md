@@ -269,3 +269,16 @@
 - **B1:** IN_PROGRESS and senior-owned. Consolidate accepted source batches and continue non-duplicative discovery with source-backed organisation/host deduplication. No junior tasks or rework issued.
 - **No application/canonical/DB/deployment change:** this session involved read-only repository/file validation and documentation updates only. No application tests, generator replay, Supabase access or deployment is claimed.
 - **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+ 
+## 2026-11-27 — Senior Session 20: B0 final disposition and B1 readiness
+
+- **Starting development HEAD:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Session evidence branch:** `senior/session-2026-11-27-20-b0-final-handoff`.
+- **B0 ruling:** historical 214-row source recovery remains COMPLETED WITH QUALIFICATIONS; current work register already reflects this. Re-reviewed the formal senior review and Session 19 independent verification. The 443 MB original workspace ZIP whole-archive checksum/CRC remains manifest-reported, and senior generator replay remains unperformed.
+- **Repository:** PR #6 and #7 confirmed CLOSED / MERGED at `d566cc0e131516f15b9daa64260b0355e2167b5a` and `e353c70107c4ac6c09a49a9698e434b992dad515`. Current branch HEAD at session start was `06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Residuals:** CF-M5-07 OPEN; 13 family + 2 listing decisions, 19 literal historical-parser/M5-family differences, seven public-label differences and M5-FA-023 remain downstream. G-02 FAIL; B2 OPEN; B6 PARTIAL. Three CAG files remain missing/not reviewed.
+- **B1:** remains IN_PROGRESS and senior-owned. This session did not begin B1 implementation; explicit owner authorisation is still required. Accepted discovery batches must be consolidated/deduplicated with evidence-backed identity and host relationships; do not claim a summed website count.
+- **CI/deployment:** combined status and PR-triggered workflow lookup for current HEAD returned empty result sets. No application tests, generator replay, Supabase inspection/write, Cloudflare build/preview or production deployment performed or claimed.
+- **Changes:** added Session 20 report and archive index entry on the isolated senior branch. No canonical data, application code, parser/reader, database, migration, infrastructure or deployment changed.
+- **Next:** present B0 disposition and B1 readiness to owner; wait for explicit go-ahead before B1 implementation.
