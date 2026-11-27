@@ -282,3 +282,6 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Session 23 report: docs/project-control/session-reports/SESSION-2026-11-27-23-senior-B1-formal-closeout.md
 
 **Disposition:** B1 phase COMPLETE WITH QUALIFICATIONS; PC-B-001/PC-B-005 remain open; G-01 remains not passed; B2 not started.
+
+
+**B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). B1 remains COMPLETE WITH QUALIFICATIONS; PC-B-001/005 remain open; G-01 remains not passed; B2 not started.

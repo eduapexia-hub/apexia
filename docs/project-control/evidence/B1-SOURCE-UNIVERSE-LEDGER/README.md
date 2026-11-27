@@ -68,7 +68,7 @@ B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner'
 
 B1.3 and B1.4 are not a canonical-data import. No authority rows, application code, parser/reader, database, migration, Cloudflare configuration or deployment are changed by this evidence package. The B1.4 route matrix deliberately distinguishes a verified source route from a route that is inaccessible to the retrieval tool, historical, shared, identity-only or unresolved.
 
-B2 is the next dependent workstream, but it has NOT STARTED in Session 23 in accordance with the owner's explicit stop instruction. B3/B4/B6 and other M5 workstreams remain separately controlled. The owner has authorised integration of the documentation/evidence-only B1 PR; that approval does not authorise canonical data changes, application changes, deployment, M5 acceptance or B2 execution.
+B2 is the next dependent workstream, but it has NOT STARTED in Session 23 in accordance with the owner's explicit stop instruction. B3/B4/B6 and other M5 workstreams remain separately controlled. PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 as a documentation/evidence-only integration. This does not authorise canonical data changes, application changes, deployment, M5 acceptance or B2 execution.
 
 ## Files
 

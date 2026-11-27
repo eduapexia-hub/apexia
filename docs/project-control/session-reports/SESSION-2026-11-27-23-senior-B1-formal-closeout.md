@@ -146,6 +146,6 @@ The 186 +44 unmatched observations remain unresolved identity work. They are not
 
 ## 10. GitHub integration and stop point
 
-The B1 package is maintained on the isolated senior evidence branch and PR #9. The owner explicitly authorised integration of this documentation/evidence-only package after final validation. The PR does not contain canonical application/data changes. The merge must be anchored to the exact reviewed PR head SHA.
+PR #9 was merged into the canonical development branch jobs/m5-primary-recovery at merge commit 01a1cc8ea54b5064a4029565c259e919faea8e07. The reviewed PR head was 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b; the merge operation used that exact expected head SHA. The merged diff contains documentation/evidence and project-control files only, with no canonical application/data changes. GitHub rejected a formal APPROVE review from the PR author account because self-approval is disallowed; no review threads existed. The merge proceeded under the owner's explicit integration instruction.
 
 **Stop point reached: B1 sealed with qualifications.** Do not start B2 in this session. M5 acceptance and M6 remain separate gates.

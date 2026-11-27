@@ -7,7 +7,7 @@
 - **B1.3/B1.5 residuals:** 26 IGOD results remain unexposed in static category pages; 186 primary and 44 secondary observations remain unmatched after the first-pass crosswalk. Finance's 29 important SPUs are not an exhaustive PSU census.
 - **B1.4:** 15 shared-route observations and 40 PSU/SPSE route observations remain documented. WBMSC root and stale notice PDF links were replaced with the observed login landing page and readable historical advertisement. P&RD/WBPRMS and several other host retrieval limitations remain qualified.
 - **Open controls:** PC-B-001 remains OPEN for residual source coverage/identity gaps; PC-B-005 remains OPEN for central-government scope. These are not waived by B1 phase closure. G-01 remains NOT PASSED for global source-universe completeness.
-- **GitHub integration:** PR #9 is the documentation/evidence-only B1 package, owner-authorized for integration after the final independent audit. Merge is pending final validation. No application or canonical data files are changed.
+- **GitHub integration:** PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). The merged diff contains documentation/evidence and project-control files only; no application or canonical data files were changed.
 - **Next workstream:** B2 is next but remains OPEN / NOT STARTED. No B2 task or identity adjudication was started in Session 23, per owner instruction.
 - **Non-changes:** no canonical authority data, application code, parser/reader, database/schema/migration, Cloudflare configuration, build or deployment changes. No application tests or production actions are claimed. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
 
