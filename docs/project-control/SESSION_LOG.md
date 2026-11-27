@@ -434,11 +434,11 @@ Session 27 university route rechecks: Jadavpur recruitment archive, DHU notices 
 
 ## 2026-11-28 — Senior Session 31 (B2 only)
 
-- Start: c1a346f182b6bd3bf3533a326240dd7c08bc47b5; ending evidence SHA before archive/control-only commit: d3b1060cb9f1b263ddc8fc35ae3ae8c0ef94b1bd. Branch senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 open/draft/unmerged.
+- Start: c1a346f182b6bd3bf3533a326240dd7c08bc47b5; final validation candidate SHA 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664; validation receipt commit 8eea9007dab596d3ed4b68e5415cc8762e0a8766. Branch senior/m5-b2-identity-reconciliation-2026-11-27; PR #10 open/draft/unmerged.
 - Parsed four B0 Excel workbooks and three ZIP archives. WAVE_STATE recovers aggregate 13-family / 2-listing counts and decision statuses, but not original row-level registers. Updated B2-CONFLICT-010/011 and R-001/R-002; original 13+2 remain blocked.
 - Added robots-first capture tooling and ran 28 exact P4 candidate checks: 9 route GET 200; 19 routes skipped under fail-closed robots policy. Added 28-row capture adjudication CSV and preserved response hashes/bodies.
 - Updated identity finding: all 268 canonical rows remain NOT INDEPENDENTLY ADJUDICATED; 186 unmatched B1 primary candidates remain a separate population.
-- GitHub Actions run 46058300898: both B2 CSV validators PASS (20 CSVs / 1,756 rows / zero failures), 215 M5 offline tests PASS, 28-row capture integrity PASS.
+- GitHub Actions run 46058600493: both B2 CSV validators PASS (20 CSVs / 1,756 rows / zero failures), residual register 24/24 unique, WORK_REGISTER B2 IN_PROGRESS, 215 M5 offline tests PASS, 28-row capture integrity PASS.
 - No canonical, assignment, reader/app, database/schema/migration, security, deployment or production changes; no juniors; B3 not started; M6 closed.
 - B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN.
 

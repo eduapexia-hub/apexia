@@ -6,8 +6,8 @@
 - Repository: eduapexia-hub/apexia
 - Branch: senior/m5-b2-identity-reconciliation-2026-11-27
 - Starting SHA: c1a346f182b6bd3bf3533a326240dd7c08bc47b5
-- Ending evidence SHA before this archive/control-only commit: d3b1060cb9f1b263ddc8fc35ae3ae8c0ef94b1bd
-- PR #10: open, draft, unmerged; its head matched the B2 branch at the ending evidence checkpoint.
+- Initial validation candidate SHA: 15f552c4f965bee57b980b6faeb1ac7edc566987 (run 46058300898). Final validation candidate SHA: 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664 (run 46058600493); validation receipt commit: 8eea9007dab596d3ed4b68e5415cc8762e0a8766. Later report/archive edits are documentation-only.
+- PR #10: open, draft, unmerged; its head matched the B2 branch at the final validation checkpoint.
 
 ## 1. Scope and continuity
 
@@ -85,14 +85,14 @@ The 19-row family register remains distinct. Of its 11 P4-label-only rows, only 
 
 ## 5. Reproducible validation
 
-GitHub Actions run 46058300898 completed successfully on candidate SHA 15f552c4f965bee57b980b6faeb1ac7edc566987:
+Final GitHub Actions run 46058600493 completed successfully on candidate SHA 0dffc3ad50d9e8f3eb46dfe639db3665aa1cb664 (the earlier run 46058300898 also passed the initial validator/test set):
 
 - validate_b2_csv_integrity.py — PASS, exit 0.
 - validate_b2_final_integrity.py — PASS, 20 CSV files / 1,756 rows / zero failures.
 - M5 offline unit suite — PASS, 215 tests / zero failures.
 - 28-row route-capture integrity — PASS: exact ID set, 9 response hashes/body paths, 19 skipped, no canonical/assignment change.
 
-The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful run above was completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
+The reproducible receipt is B2_SESSION31_VALIDATION_RESULTS.md. The final run also checked the 24-row residual register and WORK_REGISTER B2 status. An initial validation workflow attempt failed before creating jobs; the workflow was simplified and the successful runs above were completed. No application build, live reader runtime, pagination crawl, deployed database/schema test, deployment preview or production test was run.
 
 ## 6. Changes and non-changes
 
