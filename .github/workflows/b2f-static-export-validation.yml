@@ -14,20 +14,6 @@ on:
       - "wrangler.toml"
       - "supabase/**"
       - ".github/workflows/b2f-static-export-validation.yml"
-  pull_request:
-    types: [opened, synchronize, reopened]
-    branches: [jobs/m5-primary-recovery]
-    paths:
-      - "app/**"
-      - "components/**"
-      - "public/**"
-      - "scripts/**"
-      - "package.json"
-      - "package-lock.json"
-      - "next.config.ts"
-      - "wrangler.toml"
-      - "supabase/**"
-      - ".github/workflows/b2f-static-export-validation.yml"
 
 permissions:
   contents: read
