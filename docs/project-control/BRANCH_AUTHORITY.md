@@ -55,3 +55,12 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - PR #10 remains OPEN / DRAFT / UNMERGED; head branch `senior/m5-b2-identity-reconciliation-2026-11-27`; base `jobs/m5-primary-recovery`.
 - B2-A junior submission `2e23d9ee3faec06302bda059e46ecfc0c2c2fc34` was selectively integrated by senior commit `caf07024d00e3f72e10c041dc73a0247090c8d52`; follow-up control synchronization commit `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52` records task acceptance and roadmap/session updates.
 - No merge, deployment, branch rewrite or canonical/application change.
+
+
+## B2-B task activation — Senior Session 53 (2026-11-28)
+
+- Active senior branch was independently compared to the recorded exact head `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`; the compare result was IDENTICAL, with the development base `271595d05963fc1414fd3edf3afd3d057475b30e` 733 commits behind.
+- B2-B task packet was added to `JUNIOR_TASKS.md`; senior-created isolated branch `work/junior-b2-B2-B-identity-family-evidence-2026-11-28` starts at `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`.
+- B2-B is READY for bounded evidence collection only. Junior branch is not PR #10 head and must not be made its head. Senior selectively integrates accepted artifacts into the existing senior branch/PR #10.
+- PR #10 issue state is OPEN. Direct head/base/draft fields were not exposed by the available connector; the latest direct PR metadata check remains a required pre-integration step. The prior verified PR #10 base is `jobs/m5-primary-recovery`; head branch is the active senior branch.
+- No merge, retarget, force update, deployment or canonical/application/reader/DB/security change.
