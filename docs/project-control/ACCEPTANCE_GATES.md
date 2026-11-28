@@ -1,3 +1,24 @@
+## B2-F runtime/deployment acceptance — Senior Session 61 (2026-11-28)
+
+**Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Static and Cloudflare branch-preview HTTP checks now PASS. Supabase security/provenance, persistence, backup/restore/rollback and browser/auth runtime evidence remain open. B2-G/H NOT STARTED.
+
+| Gate | Status | Evidence |
+|---|---|---|
+| Exact-SHA static build | PASS | [Run 46163502678](https://github.com/eduapexia-hub/apexia/actions/runs/46163502678), SHA `fb04230d3986c6f89a65a491eed3de3030f2bca6` |
+| Required routes and bank integrity | PASS | Same exact-head run |
+| Bundle budgets | PASS | Same exact-head run |
+| Local HTTP smoke | PASS | Same exact-head run |
+| Cloudflare branch-preview HTTP smoke | PASS | 13/13 paths/assets HTTP 200; redirect-follow correction; artifact 15269884077 |
+| Browser-level interaction/auth flows | BLOCKED | No browser automation or authenticated/unauthenticated app test evidence |
+| Deployed Supabase catalog/migration/grants/RLS | PARTIAL / BLOCKED | Read-only audit completed; migration list empty; deployed `jobs` schema not reconciled to repo; 8 SECURITY DEFINER views at ERROR and 7 SECURITY DEFINER functions callable by anon/authenticated |
+| M5 Stage 1/2 persistence runtime proof | BLOCKED | Stage 1/2 remain in-memory; authoritative persistence contract and approved non-production test absent |
+| Backup/restore and rollback | BLOCKED | No staging drill evidence |
+| Production deployment/data/schema changes | NOT AUTHORISED | Requires separate explicit owner approval and reviewed impact/rollback plan |
+
+Read-only Supabase evidence: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md`. No DDL, migration, GRANT/REVOKE, RLS, function/view, Auth-setting, data or production change was made. No acceptance gate is waived.
+
+---
+
 ## B2-F runtime/deployment acceptance — Senior Session 60
 
 **Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Static-export preflight PASS; live environment evidence outstanding. B2-G/H remain NOT STARTED.
