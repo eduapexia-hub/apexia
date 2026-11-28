@@ -239,3 +239,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Role / focus | Summary |
 |---|---|---|
 | [SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md](SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md) | Senior — B2-B senior-only evidence dossier | Owner retired junior execution; senior produced and structurally checked 268/145/62/19 registers and 184-row source-reference manifest; B2-B accepted with qualifications only; original 13+2, legal identity, M5-FA-023, B2-G/H and M5 remain open/separate. |
+
+
+## New reports — 2026-11-28 (Session 57)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md](SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md) | Senior — B2-D source-review and evidence-integrity audit | Verified 54/54 source-review record integrity and 183 evidence URL references; recovered/hash-verified the historical 214 parser register and exact current cohort; scanned four standalone B0 workbooks. Original 13+2 dispute records and four source/config artifacts remain missing, so B2-D is IN_PROGRESS / BLOCKED, not accepted. Owner input required. |
