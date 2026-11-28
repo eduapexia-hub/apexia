@@ -73,3 +73,13 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - B2-B evidence outputs: 268 identity rows, 145 P4-host rows, 62 assignment/family rows, 19 literal family differences and 184 source-reference manifest entries, plus method/gaps, submission report and Senior Session 54 report.
 - Evidence commit chain includes identity register `ae73b0020405d5042ee3393a80baf4ad1c1d49b7` (later enriched), final method/report/session commits through `26d226bbc287d090290203cf793b889b07720b35`, and governance synchronization continuing on this branch. No canonical/application/reader/DB/security/deployment/production edits.
 - B2-B ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. PR #10 remains the sole integration path and is OPEN/DRAFT/UNMERGED. No merge, retarget or deployment. B2/G-02/CF-M5-07/M5 remain unaccepted/open as previously recorded.
+
+
+## Active head update — Senior Session 55 (2026-11-28)
+
+- Immediately before this branch-authority synchronization, PR #10 was independently re-fetched: OPEN / DRAFT / UNMERGED; head branch `senior/m5-b2-identity-reconciliation-2026-11-27` at `b24bd56542da869b5bba818c314553980933f78e`; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`.
+- B2-C register, method, validator, tests, workflow, Session55 report and project-control updates are all committed to the same active senior branch and existing PR #10. No competing B2 branch or PR was created.
+- B2-C exact-SHA workflow 46148577338 PASS on `e2d617829dd41500a99427b6c108deb7db742a8a`; subsequent commits are control/report synchronization only. The first failed run 46148535946 remains preserved.
+- PR #10 remains the only B2 integration path. No merge, retarget, force-push, deployment, production action, canonical/application/reader/DB/security change or branch deletion.
+- **Reverify the live PR #10 head/base/state at the beginning of every subsequent session.** The head will advance as this and later session-control commits are added.
+
