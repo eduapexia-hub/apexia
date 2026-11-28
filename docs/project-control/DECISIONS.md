@@ -257,3 +257,151 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Next-workstream boundary:** B2 is the next dependent workstream but remains OPEN / NOT STARTED. This decision does not authorise B2 execution in this session, canonical data changes, application changes, database/migration writes, deployment, M5 acceptance or M6.
 - **Integration authority:** PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after the owner-authorised exact-head check (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). The diff contained no application/canonical-data paths. GitHub rejected an APPROVE review from the PR author account (self-approval is disallowed); no review threads existed, and the owner explicitly authorised integration.
 - **Evidence:** B1.1–B1.6 ledger package; Session 21/22 reports; Senior Session 23 closeout report; normalized J-SOURCE-001 derivative; updated project-control records.
+
+## D-PC-028 — Correct B2 route-difference normalization count
+
+- **Date:** 2026-11-27
+- **Authority:** Senior independent audit of the existing 44-row B2 discrepancy register.
+- **Finding:** The 44 route-difference rows normalize to 36 different, 1 equivalent and 7 missing-current-route. Independent normalization matched the register status for 44/44. Session 24's '43 normalized' summary is wrong and superseded.
+- **Decision:** Report 36 normalized differences, 1 equivalent route pair and 7 unavailable comparisons. Keep missing routes separate; route deltas do not prove defects.
+- **Evidence:** `B2_INDEPENDENT_44_ROUTE_DIFF_RECHECK.csv`; `B2-CONFLICT-020`.
+- **Status:** VERIFIED.
+
+## D-PC-029 — Preserve five multi-match B1 candidate host relationships
+
+- **Date:** 2026-11-27
+- **Authority:** Senior independent candidate-to-canonical association analysis and targeted first-party source rechecks.
+- **Finding:** 46 unique matched B1 candidate IDs create 51 canonical associations; five candidates map to two canonical records each (two exact-name, three curated alias).
+- **Decision:** Do not count these as five new authorities and do not automatically merge the ten host records. Resolve entity/host/route role separately; retain all evidence and use reversible merges only after official host/link/redirect proof.
+- **Evidence:** `B2_5_MULTIMATCH_CANDIDATE_DISPOSITIONS.csv`; `B2_CONFLICT_REGISTER_INDEPENDENT.csv`; B1.5 candidate crosswalk.
+- **Status:** ACTIVE — four relationships source-rechecked with qualifications; WBTDCL remains open.
+
+## D-PC-030 — B2 final closeout audit does not grant acceptance
+
+- **Date:** 2026-11-27
+- **Authority:** Senior B2 final independent audit; owner authorised continuation, not an exception waiver or M5 acceptance.
+- **Finding:** Twenty B2 CSVs / 1,756 rows passed independent shape/key/cross-register checks. Original 13-family + 2-listing dispute IDs/definitions remain unrecovered; legal identity, host, route and family adjudication is incomplete.
+- **Decision:** Complete the B2 closeout package and residual register, but withhold formal B2 acceptance. Keep B2 IN_PROGRESS / NOT ACCEPTED, G-02/CF-M5-07 FAIL/OPEN, M5 NOT ACCEPTED and B3 blocked. No residual exception is owner-accepted. No canonical/application/reader/DB/deployment change.
+- **Evidence:** B2 Session 28 acceptance report, residual register and validation results/script.
+- **Status:** ACTIVE; owner review required.
+
+
+## D-PC-032 — Session 29 evidence recheck and post-edit integrity result
+
+- **Date:** 2026-11-28
+- **Authority:** Owner authorised B2 continuation only; no waiver or canonical-data change approval.
+- **Finding:** Current official-source rechecks confirmed the MAKAUT/Murshidabad mismatch and refined four alias/portal dispositions. A fresh quote-aware audit of all 20 B2 CSVs after Session 29 edits passed expected row counts, widths, nonblank unique keys and the previously specified cross-register comparisons (1,756 rows; zero failures).
+- **Decision:** Retain evidence-level updates and report the exact audit method/result. Do not change canonical authorities, assignments, routes or families without the required separate owner approval. Keep B2 IN_PROGRESS / NOT ACCEPTED; B3 blocked.
+- **Evidence:** `B2_SESSION29_SOURCE_RECHECK.md`; `B2_SESSION29_POST_EDIT_CSV_VALIDATION.md`; commits `57b3bb96fd6f2442a45dc0694b0fa3baebf9ef36` and `a816ec055fc4503321784de80240a43f15cc49cb`.
+- **Status:** ACTIVE.
+
+
+## D-PC-033 — Session 30 row-level family/route disposition without historical-scope substitution
+
+- **Date:** 2026-11-28
+- **Authority:** Owner authorised B2 continuation only; no canonical-change or exception waiver.
+- **Decision:** Create separate evidence-only registers for the 19 literal historical-parser/M5-family differences and 44 historical-entry/P4 route differences. Preserve each original row ID/value and mark unresolved/blocked evidence explicitly. Do not map these populations to the historical 13 family + 2 listing disputes.
+- **Findings:** 19 family rows: 4 observed WordPress HTML profiles (not WordPress REST reader acceptance), 1 robots blocked, 1 wrong route scope, 1 document archive, 1 robots timeout, 11 P4 label-only. 44 route rows: 28 P4 candidates not fetched, 16 qualified evidence-specific states. Historical 13+2 IDs remain unrecovered; B0 binary workbooks/ZIPs remain unparsed leads.
+- **Canonical policy:** No canonical, assignment, route or family values changed. M5-FA-023 correction remains separately owner-approval gated.
+- **Evidence:** `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv`, `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv`, `B2_SESSION30_HISTORICAL_13_2_RECOVERY_AND_ROW_LEVEL_ADJUDICATION.md`.
+- **Status:** ACTIVE; does not close CF-M5-07/G-02 or accept B2.
+
+
+## D-PC-034 — Accept and selectively integrate B2-A; preserve B2-G/H and M5 gates
+
+- **Date:** 2026-11-28
+- **Authority:** Senior independent review under ApexJobMasterGPT.md v2.0 and the B2-A task packet; owner retains final M5 and consequential merge authority.
+- **Reviewed submission:** `work/junior-b2-B2-A-session49-recovery-2026-11-28@2e23d9ee3faec06302bda059e46ecfc0c2c2fc34`.
+- **Decision:** ACCEPTED WITH QUALIFICATIONS for B2-A task deliverable only. Senior selectively integrated the five allowlisted artifacts into `senior/m5-b2-identity-reconciliation-2026-11-27` under PR #10; no whole-branch merge.
+- **Evidence:** `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md`; Session49 route overlay independent structural/key/path audit; 24-row inventory; 14-row gap matrix; Session52 report.
+- **Qualifications:** contemporaneous Session49 report absent; R-001/R-002 remain blocked; R-003 not adjudicated; R-005 qualified; R-010/R-011 open; R-022 partial. Historical CI does not validate new B2-A files; no application/security/runtime/deployment test was claimed.
+- **Integration boundary:** PR #10 remains OPEN / DRAFT / UNMERGED. The junior branch is not PR #10 head. B2-A selective integration is not B2-H final integration/seal.
+- **B2-G:** must be a read-only independent audit by a reviewer who did not author/materially implement B2-A–F; identity/conflict declaration, exact frozen SHA, complete evidence review, stable findings and closure proof required.
+- **B2-H:** requires B2-G PASS, complete PR #10 review and explicit owner authorisation for consequential merge/seal. B2 seal is separate from M5 acceptance.
+- **Unchanged status:** B2 IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
+
+## D-PC-035 — Authorise B2-B bounded evidence collection; reserve adjudication to senior
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Senior project controller under ApexJobMasterGPT.md v2.0 and the accepted B2-A inventory; owner instruction authorises senior preparation and junior task activation.
+- **Decision:** B2-B is READY for isolated source-first identity/family evidence collection only. It is not an acceptance of B2, G-02, CF-M5-07 or M5.
+- **Task:** `B2-B — Source-first identity and family evidence reconciliation`; exact task packet in `docs/project-control/JUNIOR_TASKS.md`.
+- **Base:** `senior/m5-b2-identity-reconciliation-2026-11-27@3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`.
+- **Junior branch:** `work/junior-b2-B2-B-identity-family-evidence-2026-11-28`, created from the exact base SHA.
+- **Scope:** Evidence dossier for 268 canonical identities, 145 P4 readiness hosts, 62 assignments and 19 literal family differences. The original 13 family + 2 listing disputes and 54 non-corpus source-review population remain separate.
+- **Reserved authority:** Junior may collect/compare primary evidence and recommend questions; senior alone adjudicates identity/family/alias/route/reader assignments and controls integration. No canonical, family, reader, route, assignment, architecture, DB, security or deployment edits.
+- **Local working tree:** Junior's prior B2-A working tree is not observable through GitHub. Preserve and reconcile all staged, unstaged and untracked changes before branch switch; no destructive cleanup.
+- **Integration:** Existing PR #10 only, by senior selective integration after independent review. Junior branch is not PR #10 head; no second PR, merge, retarget, deployment or force update.
+- **Separate gates:** B2-A remains ACCEPTED WITH QUALIFICATIONS; B2 remains IN_PROGRESS / NOT ACCEPTED; B2-G remains blocked until A–F are accepted/frozen and an independent reviewer is appointed; B2-H remains blocked until G PASS and owner authorisation; M5 remains NOT ACCEPTED.
+- **Evidence limitation:** PR #10 issue state was retrieved as OPEN, but the connector did not expose live head/base/draft fields. Current PR metadata must be independently rechecked before integration.
+- **Status:** ACTIVE; B2-B task readiness only.
+
+
+## D-PC-036 — Owner direction: retire junior execution; senior-only B2-B
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner instruction in chat.
+- **Decision:** No further junior agents, junior branches or junior approval dependencies are to be used. The senior is the sole developer and project controller unless the owner explicitly reverses this direction. Historical junior records/branches are retained, not deleted, for auditability.
+- **B2-B execution:** Senior executed directly on `senior/m5-b2-identity-reconciliation-2026-11-27` under existing PR #10. No junior branch was used.
+- **Disposition:** B2-B ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. Structural row coverage is 268 identities, 145 P4 hosts, 62 assignments and 19 literal family differences; 184 source-reference manifest entries. The 214 historic corpus rows remain continuity-only for current legal identity; 54 non-corpus reviews retain prior-evidence qualifications; original 13+2 dispute IDs/definitions remain unrecovered; all-row fresh external verification and independent SHA-256 computation were not completed.
+- **Prohibited inference:** This does not accept B2, pass G-02, close CF-M5-07, pass B2-G, authorise B2-H/merge, or accept M5. M5-FA-023 remains a high-priority unresolved identity/host conflict.
+- **Next:** Stop after B2-B and report to owner. Do not start B2-C until owner is updated and gives the next instruction.
+
+
+## D-PC-037 — Owner authorises senior-only B2-C execution
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner instruction in chat after the senior-only B2-B handoff.
+- **Decision:** Begin B2-C (route, pagination and lifecycle reconciliation) directly as the sole senior developer/controller on the active B2 branch and existing PR #10. No junior agent, junior branch, junior token or junior approval dependency.
+- **Scope:** Establish and reconcile the 44-row route discrepancy population, permitted source evidence, pagination/terminal-state observations and recruitment lifecycle. B2-D/E/F/G/H remain separate work packages.
+- **Controls:** Preserve the Session30 baseline and Session49 overlay; retain 19 family differences, original 13 family disputes and original 2 listing disputes as separate populations. Robots unknown/denied/tool errors fail closed; no bypass, URL reconstruction, cross-origin redirect, canonical/assignment change, deployment or production action without separate authority.
+- **Initial disposition:** B2-C IN_PROGRESS. The 44-row register and offline integrity workflow are committed; exact-SHA run 46148577338 PASS. Route correctness, current external evidence, lifecycle and pagination closure remain open. This does not accept B2, pass G-02, close CF-M5-07, authorise B2-H or accept M5.
+- **Status:** ACTIVE.
+
+
+## D-PC-038 — B2-D evidence-integrity disposition and recovered historical 214 register
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Senior project controller applying the owner-approved senior-only execution model; no owner exception or scope substitution is granted.
+- **Decision:** Accept the recovered historical 214 parser register as a source-recovery fact with qualifications. The JSON and derived CSV contain 214 unique rows; the JSON SHA-256 matches the recorded reproduction hash; JSON/CSV key fields and current origin=corpus slug/host cohort match 214/214; B2-B host/name/source-URL comparisons match 214/214. This supersedes older “214 register missing” notes only for the coarse historical parser register.
+- **Qualification:** all 214 current legal-identity statuses remain UNVERIFIED. Coarse parser labels custom/nic/s3waas do not establish detailed P4/M5 family mapping, runnable reader profiles or legal identity. The immutable audit dossier is not edited.
+- **B2-D bounded result:** 54/54 source-review record integrity verified, 183 recorded HTTP(S) references across 72 hosts, 53 exact keys plus one explicit Kalyani mapping, eight focused tests PASS in Actions run 46153820568 on candidate SHA 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f. The 183 URLs are historical Session31–37 references, not 183 new live checks.
+- **Not accepted:** original 13 family + 2 listing dispute IDs/definitions/compared values/decisions remain unrecovered; family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json remain absent. R-001/R-002 remain BLOCKED. No owner-approved replacement method exists.
+- **Non-changes:** no canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
+- **Status:** B2-D IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2 overall IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## D-PC-039 — Owner-approved B2-D bounded replacement recovery-disposition method
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner approval in chat: “Option 2 plz.”
+- **Decision:** Implement a bounded replacement recovery/disposition method for the unavailable original 13 family + 2 listing dispute records. New IDs are B2D-RF-001–013 and B2D-RL-001–002. They record only that original row-level evidence is not recovered in the preserved evidence set; original IDs/definitions/compared values/source pointers/individual decisions remain NOT_RECOVERED or UNKNOWN.
+- **Non-substitution:** The replacement records are not mapped to the separate 19 family or 44 route discrepancy populations, nor to 214 historical parser rows, 62 P4-derived assignments, 54 non-corpus reviews or 268 canonical identities.
+- **Acceptance effect:** B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. R-001/R-002 remain open as substantive historical-source/content limitations; R-003 remains NOT_ADJUDICATED; R-005 remains SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. No waiver of G-02/CF-M5-07/B2/M5.
+- **Validation:** Actions run 46155561898 PASS on exact candidate SHA 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf; existing B2-D tests 8/8 and replacement tests 5/5 PASS; replacement population 15/15.
+- **Scope boundary:** B2-E remains NOT STARTED and is not begun by this decision. B2-F/G/H remain separately gated. No canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
+- **Status:** ACTIVE as a carry-forward risk/acceptance method; B2-D COMPLETE_WITH_QUALIFICATIONS; B2 overall NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+
+## D-PC-037 — Owner-directed B2-F start with read-only/non-production boundary
+
+- **Date:** 2026-11-28
+- **Authority:** Owner instruction in the current session: start B2-F only and do not proceed to B2-G.
+- **Decision:** Begin B2-F runtime/deployment acceptance. This authorises bounded repository investigation and non-production validation on the existing PR #10 path. It does not authorise production deployment, live database writes, schema/migration changes, RLS/auth/permission changes, secret actions or destructive operations.
+- **Status:** ACTIVE — B2-F IN_PROGRESS / BLOCKED pending actual environment evidence. B2-G/H remain NOT STARTED.
+
+## D-PC-038 — Keep completed B2-E validator separate from later B2-F scope
+
+- **Date:** 2026-11-28
+- **Reason:** B2-E's strict whole-PR allowlist rejected B2-F files on the shared PR before running regression tests. This is a scope-boundary rejection, not a B2-E code regression.
+- **Decision:** Preserve B2-E exact-SHA PASS evidence and make its workflow manual-only on the active branch. B2-F has its own static-export workflow. Any future B2-E revalidation must use a separately scoped candidate and explicit review; do not weaken the B2-E allowlist.
+
+
+## D-PC-040 — B2-F security remediation remains validation-only pending production recovery and approval (2026-11-28)
+
+Senior decision: keep all schema/security candidate changes in the isolated Free validation project. Do not apply production ACL/RLS/view/function/default-privilege/Auth changes until the exact SQL is reviewed, impact is documented, a full backup/recovery path is proven and the owner explicitly approves the production change set. The owner's broad request to complete B2-F authorised staging work, not a waiver of the master protocol's production gate. The validation project is not production and its PASS results do not close production findings.
+
+## D-PC-041 — Do not invent Stage1/Stage2 persistence contract (2026-11-28)
+
+Senior decision: Stage1/Stage2 remain in-memory until the owner approves a concrete persistence contract. No table, field mapping, write path or read-back test is to be invented from the current job schema. The checked-in Stage2 reconciliation record remains the controlling evidence; no Stage1/Stage2 data was written in Session 69.

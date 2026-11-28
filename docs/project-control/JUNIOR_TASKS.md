@@ -350,3 +350,294 @@ Stop and ask the senior if the live count cannot be reproduced, a destination is
 - **Independent checks:** 18 rows × 18 columns; all 9 capture SHA-256 references match; 23 manifest records; 18 directory entries; all five referenced corpus slugs exist. No canonical data changes.
 - **Qualifications:** 12 original destination fetch-tool errors remain unresolved/non-negative; Veterinary Council has no IGOD destination; exact capture time/date discrepancy remains disclosed; JSON captures are rendered text, not raw HTML. Senior follow-up sources and NKDA identity adjudication are recorded separately in `SENIOR_REVIEW.md`.
 - **No junior rework requested.** Under the owner's current direction, the senior will own subsequent B0–B8 execution; no further junior assignment is to be issued unless the owner later changes this instruction.
+
+
+## Task packet — B2-A
+
+### Identity and control
+- **Task ID:** B2-A
+- **Title:** Session 49 recovery and complete B2 evidence inventory
+- **Assigned junior:** Owner-selected junior agent/session; record the executing session in the submission report.
+- **Senior owner/reviewer:** Apexia Senior Project Controller
+- **Priority:** P0 — establishes a complete, traceable evidence baseline for the remaining B2 work.
+- **Status:** ACCEPTED (with qualifications) — Senior Session 52, 2026-11-28. This accepts the B2-A task deliverable only; it does not accept B2 overall or M5.
+- **Working branch:** `work/junior-b2-B2-A-session49-recovery-2026-11-28`
+- **Exact starting SHA:** `4082994e6ff74843070c8aaf93f70b88eabf9327`
+- **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Integration target:** Existing PR #10 only. Do not open a separate B2 PR unless the senior explicitly directs it.
+- **Dependencies:** Must read the complete `ApexJobMasterGPT.md`, the active B2 branch authority, current B2 records and Session 42–50 reports. B2-A is the first bounded junior work package; no prior B2-A acceptance is required.
+- **Background:** Session 49 has partial artifacts, including `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.md`, a cumulative 44-row route-adjudication overlay, a five-test integrity suite and updated validation results. These must be recovered and verified before creating duplicate work. B2-A is inventory and recovery only; it does not adjudicate canonical identity or route decisions.
+
+### Objective
+Recover and verify the actual Session 49 work and produce a complete B2 requirement-to-evidence inventory and gap/blocker matrix. Establish what exists, where it exists, its provenance, what was actually validated, what remains missing or contradictory, and which later B2 work packages must address it. Do not re-perform already verified work without identifying a concrete gap.
+
+### Required source material
+1. The attached and/or Library copy of `ApexJobMasterGPT.md`; read the complete document, not a summary.
+2. Current project-control records on this branch, including `BRANCH_AUTHORITY.md`, `JUNIOR_TASKS.md`, work register, current state, blockers, evidence index, session log/archive and roadmap.
+3. Session reports 42–50 and their linked artefacts.
+4. The Session 49 cumulative route overlay and associated integrity tests/validation outputs.
+5. Existing B2 identity, family, route, source-review, technical-validation and runtime/deployment evidence.
+6. PR #10 and its existing comments/description for provenance and context.
+7. The canonical requirement and risk records relevant to B2, including R-001, R-002, R-003, R-005, R-010, R-011, R-022, G-02 and CF-M5-07.
+
+### Repository and branch rules
+- Repository: `eduapexia-hub/apexia`
+- Verify the task branch exists and points to the exact starting SHA above before editing.
+- Work only on `work/junior-b2-B2-A-session49-recovery-2026-11-28`.
+- The senior branch and PR #10 remain the sole B2 integration path.
+- Do not work from the old `work/junior-m5-J-SOURCE-003` checkout or any historical B2 predecessor.
+- Do not merge, deploy, force-push, rewrite history, delete branches or alter PR #10.
+- The junior must not update the task register, work register, current-state record, session index/archive, roadmap or senior-owned acceptance records. The senior will update those during review.
+
+### Permitted output paths — only
+1. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SESSION49_RECOVERY_REPORT.md`
+2. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_REQUIREMENT_EVIDENCE_INVENTORY.csv`
+3. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_GAP_BLOCKER_MATRIX.csv`
+4. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/EVIDENCE_INTEGRITY_REPORT.md`
+5. One dated junior report: `docs/project-control/session-reports/SESSION-2026-11-28-51-junior-B2-A.md`
+
+No other paths may be changed. If an existing source file needs correction, report the exact issue and proposed correction to the senior; do not edit it in this task.
+
+### Required investigation method
+1. Verify the task branch, exact starting SHA, clean working tree and task packet before editing.
+2. Read the attached/Library master prompt and all required project-control records. Locate the master file in the available attachment/Library material and read it in full; do not stop after a failed path guess. If the attachment is not visible in the junior workspace, search the supplied Library/attachment index by the exact filename `ApexJobMasterGPT.md`, then record the resolved path and version in the report.
+3. Reconstruct Session 49 from actual files, Git history, commit provenance, session reports, PR comments and validation artefacts. Distinguish original Session 49 work from later corrections and later summaries.
+4. Inspect the 44-row route overlay and its source population. Confirm exact row count, unique keys, source mapping, denominator, status categories, evidence references and any row-level gaps. Keep the 44 route differences separate from the 19 family differences.
+5. Inspect the five-test integrity suite. Record its exact path, test names, commands, code coverage purpose and whether results can be tied to a known commit SHA. Do not report a test as passed unless its result is directly evidenced.
+6. Reconcile all B2 requirements and relevant risks to concrete evidence paths and exact record identifiers. At minimum cover identity/family, route/pagination/lifecycle, source review, technical validation, runtime/deployment, G-02 and CF-M5-07.
+7. Include the full 268-authority population and its current adjudication status, without implying that structural matching equals legal identity adjudication.
+8. Include the 54-row non-corpus source-review population and its status, preserving the difference between completed review and accepted resolution.
+9. For each requirement, record evidence path, evidence type, provenance/commit, population and denominator, validation state, limitations, current status and next required action.
+10. Use statuses VERIFIED, PARTIALLY VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED and NOT APPLICABLE, consistent with existing project conventions.
+11. Failed fetches or inaccessible sources must be logged precisely. A timeout, 403, 204 or empty response is not proof of absence. Try distinct official evidence routes where relevant and continue with independent work.
+12. Do not duplicate existing artefacts simply to create new output. Prefer linking and assessing existing evidence, and create new inventory rows that point to the exact original evidence.
+13. Do not make canonical identity, family, route, parser, reader, source-role or architecture decisions. Record candidates and escalate them.
+14. Do not claim B2, M5 or any B2 sub-milestone is accepted.
+
+### Required inventory fields
+Use the repository's existing CSV conventions where possible. The inventory must provide, at minimum:
+`requirement_id,requirement_name,source_population,expected_denominator,identified_denominator,evidence_path,evidence_type,source_commit_or_provenance,validation_reference,validation_status,evidence_status,known_gap,senior_decision_required,next_action,notes`
+
+If an existing schema already provides equivalent fields, preserve it and document the mapping rather than introducing incompatible conventions.
+
+The gap/blocker matrix must identify each gap by stable ID, affected requirement/population, exact missing or contradictory evidence, work already attempted, current blocker, evidence needed, senior decision required and recommended next action.
+
+### Validation and deliverables
+- Validate CSV parsing, exact headers, row widths, required fields, unique requirement/record identifiers, duplicate rows and evidence-path existence.
+- Verify all referenced artefacts exist on the task branch or clearly label them as historical/external references.
+- Check denominator arithmetic and ensure populations are not mixed.
+- Reproduce only those historical tests that can be safely run within this bounded documentation/evidence task. Report exact commands and SHA. Do not run application deployment or production operations.
+- Produce the four evidence deliverables and the separate dated junior session report.
+- Commit all permitted changes to the assigned branch and submit the exact final SHA and PR reference to the senior. Target the existing PR #10 integration path; do not open another B2 PR without senior direction.
+
+### Protected areas and prohibited actions
+Do not edit canonical authority, exam, relation, family, route, parser or reader data; application source; shared contracts; architecture; database/schema/migrations; production data; infrastructure; deployment configuration; or any file outside the five permitted output paths. Do not perform canonical adjudication, merge, deployment, branch deletion, history rewrite or milestone acceptance.
+
+### Definition of done
+- The complete master prompt and required project-control context were read and the resolved master-file location/version recorded.
+- Session 49 artifacts were found and assessed, or each missing artifact has a documented recovery trail.
+- The 44-row route overlay and five-test suite were independently inspected, with exact counts and provenance.
+- The B2 requirement-to-evidence inventory covers all applicable B2 requirements and populations.
+- The gap/blocker matrix identifies all missing, contradictory, incomplete and senior-reserved items.
+- The 19 family differences, 44 route differences, 54 non-corpus source-review records and 268-authority population remain distinct and correctly accounted for.
+- Evidence and test claims are tied to exact files, sources and SHAs.
+- All permitted outputs pass structural validation.
+- Only allowlisted files changed.
+- A complete session report and separate submission summary are provided.
+
+### Escalation
+Escalate to the senior if a source population is missing, denominator arithmetic conflicts, Session 49 provenance cannot be established, an existing artefact contradicts another authoritative record, a protected file requires correction, or a finding requires canonical adjudication. Continue all independent work that remains within scope; do not stop the entire assignment because one item is blocked.
+
+### Required submission report
+1. Task ID, status and executing junior session.
+2. Task branch, starting SHA and final SHA.
+3. Exact files changed.
+4. Session 49 artefacts recovered and their provenance.
+5. 44-row overlay audit results and five-test suite findings.
+6. Requirement inventory totals by evidence status.
+7. Gap/blocker totals and senior decisions required.
+8. Exact validation commands/results and tested SHA.
+9. Confirmation that only allowlisted files changed.
+10. Recommended status: SUBMITTED or BLOCKED. Only the senior may accept.
+
+**Senior acceptance:** ACCEPTED WITH QUALIFICATIONS — 2026-11-28, Senior Session 52. Junior submission commit: 2e23d9ee3faec06302bda059e46ecfc0c2c2fc34. Senior selective integration commit: caf07024d00e3f72e10c041dc73a0247090c8d52 on the active branch under PR #10. The junior branch was not merged wholesale and is not PR #10's head. PR #10 remains OPEN / DRAFT / UNMERGED. B2-A is accepted as a task deliverable only; B2 remains IN_PROGRESS / NOT ACCEPTED and M5 remains NOT ACCEPTED. See docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md and Session 52 senior report.
+
+
+## Task packet — B2-B
+
+### Identity and control
+- **Task ID:** B2-B
+- **Title:** Source-first identity and family evidence reconciliation
+- **Assigned junior:** NONE — owner retired the junior execution structure; senior-only execution.
+- **Senior owner/reviewer:** Apexia Senior Project Controller.
+- **Priority:** P0 — establishes the evidence needed for senior adjudication of B2 identity and family discrepancies.
+- **Status:** ACCEPTED WITH QUALIFICATIONS — senior-led B2-B evidence dossier produced and structurally reviewed on 2026-11-28. This accepts the B2-B evidence package only; it is not B2 acceptance, M5 acceptance, or permission to change canonical data.
+- **Repository:** `eduapexia-hub/apexia`
+- **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Senior execution starting SHA:** `c21e887cfc31bc76e21f95f0a236a2b4610c255b`
+- **Execution branch:** `senior/m5-b2-identity-reconciliation-2026-11-27` (active senior branch; no junior branch used)
+- **Execution:** owner-directed senior-only work directly on the active senior branch and existing PR #10. The isolated junior branch was not used.
+- **Review path:** Existing PR #10 only. Senior work is already on its head branch. No PR retarget, second B2 PR, merge or deployment.
+- **Dependencies:** B2-A ACCEPTED WITH QUALIFICATIONS; B2-A inventory and gap matrix; current B2 identity/family evidence; B0 recovered 214-row historical parser baseline; B1 source evidence; Sessions 24–52 and linked B2 artefacts.
+- **B2-A acceptance boundary:** B2-A is accepted as an inventory/recovery deliverable only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED.
+
+### Objective and authority boundary
+Produce a complete, reproducible, source-first evidence dossier that enables the senior to adjudicate authority identity, host/alias relationships and family-taxonomy differences. Cover the 268 canonical authority population, 145 P4 readiness hosts, 62 P4-derived assignments and the 19 literal historical-parser/M5-family differences without conflating their denominators.
+
+**This is evidence collection and analysis, not final adjudication.** Under ApexJobMasterGPT.md §8, source-population reconciliation/adjudication and canonical identity/family decisions remain senior-reserved. The senior may record observed facts, source-backed candidate interpretations, confidence, contradictions and recommended owner decisions. No canonical identity, alias, host promotion, family label, reader dispatch, route role or assignment change is authorised by B2-B.
+
+### Required populations — keep separate
+1. **268 canonical authorities:** exactly one register row per current canonical slug. Structural presence or a historic match is not proof of legal identity or current official host.
+2. **145 P4 readiness hosts:** exactly one row per P4 host. Preserve the four readiness states and their denominators: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER. Do not describe the 83 non-parseable states as absent websites.
+3. **62 P4-derived assignments:** preserve the exact assignment IDs and slug/host/name links. Do not promote the 62-row reconstructed assignment register to an authoritative replacement for the historic crosswalk.
+4. **19 family differences:** one row per literal historical-parser/M5-family difference, joined to its 62-row assignment where a verified key exists. Distinguish historical parser family, P4 platform/readiness family and current M5 reader family; these are different dimensions unless evidence proves equivalence.
+5. **Original 13 family + 2 listing disputes:** these remain separate historical populations with original IDs/definitions unrecovered. Do not map them onto the 19 or 44 rows, invent identifiers, or claim this task closes their recovery.
+6. **54 non-corpus source-review rows:** retain as a distinct existing review population. Reuse and assess the Session31–37 evidence; do not count it as 54 new sites or silently merge it into the 268 denominator.
+
+### Required source hierarchy and evidence method
+- Prefer current first-party authority pages, official government directories, official notices/orders/acts, official contact/about pages, and official cross-links. Use secondary sources only to discover leads, never as sole proof of identity.
+- Record the exact URL actually inspected, final URL after redirects, capture/check date and time (Asia/Kolkata), HTTP/error result where available, page/PDF title, evidence excerpt and page/section/selector, and whether the source is first-party or secondary.
+- Separate legal entity identity, public-facing name, domain ownership/official linkage, host alias/redirect, recruitment role, notice/listing route and reader/platform family. One does not prove another.
+- For each claim, record original source wording and any normalized interpretation separately. State what the source proves and what it does not prove.
+- Preserve conflicts, dead links, robots outcomes, timeouts, empty responses and inaccessible pages as evidence states. A 204, 403, timeout, robots denial, empty response or search snippet does not prove absence or non-identity. Do not bypass robots, authentication, access controls or rate limits.
+- Re-open high-risk and contradictory source evidence; do not copy a prior summary as fresh verification. Record source version/publication/effective date where available.
+- Never use a search-result snippet as final evidence. Open the source and inspect the relevant page/PDF content.
+- Hash saved evidence files with SHA-256; keep a manifest linking every capture to its source URL, date, method, file path, hash and associated register row IDs. Do not store secrets, session cookies or personal data.
+
+### Required deliverables — exact allowlist
+Create only these files under `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/`:
+1. `B2B_IDENTITY_EVIDENCE_REGISTER.csv` — exactly 268 unique canonical-slug rows; each row has a clear evidence status, source references, identity/host/alias observations, limitations and next action. Rows may be UNVERIFIED/BLOCKED where evidence is unavailable; do not force a positive disposition.
+2. `B2B_P4_HOST_REGISTER.csv` — exactly 145 unique P4-host rows; preserve the four readiness states, host-to-canonical candidate links, observed source/reader evidence and unresolved identity/route distinctions.
+3. `B2B_FAMILY_EVIDENCE_REGISTER.csv` — exactly 62 assignment rows, with the 19 literal family-difference rows explicitly flagged and separately countable. Preserve all three family dimensions and cite the evidence for each; no bulk mapping.
+4. `B2B_SOURCE_CAPTURE_MANIFEST.csv` — one row per inspected/saved evidence item, with stable capture ID, related canonical/host/assignment/difference IDs, source URL, final URL, source class, capture timestamp, method/tool, HTTP/error status, local evidence path, SHA-256, publication date and notes.
+5. `B2B_METHOD_AND_GAPS.md` — methodology, denominators, evidence-state definitions, row-level exceptions, unresolved conflicts, limitations, source coverage and recommended senior adjudication queue.
+6. `B2B_SUBMISSION_REPORT.md` — exact task outcome, start/result SHAs, branch, files, validation commands/results, counts by status, unresolved issues and senior-review checklist.
+7. One dated junior session report: `docs/project-control/session-reports/SESSION-2026-11-28-53-junior-B2-B-identity-family-evidence.md`. If the actual session number differs, stop and ask the senior before changing the filename.
+
+Saved captures may be placed only below `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/captures/`. No other repository paths may be changed. Do not edit existing B2 registers, project-control records, session index, roadmap, work register or acceptance decisions; the senior owns their reconciliation.
+
+### Minimum register fields
+Use UTF-8 CSV with a single documented header row and consistent quoting. Include, as applicable:
+- stable row ID; canonical slug; canonical name; category; historic source key; P4 host ID/host; assignment ID; family-difference ID;
+- observed official name; authority/issuer evidence URL; official directory evidence; host-link evidence; redirect/alias relationship; recruitment-role evidence; source/reader-route evidence;
+- historical parser family; P4 platform/readiness family; current M5 reader family; observed value and source for each;
+- source class; capture ID; evidence excerpt/location; publication/effective date; checked-at timestamp; method/tool; HTTP/error state;
+- evidence status (VERIFIED, PARTIALLY VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED, NOT APPLICABLE); confidence and reason; contradictory evidence; limitations; recommended next action; senior decision required.
+Do not invent unavailable values. Use explicit empty/unknown/not-applicable conventions and document them.
+
+### Required analysis and quality controls
+- Reconcile every row against the current source CSVs and stable IDs; report exact row counts, unique keys, joins, unmatched records and duplicate keys.
+- Demonstrate 268/268 canonical rows; 145/145 P4 host rows; 62/62 assignment rows; 19/19 family-difference rows; and preserve 13+2 and 54 as separate populations. Any mismatch is a blocker, not a reason to silently drop rows.
+- Reconcile all 62 assignments to the 145-host register and 268 canonical register using explicit join keys; identify one-to-many, many-to-one, hostless and conflicting relationships without auto-merging.
+- For the 19 differences, independently verify the exact original values and the source supporting any candidate explanation. Report the count by observed evidence state and family dimension. Do not assume all 19 require the same fix.
+- Reuse the 54-row Session31–37 source review as prior evidence with its qualifications and provenance; identify which claims are stale and which require fresh checks. Do not count it as new evidence.
+- Create a row-level senior adjudication queue ranked by risk and evidence gap. Include M5-FA-023 / MAKAUT–Murshidabad as a high-priority known conflict; preserve the evidence-level finding and the explicit prohibition on canonical edits.
+- Keep the 13 original family disputes distinct from the 19 differences, and the 2 original listing disputes distinct from the 44 route deltas. B2-C and B2-D remain separate packages.
+- Validate CSV headers/widths, encoding, row counts, unique keys, required fields, evidence-path existence, SHA-256 integrity, join cardinalities and denominator arithmetic. Provide exact commands, complete outputs or saved receipts, and the tested commit SHA.
+- Include negative/edge-case tests for duplicate keys, missing IDs, invalid status values, malformed URLs, unlinked evidence, hash mismatch and cross-population contamination. A validation script may be added only inside the task evidence folder.
+- Do not claim legal identity is verified merely because a directory listing, historic crosswalk, slug, domain, redirect or recruitment page matches.
+
+### Local checkout recovery prerequisite
+The prior B2-A local working tree is not visible to the senior through GitHub and must not be guessed at or discarded. Before switching branches:
+1. Record `git status --short --branch`, `git status --porcelain=v2`, `git diff --stat`, `git diff --cached --stat`, and the complete changed/untracked path list.
+2. Save tracked unstaged and staged diffs as separate binary patches outside the repository; separately archive every untracked file (patch files do not include untracked files).
+3. Compare every local change with the accepted B2-A five-file allowlist and the selectively integrated senior branch. Identify exact duplicate, divergent and untracked content.
+4. Do not run `git reset`, `git clean`, broad `git restore`, force-push or delete the old branch. Do not discard or silently overwrite anything.
+5. If any change is unexplained or differs from the accepted integration, stop and submit the status, patches and untracked-file inventory to the senior. Continue only after the senior gives a specific preservation/disposition instruction.
+6. Once the local working tree is demonstrably clean (or all residual changes are preserved and dispositioned), check out the newly created B2-B branch and verify its HEAD equals the exact starting SHA above before editing.
+
+### Protected areas and prohibited actions
+No edits to canonical authorities, exams, assignments, routes, aliases, family labels, parser/reader code, application source, shared contracts, architecture, database/schema/migrations, production data, secrets, security/auth/RLS, Cloudflare, deployment, or any path outside the allowlist. No live writes, bypassing source restrictions, canonical adjudication, final family mapping, merge, deployment, force-push, history rewrite, branch deletion, PR retargeting or milestone acceptance. Escalate protected-path or owner-approval issues to the senior; continue unrelated safe evidence work.
+
+### Definition of done
+- Exact starting SHA and isolated branch verified; prior B2-A local changes safely preserved and dispositioned.
+- All 268 canonical identities represented once; all 145 P4 hosts represented once; all 62 assignments represented once; all 19 family differences represented once.
+- 13+2 original historical disputes and 54 non-corpus review population remain separately described and are not substituted or merged.
+- All evidence claims have source URLs, checked dates, source class, excerpt/location, provenance and capture/hash linkage or an explicit reason why evidence is unavailable.
+- No unsupported positive identity/family claims; unknowns, contradictions and inaccessible evidence remain visible.
+- Row-level senior adjudication queue and all denominator/quality checks included.
+- All seven deliverables exist, validate and are committed on the isolated branch; exact tested SHA reported.
+- Only allowlisted paths changed; no PR #10 head/base changes, merge, deployment or protected changes.
+- Junior submits status as SUBMITTED or BLOCKED with reproducible evidence. Only the senior may accept.
+
+### Escalation and submission
+Escalate source ownership conflicts, missing source populations, denominator mismatches, unsafe or access-controlled routes, family-taxonomy ambiguity, proposed canonical changes, or any protected-file dependency. Do not stop all safe work because one record is blocked. Submit exact starting/result SHAs, branch, file list, PR reference (do not create a new PR), source/capture manifest, row counts/status totals, validation commands/results, limitations, local-change disposition and a senior review checklist. The junior must not mark the task ACCEPTED.
+
+**Senior readiness decision (2026-11-28):** B2-B is READY for bounded evidence collection only. Senior adjudication, canonical changes, B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain unperformed and separately gated.
+
+
+### Owner directive — senior-only execution (2026-11-28)
+The owner retired junior-agent work for this project. This B2-B packet was executed by the senior directly on the active senior branch. All junior-specific branch/check-out/submission instructions above are superseded for B2-B. Historical junior branch records are retained for auditability but are not active work locations. No future junior work is to be assigned unless the owner explicitly reverses this direction.
+
+**B2-B senior disposition:** ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. See `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/B2B_SUBMISSION_REPORT.md` and `SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md`. B2, G-02, B2-G, B2-H and M5 remain separately gated.
+
+## Senior-only work package — B2-C
+
+### Identity and authority
+- **Task ID:** B2-C
+- **Title:** Route, pagination and lifecycle reconciliation
+- **Owner/executor:** Apexia Senior Project Controller — sole developer/controller under owner directive D-PC-036.
+- **Status:** COMPLETE WITH QUALIFICATIONS — senior Session 56 disposition recorded after Session55 live-capture reconciliation and exact-HEAD validator/test PASS.
+- **Repository:** `eduapexia-hub/apexia`
+- **Active branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Integration path:** Existing PR #10 only; OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery`.
+- **Dependencies:** B2-A and B2-B accepted with qualifications as task/evidence packages only. B2 overall remains NOT ACCEPTED.
+
+### Objective
+Reconcile all 44 route-literal discrepancies against first-party evidence, route ownership, recruitment role, pagination/terminal-state evidence and recruitment lifecycle. Keep the immutable Session30 baseline and Session49 overlay intact. Keep the 19 family differences, original 13 family disputes, original 2 listing disputes, 268 identity population and 54 non-corpus source reviews distinct.
+
+### Initial deliverables
+1. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv` — 44 rows × 25 columns.
+2. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_METHOD_AND_GAPS.md`.
+3. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/validate_b2c_route_lifecycle_register.py`.
+4. `app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py` — seven focused tests.
+5. `.github/workflows/b2c-route-evidence-validation.yml` — read-only exact-register validation.
+6. Senior Session 55 report in the dated session-report archive.
+
+### Required method
+- Verify all 44 unique IDs against both the immutable Session30 route baseline and Session49 cumulative overlay.
+- Preserve the 28-row Session31 subset: nine route bodies fetched and 19 robots-policy skips. Keep Alipurduar and Bankura's later HTTP-204 robots skips distinct. A robots 204/403, timeout, empty body, tool error or skipped request is unknown/not fetched, not proof of absence.
+- Use only the repository's robots-first capture runner for future live route checks. Fail closed for unknown/denied robots policy, credentials, cross-origin redirects, TLS errors or ambiguous host ownership. No proxy, authentication, cookies, API probes, CAPTCHA, robots bypass or retry unless separately authorised by the governing protocol.
+- Do not reconstruct blank/truncated route URLs, silently normalize HTTP/HTTPS, promote alternate hosts, or follow cross-origin redirects without first-party authority evidence.
+- Record request URL, robots response, redirect chain, final URL, HTTP status, body size/hash/path, capture time, notice row count, pagination controls and terminal-state evidence for each permitted capture.
+- Classify recruitment relevance separately from authority identity and lifecycle. For each item, record issuer/employer, notice type, publication/effective date, application start/end, corrigenda, result, cancellation, expiry and current/open status only where directly evidenced.
+- Distinguish terminal state within a captured listing from full historical archive completeness. A page with no controls, an empty page or a declared page count does not prove completeness without corroborating source evidence.
+- M5-FA-023 remains held until identity/host/route attribution is separately resolved; no canonical or assignment correction is authorised by B2-C.
+- Do not conflate route adjudication with the 19 family differences or original two listing disputes.
+
+### Known priority cases
+- M5-FA-001 Alipurduar: three robots-first runs returned HTTP 204; no route GET; five-item P4 sample remains unresolved.
+- M5-FA-003 Bankura: cached page 1 has four items and says page 1 of 42; cached page 2 explicitly empty/no pagination; live robots HTTP 204. Keep pagination OPEN; do not crawl 42 pages.
+- M5-FA-055 WBSETCL: 18 rows in initial HTML, client-side DataTables; UI interaction/terminal state untested; no family/reader promotion.
+- M5-FA-057 WBSIDCL: 28 items over three pages (10/10/8), page 3 terminal within that listing; mixed notice board and dedicated recruitment route remain distinct; historical archive completeness not proven.
+- M5-FA-062 WBSSC: 73 links; no pagination/AJAX control observed in captured HTML; archive completeness not proven; preserve teacher/non-teacher cycles.
+- M5-FA-023 MAKAUT/Murshidabad: identity/host mismatch remains high priority; no route recapture or canonical correction pending identity decision.
+
+### Current evidence limitations
+- The initial register covers 44/44 rows: 30 have prior evidence overlays and 14 are baseline-only.
+- Session55 attempted robots.txt access for 13 baseline-only origins; the web tool returned “URL not accessible” with no HTTP status/body. These are tool-level failures, not origin observations. No route GET followed. M5-FA-023 was not attempted due to the identity conflict.
+- Initial B2-C CI run 46148535946 failed on a WBSIDCL terminal-state mapping. The mapping was corrected; run 46148577338 passed on exact SHA `e2d617829dd41500a99427b6c108deb7db742a8a` with seven tests. Preserve both runs.
+
+### Definition of done
+- All 44 rows have a source-backed route disposition or explicit unresolved/blocker status.
+- Each permitted capture has complete provenance and exact content hashes; blocked attempts are accurately recorded without negative inference.
+- Pagination and lifecycle states are evidenced row by row; archive completeness is not inferred from one page or a cached fixture.
+- All changes, if any, have explicit senior/owner authority and are reversible; no unapproved canonical/assignment changes.
+- Offline validators, source-integrity tests and exact-SHA CI pass; limitations and failed runs remain in the record.
+- R-011 route-related evidence is reconciled; R-001/R-002 and CF-M5-07 populations remain distinct and separately controlled.
+- Senior session report, evidence index, work register, roadmap, current state and branch authority agree.
+
+### Senior Session 56 disposition — B2-C complete with qualifications
+
+- **Decision:** ACCEPTED WITH QUALIFICATIONS as the B2-C route/pagination/lifecycle evidence-reconciliation deliverable only.
+- Exact population: 44/44 unique IDs match both immutable Session30 baseline and Session49 cumulative overlay; 30 prior overlay rows and 14 baseline-only rows remain distinct.
+- Session55 capture run 46148935082: 13 eligible baseline-only candidates, 23 HTTP requests, 10 permitted route GETs (all HTTP 200 with complete saved bodies and SHA-256), 3 fail-closed skips (TLS verification, robots HTTP 204, cross-origin robots redirect); M5-FA-023 remains excluded for identity/host conflict.
+- Nine of ten successful route bodies were text-reviewed. M5-FA-051's 1,303,524-byte body is saved and hash-verified but not content-reviewed because the GitHub text-fetch interface could not expose the oversized blob.
+- All 13 capture outcomes, route roles, provenance, hashes, explicit unknown pagination/lifecycle states and row-specific remaining actions are recorded in the 44-row register. No single-page terminal/archive or current-open-recruitment inference is made.
+- Exact-HEAD workflow [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) PASS on `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`: 44-row validator PASS; 10 focused tests PASS; manifest/register reconciliation confirms 13 candidates, 10 GETs, 3 skips and 23 requests.
+- All 44 rows retain canonical/assignment change NONE and authorization NO. No application, family, parser, reader, DB/schema, security, deployment, production or Supabase change.
+- Residual row-level actions remain open and qualified: three robots/TLS/redirect blocks; M5-FA-023 identity hold; M5-FA-051 oversized body review; M5-FA-033 exact recruitment destination; mixed-feed item filtering/lifecycle; M5-FA-038 ASP.NET pagination; pagination/lifecycle proof for all single captures.
+- **B2-D readiness:** next separate work package is source-review and evidence-integrity closure for the 54 non-corpus source reviews and the original 13 family + 2 listing disputes. Those are separate populations; do not substitute 19 family deltas or 44 route deltas. B2-D is NOT STARTED. No B2-wide acceptance, G-02 pass, CF-M5-07 closure, B2-G independence or B2-H seal is implied.
+
+### Protected boundaries and acceptance
+No canonical identity, host, alias, source URL, assignment, family, parser, reader, application, DB/schema, security, deployment, production or Supabase changes without separate authority. No B2-D/E/F/G/H work is folded into B2-C. B2-G must be independent of all B2-A–F authors/material implementers. B2-H requires G PASS and owner authorisation. B2-C task completion is not B2 acceptance; B2 acceptance is not M5 acceptance.

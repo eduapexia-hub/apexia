@@ -1,0 +1,19 @@
+{
+  "schema": "m5-b2-session44-pdf-text-extraction/1",
+  "source_capture_run": 46072156865,
+  "source_url": "https://www.wbsidcl.in/attachments/article/112/Technical%20Advisor%20%28Electrical%29.pdf",
+  "pdf_sha256": "c4e6937e3bf9628914ede5ec804a4546af6e353c6c39d9e604a9df87f56a5d84",
+  "pdf_bytes": 1397038,
+  "page_count": 3,
+  "extracted_text_characters": 6084,
+  "extraction_library": "pypdf",
+  "ocr_performed": true,
+  "ocr_engine": "tesseract",
+  "network_access": false,
+  "extracted_at_utc": "2026-11-27T22:07:34.566192+00:00",
+  "limitations": [
+    "OCR performed with Tesseract on rendered pages; recognition errors are possible.",
+    "PDF text extraction does not establish current vacancy status.",
+    "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
+  ]
+}

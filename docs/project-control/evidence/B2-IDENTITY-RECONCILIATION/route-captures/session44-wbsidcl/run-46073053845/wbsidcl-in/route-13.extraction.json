@@ -1,0 +1,19 @@
+{
+  "schema": "m5-b2-session44-pdf-text-extraction/1",
+  "source_capture_run": 46073053845,
+  "source_url": "https://www.wbsidcl.in/attachments/article/421/WBSIDCL_Advertisement_Notice_F.pdf",
+  "pdf_sha256": "451ca5342df0765cce78bc01999a71f133f8fe6336998b35051139fe95032861",
+  "pdf_bytes": 156115,
+  "page_count": 1,
+  "extracted_text_characters": 2932,
+  "extraction_library": "pypdf",
+  "ocr_performed": false,
+  "ocr_engine": null,
+  "network_access": false,
+  "extracted_at_utc": "2026-11-27T22:07:38.554862+00:00",
+  "limitations": [
+    "Embedded PDF text extraction; no OCR.",
+    "PDF text extraction does not establish current vacancy status.",
+    "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
+  ]
+}

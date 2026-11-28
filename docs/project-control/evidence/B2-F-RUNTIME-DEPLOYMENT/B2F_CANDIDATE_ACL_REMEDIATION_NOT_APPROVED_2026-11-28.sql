@@ -1,0 +1,191 @@
+-- APEXIA B2-F — CANDIDATE ACL REMEDIATION NOTES
+-- DATE: 2026-11-28
+-- STATUS: NOT APPROVED FOR EXECUTION. DO NOT RUN.
+-- This file is a review artifact only. Every SQL statement is commented out
+-- so that copying/executing the file as-is performs no database operation.
+-- Live Supabase remains unchanged. No migration is recorded by this file.
+--
+-- Preconditions before converting any commented statement into a migration:
+-- 1) Recover authoritative jobs schema DDL and explain the empty migration ledger.
+-- 2) Confirm application + Edge Function callers for each table/view/RPC.
+-- 3) Prove owner/admin and student flows with anon/authenticated/service_role tests.
+-- 4) Obtain a genuinely free disposable PostgreSQL validation route and a tested backup/restore/rollback.
+-- 5) Obtain explicit owner approval for the exact object-level SQL.
+--
+-- ---------------------------------------------------------------------------
+-- A. FUTURE DEFAULT PRIVILEGES — public schema only
+-- Preserve service_role defaults; remove automatic anon/authenticated grants.
+-- Repeat for both object-creating roles found in pg_default_acl.
+--
+-- ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
+--   REVOKE ALL ON TABLES FROM anon, authenticated;
+-- ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
+--   REVOKE ALL ON SEQUENCES FROM anon, authenticated;
+-- ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA public
+--   REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC, anon, authenticated;
+--
+-- ALTER DEFAULT PRIVILEGES FOR ROLE supabase_admin IN SCHEMA public
+--   REVOKE ALL ON TABLES FROM anon, authenticated;
+-- ALTER DEFAULT PRIVILEGES FOR ROLE supabase_admin IN SCHEMA public
+--   REVOKE ALL ON SEQUENCES FROM anon, authenticated;
+-- ALTER DEFAULT PRIVILEGES FOR ROLE supabase_admin IN SCHEMA public
+--   REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC, anon, authenticated;
+--
+-- Do not revoke service_role defaults without a separate server-workflow migration.
+-- Jobs schema defaults are already service_role-only; leave them unchanged.
+--
+-- ---------------------------------------------------------------------------
+-- B. EXISTING PUBLIC TABLE ACLs — staged, not yet safe to apply wholesale
+-- A future migration may start by removing anon from every public table:
+--
+-- REVOKE ALL PRIVILEGES ON ALL TABLES IN SCHEMA public FROM anon;
+--
+-- Then explicitly restore SELECT only on verified public-content tables.
+-- Candidate list. site_settings is public only for key='apex-v1'; the
+-- editorial blueprint version table remains withheld pending content contract.
+--
+-- GRANT SELECT ON TABLE
+--   public.exam_families, public.exams, public.chapters, public.lessons,
+--   public.questions, public.tests, public.test_questions,
+--   public.notifications_posts, public.current_affairs, public.plans,
+--   public.resources, public.subjects, public.syllabus_map, public.feed_items,
+--   public.site_settings
+-- TO anon;
+-- test_questions SELECT is safe only with the published-parent policy in F2.
+-- site_settings SELECT is safe only with the key='apex-v1' policy in F3.
+--
+-- Do NOT grant anon INSERT/UPDATE/DELETE on any public table.
+-- Do NOT regrant anon access to profiles, attempts, follows, lesson_progress,
+-- audit_logs, email_jobs, sources, mail_log, push_log, push_subscriptions,
+-- upload_chunks or editorial blueprint versions until their contract is approved.
+-- test_questions is regranted SELECT only with the narrow published-parent
+-- policy in section F2 below. Site settings are regranted only with F3.
+--
+-- Authenticated access cannot be blanket-revoked until the direct owner/admin
+-- UI caller inventory is completed. Preserve RLS-guarded owner and student
+-- operations on the existing public tables; replace broad grants with an
+-- explicit table-by-table list only after the caller inventory and tests.
+-- service_role must retain required server-side full DML on all 27 tables.
+--
+-- ---------------------------------------------------------------------------
+-- C. PUBLIC OPERATIONAL TABLES WITH RLS BUT NO POLICIES
+-- These four tables currently fail closed under RLS but still have broad
+-- anon/authenticated table grants. Proposed server-only boundary:
+--
+-- REVOKE ALL PRIVILEGES ON TABLE
+--   public.apexia_editorial_blueprint_upload_chunks,
+--   public.mail_log,
+--   public.push_log,
+--   public.push_subscriptions
+-- FROM anon, authenticated;
+--
+-- Preserve service_role full privileges. Verify the three Edge Functions
+-- and editorial upload server flow before applying.
+--
+-- ---------------------------------------------------------------------------
+-- D. JOBS BASE-TABLE COLUMN ACCESS
+-- Existing direct client SELECT on jobs.job_notices and jobs.job_sources is
+-- table-wide, not limited to the columns projected by the public views.
+-- Candidate direction (NOT executable until view versions are migrated):
+--
+-- REVOKE SELECT ON TABLE jobs.job_notices, jobs.job_sources FROM anon, authenticated;
+--
+-- Then create versioned SECURITY INVOKER public views after reviewing fields,
+-- and grant SELECT only on underlying columns required by each view, including
+-- columns used in WHERE clauses. Example only:
+--
+-- -- GRANT SELECT (host, item_key, kind, title, memo, href, start_date,
+-- --   end_date, deadline, public_state, authority_slug, state)
+-- -- ON jobs.job_notices TO anon, authenticated;
+-- -- GRANT SELECT (slug, name, host, category, status, public_label, enabled)
+-- -- ON jobs.job_sources TO anon, authenticated;
+--
+-- Do not apply these example column grants against the current views unchanged:
+-- source_public currently exposes watch_urls/parser; notice_public includes memo.
+-- First create a new curated view version and update/test its consumers.
+-- Do not mass-convert the eight current views to security_invoker; base-table
+-- grants and RLS dependencies must be designed first.
+--
+-- ---------------------------------------------------------------------------
+-- E. FUNCTION EXECUTE DISPOSITIONS — explicit identity signatures
+--
+-- -- Policy helpers: retain authenticated execution; remove anon/PUBLIC.
+-- -- REVOKE EXECUTE ON FUNCTION public.apexia_current_profile_role() FROM PUBLIC, anon;
+-- -- GRANT EXECUTE ON FUNCTION public.apexia_current_profile_role() TO authenticated;
+-- -- REVOKE EXECUTE ON FUNCTION public.is_owner_admin() FROM PUBLIC, anon;
+-- -- GRANT EXECUTE ON FUNCTION public.is_owner_admin() TO authenticated;
+--
+-- -- Public search RPC: preserve only if product caller confirms it is intended.
+-- -- REVOKE EXECUTE ON FUNCTION jobs.search(text) FROM PUBLIC;
+-- -- GRANT EXECUTE ON FUNCTION jobs.search(text) TO anon, authenticated;
+--
+-- -- Trigger-only functions: direct client RPC is not their contract.
+-- -- REVOKE EXECUTE ON FUNCTION public.handle_new_user() FROM PUBLIC, anon, authenticated, service_role;
+-- -- REVOKE EXECUTE ON FUNCTION public.prevent_profile_role_escalation() FROM PUBLIC, anon, authenticated, service_role;
+-- -- REVOKE EXECUTE ON FUNCTION public.touch_syllabus_map() FROM PUBLIC, anon, authenticated, service_role;
+-- -- REVOKE EXECUTE ON FUNCTION jobs.bump_live_version() FROM PUBLIC, anon, authenticated, service_role;
+--
+-- -- Operational counts: first add an internal owner check and verify the UI
+-- -- caller; then retain authenticated only for owner/admin and service_role
+-- -- where required. The current bodies have no owner check.
+-- -- REVOKE EXECUTE ON FUNCTION public.mail_sent_today() FROM PUBLIC, anon;
+-- -- REVOKE EXECUTE ON FUNCTION public.push_sub_count() FROM PUBLIC, anon;
+--
+-- ---------------------------------------------------------------------------
+-- F. ROLE-SCOPED POLICY CLEANUP
+-- Policies currently targeted at PUBLIC should be retargeted to anon and/or
+-- authenticated explicitly without changing their USING/WITH CHECK predicates.
+-- Do this per policy only after reviewing current policy text and testing:
+--   * published-content SELECT: anon, authenticated
+--   * student own-row policies: authenticated only
+--   * owner/admin write/read policies: authenticated only
+--   * jobs published notice/source/live-version SELECT: anon, authenticated
+-- No policy predicate or role semantics may be broadened as part of this work.
+--
+-- ---------------------------------------------------------------------------
+-- F2. STUDENT TEST-LINK READ DEPENDENCY (currently missing in live RLS)
+-- Repository caller: lib/livepool.ts / app/tests/live/page.tsx SELECTs
+-- test_questions for published tests. Preserve existing owner DML policy.
+-- Candidate policy (requires anon/auth SELECT grant and RLS test):
+-- CREATE POLICY "public read published test questions"
+-- GRANT SELECT ON TABLE public.test_questions TO anon;
+-- CREATE POLICY "public read published test questions"
+--   ON public.test_questions FOR SELECT TO anon, authenticated
+--   USING (EXISTS (
+--     SELECT 1 FROM public.tests t
+--     WHERE t.id = test_questions.test_id AND t.status = 'published'
+--   ));
+-- This is additive SELECT only; it must not grant INSERT/UPDATE/DELETE.
+--
+-- F3. PUBLIC SITE SETTINGS READ
+-- lib/bridge.ts fetchLiveSettings() reads only key='apex-v1'. Narrow the
+-- current public read policy to that row after confirming no other public
+-- setting keys are consumed. Keep the existing owner write policy.
+-- Candidate only (owner write policy remains unchanged):
+-- GRANT SELECT ON TABLE public.site_settings TO anon;
+-- DROP POLICY IF EXISTS "public read settings" ON public.site_settings;
+-- CREATE POLICY "public read settings" ON public.site_settings
+--   FOR SELECT TO anon, authenticated USING (key = 'apex-v1');
+--
+-- ---------------------------------------------------------------------------
+-- G. REQUIRED POST-CHANGE ASSERTIONS (must be added to a tested migration)
+-- 1) anon has no INSERT/UPDATE/DELETE on any public table.
+-- 2) anon/authenticated cannot SELECT mail_log, push_log, push_subscriptions,
+--    editorial upload chunks, or unapproved profile/audit/source internals.
+-- 3) authenticated can still read/write own profiles, lesson_progress, attempts,
+--    follows and can use owner/admin policies as designed.
+-- 4) service_role retains required server DML and sequence permissions.
+-- 5) profile signup trigger still creates role='student'; role guard still blocks
+--    authenticated role escalation; trusted server owner path remains intact.
+-- 6) jobs public views expose only approved columns and respect the intended
+--    published-row predicates under anon and authenticated sessions.
+-- 7) only the intended public search RPC is callable; trigger-only functions
+--    are not directly callable through the Data API.
+-- 8) Supabase security/performance/health advisors are re-run and findings
+--    are compared with the pre-change snapshot.
+--
+-- ---------------------------------------------------------------------------
+-- H. ROLLBACK
+-- No executable rollback is supplied until the exact migration is approved.
+-- Rollback must restore the exact pre-change ACLs/default ACLs/view definitions/
+-- function ACLs from the captured catalog snapshot, not broad GRANT ALL defaults.

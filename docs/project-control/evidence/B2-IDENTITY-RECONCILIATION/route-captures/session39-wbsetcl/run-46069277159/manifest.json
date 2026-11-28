@@ -1,0 +1,133 @@
+{
+  "schema": "m5-b2-session39-wbsetcl-capture/1",
+  "evidence_class": "DIRECT_PUBLIC_ROBOTS_FIRST_GET_CAPTURE",
+  "created_at_utc": "2026-11-27T21:17:19.258489+00:00",
+  "source_register": "M5-FA-055 / Session 38 source recheck",
+  "assignment": {
+    "id": "M5-FA-055",
+    "slug": "wbsetcl-in",
+    "host": "wbsetcl.in",
+    "root_url": "https://www.wbsetcl.in/",
+    "identity_warning": "Canonical register host is wbsetcl.in; the verified first-party Career page uses www.wbsetcl.in. Preserve this www/bare-host distinction; this capture does not authorize a canonical alias or host rewrite.",
+    "routes": [
+      {
+        "id": "career-listing",
+        "url": "https://www.wbsetcl.in/career.php",
+        "role": "FIRST_PARTY_CAREER_LISTING"
+      },
+      {
+        "id": "rec-2026-04-notification",
+        "url": "https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf",
+        "role": "FIRST_PARTY_RECRUITMENT_NOTIFICATION"
+      }
+    ]
+  },
+  "runner": "existing app/jobs/_watch/wp_capture_probe.py CaptureRunner",
+  "user_agent": "ApexiaM5SourceCapture/1.0 (+https://github.com/eduapexia-hub/apexia)",
+  "tls_verification": "urllib_default_verification_enabled",
+  "proxy_policy": "environment_proxies_disabled",
+  "timeouts_seconds": 20,
+  "max_body_bytes": 2097152,
+  "minimum_interval_seconds_between_requests": 1.05,
+  "retry_policy": "one_attempt_per_url_no_retry",
+  "robots_policy": "robots.txt fetched first; 401/403 denied; unavailable/unknown fails closed; 404/410 treated as no published rules by existing runner",
+  "wordpress_api_probes": "DISABLED",
+  "redirect_policy": "same_origin_only; cross_origin_redirect_blocked",
+  "third_party_application_portal": "NOT_FETCHED; external DigiAlm origin deliberately excluded",
+  "canonical_or_assignment_changes": "NONE",
+  "capture": {
+    "assignment_id": "M5-FA-055",
+    "slug": "wbsetcl-in",
+    "canonical_host_from_register": "wbsetcl.in",
+    "root_url": "https://www.wbsetcl.in/",
+    "identity_warning": "Canonical register host is wbsetcl.in; the verified first-party Career page uses www.wbsetcl.in. Preserve this www/bare-host distinction; this capture does not authorize a canonical alias or host rewrite.",
+    "robots": {
+      "requested_url": "https://www.wbsetcl.in/robots.txt",
+      "http_status": 404,
+      "state": "HTTP_ERROR",
+      "error_type": null,
+      "error_detail": null,
+      "final_url": "https://www.wbsetcl.in/robots.txt",
+      "redirect_chain": [],
+      "safe_response_headers": {
+        "date": "Fri, 27 Nov 2026 21:17:15 GMT",
+        "vary": "accept-language,accept-charset",
+        "accept-ranges": "bytes",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_path": "wbsetcl-in/robots.html",
+      "body_capture_state": "COMPLETE",
+      "body_length_bytes": 986,
+      "body_sha256": "e127bb5d2066691cba567d2a5d1c659d129f10fbd66c166fa74f80a2bd4acad5",
+      "captured_at_utc": "2026-11-27T21:17:15.828907+00:00",
+      "tls_verification": "urllib-default-verification-enabled",
+      "proxy_policy": "environment-proxies-disabled",
+      "attempts": 1
+    },
+    "robots_crawl_delay_seconds": null,
+    "routes": [
+      {
+        "requested_url": "https://www.wbsetcl.in/career.php",
+        "http_status": 200,
+        "state": "FETCHED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.wbsetcl.in/career.php",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:17:16 GMT",
+          "content-type": "text/html; charset=UTF-8"
+        },
+        "body_path": "wbsetcl-in/route-01.html",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 66006,
+        "body_sha256": "5463af70abe922dfbf01a242d054dade254cf16322e773cff690c7e3d6f1f25b",
+        "captured_at_utc": "2026-11-27T21:17:17.248558+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "career-listing",
+        "role": "FIRST_PARTY_CAREER_LISTING",
+        "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES"
+      },
+      {
+        "requested_url": "https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf",
+        "http_status": 200,
+        "state": "FETCHED",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Fri, 27 Nov 2026 21:17:17 GMT",
+          "last-modified": "Mon, 23 Nov 2026 10:24:31 GMT",
+          "etag": "\"9a516-660eeffd695c0\"",
+          "accept-ranges": "bytes",
+          "content-length": "632086",
+          "content-type": "application/pdf"
+        },
+        "body_path": "wbsetcl-in/route-02.bin",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 632086,
+        "body_sha256": "148cdc4dd163c5cd87c31125803916ff64827e0baf1de99381c494e624e581c8",
+        "captured_at_utc": "2026-11-27T21:17:19.258307+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1,
+        "route_id": "rec-2026-04-notification",
+        "role": "FIRST_PARTY_RECRUITMENT_NOTIFICATION",
+        "robots_decision": "ROBOTS_NOT_FOUND_NO_RULES"
+      }
+    ],
+    "wordpress_api_index": null,
+    "wordpress_rest_types": null
+  },
+  "limitations": [
+    "A 200 response does not establish recruitment scope, completeness or reader acceptance.",
+    "Robots denial, timeout, HTTP error or empty body is not evidence that the route is retired.",
+    "Cross-origin redirects are blocked; no second-origin route is followed.",
+    "No WordPress API, authentication, cookies, form submission, CAPTCHA, proxy, TLS bypass or retry.",
+    "No application form submission, vacancy parsing, pagination crawl or canonical promotion.",
+    "The 2 MiB response limit may truncate large bodies and is recorded by the runner."
+  ]
+}

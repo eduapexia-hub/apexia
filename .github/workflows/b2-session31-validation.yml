@@ -1,0 +1,73 @@
+name: B2 Session 31 checks
+
+on:
+  push:
+    branches:
+      - senior/m5-b2-identity-reconciliation-2026-11-27
+    paths:
+      - "scripts/b2_session31_validate.py"
+      - "app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py"
+      - "app/jobs/_watch/b2_session46_alipurduar_capture.py"
+      - "app/jobs/_tests/m5/test_b2_session46_alipurduar_capture.py"
+      - "app/jobs/_tests/m5/test_b2_session46_alipurduar_robots204.py"
+      - "app/jobs/_watch/b2_session47_bankura_pagination_capture.py"
+      - "app/jobs/_tests/m5/test_b2_session47_bankura_pagination_capture.py"
+      - "app/jobs/_tests/m5/test_b2_session47_bankura_live_capture_result.py"
+      - "app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py"
+      - "app/jobs/_tests/m5/test_b2_session49_route_overlay.py"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_NONCORPUS_54_RECONCILIATION.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_RESIDUAL_UNCERTAINTY_AND_PROPOSED_EXCEPTION_REGISTER.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION47.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION46.csv"
+      - "app/jobs/_tests/m5/test_b2_session44_*.py"
+      - "app/jobs/_watch/b2_session44_*.py"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION44.csv"
+      - ".github/workflows/b2-session31-validation.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2-session31-validation-receipt
+  cancel-in-progress: false
+
+jobs:
+  b2_checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pinned PDF and OCR test dependencies
+        run: |
+          python -m pip install pypdf==5.3.0
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr
+      - name: Run B2 integrity and offline regression checks
+        id: checks
+        continue-on-error: true
+        run: python scripts/b2_session31_validate.py
+      - name: Commit validation evidence to B2 branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION31_VALIDATION_RESULTS.md
+          if git diff --cached --quiet; then
+            echo "No validation evidence changes."
+          else
+            git commit -m "B2: record Session 45 integrity and regression validation"
+            git pull --rebase origin senior/m5-b2-identity-reconciliation-2026-11-27
+            git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
+          fi
+      - name: Fail if any recorded check failed
+        if: steps.checks.outcome == 'failure'
+        run: exit 1

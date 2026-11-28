@@ -1,0 +1,31 @@
+name: B2 deep historical scan validation
+
+on:
+  pull_request:
+    branches:
+      - jobs/m5-primary-recovery
+    types: [opened, synchronize, reopened]
+    paths:
+      - "scripts/b2_historical_deep_scan.py"
+      - ".github/workflows/b2-historical-deep-scan.yml"
+      - ".github/workflows/b2-historical-deep-scan-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Deep scan preserved historical archives (read-only)
+        run: python scripts/b2_historical_deep_scan.py
+      - name: Print evidence report for audit log
+        run: cat docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_SESSION33_HISTORICAL_DEEP_SCAN.md

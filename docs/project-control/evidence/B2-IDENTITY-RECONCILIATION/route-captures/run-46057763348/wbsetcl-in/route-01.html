@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--<meta charset="utf-8" />-->
+<meta http-equiv="content-type" content="text/html;charset=utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+	integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+	crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link href="css/owl.theme.default.min.css" rel="stylesheet" type="text/css" />
+<link href="css/owl.carousel.min.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" type="text/css" media="screen" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" /> 
+<link href="https://cdn.datatables.net/2.0.0/css/dataTables.dataTables.css" rel="stylesheet" type="text/css"/>
+ <!-- Swiper CSS -->
+<link rel="stylesheet" href="css/swiper-bundle.min.css" />
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style-2.css" />
+
+
+</head>
+
+<body onload="onload()">
+<div class="hero" id="hero"> <!-- Hero section strat -->
+<div class="wrapper"><!-- Wrap total body start -->
+<style>
+  #uhl1{
+ font-size:16px;
+ }
+</style>
+
+<header class="site-header"><!-- header section start-->
+
+<div class="header-top"><!-- header top section start -->
+<div class="container">
+<div class="header-top-wrapper">
+	<ul class="header-top-links" id="case1">
+      <li><a href="power_map.php">Power Map</a></li>
+      <li><a href="areawise_substation.php">Sub Stations</a></li>
+      <li><a href="https://www.wbsldc.in/" target="blank">SLDC</a></li>      
+	  <li><a data-bs-toggle="modal" href="#myModal">Other Links</a></li>	  
+	  <li class="phone"><a href="contact.php"> <i class='fa fa-phone' style='font-size:12px'></i> Contact Us</a></li>  
+    </ul>
+
+    <ul class="header-top-links1">
+    	<li>
+    	<div class="search-trigger">
+        <a href="javascript:void(0)"><span><img src="images/search-icon-1.png" 
+        alt="Search_icon"/><i class="fa fa-close" style="font-size:24px"></i></span></a>
+		
+		
+        <div class="header-search" id="refreshDivID"><!-- header search section start -->
+        <div class="form-horizontal">
+	      <input type="text" name="livesearch" id="livesearch">
+	      <!-- <button type="submit" class="btn btn-success" onclick="openPage()"> -->
+        <button type="submit" class="btn btn-success"   id="searchlive" >
+		  <i class="fa fa-paper-plane" style="font-size:14px" ></i> 
+		  </button>
+	    </div>
+        </div><!-- header search section end -->
+		
+
+	    </div>	  
+	  	</li>	  
+    </ul>
+
+    <ul class="font-incz">
+	    <li><a href="#" id="linkIncrease">A+</a></li>
+	    <li><a href="#" id="linkReset">A</a></li>
+	    <li><a href="#" id="linkDecrease" >A-</a></li>
+	    <li><a href="" id="icon">C</a></li>
+	    <li><a href="#google_element" id="linkLanguage" >LG</a></li>   
+  	</ul>
+
+</div>	
+</div>
+</div><!-- header top section end -->
+
+<div class="header-middle"><!-- header middle section -->
+    <div class="container">
+        <div id="flex-container">
+        <div class="flex-item1">
+          <h1 class="logo">
+                <a href="#" title="WBSETCL">
+                    <img src="images/LOGO WBSETCL.png" alt="Logo"/>
+                </a>
+            </h1>
+        </div>
+        <div class="flex-item2">
+          <div class="logo-text">
+                    <h2 id="mm1">West Bengal State Electricity Transmission Company Limited</h2>
+                    <p id="mm2">
+                        (A Government of West Bengal Enterprise)  |   CIN No. U40101WB2007SGC113474
+                    </p>
+                </div>
+        </div>
+        <div class="flex-item3">
+          <!-- <span >Towering Heights<br> Illuminatiing Lives</span><br>Transmitting happiness -->
+          <img src="images/Towering_Height.png" style="width:80%;"/>
+        </div>
+        <div class="flex-item4">
+          <img src="images/Bng_tag1.png" style="width:100%;"/>
+        </div>
+    </div>
+
+    </div>
+</div><!-- header middle section End-->
+
+<!-- NAVGATION SECTION -->
+<div class="navsection">
+<nav class="navbar navbar-expand-xl navbar-light d-flex" id="main_navbar" >
+  <div class="container-fluid my-container-fluid">
+  <a class="navbar-brand" href="index.php" id="mm3" style="font-size:18px;"><i class="fa-solid fa-house-chimney"></i> Home</a>
+  <button 
+    class="navbar-toggler"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent"
+    aria-expanded="false"
+    aria-label="Toggle navigation"
+    color= "var(--secondary-color)"
+  >
+  <span class="navbar-toggler-icon" style=""><i class="fas fa-bars" style="color:#fff; font-size:28px;"></i></i></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="mm4">            
+            
+      <!-- ABOUT US SECTION -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button"
+          data-bs-toggle="dropdown" >About Us</a>
+        <ul class="dropdown-menu">                
+          <li><a class="dropdown-item" href="vision.php">Our Vision</a></li>
+          <li><a class="dropdown-item" href="mission.php">Our Mission</a></li>
+          <li><a class="dropdown-item" href="aboutus.php">About WBSETCL</a></li>
+          <li><a class="dropdown-item" href="chairman_&_director.php">Chairman & Directors of the Company </a></li>
+          <li><a class="dropdown-item" href="function_and_duty.php">Function & Duties of the Directors</a></li> 
+        </ul>
+      </li>
+      <!-- ABOUT US SECTION -->
+
+      <!-- COMPANY INFORMATION SECTION -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" 
+           data-bs-toggle="dropdown">Company Information</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="financial_report.php">Financials</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  Investor</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="contact_grievance.php">Contact(Grievance)</a></li>
+              <li><a class="dropdown-item" href="grievance_redressal.php">Grievance Redressal</a></li>
+              <li><a class="dropdown-item" href="trustee.php">Trustee</a></li>
+              <li><a class="dropdown-item" href="investor_cicular.php">Circular/Notice</a></li>
+              <li><a class="dropdown-item" href="compliance_report.php">Compliance Report</a></li>
+              <li><a class="dropdown-item" href="credit_rating.php">Credit Rating</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  Annual Reports</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="annual_report.php">Annual Reports </a></li>
+              <li><a class="dropdown-item" href="annual_return.php">Annual Returns</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  Technical Information</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="technical_information.php">Technical Information</a></li>
+              <li><a class="dropdown-item" href="districtwise_substation.php">District wise EHV Substations</a></li>
+              <li><a class="dropdown-item" href="objective_nature_and_service.php">Objective & Nature of Services Rendered</a></li>
+              <li><a class="dropdown-item" href="purchase_matter.php">Purchase matters</a></li>
+            </ul>
+          </li>
+          <li><a class="dropdown-item" href="organisation_structure.php"> Organisation Structure </a></li>
+          <li><a class="dropdown-item" href="employee_details.php"> Employee Details </a></li>
+          <li><a class="dropdown-item" href="list_of_office_and_substation.php"> List of Offices & Substations </a></li>
+          <!--MCC_2026<li><a class="dropdown-item" href="important_phone.php"> Important Telephone Numbers </a></li> MCC_2026 -->
+        </ul>
+      </li>
+      <!-- COMPANY INFORMATION SECTION -->    
+
+      <!-- CSR MATTER SECTION BEGINS -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button"
+          data-bs-toggle="dropdown">CSR</a>
+        <ul class="dropdown-menu">
+          <!--MCC_2026<li><a class="dropdown-item" href="csr_commeetee.php">Board Committee for CSR</a></li> MCC_2026-->              
+          <li><a class="dropdown-item" href="csr.php">CSR Activity</a></li>
+          <li><a class="dropdown-item" href="csr_gallery.php">CSR Gallery</a></li>  
+          <li><a class="dropdown-item" href="csr_impact.php">Impact Assessment</a></li> 
+          <li><a class="dropdown-item" href="../booklet/WBSETCL CSR Booklet FY 2019-20.pdf">CSR Booklet</a></li> 
+        </ul>
+      </li>
+      <!-- CSR MATTER SECTION BEGINS -->
+
+      <!-- CORPORATE COMMUNICATION SECTION -->
+      <!--MCC_2026<li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button" 
+           data-bs-toggle="dropdown">Corporate Communication</a>
+        <ul class="dropdown-menu">          
+          <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  Photo Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="award.php">Awards & Accolades</a></li>
+              <li><a class="dropdown-item" href="gallery.php">Image Gallery</a></li>
+            </ul>
+          </li> 
+
+          <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  Media Matters</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="accomplishments.php">Accomplishments</a></li>
+              <li><a class="dropdown-item" href="bengal_business_summit.php">Bengal Global Business</a></li>
+              <li><a class="dropdown-item" href="media_clippings.php">Clippings on CSR</a></li>
+              <li><a class="dropdown-item" href="media_happenings.php">Happenings</a></li>
+            </ul>
+          </li>
+          <li><a class="dropdown-item" href="publication.php"> Publications </a></li>
+          <li><a class="dropdown-item" href="shutdown.php"> Shutdown Notices </a></li>                 
+        </ul>
+      </li> MCC_2026-->
+      <!-- CORPORATE COMMUNICATION SECTION -->
+	  
+	  
+	  
+	     <li class="nav-item">
+          <a class="nav-link" href="rti.php">RTI</a>
+       </li>
+
+       <li class="nav-item">
+          <a class="nav-link" href="tariff.php">Tariff Details</a>
+       </li>
+
+      <!-- EMPLOYEE SECTION -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button"
+          data-bs-toggle="dropdown">Employees’ Section</a>
+        <ul class="dropdown-menu">
+      <li>
+	  <a class="dropdown-item" href="employee_login_2.php">Employee Login</a>
+	  <!--<a class="dropdown-item" href="UnderMaintenance.php">Employee Login</a>-->
+	  
+	  </li>
+		  <!-- <li><a class="dropdown-item" href="employee_login.php">Employee Login</a></li> -->
+		  <!-- <li><a class="dropdown-item" href="retire_employee_otp_login.php">OTP Login</a></li> -->
+      <li><a class="dropdown-item" href="https://mail.wbsetcl.in/">Mail login</a></li>
+		  <!-- <li><a class="dropdown-item" href="http://www.vtclepse.wbsetcl.in/irj/portal/">ESS-MSS login</a></li> -->
+		  <li class="nav-item dropdown">
+            <a class="dropdown-item dropdown-toggle" href="#"
+               role="button" data-bs-toggle="dropdown">
+                  ESS-MSS login</a>
+			<ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="http://ess.wbsetcl.in">From any network</a></li>
+              <li><a class="dropdown-item" href="http://vtclepse.wbsetcl.in:8001/irj/portal"> From SAP internal <br> network</a></li>
+			  </ul>
+			  </li>
+		  <li><a class="dropdown-item" href="https://eoffice.wb.gov.in/">E-office login</a></li>    
+      <li><a class="dropdown-item" href="Compendium_of_General_Orders_&_Circular_of_WBSETCL_2023.php">Compendium of General Orders <br> & Circular of WBSETCL 2023</a></li> 
+      <li><a class="dropdown-item" href="hiigher_pension_under_eps_95.php">Joint Option for Higher Pension under EPS 95</a></li>  
+	  <li><a class="dropdown-item" href="https://eregister.wbsetcl.in">Digital Register For O&M</a></li>
+        </ul>
+      </li> 
+	  
+      <!-- EMPLOYEE SECTION --> 
+      <li class="nav-item">
+        <a class="nav-link" href="otp.php">Retired Employees' Login</a>
+		<!--<a class="nav-link" href="UnderMaintenance.php">Retired Employees' Login</a>-->
+      </li> 
+      <!-- <li class="nav-item">
+        <a class="nav-link" href="retire_employee_otp_login.php">Retired Employees' Login</a>
+      </li>  -->
+      <!-- <li class="nav-item">
+        <a class="nav-link" href="retire_employee_otp_login.php">Retired Employees' Login</a>
+      </li>  -->
+	  
+	  <!-- <li class="nav-item">
+          <a class="nav-link" href="retire_employee_login.php">Retired Employees' Login</a>
+      </li>  -->     
+
+      <!-- TOP HEADER SECTION -->
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle d-xl-none"  href="#" role="button" data-bs-toggle="dropdown">Top Header</a>
+        <ul class="dropdown-menu">                
+          <li><a class="dropdown-item" href="power_map.php">Power Map</a></li>
+          <li><a class="dropdown-item" href="areawise_substation.php">Sub Stations</a></li>
+          <li><a class="dropdown-item" href="https://wbsldc.in/">SLDC</a></li>
+          <li><a class="dropdown-item" data-bs-toggle="modal" href="#myModal">Other Links</a></li>          
+          <li><a class="dropdown-item" href="contact.php"><i class='fa fa-phone' style='font-size:12px'></i>Contact Us</a></li>    
+        </ul>
+      </li>
+      <!-- TOP HEADER SECTION -->      
+            
+          </ul>
+          
+        </div>
+      </div>
+    </nav>
+    </div>
+<!-- NAVGATION SECTION -->
+	
+</header><!-- header section end-->
+
+
+<!-- MAIN BODY SECTION -->
+
+<main class="site-main">
+  <!-- banner part -->
+<div class="inner-hero-section">
+     <figure>
+         <img src="img/003.jpg" alt="innr-banner"/>
+     </figure>     
+</div>
+<!-- banner part -->
+<!--QUICK LINKS START-->
+
+<div class="quick-link-section">
+    <div class="container">
+        <div class="quick-lnk-wrapper">
+            <div class="quick-link-box">
+                <a href="career.php">
+                    <figure>
+                        <img src="images/career-1.png" alt="Annual Reports & Accounts"/>
+                    </figure>
+                    <p>Career</p>
+                </a>
+            </div>            
+            <div class="quick-link-box">
+                <a href="tender.php">
+                    <figure>
+                        <img src="images/tender1.png" alt="Investor"/>
+                    </figure>
+                    <p>Tenders & Bids</p>
+                </a>
+            </div>
+            <div class="quick-link-box">
+                <a href="specification.php">
+                    <figure>
+                        <img src="images/spec-1.png" alt="Specification and makers’ list" width="50"/>
+                    </figure>
+                    <p>Specification and makers’ list</p>
+                </a>
+            </div>
+            <div class="quick-link-box" id="it">
+                <a href="information_technology.php">
+                    <figure>
+                        <img src="images/IT_Dept.png" alt="Organisation Structure" width="50"/>
+                    </figure>
+                    <p>Information Technology</p>
+                </a>
+            </div>
+            <div class="quick-link-box">
+                <a href="hr_matter.php">
+                    <figure>
+                        <img src="images/HR_Dept.png" alt="Organisation Structure" width="50"/>
+                    </figure>
+                    <p>HR Matters</p>
+                </a>
+            </div>
+            <div class="quick-link-box">
+                <a href="projects.php">
+                    <figure>
+                        <img src="images/project_1.png" alt="Organisation Structure" width="50"/>
+                    </figure>
+                    <p>Projects</p>
+                </a>
+            </div>
+            <!--MCC_2026<div class="quick-link-box relief">
+                <a data-bs-toggle="modal" href="#myModal1">
+                    <figure>
+                        <img src="images/emg_rl_1.png" alt="West Bengal state emergency relief fund"/>
+                    </figure>
+                    <p>W.B state emergency relief fund</p>
+                </a>
+            </div> MCC_2026-->
+            
+        </div>
+    </div>
+</div>
+<!--QUICK LINKS END-->
+
+<!-- BREADCRUMB SECTION -->
+<div class="container">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+          <li class="breadcrumb-item1">&nbsp;/&nbsp;Career</li>           
+        </ol>
+      </nav>
+</div>
+
+<!-- BREADCRUMB SECTION -->
+
+<!-- MAIN BODY ELEMENT SECTION -->
+<div class="container"><br>
+<!----------------------- page heading section------------------------ -->
+<div class="title_box text-center about-text-holder">
+  <h4 id="hed1">
+  <span >Career at WBSETCL</span> </h3>       
+</div>
+<!----------------------- page heading section end ------------------- -->
+
+<table id="example" class="cell-border" style="width:100%" data-ordering="false">
+        <thead style="display:none;">
+            <tr>
+                <td></td>
+                
+            </tr>
+        </thead>
+        <tbody>
+		<!----------------------- page heading section end ------------------- -->
+      <tr>
+          <td class="marq2">
+            <p class="event">&nbsp; Employment Notification : REC/2026/04 &nbsp; Dated:25.11.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> 
+          </p>
+          <b>Recruitment for various posts &nbsp;</b>&nbsp;
+          <ul>
+            <li><a href="career/REC_2026_04_Empl._Notification_2026_11_23.pdf" target="_blank"> Detailed Notification</a></li>
+                          <li><a href="https://cdn.digialm.com/EForms/configuredHtml/33192/102617/6NAPMxbM4AHVLXvEDl/Index.html" target="_blank">Click here to apply online</a></li>
+             
+            <li><a href="career/Domicile Certificate_format_2026_11_23.pdf" target="_blank">Guideline and format for Domicile Certificate</a></li>
+            <li><a href="career/WBSETCL_Recruitment_Scribe Format_2026_11_23.pdf" target="_blank">Format for Scribe</a>&nbsp;</li>
+          </ul>                
+        </td>                
+      </tr>
+			<tr>
+				<td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2026/03 &nbsp; Dated:09.06.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+             <b>Recruitment to the various posts in WBSETCL on Contract Basis &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2026_03_EMPLOYMENT NOTIFICATION.pdf" target="_blank"> Detailed Notification</a></li>
+					<li><a href="career/APPLICATION FORM_CMO_ 2026_09.06.2026.pdf" target="_blank"> Click here for the Application Format for Chief Medical Officer</a></li>
+					<li><a href="career/APPLICATION FORM_2026 SO(Security).pdf" target="_blank">  Click here for the Application Format for the post of Special Officer (Security)</a></li>
+					<li><a href="career/Notice for extension of last date of application.pdf" target="_blank"> Notice for extension of last date for submission of application</a>&nbsp;  <img src="images/new.gif" class="img-fluid" style="width:3%;"></li>
+                </ul>                
+                </td>                
+            </tr>
+			<tr>
+				<td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2026/02 &nbsp; Dated:09.06.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+             <b>RECRUITMENT TO THE POST OF HEAD INFORMATION TECHNOLOGY(Head-IT) &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2026_02_EMPLOYMENT NOTIFICATION_Head IT.pdf" target="_blank"> Detailed Notification</a></li>
+					<li><a href="career/REC_2026_02_Application Form for Head IT.pdf" target="_blank">Click here for Application Form</a></li>
+                </ul>                
+                </td>                
+            </tr>
+			<tr>
+				<td class="marq2"><p class="event">&nbsp; Employment Notification : 800-PO/O/C-IV/1E-31/2026 &nbsp; Dated:08.06.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+             <b>RECRUITMENT TO THE POST OF DIRECTOR (FINANCE) &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/Director(Finance) WBSETCL Advertisement.pdf" target="_blank"> Detailed Notification</a></li>
+					
+                </ul>                
+                </td>                
+            </tr>
+			<tr>
+				<td class="marq2"><p class="event">&nbsp; Employment Notification : WBSETCL/Apprentices /2026/01 &nbsp; Dated:04.02.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+             <b>Engagement of Apprentices under The Apprentices Act , 1961 &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/Abridged Notification_04.02_2026.pdf" target="_blank">Abridged Notification</a></li>
+					<li><a href="career/Detailed Notification_04.02_2026.pdf" target="_blank"> Detailed Notification</a></li>
+					<li><a href="https://www.eregister.wbsetcl.in/apprentice/index.html" target="_blank">Click here to apply</a></li>
+                </ul>                
+                </td>                
+            </tr>
+			<tr>
+			<td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2026/01 &nbsp; Dated:01.01.2026 <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+             <b>Recruitment Of Various Posts in WBSETCL on Contract Basis under Employment Notification. REC/2026/01 &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2026_01_NEWS PAPER ADVERTISEMENT.pdf" target="_blank">Detailed Notification</a></li>
+					<li><a href="career/APPLICATION FORM_CMO_ 2026.pdf" target="_blank">Click here for APPLICATION FOR THE POST OF CHIEF MEDICAL OFFICER</a></li>
+					<li><a href="career/APPLICATION FORM_SOSec_2026.pdf" target="_blank">Click here for APPLICATION FOR THE POST OF SPECIAL OFFICER (SECURITY)</a></li>
+                </ul>                
+                </td>                
+            </tr>
+		
+		<tr>
+			<td class="marq2"><p class="event">&nbsp; Advertisement for post of DIRECTOR (OPERATIONS)-2025) in WBSETCL &nbsp; <img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+                <b>Advertisement for post of DIRECTOR (OPERATIONS)-2025 in WBSETCL &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/DIRECTOR (OPERATIONS)-2025_28.11.2025.pdf" target="_blank">Detailed Notification with Application Format</a></li>
+                    
+					
+					
+                </ul>                
+
+                </td>                
+            </tr>
+		<tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2025/03 &nbsp; Dated:09.07.2025<img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+                <b>Recruitment of Special Officer (Security) in WBSETCL on Contract basis &nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2025_03_EMPLOYMENT NOTIFICATION_SO Security.doc_09_07_25.pdf" target="_blank">Detailed Notification</a></li>
+                    <li><a href="career/Application Form_09_07_25.pdf" target="_blank"> Click here for Application Form</a>&nbsp;  </li>
+					
+					
+                </ul>                
+
+                </td>                
+            </tr>
+			
+		
+		<tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2025/02 &nbsp; Dated:03.04.2025<img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+                <b>Recruitment of Special Officer (Land) in WBSETCL on Contract basis&nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2025_02_EMPLOYMENT NOTIFICATION_SO Land .pdf" target="_blank">Detailed Notification</a></li>
+                    <li><a href="career/APPLICATION FORM_2025.pdf" target="_blank"> Click here for Application Form</a>&nbsp;  </li>
+					
+					
+                </ul>                
+
+                </td>                
+            </tr>
+		
+		<tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2025/01 &nbsp; Dated:22.01.2025<img src="images/new.gif" class="img-fluid" style="width:3%;"> </li></p>
+                <b>Recruitment to various posts on Contract basis&nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2025_01_EMPLOYMENT NOTIFICATION_SO Sec Land Surveyor_21_01_25.pdf" target="_blank">Detailed Notification</a></li>
+                    <li><a href="career/APPLICATION FORM_2025_21_01_25.pdf" target="_blank"> Click here for Application Form</a>&nbsp;  </li>
+					<li><a href="career/Notice for extension of last date of Submission of Application.pdf" target="_blank"> Notice for extension of last date for submission of application</a>&nbsp;  <img src="images/new.gif" class="img-fluid" style="width:3%;"></li>
+					
+                </ul>                
+
+                </td>                
+            </tr>
+		
+		
+
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2024/03 &nbsp; Dated:17.09.2024</p>
+                <b>Recruitment To Various Posts On Contract Basis&nbsp;</b>&nbsp;
+                               
+                <ul>
+                    <li><a href="career/REC_2024_03_EMPLOYMENT%20NOTIFICATION_SO%20Land%20Surveyor_17_09_24.pdf" target="_blank">Detailed Notification</a></li>
+                    <li><a href="career/APPLICATION%20FORM_2024_17_09_24.pdf" target="_blank">Click here for the Application Form</a></li>
+                    <li><a href="career/Extension_22_10_24.pdf" target="_blank"> Notice for extension of last date of submission of Application</a>&nbsp; 
+                </ul>                
+
+                </td>                
+            </tr>
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2024/02 &nbsp; Dated:31.07.2024</p>
+                <b>Recruitment To Various Posts On Contract Basis&nbsp;</b>
+                               
+                <ul>
+                    <li><a href="career/REC_2024_02_EMPLOYMENT NOTIFICATION.pdf" target="_blank">Detailed Notification</a></li>
+                    <li><a href="career/APPLICATION FORM_2024_REC02.pdf" target="_blank">Click here for the Application Form</a></li>
+                </ul>
+                <a href="career/Extension of date_20_08_24.pdf"><b>Notice for Extension of last date of submission of application</b></a> &nbsp;
+
+                </td>                
+            </tr>
+            
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : WBSETCL/Apprentice/2024/02 &nbsp; Dated: 06.03.2024</p>
+                <b>Engagement of Apprentices under Apprentice Act, 1961&nbsp;</b>
+                <br><a href="career/Apprentice 2024-25 Advertisement - Final.pdf" target="_blank"><b>Detailed Notification</b></a><br>
+
+                <b>Documents Verification for Diploma/Graduate Apprentices&nbsp;</b>
+                <ul>
+                    <li><a href="career/Verification of documents Diploma_07_06_24.pdf" target="_blank">A: Technician Diploma</a></li>
+                    <li><a href="career/Verification of documents Graduate_6_6_24.pdf" target="_blank">B: Technician Graduate</a></li>
+                </ul><br>
+                <b>2<sup>nd</sup>  List of Provisionally shortlisted candidates , whose document verification will be held on 21.06.2024 at Conference Room, 9th Floor, B-Block, Vidyut Bhavan, Block - DJ, Sector II, Salt Lake, Kolkata-700091</b>
+                <ul>
+                    <li><a href="..career/Verification of documents Graduate Ph - II_18_06_24.pdf" target="_blank">A: Graduate Apprentices</a></li>
+                    <li><a href="career/Verification of documents Diploma Ph - III_21_06_24.pdf" target="_blank">B: Technician Apprentices</a></li>
+                </ul><br> 
+                <b>3<sup>rd</sup>  List of Provisionally shortlisted candidates , whose document verification will be held on 25.06.2024 at Conference Room, 9th Floor, B-Block, Vidyut Bhavan, Block - DJ, Sector II, Salt Lake, Kolkata-700091</b> 
+                <ul>
+                    <li><a href="career/Verification of documents Graduate Ph - III_21_06_24.pdf" target="_blank">A: Graduate Apprentices</a></li>
+                    <li><a href="career/Verification of documents Diploma Ph - III_21_06_24.pdf" target="_blank">B: Technician Apprentices</a></li>
+                </ul><br> 
+                <b>4<sup>th</sup>  List of Provisionally shortlisted candidates , whose document verification will be held on 28.06.2024 at Conference Room, 9th Floor, B-Block, Vidyut Bhavan, Block - DJ, Sector II, Salt Lake, Kolkata-700091</b> 
+                <ul>
+                    <li><a href="career/Verification of documents Graduate Ph - IV_26_06_24.pdf" target="_blank">A: Graduate Apprentices</a></li>
+                    <li><a href="career/Verification of documents Diploma Ph - IV_26_06_24.pdf" target="_blank">B: Technician Apprentices</a></li>
+                </ul><br> 
+                <b>  1<sup>st</sup> List of selected candidates for engagement with WBSETCL in the National Apprentice Training Scheme (NATS) portal on 01.07.2024 at10.30 AM in the Seminar Hall – I at 7th Floor, D – Block, Vidyut Bhawan, Block – DJ, Sector – II, Salt Lake, Kolkata – 700091.</b>
+                <ul>
+                    <li><a href="career/Finally Selected Candidates - with category (Graduate)_27_06_24.pdf" target="_blank">A: Graduate Apprentices</a></li>
+                    <li><a href="career/Finally Selected Candidates - with category (Technician)_27_06_24.pdf" target="_blank">B: Technician Apprentices</a></li>
+                </ul><br>
+                <b> 2<sup>nd</sup> List of selected candidates for engagement with WBSETCL in the National Apprentice Training Scheme (NATS) portal on 01.07.2024 at10.30 AM in the Seminar Hall – I at 7th Floor, D – Block, Vidyut Bhawan, Block – DJ, Sector – II, Salt Lake, Kolkata – 700091.</b> 
+                <ul>
+                    <li><a href="career/Finally Selected Candidates - with category (Graduate &amp; Technician) 2nd list_28_06_24.pdf" target="_blank"><i class="fas fa-star"></i> Graduate And Technician Apprentices</a></li>                    
+                </ul><br>          
+                </td>
+                               
+            </tr>
+
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2024/01 &nbsp; Dated:07.02.2024</p>
+                <b>Recruitment To Various Posts On Contract Basis&nbsp;</b>
+                <br><a href="career/updated%20Advertisement%20-%20ITI%20Apprentice%20(1).pdf" target="_blank"><b>Click here for more details</b></a>                
+                <ul>
+                    <li><a href="career/APPLICATION FORM_CMO_ 2024 (2)_05_02_24.pdf" target="_blank">A: Application form for Chief Medical Officer</a></li>
+                    <li><a href="career/APPLICATION FORM_OTHERS_2024_05_02_24.pdf" target="_blank">B: Application form for Other posts </a></li>
+                </ul><br>                
+                </td>                
+            </tr>
+            
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : WBSETCL/Apprentice(ITI)/2024/01 &nbsp; Dated:15.01.2024</p>
+                <b>Engagement of Apprentices under Apprentice Act, 1961&nbsp;</b>
+                <br><a href="career/updated%20Advertisement%20-%20ITI%20Apprentice%20(1).pdf" target="_blank"><b>Click here for more details</b></a><br>
+                 
+
+                </td>                
+            </tr>
+            
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2023/03&nbsp; Dated:10.10.2023</p>
+                <b>Recruitment to the post of Special Officer (Security) on Contract Basis &nbsp;</b><br>
+                <a href="career/REC_2023_03_EMPLOYMENT%20NOTIFICATION_SO_Security.pdf" target="_blank"><b>Detailed Notification</b></a>
+                <br><a href="career/Application%20Form_10_10_23.pdf" target="_blank"><b>Application format</b></a><br> 
+                <br><a href="..career/Extension_Notice_09_11_23.pdf" target="_blank"><b> Notice for extension of last date of submission of application</b></a><br>                 
+                </td>                
+            </tr>
+			
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2023/02 &nbsp; Dated:18.07.2023</p>
+                <b>Recruitment on Contract basis in the below mentioned posts 
+                <ol>
+                    <li>ABAP Developer</li>
+                    <li>SAP BASIS Administrator</li>
+                </ol>&nbsp;</b><br>
+                <a href="career/Employment%20Notification.pdf" target="_blank"><b>Detailed Notification</b></a>
+                <br><a href="career/Application%20Form.pdf" target="_blank"><b>Click here for the Application Form</b></a><br>               
+                </td>                
+            </tr>  
+
+            <tr>
+                <td class="marq2"><p class="event">&nbsp; Employment Notification : REC/2023/01 &nbsp; Dated:19.04.2023</p>
+                <b>Recruitment for various posts<br>                
+                <a href="career/REC_2023_01_abridge%20notification.pdf" target="_blank"><b>Abridged Notification as published in the newspapers on 19.04.2023</b></a><br>
+                <a href="career/REC_2023_01_Empl._Notification.pdf" target="_blank"><b>Detailed Notification</b></a><br>
+                <a href="career/Employment%20Notification.pdf" target="_blank"><b>Clarification of Qualification for Lateral Entry Candidates</b></a>
+                <br><b>Click here to edit application form only for General Category candidates for applying under EWS category</b></a><br>
+                <a href="career/REC_2023_01_Empl._Notice_CBT%20date.pdf" target="_blank"><b>Schedule of Computer Based Test</b></a><br>
+                <b style="color:#A6A7A9;">Admit Card for the Computer Based Test has been issued. Click here to download Admit Card for CBT</b><br>
+                <a href="https://cdn.digialm.com/EForms/configuredHtml/1258/82551/login.html" target="_blank"><b>Opening of Portal for Raising Objection on Answer Key: 18.08.2023 (10:00 a.m.) to 22.08.2023 (11:55 p.m.)</b></a><br>
+                <a href="../FinalAnswerKeys.php" target="_blank"><b>Final Answer Keys Of The Computer Based Test (After Objection Redressal)</b></a><br>
+                <a href="../PersonalInterview.php" target="_blank"><b>List of shortlisted candidates for Personal Interview</b></a><br>
+                <b style="color:#A6A7A9;">Click here to download the Call Letter</b><br>
+                <a href="../joiningcandidate.php" target="_blank"><b>List of candidates for Joining</b></a><br>
+                <a href="../joiningcandidatetojoin.php" target="_blank"><b>Notice dated 03.01.24 - List of candidates for joining</b></a><br>
+                <a href="../joiningcandidatetojoin2.php" target="_blank"><b>Notice dated 15.01.2024--- "List of Candidates for Joining".</b></a><br>
+                <a href="../joiningcandidatetojoin3.php" target="_blank"><b>Notice dated 25.01.2024--- "List of Candidate for Joining"</b></a><br>
+                <a href="career/Domicile%20Order_Formar%20A_B.pdf" target="_blank"><b>Guideline for Domicile Certificate</b></a><br>
+                
+
+                </td>                
+            </tr>
+
+
+
+
+        </tbody>      
+    </table>
+					<b>Product and Services </b>
+                    <P>• Recruitment Application Fee: For the purpose of Application Fees collection for recruitment.</P>
+					<b>Terms and Conditions</b>
+					<P>• Once a User has accepted these Terms and Conditions, he/ she may register and avail the Services.</P>
+					<P>• Refund For Charge Back Transaction: In the event there is any claim for/ of charge back by the User for any reason whatsoever, such User shall immediately approach WBSETCL with his/ her claim details and claim refund from WBSETCL alone. Such refund (if any) shall be effected only by WBSETCL via payment gateway. No claims for refund/ charge back shall be made by any User to the Payment Service Provider(s) and in the event such claim is made it shall not be entertained</P>
+					<P>• Server Slow Down/Session Timeout: In case the Website or Payment Service Provider’s web page, that is linked to the Website, is experiencing any server related issues like slow down or failure or session timeout, the User shall, before initiating the second payment, check whether his/her Bank Account has been debited or not and accordingly resort to one of the following options: (I) In case the Bank Account appears to be debited, ensure that he/ she does not make the payment twice and after waiting for 2 to 3 hours (in case the same was refunded in due time), thereafter contact WBSETCL via e-mail or any other mode of contact as provided by WBSETCL to confirm payment. (ii) In case the Bank Account is not debited, the User may initiate a fresh transaction to make payment.</P>
+					<P>• Candidates should carefully read the eligibility and other binding criteria mentioned in the recruitment notification before applying and making online payment.</P>
+					<b>Privacy Policy</b>
+					<P>• This website does not automatically capture any specific personal information from you, that allows us to identify you individually.</P>
+					<P>• If the website requests you to provide personal information, you will be informed for the particular purposes for which the information is gathered e.g. feedback form, contact us, registration for the purpose of recruitment etc. Adequate security measures will be taken to protect your personal information.</P>
+					<P>• We do not sell or share any personal information volunteered on the website to any third party (public / private). Any information provided to this website will be protected from misuse, unauthorised access or disclosure, alteration, or destruction.</P>
+					<P>• WBSETCL may also conduct recruitment drives through third party aggregator platforms in certain cases where users must refer to the privacy policy on such relevant platforms. This privacy policy is limited to services provided on WBSETCL’s own domain *.wbsetcl.in only.</P>
+					<b>Refund Policy & Cancellation Policy</b>
+					<P>• Refunds may be considered in cases of technical errors during payment processing.</P>
+					<P>• Refunds may be considered if the recruitment process is cancelled by the organization..</P>
+					<P>• Fees are generally non-refundable and non-transferable once the application is submitted.</P>
+					<P>• Refunds arising out of technical errors during payment processing will be automatically refunded to the source of payment within 7-10 working days.</P>
+					<P>• Applicants may contact WBSETCL through the provided contact information in case the refund is not processed within 7-10 working days.</P>
+					<P>• Payment Gateway charges (if any) deducted while making payment, will not be refunded. Only the ‘Fee’ Amount will be refunded where applicable.</P>
+					<P>• Applicants cannot cancel their application once submitted.</P>
+					<P>• Refund is not being considered in case of dual/multiple successful applications for a single post.</P>
+					<b>Pricing Policy</b>
+					<P>• Application fees related to the recruitment process may vary from Rs. 300.00 to Rs. 400.00 plus applicable GST & Payment Gateway charges.</P>
+					<P>• Each individual recruitment publication would bear the exact amount and other pricing details applicable upon candidates based on their Category.</P>
+					<b>Contact Information </b>
+					<P>• Contact Information for any queries regarding the refund and cancellation policy, please contact through the no./email-id as will be provided in the Company’s website in due time.</P>
+	      			
+
+</div>
+<!-- MAIN BODY ELEMENT SECTION -->
+
+</main>
+<!-- MAIN BODY SECTION -->
+
+
+<footer class="site-footer"><!-- footer section start-->
+<div class="up_footer">
+<div class="container" id="hero1">
+
+<div class="row">
+<div class="col-lg-8 col-md-7 ft_bx">
+	<h3 id="mm5">Quick menu</h3>
+	<div class="quick_menu_list">
+	<ul>
+		<li><a href="index.php"><span><i class="fa fa-caret-right"></i> </span>Home</a></li>
+		<li><a href="power_map.php"><span><i class="fa fa-caret-right"></i> </span>Power Map</a></li>
+		<li><a href="screen_reader.php"><span><i class="fa fa-caret-right"></i> </span>Screen Reader Access</a></li>
+		<li><a href="aboutus.php"><span><i class="fa fa-caret-right"></i> </span>About Us</a></li>
+		<li><a href="areawise_substation.php"><span><i class="fa fa-caret-right"></i> </span>Sub Stations</a></li>
+		<li><a href="trustee.php"><span><i class="fa fa-caret-right"></i> </span>Trustee</a></li>
+		<li><a href="employee_details.php"><span><i class="fa fa-caret-right"></i> </span>Employee Details</a></li>
+		<li><a href="https://wbsldc.in/"><span><i class="fa fa-caret-right"></i> </span>SLDC</a></li>
+		<li><a href="credit_rating.php"><span><i class="fa fa-caret-right"></i> </span>Credit Rating</a></li>
+		<li><a href="tender.php"><span><i class="fa fa-caret-right"></i> </span>Tender & Bids</a></li>
+		<li><a href="rti.php"><span><i class="fa fa-caret-right"></i> </span>RTI</a></li>
+		<li><a href="purchase_matter.php"><span><i class="fa fa-caret-right"></i> </span>Purchase Matter</a></li>
+		<li><a href="hr_matter.php"><span><i class="fa fa-caret-right"></i> </span>HR Matter</a></li>
+		<!-- MCC_2026 <li><a href="media_happenings.php"><span><i class="fa fa-caret-right"></i> </span>Happenings</a></li> MCC_2026-->
+		<li><a href="areawise_substation.php"><span><i class="fa fa-caret-right"></i> </span>Sub Stations</a></li> 
+        <li><a class="dropdown-item" href="csr.php"><span><i class="fa fa-caret-right"></i> </span>CSR Activity</a></li>	
+		<li><a href="career.php"><span><i class="fa fa-caret-right"></i> </span>Career</a></li>
+		<li><a href="#"><span><i class="fa fa-caret-right"></i> </span>Line</a></li>
+		<!-- MCC_2026 <li><a href="publication.php"><span><i class="fa fa-caret-right"></i> </span>Publication</a></li> MCC_2026-->
+		<!-- MCC_2026 <li><a href="gallery.php"><span><i class="fa fa-caret-right"></i> </span>Gallery</a></li> MCC_2026-->
+    <li><a href="financial_report.php"><span><i class="fa fa-caret-right"></i> </span>Financial Report</a></li>
+		<li><a href="annual_report.php"><span><i class="fa fa-caret-right"></i> </span>Annual Reports</a></li>		
+		<!--MCC_2026<li><a href="sitemap.php"><span><i class="fa fa-caret-right"></i> </span>Sitemap</a></li>--MCC_2026>
+		<li><a href="contact.php"><span><i class="fa fa-caret-right"></i> </span>Contact Us</a></li>
+	</ul>
+	</div>
+</div>
+
+<div class="col-lg-4 col-md-5 ft_bx">
+<ul><li><div id='google_element'><h5 style="color: #fff;" id="mm7">Choose Your Language</h5></div></li></ul>
+	<!-- <h3 id="mm6">Twitter Update</h3> --><br>
+	<figure><a href="career.php"><img src="images/ftpic1_2.jpg" alt="twitter"/></a></figure>
+</div>
+
+</div>
+
+</div>
+</div>
+	<div class="down_footer">
+		<div class="container">
+			<p>Copyright &copy; All Rights reserved for WBSETCL</p>
+		</div>
+	</div>
+</footer><!-- footer section end-->
+
+
+<!-- Go to top Button -->
+<button onclick="topFunction()" id="myBtn" title="Go to top" class="btn btn-success"><i class='far fa-arrow-alt-circle-up' style='font-size:24px'></i></button>
+
+
+
+	
+</div><!-- Wrap total body end -->	
+</div><!-- Hero section End -->
+
+<!-- OTHER LINK MODAL PART BEGINS -->
+
+<div class="modal animate__animated animate__zoomIn" id="myModal">
+  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header modal-header-text">
+        <h4 class="fw-bold">Important Links</h4>
+        <!-- <button type="button" class="btn-close bg-white" data-bs-dismiss="modal"></button> -->
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+      <div class="modal-body p-3">        
+          <div class="input-group mb-3">
+            <div class="col-12 bg-primary text-white fw-bold border-0 p-1 text-center" >Central Government</div>
+            <div class="col-12 text-center modal_link link-primary" >
+            <a href="https://powermin.gov.in/" target="_blank">Ministry Of Power/ Govt. Of India</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://cea.nic.in/?lang=en" target="_blank">CEA (Central Electricity Authority)</a>
+            </div>
+          </div>
+          
+          <div class="input-group mb-3">
+            <div class="col-12 bg-primary text-white fw-bold border-0 p-1 text-center" >Regulatory Commissions</div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://cercind.gov.in/" target="_blank">CERC (Central Electricity Regulatory Commission)</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.wberc.gov.in/" target="_blank">WBERC (West Bengal Electricity Regulatory Commission)</a>>
+            </div>
+          </div>
+          
+          <div class="input-group mb-3">
+            <div class="col-12 bg-primary text-white fw-bold border-0 p-1 text-center" >State Government</div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://wbpower.gov.in/" target="_blank">Department Of Power/ Govt. Of West Bengal</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.wbpdcl.co.in/" target="_blank">WBPDCL (West Bengal Power Development Corporation Ltd.)</a>
+            </div>
+          </div>
+          
+          <div class="input-group mb-3">
+            <div class="col-12 bg-primary text-white fw-bold border-0 p-1 text-center" >State Power Constituents</div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/Home.html" target="_blank">WBSEDCL (West Bengal State Electricity Distribution Company Ltd.)</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.wbpdcl.co.in/" target="_blank">WBPDCL (West Bengal Power Development Corporation Ltd.)</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://dpl.net.in/" target="_blank">DPL (Durgapur Projects Ltd.)</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.cesc.co.in/" target="_blank">CESC (Calcutta Electric Supply Corporation Ltd.)</a>
+            </div>
+          </div>
+          
+          <div class="input-group mb-3">
+            <div class="col-12 bg-primary text-white fw-bold border-0 p-1 text-center" >National Power Constituents</div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.dvc.gov.in/" target="_blank">DVC (Damodar Vally Corporation)</a>
+            </div>
+            <div class="col-12 text-center modal_link" >
+            <a href="https://www.powergrid.in/" target="_blank">PGCIL (Power Grid Corporation Of India Ltd.)</a>
+            </div>
+          </div>        
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OTHER LINK MODAL PART ENDS -->
+
+<!-- RELIEF FUND MODAL PART BEGINS -->
+
+<div class="modal animate__animated animate__zoomIn" id="myModal1">
+  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg">
+    <div class="modal-content my_Modal1">
+      <div class="modal-header">
+        <h4 class="text-white fw-bold" style="text-shadow: 1px 1px #0F0000;">West Bengal State Emergency Relief Fund</h4>
+        <!-- <button type="button" class="btn-close bg-white" data-bs-dismiss="modal"></button> -->
+        <button type="button" class="btn btn-info" data-bs-dismiss="modal">Close</button>
+      </div>
+      <div class="modal-body p-3">        
+          <div class="input-group mb-3">
+            
+            <div class="col-12 text-justify modal_link" >
+            <h6 style="color:#fff;font-size: 1.5vw;font-family: Calabria;">
+            The West Bengal State Government Appeals ALL to contribute in West Bengal State
+            Emergency Relief Fund and assist the State in prevention and control of situation 
+            arising out of unforeseen emergencies like COVID-19 (CORONA).</h6><br>
+            
+            <h6 style="color:#fff;font-size: 1.5vw;font-family: Calabria;">
+            The contributions can be made through <b>Cheque/DD/Debit Card/Credit Card/
+            UPI and kind.</b>
+            <br> Bank details for Cheque / DD / Debit Card / Credit Card / UPI contribution are as follows:
+            <br> A/c Name :<b> West Bengal State Emergency Relief Fund</b></h6>     
+            </div>            
+          </div>          
+          <div class="input-group mb-3">            
+            <div class="col-6 text-justify modal_link" >    
+            
+            <h6 style="color:#fff;font-size: 1.5vw;font-family: Calabria;text-shadow: 1px 1px #0F0000;">
+            Bank: ICICI Bank Ltd.,Branch: Howrah <br>A/c No: 628005501339
+            <br> IFSC Code:ICIC0006280, MICR Code: 700229010<br>
+            For contribution in kind contact :<b> wbsacs@gmail.com</b></h6>            
+            </div>
+            <div class="col-6 ext-justify modal_link" >
+            <h5 style="color:#fff;font-size: 1.5vw;font-family: Calabria;text-shadow: 2px 2px #0F0000;">
+            For further details <a href="images/50-SB(SM).pdf" target="_blank"><b style="color:yellow;text-shadow: 1px 1px #0F0000;">Click Here</b></a></h5><br>
+            <h6 style="color:#fff;font-size: 1.5vw;font-family: Calabria;">
+            Please CLICK the ICON below to make ONLINE PAYMENT</h6>
+            <a href="https://eazypay.icicibank.com/eazypayLink?P1=m9BPa3/GAmP3nzLWEHC4zA==" target="_blank">
+                    <figure>
+                        <img src="images/emg_rl_1.png" alt="West Bengal state emergency relief fund"/>
+                    </figure>                    
+                </a>
+            </div>
+          </div>               
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RELIEF FUND MODAL PART ENDS -->
+
+<!-- AWARD MODAL -->
+<div class="modal fade" id="gallery-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <!-- <h5 class="modal-title" id="exampleModalLabel">Modal title</h5> -->
+        <!-- <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> -->
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+      <div class="modal-body">
+         <img src="img/1.jpg" class="modal-img img-fluid" alt="modal img">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AWARD MODAL -->
+
+<!-- SEARCH MODAL -->
+
+
+
+<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-lg">
+    <div class="modal-content" >
+      <div class="modal-header alert alert-warning">
+        <h5 class="modal-title" id="exampleModalLabel">Search Result</h5>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" aria-label="Close"  onclick="myFunction()">Close</button>
+      </div>
+      <div class="modal-body">
+
+      </div>
+      <!-- <div class="modal-footer" style="display: none;">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div> -->
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- SEARCH MODAL -->
+
+
+
+
+  
+<!-- ALL SCRIPTS	 -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+<!-- <script src="js/dataTables.js" type="text/javascript"></script> -->
+<script src="https://cdn.datatables.net/2.0.0/js/dataTables.js" type="text/javascript"></script> 
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" ></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js1/jquery.mmenu.all.js"></script>
+<script src="js1/owl.carousel.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+<script src="js1/marquee.min.js"></script>
+<script src="js1/custom.js"></script> 
+<script src="js1/custom1.js"></script> 
+<script src="js/bootnavbar.js"></script>
+<!--<script src="js2/swiper-bundle.min.js"></script>-->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="./js3/script-3.js"></script>
+<script src="js2/script.js"></script>
+<script src="js3/element.js"></script>
+
+<!-- <script src="https://translate.google.com/translate_a/element.js?cb=loadGoogleTranslate"></script> -->
+<!-- <script>
+function loadGoogleTranslate() {
+  new google.translate.TranslateElement({includedLanguages: 'en,bn,hi'},"google_element");
+}
+</script> -->
+
+<script>
+function loadGoogleTranslate() {
+  new google.translate.TranslateElement({includedLanguages: 'en,hi'},"google_element");
+}
+</script>
+
+
+
+
+<!-- Navbar Script Section -->
+<script>
+      new bootnavbar();
+    </script>
+ <script>
+ $(document).ready(function(){        
+    $(".dropdown-menu").slideUp("fast");              
+	});	
+ </script>
+<!-- Navbar Script Section -->
+
+<!-- COLOR CHANGE (Dark Mode/Light Mode Theme)  -->
+<script>
+	function darkmode() {
+    const wasDarkmode = localStorage.getItem('darkmode') === 'false';
+    localStorage.setItem('darkmode', wasDarkmode);
+    const element = document.body;
+    element.classList.toggle('dark-mode', !wasDarkmode);
+}
+</script>
+<script>
+
+function onload() {
+    document.body.classList.toggle('dark-mode', localStorage.getItem('darkmode') === 'false');
+}
+</script>
+<script>
+var icon = document.getElementById("icon");
+icon.onclick = function(){  
+  const wasDarkmode = localStorage.getItem('darkmode') === 'false';
+    localStorage.setItem('darkmode', wasDarkmode);
+    const element = document.body;
+    element.classList.toggle('dark-mode', !wasDarkmode);
+}
+</script>
+<!-- COLOR CHANGE (Dark Mode/Light Mode Theme)  -->
+
+<!-- FONT CHANGER SECTION -->
+<script>
+  let ids = ["#hero", "#hed1", "#hed2", "#para1", "#para2", "#no-more-tables"];
+var icon1 = document.getElementById("linkIncrease");
+var icon2 = document.getElementById("linkReset");
+var icon3 = document.getElementById("linkDecrease");
+icon1.onclick = function(){  
+  
+  ids.forEach(id => {
+  let e1 = document.querySelector(id);
+  let fontSize = window.getComputedStyle(e1, null).getPropertyValue("font-size");
+  fontSize = parseFloat(fontSize);
+  
+  e1.style.fontSize = (fontSize + 1) + "px";
+  
+  
+  });
+}
+icon2.onclick = function(){  
+  
+  ids.forEach(id => {
+  let e1 = document.querySelector(id);
+  let fontSize = window.getComputedStyle(e1, null).getPropertyValue("font-size");
+  fontSize = parseFloat(fontSize);
+  
+  e1.style.fontSize = window.location.reload();;
+  
+  
+  });
+}
+icon3.onclick = function(){  
+  
+  ids.forEach(id => {
+  let e1 = document.querySelector(id);
+  let fontSize = window.getComputedStyle(e1, null).getPropertyValue("font-size");
+  fontSize = parseFloat(fontSize);
+  
+  e1.style.fontSize = (fontSize - 1) + "px";
+  
+  
+  });
+}
+</script>
+
+<!-- FONT CHANGER SECTION -->
+
+<!-- SCROLL BUTTON SCRIPT -->
+<script>
+// Get the button
+let mybutton = document.getElementById("myBtn");
+
+// When the user scrolls down 20px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+<!-- SCROLL BUTTON SCRIPT -->
+
+<!-- ABOUT US READ MORE SECTION -->
+<script>
+  $(document).ready(function(){
+$(".invisible-content").hide();
+$(document).on('click', '.btn1', function(){
+var moreLessButton = $(".invisible-content").is(':visible') ? 'Read More' : 'Read Less';
+$(this).text(moreLessButton);
+$(this).parent('.large-content').find(".invisible-content").toggle();
+$(this).parent('.large-content').find(".visible-content").toggle();
+});
+});
+</script>
+<!-- ABOUT US READ MORE SECTION -->
+
+<!-- Tender Data Table Section -->
+<script>
+  new DataTable('#example', {
+    select: true
+});
+</script>
+<script>
+  new DataTable('#example_1', {
+    select: true
+});
+</script>
+
+<script>
+  new DataTable('#example_2', {
+    select: true
+});
+</script>
+
+<script>
+  new DataTable('#example_3', {
+    select: true
+});
+</script>
+ <!-- Tender Data Table Section --> 
+
+ <!-- Specification Page Data Table Section -->
+ <script>
+  new DataTable('#datatable-rti', {
+    select: true
+});
+</script>
+<!-- Specification Page Data Table Section -->
+
+<!-- Specification Section Table(+,-) -->
+
+<script>
+  function collapse(cell){
+  var row = cell.parentElement;
+  var target_row = row.parentElement.children[row.rowIndex + 1];
+  if (target_row.style.display == 'table-row') {
+    cell.innerHTML = '+';
+    target_row.style.display = 'none';
+  } else {
+    cell.innerHTML = '-';
+    target_row.style.display = 'table-row';
+  }
+}
+</script>
+<!-- Specification Section Table(+,-) --> 
+
+<!-- Grievance Redressal table-->
+
+<script type="text/javascript">
+      $(document).ready(function()
+      {
+        $('#myInput').keyup(function()
+        {
+          searchTable($(this).val());
+        });
+      });
+      function searchTable(inputVal)
+      {
+        var table = $('.myTable');
+        table.find('tr').each(function(index, row)
+        {
+          var allCells = $(row).find('td');
+          if(allCells.length > 0)
+          {
+            var found = false;
+            allCells.each(function(index, td)
+            {
+              var regExp = new RegExp(inputVal, 'i');
+              if(regExp.test($(td).text()))
+              {
+                found = true;
+                return false;
+              }             
+            });
+            if(found == true)$(row).show();else $(row).hide();
+          }
+        });
+      }
+    </script> 
+
+
+<!-- refresh section -->
+<script type="text/javascript">
+  function one(){
+  var $p = $('.myTable'); 
+  $p.load(' .myTable > *');
+  document.getElementById('myInput1').value = ""; 
+  }
+</script>
+<!-- Grievance Redressal table-->
+
+<!-- Important telephone Number Table -->
+
+    <!-- <script type="text/javascript">
+      $(document).ready(function()
+      {
+        $('#search').keyup(function()
+        {
+          searchTable($(this).val());
+        });
+      });
+      function searchTable(inputVal)
+      {
+        var table = $('#tblData');
+        table.find('tr').each(function(index, row)
+        {
+          var allCells = $(row).find('td');
+          if(allCells.length > 0)
+          {
+            var found = false;
+            allCells.each(function(index, td)
+            {
+              var regExp = new RegExp(inputVal, 'i');
+              if(regExp.test($(td).text()))
+              {
+                found = true;
+                return false;
+              }
+            });
+            if(found == true)$(row).show();else $(row).hide();
+          }
+        });
+      }
+    </script> -->
+
+<script>
+ // awards slider
+ $(document).ready(function() {
+    $('.awards-slider').owlCarousel({
+        loop: true,
+        items: 3,
+        margin:24,
+        smartSpeed: 2000,
+        autoplayHoverPause:true,
+        autoplay: true,
+        responsive: {
+            0: {
+                items: 1
+            },
+            575: {
+                items: 2
+            },
+            1000: {
+                items: 3
+            }
+        }
+    });
+  });
+    </script>
+
+<script>
+  document.addEventListener("click",function (e){
+   if(e.target.classList.contains("gallery-item")){
+      const src = e.target.getAttribute("src");
+      document.querySelector(".modal-img").src = src;
+      const myModal = new bootstrap.Modal(document.getElementById('gallery-modal'));
+      myModal.show();
+   }
+ })
+</script>
+
+<!-- HEADER SEARCH SECTION -->
+
+<!-- <script type="text/javascript">
+  function openPage(){
+    var a = document.getElementById("search").value;
+    var b = document.getElementById("search").value;
+    //var a = document.getElementById("search").submit();
+    if(a == "Unaudited" || a == "audited" || a == "Finance" || a == "Finance Report" || a == "Financial Report" ){
+      window.open("search.php#p-7","_self");
+    }
+    else if(b == "cat" || b == "biral" || b == "billi" || b == "meao" || b == "mao" ){
+
+      window.open("search.php#p-1","visible","_self");
+    }
+    else{
+      window.open("https://www.google.co.in/","_blank");
+    }
+  }
+
+  
+</script> -->
+
+
+
+    <script>
+    $(document).ready(function() {
+        $('#searchlive').click(function() {
+            let name = $('#livesearch').val();            
+             if(name==''){
+				 return false;
+			 }
+            $.ajax({
+                type: 'POST',
+                url: 'livesearch.php',
+                data: {'name': name},
+                //success:function(data){
+                  //alert(data);
+                  success:function(response){
+                   $('.modal-body').html(response);
+                   $('#searchModal').modal('show');                   
+				           $(':input').val('');                
+                                      
+                 },
+				 error:function(xhr,status,error){
+                  console.error(xhr);
+                 }
+                  
+
+                       });
+        });
+    });
+</script>
+
+
+<!-- HEADER SEARCH SECTION -->
+
+<script>
+  $("#cancel_edit").click(function(){
+        window.open('','_parent',''); 
+        window.close(); 
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
+

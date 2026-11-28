@@ -1,0 +1,35 @@
+name: B2-C route pagination and lifecycle evidence validation
+
+on:
+  push:
+    branches:
+      - senior/m5-b2-identity-reconciliation-2026-11-27
+    paths:
+      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv"
+      - "app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py"
+      - ".github/workflows/b2c-route-evidence-validation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2c-route-evidence-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Validate exact 44-row route, pagination and lifecycle register
+        run: python docs/project-control/evidence/B2-C-ROUTE-PAGINATION/validate_b2c_route_lifecycle_register.py
+      - name: Run B2-C evidence integrity tests
+        run: python -m unittest app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py -v

@@ -1,0 +1,19 @@
+{
+  "schema": "m5-b2-session44-pdf-text-extraction/1",
+  "source_capture_run": 46071721110,
+  "source_url": "https://www.wbsidcl.in/attachments/article/169/MSMET%20Website.pdf",
+  "pdf_sha256": "81f54dd9af9e4c870b36f1ee8be805b67ee47783a66fd304d7ae867f74b15bdf",
+  "pdf_bytes": 369450,
+  "page_count": 13,
+  "extracted_text_characters": 21234,
+  "extraction_library": "pypdf",
+  "ocr_performed": false,
+  "ocr_engine": null,
+  "network_access": false,
+  "extracted_at_utc": "2026-11-27T22:07:08.399246+00:00",
+  "limitations": [
+    "Embedded PDF text extraction; no OCR.",
+    "PDF text extraction does not establish current vacancy status.",
+    "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
+  ]
+}

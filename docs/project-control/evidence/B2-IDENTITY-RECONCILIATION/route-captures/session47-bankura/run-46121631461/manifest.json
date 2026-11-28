@@ -1,0 +1,116 @@
+{
+  "schema": "m5-b2-session47-bankura-page1-page2-capture/1",
+  "evidence_class": "DIRECT_PUBLIC_ROBOTS_FIRST_GET_CAPTURE",
+  "created_at_utc": "2026-11-28T07:32:16.420742+00:00",
+  "github_run_id": "46121631461",
+  "source_register": "B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv / M5-FA-003",
+  "runner": "existing app/jobs/_watch/wp_capture_probe.py CaptureRunner",
+  "tls_verification": "urllib_default_verification_enabled",
+  "proxy_policy": "environment_proxies_disabled",
+  "timeouts_seconds": 20,
+  "max_body_bytes": 2097152,
+  "retry_policy": "one_attempt_per_url_no_retry",
+  "wordpress_api_probes": "DISABLED",
+  "redirect_policy": "same_origin_only; cross_origin_redirect_blocked",
+  "robots_policy": "robots.txt fetched first; 401/403 denied; unavailable/unknown fails closed; 404/410 treated as no published rules",
+  "canonical_or_assignment_changes": "NONE",
+  "requests_total": 1,
+  "cached_fixture_observations": [
+    {
+      "fixture": "app/jobs/_tests/m5/fixtures/s3waas_bankura_recruitment.html",
+      "sha256": "5049d4521caf627477fe1918387260338135b326636657a25f5ee585ff9dfb24",
+      "bytes": 122940,
+      "reader_state": "ITEMS",
+      "reader_reason": "4 item(s) read; 0 row error(s)",
+      "reader_items": 4,
+      "reader_row_errors": 0,
+      "page_label": "Page - 1                    of 42",
+      "pagination_control_present": true,
+      "pagination_hrefs": [
+        "https://bankura.gov.in/notice_category/recruitment/page/2/"
+      ],
+      "interpretation": "cached fixture only; not a fresh live capture"
+    },
+    {
+      "fixture": "app/jobs/_tests/m5/fixtures/s3waas_bankura_recruitment_page2.html",
+      "sha256": "05fd98087c3740bfa8fc2ecba9a0fbf64b38866c600d012caa11b60ee2d86f35",
+      "bytes": 116665,
+      "reader_state": "EMPTY",
+      "reader_reason": "site states no notice matches this category",
+      "reader_items": 0,
+      "reader_row_errors": 0,
+      "page_label": null,
+      "pagination_control_present": false,
+      "pagination_hrefs": [],
+      "interpretation": "cached fixture only; not a fresh live capture"
+    }
+  ],
+  "assignments": [
+    {
+      "assignment_id": "M5-FA-003",
+      "slug": "bankura-gov-in",
+      "canonical_host_from_register": "bankura.gov.in",
+      "root_url": "https://bankura.gov.in/",
+      "identity_warning": "The canonical host and both exact P4-derived page URLs are same-origin. The prior page-1 fixture declares 42 pages, while the cached page-2 fixture has no recognisable table, explicit empty-state message or pagination controls. Do not infer completeness or retirement.",
+      "robots": {
+        "requested_url": "https://bankura.gov.in/robots.txt",
+        "http_status": 204,
+        "state": "HTTP_ERROR",
+        "error_type": null,
+        "error_detail": null,
+        "final_url": "https://bankura.gov.in/robots.txt",
+        "redirect_chain": [],
+        "safe_response_headers": {
+          "date": "Sat, 28 Nov 2026 07:32:16 GMT",
+          "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+          "cache-control": "no-store, no-cache, must-revalidate",
+          "vary": "Accept-Encoding,Cookie",
+          "link": "<https://bankura.gov.in/wp-json/>; rel=\"https://api.w.org/\""
+        },
+        "body_path": "bankura-gov-in/robots.bin",
+        "body_capture_state": "COMPLETE",
+        "body_length_bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "captured_at_utc": "2026-11-28T07:32:16.420596+00:00",
+        "tls_verification": "urllib-default-verification-enabled",
+        "proxy_policy": "environment-proxies-disabled",
+        "attempts": 1
+      },
+      "robots_crawl_delay_seconds": null,
+      "routes": [
+        {
+          "route_id": "p4-recruitment-page-1",
+          "url": "https://bankura.gov.in/notice_category/recruitment/",
+          "role": "P4_RECRUITMENT_LISTING_PAGE_1",
+          "state": "SKIPPED_ROBOTS_POLICY",
+          "robots_decision": "ROBOTS_UNAVAILABLE",
+          "reader_observation": {
+            "state": "NOT_AVAILABLE",
+            "reason": "route not fetched or body not saved"
+          }
+        },
+        {
+          "route_id": "p4-recruitment-page-2",
+          "url": "https://bankura.gov.in/notice_category/recruitment/page/2/",
+          "role": "KNOWN_PAGINATION_DISCREPANCY_PAGE_2",
+          "state": "SKIPPED_ROBOTS_POLICY",
+          "robots_decision": "ROBOTS_UNAVAILABLE",
+          "reader_observation": {
+            "state": "NOT_AVAILABLE",
+            "reason": "route not fetched or body not saved"
+          }
+        }
+      ],
+      "wordpress_api_index": null,
+      "wordpress_rest_types": null
+    }
+  ],
+  "limitations": [
+    "Only page 1 and the known page-2 URL are requested; no crawl of all 42 declared pages.",
+    "A page-1 42-page label is not proof that all 42 pages exist or are reachable.",
+    "An unrecognised/empty-looking page 2 is not accepted as an explicit empty state.",
+    "No external-origin attachments or CDN links are fetched.",
+    "No WordPress API, authentication, cookies, form submission, retry, proxy or TLS bypass.",
+    "No canonical promotion or production reader acceptance is performed."
+  ]
+}

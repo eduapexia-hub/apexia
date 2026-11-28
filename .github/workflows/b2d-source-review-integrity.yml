@@ -1,0 +1,55 @@
+name: B2-D source review and evidence integrity
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - jobs/m5-primary-recovery
+    paths:
+      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
+      - ".github/workflows/b2d-source-review-integrity.yml"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
+      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/B2B_IDENTITY_EVIDENCE_REGISTER.csv"
+      - "docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/**"
+      - "public/data/jobs/authorities.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2d-source-review-integrity
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Validate 54-row source-review population and scan standalone B0 workbooks
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_source_review_integrity.py
+      - name: Run focused B2-D integrity tests
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_source_review_integrity.py
+      - name: Validate bounded replacement recovery dispositions
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_replacement_disposition_integrity.py
+      - name: Run bounded replacement disposition tests
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_replacement_disposition_integrity.py
+      - name: Commit generated B2-D audit report to the existing senior branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_SOURCE_REVIEW_AND_WORKBOOK_RECOVERY_AUDIT.md
+          if git diff --cached --quiet; then
+            echo "No new B2-D audit report changes."
+          else
+            git commit -m "B2-D: record source-review and workbook integrity audit"
+            git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
+          fi

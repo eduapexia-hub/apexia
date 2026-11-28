@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+        <meta name="description" content="West Bengal State Co-operative Bank Ltd. (WBSTCB) provides trusted banking services across West Bengal, including deposits, loans, digital banking, ATM, locker, demat and other financial services." />
+        <title>West Bengal State Co-operative Bank Ltd. | WBSTCB</title>
+
+        <!--/favicon/-->
+        <link rel="icon" type="image/x-icon" href="https://wbstcb.bank.in/user/assets/images/favicon.png">
+
+        <!--/font css/-->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+        <!--/owl css/-->
+        <link rel="stylesheet" href="https://wbstcb.bank.in/user/assets/css/owl.carousel.min.css">
+        <link rel="stylesheet" href="https://wbstcb.bank.in/user/assets/css/owl.theme.default.min.css">
+
+        <!--/custom css/-->
+        <link rel="stylesheet" href="https://wbstcb.bank.in/user/assets/css/main.css">
+        <link rel="stylesheet" href="https://wbstcb.bank.in/user/assets/css/responsive.css">
+
+        <!--/datatable css/-->
+        <link rel="stylesheet" href="https://cdn.datatables.net/2.1.4/css/dataTables.dataTables.css">
+        <link rel="stylesheet" href="https://cdn.datatables.net/searchbuilder/1.8.0/css/searchBuilder.dataTables.css">
+        <link rel="stylesheet" href="https://cdn.datatables.net/datetime/1.5.3/css/dataTables.dateTime.min.css">
+
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+
+    </head>
+
+    <body class="size">
+        <header>
+            <div class="topbar no-resize">
+                <div class="container no-resize">
+                    <div class="topbar-content no-resize">
+                        <div class="topbar-leftcontent no-resize">
+                            <span class="no-resize" title="বাংলার মুখ আমি দেখিয়াছি, তাই আমি পৃথিবীর রূপ খুঁজিতে যাই না আর।">বাংলার মুখ আমি দেখিয়াছি, তাই আমি পৃথিবীর রূপ খুঁজিতে যাই না আর।</span>
+                        </div>
+                        <div class="topbar-rightcontent">
+                            <div class="screenpart">
+                                <img src="https://wbstcb.bank.in/user/assets/images/monitor.svg" alt="Screen Reader Access" title="Screen Reader Access">
+                                <span>Screen Reader Access</span>
+                            </div>
+                            <div class="screen_reader_block">
+                                <span>
+                                    <a class="jfontsize-button" id="jfontsize-m" style="cursor: pointer;"><img
+                                            src="https://wbstcb.bank.in/user/assets/images/smallA.svg" alt="Font Size" title="Font Size"></a>
+                                    <a class="jfontsize-button" id="jfontsize-d" style="cursor: pointer;"><img
+                                            src="https://wbstcb.bank.in/user/assets/images/midA.svg" alt="Font Size" title="Font Size"></a>
+                                    <a class="jfontsize-button" id="jfontsize-p" style="cursor: pointer;"><img
+                                            src="https://wbstcb.bank.in/user/assets/images/bigA.svg" alt="Font Size" title="Font Size"></a>
+                                </span>
+                            </div>
+                            <div class="netbanking">
+                                <a href="https://inb.wbstcb.bank.in/OnlineWBSCB/" target="_blank">
+                                    <img src="https://wbstcb.bank.in/user/assets/images/global.svg" alt="Internet Banking" title="Internet Banking">
+                                    <span>Internet Banking</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="logomenu-part no-resize">
+                <div class="logopart no-resize">
+                    <div class="container no-resize">
+                        <div class="logopart-content no-resize">
+                            <div class="logo-leftpart no-resize">
+                                <a href="https://wbstcb.bank.in"><img src="https://wbstcb.bank.in/user/assets/images/logo.gif" alt="The West Bengal State Cooperative Bank Limited" title="The West Bengal State Cooperative Bank Limited"></a>
+                            </div>
+                            <div class="logo-rightpart no-resize">
+                                <div class="search-area no-resize">
+                                    <div class="websearch no-resize">
+                                        <form action="https://wbstcb.bank.in/search" method="get" class="no-resize topsearch">
+                                            <label for="site-search">Search</label>
+                                            <div class="search-box no-resize">
+                                                <input name='search' type="search" id="search-input" placeholder="Search...">
+                                                <button type="submit" class="search-button">
+                                                    <img src="https://wbstcb.bank.in/user/assets/images/search-normal.svg" alt="Search" title="Search">
+                                                </button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="mobsearch">
+                                        <div class="search-box">
+                                            <button id="search-btn">
+                                                <img src="https://wbstcb.bank.in/user/assets/images/search-normal.svg" alt="Search" title="Search">
+                                            </button>
+
+                                            <div id="search-popup">
+                                                <div class="popup">
+                                                    <!-- The search box -->
+                                                    <input type="search" id="search-input" placeholder="Search...">
+                                                    <!-- Close button for the popup -->
+                                                    <button id="close-btn">
+                                                        <img src="https://wbstcb.bank.in/user/assets/images/close-icon.png" alt="Close" title="Close">
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menupart no-resize">
+                    <div class="container">
+                        <nav>
+                            <div class="menu-toggle">
+                                <span class="hamburger">&#9776;</span>
+                            </div>
+                            <ul class="menu">
+                                <li class="">
+                                    <a class="nav-link home" href="https://wbstcb.bank.in">
+                                        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M1 20.47H21" stroke="white" stroke-width="1.5" stroke-miterlimit="10"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path
+                                                d="M1.95001 20.47L2.00002 8.43996C2.00002 7.82996 2.29001 7.25001 2.77001 6.87001L9.77001 1.42C10.49 0.86 11.5 0.86 12.23 1.42L19.23 6.86C19.72 7.24 20 7.81996 20 8.43996V20.47"
+                                                stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linejoin="round" />
+                                            <path
+                                                d="M14.5 9.46997H7.5C6.67 9.46997 6 10.0791 6 10.8336V19.47H16V10.8336C16 10.0791 15.33 9.46997 14.5 9.46997Z"
+                                                stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                            <path d="M9 14.72V16.22" stroke="white" stroke-width="1.5" stroke-miterlimit="10"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M9.5 5.96997H12.5" stroke="white" stroke-width="1.5" stroke-miterlimit="10"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </a>
+                                </li>
+                                
+                                                                <li><a href="#">About Us <i class="caret-down-icon"></i></a>
+                                                                        <ul class="submenu">
+                                                                                <li><a href="#" kk="hh">About WBSCB<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/genesis_mission">Genesis and mission </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/wbscb_at_a_glance">WBSCB at a glance </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="https://wbstcb.bank.in/pages/organizational_set_up" kk="hh">Organizational set up</i></a>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Board of Directors<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/composition_of_board_of_directors">Composition of Board of Directors </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/sub_committees">Sub-Committees </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Office Locator / Extn<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="#">Head Office  <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/top_management">Top Management</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/human_resources_management_department">Human Resources Management Department</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/institutional_development_department">Institutional Development Department</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/banking_department">Banking Department</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/credit_department">Credit Department</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/it_department">IT Department</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/regional_offices">Regional Offices </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/our_branches">Our Branches </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/training_centers">Training Centers </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/atm_locator">ATM Locator </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                            </ul>
+                                                                    </li>
+                                                                <li><a href="#">Products <i class="caret-down-icon"></i></a>
+                                                                        <ul class="submenu">
+                                                                                <li><a href="#" kk="hh">Deposit<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="#">Demand Deposit <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/current_deposit">Current Deposit</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/savings_deposit">Savings Deposit</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/term_deposit">Term Deposit </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Loan<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="#">Farm Loan Agricultural <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/short_term_agriculture_operation">Short Term Agriculture Operation</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/self_help_group">Self Help Group</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/jlg">JLG</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                                <li><a href="#">Farm Loan Allied Agriculture <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/minor_irrigation">Minor Irrigation</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/farm_mechanization">Farm Mechanization</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/fishery">Fishery</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/agri_clinic_agro_processing">Agri-Clinic/Agro-Processing</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                                <li><a href="#">Non-Farm Loan <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/employees_cooperative_credit_society">Employees Cooperative Credit Society</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/housing">Housing</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/personal_loan">Personal Loan</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/agricultural__insurance">Agricultural  Insurance </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Retail Business<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/pan_card">PAN Card </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="#">Insurance <i class="caret-down-icon"></i></a>
+                                                                                                        <ul class="submenu">
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/atal_pension_yojona">Atal Pension Yojona</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/lic___s_group_credit_life_insurance">LIC’S Group Credit Life Insurance</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/pmjjby">PMJJBY</a> </li>
+                                                                                                                    <li><a href="https://wbstcb.bank.in/pages/pmsby">PMSBY</a> </li>
+                                                                                                            </ul>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="https://wbstcb.bank.in/pages/locker_services" kk="hh">Locker Services</i></a>
+                                                                                    </li>
+                                                                                <li><a href="https://wbstcb.bank.in/pages/demat_services" kk="hh">Demat Services</i></a>
+                                                                                    </li>
+                                                                            </ul>
+                                                                    </li>
+                                                                <li><a href="#">Cooperative Structure <i class="caret-down-icon"></i></a>
+                                                                        <ul class="submenu">
+                                                                                <li><a href="https://wbstcb.bank.in/pages/stccs_pyramid" kk="hh">STCCS Pyramid</i></a>
+                                                                                    </li>
+                                                                                <li><a href="https://wbstcb.bank.in/pages/central_cooperative_banks" kk="hh">Central Cooperative Banks</i></a>
+                                                                                    </li>
+                                                                            </ul>
+                                                                    </li>
+                                                                <li><a href="https://wbstcb.bank.in/pages/wbscb_network">WBSCB Network </a>
+                                                                    </li>
+                                                                <li><a href="#">Knowledge Corner <i class="caret-down-icon"></i></a>
+                                                                        <ul class="submenu">
+                                                                                <li><a href="#" kk="hh">Circulars<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/bank_circular">Banks Circular </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/govt_circular">Government Circular </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/rbi_circular">Circulars of NABARD &amp; RBI Current &amp; Archival </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Acts, Rules and Manual<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/west_bengal_cooperative_societies_acts">West Bengal Cooperative Societies Acts </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/west_bengal_cooperative_societies_rules">West Bengal Cooperative Societies Rules </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/crop_loan_rule">Crop Loan Rule </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                                <li><a href="#" kk="hh">Data Bank<i class="caret-down-icon"></i></a>
+                                                                                        <ul class="submenu">
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/audited_financial_results_of_wbscb">Audited Financial Results of WBSCB </i></a>
+                                                                                                    </li>
+                                                                                                <li><a href="https://wbstcb.bank.in/pages/financial_parameters_of_wbscb_ccbs">Financial Parameters of WBSCB &amp; CCB </i></a>
+                                                                                                    </li>
+                                                                                            </ul>
+                                                                                    </li>
+                                                                            </ul>
+                                                                    </li>
+                                                                <li><a href="https://wbstcb.bank.in/tenders">Tenders and Quotations </a>
+                                                                    </li>
+                                                                <li><a href="https://wbstcb.bank.in/pages/interest_rate_on_deposit">Interest rate on deposit </a>
+                                                                    </li>
+                                                                <li><a href="https://wbstcb.bank.in/pages/rate_of_interest_on_loan">Rate of interest on loan </a>
+                                                                    </li>
+                                                                <li><a href="https://wbstcb.bank.in/pages/contact_us">Contact Us </a>
+                                                                    </li>
+                                                            </ul>
+                        </nav>
+                    </div>
+
+                
+                </div>
+            </div>
+
+            <div class="notepart no-resize">
+                <div class="marquee no-resize">
+                    <div class="track no-resize">
+                        <div class="content no-resize">
+                            <!-- Static PDF Link -->
+                            <span class="no-resize">
+                                <a href="/storage/files/West Bengal State co-op Bank 16 x 25_1784007338.pdf"
+                                target="_blank"
+                                style="color: inherit;">
+                                    ABRIDGED FINANCIAL POSITION 2025-26
+                                </a>
+                            </span>
+                                                                            <span class="no-resize">Memorize your PIN  and Do not write your PIN anywhere or store in mobile.</span>
+                                                    <span class="no-resize">Always change the PIN as soon as you receive it. Preferably, change it in every quarter.</span>
+                                                    <span class="no-resize">Never accept assistance or offers from strangers at the ATM.</span>
+                                                    <span class="no-resize">Do not share your Card Number or PIN details with anyone or in response to any phone calls / email / SMS.</span>
+                                                    <span class="no-resize">Bank never asks you about your PIN or personal information over telephone or email.</span>
+                                                    <span class="no-resize">Do not disclose your PIN to anyone including bank employees</span>
+                                                    <span class="no-resize">Store your Card in a secure place and use it carefully so that the EMV chip does not get damaged.</span>
+                                                    <span class="no-resize">Customer Deposit is Secured under DICGC</span>
+                                                    <span class="no-resize">Prevent Unauthorized Transactions in your demat account -&gt; update your Mobile Number with your Depository Participant. Receive alerts on your Registered Mobile for all debit and other important transactions in your demat account directly from NSDL on the same day. ---issued in the interest of investors.</span>
+                                                    <span class="no-resize">KYC IS ONE TIME EXERCISE WHILE DEALING IN SECURITIES MARKETS -ONCE KYC IS DONE THROUGH A SEBI REGISTERED INTERMEDIARY (BROKER DP, MUTUAL FUND ETC) YOU NEED NOT UNDERGO THE SAME PROCESS AGAIN WHEN YOU APPROACH ANOTHER INTERMEDIARY.</span>
+                                                    <span class="no-resize">Simplified Account Opening Kit is available at HO, DEMAT Section of the Bank.</span>
+                                                    <span class="no-resize">No need to issue cheques by investors while subscribing to an IPO. Just write the bank account number and sign in the application form to authorise your bank to make payment in case of allotment. No worries for refund as the money remains in the investor&#039;s account.</span>
+                                                    <span class="no-resize">Attention Investors: Check your Securities/MF/Bonds in the Consolidated Account Statement issued by NSDL/CDSL every month. </span>
+                                                    <span class="no-resize">NEFT (Mobile Banking) :-
+Per Transaction Limit :- ₹ 5,00,000 &amp; Daily Limit :- ₹ 5,00,000</span>
+                                                    <span class="no-resize">RTGS (Mobile Banking) :- Per Transaction Limit :- ₹ 10,00,000 &amp; Daily Limit :- ₹ 10,00,000</span>
+                                                    <!-- <span>Do not share your Card Number or PIN details with anyone or in response to any phone calls
+                                / email / SMS.</span>
+                            <span>Bank never asks you about your PIN or personal information over telephone or email.</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Popup Modal -->
+            </body>
+</html>
+      <div class="main-content">
+        <!-- Banner section start --  -->
+        <section class="home_banner_sec">
+            <!-- Banner main -- start -->
+            <div class="home_banner_bg">
+
+                <div class="innerbanner">
+                    <div class="innerbanner-image">
+                        <img src="https://wbstcb.bank.in/user/assets/images/inner-banner.svg" alt="Banner" title="Banner">
+                    </div>
+                    <div class="innerbanner-content">
+                        <div class="container">
+                            <h1>Audited Financial Results of WBSCB</h1>
+                            <p class="bradecramb"><a href="https://wbstcb.bank.in">Home</a> <img src="https://wbstcb.bank.in/user/assets/images/right-arrow.svg"
+                                    alt="Right arrow"> <a href="#">Audited Financial Results of WBSCB</a></p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- Banner main -- end -->
+            <!-- Banner News & Events -- start -->
+            <div class="home_banner_bottom no-resize">
+    <div class="container no-resize">
+        <div class="banner_newsEvent_block no-resize">
+            <div class="banner_newsEvent_left">
+                <img src="https://wbstcb.bank.in/user/assets/images/what-NEW.gif" alt="What's New" title="What's New">
+            </div>
+                        
+
+                <div class="marquee">
+                    <div class="track">
+                        <div class="content">                    
+                            <span>
+                                <a href="https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury">E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Interest (Enforcement) Rules, 2002 – M/s. Reliable Decorators (Proprietor – Late Ashim Kumar Roy Chowdhury)</a>
+                            </span>
+                            <span><a href="https://wbstcb.bank.in/whatsnew/189/tender">Repairing and Painting of the Outside walls of Coochbehar Regional Office under the Wbscb Ltd, Biswa Singha Road, near B.D. Hotel, P.O. and Dist. Cooch Behar, West Bengal 736101</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+</div>            <!-- Banner News & Events -- end -->
+        </section>
+        <!-- Banner section end --  -->
+
+        <section class="innerpage-content">
+            <div class="container">
+                <div class="innerpage-content-area">
+                    <div class="innerpage-leftside">
+                        <div class="innerpage-leftside-content">
+                            <div class="innerpage-heading">
+                                                                    Knowledge Corner
+                                                            </div>
+                                                        <div class="innerpage-leftbox-menu">
+                                <ul>
+                                                                                                                                                                        <li class="sub-menu leftbox-menu">
+                                                                                                        <a href='javascript:void(0);' title="Circulars">
+
+                                                        <div class="menuname" active_stat="19"><img src="https://wbstcb.bank.in/user/assets/images/sky-round.svg" alt="Logo">Circulars
+                                                        </div>
+                                                        <div class='fa fa-plus right'></div>
+                                                    </a>
+                                                                                                        <ul>
+                                                                                                                                                                                                                                                        <li><a active_stat="140" title="Banks Circular"
+                                                                                                                                                    href="https://wbstcb.bank.in/bank_circular"
+                                                                                                                                                >
+                                                                        Banks Circular</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                    <li><a active_stat="141" title="Government Circular"
+                                                                                                                                                    href="https://wbstcb.bank.in/govt_circular"
+                                                                                                                                                >
+                                                                        Government Circular</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                    <li><a active_stat="142" title="Circulars of NABARD &amp; RBI Current &amp; Archival"
+                                                                                                                                                    href="https://wbstcb.bank.in/rbi_circular"
+                                                                                                                                                >
+                                                                        Circulars of NABARD &amp; RBI Current &amp; Archival</a></li>
+                                                                                                                                                                                                                                        </ul>
+
+                                                </li>
+                                                                                                                                                                                <li class="sub-menu leftbox-menu">
+                                                                                                        <a href='javascript:void(0);' title="Acts, Rules and Manual">
+
+                                                        <div class="menuname" active_stat="20"><img src="https://wbstcb.bank.in/user/assets/images/sky-round.svg" alt="Logo">Acts, Rules and Manual
+                                                        </div>
+                                                        <div class='fa fa-plus right'></div>
+                                                    </a>
+                                                                                                        <ul>
+                                                                                                                                                                                                                                                        <li><a active_stat="143" title="West Bengal Cooperative Societies Acts"
+                                                                                                                                                    href="https://wbstcb.bank.in/pages/west_bengal_cooperative_societies_acts"
+                                                                                                                                                >
+                                                                        West Bengal Cooperative Societies Acts</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                    <li><a active_stat="157" title="West Bengal Cooperative Societies Rules"
+                                                                                                                                                    href="https://wbstcb.bank.in/pages/west_bengal_cooperative_societies_rules"
+                                                                                                                                                >
+                                                                        West Bengal Cooperative Societies Rules</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                    <li><a active_stat="165" title="Crop Loan Rule"
+                                                                                                                                                    href="https://wbstcb.bank.in/pages/crop_loan_rule"
+                                                                                                                                                >
+                                                                        Crop Loan Rule</a></li>
+                                                                                                                                                                                                                                        </ul>
+
+                                                </li>
+                                                                                                                                                                                <li class="sub-menu leftbox-menu">
+                                                                                                        <a href='javascript:void(0);' title="Data Bank">
+
+                                                        <div class="menuname" active_stat="21"><img src="https://wbstcb.bank.in/user/assets/images/sky-round.svg" alt="Logo">Data Bank
+                                                        </div>
+                                                        <div class='fa fa-plus right'></div>
+                                                    </a>
+                                                                                                        <ul>
+                                                                                                                                                                                                                                                        <li><a active_stat="144" title="Audited Financial Results of WBSCB"
+                                                                                                                                                    href="https://wbstcb.bank.in/pages/audited_financial_results_of_wbscb"
+                                                                                                                                                >
+                                                                        Audited Financial Results of WBSCB</a></li>
+                                                                                                                                                                                                                                                                                                                                                                                    <li><a active_stat="145" title="Financial Parameters of WBSCB &amp; CCB"
+                                                                                                                                                    href="https://wbstcb.bank.in/pages/financial_parameters_of_wbscb_ccbs"
+                                                                                                                                                >
+                                                                        Financial Parameters of WBSCB &amp; CCB</a></li>
+                                                                                                                                                                                                                                        </ul>
+
+                                                </li>
+                                                                                                                                                        </ul>
+                            </div>
+                                                    </div>
+
+                        <div class="innerpage-leftside-content">
+                            <div class="innerpage-heading"><span class="news_event">News and Event</span><a href="https://wbstcb.bank.in/notices" class="headinglink" title="View All">View All <i class="fa fa-angle-double-right"></i></a></div>
+                            <div class="innerpage-leftbox">
+                                                                                        <div class="innerpage-leftbox-contentarea">
+                                    <div class="innerpage-leftbox-content-img"><img src="https://wbstcb.bank.in/user/assets/images/new.svg" alt="New" title="New">
+                                    </div>
+                                    <a href="https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury">
+                                    <div class="innerpage-leftbox-content">
+                                        <div class="innerpage-leftbox-text">E-Auction Sale Notice and the Terms &amp; Conditions of E-Auction Sale under the SARFAESI Act, 2002 and the Security Interest (Enforcement) Rules, 2002 – M/s. Reliable Decorators (Proprietor – Late Ashim Kumar Roy Chowdhury)</div>
+                                        <a href="https://wbstcb.bank.in/whatsnew/e-auction-sale-notice-and-the-terms-conditions-of-e-auction-sale-under-the-sarfaesi-act-2002-and-the-security-interest-enforcement-rules-2002-ms-reliable-decorators-proprietor-late-ashim-kumar-roy-chowdhury" class="innerpage-leftbox-btn" title="More">MORE <img
+                                                src="https://wbstcb.bank.in/user/assets/images/arrow.svg" alt="More" title="More"></a>
+                                    </div>
+                                </div>
+                                                                <div class="innerpage-leftbox-contentarea">
+                                    <div class="innerpage-leftbox-content-img"><img src="https://wbstcb.bank.in/user/assets/images/new.svg" alt="New" title="New">
+                                    </div>
+                                    <a href="https://wbstcb.bank.in/whatsnew/audited-annual-accounts-2025-26">
+                                    <div class="innerpage-leftbox-content">
+                                        <div class="innerpage-leftbox-text">Audited Annual Accounts 2025-26</div>
+                                        <a href="https://wbstcb.bank.in/whatsnew/audited-annual-accounts-2025-26" class="innerpage-leftbox-btn" title="More">MORE <img
+                                                src="https://wbstcb.bank.in/user/assets/images/arrow.svg" alt="More" title="More"></a>
+                                    </div>
+                                </div>
+                                                                <div class="innerpage-leftbox-contentarea">
+                                    <div class="innerpage-leftbox-content-img"><img src="https://wbstcb.bank.in/user/assets/images/new.svg" alt="New" title="New">
+                                    </div>
+                                    <a href="https://wbstcb.bank.in/whatsnew/relaxation-in-terms-of-small-size-locker-with-minimum-savings-deposit-rs10000">
+                                    <div class="innerpage-leftbox-content">
+                                        <div class="innerpage-leftbox-text">Relaxation in terms of Small Size Locker with minimum Savings Deposit Rs.10,000/-</div>
+                                        <a href="https://wbstcb.bank.in/whatsnew/relaxation-in-terms-of-small-size-locker-with-minimum-savings-deposit-rs10000" class="innerpage-leftbox-btn" title="More">MORE <img
+                                                src="https://wbstcb.bank.in/user/assets/images/arrow.svg" alt="More" title="More"></a>
+                                    </div>
+                                </div>
+                                                                <div class="innerpage-leftbox-contentarea">
+                                    <div class="innerpage-leftbox-content-img"><img src="https://wbstcb.bank.in/user/assets/images/new.svg" alt="New" title="New">
+                                    </div>
+                                    <a href="https://wbstcb.bank.in/whatsnew/applications-are-invited-for-the-post-of-cooperative-interns-for-the-west-bengal-state-coop-bank-its-affiliated-dccbsccbs">
+                                    <div class="innerpage-leftbox-content">
+                                        <div class="innerpage-leftbox-text">Applications are invited for the post of Cooperative Interns for the West Bengal State Coop, Bank &amp; its affiliated DCCBs/CCBs</div>
+                                        <a href="https://wbstcb.bank.in/whatsnew/applications-are-invited-for-the-post-of-cooperative-interns-for-the-west-bengal-state-coop-bank-its-affiliated-dccbsccbs" class="innerpage-leftbox-btn" title="More">MORE <img
+                                                src="https://wbstcb.bank.in/user/assets/images/arrow.svg" alt="More" title="More"></a>
+                                    </div>
+                                </div>
+                                                            </div>
+                        </div>                    </div>
+
+                    <!-- Right side content area with Voice-Over Control Widget -->
+                    <div class="innerpage-rightside">
+                        <div id="tts-voiceover-widget" class="tts-widget-container">
+                            <button type="button" id="tts-play-btn" class="tts-btn tts-btn-play" title="Listen to Page Content">
+                                <i class="fa fa-volume-up"></i> <span id="tts-btn-text">Listen Page</span>
+                            </button>
+                            <button type="button" id="tts-pause-btn" class="tts-btn tts-btn-pause" style="display: none;" title="Pause">
+                                <i class="fa fa-pause"></i> Pause
+                            </button>
+                            <button type="button" id="tts-stop-btn" class="tts-btn tts-btn-stop" style="display: none;" title="Stop">
+                                <i class="fa fa-stop"></i> Stop
+                            </button>
+                            <div id="tts-status-indicator" class="tts-status" style="display: none;">
+                                <span class="tts-pulse-dot"></span> <span id="tts-status-text">Reading...</span>
+                            </div>
+</div>
+                        <!-- Main Content Container for Dynamic Pages (demat_services, etc.) -->
+                        <div id="tts-content-area" class="page-body-content">
+                                                                                                <div class="innerpage-rightside">
+<p class="innerpage-heading"><span style="font-size:18px;"><span style="font-family:arial,helvetica,sans-serif;"><strong>Audited Financial Results of WBSCB</strong></span></span></p>
+
+<ul class="download">
+	<li><a href="https://www.wbstcb.bank.in/storage/uploads/pdf/14072026-dku-18_1784008077.pdf">Abridged Financial Position of&nbsp;2025-26&nbsp;published in the &quot;Business Standard&quot; on 14th July, 2026</a></li>
+	<li><a href="https://www.wbstcb.bank.in/storage/uploads/pdf/West Bengal State co-op Bank 16 x 25_1784007338.pdf" target="_blank">Abridged Financial Position of 2025-26</a></li>
+	<li><a href="https://www.wbstcb.bank.in/storage/uploads/pdf/Audited Annual Account 2025-26_1782815667.pdf">Audited Annual Accounts 2025-26</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Audited-Annual-Consolidated_2024-25-with-All-Schedule_Final.pdf" target="_blank">Audited Annual Accounts 2024-25</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/WESTBENGAL-STATE-COPE-12-X-20-4.pdf" target="_blank">Abridged Financial Position of 2024-25 </a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Auditer_Accounts_2023-24_10-06-2024.pdf" target="_blank">Audited Annual Accounts 2023-24</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/WBSTATE%20BANK-12%20X%2020-final-2.pdf" target="_blank">Abridged Financial Position of 2023-24 published on 06-07-2024</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Balance_Sheet_2022-23.pdf" target="_blank">Audited Annual Accounts 2022-23</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/west-final_30.06.2023.pdf" target="_blank">Abridged Financial Position of 2022-23 published on 30.06.2023</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/west-cooperative-12_x_19 _1-07-2022.pdf" target="_blank">Abridged Financial Position of 2021-22 published on 04.07.2022</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/AUDITED_ACCOUNTS_2021-22_web-site.pdf" target="_blank">Audited Annual Accounts 2021-22</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Revise-----WBSTATE_CO---BALANCESHEET2021_12cmX21cm.pdf" target="_blank">Abridged Financial Position of 2020-21 published on 09.10.2021</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Website_Publication_of_ANNUAL_AUDITED_ACCOUNTS_2020_2021.pdf" target="_blank">Audited Annual Accounts 2020-21</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/West Bengal State-co-operative Bank-----Balance Sheet.pdf" target="_blank">Abridged Financial Position of 2019-20, Published on 20.09.2020</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/AUDITED ACCOUNTS_2019-20_PDF_Website publication.pdf" target="_blank">Audited Financial Position of 2019-20</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/ACCOUNTS2018-19_1.pdf" target="_blank">Audited Financial Position of 2018-19</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/IMG-20190711-WA0003.jpg" target="_blank">Abridged Financial Position of 2018-19</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Audited_Annual _Statement_of_Accounts_2017-18.pdf" target="_blank">Audited Financial Position of 2017-18</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Final Accounts_Audited_Publicity_2016-17_on_News_Paper_Final.pdf" target="_blank">Final Accounts Audited Publicity 2016-17</a></li>
+	<li><a href="https://wbstcb.com/storage/files/audited_financial_pdf/Audited _Financial Parameters of WBSCB.pdf" target="_blank">Final Accounts Audited Publicity 2014-15</a></li>
+</ul>
+</div>
+                                 
+                                                    </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+<footer>
+        <div class="footer-upper some-class-name">
+            <div class="container">
+                <div class="upperfooter-content">
+                    <!-- <div>
+                        <p><a href="#">Disclaimer</a></p>
+                        <p><a href="#">Rate of Interest</a></p>
+                        <div class="spacer"></div>
+                        <div class="footmenu">
+                            <ul>
+                                <li><a href="#">Interest rate on deposit</a></li>
+                                <li><a href="#">Rate of interest on loan</a></li>
+                            </ul>
+                        </div>
+
+                    </div> -->
+                                                            <div>
+                        <p class="big_link"><a href="/pages/disclaimer" class="big_link">Disclaimer</a></p>
+                        <p class="big_link"><a href="" class="big_link">Rate of Interest</a></p>
+                        <div class="spacer"></div>
+                        <div class="footmenu">
+                            
+                            <!-- Render links associated with this heading -->
+                            <ul>
+                                                                    <li><a href="/pages/interest_rate_on_deposit" class="link" title="Interest rate on deposit">Interest rate on deposit</a></li>
+                                                                    <li><a href="/pages/rate_of_interest_on_loan" class="link" title="Rate of interest on loan">Rate of interest on loan</a></li>
+                                                            </ul>
+                        </div>
+                                                <div class="bigspacer"></div>
+                        <div class="footmenu">
+                            <ul>
+                                <li><a href="/storage/uploads/files/tender_pdf/DO_and_DONTS_of_debit_card.pdf">DO's and DON'TS of ATM/Debit Card</a></li>
+                                <li><a href="https://wbstcb.bank.in/pages/privacy_policy">Privacy Policy-WBSTCB Mobile banking</a></li>
+                            </ul>
+                        </div>
+                                            </div>
+                                        <div>
+                        <p class="big_link"><a href="/pages/our_initiatives" class="big_link">Our Initiatives</a></p>
+                        <p class="big_link"><a href="" class="big_link">Payment Gateways</a></p>
+                        <div class="spacer"></div>
+                        <div class="footmenu">
+                            
+                            <!-- Render links associated with this heading -->
+                            <ul>
+                                                                    <li><a href="/pages/cbs" class="link" title="CBS">CBS</a></li>
+                                                                    <li><a href="/pages/atm_pos" class="link" title="ATM &amp; POS">ATM &amp; POS</a></li>
+                                                                    <li><a href="/pages/rtgs_neft" class="link" title="RTGS &amp; NEFT">RTGS &amp; NEFT</a></li>
+                                                                    <li><a href="/pages/nach_abps" class="link" title="NACH &amp; ABPS">NACH &amp; ABPS</a></li>
+                                                                    <li><a href="/pages/cts" class="link" title="CTS">CTS</a></li>
+                                                            </ul>
+                        </div>
+                                            </div>
+                                        <div>
+                        <p class="big_link"><a href="/pages/wbscb_at_a_glance" class="big_link">West Bengal at a glance</a></p>
+                        <p class="big_link"><a href="" class="big_link">Online Report submission</a></p>
+                        <div class="spacer"></div>
+                        <div class="footmenu">
+                            
+                            <!-- Render links associated with this heading -->
+                            <ul>
+                                                                    <li><a href="/pages/report_by_dccbs" class="link" title="Report by DCCBs">Report by DCCBs</a></li>
+                                                                    <li><a href="/pages/report_by_bank_officers" class="link" title="Report by Bank Officers">Report by Bank Officers</a></li>
+                                                                    <li><a href="/pages/attention_investors" class="link" title="Attention Investors">Attention Investors</a></li>
+                                                                    <li><a href="/unclaimed_deposit" class="link" title="Unclaimed Deposit">Unclaimed Deposit</a></li>
+                                                                    <li><a href="/notices" class="link" title="NOTICES">NOTICES</a></li>
+                                                            </ul>
+                        </div>
+                                            </div>
+                                        <!--<div>
+                        <p><a href="#">West Bengal at a glance</a></p>
+                        <p><a href="#">Online Report submission</a></p>
+                        <div class="spacer"></div>
+                        <div class="footmenu">
+                            <ul>
+                                <li><a href="#">Report by DCCBs</a></li>
+                                <li><a href="#">Report by Bank Officers</a></li>
+                            </ul>
+                        </div>
+                        <div class="spacer"></div>
+                        <p><a href="#">Attention Investors</a></p>
+                        <p><a href="#">Unclaimed Deposit</a></p>
+                        <p><a href="#">NOTICES</a></p>
+                    </div>-->
+                    <div>
+                        <p><a href="#">Important Links</a></p>
+                                                <div class="footmenu">
+                            <ul>
+                                                                <li><a href="https://www.nabard.org/" target="_blank" class="link" title="NABARD">NABARD</a></li>
+                                                                <li><a href="https://www.rbi.org.in/" target="_blank" class="link" title="RBI">RBI</a></li>
+                                                                <li><a href="https://www.rbi.org.in/FinancialEducation/Home.aspx" target="_blank" class="link" title="RBI&#039;s Financial Education Initiative">RBI&#039;s Financial Education Initiative</a></li>
+                                                                <li><a href="https://www.npci.org.in/" target="_blank" class="link" title="NPCI">NPCI</a></li>
+                                                                <li><a href="https://www.sebi.gov.in/" target="_blank" class="link" title="SEBI">SEBI</a></li>
+                                                                <li><a href="http://www.idrbt.ac.in/" target="_blank" class="link" title="IDRBT">IDRBT</a></li>
+                                                                <li><a href="https://nafscob.org/" target="_blank" class="link" title="NAFSCOB">NAFSCOB</a></li>
+                                                                <li><a href="https://www.webcsc.org/" target="_blank" class="link" title="West Bengal Coop. Service commission">West Bengal Coop. Service commission</a></li>
+                                                                <li><a href="https://scores.sebi.gov.in" target="_blank" class="link" title="Sebi Complaints Redress System (Scores)">Sebi Complaints Redress System (Scores)</a></li>
+                                                                <li><a href="https://www.jansamarth.in/home" target="_blank" class="link" title="Jan Samarth Portal">Jan Samarth Portal</a></li>
+                                                                <li><a href="https://wbcoopcsp.in/securepanel" target="_blank" class="link" title="CSP Portal">CSP Portal</a></li>
+                                                                <li><a href="https://smartodr.in/login" target="_blank" class="link" title="NSDL- SMART ODR Portal">NSDL- SMART ODR Portal</a></li>
+                                                                <li><a href="https://twnb7021.nivaran.in/" target="_blank" class="link" title="NIVARAN Grievance Portal">NIVARAN Grievance Portal</a></li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="bottomfooter-content">
+                    <div class="bottomfooter-left">
+                        <p>
+                            <a href="https://wbstcb.bank.in/tenders" title="Tender">Tender</a> | <a href="https://wbstcb.bank.in/pages/from_the_desk_of_management" title="From the Desk of Management">From the Desk of Management</a> | <a href="https://wbstcb.bank.in/pages/audited_financial_results_of_wbscb" title="Audited Accounts">Audited Accounts</a>
+                        </p>
+                    </div>
+                    <div class="bottomfooter-center">
+                        <p>
+                            <a href="#">@Copyright 2026 WBSTCB. All Rights Reserved</a>
+                        </p>
+                    </div>
+                    <div class="bottomfooter-right">
+                        <p>
+                            Designed and Devloped by:  <a href="https://www.matrixnmedia.com/" title="Matrix Media Solutions Pvt Ltd">Matrix Media Solutions Pvt Ltd</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--/jquery/-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://wbstcb.bank.in/user/assets/js/voice-over.js"></script>
+
+    <script src="https://wbstcb.bank.in/user/assets/js/owl.carousel.min.js"></script>
+
+    <script src="https://wbstcb.bank.in/user/assets/js/main.js"></script>
+
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+
+     <!--/datatable js/-->
+    <script src="https://cdn.datatables.net/2.1.4/js/dataTables.js"></script>
+    <script src="https://cdn.datatables.net/searchbuilder/1.8.0/js/dataTables.searchBuilder.js"></script>
+    <script src="https://cdn.datatables.net/searchbuilder/1.8.0/js/searchBuilder.dataTables.js"></script>
+    <script src="https://cdn.datatables.net/datetime/1.5.3/js/dataTables.dateTime.min.js"></script>
+
+    <script type="text/javascript" language="javascript" src="https://wbstcb.bank.in/user/assets/js/jquery.jfontsize-1.0.js"></script>
+    <script>
+      const baseUrl = "https://wbstcb.bank.in";
+    </script>
+    <script>
+        $( function() {
+            $( ".datefilter-date" ).datepicker({
+                dateFormat: 'dd-mm-yy',
+            });
+        } );
+
+        var datatable = new DataTable('#example', {
+            layout: {
+                top1: 'searchBuilder'
+            }
+        });
+
+        var count1 = 0;
+        var count2 = 0;
+
+        $('#jfontsize-p').click(function() {
+            count2 = 0;
+            ++count1;
+            if(count1 < 3){
+                $('span, div, p, a, li, h1, h2, h3, h4, h5, h6').each(function() {
+                    // Check if the current element has 'no-resize' class; if not, increase font size
+                    if (!$(this).hasClass('no-resize')) {
+                        var currentSize = parseFloat($(this).css('font-size'));
+                        var newSize = currentSize + 1; // Increase by 1px
+                        $(this).css('font-size', newSize + 'px');
+                        $('.menupart').css('padding-bottom', 64 + 'px');
+                    }
+                });
+            }
+
+        });
+
+        $('#jfontsize-d').click(function() {
+            location.reload()
+            count1 = 0;
+            count2 = 0;
+            // $('span, div, p, a, li, h1, h2, h3, h4, h5, h6').each(function() {
+            //     if (!$(this).hasClass('no-resize')) {
+            //         if($(this).hasClass('service-text') || $(this).hasClass('link')){
+            //             console.log('service-text');
+            //             var newSize = 14;
+            //         }
+            //         else if($(this).hasClass('innerpage-heading') || $(this).hasClass('news_event')){
+            //             var newSize = 35;
+            //         }
+            //         else if($(this).hasClass('service-green-btn')){
+            //             var newSize = 16;
+            //         }
+            //         else{
+            //             var newSize = 18;
+            //         }
+
+            //         $(this).css('font-size', newSize + 'px');
+            //     }
+
+            // });
+        });
+
+        $('#jfontsize-m').click(function() {
+            count1 = 0;
+            ++count2;
+            if(count2 < 3){
+                $('span, div, p, a, li, h1, h2, h3, h4, h5, h6').each(function() {
+                    // Check if the current element has 'no-resize' class; if not, decrease font size
+                    if (!$(this).hasClass('no-resize')) {
+                        var currentSize = parseFloat($(this).css('font-size'));
+                        var newSize = currentSize - 1; // Increase by 1px
+                        $(this).css('font-size', newSize + 'px');
+                    }
+                });
+            }
+
+        });
+
+        $('.some-class-name').jfontsize({
+            btnMinusClasseId: '#jfontsize-m',
+            btnDefaultClasseId: '#jfontsize-d',
+            btnPlusClasseId: '#jfontsize-p'
+        });
+
+
+    </script>
+    <script>
+    function recreateDataTable(){
+         // re-create table
+                    datatable = new DataTable('#example', {
+                          language: {
+                            lengthMenu: "_MENU_Entries per page"
+                        },
+                        layout: {
+                            top1: 'searchBuilder'
+                        }
+                    });
+    }
+    $(document).ready(function() {
+       $('label[for="dt-length-0"]').text('Entries per page');
+
+        // jQuery('#jfontsize-p').click(function(){
+        //     var currentFontSize = parseFloat($('.size').css('font-size'));
+        //     console.log(currentFontSize);
+        //     currentFontSize += 2; // Increase the font size by 2px
+        //     $('.size').css('font-size', currentFontSize + 'px'); // Apply the new font size to the html element, affecting the entire DOM
+        //     $('.main-content').css('font-size', currentFontSize + 'px');
+        // });
+
+        $('#dateFilterForm').on('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('search').value = "SEARCHING...";
+            $.ajax({
+                url: `${baseUrl}/date_filter`,
+                method: 'POST',
+                data: $(this).serialize(),
+                success: function(response) {
+                    // Clear the existing table body
+                    // $('#tendersTableBody').empty();
+                    // clear and destroy the data table
+                    datatable.clear().draw();
+                    datatable.destroy();
+
+                    if(response.tenders){
+                        document.getElementById('search').value = "SEARCH";
+                    }
+
+                    // if(response.tenders.length == 0){
+                    //     $('#tendersTableBody').append(`
+                    //         <tr>
+                    //             <td colspan="8">No data found</td>
+                    //         </tr>
+                    //     `);
+                    // }
+
+                    let count = 1;
+                    // Loop through the tenders and add them to the table
+                    $.each(response.tenders, function(index, tender) {
+
+                        document.getElementById('search').value = "SEARCH";
+                        let tenderNotice = `<img alt="" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a href="/storage/tender_pdf/${tender.notice_document}">Download</a>`;
+                        let amendment = tender.ammendment ?
+                         `<img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a href="/storage/ammendment_pdf/${tender.ammendment}">Corrigendum</a>` :
+                         `<a href="#"></a>`;
+
+                        $('#tendersTableBody').append(`
+                            <tr>
+                                <td>${count++}</td>
+                                <td class="skyblue">${tender.tender_no}</td>
+                                <td>${tender.title}</td>
+                                <td>${tender.tender_type}</td>
+                                <td>${tender.publication_date}</td>
+                                <td>${tender.submission_date}</td>
+                                <td>${tenderNotice}</td>
+                                <td>${amendment}</td>
+                            </tr>
+                        `);
+                    });
+
+                     recreateDataTable();
+
+                    // // re-create table
+                    // datatable = new DataTable('#example', {
+                    //       language: {
+                    //         lengthMenu: "_MENU_Entries per page"
+                    //     },
+                    //     layout: {
+                    //         top1: 'searchBuilder'
+                    //     }
+                    // });
+
+                },
+                error: function(xhr, status, error) {
+                    console.error('AJAX Error:', error);
+                }
+            });
+        });
+
+        $('#dateFilterForm').on('reset', function(e) {
+            //e.preventDefault();
+            document.getElementById('reset').value = "RESETTING...";
+
+            $.ajax({
+                url: `${baseUrl}/reset_date_filter`,
+                method: 'POST',
+                data: $(this).serialize(),
+                success: function(response) {
+                    // Clear the existing table body
+                    // $('#tendersTableBody').empty();
+
+                    // clear the table and destroy the table
+                    datatable.clear().draw();
+                    datatable.destroy();
+
+                    if(response.tenders){
+                        document.getElementById('reset').value = "RESET";
+                    }
+
+                    // Loop through the tenders and add them to the table
+                    let count = 1;
+                    $.each(response.tenders, function(index, tender) {
+
+                        document.getElementById('reset').value = "RESET";
+                        let tenderNotice = `<img alt="PDF icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a href="/storage/tender_pdf/${tender.notice_document}">Download</a>`;
+
+                        let amendment = tender.ammendment ? `<img alt="Pdf Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a href="/storage/ammendment_pdf/${tender.ammendment}">Corrigendum</a>` : `<a href="#"></a>`;
+
+                        $('#tendersTableBody').append(`
+                            <tr>
+                                <td>${count++}</td>
+                                <td class="skyblue">${tender.tender_no}</td>
+                                <td>${tender.title}</td>
+                                <td>${tender.tender_type}</td>
+                                <td>${tender.publication_date}</td>
+                                <td>${tender.submission_date}</td>
+                                <td>${tenderNotice}</td>
+                                <td>${amendment}</td>
+                            </tr>
+                        `);
+                    });
+
+
+
+                    recreateDataTable();
+                },
+                error: function(xhr, status, error) {
+                    console.error('AJAX Error:', error);
+                }
+            });
+        });
+    });
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#noticeDateFilterForm').on('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('search').value = "SEARCHING...";
+        $.ajax({
+            url: `${baseUrl}/notice_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+
+                // $('#noticesTableBody').empty();
+
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+
+                if(response.notices){
+                    document.getElementById('search').value = "SEARCH";
+                }
+
+                // if(response.notices.length == 0){
+                //     $('#noticesTableBody').append(`
+                //         <tr>
+                //             <td colspan="5">No data found</td>
+                //         </tr>
+                //     `);
+                // }
+
+                // Loop through the tenders and add them to the table
+                $.each(response.notices, function(index, notice) {
+                    console.log(response.notices);
+                    console.log("hello world");
+                    document.getElementById('search').value = "SEARCH";
+                     let noticeDocument = `<a href="/storage/tender_pdf/${notice.tender_notice}">Download</a>`;
+                     var noticePdfPath = "/storage/uploads/files/notices/";
+                     let count = 1;
+                   $('#noticesTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td class="skyblue">${notice.memo_no}</td>
+                        <td>${notice.title} ${notice.description ? notice.description : ''}</td>
+                        <td>${notice.publication_date}</td>
+                        <td>${notice.notice_document ? `<img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;">
+                            <a target="_blank" href="${noticePdfPath +'/'+ notice.notice_document}">Download</a>` : ''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+               recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+
+        $('#noticeDateFilterForm').on('reset', function(e) {
+        //e.preventDefault();
+         document.getElementById('reset').value = "RESETTING...";
+
+        $.ajax({
+            url: `${baseUrl}/reset_notice_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                //console.log('hello');
+                // $('#noticesTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+
+                if(response.notices){
+                    document.getElementById('reset').value = "RESET";
+                }
+
+                // Loop through the tenders and add them to the table
+                 let count = 1;
+
+                $.each(response.notices, function(index, notice) {
+                    document.getElementById('reset').value = "RESET";
+
+                     let noticeDocument = `<a href="/storage/tender_pdf/${notice.tender_notice}">Download</a>`;
+                     var noticePdfPath = "/storage/uploads/files/notices/";
+
+                    $('#noticesTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td class="skyblue">${notice.memo_no ?? ''}</td>
+                        <td>${notice.title} ${notice.description ? notice.description : ''}</td>
+                        <td>${notice.publication_date ?? ''}</td>
+                        <td>${notice.notice_document ? `<img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;">
+                            <a target="_blank" href="${noticePdfPath + notice.notice_document}">Download</a>` : ''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+});
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#downloadsDateFilterForm').on('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('search').value = "SEARCHING...";
+        $.ajax({
+            url: `${baseUrl}/downloads_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+
+                // $('#downloadsTableBody').empty();
+
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+
+                if(response.downloads){
+                    document.getElementById('search').value = "SEARCH";
+                }
+                let count = 1;
+                // if(response.downloads.length == 0){
+                //     $('#downloadsTableBody').append(`
+                //         <tr>
+                //             <td colspan="5">No data found</td>
+                //         </tr>
+                //     `);
+                // }
+                // Loop through the tenders and add them to the table
+                $.each(response.downloads, function(index, download) {
+                    console.log(response.downloads);
+                    console.log("hello world");
+                    document.getElementById('search').value = "SEARCH";
+                     // let noticeDocument = `<a href="/storage/tender_pdf/${notice.tender_notice}">Download</a>`;
+                     var downloadPdfPath = "/storage/uploads/files/forms_pdf/";
+
+                   $('#downloadsTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${download.pdf_external_link}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${downloadPdfPath +'/'+ download.pdf_name}">Download</a></td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+
+        $('#downloadsDateFilterForm').on('reset', function(e) {
+        //e.preventDefault();
+         document.getElementById('reset').value = "RESETTING...";
+
+        $.ajax({
+            url: `${baseUrl}/reset_downloads_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                //console.log('hello');
+                // $('#downloadsTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+                // console.log(response.downloads);
+                if(response.downloads){
+                    document.getElementById('reset').value = "RESET";
+                }
+
+                // Loop through the tenders and add them to the table
+                 let count = 1;
+
+                $.each(response.downloads, function(index, download) {
+                    document.getElementById('reset').value = "RESET";
+
+                    var downloadPdfPath = "/storage/uploads/files/forms_pdf/";
+
+                    $('#downloadsTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${download.pdf_external_link}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${downloadPdfPath +'/'+ download.pdf_name}">Download</a></td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+});
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#bankCircularDateFilterForm').on('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('search').value = "SEARCHING...";
+        $.ajax({
+            url: `${baseUrl}/bank_circular_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+
+                // $('#bankCircularTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+                if(response.bankCirculars){
+                    document.getElementById('search').value = "SEARCH";
+                }
+
+                // if(response.bankCirculars.length == 0){
+                //     $('#bankCircularTableBody').append(`
+                //         <tr>
+                //             <td colspan="5">No data found</td>
+                //         </tr>
+                //     `);
+                // }
+
+                let count = 1;
+                // Loop through the tenders and add them to the table
+                $.each(response.bankCirculars, function(index, bankCircular) {
+                    console.log(response.bankCirculars);
+                    document.getElementById('search').value = "SEARCH";
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                   $('#bankCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${bankCircular.circular_no}</td>
+                        <td>${bankCircular.title}</td>
+                        <td>${bankCircular.publication_date}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ bankCircular.notice_document}">Download</a>
+                        </td>
+                    </tr>
+                    `);
+                });
+
+                 recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+
+        $('#bankCircularDateFilterForm').on('reset', function(e) {
+        //e.preventDefault();
+         document.getElementById('reset').value = "RESETTING...";
+
+        $.ajax({
+            url: `${baseUrl}/reset_bank_circular_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                //console.log('hello');
+                // $('#bankCircularTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+
+                // console.log(response.downloads);
+                if(response.bankCirculars){
+                    document.getElementById('reset').value = "RESET";
+                }
+
+                // Loop through the tenders and add them to the table
+                 let count = 1;
+
+                $.each(response.bankCirculars, function(index, bankCircular) {
+                    document.getElementById('reset').value = "RESET";
+
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                    $('#bankCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${bankCircular.circular_no ?? ''}</td>
+                        <td>${bankCircular.title}</td>
+                        <td>${bankCircular.publication_date ?? ''}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ bankCircular.notice_document}">Download</a></td>
+                    </tr>
+                    `);
+                });
+
+               recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+});
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#govtCircularDateFilterForm').on('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('search').value = "SEARCHING...";
+        $.ajax({
+            url: `${baseUrl}/govt_circular_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+
+                // $('#govtCircularTableBody').empty();
+
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+
+                if(response.govtCirculars){
+                    document.getElementById('search').value = "SEARCH";
+                }
+
+                // if(response.govtCirculars.length == 0){
+                //     $('#govtCircularTableBody').append(`
+                //         <tr>
+                //             <td colspan="6">No data found</td>
+                //         </tr>
+                //     `);
+                // }
+
+                let count = 1;
+                // Loop through the tenders and add them to the table
+                $.each(response.govtCirculars, function(index, govtCircular) {
+                    console.log(response.govtCirculars);
+                    document.getElementById('search').value = "SEARCH";
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                   $('#govtCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${govtCircular.circular_no}</td>
+                        <td>${govtCircular.title}</td>
+                        <td>${govtCircular.publication_date}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ govtCircular.notice_document}">Download</a>
+                        </td>
+                        <td align="center">  ${govtCircular.link ? `<a href="https://wbstcb.com/app/webroot/files/circular_pdf/Notification No. 565-Nab, dt. 31.05.2016.pdf"></a>
+                            <p>See also Link: <a href="${govtCircular.link ?? ''}" target="_blank">${govtCircular.link ?? ''}</a></p>`:''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+
+        $('#govtCircularDateFilterForm').on('reset', function(e) {
+        //e.preventDefault();
+         document.getElementById('reset').value = "RESETTING...";
+
+        $.ajax({
+            url: `${baseUrl}/reset_govt_circular_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                //console.log('hello');
+                // $('#govtCircularTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+                // console.log(response.downloads);
+                if(response.govtCirculars){
+                    document.getElementById('reset').value = "RESET";
+                }
+
+                // Loop through the tenders and add them to the table
+                 let count = 1;
+
+                $.each(response.govtCirculars, function(index, govtCircular) {
+                    document.getElementById('reset').value = "RESET";
+
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                    $('#govtCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${govtCircular.circular_no ?? ''}</td>
+                        <td>${govtCircular.title}</td>
+                        <td>${govtCircular.publication_date ?? ''}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ govtCircular.notice_document}">Download</a></td>
+
+                        <td align="center">  ${govtCircular.link ? `<a href="https://wbstcb.com/app/webroot/files/circular_pdf/Notification No. 565-Nab, dt. 31.05.2016.pdf"></a>
+                            <p>See also Link: <a href="${govtCircular.link ?? ''}" target="_blank">${govtCircular.link ?? ''}</a></p>`:''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+               recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+});
+</script>
+
+<script>
+$(document).ready(function() {
+    $('#rbiCircularDateFilterForm').on('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('search').value = "SEARCHING...";
+        $.ajax({
+            url: `${baseUrl}/rbi_circular_date_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                // $('#rbiCircularTableBody').empty();
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+                if(response.rbiCirculars){
+                    document.getElementById('search').value = "SEARCH";
+                }
+
+                // if(response.rbiCirculars.length == 0){
+                //     $('#rbiCircularTableBody').append(`
+                //         <tr>
+                //             <td colspan="6">No data found</td>
+                //         </tr>
+                //     `);
+                // }
+
+                let count = 1;
+                // Loop through the tenders and add them to the table
+                $.each(response.rbiCirculars, function(index, rbiCircular) {
+                    console.log(response.rbiCirculars);
+                    document.getElementById('search').value = "SEARCH";
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                   $('#rbiCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${rbiCircular.circular_no}</td>
+                        <td>${rbiCircular.title}</td>
+                        <td>${rbiCircular.publication_date}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ rbiCircular.notice_document}">Download</a>
+                        </td>
+                        <td align="center"> ${rbiCircular.link ? `<a href="https://wbstcb.com/app/webroot/files/circular_pdf/Notification No. 565-Nab, dt. 31.05.2016.pdf"></a>
+                            <p>See also Link: <a href="${rbiCircular.link ?? ''}" target="_blank">${rbiCircular.link ?? ''}</a></p>`:''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+
+        $('#rbiCircularDateFilterForm').on('reset', function(e) {
+        //e.preventDefault();
+         document.getElementById('reset').value = "RESETTING...";
+
+        $.ajax({
+            url: `${baseUrl}/reset_rbi_circular_filter`,
+            method: 'POST',
+            data: $(this).serialize(),
+            success: function(response) {
+                // Clear the existing table body
+                //console.log('hello');
+                // $('#rbiCircularTableBody').empty();
+
+                // clear the table and destroy the table
+                datatable.clear().draw();
+                datatable.destroy();
+                // console.log(response.downloads);
+                if(response.rbiCirculars){
+                    document.getElementById('reset').value = "RESET";
+                }
+
+                // Loop through the tenders and add them to the table
+                 let count = 1;
+
+                $.each(response.rbiCirculars, function(index, rbiCircular) {
+                    document.getElementById('reset').value = "RESET";
+
+
+                    var circularPdfPath = "/storage/uploads/files/circular_pdf/";
+
+                    $('#rbiCircularTableBody').append(`
+                    <tr>
+                        <td>${count++}</td>
+                        <td>${rbiCircular.circular_no ?? ''}</td>
+                        <td>${rbiCircular.title}</td>
+                        <td>${rbiCircular.publication_date ?? ''}</td>
+                        <td><img alt="PDF Icon" src="https://wbstcb.com/plugins/ckfinder/userfiles/images/pdf-icon(1).png" style="width: 35px; height: 36px;"><a target="_blank" href="${circularPdfPath +'/'+ rbiCircular.notice_document}">Download</a></td>
+                        <td align="center"> ${rbiCircular.link ? `<a href="https://wbstcb.com/app/webroot/files/circular_pdf/Notification No. 565-Nab, dt. 31.05.2016.pdf"></a>
+                            <p>See also Link: <a href="${rbiCircular.link ?? ''}" target="_blank">${rbiCircular.link ?? ''}</a></p>`:''}
+                        </td>
+                    </tr>
+                    `);
+                });
+
+                recreateDataTable();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+            }
+        });
+    });
+});
+</script>
+   <script>
+        $(document).ready(function(){
+        $(".dropdown").click(function(){
+            $(".dropdown-menu").slideToggle();
+        });
+        });
+    </script>
+
+
+
+</body>
+
+</html>

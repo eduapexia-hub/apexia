@@ -1,0 +1,110 @@
+name: B2-F static export and local HTTP smoke
+
+on:
+  push:
+    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
+    paths:
+      - "app/**"
+      - "components/**"
+      - "public/**"
+      - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - "wrangler.toml"
+      - "supabase/**"
+      - ".github/workflows/b2f-static-export-validation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2f-static-export-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  static-export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out exact PR candidate SHA
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Build static export
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee b2f-build.log
+      - name: Verify required routes and generated bank integrity
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run check:routes 2>&1 | tee b2f-routes.log
+      - name: Verify client bundle budgets
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run check:bundle 2>&1 | tee b2f-bundle.log
+      - name: Smoke-test generated export over loopback HTTP
+        shell: bash
+        run: |
+          set -o pipefail
+          python scripts/b2f-static-export-smoke.py 2>&1 | tee b2f-http-smoke.log
+      - name: Smoke-test deployed Cloudflare branch preview (read-only)
+        env:
+          PREVIEW_URL: https://senior-m5-b2-identity-reconc.apexiawb.pages.dev
+        shell: bash
+        run: |
+          set -euo pipefail
+          status="000"
+          for attempt in $(seq 1 18); do
+            if status=$(curl --location --silent --show-error --output /tmp/b2f-preview-index.html --write-out "%{http_code}" --max-time 30 "$PREVIEW_URL/"); then
+              :
+            else
+              status="000"
+            fi
+            if [ "$status" = "200" ]; then break; fi
+            echo "Preview not ready (HTTP $status), attempt $attempt/18"
+            sleep 10
+          done
+          test "$status" = "200"
+          grep -qi "<html" /tmp/b2f-preview-index.html
+          headers=$(curl --location --silent --show-error --head --max-time 30 "$PREVIEW_URL/")
+          printf "%s\n" "$headers" | grep -Eiq "^server: cloudflare|^cf-ray:"
+          for route in /practice.html /daily-quiz.html /pyq.html /tests.html /tests/auto.html /tests/exam.html /tests/series.html /exams.html /learn.html /sw.js /bank/manifest.json /bank/sampler.json; do
+            code=$(curl --location --silent --show-error --output /dev/null --write-out "%{http_code}" --max-time 30 "$PREVIEW_URL$route")
+            test "$code" = "200" || { echo "FAIL $route HTTP $code"; exit 1; }
+            echo "PASS Cloudflare preview $route HTTP $code"
+          done
+          curl --location --silent --show-error --fail "$PREVIEW_URL/bank/manifest.json" | python -m json.tool >/dev/null
+          curl --location --silent --show-error --fail "$PREVIEW_URL/bank/sampler.json" | python -m json.tool >/dev/null
+          echo "B2-F Cloudflare branch-preview HTTP smoke PASS: 13/13 routes"
+
+      - name: Record exact candidate SHA
+        if: always()
+        run: echo "${{ github.event.pull_request.head.sha || github.sha }}" > b2f-candidate.txt
+      - name: Preserve B2-F build and smoke evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2f-static-export-${{ github.event.pull_request.head.sha || github.sha }}
+          path: |
+            b2f-candidate.txt
+            b2f-build.log
+            b2f-routes.log
+            b2f-bundle.log
+            b2f-http-smoke.log
+          if-no-files-found: warn
+          retention-days: 14

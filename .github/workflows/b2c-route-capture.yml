@@ -1,0 +1,53 @@
+name: B2-C robots-first baseline-only route capture
+
+on:
+  push:
+    branches:
+      - senior/m5-b2-identity-reconciliation-2026-11-27
+    paths:
+      - "app/jobs/_watch/b2c_route_capture_probe.py"
+      - "app/jobs/_tests/m5/test_b2c_route_capture_probe.py"
+      - ".github/workflows/b2c-route-capture.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2c-baseline-route-capture
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run offline B2-C capture configuration tests
+        run: python -m unittest app/jobs/_tests/m5/test_b2c_route_capture_probe.py -v
+      - name: Capture 13 baseline-only exact routes with robots-first policy
+        run: |
+          python app/jobs/_watch/b2c_route_capture_probe.py \
+            --output-dir "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/route-captures/session55/run-$GITHUB_RUN_ID"
+      - name: Re-run B2-C register integrity checks
+        run: |
+          python docs/project-control/evidence/B2-C-ROUTE-PAGINATION/validate_b2c_route_lifecycle_register.py
+          python -m unittest app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py -v
+      - name: Commit capture manifest and permitted response bodies to B2 branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/route-captures/session55/run-$GITHUB_RUN_ID"
+          if git diff --cached --quiet; then
+            echo "No new route capture evidence."
+          else
+            git commit -m "B2-C: add robots-first baseline route captures"
+            git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
+          fi

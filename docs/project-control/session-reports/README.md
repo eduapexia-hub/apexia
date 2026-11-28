@@ -1,94 +1,78 @@
-# Apexia Jobs — Session Reports Archive
+## Updated report — 2026-11-28 (Senior Session 69)
 
-This folder is the cumulative, append-only session-report archive for Apexia Jobs.
-
-## Purpose
-
-Preserve the project story across chats, agent sessions and handovers. It is separate from implementation outputs, task submissions, canonical project-control records and the independent M5 audit dossier.
-
-## How to use it
-
-1. **Every meaningful agent session must add a new report** using the template below. Do not overwrite prior reports.
-2. Senior sessions and junior sessions both contribute. Junior reports describe their bounded assignment and evidence; senior reports record audit, decisions, review, integration and the next plan.
-3. Reports must be added to GitHub in the appropriate task branch/PR. Do not assume a chat summary is durable until committed and verified.
-4. After each new report, update this index with the date, session ID, agent role, task/milestone, and link.
-5. Before work, every new agent reads this README and the latest 2–3 reports (or more when the index/roadmap directs it), plus current project-control records and the relevant older reports for the assigned task.
-6. The report is a **faithful structured record, not necessarily a verbatim transcript**. Capture the important findings, reasoning, evidence/source URLs, claims and their verification status, decisions, recommendations, questions, risks, actions actually performed, exact commits/PRs, tests, blockers and next steps. Never omit a material finding simply because it was discussed in chat.
-7. Do not paste raw chat wholesale if it contains secrets, access tokens, personal data, unnecessary sensitive information, repetitive dialogue, or unsupported claims. Redact secrets and do not reproduce them. If a user specifically requests transcript-level preservation, only preserve a safe sanitized transcript and clearly state omissions.
-8. Keep reports reasonably sized and session-specific. Create additional numbered files when a session is long or when distinct workstreams warrant separate reports; link them from the index. Do not accumulate all history in one giant file.
-9. The reports are narrative continuity/evidence pointers; the canonical current status remains in `CURRENT_STATE.md`, `WORK_REGISTER.csv`, `JUNIOR_TASKS.md`, `DECISIONS.md`, `BLOCKERS.md` and `ACCEPTANCE_GATES.md`. If a report conflicts with a current approved record, flag it and reconcile—do not silently treat the report as authority.
-10. Report only work actually performed and verified. Distinguish observed facts, analysis/inference, proposed actions and completed actions.
-
-## Naming convention
-
-`SESSION-YYYY-MM-DD-NN-<role-or-topic>.md`
-
-## Required report outline
-
-- Session ID, date/timezone, agent role, task/milestone, repository/branch, verified starting and ending SHA
-- What the user asked and scope
-- Context recovered (which control docs/audit evidence were read)
-- Findings and detailed observations (include metrics/denominators and evidence pointers)
-- Official/other sources reviewed, URLs and check date
-- Decisions made vs recommendations vs unresolved owner approvals
-- Work performed (files changed, actions, commit/PR links)
-- Junior assignment/submission/review status, if applicable
-- Tests/validation with exact commands and outputs; what was not tested
-- Risks, blockers, gaps and limitations
-- Next actions, prerequisites, owner and priority
-- Handover note for a fresh agent
-
-## Session index
-
-Newest reports appear first. This index is updated with each new report.
-
-| Session report | Role / focus | Summary |
-| [SESSION-2026-11-27-23-senior-B1-formal-closeout.md](SESSION-2026-11-27-23-senior-B1-formal-closeout.md) | Senior — B1 formal closeout and integrity audit | Audited B1.1–B1.6; normalized malformed J-SOURCE-001 row without altering raw source; repaired provenance pointers and work-register CSV; reconciled UDMA/Panchayat denominators; rechecked IGOD visibility and routes; sealed B1 COMPLETE WITH QUALIFICATIONS, kept PC-B-001/005 open and stopped before B2. |
-| [SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md](SESSION-2026-11-27-22-senior-B1-3-4-independent-verification.md) | Senior — B1.3 completion and B1.4 independent route verification | Revalidated B1.3/1.4 registers, fixed the WBMSC application landing-page reference, confirmed P&RD-to-WBPRMS link and retained explicit source/route gaps; stopped at B1.4. |
+| Report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-27-21-senior-B1-source-universe-final-assessment.md](SESSION-2026-11-27-21-senior-B1-source-universe-final-assessment.md) | Senior — B1 source-universe development and final assessment | Consolidates 495 source observations, shared recruitment routes, PSU/SPSE status, aliases and known gaps; B1.1–B1.6 evidence stages complete while R1 remains partial/open under PC-B-001 and PC-B-005. |
-| [SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md](SESSION-2026-11-27-19-senior-B0-recovery-verification-and-B1-transition.md) | Senior — independent B0 recheck and B1 transition | Reverified PR #6/#7 merges, 214/214 recovered-to-corpus comparisons and all 14 core hashes; clarified B0 historical-recovery boundary, retained CF-M5-07/G-02 residuals and set B1 as active senior-owned work. |
-| [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — recover historical B0 source; review B1/B5 additions | Accepted the historical 214-row parser baseline with qualifications; 14 core hashes and 214/214 current corpus match verified; retained detailed family/identity, 54 audit, B1 additions, syllabus and CAG limits. |
-| [SESSION-2026-11-26-17-senior-B0-external-recovery-link-retrieval-check.md](SESSION-2026-11-26-17-senior-B0-external-recovery-link-retrieval-check.md) | Senior — B0 external recovery link intake | Tried the owner-supplied ZIP URL and curl route; hostname resolution/download failed, so the expected hash and recovery contents remain unverified; B0 stays blocked pending direct file upload. |
-| [SESSION-2026-11-26-15-senior-B1-department-universities-and-B2-conflict.md](SESSION-2026-11-26-15-senior-B1-department-universities-and-B2-conflict.md) | Senior — six departmental universities and MAKAUT/Murshidabad conflict | Found six departmental universities absent from 268 records; verified/partially verified first-party recruitment routes; identified M5-FA-023 host/identity mismatch; no canonical edits. |
-| [SESSION-2026-11-26-14-senior-B1-WBSCHE-universities.md](SESSION-2026-11-26-14-senior-B1-WBSCHE-universities.md) | Senior — B1 WBSCHE state-university source discovery | Matched 31 state-university records to WBSCHE directory; identified 28 missing URL candidates; verified/partially verified recruitment routes; flagged unsafe RRGU link and domain mismatches; no canonical edits. |
-| [SESSION-2026-11-26-13-senior-B0-crosswalk-recovery.md](SESSION-2026-11-26-13-senior-B0-crosswalk-recovery.md) | Senior — B0 original 214-authority crosswalk recovery | Scanned 19 reachable GitHub branch trees and key path histories; original source/artifacts not recovered; 62-row P4 register remains reconstructed; B0 stays blocked; next work is senior-only B1 source discovery. |
-| [SESSION-2026-11-26-12-senior-review-J-SOURCE-003-and-M5-continuity.md](SESSION-2026-11-26-12-senior-review-J-SOURCE-003-and-M5-continuity.md) | Senior — independent J-SOURCE-003 review, merge and M5 continuity | Accepted and merged PR #5 with qualifications; independently verified 18-row structure and nine capture hashes; supplemented source evidence; B0 remains blocked; senior-only B0–B8 execution begins next. |
-| [SESSION-2026-11-24-01-junior-J-SOURCE-003.md](SESSION-2026-11-24-01-junior-J-SOURCE-003.md) | Junior — J-SOURCE-003 bounded source discovery | Captured 18 direct IGOD Statutory / Autonomous Bodies entries, destination outcomes, route leads and limitations; submitted and later accepted with qualifications in senior review. |
-| [SESSION-2026-11-26-09-senior-head-cloudflare-and-B0-recovery.md](SESSION-2026-11-26-09-senior-head-cloudflare-and-B0-recovery.md) | Senior — latest-head/Cloudflare verification and B0 recovery | Verified current HEAD and successful Cloudflare Pages preview check; repeated five-tree and Library recovery search; B0 remains blocked; J-SOURCE-002 confirmed READY as the next independent junior task. |
-| [SESSION-2026-11-26-08-senior-state-recovery-and-M5-gate-reconciliation.md](SESSION-2026-11-26-08-senior-state-recovery-and-M5-gate-reconciliation.md) | Senior — full state recovery, M5 gate reconciliation and next-task preparation | Reverified development HEAD and Cloudflare preview; confirmed B0–B8 prerequisites remain; kept the missing 214 crosswalk blocked; reviewed newer capture evidence and mapped legacy A–P carry-forward obligations. |
-| [SESSION-2026-11-26-07-cloudflare-root-cause-and-application-tree-recovery.md](SESSION-2026-11-26-07-cloudflare-root-cause-and-application-tree-recovery.md) | Senior — Cloudflare diagnosis and application-tree recovery | Traced ENOENT to full app-tree deletion by 7ba45ffb; restored intact project source; recovery Cloudflare build passed; newer evidence commits now await latest-head check. |
-| [SESSION-2026-11-26-06-senior-third-review-acceptance-merge-J-SOURCE-001.md](SESSION-2026-11-26-06-senior-third-review-acceptance-merge-J-SOURCE-001.md) | Senior — third review, senior correction, acceptance and PR #3 merge | Accepted the 53-department discovery register with qualifications; corrected CID/S&T issuer wording; merged PR #3; Cloudflare build failure remains separately open. |
-| [SESSION-2026-11-25-05-senior-second-review-J-SOURCE-001.md](SESSION-2026-11-25-05-senior-second-review-J-SOURCE-001.md) | Senior — second independent J-SOURCE-001 review | Corrected CSV structure and first-round fixes pass, but Food Processing corpus claim, incomplete exact crosswalk, alias evidence and stale PR body require rework. |
-| [SESSION-2026-11-25-04-senior-independent-review-J-SOURCE-001.md](SESSION-2026-11-25-04-senior-independent-review-J-SOURCE-001.md) | Senior — independent J-SOURCE-001 review | Reviewed PR #3; CSV structure and scope passed, but evidence/recruitment-role and directory reconciliation issues require rework; task not accepted. |
-| [SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md](SESSION-2026-11-25-03-senior-post-merge-verification-and-task-activation.md) | Senior — post-merge verification and task activation | Verified PR #2 merge and live branch SHA; confirmed PR #1 untouched; refreshed control records and activated J-SOURCE-001; official directory preflight recorded. |
-| [SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md](SESSION-2026-11-25-02-senior-mobile-guidance-and-continuity-archive.md) | Senior — mobile owner guidance and continuity archive | PR merge instructions, owner archive request, report rules, junior submission expectations and next actions. |
+| [SESSION-2026-11-28-69-senior-B2-F-schema-and-staging-security-validation.md](SESSION-2026-11-28-69-senior-B2-F-schema-and-staging-security-validation.md) | Senior — B2-F production schema reconstruction and isolated security validation | Reconstructed the production catalog into a schema-only snapshot, deployed to the existing Free validation project, and tested an object-level security candidate using anon/student/owner/service-role SQL contexts. Production unchanged. B2-F remains blocked/not accepted on persistence, backup/restore, provider defaults, real API/JWT and production approval gates. |
 
+## Updated report — 2026-11-28 (Senior Session 68)
 
-## New reports — 2026-11-26
-
-| Report | Agent / task | Summary |
+| Report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-26-10-senior-independent-review-J-SOURCE-002.md](SESSION-2026-11-26-10-senior-independent-review-J-SOURCE-002.md) | Senior — independent review, adjudication and integration of J-SOURCE-002 | Reviewed all 19 PR paths, independently checked the 21-row register and official routes, adjudicated WBIDC/WBIIDC, merged PR #4, updated project control and preserved M5 blockers. |
-| [SESSION-2026-11-24-01-junior-J-SOURCE-002.md](SESSION-2026-11-24-01-junior-J-SOURCE-002.md) | Junior — J-SOURCE-002 bounded source discovery | Captured 21 direct IGOD Boards / Undertakings entries, 18 archived WB directory links, destination outcomes and three historical recruitment/notice route pointers; submitted for senior review. |
+| [SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md](SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md) | Senior — owner-approved zero-cost Supabase validation project | Verified $0/month project quote in existing Free organisation, provisioned isolated empty project, confirmed ACTIVE_HEALTHY and clean catalog. No production changes or data copied. B2-F remains blocked/not accepted. |
 
+## Updated report — 2026-11-28 (Senior Session 67)
 
-## New reports — 2026-11-26 (Session 11)
-
-| Report | Agent / task | Summary |
+| Report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-26-11-senior-activation-J-SOURCE-003.md](SESSION-2026-11-26-11-senior-activation-J-SOURCE-003.md) | Senior — activate J-SOURCE-003 | Created the bounded Statutory / Autonomous Bodies task packet and isolated junior branch from the verified development SHA; B0 remains blocked and B1 continues. |
+| [SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md](SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md) | Senior — B2-F live Supabase security/runtime revalidation | Reconfirmed live anon exposure, 46-table RLS inventory, broad public default ACLs, 8 owner-executed views, callable operational counters and empty migration ledger. Confirmed only docs changed since static candidate. No production changes; B2-F remains blocked/not accepted; B2-G/H untouched. |
 
+## Updated report — 2026-11-28 (Senior Session 66)
 
-## New reports — 2026-11-26 (Session 16)
-
-| Report | Agent / task | Summary |
+| Report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md](SESSION-2026-11-26-16-senior-B0-recovery-handoff-access-check.md) | Senior — B0 recovery handoff access check | Checked the owner-reported new handoff path, conversation uploads, Library and GitHub; distinguished the older 37 KB M5 documentation bundle from the new package; kept B0 BLOCKED pending accessible files and independent verification. |
+| [SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md](SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md) | Senior — B2-F live Supabase security and runtime revalidation | Rechecked exact PR head, live anon access, grants/default ACLs, 8 owner-executed views, 7 callable SECURITY DEFINER functions, free-plan backup/branch limits and migration provenance. Read-only only; no production changes; B2-F remains blocked/not accepted. |
 
+## Updated report — 2026-11-28 (Senior Session 65)
 
-## New reports — 2026-11-27 (Session 18)
-
-| Report | Agent / task | Summary |
+| Report | Role / focus | Summary |
 |---|---|---|
-| [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — B0 historical baseline review and B1/B5 intake | Accepted the recovered 214 historical parser register with qualifications; separated 54 non-corpus audit, 25 judiciary/Board leads and 21 syllabus-source leads; B2/CF-M5-07 remains open and no canonical data changed. |
+| [SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md](SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md) | Senior — B2-F object-level Supabase least-privilege matrix | Re-queried live ACLs and dependencies; identified direct jobs-table column exposure and broad public default ACLs; added reviewed matrix and commented-only candidate SQL. No production changes; B2-F remains blocked/not accepted. |
+
+## Updated report — 2026-11-28 (Senior Session 64, supplemental ACL review)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md](SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md) | Senior — B2-F Supabase schema/security dependency reconstruction | Added default-privilege and client ACL findings: public default table/sequence/function grants are broad for anon/authenticated; jobs defaults are narrower. No changes applied. |
+
+---
+
+## Updated report — 2026-11-28 (Senior Session 64)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md](SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md) | Senior — B2-F Supabase schema/security dependency reconstruction | Read-only catalog snapshot: 46 tables, 87 indexes, 45 policies, 8 views, function/trigger dependencies. Repo/live schema mismatch documented. No DB changes; zero-budget compliant; B2-F remains blocked/not accepted. |
+
+---
+
+## Updated report — 2026-11-28 (Senior Session 63)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md](SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md) | Senior — B2-F zero-budget continuation | Owner set a hard zero-cost rule and clarified B2-F before B2-G. Paid Supabase branch declined; none created. Fresh project/PR checks; no production changes. Free-only execution plan; B2-F remains blocked/not accepted. |
+
+---
+
+## Updated report — 2026-11-28 (Senior Session 62)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md](SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md) | Senior — B2-F extended Supabase security and provenance audit | Re-queried live catalog, ACLs, policies and advisors; compared live functions to tracked migrations. Confirmed public SECURITY DEFINER view/function exposure and unresolved jobs-schema provenance. No writes; B2-F remains blocked/not accepted; B2-G/H untouched. |
+
+---
+
+## Updated report — 2026-11-28 (Senior Session 61)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md](SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md) | Senior — B2-F preview verification and deployed Supabase audit | Corrected preview smoke redirect handling; exact-head run 46163502678 PASS, 13/13 Cloudflare preview paths HTTP 200. Read-only Supabase audit found empty migration inventory, deployed schema reconciliation gaps and security advisor findings. B2-F remains IN_PROGRESS / BLOCKED; B2-G/H untouched. |
+
+---
+
+## Updated report — 2026-11-28 (Senior Session 60)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-60-senior-B2-F-runtime-deployment-preflight.md](SESSION-2026-11-28-60-senior-B2-F-runtime-deployment-preflight.md) | Senior — B2-F runtime/deployment acceptance preflight | Exact-SHA static build, route/bank integrity, bundle budget and local HTTP smoke passed in Actions run 46159989223 on 7afc79a (1,300 pages; 13/13 routes; 31 subjects / 51,027 unique IDs). Cloudflare preview, deployed Supabase/RLS, persistence and backup/rollback remain unverified; B2-F IN_PROGRESS / BLOCKED; B2-G/H untouched. |
+
+---
+

@@ -1,0 +1,19 @@
+{
+  "schema": "m5-b2-session44-pdf-text-extraction/1",
+  "source_capture_run": 46072156865,
+  "source_url": "https://www.wbsidcl.in/attachments/article/150/Corrigendum%20dated%2002.04.25.pdf",
+  "pdf_sha256": "7fecea6e7fed1bb341218569fa507241caa0c09536cb38a5af4acb134c94e997",
+  "pdf_bytes": 323901,
+  "page_count": 1,
+  "extracted_text_characters": 1170,
+  "extraction_library": "pypdf",
+  "ocr_performed": true,
+  "ocr_engine": "tesseract",
+  "network_access": false,
+  "extracted_at_utc": "2026-11-27T22:07:38.408681+00:00",
+  "limitations": [
+    "OCR performed with Tesseract on rendered pages; recognition errors are possible.",
+    "PDF text extraction does not establish current vacancy status.",
+    "Page last-modified metadata is not an application deadline; the deadline must be read from the extracted notice."
+  ]
+}

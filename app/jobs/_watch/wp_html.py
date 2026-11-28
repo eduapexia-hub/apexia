@@ -84,8 +84,9 @@ def _classes(node):
 
 
 def _same_origin(a, b):
-    x, y = urlsplit(a), urlsplit(b)
-    return (x.scheme.lower(), x.netloc.lower()) == (y.scheme.lower(), y.netloc.lower())
+    # Normalize default ports and reject embedded credentials in either URL.
+    left, right = origin_key_for_table(a), origin_key_for_table(b)
+    return left is not None and left == right
 
 
 def _is_file_url(url):
@@ -762,7 +763,9 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
     partial_page_seen = False
     stop_reason = None
 
-    while True:
+    if origin_key_for_table(start_url) is None:
+        stop_reason = "INVALID_START_URL"
+    while stop_reason is None:
         if current in seen_urls:
             stop_reason = "PAGINATION_LOOP"
             break
@@ -792,10 +795,12 @@ def discover_listing(start_url, fetch, *, max_pages=50, **profile):
                 raise TypeError("HTML fetch body must be str or bytes")
         except Exception as exc:
             pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR",
-                          "items": 0, "capture": None, "reason": f"{type(exc).__name__}: {exc}"})
+                          "items": 0, "capture": None, "reason": type(exc).__name__})
             stop_reason = "FETCH_ERROR"
             break
-        if final_url and not _same_origin(final_url, start_url):
+        chain = redirect_chain if isinstance(redirect_chain, (list, tuple)) else []
+        cross_origin_hop = any(not _same_origin(hop, start_url) for hop in chain)
+        if (final_url and not _same_origin(final_url, start_url)) or cross_origin_hop:
             pages.append({"url": current, "http_status": status, "state": "REDIRECTED_CROSS_ORIGIN",
                           "items": 0, "capture": capture})
             stop_reason = "REDIRECTED_CROSS_ORIGIN"

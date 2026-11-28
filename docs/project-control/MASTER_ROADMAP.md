@@ -1,3 +1,34 @@
+## Session 69 — B2-F schema reconstruction and isolated security candidate (2026-11-28)
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H NOT STARTED. Production unchanged.**
+
+- Session start HEAD: `5f4576f4625d5a54cf91f237bd01cb02282c3cf9`; implementation/evidence HEAD before archive synchronization: `629c4c2a888f09b8b3247c15c803650116339ce3`. PR #10 remains OPEN / DRAFT / UNMERGED on the active senior branch, based on `jobs/m5-primary-recovery`.
+- Read-only production catalog reconstruction captured 46 tables, 466 columns, 161 constraints, 87 indexes, 8 views, 9 functions, 4 triggers, 45 RLS policies and 7 sequences. Independent production/validation structural fingerprints matched exactly before staging hardening.
+- The existing Free validation project received the schema-only baseline and a separately documented security-remediation candidate. Synthetic SQL role tests passed for anon, student, owner and service_role; test fixtures were removed. No production DDL, ACL, RLS, view/function, Auth or data changes were made.
+- Staging fixes include anon DML removal; curated security-invoker jobs v2 views and column grants; invoker/guarded mail and push counters; published test-question read policy; apex-v1-only public settings; trigger-only function revokes; and postgres-owned public default-privilege tightening.
+- Remaining gates: supabase_admin default ACLs cannot be altered by the connector role; no full production data backup/restore proof; Stage1/Stage2 persistence contract is not owner-approved and remains in-memory; no real PostgREST/browser JWT test; Auth leaked-password setting not changed; production migration ledger remains empty and historical provenance unresolved; exact production SQL approval still required.
+- Schema snapshot and transaction rollback test are evidence, not a full data backup/restore drill. B2-G/H must not start until B2-F is formally accepted.
+
+Detailed validation: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_VALIDATION_RESULTS_2026-11-28.md`.
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-69-senior-B2-F-schema-and-staging-security-validation.md`.
+
+---
+
+## B2 sub-milestone handover — Senior Session 60 (2026-11-28)
+
+- B2-A: ACCEPTED_WITH_QUALIFICATIONS.
+- B2-B: ACCEPTED_WITH_QUALIFICATIONS.
+- B2-C: COMPLETE_WITH_QUALIFICATIONS.
+- B2-D: COMPLETE_WITH_QUALIFICATIONS as bounded source-review/recovery-disposition evidence only.
+- B2-E: COMPLETE_WITH_QUALIFICATIONS as bounded offline reader-security/technical validation; SEC-B2E-001 remains OPEN / HIGH.
+- B2-F: IN_PROGRESS / BLOCKED — exact-SHA static export build, route/bank integrity, bundle gate and loopback HTTP smoke PASS (run 46159989223 on 7afc79a); actual Cloudflare preview runtime, deployed Supabase catalog/RLS, M5 persistence and backup/rollback evidence outstanding.
+- B2-G: NOT STARTED; independent reviewer must be independent of A–F authors/implementers.
+- B2-H: NOT STARTED; follows B2-G PASS and explicit owner seal/merge approval.
+
+B2-F is the only active sub-milestone in this session. Do not start B2-G or B2-H. B2 overall remains IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 # Apexia Jobs — Master Roadmap
 
 **Planning status:** Senior working plan derived from the independent M5 audit; owner approval remains required for scope changes and M5 exit criteria.  
@@ -235,3 +266,95 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
 
 The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.
+
+
+### B2 execution update — 2026-11-27 (Senior Session 24)
+
+B2 is now **IN PROGRESS** under owner-authorised senior-only execution. No junior work is involved and B3 is not started. The evidence branch `senior/m5-b2-identity-reconciliation-2026-11-27` is based on development HEAD `271595d05963fc1414fd3edf3afd3d057475b30e`; draft PR #10 is open and unmerged.
+
+Initial structural baseline: canonical 268; historical 214; current inspected P4 readiness/M5 assignments 62 (the referenced 145-host snapshot was not found in the inspected file/tree); 214/214 historical rows exact against current corpus on host/name/entry/source_url/status; 62/62 assignment hosts match canonical and historic. Deltas: 19 historic parser/M5 family differences, 44 historic-entry/P4 listing URL literal differences (43 after simple normalization), and seven historical/current public-label differences. 50 canonical records lack hosts and 42 lack source URLs. These are evidence targets, not automatically defects.
+
+
+B2 artifacts include the 268-row canonical structural audit, enriched 62-row assignment crosswalk, 70-row discrepancy register and README. The separate 13 family + 2 listing carry-forward adjudications remain open; original row definitions/IDs are not recovered. M5-FA-023 remains high priority. B2 will not close until identity, alias, host, route and family distinctions are evidenced and audited; no canonical edits have been made. M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+**P4 population correction — Session 24:** The recovered P4 readiness file confirms 145 hosts checked (62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER). The 62 assignment rows are the parseable subset; the 145 population was recovered. This supersedes Session 24's interim note that the 145 snapshot was not located.
+
+
+### B2 expanded evidence checkpoint — Senior Session 24
+B2 remains **IN_PROGRESS**. Additional senior-only registers now cover all 50 hostless canonical records (28 WBSCHE university host candidates; 20 B1 candidate-name matches; two unmatched), all 28 hostless university recruitment routes (13 direct routes verified, one partial, 13 open), 54 non-corpus records structurally linked to the recovered B0 audit (38 candidate URL leads remain unverified), and a 22-row shared Municipal Service Commission route register covering all 21 UDMA-listed Development Authorities plus Chandannagore Municipal Corporation. The 2026 Ad #02 specifically names 13/21 DAs; eight are not named in that advertisement (two hosted and six hostless). Conflict 002 prevents confusion between Municipal Service Commission (`www.mscwb.org`) and Madrasah Service Commission (`wbmsc.com`). Conflict 001 has a directory-host evidence addendum. No canonical host/source/route edits; no application/reader/DB/security/deployment changes. PR #10 remains draft/unmerged; B3 not started; M6 closed.
+
+
+### P4 crosswalk result — Session 24
+The complete 145-host P4 readiness population has now been crosswalked: 145 unique P4 hosts, 145/145 exact single matches to current canonical hosts and recovered historic hosts. The 62 LIST-PARSEABLE rows align with the 62 assignments; 83 nonparseable rows (46 no-answer, 21 list-not-found, 16 needs-browser) also link structurally by host. This closes the P4 population-to-canonical/historic structural join, not source ownership, authority identity, recruitment-route correctness or reader validity.
+
+
+### Family taxonomy result — Session 24
+P4 platform family, historical parser enum and M5 reader family are separate dimensions. The 145-host snapshot shows 17 exact P4/historic labels, 82 nonblank taxonomy differences and 46 missing P4 labels; 62 assignment `family_p4` values match readiness 62/62. Literal M5/historic and M5/P4 comparisons are documented, not treated as defect counts. See `B2_FAMILY_TAXONOMY_RECONCILIATION.md` before any mapping or reader-family change.
+
+
+### Canonical population accounting — Session 24
+The 268-row canonical population is structurally accounted: 214 corpus records exact against recovered historical data (name/host/source URL/status; public label 207 exact and seven differences) plus 54 non-corpus records exact to the recovered B0 audit (40 named-no-URL, 14 research-added). All records remain not independently adjudicated for legal identity. See `B2_CANONICAL_POPULATION_RECONCILIATION.md`; B2 remains open for source-first identity/host/route adjudication.
+
+### Senior Session 25 — B2 independent recheck and adjudication checkpoint (2026-11-27)
+
+B2 remains IN_PROGRESS. Independent crosswalks revalidated 268 unique canonical slugs; 214/214 historic host/name/entry-source/status matches (blank/null normalized); 54/54 non-corpus matches to B0 audit; 145/145 P4 hosts to canonical hosts; and 62/62 assignment slug/host/name concordance. The 62 assignments are exactly the P4 parseable subset; 83 other P4 records are nonparseable readiness states.
+
+Candidate association analysis: 46 unique B1 matches map to 51 canonical-row associations. Five candidate observations map to two canonical host records each; row-level role/host disposition is recorded and no merge is applied. 186 primary and 44 secondary unmatched observations remain carry-forward. The 24 alias/shared-host groups have row-level review (19 high, four medium, one low).
+
+Route discrepancy correction: 44 register rows normalize to 36 different, one equivalent and seven no-current-route; all 44 status values match independent normalization. Session 24's '43 normalized' count is superseded.
+
+Conflict 001 upgraded to high-confidence identity/host mismatch with current official source capture: `msduniv.ac.in` is Murshidabad University and its General Notice page includes recruitment notices; MAKAUT is separately linked to `makautwb.ac.in`. M5-FA-023's Results-notice route is not the recruitment index. Canonical changes remain deferred.
+
+Exact 13-family + 2-listing dispute IDs/definitions remain unrecovered; 19 family and 44 route deltas remain separate populations. No canonical/app/reader/DB/migration/deployment change; PR #10 remains draft/unmerged; B3 not started; M6 closed.
+
+### Senior Session 28 — B2 final closeout disposition (2026-11-27)
+The closeout package and 20-register independent CSV audit passed (1,756 rows; zero failures). This does not close B2: the original 13-family + 2-listing IDs/definitions remain unrecovered; legal identity/host/route/family adjudication remains incomplete and no owner-approved exception exists. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED. B3 is not ready/not started; M6 closed. Preserve PR #10 as open draft pending owner review.
+
+
+## B2 submilestone map — 2026-11-28 (Senior Session 52)
+
+| Package | Scope | Dependency / exit evidence | Current status |
+|---|---|---|---|
+| B2-A | Session49 recovery and complete requirement/evidence inventory | Senior-reviewed provenance, distinct denominators, gap matrix and selective integration | ACCEPTED WITH QUALIFICATIONS |
+| B2-B | Identity and family evidence reconciliation | Senior-led evidence dossier: 268/145/62/19 populations; original 13+2 and separate 54 retained; no canonical/family/reader writes | ACCEPTED WITH QUALIFICATIONS (evidence package only) |
+| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | ACCEPTED WITH QUALIFICATIONS — Session 56 evidence deliverable only |
+| B2-D | Source-review and evidence-integrity closure | 54-row provenance integrity; recovered historical 214 register; owner-approved bounded 15-case replacement recovery-disposition | COMPLETE_WITH_QUALIFICATIONS — original 13+2 substantive contents remain unknown and R-001/R-002 carry forward |
+| B2-E | Security and technical validation closure | A–D outputs, final candidate diff, security and exact-SHA regression evidence | COMPLETE_WITH_QUALIFICATIONS — 291 tests and production dependency audit pass; Wrangler dev-tool findings remain open |
+| B2-F | Runtime/deployment acceptance | E plus separately owner-authorised environment, persistence and operational evidence | BLOCKED |
+| B2-G | Independent final audit | A–F accepted/frozen; exact final SHA; independent read-only audit and closed findings | BLOCKED |
+| B2-H | PR integration and official B2 sealing | G PASS; exact PR #10 head/base/checks/reviews; explicit owner authorisation for consequential merge/seal | BLOCKED |
+
+B2-A acceptance is task-level only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED. B2-G reviewer must be independent of all B2-A–F authors/material implementers; the senior coordinates but cannot self-certify its own work as the independent audit. The owner remains final authority for M5 acceptance. B2-H final B2 seal is separate from M5 acceptance.
+
+
+
+**B2-B disposition (Senior Session 54):** Senior-only B2-B evidence dossier is ACCEPTED WITH QUALIFICATIONS. The junior branch was not used. Structural row coverage is complete (268/145/62/19) and 184 source-manifest references are indexed; current legal identity and all-row fresh-source verification remain qualified. No canonical/family/reader changes. B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain separately gated.
+
+
+## B2-C kickoff — Senior Session 55 (2026-11-28)
+
+B2-C is IN PROGRESS under owner-directed senior-only execution. The 44-row route/pagination/lifecycle register, method/gap report, offline validator, seven tests and dedicated GitHub Actions workflow are committed to the active senior branch under PR #10. Exact validation run 46148577338 PASS on e2d617829dd41500a99427b6c108deb7db742a8a; existing PR validation 46148581894 PASS on the same SHA. The first B2-C run 46148535946 failed on WBSIDCL terminal-state classification and remains preserved; the corrected classification is covered by the passing run.
+
+The register preserves 44 unique route discrepancies (30 prior-evidence overlays, 14 baseline-only), 28 Session31 capture rows (9 fetched/19 robots-policy skips), and the two later robots-204 skips. Thirteen new robots.txt attempts from the web access tool returned tool-level inaccessible errors without HTTP status/body; no route GET occurred. B2-C remains incomplete: route correctness, permitted current-source recapture, lifecycle, pagination and terminal/archive completeness are open. No canonical/assignment changes. B2-D/E/F/G/H are not started; B2 overall remains NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
+
+## B2-D kickoff and evidence-integrity checkpoint — Senior Session 57 (2026-11-28)
+
+B2-D is now IN_PROGRESS / BLOCKED under senior-only execution on the existing B2 branch and PR #10. The 54 non-corpus source-review integrity audit reconciles 54/54 canonical rows and 54/54 session rows, 53 exact joins plus one explicit Kalyani mapping, 183 prior evidence URL references across 72 hosts, and 54/54 date/primary-evidence/next-action/confidence/no-change records. Exact-head workflow 46153820568 PASS on 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f; eight focused tests PASS.
+
+The targeted B0 recovery workbook and files establish that the historical 214 parser register is now recovered: JSON/CSV 214/214, exact SHA-256 reproduction, exact current origin=corpus slug/host cohort, and B2-B historical host/name/source-URL comparisons 214/214. Current legal identity remains UNVERIFIED for all 214; parser values are coarse historical labels and do not create a detailed P4/M5 family mapping. Earlier workbook notes that the 214 register itself was missing are superseded only for this source artifact.
+
+Four original dispute/configuration files remain absent: family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json. The original 13 family + 2 listing dispute IDs/definitions/compared values/decisions remain unrecovered. The 19 family and 44 route discrepancy populations are separate and are not substitutes. No canonical/assignment changes.
+
+B2-D is not accepted. The 54-row evidence-integrity sub-deliverable is verified with qualifications; final closure is blocked pending owner-supplied original dispute artifacts or explicit owner approval for a bounded replacement adjudication method. R-001/R-002 remain BLOCKED; R-003 NOT_ADJUDICATED; R-005 SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. B2-E must not begin until B2-D is accepted. B2 overall remains NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## B2-D completion — Senior Session 58 (2026-11-28)
+
+B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable under owner-approved Option 2. The 15-row register uses new IDs (13 family, 2 listing) and explicitly leaves original IDs, definitions, compared values, source pointers and individual decisions unrecovered/unknown. No substitution from 19 family or 44 route differences. Final exact-head Actions run 46155905479 PASS on 54d9735572aa2c4e696a13e7274f7d1d48888c07: source-review validator and 8 tests PASS; replacement validator 15/15 and 5 tests PASS. Earlier implementation run 46155561898 also PASS. R-001/R-002 remain unresolved historical-source risks; R-003 NOT_ADJUDICATED; R-005 qualified. B2-E is NOT STARTED and is the next separate package; no B2-E work began. B2 overall NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## B2-E security and technical validation — Senior Session 59 (2026-11-28)
+
+B2-E is COMPLETE_WITH_QUALIFICATIONS as a bounded offline M5 reader security/technical deliverable. Exact candidate 9a027855c7c98dc3de0a01ee4f0aef61dbe9e440 passed Actions run 46157736831: security/change-boundary validator, compileall, 291 M5 tests, B2-C validator + 10 tests, B2-D source-review audit + 8 tests, and 15-case replacement validator + 5 tests. Production-only npm audit found zero vulnerabilities at high threshold. Full npm audit reported 8 development-toolchain findings (1 moderate, 7 high) in the Wrangler dependency chain; Wrangler 4 is a major upgrade and was not forced. SEC-B2E-001 remains open for owner/B2-G review. No runtime, persistence, Supabase, deployment or production work; B2-F/G/H remain NOT STARTED. B2 overall remains NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
