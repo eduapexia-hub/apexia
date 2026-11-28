@@ -58,6 +58,20 @@ class Session48NonCorpusCoverageTests(unittest.TestCase):
         self.assertIn("54/54", r5["observed_finding"])
         self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
 
+    def test_family_route_and_runtime_residuals_reflect_sessions_41_to_47(self):
+        r10, r11, r22 = self.residuals["R-010"], self.residuals["R-011"], self.residuals["R-022"]
+        self.assertEqual(r10["status"], "OPEN")
+        self.assertIn("Session 41", r10["observed_finding"])
+        self.assertIn("Session 42", r10["observed_finding"])
+        self.assertIn("Ten other P4-only family rows remain", r10["observed_finding"])
+        self.assertEqual(r11["status"], "OPEN")
+        for session in ("Session 43", "Session 44", "Session 46", "Session 47"):
+            self.assertIn(session, r11["observed_finding"])
+        self.assertIn("44 route-literal differences", r11["observed_finding"])
+        self.assertEqual(r22["status"], "PARTIALLY_VERIFIED")
+        self.assertIn("252 M5 tests", r22["observed_finding"])
+        self.assertIn("live deployed reader acceptance", r22["observed_finding"])
+
     def test_54_row_crosswalk_dispositions_link_to_session48_coverage(self):
         self.assertEqual(len(self.crosswalk), 54)
         for row in self.crosswalk:
