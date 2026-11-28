@@ -1,3 +1,9 @@
+## Latest B2 evidence update — Senior Session 46 (2026-11-28)
+
+M5-FA-001 Alipurduar was rechecked in two robots-first runs [46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701). Both returned HTTP 204 / 0-byte robots response. The route GET was correctly skipped as `ROBOTS_UNAVAILABLE`; 204 is not treated as 404/410 no-rules. No route content, emptiness, retirement or vacancy conclusion is made. Added one row-level addendum and four tests.
+
+Validation [run 46121138276](https://github.com/eduapexia-hub/apexia/actions/runs/46121138276) PASS on candidate SHA `2cdfba4ce15abdedeb850c477d20029ea2d4c311`: 243 full M5 tests + 4 Session 46 tests + 5 Session 45 tests PASS; B2 CSV and final integrity, existing route, project-control, reader, family, identity and prior session evidence checks PASS. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed. No gate waived.
+
 ## Latest B2 evidence update — Senior Session 45 (2026-11-28)
 
 GitHub Actions [run 46120245668](https://github.com/eduapexia-hub/apexia/actions/runs/46120245668) passed on exact candidate SHA `ed1fe4880f3a046e883badb1edac5b3741301a1e`: full M5 offline suite 236 tests PASS; separate Session 45 WBSIDCL evidence tests 5 PASS; B2 CSV integrity 20 files / 1,756 rows PASS; final integrity PASS; 28-row route capture, project-control, four WordPress profiles, family/reader, 54/54 non-corpus identity continuity, WBSETCL capture/reader, WBSSC capture and WBSIDCL Session 44 evidence integrity PASS. Pinned PDF/OCR dependencies installed; validation receipt push made race-safe. This is bounded evidence/regression validation only.
