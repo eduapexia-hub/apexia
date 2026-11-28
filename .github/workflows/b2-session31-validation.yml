@@ -5,7 +5,7 @@ on:
     branches:
       - senior/m5-b2-identity-reconciliation-2026-11-27
     paths:
-      - "scripts/b2_session31_validate.py"
+      - "scripts/b2_session31_validate.py"\n      - "app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py"\n      - "app/jobs/_tests/m5/test_b2_session44_*.py"\n      - "app/jobs/_watch/b2_session44_*.py"\n      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION44.csv"
       - ".github/workflows/b2-session31-validation.yml"
 
 permissions:
