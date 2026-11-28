@@ -46,7 +46,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "No validation evidence changes."
           else
-            git commit -m "B2: record Session 31 integrity and regression validation"
+            git commit -m "B2: record Session 45 integrity and regression validation"
+            git pull --rebase origin senior/m5-b2-identity-reconciliation-2026-11-27
             git push origin HEAD:senior/m5-b2-identity-reconciliation-2026-11-27
           fi
       - name: Fail if any recorded check failed
