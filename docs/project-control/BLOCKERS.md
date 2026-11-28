@@ -1,3 +1,15 @@
+## B2-F / SEC-B2F-001 — deployed Supabase public surface and migration provenance (2026-11-28, Session 62)
+
+- **Severity:** HIGH / BLOCKING.
+- **Observed:** eight SECURITY DEFINER `jobs.*_public` views are SELECT-granted to anon/authenticated; several include operational source/watch metadata. Seven SECURITY DEFINER functions are executable by anon/authenticated. Live ACLs do not fully match the tracked migration revoke intent. Empty migration inventory coexists with a populated 19-table jobs schema and `jobs.job_notices` (7 rows) for which no tracked DDL was found in inspected SQL.
+- **Why not auto-fix:** SECURITY INVOKER conversion without client grants can break legitimate reads; blanket function revocation can break RLS helper policies; trigger functions and exposed RPCs have different semantics. Live migration provenance must be established before attempting a baseline or migration repair.
+- **Smallest safe next action:** owner approves an object-specific security plan (views/projections, RPC functions, PUBLIC/anon/authenticated role matrix), and supplies/authorises recovery of original jobs schema DDL/migration source. Then test on disposable/non-production DB before any production migration.
+- **Owner:** Project owner + senior.
+- **Status:** OPEN / BLOCKED; read-only audit complete, remediation not authorised/performed.
+
+
+---
+
 # Blockers and Open Risks
 
 Statuses are not closure claims. A blocker remains open until the stated evidence is reviewed and its status is updated by the senior.
