@@ -1,3 +1,15 @@
+## Senior Session 69 — 2026-11-28 — B2-F schema reconstruction and isolated security validation
+
+- Start HEAD `5f4576f4625d5a54cf91f237bd01cb02282c3cf9`; implementation/evidence HEAD before archive synchronization `629c4c2a888f09b8b3247c15c803650116339ce3`; PR #10 OPEN/DRAFT/UNMERGED.
+- Read-only production catalog reconstruction and schema-only baseline committed. Exact structural hashes matched in the Free validation project before hardening.
+- Applied and tested object-level security candidate only in validation: anon DML removed, jobs views curated/security-invoker, jobs base access column-limited, operational counters invoker/guarded, public test-question links read by published-parent policy, site settings key-scoped, trigger function EXECUTE revoked, public postgres default ACLs narrowed.
+- Synthetic anon/student/owner/service_role SQL-context tests passed; auth/profile/syllabus/jobs triggers verified; all synthetic rows cleaned.
+- Production migration ledger remains empty; production was read-only. No production DDL/ACL/RLS/Auth writes, no migration repair, no backup/restore or deployment.
+- B2-F remains BLOCKED / NOT ACCEPTED due Stage1/2 contract, full backup/restore, supabase_admin defaults, real PostgREST/browser JWT tests, Auth config, migration provenance and production approval. B2-G/H NOT STARTED.
+- Evidence: `evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_VALIDATION_RESULTS_2026-11-28.md`.
+
+---
+
 ## 2026-11-28 — Session 65 application caller review
 
 - Inspected checked-in app/components/lib and Supabase Edge Functions. Mapped owner and student table callers plus service_role mail/push/feed operations in the B2-F matrix.
