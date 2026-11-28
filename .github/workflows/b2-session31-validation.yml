@@ -19,6 +19,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: b2-session31-validation-receipt
+  cancel-in-progress: false
+
 jobs:
   b2_checks:
     runs-on: ubuntu-latest
