@@ -468,23 +468,23 @@ Escalate to the senior if a source population is missing, denominator arithmetic
 ### Identity and control
 - **Task ID:** B2-B
 - **Title:** Source-first identity and family evidence reconciliation
-- **Assigned junior:** Owner-selected junior execution agent; record the actual executing agent/session in the submission report.
+- **Assigned junior:** NONE — owner retired the junior execution structure; senior-only execution.
 - **Senior owner/reviewer:** Apexia Senior Project Controller.
 - **Priority:** P0 — establishes the evidence needed for senior adjudication of B2 identity and family discrepancies.
-- **Status:** READY — authorised by the senior on 2026-11-28. This is a task-readiness decision only; it is not B2 acceptance, M5 acceptance, or permission to change canonical data.
+- **Status:** ACCEPTED WITH QUALIFICATIONS — senior-led B2-B evidence dossier produced and structurally reviewed on 2026-11-28. This accepts the B2-B evidence package only; it is not B2 acceptance, M5 acceptance, or permission to change canonical data.
 - **Repository:** `eduapexia-hub/apexia`
 - **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
-- **Exact starting SHA:** `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`
-- **Isolated working branch:** `work/junior-b2-B2-B-identity-family-evidence-2026-11-28`
-- **Branch creation:** senior-created from the exact starting SHA above. Junior must verify the remote branch and local checkout before editing.
-- **Integration target:** Existing PR #10 only, via senior selective integration after review. The junior branch is not PR #10's head. Do not retarget PR #10, create a second B2 PR, merge, or change the senior branch.
+- **Senior execution starting SHA:** `c21e887cfc31bc76e21f95f0a236a2b4610c255b`
+- **Execution branch:** `senior/m5-b2-identity-reconciliation-2026-11-27` (active senior branch; no junior branch used)
+- **Execution:** owner-directed senior-only work directly on the active senior branch and existing PR #10. The isolated junior branch was not used.
+- **Review path:** Existing PR #10 only. Senior work is already on its head branch. No PR retarget, second B2 PR, merge or deployment.
 - **Dependencies:** B2-A ACCEPTED WITH QUALIFICATIONS; B2-A inventory and gap matrix; current B2 identity/family evidence; B0 recovered 214-row historical parser baseline; B1 source evidence; Sessions 24–52 and linked B2 artefacts.
 - **B2-A acceptance boundary:** B2-A is accepted as an inventory/recovery deliverable only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED.
 
 ### Objective and authority boundary
 Produce a complete, reproducible, source-first evidence dossier that enables the senior to adjudicate authority identity, host/alias relationships and family-taxonomy differences. Cover the 268 canonical authority population, 145 P4 readiness hosts, 62 P4-derived assignments and the 19 literal historical-parser/M5-family differences without conflating their denominators.
 
-**This is evidence collection and analysis, not final adjudication.** Under ApexJobMasterGPT.md §8, source-population reconciliation/adjudication and canonical identity/family decisions remain senior-reserved. The junior may record observed facts, source-backed candidate interpretations, confidence, contradictions and recommended senior questions. The junior must not decide or implement canonical identity, aliases, host promotion, family labels, reader dispatch, route roles or assignment changes.
+**This is evidence collection and analysis, not final adjudication.** Under ApexJobMasterGPT.md §8, source-population reconciliation/adjudication and canonical identity/family decisions remain senior-reserved. The senior may record observed facts, source-backed candidate interpretations, confidence, contradictions and recommended owner decisions. No canonical identity, alias, host promotion, family label, reader dispatch, route role or assignment change is authorised by B2-B.
 
 ### Required populations — keep separate
 1. **268 canonical authorities:** exactly one register row per current canonical slug. Structural presence or a historic match is not proof of legal identity or current official host.
@@ -564,3 +564,9 @@ No edits to canonical authorities, exams, assignments, routes, aliases, family l
 Escalate source ownership conflicts, missing source populations, denominator mismatches, unsafe or access-controlled routes, family-taxonomy ambiguity, proposed canonical changes, or any protected-file dependency. Do not stop all safe work because one record is blocked. Submit exact starting/result SHAs, branch, file list, PR reference (do not create a new PR), source/capture manifest, row counts/status totals, validation commands/results, limitations, local-change disposition and a senior review checklist. The junior must not mark the task ACCEPTED.
 
 **Senior readiness decision (2026-11-28):** B2-B is READY for bounded evidence collection only. Senior adjudication, canonical changes, B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain unperformed and separately gated.
+
+
+### Owner directive — senior-only execution (2026-11-28)
+The owner retired junior-agent work for this project. This B2-B packet was executed by the senior directly on the active senior branch. All junior-specific branch/check-out/submission instructions above are superseded for B2-B. Historical junior branch records are retained for auditability but are not active work locations. No future junior work is to be assigned unless the owner explicitly reverses this direction.
+
+**B2-B senior disposition:** ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. See `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/B2B_SUBMISSION_REPORT.md` and `SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md`. B2, G-02, B2-G, B2-H and M5 remain separately gated.
