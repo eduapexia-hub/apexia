@@ -28,7 +28,6 @@ on:
       - "wrangler.toml"
       - "supabase/**"
       - ".github/workflows/b2f-static-export-validation.yml"
-      - "docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/**"
 
 permissions:
   contents: read
