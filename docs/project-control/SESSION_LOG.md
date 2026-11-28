@@ -35,3 +35,13 @@
 - 44/44 route IDs; 30 prior-evidence overlay rows; 14 baseline-only; 13 robots.txt web-tool attempts returned inaccessible errors without HTTP response; M5-FA-023 not attempted due identity conflict; zero route GETs claimed; zero canonical/assignment changes.
 - Initial Actions run 46148535946 failed on WBSIDCL terminal-state mapping. Corrected mapping and reran exact-SHA workflow 46148577338 PASS on `e2d617829dd41500a99427b6c108deb7db742a8a` (validator + 7 tests); PR validation 46148581894 PASS same SHA. Failed run preserved.
 - No canonical/application/reader/DB/security/deployment/production/Supabase change; no external route fetch or deployment. B2-C remains IN_PROGRESS, not accepted; route/pagination/lifecycle closure still open. B2 remains NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started; M6 closed.
+
+
+## 2026-11-28 — Senior Session 56: B2-C capture reconciliation and qualified completion
+- Continued on the sole active B2 branch and existing PR #10; no junior agent/branch used.
+- Reviewed the complete B2-C task definition and its explicit Definition of Done. Ran the robots-first baseline-only capture workflow 46148935082: 13 eligible rows, 23 HTTP requests, 10 exact-source route GETs HTTP 200 with complete saved bodies/hashes, 3 fail-closed skips; M5-FA-023 held.
+- Text-reviewed nine of ten fetched route bodies. M5-FA-051's 1,303,524-byte response is saved and hash-verified but remains unreviewed due the GitHub text-fetch size limitation. Preserved all limitations and per-row actions.
+- Reconciled 13 candidate outcomes into the 44-row register; expanded validator and focused suite to validate the manifest, exact ID set, route/body hashes, 10 GETs, 3 skips, 23 requests, identity hold and no-change boundary.
+- Exact-HEAD Actions run 46150821694 PASS on 041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e: validator PASS; 10/10 targeted tests PASS; 44/44 IDs; no canonical/assignment changes.
+- Senior disposition: B2-C ACCEPTED WITH QUALIFICATIONS as evidence/reconciliation deliverable only. Route/pagination/lifecycle open states remain explicit; no single-page terminal/archive or current-open-vacancy inference. See B2C_SESSION55_CAPTURE_RECONCILIATION.md and B2C_METHOD_AND_GAPS.md.
+- B2-D is next and NOT STARTED: source-review/evidence-integrity closure for 54 non-corpus reviews and original 13 family + 2 listing disputes. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not ready; M6 closed. No merge, production or deployment action.
