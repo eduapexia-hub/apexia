@@ -1,3 +1,11 @@
+## B2-F — Senior Session 65 object-level least-privilege review (2026-11-28)
+
+**Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** The read-only object-level matrix and commented-only candidate SQL are complete as review evidence. New high-priority findings: direct client SELECT on `jobs.job_notices` and `jobs.job_sources` exposes all columns of policy-visible rows; public default ACLs for both postgres and supabase_admin grant broad future privileges; eight views and nine functions require object-specific dispositions. No production ACL, RLS, view, function, Auth or migration changes were applied.
+
+Before acceptance: recover live jobs-schema DDL/migration provenance; confirm app/Edge Function callers; prove a free disposable validation route; prepare and test exact rollback; obtain owner approval; run anon/authenticated student/owner-admin/service_role checks; complete Stage1/2 persistence and backup/restore evidence. B2-G/H remain NOT STARTED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md`.
+
 ## B2-F extended Supabase security/provenance review — Senior Session 62 (2026-11-28)
 
 **Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Session62 independently re-queried the deployed catalog, ACLs, policies and advisors. The audit is more complete; no remediation gate is passed by observation alone.
