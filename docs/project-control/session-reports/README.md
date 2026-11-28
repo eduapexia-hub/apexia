@@ -1,3 +1,9 @@
+## Updated report — 2026-11-28 (Senior Session 66)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md](SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md) | Senior — B2-F live Supabase security and runtime revalidation | Rechecked exact PR head, live anon access, grants/default ACLs, 8 owner-executed views, 7 callable SECURITY DEFINER functions, free-plan backup/branch limits and migration provenance. Read-only only; no production changes; B2-F remains blocked/not accepted. |
+
 ## Updated report — 2026-11-28 (Senior Session 65)
 
 | Report | Role / focus | Summary |
