@@ -504,3 +504,14 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv and Sessions31–37 row-level CSVs — 54 prior source-review records; B2-D validates their recorded provenance/structure, not 183 new live fetches.
 - Original 13 family + 2 listing dispute records remain unrecovered; family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json are absent from the preserved B0 recovery package. See B2D_METHOD_AND_GAPS.md before any replacement method.
 - Full session report: docs/project-control/session-reports/SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md.
+
+
+## B2-D owner-approved replacement disposition — Senior Session 58
+
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_REPLACEMENT_DISPOSITION_METHOD.md — bounded recovery/disposition rules, authority, non-substitution and acceptance boundary.
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv — 15 synthetic recovery IDs (13 family + 2 listing); original substantive fields explicitly NOT_RECOVERED / UNKNOWN.
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_replacement_disposition_integrity.py and test_b2d_replacement_disposition_integrity.py — deterministic validator and five focused tests.
+- .github/workflows/b2d-source-review-integrity.yml — extended exact-PR workflow.
+- GitHub Actions run 46155561898 SUCCESS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf; original audit 8/8 tests PASS; replacement validator 15/15; replacement tests 5/5.
+- docs/project-control/session-reports/SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md — complete session report and handover.
+- Limitation: original 13+2 substantive disputes remain unknown; R-001/R-002 carry forward. B2-D complete with qualifications only; B2-E NOT STARTED.
