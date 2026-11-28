@@ -1,3 +1,24 @@
+## B2-F runtime/deployment acceptance — Senior Session 60
+
+**Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Static-export preflight PASS; live environment evidence outstanding. B2-G/H remain NOT STARTED.
+
+| Gate | Status | Evidence |
+|---|---|---|
+| Exact-SHA static export build | PASS | Actions run 46159989223 on 7afc79a; 1,300/1,300 static pages |
+| Required routes and bank integrity | PASS | 13 required paths; 31 subjects; 51,027 rows/unique IDs; zero duplicates |
+| Bundle budgets | PASS | `npm run check:bundle` passed |
+| Local HTTP smoke | PASS | 13/13 paths returned HTTP 200 |
+| Cloudflare branch-preview browser/edge smoke | BLOCKED | Latest bot status for 8762650 was still building; no independent browser/edge evidence |
+| Actual deployed Supabase catalog/migrations/grants/RLS | BLOCKED | Supabase integration not connected; repository SQL is not deployed-state proof |
+| M5 Stage 1/2 persistence runtime proof | BLOCKED | Stage 1/2 remain in-memory; approved persistence contract and non-production test absent |
+| Backup/restore and rollback | BLOCKED | Staging evidence absent |
+| Production deployment/data changes | NOT AUTHORISED | Requires separate explicit owner approval and reviewed rollback plan |
+
+B2-F cannot be sealed based on static build/HTTP evidence alone. No database write, migration, RLS/auth change or production deployment was performed.
+
+
+---
+
 ## B2-D qualified completion — Senior Session 58 (2026-11-28)
 
 Owner-approved Option 2 is implemented as a bounded recovery-disposition method, not as a reconstruction of missing historical dispute content. The 15 new replacement IDs are B2D-RF-001–013 and B2D-RL-001–002. Each records the original ID, definition, compared values, source pointer and individual historical decision as NOT_RECOVERED / UNKNOWN. The 19 family and 44 route discrepancy populations remain separate. Final exact-head Actions [run 46155905479](https://github.com/eduapexia-hub/apexia/actions/runs/46155905479) PASS on 54d9735572aa2c4e696a13e7274f7d1d48888c07: existing B2-D source-review validator and 8 tests PASS; replacement validator 15/15 and 5 tests PASS. Earlier implementation run 46155561898 also PASS.

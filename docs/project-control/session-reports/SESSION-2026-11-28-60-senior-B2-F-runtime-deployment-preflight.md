@@ -43,3 +43,13 @@ B2 remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED
 ## Next action
 
 Connect the Supabase integration so the senior can run read-only catalog/RLS inspection. Verify the exact-head B2-F Actions run, then complete non-production preview smoke. Do not create tables, repurpose `feed_items.raw`, migrate, write live data, change auth/RLS or deploy production.
+
+
+## Exact session closeout — Senior Session 60
+
+- **Starting branch HEAD:** `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`.
+- **Exact B2-F validation candidate:** `7afc79acacf6bba929d3e8854e4cbe630870b3c5`; [Actions run 46159989223](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223) PASS; artifact 15269401773.
+- **Pre-report control HEAD:** `876265050d3769ceb089c765ecd5d48705ed7aba`.
+- **First report/evidence sync commit:** `1d9835d2d84fa9ef881f5c5ab71e57038ad57389`.
+- The final continuity sync will advance the branch again; next senior must re-fetch live PR #10 head/base/state before work.
+- **B2-F disposition:** IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H untouched.

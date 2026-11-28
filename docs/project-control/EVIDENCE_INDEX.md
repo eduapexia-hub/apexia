@@ -527,3 +527,12 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Full npm audit: 8 dev-tool dependency findings (1 moderate / 7 high). Wrangler major upgrade deferred; SEC-B2E-001 remains open for owner/B2-G review.
 
 - Post-evidence/control exact-head rerun: Actions run 46158309467 SUCCESS on 5765526d0b54713aa146dc9eafa0d442e2fb95b1. It revalidated the report/inventory/control synchronization together with the complete 291-test M5 suite and B2-C/D checks. The subsequent c3b3a8b0702a9d4471beabafbe21fb535b903ae9 commit contains relay documentation only.
+
+
+## B2-F runtime/deployment preflight — Senior Session 60
+
+- `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_RUNTIME_DEPLOYMENT_PREFLIGHT.md` — architecture, Supabase/persistence limits, B2-F checklist and blockers.
+- `.github/workflows/b2f-static-export-validation.yml` — exact-PR-head static build, route/bank, bundle and local HTTP validation; contents: read only.
+- `scripts/b2f-static-export-smoke.py` — loopback-only HTTP checks for 13 generated static paths.
+- [Actions run 46159989223](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223) PASS on `7afc79acacf6bba929d3e8854e4cbe630870b3c5`; artifact [15269401773](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223/artifacts/15269401773).
+- Local static export is not Cloudflare edge/browser, Supabase, persistence or production acceptance. Those remain blocked.

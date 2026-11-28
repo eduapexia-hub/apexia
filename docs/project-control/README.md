@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-28 (Senior Session 57 — B2-D source-review integrity validated; final B2-D closure blocked on original 13+2 artifacts or owner-approved replacement method; B2 remains IN_PROGRESS / NOT ACCEPTED)
+**Last verified:** 2026-11-28 (Senior Session 60 — B2-F static export build, route/bundle and 13-path HTTP smoke PASS; live Supabase/preview/persistence evidence still blocked)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -82,7 +82,7 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 - `evidence/source-discovery/README.md` — official directory discovery leads and limitations.
 
 
-**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. **B2 is IN_PROGRESS / NOT ACCEPTED:** B2-A and B2-B accepted with qualifications; B2-C COMPLETE_WITH_QUALIFICATIONS; B2-D COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable; B2-E NOT STARTED; B2-F blocked; B2-G/H not started. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. **B2 is IN_PROGRESS / NOT ACCEPTED:** B2-A/B accepted with qualifications; B2-C/D/E complete with qualifications; B2-F IN_PROGRESS / BLOCKED (static preflight PASS; live environment evidence outstanding); B2-G/H NOT STARTED. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
 
 **B1 integration:** PR #9 merged into `jobs/m5-primary-recovery` at `01a1cc8ea54b5064a4029565c259e919faea8e07`. **B2 branch authority:** `senior/m5-b2-identity-reconciliation-2026-11-27` is the only active B2 branch and PR #10 is its sole open/draft/unmerged integration request. `senior/b2-identity-reconciliation-2026-11-27` is retained as the historical predecessor only. See `BRANCH_AUTHORITY.md`. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
 
@@ -103,3 +103,10 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 - Full npm audit found 8 development-toolchain vulnerabilities (1 moderate, 7 high) in the Wrangler dependency chain. Major upgrade deferred; SEC-B2E-001 remains open for owner/B2-G review.
 - Report and findings: docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/.
 - B2-F/G/H remain NOT STARTED. B2 overall and M5 remain NOT ACCEPTED. Await explicit owner instruction; do not begin B2-F in this handover.
+
+
+## B2-F handover — Senior Session 60
+
+- B2-F static-export build, route/bank, bundle and 13-path local HTTP smoke PASS in Actions run 46159989223 on 7afc79a.
+- Actual Cloudflare preview browser/edge, Supabase deployed catalog/RLS, M5 persistence and backup/rollback evidence remain outstanding. Connect Supabase for read-only inventory.
+- B2-G/H remain NOT STARTED; B2/M5 remain NOT ACCEPTED.

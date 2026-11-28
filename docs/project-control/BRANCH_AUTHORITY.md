@@ -123,3 +123,12 @@ Immediately before the B2-E report/control synchronization, PR #10 was re-fetche
 ## Session 59 closeout recheck — 2026-11-28
 
 At closeout PR #10 was re-fetched: OPEN / DRAFT / UNMERGED; head senior/m5-b2-identity-reconciliation-2026-11-27 at c3b3a8b0702a9d4471beabafbe21fb535b903ae9; base jobs/m5-primary-recovery at 271595d05963fc1414fd3edf3afd3d057475b30e. Post-evidence/control B2-E Actions run 46158309467 passed on 5765526d0b54713aa146dc9eafa0d442e2fb95b1. The final c3b3a8b... commit is documentation-only; M5 code/tests remain exactly as validated. Re-fetch PR metadata before the next action.
+
+
+## Senior Session 60 — B2-F preflight and active branch (2026-11-28)
+
+- Starting branch head: `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`.
+- Exact B2-F static candidate: `7afc79acacf6bba929d3e8854e4cbe630870b3c5`, Actions run 46159989223 PASS; artifact 15269401773.
+- Pre-report/control head: `876265050d3769ceb089c765ecd5d48705ed7aba`; Session60 evidence/control commit: `1d9835d2d84fa9ef881f5c5ab71e57038ad57389`.
+- PR #10 remains OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Only B2-F is active. B2-G/H NOT STARTED. No branch/PR merge or base-branch change.

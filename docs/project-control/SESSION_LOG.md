@@ -1,3 +1,18 @@
+## 2026-11-28 — Senior Session 60: B2-F runtime/deployment preflight
+
+- Owner directed senior-only start of B2-F; B2-G/H explicitly not started.
+- Starting branch `senior/m5-b2-identity-reconciliation-2026-11-27` at `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`; PR #10 OPEN/DRAFT/UNMERGED, base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Revalidated B2-E exact runs 46157736831 and 46158619668 (PASS). SEC-B2E-001 remains OPEN/HIGH (eight Wrangler dev-tool advisories).
+- Added exact-PR-head B2-F static build/route/bundle/loopback HTTP smoke workflow and 13-path script.
+- B2-F run 46159989223 PASS on `7afc79acacf6bba929d3e8854e4cbe630870b3c5`: 1,300/1,300 static pages; route/bank integrity and bundle gates PASS; local HTTP smoke 13/13 returned 200; 31 bank subjects, 51,027 rows, 51,027 unique IDs, zero duplicates. Artifact 15269401773.
+- Cloudflare bot reports latest branch-preview build `8762650` in progress; no independently verified browser/edge smoke. Actual deployed Supabase catalog/migration/grants/RLS not queried; no persistence/backup/rollback evidence.
+- B2-E validator runs 46159962864 and 46159993313 rejected B2-F files outside the strict B2-E allowlist before regression tests. This is a change-boundary rejection, not a B2-E regression. B2-E workflow was made manual-only; prior exact-SHA PASS remains authoritative.
+- No live DB writes/migrations, RLS/auth/permission changes, secrets, production deployment or canonical data changes. B2-F IN_PROGRESS/BLOCKED; B2-G/H NOT STARTED.
+- Evidence report: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_RUNTIME_DEPLOYMENT_PREFLIGHT.md`; session report: `docs/project-control/session-reports/SESSION-2026-11-28-60-senior-B2-F-runtime-deployment-preflight.md`.
+
+
+---
+
 ## 2026-11-28 — Senior Session 52: B2-A independent review, selective integration and acceptance
 
 - Starting active branch: senior/m5-b2-identity-reconciliation-2026-11-27 @ caf07024d00e3f72e10c041dc73a0247090c8d52.

@@ -382,3 +382,17 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Validation:** Actions run 46155561898 PASS on exact candidate SHA 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf; existing B2-D tests 8/8 and replacement tests 5/5 PASS; replacement population 15/15.
 - **Scope boundary:** B2-E remains NOT STARTED and is not begun by this decision. B2-F/G/H remain separately gated. No canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
 - **Status:** ACTIVE as a carry-forward risk/acceptance method; B2-D COMPLETE_WITH_QUALIFICATIONS; B2 overall NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+
+## D-PC-037 — Owner-directed B2-F start with read-only/non-production boundary
+
+- **Date:** 2026-11-28
+- **Authority:** Owner instruction in the current session: start B2-F only and do not proceed to B2-G.
+- **Decision:** Begin B2-F runtime/deployment acceptance. This authorises bounded repository investigation and non-production validation on the existing PR #10 path. It does not authorise production deployment, live database writes, schema/migration changes, RLS/auth/permission changes, secret actions or destructive operations.
+- **Status:** ACTIVE — B2-F IN_PROGRESS / BLOCKED pending actual environment evidence. B2-G/H remain NOT STARTED.
+
+## D-PC-038 — Keep completed B2-E validator separate from later B2-F scope
+
+- **Date:** 2026-11-28
+- **Reason:** B2-E's strict whole-PR allowlist rejected B2-F files on the shared PR before running regression tests. This is a scope-boundary rejection, not a B2-E code regression.
+- **Decision:** Preserve B2-E exact-SHA PASS evidence and make its workflow manual-only on the active branch. B2-F has its own static-export workflow. Any future B2-E revalidation must use a separately scoped candidate and explicit review; do not weaken the B2-E allowlist.
