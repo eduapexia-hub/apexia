@@ -64,3 +64,12 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - B2-B is READY for bounded evidence collection only. Junior branch is not PR #10 head and must not be made its head. Senior selectively integrates accepted artifacts into the existing senior branch/PR #10.
 - PR #10 issue state is OPEN. Direct head/base/draft fields were not exposed by the available connector; the latest direct PR metadata check remains a required pre-integration step. The prior verified PR #10 base is `jobs/m5-primary-recovery`; head branch is the active senior branch.
 - No merge, retarget, force update, deployment or canonical/application/reader/DB/security change.
+
+
+## Owner-directed senior-only B2-B execution — Senior Session 54 (2026-11-28)
+
+- Owner directive D-PC-036 retires junior execution for this project. Senior is sole developer/controller unless the owner explicitly reverses this direction. Historical junior branches and records are retained for auditability only; they are not active work locations.
+- B2-B was executed directly on this active senior branch and existing PR #10. No junior branch was used; no local checkout was switched or cleaned.
+- B2-B evidence outputs: 268 identity rows, 145 P4-host rows, 62 assignment/family rows, 19 literal family differences and 184 source-reference manifest entries, plus method/gaps, submission report and Senior Session 54 report.
+- Evidence commit chain includes identity register `ae73b0020405d5042ee3393a80baf4ad1c1d49b7` (later enriched), final method/report/session commits through `26d226bbc287d090290203cf793b889b07720b35`, and governance synchronization continuing on this branch. No canonical/application/reader/DB/security/deployment/production edits.
+- B2-B ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. PR #10 remains the sole integration path and is OPEN/DRAFT/UNMERGED. No merge, retarget or deployment. B2/G-02/CF-M5-07/M5 remain unaccepted/open as previously recorded.
