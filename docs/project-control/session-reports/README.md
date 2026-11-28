@@ -1,3 +1,11 @@
+## Updated report — 2026-11-28 (Senior Session 63)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md](SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md) | Senior — B2-F zero-budget continuation | Owner set a hard zero-cost rule and clarified B2-F before B2-G. Paid Supabase branch declined; none created. Fresh project/PR checks; no production changes. Free-only execution plan; B2-F remains blocked/not accepted. |
+
+---
+
 ## Updated report — 2026-11-28 (Senior Session 62)
 
 | Report | Role / focus | Summary |
