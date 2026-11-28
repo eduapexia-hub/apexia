@@ -34,6 +34,12 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
+      - name: Set up Node for dependency audit
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Audit locked npm dependencies
+        run: npm audit --audit-level=high
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

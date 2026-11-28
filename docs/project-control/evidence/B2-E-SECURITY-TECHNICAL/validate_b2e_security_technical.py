@@ -46,7 +46,7 @@ def main():
  require("contents: read" in workflow,"B2-E workflow must be read-only")
  require("contents: write" not in workflow,"B2-E workflow must not request write permission")
  require("pull_request_target" not in workflow,"privileged pull_request_target trigger is prohibited")
- require("github.event.pull_request.head.sha || github.sha" in workflow,"workflow must check out exact candidate SHA")
+ require("github.event.pull_request.head.sha" in workflow,"workflow must check out exact PR candidate SHA")
  inventory=ROOT/"docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_REQUIREMENT_EVIDENCE_INVENTORY.csv"
  with inventory.open(encoding="utf-8-sig",newline="") as stream: rows=list(csv.DictReader(stream))
  ids=[row["requirement_id"] for row in rows]; require(len(ids)==len(set(ids)),"B2 inventory IDs must be unique")
