@@ -53,9 +53,11 @@
 --
 -- Do NOT grant anon INSERT/UPDATE/DELETE on any public table.
 -- Do NOT regrant anon access to profiles, attempts, follows, lesson_progress,
--- audit_logs, email_jobs, sources, test_questions, site_settings, mail_log,
--- push_log, push_subscriptions, upload_chunks or editorial blueprint versions
--- until their data classification and consumer contract are approved.
+-- audit_logs, email_jobs, sources, mail_log, push_log, push_subscriptions,
+-- upload_chunks or editorial blueprint versions until their contract is approved.
+-- test_questions is the exception: student live-test code reads its links, but
+-- the deployed RLS policy is owner-only. Regrant SELECT only with the narrow
+-- published-parent policy in section F below.
 --
 -- Authenticated access cannot be blanket-revoked until the direct owner/admin
 -- UI caller inventory is completed. Preserve RLS-guarded owner and student
@@ -137,6 +139,28 @@
 --   * owner/admin write/read policies: authenticated only
 --   * jobs published notice/source/live-version SELECT: anon, authenticated
 -- No policy predicate or role semantics may be broadened as part of this work.
+--
+-- ---------------------------------------------------------------------------
+-- F2. STUDENT TEST-LINK READ DEPENDENCY (currently missing in live RLS)
+-- Repository caller: lib/livepool.ts / app/tests/live/page.tsx SELECTs
+-- test_questions for published tests. Preserve existing owner DML policy.
+-- Candidate policy (requires anon/auth SELECT grant and RLS test):
+-- CREATE POLICY "public read published test questions"
+--   ON public.test_questions FOR SELECT TO anon, authenticated
+--   USING (EXISTS (
+--     SELECT 1 FROM public.tests t
+--     WHERE t.id = test_questions.test_id AND t.status = 'published'
+--   ));
+-- This is additive SELECT only; it must not grant INSERT/UPDATE/DELETE.
+--
+-- F3. PUBLIC SITE SETTINGS READ
+-- lib/bridge.ts fetchLiveSettings() reads only key='apex-v1'. Narrow the
+-- current public read policy to that row after confirming no other public
+-- setting keys are consumed. Keep the existing owner write policy.
+-- Candidate only:
+-- DROP POLICY IF EXISTS "public read settings" ON public.site_settings;
+-- CREATE POLICY "public read settings" ON public.site_settings
+--   FOR SELECT TO anon, authenticated USING (key = 'apex-v1');
 --
 -- ---------------------------------------------------------------------------
 -- G. REQUIRED POST-CHANGE ASSERTIONS (must be added to a tested migration)
