@@ -63,6 +63,7 @@ class Session48NonCorpusCoverageTests(unittest.TestCase):
         self.assertEqual(r10["status"], "OPEN")
         self.assertIn("Session 41", r10["observed_finding"])
         self.assertIn("Session 42", r10["observed_finding"])
+        self.assertIn("recorded M5 family assignment remains NIC", r10["observed_finding"])
         self.assertIn("Ten other P4-only family rows remain", r10["observed_finding"])
         self.assertEqual(r11["status"], "OPEN")
         for session in ("Session 43", "Session 44", "Session 46", "Session 47"):
