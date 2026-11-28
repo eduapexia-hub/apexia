@@ -1,3 +1,17 @@
+## Latest verified update — 2026-11-28 (Senior Session 64: deployed Supabase schema/security dependency reconstruction)
+
+B2-F remains the only active sub-milestone; B2-G/H NOT STARTED. Session64 used only existing Supabase project metadata and read-only catalog SQL. Reconstructed 46 base tables (27 public, 19 jobs), 87 indexes, 45 policies, eight jobs views, seven SECURITY DEFINER functions plus two flagged mutable-path functions, and four relevant triggers (including auth.users). All 46 tables report RLS enabled; 20 have no policies (16 jobs + four public operational tables). Only jobs.job_notices, jobs.job_sources and jobs.jobs_live_version have explicit client SELECT policies; eight views provide the rest of the jobs client read surface.
+
+The repo/live mismatch is explicit: supabase/schema.sql defines 18 public tables, while live public has 27; nine deployed public tables are absent from the file, and live profiles/syllabus_map have expanded columns. The 19-table jobs schema is absent from inspected schema/migration SQL. Supabase migration inventory remains empty. No historical ledger entries fabricated.
+
+Full catalog-derived snapshot: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_SCHEMA_SECURITY_SNAPSHOT_2026-11-28.md`. Detailed audit appended to B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md. No Supabase writes, DDL, grants/revokes, policies, Auth/extension changes, data, migration, backup/restore, or deployment. Zero-budget rule observed; no paid branch or external DB.
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Security remediation is not applied; provenance, Stage1/2 persistence, backup/restore/rollback, and browser/auth runtime remain open. B2-G/H NOT STARTED; B2/M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md`.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 63: owner-mandated zero-budget continuation)
 
 B2-F remains the only active sub-milestone; B2-G/H remain NOT STARTED. Owner clarified the sequence as B2-F then B2-G and imposed a hard zero-monetary-budget rule. The quoted Supabase development-branch charge was explicitly not approved; no branch exists and none was created. No paid upgrades, paid environments, or other billable operations are authorised. Continue only with existing/free resources; if isolation, backup/restore, or runtime proof cannot be achieved at zero cost, record the limitation rather than spend or waive the gate.
