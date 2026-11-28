@@ -1572,3 +1572,29 @@ AS $function$ begin new.updated_at = now(); return new; end $function$
 - Security-definer functions have distinct purposes: search RPC; profile-role and owner/admin RLS helpers; user-creation and role-escalation triggers; and operational count helpers. Their EXECUTE ACLs must be treated individually, not blanket-revoked.
 - `jobs.bump_live_version()` is a trigger function with a mutable default search path; the other mutable-path finding is `public.touch_syllabus_map()`.
 - This snapshot does not infer historical provenance, intended product visibility, or permission correctness. Any remediation must be object-specific and validated without risking live data.
+
+
+## Supplemental security dependency checks (Session 64)
+
+- `public` schema USAGE is granted to PUBLIC; `jobs` schema USAGE is granted to anon and authenticated. This confirms the schema namespaces are reachable to API roles, but object ACLs and RLS still determine effective access.
+- Client SELECT grants in `jobs` are limited to the eight `*_public` views plus the three policy-backed base tables `job_notices`, `job_sources`, and `jobs_live_version`. The 16 other jobs base tables have no client policy; service_role has operational table privileges.
+- The live public schema has anon/authenticated table grants across numerous content and operational tables; RLS policies therefore remain a critical security boundary. Four public operational tables have RLS enabled and no policies: `apexia_editorial_blueprint_upload_chunks`, `mail_log`, `push_log`, and `push_subscriptions`. Their no-policy state is fail-closed under normal RLS enforcement, but broad grants warrant review; do not treat grant presence alone as data exposure.
+- The public RLS policy dependency query found `public.is_owner_admin()` referenced by owner/admin policies across audit_logs, chapters, current_affairs, email_jobs, exam_families, exams, feed_items, lessons, notifications_posts, plans, profiles, questions, resources, site_settings, sources, subjects, syllabus_map, test_questions and tests. `public.apexia_current_profile_role()` is referenced by the authenticated profile-update policy. Neither helper can be indiscriminately revoked from authenticated without redesigning and retesting its policy path.
+- Trigger inventory including `auth` found four enabled non-internal triggers relevant to reviewed functions:
+  - `auth.users.on_auth_user_created` → `public.handle_new_user()` (AFTER INSERT)
+  - `public.profiles.trg_prevent_profile_role_escalation` → `public.prevent_profile_role_escalation()` (BEFORE INSERT OR UPDATE)
+  - `public.syllabus_map.syllabus_map_touch` → `public.touch_syllabus_map()` (BEFORE UPDATE)
+  - `jobs.job_notices.trg_job_notices_version` → `jobs.bump_live_version()` (AFTER INSERT/UPDATE/DELETE, statement-level)
+- Trigger-only functions do not need direct client RPC EXECUTE grants merely to fire through their trigger. The profile helpers have separate policy/trigger dependencies and must be evaluated separately.
+- Full 46-table metadata, columns, defaults/checks, primary/foreign keys, 87 indexes, 45 policies, eight view definitions/ACLs, nine SECURITY DEFINER or flagged-path function definitions/ACLs, and three triggers within public/jobs are preserved in `B2F_SUPABASE_SCHEMA_SECURITY_SNAPSHOT_2026-11-28.md`. The separate auth.users trigger is recorded above.
+
+## Repository baseline comparison (Session 64)
+
+- The tracked `supabase/schema.sql` defines 18 public tables, while deployed public contains 27. Nine live public tables are not defined in that file: `resources`, `sources`, `feed_items`, `email_jobs`, `mail_log`, `push_subscriptions`, `push_log`, `apexia_editorial_blueprint_versions`, and `apexia_editorial_blueprint_upload_chunks`.
+- Several live public tables have material column drift from `supabase/schema.sql`; examples include expanded `profiles` and `syllabus_map` definitions. The live snapshot is authoritative for what exists now; repo SQL is a partial design/bootstrap artifact, not a faithful complete dump of deployed state.
+- Neither the two tracked public migrations nor `supabase/schema.sql` defines the deployed 19-table `jobs` schema. Supabase migration inventory is empty. No historical migration row has been fabricated.
+- The schema snapshot is catalog-derived metadata, not executable restore SQL. It does not contain row data, secrets, auth users, storage objects, extension configuration, grants outside recorded object ACLs, or a complete database dump.
+
+## Session 64 disposition
+
+Read-only reconstruction only. No Supabase writes, DDL, DML, grants/revokes, policy changes, Auth setting changes, extension changes, migration operations, backup/restore, or deployment occurred. Zero-cost constraint observed. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED.
