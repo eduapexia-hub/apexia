@@ -14,7 +14,6 @@ on:
       - "wrangler.toml"
       - "supabase/**"
       - ".github/workflows/b2f-static-export-validation.yml"
-      - "docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/**"
   pull_request:
     types: [opened, synchronize, reopened]
     branches: [jobs/m5-primary-recovery]
