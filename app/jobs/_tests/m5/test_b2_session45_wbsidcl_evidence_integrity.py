@@ -49,8 +49,10 @@ class Session45WBSIDCLevidenceIntegrityTests(unittest.TestCase):
         self.assertIn(("downloads-recruitment-category", "HTTP_ERROR", 404), states)
         origins = {urlsplit(r["url"]).netloc for r in self.manifest["assignment"]["routes"]}
         self.assertEqual(origins, {"www.wbsidcl.in"})
-        self.assertEqual(self.manifest["capture"]["network_policy"]["external_origins_fetched"], [])
-        self.assertEqual(self.manifest["capture"]["network_policy"]["tls_verification"], "urllib-default-verification-enabled")
+        self.assertEqual(self.manifest["wordpress_api_probes"], "DISABLED")
+        self.assertEqual(self.manifest["application_submission"], "NOT_PERFORMED")
+        self.assertEqual(self.manifest["canonical_or_assignment_changes"], "NONE")
+        self.assertEqual(self.manifest["robots_policy"], "robots.txt fetched first; 401/403 denied; unavailable/unknown fails closed; 404/410 treated as no published rules")
 
     def test_all_three_pagination_pages_and_terminal_state_are_proven(self):
         expected = [10, 10, 8]
