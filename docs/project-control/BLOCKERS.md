@@ -215,3 +215,13 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - Next independent route check is M5-FA-003 Bankura's 42-page declaration vs page-2 empty/unrecognised cached fixture. Keep page 1 and page 2 separate; do not infer a terminal page from the cached page-2 fixture.
 - No R-001/R-002/R-003 or G-02/CF-M5-07 blocker is waived. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
 
+
+
+## Senior Session 47 — Bankura pagination discrepancy and robots-204 outcome (2026-11-28)
+
+- M5-FA-003 cached page 1 has four rows and explicitly declares Page 1 of 42 with a page-2 link. Cached page 2 is an explicit EMPTY state (“No notice matched this category”) with no pagination controls. The existing parser's EMPTY result is accurate for page 2 only; it does not prove the 42-page archive is complete.
+- Fresh capture run 46121631461 requested only robots.txt; HTTP 204 / 0 bytes caused both page routes to be skipped under the fail-closed policy. No route content was fetched and no robots bypass attempted.
+- Session47 row-level CSV and three live-result tests added. Full validation run 46121742658 passed: 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity PASS.
+- **Pagination completeness remains OPEN.** Recheck only after a valid robots policy response or owner-approved access method. Do not infer terminal page or crawl 42 pages from cached evidence.
+- R-001/R-002 remain BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
+
