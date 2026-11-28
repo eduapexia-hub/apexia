@@ -1,3 +1,17 @@
+## 2026-11-28 — Senior Session 62: B2-F extended Supabase security/provenance audit
+
+- Continued B2-F only. Re-read master protocol, branch authority, Session61 report, M5 baseline, Stage2 schema reconciliation, current state, gates, work register and B2-F evidence.
+- Verified active branch/PR #10: OPEN / DRAFT / UNMERGED; head `68149f8ec8f2ccab7d5ceb7af4a6d57a71c6c461`; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`; 903 ahead / 0 behind.
+- Re-queried Supabase project, migrations, tables, catalog definitions, ACLs, policies and advisors read-only. Project ACTIVE_HEALTHY, PostgreSQL 17.11.0.018; migration inventory empty; deployed `jobs.job_notices` exists (7 rows) but no tracked DDL for jobs schema/job_notices found in inspected SQL.
+- Independently confirmed eight anon/authenticated-readable SECURITY DEFINER `jobs.*_public` views and seven SECURITY DEFINER functions executable by anon/authenticated. Compared function definitions/ACLs with both tracked migration files; live ACL state differs from at least the intended revokes. Reviewed policy dependencies; no blanket revokes/view conversions applied.
+- Security advisor: 8 view ERROR, 7 function anon WARN, 7 function authenticated WARN, 20 RLS/no-policy INFO, 2 mutable search_path WARN, pg_net in public WARN, leaked-password protection WARN. Performance: 24 unindexed FKs. Health: no lints.
+- No SQL/DDL, migration, grants/revokes, RLS, Auth setting, extension, data write, backup/restore, production deploy or Supabase branch creation.
+- Static/Cloudflare HTTP exact-code candidate from Session61 remains PASS: run 46163502678 on fb04230d3986c6f89a65a491eed3de3030f2bca6, 13/13 preview routes/assets HTTP 200. Current branch head is documentation-only beyond this code candidate; no browser/auth test.
+- B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H NOT STARTED. Report: `docs/project-control/session-reports/SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md`.
+
+
+---
+
 ## 2026-11-28 — Senior Session 61: B2-F preview verification and Supabase audit
 
 - Continued B2-F only; B2-G/H untouched. Read Library master protocol and current B2-F evidence/control records.
