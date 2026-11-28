@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-28 (Senior Session 56: B2-C complete with qualifications; B2-D ready)
+
+B2-C was accepted with qualifications as a bounded evidence/reconciliation deliverable. The 44-row register matches immutable Session30 and Session49 populations. Session55 capture run 46148935082 processed 13 eligible baseline-only candidates (M5-FA-023 held), 23 HTTP requests, 10 exact-source route GETs HTTP 200 with complete saved bodies/SHA-256, and 3 fail-closed skips (TLS verification, robots HTTP 204, cross-origin robots redirect). Nine bodies were text-reviewed; M5-FA-051's 1,303,524-byte body is hash-recorded but content-unreviewed. The manifest-aware validator and 10 focused tests passed in exact-head run 46150821694 on candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`. All 44 rows retain no canonical/assignment change. Residual route, pagination and lifecycle gaps remain explicit.
+
+**Next: B2-D is ready but NOT STARTED.** Its scope is 54 non-corpus source reviews plus the original 13 family and 2 listing disputes. Keep those populations distinct from 19 family differences, 44 route differences and 268 identity rows. Read Session56 report and B2-D source pointers before starting.
+
+At the final live PR check before this control-index commit, PR #10 was OPEN / DRAFT / UNMERGED; head `956bed8b1a0b3c5f12620541dec4ec4b7d4dbb1a`; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`; branch 805 ahead / 0 behind. Re-fetch after control-index commit.
+
+B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; R-001/R-002 remain separately blocked; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED. No merge, deployment or production change.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 56: B2-C completion with qualifications)
 
 - **B2-C accepted with qualifications as a bounded evidence/reconciliation deliverable.** The 44-row register matches immutable Session30 and Session49 populations; 30 prior evidence overlays and 14 baseline-only rows remain separate.
