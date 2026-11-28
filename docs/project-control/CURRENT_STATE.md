@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-28 (Senior Session 63: owner-mandated zero-budget continuation)
+
+B2-F remains the only active sub-milestone; B2-G/H remain NOT STARTED. Owner clarified the sequence as B2-F then B2-G and imposed a hard zero-monetary-budget rule. The quoted Supabase development-branch charge was explicitly not approved; no branch exists and none was created. No paid upgrades, paid environments, or other billable operations are authorised. Continue only with existing/free resources; if isolation, backup/restore, or runtime proof cannot be achieved at zero cost, record the limitation rather than spend or waive the gate.
+
+Fresh checks: Supabase project ACTIVE_HEALTHY; development branch inventory empty. PR #10 OPEN / DRAFT / UNMERGED on `senior/m5-b2-identity-reconciliation-2026-11-27`, base `jobs/m5-primary-recovery`, observed head `67f2fd4229dba41738cb53445c8fa28e46de4baa`. Read-only catalog check only; no database changes. Existing exact-SHA static/Cloudflare preview pass remains run 46163502678 on `fb04230d3986c6f89a65a491eed3de3030f2bca6` (13/13 preview paths HTTP 200), not browser/auth/persistence/backup proof.
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Security object remediation, schema/migration provenance, Stage1/2 persistence, backup/restore/rollback, and browser/auth runtime evidence remain open. B2-G/H NOT STARTED; B2/M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md`.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 62: extended Supabase security/provenance audit)
 
 B2-F remains the only active sub-milestone. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 OPEN / DRAFT / UNMERGED; Session62 starting/current audit head `68149f8ec8f2ccab7d5ceb7af4a6d57a71c6c461` (subsequent Session62 control commits are documentation-only).
