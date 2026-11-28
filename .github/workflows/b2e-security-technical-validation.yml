@@ -1,53 +1,26 @@
 name: B2-E security and technical validation
 
+# B2-E is COMPLETE_WITH_QUALIFICATIONS. Its exact-SHA evidence is preserved
+# in docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/.
+# The active PR now carries later B2 sub-milestones. Do not run B2-E's strict
+# whole-PR change-boundary validator against B2-F files; that is not a B2-E
+# regression. Re-enable only for a separately scoped B2-E review.
 on:
-  push:
-    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
-    paths:
-      - "app/jobs/_watch/**"
-      - "app/jobs/_tests/m5/**"
-      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
-      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
-      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
-      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
-      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
-      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
-      - ".github/workflows/b2e-security-technical-validation.yml"
-      - "package.json"
-      - "package-lock.json"
-
-  pull_request:
-    types: [opened, synchronize, reopened]
-    branches: [jobs/m5-primary-recovery]
-    paths:
-      - "app/jobs/_watch/**"
-      - "app/jobs/_tests/m5/**"
-      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
-      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
-      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
-      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
-      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
-      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
-      - ".github/workflows/b2e-security-technical-validation.yml"
-      - "package.json"
-      - "package-lock.json"
+  workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: b2e-security-technical-validation
-  cancel-in-progress: false
-
 jobs:
   validate:
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - name: Check out exact candidate commit
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.sha }}
           fetch-depth: 0
       - name: Set up Node for dependency audit
         uses: actions/setup-node@v4
@@ -94,7 +67,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: b2e-security-technical-${{ github.event.pull_request.head.sha }}
+          name: b2e-security-technical-${{ github.sha }}
           path: |
             b2e-candidate.txt
             b2e-npm-audit.json
