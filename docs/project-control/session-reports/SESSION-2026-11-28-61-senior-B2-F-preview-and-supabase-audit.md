@@ -61,3 +61,10 @@ B2-F cannot be sealed as accepted. Static and Cloudflare HTTP gates now PASS, bu
 5. Re-fetch PR #10, branch head, Cloudflare status and exact Actions evidence before continuing.
 
 **Session end status:** B2-F is not ready to hand off as complete and is not ready to advance to B2-G. The static/preview HTTP preflight is complete; the remaining gates are explicit blockers, not silently waived.
+
+
+## Final continuity checkpoint
+
+- **End-of-session control-centre checkpoint before this report metadata amendment:** `537f988cd6f6432fccb8b29f31f77470180ff5f4` (Session 61 report index, work register, acceptance gates, blockers, current state, evidence index, README and session log were all committed and verified on GitHub).
+- The exact code candidate remains `fb04230d3986c6f89a65a491eed3de3030f2bca6`; documentation-only commits followed it. No B2-G/H files or work were started.
+- The final live branch head must be re-fetched by the next senior before any work; PR #10 remains OPEN / DRAFT / UNMERGED.
