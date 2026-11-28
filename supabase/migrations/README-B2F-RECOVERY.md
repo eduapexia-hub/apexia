@@ -33,7 +33,7 @@ The validation migration-list API returned eight entries on the 2026-11-29 reche
 
 - Production project `apexia Project` remains unchanged by this work.
 - Validation project `apexia-b2f-validation` remains the isolated candidate.
-- Validation contains eight ledger entries and the eight SQL files here were recovered byte-for-byte from their stored SQL statements (with a final newline added for file formatting).
+- Validation contains eight ledger entries and the eight SQL files here were recovered exactly from their stored SQL statements (the repository files add one trailing newline for formatting).
 - Validation security advisor currently reports 13 RLS-enabled tables without policies and one authenticated-executable SECURITY DEFINER helper, `public.is_owner_admin()`.
 - All 13 no-policy tables were checked for client table privileges: anon and authenticated have no SELECT, INSERT, UPDATE or DELETE privilege on any of them. Their no-policy state is therefore an intentional deny-by-default boundary, subject to future application contract review.
 - `public.is_owner_admin()` is the remaining SECURITY DEFINER helper needed by owner-only RLS policies. Its body checks `auth.uid()` against the owner profile, it has a fixed `search_path`, and it is executable by authenticated/service_role only (not anon). Its advisor warning is documented, not silently ignored.
