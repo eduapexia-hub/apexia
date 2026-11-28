@@ -1,3 +1,13 @@
+## 2026-11-28 — Senior Session 48: 54-row non-corpus source-review coverage reconciliation (B2 only)
+
+- Starting branch checkpoint after Session 47 control update: `fd797f6c67d38f7a29a4e7e72b7fb7c25b4c9a36`; PR #10 remains open/draft/unmerged.
+- Independently unioned Sessions 31–37 row-level non-corpus identity review files and matched all 54 unique review keys to the 54-row canonical non-corpus crosswalk. 53 exact canonical slug matches plus one documented Session 35 map from `kalyani-university` to `university-of-kalyani`; 54/54 canonical rows covered, zero remaining unreviewed. All row-level records retain `canonical_or_assignment_change=NONE`.
+- Added `B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv`; updated 54-row crosswalk dispositions to point to this coverage matrix.
+- Reconciled residuals: R-003 remains NOT_ADJUDICATED for the 268-authority population, but the stale “10 non-corpus rows remain” action is removed; R-005 is SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS; R-010/R-011 remain OPEN; R-022 PARTIALLY_VERIFIED. Explicitly preserved that 54/54 source-review coverage is not legal identity closure or 54 standalone/current feeds.
+- GitHub Actions [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) PASS on candidate SHA `93fc49df258e18c9816a0df72791e087a2c8c5b0`: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS; B2 CSV/final integrity PASS.
+- No canonical/assignment changes; no application/reader production dispatch, DB/schema/migration, security, Cloudflare or deployment changes.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 not adjudicated for all 268; R-005 bounded review complete with qualifications; R-010/R-011 open; R-022 partial; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
+
 ## 2026-11-28 — Senior Session 47: Bankura pagination and robots-204 adjudication (B2 only)
 
 - Continued on the B2 branch after Session 46. M5-FA-003 page-1/page-2 cached fixtures independently re-read with the actual `reader_table.read_listing` parser and SHA-256 checks.
