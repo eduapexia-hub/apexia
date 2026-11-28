@@ -1,3 +1,12 @@
+## 2026-11-28 — Senior Session 65: B2-F object-level least-privilege matrix
+
+- Starting branch `senior/m5-b2-identity-reconciliation-2026-11-27`, head `6fc3bdfbc914b680b06d4f72680a17b703f88b88`, PR #10 OPEN/DRAFT/UNMERGED.
+- Re-read full ApexJobMasterGPT.md, latest archive reports and B2-F control/evidence. Sole senior execution; no junior.
+- Read-only Supabase ACL review: 27 public + 19 jobs tables; public grants broad for anon/authenticated; postgres and supabase_admin public default ACLs broad; jobs direct SELECT on job_notices and job_sources includes internal columns; eight owner-executed views; nine reviewed functions and trigger dependencies. No database write or configuration change.
+- Added least-privilege matrix and commented-only not-approved SQL proposal. Evidence commits: `b98ccb82e89153b55c581641c86e33f072d1d161`, `93c1dc094ae64f607d174ca6ff2fa5224f4da400`, session report commit `44da833c30aa68b840a582dc78fe16c11662ca54`.
+- SQL syntax execution/ACL simulation, free non-production environment, backup/restore/rollback, browser/auth and persistence tests remain blocked. B2-F IN_PROGRESS/BLOCKED/NOT ACCEPTED; B2-G/H NOT STARTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md`.
+
 ## 2026-11-28 — Senior Session 64 supplemental ACL/default-privilege review
 
 - Inspected pg_default_acl, schema USAGE, relation grants and sequence ACLs read-only.
