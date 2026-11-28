@@ -577,7 +577,7 @@ The owner retired junior-agent work for this project. This B2-B packet was execu
 - **Task ID:** B2-C
 - **Title:** Route, pagination and lifecycle reconciliation
 - **Owner/executor:** Apexia Senior Project Controller — sole developer/controller under owner directive D-PC-036.
-- **Status:** IN_PROGRESS — Session 55 kickoff and first evidence package committed; no B2-C acceptance decision.
+- **Status:** COMPLETE WITH QUALIFICATIONS — senior Session 56 disposition recorded after Session55 live-capture reconciliation and exact-HEAD validator/test PASS.
 - **Repository:** `eduapexia-hub/apexia`
 - **Active branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
 - **Integration path:** Existing PR #10 only; OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery`.
@@ -626,6 +626,18 @@ Reconcile all 44 route-literal discrepancies against first-party evidence, route
 - Offline validators, source-integrity tests and exact-SHA CI pass; limitations and failed runs remain in the record.
 - R-011 route-related evidence is reconciled; R-001/R-002 and CF-M5-07 populations remain distinct and separately controlled.
 - Senior session report, evidence index, work register, roadmap, current state and branch authority agree.
+
+### Senior Session 56 disposition — B2-C complete with qualifications
+
+- **Decision:** ACCEPTED WITH QUALIFICATIONS as the B2-C route/pagination/lifecycle evidence-reconciliation deliverable only.
+- Exact population: 44/44 unique IDs match both immutable Session30 baseline and Session49 cumulative overlay; 30 prior overlay rows and 14 baseline-only rows remain distinct.
+- Session55 capture run 46148935082: 13 eligible baseline-only candidates, 23 HTTP requests, 10 permitted route GETs (all HTTP 200 with complete saved bodies and SHA-256), 3 fail-closed skips (TLS verification, robots HTTP 204, cross-origin robots redirect); M5-FA-023 remains excluded for identity/host conflict.
+- Nine of ten successful route bodies were text-reviewed. M5-FA-051's 1,303,524-byte body is saved and hash-verified but not content-reviewed because the GitHub text-fetch interface could not expose the oversized blob.
+- All 13 capture outcomes, route roles, provenance, hashes, explicit unknown pagination/lifecycle states and row-specific remaining actions are recorded in the 44-row register. No single-page terminal/archive or current-open-recruitment inference is made.
+- Exact-HEAD workflow [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) PASS on `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`: 44-row validator PASS; 10 focused tests PASS; manifest/register reconciliation confirms 13 candidates, 10 GETs, 3 skips and 23 requests.
+- All 44 rows retain canonical/assignment change NONE and authorization NO. No application, family, parser, reader, DB/schema, security, deployment, production or Supabase change.
+- Residual row-level actions remain open and qualified: three robots/TLS/redirect blocks; M5-FA-023 identity hold; M5-FA-051 oversized body review; M5-FA-033 exact recruitment destination; mixed-feed item filtering/lifecycle; M5-FA-038 ASP.NET pagination; pagination/lifecycle proof for all single captures.
+- **B2-D readiness:** next separate work package is source-review and evidence-integrity closure for the 54 non-corpus source reviews and the original 13 family + 2 listing disputes. Those are separate populations; do not substitute 19 family deltas or 44 route deltas. B2-D is NOT STARTED. No B2-wide acceptance, G-02 pass, CF-M5-07 closure, B2-G independence or B2-H seal is implied.
 
 ### Protected boundaries and acceptance
 No canonical identity, host, alias, source URL, assignment, family, parser, reader, application, DB/schema, security, deployment, production or Supabase changes without separate authority. No B2-D/E/F/G/H work is folded into B2-C. B2-G must be independent of all B2-A–F authors/material implementers. B2-H requires G PASS and owner authorisation. B2-C task completion is not B2 acceptance; B2 acceptance is not M5 acceptance.
