@@ -1,3 +1,19 @@
+## Latest verified update — 2026-11-28 (Senior Session 62: extended Supabase security/provenance audit)
+
+B2-F remains the only active sub-milestone. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 OPEN / DRAFT / UNMERGED; Session62 starting/current audit head `68149f8ec8f2ccab7d5ceb7af4a6d57a71c6c461` (subsequent Session62 control commits are documentation-only).
+
+**Independent read-only Supabase recheck:** project `apexia Project` (`grpljrehqhauydoxvgwx`) ACTIVE_HEALTHY, PostgreSQL 17.11.0.018. Migration inventory remains empty. Live `jobs` schema has 19 tables and `jobs.job_notices` has seven rows; no tracked migration/DDL for that schema or table was found in inspected repo SQL. Eight `jobs.*_public` views are SELECT-granted to anon/authenticated and run with view-owner privileges; their projections include watch/source operational metadata. Seven SECURITY DEFINER functions have anon/authenticated EXECUTE; exact function intents and ACLs were compared with the two tracked migrations, and live grants do not fully match the tracked revoke intent. 20 RLS-enabled tables have no policies (fail-closed absent bypass), two mutable search_path warnings, pg_net in public, leaked-password protection disabled, and 24 unindexed FKs. Health advisor returned no lints.
+
+**No production remediation applied:** mass conversion of views to SECURITY INVOKER could break intended public reads because jobs base tables are not client-granted; blanket function revokes could break profile/owner RLS policy dependencies; trigger functions differ from RPC endpoints. Object-by-object security plan and explicit owner approval are required before changing production. No database writes, DDL, grants/revokes, Auth settings, extension changes, backup/restore or deployment.
+
+Session61 exact-SHA static/preview HTTP pass remains valid on code candidate `fb04230d3986c6f89a65a491eed3de3030f2bca6` (run 46163502678, 13/13 Cloudflare paths HTTP 200). It does not establish browser interaction, authenticated/unauthenticated behavior, live Supabase client operation, persistence or backup/restore. Stage1/Stage2 remain in-memory and the live `job_notices` semantics/provenance are not approved.
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Required: owner-approved object-specific security remediation; recover jobs-schema DDL/migration provenance and explain empty ledger; approve Stage1/2 contract and disposable non-production persistence proof; staging backup/restore/rollback drill; browser/auth runtime tests. B2-G/H NOT STARTED; B2/M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md`.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 61: B2-F static + Cloudflare HTTP PASS; Supabase audit reveals unresolved gates)
 
 Active B2 sub-milestone: **B2-F only**. Branch `senior/m5-b2-identity-reconciliation-2026-11-27`; verified candidate HEAD `fb04230d3986c6f89a65a491eed3de3030f2bca6` at the end of Session 61 code validation; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
