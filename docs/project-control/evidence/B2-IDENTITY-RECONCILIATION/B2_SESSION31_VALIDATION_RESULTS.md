@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–48 — reproducible validation results
 
-- Candidate SHA tested: 86178059d30fd20c1835873902d8825e302cea44
+- Candidate SHA tested: 93fc49df258e18c9816a0df72791e087a2c8c5b0
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, Session 48 54-row non-corpus source-review coverage reconciliation, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -70,8 +70,17 @@
 
 ### M5 offline unit suite
 - Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
-- Exit code: 1
+- Exit code: 0
 
+test_scert_stage1_keeps_published_date_out_of_application_window_fields (test_wp_html.SourceGroundedTableProfileTests.test_scert_stage1_keeps_published_date_out_of_application_window_fields) ... ok
+test_scert_table_uses_subject_not_view_link_as_title (test_wp_html.SourceGroundedTableProfileTests.test_scert_table_uses_subject_not_view_link_as_title) ... ok
+test_table_page_without_terminal_evidence_stays_incomplete (test_wp_html.SourceGroundedTableProfileTests.test_table_page_without_terminal_evidence_stays_incomplete) ... ok
+test_table_profile_does_not_follow_an_unapproved_external_attachment_host (test_wp_html.SourceGroundedTableProfileTests.test_table_profile_does_not_follow_an_unapproved_external_attachment_host) ... ok
+test_wbswc_fixture_matches_captured_body_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_fixture_matches_captured_body_hash) ... ok
+test_wbswc_job_opportunities_table_maps_summary_date_and_pdf (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_job_opportunities_table_maps_summary_date_and_pdf) ... ok
+test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline) ... ok
+test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash) ... ok
+test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments) ... ok
 test_cross_origin_final_redirect_is_recorded_and_not_parsed (test_wp_rest.CollectionTests.test_cross_origin_final_redirect_is_recorded_and_not_parsed) ... ok
 test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns (test_wp_rest.CollectionTests.test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns) ... ok
 test_cross_origin_media_relation_is_never_fetched (test_wp_rest.CollectionTests.test_cross_origin_media_relation_is_never_fetched) ... ok
@@ -104,43 +113,25 @@ test_custom_type_uses_rest_base_and_excludes_private (test_wp_rest.DiscoveryTest
 test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malformed_api_index_is_not_empty) ... ok
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
-======================================================================
-FAIL: test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268)
 ----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 59, in test_residual_register_reflects_coverage_without_overclaiming_268
-    self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'do not claim all 54 have standalone hosts' not found in 'Preserve the 54/54 source-review coverage matrix and resolve remaining row-specific host, alias, recruitment-role, pagination and lifecycle qualifications; obtain owner approval before canonical changes. Do not claim all 54 have standalone hosts or live recruitment feeds.'
+Ran 258 tests in 32.560s
 
-----------------------------------------------------------------------
-Ran 258 tests in 31.390s
-
-FAILED (failures=1)
+OK
 
 ### Session 48 non-corpus source-review coverage integrity
-- Exit code: 1
+- Exit code: 0
 
 \ntest_53_exact_keys_and_one_explicit_kalyani_key_mapping (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_53_exact_keys_and_one_explicit_kalyani_key_mapping) ... ok
 test_54_row_crosswalk_dispositions_link_to_session48_coverage (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_54_row_crosswalk_dispositions_link_to_session48_coverage) ... ok
 test_all_54_canonical_rows_have_one_unique_source_review (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_all_54_canonical_rows_have_one_unique_source_review) ... ok
 test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47) ... ok
-test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268) ... FAIL
+test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268) ... ok
 test_session_counts_evidence_and_no_canonical_changes (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_session_counts_evidence_and_no_canonical_changes) ... ok
-
-======================================================================
-FAIL: test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 59, in test_residual_register_reflects_coverage_without_overclaiming_268
-    self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'do not claim all 54 have standalone hosts' not found in 'Preserve the 54/54 source-review coverage matrix and resolve remaining row-specific host, alias, recruitment-role, pagination and lifecycle qualifications; obtain owner approval before canonical changes. Do not claim all 54 have standalone hosts or live recruitment feeds.'
 
 ----------------------------------------------------------------------
 Ran 6 tests in 0.004s
 
-FAILED (failures=1)
+OK
 
 ### Session 47 Bankura live capture evidence integrity
 - Exit code: 0
@@ -177,7 +168,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.006s
+Ran 5 tests in 0.007s
 
 OK
 
@@ -216,6 +207,6 @@ OK
 - Result: PASS
 - Counts: {"external_hosts_fetched": 0, "large_pdf_state": "TOO_LARGE_NOT_SAVED", "listing_bytes": 81233, "listing_links": 73, "panel_pdf_bytes": 45586, "robots_http_status": 200, "routes": 4, "scribe_pdf_bytes": 61186}
 
-Overall result: FAIL
+Overall result: PASS
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
