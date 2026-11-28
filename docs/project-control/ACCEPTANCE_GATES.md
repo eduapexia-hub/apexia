@@ -1,3 +1,23 @@
+## Session 69 acceptance-gate update — 2026-11-28
+
+| B2-F gate | Status | Evidence / remaining condition |
+|---|---|---|
+| Production schema-only reconstruction | PASS | 46 tables / 466 columns / 161 constraints / 87 indexes / 8 views / 9 functions / 4 triggers / 45 policies / 7 sequences; catalog-derived SQL snapshot |
+| Repository migration/schema reconciliation | PARTIAL / OPEN | Current-state snapshot committed; production migration ledger empty and historical chain not proven |
+| Isolated schema deployment and validation | PASS | Free validation project; exact structural fingerprints matched before hardening |
+| Object-level security remediation | STAGING PASS / PRODUCTION OPEN | Candidate tested in validation only; supabase_admin defaults and production approval remain |
+| anon/student/owner/service_role runtime | PARTIAL | SQL role/JWT-claim simulations pass; real PostgREST/browser JWT checks not run |
+| Stage1/Stage2 persistence read-back | BLOCKED | No owner-approved persistence contract; stage outputs remain in-memory; no schema invented |
+| Backup, restore and rollback | PARTIAL / BLOCKED | Schema-only snapshot and transaction rollback test; no full logical backup or restore drill |
+| Auth configuration | OPEN | Prior leaked-password protection finding not changed; no Auth settings action available |
+| Production change approval | BLOCKED | Exact reviewed SQL plan, impact analysis and recovery proof required; production unchanged |
+| Formal B2-F acceptance | NOT ACCEPTED | All required gates above must close |
+| B2-G / B2-H | NOT STARTED | Must not begin before B2-F acceptance |
+
+Code validation remains tied to unchanged app SHA `fb04230d3986c6f89a65a491eed3de3030f2bca6` (run 46163502678, 13/13 preview HTTP checks). Since that SHA, the current PR branch changes are documentation/evidence only; no application or workflow files changed. This is not browser/auth acceptance.
+
+---
+
 ## Session 66 — B2-F security/runtime gate revalidation (2026-11-28)
 
 **Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** The read-only anon-role probe now confirms actual public access to 7 `jobs.job_notices` rows, 215 `jobs.job_sources` rows, 268 `jobs.authority_public` rows and 218 `jobs.watch_public` rows. All eight jobs views remain owner-executed and anon/auth SELECT-accessible; seven SECURITY DEFINER functions remain executable by anon/authenticated, including mail/push operational counters callable by anon. Public default ACLs for postgres and supabase_admin remain broad. No production changes were applied.
