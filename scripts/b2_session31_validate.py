@@ -30,6 +30,10 @@ def main():
     results.append(run_command("M5 offline unit suite", [
         sys.executable, "-m", "unittest", "discover", "-s", "app/jobs/_tests/m5", "-p", "test_*.py", "-v"
     ]))
+    wbsidcl_checks = run_command("Session 45 WBSIDCL evidence integrity", [
+        sys.executable, "-m", "unittest", "discover", "-s", "app/jobs/_tests/m5",
+        "-p", "test_b2_session45_wbsidcl_evidence_integrity.py", "-v"
+    ])
     route_checks = {"result": "FAIL", "failures": []}
     try:
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -496,13 +500,13 @@ def main():
     except Exception as exc:
         noncorpus_checks["failures"].append(f"{type(exc).__name__}: {exc}")
     noncorpus_checks["result"] = "PASS" if not noncorpus_checks["failures"] else "FAIL"
-    all_pass = all(x["returncode"] == 0 for x in results) and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS" and wbsetcl_reader_checks["result"] == "PASS" and wbssc_capture_checks["result"] == "PASS"
+    all_pass = all(x["returncode"] == 0 for x in results) and wbsidcl_checks["returncode"] == 0 and route_checks["result"] == "PASS" and control_checks["result"] == "PASS" and wordpress_checks["result"] == "PASS" and family_checks["result"] == "PASS" and noncorpus_checks["result"] == "PASS" and wbsetcl_capture_checks["result"] == "PASS" and wbsetcl_reader_checks["result"] == "PASS" and wbssc_capture_checks["result"] == "PASS"
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True).stdout.strip()
     lines = [
-        "# B2 Session 31 + Sessions 35–43 — reproducible validation results", "",
+        "# B2 Sessions 31 and 35–45 — reproducible validation results", "",
         f"- Candidate SHA tested: {sha}",
         "- Date: 2026-11-28 (Asia/Kolkata)",
-        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.",
+        "- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, and the M5 offline unit suite.",
         "- No canonical data, assignments, application data, database, security or deployment state was changed.", "",
         "## Results", "",
     ]
@@ -510,6 +514,9 @@ def main():
         lines += [f"### {item['label']}", f"- Command: {item['command']}", f"- Exit code: {item['returncode']}", ""]
         tail = (item["stdout"] + "\n" + item["stderr"]).strip().splitlines()
         lines += tail[-45:] + [""]
+    lines += ["### Session 45 WBSIDCL evidence integrity", f"- Exit code: {wbsidcl_checks['returncode']}", ""]
+    wbsidcl_tail = (wbsidcl_checks["stdout"] + "\\n" + wbsidcl_checks["stderr"]).strip().splitlines()
+    lines += wbsidcl_tail[-35:] + [""]
     lines += ["### 28-row route capture integrity", f"- Result: {route_checks['result']}",
               f"- Counts: {json.dumps(route_checks.get('counts', {}), sort_keys=True)}"]
     if route_checks["failures"]:
@@ -547,7 +554,7 @@ def main():
               "A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.", ""]
     REPORT.write_text("\n".join(lines), encoding="utf-8")
     summary = {"candidate_sha": sha, "validators": [{"name": x["label"], "exit_code": x["returncode"]} for x in results],
-               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "wbsetcl_reader_integrity": wbsetcl_reader_checks, "wbssc_capture_integrity": wbssc_capture_checks, "overall": "PASS" if all_pass else "FAIL",
+               "route_capture_integrity": route_checks, "project_control_integrity": control_checks, "wordpress_profile_integrity": wordpress_checks, "family_reader_integrity": family_checks, "noncorpus_identity_integrity": noncorpus_checks, "wbsetcl_capture_integrity": wbsetcl_capture_checks, "wbsetcl_reader_integrity": wbsetcl_reader_checks, "wbssc_capture_integrity": wbssc_capture_checks, "wbsidcl_session45_integrity": {"exit_code": wbsidcl_checks["returncode"], "result": "PASS" if wbsidcl_checks["returncode"] == 0 else "FAIL"}, "overall": "PASS" if all_pass else "FAIL",
                "report": str(REPORT.relative_to(ROOT))}
     print(json.dumps(summary, indent=2))
     return 0 if all_pass else 1
