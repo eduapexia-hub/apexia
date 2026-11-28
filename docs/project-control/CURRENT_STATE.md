@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-28 (Senior Session 47: Bankura pagination and robots-204 adjudication)
+
+- **Target:** M5-FA-003 Bankura recruitment listing; P4 page 1 previously declared 42 pages and linked page 2, while the cached page-2 fixture appeared empty.
+- **Cached fixtures independently rechecked:** page 1 = 122,940 bytes, SHA-256 `5049d4521caf627477fe1918387260338135b326636657a25f5ee585ff9dfb24`, reader ITEMS / 4 rows, Page 1 of 42 with page-2 link. Page 2 = 116,665 bytes, SHA-256 `05fd98087c3740bfa8fc2ecba9a0fbf64b38866c600d012caa11b60ee2d86f35`, reader EMPTY because site explicitly states no notice matches, no pagination controls. The two states are not equivalent; page 2 does not prove 42-page completeness.
+- **Fresh capture:** [run 46121631461](https://github.com/eduapexia-hub/apexia/actions/runs/46121631461) passed six offline tests, then requested only `robots.txt`; HTTP 204 / 0 bytes. Both page routes were skipped fail-closed. No page GET, external CDN, WordPress API, retry, bypass, application submission or canonical/assignment change.
+- **Row-level evidence:** `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION47.csv` records cached fixture hashes/states, live robots result, skipped routes and next action. Pagination completeness remains OPEN.
+- **Validation:** [run 46121742658](https://github.com/eduapexia-hub/apexia/actions/runs/46121742658) PASS on tested SHA `6c0b3042bb3e6c5438a68255922f71aa900ec54e`: 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS; B2 CSV/final integrity and all existing bounded checks PASS.
+- **B2 status unchanged:** IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+- **Next:** continue with an independent identity/family reconciliation slice that does not substitute for the missing original 13+2 dispute records.
+
 ## Latest verified update — 2026-11-28 (Senior Session 46: Alipurduar robots-204 route adjudication)
 
 - **Target:** M5-FA-001 Alipurduar recruitment route `https://alipurduar.gov.in/notice_category/recruitment/`; prior P4 sample count=5 conflicts with a later empty cached page.
