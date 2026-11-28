@@ -60,9 +60,9 @@ class Session45WBSIDCLevidenceIntegrityTests(unittest.TestCase):
             path = CAPTURE_DIR / "wbsidcl-in" / f"route-0{page}.html"
             html = path.read_text(encoding="utf-8")
             self.assertIn(f"Page {page} of 3", html)
-            tbody = re.search(r"<tbody\\b[^>]*>(.*?)</tbody>", html, flags=re.I | re.S)
+            tbody = re.search(r"<tbody\b[^>]*>(.*?)</tbody>", html, flags=re.I | re.S)
             self.assertIsNotNone(tbody, f"page {page} has no notice tbody")
-            rows = re.findall(r"<tr\\b", tbody.group(1), flags=re.I)
+            rows = re.findall(r"<tr\b", tbody.group(1), flags=re.I)
             self.assertEqual(len(rows), count, f"page {page} notice count mismatch")
         terminal = (CAPTURE_DIR / "wbsidcl-in/route-03.html").read_text(encoding="utf-8")
         pagination = re.search(r'<div class="pagination">(.*?)</div>', terminal, flags=re.I | re.S)
