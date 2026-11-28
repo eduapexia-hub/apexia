@@ -253,3 +253,8 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - **Missing source/config artifacts:** family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json are not present in the preserved B0 recovery package. The 443,860,271-byte original workspace archive was not copied into the package due unrelated/private content.
 - **Owner action:** supply the four relevant original artifacts if available, or explicitly approve a bounded replacement adjudication method and its acceptance implications. Do not invent original IDs or substitute 19 family / 44 route differences.
 - **B2-D:** IN_PROGRESS / BLOCKED / NOT ACCEPTED. The 54-row evidence-integrity sub-deliverable is verified with qualifications. Do not start B2-E until B2-D is accepted.
+
+
+## B2-D historical-source limitations — Session 58
+
+Owner-approved Option 2 is implemented and B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded recovery-disposition deliverable. Fifteen new synthetic recovery IDs (13 family + 2 listing) document that the original row-level records are unavailable in the preserved evidence; they do not recover or adjudicate original values. R-001 and R-002 therefore remain OPEN/BLOCKED as historical-source/content risks and must be carried into B2-G and the global G-02/CF-M5-07 review. The 19 family and 44 route discrepancy populations remain separate. See B2D_REPLACEMENT_DISPOSITION_METHOD.md and B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv.
