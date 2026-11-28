@@ -53,8 +53,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Audit locked npm dependencies
+      - name: Capture full locked dependency audit report
+        run: npm audit --json > b2e-npm-audit.json || true
+      - name: Record all-dependency advisories (informational; includes dev tooling)
+        continue-on-error: true
         run: npm audit --audit-level=high
+      - name: Gate production dependency advisories
+        run: npm audit --omit=dev --audit-level=high
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -89,6 +94,7 @@ jobs:
           name: b2e-security-technical-${{ github.event.pull_request.head.sha }}
           path: |
             b2e-candidate.txt
+            b2e-npm-audit.json
             b2e-m5-unittest.txt
           if-no-files-found: warn
           retention-days: 14
