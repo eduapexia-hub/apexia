@@ -196,3 +196,12 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - **19 family deltas:** row-level register separates four observed WordPress HTML profiles from reader acceptance and preserves blocked, scope-mismatch, archive and P4-only rows. Eleven rows still have only P4 family labels.
 - **44 route deltas:** row-level register has 28 unfetched P4 candidates and 16 qualified evidence-specific states. Mixed notices/advertisements and partial pagination are not accepted as complete recruitment feeds.
 - **No scope substitution:** 19/44 do not replace 13+2. No canonical/assignment changes. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started.
+
+
+## Senior Session 45 — WBSIDCL route evidence and validation status (2026-11-28)
+
+- Session 44's M5-FA-057 route investigation is now independently rechecked: 28 listing items across 3 pages (10/10/8), terminal page confirmed, 13 route outcomes (12 HTTP 200, one 404), four PDF hashes/provenance/extraction records validated. This closes the specific page-1-only evidence gap for the current listing, not the full 44-route discrepancy population or historical archive.
+- Session 45 added five exact evidence-integrity tests and repaired the PDF/OCR test environment and race-safe CI receipt push. GitHub Actions run 46120245668 passed: 236 full M5 tests + 5 targeted tests; B2 CSV 20/1,756 and final integrity PASS.
+- **No blocker waived:** R-001/R-002 remain BLOCKED for the unrecovered original 13-family + 2-listing row IDs/definitions/source values; R-003 remains OPEN / NOT ADJUDICATED. The 19 family differences and 44 route differences are separate populations. G-02 remains FAIL; CF-M5-07 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
+- Next independent work may continue on evidence gaps that do not substitute for the missing original 13+2 records. No canonical/assignment changes were made.
+
