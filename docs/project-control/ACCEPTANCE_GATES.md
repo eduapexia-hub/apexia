@@ -1,3 +1,7 @@
+### Session 65 — application dependency review
+
+In-repository app and Edge Function callers are now mapped in the B2-F matrix. A likely student test workflow gap remains: student `lib/livepool.ts` queries `public.test_questions`, but the deployed RLS policy is owner-only; a published-parent SELECT policy is a candidate, not applied. The site settings public client reads only `apex-v1`; mail/push counters require internal owner/service-role authorization. No jobs view/RPC consumer was found in the checked-in jobs UI; external consumers are not ruled out. Browser/auth tests and any production permission change remain blocked.
+
 ## B2-F — Senior Session 65 object-level least-privilege review (2026-11-28)
 
 **Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** The read-only object-level matrix and commented-only candidate SQL are complete as review evidence. New high-priority findings: direct client SELECT on `jobs.job_notices` and `jobs.job_sources` exposes all columns of policy-visible rows; public default ACLs for both postgres and supabase_admin grant broad future privileges; eight views and nine functions require object-specific dispositions. No production ACL, RLS, view, function, Auth or migration changes were applied.
