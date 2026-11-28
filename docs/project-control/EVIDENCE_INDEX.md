@@ -1,3 +1,12 @@
+## Session 66 — B2-F live security/runtime evidence (2026-11-28)
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md` — exact HEAD/PR/workflow reconciliation, read-only Supabase catalog and anon-role probes, advisor results, Free-tier backup/branch constraints.
+- Supabase project `grpljrehqhauydoxvgwx`: ACTIVE_HEALTHY, PostgreSQL 17.11.0.018, organization Free plan; migration inventory empty; development branches empty.
+- Live anon-role SQL probe (read-only transaction): `jobs.job_notices=7`, `jobs.job_sources=215`, `jobs.authority_public=268`, `jobs.watch_public=218`; `mail_sent_today()` and `push_sub_count()` callable by anon. Internal mail/push tables returned zero rows under RLS.
+- Live catalog: 46/46 base tables RLS enabled, 0 FORCE RLS, 0/466 explicit column ACLs; public default ACLs broad for postgres and supabase_admin; eight jobs views owner-executed; seven SECURITY DEFINER functions executable by anon/authenticated.
+- Supabase official Free backup documentation: https://supabase.com/kb/faqs/platform/free-plan-backups and https://supabase.com/docs/guides/platform/backups. Security/view documentation: https://supabase.com/docs/guides/database/postgres/row-level-security and https://supabase.com/docs/guides/database/views.
+- GitHub PR #10 current head `eff1e4e61316559946038c0731d77a06059e7f26`; compare against last static/preview-tested SHA fb04230d3986c6f89a65a491eed3de3030f2bca6 shows 75 commits / 18 changed project-control-only files. Exact-head Actions runs 46171416861 and 46171416848 are B2 validations; no B2-F static workflow on exact head.
+
 ### Session 65 — application caller map and student test-link dependency
 
 - Matrix section 13 maps checked-in app and Edge Function callers for profiles, site_settings, content, tests/test_questions, feed/source, syllabus_map, mail/push tables and RPC counters.
