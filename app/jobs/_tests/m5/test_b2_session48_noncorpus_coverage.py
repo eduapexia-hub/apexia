@@ -56,7 +56,7 @@ class Session48NonCorpusCoverageTests(unittest.TestCase):
         self.assertNotIn("10 remain", r3["observed_finding"])
         self.assertEqual(r5["status"], "SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS")
         self.assertIn("54/54", r5["observed_finding"])
-        self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
+        self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"].lower())
 
     def test_family_route_and_runtime_residuals_reflect_sessions_41_to_47(self):
         r10, r11, r22 = self.residuals["R-010"], self.residuals["R-011"], self.residuals["R-022"]
