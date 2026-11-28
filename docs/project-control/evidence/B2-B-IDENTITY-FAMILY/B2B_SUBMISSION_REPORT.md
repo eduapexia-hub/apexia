@@ -35,3 +35,8 @@ Revalidate CSV syntax/width/unique keys/joins/hashes in repository runtime; insp
 ## Validation addendum
 
 Final re-fetch validation: 268 unique canonical slugs (214 corpus + 54 non-corpus), 145 unique P4 hosts, readiness 62/46/21/16, 62 unique assignments, 19 family differences, 184 unique manifest IDs; no row-width defects, invalid status/readiness values, missing family keys or malformed nonblank URL values in URL-typed columns. Six synthetic negative fixtures correctly rejected missing IDs, invalid status, malformed URL, unlinked evidence, hash mismatch and cross-population mismatch. These are structural in-memory probes, not repository runtime tests. Row-level source URLs/capture paths are included where present in source records; reused prior evidence is not represented as a new fetch. No new SHA-256 values are claimed for repository file bytes.
+
+
+## Exact result reference
+
+B2-B evidence-package snapshot commit (all seven outputs present and final validation addenda recorded): `26d226bbc287d090290203cf793b889b07720b35`. Subsequent commits on the same branch update project-control governance and archive records only; they do not alter the B2-B evidence files.
