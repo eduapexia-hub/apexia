@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-28 (Senior Session 48: non-corpus source-review coverage reconciliation)
+
+- **54-row source-review coverage:** independently unioned Sessions 31–37 row-level review CSVs and matched to all 54 canonical non-corpus crosswalk rows. 53 exact canonical-key matches + one Session 35 Kalyani historical-key mapping (`kalyani-university` → `university-of-kalyani`); 54/54 unique canonical rows covered; 0 remaining unreviewed non-corpus rows; all row-level changes remain NONE.
+- **Aggregate evidence:** added `B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv`; updated the 54-row reconciliation dispositions to reference the coverage matrix; preserved all detailed qualifications.
+- **Residual register:** R-003 remains NOT_ADJUDICATED for the full 268-authority population, but its stale “10 non-corpus rows remain” next action is removed. R-005 is now SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS for the 54-row subset. R-010 remains OPEN (10 P4-only family rows; M5-FA-055 source evidence does not change its recorded M5 assignment); R-011 remains OPEN (44 route differences); R-022 is PARTIALLY_VERIFIED (offline tests pass, live runtime/deployment not accepted).
+- **Validation:** [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) PASS on candidate SHA `93fc49df258e18c9816a0df72791e087a2c8c5b0`: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS; B2 CSV/final integrity and prior bounded checks PASS.
+- **Scope boundary:** 54/54 means row-level source-review coverage, not 54 legally resolved identities, 54 standalone hosts or 54 current recruitment feeds. The 214 historical corpus rows are not 214 fresh legal-identity adjudications; the full 268-authority identity population remains open.
+- **B2 remains IN_PROGRESS / NOT ACCEPTED:** R-001/R-002 BLOCKED; R-003 NOT_ADJUDICATED; R-005 source-review complete with qualifications; R-010/R-011 OPEN; R-022 PARTIALLY_VERIFIED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-28 (Senior Session 47: Bankura pagination and robots-204 adjudication)
 
 - **Target:** M5-FA-003 Bankura recruitment listing; P4 page 1 previously declared 42 pages and linked page 2, while the cached page-2 fixture appeared empty.
