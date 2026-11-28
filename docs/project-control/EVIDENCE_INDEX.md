@@ -1,3 +1,9 @@
+## B2-C — Senior Session 56 final report
+- Senior handover and qualified acceptance decision: `docs/project-control/session-reports/SESSION-2026-11-28-56-senior-B2-C-capture-reconciliation-and-qualified-completion.md`.
+- Capture reconciliation details: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_SESSION55_CAPTURE_RECONCILIATION.md`.
+- Exact-head B2-C validator/test PASS: [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694), candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`.
+- PR #10 at the final Session56 live check before this control-index commit: OPEN / DRAFT / UNMERGED; head SHA `956bed8b1a0b3c5f12620541dec4ec4b7d4dbb1a`; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`; 805 ahead / 0 behind. Re-fetch current head on next session.
+
 ## B2-C — Senior Session 56 capture reconciliation and qualified completion (2026-11-28)
 - 44-row route/pagination/lifecycle register: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv`.
 - Method and Session55 live-capture addendum: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_METHOD_AND_GAPS.md`.
