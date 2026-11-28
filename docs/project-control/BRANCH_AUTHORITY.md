@@ -159,3 +159,11 @@ At closeout PR #10 was re-fetched: OPEN / DRAFT / UNMERGED; head senior/m5-b2-id
 - Compare remains 911 commits ahead / 0 behind. PR metadata currently reports `mergeable=false`; do not merge or retarget. No B2-G/H work was created.
 - Session62 added only the report, control-centre records and read-only Supabase audit addendum. No application/canonical/reader/DB/migration/security/deployment code was changed.
 - The next senior must re-fetch PR #10 and branch head before any work. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED.
+
+
+## Session 69 branch state — 2026-11-28
+
+- Active branch remains `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains OPEN / DRAFT / UNMERGED against `jobs/m5-primary-recovery`. No merge, retarget or deployment performed.
+- Session 69 started at `5f4576f4625d5a54cf91f237bd01cb02282c3cf9`; implementation/evidence HEAD before control-archive synchronization was `629c4c2a888f09b8b3247c15c803650116339ce3`.
+- Compare from the last application-code validation SHA `fb04230d3986c6f89a65a491eed3de3030f2bca6` to Session 69 implementation HEAD showed documentation/evidence-only changes; no application or workflow files changed. The code SHA remains the last tested candidate.
+- Production Supabase was read-only. All schema/security writes were confined to the existing Free validation project. B2-F remains NOT ACCEPTED; B2-G/H NOT STARTED.
