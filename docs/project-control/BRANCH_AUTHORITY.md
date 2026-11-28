@@ -90,7 +90,7 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - B2-C accepted with qualifications as a bounded evidence/reconciliation deliverable; exact-head validator and ten tests passed in Actions run [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) on candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`.
 - Session55 capture run [46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082) PASS; manifest, 10 route GET bodies/hashes and three fail-closed outcomes are stored under the B2-C evidence folder.
 - PR #10 remains the sole integration path; OPEN / DRAFT / UNMERGED. Re-fetch live PR head/base/state after all Session56 control commits before handing over; do not merge, retarget or create a new PR.
-- B2-D is the next separate package (54 non-corpus source reviews + original 13 family / 2 listing disputes), NOT STARTED. No population substitution or scope collapse.
+- B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable. The owner-approved 15-case register records source-unrecoverability only; original 13+2 substantive content remains unknown and R-001/R-002 carry forward. No population substitution. B2-E is next and NOT STARTED.
 - No merge, force-push, branch deletion, production deployment or protected application/canonical/reader/DB/security change.
 
 
