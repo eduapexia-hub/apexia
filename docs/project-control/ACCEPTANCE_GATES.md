@@ -1,3 +1,24 @@
+## B2-F extended Supabase security/provenance review — Senior Session 62 (2026-11-28)
+
+**Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Session62 independently re-queried the deployed catalog, ACLs, policies and advisors. The audit is more complete; no remediation gate is passed by observation alone.
+
+| Gate | Status | Evidence / remaining requirement |
+|---|---|---|
+| Static export + Cloudflare preview HTTP | PASS (code candidate) | Run 46163502678 on fb04230d3986c6f89a65a491eed3de3030f2bca6; 13/13 preview paths/assets HTTP 200. No browser/auth proof. |
+| Supabase catalog and migration inventory | PARTIAL / BLOCKED | Live `jobs.job_notices` (7 rows), 19 jobs tables; migration list empty; tracked repo has two public-schema migrations but no jobs/job_notices DDL. Recover provenance/baseline. |
+| Public views and RPC security | BLOCKED / HIGH | Eight SECURITY DEFINER jobs views SELECT-granted to anon/authenticated; projections expose some operational watch/source metadata. Seven SECURITY DEFINER functions have anon/authenticated EXECUTE; live ACLs do not fully match tracked migration revoke intent. Require object-by-object owner-approved remediation and tests. |
+| RLS/policy matrix | PARTIAL | 20 RLS-enabled tables have no policies (fail-closed for ordinary roles); test grants and policies together with real anon/auth sessions. |
+| M5 Stage 1/2 persistence | BLOCKED | Stage1/2 remain in-memory. Live job_notices exists but semantics/provenance are unknown; approved contract and disposable non-production integration test absent. |
+| Backup/restore/rollback | BLOCKED | No safe staging drill evidence. |
+| Browser/auth runtime | BLOCKED | No interactive browser or anon/auth end-to-end evidence. |
+| Production changes | NOT AUTHORISED pending specific plan approval | No DDL, grants/revokes, RLS, Auth setting, extension, data write or production deploy performed. |
+
+Do not mass-convert views to SECURITY INVOKER without a replacement grant/access model; jobs base tables are not client-granted. Do not blanket-revoke authenticated from helper functions used by RLS policies. Distinguish trigger-only functions from RPC endpoints. No acceptance gate is waived. B2-G/H remain NOT STARTED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md`.
+
+---
+
 ## B2-F runtime/deployment acceptance — Senior Session 61 (2026-11-28)
 
 **Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Static and Cloudflare branch-preview HTTP checks now PASS. Supabase security/provenance, persistence, backup/restore/rollback and browser/auth runtime evidence remain open. B2-G/H NOT STARTED.
