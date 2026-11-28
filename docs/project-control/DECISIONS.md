@@ -305,3 +305,17 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Canonical policy:** No canonical, assignment, route or family values changed. M5-FA-023 correction remains separately owner-approval gated.
 - **Evidence:** `B2_ROW_LEVEL_FAMILY_ADJUDICATION_SESSION30.csv`, `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv`, `B2_SESSION30_HISTORICAL_13_2_RECOVERY_AND_ROW_LEVEL_ADJUDICATION.md`.
 - **Status:** ACTIVE; does not close CF-M5-07/G-02 or accept B2.
+
+
+## D-PC-034 — Accept and selectively integrate B2-A; preserve B2-G/H and M5 gates
+
+- **Date:** 2026-11-28
+- **Authority:** Senior independent review under ApexJobMasterGPT.md v2.0 and the B2-A task packet; owner retains final M5 and consequential merge authority.
+- **Reviewed submission:** `work/junior-b2-B2-A-session49-recovery-2026-11-28@2e23d9ee3faec06302bda059e46ecfc0c2c2fc34`.
+- **Decision:** ACCEPTED WITH QUALIFICATIONS for B2-A task deliverable only. Senior selectively integrated the five allowlisted artifacts into `senior/m5-b2-identity-reconciliation-2026-11-27` under PR #10; no whole-branch merge.
+- **Evidence:** `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md`; Session49 route overlay independent structural/key/path audit; 24-row inventory; 14-row gap matrix; Session52 report.
+- **Qualifications:** contemporaneous Session49 report absent; R-001/R-002 remain blocked; R-003 not adjudicated; R-005 qualified; R-010/R-011 open; R-022 partial. Historical CI does not validate new B2-A files; no application/security/runtime/deployment test was claimed.
+- **Integration boundary:** PR #10 remains OPEN / DRAFT / UNMERGED. The junior branch is not PR #10 head. B2-A selective integration is not B2-H final integration/seal.
+- **B2-G:** must be a read-only independent audit by a reviewer who did not author/materially implement B2-A–F; identity/conflict declaration, exact frozen SHA, complete evidence review, stable findings and closure proof required.
+- **B2-H:** requires B2-G PASS, complete PR #10 review and explicit owner authorisation for consequential merge/seal. B2 seal is separate from M5 acceptance.
+- **Unchanged status:** B2 IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.

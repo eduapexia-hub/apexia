@@ -235,3 +235,12 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - GitHub Actions run 46123252863 passed: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity PASS.
 - No canonical/assignment change. R-001/R-002 remain blocked; G-02 FAIL; CF-M5-07 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
 
+
+
+## Senior Session 52 — B2-A accepted with qualifications (2026-11-28)
+
+- Junior B2-A submission `2e23d9ee3faec06302bda059e46ecfc0c2c2fc34` was independently reviewed; exactly five allowlisted files; no protected source/application/canonical/DB/security/deployment paths changed.
+- Senior accepted B2-A with qualifications and selectively integrated its outputs under PR #10. The active B2 branch head after control synchronization is `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52`; PR #10 remains OPEN / DRAFT / UNMERGED.
+- The inventory now maps B2-A–H; B2-G remains blocked pending an independent reviewer and frozen complete package; B2-H remains blocked pending B2-G PASS and owner-authorised final integration/seal.
+- This does not waive R-001/R-002/R-003/R-010/R-011/R-022, G-02 or CF-M5-07; B2 and M5 remain not accepted.
+- Evidence: `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md`.

@@ -47,3 +47,11 @@ A complete recursive Git-tree comparison found 11 files on the predecessor absen
 - PR #10 description explicitly states that the existing B2 branch and draft PR were recovered and independent rechecks integrated into that branch.
 
 This record governs branch selection only. It does not change B2 acceptance, canonical data, assignments, application code, reader dispatch, database, security, Cloudflare or deployment state. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED; B3 remains NOT STARTED / NOT READY.
+
+
+## Active head update — Senior Session 52 (2026-11-28)
+
+- Active B2 branch head after B2-A review and control synchronization: `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52d`.
+- PR #10 remains OPEN / DRAFT / UNMERGED; head branch `senior/m5-b2-identity-reconciliation-2026-11-27`; base `jobs/m5-primary-recovery`.
+- B2-A junior submission `2e23d9ee3faec06302bda059e46ecfc0c2c2fc34` was selectively integrated by senior commit `caf07024d00e3f72e10c041dc73a0247090c8d52`; follow-up control synchronization commit `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52` records task acceptance and roadmap/session updates.
+- No merge, deployment, branch rewrite or canonical/application change.

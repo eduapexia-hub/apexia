@@ -14,3 +14,11 @@ Original B2-A CSVs: 16×15 inventory and 12×12 matrix; unique IDs, no blank/dup
 Historical CI 46123916160 failed overall due Session48 integrity; corrected 46124334345 passed on e13df33...; neither validates the new B2-A documents. No app/security/runtime/persistence/production/deployment tests run. No canonical, application, reader, route, assignment, DB/schema, security, Cloudflare configuration or deployment changes.
 
 **Decision: B2-A ACCEPTED WITH QUALIFICATIONS only.** Original 13+2 dispute evidence remains missing; R-001/R-002 blocked; R-003 not adjudicated; R-005 qualified; R-010/R-011 open; R-022 partial; G-02 fail; CF-M5-07 open. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started/not ready; M6 closed. PR #10 remains draft/unmerged. Next: owner may issue B2-B prompt; use updated senior branch/PR #10 head.
+
+
+## Repository closeout and exact ending state
+
+- Senior integration commit: `caf07024d00e3f72e10c041dc73a0247090c8d52`.
+- Senior control-centre synchronization commit: `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52`.
+- Exact ending branch HEAD at report close: `2ba6fa07c9b76e3cccb3f891c4418dee22a3f52`.
+- PR #10: OPEN / DRAFT / UNMERGED; head `senior/m5-b2-identity-reconciliation-2026-11-27`; base `jobs/m5-primary-recovery`.
