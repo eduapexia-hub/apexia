@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-28 (Senior Session 58: B2-D complete with qualifications)
+
+Owner approved Option 2, a bounded replacement recovery-disposition method. B2-D is COMPLETE_WITH_QUALIFICATIONS as an evidence/recovery-disposition deliverable only. Added 15 new case IDs: B2D-RF-001–013 (family) and B2D-RL-001–002 (listing). These are synthetic recovery-disposition IDs, not original historical IDs. Every row preserves original IDs/definitions/source pointers/individual decisions as NOT_RECOVERED and paired values as UNKNOWN. No mapping to the separate 19 family or 44 route discrepancy populations is made.
+
+Exact-head GitHub Actions run [46155561898](https://github.com/eduapexia-hub/apexia/actions/runs/46155561898) SUCCESS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf: original B2-D validator PASS; original focused tests 8/8 PASS; replacement disposition validator PASS (15 = 13 + 2); replacement tests 5/5 PASS. Historical deep-scan validation [46155561886](https://github.com/eduapexia-hub/apexia/actions/runs/46155561886) also SUCCESS. Existing 54/54 source-review integrity and 214 historical parser-register checks remain intact.
+
+The original 13+2 substantive dispute content/decisions remain unrecovered. R-001/R-002 stay OPEN/BLOCKED as historical-source limitations; R-003 remains NOT_ADJUDICATED; R-005 remains SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. No substantive historical decision, canonical identity, assignment, family, route, reader or URL change is claimed.
+
+B2-D is ready to hand off as COMPLETE_WITH_QUALIFICATIONS. B2-E remains NOT STARTED and was not touched. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED. PR #10 remains OPEN / DRAFT / UNMERGED; no merge or deployment was performed.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 57: B2-D evidence-integrity work; original 13+2 blocks final closure)
 
 B2-D has started under the owner-directed senior-only model. The read-only source-review/workbook audit and eight focused tests passed in GitHub Actions run 46153820568 on candidate SHA 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f. The 54 non-corpus source-review population reconciles 54/54; 183 recorded HTTP(S) evidence references span 72 hosts; all 54 rows retain an explicit 2026-11-28 check marker, primary evidence, next action, confidence and no canonical/assignment change. Key joins are 53 exact plus one explicit Kalyani mapping. Two display/taxonomy variations remain preserved, not rewritten. The 183 URLs are prior Session31–37 references; B2-D did not perform 183 new live fetches.
