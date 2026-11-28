@@ -2,7 +2,7 @@
 
 **Status:** IN PROGRESS / NOT ACCEPTED — Session 45 independently revalidated Session 44's WBSIDCL route and pagination evidence and repaired the full offline regression workflow. 236 M5 tests + 5 targeted WBSIDCL evidence tests PASS; 20 B2 CSVs / 1,756 rows and final integrity PASS. This does not resolve the original 13-family + 2-listing disputes or close B2.
 **Date:** 2026-11-28 (Asia/Kolkata)
-**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+**Active branch:** `senior/m5-b2-identity-reconciliation-2026-11-27` (PR #10; sole active B2 branch). **Historical predecessor:** `senior/b2-identity-reconciliation-2026-11-27` (retained for provenance only; do not push new work there). See `docs/project-control/BRANCH_AUTHORITY.md`.
 **Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`
 **Senior-only:** no junior task, execution, or review dependency.
 **Scope stop:** B2 only; B3 not started; M6 remains closed.

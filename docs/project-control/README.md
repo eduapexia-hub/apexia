@@ -59,6 +59,8 @@ The senior controls task selection, scope, allowlisted files, priority, branch/b
 
 ## Change control
 
+**B2 branch authority:** `BRANCH_AUTHORITY.md` is the single source of truth for the active B2 branch and PR mapping. Continue only on `senior/m5-b2-identity-reconciliation-2026-11-27` under PR #10. The similarly named `senior/b2-identity-reconciliation-2026-11-27` branch is a retained historical predecessor, not an active work branch.
+
 - The canonical development branch is `jobs/m5-primary-recovery`, not the repository default branch `main`.
 - The independent audit branch and PR #1 must remain unchanged unless the owner explicitly approves an action.
 - Work on isolated branches and use pull requests for meaningful changes.
@@ -82,4 +84,4 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 
 **Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. B2 is next but has not been started.
 
-**B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07. **B2:** active on `senior/m5-b2-identity-reconciliation-2026-11-27`, PR #10 open/draft/unmerged; Session 35 continues existing work. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
+**B1 integration:** PR #9 merged into `jobs/m5-primary-recovery` at `01a1cc8ea54b5064a4029565c259e919faea8e07`. **B2 branch authority:** `senior/m5-b2-identity-reconciliation-2026-11-27` is the only active B2 branch and PR #10 is its sole open/draft/unmerged integration request. `senior/b2-identity-reconciliation-2026-11-27` is retained as the historical predecessor only. See `BRANCH_AUTHORITY.md`. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.

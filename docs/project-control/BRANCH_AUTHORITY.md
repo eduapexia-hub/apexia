@@ -1,0 +1,49 @@
+# B2 branch authority and continuity record
+
+**Effective date:** 2026-11-28 (Asia/Kolkata)  
+**Scope:** M5 / B2 only  
+**Status:** One active B2 development branch; one retained historical predecessor.
+
+## Authoritative working location
+
+- **Canonical development/base branch:** `jobs/m5-primary-recovery`
+- **Only active B2 senior working branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Active B2 integration PR:** [#10 — B2: Senior identity reconciliation baseline](https://github.com/eduapexia-hub/apexia/pull/10)
+- **PR #10 base:** `jobs/m5-primary-recovery`
+- **PR #10 head:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Verified active branch HEAD at this record's creation:** `0f45c2912504f9ef7437235dd3653ea22a4e4c41`
+- **PR state at verification:** OPEN / DRAFT / UNMERGED.
+
+PR #10 is a pull request, not a branch. It is the review/integration record for the active branch above. All future B2 commits, session reports and validation receipts must be made on that active branch and within PR #10's scope.
+
+## Historical predecessor — retained, not active
+
+- **Historical branch:** `senior/b2-identity-reconciliation-2026-11-27`
+- **Verified predecessor HEAD before this governance update:** `fcf581e8f3762fd45ac82a4330727eb4152a7961`
+- Purpose: original B2 identity/host/route reconciliation checkpoint created on 2026-11-27.
+- It contains the initial evidence baseline and provenance. It is not a second active workstream and must not receive new B2 development commits.
+
+The two branch histories diverged from the same verified base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`. The original branch had 18 commits unique to its history; the active PR branch has 728 commits unique to its history at the comparison point. They are not a safe fast-forward pair. Do not merge the entire predecessor branch into PR #10: doing so would reintroduce an old project-control snapshot and duplicate/obsolete B2 evidence.
+
+A complete recursive Git-tree comparison found 11 files on the predecessor absent at the same path on the active branch. Four of those have byte-identical content under renamed paths in the active branch; seven have no byte-identical counterpart. The active branch contains later, expanded and independently validated reconciliation records, but the predecessor is retained as an immutable historical evidence reference. Its original commit SHA remains recorded above. No historical evidence is to be discarded merely to reduce branch count.
+
+## Mandatory operating rules
+
+1. Treat only `senior/m5-b2-identity-reconciliation-2026-11-27` as the active B2 development branch.
+2. Treat PR #10 as the sole active B2 integration/review request.
+3. Do not create another B2 senior branch or another B2 PR unless the owner explicitly authorizes a separate parallel workstream.
+4. Do not push new work to `senior/b2-identity-reconciliation-2026-11-27`; it is a historical predecessor only.
+5. Do not merge the predecessor branch wholesale. If a specific historical artifact is needed, compare its provenance and contents, then copy/reconcile that artifact individually into the active branch with an explicit source reference and validation.
+6. Do not delete, force-move or rewrite either historical commit lineage as part of routine B2 work. The predecessor is retained to protect auditability and recovery.
+7. At the start of each future session, verify the active branch HEAD, PR #10 head/base/state and this record. If they disagree, stop and reconcile before writing.
+8. Session reports, session log, current state, evidence index and B2 work register must all identify the same active branch and PR.
+
+## Verification evidence
+
+- GitHub PR #10 API snapshot: head branch and SHA matched the active branch; base is `jobs/m5-primary-recovery`; state OPEN; draft true; merged false.
+- Branch list and exact refs verified for both senior branches.
+- Both recursive Git trees were complete (not truncated); path and blob-SHA comparison performed.
+- The original B2 README explicitly described the predecessor as the initial 2026-11-27 checkpoint.
+- PR #10 description explicitly states that the existing B2 branch and draft PR were recovered and independent rechecks integrated into that branch.
+
+This record governs branch selection only. It does not change B2 acceptance, canonical data, assignments, application code, reader dispatch, database, security, Cloudflare or deployment state. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED; B3 remains NOT STARTED / NOT READY.

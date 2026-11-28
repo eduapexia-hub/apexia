@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 50)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-50-senior-B2-branch-authority-and-continuity-cleanup.md](SESSION-2026-11-28-50-senior-B2-branch-authority-and-continuity-cleanup.md) | Senior — B2 branch authority and continuity cleanup | Established one active B2 branch (`senior/m5-b2-identity-reconciliation-2026-11-27`) under PR #10; designated the original `senior/b2-identity-reconciliation-2026-11-27` branch historical-only after ancestry/tree comparison; preserved its provenance and unique artifacts; no destructive branch action. |
+
 ## New reports — 2026-11-28 (Session 48)
 
 | Report | Agent / task | Summary |

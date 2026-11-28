@@ -1,3 +1,12 @@
+## 2026-11-28 — Senior Session 50: B2 branch authority and continuity cleanup
+
+- Verified PR #10 is not a branch: its head is `senior/m5-b2-identity-reconciliation-2026-11-27`; its base is `jobs/m5-primary-recovery`; state OPEN / DRAFT / UNMERGED.
+- Verified the separate `senior/b2-identity-reconciliation-2026-11-27` branch is the original B2 checkpoint. Both senior branches share merge base `271595d05963fc1414fd3edf3afd3d057475b30e`, but diverged; comparison shows 728 active-branch commits and 18 predecessor-only commits.
+- Complete recursive tree comparison: 2,981 predecessor blobs and 3,328 active blobs; 11 predecessor files are absent at the same paths, four have byte-identical renamed counterparts and seven have no byte-identical counterpart elsewhere. Predecessor retained for evidence provenance; no wholesale merge or deletion.
+- Established one active B2 branch and one active PR. The old branch is historical-only. Created `BRANCH_AUTHORITY.md` and synchronized README, CURRENT_STATE, SESSION_LOG, session-report index and B2 evidence README; predecessor B2 README is marked historical-only.
+- No canonical/application/reader/DB/security/Cloudflare/deployment changes; no branch deletion, force update, PR retargeting or merge.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
 ## 2026-11-28 — Senior Session 48: 54-row non-corpus source-review coverage reconciliation (B2 only)
 
 - Starting branch checkpoint after Session 47 control update: `fd797f6c67d38f7a29a4e7e72b7fb7c25b4c9a36`; PR #10 remains open/draft/unmerged.

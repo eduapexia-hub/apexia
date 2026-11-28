@@ -1,3 +1,11 @@
+## Branch authority update — 2026-11-28 (Senior Session 50)
+
+- One active B2 branch is authoritative: `senior/m5-b2-identity-reconciliation-2026-11-27`, integrated only through PR #10 into `jobs/m5-primary-recovery`.
+- `senior/b2-identity-reconciliation-2026-11-27` is the original 2026-11-27 B2 baseline branch, retained as historical evidence/provenance only. Do not continue development there or merge it wholesale.
+- PR #10 is a pull request, not a branch. Its verified head is the active branch above; base is `jobs/m5-primary-recovery`; state OPEN / DRAFT / UNMERGED.
+- See `BRANCH_AUTHORITY.md` for ancestry, recursive tree comparison, preserved predecessor evidence and mandatory future branch rules.
+- No B2 acceptance status changed: B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
 ## Latest verified update — 2026-11-28 (Senior Session 48: non-corpus source-review coverage reconciliation)
 
 - **54-row source-review coverage:** independently unioned Sessions 31–37 row-level review CSVs and matched to all 54 canonical non-corpus crosswalk rows. 53 exact canonical-key matches + one Session 35 Kalyani historical-key mapping (`kalyani-university` → `university-of-kalyani`); 54/54 unique canonical rows covered; 0 remaining unreviewed non-corpus rows; all row-level changes remain NONE.
