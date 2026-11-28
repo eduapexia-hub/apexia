@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md](SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md) | Senior — B2F production security and persistence recheck | Rechecked production/validation grants, views, functions, RLS policies, migration ledgers and the Stage 1/Stage 2 contract. Confirmed production view exposure and outstanding backup/JWT/persistence gates; no database changes. B2F NOT SEALED. |
+
 | [SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md](SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md) | Senior — B2F migration recovery and acceptance gate review | Recovered and verified all eight validation migrations in GitHub; confirmed validation access controls and service-role RPC behaviour; found production still exposes eight SECURITY DEFINER views and seven SECURITY DEFINER functions; backup/restore, JWT and persistence gates remain open. B2F NOT SEALED; production unchanged. |
 
 | [SESSION-2026-11-29-24-senior-B2F-supabase-recovery-audit.md](SESSION-2026-11-29-24-senior-B2F-supabase-recovery-audit.md) | Senior — B2F Supabase recovery and independent audit | Recovered validation migrations and runtime ACL state; identified repo/control-plane drift, production/validation view differences, remaining advisor findings and missing persistence/backup/rollback evidence. B2F remains NOT SEALED; production unchanged. |
