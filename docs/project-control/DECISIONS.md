@@ -319,3 +319,20 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **B2-G:** must be a read-only independent audit by a reviewer who did not author/materially implement B2-A–F; identity/conflict declaration, exact frozen SHA, complete evidence review, stable findings and closure proof required.
 - **B2-H:** requires B2-G PASS, complete PR #10 review and explicit owner authorisation for consequential merge/seal. B2 seal is separate from M5 acceptance.
 - **Unchanged status:** B2 IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
+
+## D-PC-035 — Authorise B2-B bounded evidence collection; reserve adjudication to senior
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Senior project controller under ApexJobMasterGPT.md v2.0 and the accepted B2-A inventory; owner instruction authorises senior preparation and junior task activation.
+- **Decision:** B2-B is READY for isolated source-first identity/family evidence collection only. It is not an acceptance of B2, G-02, CF-M5-07 or M5.
+- **Task:** `B2-B — Source-first identity and family evidence reconciliation`; exact task packet in `docs/project-control/JUNIOR_TASKS.md`.
+- **Base:** `senior/m5-b2-identity-reconciliation-2026-11-27@3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`.
+- **Junior branch:** `work/junior-b2-B2-B-identity-family-evidence-2026-11-28`, created from the exact base SHA.
+- **Scope:** Evidence dossier for 268 canonical identities, 145 P4 readiness hosts, 62 assignments and 19 literal family differences. The original 13 family + 2 listing disputes and 54 non-corpus source-review population remain separate.
+- **Reserved authority:** Junior may collect/compare primary evidence and recommend questions; senior alone adjudicates identity/family/alias/route/reader assignments and controls integration. No canonical, family, reader, route, assignment, architecture, DB, security or deployment edits.
+- **Local working tree:** Junior's prior B2-A working tree is not observable through GitHub. Preserve and reconcile all staged, unstaged and untracked changes before branch switch; no destructive cleanup.
+- **Integration:** Existing PR #10 only, by senior selective integration after independent review. Junior branch is not PR #10 head; no second PR, merge, retarget, deployment or force update.
+- **Separate gates:** B2-A remains ACCEPTED WITH QUALIFICATIONS; B2 remains IN_PROGRESS / NOT ACCEPTED; B2-G remains blocked until A–F are accepted/frozen and an independent reviewer is appointed; B2-H remains blocked until G PASS and owner authorisation; M5 remains NOT ACCEPTED.
+- **Evidence limitation:** PR #10 issue state was retrieved as OPEN, but the connector did not expose live head/base/draft fields. Current PR metadata must be independently rechecked before integration.
+- **Status:** ACTIVE; B2-B task readiness only.
