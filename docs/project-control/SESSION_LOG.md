@@ -1,3 +1,15 @@
+## 2026-11-28 — Senior Session 63: B2-F zero-budget continuation
+
+- Owner clarified B2-F must complete before B2-G and imposed a hard zero-monetary-budget rule for the entire project.
+- Explicitly declined the quoted Supabase development-branch cost. Reconfirmed Supabase development-branch inventory is empty; no paid branch, upgrade, paid test environment, or other billable action was created or invoked.
+- Rechecked Supabase project ACTIVE_HEALTHY and read-only catalog state. No SQL/DDL, grants/revokes, policies, Auth, extension, data, migration ledger, backup/restore, or deployment changes.
+- Rechecked PR #10: OPEN / DRAFT / UNMERGED; active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; base `jobs/m5-primary-recovery`; observed head `67f2fd4229dba41738cb53445c8fa28e46de4baa`.
+- Existing exact-SHA static/Cloudflare preview pass remains run 46163502678 on `fb04230d3986c6f89a65a491eed3de3030f2bca6`, 13/13 preview paths HTTP 200; this does not prove browser/auth, persistence, or backup/restore.
+- Adopted a hard rule: use only genuinely free existing resources; do not assume availability implies free; if an isolation/backup/restore/runtime test requires spend, stop and record the gate as blocked rather than waive it.
+- B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H NOT STARTED. Report: `docs/project-control/session-reports/SESSION-2026-11-28-63-senior-B2-F-zero-budget-continuation.md`.
+
+---
+
 ## 2026-11-28 — Senior Session 62: B2-F extended Supabase security/provenance audit
 
 - Continued B2-F only. Re-read master protocol, branch authority, Session61 report, M5 baseline, Stage2 schema reconciliation, current state, gates, work register and B2-F evidence.
