@@ -360,7 +360,7 @@ Stop and ask the senior if the live count cannot be reproduced, a destination is
 - **Assigned junior:** Owner-selected junior agent/session; record the executing session in the submission report.
 - **Senior owner/reviewer:** Apexia Senior Project Controller
 - **Priority:** P0 — establishes a complete, traceable evidence baseline for the remaining B2 work.
-- **Status:** READY — owner has expressly re-authorised bounded junior execution on 2026-11-28, superseding the earlier J-SOURCE-003 note that no further junior assignment should be issued unless the owner changed that direction.
+- **Status:** ACCEPTED (with qualifications) — Senior Session 52, 2026-11-28. This accepts the B2-A task deliverable only; it does not accept B2 overall or M5.
 - **Working branch:** `work/junior-b2-B2-A-session49-recovery-2026-11-28`
 - **Exact starting SHA:** `4082994e6ff74843070c8aaf93f70b88eabf9327`
 - **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
@@ -460,4 +460,4 @@ Escalate to the senior if a source population is missing, denominator arithmetic
 9. Confirmation that only allowlisted files changed.
 10. Recommended status: SUBMITTED or BLOCKED. Only the senior may accept.
 
-**Senior acceptance:** Not yet performed. This task is READY for bounded junior execution. Submission is not acceptance.
+**Senior acceptance:** ACCEPTED WITH QUALIFICATIONS — 2026-11-28, Senior Session 52. Junior submission commit: 2e23d9ee3faec06302bda059e46ecfc0c2c2fc34. Senior selective integration commit: caf07024d00e3f72e10c041dc73a0247090c8d52 on the active branch under PR #10. The junior branch was not merged wholesale and is not PR #10's head. PR #10 remains OPEN / DRAFT / UNMERGED. B2-A is accepted as a task deliverable only; B2 remains IN_PROGRESS / NOT ACCEPTED and M5 remains NOT ACCEPTED. See docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md and Session 52 senior report.

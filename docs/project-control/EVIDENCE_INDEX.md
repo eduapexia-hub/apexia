@@ -1,3 +1,14 @@
+## B2-A — Senior Session 52 review and seal (2026-11-28)
+- Senior review and acceptance record: docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md
+- Session49 recovery report with senior addendum: docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SESSION49_RECOVERY_REPORT.md
+- Requirement/evidence inventory: docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_REQUIREMENT_EVIDENCE_INVENTORY.csv (24 rows × 15 columns after senior expansion)
+- Gap/blocker matrix: docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_GAP_BLOCKER_MATRIX.csv (14 rows × 12 columns after senior expansion)
+- Integrity report: docs/project-control/evidence/B2-A-SESSION49-RECOVERY/EVIDENCE_INTEGRITY_REPORT.md
+- Junior submission report (preserved unchanged): docs/project-control/session-reports/SESSION-2026-11-28-51-junior-B2-A.md
+- Senior session report: docs/project-control/session-reports/SESSION-2026-11-28-52-senior-B2-A-review-and-seal.md
+- Junior commit 2e23d9ee3faec06302bda059e46ecfc0c2c2fc34 selectively integrated by senior commit caf07024d00e3f72e10c041dc73a0247090c8d52 into the active B2 branch under PR #10. PR remains draft/unmerged.
+- B2-A accepted with qualifications only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED.
+
 ## Session 36 — 2026-11-28
 - `B2_ROW_LEVEL_NONCORPUS_IDENTITY_ADJUDICATION_SESSION36.csv` — six source-first adjudications; CEO West Bengal portal migration/role, FSDA/GBDA/JDA authority identity and route scope, GBDA domain/content-integrity conflict, High Court district-judiciary route, and WBPHIDCL recruitment route. All canonical/assignment changes NONE. Validation receipt: `B2_SESSION36_VALIDATION_RESULTS.md` (54/54 key-set integrity; 44/54 reviewed; 10 remaining; bounded structural parse only; no new CI PASS claimed).
 

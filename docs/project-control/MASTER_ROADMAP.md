@@ -279,3 +279,20 @@ Exact 13-family + 2-listing dispute IDs/definitions remain unrecovered; 19 famil
 
 ### Senior Session 28 — B2 final closeout disposition (2026-11-27)
 The closeout package and 20-register independent CSV audit passed (1,756 rows; zero failures). This does not close B2: the original 13-family + 2-listing IDs/definitions remain unrecovered; legal identity/host/route/family adjudication remains incomplete and no owner-approved exception exists. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED. B3 is not ready/not started; M6 closed. Preserve PR #10 as open draft pending owner review.
+
+
+## B2 submilestone map — 2026-11-28 (Senior Session 52)
+
+| Package | Scope | Dependency / exit evidence | Current status |
+|---|---|---|---|
+| B2-A | Session49 recovery and complete requirement/evidence inventory | Senior-reviewed provenance, distinct denominators, gap matrix and selective integration | ACCEPTED WITH QUALIFICATIONS |
+| B2-B | Identity and family reconciliation | A accepted; source-first identity/family decisions; 268/145/62/19 populations kept distinct | NOT STARTED |
+| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | NOT STARTED |
+| B2-D | Source-review and evidence-integrity closure | A plus relevant B/C evidence; qualified 54-row review and original 13+2 provenance handled | NOT STARTED |
+| B2-E | Security and technical validation closure | A–D outputs, final candidate diff, security and exact-SHA regression evidence | NOT STARTED |
+| B2-F | Runtime/deployment acceptance | E plus separately owner-authorised environment, persistence and operational evidence | BLOCKED |
+| B2-G | Independent final audit | A–F accepted/frozen; exact final SHA; independent read-only audit and closed findings | BLOCKED |
+| B2-H | PR integration and official B2 sealing | G PASS; exact PR #10 head/base/checks/reviews; explicit owner authorisation for consequential merge/seal | BLOCKED |
+
+B2-A acceptance is task-level only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED. B2-G reviewer must be independent of all B2-A–F authors/material implementers; the senior coordinates but cannot self-certify its own work as the independent audit. The owner remains final authority for M5 acceptance. B2-H final B2 seal is separate from M5 acceptance.
+
