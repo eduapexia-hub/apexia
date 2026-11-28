@@ -370,3 +370,15 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Not accepted:** original 13 family + 2 listing dispute IDs/definitions/compared values/decisions remain unrecovered; family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json remain absent. R-001/R-002 remain BLOCKED. No owner-approved replacement method exists.
 - **Non-changes:** no canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
 - **Status:** B2-D IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2 overall IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## D-PC-039 — Owner-approved B2-D bounded replacement recovery-disposition method
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner approval in chat: “Option 2 plz.”
+- **Decision:** Implement a bounded replacement recovery/disposition method for the unavailable original 13 family + 2 listing dispute records. New IDs are B2D-RF-001–013 and B2D-RL-001–002. They record only that original row-level evidence is not recovered in the preserved evidence set; original IDs/definitions/compared values/source pointers/individual decisions remain NOT_RECOVERED or UNKNOWN.
+- **Non-substitution:** The replacement records are not mapped to the separate 19 family or 44 route discrepancy populations, nor to 214 historical parser rows, 62 P4-derived assignments, 54 non-corpus reviews or 268 canonical identities.
+- **Acceptance effect:** B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. R-001/R-002 remain open as substantive historical-source/content limitations; R-003 remains NOT_ADJUDICATED; R-005 remains SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. No waiver of G-02/CF-M5-07/B2/M5.
+- **Validation:** Actions run 46155561898 PASS on exact candidate SHA 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf; existing B2-D tests 8/8 and replacement tests 5/5 PASS; replacement population 15/15.
+- **Scope boundary:** B2-E remains NOT STARTED and is not begun by this decision. B2-F/G/H remain separately gated. No canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
+- **Status:** ACTIVE as a carry-forward risk/acceptance method; B2-D COMPLETE_WITH_QUALIFICATIONS; B2 overall NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
