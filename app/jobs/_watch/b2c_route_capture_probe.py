@@ -17,7 +17,7 @@ import urllib.parse
 
 from wp_capture_probe import CaptureRunner, origin_key
 
-ROOT = pathlib.Path(__file__).resolve().parents[4]
+ROOT = pathlib.Path(__file__).resolve().parents[3]
 DEFAULT_INPUT = ROOT / "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv"
 EXPECTED_IDS = {
     "M5-FA-002", "M5-FA-005", "M5-FA-013", "M5-FA-021", "M5-FA-022",
@@ -25,6 +25,7 @@ EXPECTED_IDS = {
     "M5-FA-049", "M5-FA-050", "M5-FA-051",
 }
 HELD_IDS = {"M5-FA-023"}
+OVERLAY = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv"
 
 
 def read_register(path: pathlib.Path) -> list[dict[str, str]]:
@@ -32,7 +33,7 @@ def read_register(path: pathlib.Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
-def build_assignment(row: dict[str, str]) -> dict:
+def build_assignment(row: dict[str, str], slug: str) -> dict:
     record_id = row.get("record_id", "").strip()
     if record_id in HELD_IDS:
         raise ValueError(f"{record_id}: identity/host conflict hold; capture prohibited")
