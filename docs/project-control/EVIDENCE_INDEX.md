@@ -512,6 +512,6 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv — 15 synthetic recovery IDs (13 family + 2 listing); original substantive fields explicitly NOT_RECOVERED / UNKNOWN.
 - docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_replacement_disposition_integrity.py and test_b2d_replacement_disposition_integrity.py — deterministic validator and five focused tests.
 - .github/workflows/b2d-source-review-integrity.yml — extended exact-PR workflow.
-- GitHub Actions run 46155561898 SUCCESS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf; original audit 8/8 tests PASS; replacement validator 15/15; replacement tests 5/5.
+- Final exact-head GitHub Actions run 46155905479 SUCCESS on 54d9735572aa2c4e696a13e7274f7d1d48888c07; original audit 8/8 tests PASS; replacement validator 15/15; replacement tests 5/5. Earlier implementation run 46155561898 also PASS.
 - docs/project-control/session-reports/SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md — complete session report and handover.
 - Limitation: original 13+2 substantive disputes remain unknown; R-001/R-002 carry forward. B2-D complete with qualifications only; B2-E NOT STARTED.
