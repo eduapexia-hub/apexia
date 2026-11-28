@@ -172,8 +172,8 @@ def audit_historical_214(root: Path = ROOT) -> dict[str, object]:
         raise ValueError("Historical 214 hosts do not exactly match current origin=corpus hosts")
 
     b2b_by_slug = {row["canonical_slug"]: row for row in b2b_historical}
-    if len(b2b_historical) != 214 or len(b2b_by_slug) != 214:
-        raise ValueError("B2-B identity register does not contain 214 unique historical rows")
+    if len(b2b_historical) != 214 or len(b2b_by_slug) != 214 or set(b2b_by_slug) != set(historical_slugs):
+        raise ValueError("B2-B identity register does not contain the exact 214 historical slug cohort")
     host_matches = sum(row.get("historical_host_match") == "YES" for row in b2b_historical)
     name_matches = sum(row.get("historical_name_match") == "YES" for row in b2b_historical)
     url_matches = sum(row.get("historical_source_url_match") == "YES" for row in b2b_historical)
@@ -467,6 +467,13 @@ def render_report(source: dict[str, object], workbooks: list[dict[str, object]],
         f"- Historical coarse parser distribution: {historical['parser_distribution']}.",
         "",
         "This is a recovered historical 214-authority register with coarse parser labels. It supersedes the older statement that no historical 214 register was available. It does not establish current legal identity, a detailed P4/M5 family crosswalk, a runnable reader, or a source universe. The current 268 authority corpus still has 214 origin=corpus plus 54 non-corpus records; the 145-host P4 readiness snapshot and 62-row M5 assignment reconstruction remain separate populations. No parser/family assignment or canonical data is changed by this audit.",
+        "",
+        "### Chronology and supersession of earlier recovery notes",
+        "",
+        "- The older Prior_Apexia B0 Recovery Bible (Recovery Ledger rows 2–3 and START HERE rows 3–4) and Prior_FullWebsiteJobEngine workbook (Read me row 3 and Reconciliation summary row 19) state that the historical 214 parser register was not recovered. Those statements predate the targeted B0_214_Parser_Recovery_Evidence workbook and are superseded only for the existence/provenance of the coarse 214 parser register.",
+        "- The later B0_214 workbook's Read me rows 2–10 and Recovery disposition rows 2, 4–6, and 10 record the recovered 214 JSON, its reproduction hash, the 20-file source-corpus provenance and the exact current 214-host cohort. This B2-D run independently checked the JSON hash, 214 JSON/CSV key fields, exact current slug/host sets and B2-B continuity matches.",
+        "- The older recovery ledger's row 4 remains current for the separate family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json artifacts: these remain absent. The 214 parser register is not those dispute/adjudication artifacts.",
+        "- Senior disposition: the historical 214 parser-register recovery is accepted as a source-recovery fact with qualifications; the detailed P4/M5 family mapping and original 13+2 dispute adjudications remain open. The immutable audit dossier and historical records are not edited.",
         "",
         "### Original 13+2 dispute artifacts",
         "",
