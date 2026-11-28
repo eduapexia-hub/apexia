@@ -70,7 +70,7 @@ class Session48NonCorpusCoverageTests(unittest.TestCase):
             self.assertIn(session, r11["observed_finding"])
         self.assertIn("44 route-literal differences", r11["observed_finding"])
         self.assertEqual(r22["status"], "PARTIALLY_VERIFIED")
-        self.assertIn("252 M5 tests", r22["observed_finding"])
+        self.assertIn("258 M5 tests", r22["observed_finding"])
         self.assertIn("live deployed reader acceptance", r22["observed_finding"])
 
     def test_54_row_crosswalk_dispositions_link_to_session48_coverage(self):
