@@ -69,3 +69,10 @@ Parsed source row counts: authorities 268; structural audit 268; P4 hosts 145; a
 ## Boundary
 
 No canonical identity, alias, host promotion, recruitment role, family label, reader dispatch, assignment, parser, application, DB, security, deployment or production change is made. B2 remains IN_PROGRESS / NOT ACCEPTED; B2-G/H and M5 acceptance remain separate.
+
+
+## Validation addendum — post-generation checks
+
+The final committed registers were re-fetched and checked: 268/268 unique canonical slugs (214 corpus + 54 non-corpus); 145/145 unique P4 hosts; readiness counts 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND and 16 NEEDS-BROWSER; 62/62 unique assignment IDs; 19/19 literal family differences; 184 unique manifest capture IDs; zero CSV row-width defects; zero invalid evidence/readiness statuses; zero missing family keys; zero malformed nonblank URL values in URL-typed columns. Six synthetic negative fixtures were rejected: missing ID, invalid status, malformed URL, unlinked evidence, hash mismatch and cross-population mismatch. These are in-memory structural probes, not a repository test-suite run.
+
+The identity, host and family registers now carry row-level evidence URLs and/or capture paths where those were present in the source registers. The 184-row manifest expands the core repository evidence index with 54-row source-review references, assignment-level source references and 19 family-difference evidence references. Reused evidence is explicitly labelled as prior evidence, not a fresh capture. New SHA-256 values remain unclaimed where raw bytes were unavailable.
