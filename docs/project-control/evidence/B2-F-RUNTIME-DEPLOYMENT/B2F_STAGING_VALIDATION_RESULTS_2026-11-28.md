@@ -6,7 +6,7 @@
 - Active branch: `senior/m5-b2-identity-reconciliation-2026-11-27`
 - PR: #10, OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 - Session start HEAD: `5f4576f4625d5a54cf91f237bd01cb02282c3cf9` (Session 68 end).
-- Implementation/evidence HEAD before this session's archive/control synchronization: `f3991d5bea663502f5de53d6ce372269447b5fef`.
+- Implementation HEAD before the Session 69 report/control synchronization: `f3991d5bea663502f5de53d6ce372269447b5fef`; initial validation-results evidence commit: `629c4c2a888f09b8b3247c15c803650116339ce3`; session report commit: `0b7dc303b3340a5f2dc483b01902f2cd53923e5a`.
 - Last application-code/static-preview tested SHA: `fb04230d3986c6f89a65a491eed3de3030f2bca6`. Compare from that SHA to implementation HEAD shows 29 changed files, all under `docs/`; no application or workflow files changed. Existing exact-code static/Cloudflare HTTP run 46163502678 remains the last relevant PASS (13/13 preview paths HTTP 200); no browser/API test is implied.
 
 ## 1. Supabase environments and safety boundary
@@ -38,7 +38,7 @@ Before security remediation, independent production-vs-validation catalog finger
 Artifacts:
 - `B2F_SCHEMA_ONLY_RECONSTRUCTION_2026-11-28.sql` — catalog-derived schema-only baseline; no row data.
 - `B2F_SCHEMA_RECONSTRUCTION_ACL_RECONCILIATION_2026-11-28.sql` and `..._2_2026-11-28.sql` — exact baseline ACL reconciliation.
-- The snapshot is current deployed state, not historical migration provenance. Production `supabase_migrations` inventory is still empty; no historical migration entries were fabricated.
+- The snapshot is current deployed state, not historical migration provenance. Production `supabase_migrations` inventory is still empty; no historical migration entries were fabricated. The repository's inspected `supabase/schema.sql` defines 18 public tables while production has 27 (nine live public tables are absent from that file); the 19-table `jobs` schema is absent from inspected repository DDL. Two tracked migration files exist in the repository, but the production migration ledger is empty. All 46 production tables have RLS enabled and 0 have FORCE RLS.
 - Production has provider-managed `pg_cron` and `pg_net` extensions that were not copied into validation. No dependency on those extension namespaces was found in the extracted application functions; scheduled jobs were not reconstructed.
 
 ## 3. Isolated security remediation candidate
