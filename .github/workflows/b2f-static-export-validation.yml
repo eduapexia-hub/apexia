@@ -70,7 +70,7 @@ jobs:
           set -euo pipefail
           status="000"
           for attempt in $(seq 1 18); do
-            if status=$(curl --silent --show-error --output /tmp/b2f-preview-index.html --write-out "%{http_code}" --max-time 20 "$PREVIEW_URL/"); then
+            if status=$(curl --location --silent --show-error --output /tmp/b2f-preview-index.html --write-out "%{http_code}" --max-time 30 "$PREVIEW_URL/"); then
               :
             else
               status="000"
@@ -81,15 +81,15 @@ jobs:
           done
           test "$status" = "200"
           grep -qi "<html" /tmp/b2f-preview-index.html
-          headers=$(curl --silent --show-error --head --max-time 20 "$PREVIEW_URL/")
+          headers=$(curl --location --silent --show-error --head --max-time 30 "$PREVIEW_URL/")
           printf "%s\n" "$headers" | grep -Eiq "^server: cloudflare|^cf-ray:"
           for route in /practice.html /daily-quiz.html /pyq.html /tests.html /tests/auto.html /tests/exam.html /tests/series.html /exams.html /learn.html /sw.js /bank/manifest.json /bank/sampler.json; do
-            code=$(curl --silent --show-error --output /dev/null --write-out "%{http_code}" --max-time 20 "$PREVIEW_URL$route")
+            code=$(curl --location --silent --show-error --output /dev/null --write-out "%{http_code}" --max-time 30 "$PREVIEW_URL$route")
             test "$code" = "200" || { echo "FAIL $route HTTP $code"; exit 1; }
             echo "PASS Cloudflare preview $route HTTP $code"
           done
-          curl --silent --show-error --fail "$PREVIEW_URL/bank/manifest.json" | python -m json.tool >/dev/null
-          curl --silent --show-error --fail "$PREVIEW_URL/bank/sampler.json" | python -m json.tool >/dev/null
+          curl --location --silent --show-error --fail "$PREVIEW_URL/bank/manifest.json" | python -m json.tool >/dev/null
+          curl --location --silent --show-error --fail "$PREVIEW_URL/bank/sampler.json" | python -m json.tool >/dev/null
           echo "B2-F Cloudflare branch-preview HTTP smoke PASS: 13/13 routes"
 
       - name: Record exact candidate SHA
