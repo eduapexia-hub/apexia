@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–49 — reproducible validation results
 
-- Candidate SHA tested: aefa4e7a5e9427090fabfc26b154164647e8cbec
+- Candidate SHA tested: 715161f7965d150da06d384b06b0948d2db351e6
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, Session 48 54-row non-corpus source-review coverage reconciliation, Session 49 cumulative 44-row route evidence overlay, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -72,15 +72,6 @@
 - Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
 - Exit code: 1
 
-test_cross_origin_final_redirect_is_recorded_and_not_parsed (test_wp_rest.CollectionTests.test_cross_origin_final_redirect_is_recorded_and_not_parsed) ... ok
-test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns (test_wp_rest.CollectionTests.test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns) ... ok
-test_cross_origin_media_relation_is_never_fetched (test_wp_rest.CollectionTests.test_cross_origin_media_relation_is_never_fetched) ... ok
-test_cross_origin_next_is_not_followed (test_wp_rest.CollectionTests.test_cross_origin_next_is_not_followed) ... ok
-test_duplicate_ids_are_counted (test_wp_rest.CollectionTests.test_duplicate_ids_are_counted) ... ok
-test_empty_collection (test_wp_rest.CollectionTests.test_empty_collection) ... ok
-test_empty_media_page_follows_source_next_link (test_wp_rest.CollectionTests.test_empty_media_page_follows_source_next_link) ... ok
-test_empty_media_page_with_declared_remaining_pages_is_partial (test_wp_rest.CollectionTests.test_empty_media_page_with_declared_remaining_pages_is_partial) ... ok
-test_empty_media_relation_is_a_complete_empty_relation (test_wp_rest.CollectionTests.test_empty_media_relation_is_a_complete_empty_relation) ... ok
 test_invalid_api_root_fails_closed_without_network_call (test_wp_rest.CollectionTests.test_invalid_api_root_fails_closed_without_network_call) ... ok
 test_malformed_media_object_without_source_url_is_not_a_file (test_wp_rest.CollectionTests.test_malformed_media_object_without_source_url_is_not_a_file) ... ok
 test_media_next_link_cannot_exceed_previously_declared_total_pages (test_wp_rest.CollectionTests.test_media_next_link_cannot_exceed_previously_declared_total_pages) ... ok
@@ -105,6 +96,15 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ======================================================================
+FAIL: test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 70, in test_family_route_and_runtime_residuals_reflect_sessions_41_to_47
+    self.assertIn(session, r11["observed_finding"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Session 43' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions39/41/42 family/reader), M5-FA-057 (Session44 28 items across three pages), and M5-FA-062 (Session43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
+
+======================================================================
 FAIL: test_later_row_level_updates_are_linked_to_correct_records (test_b2_session49_route_overlay.Session49RouteOverlayTests.test_later_row_level_updates_are_linked_to_correct_records)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
@@ -114,9 +114,9 @@ Traceback (most recent call last):
 AssertionError: 'NOT AN OPEN-VACANCY-FEED' not found in 'P4_LISTING_ROUTE_CONFIRMED_AS_OFFICIAL_RECRUITMENT_LANDING_PAGE; HISTORICAL_ROOT_ROUTE_RETAINED_AS_GENERAL_ENTRY; ROLE_SPLIT_NOT_ALIAS; PAGE COVERS 1st SLST-NTS 2025 AND 2nd SLST-AT 2025; NOT AN OPEN-VACANCY_FEED'
 
 ----------------------------------------------------------------------
-Ran 263 tests in 31.805s
+Ran 263 tests in 20.519s
 
-FAILED (failures=1)
+FAILED (failures=2)
 
 ### Session 49 cumulative route overlay integrity
 - Exit code: 1
@@ -137,24 +137,33 @@ Traceback (most recent call last):
 AssertionError: 'NOT AN OPEN-VACANCY-FEED' not found in 'P4_LISTING_ROUTE_CONFIRMED_AS_OFFICIAL_RECRUITMENT_LANDING_PAGE; HISTORICAL_ROOT_ROUTE_RETAINED_AS_GENERAL_ENTRY; ROLE_SPLIT_NOT_ALIAS; PAGE COVERS 1st SLST-NTS 2025 AND 2nd SLST-AT 2025; NOT AN OPEN-VACANCY_FEED'
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.003s
+Ran 5 tests in 0.002s
 
 FAILED (failures=1)
 
 ### Session 48 non-corpus source-review coverage integrity
-- Exit code: 0
+- Exit code: 1
 
 \ntest_53_exact_keys_and_one_explicit_kalyani_key_mapping (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_53_exact_keys_and_one_explicit_kalyani_key_mapping) ... ok
 test_54_row_crosswalk_dispositions_link_to_session48_coverage (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_54_row_crosswalk_dispositions_link_to_session48_coverage) ... ok
 test_all_54_canonical_rows_have_one_unique_source_review (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_all_54_canonical_rows_have_one_unique_source_review) ... ok
-test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47) ... ok
+test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47) ... FAIL
 test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268) ... ok
 test_session_counts_evidence_and_no_canonical_changes (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_session_counts_evidence_and_no_canonical_changes) ... ok
 
+======================================================================
+FAIL: test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47)
 ----------------------------------------------------------------------
-Ran 6 tests in 0.004s
+Traceback (most recent call last):
+  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 70, in test_family_route_and_runtime_residuals_reflect_sessions_41_to_47
+    self.assertIn(session, r11["observed_finding"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Session 43' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions39/41/42 family/reader), M5-FA-057 (Session44 28 items across three pages), and M5-FA-062 (Session43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
 
-OK
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+FAILED (failures=1)
 
 ### Session 47 Bankura live capture evidence integrity
 - Exit code: 0
@@ -164,7 +173,7 @@ test_live_capture_stops_after_robots_204 (test_b2_session47_bankura_live_capture
 test_row_level_addendum_preserves_open_pagination_gap (test_b2_session47_bankura_live_capture_result.Session47BankuraLiveCaptureResultTests.test_row_level_addendum_preserves_open_pagination_gap) ... ok
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.001s
+Ran 3 tests in 0.000s
 
 OK
 
@@ -191,7 +200,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.006s
+Ran 5 tests in 0.004s
 
 OK
 
