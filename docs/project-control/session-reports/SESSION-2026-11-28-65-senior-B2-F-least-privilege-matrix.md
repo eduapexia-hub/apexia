@@ -129,3 +129,8 @@ Inspected the active branch's `app/`, `components/`, `lib/` and Supabase Edge Fu
 **New likely student workflow gap:** live `test_questions` has only the owner RLS policy, while student code queries the table to assemble published tests. Additive SELECT limited to rows whose parent test is published is a candidate; it is not applied. The `site_settings` public client reads only `key='apex-v1'`, so the public policy can likely be narrowed to that key after checking other public keys/callers.
 
 No runtime browser/auth tests or production changes were performed.
+
+
+## Caller-review clarification
+
+The public site-settings client reads only `key='apex-v1'`; a key-scoped public SELECT policy is a candidate, while owner writes remain authenticated-owner only. The student live-test code's `lib/livepool.ts` queries `test_questions`, but deployed RLS currently has only the owner policy. This is a likely student live-test join gap; a published-parent SELECT policy is a candidate and remains unapplied. The mail counter is used by both the owner Admin Studio and mail-lifeline Edge Function; preserve owner + service_role, with an internal guard. The push counter is owner Admin Students UI only and needs an internal owner guard. The checked-in jobs pages use static generated data; no jobs view/RPC consumer was found in the inspected app source set.
