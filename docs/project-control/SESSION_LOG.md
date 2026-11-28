@@ -1,3 +1,16 @@
+## 2026-11-28 — Senior Session 61: B2-F preview verification and Supabase audit
+
+- Continued B2-F only; B2-G/H untouched. Read Library master protocol and current B2-F evidence/control records.
+- Starting branch HEAD `c6e80bcb715a3bae8fe98590df8b83f928db7ee4`; PR #10 OPEN/DRAFT/UNMERGED, base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Repaired B2-F preview smoke workflow to follow HTTP redirects after prior exact-head run 46160565375 failed on `/practice.html` HTTP 308. Workflow change commit `fb04230d3986c6f89a65a491eed3de3030f2bca6`.
+- Exact-head run [46163502678](https://github.com/eduapexia-hub/apexia/actions/runs/46163502678) PASS on `fb04230d3986c6f89a65a491eed3de3030f2bca6`: static build, route/bank integrity, bundle budgets, loopback HTTP and Cloudflare preview HTTP all PASS; 13/13 preview routes/assets HTTP 200. Artifact 15269884077. Cloudflare bot confirms branch preview deployment successful at https://senior-m5-b2-identity-reconc.apexiawb.pages.dev.
+- Supabase project `apexia Project` `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY, PostgreSQL 17.11.0.018. Read-only inventory: 27 public base tables and 19 jobs-schema tables. Live `jobs.job_notices` exists with 7 rows; `jobs.authority` 268; `jobs.exam` 35. Migration inventory empty. 46 RLS-enabled tables across public/jobs; 20 no-policy. Security advisor: 8 SECURITY DEFINER views at ERROR; seven SECURITY DEFINER functions callable by anon/authenticated; 2 mutable search_path warnings; extension pg_net in public; leaked-password protection warning. Performance advisor: 24 unindexed foreign keys. Health advisor: no lints. Exact details in B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md.
+- No DB writes/DDL/migrations/grants/RLS/function/view/Auth changes, secrets, production deploy or backup/restore action.
+- B2-F IN_PROGRESS/BLOCKED/NOT ACCEPTED. Remaining: security review/remediation authorization, schema/migration provenance, approved non-production persistence contract/proof, backup/restore/rollback, browser/auth interaction tests. B2-G/H not started.
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md`.
+
+---
+
 ## 2026-11-28 — Senior Session 60: B2-F runtime/deployment preflight
 
 - Owner directed senior-only start of B2-F; B2-G/H explicitly not started.
