@@ -276,3 +276,14 @@ Owner-approved Option 2 is implemented and B2-D is COMPLETE_WITH_QUALIFICATIONS 
 - B2-F is IN_PROGRESS / NOT ACCEPTED. B2-G/H remain NOT STARTED. SEC-B2E-001 remains OPEN / HIGH.
 
 - **B2E workflow boundary note:** runs 46159962864 and 46159993313 failed only because the B2-E validator correctly rejected later B2-F files outside its strict allowlist; regression steps were skipped. Prior B2-E exact-SHA passes remain valid. B2-E automatic workflow triggers are now manual-only on the active branch.
+
+
+## B2-F runtime/deployment blockers — Senior Session 61 (2026-11-28)
+
+- **B2F-ENV-001 — PARTIALLY RESOLVED / RECONCILIATION OPEN:** Supabase integration is now connected and read-only catalog/migration/grant/RLS queries succeeded for project `apexia Project`. The migration inventory is empty; live `jobs` schema includes `jobs.job_notices` (7 rows), not found in the previously inspected repository SQL. Reconcile deployed schema provenance and migration chain. No DB changes.
+- **B2F-RUNTIME-002 — PARTIAL PASS:** Exact-head Cloudflare branch-preview HTTP smoke now PASS on `fb04230d3986c6f89a65a491eed3de3030f2bca6`; 13/13 paths/assets HTTP 200 in run 46163502678. Browser-level and authenticated/unauthenticated interaction tests remain BLOCKED.
+- **B2F-SEC-004 — HIGH / OPEN:** Supabase security advisor reports 8 SECURITY DEFINER views at ERROR with anon/authenticated SELECT grants, seven SECURITY DEFINER functions executable by anon and authenticated, 20 RLS-enabled tables with no policies, two mutable function search_path warnings, pg_net in public, and leaked-password protection disabled. RLS/no-policy tables are fail-closed, but the view/function access model requires a reviewed security disposition. Do not alter production policies/grants/functions without explicit authorization.
+- **B2F-PERSIST-003 — BLOCKED:** M5 Stage 1/2 remain in-memory; no approved persistence contract or non-production persistence proof. Do not infer a new table or repurpose `feed_items.raw`.
+- **B2F-BACKUP-005 — BLOCKED:** Backup/restore/rollback staging drill not evidenced.
+- **B2F-PERF-006 — OPEN / REVIEW:** Supabase performance advisor reports 24 unindexed foreign keys. Review against actual query patterns before any index migration.
+- B2-F remains IN_PROGRESS / NOT ACCEPTED; B2-G/H NOT STARTED. No live DB changes or production deployment.
