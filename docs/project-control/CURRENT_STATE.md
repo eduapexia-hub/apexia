@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-28 (Senior Session 46: Alipurduar robots-204 route adjudication)
+
+- **Target:** M5-FA-001 Alipurduar recruitment route `https://alipurduar.gov.in/notice_category/recruitment/`; prior P4 sample count=5 conflicts with a later empty cached page.
+- **Fresh capture:** [run 46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [run 46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701) each requested only same-origin `robots.txt`; both received HTTP 204 / 0-byte body. Existing policy correctly treats 204 as unavailable/unknown and fails closed. Recruitment route was not fetched (one request per run); no API probe, external host, retry, application submission or policy bypass.
+- **Row-level evidence:** `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION46.csv` records both runs, 204/204, empty-body SHA-256, SKIPPED_ROBOTS_POLICY and NOT_REQUESTED route status. The route is not classified as empty, retired or unavailable.
+- **Validation:** [run 46121138276](https://github.com/eduapexia-hub/apexia/actions/runs/46121138276) PASS on tested SHA `2cdfba4ce15abdedeb850c477d20029ea2d4c311`: 243 M5 tests + 4 Session 46 tests + 5 Session 45 tests PASS; B2 CSV/final integrity and existing route, project-control, reader, family, identity, WBSETCL, WBSSC and WBSIDCL checks PASS.
+- **B2 status unchanged:** IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+- **Next:** M5-FA-003 Bankura 42-page declaration vs page-2 empty/unrecognised snapshot; keep both observations separate and do not infer pagination completeness.
+
 ## Latest verified update — 2026-11-28 (Senior Session 45: WBSIDCL evidence audit and validation repair)
 
 - **B2 branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains OPEN / DRAFT / UNMERGED. No competing branch or PR created.
