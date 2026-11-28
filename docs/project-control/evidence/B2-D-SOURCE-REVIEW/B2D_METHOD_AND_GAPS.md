@@ -1,6 +1,6 @@
 # B2-D — Method, evidence boundaries and remaining gaps
 
-**Status:** IN_PROGRESS — the 54-row evidence-integrity sub-deliverable is verified; final B2-D closure is BLOCKED pending recovery or an owner-approved treatment of the original 13 family + 2 listing disputes.  
+**Status:** COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable under owner-approved Option 2; the original 13+2 substantive disputes remain unresolved and are carried forward.  
 **Owner:** Senior Developer / Project Controller  
 **Active integration:** existing PR #10 only; no new branch or PR  
 **Scope authority:** B2-D row in B2-A's B2_REQUIREMENT_EVIDENCE_INVENTORY.csv; residuals R-001, R-002 and R-005.
@@ -109,22 +109,29 @@ The recovered 214 JSON/CSV, the 20-file corpus provenance, the 62-row reconstruc
 | R-003 — 268-wide identity adjudication | NOT_ADJUDICATED | 54 reviews and 214 historical continuity matches do not close 268 legal identities |
 | R-005 — 54 non-corpus review subset | SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS | Coverage/evidence integrity structurally checked; no canonical changes |
 
-No original dispute rows, IDs or decisions are to be invented. No exception is accepted by this document.
+No original dispute rows, IDs or decisions are invented. The owner-approved replacement method accepts only a bounded recovery/disposition record, not a substantive exception or waiver of the unresolved disputes.
 
 ## 6. Acceptance criteria and blocker
 
-B2-D can be submitted for senior acceptance only after:
+B2-D bounded acceptance criteria under the owner-approved replacement method:
 
 1. The 54-row source-review integrity checks remain reproducible on the final candidate SHA.
-2. The original 13+2 row-level records are recovered with stable IDs, dispute definitions, both compared values, source pointers and recorded decisions; **or** the owner explicitly approves a bounded replacement/exception methodology and its acceptance implications.
-3. Any recovered/derived replacement rows retain explicit provenance and do not overwrite original historical records.
-4. The senior independently reviews the complete evidence, tests and residual register.
-5. B2-D's final status and limitations are recorded in the project-control centre and session archive.
+2. The 214 historical parser register remains hash/key/cohort verified with all current legal-identity statuses explicitly UNVERIFIED.
+3. Exactly 15 new recovery-disposition cases are recorded: 13 family + 2 listing, using new B2D-RF/B2D-RL IDs and no invented original values.
+4. Every original ID, definition, compared value, source pointer and individual decision remains explicitly NOT_RECOVERED / UNKNOWN.
+5. No replacement ID is mapped to the 19 family or 44 route discrepancy populations, or to any other denominator.
+6. Deterministic validator and focused tests pass on the exact PR head; the prior 54-row integrity audit also passes.
+7. Senior review and all project-control/session archive updates are complete.
 
-Until the owner supplies the original artifacts or approves a replacement approach, B2-D remains **IN_PROGRESS / BLOCKED**, not accepted. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 remains FAIL; CF-M5-07 remains OPEN; M5 remains NOT ACCEPTED; B3 remains NOT READY / NOT STARTED; M6 remains CLOSED.
+**Disposition:** B2-D may be marked COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. The underlying historical disputes remain substantively unresolved: R-001/R-002 stay OPEN/BLOCKED as carried-forward risks. This method does not pass G-02, close CF-M5-07, accept B2 overall, accept M5, or authorise B2-E automatically. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 remains FAIL; CF-M5-07 remains OPEN; M5 remains NOT ACCEPTED; B3 remains NOT READY / NOT STARTED; M6 remains CLOSED.
 
 ## 7. Next action
 
-Request only the relevant original dispute/configuration artifacts if they are available: family_reconciliation.json and adjudication_register.json (plus db_watch_config.json and host_profiles.json if they are part of the same original evidence chain). If those files cannot be supplied, obtain the owner's explicit approval for a bounded replacement adjudication methodology before creating any replacement dispute records.
+The owner approved Option 2 on 2026-11-28. The replacement method, 15-row recovery-disposition register, validator and tests are now recorded in this folder. Reopen only if an authentic original artifact or independently verifiable archival source is supplied; preserve the replacement record and append the recovered original mapping separately.
 
 No canonical, assignment, source URL, host, reader, route, application, database, migration, security, deployment or production changes are authorised by B2-D.
+
+
+## 8. Owner-approved replacement disposition (Session 58)
+
+See `B2D_REPLACEMENT_DISPOSITION_METHOD.md` and `B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv`. The 15 new IDs record source-recovery outcomes only; no historical dispute definition, compared value, original ID or individual decision is inferred. The 19/44 populations remain separate. This closes B2-D's bounded evidence/recovery-disposition work with qualifications, while R-001/R-002 remain unresolved and carried forward.
