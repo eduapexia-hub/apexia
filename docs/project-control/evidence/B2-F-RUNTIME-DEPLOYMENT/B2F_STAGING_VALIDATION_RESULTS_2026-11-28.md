@@ -95,3 +95,13 @@ Synthetic fixture cleanup verified zero remaining test auth users, profiles, exa
 ## 7. Disposition
 
 **B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED.** B2-G and B2-H remain NOT STARTED. No B2/M5 acceptance, G-02 pass, CF-M5-07 closure, B3 readiness or M6 reopening is implied. Production is unchanged.
+
+## 8. Production advisor recheck after staging work (read-only)
+
+Production was rechecked after the validation candidate was applied. The production project remains unchanged; the following findings remain live in production:
+
+- Security advisor: 20 RLS-enabled/no-policy tables; 8 SECURITY DEFINER jobs views; 2 mutable search_path warnings; 1 pg_net-in-public warning; 7 SECURITY DEFINER functions executable by anon and 7 executable by authenticated; leaked-password protection disabled. Production health advisor returned zero lints.
+- Performance advisor: 24 unindexed foreign keys (INFO), 7 auth/RLS initplan warnings, 8 unused indexes (INFO), and 71 multiple-permissive-policy warnings.
+- Production migration ledger remains empty.
+
+These production findings are not closed by the staging candidate. No production ACL/RLS/view/function/Auth/extension or data change was performed.
