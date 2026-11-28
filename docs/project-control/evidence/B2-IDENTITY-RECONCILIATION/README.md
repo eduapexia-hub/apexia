@@ -7,6 +7,14 @@
 **Senior-only:** no junior task, execution, or review dependency.
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
+## Latest checkpoint — Senior Session 48 (2026-11-28)
+
+- Reconciled Sessions 31–37 source-review rows against the 54-row non-corpus canonical crosswalk: 53 exact canonical keys + one Session 35 Kalyani mapping; 54/54 covered; zero remaining unreviewed rows; no canonical/assignment changes.
+- Added `B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv`; updated aggregate dispositions and residual register. R-003 remains NOT_ADJUDICATED for the 268-authority population; R-005 is SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS for the 54-row subset.
+- R-010/R-011 remain OPEN; R-022 PARTIALLY_VERIFIED. The 54/54 coverage does not mean all 54 have standalone hosts/current recruitment feeds or that all 268 legal identities are resolved.
+- Validation [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) PASS: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity PASS.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
+
 ## Latest checkpoint — Senior Session 47 (2026-11-28)
 
 - M5-FA-003 cached page 1 is ITEMS / 4 rows with a Page 1 of 42 label and explicit page-2 link; cached page 2 is explicit EMPTY (“No notice matched this category”) with no pagination controls. This does not prove archive completeness.
