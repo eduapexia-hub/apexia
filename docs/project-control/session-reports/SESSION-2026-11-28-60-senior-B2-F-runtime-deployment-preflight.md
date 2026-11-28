@@ -53,3 +53,13 @@ Connect the Supabase integration so the senior can run read-only catalog/RLS ins
 - **First report/evidence sync commit:** `1d9835d2d84fa9ef881f5c5ab71e57038ad57389`.
 - Final continuity sync commit before this roadmap/authority update: `2f8adfb0ee2e8642c4f14d75c3ec15858dfef19e`. This closeout update advances the branch again; next senior must re-fetch live PR #10 head/base/state before work.
 - **B2-F disposition:** IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H untouched.
+
+
+## B2-F deployment follow-up — 2026-11-28
+
+- Current active branch head before this follow-up record: `ad7708f255275e096d01ba4a1c891b19e5eaf8f5`; PR #10 remains OPEN / DRAFT / UNMERGED against `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Latest completed B2-F static validation: [run 46160151310](https://github.com/eduapexia-hub/apexia/actions/runs/46160151310) PASS on `a479a21b3554761ac40673607cb992de94542e89`; artifact 15268949533.
+- Cloudflare bot reports successful branch-preview deployment for `3a8f32d6c318fd5f517cf677319bcf779897c894`; verified branch URL: [https://senior-m5-b2-identity-reconc.apexiawb.pages.dev](https://senior-m5-b2-identity-reconc.apexiawb.pages.dev).
+- Added a read-only HTTP smoke step against that branch preview (root, 12 additional routes/assets, Cloudflare response header, JSON validity). Exact-head run 46160565375 on `ad7708f255275e096d01ba4a1c891b19e5eaf8f5` is still in progress at static build; preview step not yet executed.
+- The web/container execution environment cannot resolve the preview host directly. Do not claim preview HTTP or browser success until Actions confirms it.
+- Supabase deployed catalog/RLS and M5 persistence/backup/rollback evidence remain blocked. B2-G/H untouched.

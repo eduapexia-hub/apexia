@@ -16,7 +16,7 @@ The owner directed the senior-only continuation into B2-F after B2-E. This sessi
 - PR #10 head `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`, base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`; OPEN / DRAFT / UNMERGED.
 - B2-E implementation candidate `9a027855c7c98dc3de0a01ee4f0aef61dbe9e440` passed [run 46157736831](https://github.com/eduapexia-hub/apexia/actions/runs/46157736831).
 - Latest B2-E evidence-sync candidate `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e` passed [run 46158619668](https://github.com/eduapexia-hub/apexia/actions/runs/46158619668).
-- Cloudflare bot comment reported successful branch-preview deployment for the starting SHA. This is not production deployment or runtime acceptance; direct browser smoke was not completed.
+- Cloudflare bot reports branch-preview deployment success for `3a8f32d6c318fd5f517cf677319bcf779897c894` at [the verified branch preview](https://senior-m5-b2-identity-reconc.apexiawb.pages.dev). This is not production deployment or full runtime acceptance. The current head is `ad7708f255275e096d01ba4a1c891b19e5eaf8f5`; the B2-F workflow run 46160565375 includes a read-only HTTP smoke against the branch preview and is still in progress.
 
 ## Repository findings
 

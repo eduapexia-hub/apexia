@@ -142,3 +142,12 @@ At closeout PR #10 was re-fetched: OPEN / DRAFT / UNMERGED; head senior/m5-b2-id
 - Latest pre-roadmap/closeout head: `2f8adfb0ee2e8642c4f14d75c3ec15858dfef19e`.
 - PR #10 remains OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 - B2-F IN_PROGRESS / BLOCKED. B2-G/H NOT STARTED. Re-fetch live branch and PR before any further work.
+
+
+## Senior Session 60 — latest B2-F branch/deployment follow-up
+
+- Current active branch head before this record: `ad7708f255275e096d01ba4a1c891b19e5eaf8f5`; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Latest completed B2-F static run 46160151310 PASS on `a479a21b3554761ac40673607cb992de94542e89`; artifact 15268949533.
+- Cloudflare branch preview `https://senior-m5-b2-identity-reconc.apexiawb.pages.dev` is verified from the Cloudflare bot comment; deployment success is confirmed for commit `3a8f32d`, not yet for current head `ad7708f`.
+- Read-only preview HTTP smoke added to B2-F workflow; run 46160565375 is pending/in progress. No browser JS/interactive test or production deployment.
+- B2-F IN_PROGRESS / BLOCKED; Supabase read-only integration still required; B2-G/H NOT STARTED.
