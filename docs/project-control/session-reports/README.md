@@ -1,3 +1,11 @@
+## Updated report — 2026-11-28 (Senior Session 62)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md](SESSION-2026-11-28-62-senior-B2-F-extended-supabase-security-audit.md) | Senior — B2-F extended Supabase security and provenance audit | Re-queried live catalog, ACLs, policies and advisors; compared live functions to tracked migrations. Confirmed public SECURITY DEFINER view/function exposure and unresolved jobs-schema provenance. No writes; B2-F remains blocked/not accepted; B2-G/H untouched. |
+
+---
+
 ## Updated report — 2026-11-28 (Senior Session 61)
 
 | Report | Role / focus | Summary |
