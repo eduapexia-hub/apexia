@@ -10,7 +10,7 @@ import re
 import unittest
 from urllib.parse import urlsplit
 
-ROOT = pathlib.Path(__file__).resolve().parents[3]
+ROOT = pathlib.Path(__file__).resolve().parents[4]
 EVIDENCE = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION"
 CAPTURE_RUN = 46073053845
 CAPTURE_DIR = EVIDENCE / "route-captures/session44-wbsidcl" / f"run-{CAPTURE_RUN}"
