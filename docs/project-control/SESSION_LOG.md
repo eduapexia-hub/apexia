@@ -180,3 +180,12 @@
 
 
 | 2026-11-28 | Senior Session 66 — B2-F live security/runtime revalidation | `eff1e4e61316559946038c0731d77a06059e7f26` | Documentation commits on PR #10 branch (final SHA verified after updates) | Read-only live Supabase role/catalog/advisor revalidation; confirmed public jobs data surfaces and callable operational RPCs; verified Free-tier backup/branch limitations and empty live migration ledger; archived Session 66 and updated gates/blockers/evidence/current state. No production changes; B2-F remains BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED. | Next: recover jobs DDL provenance, establish zero-cost backup/restore + disposable PostgreSQL validation, prepare exact object-specific SQL/rollback, then obtain owner approval and run real JWT/browser tests. |
+
+
+## 2026-11-28 — Senior Session 67: B2-F live Supabase security/runtime revalidation
+
+- Re-fetched PR #10: OPEN/DRAFT/UNMERGED, head `7c2c8b9199f9eaa196cfb861854c1b41983f1dcf`; compared to B2-F static candidate `fb04230d3986c6f89a65a491eed3de3030f2bca6`: 83 commits / 18 changed files, all docs-only. Current-head B2 historical scan and B2-D Actions passed; no B2-F static workflow on docs-only head.
+- Re-ran live Supabase inventory and transaction-scoped anon probe with rollback. Confirmed 46 tables (27 public, 19 jobs), all RLS enabled, empty migration ledger, 8 owner-executed anon/auth-readable jobs views, direct broad job_sources/job_notices column surfaces, callable anon mail/push counters, broad public default ACLs.
+- Rechecked Supabase security advisor: 8 view ERRORs, 7+7 function EXECUTE warnings, 20 RLS/no-policy INFOs, 2 mutable search_path warnings, pg_net in public, leaked-password protection disabled.
+- No persistent database or production change. No paid resource. B2-F remains IN_PROGRESS/BLOCKED/NOT ACCEPTED; B2-G/H NOT STARTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md`. Next: recover jobs DDL provenance, build zero-cost isolated SQL validation/backup-restore path, obtain approval for exact object-level remediation, then run real JWT/browser and Stage 1/2 persistence tests.

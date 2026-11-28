@@ -1,3 +1,12 @@
+## Session 67 — B2-F live Supabase security/runtime revalidation (2026-11-28)
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md` — current PR head/Actions reconciliation, live Supabase inventory, anon-role transaction probe, ACL/default-ACL/view/function review and B2-F disposition.
+- Supabase project `grpljrehqhauydoxvgwx`: ACTIVE_HEALTHY, PostgreSQL 17.11.0.018; 27 public + 19 jobs tables; migration inventory empty.
+- Transaction-scoped anon probe (rolled back): job_notices 7, job_sources 215, authority_public 268, watch_public 218; mail_sent_today() and push_sub_count() callable by anon.
+- Eight jobs views have anon/auth SELECT and are owner-executed; direct jobs.job_sources and jobs.job_notices SELECT remain over-broad at column level. Public default ACLs for postgres and supabase_admin remain broad.
+- PR #10 head `7c2c8b9199f9eaa196cfb861854c1b41983f1dcf`; 83 commits / 18 changed files since static candidate `fb04230d3986c6f89a65a491eed3de3030f2bca6`, all documentation-only. Existing static/preview HTTP run 46163502678 remains valid for unchanged code (13/13 HTTP 200), not browser/auth evidence.
+- No production changes; B2-F remains BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED.
+
 ## Session 66 — B2-F live security/runtime evidence (2026-11-28)
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-11-28-66-senior-B2-F-read-only-security-runtime-revalidation.md` — exact HEAD/PR/workflow reconciliation, read-only Supabase catalog and anon-role probes, advisor results, Free-tier backup/branch constraints.

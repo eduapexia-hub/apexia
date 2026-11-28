@@ -1,3 +1,9 @@
+## Updated report — 2026-11-28 (Senior Session 67)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md](SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md) | Senior — B2-F live Supabase security/runtime revalidation | Reconfirmed live anon exposure, 46-table RLS inventory, broad public default ACLs, 8 owner-executed views, callable operational counters and empty migration ledger. Confirmed only docs changed since static candidate. No production changes; B2-F remains blocked/not accepted; B2-G/H untouched. |
+
 ## Updated report — 2026-11-28 (Senior Session 66)
 
 | Report | Role / focus | Summary |
