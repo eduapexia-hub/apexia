@@ -6,7 +6,7 @@
 - Branch: senior/m5-b2-identity-reconciliation-2026-11-27
 - Starting SHA after Session 47 control update: `fd797f6c67d38f7a29a4e7e72b7fb7c25b4c9a36`
 - Exact validation candidate SHA: `2edc8d7fbdfd2b03a1baaef072b6e646f0c0132b`
-- Validation receipt/current branch checkpoint after control/archive updates: `3a8273d6a7223fdf4569e18f1821bbb56be398b3`
+- Pre-report control checkpoint after validation receipt: `3a8273d6a7223fdf4569e18f1821bbb56be398b3`
 - PR #10 remains OPEN / DRAFT / UNMERGED.
 - Scope: B2 only.
 
