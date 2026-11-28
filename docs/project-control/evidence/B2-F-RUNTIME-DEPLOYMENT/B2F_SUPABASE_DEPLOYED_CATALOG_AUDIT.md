@@ -89,3 +89,11 @@ B2-F remains **IN_PROGRESS / BLOCKED / NOT ACCEPTED** until:
 5. Browser-level interaction and authenticated/unauthenticated access checks are performed without exposing production data.
 
 B2-G/H remain NOT STARTED. B2 overall and M5 remain NOT ACCEPTED. No acceptance gate is waived.
+
+
+## 7. Repository SQL and migration path cross-check
+
+The active repository tree was inspected for SQL and migration paths. The tracked `supabase/migrations/` directory contains two migration files: `20261106_apexia_profile_role_guard.sql` and `20261106_owner_only_policy.sql`. Other tracked Supabase SQL includes `supabase/schema.sql` and numbered `supabase/step*.sql` scripts for the legacy public application schema. The tree contains no tracked SQL migration defining the deployed `jobs` schema or `jobs.job_notices`; GitHub code search for `CREATE TABLE job_notices`, `CREATE VIEW watch_public` and `jobs.job_notices` returned no matches (search result marked incomplete, so absence is qualified to inspected tracked SQL paths and search result only).
+
+The repository migration files do contain role/security functions in `public`, but the live advisor flags callable SECURITY DEFINER functions and the migration inventory is empty. The deployed ACL state must therefore be compared to the exact intended migration state; do not assume the two files have been applied or that their intended REVOKE/GRANT rules are active.
+
