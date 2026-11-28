@@ -132,3 +132,13 @@ At closeout PR #10 was re-fetched: OPEN / DRAFT / UNMERGED; head senior/m5-b2-id
 - Pre-report/control head: `876265050d3769ceb089c765ecd5d48705ed7aba`; Session60 evidence/control commit: `1d9835d2d84fa9ef881f5c5ab71e57038ad57389`.
 - PR #10 remains OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 - Only B2-F is active. B2-G/H NOT STARTED. No branch/PR merge or base-branch change.
+
+
+## Senior Session 60 final continuity record — 2026-11-28
+
+- Starting active branch HEAD: `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`.
+- Exact B2-F static candidate: `7afc79acacf6bba929d3e8854e4cbe630870b3c5`; Actions run 46159989223 PASS; artifact 15269401773.
+- B2-F report/evidence sync commit: `1d9835d2d84fa9ef881f5c5ab71e57038ad57389`.
+- Latest pre-roadmap/closeout head: `2f8adfb0ee2e8642c4f14d75c3ec15858dfef19e`.
+- PR #10 remains OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- B2-F IN_PROGRESS / BLOCKED. B2-G/H NOT STARTED. Re-fetch live branch and PR before any further work.

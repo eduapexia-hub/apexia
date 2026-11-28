@@ -1,3 +1,18 @@
+## B2 sub-milestone handover — Senior Session 60 (2026-11-28)
+
+- B2-A: ACCEPTED_WITH_QUALIFICATIONS.
+- B2-B: ACCEPTED_WITH_QUALIFICATIONS.
+- B2-C: COMPLETE_WITH_QUALIFICATIONS.
+- B2-D: COMPLETE_WITH_QUALIFICATIONS as bounded source-review/recovery-disposition evidence only.
+- B2-E: COMPLETE_WITH_QUALIFICATIONS as bounded offline reader-security/technical validation; SEC-B2E-001 remains OPEN / HIGH.
+- B2-F: IN_PROGRESS / BLOCKED — exact-SHA static export build, route/bank integrity, bundle gate and loopback HTTP smoke PASS (run 46159989223 on 7afc79a); actual Cloudflare preview runtime, deployed Supabase catalog/RLS, M5 persistence and backup/rollback evidence outstanding.
+- B2-G: NOT STARTED; independent reviewer must be independent of A–F authors/implementers.
+- B2-H: NOT STARTED; follows B2-G PASS and explicit owner seal/merge approval.
+
+B2-F is the only active sub-milestone in this session. Do not start B2-G or B2-H. B2 overall remains IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 # Apexia Jobs — Master Roadmap
 
 **Planning status:** Senior working plan derived from the independent M5 audit; owner approval remains required for scope changes and M5 exit criteria.  
