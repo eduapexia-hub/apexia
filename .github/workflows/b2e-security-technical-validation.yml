@@ -1,6 +1,21 @@
 name: B2-E security and technical validation
 
 on:
+  push:
+    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
+    paths:
+      - "app/jobs/_watch/**"
+      - "app/jobs/_tests/m5/**"
+      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
+      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
+      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
+      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
+      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
+      - ".github/workflows/b2e-security-technical-validation.yml"
+      - "package.json"
+      - "package-lock.json"
+
   pull_request:
     types: [opened, synchronize, reopened]
     branches: [jobs/m5-primary-recovery]
