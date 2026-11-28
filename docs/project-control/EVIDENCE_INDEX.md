@@ -1,3 +1,10 @@
+## B2-F — Senior Session 65 least-privilege matrix (2026-11-28)
+
+- `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_LEAST_PRIVILEGE_MATRIX_AND_DISPOSITION_2026-11-28.md` — object-by-object target role matrix for all 27 public + 19 jobs tables, eight jobs views, nine functions, default ACLs and sequence grants; includes high-priority direct jobs-table column exposure findings.
+- `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_CANDIDATE_ACL_REMEDIATION_NOT_APPROVED_2026-11-28.sql` — commented-only candidate SQL; every statement remains commented and the file is not an executable migration.
+- `docs/project-control/session-reports/SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md` — session record, evidence, limitations and exact next action.
+- No database writes, ACL changes, migrations, Auth changes, backup/restore, or production deployment. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED.
+
 ## B2-F — Senior Session 61 deployed Supabase audit and preview verification
 
 - Deployed Supabase catalog/security audit: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md`.
