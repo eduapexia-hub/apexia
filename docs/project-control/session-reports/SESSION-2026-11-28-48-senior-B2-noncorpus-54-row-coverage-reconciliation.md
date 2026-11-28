@@ -30,7 +30,7 @@ Updated `B2_NONCORPUS_54_RECONCILIATION.csv` dispositions to point to the source
 Updated the 24-row residual register:
 - **R-003 remains NOT_ADJUDICATED** because it concerns the complete 268-authority legal-identity population. Its observed finding now records 54/54 non-corpus source-review coverage (53 exact + one documented Kalyani key mapping), while preserving the 214 historical-row structural-only boundary, one high-priority identity conflict and remaining first-party/role/route exceptions. Its next action no longer incorrectly asks for ten remaining non-corpus reviews; it focuses on the remaining 268-wide legal-identity adjudication and qualified exceptions.
 - **R-005 changed to SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS** for the bounded 54-record non-corpus source-review population. This does not mean all 54 have standalone hosts or current recruitment feeds.
-- **R-010 remains OPEN:** Session 41/42 WBSETCL family/reader evidence is included; ten other P4-only family rows remain; no bulk taxonomy promotion.
+- **R-010 remains OPEN:** Session 41/42 WBSETCL family/reader evidence is included; current page rendering supports custom PHP/HTML and historical parser custom, but the recorded M5 family assignment remains NIC and was not changed. Ten other P4-only family rows remain; no bulk taxonomy promotion.
 - **R-011 remains OPEN:** 44 route-literal differences remain; Sessions 43/44/46/47 row-level evidence is recorded; route and pagination completeness is not established.
 - **R-022 changed to PARTIALLY_VERIFIED:** exact-candidate offline regression and evidence checks pass, but production build/deployment, live reader runtime, UI interaction and terminal pagination are not accepted.
 
