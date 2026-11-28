@@ -23,3 +23,8 @@ B2-B dossier prepared for senior review with qualifications. B2 is NOT ACCEPTED;
 ## Validation addendum
 
 Post-generation checks confirmed 268 unique identity slugs (214 corpus + 54 non-corpus), 145 unique P4 hosts with 62/46/21/16 readiness counts, 62 unique assignments, 19 family differences and 184 unique manifest IDs. No CSV row-width defects, invalid evidence/readiness states, missing family keys or malformed nonblank URL values in URL-typed columns were found. Six synthetic negative fixtures rejected missing IDs, invalid status, malformed URL, unlinked evidence, hash mismatch and cross-population mismatch. These are structural probes, not runtime test-suite results. Row-level URLs and prior evidence references were added where available; original 13+2 disputes remain unrecovered.
+
+
+## Exact result reference
+
+B2-B evidence-package snapshot commit: `26d226bbc287d090290203cf793b889b07720b35`. Subsequent commits on the active senior branch synchronize the owner directive, qualified task disposition, roadmap, work register and session archive; B2-B evidence files remain unchanged.
