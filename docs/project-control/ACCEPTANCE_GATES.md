@@ -1,3 +1,11 @@
+## Latest B2 evidence update — Senior Session 45 (2026-11-28)
+
+GitHub Actions [run 46120245668](https://github.com/eduapexia-hub/apexia/actions/runs/46120245668) passed on exact candidate SHA `ed1fe4880f3a046e883badb1edac5b3741301a1e`: full M5 offline suite 236 tests PASS; separate Session 45 WBSIDCL evidence tests 5 PASS; B2 CSV integrity 20 files / 1,756 rows PASS; final integrity PASS; 28-row route capture, project-control, four WordPress profiles, family/reader, 54/54 non-corpus identity continuity, WBSETCL capture/reader, WBSSC capture and WBSIDCL Session 44 evidence integrity PASS. Pinned PDF/OCR dependencies installed; validation receipt push made race-safe. This is bounded evidence/regression validation only.
+
+Session 44 WBSIDCL recheck independently confirms 28 notice-board items over 3 pages (10/10/8), page 3 terminal, 13 route entries (12 HTTP 200, one HTTP 404), four PDF provenance/extraction records and three recruitment-related notices across the mixed board/dedicated recruitment route. The 2025 processes and 2026 retired-officers engagement are closed; the RFP corrigendum is not recruitment. No canonical/assignment change.
+
+B2 remains IN_PROGRESS / NOT ACCEPTED. R-001/R-002 remain BLOCKED pending recovery of the exact original 13-family + 2-listing dispute definitions/rows or explicit owner-approved replacement methodology; R-003 remains OPEN / NOT ADJUDICATED. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED. No exception accepted and no gate waived.
+
 ## Latest B2 evidence update — Senior Session 43 (2026-11-28)
 
 M5-FA-062 P4 route /otr/recruitment/ is confirmed as the official WBSSC teacher/non-teacher recruitment landing page, distinct from the historical root/general entry. Final robots-first capture run 46071108560: robots 200; listing 200/81,233 bytes; 21-Jan-2026 panel/waiting-list PDF and 17-Feb-2026 scribe-form PDF both 200 and complete; 12-Oct-2026 revised preliminary list 200 but 4,997,376 bytes exceeded 2 MiB cap and was not saved. External old.westbengalssc.com and wbsschelpdesk.com not fetched. Teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles kept distinct; selected notices are post-application stages, not open-vacancy evidence. One row-level route disposition added; no canonical/assignment change.
