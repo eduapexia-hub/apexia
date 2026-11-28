@@ -205,3 +205,13 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - **No blocker waived:** R-001/R-002 remain BLOCKED for the unrecovered original 13-family + 2-listing row IDs/definitions/source values; R-003 remains OPEN / NOT ADJUDICATED. The 19 family differences and 44 route differences are separate populations. G-02 remains FAIL; CF-M5-07 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
 - Next independent work may continue on evidence gaps that do not substitute for the missing original 13+2 records. No canonical/assignment changes were made.
 
+
+
+## Senior Session 46 — Alipurduar robots-204 fail-closed outcome (2026-11-28)
+
+- M5-FA-001 had an earlier P4 sample count of five and a later empty cached snapshot. Two fresh robots-first attempts both received HTTP 204 with an empty body. The recruitment route was not requested because 204 is an unavailable/unknown robots state under the existing fail-closed policy.
+- The row-level Session 46 addendum records both runs and confirms one request per run, no route GET, no external-origin fetch and no bypass. The current page content and five-item sample reconciliation remain unresolved; do not label the route empty, retired or unavailable.
+- Four Session 46 policy/evidence tests and the full 243-test M5 suite passed in GitHub Actions run 46121138276. This closes only the evidence-recording/validation subtask, not M5-FA-001 content verification.
+- Next independent route check is M5-FA-003 Bankura's 42-page declaration vs page-2 empty/unrecognised cached fixture. Keep page 1 and page 2 separate; do not infer a terminal page from the cached page-2 fixture.
+- No R-001/R-002/R-003 or G-02/CF-M5-07 blocker is waived. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
+
