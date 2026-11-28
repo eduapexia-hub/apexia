@@ -209,7 +209,7 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 
 ## Senior Session 46 — Alipurduar robots-204 fail-closed outcome (2026-11-28)
 
-- M5-FA-001 had an earlier P4 sample count of five and a later empty cached snapshot. Two fresh robots-first attempts both received HTTP 204 with an empty body. The recruitment route was not requested because 204 is an unavailable/unknown robots state under the existing fail-closed policy.
+- M5-FA-001 had an earlier P4 sample count of five and a later empty cached snapshot. Three fresh robots-first attempts all received HTTP 204 with an empty body. The recruitment route was not requested because 204 is an unavailable/unknown robots state under the existing fail-closed policy.
 - The row-level Session 46 addendum records both runs and confirms one request per run, no route GET, no external-origin fetch and no bypass. The current page content and five-item sample reconciliation remain unresolved; do not label the route empty, retired or unavailable.
 - Four Session 46 policy/evidence tests and the full 243-test M5 suite passed in GitHub Actions run 46121138276. This closes only the evidence-recording/validation subtask, not M5-FA-001 content verification.
 - Next independent route check is M5-FA-003 Bankura's 42-page declaration vs page-2 empty/unrecognised cached fixture. Keep page 1 and page 2 separate; do not infer a terminal page from the cached page-2 fixture.
