@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–48 — reproducible validation results
 
-- Candidate SHA tested: f6c3d9f9b0eafc118d34b69145d5f95875c7e12a
+- Candidate SHA tested: 659a12dbfa53724a3ba37213ef2863fb9faaeb1a
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, Session 48 54-row non-corpus source-review coverage reconciliation, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,7 +114,7 @@ Traceback (most recent call last):
 AssertionError: '54/54' not found in 'All 54 non-corpus records have source-first row-level evidence review coverage across Sessions31-37, reconciled in Session48 (53 exact canonical keys plus one Kalyani historical session-key map). Review outcomes vary: current first-party hosts, UDMA directory identity with shared MSCWB routes, no standalone host, domain/alias conflicts, route/lifecycle limitations and role questions. Coverage does not mean all 54 have a current recruitment feed or resolved canonical host.'
 
 ----------------------------------------------------------------------
-Ran 257 tests in 25.266s
+Ran 258 tests in 30.433s
 
 FAILED (failures=1)
 
@@ -124,6 +124,7 @@ FAILED (failures=1)
 \ntest_53_exact_keys_and_one_explicit_kalyani_key_mapping (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_53_exact_keys_and_one_explicit_kalyani_key_mapping) ... ok
 test_54_row_crosswalk_dispositions_link_to_session48_coverage (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_54_row_crosswalk_dispositions_link_to_session48_coverage) ... ok
 test_all_54_canonical_rows_have_one_unique_source_review (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_all_54_canonical_rows_have_one_unique_source_review) ... ok
+test_family_route_and_runtime_residuals_reflect_sessions_41_to_47 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_family_route_and_runtime_residuals_reflect_sessions_41_to_47) ... ok
 test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268) ... FAIL
 test_session_counts_evidence_and_no_canonical_changes (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_session_counts_evidence_and_no_canonical_changes) ... ok
 
@@ -137,7 +138,7 @@ Traceback (most recent call last):
 AssertionError: '54/54' not found in 'All 54 non-corpus records have source-first row-level evidence review coverage across Sessions31-37, reconciled in Session48 (53 exact canonical keys plus one Kalyani historical session-key map). Review outcomes vary: current first-party hosts, UDMA directory identity with shared MSCWB routes, no standalone host, domain/alias conflicts, route/lifecycle limitations and role questions. Coverage does not mean all 54 have a current recruitment feed or resolved canonical host.'
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.003s
+Ran 6 tests in 0.004s
 
 FAILED (failures=1)
 
@@ -176,7 +177,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.005s
+Ran 5 tests in 0.006s
 
 OK
 
