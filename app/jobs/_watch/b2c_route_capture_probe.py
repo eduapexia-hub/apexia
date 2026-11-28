@@ -56,6 +56,8 @@ def build_assignment(row: dict[str, str], slug: str) -> dict:
     canonical_host = (row.get("canonical_host") or "").strip().lower()
     if not canonical_host:
         raise ValueError(f"{record_id}: canonical host is missing")
+    if not slug.strip():
+        raise ValueError(f"{record_id}: canonical slug is missing from the Session49 overlay")
     warning = (
         f"Canonical register host={canonical_host}; captured URL host={parsed.hostname.lower()}. "
         "No host/alias merge or route promotion is implied. "
@@ -64,7 +66,7 @@ def build_assignment(row: dict[str, str], slug: str) -> dict:
     )
     return {
         "id": record_id,
-        "slug": record_id.lower().replace("m5-fa-", "m5-fa-"),
+        "slug": slug,
         "host": canonical_host,
         "root_url": origin,
         "identity_warning": warning,
@@ -76,6 +78,8 @@ def build_assignment(row: dict[str, str], slug: str) -> dict:
 
 def load_assignments(path: pathlib.Path) -> list[tuple[dict, dict]]:
     rows = read_register(path)
+    overlay = read_register(OVERLAY)
+    slug_by_id = {row.get("record_id", "").strip(): row.get("slug", "").strip() for row in overlay}
     selected = [
         row for row in rows
         if row.get("evidence_overlay_status") == "BASELINE_ONLY"
@@ -88,7 +92,7 @@ def load_assignments(path: pathlib.Path) -> list[tuple[dict, dict]]:
         )
     result = []
     for row in selected:
-        assignment = build_assignment(row)
+        assignment = build_assignment(row, slug_by_id.get(row.get("record_id", "").strip(), ""))
         result.append((row, assignment))
     return result
 
@@ -120,6 +124,7 @@ def run(input_path: pathlib.Path, output_dir: pathlib.Path, runner_class=Capture
         "evidence_class": "DIRECT_PUBLIC_ROBOTS_FIRST_GET_CAPTURE",
         "created_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "source_register": str(input_path),
+        "slug_source_register": str(OVERLAY),
         "candidate_count": len(selected),
         "held_identity_conflict_ids": sorted(HELD_IDS),
         "requests_total": runner.requests,
