@@ -1,3 +1,11 @@
+## Updated report — 2026-11-28 (Senior Session 64)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md](SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md) | Senior — B2-F Supabase schema/security dependency reconstruction | Read-only catalog snapshot: 46 tables, 87 indexes, 45 policies, 8 views, function/trigger dependencies. Repo/live schema mismatch documented. No DB changes; zero-budget compliant; B2-F remains blocked/not accepted. |
+
+---
+
 ## Updated report — 2026-11-28 (Senior Session 63)
 
 | Report | Role / focus | Summary |
