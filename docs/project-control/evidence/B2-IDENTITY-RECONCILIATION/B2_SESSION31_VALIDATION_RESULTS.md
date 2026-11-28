@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–48 — reproducible validation results
 
-- Candidate SHA tested: 659a12dbfa53724a3ba37213ef2863fb9faaeb1a
+- Candidate SHA tested: 86178059d30fd20c1835873902d8825e302cea44
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, Session 48 54-row non-corpus source-review coverage reconciliation, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -108,13 +108,13 @@ test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisi
 FAIL: test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 58, in test_residual_register_reflects_coverage_without_overclaiming_268
-    self.assertIn("54/54", r5["observed_finding"])
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: '54/54' not found in 'All 54 non-corpus records have source-first row-level evidence review coverage across Sessions31-37, reconciled in Session48 (53 exact canonical keys plus one Kalyani historical session-key map). Review outcomes vary: current first-party hosts, UDMA directory identity with shared MSCWB routes, no standalone host, domain/alias conflicts, route/lifecycle limitations and role questions. Coverage does not mean all 54 have a current recruitment feed or resolved canonical host.'
+  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 59, in test_residual_register_reflects_coverage_without_overclaiming_268
+    self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'do not claim all 54 have standalone hosts' not found in 'Preserve the 54/54 source-review coverage matrix and resolve remaining row-specific host, alias, recruitment-role, pagination and lifecycle qualifications; obtain owner approval before canonical changes. Do not claim all 54 have standalone hosts or live recruitment feeds.'
 
 ----------------------------------------------------------------------
-Ran 258 tests in 30.433s
+Ran 258 tests in 31.390s
 
 FAILED (failures=1)
 
@@ -132,10 +132,10 @@ test_session_counts_evidence_and_no_canonical_changes (test_b2_session48_noncorp
 FAIL: test_residual_register_reflects_coverage_without_overclaiming_268 (test_b2_session48_noncorpus_coverage.Session48NonCorpusCoverageTests.test_residual_register_reflects_coverage_without_overclaiming_268)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 58, in test_residual_register_reflects_coverage_without_overclaiming_268
-    self.assertIn("54/54", r5["observed_finding"])
-    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: '54/54' not found in 'All 54 non-corpus records have source-first row-level evidence review coverage across Sessions31-37, reconciled in Session48 (53 exact canonical keys plus one Kalyani historical session-key map). Review outcomes vary: current first-party hosts, UDMA directory identity with shared MSCWB routes, no standalone host, domain/alias conflicts, route/lifecycle limitations and role questions. Coverage does not mean all 54 have a current recruitment feed or resolved canonical host.'
+  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 59, in test_residual_register_reflects_coverage_without_overclaiming_268
+    self.assertIn("do not claim all 54 have standalone hosts", r5["required_next_action"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'do not claim all 54 have standalone hosts' not found in 'Preserve the 54/54 source-review coverage matrix and resolve remaining row-specific host, alias, recruitment-role, pagination and lifecycle qualifications; obtain owner approval before canonical changes. Do not claim all 54 have standalone hosts or live recruitment feeds.'
 
 ----------------------------------------------------------------------
 Ran 6 tests in 0.004s
