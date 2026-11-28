@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-28 (Senior Session 56: B2-C completion with qualifications)
+
+- **B2-C accepted with qualifications as a bounded evidence/reconciliation deliverable.** The 44-row register matches immutable Session30 and Session49 populations; 30 prior evidence overlays and 14 baseline-only rows remain separate.
+- Session55 capture workflow [46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082) PASS: 13 eligible baseline-only candidates; 23 HTTP requests; 10 exact-source route GETs HTTP 200 with complete saved bodies/SHA-256; 3 fail-closed skips (DPL TLS verification, Kolkata Collectorate robots 204, Siliguri cross-origin robots redirect). M5-FA-023 remains held and unrequested.
+- Nine successful route bodies were text-reviewed. WBMSC M5-FA-051's 1,303,524-byte body is saved and hash-recorded but not text-reviewed; its route scope remains unclassified.
+- Updated all 13 eligible rows with exact capture run, robots/route state, route role, body path/hash, explicit pagination/lifecycle state and remaining action. No canonical/assignment changes.
+- Exact-head validation [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) PASS on `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`: 44/44 unique IDs, 13 capture candidates, 10 route GETs, 3 robots-policy skips, 23 requests; validator PASS and all 10 focused tests PASS.
+- B2-C residuals are explicit, not waived: three fail-closed candidates, M5-FA-023 identity conflict, M5-FA-051 oversized body review, WBSCL exact recruitment destination, mixed notice item-level lifecycle, WBCSC ASP.NET pagination, and all single-capture pagination/archive-completeness limits.
+- **Next: B2-D — source-review and evidence-integrity closure** for the 54 non-corpus reviews and original 13 family + 2 listing disputes. B2-D is NOT STARTED. B2-A/B/C are separate accepted-with-qualifications task deliverables; B2 overall remains IN_PROGRESS / NOT ACCEPTED.
+- Unchanged gates: G-02 FAIL; CF-M5-07 OPEN; R-001/R-002 remain separately blocked; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED. No merge, PR retarget, deployment or production change.
+
 ## Latest verified update — 2026-11-28 (Senior Session 52: B2-A review and seal)
 
 - **B2-A accepted with qualifications as a task deliverable only.** Senior reviewed junior commit 2e23d9ee3faec06302bda059e46ecfc0c2c2fc34, confirmed exactly five allowlisted files, independently checked the 44-row Session49 overlay and the inventory/matrix structure/path references, corrected the PR integration wording, expanded the inventory to 24 rows and gap matrix to 14 rows, and added the B2-A–H map plus B2-G independence/B2-H seal criteria.
