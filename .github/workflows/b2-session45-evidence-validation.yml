@@ -1,0 +1,37 @@
+name: B2 Session 45 evidence and regression validation
+
+on:
+  push:
+    branches:
+      - senior/m5-b2-identity-reconciliation-2026-11-27
+    paths:
+      - "app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py"
+      - "app/jobs/_tests/m5/test_b2_session44_*.py"
+      - "app/jobs/_watch/b2_session44_*.py"
+      - "scripts/b2_session31_validate.py"
+      - ".github/workflows/b2-session45-evidence-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2-session45-evidence-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: senior/m5-b2-identity-reconciliation-2026-11-27
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run Session 45 exact evidence checks
+        run: python -m unittest app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py -v
+      - name: Run full B2 and M5 offline validation suite
+        run: python scripts/b2_session31_validate.py
