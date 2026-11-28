@@ -1,3 +1,21 @@
+## Latest verified update — 2026-11-28 (Senior Session 45: WBSIDCL evidence audit and validation repair)
+
+- **B2 branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`; PR #10 remains OPEN / DRAFT / UNMERGED. No competing branch or PR created.
+- **Session 44 independently rechecked:** WBSIDCL notice-board pages contain 10 + 10 + 8 = 28 rows; page 3 is terminal. The 13-route capture has 12 HTTP 200 responses and one rejected 404 route. Four PDF byte hashes, source capture runs, URLs and extraction modes match metadata. Two historical recruitment notices and one closed 2026 engagement are distinguished from an RFP corrigendum. No external origin, application submission, canonical edit or assignment change.
+- **Session 45 validation:** GitHub Actions [run 46120245668](https://github.com/eduapexia-hub/apexia/actions/runs/46120245668) PASS on exact candidate SHA `ed1fe4880f3a046e883badb1edac5b3741301a1e`. Full M5 offline suite 236 tests PASS; separate Session 45 WBSIDCL evidence suite 5 tests PASS; B2 CSV integrity 20 files / 1,756 rows PASS; final integrity PASS; existing route capture, project-control, four WordPress profiles, family/reader, 54/54 non-corpus identity continuity, WBSETCL capture/reader and WBSSC capture checks PASS. The validation receipt records an evidence/regression PASS only.
+- **CI repair:** installed pinned pypdf 5.3.0, Poppler and Tesseract dependencies; added exact Session 44/45 evidence coverage and a race-safe rebase before validation receipt push.
+- **Control/archive repair:** Session 43 and 44 reports are now indexed; Session 45 report and current-state/session-log continuity are recorded.
+- **B2 disposition unchanged:** IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED. No blocker or acceptance gate was waived.
+- **Non-changes:** no canonical authority data, P4 assignment, source-family assignment, production reader, app, database/schema/migration, security, Cloudflare, deployment or production data changed.
+
+## Senior Session 44 — WBSIDCL route and pagination adjudication (2026-11-28)
+
+- M5-FA-057 notice-board page 1/2/3 captured; 10/10/8 = 28 current-listing items. Page 3 is terminal. One negative route (downloads/recruitment) returned 404 and is not accepted.
+- Two historical recruitment notices (Consultant Task Force and Technical Advisor Electrical) and one closed 2026 retired-officers engagement are source-extracted. The textile-park RFP corrigendum is correctly excluded from recruitment.
+- The dedicated recruitment route, mixed notice-board route and general root remain distinct; no alias/canonical/assignment change.
+- Capture run 46073053845 and PDF extraction run 46074515160 passed their bounded checks. Session 45 subsequently added independent byte/hash/route/pagination tests.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; M5 not accepted; B3 not started; M6 closed.
+
 ## Senior Session 43 — WBSSC recruitment route and cycle adjudication (2026-11-28)
 
 - Session 30's historical entry route `https://www.westbengalssc.com/` and P4 route `https://www.westbengalssc.com/otr/recruitment/` are different roles: general entry vs official recruitment landing page. P4 route confirmed; both retained; no alias/canonical change.
