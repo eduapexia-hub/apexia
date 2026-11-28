@@ -1,3 +1,12 @@
+## B2-C — Senior Session 56 capture reconciliation and qualified completion (2026-11-28)
+- 44-row route/pagination/lifecycle register: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv`.
+- Method and Session55 live-capture addendum: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_METHOD_AND_GAPS.md`.
+- Per-record capture reconciliation and senior decision: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_SESSION55_CAPTURE_RECONCILIATION.md`.
+- Raw capture manifest and bodies: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/route-captures/session55/run-46148935082/`.
+- Robots-first capture workflow [46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082) PASS (13 candidates, 23 requests, 10 route GETs, 3 fail-closed skips).
+- Exact-head validation [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) PASS on `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`: 44/44 unique rows, manifest/register integrity PASS, 10/10 focused tests PASS.
+- B2-C ACCEPTED WITH QUALIFICATIONS as an evidence/reconciliation deliverable only; residual route/pagination/lifecycle states are explicitly retained. B2 overall remains IN_PROGRESS / NOT ACCEPTED.
+
 ## B2-C — Senior Session 55 route, pagination and lifecycle kickoff (2026-11-28)
 - 44-row route/pagination/lifecycle register: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv`.
 - Method, population accounting and open gaps: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_METHOD_AND_GAPS.md`.
