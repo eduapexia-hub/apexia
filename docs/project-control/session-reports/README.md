@@ -246,3 +246,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Role / focus | Summary |
 |---|---|---|
 | [SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md](SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md) | Senior — B2-D source-review and evidence-integrity audit | Verified 54/54 source-review record integrity and 183 evidence URL references; recovered/hash-verified the historical 214 parser register and exact current cohort; scanned four standalone B0 workbooks. Original 13+2 dispute records and four source/config artifacts remain missing, so B2-D is IN_PROGRESS / BLOCKED, not accepted. Owner input required. |
+
+
+## New report — 2026-11-28 (Session 58)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md](SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md) | Senior — owner-approved B2-D replacement recovery disposition | Implemented 15 synthetic recovery-only cases (13 family + 2 listing), method, validator and tests; exact-head Actions 46155561898 PASS (8 original + 5 replacement tests); B2-D COMPLETE_WITH_QUALIFICATIONS; original 13+2 substantive content remains unknown; B2-E NOT STARTED. |
