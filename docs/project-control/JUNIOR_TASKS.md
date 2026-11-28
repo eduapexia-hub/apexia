@@ -461,3 +461,106 @@ Escalate to the senior if a source population is missing, denominator arithmetic
 10. Recommended status: SUBMITTED or BLOCKED. Only the senior may accept.
 
 **Senior acceptance:** ACCEPTED WITH QUALIFICATIONS — 2026-11-28, Senior Session 52. Junior submission commit: 2e23d9ee3faec06302bda059e46ecfc0c2c2fc34. Senior selective integration commit: caf07024d00e3f72e10c041dc73a0247090c8d52 on the active branch under PR #10. The junior branch was not merged wholesale and is not PR #10's head. PR #10 remains OPEN / DRAFT / UNMERGED. B2-A is accepted as a task deliverable only; B2 remains IN_PROGRESS / NOT ACCEPTED and M5 remains NOT ACCEPTED. See docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md and Session 52 senior report.
+
+
+## Task packet — B2-B
+
+### Identity and control
+- **Task ID:** B2-B
+- **Title:** Source-first identity and family evidence reconciliation
+- **Assigned junior:** Owner-selected junior execution agent; record the actual executing agent/session in the submission report.
+- **Senior owner/reviewer:** Apexia Senior Project Controller.
+- **Priority:** P0 — establishes the evidence needed for senior adjudication of B2 identity and family discrepancies.
+- **Status:** READY — authorised by the senior on 2026-11-28. This is a task-readiness decision only; it is not B2 acceptance, M5 acceptance, or permission to change canonical data.
+- **Repository:** `eduapexia-hub/apexia`
+- **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Exact starting SHA:** `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`
+- **Isolated working branch:** `work/junior-b2-B2-B-identity-family-evidence-2026-11-28`
+- **Branch creation:** senior-created from the exact starting SHA above. Junior must verify the remote branch and local checkout before editing.
+- **Integration target:** Existing PR #10 only, via senior selective integration after review. The junior branch is not PR #10's head. Do not retarget PR #10, create a second B2 PR, merge, or change the senior branch.
+- **Dependencies:** B2-A ACCEPTED WITH QUALIFICATIONS; B2-A inventory and gap matrix; current B2 identity/family evidence; B0 recovered 214-row historical parser baseline; B1 source evidence; Sessions 24–52 and linked B2 artefacts.
+- **B2-A acceptance boundary:** B2-A is accepted as an inventory/recovery deliverable only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 remains NOT ACCEPTED.
+
+### Objective and authority boundary
+Produce a complete, reproducible, source-first evidence dossier that enables the senior to adjudicate authority identity, host/alias relationships and family-taxonomy differences. Cover the 268 canonical authority population, 145 P4 readiness hosts, 62 P4-derived assignments and the 19 literal historical-parser/M5-family differences without conflating their denominators.
+
+**This is evidence collection and analysis, not final adjudication.** Under ApexJobMasterGPT.md §8, source-population reconciliation/adjudication and canonical identity/family decisions remain senior-reserved. The junior may record observed facts, source-backed candidate interpretations, confidence, contradictions and recommended senior questions. The junior must not decide or implement canonical identity, aliases, host promotion, family labels, reader dispatch, route roles or assignment changes.
+
+### Required populations — keep separate
+1. **268 canonical authorities:** exactly one register row per current canonical slug. Structural presence or a historic match is not proof of legal identity or current official host.
+2. **145 P4 readiness hosts:** exactly one row per P4 host. Preserve the four readiness states and their denominators: 62 LIST-PARSEABLE, 46 NO-ANSWER-HERE, 21 LIST-NOT-FOUND, 16 NEEDS-BROWSER. Do not describe the 83 non-parseable states as absent websites.
+3. **62 P4-derived assignments:** preserve the exact assignment IDs and slug/host/name links. Do not promote the 62-row reconstructed assignment register to an authoritative replacement for the historic crosswalk.
+4. **19 family differences:** one row per literal historical-parser/M5-family difference, joined to its 62-row assignment where a verified key exists. Distinguish historical parser family, P4 platform/readiness family and current M5 reader family; these are different dimensions unless evidence proves equivalence.
+5. **Original 13 family + 2 listing disputes:** these remain separate historical populations with original IDs/definitions unrecovered. Do not map them onto the 19 or 44 rows, invent identifiers, or claim this task closes their recovery.
+6. **54 non-corpus source-review rows:** retain as a distinct existing review population. Reuse and assess the Session31–37 evidence; do not count it as 54 new sites or silently merge it into the 268 denominator.
+
+### Required source hierarchy and evidence method
+- Prefer current first-party authority pages, official government directories, official notices/orders/acts, official contact/about pages, and official cross-links. Use secondary sources only to discover leads, never as sole proof of identity.
+- Record the exact URL actually inspected, final URL after redirects, capture/check date and time (Asia/Kolkata), HTTP/error result where available, page/PDF title, evidence excerpt and page/section/selector, and whether the source is first-party or secondary.
+- Separate legal entity identity, public-facing name, domain ownership/official linkage, host alias/redirect, recruitment role, notice/listing route and reader/platform family. One does not prove another.
+- For each claim, record original source wording and any normalized interpretation separately. State what the source proves and what it does not prove.
+- Preserve conflicts, dead links, robots outcomes, timeouts, empty responses and inaccessible pages as evidence states. A 204, 403, timeout, robots denial, empty response or search snippet does not prove absence or non-identity. Do not bypass robots, authentication, access controls or rate limits.
+- Re-open high-risk and contradictory source evidence; do not copy a prior summary as fresh verification. Record source version/publication/effective date where available.
+- Never use a search-result snippet as final evidence. Open the source and inspect the relevant page/PDF content.
+- Hash saved evidence files with SHA-256; keep a manifest linking every capture to its source URL, date, method, file path, hash and associated register row IDs. Do not store secrets, session cookies or personal data.
+
+### Required deliverables — exact allowlist
+Create only these files under `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/`:
+1. `B2B_IDENTITY_EVIDENCE_REGISTER.csv` — exactly 268 unique canonical-slug rows; each row has a clear evidence status, source references, identity/host/alias observations, limitations and next action. Rows may be UNVERIFIED/BLOCKED where evidence is unavailable; do not force a positive disposition.
+2. `B2B_P4_HOST_REGISTER.csv` — exactly 145 unique P4-host rows; preserve the four readiness states, host-to-canonical candidate links, observed source/reader evidence and unresolved identity/route distinctions.
+3. `B2B_FAMILY_EVIDENCE_REGISTER.csv` — exactly 62 assignment rows, with the 19 literal family-difference rows explicitly flagged and separately countable. Preserve all three family dimensions and cite the evidence for each; no bulk mapping.
+4. `B2B_SOURCE_CAPTURE_MANIFEST.csv` — one row per inspected/saved evidence item, with stable capture ID, related canonical/host/assignment/difference IDs, source URL, final URL, source class, capture timestamp, method/tool, HTTP/error status, local evidence path, SHA-256, publication date and notes.
+5. `B2B_METHOD_AND_GAPS.md` — methodology, denominators, evidence-state definitions, row-level exceptions, unresolved conflicts, limitations, source coverage and recommended senior adjudication queue.
+6. `B2B_SUBMISSION_REPORT.md` — exact task outcome, start/result SHAs, branch, files, validation commands/results, counts by status, unresolved issues and senior-review checklist.
+7. One dated junior session report: `docs/project-control/session-reports/SESSION-2026-11-28-53-junior-B2-B-identity-family-evidence.md`. If the actual session number differs, stop and ask the senior before changing the filename.
+
+Saved captures may be placed only below `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/captures/`. No other repository paths may be changed. Do not edit existing B2 registers, project-control records, session index, roadmap, work register or acceptance decisions; the senior owns their reconciliation.
+
+### Minimum register fields
+Use UTF-8 CSV with a single documented header row and consistent quoting. Include, as applicable:
+- stable row ID; canonical slug; canonical name; category; historic source key; P4 host ID/host; assignment ID; family-difference ID;
+- observed official name; authority/issuer evidence URL; official directory evidence; host-link evidence; redirect/alias relationship; recruitment-role evidence; source/reader-route evidence;
+- historical parser family; P4 platform/readiness family; current M5 reader family; observed value and source for each;
+- source class; capture ID; evidence excerpt/location; publication/effective date; checked-at timestamp; method/tool; HTTP/error state;
+- evidence status (VERIFIED, PARTIALLY VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED, NOT APPLICABLE); confidence and reason; contradictory evidence; limitations; recommended next action; senior decision required.
+Do not invent unavailable values. Use explicit empty/unknown/not-applicable conventions and document them.
+
+### Required analysis and quality controls
+- Reconcile every row against the current source CSVs and stable IDs; report exact row counts, unique keys, joins, unmatched records and duplicate keys.
+- Demonstrate 268/268 canonical rows; 145/145 P4 host rows; 62/62 assignment rows; 19/19 family-difference rows; and preserve 13+2 and 54 as separate populations. Any mismatch is a blocker, not a reason to silently drop rows.
+- Reconcile all 62 assignments to the 145-host register and 268 canonical register using explicit join keys; identify one-to-many, many-to-one, hostless and conflicting relationships without auto-merging.
+- For the 19 differences, independently verify the exact original values and the source supporting any candidate explanation. Report the count by observed evidence state and family dimension. Do not assume all 19 require the same fix.
+- Reuse the 54-row Session31–37 source review as prior evidence with its qualifications and provenance; identify which claims are stale and which require fresh checks. Do not count it as new evidence.
+- Create a row-level senior adjudication queue ranked by risk and evidence gap. Include M5-FA-023 / MAKAUT–Murshidabad as a high-priority known conflict; preserve the evidence-level finding and the explicit prohibition on canonical edits.
+- Keep the 13 original family disputes distinct from the 19 differences, and the 2 original listing disputes distinct from the 44 route deltas. B2-C and B2-D remain separate packages.
+- Validate CSV headers/widths, encoding, row counts, unique keys, required fields, evidence-path existence, SHA-256 integrity, join cardinalities and denominator arithmetic. Provide exact commands, complete outputs or saved receipts, and the tested commit SHA.
+- Include negative/edge-case tests for duplicate keys, missing IDs, invalid status values, malformed URLs, unlinked evidence, hash mismatch and cross-population contamination. A validation script may be added only inside the task evidence folder.
+- Do not claim legal identity is verified merely because a directory listing, historic crosswalk, slug, domain, redirect or recruitment page matches.
+
+### Local checkout recovery prerequisite
+The prior B2-A local working tree is not visible to the senior through GitHub and must not be guessed at or discarded. Before switching branches:
+1. Record `git status --short --branch`, `git status --porcelain=v2`, `git diff --stat`, `git diff --cached --stat`, and the complete changed/untracked path list.
+2. Save tracked unstaged and staged diffs as separate binary patches outside the repository; separately archive every untracked file (patch files do not include untracked files).
+3. Compare every local change with the accepted B2-A five-file allowlist and the selectively integrated senior branch. Identify exact duplicate, divergent and untracked content.
+4. Do not run `git reset`, `git clean`, broad `git restore`, force-push or delete the old branch. Do not discard or silently overwrite anything.
+5. If any change is unexplained or differs from the accepted integration, stop and submit the status, patches and untracked-file inventory to the senior. Continue only after the senior gives a specific preservation/disposition instruction.
+6. Once the local working tree is demonstrably clean (or all residual changes are preserved and dispositioned), check out the newly created B2-B branch and verify its HEAD equals the exact starting SHA above before editing.
+
+### Protected areas and prohibited actions
+No edits to canonical authorities, exams, assignments, routes, aliases, family labels, parser/reader code, application source, shared contracts, architecture, database/schema/migrations, production data, secrets, security/auth/RLS, Cloudflare, deployment, or any path outside the allowlist. No live writes, bypassing source restrictions, canonical adjudication, final family mapping, merge, deployment, force-push, history rewrite, branch deletion, PR retargeting or milestone acceptance. Escalate protected-path or owner-approval issues to the senior; continue unrelated safe evidence work.
+
+### Definition of done
+- Exact starting SHA and isolated branch verified; prior B2-A local changes safely preserved and dispositioned.
+- All 268 canonical identities represented once; all 145 P4 hosts represented once; all 62 assignments represented once; all 19 family differences represented once.
+- 13+2 original historical disputes and 54 non-corpus review population remain separately described and are not substituted or merged.
+- All evidence claims have source URLs, checked dates, source class, excerpt/location, provenance and capture/hash linkage or an explicit reason why evidence is unavailable.
+- No unsupported positive identity/family claims; unknowns, contradictions and inaccessible evidence remain visible.
+- Row-level senior adjudication queue and all denominator/quality checks included.
+- All seven deliverables exist, validate and are committed on the isolated branch; exact tested SHA reported.
+- Only allowlisted paths changed; no PR #10 head/base changes, merge, deployment or protected changes.
+- Junior submits status as SUBMITTED or BLOCKED with reproducible evidence. Only the senior may accept.
+
+### Escalation and submission
+Escalate source ownership conflicts, missing source populations, denominator mismatches, unsafe or access-controlled routes, family-taxonomy ambiguity, proposed canonical changes, or any protected-file dependency. Do not stop all safe work because one record is blocked. Submit exact starting/result SHAs, branch, file list, PR reference (do not create a new PR), source/capture manifest, row counts/status totals, validation commands/results, limitations, local-change disposition and a senior review checklist. The junior must not mark the task ACCEPTED.
+
+**Senior readiness decision (2026-11-28):** B2-B is READY for bounded evidence collection only. Senior adjudication, canonical changes, B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain unperformed and separately gated.
