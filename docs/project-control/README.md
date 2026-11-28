@@ -82,14 +82,15 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 - `evidence/source-discovery/README.md` — official directory discovery leads and limitations.
 
 
-**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. **B2 is IN_PROGRESS / NOT ACCEPTED:** B2-A and B2-B accepted with qualifications as bounded evidence deliverables; B2-C is IN_PROGRESS; B2-D/E/G/H are not started and B2-F remains blocked. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. **B2 is IN_PROGRESS / NOT ACCEPTED:** B2-A and B2-B accepted with qualifications; B2-C COMPLETE_WITH_QUALIFICATIONS; B2-D COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable; B2-E NOT STARTED; B2-F blocked; B2-G/H not started. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
 
 **B1 integration:** PR #9 merged into `jobs/m5-primary-recovery` at `01a1cc8ea54b5064a4029565c259e919faea8e07`. **B2 branch authority:** `senior/m5-b2-identity-reconciliation-2026-11-27` is the only active B2 branch and PR #10 is its sole open/draft/unmerged integration request. `senior/b2-identity-reconciliation-2026-11-27` is retained as the historical predecessor only. See `BRANCH_AUTHORITY.md`. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
 
 
-## B2-D current handover — Senior Session 57
+## B2-D handover — Senior Session 58
 
-- B2-D evidence folder: docs/project-control/evidence/B2-D-SOURCE-REVIEW/
-- 54-row source-review integrity audit and recovered 214 historical parser-register verification are documented there.
-- Final B2-D acceptance remains blocked by the original 13 family + 2 listing dispute records; request the four missing source/config artifacts or obtain explicit owner approval for a bounded replacement methodology.
-- No junior execution. Continue only on the active senior branch and PR #10. Do not start B2-E before B2-D acceptance.
+- B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable under owner-approved Option 2.
+- Evidence: docs/project-control/evidence/B2-D-SOURCE-REVIEW/ (54-row integrity audit, recovered historical 214 register verification, 15-case replacement recovery-disposition, deterministic validator and five tests).
+- Original 13+2 substantive content remains unknown; R-001/R-002 remain open carry-forward risks. The 19/44 later discrepancy populations remain separate.
+- Exact-head Actions run 46155561898 PASS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf.
+- B2-E is next but NOT STARTED. Continue only on the active senior branch and PR #10; no merge/seal or M5 acceptance implied.
