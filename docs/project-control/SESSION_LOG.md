@@ -1,3 +1,36 @@
+## 2026-11-28 — Senior Session 45: WBSIDCL evidence audit and CI repair (B2 only)
+
+- Continued on `senior/m5-b2-identity-reconciliation-2026-11-27`; starting SHA after Session 44: `035112fb02a05de7d7b74b9824bec7108eab10e8`; PR #10 remains draft/open/unmerged.
+- Recovered and reviewed Sessions 41–44 reports. Identified that Session 43/44 reports were not indexed and the session log/current-state records were stale; repaired the archive/control index.
+- Independently checked WBSIDCL M5-FA-057: 3 pages / 28 items (10/10/8), terminal page 3, 13 route entries (12 HTTP 200, one HTTP 404), distinct root/notice-board/dedicated recruitment route roles, 4 PDF hashes and per-run extraction metadata; 2 historic recruitment notices, one closed 2026 engagement and one procurement corrigendum.
+- Added five independent Session 45 evidence tests for robots-first manifest policy, same-origin route states, pagination row counts/terminal state, row-level CSV disposition, exact PDF hashes/source runs/URLs/OCR mode and extracted content/deadlines.
+- Repaired validation workflow dependencies (pypdf 5.3.0, poppler-utils, tesseract-ocr), Session 44/45 path coverage and race-safe receipt push; added dedicated Session 45 workflow; updated validation script to report the targeted evidence test.
+- GitHub Actions [run 46120245668](https://github.com/eduapexia-hub/apexia/actions/runs/46120245668) PASS on tested SHA `ed1fe4880f3a046e883badb1edac5b3741301a1e`: 236 full M5 tests + 5 targeted tests PASS; 20 CSVs/1,756 rows; all bounded B2 validators PASS. Validation receipt/control commit: `7a3891ff8523b24ca30e12db90c1f1d79711f069`.
+- No canonical, P4 assignment, family, production reader, application, database/schema/migration, security, Cloudflare, deployment or production changes.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+## 2026-11-28 — Senior Session 44: WBSIDCL recruitment-route and pagination adjudication (B2 only)
+
+- Robots-first capture run 46073053845; three notice-board pages contain 10/10/8 = 28 items; page 3 terminal. 13 route entries: 12 HTTP 200, one 404 negative route. No external origins or application submissions.
+- Extracted Consultant Task Force (2025), Technical Advisor Electrical (2025), and retired-officers engagement (2026, deadline passed 04.11.2026). Correctly classified the 02.04.2025 textile-park RFP corrigendum as procurement, not recruitment.
+- Added M5-FA-057 route-role addendum; general root, mixed notice board and dedicated recruitment page remain distinct; no canonical/assignment change.
+- PDF extraction/provenance run 46074515160 PASS; four PDFs with exact capture-run provenance and OCR/no-OCR limitations.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; no B3.
+
+## 2026-11-28 — Senior Session 43: WBSSC recruitment-route and cycle adjudication (B2 only)
+
+- Confirmed P4 `/otr/recruitment/` as official recruitment landing page, distinct from historical root/general entry. Robots-first capture run 46071108560; four same-origin routes HTTP 200; two PDFs complete; one 4,997,376-byte PDF exceeded 2 MiB cap and was not saved.
+- Teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles kept distinct; old-site/helpdesk external hosts not fetched; no current open vacancy inferred.
+- Added M5-FA-062 row-level route disposition; no canonical/assignment change.
+
+## 2026-11-28 — Senior Session 42: WBSETCL reader completeness (B2 only)
+
+- Captured 18 nonempty notice rows (17 unique references and one unnumbered Director Operations advertisement); DataTables 2.0.0 client-side pagination observed; all rows in initial HTML. UI interaction and terminal-page runtime remain untested; reader candidate not production-accepted.
+
+## 2026-11-28 — Senior Session 41: WBSETCL family evidence adjudication (B2 only)
+
+- M5-FA-055 first-party PHP/HTML page evidence supports observed custom family and aligns with historical parser custom; P4 NIC label remains historical/unverified. No family/assignment promotion; reader candidate not accepted.
+
 ## 2026-11-28 — Senior Session 36: non-corpus identity and recruitment-route adjudication
 
 - Continued from Session 35 on the existing B2 branch and PR #10; no new branch/PR, no junior agents, no B3/M6 work.
