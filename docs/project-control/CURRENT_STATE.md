@@ -1,3 +1,19 @@
+## Session 69 — B2-F schema reconstruction and isolated security candidate (2026-11-28)
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H NOT STARTED. Production unchanged.**
+
+- Session start HEAD: `5f4576f4625d5a54cf91f237bd01cb02282c3cf9`; implementation/evidence HEAD before archive synchronization: `629c4c2a888f09b8b3247c15c803650116339ce3`. PR #10 remains OPEN / DRAFT / UNMERGED on the active senior branch, based on `jobs/m5-primary-recovery`.
+- Read-only production catalog reconstruction captured 46 tables, 466 columns, 161 constraints, 87 indexes, 8 views, 9 functions, 4 triggers, 45 RLS policies and 7 sequences. Independent production/validation structural fingerprints matched exactly before staging hardening.
+- The existing Free validation project received the schema-only baseline and a separately documented security-remediation candidate. Synthetic SQL role tests passed for anon, student, owner and service_role; test fixtures were removed. No production DDL, ACL, RLS, view/function, Auth or data changes were made.
+- Staging fixes include anon DML removal; curated security-invoker jobs v2 views and column grants; invoker/guarded mail and push counters; published test-question read policy; apex-v1-only public settings; trigger-only function revokes; and postgres-owned public default-privilege tightening.
+- Remaining gates: supabase_admin default ACLs cannot be altered by the connector role; no full production data backup/restore proof; Stage1/Stage2 persistence contract is not owner-approved and remains in-memory; no real PostgREST/browser JWT test; Auth leaked-password setting not changed; production migration ledger remains empty and historical provenance unresolved; exact production SQL approval still required.
+- Schema snapshot and transaction rollback test are evidence, not a full data backup/restore drill. B2-G/H must not start until B2-F is formally accepted.
+
+Detailed validation: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_VALIDATION_RESULTS_2026-11-28.md`.
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-69-senior-B2-F-schema-and-staging-security-validation.md`.
+
+---
+
 ## Session 68 — zero-cost isolated Supabase project provisioned (2026-11-28)
 
 Owner approved a second project only on a verified $0 basis. Supabase cost quote for this organisation returned $0/month; organisation `apexia` remains Free. Created `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`) in ap-northeast-2; get_project confirms ACTIVE_HEALTHY on PostgreSQL 17.12.0.002. Projects list now shows exactly two active Free projects. Clean catalog confirmed zero public/jobs tables, views or functions and no supabase_migrations schema. No production data, schema, secrets, or users copied; no production changes. No paid add-ons/compute/plan change. Future cost boundary: remains $0 while org stays Free and no paid add-ons are enabled; upgrading the org would apply paid plan to all projects, so no upgrade/add-on without explicit owner approval. Supabase vendor terms/pricing may change; recheck before use, and pause/stop if $0 cannot be reconfirmed. B2-F remains BLOCKED / NOT ACCEPTED; B2-G/H unopened. Session report: `docs/project-control/session-reports/SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md`.
