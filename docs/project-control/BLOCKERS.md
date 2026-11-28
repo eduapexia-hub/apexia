@@ -1,3 +1,8 @@
+### Session 65 follow-up — RLS and column grants
+
+- Confirmed 0/46 tables have FORCE RLS and 0/466 user columns have explicit column ACLs. Client column access is inherited from table-level grants; owner-executed views/functions remain a separate bypass concern.
+- No global FORCE RLS change is recommended. Per-object view/column design and owner/service-role dependency tests remain prerequisites.
+
 ## B2-F — Session 65 object-level ACL follow-up (2026-11-28)
 
 - Existing SEC-B2F-001/002/003 remain OPEN. Session65 completed the object-level review matrix, but not remediation.
