@@ -41,23 +41,25 @@
 -- REVOKE ALL PRIVILEGES ON ALL TABLES IN SCHEMA public FROM anon;
 --
 -- Then explicitly restore SELECT only on verified public-content tables.
--- Candidate list (site_settings and editorial blueprint versions are HOLD
--- until key/document classification; they are deliberately excluded):
+-- Candidate list. site_settings is public only for key='apex-v1'; the
+-- editorial blueprint version table remains withheld pending content contract.
 --
 -- GRANT SELECT ON TABLE
 --   public.exam_families, public.exams, public.chapters, public.lessons,
---   public.questions, public.tests, public.notifications_posts,
---   public.current_affairs, public.plans, public.resources, public.subjects,
---   public.syllabus_map, public.feed_items
+--   public.questions, public.tests, public.test_questions,
+--   public.notifications_posts, public.current_affairs, public.plans,
+--   public.resources, public.subjects, public.syllabus_map, public.feed_items,
+--   public.site_settings
 -- TO anon;
+-- test_questions SELECT is safe only with the published-parent policy in F2.
+-- site_settings SELECT is safe only with the key='apex-v1' policy in F3.
 --
 -- Do NOT grant anon INSERT/UPDATE/DELETE on any public table.
 -- Do NOT regrant anon access to profiles, attempts, follows, lesson_progress,
 -- audit_logs, email_jobs, sources, mail_log, push_log, push_subscriptions,
 -- upload_chunks or editorial blueprint versions until their contract is approved.
--- test_questions is the exception: student live-test code reads its links, but
--- the deployed RLS policy is owner-only. Regrant SELECT only with the narrow
--- published-parent policy in section F below.
+-- test_questions is regranted SELECT only with the narrow published-parent
+-- policy in section F2 below. Site settings are regranted only with F3.
 --
 -- Authenticated access cannot be blanket-revoked until the direct owner/admin
 -- UI caller inventory is completed. Preserve RLS-guarded owner and student
@@ -146,6 +148,8 @@
 -- test_questions for published tests. Preserve existing owner DML policy.
 -- Candidate policy (requires anon/auth SELECT grant and RLS test):
 -- CREATE POLICY "public read published test questions"
+-- GRANT SELECT ON TABLE public.test_questions TO anon;
+-- CREATE POLICY "public read published test questions"
 --   ON public.test_questions FOR SELECT TO anon, authenticated
 --   USING (EXISTS (
 --     SELECT 1 FROM public.tests t
@@ -157,7 +161,8 @@
 -- lib/bridge.ts fetchLiveSettings() reads only key='apex-v1'. Narrow the
 -- current public read policy to that row after confirming no other public
 -- setting keys are consumed. Keep the existing owner write policy.
--- Candidate only:
+-- Candidate only (owner write policy remains unchanged):
+-- GRANT SELECT ON TABLE public.site_settings TO anon;
 -- DROP POLICY IF EXISTS "public read settings" ON public.site_settings;
 -- CREATE POLICY "public read settings" ON public.site_settings
 --   FOR SELECT TO anon, authenticated USING (key = 'apex-v1');
