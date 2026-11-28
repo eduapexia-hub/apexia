@@ -1,3 +1,21 @@
+## Latest verified update — 2026-11-28 (Senior Session 57: B2-D evidence-integrity work; original 13+2 blocks final closure)
+
+B2-D has started under the owner-directed senior-only model. The read-only source-review/workbook audit and eight focused tests passed in GitHub Actions run 46153820568 on candidate SHA 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f. The 54 non-corpus source-review population reconciles 54/54; 183 recorded HTTP(S) evidence references span 72 hosts; all 54 rows retain an explicit 2026-11-28 check marker, primary evidence, next action, confidence and no canonical/assignment change. Key joins are 53 exact plus one explicit Kalyani mapping. Two display/taxonomy variations remain preserved, not rewritten. The 183 URLs are prior Session31–37 references; B2-D did not perform 183 new live fetches.
+
+A separate historical 214-authority parser register is now recovered and hash-verified: 214 JSON rows, 214 derived CSV rows, 214 unique slugs/hosts, JSON/CSV key fields exact, SHA-256 14cafd6566535cfb0bb5aa563c4328b8c502407d9f79ed65ec4a0c7ac8ff3c27, and exact slug/host match to the 214 current origin=corpus rows. B2-B shows 214/214 historical host/name/source-URL matches; all 214 current legal-identity statuses remain UNVERIFIED. This supersedes older “214 register missing” notes only for the coarse historical parser register, not for detailed family mapping or original disputes.
+
+Four standalone B0 workbooks (38 worksheets) were scanned; 110 keyword candidate rows are discovery leads, not recovered dispute rows. family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json remain absent from the preserved B0 recovery package. The original 13 family + 2 listing dispute IDs, definitions, compared values and decisions remain unrecovered. The 443,860,271-byte full workspace archive was not copied into the evidence package because it also contained unrelated/private files; request only the relevant source artifacts if available.
+
+**B2-D status: IN_PROGRESS / BLOCKED, NOT ACCEPTED.** The 54-row integrity sub-deliverable is verified with qualifications; final B2-D closure requires the original 13+2 records or explicit owner approval of a bounded replacement methodology. Do not substitute the 19 family or 44 route differences. R-001/R-002 remain BLOCKED; R-003 NOT_ADJUDICATED; R-005 SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS.
+
+At the live check immediately before Session57 control updates, PR #10 was OPEN / DRAFT / UNMERGED; head senior/m5-b2-identity-reconciliation-2026-11-27 at 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f; base jobs/m5-primary-recovery at 271595d05963fc1414fd3edf3afd3d057475b30e; 826 commits ahead / 0 behind. PR #1 audit dossier remained OPEN / UNMERGED and unchanged. Re-fetch PR #10 after the Session57 control commits.
+
+No local working tree was available through the connected GitHub tools; all changes were made through the repository API. No merge, deployment, production action, canonical/assignment, application, database, security or reader change was made. Deployment state was not re-certified and no deployment is claimed.
+
+B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED. B2-E must not start until B2-D is accepted; B2-G/H remain separately gated.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 56: B2-C complete with qualifications; B2-D ready)
 
 B2-C was accepted with qualifications as a bounded evidence/reconciliation deliverable. The 44-row register matches immutable Session30 and Session49 populations. Session55 capture run 46148935082 processed 13 eligible baseline-only candidates (M5-FA-023 held), 23 HTTP requests, 10 exact-source route GETs HTTP 200 with complete saved bodies/SHA-256, and 3 fail-closed skips (TLS verification, robots HTTP 204, cross-origin robots redirect). Nine bodies were text-reviewed; M5-FA-051's 1,303,524-byte body is hash-recorded but content-unreviewed. The manifest-aware validator and 10 focused tests passed in exact-head run 46150821694 on candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`. All 44 rows retain no canonical/assignment change. Residual route, pagination and lifecycle gaps remain explicit.
