@@ -1,6 +1,20 @@
 name: B2-F static export and local HTTP smoke
 
 on:
+  push:
+    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
+    paths:
+      - "app/**"
+      - "components/**"
+      - "public/**"
+      - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - "wrangler.toml"
+      - "supabase/**"
+      - ".github/workflows/b2f-static-export-validation.yml"
+      - "docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/**"
   pull_request:
     types: [opened, synchronize, reopened]
     branches: [jobs/m5-primary-recovery]
@@ -32,7 +46,7 @@ jobs:
       - name: Check out exact PR candidate SHA
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
@@ -66,12 +80,12 @@ jobs:
           python scripts/b2f-static-export-smoke.py 2>&1 | tee b2f-http-smoke.log
       - name: Record exact candidate SHA
         if: always()
-        run: echo "${{ github.event.pull_request.head.sha }}" > b2f-candidate.txt
+        run: echo "${{ github.event.pull_request.head.sha || github.sha }}" > b2f-candidate.txt
       - name: Preserve B2-F build and smoke evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: b2f-static-export-${{ github.event.pull_request.head.sha }}
+          name: b2f-static-export-${{ github.event.pull_request.head.sha || github.sha }}
           path: |
             b2f-candidate.txt
             b2f-build.log
