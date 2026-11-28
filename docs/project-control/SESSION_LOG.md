@@ -1,3 +1,8 @@
+## 2026-11-28 — Session 65 follow-up catalog verification
+
+- Rechecked `pg_class.relforcerowsecurity` and `pg_attribute.attacl`: 0/46 tables FORCE RLS; 0/466 user columns have explicit column ACLs. Existing client column privileges are inherited from broad table-level grants.
+- Updated the B2-F matrix and Session65 report. No production change; no global FORCE RLS change recommended.
+
 ## 2026-11-28 — Senior Session 65: B2-F object-level least-privilege matrix
 
 - Starting branch `senior/m5-b2-identity-reconciliation-2026-11-27`, head `6fc3bdfbc914b680b06d4f72680a17b703f88b88`, PR #10 OPEN/DRAFT/UNMERGED.
