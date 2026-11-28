@@ -24,7 +24,7 @@
 
 ## Latest checkpoint — Senior Session 46 (2026-11-28)
 
-- M5-FA-001 Alipurduar's two robots-first capture runs [46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701) each received HTTP 204 / 0-byte `robots.txt`; route GET was skipped as `ROBOTS_UNAVAILABLE`. This is not an empty-page, retired-route or no-vacancy finding.
+- M5-FA-001 Alipurduar's three robots-first capture runs [46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701) each received HTTP 204 / 0-byte `robots.txt`; route GET was skipped as `ROBOTS_UNAVAILABLE`. This is not an empty-page, retired-route or no-vacancy finding.
 - Added one-row Session 46 route adjudication CSV and four fail-closed policy tests. Validation run [46121138276](https://github.com/eduapexia-hub/apexia/actions/runs/46121138276) PASS: 243 M5 tests + 4 Session 46 tests + 5 Session 45 tests; existing B2/final integrity and bounded checks PASS.
 - No canonical, assignment, family, reader, application, DB/schema, security or deployment change. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
 - Next senior subtask: M5-FA-003 Bankura page-1 42-page declaration vs cached page-2 empty/unrecognised snapshot.
