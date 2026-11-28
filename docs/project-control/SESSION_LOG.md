@@ -1,3 +1,16 @@
+## 2026-11-28 — Senior Session 64: B2-F deployed Supabase schema/security dependency reconstruction
+
+- Used only the existing Supabase project's table metadata and read-only PostgreSQL catalog queries; no external DB or paid branch.
+- Reconstructed 46 base tables (27 public, 19 jobs), 87 indexes, 45 RLS policies, eight jobs views, seven SECURITY DEFINER functions plus two flagged mutable-path functions, and four relevant triggers (auth.users, profiles, syllabus_map, jobs.job_notices).
+- All 46 base tables report RLS enabled. 20 have no policies: 16 jobs and four public operational tables. Only jobs.job_notices, jobs.job_sources and jobs.jobs_live_version have explicit anon/authenticated SELECT policies; eight views are the remaining jobs client read surface.
+- Captured full table metadata (columns/defaults/checks/PK/FKs), indexes, policies, view definitions/ACLs, function definitions/ACLs and triggers in `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_SCHEMA_SECURITY_SNAPSHOT_2026-11-28.md`.
+- Confirmed `public.is_owner_admin()` is referenced by owner/admin RLS policies across numerous public tables; `public.apexia_current_profile_role()` is referenced by the authenticated profile-update policy. Trigger-only functions are attached to auth.users, profiles, syllabus_map and jobs.job_notices.
+- Repo comparison: `supabase/schema.sql` defines 18 public tables while live has 27; nine live public tables absent from file; live profiles/syllabus_map expanded. 19-table jobs schema absent from inspected tracked SQL. Supabase migration inventory remains empty.
+- No SQL/DDL/DML, grants/revokes, policies, Auth/extension changes, migration ledger edits, backup/restore, or deployment. No paid Supabase branch or other cost.
+- B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED. Report: `docs/project-control/session-reports/SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md`.
+
+---
+
 ## 2026-11-28 — Senior Session 63: B2-F zero-budget continuation
 
 - Owner clarified B2-F must complete before B2-G and imposed a hard zero-monetary-budget rule for the entire project.
