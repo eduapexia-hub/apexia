@@ -1,8 +1,8 @@
-# B2 Session 31 + Sessions 35–43 — reproducible validation results
+# B2 Sessions 31 and 35–45 — reproducible validation results
 
-- Candidate SHA tested: 6cf9c610a23d21ff55edce5388d21885e604d3ed
+- Candidate SHA tested: ed1fe4880f3a046e883badb1edac5b3741301a1e
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,21 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 236 tests in 26.092s
+Ran 236 tests in 21.309s
+
+OK
+
+### Session 45 WBSIDCL evidence integrity
+- Exit code: 0
+
+\ntest_all_three_pagination_pages_and_terminal_state_are_proven (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_all_three_pagination_pages_and_terminal_state_are_proven) ... ok
+test_each_extracted_pdf_has_exact_source_run_hash_and_extraction_mode (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_each_extracted_pdf_has_exact_source_run_hash_and_extraction_mode) ... ok
+test_extracted_notice_text_supports_roles_and_historical_deadlines (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_extracted_notice_text_supports_roles_and_historical_deadlines) ... ok
+test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_manifest_is_robots_first_same_origin_and_route_states_are_exact) ... ok
+test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
 
 OK
 
