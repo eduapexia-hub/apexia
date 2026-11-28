@@ -151,3 +151,11 @@ At closeout PR #10 was re-fetched: OPEN / DRAFT / UNMERGED; head senior/m5-b2-id
 - Cloudflare branch preview `https://senior-m5-b2-identity-reconc.apexiawb.pages.dev` is verified from the Cloudflare bot comment; deployment success is confirmed for commit `3a8f32d`, not yet for current head `ad7708f`.
 - Read-only preview HTTP smoke added to B2-F workflow; run 46160565375 is pending/in progress. No browser JS/interactive test or production deployment.
 - B2-F IN_PROGRESS / BLOCKED; Supabase read-only integration still required; B2-G/H NOT STARTED.
+
+
+## Senior Session 62 — live branch and PR closeout recheck (2026-11-28)
+
+- PR #10 re-fetched after Session62 report/control/evidence commits: OPEN / DRAFT / UNMERGED; head branch `senior/m5-b2-identity-reconciliation-2026-11-27` at `4d060acbc704936cb384d019cf1c668e808c49d3`; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Compare remains 911 commits ahead / 0 behind. PR metadata currently reports `mergeable=false`; do not merge or retarget. No B2-G/H work was created.
+- Session62 added only the report, control-centre records and read-only Supabase audit addendum. No application/canonical/reader/DB/migration/security/deployment code was changed.
+- The next senior must re-fetch PR #10 and branch head before any work. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED.
