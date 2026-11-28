@@ -1,3 +1,11 @@
+## B2-D qualified completion — Senior Session 58 (2026-11-28)
+
+Owner-approved Option 2 is implemented as a bounded recovery-disposition method, not as a reconstruction of missing historical dispute content. The 15 new replacement IDs are B2D-RF-001–013 and B2D-RL-001–002. Each records the original ID, definition, compared values, source pointer and individual historical decision as NOT_RECOVERED / UNKNOWN. The 19 family and 44 route discrepancy populations remain separate. Exact-head Actions [run 46155561898](https://github.com/eduapexia-hub/apexia/actions/runs/46155561898) PASS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf: existing B2-D source-review validator and 8 tests PASS; replacement validator 15/15 and 5 tests PASS.
+
+B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. R-001/R-002 remain unresolved historical-source/content limitations; R-003 remains NOT_ADJUDICATED; R-005 remains SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. This does not pass G-02, close CF-M5-07, accept B2 overall or M5. B2-E remains NOT STARTED; no B2-E work was performed. B3 remains NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Latest B2 evidence update — Senior Session 48 (2026-11-28)
 
 Sessions 31–37 row-level non-corpus source reviews were independently reconciled against the 54-row canonical crosswalk: 53 exact canonical keys plus one documented Session 35 Kalyani historical-key mapping, for 54/54 source-review coverage and zero remaining unreviewed non-corpus rows. Added `B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv` and updated aggregate dispositions. No canonical or assignment values changed.
