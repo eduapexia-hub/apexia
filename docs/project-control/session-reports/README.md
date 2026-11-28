@@ -2,6 +2,12 @@
 
 | Report | Role / focus | Summary |
 |---|---|---|
+| [SESSION-2026-11-28-56-senior-B2-C-capture-reconciliation-and-qualified-completion.md](SESSION-2026-11-28-56-senior-B2-C-capture-reconciliation-and-qualified-completion.md) | Senior — B2-C capture reconciliation and qualified completion | Completed 13-candidate robots-first capture reconciliation; 10 route GETs/3 fail-closed skips; 44-row register, manifest-aware validator and 10 tests PASS on exact SHA; B2-C accepted with qualifications; B2-D ready. |
+
+## New report — 2026-11-28 (Senior Session 56)
+
+| Report | Role / focus | Summary |
+|---|---|---|
 | [B2C_SESSION55_CAPTURE_RECONCILIATION.md](../evidence/B2-C-ROUTE-PAGINATION/B2C_SESSION55_CAPTURE_RECONCILIATION.md) | Senior — B2-C live capture reconciliation and qualified completion | 13 baseline-only candidates processed; 10 robots-permitted route GETs HTTP 200 with saved bodies/hashes; 3 fail-closed skips; 44-row register reconciled; exact-head validator and 10 tests PASS; B2-C accepted with qualifications only. |
 
 ## New report — 2026-11-28 (Senior Session 55)
