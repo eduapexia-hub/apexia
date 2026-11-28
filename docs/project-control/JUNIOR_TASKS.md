@@ -570,3 +570,62 @@ Escalate source ownership conflicts, missing source populations, denominator mis
 The owner retired junior-agent work for this project. This B2-B packet was executed by the senior directly on the active senior branch. All junior-specific branch/check-out/submission instructions above are superseded for B2-B. Historical junior branch records are retained for auditability but are not active work locations. No future junior work is to be assigned unless the owner explicitly reverses this direction.
 
 **B2-B senior disposition:** ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. See `docs/project-control/evidence/B2-B-IDENTITY-FAMILY/B2B_SUBMISSION_REPORT.md` and `SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md`. B2, G-02, B2-G, B2-H and M5 remain separately gated.
+
+## Senior-only work package — B2-C
+
+### Identity and authority
+- **Task ID:** B2-C
+- **Title:** Route, pagination and lifecycle reconciliation
+- **Owner/executor:** Apexia Senior Project Controller — sole developer/controller under owner directive D-PC-036.
+- **Status:** IN_PROGRESS — Session 55 kickoff and first evidence package committed; no B2-C acceptance decision.
+- **Repository:** `eduapexia-hub/apexia`
+- **Active branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Integration path:** Existing PR #10 only; OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery`.
+- **Dependencies:** B2-A and B2-B accepted with qualifications as task/evidence packages only. B2 overall remains NOT ACCEPTED.
+
+### Objective
+Reconcile all 44 route-literal discrepancies against first-party evidence, route ownership, recruitment role, pagination/terminal-state evidence and recruitment lifecycle. Keep the immutable Session30 baseline and Session49 overlay intact. Keep the 19 family differences, original 13 family disputes, original 2 listing disputes, 268 identity population and 54 non-corpus source reviews distinct.
+
+### Initial deliverables
+1. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv` — 44 rows × 25 columns.
+2. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_METHOD_AND_GAPS.md`.
+3. `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/validate_b2c_route_lifecycle_register.py`.
+4. `app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py` — seven focused tests.
+5. `.github/workflows/b2c-route-evidence-validation.yml` — read-only exact-register validation.
+6. Senior Session 55 report in the dated session-report archive.
+
+### Required method
+- Verify all 44 unique IDs against both the immutable Session30 route baseline and Session49 cumulative overlay.
+- Preserve the 28-row Session31 subset: nine route bodies fetched and 19 robots-policy skips. Keep Alipurduar and Bankura's later HTTP-204 robots skips distinct. A robots 204/403, timeout, empty body, tool error or skipped request is unknown/not fetched, not proof of absence.
+- Use only the repository's robots-first capture runner for future live route checks. Fail closed for unknown/denied robots policy, credentials, cross-origin redirects, TLS errors or ambiguous host ownership. No proxy, authentication, cookies, API probes, CAPTCHA, robots bypass or retry unless separately authorised by the governing protocol.
+- Do not reconstruct blank/truncated route URLs, silently normalize HTTP/HTTPS, promote alternate hosts, or follow cross-origin redirects without first-party authority evidence.
+- Record request URL, robots response, redirect chain, final URL, HTTP status, body size/hash/path, capture time, notice row count, pagination controls and terminal-state evidence for each permitted capture.
+- Classify recruitment relevance separately from authority identity and lifecycle. For each item, record issuer/employer, notice type, publication/effective date, application start/end, corrigenda, result, cancellation, expiry and current/open status only where directly evidenced.
+- Distinguish terminal state within a captured listing from full historical archive completeness. A page with no controls, an empty page or a declared page count does not prove completeness without corroborating source evidence.
+- M5-FA-023 remains held until identity/host/route attribution is separately resolved; no canonical or assignment correction is authorised by B2-C.
+- Do not conflate route adjudication with the 19 family differences or original two listing disputes.
+
+### Known priority cases
+- M5-FA-001 Alipurduar: three robots-first runs returned HTTP 204; no route GET; five-item P4 sample remains unresolved.
+- M5-FA-003 Bankura: cached page 1 has four items and says page 1 of 42; cached page 2 explicitly empty/no pagination; live robots HTTP 204. Keep pagination OPEN; do not crawl 42 pages.
+- M5-FA-055 WBSETCL: 18 rows in initial HTML, client-side DataTables; UI interaction/terminal state untested; no family/reader promotion.
+- M5-FA-057 WBSIDCL: 28 items over three pages (10/10/8), page 3 terminal within that listing; mixed notice board and dedicated recruitment route remain distinct; historical archive completeness not proven.
+- M5-FA-062 WBSSC: 73 links; no pagination/AJAX control observed in captured HTML; archive completeness not proven; preserve teacher/non-teacher cycles.
+- M5-FA-023 MAKAUT/Murshidabad: identity/host mismatch remains high priority; no route recapture or canonical correction pending identity decision.
+
+### Current evidence limitations
+- The initial register covers 44/44 rows: 30 have prior evidence overlays and 14 are baseline-only.
+- Session55 attempted robots.txt access for 13 baseline-only origins; the web tool returned “URL not accessible” with no HTTP status/body. These are tool-level failures, not origin observations. No route GET followed. M5-FA-023 was not attempted due to the identity conflict.
+- Initial B2-C CI run 46148535946 failed on a WBSIDCL terminal-state mapping. The mapping was corrected; run 46148577338 passed on exact SHA `e2d617829dd41500a99427b6c108deb7db742a8a` with seven tests. Preserve both runs.
+
+### Definition of done
+- All 44 rows have a source-backed route disposition or explicit unresolved/blocker status.
+- Each permitted capture has complete provenance and exact content hashes; blocked attempts are accurately recorded without negative inference.
+- Pagination and lifecycle states are evidenced row by row; archive completeness is not inferred from one page or a cached fixture.
+- All changes, if any, have explicit senior/owner authority and are reversible; no unapproved canonical/assignment changes.
+- Offline validators, source-integrity tests and exact-SHA CI pass; limitations and failed runs remain in the record.
+- R-011 route-related evidence is reconciled; R-001/R-002 and CF-M5-07 populations remain distinct and separately controlled.
+- Senior session report, evidence index, work register, roadmap, current state and branch authority agree.
+
+### Protected boundaries and acceptance
+No canonical identity, host, alias, source URL, assignment, family, parser, reader, application, DB/schema, security, deployment, production or Supabase changes without separate authority. No B2-D/E/F/G/H work is folded into B2-C. B2-G must be independent of all B2-A–F authors/material implementers. B2-H requires G PASS and owner authorisation. B2-C task completion is not B2 acceptance; B2 acceptance is not M5 acceptance.
