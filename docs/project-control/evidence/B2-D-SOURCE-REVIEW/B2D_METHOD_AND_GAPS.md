@@ -135,3 +135,8 @@ No canonical, assignment, source URL, host, reader, route, application, database
 ## 8. Owner-approved replacement disposition (Session 58)
 
 See `B2D_REPLACEMENT_DISPOSITION_METHOD.md` and `B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv`. The 15 new IDs record source-recovery outcomes only; no historical dispute definition, compared value, original ID or individual decision is inferred. The 19/44 populations remain separate. This closes B2-D's bounded evidence/recovery-disposition work with qualifications, while R-001/R-002 remain unresolved and carried forward.
+
+
+## 9. Exact-head validation receipt — Session 58
+
+The owner-approved replacement method, 15-row register, validator and tests passed in GitHub Actions run [46155561898](https://github.com/eduapexia-hub/apexia/actions/runs/46155561898) on implementation candidate `7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf`: existing B2-D audit + 8 tests PASS; replacement validator 15/15; replacement tests 5/5 PASS. The run was successful. Project-control/archive reconciliation was subsequently committed without changing the B2-D validator, register or method criteria.
