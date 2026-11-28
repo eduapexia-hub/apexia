@@ -76,3 +76,58 @@ These are structural and policy-integrity checks only. They do not validate live
 ## Disposition
 
 **B2-C: IN PROGRESS.** The 44-row working register and offline integrity checks are established; route closure, current external source verification, pagination completeness and lifecycle adjudication remain incomplete. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 remains FAIL; CF-M5-07 remains OPEN; M5 remains NOT ACCEPTED; B3 remains NOT STARTED / NOT READY; M6 remains CLOSED.
+
+
+---
+
+## Session 55 live-capture reconciliation addendum — 2026-11-28
+
+This addendum supersedes the initial-kickoff statements above that no route GET had occurred. The earlier 13 web-tool robots.txt opens did fail at the tool layer with no origin status/body; a separate, repository-controlled capture workflow was then implemented and completed.
+
+### Exact capture result
+
+- Workflow: [B2-C robots-first baseline-only route capture — run 46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082).
+- Capture manifest: `route-captures/session55/run-46148935082/manifest.json`.
+- Candidate population: 13 baseline-only rows; M5-FA-023 excluded because its identity/host conflict remains held.
+- HTTP requests: 23 total (13 robots checks + 10 permitted route GETs).
+- Route outcomes: 10 exact-source URL GETs returned HTTP 200 with complete saved response bodies and SHA-256 hashes; 3 routes were skipped fail-closed.
+- Skips: M5-FA-013 — robots fetch TLS certificate verification failure; M5-FA-021 — robots HTTP 204; M5-FA-034 — robots request redirected cross-origin (HTTP 301), so no alternate origin was followed.
+- Robots HTTP 404 for M5-FA-005, M5-FA-038 and M5-FA-051 was handled by the existing runner's explicit “no published robots rules” policy; it is not a route 404. Each subsequent route GET returned HTTP 200.
+- No WordPress API probes, credentials, cookies, authentication, proxy, TLS bypass, CAPTCHA, retries, cross-origin follow, robots bypass, or canonical/assignment edits.
+- The 13 candidate outcomes, route role, URL, body path, byte count and SHA-256 are reconciled into the 44-row register. All 44 rows still retain canonical/assignment change NONE and authorization NO.
+
+### First-party content observations from the saved HTML
+
+| Record | Capture role | Directly observed content | B2-C disposition / remaining qualification |
+|---|---|---|---|
+| M5-FA-002 | Historical root only; not P4 | Backward Classes Welfare Department homepage; mixed “What's New” notices include recruitment-related Railway OBC certificate guidance, not a dedicated recruitment listing | Keep root lead distinct from P4; follow only individually verified official notice links |
+| M5-FA-005 | Historical root only; not P4 | Bidhannagar Municipal Corporation homepage dominated by civic services/property-tax information; no recruitment listing observed | P4 scope mismatch retained; separate Notice link not captured |
+| M5-FA-013 | Historical root only; not P4 | No route request; TLS verification failed on robots fetch | Fail-closed; no TLS bypass |
+| M5-FA-021 | Exact P4 notices candidate | No route request; robots HTTP 204 | Fail-closed; route content remains unknown |
+| M5-FA-022 | Exact P4 advertisements route | Advertisements include scholarships, essay competition, EOI, tenders and events | Mixed notice board, not recruitment-only; item-level filtering and pagination remain open |
+| M5-FA-032 | Exact P4 notifications route | Visible list includes tenders/quotations and older notices; recruitment-only feed not proven | Mixed notifications; inspect linked items and pagination |
+| M5-FA-033 | Historical root only; not P4 | WBSCL homepage exposes a distinct “Recruitment Notice” link, but its destination was not requested | Recruitment-relevant lead only; resolve and capture the exact link separately |
+| M5-FA-034 | Historical route candidate | Robots request returned HTTP 301 to a different origin; redirect blocked | Fail-closed pending authority-controlled redirect/host evidence |
+| M5-FA-037 | Exact P4 Job Opportunities route | Recruitment-related historical notices, including 2025 contractual Superintendent selected/waiting lists; page also contains “You do not have access to this post” | Recruitment-relevant candidate; linked documents, access limitation, dates and current cycle remain to be reviewed |
+| M5-FA-038 | Exact P4 NoticeBoard.aspx | 15 visible notices; includes 2026 requisition notices for Assistant Professor and related posts | Recruitment-relevant candidate; one captured page is not terminal proof; ASP.NET postback/pagination and each notice lifecycle remain open |
+| M5-FA-049 | Historical root only; not P4 | Land & Land Reforms Officers’ Association site with officer materials, acts, gradation lists and document archive | Reference/document archive, not a recruitment feed |
+| M5-FA-050 | Exact P4 HTTP URL, scheme preserved | Department homepage with grievance landing, schemes and generic announcements; exact P4 literal is HTTP while historical root is HTTPS | No scheme normalization or host promotion; route ownership, exact notices route and recruitment content remain open |
+| M5-FA-051 | Historical root only; not P4 | HTTP 200, 1,303,524-byte response saved with SHA-256; GitHub text retrieval could not expose this oversized blob for content review | Capture metadata/hash verified; body content, pagination and lifecycle deliberately remain unclassified pending supported local review |
+
+The saved HTML was text-reviewed for nine of the ten successful GETs. The M5-FA-051 response is preserved with a complete body hash/byte count but was not text-reviewed because the GitHub text-fetch interface could not expose the 1.30 MB blob. No conclusion is drawn from its size or status alone.
+
+### Pagination and lifecycle state
+
+The ten successful responses are single-route/single-response captures. They do not establish terminal pagination, complete historical archives or current open application windows. The register therefore explicitly records `NOT_TESTED_SINGLE_CAPTURE` for those rows; the three blocked candidates retain `NOT_TESTED_ROBOTS_POLICY`. M5-FA-038's 15 visible rows and M5-FA-037's historical recruitment results are not treated as terminal or current. M5-FA-023 remains unrequested. Prior qualified states for Alipurduar, Bankura, WBSETCL, WBSIDCL and WBSSC remain unchanged.
+
+### Validation
+
+The capture workflow [46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082) completed PASS: configuration tests, 13-candidate capture, register integrity validation and evidence commit all succeeded. The validator and focused test suite have since been expanded to reconcile the manifest against the register, assert the exact 13 IDs, 10 GETs, 3 fail-closed skips, 23 requests, body hashes, held M5-FA-023 and unchanged canonical/assignment boundary. A separate exact-HEAD validation run is required after those updates; the capture workflow PASS alone is not the final B2-C seal.
+
+### Senior disposition
+
+**B2-C: COMPLETE WITH QUALIFICATIONS as a bounded evidence/reconciliation deliverable, subject to final exact-HEAD regression PASS.** All 44 rows now have a source-backed disposition or explicit blocker/unknown state; the 13 previously baseline-only eligible candidates have recorded capture outcomes; provenance and hashes are linked; pagination/lifecycle uncertainty is explicit rather than silently inferred. This does not close every underlying route, archive, pagination or recruitment-cycle question.
+
+Remaining route-level work is handed forward explicitly: three robots/TLS/redirect blocks; M5-FA-023 identity hold; M5-FA-051 oversized body review; exact recruitment destination for M5-FA-033; item-level filtering and lifecycle for mixed feeds; ASP.NET pagination for M5-FA-038; and page/pagination/lifecycle proof for all single captures. These are recorded as open row-level actions and must not be mistaken for accepted route/reader/production decisions.
+
+B2-C completion does not accept B2, close G-02 or CF-M5-07, authorise canonical/assignment/reader/application/DB/security/deployment changes, or waive B2-G/B2-H. B2-D may begin as a separate bounded work package on the same active branch/PR #10 after the exact-HEAD B2-C regression is green.
