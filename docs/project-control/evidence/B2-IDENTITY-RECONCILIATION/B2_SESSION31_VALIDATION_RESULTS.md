@@ -1,6 +1,6 @@
 # B2 Session 31 + Sessions 35–43 — reproducible validation results
 
-- Candidate SHA tested: 37bbc3d28e9d32a8ce925ceb8950e931659b4225
+- Candidate SHA tested: b166b31227d68537a440069cb15b45dd6fb3ec0a
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -72,6 +72,18 @@
 - Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
 - Exit code: 1
 
+test_missing_pagination_metadata_is_partial (test_wp_rest.CollectionTests.test_missing_pagination_metadata_is_partial) ... ok
+test_multi_page_and_all_attachments (test_wp_rest.CollectionTests.test_multi_page_and_all_attachments) ... ok
+test_non_list_existing_attachments_fails_closed_without_exception (test_wp_rest.CollectionTests.test_non_list_existing_attachments_fails_closed_without_exception) ... ok
+test_rel_next_chain_completes_without_wp_pagination_headers (test_wp_rest.CollectionTests.test_rel_next_chain_completes_without_wp_pagination_headers) ... ok
+test_resolver_does_not_mutate_input_result (test_wp_rest.CollectionTests.test_resolver_does_not_mutate_input_result) ... ok
+test_rest_error_and_bad_shape_are_not_empty (test_wp_rest.CollectionTests.test_rest_error_and_bad_shape_are_not_empty) ... ok
+test_stage1_adapter_preserves_raw_wordpress_record_and_uses_real_contract (test_wp_rest.CollectionTests.test_stage1_adapter_preserves_raw_wordpress_record_and_uses_real_contract) ... ok
+test_total_pages_without_next_link_is_partial_and_not_guessed (test_wp_rest.CollectionTests.test_total_pages_without_next_link_is_partial_and_not_guessed) ... ok
+test_unresolved_media_relation_blocks_stage1_publication (test_wp_rest.CollectionTests.test_unresolved_media_relation_blocks_stage1_publication) ... ok
+test_403_is_restricted_not_empty (test_wp_rest.DiscoveryTests.test_403_is_restricted_not_empty) ... ok
+test_advertised_api_root (test_wp_rest.DiscoveryTests.test_advertised_api_root) ... ok
+test_custom_type_uses_rest_base_and_excludes_private (test_wp_rest.DiscoveryTests.test_custom_type_uses_rest_base_and_excludes_private) ... ok
 test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malformed_api_index_is_not_empty) ... ok
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
@@ -101,22 +113,10 @@ Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: unexpectedly None : page 1 has no notice tbody
 
-======================================================================
-FAIL: test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary)
 ----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py", line 84, in test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary
-    self.assertEqual(row["external_hosts_fetched"], "NONE")
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'NONE; no external-origin routes fetched' != 'NONE'
-- NONE; no external-origin routes fetched
-+ NONE
+Ran 233 tests in 0.598s
 
-
-----------------------------------------------------------------------
-Ran 233 tests in 0.430s
-
-FAILED (failures=2, errors=1)
+FAILED (failures=1, errors=1)
 
 ### 28-row route capture integrity
 - Result: PASS
