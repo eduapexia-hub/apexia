@@ -347,3 +347,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Disposition:** B2-B ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. Structural row coverage is 268 identities, 145 P4 hosts, 62 assignments and 19 literal family differences; 184 source-reference manifest entries. The 214 historic corpus rows remain continuity-only for current legal identity; 54 non-corpus reviews retain prior-evidence qualifications; original 13+2 dispute IDs/definitions remain unrecovered; all-row fresh external verification and independent SHA-256 computation were not completed.
 - **Prohibited inference:** This does not accept B2, pass G-02, close CF-M5-07, pass B2-G, authorise B2-H/merge, or accept M5. M5-FA-023 remains a high-priority unresolved identity/host conflict.
 - **Next:** Stop after B2-B and report to owner. Do not start B2-C until owner is updated and gives the next instruction.
+
+
+## D-PC-037 — Owner authorises senior-only B2-C execution
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner instruction in chat after the senior-only B2-B handoff.
+- **Decision:** Begin B2-C (route, pagination and lifecycle reconciliation) directly as the sole senior developer/controller on the active B2 branch and existing PR #10. No junior agent, junior branch, junior token or junior approval dependency.
+- **Scope:** Establish and reconcile the 44-row route discrepancy population, permitted source evidence, pagination/terminal-state observations and recruitment lifecycle. B2-D/E/F/G/H remain separate work packages.
+- **Controls:** Preserve the Session30 baseline and Session49 overlay; retain 19 family differences, original 13 family disputes and original 2 listing disputes as separate populations. Robots unknown/denied/tool errors fail closed; no bypass, URL reconstruction, cross-origin redirect, canonical/assignment change, deployment or production action without separate authority.
+- **Initial disposition:** B2-C IN_PROGRESS. The 44-row register and offline integrity workflow are committed; exact-SHA run 46148577338 PASS. Route correctness, current external evidence, lifecycle and pagination closure remain open. This does not accept B2, pass G-02, close CF-M5-07, authorise B2-H or accept M5.
+- **Status:** ACTIVE.
