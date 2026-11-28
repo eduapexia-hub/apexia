@@ -1,22 +1,25 @@
 # B2 Identity Reconciliation — Baseline Population & Structural Audit
 
-**Status:** IN PROGRESS — Session 43 confirms M5-FA-062 P4 path is the official WBSSC recruitment landing page, distinct from the historical root/general entry route. Four robots-checked first-party routes returned HTTP 200; two selected PDFs captured fully; one 4.997 MB PDF exceeded the 2 MiB cap and was not saved. Teacher/non-teacher 2025 cycles are preserved separately; old-site/helpdesk external hosts were not fetched.  
-**Date:** 2026-11-28 (Asia/Kolkata)  
-**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
-**Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`  
-**Senior-only:** no junior task, execution, or review dependency.  
+**Status:** IN PROGRESS / NOT ACCEPTED — Session 45 independently revalidated Session 44's WBSIDCL route and pagination evidence and repaired the full offline regression workflow. 236 M5 tests + 5 targeted WBSIDCL evidence tests PASS; 20 B2 CSVs / 1,756 rows and final integrity PASS. This does not resolve the original 13-family + 2-listing disputes or close B2.
+**Date:** 2026-11-28 (Asia/Kolkata)
+**Branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+**Development base:** `271595d05963fc1414fd3edf3afd3d057475b30e`
+**Senior-only:** no junior task, execution, or review dependency.
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
-## Latest checkpoint — Senior Session 43 (2026-11-28)
+## Latest checkpoint — Senior Session 45 (2026-11-28)
 
-- P4 route `/otr/recruitment/` confirmed as recruitment landing page; root retained as general entry; role split, not alias.
-- robots.txt 200/2,676 bytes/SHA 3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add; page 200/81,233 bytes/SHA cf8de7cc76b6d838ce84801b6cba8ab50b53c44c226348482489a594cfb70323.
-- 21-Jan-2026 provisional panel/waiting list PDF and 17-Feb-2026 scribe-form PDF captured completely; 12-Oct-2026 revised preliminary list 200 but 4,997,376 bytes >2 MiB cap, body not saved.
-- old.westbengalssc.com and wbsschelpdesk.com remain excluded; no external fetch/application submission.
-- Teacher 2nd SLST(AT) 2025 and non-teacher 1st SLST(NTS) 2025 cycles are separate. Notices reviewed are post-application panel/exam stages, not open-vacancy evidence.
-- Added one row-level M5-FA-062 route disposition; no canonical/assignment change.
-- Final validation [run 46071343383](https://github.com/eduapexia-hub/apexia/actions/runs/46071343383) PASS on candidate SHA `b369747d0f1821f7efb8bc6f74659928fc0940f5`: 225 tests; 20 CSVs/1,756 rows; final integrity; route capture; WP profiles; Session 39–43 checks; identity continuity 54/54. Bounded validation only.
-- B2 remains IN_PROGRESS / NOT ACCEPTED; original 13+2 R-001/R-002 BLOCKED; R-003 OPEN.
+- Validation run [46120245668](https://github.com/eduapexia-hub/apexia/actions/runs/46120245668) PASS on tested SHA `ed1fe4880f3a046e883badb1edac5b3741301a1e`: 236 M5 offline tests + 5 targeted WBSIDCL evidence tests PASS; 20 CSVs / 1,756 rows; final integrity, route capture, project-control, reader/profile and identity-continuity checks PASS.
+- Session 44 M5-FA-057 route evidence independently rechecked: 3 notice-board pages, 10/10/8 = 28 items, page 3 terminal; 13 routes, 12 HTTP 200 and one negative 404; four PDF hashes/source-run IDs/source URLs/extraction modes verified.
+- CI repaired to install pinned pypdf 5.3.0, Poppler and Tesseract; test path filters cover Session 44/45; validation receipt push uses rebase to avoid non-fast-forward race.
+- Session 43 and 44 reports indexed; Session 45 report archived. No canonical, assignment, family, production reader, app, DB/schema/migration, security or deployment changes.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED; M6 CLOSED.
+
+## Latest checkpoint — Senior Session 44 (2026-11-28)
+
+- M5-FA-057 general root, mixed notice-board and dedicated recruitment route remain distinct.
+- The mixed notice board contains two historical recruitment notices on page 3; dedicated recruitment page contains one 2026 retired-officers engagement notice now closed. The 2025 Consultant Task Force and Technical Advisor processes are historical/closed. A textile-park RFP corrigendum is procurement, not recruitment.
+- No external origin, application submission, canonical identity change or assignment change. Session 44 route row is evidence-only; full historical archive completeness is not claimed.
 
 ## 1. Purpose and boundary
 B2 reconciles distinct relationships among authority identities, official hosts, historical source hosts, source routes, recruitment roles, aliases, shared hosts, vendor/application portals, lifecycle states and reader evidence. Slug/name equality is only a structural join—not proof of legal identity or route ownership. Historical parser metadata, P4 family labels and observed reader dispositions are separate concepts.
