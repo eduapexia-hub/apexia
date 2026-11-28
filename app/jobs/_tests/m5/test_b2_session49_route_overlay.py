@@ -59,6 +59,9 @@ class Session49RouteOverlayTests(unittest.TestCase):
         r11 = self.residuals["R-011"]
         self.assertEqual(r11["status"], "OPEN")
         self.assertIn("44 route-literal differences", r11["observed_finding"])
+        self.assertIn("30/44", r11["observed_finding"])
+        self.assertIn("14/44", r11["observed_finding"])
+        self.assertIn("21 authority/route records", r11["required_next_action"])
         self.assertIn("Do not equate a route URL difference", r11["required_next_action"])
 
 if __name__ == "__main__":
