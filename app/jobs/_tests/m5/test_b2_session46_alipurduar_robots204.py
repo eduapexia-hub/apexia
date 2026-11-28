@@ -9,7 +9,7 @@ EVIDENCE = ROOT / "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION"
 sys.path.insert(0, str(ROOT / "app/jobs/_watch"))
 from wp_capture_probe import robots_decision
 
-RUNS = (46120750543, 46120782701)
+RUNS = (46120750543, 46120782701, 46120785554)
 EMPTY_SHA256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 class Session46AlipurduarRobots204Tests(unittest.TestCase):
@@ -47,10 +47,10 @@ class Session46AlipurduarRobots204Tests(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         row = rows[0]
         self.assertEqual(row["record_id"], "M5-FA-001")
-        self.assertEqual(row["capture_run_ids"], "46120750543;46120782701")
-        self.assertEqual(row["robots_http_statuses"], "204;204")
-        self.assertEqual(row["route_states"], "SKIPPED_ROBOTS_POLICY;SKIPPED_ROBOTS_POLICY")
-        self.assertEqual(row["route_http_statuses"], "NOT_REQUESTED;NOT_REQUESTED")
+        self.assertEqual(row["capture_run_ids"], "46120750543;46120782701;46120785554")
+        self.assertEqual(row["robots_http_statuses"], "204;204;204")
+        self.assertEqual(row["route_states"], "SKIPPED_ROBOTS_POLICY;SKIPPED_ROBOTS_POLICY;SKIPPED_ROBOTS_POLICY")
+        self.assertEqual(row["route_http_statuses"], "NOT_REQUESTED;NOT_REQUESTED;NOT_REQUESTED")
         self.assertEqual(row["wordpress_api_probes"], "DISABLED")
         self.assertEqual(row["canonical_or_assignment_change"], "NONE")
         self.assertIn("Never bypass robots policy", row["next_action"])
