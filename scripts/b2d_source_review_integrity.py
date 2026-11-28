@@ -33,12 +33,16 @@ EXPECTED_WORKBOOKS = {
 CANDIDATE_RE = re.compile(
     r"(family_reconciliation|adjudication_register|db_watch_config|host_profiles|"
     r"revisionNote|AGENT_DECISION|13\s*famil(?:y|ies)|2\s*(?:listing|route)|"
-    r"(?:family|parser).{0,60}(?:disput|decision|expected|actual|old|new)|"
-    r"(?:disput|decision).{0,60}(?:family|parser|listing|route)|"
-    r"(?:P4|DB).{0,40}(?:listing|route|url)|(?:listing|route|url).{0,40}(?:P4|DB))",
+    r"original\s+(?:family|listing)\s+disput|historical\s+dispute|"
+    r"13\s+family\s+disputes|2\s+listing\s+disputes)",
     re.IGNORECASE,
 )
-MAX_CANDIDATES_PER_WORKBOOK = 80
+PRIORITY_SHEET_RE = re.compile(
+    r"(recovery ledger|recovery disposition|recovered bundle contents|population comparison|"
+    r"historical vs m5 parser|counts and distributions|start here|read me|summary)",
+    re.IGNORECASE,
+)
+MAX_CANDIDATES_PER_WORKBOOK = 300
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
@@ -104,10 +108,12 @@ def read_xlsx_rows(path: Path) -> tuple[list[dict[str, object]], list[dict[str, 
                             )
                         values.append(value)
                     joined = " | ".join(values)
-                    if CANDIDATE_RE.search(joined) and len(candidates) < MAX_CANDIDATES_PER_WORKBOOK:
+                    priority = bool(PRIORITY_SHEET_RE.search(sheet_name))
+                    if (CANDIDATE_RE.search(joined) or (priority and re.search(r"(family|listing|disput|13|2|recovery|not found|not recovered)", joined, re.IGNORECASE))) and len(candidates) < MAX_CANDIDATES_PER_WORKBOOK:
                         candidates.append({
                             "sheet": sheet_name,
                             "row": row.attrib.get("r", ""),
+                            "priority": priority,
                             "text": joined[:700],
                         })
     except (BadZipFile, KeyError, ET.ParseError) as exc:
@@ -245,6 +251,7 @@ def scan_standalone_workbooks(root: Path = ROOT) -> tuple[list[dict[str, object]
         })
         for hit in hits:
             candidates.append({"workbook": name, **hit})
+    candidates.sort(key=lambda item: (not item.get("priority", False), item["workbook"] if "workbook" in item else "", item["sheet"], int(item["row"] or 0)))
     return inventory, candidates
 
 
@@ -300,11 +307,25 @@ def render_report(source: dict[str, object], workbooks: list[dict[str, object]],
             lines.append(f"  - {sheet['sheet']}: {sheet['rows']} rows")
     lines += ["", "### Historical-dispute candidate rows", ""]
     if candidates:
-        for item in candidates:
+        priority_candidates = [item for item in candidates if item.get("priority")]
+        other_candidates = [item for item in candidates if not item.get("priority")]
+        lines.append("Priority recovery-ledger/disposition rows:")
+        if priority_candidates:
+            for item in priority_candidates:
+                lines.append(
+                    f"- {item['workbook']} / {item['sheet']} row {item['row']}: "
+                    f"{item['text'].replace(chr(96), chr(39))}"
+                )
+        else:
+            lines.append("- No priority recovery-ledger/disposition rows matched.")
+        lines += ["", "Other historical-dispute keyword candidates:"]
+        for item in other_candidates[:80]:
             lines.append(
                 f"- {item['workbook']} / {item['sheet']} row {item['row']}: "
                 f"{item['text'].replace(chr(96), chr(39))}"
             )
+        if len(other_candidates) > 80:
+            lines.append(f"- Additional lower-priority candidates omitted from this report: {len(other_candidates) - 80}.")
     else:
         lines.append("- No worksheet rows matched the historical-dispute candidate patterns.")
     lines += [
