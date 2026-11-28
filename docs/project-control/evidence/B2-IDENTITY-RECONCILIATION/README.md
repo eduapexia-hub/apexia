@@ -1,3 +1,6 @@
+> **HISTORICAL PREDECESSOR — DO NOT CONTINUE DEVELOPMENT HERE**  
+> This branch is retained as the original 2026-11-27 B2 evidence checkpoint for provenance and recovery only. The sole active B2 development branch is [`senior/m5-b2-identity-reconciliation-2026-11-27`](https://github.com/eduapexia-hub/apexia/tree/senior/m5-b2-identity-reconciliation-2026-11-27), and its sole active integration request is [PR #10](https://github.com/eduapexia-hub/apexia/pull/10). Do not push new work here or merge this branch wholesale. See `docs/project-control/BRANCH_AUTHORITY.md` on the active branch for the authoritative branch map.  
+>
 # B2 — Identity / host / route reconciliation (senior continuation)
 
 **Workstream:** M5 / R2 / B2  
