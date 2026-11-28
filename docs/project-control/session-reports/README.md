@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 48)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-48-senior-B2-noncorpus-54-row-coverage-reconciliation.md](SESSION-2026-11-28-48-senior-B2-noncorpus-54-row-coverage-reconciliation.md) | Senior — non-corpus identity source-review coverage and residual reconciliation | Independently reconciled Sessions 31–37 against the 54-row canonical crosswalk: 53 exact keys + one Session 35 Kalyani map, 54/54 covered, zero canonical/assignment changes. Corrected stale R-003 next action; R-005 source-review complete with qualifications; R-010/011/022 refreshed. 258 M5 tests + 6 Session48 targeted tests PASS. |
+
 ## New reports — 2026-11-28 (Session 47)
 
 | Report | Agent / task | Summary |
