@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 27: B2F no-cost backup and restore procedure)
+
+- Verified Supabase organisation `apexia` is on the Free plan; production project `grpljrehqhauydoxvgwx` is ACTIVE_HEALTHY on PostgreSQL 17.11.
+- Added `docs/project-control/B2F_NO_COST_BACKUP_RESTORE_RUNBOOK.md` on the B2F acceptance branch. It documents Supabase CLI role/schema/data logical export, encryption and SHA-256 integrity, off-site retention, isolated local Postgres 17 restore, verification and rollback safety.
+- Official Supabase Free-plan FAQ confirms no automatic backups on Free and recommends manual CLI backups. The CLI dump excludes managed Auth/Storage schemas and extension-managed schemas; Storage object bytes, Edge Functions, keys and provider settings require separate recovery procedures.
+- **No backup generated, no restore drill run, and no database/project changes made in this session.** The backup/restore gate remains OPEN / NOT VERIFIED until an authorised operator runs the procedure and records a successful isolated restore.
+- B2F remains NOT SEALED; B2G remains blocked. See Session 27 report and runbook for exact scope, commands, limitations and next actions.
+
 ## Latest verified update — 2026-11-27 (Senior Session 23: formal B1 phase closeout)
 
 - **B1 phase:** B1.1–B1.6 formally SEALED as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction in this session. This is a bounded evidence-phase closeout, not a claim that the entire R1 source universe is exhaustive.
