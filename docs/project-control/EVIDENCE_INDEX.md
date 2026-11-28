@@ -492,3 +492,15 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 
 
 - Session 35 extended validation receipt: `B2_SESSION35_VALIDATION_RESULTS.md`; GitHub Actions run 46066194768 SUCCESS on candidate SHA `4f93275ff153d2c2b1e0565698f4d3b0ca7fccdf` (20 CSV files/1,756 rows, 215 offline tests, route capture, four WordPress profiles, family addendum and Session 31–35 identity continuity all PASS). Evidence commit `d80c2a2ea69dc285e04d31cb49f67c14f66be996`.
+
+
+## B2-D — source-review and evidence-integrity audit (Senior Session 57)
+
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_METHOD_AND_GAPS.md — scope, methodology, non-substitution rules, historical 214 register recovery, 13+2 blocker and acceptance criteria.
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_SOURCE_REVIEW_AND_WORKBOOK_RECOVERY_AUDIT.md — generated audit report: 54/54 source-review reconciliation; 183 recorded URLs / 72 hosts; historical 214 JSON/CSV/hash/current-cohort verification; four-workbook scan and missing original dispute artifacts.
+- docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_source_review_integrity.py and test_b2d_source_review_integrity.py — read-only validator and eight focused tests.
+- .github/workflows/b2d-source-review-integrity.yml — exact PR #10 B2-D validation workflow; run 46153820568 PASS on candidate SHA 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f.
+- docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/authorities.json and historical_214_parser_register.csv — recovered historical 214 parser source and derived register; JSON SHA-256 14cafd6566535cfb0bb5aa563c4328b8c502407d9f79ed65ec4a0c7ac8ff3c27.
+- docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv and Sessions31–37 row-level CSVs — 54 prior source-review records; B2-D validates their recorded provenance/structure, not 183 new live fetches.
+- Original 13 family + 2 listing dispute records remain unrecovered; family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json are absent from the preserved B0 recovery package. See B2D_METHOD_AND_GAPS.md before any replacement method.
+- Full session report: docs/project-control/session-reports/SESSION-2026-11-28-57-senior-B2-D-source-review-and-evidence-integrity.md.
