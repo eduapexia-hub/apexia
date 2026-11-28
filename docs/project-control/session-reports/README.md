@@ -1,3 +1,11 @@
+## Updated report — 2026-11-28 (Senior Session 61)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md](SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md) | Senior — B2-F preview verification and deployed Supabase audit | Corrected preview smoke redirect handling; exact-head run 46163502678 PASS, 13/13 Cloudflare preview paths HTTP 200. Read-only Supabase audit found empty migration inventory, deployed schema reconciliation gaps and security advisor findings. B2-F remains IN_PROGRESS / BLOCKED; B2-G/H untouched. |
+
+---
+
 ## Updated report — 2026-11-28 (Senior Session 60)
 
 | Report | Role / focus | Summary |
