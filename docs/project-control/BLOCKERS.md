@@ -232,6 +232,6 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - Sessions 31–37 row-level review files reconcile to all 54 canonical non-corpus crosswalk rows: 53 exact key matches + one documented Kalyani historical-key mapping. The 54-row coverage matrix is `B2_NONCORPUS_54_SOURCE_REVIEW_COVERAGE_SESSION48.csv`; all source-review records preserve no canonical/assignment changes.
 - R-003 remains NOT_ADJUDICATED for the full 268-authority population; the stale claim that ten non-corpus rows remain unreviewed is removed. The 214 historical corpus rows and row-specific identity/role/host exceptions remain qualified.
 - R-005 now records SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS for the bounded 54. R-010 and R-011 remain open (family and route differences); R-022 is partially verified (offline tests pass, production runtime/deployment not accepted).
-- GitHub Actions run 46122676668 passed: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity PASS.
+- GitHub Actions run 46123252863 passed: 258 M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity PASS.
 - No canonical/assignment change. R-001/R-002 remain blocked; G-02 FAIL; CF-M5-07 OPEN; B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not started.
 
