@@ -1,8 +1,8 @@
-# B2 Sessions 31 and 35–45 — reproducible validation results
+# B2 Sessions 31 and 35–46 — reproducible validation results
 
-- Candidate SHA tested: 81e12771a1e2830a47fe7c9fe15ab62c36f0f857
+- Candidate SHA tested: 2cdfba4ce15abdedeb850c477d20029ea2d4c311
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, and the M5 offline unit suite.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,20 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 243 tests in 25.475s
+Ran 243 tests in 30.698s
+
+OK
+
+### Session 46 Alipurduar robots-204 evidence integrity
+- Exit code: 0
+
+\ntest_404_is_distinct_from_204_and_only_404_is_no_rules (test_b2_session46_alipurduar_robots204.Session46AlipurduarRobots204Tests.test_404_is_distinct_from_204_and_only_404_is_no_rules) ... ok
+test_both_capture_runs_skipped_route_after_single_robots_request (test_b2_session46_alipurduar_robots204.Session46AlipurduarRobots204Tests.test_both_capture_runs_skipped_route_after_single_robots_request) ... ok
+test_http_204_is_unknown_and_fails_closed (test_b2_session46_alipurduar_robots204.Session46AlipurduarRobots204Tests.test_http_204_is_unknown_and_fails_closed) ... ok
+test_row_level_disposition_records_no_route_fetch_and_no_bypass (test_b2_session46_alipurduar_robots204.Session46AlipurduarRobots204Tests.test_row_level_disposition_records_no_route_fetch_and_no_bypass) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
 
 OK
 
@@ -128,7 +141,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.005s
+Ran 5 tests in 0.006s
 
 OK
 
