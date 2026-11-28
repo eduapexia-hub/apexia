@@ -1,8 +1,8 @@
-# B2 Sessions 31 and 35–46 — reproducible validation results
+# B2 Sessions 31 and 35–47 — reproducible validation results
 
-- Candidate SHA tested: 2cdfba4ce15abdedeb850c477d20029ea2d4c311
+- Candidate SHA tested: 6c0b3042bb3e6c5438a68255922f71aa900ec54e
 - Date: 2026-11-28 (Asia/Kolkata)
-- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, and the M5 offline unit suite.
+- Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
 
 ## Results
@@ -114,7 +114,19 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 243 tests in 30.698s
+Ran 252 tests in 30.787s
+
+OK
+
+### Session 47 Bankura live capture evidence integrity
+- Exit code: 0
+
+\ntest_cached_fixture_states_and_hashes_are_reproduced (test_b2_session47_bankura_live_capture_result.Session47BankuraLiveCaptureResultTests.test_cached_fixture_states_and_hashes_are_reproduced) ... ok
+test_live_capture_stops_after_robots_204 (test_b2_session47_bankura_live_capture_result.Session47BankuraLiveCaptureResultTests.test_live_capture_stops_after_robots_204) ... ok
+test_row_level_addendum_preserves_open_pagination_gap (test_b2_session47_bankura_live_capture_result.Session47BankuraLiveCaptureResultTests.test_row_level_addendum_preserves_open_pagination_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
 
 OK
 
