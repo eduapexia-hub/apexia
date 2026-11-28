@@ -51,6 +51,8 @@ class B2DSourceReviewIntegrityTests(unittest.TestCase):
         self.assertTrue(all(len(item["sha256"]) == 64 for item in workbooks))
         self.assertTrue(all(item["sheets"] for item in workbooks))
         self.assertIsInstance(candidates, list)
+        self.assertTrue(any(item["sheet"] == "Recovery Ledger" and item.get("priority") for item in candidates))
+        self.assertTrue(any(item["sheet"] == "Recovery disposition" and item.get("priority") for item in candidates))
 
     def test_xlsx_reader_extracts_shared_and_inline_strings(self):
         workbook_xml = (
