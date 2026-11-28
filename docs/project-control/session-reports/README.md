@@ -1,3 +1,16 @@
+## New reports — 2026-11-28 (Session 45)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-45-senior-B2-WBSIDCL-validation-and-CI-repair.md](SESSION-2026-11-28-45-senior-B2-WBSIDCL-validation-and-CI-repair.md) | Senior — WBSIDCL evidence audit, exact-hash tests and CI repair | Independently validated Session 44's 28-item paginated notice board, 13 routes and four PDF provenance records; added five evidence-integrity tests; repaired PDF/OCR dependencies and race-safe validation receipt; 236 M5 tests + 5 targeted tests PASS. B2 remains IN_PROGRESS / NOT ACCEPTED. |
+
+## New reports — 2026-11-28 (Sessions 43–44)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-44-senior-B2-WBSIDCL-recruitment-route-and-pagination-adjudication.md](SESSION-2026-11-28-44-senior-B2-WBSIDCL-recruitment-route-and-pagination-adjudication.md) | Senior — WBSIDCL recruitment routes, pagination and notice extraction | Captured all three notice-board pages (10/10/8), identified two historical recruitment notices and one closed 2026 engagement, excluded an RFP corrigendum, extracted four PDFs with provenance; no canonical/assignment changes. |
+| [SESSION-2026-11-28-43-senior-B2-WBSSC-route-adjudication.md](SESSION-2026-11-28-43-senior-B2-WBSSC-route-adjudication.md) | Senior — WBSSC recruitment route and cycle adjudication | Confirmed P4 route as recruitment landing page, distinct from general root; robots-first capture and selected PDF review; oversized PDF not saved under cap; teacher/non-teacher cycles kept separate. |
+
 ## New reports — 2026-11-28 (Session 42)
 
 | Report | Agent / task | Summary |
