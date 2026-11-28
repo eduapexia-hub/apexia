@@ -336,3 +336,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Separate gates:** B2-A remains ACCEPTED WITH QUALIFICATIONS; B2 remains IN_PROGRESS / NOT ACCEPTED; B2-G remains blocked until A–F are accepted/frozen and an independent reviewer is appointed; B2-H remains blocked until G PASS and owner authorisation; M5 remains NOT ACCEPTED.
 - **Evidence limitation:** PR #10 issue state was retrieved as OPEN, but the connector did not expose live head/base/draft fields. Current PR metadata must be independently rechecked before integration.
 - **Status:** ACTIVE; B2-B task readiness only.
+
+
+## D-PC-036 — Owner direction: retire junior execution; senior-only B2-B
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Explicit owner instruction in chat.
+- **Decision:** No further junior agents, junior branches or junior approval dependencies are to be used. The senior is the sole developer and project controller unless the owner explicitly reverses this direction. Historical junior records/branches are retained, not deleted, for auditability.
+- **B2-B execution:** Senior executed directly on `senior/m5-b2-identity-reconciliation-2026-11-27` under existing PR #10. No junior branch was used.
+- **Disposition:** B2-B ACCEPTED WITH QUALIFICATIONS as an evidence dossier only. Structural row coverage is 268 identities, 145 P4 hosts, 62 assignments and 19 literal family differences; 184 source-reference manifest entries. The 214 historic corpus rows remain continuity-only for current legal identity; 54 non-corpus reviews retain prior-evidence qualifications; original 13+2 dispute IDs/definitions remain unrecovered; all-row fresh external verification and independent SHA-256 computation were not completed.
+- **Prohibited inference:** This does not accept B2, pass G-02, close CF-M5-07, pass B2-G, authorise B2-H/merge, or accept M5. M5-FA-023 remains a high-priority unresolved identity/host conflict.
+- **Next:** Stop after B2-B and report to owner. Do not start B2-C until owner is updated and gives the next instruction.
