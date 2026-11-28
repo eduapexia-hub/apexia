@@ -50,17 +50,14 @@ class Session46AlipurduarCaptureTests(unittest.TestCase):
             self.assertTrue((pathlib.Path(directory) / "manifest.json").is_file())
             self.assertTrue((pathlib.Path(directory) / "README.md").is_file())
 
-    def test_unsafe_scheme_or_host_is_rejected(self):
+    def test_unsafe_scheme_host_and_userinfo_are_rejected(self):
         original = ASSIGNMENT["routes"][0]["url"]
-        try:
-            ASSIGNMENT["routes"][0]["url"] = original.replace("https://", "http://", 1)
-            with self.assertRaises(ValueError):
-                build_assignment()
-            ASSIGNMENT["routes"][0]["url"] = original.replace("alipurduar.gov.in", "external.example", 1)
-            with self.assertRaises(ValueError):
-                build_assignment()
-        finally:
-            ASSIGNMENT["routes"][0]["url"] = original
+        with self.assertRaises(ValueError):
+            build_assignment(original.replace("https://", "http://", 1))
+        with self.assertRaises(ValueError):
+            build_assignment(original.replace("alipurduar.gov.in", "external.example", 1))
+        with self.assertRaises(ValueError):
+            build_assignment("https://user:pass@alipurduar.gov.in/notice_category/recruitment/")
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
