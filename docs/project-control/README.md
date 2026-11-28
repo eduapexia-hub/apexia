@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-28 (Senior Session 61 — exact-head static and Cloudflare preview HTTP smoke PASS; Supabase read-only audit completed; B2-F remains BLOCKED / NOT ACCEPTED)
+**Last verified:** 2026-11-28 (Senior Session 69 — production schema snapshot and isolated security candidate validated; B2-F remains BLOCKED / NOT ACCEPTED)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -55,7 +55,7 @@ Do not treat a search snippet, directory count, HTTP 200, page-one capture, inse
 
 ## Junior-agent control
 
-The senior controls task selection, scope, allowlisted files, priority, branch/base SHA, review and acceptance. A task must exist in `JUNIOR_TASKS.md` before execution. The junior submits evidence; only the senior can accept or reject it. Separate tasks by non-overlapping output paths. The project-control centre is live after PR #2 merged. Continue to verify live branch HEAD and current record contents before each assignment or consequential action.
+Owner direction (2026-11-28): the junior-agent work structure is retired. The senior is the sole developer/controller for the current project work; no junior agent, token, branch or approval dependency is active. Historical junior task records are retained for auditability only and must not be reactivated without explicit owner approval. The senior remains responsible for scope, review, evidence and acceptance.
 
 ## Change control
 
