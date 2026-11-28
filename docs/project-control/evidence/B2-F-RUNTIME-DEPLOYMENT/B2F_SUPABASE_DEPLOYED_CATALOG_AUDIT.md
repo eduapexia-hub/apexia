@@ -97,3 +97,32 @@ The active repository tree was inspected for SQL and migration paths. The tracke
 
 The repository migration files do contain role/security functions in `public`, but the live advisor flags callable SECURITY DEFINER functions and the migration inventory is empty. The deployed ACL state must therefore be compared to the exact intended migration state; do not assume the two files have been applied or that their intended REVOKE/GRANT rules are active.
 
+
+
+## 8. Session 62 independent catalog/ACL/policy recheck (2026-11-28)
+
+The project, migration inventory, table metadata, PostgreSQL catalog, function definitions, view definitions, grants and `pg_policies` were re-queried read-only. Security advisor findings were re-observed at approximately 2026-11-28 16:49:47 UTC; performance advisor still reports 24 unindexed foreign keys and health advisor returns no lints.
+
+### View exposure review
+
+All eight views `jobs.authority_public`, `exam_public`, `notice_public`, `post_public`, `register_public`, `source_public`, `vacancy_public` and `watch_public` have SELECT privileges for anon and authenticated and currently execute as view owner (no `security_invoker=true` reloption). Notable projected fields include authority contact/notes, source URLs, job-source status/watch URLs/parser, and watch-config listing URL/parser family/methods/TLS profile/deep links/district path. Review these columns against the actual public product requirement. This is an exposure surface, not evidence that any actor has exploited it.
+
+### Function ACL and tracked migration comparison
+
+Live function definitions and ACLs were retrieved for:
+- `jobs.search(text)`: SECURITY DEFINER, postgres owner, fixed `search_path=jobs, pg_temp`, anon/authenticated EXECUTE.
+- `public.apexia_current_profile_role()`: SECURITY DEFINER, reads role for `auth.uid()`, fixed `search_path=public, pg_temp`; tracked `20261106_apexia_profile_role_guard.sql` revokes PUBLIC and grants authenticated, while live ACL also includes anon.
+- `public.handle_new_user()`: SECURITY DEFINER trigger function; live ACL includes PUBLIC, anon and authenticated. Direct client EXECUTE is not needed for trigger invocation.
+- `public.is_owner_admin()`: SECURITY DEFINER helper used by multiple owner/admin RLS policies; tracked `20261106_owner_only_policy.sql` creates/replaces it but does not revoke PUBLIC. Do not revoke authenticated without redesigning the policy helper path.
+- `public.mail_sent_today()` and `public.push_sub_count()`: SECURITY DEFINER aggregate helpers over operational tables; both have PUBLIC/anon/authenticated EXECUTE in live ACL.
+- `public.prevent_profile_role_escalation()`: SECURITY DEFINER trigger function; tracked role-guard migration explicitly revokes PUBLIC, but live ACL still includes anon/authenticated. Trigger invocation does not require direct client EXECUTE.
+
+All seven functions are postgres-owned. The advisor's anon/authenticated findings are valid grant-state observations; per-function intended access must be decided individually. In particular, trigger-only routines should not be exposed as RPC endpoints, while role helpers referenced by RLS require authenticated execution or a reviewed alternative.
+
+### RLS/policy observations
+
+The 20 RLS-enabled/no-policy tables remain fail-closed for ordinary client roles unless a privileged path bypasses RLS. The `jobs` schema has explicit anon/authenticated SELECT policies on `job_notices`, `job_sources` and `jobs_live_version`; the eight public views have grants independent of base-table client grants. Four public operational tables without policies are upload chunks, mail_log, push_log and push_subscriptions. Test the combined table ACL, view behavior, RLS and policy-helper execution with actual anon/auth sessions before declaring the boundary safe.
+
+### Remediation guardrail
+
+Do not mass-convert the eight views to SECURITY INVOKER without first designing client access to their base tables; the jobs base tables are not directly granted to anon/authenticated, so a conversion alone may break intended public reads. Do not blanket-revoke authenticated from every flagged function because `apexia_current_profile_role` and `is_owner_admin` participate in RLS policy evaluation. Do not create a migration baseline from the empty ledger without recovering the actual deployed jobs-schema DDL/provenance. No remediation was applied in Session 62.
