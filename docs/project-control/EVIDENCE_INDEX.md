@@ -1,3 +1,16 @@
+## Session 69 evidence — 2026-11-28
+
+- [B2F_STAGING_VALIDATION_RESULTS_2026-11-28.md](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_VALIDATION_RESULTS_2026-11-28.md) — full object counts, structural/ACL parity, staging remediation, runtime matrix, advisor state and unresolved gates.
+- [B2F_SCHEMA_ONLY_RECONSTRUCTION_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SCHEMA_ONLY_RECONSTRUCTION_2026-11-28.sql) — catalog-derived schema-only baseline; no row data.
+- [B2F_SCHEMA_RECONSTRUCTION_ACL_RECONCILIATION_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SCHEMA_RECONSTRUCTION_ACL_RECONCILIATION_2026-11-28.sql) and [B2F_SCHEMA_RECONSTRUCTION_ACL_RECONCILIATION_2_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SCHEMA_RECONSTRUCTION_ACL_RECONCILIATION_2_2026-11-28.sql) — baseline ACL reconciliation in validation.
+- [B2F_STAGING_SECURITY_REMEDIATION_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_SECURITY_REMEDIATION_2026-11-28.sql) — validation-only ACL/RLS/views/functions candidate.
+- [B2F_STAGING_RUNTIME_GUARD_FIX_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_RUNTIME_GUARD_FIX_2026-11-28.sql), [B2F_STAGING_INVOCER_FUNCTIONS_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_INVOCER_FUNCTIONS_2026-11-28.sql), [B2F_STAGING_RLS_INITPLAN_OPTIMIZATION_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_RLS_INITPLAN_OPTIMIZATION_2026-11-28.sql), [B2F_STAGING_JOBS_SEQUENCE_REVOKE_2026-11-28.sql](evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_STAGING_JOBS_SEQUENCE_REVOKE_2026-11-28.sql) — follow-up staging hardening.
+- [M5_STAGE2_SCHEMA_RECONCILIATION.md](../m5/M5_STAGE2_SCHEMA_RECONCILIATION.md) — Stage1/Stage2 remain in-memory; persistence contract not approved.
+
+Production is unchanged. These artifacts do not constitute production approval or a full backup/restore proof.
+
+---
+
 ## Session 68 — free isolated validation project (2026-11-28)
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md`.
