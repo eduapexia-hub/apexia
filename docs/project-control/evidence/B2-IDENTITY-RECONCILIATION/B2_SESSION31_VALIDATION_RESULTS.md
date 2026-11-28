@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–49 — reproducible validation results
 
-- Candidate SHA tested: dafdf9b98c2cc570bd6c5559ff5861b8e8387452
+- Candidate SHA tested: 235a1f665fbf064a05bf5e669c334b0c0c5860c8
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, Session 46 Alipurduar robots-204 fail-closed route adjudication, Session 47 Bankura pagination and robots-204 evidence, Session 48 54-row non-corpus source-review coverage reconciliation, Session 49 cumulative 44-row route evidence overlay, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -111,10 +111,10 @@ Traceback (most recent call last):
   File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 70, in test_family_route_and_runtime_residuals_reflect_sessions_41_to_47
     self.assertIn(session, r11["observed_finding"])
     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'Session 44' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session 46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions39/41/42 family/reader), M5-FA-057 (Session44 28 items across three pages), and M5-FA-062 (Session 43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
+AssertionError: 'Session 47' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session 46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions 39/41/42 family/reader), M5-FA-057 (Session 44 28 items across three pages), and M5-FA-062 (Session 43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
 
 ----------------------------------------------------------------------
-Ran 263 tests in 27.887s
+Ran 263 tests in 25.301s
 
 FAILED (failures=1)
 
@@ -149,10 +149,10 @@ Traceback (most recent call last):
   File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session48_noncorpus_coverage.py", line 70, in test_family_route_and_runtime_residuals_reflect_sessions_41_to_47
     self.assertIn(session, r11["observed_finding"])
     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: 'Session 44' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session 46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions39/41/42 family/reader), M5-FA-057 (Session44 28 items across three pages), and M5-FA-062 (Session 43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
+AssertionError: 'Session 47' not found in '44 route-literal differences are now consolidated in B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv without modifying the immutable Session30 baseline. Of the 44 authority/route rows, 28 have the Session31 capture addendum (9 route bodies fetched, 19 robots-policy skips); two additional rows M5-FA-001 and M5-FA-003 have later Session 46/47 row-level outcomes, both robots HTTP 204 and route pages not fetched. Thus 30/44 have post-baseline row-level capture evidence and 14/44 remain Session30-baseline-only. Later overlays update M5-FA-055 (Sessions 39/41/42 family/reader), M5-FA-057 (Session 44 28 items across three pages), and M5-FA-062 (Session 43 WBSSC landing route/PDF evidence), all without canonical/assignment changes. These are bounded observations, not blanket route-role or pagination closure.'
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.004s
+Ran 6 tests in 0.003s
 
 FAILED (failures=1)
 
@@ -191,7 +191,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.006s
+Ran 5 tests in 0.005s
 
 OK
 
