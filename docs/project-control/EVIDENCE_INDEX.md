@@ -1,3 +1,10 @@
+### Session 65 — application caller map and student test-link dependency
+
+- Matrix section 13 maps checked-in app and Edge Function callers for profiles, site_settings, content, tests/test_questions, feed/source, syllabus_map, mail/push tables and RPC counters.
+- New likely student live-test gap: `lib/livepool.ts` reads `test_questions`, but the deployed table has only owner RLS policy. Candidate published-parent SELECT policy is documented, not applied.
+- Site settings client reads only `apex-v1`; candidate key-scoped public policy. mail counter requires owner + service_role guard; push counter owner guard.
+- No in-repository consumer found for jobs public views/search; external consumers remain unverified.
+
 ### Session 65 follow-up — RLS enforcement and column ACLs
 
 - Follow-up catalog evidence is incorporated into `B2F_LEAST_PRIVILEGE_MATRIX_AND_DISPOSITION_2026-11-28.md`: 0/46 FORCE RLS and 0/466 explicit column ACLs.
