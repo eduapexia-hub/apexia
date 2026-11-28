@@ -1,3 +1,11 @@
+## B2-F — Session 65 object-level ACL follow-up (2026-11-28)
+
+- Existing SEC-B2F-001/002/003 remain OPEN. Session65 completed the object-level review matrix, but not remediation.
+- Additional exposure detail: `jobs.job_notices` and `jobs.job_sources` have direct anon/authenticated SELECT; the former filters published rows but exposes all columns, while the latter policy is `USING (true)` and exposes diagnostics, parser/watch URLs and provenance fields. Eight owner-executed jobs views also have client SELECT.
+- Both postgres and supabase_admin have broad public default ACLs for new tables, sequences and functions. Candidate narrow defaults are documented, preserving service_role.
+- Candidate matrix and commented-only SQL are in `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/`. No live change.
+- **Status:** B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED. Free disposable DB validation, backup/restore/rollback, caller inventory, migration provenance, browser/auth and persistence remain open. Zero-budget rule blocks paid branch/test infrastructure; do not use production as destructive test target.
+
 ## B2-F / SEC-B2F-003 — broad public-schema default privileges (2026-11-28, Session 64)
 
 - **Severity:** HIGH / BLOCKING before further public-schema object creation.
