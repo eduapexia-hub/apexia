@@ -214,3 +214,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-28-35-senior-B2-identity-key-reconciliation-and-six-university-adjudications.md](SESSION-2026-11-28-35-senior-B2-identity-key-reconciliation-and-six-university-adjudications.md) | Senior — B2 continuation, Kalyani identity-key reconciliation and six university reviews | Repaired and reran historical archive scan successfully; reconciled the Kalyani session slug without canonical rewrite; added six source-first university reviews; 38/54 unique canonical-key reviews, 16 open. B2 remains IN_PROGRESS / NOT ACCEPTED; no B3. |
+
+
+## New reports — 2026-11-28 (Session 54)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md](SESSION-2026-11-28-54-senior-B2-B-identity-family-evidence.md) | Senior — B2-B senior-only evidence dossier | Owner retired junior execution; senior produced and structurally checked 268/145/62/19 registers and 184-row source-reference manifest; B2-B accepted with qualifications only; original 13+2, legal identity, M5-FA-023, B2-G/H and M5 remain open/separate. |
