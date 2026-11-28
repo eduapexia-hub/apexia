@@ -1,3 +1,10 @@
+## 2026-11-28 — Senior Session 64 supplemental ACL/default-privilege review
+
+- Inspected pg_default_acl, schema USAGE, relation grants and sequence ACLs read-only.
+- Found public-schema default ACLs for both postgres and supabase_admin: new tables grant all table privileges to anon/authenticated/service_role; new sequences grant SELECT/USAGE/UPDATE; new functions grant EXECUTE. Jobs schema defaults are narrower (service_role only).
+- Existing anon/authenticated table grants include all seven table privileges on 25/27 public tables and SELECT on 26/27; RLS is the row boundary. Jobs clients receive SELECT on eight views and three policy-backed base tables; authenticated also has access to two jobs sequences.
+- Added high-priority blocker SEC-B2F-003. No ACL/default privilege changes. Any fix must account for both object owners and preserve exact public/student/owner/service-role behavior.
+- B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED. B2-G/H NOT STARTED.
 ## 2026-11-28 — Senior Session 64: B2-F deployed Supabase schema/security dependency reconstruction
 
 - Used only the existing Supabase project's table metadata and read-only PostgreSQL catalog queries; no external DB or paid branch.
