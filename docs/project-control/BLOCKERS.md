@@ -1,3 +1,12 @@
+## B2-F / COST-B2F-001 — zero-budget constraint on test isolation and remediation (2026-11-28, Session 63)
+
+- **Severity:** HIGH / BLOCKING where a proposed verification path is billable.
+- **Owner decision:** Total project monetary budget is zero. No paid Supabase development branch, upgrade, paid test environment, or other charge is authorised. The quoted branch cost was explicitly declined; no branch was created.
+- **Execution rule:** Use existing/free resources only. Do not incur a charge, exceed an existing free allowance knowingly, weaken acceptance criteria, or claim unrun tests. If a required isolation/backup/restore/runtime test cannot be performed at zero cost, leave that gate BLOCKED and document the least-cost-free alternative.
+- **Current status:** No new spend; Supabase branch inventory empty; production untouched. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED.
+
+---
+
 ## B2-F / SEC-B2F-001 — deployed Supabase public surface and migration provenance (2026-11-28, Session 62)
 
 - **Severity:** HIGH / BLOCKING.
