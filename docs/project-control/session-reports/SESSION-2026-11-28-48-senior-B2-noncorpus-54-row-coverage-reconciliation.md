@@ -39,7 +39,7 @@ Session 48 archive cross-check also found a third Session 46 Alipurduar capture 
 
 ## 3. Validation
 
-GitHub Actions [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) passed on candidate SHA `93fc49df258e18c9816a0df72791e087a2c8c5b0`.
+GitHub Actions [run 46123252863](https://github.com/eduapexia-hub/apexia/actions/runs/46123252863) passed on candidate SHA `2edc8d7fbdfd2b03a1baaef072b6e646f0c0132b`.
 
 - Full M5 offline suite: **258 tests PASS**.
 - Session 48 source-review coverage integrity: **6 tests PASS**.
