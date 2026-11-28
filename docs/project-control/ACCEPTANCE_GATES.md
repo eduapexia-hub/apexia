@@ -1,3 +1,21 @@
+## Session 66 — B2-F security/runtime gate revalidation (2026-11-28)
+
+**Status: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** The read-only anon-role probe now confirms actual public access to 7 `jobs.job_notices` rows, 215 `jobs.job_sources` rows, 268 `jobs.authority_public` rows and 218 `jobs.watch_public` rows. All eight jobs views remain owner-executed and anon/auth SELECT-accessible; seven SECURITY DEFINER functions remain executable by anon/authenticated, including mail/push operational counters callable by anon. Public default ACLs for postgres and supabase_admin remain broad. No production changes were applied.
+
+| Gate | Status | Evidence / remaining requirement |
+|---|---|---|
+| Exact-current-HEAD static export/build/routes/bundle/HTTP | PARTIAL | Previous 13/13 HTTP PASS is on fb04230d3986c6f89a65a491eed3de3030f2bca6; current PR head eff1e4e61316559946038c0731d77a06059e7f26 has docs-only delta but no B2-F exact-head run. |
+| Cloudflare preview browser/runtime | BLOCKED | No browser-level check tied to exact current deployment SHA. |
+| Supabase schema/migration provenance | BLOCKED | Live ledger empty; repository has two migrations plus step SQL; no tracked jobs schema DDL; deployed jobs objects need authoritative provenance. |
+| Object-level least privilege | FAIL / BLOCKED | 8 owner-executed jobs views; broad direct jobs column exposure; public defaults broad; 7 SECURITY DEFINER functions executable by anon/authenticated; anon probe confirmed live access. Exact remediation and role tests outstanding. |
+| Student/owner/service-role runtime | BLOCKED | test_questions likely lacks published-parent student SELECT; owner UI and Edge Function workflows not exercised under real JWTs. |
+| Free disposable validation | BLOCKED | Supabase Free has no branching; no local Postgres/Docker binaries in execution environment. |
+| Backup/restore/rollback | BLOCKED | Supabase Free has no automatic daily backups; manual CLI dump route not executed and no restore drill. |
+| Stage 1/Stage 2 persistence | BLOCKED | Still in-memory; no owner-approved persistence contract or non-production integration/read-back proof. |
+| Production changes | NOT AUTHORISED | No DDL, grants/revokes, RLS, view/function, Auth, extension, data or deployment change; requires exact reviewed plan, recovery path and explicit owner approval. |
+
+Do not start B2-G/H or waive any gate.
+
 ### Session 65 — application dependency review
 
 In-repository app and Edge Function callers are now mapped in the B2-F matrix. A likely student test workflow gap remains: student `lib/livepool.ts` queries `public.test_questions`, but the deployed RLS policy is owner-only; a published-parent SELECT policy is a candidate, not applied. The site settings public client reads only `apex-v1`; mail/push counters require internal owner/service-role authorization. No jobs view/RPC consumer was found in the checked-in jobs UI; external consumers are not ruled out. Browser/auth tests and any production permission change remain blocked.
