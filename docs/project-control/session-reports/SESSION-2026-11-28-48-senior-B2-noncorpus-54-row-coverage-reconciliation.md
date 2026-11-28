@@ -34,6 +34,9 @@ Updated the 24-row residual register:
 - **R-011 remains OPEN:** 44 route-literal differences remain; Sessions 43/44/46/47 row-level evidence is recorded; route and pagination completeness is not established.
 - **R-022 changed to PARTIALLY_VERIFIED:** exact-candidate offline regression and evidence checks pass, but production build/deployment, live reader runtime, UI interaction and terminal pagination are not accepted.
 
+
+Session 48 archive cross-check also found a third Session 46 Alipurduar capture run (46120785554) that had not been included in the original Session 46 row-level addendum. The Session 46 CSV, test and report were corrected to include all three identical robots-204 fail-closed attempts; no route GET occurred.
+
 ## 3. Validation
 
 GitHub Actions [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) passed on candidate SHA `93fc49df258e18c9816a0df72791e087a2c8c5b0`.
