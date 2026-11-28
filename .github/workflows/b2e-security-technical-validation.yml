@@ -16,20 +16,6 @@ on:
       - ".github/workflows/b2e-security-technical-validation.yml"
       - "package.json"
       - "package-lock.json"
-  push:
-    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
-    paths:
-      - "app/jobs/_watch/**"
-      - "app/jobs/_tests/m5/**"
-      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
-      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
-      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
-      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
-      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
-      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
-      - ".github/workflows/b2e-security-technical-validation.yml"
-      - "package.json"
-      - "package-lock.json"
 
 permissions:
   contents: read
@@ -46,12 +32,14 @@ jobs:
       - name: Check out exact candidate commit
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+      - name: Install pinned historical PDF extraction test dependency
+        run: python -m pip install --disable-pip-version-check pypdf==5.3.0
       - name: Record exact candidate SHA
         run: echo "candidate_sha=$(git rev-parse HEAD)" | tee b2e-candidate.txt
       - name: Validate B2-E security controls and change boundary
@@ -77,7 +65,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: b2e-security-technical-${{ github.event.pull_request.head.sha || github.sha }}
+          name: b2e-security-technical-${{ github.event.pull_request.head.sha }}
           path: |
             b2e-candidate.txt
             b2e-m5-unittest.txt

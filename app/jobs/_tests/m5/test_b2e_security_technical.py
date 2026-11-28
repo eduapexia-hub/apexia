@@ -49,12 +49,14 @@ class URLBoundaryTests(unittest.TestCase):
 
     def test_rest_reader_rejects_cross_origin_intermediate_redirect_even_if_final_returns(self):
         calls=[]
-        def fetch(url): return (200,{"X-WP-TotalPages":"1"},'[{"id":1,"title":{"rendered":"must not parse"}}]',url,[url,"https://evil.example/hop",url])
+        def fetch(url):
+            calls.append(url)
+            return (200,{"X-WP-TotalPages":"1"},'[{"id":1,"title":{"rendered":"must not parse"}}]',url,[url,"https://evil.example/hop",url])
         out=read_collection(API,"posts",fetch,listing_url=LISTING)
         self.assertEqual(out["state"],"PARTIAL")
         self.assertEqual(out["stop_reason"],"REDIRECTED_CROSS_ORIGIN")
         self.assertEqual(out["items"],[])
-        self.assertEqual(len(calls),0)
+        self.assertEqual(len(calls),1)
 
 class HtmlBoundaryTests(unittest.TestCase):
     def test_html_reader_rejects_credential_start_url_without_fetch(self):
