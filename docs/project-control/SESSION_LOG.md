@@ -1,3 +1,11 @@
+## 2026-11-28 — Senior Session 47: Bankura pagination and robots-204 adjudication (B2 only)
+
+- Continued on the B2 branch after Session 46. M5-FA-003 page-1/page-2 cached fixtures independently re-read with the actual `reader_table.read_listing` parser and SHA-256 checks.
+- Page 1: 122,940 bytes; 4 items; `Page - 1 of 42` (whitespace-normalised); explicit page-2 link. Page 2: 116,665 bytes; explicit EMPTY message “No notice matched this category”; no pagination controls. Page 2 is EMPTY, not UNRECOGNISED or header-only.
+- Dedicated capture run 46121631461 passed six fixture/config/safety tests; robots-first request returned HTTP 204 / 0 bytes, so both page routes were skipped. No external CDN, WordPress API, route bypass, retry or canonical/assignment change.
+- Added Session47 row-level CSV and three live-capture result tests. Full validation [run 46121742658](https://github.com/eduapexia-hub/apexia/actions/runs/46121742658) PASS: 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2 CSV/final integrity and all existing bounded checks PASS.
+- Pagination completeness remains OPEN; 42-page declaration not proven complete. B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
+
 ## 2026-11-28 — Senior Session 46: Alipurduar route refresh and robots-204 adjudication (B2 only)
 
 - Continued on the B2 branch after Session 45; starting SHA `d67d59a6690143cc89510089c8735c13238059f1`; PR #10 remains draft/open/unmerged.
