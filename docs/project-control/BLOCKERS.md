@@ -1,3 +1,13 @@
+## B2-F / SEC-B2F-003 — broad public-schema default privileges (2026-11-28, Session 64)
+
+- **Severity:** HIGH / BLOCKING before further public-schema object creation.
+- **Observed:** `pg_default_acl` shows postgres and supabase_admin default grants in `public`: new tables receive all table privileges for anon/authenticated/service_role; new sequences receive SELECT/USAGE/UPDATE; new functions receive EXECUTE. Existing anon/authenticated grants include all seven table privileges on 25 of 27 public tables and SELECT on 26 of 27. Jobs schema defaults are narrower (service_role only).
+- **Risk:** RLS still filters rows and no exploit is established, but broad object privileges enlarge the impact of policy mistakes and expose future public objects by default.
+- **Candidate remediation:** narrow default privileges for both object-creating roles; explicitly re-grant only required per-table, per-sequence and per-function permissions. Must preserve public published-content reads, own-user data operations, owner/admin policy helper execution, and service-role server writes.
+- **Status:** READ-ONLY FINDING / OPEN. No ACL/default privilege changes. Zero-cost constraint observed; no paid branch or external DB.
+
+---
+
 ## B2-F / SEC-B2F-002 — schema/security dependency reconstruction (2026-11-28, Session 64)
 
 - **Severity:** HIGH / BLOCKING pending object-level security disposition.
