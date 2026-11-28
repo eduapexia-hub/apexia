@@ -1,3 +1,9 @@
+## New reports — 2026-11-28 (Session 47)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-47-senior-B2-Bankura-pagination-and-robots-204-adjudication.md](SESSION-2026-11-28-47-senior-B2-Bankura-pagination-and-robots-204-adjudication.md) | Senior — Bankura pagination and robots-204 adjudication | Reproduced cached page 1 (4 items, Page 1 of 42) and page 2 (explicit EMPTY, no pagination controls); fresh robots-first capture returned HTTP 204 so both pages skipped. Added row-level evidence and tests; 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS. Pagination remains open. |
+
 ## New reports — 2026-11-28 (Session 46)
 
 | Report | Agent / task | Summary |
