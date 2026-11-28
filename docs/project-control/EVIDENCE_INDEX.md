@@ -1,3 +1,11 @@
+## Session 68 — free isolated validation project (2026-11-28)
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md`.
+- Org `apexia` remains Free; new project `apexia-b2f-validation` / `pvrkpqtajiitmogvorwz` created only after Supabase quote returned $0/month.
+- New project ACTIVE_HEALTHY, PostgreSQL 17.12.0.002; clean empty catalog; no production data/secrets copied.
+- Exactly two active Free projects now listed. No paid add-ons or plan changes. $0 depends on organisation remaining Free; any future upgrade would apply paid tier to all projects.
+- Production unchanged. B2-F remains blocked/not accepted.
+
 ## Session 67 — B2-F live Supabase security/runtime revalidation (2026-11-28)
 
 - Session report: `docs/project-control/session-reports/SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md` — current PR head/Actions reconciliation, live Supabase inventory, anon-role transaction probe, ACL/default-ACL/view/function review and B2-F disposition.

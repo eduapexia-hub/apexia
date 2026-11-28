@@ -189,3 +189,13 @@
 - Rechecked Supabase security advisor: 8 view ERRORs, 7+7 function EXECUTE warnings, 20 RLS/no-policy INFOs, 2 mutable search_path warnings, pg_net in public, leaked-password protection disabled.
 - No persistent database or production change. No paid resource. B2-F remains IN_PROGRESS/BLOCKED/NOT ACCEPTED; B2-G/H NOT STARTED.
 - Report: `docs/project-control/session-reports/SESSION-2026-11-28-67-senior-B2-F-security-runtime-revalidation.md`. Next: recover jobs DDL provenance, build zero-cost isolated SQL validation/backup-restore path, obtain approval for exact object-level remediation, then run real JWT/browser and Stage 1/2 persistence tests.
+
+
+## 2026-11-28 — Senior Session 68: owner-approved zero-cost B2-F validation project
+
+- Owner authorised creation only if $0 now and no monetary obligation. Supabase organisation `apexia` verified Free; exact project quote returned $0/month. Created `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`) in ap-northeast-2; ACTIVE_HEALTHY, PostgreSQL 17.12.0.002.
+- Rechecked project list: exactly two active projects. Clean new DB catalog: zero public/jobs tables/views/functions; no migration schema. No production data/schema/secrets/users copied.
+- No production DB changes, no paid add-ons/compute/plan upgrades. $0 conditional on remaining Free and no add-ons; organisation upgrade applies paid tier to all projects, so explicit approval required before any upgrade. Recheck vendor pricing before future use.
+- B2-F remains IN_PROGRESS/BLOCKED/NOT ACCEPTED; B2-G/H NOT STARTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md`. Next: schema-only DDL reconstruction and isolated security tests, no data/secret copy.
+

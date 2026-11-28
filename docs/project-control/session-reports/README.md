@@ -1,3 +1,9 @@
+## Updated report — 2026-11-28 (Senior Session 68)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md](SESSION-2026-11-28-68-senior-zero-cost-b2f-isolated-supabase-project.md) | Senior — owner-approved zero-cost Supabase validation project | Verified $0/month project quote in existing Free organisation, provisioned isolated empty project, confirmed ACTIVE_HEALTHY and clean catalog. No production changes or data copied. B2-F remains blocked/not accepted. |
+
 ## Updated report — 2026-11-28 (Senior Session 67)
 
 | Report | Role / focus | Summary |
