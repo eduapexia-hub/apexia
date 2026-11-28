@@ -1,3 +1,12 @@
+## B2-F — Senior Session 61 deployed Supabase audit and preview verification
+
+- Deployed Supabase catalog/security audit: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md`.
+- Session 61 report: `docs/project-control/session-reports/SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md`.
+- Exact-head static + Cloudflare preview HTTP smoke [run 46163502678](https://github.com/eduapexia-hub/apexia/actions/runs/46163502678) PASS on `fb04230d3986c6f89a65a491eed3de3030f2bca6`; 13/13 preview routes/assets HTTP 200; artifact 15269884077.
+- Cloudflare branch preview deployed successfully: https://senior-m5-b2-identity-reconc.apexiawb.pages.dev.
+- Supabase read-only checks: project active healthy; migration inventory empty; 27 public base tables + 19 jobs tables; 20 RLS-enabled/no-policy tables; 8 SECURITY DEFINER views at ERROR; 7 anon/auth callable SECURITY DEFINER functions; 24 unindexed FK findings; health advisor no lints.
+- B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED; persistence and backup/restore/rollback/browser/auth evidence outstanding.
+
 ## B2-C — Senior Session 56 final report
 - Senior handover and qualified acceptance decision: `docs/project-control/session-reports/SESSION-2026-11-28-56-senior-B2-C-capture-reconciliation-and-qualified-completion.md`.
 - Capture reconciliation details: `docs/project-control/evidence/B2-C-ROUTE-PAGINATION/B2C_SESSION55_CAPTURE_RECONCILIATION.md`.
