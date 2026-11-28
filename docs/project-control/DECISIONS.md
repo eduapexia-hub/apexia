@@ -358,3 +358,15 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Controls:** Preserve the Session30 baseline and Session49 overlay; retain 19 family differences, original 13 family disputes and original 2 listing disputes as separate populations. Robots unknown/denied/tool errors fail closed; no bypass, URL reconstruction, cross-origin redirect, canonical/assignment change, deployment or production action without separate authority.
 - **Initial disposition:** B2-C IN_PROGRESS. The 44-row register and offline integrity workflow are committed; exact-SHA run 46148577338 PASS. Route correctness, current external evidence, lifecycle and pagination closure remain open. This does not accept B2, pass G-02, close CF-M5-07, authorise B2-H or accept M5.
 - **Status:** ACTIVE.
+
+
+## D-PC-038 — B2-D evidence-integrity disposition and recovered historical 214 register
+
+- **Date:** 2026-11-28 (Asia/Kolkata).
+- **Authority:** Senior project controller applying the owner-approved senior-only execution model; no owner exception or scope substitution is granted.
+- **Decision:** Accept the recovered historical 214 parser register as a source-recovery fact with qualifications. The JSON and derived CSV contain 214 unique rows; the JSON SHA-256 matches the recorded reproduction hash; JSON/CSV key fields and current origin=corpus slug/host cohort match 214/214; B2-B host/name/source-URL comparisons match 214/214. This supersedes older “214 register missing” notes only for the coarse historical parser register.
+- **Qualification:** all 214 current legal-identity statuses remain UNVERIFIED. Coarse parser labels custom/nic/s3waas do not establish detailed P4/M5 family mapping, runnable reader profiles or legal identity. The immutable audit dossier is not edited.
+- **B2-D bounded result:** 54/54 source-review record integrity verified, 183 recorded HTTP(S) references across 72 hosts, 53 exact keys plus one explicit Kalyani mapping, eight focused tests PASS in Actions run 46153820568 on candidate SHA 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f. The 183 URLs are historical Session31–37 references, not 183 new live checks.
+- **Not accepted:** original 13 family + 2 listing dispute IDs/definitions/compared values/decisions remain unrecovered; family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json remain absent. R-001/R-002 remain BLOCKED. No owner-approved replacement method exists.
+- **Non-changes:** no canonical, assignment, host, URL, reader, route, application, database, migration, security, deployment or production changes.
+- **Status:** B2-D IN_PROGRESS / BLOCKED / NOT ACCEPTED; B2 overall IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
