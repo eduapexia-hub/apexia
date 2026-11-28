@@ -177,3 +177,6 @@
 - Session report: docs/project-control/session-reports/SESSION-2026-11-28-59-senior-B2-E-security-and-technical-validation.md.
 
 - Post-report/evidence synchronization rerun 46158309467 SUCCESS on SHA 5765526d0b54713aa146dc9eafa0d442e2fb95b1; the B2-E validator, compileall, 291 M5 tests, B2-C 10 tests, B2-D 8 + 5 tests and npm audits all completed. The final relay commit c3b3a8b0702a9d4471beabafbe21fb535b903ae9 is documentation-only.
+
+
+| 2026-11-28 | Senior Session 66 — B2-F live security/runtime revalidation | `eff1e4e61316559946038c0731d77a06059e7f26` | Documentation commits on PR #10 branch (final SHA verified after updates) | Read-only live Supabase role/catalog/advisor revalidation; confirmed public jobs data surfaces and callable operational RPCs; verified Free-tier backup/branch limitations and empty live migration ledger; archived Session 66 and updated gates/blockers/evidence/current state. No production changes; B2-F remains BLOCKED / NOT ACCEPTED; B2-G/H NOT STARTED. | Next: recover jobs DDL provenance, establish zero-cost backup/restore + disposable PostgreSQL validation, prepare exact object-specific SQL/rollback, then obtain owner approval and run real JWT/browser tests. |
