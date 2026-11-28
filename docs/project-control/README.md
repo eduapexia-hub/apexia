@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-28 (Senior Session 60 — B2-F static export build, route/bundle and 13-path HTTP smoke PASS; live Supabase/preview/persistence evidence still blocked)
+**Last verified:** 2026-11-28 (Senior Session 61 — exact-head static and Cloudflare preview HTTP smoke PASS; Supabase read-only audit completed; B2-F remains BLOCKED / NOT ACCEPTED)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
