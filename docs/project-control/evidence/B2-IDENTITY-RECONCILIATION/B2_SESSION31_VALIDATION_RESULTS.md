@@ -1,6 +1,6 @@
 # B2 Sessions 31 and 35–45 — reproducible validation results
 
-- Candidate SHA tested: ed1fe4880f3a046e883badb1edac5b3741301a1e
+- Candidate SHA tested: 81e12771a1e2830a47fe7c9fe15ab62c36f0f857
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture, Session 44 WBSIDCL route/pagination/PDF evidence, Session 45 independent WBSIDCL evidence integrity, and the M5 offline unit suite.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -114,7 +114,7 @@ test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malforme
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
 ----------------------------------------------------------------------
-Ran 236 tests in 21.309s
+Ran 243 tests in 25.475s
 
 OK
 
@@ -128,7 +128,7 @@ test_manifest_is_robots_first_same_origin_and_route_states_are_exact (test_b2_se
 test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_row_level_adjudication_matches_capture_and_preserves_no_change_boundary) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.004s
+Ran 5 tests in 0.005s
 
 OK
 
