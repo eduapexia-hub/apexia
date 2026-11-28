@@ -525,3 +525,5 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - .github/workflows/b2e-security-technical-validation.yml — read-only exact-PR-SHA workflow, full M5 regression, B2-C/D revalidation and npm audit.
 - Exact candidate 9a027855c7c98dc3de0a01ee4f0aef61dbe9e440; Actions run 46157736831 SUCCESS: 291 M5 tests, B2-C 10 tests, B2-D 8 tests, replacement 5 tests; production-only npm audit 0 high+ findings.
 - Full npm audit: 8 dev-tool dependency findings (1 moderate / 7 high). Wrangler major upgrade deferred; SEC-B2E-001 remains open for owner/B2-G review.
+
+- Post-evidence/control exact-head rerun: Actions run 46158309467 SUCCESS on 5765526d0b54713aa146dc9eafa0d442e2fb95b1. It revalidated the report/inventory/control synchronization together with the complete 291-test M5 suite and B2-C/D checks. The subsequent c3b3a8b0702a9d4471beabafbe21fb535b903ae9 commit contains relay documentation only.
