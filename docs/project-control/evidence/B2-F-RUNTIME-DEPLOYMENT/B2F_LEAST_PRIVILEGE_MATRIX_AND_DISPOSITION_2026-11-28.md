@@ -153,3 +153,14 @@ Before any ACL/view/function migration:
 - Browser/auth runtime: **BLOCKED**.
 - B2-F: **IN_PROGRESS / BLOCKED / NOT ACCEPTED**.
 - B2-G/H: **NOT STARTED**.
+
+
+## 12. Follow-up catalog check — RLS enforcement and column ACLs
+
+A second read-only catalog query after the initial matrix draft confirmed:
+
+- RLS enabled: 46/46 base tables.
+- FORCE ROW LEVEL SECURITY: 0/46 tables. Table owners and roles with BYPASSRLS therefore retain their normal bypass semantics; this is not itself a defect, but it matters when evaluating owner-executed views and SECURITY DEFINER functions.
+- Explicit column-level ACLs: 0/466 user columns across the 46 base tables. The anon/authenticated column privileges observed earlier are inherited from broad table-level grants, not from a curated column-level allowlist.
+
+**Implication:** the jobs direct-read risk is table-wide rather than an accidental isolated column grant. A safe future design needs either (a) a curated SECURITY INVOKER view plus minimum underlying column grants and RLS, or (b) a carefully reviewed owner-executed projection with an explicit, narrow output contract and function/view access controls. Do not enable FORCE RLS globally; evaluate it only per table after owner, trigger, service-role and SECURITY DEFINER dependencies are mapped.
