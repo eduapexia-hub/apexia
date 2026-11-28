@@ -93,7 +93,7 @@ Object-level least-privilege matrix and candidate remediation design are **COMPL
 
 B2-F remains **IN_PROGRESS / BLOCKED / NOT ACCEPTED** because:
 1. Deployed schema and migration provenance remain unresolved (empty ledger; jobs DDL absent from tracked SQL).
-2. Application/Edge Function caller inventory and owner/admin direct-write behavior have not been proven.
+2. In-repository application/Edge Function callers are now mapped, but runtime owner/student behavior and external jobs API consumers remain unverified.
 3. No free disposable validation and no backup/restore/rollback drill.
 4. Browser-level anon, authenticated student, owner/admin and service_role checks remain outstanding.
 5. Stage 1/2 persistence contract and non-production persistence proof remain outstanding.
@@ -134,3 +134,10 @@ No runtime browser/auth tests or production changes were performed.
 ## Caller-review clarification
 
 The public site-settings client reads only `key='apex-v1'`; a key-scoped public SELECT policy is a candidate, while owner writes remain authenticated-owner only. The student live-test code's `lib/livepool.ts` queries `test_questions`, but deployed RLS currently has only the owner policy. This is a likely student live-test join gap; a published-parent SELECT policy is a candidate and remains unapplied. The mail counter is used by both the owner Admin Studio and mail-lifeline Edge Function; preserve owner + service_role, with an internal guard. The push counter is owner Admin Students UI only and needs an internal owner guard. The checked-in jobs pages use static generated data; no jobs view/RPC consumer was found in the inspected app source set.
+
+
+## Exact function and diagnostic source reconciliation
+
+Confirmed the deployed `mail_sent_today()` and `push_sub_count()` definitions against `supabase/step527_mail.sql` and `supabase/step531_push.sql`: both are SECURITY DEFINER integer counters with `search_path=public`, and neither contains an owner check. Their current grants include anon/authenticated. `FeedQueue` calls mail counter and mail-lifeline calls it under service_role; AdminStudents calls push counter under the owner-gated Admin Studio. The candidate guards are documented in the matrix/SQL proposal. `lib/bridge.ts` contains a site_settings upsert/delete diagnostic probe; it was not run against production.
+
+Live `test_questions` policies were re-queried: only `owner write test_questions FOR ALL USING (is_owner_admin())`. The parent `tests` table has a public published-read policy. Student `lib/livepool.ts` reads `test_questions` to assemble published tests, so the missing published-parent SELECT policy is a likely student live-test gap. No policy or grant was changed.
