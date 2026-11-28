@@ -1,3 +1,26 @@
+## Session 69 update — 2026-11-28
+
+B2-F remains **IN_PROGRESS / BLOCKED / NOT ACCEPTED**. All remediation below is validation-project-only; production remains unchanged.
+
+| Gate / blocker | Session 69 result | Disposition |
+|---|---|---|
+| Production schema-only reconstruction | Catalog-derived snapshot and exact structural fingerprints completed | PASS for current-state snapshot |
+| Repository migration/schema provenance | Snapshot committed; production migration inventory still empty; historical chain not established | OPEN |
+| Isolated schema deployment | Baseline deployed to existing Free validation project; pre-remediation structure and baseline ACL fingerprints matched | PASS |
+| Object-level security remediation | Candidate ACL/RLS/view/function hardening applied and tested in validation | STAGING PASS; production OPEN |
+| anon/student/owner/service_role runtime | SQL role + JWT-claim simulations passed; not real PostgREST/browser requests | PARTIAL |
+| Stage1/Stage2 persistence | Existing stage outputs remain in-memory; no approved persistence contract | BLOCKED — owner contract required |
+| Backup/restore/rollback | Schema-only snapshot and transactional DDL rollback tested; no full logical data backup or restore drill | BLOCKED |
+| supabase_admin default ACLs | Connector role is not a member; ALTER DEFAULT PRIVILEGES denied | BLOCKED — owner-level capability required |
+| Auth leaked-password protection | Prior audit reported disabled; no Auth configuration tool/action used | OPEN |
+| Production remediation approval | No exact production SQL approval package plus backup/recovery proof | BLOCKED — no production writes |
+
+Additional verified staging details: 15 public jobs views are SECURITY INVOKER; 7 curated v2 projections replace client use of the old uncurated views; anonymous DML on public tables is zero; the only remaining authenticated SECURITY DEFINER helper warning is `is_owner_admin()`; 13 no-policy RLS tables remain fail-closed with no client grants; health advisor has zero lints. Full details are in the Session 69 validation report.
+
+Do not mark any production security issue resolved based on staging-only tests. Do not begin B2-G/H.
+
+---
+
 ## Session 66 — B2-F security/runtime blockers (2026-11-28)
 
 - **B2F-SEC-01 — Confirmed public jobs data surface (HIGH):** anon/auth can read all columns of policy-visible `jobs.job_notices` (7 rows) and `jobs.job_sources` (215 rows); eight owner-executed jobs views are also public SELECT surfaces. Required: curated projection/column-grant plan, complete consumer review, role tests and owner approval. No changes applied.
