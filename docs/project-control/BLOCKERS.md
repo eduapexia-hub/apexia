@@ -265,3 +265,11 @@ Owner-approved Option 2 is implemented and B2-D is COMPLETE_WITH_QUALIFICATIONS 
 - **SEC-B2E-001 — OPEN / HIGH:** full npm audit found 8 vulnerabilities (1 moderate, 7 high) in the Wrangler development-tool dependency chain (Wrangler / Miniflare / Undici and transitive packages). The production-only audit passed with zero findings at the high-severity threshold. npm remediation points to Wrangler 4.169.0, a major breaking upgrade. No npm audit fix --force, package upgrade or lockfile rewrite was applied. Owner approval and a compatibility/build validation plan are required before upgrading. Carry this finding into B2-G.
 - B2-E itself is COMPLETE_WITH_QUALIFICATIONS as a bounded offline reader-security/technical deliverable: exact-SHA run 46157736831 passed the 291-test M5 suite and B2-C/D validators/tests. See docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/.
 - This finding does not waive R-001/R-002/R-003/R-010/R-011/R-022, G-02 or CF-M5-07. No runtime, Supabase/RLS, deployment or production actions were performed. B2-F/G/H remain NOT STARTED; B2 overall and M5 remain NOT ACCEPTED.
+
+
+## B2-F runtime/deployment blockers — Senior Session 60
+
+- **B2F-ENV-001 — BLOCKED:** Actual deployed Supabase catalog, migration history, grants and RLS policies have not been queried. Checked-in SQL is not proof of deployed state. Supabase integration is not connected. Next: owner connects the official integration; senior performs read-only inventory only. No token or secret requested.
+- **B2F-RUNTIME-002 — BLOCKED:** Cloudflare bot reported a successful branch preview for the starting SHA, but no independent browser/runtime smoke has been captured. Current execution environment could not resolve the preview hostname. Local HTTP workflow covers generated files only, not Cloudflare edge/browser behaviour.
+- **B2F-PERSIST-003 — BLOCKED:** M5 Stage 1/2 remain in-memory; no approved persistence contract or backup/restore/rollback evidence exists. `job_notices` was not found in inspected SQL; `feed_items` remains a separate legacy inbox. Do not create tables, repurpose columns, migrate or write data without separate owner approval.
+- B2-F is IN_PROGRESS / NOT ACCEPTED. B2-G/H remain NOT STARTED. SEC-B2E-001 remains OPEN / HIGH.

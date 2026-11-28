@@ -1,3 +1,11 @@
+## New report — 2026-11-28 (Senior Session 60)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-60-senior-B2-F-runtime-deployment-preflight.md](SESSION-2026-11-28-60-senior-B2-F-runtime-deployment-preflight.md) | Senior — B2-F runtime/deployment acceptance preflight | Verified B2-E handover, static-export/Cloudflare configuration and Supabase repository SQL; added read-only exact-PR-head build/route/bundle/local HTTP smoke workflow; actual deployed Supabase/RLS, browser preview, persistence and backup/rollback evidence remain blocked. B2-F IN_PROGRESS / NOT ACCEPTED; B2-G/H untouched. |
+
+---
+
 ## New report — 2026-11-28 (Senior Session 56)
 
 | Report | Role / focus | Summary |

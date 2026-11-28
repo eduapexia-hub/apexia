@@ -1,3 +1,15 @@
+## Latest verified update — 2026-11-28 (Senior Session 60: B2-F runtime/deployment preflight)
+
+B2-F has started under the owner's explicit direction. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`, starting HEAD `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+
+B2-E is COMPLETE_WITH_QUALIFICATIONS. Exact implementation run 46157736831 and latest evidence-sync run 46158619668 PASS. SEC-B2E-001 (eight Wrangler development dependency findings: one moderate, seven high) remains OPEN / HIGH.
+
+B2-F preflight confirms Next.js static export to Cloudflare Pages `out`. Repository SQL/migrations do not prove deployed Supabase state. M5 Stage 1/2 remain in-memory; `job_notices` is not defined in inspected SQL; legacy `feed_items` is not an approved substitute. Added a read-only exact-PR-head static build/route/bundle/loopback HTTP workflow for 13 required paths; its first exact-head run is pending. Actual Supabase catalog/RLS, browser preview smoke, persistence and backup/rollback evidence remain outstanding.
+
+**B2-F: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** No production deployment, DB write, migration, RLS/auth/permission change, secret action or canonical data change. B2-G/H NOT STARTED; B2 overall IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 58: B2-D complete with qualifications)
 
 Owner approved Option 2, a bounded replacement recovery-disposition method. B2-D is COMPLETE_WITH_QUALIFICATIONS as an evidence/recovery-disposition deliverable only. Added 15 new case IDs: B2D-RF-001–013 (family) and B2D-RL-001–002 (listing). These are synthetic recovery-disposition IDs, not original historical IDs. Every row preserves original IDs/definitions/source pointers/individual decisions as NOT_RECOVERED and paired values as UNKNOWN. No mapping to the separate 19 family or 44 route discrepancy populations is made.

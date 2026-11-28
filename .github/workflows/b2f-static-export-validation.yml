@@ -1,0 +1,82 @@
+name: B2-F static export and local HTTP smoke
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [jobs/m5-primary-recovery]
+    paths:
+      - "app/**"
+      - "components/**"
+      - "public/**"
+      - "scripts/**"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - "wrangler.toml"
+      - "supabase/**"
+      - ".github/workflows/b2f-static-export-validation.yml"
+      - "docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2f-static-export-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  static-export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out exact PR candidate SHA
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Build static export
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee b2f-build.log
+      - name: Verify required routes and generated bank integrity
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run check:routes 2>&1 | tee b2f-routes.log
+      - name: Verify client bundle budgets
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run check:bundle 2>&1 | tee b2f-bundle.log
+      - name: Smoke-test generated export over loopback HTTP
+        shell: bash
+        run: |
+          set -o pipefail
+          python scripts/b2f-static-export-smoke.py 2>&1 | tee b2f-http-smoke.log
+      - name: Record exact candidate SHA
+        if: always()
+        run: echo "${{ github.event.pull_request.head.sha }}" > b2f-candidate.txt
+      - name: Preserve B2-F build and smoke evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2f-static-export-${{ github.event.pull_request.head.sha }}
+          path: |
+            b2f-candidate.txt
+            b2f-build.log
+            b2f-routes.log
+            b2f-bundle.log
+            b2f-http-smoke.log
+          if-no-files-found: warn
+          retention-days: 14

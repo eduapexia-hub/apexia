@@ -1,0 +1,45 @@
+# Senior Session 60 — B2-F runtime and deployment preflight
+
+- **Date/timezone:** 2026-11-28, Asia/Kolkata
+- **Role:** Senior Project Controller / sole developer
+- **Task:** Start M5/B2-F only; do not proceed to B2-G.
+- **Repository/branch:** `eduapexia-hub/apexia`, `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Starting HEAD:** `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`
+- **PR #10:** OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`
+
+## Recovery and B2-E handover
+
+Read the Library master protocol, project-control README, archive index, current state, roadmap, work register, blocker/gate records, B2-A–H inventory/matrix and latest B2-D/B2-E evidence. No junior task or branch was used. PR #10 was re-fetched immediately before work; it remains the sole B2 integration path.
+
+B2-E is COMPLETE_WITH_QUALIFICATIONS as bounded offline reader security/technical validation. Exact implementation run [46157736831](https://github.com/eduapexia-hub/apexia/actions/runs/46157736831) and latest evidence-sync run [46158619668](https://github.com/eduapexia-hub/apexia/actions/runs/46158619668) passed. 291 M5 tests and focused B2-C/D validations passed. Full dependency audit still has eight Wrangler development-tool findings (one moderate, seven high); `SEC-B2E-001` remains OPEN / HIGH.
+
+## Investigation and findings
+
+- Static export: `next.config.ts` sets `output: "export"`; `wrangler.toml` points Cloudflare Pages to `out`.
+- Existing route/bundle gates: `scripts/check-routes.mjs` checks 13 static paths and bank integrity; `scripts/check-bundle.mjs` checks bundle size.
+- Supabase: inspected client, example environment file, schema, Step SQL/migrations and M5 Stage2 reconciliation. Repository SQL is not deployed catalog evidence. Actual migration history/grants/RLS remain unqueried.
+- M5 Stage1/2 remain in-memory; `job_notices` was not found in inspected SQL; `feed_items` is a legacy inbox and not an approved substitute.
+- `supabaseConfigured()` currently returns true unconditionally; this is not a live health check.
+- Cloudflare bot reported the starting SHA's branch preview successful; no independent browser smoke is claimed. The current runtime could not resolve the preview host.
+- The existing egress probe remains disabled; it was not re-enabled.
+
+## Work created
+
+- Added read-only exact-PR-head workflow `.github/workflows/b2f-static-export-validation.yml`.
+- Added loopback-only 13-path HTTP smoke script `scripts/b2f-static-export-smoke.py`.
+- Added B2-F preflight evidence dossier.
+- Updated B2-F state, work register, requirement inventory, R-022 matrix, blockers and session archive index.
+
+No app runtime, reader, canonical data, Supabase SQL/migration/RLS/auth, secret, Cloudflare config or production code was changed.
+
+## Tests and disposition
+
+No local build/test was run in this environment. The new B2-F workflow is pending its first exact-head Actions result; do not claim PASS until inspected. Existing B2-E run 46158619668 is not a B2-F build/runtime result.
+
+**B2-F: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Outstanding: exact-head workflow result; browser preview smoke; read-only deployed Supabase catalog/migration/grants/RLS inventory; approved persistence contract and non-production proof; backup/restore/rollback evidence. No live writes/migrations or production deployment.
+
+B2 remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED. B2-G/H untouched.
+
+## Next action
+
+Connect the Supabase integration so the senior can run read-only catalog/RLS inspection. Verify the exact-head B2-F Actions run, then complete non-production preview smoke. Do not create tables, repurpose `feed_items.raw`, migrate, write live data, change auth/RLS or deploy production.
