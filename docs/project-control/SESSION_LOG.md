@@ -1,3 +1,13 @@
+## 2026-11-28 — Senior Session 46: Alipurduar route refresh and robots-204 adjudication (B2 only)
+
+- Continued on the B2 branch after Session 45; starting SHA `d67d59a6690143cc89510089c8735c13238059f1`; PR #10 remains draft/open/unmerged.
+- M5-FA-001 prior evidence conflicted: P4 sample count=5 vs later empty cached snapshot. Added a strict robots-first capture using existing CaptureRunner; two runs 46120750543 and 46120782701 both returned HTTP 204 / empty robots body. Route GET correctly skipped fail-closed; no route body, no external origin, no WordPress API, no retries, no bypass.
+- Added one-row `B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION46.csv` and four tests proving 204 is unknown/fail-closed, both captures made one request only, no route GET occurred, and 404 remains distinct.
+- Added session-specific capture script/workflow and safety tests. Updated full validation workflow trigger paths and receipt serialization; updated full validation script to report Session 46 tests.
+- GitHub Actions [run 46121138276](https://github.com/eduapexia-hub/apexia/actions/runs/46121138276) PASS on candidate SHA `2cdfba4ce15abdedeb850c477d20029ea2d4c311`: 243 M5 tests + 4 Session 46 tests + 5 Session 45 tests PASS; B2/final integrity and all existing bounded checks PASS.
+- No canonical/assignment/family/reader/app/DB/security/deployment/production changes. M5-FA-001 current content remains unknown; no empty/retired conclusion.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
+
 ## 2026-11-28 — Senior Session 45: WBSIDCL evidence audit and CI repair (B2 only)
 
 - Continued on `senior/m5-b2-identity-reconciliation-2026-11-27`; starting SHA after Session 44: `035112fb02a05de7d7b74b9824bec7108eab10e8`; PR #10 remains draft/open/unmerged.
