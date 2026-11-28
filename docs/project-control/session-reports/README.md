@@ -1,3 +1,11 @@
+## Updated report — 2026-11-28 (Senior Session 64, supplemental ACL review)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md](SESSION-2026-11-28-64-senior-B2-F-supabase-schema-security-reconstruction.md) | Senior — B2-F Supabase schema/security dependency reconstruction | Added default-privilege and client ACL findings: public default table/sequence/function grants are broad for anon/authenticated; jobs defaults are narrower. No changes applied. |
+
+---
+
 ## Updated report — 2026-11-28 (Senior Session 64)
 
 | Report | Role / focus | Summary |
