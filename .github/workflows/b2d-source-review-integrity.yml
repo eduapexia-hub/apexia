@@ -36,6 +36,10 @@ jobs:
         run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_source_review_integrity.py
       - name: Run focused B2-D integrity tests
         run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_source_review_integrity.py
+      - name: Validate bounded replacement recovery dispositions
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_replacement_disposition_integrity.py
+      - name: Run bounded replacement disposition tests
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_replacement_disposition_integrity.py
       - name: Commit generated B2-D audit report to the existing senior branch
         shell: bash
         run: |
