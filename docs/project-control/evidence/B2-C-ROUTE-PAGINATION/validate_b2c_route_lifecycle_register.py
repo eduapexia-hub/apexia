@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Validate B2-C's 44-row route, pagination and lifecycle evidence register.
+"""Validate B2-C's 44-row register and Session55 capture provenance offline.
 
-This is an offline integrity check. It performs no network requests and makes
-no route, identity, canonical, assignment or acceptance decision.
+No network requests are made. This verifies the saved capture manifest against
+the register; it does not decide identity, recruitment lifecycle, pagination
+completeness, canonical ownership, assignment, or milestone acceptance.
 """
 from __future__ import annotations
 
 import csv
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
@@ -16,9 +18,15 @@ B2C = ROOT / "docs/project-control/evidence/B2-C-ROUTE-PAGINATION"
 REGISTER = B2C / "B2C_ROUTE_PAGINATION_LIFECYCLE_REGISTER.csv"
 OVERLAY = EVIDENCE / "B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.csv"
 BASELINE = EVIDENCE / "B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv"
+CAPTURE = B2C / "route-captures/session55/run-46148935082/manifest.json"
 EXPECTED_ROWS = 44
 EXPECTED_BASELINE_ONLY = 14
-EXPECTED_TOOL_ERRORS = 13
+EXPECTED_CAPTURE_IDS = {
+    "M5-FA-002", "M5-FA-005", "M5-FA-013", "M5-FA-021", "M5-FA-022",
+    "M5-FA-032", "M5-FA-033", "M5-FA-034", "M5-FA-037", "M5-FA-038",
+    "M5-FA-049", "M5-FA-050", "M5-FA-051",
+}
+EXPECTED_HELD_ID = "M5-FA-023"
 
 REQUIRED = {
     "record_id", "authority_name", "canonical_host", "historical_entry_route",
@@ -46,8 +54,7 @@ def validate() -> dict:
     if len(rows) != EXPECTED_ROWS:
         failures.append(f"expected {EXPECTED_ROWS} B2-C rows; got {len(rows)}")
     if not rows:
-        failures.append("B2-C register is empty")
-        return {"result": "FAIL", "failures": failures}
+        return {"result": "FAIL", "failures": failures + ["B2-C register is empty"]}
 
     missing = REQUIRED - set(rows[0])
     if missing:
@@ -57,36 +64,103 @@ def validate() -> dict:
     if any(not value for value in ids) or len(set(ids)) != len(ids):
         failures.append("record IDs are blank or duplicated")
 
-    overlay_ids = {row.get("record_id", "").strip() for row in overlay}
-    baseline_ids = {row.get("record_id", "").strip() for row in baseline}
-    if set(ids) != overlay_ids:
+    if set(ids) != {row.get("record_id", "").strip() for row in overlay}:
         failures.append("B2-C ID set differs from the 44-row Session49 overlay")
-    if set(ids) != baseline_ids:
+    if set(ids) != {row.get("record_id", "").strip() for row in baseline}:
         failures.append("B2-C ID set differs from the immutable Session30 baseline")
 
+    by_id = {row["record_id"]: row for row in rows}
     baseline_only = [row for row in rows if row.get("evidence_overlay_status") == "BASELINE_ONLY"]
-    tool_errors = [row for row in rows if row.get("b2c_recheck_attempt") == "ROBOTS_PROBE_TOOL_ERROR"]
     if len(baseline_only) != EXPECTED_BASELINE_ONLY:
         failures.append(f"expected {EXPECTED_BASELINE_ONLY} baseline-only rows; got {len(baseline_only)}")
-    if len(tool_errors) != EXPECTED_TOOL_ERRORS:
-        failures.append(f"expected {EXPECTED_TOOL_ERRORS} tool-level robots errors; got {len(tool_errors)}")
 
-    for row in rows:
-        record_id = row.get("record_id", "")
-        if row.get("b2c_route_request") != "NONE":
-            failures.append(f"{record_id}: this session must not claim a route GET")
+    # The immutable population is 44, of which 13 baseline-only rows received
+    # a permitted Session55 attempt. M5-FA-023 remains held.
+    captured_ids = {
+        row_id for row_id, row in by_id.items()
+        if row.get("b2c_recheck_attempt") == "ROBOTS_FIRST_CAPTURE"
+    }
+    if captured_ids != EXPECTED_CAPTURE_IDS:
+        failures.append("Session55 capture-attempt ID set differs from the exact 13 eligible baseline-only IDs")
+    if EXPECTED_HELD_ID in captured_ids:
+        failures.append("M5-FA-023 identity/host conflict was improperly captured")
+
+    try:
+        manifest = json.loads(CAPTURE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        manifest = {}
+        failures.append(f"Session55 capture manifest cannot be read: {exc}")
+
+    assignments = manifest.get("assignments", [])
+    manifest_ids = {item.get("assignment_id") for item in assignments}
+    if manifest.get("schema") != "m5-b2c-baseline-route-captures/1":
+        failures.append("unexpected Session55 capture manifest schema")
+    if manifest.get("candidate_count") != 13 or manifest_ids != EXPECTED_CAPTURE_IDS:
+        failures.append("capture manifest does not contain the exact 13 eligible IDs")
+    if manifest.get("requests_total") != 23:
+        failures.append("expected 23 total robots + route requests in Session55 capture")
+    if manifest.get("wordpress_api_probes") != "DISABLED":
+        failures.append("WordPress API probes were not recorded as disabled")
+    if manifest.get("canonical_or_assignment_changes") != "NONE":
+        failures.append("capture manifest does not preserve no-change boundary")
+
+    fetched_ids = set()
+    skipped_ids = set()
+    for item in assignments:
+        record_id = item.get("assignment_id", "")
+        row = by_id.get(record_id, {})
+        routes = item.get("routes", [])
+        if len(routes) != 1:
+            failures.append(f"{record_id}: expected exactly one bounded route candidate")
+            continue
+        route = routes[0]
+        state = route.get("state")
+        if state == "FETCHED":
+            fetched_ids.add(record_id)
+            digest = route.get("body_sha256") or ""
+            if route.get("http_status") != 200:
+                failures.append(f"{record_id}: fetched route is not HTTP 200")
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                failures.append(f"{record_id}: fetched route lacks a valid SHA-256")
+            if route.get("body_capture_state") != "COMPLETE" or not route.get("body_path"):
+                failures.append(f"{record_id}: route body capture is incomplete or pathless")
+            if row.get("latest_route_state") != "FETCHED" or row.get("latest_http_status") != "200":
+                failures.append(f"{record_id}: register route state/status differs from manifest")
+            if row.get("b2c_route_request") not in {
+                "EXACT_P4_ROUTE_CANDIDATE", "HISTORICAL_ENTRY_ROOT_ONLY_NOT_P4"
+            }:
+                failures.append(f"{record_id}: register does not identify the exact route role")
+            if digest not in row.get("b2c_recheck_observation", ""):
+                failures.append(f"{record_id}: register observation omits the captured body hash")
+        elif state == "SKIPPED_ROBOTS_POLICY":
+            skipped_ids.add(record_id)
+            if route.get("http_status") is not None:
+                failures.append(f"{record_id}: skipped route must not have an HTTP status")
+            if row.get("latest_route_state") != "SKIPPED_ROBOTS_POLICY" or row.get("latest_http_status"):
+                failures.append(f"{record_id}: skipped route register state/status is inconsistent")
+            if row.get("b2c_route_request") != "NONE_ROBOTS_BLOCKED":
+                failures.append(f"{record_id}: blocked route request is not recorded as skipped")
+        else:
+            failures.append(f"{record_id}: unexpected route capture state {state!r}")
+
+        if row.get("latest_evidence_sessions") != "55" or row.get("capture_run_ids") != "46148935082":
+            failures.append(f"{record_id}: Session55/run provenance missing from register")
         if row.get("canonical_or_assignment_change") != "NONE":
             failures.append(f"{record_id}: canonical/assignment change is not NONE")
         if row.get("canonical_or_assignment_change_authorized") != "NO":
             failures.append(f"{record_id}: canonical/assignment change must remain unauthorized")
-        if row.get("b2c_recheck_attempt") == "ROBOTS_PROBE_TOOL_ERROR":
-            note = row.get("b2c_recheck_observation", "")
-            if "no HTTP status or body" not in note:
-                failures.append(f"{record_id}: tool error is being overstated as an origin result")
-            if row.get("latest_http_status", ""):
-                failures.append(f"{record_id}: tool-level error must not fabricate HTTP status")
 
-    by_id = {row["record_id"]: row for row in rows}
+    if len(fetched_ids) != 10 or len(skipped_ids) != 3 or fetched_ids | skipped_ids != EXPECTED_CAPTURE_IDS:
+        failures.append("expected exactly 10 route GETs and 3 robots-policy skips")
+
+    for row in rows:
+        record_id = row.get("record_id", "")
+        if row.get("canonical_or_assignment_change") != "NONE":
+            failures.append(f"{record_id}: canonical/assignment change is not NONE")
+        if row.get("canonical_or_assignment_change_authorized") != "NO":
+            failures.append(f"{record_id}: canonical/assignment change must remain unauthorized")
+
+    # Previously adjudicated high-priority states must remain distinct.
     bankura = by_id.get("M5-FA-003", {})
     if bankura.get("b2c_pagination_state") != "OPEN_PAGINATION_DISCREPANCY":
         failures.append("Bankura pagination discrepancy is not preserved as OPEN")
@@ -99,23 +173,20 @@ def validate() -> dict:
     if "204" not in alipurduar.get("robots_status", "") or "SKIPPED_ROBOTS_POLICY" not in alipurduar.get("latest_route_state", ""):
         failures.append("Alipurduar robots-204 fail-closed evidence is missing")
 
-    wbsidcl = by_id.get("M5-FA-057", {})
-    if wbsidcl.get("b2c_pagination_state") != "TERMINAL_WITHIN_CAPTURED_LISTING_ONLY":
+    if by_id.get("M5-FA-057", {}).get("b2c_pagination_state") != "TERMINAL_WITHIN_CAPTURED_LISTING_ONLY":
         failures.append("WBSIDCL terminal state must remain limited to the captured listing")
-
-    wbsetcl = by_id.get("M5-FA-055", {})
-    if wbsetcl.get("b2c_pagination_state") != "INITIAL_HTML_ROWS_UI_UNTESTED":
+    if by_id.get("M5-FA-055", {}).get("b2c_pagination_state") != "INITIAL_HTML_ROWS_UI_UNTESTED":
         failures.append("WBSETCL UI-not-tested qualification is missing")
-
-    wbssc = by_id.get("M5-FA-062", {})
-    if wbssc.get("b2c_pagination_state") != "NO_CONTROL_OBSERVED_ARCHIVE_COMPLETENESS_UNKNOWN":
+    if by_id.get("M5-FA-062", {}).get("b2c_pagination_state") != "NO_CONTROL_OBSERVED_ARCHIVE_COMPLETENESS_UNKNOWN":
         failures.append("WBSSC archive-completeness limitation is missing")
 
-    conflict = by_id.get("M5-FA-023", {})
+    conflict = by_id.get(EXPECTED_HELD_ID, {})
     if conflict.get("b2c_route_class") != "IDENTITY_ROUTE_CONFLICT":
         failures.append("M5-FA-023 identity/route conflict hold is missing")
     if conflict.get("b2c_recheck_attempt") != "NOT_ATTEMPTED_IDENTITY_CONFLICT":
         failures.append("M5-FA-023 must not be re-requested before identity disposition")
+    if conflict.get("b2c_route_request") != "NONE":
+        failures.append("M5-FA-023 must remain without a route request")
 
     if failures:
         return {"result": "FAIL", "failures": failures}
@@ -125,15 +196,20 @@ def validate() -> dict:
         "rows": len(rows),
         "unique_ids": len(set(ids)),
         "baseline_only": len(baseline_only),
-        "robots_probe_tool_errors": len(tool_errors),
+        "session55_capture_candidates": len(captured_ids),
+        "session55_route_gets": len(fetched_ids),
+        "session55_robots_policy_skips": len(skipped_ids),
+        "session55_http_requests": manifest.get("requests_total"),
         "prior_evidence_overlay_rows": len(rows) - len(baseline_only),
-        "route_gets_claimed_this_session": 0,
+        "route_gets_claimed_this_session": len(fetched_ids),
         "canonical_or_assignment_changes": 0,
         "canonical_or_assignment_changes_authorized": 0,
         "limitations": [
-            "offline structure/policy integrity only",
-            "no current origin response or route GET was obtained in this session",
-            "route correctness, pagination completeness and lifecycle closure remain open",
+            "offline register/manifest/hash-reference integrity only; no new network requests",
+            "single-page captures do not prove pagination completeness",
+            "HTTP 200 does not prove route ownership, recruitment relevance or an open lifecycle",
+            "M5-FA-023 remains held; three routes were skipped under robots/TLS/redirect policy",
+            "the 1.30 MB WBMSC body is hash-recorded but not text-reviewed in this validation",
         ],
     }
 
