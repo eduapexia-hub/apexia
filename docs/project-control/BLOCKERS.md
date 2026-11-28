@@ -1,3 +1,16 @@
+## Session 66 — B2-F security/runtime blockers (2026-11-28)
+
+- **B2F-SEC-01 — Confirmed public jobs data surface (HIGH):** anon/auth can read all columns of policy-visible `jobs.job_notices` (7 rows) and `jobs.job_sources` (215 rows); eight owner-executed jobs views are also public SELECT surfaces. Required: curated projection/column-grant plan, complete consumer review, role tests and owner approval. No changes applied.
+- **B2F-SEC-02 — Broad future public-schema ACLs (HIGH):** default privileges for both postgres and supabase_admin grant table/sequence/function access to anon/authenticated/service_role. Required: exact owner-context-specific default-ACL remediation and future-object regression test; preserve service_role workflows.
+- **B2F-SEC-03 — Callable privileged RPCs (HIGH):** seven SECURITY DEFINER functions are callable by anon/authenticated; anon can call mail_sent_today() and push_sub_count(). Required: distinguish policy helpers, public search, trigger-only functions and owner/service counters; add internal authorization where needed and test all callers.
+- **B2F-SEC-04 — Student test link access (HIGH):** student live-test client queries test_questions, but current deployed RLS policy is owner-only. Required: prove expected published-test read behavior with anon/authenticated JWT tests before adding a narrow policy.
+- **B2F-OPS-01 — Deployed schema provenance (CRITICAL):** live migration ledger is empty; repository has two tracked migrations and multiple step SQL files, but no tracked jobs/job_notices DDL. Required: recover authoritative schema origin and reconcile actual deployed definitions; never fabricate migration history.
+- **B2F-OPS-02 — Free backup/restore/isolated validation (CRITICAL):** Supabase Free has no automatic daily backups or development branches; no pg_dump/psql/Postgres/Docker is available in the current execution environment. Required: establish a zero-cost manual logical backup and disposable restore/test route; otherwise remain blocked.
+- **B2F-OPS-03 — Runtime evidence (HIGH):** no exact-current-head B2-F build/preview run, browser-level anon/student/owner/service_role flow or persistence read-back. Required: exact SHA build + browser and real JWT role tests.
+- **B2F-OPS-04 — Stage 1/2 persistence (CRITICAL):** M5 Stage 1/2 remain in-memory; live job_notices has no approved provenance/contract. Required: owner-approved contract and non-production idempotent write/read-back proof.
+
+No production changes or paid services used. These blockers prevent B2-F seal and B2-G start.
+
 ### Session 65 application caller findings
 
 - Checked-in app and Edge Function callers have been mapped; runtime behavior is still unverified. `mail_sent_today()` is called by owner Admin Studio and mail-lifeline Edge Function; `push_sub_count()` by owner Admin Students. Keep service_role paths and add internal owner/service-role checks before narrowing EXECUTE.
