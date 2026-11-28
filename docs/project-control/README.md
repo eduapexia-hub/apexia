@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-28 (Senior Session 35 — B2 continuation; historical scan repair verified; 38/54 non-corpus identities evidence-reviewed; B2 remains IN_PROGRESS / NOT ACCEPTED)
+**Last verified:** 2026-11-28 (Senior Session 55 — B2-C route/pagination/lifecycle kickoff; 44-row register and seven focused tests pass; B2 remains IN_PROGRESS / NOT ACCEPTED)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -82,6 +82,6 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 - `evidence/source-discovery/README.md` — official directory discovery leads and limitations.
 
 
-**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. B2 is next but has not been started.
+**Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. **B2 is IN_PROGRESS / NOT ACCEPTED:** B2-A and B2-B accepted with qualifications as bounded evidence deliverables; B2-C is IN_PROGRESS; B2-D/E/G/H are not started and B2-F remains blocked. G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
 
 **B1 integration:** PR #9 merged into `jobs/m5-primary-recovery` at `01a1cc8ea54b5064a4029565c259e919faea8e07`. **B2 branch authority:** `senior/m5-b2-identity-reconciliation-2026-11-27` is the only active B2 branch and PR #10 is its sole open/draft/unmerged integration request. `senior/b2-identity-reconciliation-2026-11-27` is retained as the historical predecessor only. See `BRANCH_AUTHORITY.md`. B2 remains IN_PROGRESS / NOT ACCEPTED; B3 not started; M6 closed.
