@@ -198,3 +198,16 @@ Candidate policy shape (not applied): SELECT to anon/authenticated on `public.te
 - `push_sub_count()`: used by the owner Admin Students panel. Target EXECUTE: authenticated owner only (function must check `is_owner_admin()`) plus service_role only if a future server caller is confirmed; revoke anon/PUBLIC.
 - `jobs.search(text)`: no in-repository caller found in inspected jobs source; keep its client EXECUTE status unresolved until external consumers are ruled out.
 
+
+
+## 14. Source SQL and production-diagnostic caller notes
+
+The live function/policy shapes align with checked-in manual SQL artifacts, but the Supabase migration inventory is empty; this confirms source intent, not when/how each script was applied:
+- `supabase/step14_bridge_policies.sql` defines the owner-only policy helper and the public-read/owner-write `site_settings` shape. Live `site_settings` currently has `public read settings USING (true)`; checked-in `lib/bridge.ts` reads only `key='apex-v1'`.
+- `supabase/step527_mail.sql` creates `mail_sent_today()` and grants it to anon/authenticated. Live function is SECURITY DEFINER, returns integer, has `search_path=public`, reads `mail_log`, and has no owner/service-role guard.
+- `supabase/step531_push.sql` creates `push_sub_count()` and grants it to anon/authenticated. Live function is SECURITY DEFINER, returns integer, has `search_path=public`, reads `push_subscriptions`, and has no owner guard.
+- `components/FeedQueue.tsx` calls `mail_sent_today()`; `supabase/functions/mail-lifeline/index.ts` also calls it using service_role. The correct future guard must allow service_role OR `is_owner_admin()`, and deny anon/ordinary authenticated.
+- `components/AdminStudents.tsx` calls `push_sub_count()` inside the owner-gated Admin Studio. Its future guard should allow owner only (plus service_role only if a real server caller is later added).
+- `lib/bridge.ts` includes a diagnostic probe that upserts and deletes a `site_settings` test row. It was not invoked; production write probes are not a substitute for a free isolated test environment.
+
+The current owner gate in `components/OwnerGate.tsx` checks `profiles.role === 'owner'`; `public.is_owner_admin()` likewise checks only role `owner`. Do not broaden to a separate `admin` or `editor` role without an owner decision and tests.
