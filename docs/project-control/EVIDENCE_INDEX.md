@@ -1,3 +1,8 @@
+### Session 65 follow-up — RLS enforcement and column ACLs
+
+- Follow-up catalog evidence is incorporated into `B2F_LEAST_PRIVILEGE_MATRIX_AND_DISPOSITION_2026-11-28.md`: 0/46 FORCE RLS and 0/466 explicit column ACLs.
+- Session65 report updated; no DDL/ACL change or production test.
+
 ## B2-F — Senior Session 65 least-privilege matrix (2026-11-28)
 
 - `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_LEAST_PRIVILEGE_MATRIX_AND_DISPOSITION_2026-11-28.md` — object-by-object target role matrix for all 27 public + 19 jobs tables, eight jobs views, nine functions, default ACLs and sequence grants; includes high-priority direct jobs-table column exposure findings.
