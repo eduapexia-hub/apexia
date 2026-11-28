@@ -396,3 +396,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Date:** 2026-11-28
 - **Reason:** B2-E's strict whole-PR allowlist rejected B2-F files on the shared PR before running regression tests. This is a scope-boundary rejection, not a B2-E code regression.
 - **Decision:** Preserve B2-E exact-SHA PASS evidence and make its workflow manual-only on the active branch. B2-F has its own static-export workflow. Any future B2-E revalidation must use a separately scoped candidate and explicit review; do not weaken the B2-E allowlist.
+
+
+## D-PC-040 — B2-F security remediation remains validation-only pending production recovery and approval (2026-11-28)
+
+Senior decision: keep all schema/security candidate changes in the isolated Free validation project. Do not apply production ACL/RLS/view/function/default-privilege/Auth changes until the exact SQL is reviewed, impact is documented, a full backup/recovery path is proven and the owner explicitly approves the production change set. The owner's broad request to complete B2-F authorised staging work, not a waiver of the master protocol's production gate. The validation project is not production and its PASS results do not close production findings.
+
+## D-PC-041 — Do not invent Stage1/Stage2 persistence contract (2026-11-28)
+
+Senior decision: Stage1/Stage2 remain in-memory until the owner approves a concrete persistence contract. No table, field mapping, write path or read-back test is to be invented from the current job schema. The checked-in Stage2 reconciliation record remains the controlling evidence; no Stage1/Stage2 data was written in Session 69.
