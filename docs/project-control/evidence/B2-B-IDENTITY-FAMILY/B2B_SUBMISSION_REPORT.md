@@ -30,3 +30,8 @@ Only B2-B evidence/report files are added. No canonical, assignment, family, rea
 
 ## Senior review checklist
 Revalidate CSV syntax/width/unique keys/joins/hashes in repository runtime; inspect 19 family rows; adjudicate M5-FA-023; refresh stale 54-row sources; retain 13+2 separate; do not promote evidence to canonical decisions without separate approval.
+
+
+## Validation addendum
+
+Final re-fetch validation: 268 unique canonical slugs (214 corpus + 54 non-corpus), 145 unique P4 hosts, readiness 62/46/21/16, 62 unique assignments, 19 family differences, 184 unique manifest IDs; no row-width defects, invalid status/readiness values, missing family keys or malformed nonblank URL values in URL-typed columns. Six synthetic negative fixtures correctly rejected missing IDs, invalid status, malformed URL, unlinked evidence, hash mismatch and cross-population mismatch. These are structural in-memory probes, not repository runtime tests. Row-level source URLs/capture paths are included where present in source records; reused prior evidence is not represented as a new fetch. No new SHA-256 values are claimed for repository file bytes.
