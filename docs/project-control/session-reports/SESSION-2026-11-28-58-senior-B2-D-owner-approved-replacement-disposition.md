@@ -27,7 +27,7 @@ The replacement process creates 15 new synthetic recovery-disposition IDs and ex
 
 ## 3. Exact-head validation
 
-GitHub Actions run [46155561898](https://github.com/eduapexia-hub/apexia/actions/runs/46155561898) completed **SUCCESS** on candidate SHA `7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf`.
+GitHub Actions run [46155905479](https://github.com/eduapexia-hub/apexia/actions/runs/46155905479) completed **SUCCESS** on the final B2-D implementation/control candidate SHA `54d9735572aa2c4e696a13e7274f7d1d48888c07`. Earlier implementation run [46155561898](https://github.com/eduapexia-hub/apexia/actions/runs/46155561898) also completed SUCCESS on `7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf`.
 
 Verified from the job logs:
 - Existing B2-D source-review/workbook validator: PASS.
@@ -64,7 +64,7 @@ R-001/R-002 remain open as historical source/content limitations. R-003 remains 
 - B2 overall: IN_PROGRESS / NOT ACCEPTED.
 - G-02: FAIL; CF-M5-07: OPEN; M5: NOT ACCEPTED.
 - B3: NOT READY / NOT STARTED; M6: CLOSED.
-- PR #10: OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`; head `senior/m5-b2-identity-reconciliation-2026-11-27` at `7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf` at final validation check.
+- PR #10 at final validation check: OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`; head `senior/m5-b2-identity-reconciliation-2026-11-27` at `54d9735572aa2c4e696a13e7274f7d1d48888c07`.
 
 No merge, PR retarget, deployment, production action, canonical/assignment/host/source URL/reader/route/application/database/migration/security change was made. No local working tree was available through the GitHub connector; all repository edits were through GitHub APIs. No production state check is claimed.
 
