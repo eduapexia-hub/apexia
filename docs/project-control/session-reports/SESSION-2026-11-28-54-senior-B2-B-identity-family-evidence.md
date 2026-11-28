@@ -18,3 +18,8 @@ No all-row fresh official-site fetch; existing evidence reused with qualificatio
 
 ## Disposition
 B2-B dossier prepared for senior review with qualifications. B2 is NOT ACCEPTED; G-02 remains FAIL; CF-M5-07 remains OPEN; M5 NOT ACCEPTED. Stop after B2-B and report to owner before B2-C.
+
+
+## Validation addendum
+
+Post-generation checks confirmed 268 unique identity slugs (214 corpus + 54 non-corpus), 145 unique P4 hosts with 62/46/21/16 readiness counts, 62 unique assignments, 19 family differences and 184 unique manifest IDs. No CSV row-width defects, invalid evidence/readiness states, missing family keys or malformed nonblank URL values in URL-typed columns were found. Six synthetic negative fixtures rejected missing IDs, invalid status, malformed URL, unlinked evidence, hash mismatch and cross-population mismatch. These are structural probes, not runtime test-suite results. Row-level URLs and prior evidence references were added where available; original 13+2 disputes remain unrecovered.
