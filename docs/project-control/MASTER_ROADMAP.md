@@ -287,8 +287,8 @@ The closeout package and 20-register independent CSV audit passed (1,756 rows; z
 |---|---|---|---|
 | B2-A | Session49 recovery and complete requirement/evidence inventory | Senior-reviewed provenance, distinct denominators, gap matrix and selective integration | ACCEPTED WITH QUALIFICATIONS |
 | B2-B | Identity and family evidence reconciliation | Senior-led evidence dossier: 268/145/62/19 populations; original 13+2 and separate 54 retained; no canonical/family/reader writes | ACCEPTED WITH QUALIFICATIONS (evidence package only) |
-| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | IN PROGRESS — Session 55 kickoff |
-| B2-D | Source-review and evidence-integrity closure | A plus relevant B/C evidence; qualified 54-row review and original 13+2 provenance handled | NOT STARTED |
+| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | ACCEPTED WITH QUALIFICATIONS — Session 56 evidence deliverable only |
+| B2-D | Source-review and evidence-integrity closure | 54-row provenance integrity; recovered historical 214 register; original 13+2 source recovery or owner-approved replacement method | IN_PROGRESS / BLOCKED — 54-row sub-deliverable verified; original 13+2 unavailable |
 | B2-E | Security and technical validation closure | A–D outputs, final candidate diff, security and exact-SHA regression evidence | NOT STARTED |
 | B2-F | Runtime/deployment acceptance | E plus separately owner-authorised environment, persistence and operational evidence | BLOCKED |
 | B2-G | Independent final audit | A–F accepted/frozen; exact final SHA; independent read-only audit and closed findings | BLOCKED |
@@ -306,3 +306,14 @@ B2-A acceptance is task-level only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 re
 B2-C is IN PROGRESS under owner-directed senior-only execution. The 44-row route/pagination/lifecycle register, method/gap report, offline validator, seven tests and dedicated GitHub Actions workflow are committed to the active senior branch under PR #10. Exact validation run 46148577338 PASS on e2d617829dd41500a99427b6c108deb7db742a8a; existing PR validation 46148581894 PASS on the same SHA. The first B2-C run 46148535946 failed on WBSIDCL terminal-state classification and remains preserved; the corrected classification is covered by the passing run.
 
 The register preserves 44 unique route discrepancies (30 prior-evidence overlays, 14 baseline-only), 28 Session31 capture rows (9 fetched/19 robots-policy skips), and the two later robots-204 skips. Thirteen new robots.txt attempts from the web access tool returned tool-level inaccessible errors without HTTP status/body; no route GET occurred. B2-C remains incomplete: route correctness, permitted current-source recapture, lifecycle, pagination and terminal/archive completeness are open. No canonical/assignment changes. B2-D/E/F/G/H are not started; B2 overall remains NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
+
+
+## B2-D kickoff and evidence-integrity checkpoint — Senior Session 57 (2026-11-28)
+
+B2-D is now IN_PROGRESS / BLOCKED under senior-only execution on the existing B2 branch and PR #10. The 54 non-corpus source-review integrity audit reconciles 54/54 canonical rows and 54/54 session rows, 53 exact joins plus one explicit Kalyani mapping, 183 prior evidence URL references across 72 hosts, and 54/54 date/primary-evidence/next-action/confidence/no-change records. Exact-head workflow 46153820568 PASS on 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f; eight focused tests PASS.
+
+The targeted B0 recovery workbook and files establish that the historical 214 parser register is now recovered: JSON/CSV 214/214, exact SHA-256 reproduction, exact current origin=corpus slug/host cohort, and B2-B historical host/name/source-URL comparisons 214/214. Current legal identity remains UNVERIFIED for all 214; parser values are coarse historical labels and do not create a detailed P4/M5 family mapping. Earlier workbook notes that the 214 register itself was missing are superseded only for this source artifact.
+
+Four original dispute/configuration files remain absent: family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json. The original 13 family + 2 listing dispute IDs/definitions/compared values/decisions remain unrecovered. The 19 family and 44 route discrepancy populations are separate and are not substitutes. No canonical/assignment changes.
+
+B2-D is not accepted. The 54-row evidence-integrity sub-deliverable is verified with qualifications; final closure is blocked pending owner-supplied original dispute artifacts or explicit owner approval for a bounded replacement adjudication method. R-001/R-002 remain BLOCKED; R-003 NOT_ADJUDICATED; R-005 SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. B2-E must not begin until B2-D is accepted. B2 overall remains NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
