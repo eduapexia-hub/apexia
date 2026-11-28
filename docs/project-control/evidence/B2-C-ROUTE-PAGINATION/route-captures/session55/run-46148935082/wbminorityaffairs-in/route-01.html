@@ -1,0 +1,2421 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>Government of West Bengal — Minority Affairs &amp; Madrasah Education</title>
+<link rel="stylesheet"
+          href="http://wbminorityaffairs.in/assets/css/outlook.css">
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+/* ==========================================
+   PUBLIC GRIEVANCE MODAL
+========================================== */
+
+.grievance-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(12, 25, 43, 0.78);
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.grievance-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.grievance-modal {
+    position: relative;
+    width: 100%;
+    max-width: 570px;
+
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 20px 65px rgba(0, 0, 0, 0.30);
+
+    transform: translateY(30px) scale(0.97);
+    transition: transform 0.35s ease;
+}
+
+.grievance-overlay.show .grievance-modal {
+    transform: translateY(0) scale(1);
+}
+
+/* Close Button */
+
+.grievance-close {
+    position: absolute;
+    top: 13px;
+    right: 17px;
+
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+
+    font-size: 27px;
+    line-height: 1;
+
+    cursor: pointer;
+    z-index: 5;
+
+    transition: 0.3s;
+}
+
+.grievance-close:hover {
+    background: #ffffff;
+    color: #873e19;
+}
+
+/* Modal Header */
+
+.grievance-modal-header {
+    background: linear-gradient(
+        125deg,
+        #67320f,
+        #984b1b,
+        #c17a35
+    );
+
+    padding: 30px 35px 27px;
+    text-align: center;
+    color: #ffffff;
+
+    position: relative;
+}
+
+.grievance-icon {
+    width: 67px;
+    height: 67px;
+
+    margin: 0 auto 14px;
+
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255,255,255,0.12);
+
+    font-size: 29px;
+}
+
+.grievance-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffe1b8;
+}
+
+.grievance-modal-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 12px 0 7px;
+}
+
+.grievance-modal-header p {
+    font-size: 13px;
+    margin: 0;
+    color: #fff1df;
+}
+
+/* Modal Body */
+
+.grievance-modal-body {
+    padding: 28px 35px 25px;
+}
+
+.grievance-welcome {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #96501f;
+    background: #fff4e7;
+
+    padding: 8px 14px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.grievance-welcome i {
+    font-size: 16px;
+}
+
+.grievance-modal-body h3 {
+    color: #26364b;
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+.grievance-modal-body > p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #626d7b;
+    margin-bottom: 12px;
+}
+
+/* Information Box */
+
+.grievance-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #f7f9fc;
+    border: 1px solid #e6ebf1;
+
+    border-left: 4px solid #b87531;
+
+    border-radius: 8px;
+    padding: 15px;
+
+    margin: 22px 0;
+}
+
+.grievance-info-icon {
+    min-width: 43px;
+    height: 43px;
+
+    border-radius: 50%;
+    background: #fff0dc;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #99551f;
+    font-size: 19px;
+}
+
+.grievance-info div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.grievance-info strong {
+    font-size: 14px;
+    color: #29394d;
+}
+
+.grievance-info span {
+    font-size: 12px;
+    color: #758092;
+    line-height: 1.5;
+}
+
+/* Action Buttons */
+
+.grievance-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.grievance-submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+
+    padding: 15px 18px;
+
+    background: linear-gradient(
+        110deg,
+        #773b16,
+        #b56a2d
+    );
+
+    color: #ffffff !important;
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.grievance-submit-btn:hover {
+    background: #54280e;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(117, 57, 19, 0.2);
+}
+
+.grievance-submit-btn i:last-child {
+    margin-left: auto;
+}
+
+.grievance-later-btn {
+    background: transparent;
+    border: 1px solid #dce1e8;
+
+    color: #596575;
+
+    padding: 12px;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.grievance-later-btn:hover {
+    background: #f3f5f8;
+    color: #753a17;
+}
+
+/* Footer */
+
+.grievance-modal-footer {
+    background: #f7f8fa;
+
+    border-top: 1px solid #edf0f3;
+
+    text-align: center;
+    padding: 13px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    color: #778292;
+    letter-spacing: 0.5px;
+}
+
+.grievance-modal-footer i {
+    margin-right: 5px;
+    color: #a35b27;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    .grievance-overlay {
+        padding: 12px;
+    }
+
+    .grievance-modal-header {
+        padding: 25px 20px;
+    }
+
+    .grievance-modal-header h2 {
+        font-size: 21px;
+    }
+
+    .grievance-modal-body {
+        padding: 22px 20px;
+    }
+
+    .grievance-modal-body h3 {
+        font-size: 19px;
+    }
+
+    .grievance-modal-body > p {
+        font-size: 13px;
+    }
+
+    .grievance-icon {
+        width: 58px;
+        height: 58px;
+        font-size: 25px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+<!-- ================= GRIEVANCE MODAL START ================= -->
+<div class="grievance-overlay" id="grievanceModal" aria-hidden="true">
+
+    <div class="grievance-modal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="grievanceTitle">
+
+        <!-- Close Button -->
+        <button type="button"
+                class="grievance-close"
+                id="closeGrievance"
+                aria-label="Close grievance popup">
+            &times;
+        </button>
+
+        <!-- Header -->
+        <div class="grievance-modal-header">
+
+            <div class="grievance-icon">
+                <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+
+            <span class="grievance-label">
+                GOVERNMENT OF WEST BENGAL
+            </span>
+
+            <h2 id="grievanceTitle">
+                Public Grievance Redressal
+            </h2>
+
+            <p>
+                Minority Affairs &amp; Madrasah Education Department
+            </p>
+
+        </div>
+
+        <!-- Body -->
+        <div class="grievance-modal-body">
+
+            <div class="grievance-welcome">
+                <i class="fa-solid fa-handshake-angle"></i>
+                <span>Your Voice Matters!</span>
+            </div>
+
+            <h3>
+                We are here to help you.
+            </h3>
+
+            <p>
+                Citizens are welcome to submit their grievances,
+                complaints and suggestions regarding the services
+                and activities of the Department of Minority Affairs
+                &amp; Madrasah Education.
+            </p>
+
+            <p>
+                Your concerns are important to us. Submit your
+                grievance through the designated grievance
+                redressal facility for appropriate attention.
+            </p>
+
+            <!-- Grievance Information -->
+            <div class="grievance-info">
+
+                <div class="grievance-info-icon">
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+
+                <div>
+                    <strong>Submit Your Grievance Online</strong>
+                    <span>
+                        Register your complaint and access the
+                        grievance redressal facility.
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="grievance-actions">
+
+                <a href="http://wbminorityaffairs.in/yourgrivance"
+                   class="grievance-submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Lodge Your Grievance
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <button type="button"
+                        class="grievance-later-btn"
+                        id="grievanceLater">
+                    Continue to Website
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="grievance-modal-footer">
+            <i class="fa-solid fa-landmark"></i>
+            Government of West Bengal
+        </div>
+
+    </div>
+
+</div>
+<!-- ================= GRIEVANCE MODAL END ================= -->
+
+
+<section class="document-page home-page">
+
+
+
+    <!-- Top Color Strip -->
+
+    <div class="top-strip">
+    <div class="top-strip-left">
+        <span class="top-date-time">
+            <span class="utility-clock" aria-hidden="true">◷</span>
+            <span id="topDateTime">10 Oct, 2026 08:34 PM IST</span>
+        </span>
+
+        <nav class="utility-links" aria-label="Quick links">
+            <a href="index.html">Home</a>
+            <a href="#feedback-location">Feedback</a>
+            <a href="#">FAQ</a>
+            <a href="http://wbminorityaffairs.in/contactus">Contact</a>
+        </nav>
+    </div>
+
+    <div class="top-strip-right">
+        <label class="language-control" for="siteLanguage">
+            <span>Change Language</span>
+            <select id="siteLanguage" aria-label="Change language">
+                <option value="en" selected>English</option>
+                <option value="bn">বাংলা (Bengali)</option>
+            </select>
+        </label>
+
+        <form class="top-search" role="search" id="topSearchForm">
+            <label class="visually-hidden" for="siteSearch">Search this website</label>
+            <input type="search" id="siteSearch" placeholder="Search..." autocomplete="off">
+            <button type="submit" aria-label="Search">⌕</button>
+        </form>
+
+        <div class="text-size-control" aria-label="Text size controls">
+            <span>Text Size</span>
+            <button type="button" class="text-size-btn" data-text-size="small" aria-label="Decrease text size">A−</button>
+            <button type="button" class="text-size-btn text-size-normal" data-text-size="normal" aria-label="Normal text size">A</button>
+            <button type="button" class="text-size-btn text-size-large" data-text-size="large" aria-label="Increase text size">A+</button>
+        </div>
+    </div>
+</div>
+
+
+
+    <!-- Header -->
+
+    <header class="brand-row">
+
+
+
+        <img
+
+            class="emblem"
+
+            src="http://wbminorityaffairs.in/assets/images/ashok.jpeg"
+
+            alt="Government emblem"
+
+        >
+
+
+
+        <div class="heading">
+
+            <h1>GOVERNMENT OF WEST BENGAL</h1>
+
+            <p>DEPARTMENT OF MINORITY AFFAIRS &amp; MADRASAH EDUCATION</p>
+
+        </div>
+
+
+
+
+
+<div class="brand-logos">
+
+    <img
+
+        class="wb-logo"
+
+        src="http://wbminorityaffairs.in/assets/images/wb_ashoke.png"
+
+        alt="West Bengal Ashoka logo"
+
+    >
+
+</div>
+
+
+
+<div class="brand-logos">
+
+    <img
+
+        class="madrasah-logo"
+
+        src="http://wbminorityaffairs.in/assets/images/madrasha.png"
+
+        alt="Madrasah logo"
+
+    >
+
+</div>
+
+
+
+<div class="brand-logos">
+
+    <img
+
+        class="wbmdfc-logo"
+
+        src="http://wbminorityaffairs.in/assets/images/wbmdfc.png"
+
+        alt="WB MDFC logo"
+
+    >
+
+</div>
+
+
+
+    </header>
+
+
+
+    <!-- Navigation -->
+
+    <nav class="nav" aria-label="Main navigation">
+    <ul class="nav-menu">
+        <li class="nav-item">
+            <a class="nav-link" href="#">HOME</a>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="#" aria-haspopup="true">
+                ABOUT THE DEPARTMENT <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a> 
+            <ul class="nav-submenu">
+                <li><a href="http://wbminorityaffairs.in/aboutus">About the Department</a></li>
+                <li><a href="http://wbminorityaffairs.in/ministers">Hon'ble Ministers</a></li>
+                <li><a href="http://wbminorityaffairs.in/organization">Organization Structure</a></li>
+                <li><a href="http://wbminorityaffairs.in/publication">Library and Publications</a></li>
+            </ul>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="#" aria-haspopup="true">
+                LEGISLATIONS <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav-submenu">
+                <li><a href="http://wbminorityaffairs.in/act">Acts,Rules and Regulations</a></li>                
+                <li><a href="#">Major Decisions</a></li>                
+            </ul>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="http://wbminorityaffairs.in/notifiedmin" aria-haspopup="true">
+                NOTIFIED MINORITY COMMUNITIES <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav-submenu">
+                <li><a href="http://wbminorityaffairs.in/notifiedmin">Notified Minority Communities</a></li>
+                <li><a href="#">Community Welfare Information</a></li>
+            </ul>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="#" aria-haspopup="true">
+                EVENTS / MEETINGS <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav-submenu">
+                <li><a href="#">Latest Events</a></li>
+                <li><a href="#">Past Events</a></li>
+            </ul>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="http://wbminorityaffairs.in/contactus" aria-haspopup="true">
+                CONTACT US 
+            </a>
+            
+        </li>
+
+        <li class="nav-item  has-submenu">
+            <a class="nav-link" href="#" aria-haspopup="true">
+                REPORTS <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav-submenu">
+                <li><a href="#">Annual Reports</a></li>
+                <li><a href="#">Special Reports</a></li>
+                <li><a href="#">Research Studies</a></li>
+                <li><a href="#">Statistical Reports</a></li>
+            </ul>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="http://wbminorityaffairs.in/sucess_stories">SUCCESS STORIES</a>
+        </li>
+
+        <li class="nav-item has-submenu">
+            <a class="nav-link" href="#" aria-haspopup="true">
+                MEDIA/PRESS INFO <span class="nav-arrow" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav-submenu">
+                <li><a href="#">Press Releases</a></li>
+                <li><a href="http://wbminorityaffairs.in/photogallery">Photo Gallery</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+
+
+    <!-- Main Content -->
+
+    <main class="hero-layout">
+
+
+
+        <!-- Left Panel -->
+
+
+
+<div class="left-panel">
+
+    <div class="news-box">
+
+
+
+        <div class="news-heading">
+
+            <span class="news-icon">📢</span>
+
+            <h3>News &amp; Announcements</h3>
+
+        </div>
+
+
+
+        <div class="news-window">
+
+            <div class="news-list">
+
+
+
+                <div class="news-item">
+
+                    <span class="news-date">10 Oct 2026</span>
+
+                    <a href="#" target="_blank">
+
+                        Notice regarding new departmental announcements.
+
+                    </a>
+
+                    <span class="new-tag">NEW</span>
+
+                </div>
+
+
+
+                <div class="news-item">
+
+                    <span class="news-date">08 Oct 2026</span>
+
+                    <a href="#" target="_blank">
+
+                        Important information for students and applicants.
+
+                    </a>
+
+                    <span class="new-tag">NEW</span>
+
+                </div>
+
+
+
+                <div class="news-item">
+
+                    <span class="news-date">05 Oct 2026</span>
+
+                    <a href="#" target="_blank">
+
+                        Departmental circulars and public notices.
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="news-item">
+
+                    <span class="news-date">01 Oct 2026</span>
+
+                    <a href="#" target="_blank">
+
+                        Updates on schemes and services of the department.
+
+                    </a>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+
+
+        <div class="news-footer">
+
+            <a href="javascript:void(0)">View All Notices →</a>
+
+        </div>
+
+
+
+    </div>
+
+</div>
+
+
+
+
+
+        <!-- Featured Image -->
+
+
+
+<!-- Professional Hero Slider -->
+
+<div class="center-panel">
+
+
+
+    <div class="hero-slider" id="heroSlider">
+
+
+
+        <!-- Slide 1 -->
+
+        <div class="hero-slides active">
+
+            <img
+
+                src="http://wbminorityaffairs.in/assets/images/1.png"
+
+                alt="Department building"
+
+            >
+
+
+
+            <div class="hero-caption">
+
+                <span class="hero-tag">Government of West Bengal</span>
+
+                <h2>Minority Affairs &amp;<br>Madrasah Education</h2>
+
+                <p>
+
+                    Empowering minority communities through education,
+
+                    development initiatives and public services.
+
+                </p>
+
+                <a href="#" class="hero-btn">Explore Department</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Slide 2 -->
+
+        <div class="hero-slides">
+
+            <img
+
+                src="http://wbminorityaffairs.in/assets/images/2.png"
+
+                alt="Educational development initiatives"
+
+                loading="lazy"
+
+            >
+
+
+
+            <div class="hero-caption">
+
+                <span class="hero-tag">Education &amp; Opportunity</span>
+
+                <h2>Building a Brighter Future</h2>
+
+                <p>
+
+                    Supporting educational opportunities and the
+
+                    advancement of minority communities.
+
+                </p>
+
+                <a href="#" class="hero-btn">Know More</a>
+
+            </div>
+
+        </div>
+
+    <div class="hero-slides">
+
+            <img
+
+                src="http://wbminorityaffairs.in/assets/images/4.png"
+
+                alt="Educational development initiatives"
+
+                loading="lazy"
+
+            >
+
+
+
+            <div class="hero-caption">
+
+                <span class="hero-tag">Education &amp; Opportunity</span>
+
+                <h2>Building a Brighter Future</h2>
+
+                <p>
+
+                    Supporting educational opportunities and the
+
+                    advancement of minority communities.
+
+                </p>
+
+                <a href="#" class="hero-btn">Know More</a>
+
+            </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+
+        <div class="hero-slides">
+
+            <img
+
+                src="http://wbminorityaffairs.in/assets/images/3.png"
+
+                alt="Community development initiatives"
+
+                loading="lazy"
+
+            >
+
+
+
+            <div class="hero-caption">
+
+                <span class="hero-tag">Development Initiatives</span>
+
+                <h2>Inclusive Growth for All</h2>
+
+                <p>
+
+                    Discover departmental initiatives, public
+
+                    information and development programmes.
+
+                </p>
+
+                <a href="#" class="hero-btn">View Initiatives</a>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+
+
+    <!-- Previous button -->
+
+    <button
+
+        type="button"
+
+        class="hero-arrow hero-prev"
+
+        aria-label="Previous slide"
+
+    >&#8249;</button>
+
+
+
+    <!-- Next button -->
+
+    <button
+
+        type="button"
+
+        class="hero-arrow hero-next"
+
+        aria-label="Next slide"
+
+    >&#8250;</button>
+
+
+
+    <!-- Slide indicators -->
+
+    <div class="hero-dots" aria-label="Choose slide">
+
+        <button class="hero-dot active"
+
+                type="button"
+
+                aria-label="Go to slide 1"
+
+                aria-current="true"></button>
+
+
+
+        <button class="hero-dot"
+
+                type="button"
+
+                aria-label="Go to slide 2"></button>
+
+
+
+        <button class="hero-dot"
+
+                type="button"
+
+                aria-label="Go to slide 3"></button>
+
+    </div>
+
+
+
+</div>
+
+
+
+
+
+        <!-- Minister Profiles -->
+
+        <aside class="ministers">
+
+
+
+            <div class="minister">
+
+                <img
+
+                    src="http://wbminorityaffairs.in/assets/images/suvendu-adhikari.jpg"
+
+                    alt="Chief Minister"
+
+                >
+
+
+
+                <div class="caption">
+
+                    SUVENDHU ADHIKARI<br>
+
+                    Hon'ble Chief Minister
+
+                </div>
+
+            </div>
+
+
+
+            <div class="minister">
+
+                <img
+
+                    src="http://wbminorityaffairs.in/assets/images/todo.jpg"
+
+                    alt="Minister of State"
+
+                >
+
+                <div class="caption">
+
+                    KSHUDIRAM TUDU<br>
+
+                    Minister-in-Charge
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="minister">
+
+                <img
+
+                    src="http://wbminorityaffairs.in/assets/images/bishal.jpg"
+
+                    alt="Minister of State"
+
+                >
+
+                <div class="caption">
+
+                    BISHAL LAMA<br>
+
+                    Minister of State
+
+                </div>
+
+            </div>
+
+
+
+
+
+        </aside>
+
+
+
+    </main>
+
+
+
+  
+
+
+
+
+
+</section>
+        <!-- Three Column Information Section -->
+
+
+
+    <section class="department-info">
+
+        <!-- Column 1: About Us -->
+        <div class="info-column about-column">
+            <div class="info-heading">
+    <span class="info-icon">
+        <i class="heading-symbol">⌂</i>
+    </span>
+    <div class="heading-text">
+        <h2>About Us</h2>
+        <span class="heading-subtitle">Who We Are</span>
+    </div>
+    <span class="heading-number">01</span>
+</div>
+
+            <div class="info-content">
+                <p>
+                    The Department of Minority Affairs &amp; Madrasah Education,
+                    Government of West Bengal, works towards the educational,
+                    social and economic development of notified minority
+                    communities across the state.
+                </p>
+
+                <p>
+                    The department supports educational opportunities,
+                    welfare initiatives and development programmes to promote
+                    inclusive growth and equal opportunities.
+                </p>
+
+                <a href="http://wbminorityaffairs.in/aboutus" class="info-link">Read More →</a>
+            </div>
+        </div>
+
+        <!-- Column 2: Organizations -->
+        <div class="info-column organizations-column">
+            <div class="info-heading">
+    <span class="info-icon">
+        <i class="heading-symbol">▤</i>
+    </span>
+    <div class="heading-text">
+        <h2>Our Organizations</h2>
+        <span class="heading-subtitle">Boards &amp; Institutions</span>
+    </div>
+    <span class="heading-number">02</span>
+</div>
+
+            <div class="info-content">
+                <ul class="organization-list">
+                    <li><a href="https://wbmdfc.org/">West Bengal Minorities' Development &amp; Finance Corporation (WBMDFC)</a></li>
+                    <li><a href="https://wbbme.org/">West Bengal Board of Madrasah Education</a></li>
+                    <li><a href="https://wbbme.org/">West Bengal Minority Affairs and Madrasah Education Directorate</a></li>
+                    <li><a href="https://www.wbua.org/">West Bengal Urdu Academy</a></li>
+                    <li><a href="#">Other Boards and Institutions</a></li>
+                </ul>
+
+                <a href="http://wbminorityaffairs.in/organization" class="info-link">View All Organizations →</a>
+            </div>
+        </div>
+
+        <!-- Column 3: Success Stories -->
+        <div class="info-column success-column">
+            <div class="info-heading">
+    <span class="info-icon">
+        <i class="heading-symbol">★</i>
+    </span>
+    <div class="heading-text">
+        <h2>Success Stories</h2>
+        <span class="heading-subtitle">Impact &amp; Achievements</span>
+    </div>
+    <span class="heading-number">03</span>
+</div>
+
+            <div class="info-content">
+                <article class="success-item">
+                    <h3>Educational Empowerment</h3>
+                    <p>
+                        Educational assistance and welfare initiatives help
+                        students pursue their academic goals.
+                    </p>
+                    <a href="#">Read Story →</a>
+                </article>
+
+                <article class="success-item">
+                    <h3>Entrepreneurship &amp; Livelihood</h3>
+                    <p>
+                        Development initiatives support beneficiaries in
+                        building sustainable livelihoods.
+                    </p>
+                    <a href="#">Read Story →</a>
+                </article>
+
+                <a href="http://wbminorityaffairs.in/sucess_stories" class="info-link">
+                    View All Success Stories →
+                </a>
+            </div>
+        </div>
+
+    </section>
+    <!-- Community Diversity Section -->
+<section class="community-section">
+
+    <div class="community-header">
+        <span class="community-eyebrow">OUR DIVERSE COMMUNITY</span>
+        <h2>Celebrating Diversity, <span>Embracing Unity</span></h2>
+        <div class="community-divider"><span>✦</span></div>
+        <p>
+            Celebrating the rich diversity of West Bengal, where every community
+            contributes to a more inclusive, harmonious and progressive society.
+        </p>
+    </div>
+
+    <div class="community-carousel">
+
+        <button type="button" class="community-arrow community-prev"
+                aria-label="Previous communities">&#8249;</button>
+
+        <div class="community-track" id="communityTrack">
+
+            <a href="#" class="community-card muslim-card" data-community="muslim">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/muslim.jpg"
+                         alt="Mosque representing the Muslim community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Muslims</h3>
+                    <p>Faith · Peace · Unity</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+            <a href="#" class="community-card christian-card" data-community="christian">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/chirtian.jpg"
+                         alt="Church representing the Christian community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Christians</h3>
+                    <p>Love · Service · Hope</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+            <a href="#" class="community-card buddhist-card" data-community="buddhist">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/buddhist.jpg"
+                         alt="Buddhist temple representing the Buddhist community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Buddhists</h3>
+                    <p>Peace · Compassion · Wisdom</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+            <a href="#" class="community-card jain-card" data-community="jain">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/jain.jpg"
+                         alt="Jain place of worship representing the Jain community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Jains</h3>
+                    <p>Ahimsa · Truth · Non-violence</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+            <a href="#" class="community-card sikh-card" data-community="sikh" data-community="parsi">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/sikh.jpg"
+                         alt="Gurdwara representing the Sikh community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Sikhs</h3>
+                    <p>Faith · Courage · Service</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+            <a href="#" class="community-card parsi-card" data-community="parsi">
+                <div class="community-image">
+                    <img src="http://wbminorityaffairs.in/assets/images/parsi.jpg"
+                         alt="Parsi heritage representing the Parsi community" loading="lazy">
+                    <span class="community-image-label">Community</span>
+                </div>
+                <div class="community-card-content">
+                    <span class="community-accent"></span>
+                    <h3>Parsis</h3>
+                    <p>Good Thoughts · Good Words · Good Deeds</p>
+                    <span class="community-more">Explore <span>→</span></span>
+                </div>
+            </a>
+
+        </div>
+
+        <button type="button" class="community-arrow community-next"
+                aria-label="Next communities">&#8250;</button>
+
+    </div>
+
+    <div class="community-footer">
+        <span>✦</span>
+        <p>Different Traditions, One Shared Future</p>
+        <span>✦</span>
+    </div>
+
+</section>
+
+
+
+<!-- ==================== OUR SCHEMES SECTION ==================== -->
+<section class="schemes-section" id="schemes">
+
+    <div class="schemes-container">
+
+        <div class="schemes-heading">
+            <span class="schemes-subtitle">GOVERNMENT OF WEST BENGAL</span>
+            <h2>Our <span>Schemes</span></h2>
+            <div class="heading-divider"></div>
+            <p>
+                Empowering minority communities through education,
+                financial assistance, skill development and infrastructure.
+            </p>
+        </div>
+
+        <div class="schemes-grid">
+
+            <!-- 1. Scholarship -->
+            <article class="scheme-card scholarship">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span class="scheme-number">01</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">EDUCATION</span>
+                    <h3>Scholarship</h3>
+                    <p>
+                        Supporting deserving students with educational
+                        assistance to help them achieve their dreams.
+                    </p>
+                    <a href="https://nspwb.wbmdfc.org/"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 2. Term Loan -->
+            <article class="scheme-card term-loan">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <span class="scheme-number">02</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">FINANCIAL SUPPORT</span>
+                    <h3>Term Loan</h3>
+                    <p>
+                        Financial assistance to eligible beneficiaries
+                        for self-employment and business development.
+                    </p>
+                    <a href="https://tl.wbmdfc.org/"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 3. DLS -->
+            <article class="scheme-card dls">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <span class="scheme-number">03</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">COMMUNITY DEVELOPMENT</span>
+                    <h3>DLS</h3>
+                    <p>
+                        Discover development initiatives designed to
+                        support communities and local beneficiaries.
+                    </p>
+                    <a href="https://dls.wbmdfc.org/"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 4. Education Loan -->
+            <article class="scheme-card education-loan">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+                    <span class="scheme-number">04</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">HIGHER EDUCATION</span>
+                    <h3>Education Loan</h3>
+                    <p>
+                        Helping eligible students pursue higher education
+                        and build a brighter professional future.
+                    </p>
+                    <a href="https://wbmdfc.net/"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 5. Training and Coaching -->
+            <article class="scheme-card training">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <span class="scheme-number">05</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">SKILL DEVELOPMENT</span>
+                    <h3>Training &amp; Coaching</h3>
+                    <p>
+                        Building skills and preparing candidates for
+                        competitive examinations and career opportunities.
+                    </p>
+                    <a href="https://wbmdfc.org/"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 6. PMJVK -->
+            <article class="scheme-card pmjvk">
+                <div class="scheme-visual">
+                    <div class="scheme-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <span class="scheme-number">06</span>
+                    <div class="scheme-orbit"></div>
+                </div>
+
+                <div class="scheme-content">
+                    <span class="scheme-label">INFRASTRUCTURE</span>
+                    <h3>PMJVK</h3>
+                    <p>
+                        Supporting infrastructure and essential community
+                        facilities in eligible areas.
+                    </p>
+                    <a href="https://wbmdfc.org/public/news/PMVIKAS_WB.pdf"
+                       class="scheme-link">
+                        Explore Scheme <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="schemes-footer">
+            <span class="footer-decoration"></span>
+            <p>Inclusive Growth <span>|</span> Equal Opportunities <span>|</span> A Better Tomorrow</p>
+            <span class="footer-decoration"></span>
+        </div>
+
+    </div>
+</section>
+<!-- ================== END OUR SCHEMES SECTION ================== -->
+
+
+<!-- Feedback and Department Location Section -->
+<section class="feedback-location-section" id="feedback-location" >
+    <div class="contact-section-header">
+        <span class="section-eyebrow">WE VALUE YOUR VOICE</span>
+        <h2>Feedback &amp; Visit Us</h2>
+        <p>Your feedback helps us improve our services and serve citizens better.</p>
+    </div>
+
+    <div class="contact-section-grid">
+
+        <!-- LEFT: FEEDBACK FORM -->
+        <div class="contact-card feedback-card">
+            <div class="contact-card-heading">
+                <div class="contact-icon">
+                    <i class="fa-regular fa-comments"></i>
+                </div>
+                <div>
+                    <h3>Share Your Feedback</h3>
+                    <p>We welcome your suggestions and queries.</p>
+                </div>
+            </div>
+
+            <form id="departmentFeedbackForm">
+                <div class="feedback-form-row">
+                    <div class="form-group">
+                        <label for="feedbackName">Full Name *</label>
+                        <input type="text" id="feedbackName"
+                               name="name" placeholder="Enter your name"
+                               maxlength="100" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackEmail">Email Address *</label>
+                        <input type="email" id="feedbackEmail"
+                               name="email" placeholder="Enter your email"
+                               maxlength="150" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedbackSubject">Subject *</label>
+                    <select id="feedbackSubject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="General Feedback">General Feedback</option>
+                        <option value="Suggestion">Suggestion</option>
+                        <option value="Website Issue">Website Issue</option>
+                        <option value="Departmental Query">Departmental Query</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedbackMessage">Your Message *</label>
+                    <textarea id="feedbackMessage" name="message"
+                              rows="5" maxlength="3000"
+                              placeholder="Write your feedback here..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="feedback-submit-btn">
+                    Submit Feedback
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="feedback-note">
+                    * All fields are mandatory.
+                </p>
+
+                <p id="feedbackFormStatus"
+                   class="feedback-status"
+                   role="status" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <!-- RIGHT: DEPARTMENT LOCATION -->
+        <div class="contact-card location-card">
+            <div class="contact-card-heading">
+                <div class="contact-icon location-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                    <h3>Department Location</h3>
+                    <p>Visit the Department of MAME, Government of West Bengal.</p>
+                </div>
+            </div>
+
+            <div class="department-address">
+                <h4>Minority Affairs &amp; Madrasah Education Department</h4>
+                <p>
+                    <i class="fa-solid fa-building"></i>
+                    Nabanna, 3rd Floor
+                </p>
+                <p>
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    325 Sarat Chatterjee Road, Mandirtala,
+                    Shibpur, Howrah – 711102, West Bengal
+                </p>
+                <p>
+                    <i class="fa-regular fa-envelope"></i>
+                    <a href="mailto:mame.wb@gmail.com">mame.wb@gmail.com</a>
+                </p>
+            </div>
+
+            <div class="department-map">
+                <iframe
+                    title="Google Maps location of the MAME Department at Nabanna, Howrah"
+                    src="https://maps.google.com/maps?q=Nabanna%2C%20325%20Sarat%20Chatterjee%20Road%2C%20Shibpur%2C%20Howrah%20711102&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <a class="directions-btn"
+               href="https://www.google.com/maps/search/?api=1&query=Nabanna%2C+325+Sarat+Chatterjee+Road%2C+Shibpur%2C+Howrah+711102"
+               target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-diamond-turn-right"></i>
+                Get Directions on Google Maps
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= MAME FOOTER START ================= -->
+<footer class="mame-footer" id="page-footer">
+
+    <div class="mame-footer-accent"></div>
+
+    <div class="mame-footer-main">
+        <div class="mame-footer-container">
+
+            <!-- COLUMN 1: DEPARTMENT -->
+            <div class="mame-footer-column mame-footer-about">
+
+                <div class="mame-footer-brand">
+                    <img
+                        src="http://wbminorityaffairs.in/assets/images/wb_ashoke.png"
+                        alt="Government of West Bengal"
+                        class="mame-footer-logo"
+                    >
+
+                    <div>
+                        <h3>Government of West Bengal</h3>
+                        <p>Minority Affairs &amp; Madrasah Education Department</p>
+                    </div>
+                </div>
+
+                <div class="mame-footer-line"></div>
+
+                <p class="mame-footer-description">
+                    Promoting inclusive development, educational empowerment
+                    and the welfare of minority communities across West Bengal.
+                </p>
+
+                <div class="mame-footer-tag">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span>Government of West Bengal</span>
+                </div>
+
+            </div>
+
+            <!-- COLUMN 2: QUICK LINKS -->
+            <div class="mame-footer-column">
+
+                <h3 class="mame-footer-heading">Quick Links</h3>
+
+                <ul class="mame-footer-links">
+                    <li>
+                        <a href="http://wbminorityaffairs.in/">Home</a>
+                    </li>
+                    <li>
+                        <a href="http://wbminorityaffairs.in/aboutus">About Us</a>
+                    </li>
+                    <li>
+                        <a href="http://wbminorityaffairs.in/organization">Our Organizations</a>
+                    </li>
+                    <li>
+                        <a href="http://wbminorityaffairs.in/sucess_stories">Success Stories</a>
+                    </li>
+                    <li>
+                        <a href="#feedback-location">Feedback</a>
+                    </li>
+                    <li>
+                        <a href="http://wbminorityaffairs.in/contactus">Contact Us</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- COLUMN 3: IMPORTANT LINKS -->
+            <div class="mame-footer-column">
+
+                <h3 class="mame-footer-heading">Important Links</h3>
+
+                <ul class="mame-footer-links">
+                    <li>
+                        <a href="https://wb.gov.in/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            West Bengal Government
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://wbmdfc.org/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            WBMDFC
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="http://wbminorityaffairs.in/act">
+                            Acts &amp; Rules
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="http://wbminorityaffairs.in/">Notices &amp; Notifications</a>
+                    </li>
+
+                    <li>
+                        <a href="http://wbminorityaffairs.in/publication">Downloads</a>
+                    </li>
+
+                    <li>
+                        <a href="#faq">FAQ</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- COLUMN 4: CONTACT -->
+            <div class="mame-footer-column">
+
+                <h3 class="mame-footer-heading">Contact Information</h3>
+
+                <div class="mame-footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>
+                        <strong>Department Office</strong>
+                        Nabanna, 3rd Floor,<br>
+                        325 Sarat Chatterjee Road,<br>
+                        Shibpur, Howrah – 711102,<br>
+                        West Bengal, India.
+                    </p>
+                </div>
+
+                <div class="mame-footer-contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>
+                        <strong>Email</strong>
+                        <a href="mailto:mame.wb@gmail.com">
+                            mame.wb@gmail.com
+                        </a>
+                    </p>
+                </div>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Nabanna%2C+Howrah%2C+West+Bengal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mame-footer-map-btn"
+                >
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    View Location
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- COPYRIGHT BAR -->
+    <div class="mame-footer-bottom">
+        <div class="mame-footer-bottom-inner">
+
+            <p>
+                &copy; 2026                Government of West Bengal.
+                All Rights Reserved.
+            </p>
+
+            <div class="mame-footer-legal-links">
+                <a href="#privacy-policy">Privacy Policy</a>
+                <span>|</span>
+                <a href="#terms">Terms &amp; Conditions</a>
+                <span>|</span>
+                <a href="#accessibility">Accessibility</a>
+            </div>
+
+            <a href="#top" class="mame-footer-top-btn"
+               aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+    </div>
+
+</footer>
+<!-- ================= MAME FOOTER END ================= -->
+
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    // Display the current date and time in India Standard Time.
+    const dateTimeElement = document.getElementById("topDateTime");
+
+    function updateTopDateTime() {
+        if (!dateTimeElement) return;
+
+        const now = new Date();
+        const datePart = new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Asia/Kolkata",
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+        }).format(now);
+
+        const timePart = new Intl.DateTimeFormat("en-US", {
+            timeZone: "Asia/Kolkata",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: true
+        }).format(now);
+
+        dateTimeElement.textContent = datePart + " " + timePart + " IST";
+    }
+
+    updateTopDateTime();
+    window.setInterval(updateTopDateTime, 60000);
+
+    // Text size controls apply to the page content.
+    const sizeButtons = document.querySelectorAll(".text-size-btn");
+    const sizeValues = { small: "14px", normal: "16px", large: "18px" };
+
+    sizeButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+            const size = button.getAttribute("data-text-size");
+            document.documentElement.style.setProperty("--user-text-size", sizeValues[size] || sizeValues.normal);
+            document.body.style.fontSize = sizeValues[size] || sizeValues.normal;
+        });
+    });
+
+    // Basic search: find matching visible text on the current page.
+    const searchForm = document.getElementById("topSearchForm");
+    const searchInput = document.getElementById("siteSearch");
+
+    if (searchForm && searchInput) {
+        searchForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const query = searchInput.value.trim();
+
+            if (!query) {
+                searchInput.focus();
+                return;
+            }
+
+            const searchable = Array.from(document.querySelectorAll(
+                ".document-page h1, .document-page h2, .document-page h3, .document-page p, .document-page a, .news-item"
+            ));
+
+            const match = searchable.find(function (element) {
+                return element.textContent.toLowerCase().includes(query.toLowerCase());
+            });
+
+            searchable.forEach(function (element) {
+                element.style.outline = "";
+            });
+
+            if (match) {
+                match.scrollIntoView({ behavior: "smooth", block: "center" });
+                match.style.outline = "2px solid #d58a20";
+                window.setTimeout(function () {
+                    match.style.outline = "";
+                }, 3000);
+            } else {
+                window.alert("No matching content found on this page.");
+            }
+        });
+    }
+
+    // The language selector is a UI control only until a translation service is connected.
+    const languageSelect = document.getElementById("siteLanguage");
+    if (languageSelect) {
+        languageSelect.addEventListener("change", function () {
+            if (languageSelect.value === "bn") {
+                window.alert("Bengali language selected. Connect a Bengali translation service or provide Bengali page content to translate the website.");
+            }
+        });
+    }
+});
+</script>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const slider = document.getElementById("heroSlider");
+
+
+
+    if (!slider) {
+
+        console.error("Hero slider not found!");
+
+        return;
+
+    }
+
+
+
+    const slides = Array.from(
+
+        slider.querySelectorAll(".hero-slides")
+
+    );
+
+
+
+    const dots = Array.from(
+
+        document.querySelectorAll(".hero-dot")
+
+    );
+
+
+
+    const nextBtn = document.querySelector(".hero-next");
+
+    const prevBtn = document.querySelector(".hero-prev");
+
+    const panel = document.querySelector(".center-panel");
+
+
+
+    if (slides.length === 0) {
+
+        console.error("No slides found!");
+
+        return;
+
+    }
+
+
+
+    let currentIndex = 0;
+
+    let sliderTimer = null;
+
+    const interval = 5000;
+
+
+
+    function showSlide(index) {
+
+        currentIndex = (index + slides.length) % slides.length;
+
+
+
+        slides.forEach(function (slide, i) {
+
+            slide.classList.toggle("active", i === currentIndex);
+
+            slide.setAttribute(
+
+                "aria-hidden",
+
+                i === currentIndex ? "false" : "true"
+
+            );
+
+        });
+
+
+
+        dots.forEach(function (dot, i) {
+
+            dot.classList.toggle("active", i === currentIndex);
+
+
+
+            if (i === currentIndex) {
+
+                dot.setAttribute("aria-current", "true");
+
+            } else {
+
+                dot.removeAttribute("aria-current");
+
+            }
+
+        });
+
+    }
+
+
+
+    function nextSlide() {
+
+        showSlide(currentIndex + 1);
+
+    }
+
+
+
+    function prevSlide() {
+
+        showSlide(currentIndex - 1);
+
+    }
+
+
+
+    function stopSlider() {
+
+        clearInterval(sliderTimer);
+
+        sliderTimer = null;
+
+    }
+
+
+
+    function startSlider() {
+
+        stopSlider();
+
+
+
+        if (!document.hidden && slides.length > 1) {
+
+            sliderTimer = setInterval(nextSlide, interval);
+
+        }
+
+    }
+
+
+
+    if (nextBtn) {
+
+        nextBtn.addEventListener("click", function () {
+
+            nextSlide();
+
+            startSlider();
+
+        });
+
+    }
+
+
+
+    if (prevBtn) {
+
+        prevBtn.addEventListener("click", function () {
+
+            prevSlide();
+
+            startSlider();
+
+        });
+
+    }
+
+
+
+    dots.forEach(function (dot, index) {
+
+        dot.addEventListener("click", function () {
+
+            showSlide(index);
+
+            startSlider();
+
+        });
+
+    });
+
+
+
+    if (panel) {
+
+        panel.addEventListener("mouseenter", stopSlider);
+
+        panel.addEventListener("mouseleave", startSlider);
+
+    }
+
+
+
+    document.addEventListener("visibilitychange", function () {
+
+        if (document.hidden) {
+
+            stopSlider();
+
+        } else {
+
+            startSlider();
+
+        }
+
+    });
+
+
+
+    showSlide(0);
+
+    startSlider();
+
+
+
+    console.log("Hero slider initialized:", slides.length, "slides");
+
+});
+
+</script>
+<script>
+
+/* ==========================================
+   GRIEVANCE MODAL INITIALIZATION
+========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const modal = document.getElementById("grievanceModal");
+
+    const closeBtn = document.getElementById("closeGrievance");
+
+    const laterBtn = document.getElementById("grievanceLater");
+
+    if (!modal) return;
+
+    let previousFocus = null;
+
+    function openGrievanceModal() {
+
+        previousFocus = document.activeElement;
+
+        modal.classList.add("show");
+
+        modal.setAttribute("aria-hidden", "false");
+
+        document.body.style.overflow = "hidden";
+
+        closeBtn.focus();
+    }
+
+    function closeGrievanceModal() {
+
+        modal.classList.remove("show");
+
+        modal.setAttribute("aria-hidden", "true");
+
+        document.body.style.overflow = "";
+
+        if (previousFocus) {
+            previousFocus.focus();
+        }
+    }
+
+    // Close button
+    closeBtn.addEventListener("click", closeGrievanceModal);
+
+    // Continue to website
+    laterBtn.addEventListener("click", closeGrievanceModal);
+
+    // Close on outside click
+    modal.addEventListener("click", function (event) {
+
+        if (event.target === modal) {
+            closeGrievanceModal();
+        }
+
+    });
+
+    // Close using ESC key
+    document.addEventListener("keydown", function (event) {
+
+        if (
+            event.key === "Escape" &&
+            modal.classList.contains("show")
+        ) {
+            closeGrievanceModal();
+        }
+
+    });
+
+    // Automatically open on page load
+    window.setTimeout(function () {
+
+        openGrievanceModal();
+
+    }, 500);
+
+});
+
+</script>
+
+<!-- COMMUNITY INFORMATION MODAL -->
+
+<div class="community-modal-overlay" id="communityModal">
+
+    <div class="community-modal"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="communityModalTitle">
+
+        <button type="button"
+                class="community-modal-close"
+                id="communityModalClose"
+                aria-label="Close">
+            &times;
+        </button>
+
+        <div class="community-modal-image">
+            <img id="communityModalImage"
+                 src=""
+                 alt="Community photograph">
+        </div>
+
+        <div class="community-modal-content">
+
+            <span class="community-modal-tag">
+                WEST BENGAL'S DIVERSE COMMUNITIES
+            </span>
+
+            <h2 id="communityModalTitle"></h2>
+
+            <div class="community-modal-divider"></div>
+
+            <p id="communityModalDescription"></p>
+
+            <p id="communityModalContribution"></p>
+
+            <div class="community-modal-footer">
+                GOVERNMENT OF WEST BENGAL
+                <br>
+                MINORITY AFFAIRS & MADRASAH EDUCATION DEPARTMENT
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const modal = document.getElementById("communityModal");
+    const closeBtn = document.getElementById("communityModalClose");
+
+    const modalTitle = document.getElementById("communityModalTitle");
+    const modalImage = document.getElementById("communityModalImage");
+    const modalDescription = document.getElementById("communityModalDescription");
+    const modalContribution = document.getElementById("communityModalContribution");
+
+    const communityData = {
+
+        muslim: {
+            title: "Muslim Community",
+            image: "http://wbminorityaffairs.in/assets/images/muslim.jpg",
+            description:
+                "The Muslim community is an integral part of the social, cultural and historical fabric of West Bengal. The community has a rich heritage of traditions, literature, architecture, art and cultural practices.	Population: 2,46,54,825. 	Percentage of State Population: 27.01%.  Major Festivals: Eid-ul-Fitr, Eid-ul-Adha, Muharram, Milad-un-Nabi, Shab-e-Barat",
+            contribution:
+                "Members of the community contribute to education, business, agriculture, literature, art, public service and the overall development of the state."
+        },
+
+        christian: {
+            title: "Christian Community",
+            image: "http://wbminorityaffairs.in/assets/images/chirtian.jpg",
+            description:
+                "The Christian community has a longstanding presence in West Bengal and contributes to the state's diverse cultural and social landscape. Educational institutions, healthcare services and charitable activities are among its important areas of engagement. Population: 6,58,618. Percentage of State Population: 0.72%. Major Festivals: Christmas, Easter, Good Friday, Palm Sunday, Feast of the Assumption",
+            contribution:
+                "The community contributes to education, healthcare, social welfare, community service and cultural development."
+        },
+
+        buddhist: {
+            title: "Buddhist Community",
+            image: "http://wbminorityaffairs.in/assets/images/buddhist.jpg",
+            description:
+                "Buddhism has a significant historical and cultural presence in West Bengal, particularly in regions associated with Buddhist heritage and Himalayan traditions. Its values include compassion, wisdom and peaceful coexistence. Population: 2,82,898. Percentage of State Population: 0.31%. Major Festivals: Buddha Purnima, Losar, Saga Dawa, Magha Puja, Kathina ",
+            contribution:
+                "The Buddhist community enriches the state through its cultural heritage, traditions, educational activities and contributions to social harmony."
+        },
+
+        jain: {
+            title: "Jain Community",
+            image: "http://wbminorityaffairs.in/assets/images/jain.jpg",
+            description:
+                "The Jain community has a distinguished place in the commercial, cultural and social history of West Bengal. Jain philosophy places importance on Ahimsa (non-violence), truth, compassion and respect for all living beings. 	Population: 60,141. 	Percentage of State Population: 0.07%. Major Festivals: 	Mahavir Jayanti, Paryushan,Das Lakshan Parva, Diwali, Samvatsari",
+            contribution:
+                "The community contributes to trade, business, education, philanthropy, social welfare and cultural preservation."
+        },
+
+        sikh: {
+            title: "Sikh Community",
+            image: "http://wbminorityaffairs.in/assets/images/sikh.jpg",
+            description:
+                "The Sikh community is an important part of West Bengal's diverse society. Sikh traditions emphasise equality, courage, honesty, devotion and selfless service to humanity. Population: 63,523. Percentage of State Population: 0.07%. Major Festivals: Guru Nanak Jayanti, Baisakhi, Hola Mohalla, Guru Gobind Singh, Jayanti Bandi Chhor Divas",
+            contribution:
+                "The community contributes to social service, education, business, charitable initiatives and the promotion of communal harmony."
+        },
+
+        parsi: {
+            title: "Parsi Community",
+            image: "http://wbminorityaffairs.in/assets/images/parsi.jpg",
+            description:
+                "The Parsi community has contributed to the cultural and economic development of India, including West Bengal. Its traditions emphasise good thoughts, good words and good deeds. 	Population: 291. 	Percentage of State Population: 0.00032%. Major Festivals: 	Navroz (Parsi New Year), Khordad Sal, Pateti, Gahambars, Jashan ceremonies",
+            contribution:
+                "The community has made valuable contributions to business, industry, education, philanthropy and social development."
+        }
+
+    };
+
+    let previousFocus = null;
+
+    document.querySelectorAll("[data-community]").forEach(function(card) {
+
+        card.addEventListener("click", function(event) {
+
+            event.preventDefault();
+
+            const key = card.getAttribute("data-community");
+            const data = communityData[key];
+
+            if (!data) return;
+
+            previousFocus = card;
+
+            modalTitle.textContent = data.title;
+            modalImage.src = data.image;
+            modalImage.alt = data.title;
+            modalDescription.textContent = data.description;
+            modalContribution.textContent = data.contribution;
+
+            modal.classList.add("show");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+
+            closeBtn.focus();
+
+        });
+
+    });
+
+    function closeCommunityModal() {
+
+        modal.classList.remove("show");
+        modal.setAttribute("aria-hidden", "true");
+
+        document.body.style.overflow = "";
+
+        if (previousFocus) {
+            previousFocus.focus();
+        }
+
+    }
+
+    closeBtn.addEventListener("click", closeCommunityModal);
+
+    modal.addEventListener("click", function(event) {
+
+        if (event.target === modal) {
+            closeCommunityModal();
+        }
+
+    });
+
+    document.addEventListener("keydown", function(event) {
+
+        if (event.key === "Escape" && modal.classList.contains("show")) {
+            closeCommunityModal();
+        }
+
+    });
+
+});
+
+</script>
+
+
+</body>
+
+</html>
