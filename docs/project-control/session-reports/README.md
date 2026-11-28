@@ -1,3 +1,9 @@
+## Updated report — 2026-11-28 (Senior Session 65)
+
+| Report | Role / focus | Summary |
+|---|---|---|
+| [SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md](SESSION-2026-11-28-65-senior-B2-F-least-privilege-matrix.md) | Senior — B2-F object-level Supabase least-privilege matrix | Re-queried live ACLs and dependencies; identified direct jobs-table column exposure and broad public default ACLs; added reviewed matrix and commented-only candidate SQL. No production changes; B2-F remains blocked/not accepted. |
+
 ## Updated report — 2026-11-28 (Senior Session 64, supplemental ACL review)
 
 | Report | Role / focus | Summary |
