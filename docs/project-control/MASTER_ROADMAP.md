@@ -286,7 +286,7 @@ The closeout package and 20-register independent CSV audit passed (1,756 rows; z
 | Package | Scope | Dependency / exit evidence | Current status |
 |---|---|---|---|
 | B2-A | Session49 recovery and complete requirement/evidence inventory | Senior-reviewed provenance, distinct denominators, gap matrix and selective integration | ACCEPTED WITH QUALIFICATIONS |
-| B2-B | Identity and family evidence reconciliation | A accepted; source-first evidence dossier for 268/145/62/19 populations; junior collects evidence only, senior adjudicates | READY (evidence collection only) |
+| B2-B | Identity and family evidence reconciliation | Senior-led evidence dossier: 268/145/62/19 populations; original 13+2 and separate 54 retained; no canonical/family/reader writes | ACCEPTED WITH QUALIFICATIONS (evidence package only) |
 | B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | NOT STARTED |
 | B2-D | Source-review and evidence-integrity closure | A plus relevant B/C evidence; qualified 54-row review and original 13+2 provenance handled | NOT STARTED |
 | B2-E | Security and technical validation closure | A–D outputs, final candidate diff, security and exact-SHA regression evidence | NOT STARTED |
@@ -298,4 +298,4 @@ B2-A acceptance is task-level only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 re
 
 
 
-**B2-B authority boundary (Senior Session 53):** B2-B is READY only for isolated, source-first evidence collection on the junior task branch. Final identity/family adjudication, canonical or reader changes, B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain separately gated and are not authorised by task readiness.
+**B2-B disposition (Senior Session 54):** Senior-only B2-B evidence dossier is ACCEPTED WITH QUALIFICATIONS. The junior branch was not used. Structural row coverage is complete (268/145/62/19) and 184 source-manifest references are indexed; current legal identity and all-row fresh-source verification remain qualified. No canonical/family/reader changes. B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain separately gated.
