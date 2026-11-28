@@ -48,7 +48,7 @@ class Session49RouteOverlayTests(unittest.TestCase):
         self.assertEqual(by_id["M5-FA-057"]["latest_evidence_sessions"], "31;44")
         self.assertIn("28 notice items", by_id["M5-FA-057"]["latest_observation"])
         self.assertEqual(by_id["M5-FA-062"]["latest_evidence_sessions"], "31;43")
-        self.assertIn("NOT AN OPEN-VACANCY-FEED", by_id["M5-FA-062"]["latest_disposition"])
+        self.assertIn("NOT AN OPEN-VACANCY_FEED", by_id["M5-FA-062"]["latest_disposition"])
 
     def test_no_canonical_changes_and_no_bulk_authorization(self):
         for row in self.overlay:
