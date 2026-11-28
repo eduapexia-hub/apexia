@@ -105,3 +105,10 @@ B2-G/H remain NOT STARTED. B2 and M5 remain NOT ACCEPTED; G-02 FAIL; CF-M5-07 OP
 Continue B2-F only. Recover the authoritative original jobs-schema SQL/change history and map every client/Edge Function consumer of the eight views, three direct jobs tables and seven RPCs. Confirm whether a genuinely free disposable Postgres route exists within the current free allowance. If not, retain the block; do not test by mutating production. Prepare a final object-specific SQL migration plus rollback only after provenance, callers and free validation are resolved, then obtain explicit owner approval before any production ACL/view/function/policy change.
 
 **No B2-G/H work is authorised by this report.**
+
+
+## Follow-up catalog verification
+
+A second read-only catalog query confirmed 46/46 tables have RLS enabled but 0/46 have FORCE ROW LEVEL SECURITY. It also confirmed zero explicit column-level ACLs across 466 user columns. The client column privileges seen in the earlier query are inherited from broad table-level grants. This strengthens the need for a curated projection/column-grant design and means no global FORCE RLS change is recommended. No production changes were made.
+
+Project-control update commits after the initial session report: e30d997e, 8cd68348, 35a623e8, 67652d53, 057509ac, 446f980f, c89db768, plus the matrix follow-up commit. The live PR head must be checked for the final session tip; PR #10 remains the sole draft integration path.
