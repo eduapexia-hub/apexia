@@ -7,6 +7,13 @@
 **Senior-only:** no junior task, execution, or review dependency.
 **Scope stop:** B2 only; B3 not started; M6 remains closed.
 
+## Latest checkpoint — Senior Session 47 (2026-11-28)
+
+- M5-FA-003 cached page 1 is ITEMS / 4 rows with a Page 1 of 42 label and explicit page-2 link; cached page 2 is explicit EMPTY (“No notice matched this category”) with no pagination controls. This does not prove archive completeness.
+- Fresh robots-first run [46121631461](https://github.com/eduapexia-hub/apexia/actions/runs/46121631461) returned HTTP 204 / 0-byte robots response; both routes skipped fail-closed. No page GET or bypass.
+- Added Session47 row-level CSV and three live-capture result tests. Validation run [46121742658](https://github.com/eduapexia-hub/apexia/actions/runs/46121742658) PASS: 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests; B2/final integrity and existing bounded checks PASS.
+- Bankura pagination remains OPEN; no canonical/assignment change. B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 blocked; R-003 open; G-02 FAIL; CF-M5-07 OPEN; M5 not accepted; B3 not started; M6 closed.
+
 ## Latest checkpoint — Senior Session 46 (2026-11-28)
 
 - M5-FA-001 Alipurduar's two robots-first capture runs [46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701) each received HTTP 204 / 0-byte `robots.txt`; route GET was skipped as `ROBOTS_UNAVAILABLE`. This is not an empty-page, retired-route or no-vacancy finding.
