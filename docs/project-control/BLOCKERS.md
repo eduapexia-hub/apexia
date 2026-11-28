@@ -244,3 +244,12 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 - The inventory now maps B2-A–H; B2-G remains blocked pending an independent reviewer and frozen complete package; B2-H remains blocked pending B2-G PASS and owner-authorised final integration/seal.
 - This does not waive R-001/R-002/R-003/R-010/R-011/R-022, G-02 or CF-M5-07; B2 and M5 remain not accepted.
 - Evidence: `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SENIOR_REVIEW_AND_B2A_SEAL.md`.
+
+
+## Senior Session 57 — B2-D source-evidence blocker
+
+- **R-001 / R-002 remain BLOCKED.** The 54-row source-review evidence-integrity sub-deliverable is now structurally verified (54/54 rows; 183 recorded URL references; 72 hosts; no malformed URL or source-file pointer errors). This does not recover the original 13 family + 2 listing dispute records.
+- **Historical 214 register update:** the targeted B0_214 workbook and recovered JSON/CSV establish a 214-row historical parser register with exact SHA-256, JSON/CSV parity and exact current origin=corpus slug/host continuity. Earlier notes saying the 214 register itself was missing are superseded for that coarse register only. Current legal-identity evidence remains UNVERIFIED for all 214; detailed family mapping and original 13+2 remain open.
+- **Missing source/config artifacts:** family_reconciliation.json, adjudication_register.json, db_watch_config.json and host_profiles.json are not present in the preserved B0 recovery package. The 443,860,271-byte original workspace archive was not copied into the package due unrelated/private content.
+- **Owner action:** supply the four relevant original artifacts if available, or explicitly approve a bounded replacement adjudication method and its acceptance implications. Do not invent original IDs or substitute 19 family / 44 route differences.
+- **B2-D:** IN_PROGRESS / BLOCKED / NOT ACCEPTED. The 54-row evidence-integrity sub-deliverable is verified with qualifications. Do not start B2-E until B2-D is accepted.
