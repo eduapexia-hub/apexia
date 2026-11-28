@@ -10,6 +10,8 @@ Four standalone B0 workbooks (38 worksheets) were scanned; 110 keyword candidate
 
 At the live check immediately before Session57 control updates, PR #10 was OPEN / DRAFT / UNMERGED; head senior/m5-b2-identity-reconciliation-2026-11-27 at 9b0c26bd1c3da0836cdaf93c8bad01b3fcc72c1f; base jobs/m5-primary-recovery at 271595d05963fc1414fd3edf3afd3d057475b30e; 826 commits ahead / 0 behind. PR #1 audit dossier remained OPEN / UNMERGED and unchanged. Re-fetch PR #10 after the Session57 control commits.
 
+Post-control recheck: PR #10 was OPEN / DRAFT / UNMERGED at head 1ea9d4dbd2b72c8e16c350ef2f59d5a78cade5c7, base unchanged, 838 ahead / 0 behind. The session report commit will advance the branch again; re-fetch live PR metadata on handover.
+
 No local working tree was available through the connected GitHub tools; all changes were made through the repository API. No merge, deployment, production action, canonical/assignment, application, database, security or reader change was made. Deployment state was not re-certified and no deployment is claimed.
 
 B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED. B2-E must not start until B2-D is accepted; B2-G/H remain separately gated.
