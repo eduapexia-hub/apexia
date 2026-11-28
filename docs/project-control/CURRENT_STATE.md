@@ -713,3 +713,14 @@ The exact 13 family + 2 listing dispute IDs/definitions remain unrecovered. No c
 - Bounded recovery search across current/earlier B2 files, control/session records, audit dossier and Library did not recover original 13-family + 2-listing dispute IDs/definitions. No guessed mapping or waiver.
 - **B2 closeout package completed, formal B2 acceptance withheld.** B2 remains IN_PROGRESS / NOT ACCEPTED; G-02/CF-M5-07 FAIL/OPEN; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed. No owner-accepted exceptions.
 - No canonical/application/reader/DB/schema/migration/security/deployment/production changes. No juniors. PR #10 remains open draft/unmerged. See Session 28 report.
+
+
+## Latest verified update — 2026-11-28 (Senior Session 53: B2-B task activation)
+
+- B2-A remains ACCEPTED WITH QUALIFICATIONS for its inventory/recovery deliverable only.
+- Live branch comparison confirms `senior/m5-b2-identity-reconciliation-2026-11-27` is at `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4` before this control update, identical to that commit and 733 commits ahead of `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- Senior created isolated junior branch `work/junior-b2-B2-B-identity-family-evidence-2026-11-28` from exact start `3e5aa0eb21b86bd83d446639e23577bb4e14a5d4`.
+- B2-B task packet is recorded in `JUNIOR_TASKS.md` and status is READY for evidence collection only. B2-B covers distinct 268/145/62/19 populations; 13+2 and 54 remain separate.
+- PR #10 issue is OPEN. The latest branch-authority record identifies PR #10 as the sole B2 integration path, based on `jobs/m5-primary-recovery`; connector retrieval did not expose live PR head/base/draft fields, so those metadata must be rechecked in GitHub before any integration. No merge or retargeting.
+- Junior's prior B2-A local working-tree state is not remotely observable. It must be preserved and reconciled using the exact recovery procedure in the B2-B packet before checkout/switch; no reset/clean/discard is authorised.
+- B2 remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED. No canonical/application/reader/DB/security/deployment/production change.
