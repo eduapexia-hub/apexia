@@ -350,3 +350,114 @@ Stop and ask the senior if the live count cannot be reproduced, a destination is
 - **Independent checks:** 18 rows × 18 columns; all 9 capture SHA-256 references match; 23 manifest records; 18 directory entries; all five referenced corpus slugs exist. No canonical data changes.
 - **Qualifications:** 12 original destination fetch-tool errors remain unresolved/non-negative; Veterinary Council has no IGOD destination; exact capture time/date discrepancy remains disclosed; JSON captures are rendered text, not raw HTML. Senior follow-up sources and NKDA identity adjudication are recorded separately in `SENIOR_REVIEW.md`.
 - **No junior rework requested.** Under the owner's current direction, the senior will own subsequent B0–B8 execution; no further junior assignment is to be issued unless the owner later changes this instruction.
+
+
+## Task packet — B2-A
+
+### Identity and control
+- **Task ID:** B2-A
+- **Title:** Session 49 recovery and complete B2 evidence inventory
+- **Assigned junior:** Owner-selected junior agent/session; record the executing session in the submission report.
+- **Senior owner/reviewer:** Apexia Senior Project Controller
+- **Priority:** P0 — establishes a complete, traceable evidence baseline for the remaining B2 work.
+- **Status:** READY — owner has expressly re-authorised bounded junior execution on 2026-11-28, superseding the earlier J-SOURCE-003 note that no further junior assignment should be issued unless the owner changed that direction.
+- **Working branch:** `work/junior-b2-B2-A-session49-recovery-2026-11-28`
+- **Exact starting SHA:** `4082994e6ff74843070c8aaf93f70b88eabf9327`
+- **Base branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`
+- **Integration target:** Existing PR #10 only. Do not open a separate B2 PR unless the senior explicitly directs it.
+- **Dependencies:** Must read the complete `ApexJobMasterGPT.md`, the active B2 branch authority, current B2 records and Session 42–50 reports. B2-A is the first bounded junior work package; no prior B2-A acceptance is required.
+- **Background:** Session 49 has partial artifacts, including `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2_ROUTE_ADJUDICATION_CUMULATIVE_OVERLAY_SESSION49.md`, a cumulative 44-row route-adjudication overlay, a five-test integrity suite and updated validation results. These must be recovered and verified before creating duplicate work. B2-A is inventory and recovery only; it does not adjudicate canonical identity or route decisions.
+
+### Objective
+Recover and verify the actual Session 49 work and produce a complete B2 requirement-to-evidence inventory and gap/blocker matrix. Establish what exists, where it exists, its provenance, what was actually validated, what remains missing or contradictory, and which later B2 work packages must address it. Do not re-perform already verified work without identifying a concrete gap.
+
+### Required source material
+1. The attached and/or Library copy of `ApexJobMasterGPT.md`; read the complete document, not a summary.
+2. Current project-control records on this branch, including `BRANCH_AUTHORITY.md`, `JUNIOR_TASKS.md`, work register, current state, blockers, evidence index, session log/archive and roadmap.
+3. Session reports 42–50 and their linked artefacts.
+4. The Session 49 cumulative route overlay and associated integrity tests/validation outputs.
+5. Existing B2 identity, family, route, source-review, technical-validation and runtime/deployment evidence.
+6. PR #10 and its existing comments/description for provenance and context.
+7. The canonical requirement and risk records relevant to B2, including R-001, R-002, R-003, R-005, R-010, R-011, R-022, G-02 and CF-M5-07.
+
+### Repository and branch rules
+- Repository: `eduapexia-hub/apexia`
+- Verify the task branch exists and points to the exact starting SHA above before editing.
+- Work only on `work/junior-b2-B2-A-session49-recovery-2026-11-28`.
+- The senior branch and PR #10 remain the sole B2 integration path.
+- Do not work from the old `work/junior-m5-J-SOURCE-003` checkout or any historical B2 predecessor.
+- Do not merge, deploy, force-push, rewrite history, delete branches or alter PR #10.
+- The junior must not update the task register, work register, current-state record, session index/archive, roadmap or senior-owned acceptance records. The senior will update those during review.
+
+### Permitted output paths — only
+1. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/SESSION49_RECOVERY_REPORT.md`
+2. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_REQUIREMENT_EVIDENCE_INVENTORY.csv`
+3. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/B2_GAP_BLOCKER_MATRIX.csv`
+4. `docs/project-control/evidence/B2-A-SESSION49-RECOVERY/EVIDENCE_INTEGRITY_REPORT.md`
+5. One dated junior report: `docs/project-control/session-reports/SESSION-2026-11-28-51-junior-B2-A.md`
+
+No other paths may be changed. If an existing source file needs correction, report the exact issue and proposed correction to the senior; do not edit it in this task.
+
+### Required investigation method
+1. Verify the task branch, exact starting SHA, clean working tree and task packet before editing.
+2. Read the attached/Library master prompt and all required project-control records. Locate the master file in the available attachment/Library material and read it in full; do not stop after a failed path guess. If the attachment is not visible in the junior workspace, search the supplied Library/attachment index by the exact filename `ApexJobMasterGPT.md`, then record the resolved path and version in the report.
+3. Reconstruct Session 49 from actual files, Git history, commit provenance, session reports, PR comments and validation artefacts. Distinguish original Session 49 work from later corrections and later summaries.
+4. Inspect the 44-row route overlay and its source population. Confirm exact row count, unique keys, source mapping, denominator, status categories, evidence references and any row-level gaps. Keep the 44 route differences separate from the 19 family differences.
+5. Inspect the five-test integrity suite. Record its exact path, test names, commands, code coverage purpose and whether results can be tied to a known commit SHA. Do not report a test as passed unless its result is directly evidenced.
+6. Reconcile all B2 requirements and relevant risks to concrete evidence paths and exact record identifiers. At minimum cover identity/family, route/pagination/lifecycle, source review, technical validation, runtime/deployment, G-02 and CF-M5-07.
+7. Include the full 268-authority population and its current adjudication status, without implying that structural matching equals legal identity adjudication.
+8. Include the 54-row non-corpus source-review population and its status, preserving the difference between completed review and accepted resolution.
+9. For each requirement, record evidence path, evidence type, provenance/commit, population and denominator, validation state, limitations, current status and next required action.
+10. Use statuses VERIFIED, PARTIALLY VERIFIED, UNVERIFIED, CONTRADICTED, BLOCKED and NOT APPLICABLE, consistent with existing project conventions.
+11. Failed fetches or inaccessible sources must be logged precisely. A timeout, 403, 204 or empty response is not proof of absence. Try distinct official evidence routes where relevant and continue with independent work.
+12. Do not duplicate existing artefacts simply to create new output. Prefer linking and assessing existing evidence, and create new inventory rows that point to the exact original evidence.
+13. Do not make canonical identity, family, route, parser, reader, source-role or architecture decisions. Record candidates and escalate them.
+14. Do not claim B2, M5 or any B2 sub-milestone is accepted.
+
+### Required inventory fields
+Use the repository's existing CSV conventions where possible. The inventory must provide, at minimum:
+`requirement_id,requirement_name,source_population,expected_denominator,identified_denominator,evidence_path,evidence_type,source_commit_or_provenance,validation_reference,validation_status,evidence_status,known_gap,senior_decision_required,next_action,notes`
+
+If an existing schema already provides equivalent fields, preserve it and document the mapping rather than introducing incompatible conventions.
+
+The gap/blocker matrix must identify each gap by stable ID, affected requirement/population, exact missing or contradictory evidence, work already attempted, current blocker, evidence needed, senior decision required and recommended next action.
+
+### Validation and deliverables
+- Validate CSV parsing, exact headers, row widths, required fields, unique requirement/record identifiers, duplicate rows and evidence-path existence.
+- Verify all referenced artefacts exist on the task branch or clearly label them as historical/external references.
+- Check denominator arithmetic and ensure populations are not mixed.
+- Reproduce only those historical tests that can be safely run within this bounded documentation/evidence task. Report exact commands and SHA. Do not run application deployment or production operations.
+- Produce the four evidence deliverables and the separate dated junior session report.
+- Commit all permitted changes to the assigned branch and submit the exact final SHA and PR reference to the senior. Target the existing PR #10 integration path; do not open another B2 PR without senior direction.
+
+### Protected areas and prohibited actions
+Do not edit canonical authority, exam, relation, family, route, parser or reader data; application source; shared contracts; architecture; database/schema/migrations; production data; infrastructure; deployment configuration; or any file outside the five permitted output paths. Do not perform canonical adjudication, merge, deployment, branch deletion, history rewrite or milestone acceptance.
+
+### Definition of done
+- The complete master prompt and required project-control context were read and the resolved master-file location/version recorded.
+- Session 49 artifacts were found and assessed, or each missing artifact has a documented recovery trail.
+- The 44-row route overlay and five-test suite were independently inspected, with exact counts and provenance.
+- The B2 requirement-to-evidence inventory covers all applicable B2 requirements and populations.
+- The gap/blocker matrix identifies all missing, contradictory, incomplete and senior-reserved items.
+- The 19 family differences, 44 route differences, 54 non-corpus source-review records and 268-authority population remain distinct and correctly accounted for.
+- Evidence and test claims are tied to exact files, sources and SHAs.
+- All permitted outputs pass structural validation.
+- Only allowlisted files changed.
+- A complete session report and separate submission summary are provided.
+
+### Escalation
+Escalate to the senior if a source population is missing, denominator arithmetic conflicts, Session 49 provenance cannot be established, an existing artefact contradicts another authoritative record, a protected file requires correction, or a finding requires canonical adjudication. Continue all independent work that remains within scope; do not stop the entire assignment because one item is blocked.
+
+### Required submission report
+1. Task ID, status and executing junior session.
+2. Task branch, starting SHA and final SHA.
+3. Exact files changed.
+4. Session 49 artefacts recovered and their provenance.
+5. 44-row overlay audit results and five-test suite findings.
+6. Requirement inventory totals by evidence status.
+7. Gap/blocker totals and senior decisions required.
+8. Exact validation commands/results and tested SHA.
+9. Confirmation that only allowlisted files changed.
+10. Recommended status: SUBMITTED or BLOCKED. Only the senior may accept.
+
+**Senior acceptance:** Not yet performed. This task is READY for bounded junior execution. Submission is not acceptance.
