@@ -1,6 +1,6 @@
 # B2 Session 31 + Sessions 35–43 — reproducible validation results
 
-- Candidate SHA tested: b166b31227d68537a440069cb15b45dd6fb3ec0a
+- Candidate SHA tested: 6cf9c610a23d21ff55edce5388d21885e604d3ed
 - Date: 2026-11-28 (Asia/Kolkata)
 - Scope: B2 evidence CSV integrity, 28-row route capture addendum, Session 31-37 non-corpus identity continuity, Session 38 family/platform rechecks, Session 39 WBSETCL capture integrity, Session 41 family evidence adjudication, Session 42 WBSETCL reader completeness, Session 43 WBSSC route capture and M5 offline unit tests.
 - No canonical data, assignments, application data, database, security or deployment state was changed.
@@ -70,8 +70,34 @@
 
 ### M5 offline unit suite
 - Command: /opt/hostedtoolcache/Python/3.13.18/x64/bin/python -m unittest discover -s app/jobs/_tests/m5 -p test_*.py -v
-- Exit code: 1
+- Exit code: 0
 
+test_scert_stage1_keeps_published_date_out_of_application_window_fields (test_wp_html.SourceGroundedTableProfileTests.test_scert_stage1_keeps_published_date_out_of_application_window_fields) ... ok
+test_scert_table_uses_subject_not_view_link_as_title (test_wp_html.SourceGroundedTableProfileTests.test_scert_table_uses_subject_not_view_link_as_title) ... ok
+test_table_page_without_terminal_evidence_stays_incomplete (test_wp_html.SourceGroundedTableProfileTests.test_table_page_without_terminal_evidence_stays_incomplete) ... ok
+test_table_profile_does_not_follow_an_unapproved_external_attachment_host (test_wp_html.SourceGroundedTableProfileTests.test_table_profile_does_not_follow_an_unapproved_external_attachment_host) ... ok
+test_wbswc_fixture_matches_captured_body_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_fixture_matches_captured_body_hash) ... ok
+test_wbswc_job_opportunities_table_maps_summary_date_and_pdf (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_job_opportunities_table_maps_summary_date_and_pdf) ... ok
+test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline (test_wp_html.SourceGroundedTableProfileTests.test_wbswc_profile_never_treats_jobs_published_date_as_vacancy_deadline) ... ok
+test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_fixture_copy_has_a_pinned_normalized_hash) ... ok
+test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments (test_wp_html.SourceGroundedTableProfileTests.test_wbtidcl_table_preserves_start_end_date_labels_and_blank_attachments) ... ok
+test_cross_origin_final_redirect_is_recorded_and_not_parsed (test_wp_rest.CollectionTests.test_cross_origin_final_redirect_is_recorded_and_not_parsed) ... ok
+test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns (test_wp_rest.CollectionTests.test_cross_origin_intermediate_redirect_is_rejected_even_if_final_url_returns) ... ok
+test_cross_origin_media_relation_is_never_fetched (test_wp_rest.CollectionTests.test_cross_origin_media_relation_is_never_fetched) ... ok
+test_cross_origin_next_is_not_followed (test_wp_rest.CollectionTests.test_cross_origin_next_is_not_followed) ... ok
+test_duplicate_ids_are_counted (test_wp_rest.CollectionTests.test_duplicate_ids_are_counted) ... ok
+test_empty_collection (test_wp_rest.CollectionTests.test_empty_collection) ... ok
+test_empty_media_page_follows_source_next_link (test_wp_rest.CollectionTests.test_empty_media_page_follows_source_next_link) ... ok
+test_empty_media_page_with_declared_remaining_pages_is_partial (test_wp_rest.CollectionTests.test_empty_media_page_with_declared_remaining_pages_is_partial) ... ok
+test_empty_media_relation_is_a_complete_empty_relation (test_wp_rest.CollectionTests.test_empty_media_relation_is_a_complete_empty_relation) ... ok
+test_invalid_api_root_fails_closed_without_network_call (test_wp_rest.CollectionTests.test_invalid_api_root_fails_closed_without_network_call) ... ok
+test_malformed_media_object_without_source_url_is_not_a_file (test_wp_rest.CollectionTests.test_malformed_media_object_without_source_url_is_not_a_file) ... ok
+test_media_next_link_cannot_exceed_previously_declared_total_pages (test_wp_rest.CollectionTests.test_media_next_link_cannot_exceed_previously_declared_total_pages) ... ok
+test_media_relation_http_denial_marks_reader_partial (test_wp_rest.CollectionTests.test_media_relation_http_denial_marks_reader_partial) ... ok
+test_media_relation_pagination_collects_every_page (test_wp_rest.CollectionTests.test_media_relation_pagination_collects_every_page) ... ok
+test_media_relation_pagination_without_terminal_evidence_is_partial (test_wp_rest.CollectionTests.test_media_relation_pagination_without_terminal_evidence_is_partial) ... ok
+test_media_relation_resolves_actual_source_urls (test_wp_rest.CollectionTests.test_media_relation_resolves_actual_source_urls) ... ok
+test_media_total_pages_is_retained_when_later_page_omits_header (test_wp_rest.CollectionTests.test_media_total_pages_is_retained_when_later_page_omits_header) ... ok
 test_missing_pagination_metadata_is_partial (test_wp_rest.CollectionTests.test_missing_pagination_metadata_is_partial) ... ok
 test_multi_page_and_all_attachments (test_wp_rest.CollectionTests.test_multi_page_and_all_attachments) ... ok
 test_non_list_existing_attachments_fails_closed_without_exception (test_wp_rest.CollectionTests.test_non_list_existing_attachments_fails_closed_without_exception) ... ok
@@ -87,36 +113,10 @@ test_custom_type_uses_rest_base_and_excludes_private (test_wp_rest.DiscoveryTest
 test_malformed_api_index_is_not_empty (test_wp_rest.DiscoveryTests.test_malformed_api_index_is_not_empty) ... ok
 test_provisional_root_not_claimed_live (test_wp_rest.DiscoveryTests.test_provisional_root_not_claimed_live) ... ok
 
-======================================================================
-ERROR: test_b2_session44_notice_extraction (unittest.loader._FailedTest.test_b2_session44_notice_extraction)
 ----------------------------------------------------------------------
-ImportError: Failed to import test module: test_b2_session44_notice_extraction
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
-    module = self._get_module_from_name(name)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
-    __import__(name)
-    ~~~~~~~~~~^^^^^^
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session44_notice_extraction.py", line 7, in <module>
-    from b2_session44_extract_notice import DEFAULT_PDF, EXPECTED_SHA256, extract_pdf
-  File "/home/runner/work/apexia/apexia/scripts/b2_session44_extract_notice.py", line 14, in <module>
-    from pypdf import PdfReader
-ModuleNotFoundError: No module named 'pypdf'
+Ran 236 tests in 26.092s
 
-
-======================================================================
-FAIL: test_all_three_pagination_pages_and_terminal_state_are_proven (test_b2_session45_wbsidcl_evidence_integrity.Session45WBSIDCLevidenceIntegrityTests.test_all_three_pagination_pages_and_terminal_state_are_proven)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "/home/runner/work/apexia/apexia/app/jobs/_tests/m5/test_b2_session45_wbsidcl_evidence_integrity.py", line 64, in test_all_three_pagination_pages_and_terminal_state_are_proven
-    self.assertIsNotNone(tbody, f"page {page} has no notice tbody")
-    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: unexpectedly None : page 1 has no notice tbody
-
-----------------------------------------------------------------------
-Ran 233 tests in 0.598s
-
-FAILED (failures=1, errors=1)
+OK
 
 ### 28-row route capture integrity
 - Result: PASS
@@ -153,6 +153,6 @@ FAILED (failures=1, errors=1)
 - Result: PASS
 - Counts: {"external_hosts_fetched": 0, "large_pdf_state": "TOO_LARGE_NOT_SAVED", "listing_bytes": 81233, "listing_links": 73, "panel_pdf_bytes": 45586, "robots_http_status": 200, "routes": 4, "scribe_pdf_bytes": 61186}
 
-Overall result: FAIL
+Overall result: PASS
 
 A PASS here establishes structural reproducibility and offline regression only. It does not establish legal identity for all 268 authorities, route completeness, pagination completeness, classifier accuracy, persistence readiness or M5 acceptance.
