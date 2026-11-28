@@ -26,7 +26,11 @@ def _same_origin(a, b):
 def _valid_http_url(value):
     try:
         p = urlsplit(value or "")
-        return p.scheme.lower() in ("http", "https") and bool(p.hostname)
+        if (p.scheme.lower() not in ("http", "https") or not p.hostname
+                or p.username is not None or p.password is not None):
+            return False
+        p.port  # reject malformed ports before a fetcher receives this URL
+        return True
     except (TypeError, ValueError):
         return False
 

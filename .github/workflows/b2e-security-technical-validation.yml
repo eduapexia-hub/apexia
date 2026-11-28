@@ -1,0 +1,85 @@
+name: B2-E security and technical validation
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [jobs/m5-primary-recovery]
+    paths:
+      - "app/jobs/_watch/**"
+      - "app/jobs/_tests/m5/**"
+      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
+      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
+      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
+      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
+      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
+      - ".github/workflows/b2e-security-technical-validation.yml"
+      - "package.json"
+      - "package-lock.json"
+  push:
+    branches: [senior/m5-b2-identity-reconciliation-2026-11-27]
+    paths:
+      - "app/jobs/_watch/**"
+      - "app/jobs/_tests/m5/**"
+      - "docs/project-control/evidence/B2-A-SESSION49-RECOVERY/**"
+      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/**"
+      - "docs/project-control/evidence/B2-C-ROUTE-PAGINATION/**"
+      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
+      - "docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/**"
+      - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
+      - ".github/workflows/b2e-security-technical-validation.yml"
+      - "package.json"
+      - "package-lock.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2e-security-technical-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out exact candidate commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Record exact candidate SHA
+        run: echo "candidate_sha=$(git rev-parse HEAD)" | tee b2e-candidate.txt
+      - name: Validate B2-E security controls and change boundary
+        run: python docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/validate_b2e_security_technical.py
+      - name: Compile M5 readers and tests
+        run: python -m compileall -q app/jobs/_watch app/jobs/_tests/m5
+      - name: Run complete offline M5 regression suite
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v 2>&1 | tee b2e-m5-unittest.txt
+      - name: Revalidate B2-C route and pagination evidence
+        run: |
+          python docs/project-control/evidence/B2-C-ROUTE-PAGINATION/validate_b2c_route_lifecycle_register.py
+          python -m unittest app/jobs/_tests/m5/test_b2c_route_lifecycle_register.py -v
+      - name: Revalidate B2-D source and replacement disposition evidence
+        run: |
+          python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_source_review_integrity.py
+          python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_source_review_integrity.py
+          python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_replacement_disposition_integrity.py
+          python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_replacement_disposition_integrity.py
+      - name: Preserve exact-SHA validation output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2e-security-technical-${{ github.event.pull_request.head.sha || github.sha }}
+          path: |
+            b2e-candidate.txt
+            b2e-m5-unittest.txt
+          if-no-files-found: warn
+          retention-days: 14

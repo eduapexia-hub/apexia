@@ -42,7 +42,7 @@ def _links(value):
 def discover_rest_root(home_url, headers=None, homepage_html=""):
     """Use the advertised api.w.org relation; otherwise return a PROVISIONAL /wp-json/ probe."""
     p = urlsplit(home_url or "")
-    if p.scheme not in ("http", "https") or not p.netloc:
+    if _origin_key(home_url) is None:
         return {"state": "INVALID_HOME_URL", "url": None}
     link = _links(_headers(headers).get("link", ""))
     target = link.get("https://api.w.org/") or link.get("api.w.org")
@@ -55,7 +55,7 @@ def discover_rest_root(home_url, headers=None, homepage_html=""):
                 break
     if target:
         url = urljoin(home_url, html.unescape(target))
-        if urlsplit(url).netloc.lower() == p.netloc.lower():
+        if _same_origin(url, home_url):
             return {"state": "FOUND", "url": url.rstrip("/") + "/", "evidence": evidence}
     return {"state": "PROVISIONAL", "url": urljoin(home_url, "/wp-json/"), "evidence": "default-path-probe-only"}
 
@@ -72,11 +72,13 @@ def _decode(status, body):
 
 def inspect_api_root(api_root, fetch):
     """Read the WordPress API index and return namespaces/routes evidence."""
+    if _origin_key(api_root) is None:
+        return {"state": "INVALID_API_ROOT", "url": None, "reason": "API root must be absolute HTTP(S) without credentials"}
     url = api_root.rstrip("/") + "/"
     try:
         status, headers, body = fetch(url)
     except Exception as exc:
-        return {"state": "FETCH_ERROR", "url": url, "reason": f"{type(exc).__name__}: {exc}"}
+        return {"state": "FETCH_ERROR", "url": url, "reason": type(exc).__name__}
     data, error, reason = _decode(status, body)
     if error:
         return {"state": error, "url": url, "http_status": status, "reason": reason, "headers": _headers(headers)}
@@ -92,11 +94,14 @@ def discover_public_types(api_root, fetch):
 
     A type without rest_base or explicitly marked viewable=false is excluded.
     """
+    if _origin_key(api_root) is None:
+        return {"state": "INVALID_API_ROOT", "url": None, "types": [],
+                "reason": "API root must be absolute HTTP(S) without credentials"}
     url = api_root.rstrip("/") + "/wp/v2/types?context=view"
     try:
         status, headers, body = fetch(url)
     except Exception as exc:
-        return {"state": "FETCH_ERROR", "url": url, "types": [], "reason": f"{type(exc).__name__}: {exc}"}
+        return {"state": "FETCH_ERROR", "url": url, "types": [], "reason": type(exc).__name__}
     data, error, reason = _decode(status, body)
     if error:
         return {"state": error, "url": url, "http_status": status, "types": [], "reason": reason, "headers": _headers(headers)}
@@ -484,8 +489,14 @@ def _post(post, api_root, listing_url, rest_base, page_capture=None):
 
 def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=100, max_pages=100):
     """Follow only exact rel=next links. Missing or conflicting pagination evidence stays PARTIAL."""
-    per_page, max_pages = max(1, min(int(per_page), 100)), max(1, int(max_pages))
-    endpoint = api_root.rstrip("/") + "/wp/v2/" + str(rest_base).strip("/")
+    per_page = max(1, min(int(per_page), 100))
+    max_pages = max(1, min(int(max_pages), 200))
+    if _origin_key(api_root) is None:
+        raise ValueError("api_root must be absolute HTTP(S) without credentials")
+    base = rest_base.strip("/") if isinstance(rest_base, str) else ""
+    if not re.fullmatch(r"[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*", base):
+        raise ValueError("rest_base must contain only safe path segments")
+    endpoint = api_root.rstrip("/") + "/wp/v2/" + base
     first = endpoint + f"?per_page={per_page}&page=1"
     current, listing_url = first, listing_url or api_root
     seen_urls, seen_ids, pages, items = set(), set(), [], []
@@ -506,9 +517,11 @@ def read_collection(api_root, rest_base, fetch, *, listing_url=None, per_page=10
                                            final_url=final_url, redirect_chain=redirect_chain)
         except Exception as exc:
             pages.append({"url": current, "http_status": None, "state": "FETCH_ERROR", "items": 0,
-                          "capture": None, "reason": f"{type(exc).__name__}: {exc}"})
+                          "capture": None, "reason": type(exc).__name__})
             stop, state = "FETCH_ERROR", "PARTIAL"; break
-        if final_url and not _same_origin(final_url, api_root):
+        chain = redirect_chain if isinstance(redirect_chain, (list, tuple)) else []
+        cross_origin_hop = any(not _same_origin(hop, api_root) for hop in chain)
+        if (final_url and not _same_origin(final_url, api_root)) or cross_origin_hop:
             pages.append({"url": current, "http_status": status, "state": "REDIRECTED_CROSS_ORIGIN",
                           "items": 0, "capture": capture})
             stop, state = "REDIRECTED_CROSS_ORIGIN", "PARTIAL"; break

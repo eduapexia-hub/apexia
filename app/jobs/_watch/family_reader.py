@@ -12,7 +12,11 @@ def _absolute_http_url(value):
         return False
     try:
         parsed = urlsplit(value.strip())
-        return parsed.scheme.lower() in ("http", "https") and bool(parsed.hostname)
+        if (parsed.scheme.lower() not in ("http", "https") or not parsed.hostname
+                or parsed.username is not None or parsed.password is not None):
+            return False
+        parsed.port  # reject malformed ports before a fetcher receives this URL
+        return True
     except ValueError:
         return False
 
