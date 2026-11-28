@@ -1,3 +1,17 @@
+## Latest verified update — 2026-11-28 (Senior Session 61: B2-F static + Cloudflare HTTP PASS; Supabase audit reveals unresolved gates)
+
+Active B2 sub-milestone: **B2-F only**. Branch `senior/m5-b2-identity-reconciliation-2026-11-27`; verified candidate HEAD `fb04230d3986c6f89a65a491eed3de3030f2bca6` at the end of Session 61 code validation; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+
+**Static/preview HTTP validation PASS:** Actions run [46163502678](https://github.com/eduapexia-hub/apexia/actions/runs/46163502678) succeeded on exact SHA `fb04230d3986c6f89a65a491eed3de3030f2bca6`. Build, required route/bank integrity, bundle budget, local HTTP smoke and Cloudflare branch-preview HTTP smoke passed; all 13 preview routes/assets returned HTTP 200 after correcting the smoke test to follow redirects. Artifact [15269884077](https://github.com/eduapexia-hub/apexia/actions/runs/46163502678/artifacts/15269884077). Cloudflare bot reports branch preview deployed successfully at https://senior-m5-b2-identity-reconc.apexiawb.pages.dev. This is preview-only; no production deployment.
+
+**Supabase connected and queried read-only:** project `apexia Project` (`grpljrehqhauydoxvgwx`) ACTIVE_HEALTHY, PostgreSQL 17.11.0.018. 27 public base tables plus 19 tables in `jobs`; deployed `jobs.job_notices` exists (7 rows), `jobs.authority` 268 rows, `jobs.exam` 35 rows. Supabase migration inventory returned `[]`, so deployed schema provenance remains unreconciled with repository SQL. Security advisor: 8 SECURITY DEFINER views at ERROR; seven SECURITY DEFINER functions executable by anon/authenticated (WARN); 20 RLS-enabled tables without policies (INFO); 2 mutable search_path warnings; pg_net in public; leaked-password protection warning. Performance advisor found 24 unindexed foreign keys; health advisor returned no lints. Detailed report: `docs/project-control/evidence/B2-F-RUNTIME-DEPLOYMENT/B2F_SUPABASE_DEPLOYED_CATALOG_AUDIT.md`.
+
+**Disposition: B2-F IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Remaining gates: review/remediate Supabase security exposure with explicit authorization; reconcile deployed schema and empty migration ledger; approve and test M5 Stage 1/2 persistence contract in non-production; prove backup/restore/rollback; browser-level and authenticated/unauthenticated runtime checks. No database changes or production actions were made. B2-G/H NOT STARTED; B2/M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+Session report: `docs/project-control/session-reports/SESSION-2026-11-28-61-senior-B2-F-preview-and-supabase-audit.md`.
+
+---
+
 ## Latest verified update — 2026-11-28 (Senior Session 60: B2-F static preflight PASS; Cloudflare preview HTTP smoke pending)
 
 B2-F is the only active sub-milestone. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; pre-update HEAD `ad7708f255275e096d01ba4a1c891b19e5eaf8f5`; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
