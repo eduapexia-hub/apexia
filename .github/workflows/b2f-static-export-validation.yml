@@ -70,7 +70,11 @@ jobs:
           set -euo pipefail
           status="000"
           for attempt in $(seq 1 18); do
-            status=$(curl --silent --show-error --output /tmp/b2f-preview-index.html --write-out "%{http_code}" --max-time 20 "$PREVIEW_URL/")
+            if status=$(curl --silent --show-error --output /tmp/b2f-preview-index.html --write-out "%{http_code}" --max-time 20 "$PREVIEW_URL/"); then
+              :
+            else
+              status="000"
+            fi
             if [ "$status" = "200" ]; then break; fi
             echo "Preview not ready (HTTP $status), attempt $attempt/18"
             sleep 10
