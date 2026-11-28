@@ -6,10 +6,12 @@ on:
     branches:
       - jobs/m5-primary-recovery
     paths:
-      - "scripts/b2d_source_review_integrity.py"
-      - "app/jobs/_tests/m5/test_b2d_source_review_integrity.py"
+      - "docs/project-control/evidence/B2-D-SOURCE-REVIEW/**"
       - ".github/workflows/b2d-source-review-integrity.yml"
       - "docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/**"
+      - "docs/project-control/evidence/B2-B-IDENTITY-FAMILY/B2B_IDENTITY_EVIDENCE_REGISTER.csv"
+      - "docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/**"
+      - "public/data/jobs/authorities.json"
 
 permissions:
   contents: write
@@ -31,16 +33,16 @@ jobs:
         with:
           python-version: "3.13"
       - name: Validate 54-row source-review population and scan standalone B0 workbooks
-        run: python scripts/b2d_source_review_integrity.py
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/b2d_source_review_integrity.py
       - name: Run focused B2-D integrity tests
-        run: python -m unittest app.jobs._tests.m5.test_b2d_source_review_integrity -v
+        run: python docs/project-control/evidence/B2-D-SOURCE-REVIEW/test_b2d_source_review_integrity.py
       - name: Commit generated B2-D audit report to the existing senior branch
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/B2D_SOURCE_REVIEW_AND_WORKBOOK_RECOVERY_AUDIT.md
+          git add docs/project-control/evidence/B2-D-SOURCE-REVIEW/B2D_SOURCE_REVIEW_AND_WORKBOOK_RECOVERY_AUDIT.md
           if git diff --cached --quiet; then
             echo "No new B2-D audit report changes."
           else
