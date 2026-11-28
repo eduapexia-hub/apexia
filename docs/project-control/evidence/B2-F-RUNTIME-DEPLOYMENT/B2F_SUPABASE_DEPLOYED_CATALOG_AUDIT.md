@@ -152,3 +152,17 @@ Do not mass-convert the eight views to SECURITY INVOKER without first designing 
 ## Session 64 disposition
 
 Read-only reconstruction only. No Supabase writes, DDL, DML, grants/revokes, policy changes, Auth setting changes, extension changes, migration operations, backup/restore, or deployment occurred. Zero-cost constraint observed. B2-F remains IN_PROGRESS / BLOCKED / NOT ACCEPTED.
+
+
+## Default-privilege and client ACL review (Session 64)
+
+Read-only inspection of `pg_default_acl`, relation grants and sequence ACLs revealed a significant additional least-privilege issue:
+
+- For new tables created by either `postgres` or `supabase_admin` in `public`, default privileges grant all table privileges (`arwdDxtm`) to `anon`, `authenticated` and `service_role`.
+- For new sequences in `public`, default privileges grant `SELECT/USAGE/UPDATE` to `anon`, `authenticated` and `service_role`.
+- For new functions in `public`, default privileges grant `EXECUTE` to `anon`, `authenticated` and `service_role`.
+- The `jobs` schema default privileges are materially narrower: tables and sequences default to service_role only.
+- Existing public schema table grants currently give anon/authenticated all seven table privileges on 25 of 27 tables; SELECT is granted on 26 of 27. RLS policies are the effective row boundary. This is not by itself proof of successful unauthorised writes, but the privilege breadth is unnecessary for many tables and makes correct RLS policy maintenance essential.
+- In `jobs`, anon/authenticated SELECT is granted to eight views plus `job_notices`, `job_sources`, and `jobs_live_version`; no client DML grants on jobs base tables were found. Authenticated also has SELECT/USAGE on `job_notices_id_seq` and `jobs_audit_id_seq`, which should be reviewed for necessity.
+- This default ACL issue is systemic and should be addressed before adding further public-schema objects. Candidate fix is to narrow default privileges for both object-creating roles, then grant only required table/sequence/function privileges object-by-object. Do not apply until the existing application access matrix and migration ownership are fully reconciled.
+
