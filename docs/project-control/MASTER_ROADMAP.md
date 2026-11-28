@@ -287,7 +287,7 @@ The closeout package and 20-register independent CSV audit passed (1,756 rows; z
 |---|---|---|---|
 | B2-A | Session49 recovery and complete requirement/evidence inventory | Senior-reviewed provenance, distinct denominators, gap matrix and selective integration | ACCEPTED WITH QUALIFICATIONS |
 | B2-B | Identity and family evidence reconciliation | Senior-led evidence dossier: 268/145/62/19 populations; original 13+2 and separate 54 retained; no canonical/family/reader writes | ACCEPTED WITH QUALIFICATIONS (evidence package only) |
-| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | NOT STARTED |
+| B2-C | Route, pagination and lifecycle reconciliation | A plus B identity anchors; 44-row route dispositions and permitted terminal-pagination evidence | IN PROGRESS — Session 55 kickoff |
 | B2-D | Source-review and evidence-integrity closure | A plus relevant B/C evidence; qualified 54-row review and original 13+2 provenance handled | NOT STARTED |
 | B2-E | Security and technical validation closure | A–D outputs, final candidate diff, security and exact-SHA regression evidence | NOT STARTED |
 | B2-F | Runtime/deployment acceptance | E plus separately owner-authorised environment, persistence and operational evidence | BLOCKED |
@@ -299,3 +299,10 @@ B2-A acceptance is task-level only. B2 remains IN_PROGRESS / NOT ACCEPTED; M5 re
 
 
 **B2-B disposition (Senior Session 54):** Senior-only B2-B evidence dossier is ACCEPTED WITH QUALIFICATIONS. The junior branch was not used. Structural row coverage is complete (268/145/62/19) and 184 source-manifest references are indexed; current legal identity and all-row fresh-source verification remain qualified. No canonical/family/reader changes. B2 acceptance, B2-G independent audit, B2-H seal and M5 acceptance remain separately gated.
+
+
+## B2-C kickoff — Senior Session 55 (2026-11-28)
+
+B2-C is IN PROGRESS under owner-directed senior-only execution. The 44-row route/pagination/lifecycle register, method/gap report, offline validator, seven tests and dedicated GitHub Actions workflow are committed to the active senior branch under PR #10. Exact validation run 46148577338 PASS on e2d617829dd41500a99427b6c108deb7db742a8a; existing PR validation 46148581894 PASS on the same SHA. The first B2-C run 46148535946 failed on WBSIDCL terminal-state classification and remains preserved; the corrected classification is covered by the passing run.
+
+The register preserves 44 unique route discrepancies (30 prior-evidence overlays, 14 baseline-only), 28 Session31 capture rows (9 fetched/19 robots-policy skips), and the two later robots-204 skips. Thirteen new robots.txt attempts from the web access tool returned tool-level inaccessible errors without HTTP status/body; no route GET occurred. B2-C remains incomplete: route correctness, permitted current-source recapture, lifecycle, pagination and terminal/archive completeness are open. No canonical/assignment changes. B2-D/E/F/G/H are not started; B2 overall remains NOT ACCEPTED; M5 NOT ACCEPTED; B3 NOT STARTED / NOT READY; M6 CLOSED.
