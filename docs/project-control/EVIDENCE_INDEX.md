@@ -515,3 +515,13 @@ Recovered P4 readiness denominator is 145 hosts (62 parseable, 46 no-answer, 21 
 - Final exact-head GitHub Actions run 46155905479 SUCCESS on 54d9735572aa2c4e696a13e7274f7d1d48888c07; original audit 8/8 tests PASS; replacement validator 15/15; replacement tests 5/5. Earlier implementation run 46155561898 also PASS.
 - docs/project-control/session-reports/SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md — complete session report and handover.
 - Limitation: original 13+2 substantive disputes remain unknown; R-001/R-002 carry forward. B2-D complete with qualifications only; B2-E NOT STARTED.
+
+
+## B2-E security and technical validation — Senior Session 59
+
+- docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/B2E_SECURITY_AND_TECHNICAL_VALIDATION_REPORT.md — complete scope, security corrections, exact-SHA validation, failed-run chronology, qualifications and relay handover.
+- docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/B2E_DEPENDENCY_AND_SECURITY_FINDINGS.csv — fixed reader-boundary findings and open Wrangler development dependency finding SEC-B2E-001.
+- docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/validate_b2e_security_technical.py and app/jobs/_tests/m5/test_b2e_security_technical.py — deterministic scope/security validator and 11 focused tests.
+- .github/workflows/b2e-security-technical-validation.yml — read-only exact-PR-SHA workflow, full M5 regression, B2-C/D revalidation and npm audit.
+- Exact candidate 9a027855c7c98dc3de0a01ee4f0aef61dbe9e440; Actions run 46157736831 SUCCESS: 291 M5 tests, B2-C 10 tests, B2-D 8 tests, replacement 5 tests; production-only npm audit 0 high+ findings.
+- Full npm audit: 8 dev-tool dependency findings (1 moderate / 7 high). Wrangler major upgrade deferred; SEC-B2E-001 remains open for owner/B2-G review.

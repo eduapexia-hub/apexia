@@ -258,3 +258,10 @@ The 20-register CSV integrity audit passed with 1,756 rows and zero failures. Or
 ## B2-D historical-source limitations — Session 58
 
 Owner-approved Option 2 is implemented and B2-D is COMPLETE_WITH_QUALIFICATIONS as a bounded recovery-disposition deliverable. Fifteen new synthetic recovery IDs (13 family + 2 listing) document that the original row-level records are unavailable in the preserved evidence; they do not recover or adjudicate original values. R-001 and R-002 therefore remain OPEN/BLOCKED as historical-source/content risks and must be carried into B2-G and the global G-02/CF-M5-07 review. The 19 family and 44 route discrepancy populations remain separate. See B2D_REPLACEMENT_DISPOSITION_METHOD.md and B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv.
+
+
+## B2-E security finding — Senior Session 59 (2026-11-28)
+
+- **SEC-B2E-001 — OPEN / HIGH:** full npm audit found 8 vulnerabilities (1 moderate, 7 high) in the Wrangler development-tool dependency chain (Wrangler / Miniflare / Undici and transitive packages). The production-only audit passed with zero findings at the high-severity threshold. npm remediation points to Wrangler 4.169.0, a major breaking upgrade. No npm audit fix --force, package upgrade or lockfile rewrite was applied. Owner approval and a compatibility/build validation plan are required before upgrading. Carry this finding into B2-G.
+- B2-E itself is COMPLETE_WITH_QUALIFICATIONS as a bounded offline reader-security/technical deliverable: exact-SHA run 46157736831 passed the 291-test M5 suite and B2-C/D validators/tests. See docs/project-control/evidence/B2-E-SECURITY-TECHNICAL/.
+- This finding does not waive R-001/R-002/R-003/R-010/R-011/R-022, G-02 or CF-M5-07. No runtime, Supabase/RLS, deployment or production actions were performed. B2-F/G/H remain NOT STARTED; B2 overall and M5 remain NOT ACCEPTED.

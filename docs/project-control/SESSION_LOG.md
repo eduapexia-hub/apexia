@@ -69,3 +69,14 @@
 - B2-D disposition: COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. R-001/R-002 remain open as original substantive content is unknown; R-003 NOT_ADJUDICATED; R-005 SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED.
 - B2-E NOT STARTED; no B2-E work, B2-F/G/H work, merge, retarget, deployment, production action, canonical/assignment/host/URL/reader/route/application/database/security change. PR #10 remains OPEN/DRAFT/UNMERGED.
 - Session report: docs/project-control/session-reports/SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md.
+
+
+## Senior Session 59 — B2-E security and technical validation (2026-11-28)
+
+- Began B2-E only after B2-D's owner-approved bounded replacement disposition was complete with qualifications. No B2-F/G/H work.
+- Hardened M5 reader URL and redirect boundaries, REST endpoint validation, pagination bounds and fetch exception disclosure; added 11 focused tests and a read-only exact-SHA workflow.
+- Preserved failed-run chronology: 46157209115 (missing pypdf); 46157327076 (validator SHA assertion); 46157492746 (full npm audit exposed 8 dev-toolchain vulnerabilities); 46157631964 (missing Poppler pdftoppm for two PDF/OCR tests). Workflow dependencies and audit gating were corrected; no failed record was overwritten.
+- Exact candidate 9a027855c7c98dc3de0a01ee4f0aef61dbe9e440 passed Actions run 46157736831: B2-E validator PASS; compileall PASS; 291 M5 tests PASS; B2-C validator + 10 tests PASS; B2-D source audit + 8 tests PASS; replacement validator 15/15 + 5 tests PASS; production-only npm audit 0 vulnerabilities at high threshold.
+- Full npm audit reported 8 vulnerabilities (1 moderate, 7 high) in Wrangler development tooling. Major Wrangler 4 upgrade not applied; SEC-B2E-001 remains OPEN for owner/B2-G review.
+- B2-E disposition: COMPLETE_WITH_QUALIFICATIONS as bounded offline reader security/technical work. No live runtime, Supabase/RLS, DB, deployment or production action. B2 overall remains NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed.
+- Session report: docs/project-control/session-reports/SESSION-2026-11-28-59-senior-B2-E-security-and-technical-validation.md.
