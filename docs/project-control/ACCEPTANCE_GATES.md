@@ -1,3 +1,9 @@
+## Latest B2 evidence update — Senior Session 47 (2026-11-28)
+
+M5-FA-003 Bankura cached page 1 is ITEMS / 4 rows and declares Page 1 of 42 with a page-2 link. Cached page 2 is EMPTY because the site explicitly states no notice matches this category; it has no pagination controls. This is not proof that the declared 42-page listing is complete. Fresh capture [run 46121631461](https://github.com/eduapexia-hub/apexia/actions/runs/46121631461) received robots HTTP 204 / 0 bytes and correctly skipped both routes. No bypass or canonical change.
+
+Full validation [run 46121742658](https://github.com/eduapexia-hub/apexia/actions/runs/46121742658) PASS on candidate SHA `6c0b3042bb3e6c5438a68255922f71aa900ec54e`: 252 M5 tests + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS; B2 CSV/final integrity and existing bounded checks PASS. Bankura pagination remains OPEN; B2 IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; R-003 OPEN / NOT ADJUDICATED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not started; M6 closed.
+
 ## Latest B2 evidence update — Senior Session 46 (2026-11-28)
 
 M5-FA-001 Alipurduar was rechecked in two robots-first runs [46120750543](https://github.com/eduapexia-hub/apexia/actions/runs/46120750543) and [46120782701](https://github.com/eduapexia-hub/apexia/actions/runs/46120782701). Both returned HTTP 204 / 0-byte robots response. The route GET was correctly skipped as `ROBOTS_UNAVAILABLE`; 204 is not treated as 404/410 no-rules. No route content, emptiness, retirement or vacancy conclusion is made. Added one row-level addendum and four tests.
