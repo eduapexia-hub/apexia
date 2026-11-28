@@ -65,7 +65,10 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install pinned historical PDF extraction test dependency
-        run: python -m pip install --disable-pip-version-check pypdf==5.3.0
+        run: |
+          python -m pip install --disable-pip-version-check pypdf==5.3.0
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr
       - name: Record exact candidate SHA
         run: echo "candidate_sha=$(git rev-parse HEAD)" | tee b2e-candidate.txt
       - name: Validate B2-E security controls and change boundary
