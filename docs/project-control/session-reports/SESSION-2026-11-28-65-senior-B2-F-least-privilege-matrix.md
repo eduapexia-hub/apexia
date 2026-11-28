@@ -112,3 +112,20 @@ Continue B2-F only. Recover the authoritative original jobs-schema SQL/change hi
 A second read-only catalog query confirmed 46/46 tables have RLS enabled but 0/46 have FORCE ROW LEVEL SECURITY. It also confirmed zero explicit column-level ACLs across 466 user columns. The client column privileges seen in the earlier query are inherited from broad table-level grants. This strengthens the need for a curated projection/column-grant design and means no global FORCE RLS change is recommended. No production changes were made.
 
 Project-control update commits after the initial session report: e30d997e, 8cd68348, 35a623e8, 67652d53, 057509ac, 446f980f, c89db768, plus the matrix follow-up commit. The live PR head must be checked for the final session tip; PR #10 remains the sole draft integration path.
+
+
+## Application caller and dependency review
+
+Inspected the active branch's `app/`, `components/`, `lib/` and Supabase Edge Function source paths. Key caller findings are captured in the matrix. Confirmed client callers include:
+- `lib/bridge.ts`: public settings/content reads; owner publishing of site_settings/plans/content; profile role reads; audit writes.
+- `lib/livepool.ts` and `app/tests/live/page.tsx`: student reads of tests, test_questions, questions, exams and notifications_posts.
+- `components/AdminEditors.tsx`: owner DML on tests/test_questions.
+- `components/AdminStudents.tsx`: owner profile register and push_sub_count RPC.
+- `components/FeedQueue.tsx`: owner mail_sent_today RPC.
+- `components/SyllabusMapEditor.tsx`: owner syllabus_map DML.
+- Edge Functions mail-lifeline, push-lifeline and feed-fetcher use service_role for their tables; preserve those grants.
+- Inspected jobs static page/search source had no Supabase client, jobs public view or jobs.search caller. External consumers remain unverified.
+
+**New likely student workflow gap:** live `test_questions` has only the owner RLS policy, while student code queries the table to assemble published tests. Additive SELECT limited to rows whose parent test is published is a candidate; it is not applied. The `site_settings` public client reads only `key='apex-v1'`, so the public policy can likely be narrowed to that key after checking other public keys/callers.
+
+No runtime browser/auth tests or production changes were performed.
