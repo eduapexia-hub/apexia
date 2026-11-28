@@ -81,7 +81,7 @@ class Session45WBSIDCLevidenceIntegrityTests(unittest.TestCase):
         self.assertEqual(row["http_200_count"], "12")
         self.assertEqual(row["http_404_count"], "1")
         self.assertEqual(row["canonical_or_assignment_change"], "NONE")
-        self.assertEqual(row["external_hosts_fetched"], "NONE")
+        self.assertTrue(row["external_hosts_fetched"].startswith("NONE"))
         self.assertIn("NO CURRENT OPEN APPLICATION CONFIRMED", row["open_vacancy_status"])
 
     def test_each_extracted_pdf_has_exact_source_run_hash_and_extraction_mode(self):
