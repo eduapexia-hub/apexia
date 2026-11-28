@@ -1,3 +1,9 @@
+### Session 65 application caller findings
+
+- Checked-in app and Edge Function callers have been mapped; runtime behavior is still unverified. `mail_sent_today()` is called by owner Admin Studio and mail-lifeline Edge Function; `push_sub_count()` by owner Admin Students. Keep service_role paths and add internal owner/service-role checks before narrowing EXECUTE.
+- Student `lib/livepool.ts` queries `public.test_questions`, but the live table has only owner RLS policy. Likely student live-test join failure; candidate SELECT only for published parent tests is documented, not applied.
+- `site_settings` browser reads only `apex-v1`; narrow public SELECT to that key after confirming no other keys. No jobs view/RPC caller found in checked-in app source; external consumers remain unknown.
+
 ### Session 65 follow-up — RLS and column grants
 
 - Confirmed 0/46 tables have FORCE RLS and 0/466 user columns have explicit column ACLs. Client column access is inherited from table-level grants; owner-executed views/functions remain a separate bypass concern.
