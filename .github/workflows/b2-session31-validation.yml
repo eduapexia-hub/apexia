@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Run B2 integrity and offline regression checks
+      - name: Install pinned PDF and OCR test dependencies\n        run: |\n          python -m pip install pypdf==5.3.0\n          sudo apt-get update\n          sudo apt-get install -y poppler-utils tesseract-ocr\n      - name: Run B2 integrity and offline regression checks
         id: checks
         continue-on-error: true
         run: python scripts/b2_session31_validate.py
