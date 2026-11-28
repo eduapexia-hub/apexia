@@ -83,3 +83,12 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - PR #10 remains the only B2 integration path. No merge, retarget, force-push, deployment, production action, canonical/application/reader/DB/security change or branch deletion.
 - **Reverify the live PR #10 head/base/state at the beginning of every subsequent session.** The head will advance as this and later session-control commits are added.
 
+
+
+## Session 56 active-head and B2-C seal update — 2026-11-28
+
+- B2-C accepted with qualifications as a bounded evidence/reconciliation deliverable; exact-head validator and ten tests passed in Actions run [46150821694](https://github.com/eduapexia-hub/apexia/actions/runs/46150821694) on candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e`.
+- Session55 capture run [46148935082](https://github.com/eduapexia-hub/apexia/actions/runs/46148935082) PASS; manifest, 10 route GET bodies/hashes and three fail-closed outcomes are stored under the B2-C evidence folder.
+- PR #10 remains the sole integration path; OPEN / DRAFT / UNMERGED. Re-fetch live PR head/base/state after all Session56 control commits before handing over; do not merge, retarget or create a new PR.
+- B2-D is the next separate package (54 non-corpus source reviews + original 13 family / 2 listing disputes), NOT STARTED. No population substitution or scope collapse.
+- No merge, force-push, branch deletion, production deployment or protected application/canonical/reader/DB/security change.
