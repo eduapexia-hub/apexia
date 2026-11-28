@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md](SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md) | Senior — B2F no-cost backup and restore procedure | Verified the organisation is on Free plan; documented CLI role/schema/data export, encryption, checksum, isolated Postgres 17 restore drill and excluded Auth/Storage/platform assets. No backup or restore executed; gate remains OPEN. |
+
 | [SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md](SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md) | Senior — B2F production security and persistence recheck | Rechecked production/validation grants, views, functions, RLS policies, migration ledgers and the Stage 1/Stage 2 contract. Confirmed production view exposure and outstanding backup/JWT/persistence gates; no database changes. B2F NOT SEALED. |
 
 | [SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md](SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md) | Senior — B2F migration recovery and acceptance gate review | Recovered and verified all eight validation migrations in GitHub; confirmed validation access controls and service-role RPC behaviour; found production still exposes eight SECURITY DEFINER views and seven SECURITY DEFINER functions; backup/restore, JWT and persistence gates remain open. B2F NOT SEALED; production unchanged. |
