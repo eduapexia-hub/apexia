@@ -33,7 +33,7 @@ class Session47BankuraPaginationTests(unittest.TestCase):
         self.assertEqual(second["reason"], "site states no notice matches this category")
         self.assertEqual(second["items"], [])
         self.assertIn("no notice matched this category", page2.lower())
-        self.assertIn("Page - 1 of 42", page1)
+        self.assertRegex(page1, r"Page - 1\\s+of 42")
         self.assertIn("https://bankura.gov.in/notice_category/recruitment/page/2/", page1)
         self.assertNotIn('class="pegination"', page2)
 
