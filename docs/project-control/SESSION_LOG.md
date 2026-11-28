@@ -59,3 +59,13 @@
 - Updated B2-D method/gaps, generated audit report, B2-A requirement inventory, WORK_REGISTER, CURRENT_STATE, MASTER_ROADMAP, README, BRANCH_AUTHORITY, BLOCKERS, DECISIONS, ACCEPTANCE_GATES, EVIDENCE_INDEX, SESSION_LOG and archive index.
 - No canonical, assignment, host, source URL, reader, route, application, database, migration, security, deployment or production change. No merge, retarget, force update or deployment. No local working tree was observable through the GitHub connector; no local checkout or cleanup was performed. No production/deployment state check is claimed.
 - Next: owner to supply the four relevant original source/config artifacts if available, or explicitly approve a bounded replacement adjudication methodology. Do not invent dispute IDs or substitute the 19/44 populations. Do not start B2-E until B2-D is accepted. B2 remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+
+
+## Senior Session 58 — B2-D owner-approved replacement recovery disposition (2026-11-28)
+
+- Owner explicitly approved Option 2. Implemented a bounded recovery/disposition method, not a reconstruction of unknown historical dispute content.
+- Added B2D_REPLACEMENT_DISPOSITION_METHOD.md and 15-row B2D_REPLACEMENT_RECOVERY_DISPOSITIONS.csv: 13 synthetic family recovery IDs (B2D-RF-001–013) and 2 synthetic listing recovery IDs (B2D-RL-001–002). All original IDs/definitions/source pointers/individual decisions remain NOT_RECOVERED; compared values remain UNKNOWN. No mapping to 19 family or 44 route discrepancy populations.
+- Added deterministic replacement validator and five focused tests; extended existing b2d-source-review-integrity workflow. Exact-head Actions run 46155561898 SUCCESS on 7b9d5a6b3a436f0b25f6ebbee6491bbe317393cf: original source-review/workbook audit PASS; original tests 8/8 PASS; replacement validator 15/15 PASS; replacement tests 5/5 PASS. Historical deep scan run 46155561886 SUCCESS.
+- B2-D disposition: COMPLETE_WITH_QUALIFICATIONS as a bounded evidence/recovery-disposition deliverable only. R-001/R-002 remain open as original substantive content is unknown; R-003 NOT_ADJUDICATED; R-005 SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS. B2 overall remains IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED.
+- B2-E NOT STARTED; no B2-E work, B2-F/G/H work, merge, retarget, deployment, production action, canonical/assignment/host/URL/reader/route/application/database/security change. PR #10 remains OPEN/DRAFT/UNMERGED.
+- Session report: docs/project-control/session-reports/SESSION-2026-11-28-58-senior-B2-D-owner-approved-replacement-disposition.md.
