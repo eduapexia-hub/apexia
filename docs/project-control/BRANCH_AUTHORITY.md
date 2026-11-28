@@ -92,3 +92,10 @@ This record governs branch selection only. It does not change B2 acceptance, can
 - PR #10 remains the sole integration path; OPEN / DRAFT / UNMERGED. Re-fetch live PR head/base/state after all Session56 control commits before handing over; do not merge, retarget or create a new PR.
 - B2-D is the next separate package (54 non-corpus source reviews + original 13 family / 2 listing disputes), NOT STARTED. No population substitution or scope collapse.
 - No merge, force-push, branch deletion, production deployment or protected application/canonical/reader/DB/security change.
+
+
+## Session 56 live PR verification — 2026-11-28
+
+Immediately before the Session56 report-index/current-state synchronization commit, PR #10 was independently re-fetched: OPEN / DRAFT / UNMERGED; head branch `senior/m5-b2-identity-reconciliation-2026-11-27` at `956bed8b1a0b3c5f12620541dec4ec4b7d4dbb1a`; base `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`. Compare: 805 commits ahead, zero behind. No merge, retarget, competing PR or branch change. The subsequent report-index/current-state synchronization is control-only; always re-fetch the live PR head/base/state at the beginning of the next session.
+
+B2-C evidence validation remains green on its exact candidate SHA `041c5e480d79f8af5bc3a691c9ea4d7f3ecd9d9e` (run 46150821694); the B2-C implementation/register/manifest/test paths were not modified by the report-index/current-state synchronization.
