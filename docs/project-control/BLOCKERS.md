@@ -1,3 +1,14 @@
+## B2-F / SEC-B2F-002 — schema/security dependency reconstruction (2026-11-28, Session 64)
+
+- **Severity:** HIGH / BLOCKING pending object-level security disposition.
+- **Evidence:** Read-only Supabase catalog reconstruction captured 46 base tables, 87 indexes, 45 policies, eight owner-executed jobs views, seven SECURITY DEFINER functions, two mutable-path functions, and four relevant triggers. All base tables report RLS enabled; 20 have no policies. Only three jobs base tables have explicit client SELECT policies; eight views are the remaining client-facing jobs read surface.
+- **Dependency risk:** `public.is_owner_admin()` is referenced by owner/admin policies across many public tables; `public.apexia_current_profile_role()` is referenced by the authenticated profile update policy. Trigger-only routines have auth.users/profiles/jobs triggers and should not be confused with RPCs. Blind revokes/view conversions can break existing behavior.
+- **Provenance:** Live public has 27 tables versus 18 in tracked `supabase/schema.sql`; nine live tables are absent and live profiles/syllabus_map are expanded. The 19-table jobs schema is absent from inspected repo SQL. Migration inventory empty.
+- **Status:** Reconstruction PASS as read-only evidence; security remediation and provenance remain OPEN. No production changes. Zero-cost constraint observed.
+- **Next action:** Continue in-project read-only ACL/default-privilege and view/function caller review; prepare candidate SQL only. No paid branch, external DB, or destructive production test.
+
+---
+
 ## B2-F / COST-B2F-001 — zero-budget constraint on test isolation and remediation (2026-11-28, Session 63)
 
 - **Severity:** HIGH / BLOCKING where a proposed verification path is billable.
