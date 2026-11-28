@@ -35,15 +35,15 @@ The grants layer determines whether a role can reach an object; RLS then restric
 
 ## 3. Public base-table matrix (27 tables)
 
-The matrix below records the **intended target** inferred from live policies and current product design. It is a review baseline, not permission to apply ACL changes. Every owner/admin direct-write path still requires caller confirmation and authenticated-session tests.
+The matrix below records the **intended target** inferred from live policies and verified repository callers. It is a review baseline, not permission to apply ACL changes. Every owner direct-write path still requires authenticated-session tests.
 
 | Object group | Tables | anon | authenticated | service_role | Disposition |
 |---|---|---|---|---|---|
-| Published learning/content | `exam_families`, `exams`, `chapters`, `lessons`, `questions`, `tests`, `notifications_posts`, `current_affairs`, `plans`, `resources`, `subjects`, `syllabus_map`, `feed_items` | SELECT only, RLS-filtered | SELECT + owner-policy DML; RLS | Full server DML | Preserve public read and owner workflow; check column exposure and status filters. |
-| Site configuration | `site_settings` | HOLD | Owner-policy access only pending caller and key classification | Full server access | Current public SELECT policy exposes the `value` JSON column. Do not regrant public SELECT until keys are classified and a public-key allowlist/view is defined. Do not inspect stored values in this audit. |
+| Published learning/content | `exam_families`, `exams`, `chapters`, `lessons`, `questions`, `tests`, `test_questions` (published-test links; see missing policy below), `notifications_posts`, `current_affairs`, `plans`, `resources`, `subjects`, `syllabus_map`, `feed_items` | SELECT only, RLS-filtered | SELECT + owner-policy DML; RLS | Full server DML | Preserve public read and owner workflow; check column exposure and status filters. |
+| Site configuration | `site_settings` | SELECT only for key `apex-v1` | SELECT public `apex-v1`; owner-policy DML | Full server access | Browser caller `fetchLiveSettings()` reads only `key='apex-v1'`; keep that public settings row but narrow the current `USING (true)` policy to the single public key. Never store secrets in its JSON value. |
 | User-owned records | `profiles`, `lesson_progress`, `attempts`, `follows` | No direct access | Own-row SELECT/DML; owner read only where policy allows | Full server DML | Retarget own-row policies to authenticated where currently PUBLIC; preserve signup/profile role guard. |
-| Owner operations | `audit_logs`, `email_jobs`, `sources`, `test_questions` | No direct access | Owner-only; audit_logs SELECT/INSERT only, other three according to owner policy | Full server DML | No anon access. Confirm admin UI callers before changing authenticated grants. |
-| Editorial blueprint version | `apexia_editorial_blueprint_versions` | HOLD pending content classification | SELECT only if product contract confirms | Full server DML | Existing public-read policy exposes `document` and metadata columns; confirm that the entire document is intended public content. |
+| Owner operations | `audit_logs`, `email_jobs`, `sources` | No direct access | Owner-only; audit_logs SELECT/INSERT only, others according to owner policy | Full server DML | No anon access. Confirm admin UI callers before changing authenticated grants. |
+| Editorial blueprint version | `apexia_editorial_blueprint_versions` | No client access until contract confirmed | No client access until contract confirmed | Full server DML | No browser/Edge Function consumer found in the inspected app source set; existing public-read policy exposes `document` and metadata columns. Confirm whether it is an intended public API before retaining it. |
 | Internal operational data | `apexia_editorial_blueprint_upload_chunks`, `mail_log`, `push_log`, `push_subscriptions` | None | None | Full server DML | Four RLS/no-policy tables; RLS currently fails closed, but broad table grants are unnecessary. `push_subscriptions` contains endpoint/subscription payload fields. |
 
 ### Public-policy observations
@@ -164,3 +164,37 @@ A second read-only catalog query after the initial matrix draft confirmed:
 - Explicit column-level ACLs: 0/466 user columns across the 46 base tables. The anon/authenticated column privileges observed earlier are inherited from broad table-level grants, not from a curated column-level allowlist.
 
 **Implication:** the jobs direct-read risk is table-wide rather than an accidental isolated column grant. A safe future design needs either (a) a curated SECURITY INVOKER view plus minimum underlying column grants and RLS, or (b) a carefully reviewed owner-executed projection with an explicit, narrow output contract and function/view access controls. Do not enable FORCE RLS globally; evaluate it only per table after owner, trigger, service-role and SECURITY DEFINER dependencies are mapped.
+
+
+## 13. Application and Edge Function caller inventory
+
+Repository source was inspected on the active B2 branch. This is a concrete caller inventory for the checked-in application, not proof that no external client exists.
+
+| Caller | Objects / operations | Required security behavior |
+|---|---|---|
+| `components/SiteChrome.tsx` → `lib/bridge.ts` | Public read `site_settings.value, updated_at` for `key='apex-v1'`; owner publish/pull of settings | Keep one public settings row readable; narrow current public-read policy to `key='apex-v1'`; owner-only writes. No secrets in value JSON. |
+| `lib/bridge.ts`, Admin Studio | Public published reads from content tables; owner upserts/updates on `plans`, `exam_families`, `exams`, content tables; `audit_logs` writes | Preserve authenticated owner RLS writes; anon SELECT only where content policy says published. Service role unaffected. |
+| `components/OnboardingWizard.tsx` | Upsert own `profiles` row | Keep authenticated own-profile INSERT/UPDATE and trigger-created default student role. |
+| `components/OwnerGate.tsx`, `components/AdminStudents.tsx` | Authenticated `profiles` role check; owner reads profile register; RPC `push_sub_count()` | Preserve owner profile read; add owner check inside `push_sub_count()` before retaining authenticated EXECUTE. UI gate is role `owner`, not generic admin. |
+| `components/AdminEditors.tsx` | Owner reads/writes `tests` and `test_questions`; reads published `questions` and `subjects` | Preserve owner DML. Student read path is separate and currently incomplete (next row). |
+| `lib/livepool.ts`, `app/tests/live/page.tsx` | Student read of `tests`, `test_questions`, `questions`; reads `exams` and `notifications_posts` | **Missing live policy:** `test_questions` has only owner policy, but student code SELECTs published test links. Add a separate SELECT policy limited to links whose parent test is published, after anon/auth tests. Do not revoke student SELECT. |
+| `components/LiveBoard.tsx`, `lib/feed.ts` | Public read published `notifications_posts` and `feed_items`; owner reads drafts/queue and `sources`, owner updates `feed_items` | Keep public published predicates; owner-only draft/source access and writes. |
+| `components/SyllabusMapEditor.tsx` | Owner reads/updates `syllabus_map` | Preserve authenticated owner DML and audit logging. UI is under owner gate. |
+| `components/FeedQueue.tsx` | Owner UI calls `mail_sent_today()` | Keep authenticated owner call only after adding internal owner authorization; do not expose count to anon or ordinary authenticated users. |
+| `supabase/functions/mail-lifeline/index.ts` | service_role reads `profiles`, `feed_items`; inserts `mail_log`; calls `mail_sent_today()` | Preserve service_role execution and DML. The function should explicitly allow service_role plus authenticated owner, while denying anon/PUBLIC/ordinary authenticated. |
+| `supabase/functions/push-lifeline/index.ts` | service_role reads/writes `push_subscriptions`, `push_log`, `feed_items` | Preserve service_role-only table access; do not grant client access to endpoints or subscription payloads. |
+| `supabase/functions/feed-fetcher/index.ts` | service_role reads/writes `sources`, `feed_items`, inserts `audit_logs` | Preserve service_role DML; sources/audit logs remain owner/server-only. |
+| Jobs static pages / search | Inspected `app/jobs/pages/jobs.js`, `search.js` and generated jobs page builder; no Supabase client or jobs view/RPC caller found | No in-repo consumer was found for the eight `jobs.*_public` views or `jobs.search(text)`. Keep external/API consumers as an unresolved possibility; do not revoke until that inventory is complete. |
+
+### 13.1 Newly identified student test-link policy gap
+
+The live policy inventory shows `public.test_questions` has only the owner policy (`FOR ALL` using `is_owner_admin()`). The repository's student `lib/livepool.ts` queries `test_questions` to assemble published tests. The parent `tests` table has a public published-read policy, but the join table does not have a corresponding published-test SELECT policy. Therefore a non-owner student query is expected to be filtered by RLS even though table-level SELECT is granted. This is a likely live-test functionality defect and must be verified with anon/authenticated tests before B2-F acceptance.
+
+Candidate policy shape (not applied): SELECT to anon/authenticated on `public.test_questions` only when an `EXISTS` parent row in `public.tests` has the same `id` and `status='published'`. Existing owner policy remains for admin DML.
+
+### 13.2 Function caller dispositions refined
+
+- `mail_sent_today()`: used by the owner Admin Studio and by the mail-lifeline Edge Function using service_role. Target EXECUTE: authenticated owner only (function must check `is_owner_admin()`) plus service_role; revoke anon/PUBLIC. The service-role path must be explicitly allowed inside the function.
+- `push_sub_count()`: used by the owner Admin Students panel. Target EXECUTE: authenticated owner only (function must check `is_owner_admin()`) plus service_role only if a future server caller is confirmed; revoke anon/PUBLIC.
+- `jobs.search(text)`: no in-repository caller found in inspected jobs source; keep its client EXECUTE status unresolved until external consumers are ruled out.
+
