@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import pathlib
 import urllib.parse
 
@@ -27,14 +28,16 @@ ASSIGNMENT = {
     }],
 }
 
-def build_assignment() -> dict:
-    route = ASSIGNMENT["routes"][0]["url"]
+def build_assignment(route_url: str | None = None) -> dict:
+    route = route_url or ASSIGNMENT["routes"][0]["url"]
     parsed = urllib.parse.urlsplit(route)
     if parsed.scheme != "https" or parsed.hostname != ASSIGNMENT["host"]:
         raise ValueError("Alipurduar route must remain HTTPS and same-host as the canonical register")
     if parsed.username is not None or parsed.password is not None:
         raise ValueError("credentials in route URL are prohibited")
-    return ASSIGNMENT
+    assignment = dict(ASSIGNMENT)
+    assignment["routes"] = [dict(ASSIGNMENT["routes"][0], url=route)]
+    return assignment
 
 def run(output_dir: pathlib.Path, runner_class=CaptureRunner) -> dict:
     assignment = build_assignment()
@@ -57,7 +60,7 @@ def run(output_dir: pathlib.Path, runner_class=CaptureRunner) -> dict:
         "schema": "m5-b2-session46-alipurduar-route-capture/1",
         "evidence_class": "DIRECT_PUBLIC_ROBOTS_FIRST_GET_CAPTURE",
         "created_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "github_run_id": __import__("os").environ.get("GITHUB_RUN_ID"),
+        "github_run_id": os.environ.get("GITHUB_RUN_ID"),
         "source_register": "B2_ROW_LEVEL_ROUTE_ADJUDICATION_SESSION30.csv / M5-FA-001",
         "runner": "existing app/jobs/_watch/wp_capture_probe.py CaptureRunner",
         "tls_verification": "urllib_default_verification_enabled",
