@@ -64,6 +64,7 @@ def fixture_observation(name: str, url: str) -> dict:
         "sha256": hashlib.sha256(body).hexdigest(),
         "bytes": len(body),
         "reader_state": parsed["state"],
+        "reader_reason": parsed["reason"],
         "reader_items": len(parsed["items"]),
         "reader_row_errors": len(parsed["row_errors"]),
         "page_label": count_match.group(1).strip() if count_match else None,
@@ -133,7 +134,7 @@ def run(output_dir: pathlib.Path, runner_class=CaptureRunner) -> dict:
     readme = [
         "# B2 Session 47 — Bankura page-1/page-2 pagination discrepancy", "",
         "- M5-FA-003; exact page 1 and known page 2 routes only; robots-first same-origin HTTPS GET.",
-        "- The cached page-1 fixture declares Page 1 of 42 and links page 2; cached page 2 is UNRECOGNISED, not explicit EMPTY.",
+        "- The cached page-1 fixture declares Page 1 of 42 and links page 2; cached page 2 is EMPTY by header-only table, with no explicit empty message or pagination controls.",
         "- No 42-page crawl, external attachment/CDN fetch, WordPress API probe or application submission.",
         "- Capture is evidence only; no pagination-completeness claim or canonical/assignment change.", "",
         "Review robots response, both route outcomes, reader observations and hashes before adjudication.",
