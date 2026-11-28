@@ -1,7 +1,7 @@
 # B2-F — Runtime and deployment acceptance preflight
 
 **Date:** 2026-11-28 (Asia/Kolkata)  
-**Status:** IN_PROGRESS / BLOCKED — static-export validation prepared; live environment evidence outstanding  
+**Status:** IN_PROGRESS / BLOCKED — static-export preflight PASS; live environment evidence outstanding  
 **Active branch:** `senior/m5-b2-identity-reconciliation-2026-11-27`  
 **PR:** [#10](https://github.com/eduapexia-hub/apexia/pull/10) — OPEN / DRAFT / UNMERGED  
 **Starting HEAD:** `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`  
@@ -32,7 +32,7 @@ The owner directed the senior-only continuation into B2-F after B2-E. This sessi
 - `.github/workflows/b2f-static-export-validation.yml`: exact-PR-head checkout, locked install, static build, route/bank checks, bundle check, local HTTP smoke, 14-day evidence artifact. Permissions: `contents: read`; no secrets, Supabase calls, writes or deploy step.
 - `scripts/b2f-static-export-smoke.py`: loopback-only HTTP server checks 13 required static paths and parses JSON assets. No external requests.
 
-At report creation the new exact-head workflow result is pending. This local smoke tests generated static files/local HTTP only; it does not test Cloudflare edge behaviour, browser JS, authentication, Supabase connectivity, persistence or production.
+Exact-head validation passed: [Actions run 46159989223](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223) on `7afc79acacf6bba929d3e8854e4cbe630870b3c5`; artifact [15269401773](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223/artifacts/15269401773). Build compiled in 22.2s, generated 1,300/1,300 static pages, exported successfully; route/bank integrity and bundle checks passed; loopback HTTP smoke returned 200 for 13/13 paths. Bank manifest: 31 subjects, 51,027 rows, 51,027 unique IDs, zero duplicates. Practice HTML 22,666 bytes. This local smoke does not test Cloudflare edge/browser behaviour, authentication, Supabase connectivity, persistence or production.
 
 ## B2-F acceptance checklist
 

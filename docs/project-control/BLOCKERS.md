@@ -269,7 +269,10 @@ Owner-approved Option 2 is implemented and B2-D is COMPLETE_WITH_QUALIFICATIONS 
 
 ## B2-F runtime/deployment blockers — Senior Session 60
 
+- **B2F-STATIC-001 — VERIFIED / CLOSED:** Exact-SHA static export run 46159989223 passed on 7afc79acacf6bba929d3e8854e4cbe630870b3c5: 1,300 pages; route/bank integrity; bundle gate; loopback HTTP 13/13. This closes only local static preflight, not B2-F.
 - **B2F-ENV-001 — BLOCKED:** Actual deployed Supabase catalog, migration history, grants and RLS policies have not been queried. Checked-in SQL is not proof of deployed state. Supabase integration is not connected. Next: owner connects the official integration; senior performs read-only inventory only. No token or secret requested.
 - **B2F-RUNTIME-002 — BLOCKED:** Cloudflare bot reported a successful branch preview for the starting SHA, but no independent browser/runtime smoke has been captured. Current execution environment could not resolve the preview hostname. Local HTTP workflow covers generated files only, not Cloudflare edge/browser behaviour.
 - **B2F-PERSIST-003 — BLOCKED:** M5 Stage 1/2 remain in-memory; no approved persistence contract or backup/restore/rollback evidence exists. `job_notices` was not found in inspected SQL; `feed_items` remains a separate legacy inbox. Do not create tables, repurpose columns, migrate or write data without separate owner approval.
 - B2-F is IN_PROGRESS / NOT ACCEPTED. B2-G/H remain NOT STARTED. SEC-B2E-001 remains OPEN / HIGH.
+
+- **B2E workflow boundary note:** runs 46159962864 and 46159993313 failed only because the B2-E validator correctly rejected later B2-F files outside its strict allowlist; regression steps were skipped. Prior B2-E exact-SHA passes remain valid. B2-E automatic workflow triggers are now manual-only on the active branch.

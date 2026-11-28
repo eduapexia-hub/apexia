@@ -34,7 +34,7 @@ No app runtime, reader, canonical data, Supabase SQL/migration/RLS/auth, secret,
 
 ## Tests and disposition
 
-No local build/test was run in this environment. The new B2-F workflow is pending its first exact-head Actions result; do not claim PASS until inspected. Existing B2-E run 46158619668 is not a B2-F build/runtime result.
+B2-F exact-head static validation passed in [run 46159989223](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223) on `7afc79acacf6bba929d3e8854e4cbe630870b3c5`; artifact [15269401773](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223/artifacts/15269401773). Build compiled in 22.2s, generated 1,300/1,300 static pages, route/bank integrity and bundle checks passed, and loopback HTTP smoke returned 200 for 13/13 required paths. Bank manifest: 31 subjects, 51,027 rows, 51,027 unique IDs, zero duplicates. No local execution was available outside GitHub Actions.
 
 **B2-F: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** Outstanding: exact-head workflow result; browser preview smoke; read-only deployed Supabase catalog/migration/grants/RLS inventory; approved persistence contract and non-production proof; backup/restore/rollback evidence. No live writes/migrations or production deployment.
 

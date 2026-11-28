@@ -1,12 +1,14 @@
-## Latest verified update — 2026-11-28 (Senior Session 60: B2-F runtime/deployment preflight)
+## Latest verified update — 2026-11-28 (Senior Session 60: B2-F static preflight PASS; live environment blocked)
 
-B2-F has started under the owner's explicit direction. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`, starting HEAD `a6289bf97f979c25cf4f7d91d1fa31f4e1eb360e`; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+B2-F has started under owner instruction. Active branch `senior/m5-b2-identity-reconciliation-2026-11-27`; pre-report HEAD `876265050d3769ceb089c765ecd5d48705ed7aba`; PR #10 OPEN / DRAFT / UNMERGED; base `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 
-B2-E is COMPLETE_WITH_QUALIFICATIONS. Exact implementation run 46157736831 and latest evidence-sync run 46158619668 PASS. SEC-B2E-001 (eight Wrangler development dependency findings: one moderate, seven high) remains OPEN / HIGH.
+B2-E remains COMPLETE_WITH_QUALIFICATIONS. Prior exact-SHA runs 46157736831 and 46158619668 passed. B2-F static export validation passed on `7afc79acacf6bba929d3e8854e4cbe630870b3c5`: [Actions run 46159989223](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223), [artifact 15269401773](https://github.com/eduapexia-hub/apexia/actions/runs/46159989223/artifacts/15269401773). Build generated 1,300/1,300 pages; route/bank and bundle gates passed; local HTTP smoke returned 200 for 13/13 paths. Bank: 31 subjects, 51,027 rows, 51,027 unique IDs, zero duplicates.
 
-B2-F preflight confirms Next.js static export to Cloudflare Pages `out`. Repository SQL/migrations do not prove deployed Supabase state. M5 Stage 1/2 remain in-memory; `job_notices` is not defined in inspected SQL; legacy `feed_items` is not an approved substitute. Added a read-only exact-PR-head static build/route/bundle/loopback HTTP workflow for 13 required paths; its first exact-head run is pending. Actual Supabase catalog/RLS, browser preview smoke, persistence and backup/rollback evidence remain outstanding.
+This is local static-export evidence only. Cloudflare bot reports the latest branch-preview build for `8762650` in progress; no independently verified browser/edge smoke. Actual deployed Supabase catalog/migration/grants/RLS remain unqueried; Stage 1/2 persistence and backup/rollback evidence remain outstanding. Supabase integration is not connected.
 
-**B2-F: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** No production deployment, DB write, migration, RLS/auth/permission change, secret action or canonical data change. B2-G/H NOT STARTED; B2 overall IN_PROGRESS / NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 NOT READY / NOT STARTED; M6 CLOSED.
+B2-E workflow attempts 46159962864 and 46159993313 rejected later B2-F files outside the B2-E allowlist before regression tests; this is not a B2-E code regression. The B2-E workflow is now manual-only; prior exact-SHA evidence is preserved.
+
+**B2-F: IN_PROGRESS / BLOCKED / NOT ACCEPTED.** No live DB writes/migrations, RLS/auth/permission changes, production deployment or canonical data changes. B2-G/H remain NOT STARTED; B2/M5 NOT ACCEPTED; G-02 FAIL; CF-M5-07 OPEN; B3 NOT READY; M6 CLOSED.
 
 ---
 
