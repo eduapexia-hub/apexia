@@ -1,3 +1,10 @@
+## 2026-11-28 — Session 65 application caller review
+
+- Inspected checked-in app/components/lib and Supabase Edge Functions. Mapped owner and student table callers plus service_role mail/push/feed operations in the B2-F matrix.
+- Found likely student live-test gap: `lib/livepool.ts` queries `test_questions` but live RLS only has owner policy; candidate SELECT for published-test links documented, not applied.
+- Site settings reads only `apex-v1`; mail counter used by owner UI + service_role Edge Function; push counter owner UI. No in-repo jobs view/RPC consumer found.
+- Candidate SQL remains comments-only. No production tests or changes.
+
 ## 2026-11-28 — Session 65 follow-up catalog verification
 
 - Rechecked `pg_class.relforcerowsecurity` and `pg_attribute.attacl`: 0/46 tables FORCE RLS; 0/466 user columns have explicit column ACLs. Existing client column privileges are inherited from broad table-level grants.
