@@ -4,7 +4,7 @@ Sessions 31–37 row-level non-corpus source reviews were independently reconcil
 
 Residuals corrected without overclaiming: R-003 remains NOT_ADJUDICATED for all 268 authorities (214 historical matches remain qualified/structural and identity exceptions remain); R-005 is SOURCE_REVIEW_COMPLETE_WITH_QUALIFICATIONS for the bounded 54; R-010 and R-011 remain OPEN; M5-FA-055 page evidence supports custom PHP/HTML but its recorded M5 family assignment remains NIC and was not changed; R-022 is PARTIALLY_VERIFIED.
 
-Validation [run 46122676668](https://github.com/eduapexia-hub/apexia/actions/runs/46122676668) PASS on candidate SHA `93fc49df258e18c9816a0df72791e087a2c8c5b0`: 258 full M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not started; M6 closed. No acceptance gate waived.
+Validation [run 46123252863](https://github.com/eduapexia-hub/apexia/actions/runs/46123252863) PASS on candidate SHA `2edc8d7fbdfd2b03a1baaef072b6e646f0c0132b`: 258 full M5 tests + 6 Session48 + 3 Session47 + 4 Session46 + 5 Session45 targeted tests PASS. B2 remains IN_PROGRESS / NOT ACCEPTED; R-001/R-002 BLOCKED; G-02 FAIL; CF-M5-07 OPEN; M5 NOT ACCEPTED; B3 not started; M6 closed. No acceptance gate waived.
 
 ## Latest B2 evidence update — Senior Session 47 (2026-11-28)
 
