@@ -52,7 +52,7 @@ The matrix below records the **intended target** inferred from live policies and
 - Owner policies commonly target `PUBLIC` and call `public.is_owner_admin()`; the helper currently returns true only for profile role `owner`, despite its name. Do not silently extend it to `admin` or alter role semantics.
 - `profiles` has authenticated own-row policies and an owner-read policy; `public.apexia_current_profile_role()` is used by the authenticated update policy.
 - `attempts`, `follows`, and `lesson_progress` use `auth.uid() = user_id`-style ownership. For unauthenticated `anon`, `auth.uid()` is NULL and these predicates fail closed, but the anon grants are still unnecessary.
-- `site_settings.value`, `profiles` fields, `audit_logs.detail`, and editorial blueprint `document` are high-sensitivity columns or payloads for visibility review. No row values were read.
+- `site_settings.value` is intended public display configuration for key `apex-v1` (never secrets); restrict public row visibility to that key. `profiles` fields, `audit_logs.detail`, and editorial blueprint `document` remain sensitive visibility-review targets. No row values were read.
 
 ## 4. Jobs base-table matrix (19 tables)
 
