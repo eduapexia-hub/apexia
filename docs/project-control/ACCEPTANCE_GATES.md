@@ -177,3 +177,12 @@ The B2 closeout package and 20-register independent CSV audit passed (1,756 rows
 ## Senior Session 29 — B2 gate recheck (2026-11-28)
 
 G-02 / CF-M5-07 remains FAIL / OPEN. Session 29 confirmed the MAKAUT/Murshidabad identity/host/route mismatch at evidence level and updated four alias dispositions. This does not resolve the original 13-family + 2-listing dispute population, the full 268-row legal identity/route adjudication, all hostless/URL-less records, reader-family dispositions or final M5 regression. No gate is downgraded. B2 IN_PROGRESS / NOT ACCEPTED; M5 NOT ACCEPTED; B3 not ready/not started; M6 closed.
+
+
+## B2-C evidence update — Senior Session 55 (2026-11-28)
+
+The initial B2-C register covers all 44 Session49 route-difference IDs and preserves the immutable Session30 baseline. Thirty rows have prior evidence overlays; fourteen remain baseline-only. Session31's 28-row capture population remains 9 fetched / 19 robots-policy skipped; Alipurduar and Bankura each have later robots HTTP 204 fail-closed evidence. Session55's 13 web-tool robots.txt attempts returned inaccessible-tool errors without HTTP status/body and therefore do not count as origin observations. No route GET occurred in Session55.
+
+Corrected exact-SHA B2-C workflow [46148577338](https://github.com/eduapexia-hub/apexia/actions/runs/46148577338) PASS on `e2d617829dd41500a99427b6c108deb7db742a8a`; seven focused tests and the 44-row validator PASS. The initial WBSIDCL classification failure [46148535946](https://github.com/eduapexia-hub/apexia/actions/runs/46148535946) is retained. Existing PR validation [46148581894](https://github.com/eduapexia-hub/apexia/actions/runs/46148581894) PASS on the same SHA.
+
+This is structural/policy-integrity evidence only. Bankura pagination, Alipurduar current route content, WBSIDCL archive completeness, WBSETCL UI pagination, WBSSC archive completeness, remaining baseline-only routes and lifecycle dispositions remain open. B2-C is IN_PROGRESS / NOT ACCEPTED; R-011 remains open; G-02 FAIL; CF-M5-07 OPEN; B2 and M5 remain NOT ACCEPTED. No acceptance gate is waived.
