@@ -287,3 +287,16 @@ Read-only `information_schema.triggers` inspection confirmed:
 - `jobs.job_notices.trg_job_notices_version`: AFTER INSERT, UPDATE and DELETE, calling `jobs.bump_live_version()`.
 
 These catalog checks prove the triggers and cron registrations exist; they do not prove successful recent invocations or end-to-end runtime behaviour. No production data, functions, schedules, ACLs, RLS or settings were changed.
+
+
+## 16. Production Edge Function invocation logs — read-only, recent 24-hour window
+
+Supabase unified logs were queried read-only for production `function_edge_logs` and `function_logs`:
+- `feed-fetcher` v8: **48 requests, all HTTP 200**; average 16,193 ms; maximum 30,917 ms.
+- `mail-lifeline` v4: **49 requests, all HTTP 200**; average 2,222 ms; maximum 4,145 ms.
+- `push-lifeline` v3: **49 requests, all HTTP 200**; average 2,670 ms; maximum 5,571 ms.
+- Runtime function logs for these deployed function IDs contained only `level=log` events in the queried window; no warning/error-level events were returned.
+
+The request pattern is consistent with the five active cron schedules. This proves successful HTTP responses and runtime boot/shutdown events, not successful end-user email/push delivery or complete business-level processing. Feed-fetcher latency (16.2 s average; 30.9 s maximum) is retained as a monitoring baseline.
+
+No production invocation was initiated by this session. The logs were inspected only; production remains unchanged.
