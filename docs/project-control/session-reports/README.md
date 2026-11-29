@@ -123,3 +123,10 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — B0 historical baseline review and B1/B5 intake | Accepted the recovered 214 historical parser register with qualifications; separated 54 non-corpus audit, 25 judiciary/Board leads and 21 syllabus-source leads; B2/CF-M5-07 remains open and no canonical data changed. |
+
+
+## New reports — 2026-11-29 (Session 39)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md](SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md) | Senior — B2F G-09/G-11/G-12/G-13 independent review | Recovered exact PR #12 state; rechecked validation policy/counts and production operations; hardened validation-only JWT/persistence harness and added seven guard tests; completed risk-disclosure report; G-09/G-11 partial, G-12 report complete, G-13 awaiting owner O1–O7 decision. |
