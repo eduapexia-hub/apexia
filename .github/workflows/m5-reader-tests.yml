@@ -95,6 +95,8 @@ jobs:
     env:
       NEXT_PUBLIC_SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
       NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_fX9w4CmmrUaguiG0Jd3efQ_RiHa5nlB
+      NEXT_PUBLIC_APEXIA_ENV: validation
+      NEXT_PUBLIC_PUSH_FUNCTION_URL: https://pvrkpqtajiitmogvorwz.supabase.co/functions/v1/push-lifeline
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
