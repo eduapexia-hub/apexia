@@ -1,5 +1,14 @@
 # Apexia Jobs — Master Roadmap
 
+## Latest B2F execution overlay — 2026-11-29 (Senior Session 45)
+
+- B2F remains an operational overlay within M5; canonical R1–R11 dependency order and M5 gates are unchanged.
+- B8/G-09 PASS for validation persistence/JWT/PostgREST/fixture-cleanup scope; B9/G-10 PASS only on prior exact SHA `7829316...` / run #65. PR #13's separate R-018 Deno tests (8/8) and type-check pass, but full M5/M4 regression on the new source candidate remains pending.
+- G-11 remains PARTIAL: R-018 source patch is in draft PR #13; SQL dependency is proposal-only, no validation function is deployed, and no end-user delivery is proven. Backup/restore, external consumers, monitoring and production compatibility remain open.
+- G-12 is complete for its risk-report deliverable only; G-13 is not accepted pending authoritative O1–O7 owner decisions. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+- PR #12 candidate head remains `e521470...`; PR #13 source branch head is `abe9966...`. No production or validation DB writes, migrations, deployments or merges in Session 45.
+
+
 **Planning status:** Senior working plan derived from the independent M5 audit; owner approval remains required for scope changes and M5 exit criteria.  
 **Milestone:** M5 remains open. M6 is closed until explicit owner acceptance.
 
