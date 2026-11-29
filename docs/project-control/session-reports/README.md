@@ -40,7 +40,7 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
-| [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Run #61 on exact candidate SHA a154d8c passed 220 M5 tests, M4/Life/M2B regressions, full static build, bundle/route integrity and 3 anonymous PostgREST probes; student/owner JWT and backup/restore remain open; B2F NOT SEALED. Production untouched; B2F NOT SEALED. |
+| [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Run #62 on exact SHA 7626955 passed 220 M5 tests, M4/Life/M2B regressions and full build; real anon PostgREST confirmed published visible/draft hidden and Stage1/Stage2 denied; fixtures cleaned; student/owner JWT and backup/restore remain open. Production untouched; B2F NOT SEALED. |
 
 
 Newest reports appear first. This index is updated with each new report.
