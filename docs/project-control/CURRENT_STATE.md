@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 authenticated integration harness ready)
+
+- Added `scripts/b2f_postgrest_integration.py` and optional CI job for actual Auth-issued student/owner JWT checks plus Stage 1/Stage 2 service-role PostgREST write/read-back and immutability.
+- GitHub Actions run #63 (`46272313786`) SUCCESS for Python/M5 tests, M4 regressions, anonymous PostgREST smoke and candidate build. The integration harness compiled successfully.
+- The authenticated integration step was SKIPPED because GitHub repository secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. The workflow reports this without exposing a credential.
+- One owner action: add that secret using the service-role key from `apexia-b2f-validation` only; never use production key and never paste the key into chat. After saving, tell the senior so the real JWT/REST job can run.
+- No Auth users/resources/persistence rows created by run #63; production untouched.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 validation advisor disposition)
 
 - Validation security advisor: 15 INFO RLS-enabled/no-policy findings are intentional deny-by-default internal/service-only tables; one WARN remains for authenticated SECURITY DEFINER `is_owner_admin()`, the intentional owner-policy helper. No anon SECURITY DEFINER warning.
