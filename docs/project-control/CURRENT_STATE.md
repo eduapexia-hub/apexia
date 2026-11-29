@@ -1,5 +1,6 @@
 ## Latest verified update — 2026-11-29 (Senior Session 33: B2F production compatibility investigation)
 
+- GitHub: PR #12 is OPEN / DRAFT / UNMERGED, head `fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`, base `senior/m5-b2f-supabase-audit-2026-11-29@c7931fd5e334353daaa5e7bb02611507c4ad1b69`; stacked on PR #11. Canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated.
 - Production and validation Supabase were inspected read-only. No database, ACL, RLS, Auth, extension, settings or deployment changes occurred.
 - Fresh production catalog review confirms eight SECURITY DEFINER Jobs views are client-readable; three Jobs base tables (`job_notices`, `job_sources`, `jobs_live_version`) also grant anon/authenticated SELECT. The base-table grants expose additional full-row operational fields, including job-notice payload/signature/source-file metadata and source watch/parser/egress/diagnostic/provenance fields.
 - `jobs.search(text)` is a client-executable SECURITY DEFINER RPC. The reviewed Jobs browser search uses generated `/jobs/search.json`, not this RPC. Static Jobs HTML/JSON and reviewed app Supabase call sites show no dependency on the legacy Jobs views/RPC; external/old client inventory remains required before rollout.
