@@ -10,6 +10,7 @@ on:
       - "app/jobs/_tests/m5/**"
       - "docs/m5/**"
       - "supabase/migrations/**"
+      - "docs/project-control/**"
       - ".github/workflows/m5-reader-tests.yml"
   pull_request:
     branches:
@@ -19,6 +20,7 @@ on:
       - "app/jobs/_tests/m5/**"
       - "docs/m5/**"
       - "supabase/migrations/**"
+      - "docs/project-control/**"
       - ".github/workflows/m5-reader-tests.yml"
 
 permissions:
