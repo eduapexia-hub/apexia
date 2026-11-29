@@ -72,7 +72,7 @@ GitHub Actions run `46287619733` on exact SHA `5f97146164e83d65f48739f618c4305a6
 - Static route and question-bank checks: PASS; 31 subjects, 51,027 questions, 51,027 unique IDs, zero duplicates.
 - Authenticated JWT/Stage 1/Stage 2 integration job: intentionally SKIPPED on the R-018 branch to avoid creating additional immutable fixtures. Prior run #65 remains the authenticated integration evidence; the Session 51 cleanup postconditions have since been rechecked independently.
 
-The Cloudflare Pages check for this candidate was still **IN_PROGRESS** at report time. It is a branch preview check, not a production deployment. Do not infer preview success until its check result is complete.
+Cloudflare Pages check `141425112367` completed **SUCCESS** on exact SHA `5f97146164e83d65f48739f618c4305a6236cab4`: [commit preview](https://4678c81b.apexiawb.pages.dev) and [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). This is preview only, not production. A separate manual browser-interaction smoke test was not completed because the preview could not be opened through the available read-only fetch.
 
 ## 4. Validation database recheck
 
