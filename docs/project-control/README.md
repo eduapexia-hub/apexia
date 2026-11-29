@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-27 (Senior Session 23 — B1 evidence phase sealed COMPLETE WITH QUALIFICATIONS; B2 not started)
+**Last verified:** 2026-11-29 (Senior Session 33 — B2F production compatibility investigation; no production changes)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -69,6 +69,10 @@ The senior controls task selection, scope, allowlisted files, priority, branch/b
 ## Product and UX direction
 
 Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain language, mobile-first navigation, readable typography, meaningful grouping, accessible tap targets and clear evidence/status language. Avoid a visual redesign until the underlying authority, route and exam records have been audited; do not make an unreliable catalogue look complete through design.
+
+## B2F continuity — Session 33
+
+The latest owner-directed B2F work remains on draft PR #12. Session 33 added `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md` and its indexed report. The review found exposure beyond the eight Jobs views: three Jobs base tables and three service-only public tables also have anon/auth grants. Static Jobs search uses generated JSON; no dependency on the legacy Jobs views/RPC was found in reviewed source, but external/legacy consumers still require inventory. Policy-aware `is_owner_admin()` restrictions, trigger preservation, service_role Edge Function access, backup/restore, real JWT/REST and exact-SHA tests remain open. Production and validation are unchanged; B2F NOT SEALED and B2G BLOCKED.
 
 ## Key files
 
