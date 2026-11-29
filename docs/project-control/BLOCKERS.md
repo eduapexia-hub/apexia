@@ -1,12 +1,14 @@
-## Session 52 — 2026-11-29 R-018 endpoint isolation and candidate CI
+## Session 52 final candidate — 2026-11-29
 
-- **RESOLVED — source-level endpoint risk:** `app/push/client.ts` no longer hardcodes the production function URL. Exact environment/project allowlist in `app/push/endpoint.ts` rejects production URL in validation and fails closed when configuration is missing/malformed. `PushSetup` and unsubscribe helper make no request when endpoint resolution fails.
-- **AUTOMATED PASS:** run #82 (14/14 Deno tests + Edge Function type-check) and run #89 (227 M5, 30 M4, 189 M3, 31 M2B break-its, 6 roles; full Next.js build, anonymous PostgREST, source lock, bundle/routes/question-bank) on exact candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`. Cloudflare Pages check `141425112367` completed **SUCCESS** on exact SHA `5f97146164e83d65f48739f618c4305a6236cab4`: [commit preview](https://4678c81b.apexiawb.pages.dev) and [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). This is preview only, not production. A separate manual browser-interaction smoke test was not completed because the preview could not be opened through the available read-only fetch.
-- **OPEN hosted integration:** no Edge Function deployed to validation; trusted `cf-connecting-ip` ingress provenance and hostile-header probe remain open. The hosted probe and validation-only deployment require separate explicit owner approval. Keep `R018_PUSH_ENABLED=false`.
-- **OPEN G-11:** trusted-computer encrypted production backup/off-site copy and isolated PG17 restore/rollback, external/legacy consumer inventory, lifecycle/monitoring and consented end-user delivery remain outstanding.
-- **OPEN G-13:** authoritative O1–O7 checklist and explicit owner decisions remain unavailable in accessible repository/Library records.
-- Validation-only database state independently rechecked: exact Stage1/Stage2 fixture counts 0/0, both immutable triggers enabled, rate-limit table/RPC secured, no Edge Functions deployed. Production not queried or modified.
+- **RESOLVED — browser endpoint risk:** explicit environment/project allowlist plus actual runtime browser-origin check; no production fallback.
+- **RESOLVED — Edge Function CORS/link risk:** exact `APEXIA_APP_ENV` + `APEXIA_APP_ORIGIN` mapping scopes CORS and notification links. Missing/mismatched config fails closed. Validation origin is the stable branch preview host.
+- **AUTOMATED PASS:** push-security runs #91/#92, 15/15 Deno tests + Edge Function type-check; M5 run #95 on `de537bdebf8800f3d53b9a7f5551573767050b79`: M5 227/227, M4 30/30, M3 189/189, M2B 31/31, roles 6/6, anonymous PostgREST, full Next.js build, 1,300 pages, source lock, bundle/routes/question-bank; Cloudflare check 141427804600 PASS.
+- **OPEN hosted integration:** no Edge Function deployed to validation; actual validation Edge Function environment/secrets are not verified; trusted `cf-connecting-ip` ingress provenance and hostile-header probe remain open. Separate explicit owner approval is required. Keep `R018_PUSH_ENABLED=false`.
+- **OPEN G-11:** trusted-computer encrypted production backup/off-site copy and isolated PG17 restore/rollback, external/legacy consumer inventory, lifecycle/monitoring and consented delivery remain outstanding.
+- **OPEN G-13:** authoritative O1–O7 checklist and owner decisions remain unavailable.
+- Validation DB state independently rechecked: Stage1/Stage2 fixture counts 0/0, both immutability triggers enabled, R-018 table/RPC secured, no validation Edge Functions deployed. Production not queried or modified.
 - **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.**
+
 
 ## Session 51 — 2026-11-29 approved fixture cleanup
 

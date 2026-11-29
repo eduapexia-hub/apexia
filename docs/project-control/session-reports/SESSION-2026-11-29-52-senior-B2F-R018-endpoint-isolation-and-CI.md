@@ -6,7 +6,8 @@
 - **Repository:** `eduapexia-hub/apexia`
 - **Branch:** `senior/b2f-r018-hardening-2026-11-29`
 - **Starting branch HEAD:** `4ccc203d6e04ec8a4358bee8fd7ac72200745e8f`
-- **Application/test candidate SHA:** `5f97146164e83d65f48739f618c4305a6236cab4`
+- **Initial application/test candidate SHA:** `5f97146164e83d65f48739f618c4305a6236cab4`
+- **Final application/test candidate SHA:** `de537bdebf8800f3d53b9a7f5551573767050b79`
 - **PR #13:** OPEN / DRAFT / UNMERGED; stacked on PR #12.
 - **PR #12:** OPEN / DRAFT / UNMERGED; stacked on PR #11.
 - **PR #11:** OPEN / DRAFT / UNMERGED.
@@ -127,3 +128,37 @@ Relevant runs:
 - PR #13: https://github.com/eduapexia-hub/apexia/pull/13
 
 Production remains untouched. Do not repeat the already-passed exact fixture cleanup, validation migration or the exact-SHA CI runs unless a later source change requires it.
+
+
+## 9. Final source review and exact-candidate follow-up — 2026-11-29
+
+The first endpoint correction was followed by an additional source review of the actual Cloudflare branch-preview origin. That review found that the Edge Function still had a production-only CORS origin and hardcoded production notification links. Both are now environment-scoped.
+
+### Final source changes on `de537bdebf8800f3d53b9a7f5551573767050b79`
+
+- `app/push/endpoint.ts` now verifies three things before returning a push URL: explicit build environment, exact Supabase project ref, and the browser's actual `window.location.origin`. A validation preview cannot call production even if production build variables are accidentally copied into the preview.
+- `app/push/client.ts` exports `getPushFunctionUrl()`; unsubscribe uses the same runtime-validated URL.
+- `app/push/PushSetup.tsx` resolves the endpoint at runtime before showing the prompt or sending heartbeat/subscribe requests.
+- `supabase/functions/push-lifeline/security.ts` now has an exact `PUSH_APP_ORIGINS` allowlist and `resolvePushAppOrigin()`. Validation origin is `https://senior-b2f-r018-hardening-20.apexiawb.pages.dev`; production origin is `https://apexiawb.pages.dev`.
+- `supabase/functions/push-lifeline/index.ts` reads `APEXIA_APP_ENV` and `APEXIA_APP_ORIGIN`. CORS and notification links use only the matching environment origin. Missing/mismatched configuration rejects browser CORS; privileged send modes return 503 when the app origin is unavailable.
+- Added `supabase/functions/.env.example` documenting the non-secret environment pair. Actual Supabase Edge Function environment/secret values were not changed or verified through the connected tools; they must be checked before validation deployment.
+- `R018_PUSH_ENABLED` remains **false**.
+
+### Final exact-SHA evidence
+
+- Push security run #91 `46288667750` and run #92 `46288672356`: **15 passed, 0 failed**, Edge Function type-check PASS, on the final source branch.
+- M5 candidate run #95 `46288672363` on exact SHA `de537bdebf8800f3d53b9a7f5551573767050b79`: **227/227** Python M5 tests; M4 **30/30**; M3 **189/189**; M2B **31/31** break-its caught; roles **6/6**; anonymous PostgREST PASS; full Next.js build PASS; **1,300/1,300** static pages; 58 R-018 typed-count assertions; 595-file preserved-lesson source lock; bundle budget, route and question-bank checks PASS; 31 subjects, 51,027 unique questions, zero duplicate IDs.
+- Cloudflare Pages check `141427804600`: **SUCCESS / Deployed successfully** on exact SHA `de537bdebf8800f3d53b9a7f5551573767050b79`. [Commit preview](https://45809ef8.apexiawb.pages.dev); [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). Preview only, not production. A manual browser interaction smoke test was not completed because the preview could not be opened through the available read-only fetch.
+- Intermediate candidate commits `a0efbf9` and `ac27ed2` had build failures (a stale `PUSH_FN` reference, then a missing re-export). Both were corrected; do not use those intermediate commits as acceptance evidence. Final candidate `de537bdebf8800f3d53b9a7f5551573767050b79` passed run #95.
+
+### Updated acceptance and remaining boundaries
+
+- **G-09 PASS** for defined validation persistence/JWT/PostgREST/fixture-cleanup scope. Prior authenticated run #65 remains the authenticated integration evidence; this final R-018 branch intentionally skips the fixture-creating authenticated job.
+- **G-10 PASS** for exact final candidate `de537bdebf8800f3d53b9a7f5551573767050b79` (run #95, push-security #91/#92, Cloudflare check `141427804600`).
+- **G-11 PARTIAL / OPEN:** no trusted encrypted production application-schema backup/off-site copy or isolated PostgreSQL 17 restore/rollback drill; external/legacy consumer inventory, lifecycle/monitoring and consented end-user delivery remain outstanding. The runbook is still a procedure, not completed evidence. Production remains untouched.
+- **G-12 COMPLETE** for the independent risk-disclosure report deliverable only.
+- **G-13 NOT ACCEPTED:** authoritative O1–O7 wording and owner decisions remain unavailable in accessible repository/Library records.
+- **R-018 remains OPEN** until the validation Edge Function is separately approved/deployed, the required validation Edge Function environment/secrets are verified, hosted subscribe/heartbeat/unsubscribe integration is tested, and trusted `cf-connecting-ip` provenance/hostile-header behavior is proven. No function deployment or hosted probe was performed.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.**
+
+Next owner action: separately approve the validation-only Edge Function deployment and bounded hosted/hostile-header probe. Keep production excluded and the feature flag false. G-11 production backup remains a separate owner-authorized trusted-computer operation; G-13 still needs the authoritative checklist.

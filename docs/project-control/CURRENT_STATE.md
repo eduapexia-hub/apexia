@@ -1,13 +1,15 @@
-## Latest verified update — 2026-11-29 (Senior Session 52: R-018 endpoint isolation and exact-SHA regression)
+## Latest verified update — 2026-11-29 (Senior Session 52 final candidate)
 
-- Removed the hardcoded production function URL from `app/push/client.ts`. New `app/push/endpoint.ts` requires explicit `NEXT_PUBLIC_APEXIA_ENV` + `NEXT_PUBLIC_PUSH_FUNCTION_URL` and permits only the exact matching production or validation project. Missing/malformed/cross-project configuration fails closed; push UI/helper makes no request when unresolved.
-- Exact candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`: push-security run #82 PASS (14/14 Deno tests and Edge Function type-check); M5 run #89 PASS (227/227 M5, M4 30/30, M3 189/189, M2B 31/31 break-its, roles 6/6, anonymous PostgREST, 1,300-page Next build, 595-file source lock, bundle/routes/question-bank checks).
-- Candidate build used validation Supabase URL and validation push endpoint. Authenticated JWT/Stage1/Stage2 job was intentionally skipped on this R-018 branch to avoid accumulating immutable fixtures; prior run #65 remains the authenticated integration evidence.
-- Read-only validation recheck: 11 migrations including R-018; rate-limit table/RPC exists with RLS, service-role-only RPC EXECUTE and zero rate-limit rows; exact Stage1/Stage2 fixture counts 0/0; both immutability triggers enabled; no validation Edge Functions deployed.
-- Cloudflare Pages check `141425112367` completed **SUCCESS** on exact SHA `5f97146164e83d65f48739f618c4305a6236cab4`: [commit preview](https://4678c81b.apexiawb.pages.dev) and [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). This is preview only, not production. A separate manual browser-interaction smoke test was not completed because the preview could not be opened through the available read-only fetch.
-- `R018_PUSH_ENABLED=false`; no function deployed/invoked, no database writes/migrations, no secrets changed, no PR merge, and production was not queried or modified.
-- G-09 PASS for its defined validation/JWT/PostgREST/cleanup scope; G-10 PASS for exact candidate run #89 + push-security #82; G-11 PARTIAL/OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED because authoritative O1–O7 wording/decisions are absent from accessible records.
+- Final application/test candidate SHA: `de537bdebf8800f3d53b9a7f5551573767050b79`; PR #13 remains OPEN / DRAFT / UNMERGED.
+- Browser push endpoint isolation is enforced by explicit build environment + exact Supabase project ref + actual browser origin. A preview running with accidentally copied production build variables cannot call the production function URL.
+- Edge Function CORS and notification links are now environment-scoped through exact `APEXIA_APP_ENV` + `APEXIA_APP_ORIGIN` mapping. Missing/mismatched values fail closed. Validation branch origin: `https://senior-b2f-r018-hardening-20.apexiawb.pages.dev`.
+- Push security runs #91/#92 PASS: 15/15 Deno tests and Edge Function type-check. M5 run #95 PASS on `de537bdebf8800f3d53b9a7f5551573767050b79`: M5 227/227; M4 30/30; M3 189/189; M2B break-its 31/31; roles 6/6; anonymous PostgREST; full Next build; 1,300 static pages; 595-file source lock; bundle/routes/question-bank PASS.
+- Cloudflare Pages check 141427804600 PASS on exact SHA; [commit preview](https://45809ef8.apexiawb.pages.dev), [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). Preview only, not production; manual browser smoke was not completed.
+- Validation DB recheck remains: 11 migrations including R-018; rate-limit table/RPC secured, zero rate-limit rows; exact Stage1/Stage2 fixture counts 0/0; both immutable triggers enabled; no validation Edge Functions deployed.
+- `R018_PUSH_ENABLED=false`; no Edge Function deployment/invocation, no DB writes/migrations, no secret changes, no PR merge, no production query or modification.
+- G-09 PASS for defined validation/JWT/PostgREST/cleanup scope; G-10 PASS on final exact SHA; G-11 PARTIAL/OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED because authoritative O1–O7 and owner decisions are absent.
 - **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 52 report](session-reports/SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md).
+
 
 ## Latest verified update — 2026-11-29 (Senior Session 51: approved validation fixture cleanup)
 
