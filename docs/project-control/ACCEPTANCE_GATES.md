@@ -1,3 +1,12 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 43)
+
+- Owner-approved exact validation-only cleanup completed in project `pvrkpqtajiitmogvorwz`. One exact Stage 1 fixture and its one exact Stage 2 enrichment were deleted; only the two named immutability triggers were temporarily disabled and then re-enabled. A separate read-only query confirmed Stage 1 count 0, Stage 2 count 0, `m5_stage1_immutable` enabled and `m5_stage2_append_only` enabled. Production project `grpljrehqhauydoxvgwx` received no SQL or changes.
+- **G-09 PASS for the B2F validation/JWT/PostgREST/fixture-cleanup scope.** Authenticated JWT and Stage 1/Stage 2 REST evidence passed in run #65 on exact SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`; exact fixture cleanup and trigger restoration now independently verified.
+- **G-10 PASS** on exact SHA `7829316...`; all five jobs in run #65 passed.
+- **G-11 PARTIAL / OPEN:** trusted encrypted backup and isolated PostgreSQL 17 restore/rollback, lifecycle/monitoring, external/legacy consumers, end-user delivery and R-018 push-abuse review remain open.
+- **G-12 COMPLETE for independent risk-review report deliverable only.** **G-13 NOT ACCEPTED:** authoritative O1–O7 checklist and owner decisions remain absent.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See Session 43 report. Production untouched.
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 42)
 
 - Run #65 / `46272954725`, attempt 2, passed all five jobs on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`. Authenticated anon/student/owner JWT matrix and Stage1/Stage2 REST write/read-back/idempotency/immutability evidence passed. Current PR #12 head `63aed434...` is 22 commits ahead with project-control/session-report paths only.
