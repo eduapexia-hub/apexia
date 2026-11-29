@@ -6,6 +6,7 @@
 - **Repository:** `eduapexia-hub/apexia`
 - **Branch:** `senior/m5-b2f-acceptance-2026-11-29`
 - **Starting verified HEAD:** `7c4b46a5c69f9e1b169e6de4039fe37a11b75663`
+- **Ending substantive-work checkpoint (revised plan + report creation):** `3140e8d2e914b2a4ab59ba1a8977b3f6f8d666bc`; subsequent commits update the archive index and control records.
 - **PR:** #12, open/draft/unmerged, stacked on PR #11.
 
 ## 1. Work and evidence reviewed
