@@ -4,7 +4,7 @@
 **Role:** Senior Project Controller / Developer  
 **Owner instruction:** Continue B2F on `apexia-b2f-validation`, preserve relay continuity, finish B2F before B2G.  
 **Starting candidate:** PR #12, branch `senior/m5-b2f-acceptance-2026-11-29`, HEAD `e5214702397edeb8da295342fd034efb7231cd7d`.  
-**Ending work branch:** `senior/b2f-r018-hardening-2026-11-29`, HEAD `abe9966884db139464b44a6650631492380d5df8`.  
+**Deno-tested implementation checkpoint:** `abe9966884db139464b44a6650631492380d5df8`. **Final work-branch/control-record HEAD:** `senior/b2f-r018-hardening-2026-11-29` at `1d82145aae52bdc505310a837a3a43d20e14117c` (ten commits after the implementation checkpoint; compare confirms all ten changed files are project-control/session-report documentation only).  
 **PR:** [#13 — B2F R-018 validation-first public push hardening](https://github.com/eduapexia-hub/apexia/pull/13), OPEN / DRAFT / UNMERGED, stacked on PR #12's candidate branch.  
 **Parent candidate PR:** [#12](https://github.com/eduapexia-hub/apexia/pull/12), OPEN / DRAFT / UNMERGED, unchanged at the verified base SHA above.
 
@@ -49,9 +49,9 @@ The companion SQL is documented only in `docs/project-control/B2F_R018_VALIDATIO
 - New Deno workflow: `.github/workflows/push-security-tests.yml`.
 - Deno security tests: **8 passed, 0 failed**.
 - Deno type-check of `supabase/functions/push-lifeline/index.ts`: **PASS**.
-- GitHub Actions run #20 `46282177029` and PR run #21 `46282185115`: both SUCCESS on PR #13 head `abe9966884db139464b44a6650631492380d5df8`.
+- GitHub Actions run #20 `46282177029` and PR run #21 `46282185115`: both SUCCESS on Deno-tested implementation SHA `abe9966884db139464b44a6650631492380d5df8`.
 - The workflow uses `deno check --node-modules-dir=auto` so Deno v2 resolves the existing `npm:web-push@3.6.7` dependency.
-- Cloudflare Pages check on the same SHA was **IN_PROGRESS** at report preparation (check run `141406606724`). This is a PR preview check, not a production deployment.
+- Cloudflare Pages preview on implementation SHA `abe996...` was **IN_PROGRESS** at the first report checkpoint (check run `141406606724`); the final control head `1d82145...` triggered a fresh preview check (`df82c7ae-1adb-42c3-944e-bdcbd50547e4`), which was also IN_PROGRESS at the final report update. This is a PR preview check, not a production deployment.
 - The full M5/M4 candidate regression workflow was not run on PR #13's source changes. The previously recorded G-10 PASS remains limited to implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65; it is not inherited by the new R-018 code.
 
 An initial Deno run exposed a target-label control-character validation defect; it was corrected before the passing 8/8 run. An initial type-check also exposed Deno v2 npm auto-install configuration; the isolated workflow was corrected to use `--node-modules-dir=auto`. These failures and corrections are retained in GitHub history.
