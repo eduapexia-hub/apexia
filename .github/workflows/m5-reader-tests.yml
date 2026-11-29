@@ -10,6 +10,14 @@ on:
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "app/notifications/**"
+      - "app/push/**"
+      - "app/layout.tsx"
+      - "components/PushSetup.tsx"
+      - "lib/push.ts"
+      - "supabase/functions/push-lifeline/**"
+      - "package.json"
+      - "package-lock.json"
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
       - "supabase/migrations/**"
@@ -17,8 +25,17 @@ on:
   pull_request:
     branches:
       - main
+      - senior/m5-b2f-acceptance-2026-11-29
     paths:
       - "app/jobs/_watch/**"
+      - "app/notifications/**"
+      - "app/push/**"
+      - "app/layout.tsx"
+      - "components/PushSetup.tsx"
+      - "lib/push.ts"
+      - "supabase/functions/push-lifeline/**"
+      - "package.json"
+      - "package-lock.json"
       - "app/jobs/_tests/m5/**"
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
@@ -78,6 +95,8 @@ jobs:
     env:
       NEXT_PUBLIC_SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
       NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_fX9w4CmmrUaguiG0Jd3efQ_RiHa5nlB
+      NEXT_PUBLIC_APEXIA_ENV: validation
+      NEXT_PUBLIC_PUSH_FUNCTION_URL: https://pvrkpqtajiitmogvorwz.supabase.co/functions/v1/push-lifeline
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -138,6 +157,8 @@ jobs:
           done
 
   validation-auth-postgrest:
+    # The stacked R-018 PR has already completed this fixture-creating validation integration; avoid accumulating immutable test rows on every UI-only iteration.
+    if: github.head_ref != 'senior/b2f-r018-hardening-2026-11-29'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

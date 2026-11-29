@@ -1,0 +1,34 @@
+name: Push endpoint security tests
+
+on:
+  push:
+    branches:
+      - senior/b2f-r018-hardening-2026-11-29
+    paths:
+      - "app/push/**"
+      - "supabase/functions/push-lifeline/**"
+      - ".github/workflows/push-security-tests.yml"
+  pull_request:
+    branches:
+      - senior/m5-b2f-acceptance-2026-11-29
+    paths:
+      - "app/push/**"
+      - "supabase/functions/push-lifeline/**"
+      - ".github/workflows/push-security-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  push-security-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Test environment-scoped browser endpoint and public push request validation
+        run: deno test supabase/functions/push-lifeline/security_test.ts
+      - name: Type-check the Edge Function source
+        run: deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts

@@ -1,19 +1,37 @@
 // Apexia Lightning Push (Step 531) — free, unlimited Web Push via VAPID.
-// Modes: subscribe (public, stores a browser subscription) | news | reengage | test.
-// Send modes are guarded by x-apexia-key (= APEXIA_FEED_KEY). Gone endpoints
-// (404/410) are deleted so the list stays clean. Every news item is pushed at
-// most once (push_log.ref_key dedup). Deep links land on the exact screen.
-
+// Public modes: subscribe, heartbeat and unsubscribe. They are bounded by
+// strict input validation and an atomic database rate limiter.
+// Send modes remain guarded by x-apexia-key. Never deploy before the
+// companion validation migration creates consume_push_rate_limit().
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 // @ts-ignore npm specifier (Supabase Edge runtime)
 import webpush from "npm:web-push@3.6.7";
+import {
+  enforcePublicRateLimit,
+  corsHeadersForOrigin,
+  resolvePushAppOrigin,
+  normalizePushSubscription,
+  normalizePushTargets,
+  parsePushRequest,
+  sameSubscriptionKeys,
+  type PushSubscription,
+} from "./security.ts";
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const sb = createClient(Deno.env.get("SUPABASE_URL") ?? "", Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "");
-const SITE = "https://apexiawb.pages.dev";
+const SITE = resolvePushAppOrigin(
+  Deno.env.get("APEXIA_APP_ORIGIN"),
+  Deno.env.get("APEXIA_APP_ENV"),
+);
 webpush.setVapidDetails("mailto:edu.apexia@gmail.com", Deno.env.get("VAPID_PUBLIC_KEY") ?? "", Deno.env.get("VAPID_PRIVATE_KEY") ?? "");
 
-interface Sub { endpoint: string; subscription: Record<string, unknown>; targets: string[] | null; last_notified_at: string | null }
+interface Sub {
+  id?: string;
+  endpoint: string;
+  subscription: Record<string, unknown>;
+  targets: string[] | null;
+  last_notified_at: string | null;
+}
 
 function slugWords(slug: string): string[] {
   const extra: Record<string, string[]> = {
@@ -29,12 +47,36 @@ function slugWords(slug: string): string[] {
   return [...new Set(words)];
 }
 
+async function publicRateLimit(req: Request, mode: "subscribe" | "heartbeat" | "unsubscribe"): Promise<Response | null> {
+  return await enforcePublicRateLimit(req, mode, async (bucketKey, maxRequests, windowSeconds) => {
+    const { data, error } = await sb.rpc("consume_push_rate_limit", {
+      p_bucket_key: bucketKey,
+      p_max_requests: maxRequests,
+      p_window_seconds: windowSeconds,
+    });
+    return { data, error };
+  });
+}
+
+async function loadOwnedSubscription(subscription: PushSubscription): Promise<{ id: string } | null> {
+  const { data, error } = await sb.from("push_subscriptions")
+    .select("id,subscription")
+    .eq("endpoint", subscription.endpoint)
+    .maybeSingle();
+  if (error || !data) return null;
+  const stored = normalizePushSubscription(data.subscription);
+  if (!stored || !sameSubscriptionKeys(stored, subscription)) return null;
+  return { id: data.id as string };
+}
+
 async function sendTo(subs: Sub[], payload: object): Promise<number> {
   let sent = 0;
   const body = JSON.stringify(payload);
   for (const s of subs.slice(0, 3000)) {
+    const subscription = normalizePushSubscription(s.subscription);
+    if (!subscription || subscription.endpoint !== s.endpoint) continue;
     try {
-      await webpush.sendNotification(s.subscription, body, { TTL: 86400 });
+      await webpush.sendNotification(subscription, body, { TTL: 86400 });
       sent++;
       await sb.from("push_subscriptions").update({ last_notified_at: new Date().toISOString() }).eq("endpoint", s.endpoint);
     } catch (e) {
@@ -45,27 +87,61 @@ async function sendTo(subs: Sub[], payload: object): Promise<number> {
   return sent;
 }
 
-Deno.serve(async (req) => {
-  const body = await req.json().catch(() => ({}));
-  const mode = String(body.mode ?? "");
+async function handlePushRequest(req: Request): Promise<Response> {
+  const parsed = await parsePushRequest(req);
+  if (!parsed.ok) return new Response(parsed.message, { status: parsed.status });
+  const body = parsed.value;
+  const mode = typeof body.mode === "string" ? body.mode : "";
 
-  // Public subscribe: a browser handing us its push address (+ its targets).
   if (mode === "subscribe") {
-    const sub = body.subscription;
-    if (!sub?.endpoint) return new Response("bad subscription", { status: 400 });
+    const subscription = normalizePushSubscription(body.subscription);
+    const targets = normalizePushTargets(body.targets);
+    if (!subscription || !targets) return new Response("invalid subscription or targets", { status: 400 });
+    const limited = await publicRateLimit(req, "subscribe");
+    if (limited) return limited;
     const { error } = await sb.from("push_subscriptions").upsert({
-      endpoint: String(sub.endpoint), subscription: sub,
-      targets: Array.isArray(body.targets) ? body.targets.slice(0, 12).map(String) : [],
-      alerts: true, last_seen_at: new Date().toISOString(),
-    }, { onConflict: "endpoint" });
-    return Response.json({ ok: !error });
+      endpoint: subscription.endpoint,
+      subscription,
+      targets,
+      alerts: true,
+      last_seen_at: new Date().toISOString(),
+    }, { onConflict: "endpoint", ignoreDuplicates: true });
+    if (error) return new Response("subscription could not be saved", { status: 503 });
+    // Never let knowledge of an existing endpoint replace its browser keys.
+    const owned = await loadOwnedSubscription(subscription);
+    if (!owned) return new Response("subscription conflict", { status: 409 });
+    const { error: updateError } = await sb.from("push_subscriptions").update({
+      targets,
+      alerts: true,
+      last_seen_at: new Date().toISOString(),
+    }).eq("id", owned.id);
+    if (updateError) return new Response("subscription could not be updated", { status: 503 });
+    return Response.json({ ok: true });
   }
-  if (mode === "heartbeat") { // returning visitor: refresh last_seen (keeps the 5-day rule honest)
-    if (body.endpoint) await sb.from("push_subscriptions").update({ last_seen_at: new Date().toISOString() }).eq("endpoint", String(body.endpoint));
+
+  if (mode === "heartbeat" || mode === "unsubscribe") {
+    const subscription = normalizePushSubscription(body.subscription);
+    if (!subscription) return new Response("valid subscription required", { status: 400 });
+    const limited = await publicRateLimit(req, mode);
+    if (limited) return limited;
+    const owned = await loadOwnedSubscription(subscription);
+    if (!owned) return new Response("subscription not found", { status: 404 });
+    if (mode === "heartbeat") {
+      const { error } = await sb.from("push_subscriptions")
+        .update({ last_seen_at: new Date().toISOString() })
+        .eq("id", owned.id);
+      if (error) return new Response("heartbeat could not be saved", { status: 503 });
+      return Response.json({ ok: true });
+    }
+    const { error } = await sb.from("push_subscriptions").delete().eq("id", owned.id);
+    if (error) return new Response("unsubscribe could not be saved", { status: 503 });
     return Response.json({ ok: true });
   }
 
   if (req.headers.get("x-apexia-key") !== KEY || !KEY) return new Response("forbidden", { status: 403 });
+  if ((mode === "test" || mode === "news" || mode === "reengage") && !SITE) {
+    return new Response("app origin unavailable", { status: 503 });
+  }
 
   if (mode === "test") {
     const { data: subs } = await sb.from("push_subscriptions").select("endpoint,subscription,targets,last_notified_at").eq("alerts", true).limit(5);
@@ -76,7 +152,6 @@ Deno.serve(async (req) => {
   }
 
   if (mode === "news") {
-    // Items auto-published in the last 40 min (cron runs 5 min after the fetcher).
     const { data: items } = await sb.from("feed_items").select("id,title,item_type,created_at")
       .eq("status", "published").gte("created_at", new Date(Date.now() - 40 * 6e4).toISOString())
       .order("created_at", { ascending: false }).limit(10);
@@ -85,7 +160,7 @@ Deno.serve(async (req) => {
     for (const it of items ?? []) {
       const ref = `news:${it.id}`;
       const { error } = await sb.from("push_log").insert({ kind: "news", ref_key: ref });
-      if (error) continue; // already pushed (dedup wall)
+      if (error) continue;
       const title = String(it.title ?? "");
       const audience = ((subs ?? []) as Sub[]).filter((s) =>
         !s.targets?.length || s.targets.some((slug) => slugWords(slug).some((w) => title.toLowerCase().includes(w))));
@@ -100,11 +175,6 @@ Deno.serve(async (req) => {
   }
 
   if (mode === "reengage") {
-    // Owner's win-back ladder: ENGAGED subscribers (chose target exams) are
-    // touched every 5 days; CASUAL subscribers (visited once, no targets yet)
-    // every 10 days — present, never irritating. The message is built from the
-    // single most valuable live fact right now (real deadline > fresh news >
-    // exam-probable CA > free-bank hook), so it always earns its buzz.
     const now = Date.now();
     const { data: subs } = await sb.from("push_subscriptions").select("endpoint,subscription,targets,last_notified_at")
       .eq("alerts", true).limit(3000);
@@ -121,18 +191,34 @@ Deno.serve(async (req) => {
     const { data: fresh } = await sb.from("feed_items").select("title")
       .eq("status", "published").order("created_at", { ascending: false }).limit(1);
     let title = "🟡 Apexia — WB exam news in 2 minutes";
-    let body = "Today's Exam-Probable current affairs + every open deadline, in one golden board. One tap catches you up.";
+    let message = "Today's Exam-Probable current affairs + every open deadline, in one golden board. One tap catches you up.";
     let url = SITE + "/daily";
     if (deadline?.length) {
       title = "🚨 A deadline is closing — don't be the one who missed it";
-      body = `${String(deadline[0].title).slice(0, 90)} — last date ${String(deadline[0].apply_last).slice(0, 10)}. Apexia spotted it first.`;
+      message = `${String(deadline[0].title).slice(0, 90)} — last date ${String(deadline[0].apply_last).slice(0, 10)}. Apexia spotted it first.`;
     } else if (fresh?.length) {
       title = "⚡ Just published for WB aspirants";
-      body = `${String(fresh[0].title).slice(0, 110)} — see it before the coaching crowds do.`;
+      message = `${String(fresh[0].title).slice(0, 110)} — see it before the coaching crowds do.`;
     }
-    const sent = await sendTo(dueSubs, { title, body, url, tag: "apexia-reengage" });
+    const sent = await sendTo(dueSubs, { title, body: message, url, tag: "apexia-reengage" });
     return Response.json({ ok: true, mode, sent, due: dueSubs.length });
   }
 
   return new Response("unknown mode", { status: 400 });
+}
+
+function withCors(req: Request, response: Response): Response {
+  const cors = corsHeadersForOrigin(req.headers.get("origin"), SITE);
+  if (cors === null) return new Response("forbidden origin", { status: 403 });
+  const headers = new Headers(response.headers);
+  for (const [key, value] of Object.entries(cors)) headers.set(key, value);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+Deno.serve(async (req) => {
+  const origin = req.headers.get("origin");
+  if (origin && corsHeadersForOrigin(origin, SITE) === null) return new Response("forbidden origin", { status: 403 });
+  if (req.method === "OPTIONS") return withCors(req, new Response(null, { status: 204 }));
+  const response = await handlePushRequest(req);
+  return withCors(req, response);
 });

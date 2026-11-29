@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import PwaSetup from "../components/PwaSetup";
-import PushSetup from "../components/PushSetup";
+import LegacyPushSetup from "../components/PushSetup";
+import PushSetup from "./push/PushSetup";
+import { R018_PUSH_ENABLED } from "./push/config";
 
 export const metadata: Metadata = {
   title: { default: "Apexia — Our Efforts, Your Achievements | West Bengal Govt Job Preparation", template: "%s | Apexia" },
@@ -38,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
         <PwaSetup />
-        <PushSetup />
+        {R018_PUSH_ENABLED ? <PushSetup /> : <LegacyPushSetup />}
       </body>
     </html>
   );

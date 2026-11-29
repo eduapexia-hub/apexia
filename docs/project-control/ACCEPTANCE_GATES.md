@@ -1,3 +1,75 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 52 final candidate)
+
+- Browser push endpoint source is environment/project/runtime-origin scoped; validation preview cannot call production even with accidentally copied production build variables. Edge Function CORS and notification links are environment-scoped with `APEXIA_APP_ENV` + `APEXIA_APP_ORIGIN`; missing/mismatched values fail closed. Feature flag remains false.
+- Push-security runs #91/#92 PASS: 15/15 Deno tests and Edge Function type-check. M5 candidate run #95 PASS on exact SHA `de537bdebf8800f3d53b9a7f5551573767050b79`: M5 227/227; M4 30/30; M3 189/189; M2B break-its 31/31; roles 6/6; anonymous PostgREST; full Next build; 1,300 static pages; 595-file source lock; bundle, routes and question-bank checks. Cloudflare check 141427804600 PASS; preview only, not production.
+- Validation-only DB recheck: Stage1/Stage2 fixture counts 0/0; both immutable triggers enabled; 11 migrations including R-018; rate-limit table/RPC present with service-role-only execute; no Edge Functions deployed.
+- Authenticated JWT/Stage1/Stage2 job intentionally skipped on R-018 branch to avoid creating immutable fixtures; prior run #65 remains its evidence.
+- **G-09 PASS** for defined validation persistence/JWT/PostgREST/fixture-cleanup scope. **G-10 PASS** for final exact candidate `de537bdebf8800f3d53b9a7f5551573767050b79`. **G-11 PARTIAL / OPEN** (backup/restore, external consumers, lifecycle/monitoring, end-user delivery). **G-12 COMPLETE** for risk-report deliverable only. **G-13 NOT ACCEPTED**; authoritative O1–O7 list and owner decisions remain absent.
+- R-018 hosted function integration, validation-only deployment, validation secret/config verification and trusted-IP/hostile-header probe remain open and require separate explicit approval. Keep `R018_PUSH_ENABLED=false`.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 52 report](session-reports/SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md).
+
+## Latest B2F gate review — 2026-11-29 (Senior Session 51)
+
+- Owner-approved cleanup executed only in validation project `pvrkpqtajiitmogvorwz`: exactly 3 Stage 2 rows and 3 Stage 1 rows deleted for the three previously identified hashes. Independent read-only verification: 0 matching rows in both tables; `m5_stage1_immutable` and `m5_stage2_append_only` both enabled (`tgenabled='O'`).
+- The cleanup prerequisite for the related G-09 rerun is resolved; full G-09 acceptance is not inferred from cleanup alone.
+- No production project query/change; no Edge Function deployment/invocation; `R018_PUSH_ENABLED=false`. The hardcoded production endpoint in `app/push/client.ts` must be fixed and preview isolation proven before any validation feature enablement.
+- Trusted `cf-connecting-ip` ingress provenance and separately approved hostile-header validation remain open. G-11 PARTIAL / OPEN; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 51 report](session-reports/SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md).
+
+## Latest B2F gate review — 2026-11-29 (Senior Session 50)
+
+- Exact current R-018 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`: run #77 (`46285534736`) PASS with 227/227 M5 tests, anonymous PostgREST, full candidate build and M4/M3/M2B regression; authenticated Stage1/Stage2 fixture-creating job intentionally skipped.
+- Push-security run #68 (`46285534751`) PASS on the same exact head; run #67 on code-bearing SHA `c7d2691...` records 13/13 Deno tests and Edge Function type-check PASS.
+- Cloudflare check `141418748344` PASS on exact head; branch preview only.
+- Validation DB read-only recheck: three exact pending fixture pairs still exist (3 Stage1 + 3 Stage2); both immutability triggers enabled. No cleanup executed. No Edge Function deployed. R-018 feature flag remains hard-off.
+- Trusted `cf-connecting-ip` ingress overwrite guarantee is not explicit in official Supabase material retrieved; validation spoofed-header probe remains necessary and requires separate approval.
+- G-09 current rerun cleanup remains blocked; G-10 exact-head regression/build PASS; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 50 report](session-reports/SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md).
+
+## Latest B2F gate review — 2026-11-29 (Senior Session 49)
+
+- R-018 source-lock issue resolved without weakening the guard: protected `components/PushSetup.tsx` and `lib/push.ts` restored byte-for-byte; R-018 browser code moved to `app/push/`; `R018_PUSH_ENABLED=false` keeps new UI disabled until matching function deployment/integration. Source lock verified across 595 files in candidate build.
+- Full M5/M4 candidate run #70 / `46284724965` PASS on source-identical app SHA `37efdee...`: 227 M5 tests; M4/M3/M2B regression; anonymous PostgREST; full Next.js build; count, gallery, bundle, route and bank checks. Bank: 31 subjects, 51,027 entries, 0 duplicate IDs. Admin chunk warnings remain but budget gate passed.
+- Push security run #61 / `46284876219` PASS on current PR head `aed99ef...`: 9/9 Deno tests and Edge Function type-check. Run #71 / `46284876274` completed PASS: M5 227/227, M4 regressions, anonymous PostgREST and full candidate build. Documentation-only branch head `f3a2f8c...` is rechecked by runs #72/#73 (in progress at this addendum). Cloudflare Pages branch preview succeeded on `aed99ef...` (preview only; no production deployment).
+- Validation JWT/Stage 1/Stage 2 PostgREST integration passed on run #69 / `46284410643`; three exact synthetic Stage 1/2 fixture pairs remain in validation DB pending owner-approved cleanup. Each has exactly one matching row per table; both immutability triggers are enabled. Resource/Auth cleanup verified. Do not claim current rerun fully clean until these rows are removed and zero-row verification is recorded.
+- R-018 migration/ACL/concurrency PASS in validation only. Trusted-IP ingress provenance and hosted function integration OPEN; no Edge Function deployed/invoked.
+- G-09: prior JWT/PostgREST checks PASS; current rerun cleanup pending. G-10: PASS for full M5/M4 candidate regression/build on `37efdee...` / run #70. G-11 PARTIAL / OPEN. G-12 complete for risk-report deliverable only. G-13 NOT ACCEPTED; O1–O7 owner decisions and explicit M5 acceptance pending.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production untouched. See [Session 49 report](session-reports/SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md).
+
+## Latest B2F gate review — 2026-11-29 (Senior Session 48)
+
+- R-018 student-facing unsubscribe control is implemented on the Notifications page and calls the existing server-first unsubscribe helper. It is candidate-only and must not be released before the matching Edge Function is deployed and integration-verified.
+- PR #13 exact head `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`: run #53 / `46284190712` passed 9/9 Deno tests and Edge Function type-check. Cloudflare Pages preview build on this SHA was IN_PROGRESS at report time.
+- R-018 validation migration and DB ACL/concurrency checks PASS only in `apexia-b2f-validation`; no Edge Function deployed/invoked. Trusted-IP ingress provenance remains OPEN.
+- Full M5/M4 regression on the final R-018 candidate, hosted/mock function integration, backup/restore, external consumers, monitoring/lifecycle and real student delivery remain OPEN. G-13 O1–O7 owner decisions and explicit M5 acceptance remain NOT ACCEPTED.
+- G-09 PASS only for its prior defined validation scope; G-10 PASS only on earlier exact SHA `7829316...` / run #65; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 48 report](session-reports/SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md).
+
+## Latest B2F gate review — 2026-11-29 (Senior Session 47: R-018 validation migration)
+
+- Owner-approved migration `20261129161814_r018_push_rate_limits_validation` applied only to `apexia-b2f-validation`; migration ledger now has 11 entries. Table/RPC ownership, RLS/no policies, no direct client/service_role table privileges and service_role-only RPC EXECUTE independently verified.
+- Concurrent test: 8 simultaneous calls at limit 3 => 3 allowed / 5 denied; invalid argument rejection and expired-window reset passed; synthetic test bucket rows cleaned (0 remaining).
+- Matching SQL artifact added to isolated R-018 branch. No Edge Function deployed. Production untouched.
+- **G-09 PASS** for prior accepted validation/JWT/PostgREST/fixture-cleanup scope. This R-018 database test is supplemental and does not expand G-09 to production.
+- **G-10 PASS only on exact prior SHA** `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65. Full M5/M4 regression/build has not yet run on current R-018 candidate.
+- **G-11 PARTIAL / OPEN.** Database dependency is applied/verified. R46-01 is resolved in the candidate with a bounded streaming reader and chunk-cancellation test; run #46 passed 9/9 Deno tests and Edge Function type-check. Trusted-IP provenance, hosted/mocked Edge Function integration, unsubscribe UI, backup/restore, external consumers, lifecycle/monitoring and real student delivery remain open.
+- **G-12 COMPLETE for independent risk-report deliverable only. G-13 NOT ACCEPTED**; O1–O7 owner decisions and explicit M5 acceptance remain pending.
+- PR #12 and PR #13 remain OPEN / DRAFT / UNMERGED. No Edge Function deployed; production untouched.
+
+**B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See [Session 47 report](session-reports/SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md).
+
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 45: R-018 source hardening)
+
+- **G-09 PASS** for the defined validation/JWT/PostgREST/fixture-cleanup scope (Sessions 41–43; run #65). This does not establish production compatibility.
+- **G-10 PASS only on prior exact implementation/test SHA** `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65. PR #13 adds separate Deno evidence (8/8 tests + type-check PASS on head `abe9966884db139464b44a6650631492380d5df8`); full M5/M4 regression/build has not yet run on the new R-018 source candidate.
+- **G-11 PARTIAL / OPEN.** R-018 source hardening is prepared on PR #13, but validation SQL dependency is not applied; validation has no deployed Edge Functions; no hosted function, real push delivery or unsubscribe UI is proven. Backup/restore, external/legacy consumers, lifecycle/monitoring, production compatibility and credential hygiene remain open.
+- **G-12 COMPLETE for independent risk-report deliverable only.** **G-13 NOT ACCEPTED**; authoritative O1–O7 checklist and owner decisions remain absent.
+- PR #12 remains OPEN / DRAFT / UNMERGED at `e5214702397edeb8da295342fd034efb7231cd7d`. PR #13 remains OPEN / DRAFT / UNMERGED at final control head `b357798ff5423ca8063b1feaa39226bb837f1366`; Deno-tested implementation SHA `abe9966884db139464b44a6650631492380d5df8` is followed by 22 control-record-only commits. Cloudflare Pages preview check run `141406606724` was IN_PROGRESS at report time.
+- Validation project `pvrkpqtajiitmogvorwz`: no `push_rate_limits` table or `consume_push_rate_limit` RPC and no deployed Edge Functions. No migration/write/deployment in Session 45. Production untouched.
+- R-019 is CLOSED after validation-only Actions secret setup and authenticated integration pass in run #65. R-018 remains OPEN pending owner approval for validation-only migration and complete integration tests.
+
+**B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See [Session 45 report](session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md).
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 44: G-11)
 
 - G-09 PASS for validation/JWT/PostgREST/fixture-cleanup scope (Session 43); G-10 PASS on exact SHA `7829316...` (run #65, five jobs).
@@ -135,3 +207,15 @@ The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups
 ## Senior Session 23 — B1 phase seal versus global acceptance gates (2026-11-27)
 
 The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is now **COMPLETE WITH QUALIFICATIONS** as a bounded evidence phase. This does **not** pass G-01: the global source universe remains non-exhaustive, PC-B-001 and PC-B-005 remain open, the 268/145/62 identity reconciliation is still a separate B2/CF-M5-07 dependency, and no exhaustive recruitment-site coverage is claimed. G-02 through G-13 are unchanged. M5 remains NOT ACCEPTED; M6 remains CLOSED. B2 is next but NOT STARTED in Session 23, per owner instruction.
+
+
+## Session 49 latest R-018 helper verification — 2026-11-29
+
+- New injectable `enforcePublicRateLimit()` unit coverage: missing trusted IP fails closed before RPC; RPC error/throw returns 503; denied bucket returns 429 and stops; shared and heartbeat limits use the expected distinct buckets and 600-second window.
+- Push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...`: **13/13 Deno tests and Edge Function type-check PASS**.
+- M5 227 tests, M4 regression and anonymous PostgREST pass on run #76 (`46285357428`); candidate build and Cloudflare preview on `c7d2691...` still IN_PROGRESS at this addendum. No function deployment or DB writes.
+
+
+## Session 50 additional R-018 integration finding — 2026-11-29
+
+- Source review found `app/push/client.ts` hardcodes the production Supabase Edge Function URL. Enabling the hard-off flag in a validation preview would direct browser requests to production. This is a blocker to hosted validation integration; require explicit environment-specific URL configuration and a fail-closed preview assertion before any enablement. No code changed; production untouched.

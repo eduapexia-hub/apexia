@@ -1,3 +1,79 @@
+## Latest verified update — 2026-11-29 (Senior Session 52 final candidate)
+
+- Final application/test candidate SHA: `de537bdebf8800f3d53b9a7f5551573767050b79`; PR #13 remains OPEN / DRAFT / UNMERGED.
+- Browser push endpoint isolation is enforced by explicit build environment + exact Supabase project ref + actual browser origin. A preview running with accidentally copied production build variables cannot call the production function URL.
+- Edge Function CORS and notification links are now environment-scoped through exact `APEXIA_APP_ENV` + `APEXIA_APP_ORIGIN` mapping. Missing/mismatched values fail closed. Validation branch origin: `https://senior-b2f-r018-hardening-20.apexiawb.pages.dev`.
+- Push security runs #91/#92 PASS: 15/15 Deno tests and Edge Function type-check. M5 run #95 PASS on `de537bdebf8800f3d53b9a7f5551573767050b79`: M5 227/227; M4 30/30; M3 189/189; M2B break-its 31/31; roles 6/6; anonymous PostgREST; full Next build; 1,300 static pages; 595-file source lock; bundle/routes/question-bank PASS.
+- Cloudflare Pages check 141427804600 PASS on exact SHA; [commit preview](https://45809ef8.apexiawb.pages.dev), [branch preview](https://senior-b2f-r018-hardening-20.apexiawb.pages.dev). Preview only, not production; manual browser smoke was not completed.
+- Validation DB recheck remains: 11 migrations including R-018; rate-limit table/RPC secured, zero rate-limit rows; exact Stage1/Stage2 fixture counts 0/0; both immutable triggers enabled; no validation Edge Functions deployed.
+- `R018_PUSH_ENABLED=false`; no Edge Function deployment/invocation, no DB writes/migrations, no secret changes, no PR merge, no production query or modification.
+- G-09 PASS for defined validation/JWT/PostgREST/cleanup scope; G-10 PASS on final exact SHA; G-11 PARTIAL/OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED because authoritative O1–O7 and owner decisions are absent.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 52 report](session-reports/SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md).
+
+
+## Latest verified update — 2026-11-29 (Senior Session 51: approved validation fixture cleanup)
+
+- Owner explicitly approved the exact cleanup limited to validation project `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`). A guarded transaction deleted only the three approved Stage 1 fixture rows and their three matching Stage 2 rows, after checking exact pre-counts and temporarily disabling only `m5_stage1_immutable` and `m5_stage2_append_only`; both were re-enabled before completion.
+- Independent post-cleanup read-only verification: matching Stage 1 rows **0**, matching Stage 2 rows **0**; both named triggers state `O` (enabled).
+- Production project `grpljrehqhauydoxvgwx` was not queried or modified. No migration, function deployment/invocation, secret/config change, feature-flag enablement, PR merge or production deployment.
+- The exact fixture-cleanup prerequisite is resolved; this alone does not constitute full G-09 acceptance. R-018 remains hard-off. The hardcoded production function URL in `app/push/client.ts` remains a release blocker; trusted-IP ingress proof/hostile-header validation also remains open and requires separate approval for hosted probing.
+- G-11 remains PARTIAL / OPEN; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions. **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 51 report](session-reports/SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md).
+
+## Latest verified update — 2026-11-29 (Senior Session 50: live branch, CI and validation recheck)
+
+- Verified PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`, PR #13 OPEN / DRAFT / UNMERGED, stacked on PR #12; PR #12 remains OPEN / DRAFT / UNMERGED.
+- Exact branch-head run #77 (`46285534736`) PASS: M5 227/227, anonymous PostgREST, candidate build, M4/M3/M2B regressions. The authenticated Stage 1/Stage 2 job is intentionally skipped on the R-018 branch to avoid creating more immutable fixtures.
+- Exact branch-head push-security run #68 (`46285534751`) PASS; prior code-bearing run #67 records 13/13 Deno tests and Edge Function type-check PASS.
+- Cloudflare check `141418748344` PASS on exact branch HEAD; branch preview only. No production deployment.
+- Validation project `pvrkpqtajiitmogvorwz` rechecked read-only: 11 migrations including R-018 rate-limit migration; push_rate_limits table exists; no Edge Functions deployed. The three exact pending fixture hashes still match 3 Stage 1 and 3 Stage 2 rows; both immutability triggers remain enabled.
+- No fixture cleanup, function deployment/invocation, database write, production query/change, PR merge or feature-flag enablement occurred. R-018 remains hard-off.
+- Trusted-IP provenance remains unproven by official Supabase docs; a validation-only spoofed-header probe requires separate approval. G-11 remains PARTIAL / OPEN; G-13 NOT ACCEPTED because authoritative O1–O7 wording/decisions remain unavailable.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 50 report](session-reports/SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md).
+
+## Latest verified update — 2026-11-29 (Senior Session 49: frozen-source-safe R-018 integration and full candidate regression)
+
+- Diagnosed the failed candidate build: `scripts/assert-preserved-lesson-source.mjs` correctly rejected R-018 modifications to frozen `components/PushSetup.tsx` and `lib/push.ts`. Did not weaken or update the 595-file source lock.
+- Migrated R-018 browser code into `app/push/PushSetup.tsx`, `app/push/client.ts` and `app/push/config.ts`; restored the two protected files byte-for-byte to the parent B2F baseline. `app/layout.tsx` selects legacy push while `R018_PUSH_ENABLED=false`; the new opt-out UI on `/notifications` is hidden until the flag is deliberately enabled after validation deployment and integration.
+- Current PR #13 head: `aed99ef541e6124f6757bd72138ec47f011a890c`; app source candidate commit: `37efdee2183d6b81c1791d57314b57bbb80d8953`. Latest head change after app source was workflow path-filter coverage only. PR #13 OPEN / DRAFT / UNMERGED; PR #12 remains parent OPEN / DRAFT / UNMERGED.
+- Full M5/M4 candidate run #70 / `46284724965` passed on source-identical application SHA `37efdee...`: 227/227 offline M5 tests; M4/M3/M2B regression; anonymous PostgREST checks; Next.js build; frozen-source lock (595 files); R-018 count assertions; gallery gate; bundle budgets; static routes; bank integrity (31 subjects, 51,027 entries, 51,027 unique IDs, zero duplicates). Admin bundle warnings remain (about 1.86 MB), but the configured budget script passed.
+- Push security run #61 / `46284876219` passed on current head `aed99ef...`: 9/9 Deno tests and Edge Function type-check. Run #71 / `46284876274` completed PASS on `aed99ef...`: M5 227/227, M4 regressions, anonymous PostgREST and full candidate build all passed. Documentation-only commits brought the branch to `f3a2f8c...`; runs #72/#73 recheck those records (in progress at this addendum). Cloudflare Pages branch preview succeeded on `aed99ef...`: https://senior-b2f-r018-hardening-20.apexiawb.pages.dev (preview only; no production deployment).
+- Full validation JWT/Stage 1/Stage 2 PostgREST integration passed on run #69 / `46284410643`, but it generated three exact synthetic fixture pairs in `apexia-b2f-validation`. Read-only verification found exactly one Stage 1 and one Stage 2 row for each key; both immutability triggers are enabled. Cleanup has NOT been executed; explicit owner approval is requested for these exact keys: `72118987ac2a605e39bac7309310076c310f81db17aa0f0ab1cd34089d0c54e5`, `d264ad9b21ba91579f93b6a28ef60a5bf5d6f83eb04602a9ea15cd23f052d5e5`, `b2a09253204b93eb6de89f6cb30bbc3198dc77644e470cf8dbb2e4f5fe339816`. Resource/Auth fixture cleanup was verified by CI. No other validation DB changes in this session.
+- R-018 validation rate-limit migration remains PASS only in `apexia-b2f-validation`; no Edge Function deployed or invoked. Trusted `cf-connecting-ip` ingress provenance remains OPEN.
+- G-10 full M5/M4 candidate regression/build now PASS for source-identical candidate `37efdee...` / run #70. G-09 prior JWT/PostgREST behavior passed, but this rerun's Stage 1/2 fixture cleanup remains pending, so do not claim the current rerun is fully clean. G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED (O1–O7 owner decisions pending).
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production project `grpljrehqhauydoxvgwx` remains untouched. See [Session 49 report](session-reports/SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md).
+
+## Latest verified update — 2026-11-29 (Senior Session 48: R-018 unsubscribe UI and candidate verification)
+
+- Added a student-facing “Turn Off Phone Alerts” control to `app/notifications/page.tsx`, wired to the existing server-first `disablePushNotifications()` helper in `lib/push.ts`. The UI reports success/failure and scopes the message to the current browser/device. This is candidate code only; it must not be released until the matching Edge Function version is deployed and integration-verified.
+- PR #13 head is `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`; PR #13 remains OPEN / DRAFT / UNMERGED and stacked on PR #12 at `e5214702397edeb8da295342fd034efb7231cd7d`.
+- GitHub Actions run #53 / `46284190712` on the exact PR merge candidate passed: 9/9 Deno security tests and `deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts`. The full Cloudflare Pages branch-preview build for this SHA was still IN_PROGRESS at the time of this update; it is not production.
+- R-018 database migration remains applied and verified only in `apexia-b2f-validation` (migration `20261129161814`); no Edge Function was deployed or invoked. The trusted `cf-connecting-ip` anti-spoofing guarantee at Supabase hosted ingress remains unverified.
+- Full M5/M4 regression on this final R-018 candidate is still not established. G-11 backup/restore, external consumer inventory, monitoring/lifecycle and real student delivery remain open. G-13 O1–O7 owner decisions and explicit M5 acceptance remain pending.
+- G-09 PASS only for the defined validation/JWT/PostgREST/fixture-cleanup scope; G-10 PASS only on the earlier exact SHA `7829316...` / run #65. G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production project `grpljrehqhauydoxvgwx` remains untouched. See [Session 48 report](session-reports/SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md).
+
+## Latest verified update — 2026-11-29 (Senior Session 47: R-018 validation migration applied)
+
+- Owner explicitly approved the exact R-018 `push_rate_limits` / `consume_push_rate_limit` migration for `apexia-b2f-validation` only. Applied via Supabase migration operation to project `pvrkpqtajiitmogvorwz`; migration version `20261129161814`, name `r018_push_rate_limits_validation_20261129`; validation ledger now has 11 migrations.
+- Independently verified table/RPC existence and postgres ownership, RLS enabled with zero policies, no direct anon/authenticated/service_role table privileges, RPC SECURITY DEFINER, EXECUTE denied to anon/authenticated and granted to service_role.
+- Eight concurrent service_role calls against limit 3 yielded exactly 3 allowed / 5 denied. Window-reset and invalid-input rejection checks passed. Four exact synthetic bucket keys created by tests were deleted; post-cleanup count 0.
+- Added matching SQL artifact `supabase/migrations/20261129161814_r018_push_rate_limits_validation.sql` to isolated R-018 branch. Applied through Supabase migration API; no local Supabase CLI workspace was available, so do not describe artifact as locally CLI-generated.
+- Validation security advisor now includes the expected RLS-enabled/no-policy INFO for this deny-by-default table; existing `is_owner_admin()` authenticated SECURITY DEFINER warning remains. No unrelated advisor changes.
+- No Edge Function deployed. R46-01 was resolved in the isolated source candidate: request bodies are read incrementally with an 8 KiB cap and stream cancellation; GitHub Actions run #46 passed 9/9 Deno tests and Edge Function type-check on PR #13. Trusted-IP header provenance, hosted RPC/function integration, unsubscribe UI, full M5/M4 regression, backup/restore, external consumer inventory, real student delivery and G-13 O1–O7 remain open.
+- G-09 PASS for prior accepted validation/JWT/PostgREST/fixture-cleanup scope. G-10 PASS only on exact prior SHA `7829316...` / run #65. G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production project `grpljrehqhauydoxvgwx` was not queried or modified. See [Session 47 report](session-reports/SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md).
+
+## Latest verified update — 2026-11-29 (Senior Session 45: B2F R-018 source hardening and gate recheck)
+
+- Recovered the complete Version 2.0 master protocol, Session 44 and relevant earlier reports. PR #12 remains OPEN / DRAFT / UNMERGED at candidate base `e5214702397edeb8da295342fd034efb7231cd7d`.
+- Prepared source-only R-018 hardening on isolated branch `senior/b2f-r018-hardening-2026-11-29`; PR #13 OPEN / DRAFT / UNMERGED, final control head `b357798ff5423ca8063b1feaa39226bb837f1366`, stacked on PR #12; Deno-tested implementation SHA `abe9966884db139464b44a6650631492380d5df8` is followed by 22 control-record-only commits. Added bounded JSON/body parsing, push-provider endpoint/key/target validation, atomic rate-limit RPC integration, ownership-bound heartbeat/unsubscribe, explicit unsubscribe helper, endpoint collision protection and canonical-origin CORS handling.
+- Deno workflow on PR #13 head: 8 tests passed; Edge Function type-check passed (runs #20 and #21). Cloudflare Pages PR preview check run `141406606724` was IN_PROGRESS at Session 45 report time; it is not production.
+- Validation project `pvrkpqtajiitmogvorwz`: ten migrations, PostgreSQL 17.12, two push operational tables; no `push_rate_limits` table or `consume_push_rate_limit` RPC; no deployed Edge Functions. No validation SQL writes/migrations or function deployments in this session.
+- The SQL dependency is a proposal only in `B2F_R018_VALIDATION_HARDENING_PROPOSAL.md`; explicit owner approval is required before a validation-only migration. The unsubscribe helper has no user-facing settings control yet. Full M5/M4 regression has not run on the new R-018 source SHA.
+- G-09 PASS for its validation/JWT/PostgREST/fixture-cleanup scope; G-10 PASS only on prior exact SHA `7829316...` / run #65; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- Backup/restore, external/legacy consumer inventory, end-user delivery proof and production security compatibility remain open. R-019 validation CI secret blocker is CLOSED after owner setup and run #65 authenticated integration success.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production untouched. See [Session 45 report](session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 44: G-11 operations and continuity recheck)
 
 - Production read-only recheck: project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY PostgreSQL 17.11; three Edge Functions ACTIVE (feed-fetcher v8, mail-lifeline v4, push-lifeline v3), all `verify_jwt=false`; five cron schedules active. Seven-day cron run history: 1,022 scheduled executions, 0 failed. Last 24h function-edge logs: 48 feed-fetcher, 49 mail-lifeline, 49 push-lifeline invocations; feed fetcher avg 16.3s/p95 ~30.0s/max 30.9s.
@@ -543,3 +619,16 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - Read-only production catalog comparison confirms its original mixed `resources_public_read` and `resources_owner_write` policies remain unchanged. No production database operation was performed.
 - PR #12 remains OPEN / DRAFT / UNMERGED, stacked on PR #11. Candidate branch before this control-record update: `senior/m5-b2f-acceptance-2026-11-29@b8e07fefd46f7f6b72905f01692bd51e9c92f6ec`; canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 - B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Real Auth-issued JWT/PostgREST tests, full persistence REST read-back/runtime proof, exact-SHA regression, production compatibility/backup/restore/rollback, and independent review remain open.
+
+
+## Session 49 R-018 fail-closed unit-test addendum — 2026-11-29
+
+- Extracted the public push rate-limit gate into `enforcePublicRateLimit()` with an injected RPC callback. Runtime behavior remains the same; the helper now has direct unit coverage for missing trusted IP (no RPC call, 503), returned/thrown RPC errors (503), denied bucket (429, stops), and shared/operation-specific caps/window.
+- Current push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...` passed **13/13 Deno tests** and Edge Function type-check.
+- Latest full M5/M4 run #76 (`46285357428`) on `c7d2691...`: 227 M5 tests, M4 regressions and anonymous PostgREST passed; candidate build still IN_PROGRESS at this addendum. Cloudflare Pages preview on this SHA also IN_PROGRESS. Previous candidate build and preview passed on earlier source-equivalent heads; no production deployment.
+- No DB changes or Edge Function deployment/invocation. Three validation Stage 1/2 fixture pairs remain pending explicit owner cleanup approval. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+## Session 50 source-review addendum — 2026-11-29
+
+- Additional review of `app/push/client.ts` found `PUSH_FN` hardcoded to production Supabase ref `grpljrehqhauydoxvgwx`. If R-018 is enabled in a validation preview, subscribe/heartbeat/unsubscribe would target production. Feature flag remains false; no request was sent. Before any validation integration, route the endpoint through an explicit environment-specific setting and assert preview cannot target production. No code changed.

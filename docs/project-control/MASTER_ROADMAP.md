@@ -1,4 +1,30 @@
+## Latest B2F execution overlay — 2026-11-29 (Senior Session 52 final candidate)
+
+- B2F remains an operational overlay within M5; canonical R1–R11 dependency order and M5 gates are unchanged.
+- Final source candidate `de537bdebf8800f3d53b9a7f5551573767050b79` enforces browser endpoint environment/project/runtime-origin isolation and Edge Function CORS/notification-link environment isolation. Missing or mismatched config fails closed; `R018_PUSH_ENABLED=false`.
+- M5 candidate run #95 PASS: M5 227/227, M4 30/30, M3 189/189, M2B 31/31, roles 6/6, full Next build, anonymous PostgREST, source lock, bundle/routes/question-bank; push-security #91/#92 15/15 + type-check; Cloudflare preview check 141427804600 PASS.
+- G-09 PASS for defined validation/JWT/PostgREST/fixture-cleanup scope. G-11 PARTIAL/OPEN: no trusted encrypted production backup/isolated PG17 restore, complete lifecycle/monitoring, external-consumer inventory or consented delivery. G-12 complete for independent risk-report deliverable only. G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- No validation Edge Function deployed; hosted integration, validation secrets/config verification and trusted-IP/hostile-header probe require separate approval. No production query/change; no feature-flag enablement; no PR merge. **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.**
+
 # Apexia Jobs — Master Roadmap
+
+## Latest B2F execution overlay — 2026-11-29 (Senior Session 52)
+
+- B2F remains an operational overlay within M5; canonical R1–R11 dependency order and M5 gates are unchanged.
+- R-018 browser endpoint separation is implemented on PR #13 candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`; exact environment/project allowlist, missing-config fail-closed behavior and preview-vs-production tests are in place. Feature flag remains false.
+- G-10 exact candidate CI PASS on SHA `5f97146164e83d65f48739f618c4305a6236cab4`: M5 227/227, M4 30/30, M3 189/189, M2B 31/31, roles 6/6, full candidate build, anonymous PostgREST, source lock, bundle/routes/question-bank; push-security 14/14 Deno + type-check. Cloudflare Pages check 141425112367 PASS on exact SHA; preview only, not production.
+- G-09 remains PASS for its defined validation/JWT/PostgREST/fixture-cleanup scope; validation database 0/0 fixture rows and both triggers enabled. No new authenticated integration run was performed on the R-018 branch because its fixture-creating job is intentionally skipped.
+- G-11 PARTIAL / OPEN: no trusted encrypted production backup/isolated PG17 restore, full lifecycle/monitoring, external-consumer inventory or consented delivery proof. G-12 complete for independent risk-report deliverable only. G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- No validation Edge Function deployed, no hosted hostile-header probe, no production query/change, no feature-flag enablement, no PR merge. **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.**
+
+## Latest B2F execution overlay — 2026-11-29 (Senior Session 45)
+
+- B2F remains an operational overlay within M5; canonical R1–R11 dependency order and M5 gates are unchanged.
+- B8/G-09 PASS for validation persistence/JWT/PostgREST/fixture-cleanup scope; B9/G-10 PASS only on prior exact SHA `7829316...` / run #65. PR #13's separate R-018 Deno tests (8/8) and type-check pass, but full M5/M4 regression on the new source candidate remains pending.
+- G-11 remains PARTIAL: R-018 source patch is in draft PR #13; SQL dependency is proposal-only, no validation function is deployed, and no end-user delivery is proven. Backup/restore, external consumers, monitoring and production compatibility remain open.
+- G-12 is complete for its risk-report deliverable only; G-13 is not accepted pending authoritative O1–O7 owner decisions. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+- PR #12 candidate head remains `e521470...`; PR #13 final control head is `1d82145...`; its Deno-tested implementation SHA is `abe9966...` with ten subsequent control-record-only commits. No production or validation DB writes, migrations, deployments or merges in Session 45.
+
 
 **Planning status:** Senior working plan derived from the independent M5 audit; owner approval remains required for scope changes and M5 exit criteria.  
 **Milestone:** M5 remains open. M6 is closed until explicit owner acceptance.
@@ -27,7 +53,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | R6 | Reader-family and capture completion | Evidence-backed dispositions and readers for applicable S3WaaS, WordPress, custom, NIC and archive routes, with pagination proof | PARTIAL |
 | R7 | Classifier ground truth | Independently labelled representative real notices and metrics; uncertain titles remain unclassified | BLOCKED |
 | R8 | Stage 1 / Stage 2 persistence | Actual deployed schema inventory and owner-approved immutable/additive persistence contract; non-production integration proof | VALIDATION SCOPE PASS — validation contract/migrations and authenticated anon/student/owner JWT + Stage1/Stage2 service-role REST write/read-back/idempotency/immutability passed on SHA 7829316; owner-approved exact fixture cleanup independently verified 0/0 with both triggers enabled (Session 43); production compatibility and backup/restore remain open |
-| R9 | Integration and regression | Reproducible final-candidate tests, source evidence, operational boundary and regression checks | IN PROGRESS — run #65 passed all five jobs on exact SHA 7829316; G-10 PASS; G-09 validation scope PASS; G-11 operations and G-13 owner acceptance remain open |
+| R9 | Integration and regression | Reproducible final-candidate tests, source evidence, operational boundary and regression checks | IN PROGRESS — exact candidate SHA 5f97146164e83d65f48739f618c4305a6236cab4 passed run #89 full M5/M4/M3/M2B/build/anon PostgREST and run #82 14/14 Deno/type-check; hosted function/ingress, G-11 and G-13 remain open |
 | R10 | M5 acceptance | Gate-by-gate evidence report, risks and owner acceptance record | NOT STARTED |
 | R11 | M6 proposal | Separate scope, architecture, cost/safety and owner approval after M5 acceptance | CLOSED / NOT ELIGIBLE |
 

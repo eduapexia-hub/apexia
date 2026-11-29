@@ -1,3 +1,7 @@
+| [SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md](SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md) | Senior — Session 52 R-018 endpoint isolation and exact-SHA regression | Final SHA de537bdebf8800f3d53b9a7f5551573767050b79; browser endpoint/runtime origin and Edge Function CORS/link environment isolation; push security 15/15; M5 227/227, M4 30/30, M3 189/189, M2B 31/31, roles 6/6, full build, anonymous PostgREST and Cloudflare preview PASS; G-11/G-13 remain open; no function deployment or production access. |
+| [SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md](SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md) | Senior — Session 52 R-018 endpoint isolation and exact-SHA regression | Removed hardcoded production push URL; exact env allowlist and fail-closed tests; run #82 14/14 Deno/type-check PASS; run #89 full M5/M4/M3/M2B/build/anon PostgREST PASS on 5f97146; Cloudflare preview PASS (check 141425112367; preview only); G-11/G-13 remain open; no function deployment or production access. |
+| [SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md](SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md) | Senior — Session 51 approved validation fixture cleanup | Owner-approved exact 3+3 validation-only synthetic fixture cleanup; independent 0/0 row verification and both immutability triggers enabled; production untouched; G-11/G-13 and R-018 integration blockers remain open. |
+| [SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md](SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md) | Senior — Session 50 B2F live recovery and validation recheck | Recovered the live PR stack; exact-head M5 227/227, M4/M3/M2B, anonymous PostgREST, build, push-security and Cloudflare preview pass; read-only validation check confirms three pending fixture pairs and both triggers enabled; no destructive action or deployment; G-11/G-13 remain open. |
 # Apexia Jobs — Session Reports Archive
 
 This folder is the cumulative, append-only session-report archive for Apexia Jobs.
@@ -39,6 +43,17 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 - Handover note for a fresh agent
 
 ## Session index
+
+| [SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md](SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md) | Senior — B2F R-018 frozen-source-safe migration and full regression | Moved R-018 browser code into app/push without weakening 595-file source lock; 227 M5 tests and M4 regressions pass; full candidate build, route/bundle/bank checks pass on 37efdee; 9/9 Deno/type-check pass; three validation Stage1/2 fixture pairs await owner cleanup approval; ingress, G-11 and G-13 remain open; B2F not sealed. |
+
+
+| [SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md](SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md) | Senior — B2F R-018 unsubscribe UI and candidate verification | Added Notifications-page phone-alert opt-out; run #53 passed 9/9 Deno tests and Edge Function type-check; Cloudflare preview pending at report time; no Edge Function deployment/invocation; trusted-IP ingress, full regression, G-11 and G-13 remain open; production untouched; B2F not sealed. |
+
+
+| [SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md](SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md) | Senior — R-018 validation migration and verification | Owner-approved validation-only rate-limit migration applied; RLS/ACL and 8-way concurrent limiter tests pass; bounded streaming request-body fix added; run #46 passes 9/9 Deno tests and type-check; trusted-IP ingress and hosted integration remain open; no Edge Function deployed; production untouched; B2F NOT SEALED. |
+
+
+| [SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md](SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md) | Senior — B2F relay takeover and R-018 independent review | Re-read master protocol; independently rechecked validation DB and R-018 source/tests; found unbounded post-buffer body-size enforcement and unverified trusted-IP boundary; no DB writes or deployments. B2F NOT SEALED; awaiting exact validation migration approval. |
 
 | [SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md](SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md) | Senior — independent B2F validation checkpoint | Rechecked live PR stack, exact-SHA run #62, validation resources policies and persistence ACLs; confirmed zero fixtures. G-10 PASS; G-09/G-11 partial, G-12 incomplete, G-13 not accepted. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
 
@@ -144,3 +159,12 @@ Newest reports appear first.
 | [SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md](SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) | Senior — B2F live-state reconciliation | Re-read master protocol and Session 39; verified PR #12 live HEAD 401a9a8, established ten subsequent commits are documentation-only, rechecked validation migration/policies and zero fixture counts. G-09/G-11 remain partial; exact-SHA CI, JWT/REST, backup/restore and O1–O7 owner decisions remain open. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
 
 | [SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md](SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) | Senior — B2F authenticated validation | Confirmed validation-only Actions secret; all five CI jobs passed on SHA 7829316; real anon/student/owner JWT and Stage 1/Stage 2 PostgREST integration passed. Two immutable synthetic validation rows remain pending owner-approved cleanup. Production untouched; B2F NOT SEALED. |
+
+
+## New reports — 2026-11-29 (Session 45)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md](SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md) | Senior — B2F R-018 source hardening and gate recheck | Read master protocol and Session 44; prepared isolated PR #13 source-only push hardening; Deno 8/8 and type-check passed; validation migration remains proposal-only; no DB writes/deployments; G-11 partial, G-13 pending, B2F not sealed. |
+
+| [SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md](SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md) | Senior — Session 49 R-018 helper hardening addendum | Added injectable fail-closed rate-limit helper and four tests; 13/13 Deno tests/type-check pass on c7d2691; M5/M4/anon pass, latest full build and preview pending; no DB/function deploy; fixture cleanup approval, ingress, G-11 and G-13 remain open. |

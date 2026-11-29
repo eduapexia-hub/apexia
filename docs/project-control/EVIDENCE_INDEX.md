@@ -285,3 +285,16 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 
 
 **B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). B1 remains COMPLETE WITH QUALIFICATIONS; PC-B-001/005 remain open; G-01 remains not passed; B2 not started.
+
+
+## Senior Session 45 — B2F R-018 source hardening
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| Session 45 report | `docs/project-control/session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md` | R-018 implementation scope, exact branch/PR/SHA, tests, no-change boundaries and remaining G-11/G-13 blockers |
+| PR #13 | https://github.com/eduapexia-hub/apexia/pull/13 | Isolated source-only push hardening branch stacked on PR #12; no merge/deployment |
+| Deno tests and type-check | GitHub Actions runs #20 `46282177029` and #21 `46282185115` | Eight push-security tests passed and Edge Function source type-check passed on PR #13 head `abe9966884db139464b44a6650631492380d5df8` |
+| R-018 SQL proposal | `docs/project-control/B2F_R018_VALIDATION_HARDENING_PROPOSAL.md` | Proposed validation-only rate-limit table/RPC; not a migration and not applied |
+| Supabase CORS guidance | https://supabase.com/docs/guides/functions/cors | Official requirement to handle browser OPTIONS preflight and CORS headers for browser-invoked Edge Functions |
+
+**Boundary:** no validation DB write/migration, no Edge Function deployment, no production change, no PR merge. Cloudflare Pages preview was still in progress at report time; no production deployment is inferred.

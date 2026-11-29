@@ -1,3 +1,52 @@
+## Session 52 final candidate — 2026-11-29
+
+- **RESOLVED — browser endpoint risk:** explicit environment/project allowlist plus actual runtime browser-origin check; no production fallback.
+- **RESOLVED — Edge Function CORS/link risk:** exact `APEXIA_APP_ENV` + `APEXIA_APP_ORIGIN` mapping scopes CORS and notification links. Missing/mismatched config fails closed. Validation origin is the stable branch preview host.
+- **AUTOMATED PASS:** push-security runs #91/#92, 15/15 Deno tests + Edge Function type-check; M5 run #95 on `de537bdebf8800f3d53b9a7f5551573767050b79`: M5 227/227, M4 30/30, M3 189/189, M2B 31/31, roles 6/6, anonymous PostgREST, full Next.js build, 1,300 pages, source lock, bundle/routes/question-bank; Cloudflare check 141427804600 PASS.
+- **OPEN hosted integration:** no Edge Function deployed to validation; actual validation Edge Function environment/secrets are not verified; trusted `cf-connecting-ip` ingress provenance and hostile-header probe remain open. Separate explicit owner approval is required. Keep `R018_PUSH_ENABLED=false`.
+- **OPEN G-11:** trusted-computer encrypted production backup/off-site copy and isolated PG17 restore/rollback, external/legacy consumer inventory, lifecycle/monitoring and consented delivery remain outstanding.
+- **OPEN G-13:** authoritative O1–O7 checklist and owner decisions remain unavailable.
+- Validation DB state independently rechecked: Stage1/Stage2 fixture counts 0/0, both immutability triggers enabled, R-018 table/RPC secured, no validation Edge Functions deployed. Production not queried or modified.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.**
+
+
+## Session 51 — 2026-11-29 approved fixture cleanup
+
+- **RESOLVED:** The exact three synthetic Stage 1 / Stage 2 fixture pairs from Session 49 were removed from validation project `pvrkpqtajiitmogvorwz` under explicit owner approval. Independent verification: 0 matching rows in both tables; both named immutability triggers enabled. No other rows targeted.
+- **OPEN release blocker:** `app/push/client.ts` hardcodes the production Supabase function URL. Must replace with explicit fail-closed environment-specific endpoint selection and add assertions that validation preview cannot target production. Keep `R018_PUSH_ENABLED=false` until all hosted integration gates pass.
+- **OPEN hosted security blocker:** Supabase-hosted `cf-connecting-ip` overwrite/provenance remains unproven. Validation-only hostile-header probe requires separate explicit owner approval; do not fall back to caller-controlled forwarding headers.
+- G-11 backup/restore, external consumer inventory, lifecycle/monitoring and consented real delivery remain open. G-13 authoritative O1–O7 checklist/owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+## Session 50 — 2026-11-29 live candidate and validation recheck
+
+- Exact PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`; run #77 PASS (227 M5 tests, M4/M3/M2B, anonymous PostgREST, candidate build); run #68 push-security PASS; Cloudflare check `141418748344` PASS on exact head (preview only).
+- Validation-only project read-only check confirms three exact synthetic Stage1/Stage2 fixture pairs remain (3 rows in each table); both immutability triggers enabled. Cleanup not executed; explicit approval for the exact keys remains required.
+- No Edge Function deployed; `R018_PUSH_ENABLED=false`. Official Supabase docs retrieved do not conclusively establish that caller-supplied `cf-connecting-ip` is overwritten before hosted Deno runtime. Validation spoofed-header probe requires separate approval.
+- G-11 remains PARTIAL / OPEN: trusted-computer encrypted backup and isolated PG17 restore, external consumer inventory, lifecycle/monitoring and consented real delivery evidence remain outstanding. G-13 remains NOT ACCEPTED: exact O1–O7 checklist absent from accessible records.
+- Production remains untouched; PR #12/#13 remain draft/open/unmerged. B2F NOT SEALED; B2G BLOCKED.
+
+## Session 49 — 2026-11-29 frozen-source-safe R-018 and full candidate regression
+
+- Candidate build failure was traced to the frozen-source guard rejecting modifications to `components/PushSetup.tsx` and `lib/push.ts`. Fixed correctly by restoring those files byte-for-byte and moving R-018 code into `app/push/`; no lock/script weakening. Feature flag hard-off until matching Edge Function deployment and integration.
+- Run #70 / `46284724965` PASS: 227 M5 tests; M4/M3/M2B regressions; anonymous PostgREST; full Next.js build; 595-file source lock; R-018 count, gallery, bundle, route and question-bank checks. Push security run #61 / `46284876219` PASS 9/9 Deno + type-check. Run #71 / `46284876274` completed PASS (M5 227/227, M4, anonymous PostgREST, full candidate build); documentation-only runs #72/#73 are rechecking records. Cloudflare preview on `aed99ef...` succeeded (branch preview only; production untouched).
+- Validation integration run #69 passed but created three exact Stage 1/2 fixture pairs; each currently has one row in each table and both triggers remain enabled. Owner approval requested for exact cleanup. Resource/Auth fixture cleanup verified. No Stage1/2 deletion executed.
+- Trusted-IP ingress provenance, hosted function integration, G-11 backup/restore/consumer/lifecycle/delivery, G-13 O1–O7 decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+## Session 48 — 2026-11-29 R-018 unsubscribe UI and candidate CI
+
+- Added a student-facing phone-alert opt-out control to the Notifications page, wired to the existing server-first unsubscribe helper. This is not production-ready until the matching Edge Function version is deployed and integration-tested.
+- PR #13 head `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`; Actions run #53 passed 9/9 Deno tests and Edge Function type-check. Cloudflare Pages branch preview build was still in progress at report time.
+- R-018 validation migration/ACL/concurrency checks pass in validation only. Trusted-IP ingress provenance and hosted function/RPC integration remain open; no Edge Function deployment or invocation occurred.
+- Full M5/M4 candidate regression, G-11 backup/restore, external consumer inventory, monitoring/lifecycle, real student delivery, and G-13 O1–O7 owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Production untouched.
+
+## Session 45 — 2026-11-29 B2F R-018 source hardening update
+
+- R-018 source-only hardening is prepared on PR #13, branch `senior/b2f-r018-hardening-2026-11-29`, head `abe9966884db139464b44a6650631492380d5df8`, stacked on PR #12. Deno 8/8 and Edge Function type-check passed; Cloudflare Pages preview was in progress at report time.
+- Validation database still has no `push_rate_limits` table or `consume_push_rate_limit` RPC; validation has no deployed Edge Functions. The SQL proposal is not a migration and was not applied. Explicit owner approval is required before validation-only schema application.
+- R-018 remains OPEN: source code is not deployed; the unsubscribe helper has no settings UI; full validation DB/RPC/hosted-function tests and full M5/M4 regression remain outstanding. Production remains untouched.
+- R-019 validation CI credential blocker is CLOSED: owner configured the validation-only Actions secret and the authenticated student/owner JWT + Stage1/Stage2 REST integration passed in run #65.
+- B2F-BACKUP-001 and B2F-SEC-002 remain CRITICAL / OPEN. No encrypted production backup/restore, external consumer inventory, end-user delivery proof or production security remediation was completed. G-13 remains pending O1–O7 owner decisions.
+
 ## Session 44 — 2026-11-29 G-11 operations and continuity recheck
 
 - **Runtime:** five production cron jobs active; 1,022 runs / 0 failures in seven days. Three Edge Functions ACTIVE; 146 function-edge invocations in 24h. All 24 enabled feed sources checked within 24h; 82 feed items created. HTTP/scheduler success does not establish student delivery.
@@ -190,5 +239,15 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 - **PC-B-005 remains OPEN:** central-government employers/institutions in West Bengal remain a separate scope lane pending an owner decision. The B1 seal does not silently include or exclude this lane.
 - These residuals are carried forward, not waived. They do not prevent the owner-authorised closure of the B1 evidence phase; they continue to qualify global R1 completeness and G-01. B2 has not started.
 
-| R-018 | MEDIUM | Public push subscription abuse controls | Production `push-lifeline` has `verify_jwt=false` and intentionally public `subscribe`/`heartbeat` modes that write through service_role; deployed source matches repository | No function-level rate limit or abuse control was verified in source; hosting/network-layer controls are unknown | Review payload validation, origin policy, per-IP/device rate limits, deduplication and monitoring; preserve public subscribe contract until an approved replacement exists | Senior + Owner | OPEN — Session 44 confirms public unauthenticated subscribe/heartbeat have no evident request-size guard, endpoint allowlist/ownership check, rate limiting or explicit unsubscribe; zero production push subscriptions; 1,555 news log entries but aggregate sends 0. Shared invocation credential is stored literally in cron command text (value omitted); no production change |
-| R-019 | HIGH | Secure validation CI credential | Authenticated student/owner JWT and Stage1/Stage2 service-role PostgREST integration harness is ready; CI skipped the authenticated step because `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is absent | Cannot prove real authenticated RLS and persistence REST writes/read-back without a protected validation service-role key | Owner adds GitHub repository Actions secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` using the `apexia-b2f-validation` service-role key only; never use production key or paste into chat | Owner | OPEN — single secure credential setup required |
+| R-018 | MEDIUM | Public push subscription abuse controls | Production `push-lifeline` has `verify_jwt=false` and public `subscribe`/`heartbeat` modes using service_role; Session 44 identified missing body-size guard, endpoint allowlist/ownership validation, rate limit and unsubscribe; zero production push subscriptions and 1,555 news logs with aggregate sends 0 | Public endpoint abuse/DoS and endpoint takeover risk; actual delivery is not established; shared cron invocation credential and broad operational table grants remain separate production concerns | Review/approve the validation-only `push_rate_limits` + `consume_push_rate_limit` migration in the Session 45 proposal; run full validation tests; wire unsubscribe settings UI; obtain separate production approval only after backup/restore and compatibility evidence | Senior + Owner | OPEN — PR #13 source-only hardening prepared; Deno 8/8 + type-check PASS; validation migration not applied, function not deployed, no user-facing unsubscribe UI; production unchanged |
+| R-019 | HIGH | Secure validation CI credential | Authenticated student/owner JWT and Stage1/Stage2 service-role PostgREST integration harness required a protected validation-only GitHub Actions secret | Without the secret, live authenticated RLS and persistence REST integration could not run | Owner configured `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` with the validation project's service-role key only; retain it in GitHub Secrets, never in chat or source | Owner | CLOSED — secret presence detected without disclosure; authenticated anon/student/owner JWT and Stage1/Stage2 REST integration passed in run #65 on exact SHA `7829316...` |
+
+## Session 49 latest R-018 test work
+
+- Added direct unit tests for fail-closed rate limiting (missing trusted IP, returned/thrown RPC failure, denied bucket, expected bucket caps). Push-security runs #66/#67 pass 13/13 Deno tests and Edge Function type-check on `c7d2691...`.
+- Run #76 M5 227 / M4 / anonymous PostgREST checks pass; full candidate build and Cloudflare preview still in progress. No function deployment or DB changes.
+
+
+## Session 50 additional blocker — R-018 browser endpoint targets production
+
+- `app/push/client.ts` hardcodes `PUSH_FN` to production project ref `grpljrehqhauydoxvgwx`. If `R018_PUSH_ENABLED` is enabled in a validation/preview build, subscribe/heartbeat/unsubscribe calls target production, not validation. The flag is currently false and no request was sent. Fix with explicit environment-specific endpoint configuration, fail closed when unset, and test that validation preview cannot resolve to production before deploying/invoking the validation function. No code changes in Session 50.
