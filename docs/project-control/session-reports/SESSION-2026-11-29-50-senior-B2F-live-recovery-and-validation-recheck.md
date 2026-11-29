@@ -79,3 +79,15 @@ Read-only recovery and verification only. No application source, tests, migratio
 6. Keep PR #12/#13 draft and unmerged; do not begin B2G until B2F is genuinely sealed.
 
 **Handover:** Resume from the final branch head containing this report and control-record update. Production project `grpljrehqhauydoxvgwx` remains untouched.
+
+
+## 8. Additional R-018 integration finding from source review
+
+- Inspected the actual candidate Edge Function, security helper/tests, browser client and hard-off config.
+- **New integration blocker:** `app/push/client.ts` hardcodes `PUSH_FN` to the production Supabase project URL (`grpljrehqhauydoxvgwx`). Therefore, if `R018_PUSH_ENABLED` were enabled in a validation/preview build, the subscribe/heartbeat/unsubscribe browser requests would target production rather than `apexia-b2f-validation`. This has not been exercised because the feature flag remains `false`.
+- Do not enable the flag or deploy the UI. Before validation integration, make the function URL environment-selectable with an explicit validation value in preview and a separately verified production value; do not rely on an implicit production fallback. Add build/runtime assertions proving the validation preview cannot target production.
+- This is a source-review finding only; no code was changed. It joins the existing hosted integration and trusted-ingress blockers.
+
+## 9. Final handover addendum
+
+The exact branch code SHA verified in CI was `55d869e2a9186b2cd04783421c39bc5fa543d21d`; Session 50 documentation/control commits followed. The branch is documentation-only ahead of that code SHA. B2F remains NOT SEALED; B2G BLOCKED; production untouched.
