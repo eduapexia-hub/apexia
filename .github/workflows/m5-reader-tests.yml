@@ -1,5 +1,7 @@
 name: M5 reader tests
 
+# Candidate branch regression is intentionally enabled for B2F handover; keep migration and project-control changes in the test path filters.
+
 on:
   push:
     branches:
