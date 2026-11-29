@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 47: R-018 validation migration applied)
+
+- Owner explicitly approved the exact R-018 `push_rate_limits` / `consume_push_rate_limit` migration for `apexia-b2f-validation` only. Applied via Supabase migration operation to project `pvrkpqtajiitmogvorwz`; migration version `20261129161814`, name `r018_push_rate_limits_validation_20261129`; validation ledger now has 11 migrations.
+- Independently verified table/RPC existence and postgres ownership, RLS enabled with zero policies, no direct anon/authenticated/service_role table privileges, RPC SECURITY DEFINER, EXECUTE denied to anon/authenticated and granted to service_role.
+- Eight concurrent service_role calls against limit 3 yielded exactly 3 allowed / 5 denied. Window-reset and invalid-input rejection checks passed. Four exact synthetic bucket keys created by tests were deleted; post-cleanup count 0.
+- Added matching SQL artifact `supabase/migrations/20261129161814_r018_push_rate_limits_validation.sql` to isolated R-018 branch. Applied through Supabase migration API; no local Supabase CLI workspace was available, so do not describe artifact as locally CLI-generated.
+- Validation security advisor now includes the expected RLS-enabled/no-policy INFO for this deny-by-default table; existing `is_owner_admin()` authenticated SECURITY DEFINER warning remains. No unrelated advisor changes.
+- No Edge Function deployed. R-018 source integration, bounded streaming body-limit rework, trusted-IP header provenance, unsubscribe UI, full M5/M4 regression, backup/restore, external consumer inventory, real student delivery and G-13 O1–O7 remain open.
+- G-09 PASS for prior accepted validation/JWT/PostgREST/fixture-cleanup scope. G-10 PASS only on exact prior SHA `7829316...` / run #65. G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production project `grpljrehqhauydoxvgwx` was not queried or modified. See [Session 47 report](session-reports/SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 45: B2F R-018 source hardening and gate recheck)
 
 - Recovered the complete Version 2.0 master protocol, Session 44 and relevant earlier reports. PR #12 remains OPEN / DRAFT / UNMERGED at candidate base `e5214702397edeb8da295342fd034efb7231cd7d`.
