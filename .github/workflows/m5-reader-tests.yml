@@ -106,6 +106,8 @@ jobs:
     env:
       SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
       SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
+      PUBLISHED_FIXTURE_ID: f0000000-0000-4000-8000-000000000001
+      DRAFT_FIXTURE_ID: f0000000-0000-4000-8000-000000000002
     steps:
       - name: Verify anonymous resources endpoint through real PostgREST
         shell: bash
@@ -114,10 +116,10 @@ jobs:
           status=$(curl --silent --show-error --output resources-anon.json --write-out '%{http_code}' \
             -H "apikey: ${SUPABASE_ANON_KEY}" \
             -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
-            "${SUPABASE_URL}/rest/v1/resources?select=id,status&limit=5")
+            "${SUPABASE_URL}/rest/v1/resources?select=id,status&id=in.(${PUBLISHED_FIXTURE_ID},${DRAFT_FIXTURE_ID})&limit=5")
           test "$status" = "200"
-          jq -e 'type == "array"' resources-anon.json >/dev/null
-          echo "PASS anonymous resources GET: HTTP 200; JSON array returned."
+          jq -e --arg pub "$PUBLISHED_FIXTURE_ID" --arg draft "$DRAFT_FIXTURE_ID" 'any(.[]; .id == $pub and .status == "published") and all(.[]; .id != $draft)' resources-anon.json >/dev/null
+          echo "PASS anonymous resources GET: published fixture visible; draft fixture hidden (HTTP 200)."
       - name: Verify anonymous role cannot read private persistence tables
         shell: bash
         run: |
