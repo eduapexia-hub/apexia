@@ -29,4 +29,4 @@ jobs:
       - name: Test bounded public push request validation
         run: deno test supabase/functions/push-lifeline/security_test.ts
       - name: Type-check the Edge Function source
-        run: deno check supabase/functions/push-lifeline/index.ts
+        run: deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts
