@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 follow-up: exact candidate regression)
+
+- GitHub Actions run #47 (`46268752787`) completed SUCCESS on candidate application/test SHA `9b923df127406cd7ddc31a7ef08c36164301354a`: compileall PASS; full offline M5 suite **220/220 PASS**, including 9/9 persistence adapter tests. Raw artifact ID `15313162137`, SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
+- The subsequent `17606f05efe4d1a447f55f2de4322dace0155a24` changes workflow path filters only; no application/test code changed after the tested SHA.
+- This satisfies the exact candidate offline-suite portion of regression evidence, but not all of G-10: M4 checks/build and broader integration/operations requirements remain to be reconciled.
+- PR #12 remains OPEN / DRAFT / UNMERGED. Production untouched. Validation DB unchanged in Session 37.
+- Real Auth-issued JWT/PostgREST, REST persistence/runtime wiring, backup/restore/rollback, external consumer inventory, production compatibility and independent acceptance remain open. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37: candidate CI and regression verification)
 
 - Verified PR #12 OPEN / DRAFT / UNMERGED; candidate branch `senior/m5-b2f-acceptance-2026-11-29`. Session start HEAD `46bbaf84084e87089b1efc86a88921f2c86a82c6`.
