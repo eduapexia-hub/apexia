@@ -116,3 +116,11 @@
 - The branch then advanced to `f3a2f8cd978df315a0d2b574e773ee452d8b5395` through documentation-only Session 49 records. Runs #72 and #73 are rechecking the cumulative PR diff; their authenticated fixture-creating job is skipped on this R-018 branch. At addendum time, #72/#73 were still in progress.
 - Cloudflare Pages preview on `aed99ef...` remained IN_PROGRESS; do not claim it passed until its check completes.
 - The three exact validation-only Stage 1/2 fixture pairs remain pending explicit owner cleanup approval. Trusted-IP ingress, hosted function integration, G-11 and G-13 remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+## Session 49 final preview addendum — 2026-11-29
+
+- Cloudflare Pages check on source/workflow head `aed99ef541e6124f6757bd72138ec47f011a890c` completed **SUCCESS**. Branch preview: https://senior-b2f-r018-hardening-20.apexiawb.pages.dev. This is a branch preview only; no production deployment or domain promotion occurred.
+- Full GitHub candidate build/regression on `aed99ef...` completed PASS in run #71 (`46284876274`); push security run #61 (`46284876219`) passed 9/9 Deno tests and Edge Function type-check. Documentation-only commits afterward are not application-source changes.
+- The preview does not enable R-018: `R018_PUSH_ENABLED=false` remains hard-off. Existing legacy push setup remains selected until the matching Edge Function is validation-deployed and integration-verified.
+- Three exact validation-only Stage 1/2 fixture pairs still await explicit owner cleanup approval. Trusted-IP ingress, hosted function integration, G-11 backup/restore/consumer/monitoring/delivery, and G-13 O1–O7 owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
