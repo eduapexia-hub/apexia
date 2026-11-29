@@ -78,7 +78,8 @@ No paid PITR add-on or paid compute branch was enabled. Production was not modif
 
 - Owner explicitly approved the resources RLS correction in validation only. Migration `20261129132705_b2f_validation_resources_public_read_role_split_20261129` is applied and represented by the matching SQL file in this directory.
 - Anonymous SELECT policy now checks only `status = 'published'`; authenticated SELECT permits published rows or owner-helper access. `resources_owner_write` remains authenticated-only and unchanged.
-- SQL role/JWT-claim-context RLS matrix passed for synthetic fixtures: anon sees published only; student sees published only; owner sees published and draft. Anon still cannot EXECUTE `is_owner_admin()`.\n- The unchanged owner-write policy was separately exercised: student INSERT was rejected (RLS 42501), student UPDATE affected zero rows, owner INSERT and UPDATE succeeded. All second-round synthetic Auth/profile/resource fixtures were also cleaned; final counts zero.
+- SQL role/JWT-claim-context RLS matrix passed for synthetic fixtures: anon sees published only; student sees published only; owner sees published and draft. Anon still cannot EXECUTE `is_owner_admin()`.
+- The unchanged owner-write policy was separately exercised: student INSERT was rejected (RLS 42501), student UPDATE affected zero rows, owner INSERT and UPDATE succeeded. All second-round synthetic Auth/profile/resource fixtures were also cleaned; final counts zero.
 - Synthetic Auth users, profiles and resources were deleted; final counts are all zero.
 - Security advisor remains at 15 deny-by-default no-policy INFO findings and one authenticated `is_owner_admin()` SECURITY DEFINER warning. This is not a clean advisor result.
 - Production remains untouched. Real Auth-issued JWT/PostgREST tests, full B2F acceptance, backup/restore and production compatibility remain open. B2F NOT SEALED.
