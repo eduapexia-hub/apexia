@@ -1,3 +1,10 @@
+## Session 51 — 2026-11-29 approved fixture cleanup
+
+- **RESOLVED:** The exact three synthetic Stage 1 / Stage 2 fixture pairs from Session 49 were removed from validation project `pvrkpqtajiitmogvorwz` under explicit owner approval. Independent verification: 0 matching rows in both tables; both named immutability triggers enabled. No other rows targeted.
+- **OPEN release blocker:** `app/push/client.ts` hardcodes the production Supabase function URL. Must replace with explicit fail-closed environment-specific endpoint selection and add assertions that validation preview cannot target production. Keep `R018_PUSH_ENABLED=false` until all hosted integration gates pass.
+- **OPEN hosted security blocker:** Supabase-hosted `cf-connecting-ip` overwrite/provenance remains unproven. Validation-only hostile-header probe requires separate explicit owner approval; do not fall back to caller-controlled forwarding headers.
+- G-11 backup/restore, external consumer inventory, lifecycle/monitoring and consented real delivery remain open. G-13 authoritative O1–O7 checklist/owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
 ## Session 50 — 2026-11-29 live candidate and validation recheck
 
 - Exact PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`; run #77 PASS (227 M5 tests, M4/M3/M2B, anonymous PostgREST, candidate build); run #68 push-security PASS; Cloudflare check `141418748344` PASS on exact head (preview only).
