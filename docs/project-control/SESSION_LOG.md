@@ -439,3 +439,14 @@
 - Report: `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md`.
 
 | 2026-11-29 | 40 | Senior — B2F live-state reconciliation | Recovered master protocol and Session 39; verified live PR #12 HEAD 401a9a8 and ten documentation-only commits after implementation SHA 7829316; rechecked validation migration ledger, policies and zero fixture counts. Updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and archive index. No code/DB/production changes. G-09/G-11 partial; G-13 pending owner O1–O7. B2F NOT SEALED; B2G BLOCKED. | [Session 40 report](session-reports/SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) |
+
+
+## 2026-11-29 — Senior Session 42: B2F relay recovery and post-integration recheck
+
+- Starting PR #12 head `63aed434cb68cd6721e36ddecc432b1a86eb4738`; branch `senior/m5-b2f-acceptance-2026-11-29`; PR remains OPEN / DRAFT / UNMERGED, stacked on PR #11.
+- Compared tested SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` to current head: 22 commits ahead, project-control/session-report-only paths.
+- Independently inspected run #65 / `46272954725`, attempt 2: all five jobs passed; authenticated JWT and Stage1/Stage2 service-role REST integration succeeded on exact SHA `7829316...`.
+- Read-only validation counts: resources 0; exact Stage1 synthetic fixture 1; exact Stage2 fixture 1; both immutability triggers enabled. Cleanup remains unexecuted pending explicit owner approval.
+- Rechecked production/validation security advisors and backup runbook. Production unchanged; backup/restore, external consumers, end-user delivery, R-018 and O1–O7 owner decisions remain open.
+- Added Session 42 report and indexed it. Updated CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER and MASTER_ROADMAP. No application, migration, database, deployment or merge changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `session-reports/SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md`. Report file commit: `b15ead3bd4e03e75a77fffca798f77e557056727`. The final control-record commit SHA is the ending branch SHA for this session.
