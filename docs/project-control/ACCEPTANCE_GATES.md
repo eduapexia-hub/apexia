@@ -29,7 +29,11 @@ B0 remains BLOCKED: the original 214-authority parser crosswalk and associated p
 J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 entries and merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. This contributes one bounded source-discovery batch only. G-01 remains PARTIAL / FAIL FOR COMPLETENESS CLAIM; G-02 remains FAIL; G-03 remains FAIL. The 268/145/62 populations are not reconciled, the original 214-authority crosswalk remains unavailable, and no canonical source-family or recruitment-role assignments were changed. The source review and limitations are in `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md`. All other gate states remain unchanged; M5 is NOT ACCEPTED and M6 remains CLOSED.
 
 
-**Current verdict:** M5 NOT ACCEPTED. M6 CLOSED.  
+**Current verdict:** M5 NOT ACCEPTED. M6 CLOSED.
+
+## B2F security/runtime acceptance overlay — 2026-11-29 (Senior Session 33)
+
+This is an owner-directed operational overlay, not a redefinition of the canonical M5 A–P work register. Production remains unchanged. The eight Jobs SECURITY DEFINER views, three directly readable Jobs base tables, `jobs.search` RPC, three service-only public-table client grants and seven SECURITY DEFINER function advisor findings are documented in `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md`. The compatibility investigation found no dependency in the reviewed static Jobs browser path, but external/legacy consumer inventory remains open. Policy-aware restriction of `is_owner_admin()`, preservation of service-role Edge Function calls and trigger behaviour must be validated before rollout. Backup/restore, REST/JWT, exact-SHA regression and independent review remain OPEN. B2F NOT SEALED; B2G BLOCKED.  
 **Rule:** Evidence state, implementation state and owner acceptance are separate. No gate is passed by activity count or a green build alone.
 
 | Gate | Required evidence | Current status | Reason / next action |
