@@ -95,3 +95,17 @@ The run is real GitHub-hosted Actions evidence, not a local simulation. It teste
 ## 9. Fresh-agent handover
 
 Start from the live PR #12 head, not a remembered SHA. Read this report, archive README, current state, blockers, acceptance gates and latest validation evidence. Production must remain untouched. The 220-test result is verified on `86a387a`, not yet on the latest candidate head. Continue from the candidate branch and preserve the owner-approved validation-only boundary.
+
+
+## 10. Follow-up exact candidate regression — run #47
+
+After the workflow path-filter refinement, GitHub Actions run [#47 / 46268752787](https://github.com/eduapexia-hub/apexia/actions/runs/46268752787) completed successfully:
+- Tested candidate implementation SHA: `9b923df127406cd7ddc31a7ef08c36164301354a`.
+- Compile all reader/test modules: PASS.
+- Full offline M5 suite: **220 passed, 0 failures, 0 errors**.
+- Runtime: 0.260 seconds (from preserved raw output).
+- Persistence adapter tests are included; all nine passed.
+- Artifact ID: `15313162137`; SHA-256: `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
+- The subsequent commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes only workflow path-filter configuration. No application code or tests changed after the tested SHA.
+
+This gives an exact-SHA full offline suite result for the candidate application/test tree at `9b923df`. It does not pass the broader G-10 gate by itself: required M4 regressions/build checks and the remaining integration/operational acceptance evidence still need reconciliation.
