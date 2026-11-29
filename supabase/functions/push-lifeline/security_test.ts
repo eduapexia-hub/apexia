@@ -1,5 +1,7 @@
 import {
   getTrustedClientIp,
+  corsHeadersForOrigin,
+  PUBLIC_APP_ORIGIN,
   isAllowedPushEndpoint,
   normalizePushSubscription,
   normalizePushTargets,
@@ -76,4 +78,11 @@ Deno.test("hashes rate-limit keys deterministically and compares subscription ow
   if (!sameSubscriptionKeys(normalized, normalized)) throw new Error("same subscription should match");
   const other = normalizePushSubscription({ ...validSub, keys: { p256dh: "C".repeat(87), auth: validSub.keys.auth } })!;
   if (sameSubscriptionKeys(normalized, other)) throw new Error("different keys should not match");
+});
+
+Deno.test("allows browser CORS only from the canonical application origin", () => {
+  const allowed = corsHeadersForOrigin(PUBLIC_APP_ORIGIN);
+  if (!allowed || allowed["Access-Control-Allow-Origin"] !== PUBLIC_APP_ORIGIN) throw new Error("canonical origin should be allowed");
+  if (corsHeadersForOrigin("https://attacker.example") !== null) throw new Error("foreign origin should be rejected");
+  if (corsHeadersForOrigin(null) === null) throw new Error("non-browser request should remain allowed");
 });
