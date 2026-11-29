@@ -324,3 +324,12 @@
 - Found client grants on three RLS/no-policy service-only public tables; Edge Functions use service_role. Identified two trigger search_path warnings, pg_net's 28 dependencies and disabled leaked-password protection.
 - Added design-only compatibility/remediation plan and Session 33 report. No production or validation DDL/DML, ACL, RLS, Auth, extension or deployment changes.
 - B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 34: independent validation security-remediation review
+
+- Reviewed the five B2F security migrations already applied to validation and independently checked current validation views, column grants, RLS policies, function modes/ACLs, service-table ACLs, default privileges and security advisor.
+- Confirmed the validation candidate has eight hidden legacy invoker views, seven curated invoker v2 views, safe column-level Jobs grants, invoker `jobs.search`, guarded owner/service count functions, authenticated-only owner helper, trigger functions with no direct client execution, and service-only mail/push tables.
+- Found one untested policy defect: `resources_public_read` still includes `is_owner_admin()` for anon even though anon EXECUTE is revoked; validation resources table is empty. Split policy before production port.
+- Superseded Session 33's broad-revocation recommendation with the validation chain as primary design reference. No production or validation DDL/DML/ACL/RLS/Auth/extension/settings changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
