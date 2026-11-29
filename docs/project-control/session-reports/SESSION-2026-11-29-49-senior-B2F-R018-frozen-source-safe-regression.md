@@ -124,3 +124,12 @@
 - Full GitHub candidate build/regression on `aed99ef...` completed PASS in run #71 (`46284876274`); push security run #61 (`46284876219`) passed 9/9 Deno tests and Edge Function type-check. Documentation-only commits afterward are not application-source changes.
 - The preview does not enable R-018: `R018_PUSH_ENABLED=false` remains hard-off. Existing legacy push setup remains selected until the matching Edge Function is validation-deployed and integration-verified.
 - Three exact validation-only Stage 1/2 fixture pairs still await explicit owner cleanup approval. Trusted-IP ingress, hosted function integration, G-11 backup/restore/consumer/monitoring/delivery, and G-13 O1–O7 owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+## Session 49 R-018 unit-test addendum — latest candidate `c7d2691`
+
+- Extracted `enforcePublicRateLimit()` from the Edge Function handler into `security.ts` with an injected consume-RPC callback. This preserves runtime behavior while allowing direct deterministic tests.
+- Added four tests: missing trusted-IP header fails closed without RPC; returned or thrown RPC failure fails closed with 503; denied bucket returns 429 and stops; shared + heartbeat buckets use distinct hashes and limits (120 / 60 over 600 seconds).
+- Push-security runs #66/#67 (`46285352245` / `46285357421`) pass **13/13 Deno tests** and Edge Function type-check on `c7d2691...`.
+- Run #76 (`46285357428`) on `c7d2691...`: 227 M5 tests, M4 regression and anonymous PostgREST pass; full candidate build was IN_PROGRESS at this addendum. Cloudflare Pages preview for this commit was also IN_PROGRESS. Earlier candidate run #71 passed the full build; no Edge Function deployed or invoked.
+- No DB changes in this addendum. Three exact validation Stage 1/2 fixture pairs remain pending owner-approved cleanup. Trusted-IP ingress provenance, hosted integration, G-11 and G-13 remain open. **B2F NOT SEALED; B2G BLOCKED.**

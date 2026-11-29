@@ -179,3 +179,10 @@ The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups
 ## Senior Session 23 — B1 phase seal versus global acceptance gates (2026-11-27)
 
 The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is now **COMPLETE WITH QUALIFICATIONS** as a bounded evidence phase. This does **not** pass G-01: the global source universe remains non-exhaustive, PC-B-001 and PC-B-005 remain open, the 268/145/62 identity reconciliation is still a separate B2/CF-M5-07 dependency, and no exhaustive recruitment-site coverage is claimed. G-02 through G-13 are unchanged. M5 remains NOT ACCEPTED; M6 remains CLOSED. B2 is next but NOT STARTED in Session 23, per owner instruction.
+
+
+## Session 49 latest R-018 helper verification — 2026-11-29
+
+- New injectable `enforcePublicRateLimit()` unit coverage: missing trusted IP fails closed before RPC; RPC error/throw returns 503; denied bucket returns 429 and stops; shared and heartbeat limits use the expected distinct buckets and 600-second window.
+- Push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...`: **13/13 Deno tests and Edge Function type-check PASS**.
+- M5 227 tests, M4 regression and anonymous PostgREST pass on run #76 (`46285357428`); candidate build and Cloudflare preview on `c7d2691...` still IN_PROGRESS at this addendum. No function deployment or DB writes.

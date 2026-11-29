@@ -587,3 +587,11 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - Read-only production catalog comparison confirms its original mixed `resources_public_read` and `resources_owner_write` policies remain unchanged. No production database operation was performed.
 - PR #12 remains OPEN / DRAFT / UNMERGED, stacked on PR #11. Candidate branch before this control-record update: `senior/m5-b2f-acceptance-2026-11-29@b8e07fefd46f7f6b72905f01692bd51e9c92f6ec`; canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
 - B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Real Auth-issued JWT/PostgREST tests, full persistence REST read-back/runtime proof, exact-SHA regression, production compatibility/backup/restore/rollback, and independent review remain open.
+
+
+## Session 49 R-018 fail-closed unit-test addendum — 2026-11-29
+
+- Extracted the public push rate-limit gate into `enforcePublicRateLimit()` with an injected RPC callback. Runtime behavior remains the same; the helper now has direct unit coverage for missing trusted IP (no RPC call, 503), returned/thrown RPC errors (503), denied bucket (429, stops), and shared/operation-specific caps/window.
+- Current push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...` passed **13/13 Deno tests** and Edge Function type-check.
+- Latest full M5/M4 run #76 (`46285357428`) on `c7d2691...`: 227 M5 tests, M4 regressions and anonymous PostgREST passed; candidate build still IN_PROGRESS at this addendum. Cloudflare Pages preview on this SHA also IN_PROGRESS. Previous candidate build and preview passed on earlier source-equivalent heads; no production deployment.
+- No DB changes or Edge Function deployment/invocation. Three validation Stage 1/2 fixture pairs remain pending explicit owner cleanup approval. B2F NOT SEALED; B2G BLOCKED; production untouched.

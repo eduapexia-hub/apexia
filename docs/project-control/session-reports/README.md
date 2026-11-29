@@ -162,3 +162,5 @@ Newest reports appear first.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md](SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md) | Senior — B2F R-018 source hardening and gate recheck | Read master protocol and Session 44; prepared isolated PR #13 source-only push hardening; Deno 8/8 and type-check passed; validation migration remains proposal-only; no DB writes/deployments; G-11 partial, G-13 pending, B2F not sealed. |
+
+| [SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md](SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md) | Senior — Session 49 R-018 helper hardening addendum | Added injectable fail-closed rate-limit helper and four tests; 13/13 Deno tests/type-check pass on c7d2691; M5/M4/anon pass, latest full build and preview pending; no DB/function deploy; fixture cleanup approval, ingress, G-11 and G-13 remain open. |
