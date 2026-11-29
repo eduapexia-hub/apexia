@@ -1,3 +1,5 @@
+| 2026-11-29 | 41 | Senior — B2F authenticated validation | Recovered master protocol and Session 40; reran previously skipped authenticated CI job #65 attempt 2 on SHA 7829316. GitHub detected validation-only secret; all five workflow jobs passed. Real anon/student/owner JWT and Stage 1/Stage 2 REST persistence/immutability tests passed. Resource/Auth/profile cleanup verified; one immutable persistence fixture pair remains pending explicit owner-approved validation-only cleanup SQL. Production untouched; B2F not sealed. | [Session 41 report](session-reports/SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) |
+
 # Session Log
 
 ## 2026-11-25 — Senior bootstrap and foundation audit
