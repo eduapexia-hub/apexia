@@ -3,7 +3,7 @@
 import { getPushFunctionUrl } from "./endpoint";
 export { getPushFunctionUrl };
 
-export const VAPID_PUBLIC_KEY = "BCNHfnzcf5hUO5jiF70y76lzkuo0j-klvXP5zQBN_cnlzrliLR3XZYrcIuoHlqUgp6hZDms_5srAw8z6YtUY744";
+export const VAPID_PUBLIC_KEY = "BJffTsg7bi5sMk0rMGOvVKAMAdpr9iXSAbkJGTj0WNt0UbzJgF9_gg7lHft86N-MMwrlbNH_FUWYNeDvEJWxJvo";
 
 /**
  * Resolve on demand so the browser's actual origin is checked as well as the
