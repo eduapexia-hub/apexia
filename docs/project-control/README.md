@@ -72,7 +72,7 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 
 ## B2F continuity — Session 33
 
-The latest owner-directed B2F work remains on draft PR #12. Session 33 added `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md` and its indexed report. The review found exposure beyond the eight Jobs views: three Jobs base tables and three service-only public tables also have anon/auth grants. Static Jobs search uses generated JSON; no dependency on the legacy Jobs views/RPC was found in reviewed source, but external/legacy consumers still require inventory. Policy-aware `is_owner_admin()` restrictions, trigger preservation, service_role Edge Function access, backup/restore, real JWT/REST and exact-SHA tests remain open. Production and validation are unchanged; B2F NOT SEALED and B2G BLOCKED.
+The latest owner-directed B2F work remains on draft PR #12 (`fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`; open, unmerged, stacked on PR #11). Session 33 added `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md` and its indexed report. The review found exposure beyond the eight Jobs views: three Jobs base tables and three service-only public tables also have anon/auth grants. Static Jobs search uses generated JSON; no dependency on the legacy Jobs views/RPC was found in reviewed source, but external/legacy consumers still require inventory. Policy-aware `is_owner_admin()` restrictions, trigger preservation, service_role Edge Function access, backup/restore, real JWT/REST and exact-SHA tests remain open. Production and validation are unchanged; B2F NOT SEALED and B2G BLOCKED.
 
 ## Key files
 
@@ -91,4 +91,4 @@ The latest owner-directed B2F work remains on draft PR #12. Session 33 added `do
 
 ## B2F continuity update — 2026-11-29
 
-The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-32 head before final status recording is `3e8d1eda8df027a0cc05b547a531cd205226084c`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
+The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-33 head is `fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
