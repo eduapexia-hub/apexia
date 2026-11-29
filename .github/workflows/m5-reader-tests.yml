@@ -69,3 +69,31 @@ jobs:
         run: |
           node app/jobs/_tests/m2b/composites.mjs
           node app/jobs/_tests/m2b/roles_regression.mjs
+
+  candidate-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_fX9w4CmmrUaguiG0Jd3efQ_RiHa5nlB
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run full candidate build and integrated assertions
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee candidate-build.log
+      - name: Preserve candidate build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-build-${{ github.sha }}
+          path: candidate-build.log
+          if-no-files-found: warn
+          retention-days: 14
