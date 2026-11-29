@@ -1,3 +1,11 @@
+## Session 40 — 2026-11-29 live B2F state reconciliation
+
+- PR #12 live head is `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`; ten commits after implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` modify only project-control/report paths. The earlier CURRENT_STATE head `3a4a244...` is stale.
+- No exact-SHA CI pass for the seven new harness guard tests was established in Session 40. The connector returned no PR-triggered workflow runs for checked SHAs; push-run state remains unverified.
+- Validation DB read-only recheck: ACTIVE_HEALTHY PostgreSQL 17.12; resources policies remain correctly split with owner-write preserved; resources, Stage 1 and Stage 2 counts are all zero.
+- G-09 remains open pending exact-SHA CI plus authenticated student/owner JWT and Stage 1/2 REST write/read-back/immutability/cleanup evidence. The validation-only Actions secret prerequisite remains to be confirmed; do not use or request the production key.
+- G-11 remains open pending encrypted backup and isolated PostgreSQL 17 restore/rollback, lifecycle/monitoring, external consumer inventory, end-user delivery and R-018 review.
+- G-13 remains NOT ACCEPTED pending the authoritative O1–O7 checklist and explicit owner decisions. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; production unchanged.
 # Blockers and Open Risks
 
 ## Session 39 — 2026-11-29 B2F G-09/G-11/G-12/G-13 recheck
