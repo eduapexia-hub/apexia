@@ -6,6 +6,7 @@
 - **Repository:** `eduapexia-hub/apexia`
 - **Branch:** `senior/m5-b2f-acceptance-2026-11-29`
 - **Verified starting HEAD:** `5ea4d0e37cb09eedad3d68efc160e702c551c404`
+- **Ending substantive-work checkpoint before final report metadata:** `261a1c0496a0d1e5f0de79e2a3eb31f78ad03d0e`.
 - **PR:** #12, open/draft/unmerged, stacked on PR #11.
 - **Production Supabase:** `grpljrehqhauydoxvgwx`, ACTIVE_HEALTHY.
 - **Validation Supabase:** `pvrkpqtajiitmogvorwz`, ACTIVE_HEALTHY.
