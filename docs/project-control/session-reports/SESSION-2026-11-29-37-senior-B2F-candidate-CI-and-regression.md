@@ -316,3 +316,35 @@ Performance advisor snapshot:
 These are recorded as separate performance review items; no index or policy changes were made in Session 37.
 
 No production advisor was queried for this step. Validation only; no schema, data, ACL, RLS or function changes.
+
+
+## 18. Prepared authenticated JWT and persistence REST integration harness — credential prerequisite
+
+Added `scripts/b2f_postgrest_integration.py` and the optional `validation-auth-postgrest` GitHub Actions job.
+
+The harness is designed to:
+- Create random validation-only student and owner Auth users using the Admin API; confirm actual password sign-in and obtain Auth-issued JWTs.
+- Verify anon/student see published only; owner sees published and draft.
+- Verify student INSERT/UPDATE denial and owner INSERT/UPDATE success over real PostgREST.
+- Run the actual `M5SupabasePersister` against Stage 1/Stage 2 tables using service_role; verify write/read-back and idempotent retry.
+- Verify service_role cannot UPDATE/DELETE immutable Stage 1/Stage 2 rows.
+- Automatically delete temporary resources and Auth users. Because service_role has no Stage 1/Stage 2 DELETE privilege, the script emits exact cleanup SQL for those synthetic persistence rows; the senior will run and verify that cleanup after the test.
+
+GitHub Actions run [#63 / 46272313786](https://github.com/eduapexia-hub/apexia/actions/runs/46272313786) completed SUCCESS:
+- Python M5 suite and script `py_compile`: PASS.
+- M4 regressions: PASS.
+- Static candidate build, bundle and route checks: PASS.
+- Anonymous PostgREST smoke: PASS.
+- Authenticated integration job: the test step was **SKIPPED**, because the protected validation service-role secret is not configured. The detection step confirmed the secret is absent without exposing any credential.
+
+### One owner action required
+
+Add a repository Actions secret named exactly:
+
+`APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY`
+
+Its value must be the service-role secret/key from **apexia-b2f-validation only**. Do not use the production project's key and do not paste the key into ChatGPT or commit it to the repository. Add it through GitHub repository Settings → Secrets and variables → Actions → New repository secret.
+
+Once the secret is saved, tell the senior; a new workflow run can be triggered without sharing the credential in chat. This is the only owner action currently needed to unlock real student/owner JWT and Stage 1/Stage 2 service-role REST testing.
+
+No Auth users, resources or persistence rows were created by run #63 because the authenticated integration step was skipped. Production remains untouched.
