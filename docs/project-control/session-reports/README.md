@@ -40,7 +40,7 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
-| [SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md](SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md) | Senior — R-018 validation migration and verification | Owner-approved validation-only rate-limit migration applied; RLS/ACL and 8-way concurrent limiter tests pass; synthetic rows cleaned; no Edge Function deployed; production untouched; B2F remains NOT SEALED. |
+| [SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md](SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md) | Senior — R-018 validation migration and verification | Owner-approved validation-only rate-limit migration applied; RLS/ACL and 8-way concurrent limiter tests pass; bounded streaming request-body fix added; run #46 passes 9/9 Deno tests and type-check; trusted-IP ingress and hosted integration remain open; no Edge Function deployed; production untouched; B2F NOT SEALED. |
 
 
 | [SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md](SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md) | Senior — B2F relay takeover and R-018 independent review | Re-read master protocol; independently rechecked validation DB and R-018 source/tests; found unbounded post-buffer body-size enforcement and unverified trusted-IP boundary; no DB writes or deployments. B2F NOT SEALED; awaiting exact validation migration approval. |
