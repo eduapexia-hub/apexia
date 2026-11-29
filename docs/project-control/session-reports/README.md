@@ -40,6 +40,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md](SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md) | Senior — B2F R-018 unsubscribe UI and candidate verification | Added Notifications-page phone-alert opt-out; run #53 passed 9/9 Deno tests and Edge Function type-check; Cloudflare preview pending at report time; no Edge Function deployment/invocation; trusted-IP ingress, full regression, G-11 and G-13 remain open; production untouched; B2F not sealed. |
+
+
 | [SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md](SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md) | Senior — R-018 validation migration and verification | Owner-approved validation-only rate-limit migration applied; RLS/ACL and 8-way concurrent limiter tests pass; bounded streaming request-body fix added; run #46 passes 9/9 Deno tests and type-check; trusted-IP ingress and hosted integration remain open; no Edge Function deployed; production untouched; B2F NOT SEALED. |
 
 
