@@ -50,6 +50,8 @@ Deno.test("enforces request method, media type, declared and actual body size, J
   if (wrongMethod.ok || wrongMethod.status !== 405) throw new Error("GET should be rejected");
   const wrongType = await parsePushRequest(new Request("https://local.test", { method: "POST", body: "{}", headers: { "content-type": "text/plain" } }));
   if (wrongType.ok || wrongType.status !== 415) throw new Error("non-JSON should be rejected");
+  const declaredTooLarge = await parsePushRequest(new Request("https://local.test", { method: "POST", body: "{}", headers: { "content-type": "application/json", "content-length": "9000" } }));
+  if (declaredTooLarge.ok || declaredTooLarge.status !== 413) throw new Error("oversized declared length should be rejected");
   const tooLarge = await parsePushRequest(new Request("https://local.test", { method: "POST", body: "x".repeat(8193), headers: { "content-type": "application/json" } }));
   if (tooLarge.ok || tooLarge.status !== 413) throw new Error("oversized body should be rejected");
   const invalid = await parsePushRequest(new Request("https://local.test", { method: "POST", body: "[1]", headers: { "content-type": "application/json" } }));
