@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 production runtime inventory)
+
+- Read-only production inspection found three ACTIVE Edge Functions: feed-fetcher v8; mail-lifeline v4; push-lifeline v3. Deployed source matches the repository byte-for-byte for all three.
+- All three have `verify_jwt=false`; feed-fetcher/mail-lifeline enforce `x-apexia-key`; push-lifeline exposes public subscribe/heartbeat and protects privileged modes with the custom key.
+- Five active cron schedules found: feed every 30 minutes; mail digest daily 02:30 UTC; mail instant at minutes 15/45; push news at minutes 5/35; push reengage daily 03:30 UTC.
+- Production trigger catalog confirms profile role-escalation, syllabus-map touch and Jobs notice live-version triggers.
+- These are catalog/source checks only; successful recent invocations and external consumers remain unverified. Public push subscribe/heartbeat abuse controls require review. No production changes.
+- B2F remains NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37: real PostgREST published/draft proof)
 
 - Exact candidate SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`; GitHub Actions run #62 (`46270655637`) SUCCESS, all four jobs.
