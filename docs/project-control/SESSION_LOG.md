@@ -310,3 +310,6 @@
 - **B1.6:** 495-row ledger structurally valid and unique; 13-row gap register retained. Corrected B1 work register status; normalized the pre-existing PC-001 row so WORK_REGISTER.csv now conforms to its 11-column header.
 - **GitHub:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after owner authorization and exact-head check against 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b. Diff contained documentation/evidence and project-control paths only. GitHub rejected a formal APPROVE review from the PR author account (self-approval disallowed); no review threads existed. No canonical/application/database/deployment changes. No application tests/build claimed.
 - **Stop point:** B2 remains OPEN / NOT STARTED. No B2 task or identity adjudication performed in Session 23. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+
+- 2026-11-29 — Senior Session 32: independently rechecked PR #12 stack and both Supabase projects; confirmed validation Stage 1/Stage 2 ACLs and production public-view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected B2F migration/status continuity records. B2F NOT SEALED; B2G BLOCKED.
