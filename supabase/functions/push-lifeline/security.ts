@@ -184,13 +184,35 @@ export function sameSubscriptionKeys(a: PushSubscription, b: PushSubscription): 
   return a.endpoint === b.endpoint && a.keys.p256dh === b.keys.p256dh && a.keys.auth === b.keys.auth;
 }
 
-export const PUBLIC_APP_ORIGIN = "https://apexiawb.pages.dev";
+export const PUSH_APP_ORIGINS = {
+  production: "https://apexiawb.pages.dev",
+  validation: "https://senior-b2f-r018-hardening-20.apexiawb.pages.dev",
+} as const;
 
-export function corsHeadersForOrigin(origin: string | null): Record<string, string> | null {
+export type PushAppEnvironment = keyof typeof PUSH_APP_ORIGINS;
+export const PUBLIC_APP_ORIGIN = PUSH_APP_ORIGINS.production;
+
+/**
+ * Require an exact environment/origin pair. A validation function must never
+ * emit production-site links or grant CORS to the production website.
+ */
+export function resolvePushAppOrigin(
+  configuredOrigin: string | undefined | null,
+  environment: string | undefined | null,
+): string | null {
+  if (environment !== "production" && environment !== "validation") return null;
+  if (!configuredOrigin || configuredOrigin !== PUSH_APP_ORIGINS[environment]) return null;
+  return configuredOrigin;
+}
+
+export function corsHeadersForOrigin(
+  origin: string | null,
+  allowedOrigin: string | null = PUBLIC_APP_ORIGIN,
+): Record<string, string> | null {
   if (!origin) return {};
-  if (origin !== PUBLIC_APP_ORIGIN) return null;
+  if (!allowedOrigin || origin !== allowedOrigin) return null;
   return {
-    "Access-Control-Allow-Origin": PUBLIC_APP_ORIGIN,
+    "Access-Control-Allow-Origin": allowedOrigin,
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
     "Vary": "Origin",

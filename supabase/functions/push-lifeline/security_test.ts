@@ -3,6 +3,8 @@ import {
   getTrustedClientIp,
   enforcePublicRateLimit,
   corsHeadersForOrigin,
+  resolvePushAppOrigin,
+  PUSH_APP_ORIGINS,
   PUBLIC_APP_ORIGIN,
   isAllowedPushEndpoint,
   normalizePushSubscription,
@@ -164,4 +166,22 @@ Deno.test("resolves only the exact push function for the declared Apexia environ
   if (resolvePushFunctionUrl(validation, undefined) !== null) throw new Error("missing environment must fail closed");
   if (resolvePushFunctionUrl("http://pvrkpqtajiitmogvorwz.supabase.co/functions/v1/push-lifeline", "validation") !== null) throw new Error("non-HTTPS endpoint must be rejected");
   if (resolvePushFunctionUrl(validation + "?override=1", "validation") !== null) throw new Error("query-bearing endpoint must be rejected");
+});
+
+
+Deno.test("push app origin and CORS are isolated by environment", () => {
+  const production = PUSH_APP_ORIGINS.production;
+  const validation = PUSH_APP_ORIGINS.validation;
+
+  if (resolvePushAppOrigin(validation, "validation") !== validation) throw new Error("validation origin should resolve");
+  if (resolvePushAppOrigin(production, "validation") !== null) throw new Error("validation function must reject production origin");
+  if (resolvePushAppOrigin(production, "production") !== production) throw new Error("production origin should resolve only in production");
+  if (resolvePushAppOrigin(validation, "production") !== null) throw new Error("production function must reject validation origin");
+  if (resolvePushAppOrigin(undefined, "validation") !== null) throw new Error("missing origin must fail closed");
+  if (resolvePushAppOrigin(validation, undefined) !== null) throw new Error("missing environment must fail closed");
+
+  const validationCors = corsHeadersForOrigin(validation, validation);
+  if (!validationCors || validationCors["Access-Control-Allow-Origin"] !== validation) throw new Error("validation origin should be allowed when explicitly configured");
+  if (corsHeadersForOrigin(production, validation) !== null) throw new Error("validation function must reject production-site CORS");
+  if (corsHeadersForOrigin(validation, null) !== null) throw new Error("missing configured origin must reject browser CORS");
 });

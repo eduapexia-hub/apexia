@@ -9,6 +9,7 @@ import webpush from "npm:web-push@3.6.7";
 import {
   enforcePublicRateLimit,
   corsHeadersForOrigin,
+  resolvePushAppOrigin,
   normalizePushSubscription,
   normalizePushTargets,
   parsePushRequest,
@@ -18,7 +19,10 @@ import {
 
 const KEY = Deno.env.get("APEXIA_FEED_KEY") ?? "";
 const sb = createClient(Deno.env.get("SUPABASE_URL") ?? "", Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "");
-const SITE = "https://apexiawb.pages.dev";
+const SITE = resolvePushAppOrigin(
+  Deno.env.get("APEXIA_APP_ORIGIN"),
+  Deno.env.get("APEXIA_APP_ENV"),
+);
 webpush.setVapidDetails("mailto:edu.apexia@gmail.com", Deno.env.get("VAPID_PUBLIC_KEY") ?? "", Deno.env.get("VAPID_PRIVATE_KEY") ?? "");
 
 interface Sub {
@@ -135,6 +139,9 @@ async function handlePushRequest(req: Request): Promise<Response> {
   }
 
   if (req.headers.get("x-apexia-key") !== KEY || !KEY) return new Response("forbidden", { status: 403 });
+  if ((mode === "test" || mode === "news" || mode === "reengage") && !SITE) {
+    return new Response("app origin unavailable", { status: 503 });
+  }
 
   if (mode === "test") {
     const { data: subs } = await sb.from("push_subscriptions").select("endpoint,subscription,targets,last_notified_at").eq("alerts", true).limit(5);
@@ -201,7 +208,7 @@ async function handlePushRequest(req: Request): Promise<Response> {
 }
 
 function withCors(req: Request, response: Response): Response {
-  const cors = corsHeadersForOrigin(req.headers.get("origin"));
+  const cors = corsHeadersForOrigin(req.headers.get("origin"), SITE);
   if (cors === null) return new Response("forbidden origin", { status: 403 });
   const headers = new Headers(response.headers);
   for (const [key, value] of Object.entries(cors)) headers.set(key, value);
@@ -210,7 +217,7 @@ function withCors(req: Request, response: Response): Response {
 
 Deno.serve(async (req) => {
   const origin = req.headers.get("origin");
-  if (origin && corsHeadersForOrigin(origin) === null) return new Response("forbidden origin", { status: 403 });
+  if (origin && corsHeadersForOrigin(origin, SITE) === null) return new Response("forbidden origin", { status: 403 });
   if (req.method === "OPTIONS") return withCors(req, new Response(null, { status: 204 }));
   const response = await handlePushRequest(req);
   return withCors(req, response);
