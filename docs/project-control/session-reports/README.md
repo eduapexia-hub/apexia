@@ -46,7 +46,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 | [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Run #62 on exact SHA 7626955 passed 220 M5 tests, M4/Life/M2B regressions and full build; real anon PostgREST confirmed published visible/draft hidden and Stage1/Stage2 denied; fixtures cleaned; student/owner JWT and backup/restore remain open. Production untouched; B2F NOT SEALED. |
 
 
-Newest reports appear first. This index is updated with each new report.
+Newest reports appear first.
+
+| [SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md](SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md) | Senior — owner-approved B2F validation fixture cleanup | Executed the exact approved validation-only deletion of one Stage 1 and one matching Stage 2 fixture; independent verification confirms zero matches and both immutability triggers enabled. Production untouched. G-09 validation scope PASS; B2F remains NOT SEALED pending G-11/G-13. | This index is updated with each new report.
 
 | [SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md](SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md) | Senior — B2F relay recovery and post-integration recheck | Independently verified run #65 all five jobs and authenticated JWT/Stage1/Stage2 REST tests on SHA 7829316; two exact immutable validation fixtures remain pending approval. Rechecked production/validation advisors, PR #12 and backup/owner-decision blockers. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
 
