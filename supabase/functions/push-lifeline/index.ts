@@ -7,13 +7,12 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 // @ts-ignore npm specifier (Supabase Edge runtime)
 import webpush from "npm:web-push@3.6.7";
 import {
-  getTrustedClientIp,
+  enforcePublicRateLimit,
   corsHeadersForOrigin,
   normalizePushSubscription,
   normalizePushTargets,
   parsePushRequest,
   sameSubscriptionKeys,
-  sha256Hex,
   type PushSubscription,
 } from "./security.ts";
 
@@ -45,28 +44,14 @@ function slugWords(slug: string): string[] {
 }
 
 async function publicRateLimit(req: Request, mode: "subscribe" | "heartbeat" | "unsubscribe"): Promise<Response | null> {
-  const ip = getTrustedClientIp(req);
-  if (!ip) return new Response("client address unavailable", { status: 503 });
-  const ipHash = await sha256Hex(ip);
-  const limits = [
-    { suffix: "all", max: 120 },
-    { suffix: mode, max: mode === "heartbeat" ? 60 : 5 },
-  ];
-  for (const limit of limits) {
-    const bucket = await sha256Hex(`${ipHash}|${limit.suffix}`);
+  return await enforcePublicRateLimit(req, mode, async (bucketKey, maxRequests, windowSeconds) => {
     const { data, error } = await sb.rpc("consume_push_rate_limit", {
-      p_bucket_key: bucket,
-      p_max_requests: limit.max,
-      p_window_seconds: 600,
+      p_bucket_key: bucketKey,
+      p_max_requests: maxRequests,
+      p_window_seconds: windowSeconds,
     });
-    if (error) {
-      // Fail closed: public service-role writes must never proceed without the limiter.
-      console.error("push rate limiter unavailable");
-      return new Response("temporarily unavailable", { status: 503 });
-    }
-    if (data !== true) return new Response("rate limit exceeded", { status: 429 });
-  }
-  return null;
+    return { data, error };
+  });
 }
 
 async function loadOwnedSubscription(subscription: PushSubscription): Promise<{ id: string } | null> {

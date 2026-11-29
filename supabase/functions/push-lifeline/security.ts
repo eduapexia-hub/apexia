@@ -137,6 +137,44 @@ export function getTrustedClientIp(req: Request): string | null {
   return value;
 }
 
+
+export type PublicPushMode = "subscribe" | "heartbeat" | "unsubscribe";
+export type ConsumeRateLimit = (
+  bucketKey: string,
+  maxRequests: number,
+  windowSeconds: number,
+) => Promise<{ data: unknown; error: unknown | null }>;
+
+/**
+ * Apply both the shared and operation-specific public buckets. The injected
+ * RPC keeps the fail-closed behavior independently testable without a live DB.
+ */
+export async function enforcePublicRateLimit(
+  req: Request,
+  mode: PublicPushMode,
+  consume: ConsumeRateLimit,
+): Promise<Response | null> {
+  const ip = getTrustedClientIp(req);
+  if (!ip) return new Response("client address unavailable", { status: 503 });
+  const ipHash = await sha256Hex(ip);
+  const limits = [
+    { suffix: "all", max: 120 },
+    { suffix: mode, max: mode === "heartbeat" ? 60 : 5 },
+  ];
+  for (const limit of limits) {
+    const bucket = await sha256Hex(`${ipHash}|${limit.suffix}`);
+    let result: { data: unknown; error: unknown | null };
+    try {
+      result = await consume(bucket, limit.max, 600);
+    } catch {
+      return new Response("temporarily unavailable", { status: 503 });
+    }
+    if (result.error) return new Response("temporarily unavailable", { status: 503 });
+    if (result.data !== true) return new Response("rate limit exceeded", { status: 429 });
+  }
+  return null;
+}
+
 export async function sha256Hex(value: string): Promise<string> {
   const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
   return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");

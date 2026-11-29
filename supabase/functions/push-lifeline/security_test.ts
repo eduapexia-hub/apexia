@@ -1,5 +1,6 @@
 import {
   getTrustedClientIp,
+  enforcePublicRateLimit,
   corsHeadersForOrigin,
   PUBLIC_APP_ORIGIN,
   isAllowedPushEndpoint,
@@ -106,4 +107,45 @@ Deno.test("allows browser CORS only from the canonical application origin", () =
   if (!allowed || allowed["Access-Control-Allow-Origin"] !== PUBLIC_APP_ORIGIN) throw new Error("canonical origin should be allowed");
   if (corsHeadersForOrigin("https://attacker.example") !== null) throw new Error("foreign origin should be rejected");
   if (corsHeadersForOrigin(null) === null) throw new Error("non-browser request should remain allowed");
+});
+
+
+Deno.test("fails closed without the trusted client-IP header and never calls the RPC", async () => {
+  let calls = 0;
+  const response = await enforcePublicRateLimit(
+    new Request("https://local.test", { headers: { "x-forwarded-for": "198.51.100.8" } }),
+    "subscribe",
+    async () => { calls++; return { data: true, error: null }; },
+  );
+  if (response?.status !== 503 || calls !== 0) throw new Error("missing trusted IP must fail closed before RPC");
+});
+
+Deno.test("fails closed when the rate-limit RPC errors or throws", async () => {
+  const request = new Request("https://local.test", { headers: { "cf-connecting-ip": "203.0.113.7" } });
+  const returnedError = await enforcePublicRateLimit(request, "subscribe", async () => ({ data: null, error: new Error("db unavailable") }));
+  if (returnedError?.status !== 503) throw new Error("RPC error must return 503");
+  const thrownError = await enforcePublicRateLimit(request, "subscribe", async () => { throw new Error("network unavailable"); });
+  if (thrownError?.status !== 503) throw new Error("RPC throw must return 503");
+});
+
+Deno.test("rejects a denied rate-limit bucket and stops before later buckets", async () => {
+  let calls = 0;
+  const response = await enforcePublicRateLimit(
+    new Request("https://local.test", { headers: { "cf-connecting-ip": "203.0.113.7" } }),
+    "unsubscribe",
+    async () => { calls++; return { data: false, error: null }; },
+  );
+  if (response?.status !== 429 || calls !== 1) throw new Error("denied bucket must stop the request");
+});
+
+Deno.test("uses shared and operation-specific buckets with the intended limits", async () => {
+  const calls: Array<{ key: string; max: number; window: number }> = [];
+  const response = await enforcePublicRateLimit(
+    new Request("https://local.test", { headers: { "cf-connecting-ip": "203.0.113.7" } }),
+    "heartbeat",
+    async (key, max, window) => { calls.push({ key, max, window }); return { data: true, error: null }; },
+  );
+  if (response !== null || calls.length !== 2) throw new Error("both rate-limit buckets should pass");
+  if (calls[0].max !== 120 || calls[1].max !== 60 || calls.some((call) => call.window !== 600)) throw new Error("unexpected rate-limit caps/window");
+  if (calls[0].key === calls[1].key) throw new Error("shared and heartbeat buckets must be distinct");
 });
