@@ -1,3 +1,4 @@
+| [SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md](SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md) | Senior — Session 51 approved validation fixture cleanup | Owner-approved exact 3+3 validation-only synthetic fixture cleanup; independent 0/0 row verification and both immutability triggers enabled; production untouched; G-11/G-13 and R-018 integration blockers remain open. |
 | [SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md](SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md) | Senior — Session 50 B2F live recovery and validation recheck | Recovered the live PR stack; exact-head M5 227/227, M4/M3/M2B, anonymous PostgREST, build, push-security and Cloudflare preview pass; read-only validation check confirms three pending fixture pairs and both triggers enabled; no destructive action or deployment; G-11/G-13 remain open. |
 # Apexia Jobs — Session Reports Archive
 
