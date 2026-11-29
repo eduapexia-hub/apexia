@@ -224,6 +224,8 @@ function withCors(req: Request, response: Response): Response {
 }
 
 Deno.serve(async (req) => {
+  const origin = req.headers.get("origin");
+  if (origin && corsHeadersForOrigin(origin) === null) return new Response("forbidden origin", { status: 403 });
   if (req.method === "OPTIONS") return withCors(req, new Response(null, { status: 204 }));
   const response = await handlePushRequest(req);
   return withCors(req, response);
