@@ -606,3 +606,8 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - Current push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...` passed **13/13 Deno tests** and Edge Function type-check.
 - Latest full M5/M4 run #76 (`46285357428`) on `c7d2691...`: 227 M5 tests, M4 regressions and anonymous PostgREST passed; candidate build still IN_PROGRESS at this addendum. Cloudflare Pages preview on this SHA also IN_PROGRESS. Previous candidate build and preview passed on earlier source-equivalent heads; no production deployment.
 - No DB changes or Edge Function deployment/invocation. Three validation Stage 1/2 fixture pairs remain pending explicit owner cleanup approval. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+## Session 50 source-review addendum — 2026-11-29
+
+- Additional review of `app/push/client.ts` found `PUSH_FN` hardcoded to production Supabase ref `grpljrehqhauydoxvgwx`. If R-018 is enabled in a validation preview, subscribe/heartbeat/unsubscribe would target production. Feature flag remains false; no request was sent. Before any validation integration, route the endpoint through an explicit environment-specific setting and assert preview cannot target production. No code changed.
