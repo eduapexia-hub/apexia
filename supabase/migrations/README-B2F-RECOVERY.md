@@ -14,7 +14,7 @@ These files are an evidence/recovery archive. They are **not an approved product
 
 ## Recovered validation ledger
 
-All nine migration records are now represented as SQL files in this directory:
+All ten migration records are now represented as SQL files in this directory:
 
 | Version | Name | Purpose |
 |---|---|---|
@@ -27,20 +27,21 @@ All nine migration records are now represented as SQL files in this directory:
 | 20261128185039 | b2f_staging_rls_initplan_optimization_20261128 | Wrap auth.uid() in SELECT for row policies |
 | 20261128185710 | b2f_staging_jobs_sequence_revoke_20261128 | Revoke client access to operational sequences |
 | 20261129125309 | m5_stage1_stage2_persistence | Dedicated immutable Stage 1 cards and append-only versioned Stage 2 enrichments (validation only) |
+| 20261129132705 | b2f_validation_resources_public_read_role_split_20261129 | Split anonymous published-only and authenticated published-or-owner resource reads (validation only) |
 
-The validation migration-list API returned nine entries on the 2026-11-29 recheck, matching the direct ledger count. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
+The validation migration-list API returned ten entries after Session 36, matching the direct ledger count and all ten SQL files in this archive. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
 
 ## Current verified state (2026-11-29)
 
 - Production project `apexia Project` remains unchanged by this work.
 - Validation project `apexia-b2f-validation` remains the isolated candidate.
-- Validation contains nine ledger entries and the nine SQL files here include the eight recovered B2F statements plus the owner-approved Stage 1/Stage 2 migration from their stored SQL statements (the repository files add one trailing newline for formatting).
+- Validation contains ten ledger entries; the tenth is the owner-approved resources read-policy split applied only to this validation project.
 - Validation security advisor currently reports 15 RLS-enabled tables without policies and one authenticated-executable SECURITY DEFINER helper, `public.is_owner_admin()`.
 - All 15 no-policy tables were checked for client table privileges: anon and authenticated have no SELECT, INSERT, UPDATE or DELETE privilege on any of them. Their no-policy state is therefore an intentional deny-by-default boundary, subject to future application contract review.
 - `public.is_owner_admin()` is the remaining SECURITY DEFINER helper needed by owner-only RLS policies. Its body checks `auth.uid()` against the owner profile, it has a fixed `search_path`, and it is executable by authenticated/service_role only (not anon). Its advisor warning is documented, not silently ignored.
 - All 15 validation jobs views have `security_invoker=true`; the seven v2 views project reduced public columns. Legacy view definitions remain present, but the base-table column ACLs prevent anon/authenticated from reading sensitive `contact` and `notes` fields.
 - Anonymous execution of `mail_sent_today()` and `push_sub_count()` is denied; service_role can execute both owner/service functions. The validation dataset is empty, so these calls returned zero counts.
-- No synthetic Auth users or student content rows were created. Stage 1/Stage 2 SQL-level synthetic insert/read-back, replay, versioning and rejection checks passed; the temporary rows were cleaned and both tables are empty. Real REST/JWT integration and backup/restore/rollback proof remain incomplete.
+- Session 36 created synthetic student/owner Auth users and published/draft resources to test anon/student/owner RLS visibility through SQL role impersonation with JWT claim context. Expected matrix passed (anon 1/0; student 1/0; owner 1/1); all synthetic Auth/profile/resource rows were deleted and cleanup counts verified zero. These are database-level role tests, not actual HTTP PostgREST requests with Auth-issued JWTs. Real REST/JWT integration and backup/restore/rollback proof remain incomplete.
 
 ## Production blockers found
 
@@ -71,3 +72,13 @@ No paid PITR add-on or paid compute branch was enabled. Production was not modif
 - SQL-level Stage 1/Stage 2 integrity, read-back, replay, versioning, FK and mutation-rejection tests were previously executed in Session 31. Session 32 rechecked the table ACLs and counts read-only.
 - Nine persistence unit cases were reproduced locally and passed 9/9, but the exact repository test suite was not run from a checkout; REST/JWT tests remain open.
 - Production remains unchanged and still has eight public SECURITY DEFINER views, seven flagged SECURITY DEFINER functions, and other advisor findings. B2F remains NOT SEALED.
+
+
+## Session 36 update — 2026-11-29
+
+- Owner explicitly approved the resources RLS correction in validation only. Migration `20261129132705_b2f_validation_resources_public_read_role_split_20261129` is applied and represented by the matching SQL file in this directory.
+- Anonymous SELECT policy now checks only `status = 'published'`; authenticated SELECT permits published rows or owner-helper access. `resources_owner_write` remains authenticated-only and unchanged.
+- SQL role/JWT-claim-context RLS matrix passed for synthetic fixtures: anon sees published only; student sees published only; owner sees published and draft. Anon still cannot EXECUTE `is_owner_admin()`.
+- Synthetic Auth users, profiles and resources were deleted; final counts are all zero.
+- Security advisor remains at 15 deny-by-default no-policy INFO findings and one authenticated `is_owner_admin()` SECURITY DEFINER warning. This is not a clean advisor result.
+- Production remains untouched. Real Auth-issued JWT/PostgREST tests, full B2F acceptance, backup/restore and production compatibility remain open. B2F NOT SEALED.
