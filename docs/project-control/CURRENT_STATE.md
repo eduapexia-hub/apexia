@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 33: B2F production compatibility investigation)
+
+- Production and validation Supabase were inspected read-only. No database, ACL, RLS, Auth, extension, settings or deployment changes occurred.
+- Fresh production catalog review confirms eight SECURITY DEFINER Jobs views are client-readable; three Jobs base tables (`job_notices`, `job_sources`, `jobs_live_version`) also grant anon/authenticated SELECT. The base-table grants expose additional full-row operational fields, including job-notice payload/signature/source-file metadata and source watch/parser/egress/diagnostic/provenance fields.
+- `jobs.search(text)` is a client-executable SECURITY DEFINER RPC. The reviewed Jobs browser search uses generated `/jobs/search.json`, not this RPC. Static Jobs HTML/JSON and reviewed app Supabase call sites show no dependency on the legacy Jobs views/RPC; external/old client inventory remains required before rollout.
+- Seven SECURITY DEFINER function advisor findings were triaged: `mail_sent_today()` is used by mail-lifeline with service_role; `apexia_current_profile_role()` is an authenticated RLS helper; `is_owner_admin()` is used by 21 policies and must not be blanket-revoked; two functions are live triggers; `push_sub_count()` has no reference in reviewed repo source.
+- Three no-policy public tables (`mail_log`, `push_log`, `push_subscriptions`) grant anon/authenticated SELECT/INSERT/UPDATE despite RLS deny-by-default; Edge Functions use service_role. Revoke candidates documented.
+- Two mutable search_path warnings are trigger functions. pg_net is in public with 28 dependent objects; do not move without dependency review. Auth leaked-password protection is disabled and remains a separate configuration gate.
+- Added `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md` and Session 33 report. Proposed SQL is design-only, not a migration or production authorisation.
+- Production and validation unchanged. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Production backup/restore, exact-SHA regression, REST/JWT, external consumer inventory and independent review remain open.
+
 ## Latest verified update — 2026-11-29 (Senior Session 32: B2F independent persistence/runtime review)
 
 - Recovered PR stack: PR #12 remains open/draft; the latest verified session-32 archive head before this status-record update is `3e8d1eda8df027a0cc05b547a531cd205226084c`, stacked on PR #11; canonical development branch `jobs/m5-primary-recovery` remains at `271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated into the canonical branch.
