@@ -6,10 +6,23 @@ import BottomNav from "@/components/BottomNav";
 import { noticeBoards, noticeTypes, type NoticeType } from "@/lib/updates";
 import { DbPublishedNotices } from "@/components/LiveStrips";
 import { AGE_GROUPS, AGE_REVISION, LATEST_REPORTED } from "@/lib/ageRules";
+import { disablePushNotifications } from "@/lib/push";
 
 export default function NotificationsPage() {
   const [type, setType] = useState<NoticeType | "All">("All");
   const [q, setQ] = useState("");
+  const [pushOffBusy, setPushOffBusy] = useState(false);
+  const [pushOffMessage, setPushOffMessage] = useState("");
+
+  const turnOffPhoneAlerts = async () => {
+    setPushOffBusy(true);
+    setPushOffMessage("");
+    const disabled = await disablePushNotifications();
+    setPushOffMessage(disabled
+      ? "Phone alerts are turned off on this device."
+      : "We could not confirm that phone alerts were removed. Please try again.");
+    setPushOffBusy(false);
+  };
   const boards = noticeBoards.filter((b) => (b.body + b.watches.join(" ")).toLowerCase().includes(q.toLowerCase()));
   return (
     <>
@@ -30,6 +43,17 @@ export default function NotificationsPage() {
         </div>
 
         <DbPublishedNotices />
+
+        <section className="card-gold mt-6 flex flex-col gap-3 p-5 sm:flex-row sm:items-center sm:justify-between" aria-labelledby="push-preferences-title">
+          <div>
+            <h2 id="push-preferences-title" className="font-black text-[var(--color-cocoa)]">🔔 Phone alert preferences</h2>
+            <p className="mt-1 text-sm font-medium">You can turn off Apexia exam alerts for this browser at any time. This also removes its saved push subscription.</p>
+            {pushOffMessage && <p className="mt-2 text-sm font-bold text-[var(--color-cocoa)]" role="status" aria-live="polite">{pushOffMessage}</p>}
+          </div>
+          <button type="button" onClick={turnOffPhoneAlerts} disabled={pushOffBusy} className="btn-cream !min-h-[44px] shrink-0 !px-4 !text-sm">
+            {pushOffBusy ? "Turning off…" : "Turn Off Phone Alerts"}
+          </button>
+        </section>
 
         {/* Verified May-2026 age revision + latest reported recruitment (Steps 513+) */}
         <section className="card-gold mt-6 p-5 md:p-6" aria-label="Verified government updates">
