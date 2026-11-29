@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 41: authenticated B2F integration)
+
+- Live PR #12 at Session 41 start: candidate branch `senior/m5-b2f-acceptance-2026-11-29`, HEAD `63a867994148abd77989fe53e731a091e46121d4`; OPEN / DRAFT / UNMERGED, stacked on PR #11.
+- GitHub Actions run #65, attempt 2, reran the previously skipped authenticated integration job on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`. GitHub confirmed the validation-only repository secret is configured without exposing its value.
+- All five workflow jobs passed: authenticated JWT/PostgREST, anonymous PostgREST, Python M5 readers, M4 regression, and candidate build.
+- Authenticated HTTP evidence: anon/student see published only; owner sees published+draft; student INSERT denied and UPDATE blocked; owner INSERT/UPDATE succeeds; Stage 1/2 service-role write/read-back/idempotent retry passes; immutable Stage 1/2 UPDATE/DELETE denied.
+- Post-run validation counts: resources 0; profiles 0; Stage 1 cards 1; Stage 2 enrichments 1. The single pair is the exact synthetic immutable integration fixture; resource/Auth/profile cleanup verified. Narrow validation-only trigger-toggle cleanup SQL was emitted but NOT executed pending explicit owner approval. Exact key: `88294075361165a3dc92ae1236d75d258d6cdd5417e6f9dbe9a15e5f6f9f6172`, enrichment version `b2f-http-integration-1`.
+- G-09 PARTIAL / OPEN pending approved cleanup and zero-row verification; G-10 PASS on exact SHA `7829316...`; G-11 PARTIAL; G-12 complete for independent report artifact only; G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- Session 41 report: `session-reports/SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md`. Production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 40: live B2F state reconciliation)
 
 - Live PR #12 metadata confirms candidate branch `senior/m5-b2f-acceptance-2026-11-29` HEAD `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`; PR OPEN / DRAFT / UNMERGED, 182 commits / 42 changed files at check. It remains stacked on PR #11 and is not integrated into the canonical development branch.
