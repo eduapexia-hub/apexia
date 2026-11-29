@@ -14,7 +14,7 @@ These files are an evidence/recovery archive. They are **not an approved product
 
 ## Recovered validation ledger
 
-All ten migration records are now represented as SQL files in this directory:
+All eleven migration records are now represented as SQL files in this directory. The R-018 source file was reconstructed from the already-applied validation catalog on 2026-11-30; it is a provenance recovery, not a new database execution:
 
 | Version | Name | Purpose |
 |---|---|---|
@@ -27,9 +27,9 @@ All ten migration records are now represented as SQL files in this directory:
 | 20261128185039 | b2f_staging_rls_initplan_optimization_20261128 | Wrap auth.uid() in SELECT for row policies |
 | 20261128185710 | b2f_staging_jobs_sequence_revoke_20261128 | Revoke client access to operational sequences |
 | 20261129125309 | m5_stage1_stage2_persistence | Dedicated immutable Stage 1 cards and append-only versioned Stage 2 enrichments (validation only) |
-| 20261129132705 | b2f_validation_resources_public_read_role_split_20261129 | Split anonymous published-only and authenticated published-or-owner resource reads (validation only) |
+| 20261129132705 | b2f_validation_resources_public_read_role_split_20261129 | Split anonymous published-only and authenticated published-or-owner resource reads (validation only) |\n| 20261129161814 | r018_push_rate_limits_validation_20261129 | Endpoint-derived push rate-limit buckets and service-role-only atomic consume RPC (validation only; source reconstructed from live catalog 2026-11-30) |
 
-The validation migration-list API returned ten entries after Session 36, matching the direct ledger count and all ten SQL files in this archive. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
+The validation migration-list API returned eleven entries on 2026-11-30, including R-018. The recovered R-018 SQL was compared with the live function definition, table columns/constraints, RLS state and grants. No migration was reapplied. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
 
 ## Current verified state (2026-11-29)
 
@@ -83,3 +83,16 @@ No paid PITR add-on or paid compute branch was enabled. Production was not modif
 - Synthetic Auth users, profiles and resources were deleted; final counts are all zero.
 - Security advisor remains at 15 deny-by-default no-policy INFO findings and one authenticated `is_owner_admin()` SECURITY DEFINER warning. This is not a clean advisor result.
 - Production remains untouched. Real Auth-issued JWT/PostgREST tests, full B2F acceptance, backup/restore and production compatibility remain open. B2F NOT SEALED.
+
+
+## Session 48 update — 2026-11-30
+
+- Validation project is ACTIVE_HEALTHY on PostgreSQL 17.12; production is ACTIVE_HEALTHY on PostgreSQL 17.11. The shared Supabase organization is on the Free plan.
+- Validation migration ledger contains eleven entries, including R-018 version 20261129161814. The migration SQL file had been absent from the GitHub branch; Session 48 reconstructed and committed it from the live catalog as source provenance only. It was not executed or reapplied.
+- Read-only catalog verification: push_rate_limits has RLS enabled, no client policies, no table privileges for anon/authenticated/service_role, zero rows; consume_push_rate_limit exists once, has fixed search_path, validates bounds, performs an atomic upsert and 24-hour cleanup; EXECUTE is false for anon/authenticated and true for service_role.
+- Stage 1 and Stage 2 immutability triggers are both present and enabled. No database writes occurred.
+- Validation security advisor: 16 RLS-enabled/no-policy INFO findings (including internal/service-only tables) and one authenticated-executable SECURITY DEFINER warning for is_owner_admin(); no remediation was applied. Performance advisor reports 24 unindexed foreign keys (other findings retained for full review).
+- G-11 remains OPEN: the organization is Free, so there are no downloadable managed daily backups. The documented manual CLI dump requires a trusted computer with Supabase CLI, Docker, PostgreSQL 17 client tools, OpenSSL, database connection access and off-device storage. Current connected tools cannot create a complete export archive or restore it to a disposable local PostgreSQL 17 instance. No production restore/pause or paid resource was used.
+- G-13 remains NOT ACCEPTED: authoritative O1–O7 checklist and owner decisions remain unrecovered. No replacement checklist was invented.
+- Session 47 deployed the hardened push-lifeline to validation only, but its own report explicitly says hosted HTTP POST matrix and Deno test suite were NOT RUN. No invocation logs were returned in Session 48; hosted HTTP behavior remains unverified.
+- Production was not modified. PR #12 remains open/draft/unmerged. B2F NOT SEALED; B2G BLOCKED.
