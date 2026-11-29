@@ -330,9 +330,9 @@ The harness is designed to:
 - Verify service_role cannot UPDATE/DELETE immutable Stage 1/Stage 2 rows.
 - Automatically delete temporary resources and Auth users. Because service_role has no Stage 1/Stage 2 DELETE privilege, the script emits exact cleanup SQL for those synthetic persistence rows; the senior will run and verify that cleanup after the test.
 
-GitHub Actions run [#63 / 46272313786](https://github.com/eduapexia-hub/apexia/actions/runs/46272313786) completed SUCCESS:
-- Python M5 suite and script `py_compile`: PASS.
-- M4 regressions: PASS.
+GitHub Actions run [#63 / 46272313786](https://github.com/eduapexia-hub/apexia/actions/runs/46272313786) on exact SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e` completed SUCCESS:
+- Python M5 suite: **220/220 passed**; authenticated integration script `py_compile`: PASS.
+- M4 feeds/vacancy: **30/30**; Life Engine: **189/189**; M2B composites: **31/31**; roles: **6/6**.
 - Static candidate build, bundle and route checks: PASS.
 - Anonymous PostgREST smoke: PASS.
 - Authenticated integration job: the test step was **SKIPPED**, because the protected validation service-role secret is not configured. The detection step confirmed the secret is absent without exposing any credential.
