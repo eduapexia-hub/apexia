@@ -1,3 +1,11 @@
+## Latest update — 2026-11-30 (Senior Session 46: hardened push-lifeline)
+
+- Owner explicitly approved preparation, testing and validation-only deployment of hardened B2F push-lifeline in this conversation.
+- Prepared new `push-lifeline` handler with body cap, strict endpoint allowlist, subscription-key ownership proof for heartbeat/unsubscribe, bounded target validation, endpoint-derived SHA-256 rate limiting through R-018 RPC, fail-closed behavior, strict browser origin and POST handling. It ignores all client IP headers.
+- Send modes (`news`, `reengage`, `test`) are hard-disabled (503). No VAPID keys/feed key needed for this validation-only phase; no real notifications can be sent.
+- Added Deno unit test source. Deno is not installed in the available execution environment and Supabase connector has no HTTP invoke action, so unit/hosted tests must remain NOT RUN until a Deno-capable environment and HTTP invocation path are available.
+- Target project only: `apexia-b2f-validation` ref `pvrkpqtajiitmogvorwz`; production `grpljrehqhauydoxvgwx` remains out of scope. Deployment is to be attempted only after the reviewed candidate is committed and target identity rechecked.
+- G-11 and G-13 remain open; B2F not sealed.
 ## Latest verified update — 2026-11-30 (Senior Session 45: B2F relay bootstrap and validation audit)
 
 - Verified PR #12 remains OPEN / DRAFT / UNMERGED at candidate head `e5214702397edeb8da295342fd034efb7231cd7d`, stacked on PR #11. Compare from implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` shows 49 documentation/control-only commits; no later application, migration, harness or test-source changes were found.

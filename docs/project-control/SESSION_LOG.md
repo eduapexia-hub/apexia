@@ -463,3 +463,11 @@
 - Validation Supabase is ACTIVE_HEALTHY PostgreSQL 17.12 with 11 migrations; R-018 table/RPC exist, but no Edge Functions are deployed. R-018 migration file is absent from current GitHub tree; checked-in push-lifeline source lacks the proposed abuse controls. No deployment performed.
 - G-09 PASS (validation scope); G-10 PASS on exact tested SHA; G-11 PARTIAL / OPEN; G-12 report deliverable complete only; G-13 NOT ACCEPTED pending O1–O7. B2F NOT SEALED; B2G BLOCKED.
 - No DB writes, deployments, secrets, cron, billing, merge or production changes. Session report indexed; next action is validation-only R-018 source hardening subject to owner approval, then G-11 backup/restore and G-13 checklist recovery.
+
+
+## 2026-11-30 — Senior Session 46: hardened push-lifeline
+
+- Owner approved preparation/testing/deployment to validation only. Prepared hardened public subscription lifecycle handler and Deno unit tests. All send modes return 503; no VAPID/feed secret needed for validation-only mode and no notifications can be sent.
+- Controls: 8 KiB body cap; strict origin/method; provider HTTPS host allowlist; cryptographic key validation; ownership proof; rate limit via R-018; ignores client IP headers; fail closed.
+- Deno not installed and no connector HTTP invocation action is available, so unit/hosted tests are explicitly NOT RUN until a suitable runner and invoke route are available.
+- Production untouched; G-11/G-13 open; B2F not sealed.
