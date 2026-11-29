@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 43: owner-approved B2F validation fixture cleanup)
+
+- Owner explicitly approved the exact validation-only cleanup. In Supabase validation project `pvrkpqtajiitmogvorwz`, one exact synthetic Stage 1 fixture (card SHA `88294075361165a3dc92ae1236d75d258d6cdd5417e6f9dbe9a15e5f6f9f6172`) and its one Stage 2 enrichment (`b2f-http-integration-1`) were deleted in one guarded transaction. Only `m5_stage1_immutable` and `m5_stage2_append_only` were temporarily disabled and then re-enabled.
+- Independent post-transaction read-only verification: Stage 1 exact-key count 0; Stage 2 exact-key/version count 0; both specified triggers enabled. No SQL was issued to production project `grpljrehqhauydoxvgwx`; production remains untouched.
+- G-09 PASS for the B2F validation/JWT/PostgREST/fixture-cleanup scope. G-10 PASS on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` (run #65, all five jobs passed). G-11 PARTIAL / OPEN; G-12 complete for independent risk-review report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- Session 43 report: `session-reports/SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md`. Starting PR #12 branch HEAD: `bde16e54d490735d4a0cd3bfba5772a83977cd2d`; report commit: `864aabb68ea458ace7002df6b51e64f07a54e094`. PR #12 remains OPEN / DRAFT / UNMERGED; no merge or implementation changes made in this session.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** G-11 and G-13 remain hard blockers. Production untouched.
+
 ## Latest verified update — 2026-11-29 (Senior Session 42: B2F relay recovery and post-integration recheck)
 
 - Session 42 started with PR #12 head `63aed434cb68cd6721e36ddecc432b1a86eb4738`; after the Session 42 report/control-record commits, the final verified checkpoint head was `6515998a823e54fd3f10289e77c2f78420cb7dd7`. PR #12 remained OPEN / DRAFT / UNMERGED, stacked on PR #11 branch `senior/m5-b2f-supabase-audit-2026-11-29` at `c7931fd5e334353daaa5e7bb02611507c4ad1b69`.
