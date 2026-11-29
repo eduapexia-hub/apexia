@@ -38,11 +38,11 @@ Deno.test("normalizes valid subscriptions and rejects malformed key material", (
   if (normalizePushSubscription({ ...validSub, keys: { p256dh: "short", auth: "short" } }) !== null) throw new Error("short keys accepted");
 });
 
-Deno.test("validates bounded, normalized and unique targets", () => {
-  const targets = normalizePushTargets(["WBCS", "police", "WBCS"]);
-  if (!targets || targets.join(",") !== "wbcs,police") throw new Error("targets were not normalized");
-  if (normalizePushTargets(new Array(13).fill("wbcs")) !== null) throw new Error("too many targets accepted");
-  if (normalizePushTargets(["bad target"]) !== null) throw new Error("invalid target accepted");
+Deno.test("validates bounded, normalized and unique targets without rejecting exam names", () => {
+  const targets = normalizePushTargets(["WBCS (Executive)", "WB Police", "wbcs (executive)"]);
+  if (!targets || targets.join(",") !== "WBCS (Executive),WB Police") throw new Error("targets were not normalized/deduplicated");
+  if (normalizePushTargets(new Array(13).fill("WBCS")) !== null) throw new Error("too many targets accepted");
+  if (normalizePushTargets(["bad\ntarget"]) !== null) throw new Error("control characters accepted");
 });
 
 Deno.test("enforces request method, media type, declared and actual body size, JSON shape", async () => {
