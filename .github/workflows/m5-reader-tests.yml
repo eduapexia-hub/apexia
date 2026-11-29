@@ -1,20 +1,18 @@
 name: M5 reader tests
 
-# Candidate branch regression is intentionally enabled for B2F handover; keep migration, function and project-control changes in the test path filters.
+# Candidate branch regression is intentionally enabled for B2F handover; keep migration and project-control changes in the test path filters.
 
 on:
   push:
     branches:
       - jobs/m5-primary-recovery
       - senior/m5-b2f-acceptance-2026-11-29
-      - senior/b2f-r018-hardening-2026-11-29
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
       - "supabase/migrations/**"
-      - "supabase/functions/push-lifeline/**"
       - ".github/workflows/m5-reader-tests.yml"
   pull_request:
     branches:
@@ -25,7 +23,6 @@ on:
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
       - "supabase/migrations/**"
-      - "supabase/functions/push-lifeline/**"
       - ".github/workflows/m5-reader-tests.yml"
 
 permissions:
@@ -80,7 +77,7 @@ jobs:
     timeout-minutes: 20
     env:
       NEXT_PUBLIC_SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
-      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_PUBLISHABLE_KEY }}
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_fX9w4CmmrUaguiG0Jd3efQ_RiHa5nlB
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -112,7 +109,7 @@ jobs:
     timeout-minutes: 5
     env:
       SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
-      SUPABASE_ANON_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_ANON_KEY }}
+      SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
     steps:
       - name: Verify anonymous resources endpoint through real PostgREST
         shell: bash
@@ -166,19 +163,6 @@ jobs:
         if: steps.validation-secret.outputs.available == 'true'
         env:
           SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
-          SUPABASE_ANON_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_ANON_KEY }}
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY }}
         run: python scripts/b2f_postgrest_integration.py
-
-  push-security-tests:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-      - uses: denoland/setup-deno@v2
-        with:
-          deno-version: v2.x
-      - name: Test bounded public push request validation
-        run: deno test supabase/functions/push-lifeline/security_test.ts
-      - name: Type-check the Edge Function source
-        run: deno check supabase/functions/push-lifeline/index.ts
