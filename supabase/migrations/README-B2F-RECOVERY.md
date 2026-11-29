@@ -14,7 +14,7 @@ These files are an evidence/recovery archive. They are **not an approved product
 
 ## Recovered validation ledger
 
-All eight migration records are now represented as SQL files in this directory:
+All nine migration records are now represented as SQL files in this directory:
 
 | Version | Name | Purpose |
 |---|---|---|
@@ -26,20 +26,21 @@ All eight migration records are now represented as SQL files in this directory:
 | 20261128184823 | b2f_staging_invoker_functions_20261128 | SECURITY INVOKER profile-role helper and jobs search function |
 | 20261128185039 | b2f_staging_rls_initplan_optimization_20261128 | Wrap auth.uid() in SELECT for row policies |
 | 20261128185710 | b2f_staging_jobs_sequence_revoke_20261128 | Revoke client access to operational sequences |
+| 20261129125309 | m5_stage1_stage2_persistence | Dedicated immutable Stage 1 cards and append-only versioned Stage 2 enrichments (validation only) |
 
-The validation migration-list API returned eight entries on the 2026-11-29 recheck, matching the direct ledger count. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
+The validation migration-list API returned nine entries on the 2026-11-29 recheck, matching the direct ledger count. Session 24's earlier seven-versus-eight discrepancy is therefore resolved as a retrieval inconsistency, not a missing migration.
 
 ## Current verified state (2026-11-29)
 
 - Production project `apexia Project` remains unchanged by this work.
 - Validation project `apexia-b2f-validation` remains the isolated candidate.
-- Validation contains eight ledger entries and the eight SQL files here were recovered exactly from their stored SQL statements (the repository files add one trailing newline for formatting).
-- Validation security advisor currently reports 13 RLS-enabled tables without policies and one authenticated-executable SECURITY DEFINER helper, `public.is_owner_admin()`.
-- All 13 no-policy tables were checked for client table privileges: anon and authenticated have no SELECT, INSERT, UPDATE or DELETE privilege on any of them. Their no-policy state is therefore an intentional deny-by-default boundary, subject to future application contract review.
+- Validation contains nine ledger entries and the nine SQL files here include the eight recovered B2F statements plus the owner-approved Stage 1/Stage 2 migration from their stored SQL statements (the repository files add one trailing newline for formatting).
+- Validation security advisor currently reports 15 RLS-enabled tables without policies and one authenticated-executable SECURITY DEFINER helper, `public.is_owner_admin()`.
+- All 15 no-policy tables were checked for client table privileges: anon and authenticated have no SELECT, INSERT, UPDATE or DELETE privilege on any of them. Their no-policy state is therefore an intentional deny-by-default boundary, subject to future application contract review.
 - `public.is_owner_admin()` is the remaining SECURITY DEFINER helper needed by owner-only RLS policies. Its body checks `auth.uid()` against the owner profile, it has a fixed `search_path`, and it is executable by authenticated/service_role only (not anon). Its advisor warning is documented, not silently ignored.
 - All 15 validation jobs views have `security_invoker=true`; the seven v2 views project reduced public columns. Legacy view definitions remain present, but the base-table column ACLs prevent anon/authenticated from reading sensitive `contact` and `notes` fields.
 - Anonymous execution of `mail_sent_today()` and `push_sub_count()` is denied; service_role can execute both owner/service functions. The validation dataset is empty, so these calls returned zero counts.
-- No synthetic user/content rows were inserted. Full student/owner JWT integration, Stage 1/Stage 2 persistence read-back and backup/restore/rollback proof are not complete.
+- No synthetic Auth users or student content rows were created. Stage 1/Stage 2 SQL-level synthetic insert/read-back, replay, versioning and rejection checks passed; the temporary rows were cleaned and both tables are empty. Real REST/JWT integration and backup/restore/rollback proof remain incomplete.
 
 ## Production blockers found
 
@@ -60,4 +61,13 @@ No paid PITR add-on or paid compute branch was enabled. Production was not modif
 
 ## Formal status
 
-**B2F: NOT SEALED.** The validation candidate is substantially recovered and partially verified, but production exposure, full JWT runtime tests, Stage 1/Stage 2 persistence read-back, and backup/restore/rollback proof remain open. B2G must remain blocked until these gates pass and the milestone scope is reconciled with the canonical M5 roadmap (which currently defines B2 as identity/host/route reconciliation and contains no B2F/B2G sub-milestone).
+**B2F: NOT SEALED.** The validation candidate is substantially recovered and partially verified, but production exposure, full JWT runtime tests, real REST/JWT Stage 1/Stage 2 persistence read-back, and backup/restore/rollback proof remain open. B2G must remain blocked until these gates pass and the milestone scope is reconciled with the canonical M5 roadmap (which currently defines B2 as identity/host/route reconciliation and contains no B2F/B2G sub-milestone).
+
+
+## Session 32 update — 2026-11-29
+
+- Validation ledger: nine migrations total, including `20261129125309_m5_stage1_stage2_persistence`.
+- The two persistence tables are RLS-enabled, have no client policies or anon/authenticated table privileges, and grant service_role SELECT/INSERT only. Current row counts are zero after fixture cleanup.
+- SQL-level Stage 1/Stage 2 integrity, read-back, replay, versioning, FK and mutation-rejection tests were previously executed in Session 31. Session 32 rechecked the table ACLs and counts read-only.
+- Nine persistence unit cases were reproduced locally and passed 9/9, but the exact repository test suite was not run from a checkout; REST/JWT tests remain open.
+- Production remains unchanged and still has eight public SECURITY DEFINER views, seven flagged SECURITY DEFINER functions, and other advisor findings. B2F remains NOT SEALED.
