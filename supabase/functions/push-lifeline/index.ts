@@ -4,7 +4,7 @@
 // (including cf-connecting-ip or x-forwarded-for) is trusted or used.
 
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { parseSubscription, parseTargets, sameSubscriptionKeys, type PushSubscription } from "../_shared/validation.ts";
+import { parseSubscription, parseTargets, sameSubscriptionKeys, type PushSubscription } from "./_shared/validation.ts";
 
 const URL = Deno.env.get("SUPABASE_URL") ?? "";
 const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
