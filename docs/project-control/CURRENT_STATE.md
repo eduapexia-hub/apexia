@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 45: B2F R-018 source hardening and gate recheck)
+
+- Recovered the complete Version 2.0 master protocol, Session 44 and relevant earlier reports. PR #12 remains OPEN / DRAFT / UNMERGED at candidate base `e5214702397edeb8da295342fd034efb7231cd7d`.
+- Prepared source-only R-018 hardening on isolated branch `senior/b2f-r018-hardening-2026-11-29`; PR #13 OPEN / DRAFT / UNMERGED, head `abe9966884db139464b44a6650631492380d5df8`, stacked on PR #12. Added bounded JSON/body parsing, push-provider endpoint/key/target validation, atomic rate-limit RPC integration, ownership-bound heartbeat/unsubscribe, explicit unsubscribe helper, endpoint collision protection and canonical-origin CORS handling.
+- Deno workflow on PR #13 head: 8 tests passed; Edge Function type-check passed (runs #20 and #21). Cloudflare Pages PR preview check run `141406606724` was IN_PROGRESS at Session 45 report time; it is not production.
+- Validation project `pvrkpqtajiitmogvorwz`: ten migrations, PostgreSQL 17.12, two push operational tables; no `push_rate_limits` table or `consume_push_rate_limit` RPC; no deployed Edge Functions. No validation SQL writes/migrations or function deployments in this session.
+- The SQL dependency is a proposal only in `B2F_R018_VALIDATION_HARDENING_PROPOSAL.md`; explicit owner approval is required before a validation-only migration. The unsubscribe helper has no user-facing settings control yet. Full M5/M4 regression has not run on the new R-018 source SHA.
+- G-09 PASS for its validation/JWT/PostgREST/fixture-cleanup scope; G-10 PASS only on prior exact SHA `7829316...` / run #65; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- Backup/restore, external/legacy consumer inventory, end-user delivery proof and production security compatibility remain open. R-019 validation CI secret blocker is CLOSED after owner setup and run #65 authenticated integration success.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production untouched. See [Session 45 report](session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 44: G-11 operations and continuity recheck)
 
 - Production read-only recheck: project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY PostgreSQL 17.11; three Edge Functions ACTIVE (feed-fetcher v8, mail-lifeline v4, push-lifeline v3), all `verify_jwt=false`; five cron schedules active. Seven-day cron run history: 1,022 scheduled executions, 0 failed. Last 24h function-edge logs: 48 feed-fetcher, 49 mail-lifeline, 49 push-lifeline invocations; feed fetcher avg 16.3s/p95 ~30.0s/max 30.9s.
