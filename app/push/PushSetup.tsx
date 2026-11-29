@@ -15,7 +15,7 @@ export default function PushSetup() {
   const [done, setDone] = useState(false);
 
   useEffect(() => {
-    if (!R018_PUSH_ENABLED) return;
+    if (!R018_PUSH_ENABLED || !PUSH_FN) return;
     let t: ReturnType<typeof setTimeout>;
     try {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) return;
@@ -25,7 +25,7 @@ export default function PushSetup() {
         void (async () => {
           const reg = await navigator.serviceWorker.ready;
           const sub = await reg.pushManager.getSubscription();
-          if (sub) {
+          if (sub && PUSH_FN) {
             await fetch(PUSH_FN, {
               method: "POST",
               headers: { "Content-Type": "application/json" },
@@ -44,6 +44,7 @@ export default function PushSetup() {
   }, []);
 
   const enable = async () => {
+    if (!PUSH_FN) { setShow(false); return; }
     setBusy(true);
     try {
       const perm = await Notification.requestPermission();
@@ -67,7 +68,7 @@ export default function PushSetup() {
     setBusy(false);
   };
 
-  if (!R018_PUSH_ENABLED || !show) return null;
+  if (!R018_PUSH_ENABLED || !PUSH_FN || !show) return null;
   return (
     <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts">
       {done ? (
