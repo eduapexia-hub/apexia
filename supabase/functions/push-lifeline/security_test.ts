@@ -1,3 +1,4 @@
+import { resolvePushFunctionUrl } from "../../../app/push/endpoint.ts";
 import {
   getTrustedClientIp,
   enforcePublicRateLimit,
@@ -148,4 +149,19 @@ Deno.test("uses shared and operation-specific buckets with the intended limits",
   if (response !== null || calls.length !== 2) throw new Error("both rate-limit buckets should pass");
   if (calls[0].max !== 120 || calls[1].max !== 60 || calls.some((call) => call.window !== 600)) throw new Error("unexpected rate-limit caps/window");
   if (calls[0].key === calls[1].key) throw new Error("shared and heartbeat buckets must be distinct");
+});
+
+
+Deno.test("resolves only the exact push function for the declared Apexia environment", () => {
+  const validation = "https://pvrkpqtajiitmogvorwz.supabase.co/functions/v1/push-lifeline";
+  const production = "https://grpljrehqhauydoxvgwx.supabase.co/functions/v1/push-lifeline";
+
+  if (resolvePushFunctionUrl(validation, "validation") !== validation) throw new Error("validation endpoint should resolve");
+  if (resolvePushFunctionUrl(production, "validation") !== null) throw new Error("validation build must reject production endpoint");
+  if (resolvePushFunctionUrl(production, "production") !== production) throw new Error("production endpoint should resolve only in production");
+  if (resolvePushFunctionUrl(validation, "production") !== null) throw new Error("production build must reject validation endpoint");
+  if (resolvePushFunctionUrl(undefined, "validation") !== null) throw new Error("missing endpoint must fail closed");
+  if (resolvePushFunctionUrl(validation, undefined) !== null) throw new Error("missing environment must fail closed");
+  if (resolvePushFunctionUrl("http://pvrkpqtajiitmogvorwz.supabase.co/functions/v1/push-lifeline", "validation") !== null) throw new Error("non-HTTPS endpoint must be rejected");
+  if (resolvePushFunctionUrl(validation + "?override=1", "validation") !== null) throw new Error("query-bearing endpoint must be rejected");
 });
