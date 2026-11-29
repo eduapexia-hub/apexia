@@ -409,3 +409,11 @@
 - Security advisor: 15 INFO RLS-enabled/no-policy findings are intentional internal/service-only objects; one WARN for authenticated SECURITY DEFINER `is_owner_admin()` is the documented owner-policy helper; no anon SECURITY DEFINER warning.
 - Performance advisor: 24 unindexed foreign keys, 11 unused indexes and 16 multiple-permissive-policy findings. Resources overlap is expected from owner FOR ALL plus authenticated published/owner SELECT; no policy changes.
 - Findings recorded for separate disposition. No database changes.
+
+
+### Session 37 authenticated integration harness prepared
+
+- Added `scripts/b2f_postgrest_integration.py`: random temporary Auth users; real JWT student/owner RLS reads and writes; actual M5 persistence adapter Stage1/Stage2 REST write/read-back and idempotent retry; REST immutability checks; resource/Auth cleanup.
+- Added optional `validation-auth-postgrest` CI job. Python syntax compile passed on run #63.
+- The real integration step was skipped because protected GitHub Actions secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. No credentials were logged or committed.
+- Owner action required: add validation project's service-role key as that repository secret only; do not use production key or paste it into chat.
