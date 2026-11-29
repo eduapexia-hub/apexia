@@ -1,6 +1,6 @@
 # M5 Stage 1 / Stage 2 persistence — design proposal for owner decision
 
-**Status:** DESIGN PROPOSAL ONLY — not approved for implementation.  
+**Status:** OWNER-APPROVED (2026-11-29) — validation migration applied; production implementation NOT authorised.  
 **Date:** 2026-11-29  
 **Scope:** Non-production persistence contract for M5 reader output.  
 **Budget / safety:** $0 incremental spend; no database changes authorised by this document.
@@ -99,12 +99,42 @@ Run only on `apexia-b2f-validation`, never production:
 5. Review the migration and test output independently.
 6. Only after backup/restore/rollback prerequisites and explicit owner approval may a separate production-specific migration be prepared. Validation SQL is never copied wholesale into production.
 
-## 7. Owner decision required
+## 7. Owner decision
 
-Please approve one of these directions before any schema or application write is implemented:
+**Owner approved Option A on 2026-11-29.** This authorises implementation and testing in the isolated validation project only. It does not authorise production migration, deployment, public API exposure, publication lifecycle, scheduling, correction/supersession or retention policy changes.
 
-- **A — Approve dedicated Stage 1 / Stage 2 tables as proposed.** This is the recommended option.
-- **B — Request changes** to the fields, immutability, retention or access boundary.
-- **C — Defer persistence** and keep R8 blocked while other M5 work proceeds.
+## 8. Validation implementation status — 2026-11-29
 
-No response is needed to continue read-only review and security preparation. No database changes have been made by this proposal.
+Applied only to `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz)) through Supabase migration `20261129125309_m5_stage1_stage2_persistence`. The matching repository migration is:
+
+`supabase/migrations/20261129125309_m5_stage1_stage2_persistence.sql`
+
+Implemented:
+- `public.m5_stage1_cards`: immutable source-verbatim Stage 1 JSON, checksum primary key, schema and provenance columns, JSON shape/field consistency checks.
+- `public.m5_stage2_enrichments`: append-only versioned Stage 2 JSON, composite primary key and restrictive foreign key to Stage 1.
+- RLS enabled on both tables; no anon/authenticated table privileges or policies.
+- `service_role` receives SELECT and INSERT only; no UPDATE or DELETE.
+- A fixed-search-path, invoker-mode trigger function rejects UPDATE/DELETE even for the table owner. No SECURITY DEFINER writer helper was added.
+
+Validation evidence:
+- Synthetic Stage 1 insert/read-back matched the exact JSON payload and embedded checksum.
+- Replaying Stage 1 with `ON CONFLICT DO NOTHING` left one Stage 1 row.
+- Two independent Stage 2 versions were accepted for one Stage 1 card.
+- Anonymous and authenticated SELECT/INSERT attempts were denied by table privileges.
+- Service-role SQL-context read and insert succeeded; service-role UPDATE/DELETE were denied by grants.
+- Owner-context UPDATE and DELETE were rejected by immutability triggers.
+- Stage 1 embedded-checksum mismatch, Stage 2 embedded-reference mismatch and a missing Stage 1 foreign key were rejected.
+- Synthetic test rows were truncated after evidence collection; both tables returned to zero rows.
+- Security advisor now reports two additional INFO `rls_enabled_no_policy` findings for these tables. This is intentional defense-in-depth: there are no client grants, and service_role bypasses RLS by design. The prior `is_owner_admin()` authenticated helper warning remains unchanged.
+
+A server-only Python adapter was added at `app/jobs/_watch/persistence.py`, with offline unit tests at `app/jobs/_tests/m5/test_persistence.py`. The adapter verifies Stage 1 using the existing Python canonical checksum contract, verifies Stage 2 against deterministic `build_stage2`, uses service-role REST only, and compares exact read-back values to detect conflicting replays. **These new Python tests have been authored but have not yet been executed in a project runtime.** The adapter has not been wired into a scheduled/production reader or deployed as an Edge Function.
+
+Remaining gates:
+1. Execute the new offline Python tests and the full M5 regression suite in a verified runtime.
+2. Test the adapter against validation through actual PostgREST HTTP, including same-key/different-payload conflict behaviour and retry after partial Stage 2 failure.
+3. Add an approved server runtime invocation and secret-injection method without exposing service-role credentials; do not deploy until tested.
+4. Complete real owner/student JWT tests for the wider B2F security boundary.
+5. Complete verified backup, isolated restore and rollback evidence before any production migration.
+6. Obtain separate explicit approval before any production change.
+
+No production database, Auth user, Storage object, project setting, billing configuration or deployment was changed by this work.
