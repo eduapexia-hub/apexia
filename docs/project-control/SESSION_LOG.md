@@ -417,3 +417,10 @@
 - Added optional `validation-auth-postgrest` CI job. Python syntax compile passed on run #63.
 - The real integration step was skipped because protected GitHub Actions secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. No credentials were logged or committed.
 - Owner action required: add validation project's service-role key as that repository secret only; do not use production key or paste it into chat.
+
+
+### Session 37 exact-SHA CI run #63
+
+- Exact SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`; GitHub Actions run #63 (`46272313786`) SUCCESS.
+- M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build; bundle and route checks; anon PostgREST smoke all passed.
+- Optional authenticated JWT/Stage1/Stage2 REST job compiled the harness but skipped live execution because `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured.
