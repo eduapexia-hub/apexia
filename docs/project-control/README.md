@@ -87,4 +87,4 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 
 ## B2F continuity update — 2026-11-29
 
-The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified head is `9bedaa36ea9434fb7cf7fd20d4512c4d7881cc48`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
+The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-32 head is `a3f5a0e760e1915e6f6241b065ac1c42b7ec964f`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
