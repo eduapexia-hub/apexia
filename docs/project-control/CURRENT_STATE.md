@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 39: G-09/G-11/G-12/G-13 review)
+
+- Candidate branch `senior/m5-b2f-acceptance-2026-11-29` ending HEAD: `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`; PR #12 remains OPEN / DRAFT / UNMERGED, stacked on PR #11 (also OPEN / DRAFT / UNMERGED).
+- G-09 remains PARTIAL: validation policy split and anon PostgREST checks remain verified; validation `resources`, `m5_stage1_cards`, `m5_stage2_enrichments` each contain zero rows. Auth-issued JWT and Stage1/Stage2 service-role REST integration was skipped in run #63 because protected secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is absent.
+- Hardened `scripts/b2f_postgrest_integration.py` in commit `a37ab7cc15752f2949fd88f36b197b8fa407a87d`: exact validation-project URL allowlist, no production-target fallback, verified resource/Auth/profile cleanup, and narrow owner-only SQL cleanup instructions for immutable persistence fixtures. Added seven offline target-guard tests in `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`. Current candidate CI status is not yet reported; do not claim these tests passed.
+- G-11 remains PARTIAL: five production cron jobs active; feed-fetcher v8, mail-lifeline v4 and push-lifeline v3 ACTIVE; recent 24h function-edge request counts 48/49/49 and latency rechecked. Backup/restore/rollback, full lifecycle, external consumer inventory, R-018 abuse controls and end-user delivery remain open.
+- G-12 COMPLETE for the independent risk-disclosure report deliverable: `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md` records G-01–G-13, evidence, risks and deferred work. This is not M5 acceptance.
+- G-13 NOT ACCEPTED: O1–O7 owner checklist/decisions remain pending; exact checklist wording was not located in accessible repository/library records.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Production untouched.**
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 authenticated integration harness ready)
 
 - Added `scripts/b2f_postgrest_integration.py` and optional CI job for actual Auth-issued student/owner JWT checks plus Stage 1/Stage 2 service-role PostgREST write/read-back and immutability. Exact tested SHA: `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`.
