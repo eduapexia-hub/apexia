@@ -13,7 +13,7 @@ drop function if exists public.consume_push_rate_limit(text, integer, integer);
 drop table if exists public.push_rate_limits;
 ```
 
-The database dependency is complete for validation, but R-018 is not complete: bounded streaming body-size enforcement, trusted-IP provenance, Edge Function integration, unsubscribe UI and full M5/M4 regression remain open.
+The database dependency is complete for validation. R46-01 bounded streaming body-size enforcement is implemented and passed 9/9 Deno tests plus Edge Function type-check in GitHub Actions run #46. R-018 remains incomplete: trusted-IP ingress provenance, Edge Function integration, unsubscribe UI and full M5/M4 regression remain open.
 
 
 **Status:** VALIDATION MIGRATION APPLIED AND VERIFIED — EDGE FUNCTION INTEGRATION STILL OPEN  
@@ -118,9 +118,9 @@ The function's atomic upsert serialises concurrent updates to a bucket. The tabl
 
 ## 4. Required validation before any deployment
 
-- Apply the reviewed migration to `apexia-b2f-validation` only, after owner approval.
+- COMPLETED: apply the reviewed migration to `apexia-b2f-validation` only after owner approval; migration 20261129161814 is recorded and verified.
 - Verify table RLS, zero anon/authenticated/service_role direct table privileges, no policies, and service_role-only RPC EXECUTE.
-- Test allowed and rejected endpoints, invalid/malformed/oversized bodies, target bounds, heartbeat ownership mismatch, unsubscribe ownership mismatch, successful unsubscribe, and atomic concurrent rate-limit exhaustion.
+- COMPLETED for the isolated security helper: malformed/oversized body and target validation, including chunked no-Content-Length stream cancellation (9/9 tests); database atomic concurrent rate-limit exhaustion (8 concurrent calls: 3 allowed / 5 denied). Still required: hosted/mock RPC failure, trusted-IP ingress and subscription ownership/unsubscribe integration.
 - Verify RPC failure and missing trusted-IP header fail closed.
 - Run the Edge Function in a disposable local/validation harness with mocked push delivery; do not send real push notifications.
 - Run the full M5/M4/build workflow on the exact resulting candidate SHA.
