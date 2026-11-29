@@ -40,6 +40,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md](SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md) | Senior — B2F R-018 frozen-source-safe migration and full regression | Moved R-018 browser code into app/push without weakening 595-file source lock; 227 M5 tests and M4 regressions pass; full candidate build, route/bundle/bank checks pass on 37efdee; 9/9 Deno/type-check pass; three validation Stage1/2 fixture pairs await owner cleanup approval; ingress, G-11 and G-13 remain open; B2F not sealed. |
+
+
 | [SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md](SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md) | Senior — B2F R-018 unsubscribe UI and candidate verification | Added Notifications-page phone-alert opt-out; run #53 passed 9/9 Deno tests and Edge Function type-check; Cloudflare preview pending at report time; no Edge Function deployment/invocation; trusted-IP ingress, full regression, G-11 and G-13 remain open; production untouched; B2F not sealed. |
 
 
