@@ -62,6 +62,27 @@ Deno.test("enforces request method, media type, declared and actual body size, J
   if (!valid.ok || valid.value.mode !== "subscribe") throw new Error("valid JSON rejected");
 });
 
+Deno.test("stops and cancels a chunked oversized body without Content-Length", async () => {
+  let cancelled = false;
+  const stream = new ReadableStream<Uint8Array>({
+    pull(controller) {
+      controller.enqueue(new Uint8Array(4096));
+    },
+    cancel() {
+      cancelled = true;
+    },
+  });
+  const request = new Request("https://local.test", {
+    method: "POST",
+    body: stream,
+    headers: { "content-type": "application/json" },
+  });
+  if (request.headers.has("content-length")) throw new Error("test must exercise missing Content-Length");
+  const result = await parsePushRequest(request);
+  if (result.ok || result.status !== 413) throw new Error("chunked oversized body should be rejected");
+  if (!cancelled) throw new Error("oversized request stream should be cancelled immediately");
+});
+
 Deno.test("uses only the trusted Cloudflare client-IP header", () => {
   const trusted = new Request("https://local.test", { headers: { "cf-connecting-ip": "203.0.113.7", "x-forwarded-for": "198.51.100.8" } });
   if (getTrustedClientIp(trusted) !== "203.0.113.7") throw new Error("trusted header not selected");
