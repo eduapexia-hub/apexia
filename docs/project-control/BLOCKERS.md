@@ -1,5 +1,14 @@
 # Blockers and Open Risks
 
+## Session 39 — 2026-11-29 B2F G-09/G-11/G-12/G-13 recheck
+
+- G-09 remains OPEN: the validation-only JWT/Stage1/Stage2 REST harness is hardened and seven offline target-guard tests have been added, but the protected secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` was absent at run #63 and no live Auth/persistence HTTP test has run. The current candidate HEAD `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` still needs exact-SHA CI.
+- G-11 remains OPEN: five active production cron schedules and three active Edge Functions are verified; recent 24h logs show request counts/latencies, not user-visible delivery. Trusted encrypted backup, isolated PostgreSQL 17 restore/rollback, complete lifecycle/monitoring, external consumers and R-018 push abuse controls remain unresolved.
+- G-12 independent review/risk report is published at `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md`; G-12 is COMPLETE for that deliverable only.
+- G-13 remains NOT ACCEPTED. The authoritative O1–O7 checklist was not found in accessible records; owner decision remains required.
+- Production remains untouched; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
 Statuses are not closure claims. A blocker remains open until the stated evidence is reviewed and its status is updated by the senior.
 
 | ID | Severity | Area | Current blocker | Impact | Smallest safe next action | Owner | Status |
