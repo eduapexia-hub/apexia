@@ -1,3 +1,15 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 45: R-018 source hardening)
+
+- **G-09 PASS** for the defined validation/JWT/PostgREST/fixture-cleanup scope (Sessions 41–43; run #65). This does not establish production compatibility.
+- **G-10 PASS only on prior exact implementation/test SHA** `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65. PR #13 adds separate Deno evidence (8/8 tests + type-check PASS on head `abe9966884db139464b44a6650631492380d5df8`); full M5/M4 regression/build has not yet run on the new R-018 source candidate.
+- **G-11 PARTIAL / OPEN.** R-018 source hardening is prepared on PR #13, but validation SQL dependency is not applied; validation has no deployed Edge Functions; no hosted function, real push delivery or unsubscribe UI is proven. Backup/restore, external/legacy consumers, lifecycle/monitoring, production compatibility and credential hygiene remain open.
+- **G-12 COMPLETE for independent risk-report deliverable only.** **G-13 NOT ACCEPTED**; authoritative O1–O7 checklist and owner decisions remain absent.
+- PR #12 remains OPEN / DRAFT / UNMERGED at `e5214702397edeb8da295342fd034efb7231cd7d`. PR #13 remains OPEN / DRAFT / UNMERGED at `abe9966884db139464b44a6650631492380d5df8`. Cloudflare Pages preview check run `141406606724` was IN_PROGRESS at report time.
+- Validation project `pvrkpqtajiitmogvorwz`: no `push_rate_limits` table or `consume_push_rate_limit` RPC and no deployed Edge Functions. No migration/write/deployment in Session 45. Production untouched.
+- R-019 is CLOSED after validation-only Actions secret setup and authenticated integration pass in run #65. R-018 remains OPEN pending owner approval for validation-only migration and complete integration tests.
+
+**B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See [Session 45 report](session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md).
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 44: G-11)
 
 - G-09 PASS for validation/JWT/PostgREST/fixture-cleanup scope (Session 43); G-10 PASS on exact SHA `7829316...` (run #65, five jobs).
