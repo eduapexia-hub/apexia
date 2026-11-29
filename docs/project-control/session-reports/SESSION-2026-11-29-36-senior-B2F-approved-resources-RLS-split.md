@@ -56,6 +56,15 @@ Executed SQL role-impersonation tests with the relevant JWT claim context (`requ
 
 Owner helper returned true for the synthetic owner. Privilege check reconfirmed anon EXECUTE on `is_owner_admin()` = false and authenticated EXECUTE = true. Thus anon's new SELECT policy does not require or invoke the owner helper.
 
+### Owner-write preservation matrix
+
+A second synthetic pair was used to verify the unchanged `resources_owner_write` policy:
+- authenticated student INSERT was rejected by RLS (PostgreSQL 42501, row violates row-level security policy);
+- authenticated student UPDATE returned no rows (no row was writable);
+- authenticated owner INSERT succeeded;
+- authenticated owner UPDATE succeeded.
+The test confirmed the pre-existing table grants allow authenticated writes but RLS restricts them to the owner helper. All additional synthetic Auth users, profiles and resource rows were deleted; final counts again verified zero.
+
 **Testing limitation:** These were database role-impersonation/JWT-claim SQL tests through the connected SQL interface. They are meaningful RLS tests but are not a full HTTP PostgREST request using a signed Auth-issued JWT. Real Auth-issued JWT/PostgREST tests remain open.
 
 ## 5. Cleanup and post-change checks
