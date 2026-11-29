@@ -1,7 +1,7 @@
 ## Latest verified update — 2026-11-29 (Senior Session 37 authenticated integration harness ready)
 
-- Added `scripts/b2f_postgrest_integration.py` and optional CI job for actual Auth-issued student/owner JWT checks plus Stage 1/Stage 2 service-role PostgREST write/read-back and immutability.
-- GitHub Actions run #63 (`46272313786`) SUCCESS for Python/M5 tests, M4 regressions, anonymous PostgREST smoke and candidate build. The integration harness compiled successfully.
+- Added `scripts/b2f_postgrest_integration.py` and optional CI job for actual Auth-issued student/owner JWT checks plus Stage 1/Stage 2 service-role PostgREST write/read-back and immutability. Exact tested SHA: `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`.
+- GitHub Actions run #63 (`46272313786`) SUCCESS: M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; anon PostgREST smoke; full static build and bundle/route checks. The integration harness compiled successfully.
 - The authenticated integration step was SKIPPED because GitHub repository secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. The workflow reports this without exposing a credential.
 - One owner action: add that secret using the service-role key from `apexia-b2f-validation` only; never use production key and never paste the key into chat. After saving, tell the senior so the real JWT/REST job can run.
 - No Auth users/resources/persistence rows created by run #63; production untouched.
