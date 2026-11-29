@@ -1,3 +1,10 @@
+## Session 49 — 2026-11-29 frozen-source-safe R-018 and full candidate regression
+
+- Candidate build failure was traced to the frozen-source guard rejecting modifications to `components/PushSetup.tsx` and `lib/push.ts`. Fixed correctly by restoring those files byte-for-byte and moving R-018 code into `app/push/`; no lock/script weakening. Feature flag hard-off until matching Edge Function deployment and integration.
+- Run #70 / `46284724965` PASS: 227 M5 tests; M4/M3/M2B regressions; anonymous PostgREST; full Next.js build; 595-file source lock; R-018 count, gallery, bundle, route and question-bank checks. Push security run #61 / `46284876219` PASS 9/9 Deno + type-check. Run #71 and Cloudflare preview were in progress at report time.
+- Validation integration run #69 passed but created three exact Stage 1/2 fixture pairs; each currently has one row in each table and both triggers remain enabled. Owner approval requested for exact cleanup. Resource/Auth fixture cleanup verified. No Stage1/2 deletion executed.
+- Trusted-IP ingress provenance, hosted function integration, G-11 backup/restore/consumer/lifecycle/delivery, G-13 O1–O7 decisions remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
 ## Session 48 — 2026-11-29 R-018 unsubscribe UI and candidate CI
 
 - Added a student-facing phone-alert opt-out control to the Notifications page, wired to the existing server-first unsubscribe helper. This is not production-ready until the matching Edge Function version is deployed and integration-tested.
