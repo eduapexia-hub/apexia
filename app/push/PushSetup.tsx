@@ -55,7 +55,7 @@ export default function PushSetup() {
       const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlB64ToUint8(VAPID_PUBLIC_KEY) as BufferSource });
       const targets = profileTargets(getProfile());
       const journeys = targets.length ? targets : getFollows();
-      const res = await fetch(PUSH_FN, {
+      const res = await fetch(pushFn, {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys }),
       });
