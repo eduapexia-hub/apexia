@@ -4,7 +4,7 @@
 **Role:** Senior Project Controller / Developer  
 **Owner instruction:** Continue B2F on `apexia-b2f-validation`, preserve relay continuity, finish B2F before B2G.  
 **Starting candidate:** PR #12, branch `senior/m5-b2f-acceptance-2026-11-29`, HEAD `e5214702397edeb8da295342fd034efb7231cd7d`.  
-**Deno-tested implementation checkpoint:** `abe9966884db139464b44a6650631492380d5df8`. **Final work-branch/control-record HEAD:** `senior/b2f-r018-hardening-2026-11-29` at `f141dddca762d7fab696176084e6d6c7dad735a6` (seventeen commits after the implementation checkpoint; compare confirms all seventeen changed files are project-control/session-report documentation only).  
+**Deno-tested implementation checkpoint:** `abe9966884db139464b44a6650631492380d5df8`. **Final work-branch/control-record HEAD:** `senior/b2f-r018-hardening-2026-11-29` at `b357798ff5423ca8063b1feaa39226bb837f1366` (22 commits after the implementation checkpoint; compare confirms the comparison shows only 10 project-control/session-report files changed across those 22 commits).  
 **PR:** [#13 — B2F R-018 validation-first public push hardening](https://github.com/eduapexia-hub/apexia/pull/13), OPEN / DRAFT / UNMERGED, stacked on PR #12's candidate branch.  
 **Parent candidate PR:** [#12](https://github.com/eduapexia-hub/apexia/pull/12), OPEN / DRAFT / UNMERGED, unchanged at the verified base SHA above.
 
