@@ -1,3 +1,14 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 42)
+
+- Run #65 / `46272954725`, attempt 2, passed all five jobs on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`. Authenticated anon/student/owner JWT matrix and Stage1/Stage2 REST write/read-back/idempotency/immutability evidence passed. Current PR #12 head `63aed434...` is 22 commits ahead with project-control/session-report paths only.
+- G-09 PARTIAL / OPEN: exact Stage1 card and Stage2 enrichment fixture rows remain in validation. Both named immutability triggers are enabled. The exact cleanup transaction was not executed; explicit owner approval and subsequent zero-row verification remain required.
+- G-10 PASS on exact SHA `7829316...`.
+- G-11 PARTIAL / OPEN: no encrypted backup or isolated PostgreSQL 17 restore/rollback drill; external/legacy consumers, end-user delivery, lifecycle/monitoring and R-018 push-abuse review remain open.
+- G-12 COMPLETE for independent risk-review report deliverable only.
+- G-13 NOT ACCEPTED: authoritative O1–O7 checklist and explicit owner decisions remain absent.
+- Fresh production advisor still reports eight SECURITY DEFINER Jobs views and seven anon/auth callable SECURITY DEFINER functions among other findings; production remains untouched. Validation advisor reports 15 deny-by-default no-policy INFO findings and one authenticated owner-helper warning.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See Session 42 report.
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 41)
 
 - Run #65 attempt 2 succeeded on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`: all five jobs passed.
