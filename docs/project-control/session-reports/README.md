@@ -48,6 +48,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first.
 
+| [SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md](SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md) | Senior — G-11 operations and continuity recheck | Read-only production scheduler/runtime, feed freshness, end-user delivery, R-018 push abuse, security advisor and backup/restore review. No production changes; G-11 remains partial/open. |
+
 | [SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md](SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md) | Senior — owner-approved B2F validation fixture cleanup | Executed the exact approved validation-only deletion of one Stage 1 and one matching Stage 2 fixture; independent verification confirms zero matches and both immutability triggers enabled. Production untouched. G-09 validation scope PASS; B2F remains NOT SEALED pending G-11/G-13. | This index is updated with each new report.
 
 | [SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md](SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md) | Senior — B2F relay recovery and post-integration recheck | Independently verified run #65 all five jobs and authenticated JWT/Stage1/Stage2 REST tests on SHA 7829316; two exact immutable validation fixtures remain pending approval. Rechecked production/validation advisors, PR #12 and backup/owner-decision blockers. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
