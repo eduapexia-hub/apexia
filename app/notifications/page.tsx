@@ -6,7 +6,8 @@ import BottomNav from "@/components/BottomNav";
 import { noticeBoards, noticeTypes, type NoticeType } from "@/lib/updates";
 import { DbPublishedNotices } from "@/components/LiveStrips";
 import { AGE_GROUPS, AGE_REVISION, LATEST_REPORTED } from "@/lib/ageRules";
-import { disablePushNotifications } from "@/lib/push";
+import { R018_PUSH_ENABLED } from "@/app/push/config";
+import { disablePushNotifications } from "@/app/push/client";
 
 export default function NotificationsPage() {
   const [type, setType] = useState<NoticeType | "All">("All");
@@ -44,6 +45,7 @@ export default function NotificationsPage() {
 
         <DbPublishedNotices />
 
+        {R018_PUSH_ENABLED && (
         <section className="card-gold mt-6 flex flex-col gap-3 p-5 sm:flex-row sm:items-center sm:justify-between" aria-labelledby="push-preferences-title">
           <div>
             <h2 id="push-preferences-title" className="font-black text-[var(--color-cocoa)]">🔔 Phone alert preferences</h2>
@@ -54,6 +56,7 @@ export default function NotificationsPage() {
             {pushOffBusy ? "Turning off…" : "Turn Off Phone Alerts"}
           </button>
         </section>
+        )}
 
         {/* Verified May-2026 age revision + latest reported recruitment (Steps 513+) */}
         <section className="card-gold mt-6 p-5 md:p-6" aria-label="Verified government updates">

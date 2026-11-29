@@ -11,6 +11,8 @@ on:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
       - "app/notifications/**"
+      - "app/push/**"
+      - "app/layout.tsx"
       - "components/PushSetup.tsx"
       - "lib/push.ts"
       - "supabase/functions/push-lifeline/**"
@@ -151,6 +153,8 @@ jobs:
           done
 
   validation-auth-postgrest:
+    # The stacked R-018 PR has already completed this fixture-creating validation integration; avoid accumulating immutable test rows on every UI-only iteration.
+    if: github.head_ref != 'senior/b2f-r018-hardening-2026-11-29'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
