@@ -81,13 +81,44 @@ export async function parsePushRequest(req: Request): Promise<ParsedPushBody> {
     if (!Number.isSafeInteger(length) || length < 0) return { ok: false, status: 400, message: "invalid content length" };
     if (length > MAX_PUSH_BODY_BYTES) return { ok: false, status: 413, message: "request too large" };
   }
-  let bytes: Uint8Array;
+  const chunks: Uint8Array[] = [];
+  let totalBytes = 0;
+  let reader: ReadableStreamDefaultReader<Uint8Array> | null = null;
   try {
-    bytes = new Uint8Array(await req.arrayBuffer());
+    if (!req.body) return { ok: false, status: 400, message: "invalid request body" };
+    reader = req.body.getReader();
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value) continue;
+      // Enforce the cap while streaming; never buffer more than the accepted
+      // request budget, even when Content-Length is absent or inaccurate.
+      if (value.byteLength > MAX_PUSH_BODY_BYTES - totalBytes) {
+        try {
+          await reader.cancel("request too large");
+        } catch {
+          // The size rejection remains authoritative if the producer errors on cancellation.
+        }
+        return { ok: false, status: 413, message: "request too large" };
+      }
+      chunks.push(value);
+      totalBytes += value.byteLength;
+    }
   } catch {
     return { ok: false, status: 400, message: "invalid request body" };
+  } finally {
+    try {
+      reader?.releaseLock();
+    } catch {
+      // A cancelled/errored stream may already have released its reader.
+    }
   }
-  if (bytes.byteLength > MAX_PUSH_BODY_BYTES) return { ok: false, status: 413, message: "request too large" };
+  const bytes = new Uint8Array(totalBytes);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
   let parsed: unknown;
   try {
     parsed = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
