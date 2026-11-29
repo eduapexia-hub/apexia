@@ -225,3 +225,34 @@ Disposition:
 - Preserve server-side service_role access for the Edge Functions; do not use blanket revocation.
 - This does not prove absence of external/legacy consumers, old app builds, third-party integrations or direct API clients. The external consumer inventory remains OPEN and is a precondition to any production rollout.
 - Production remains untouched. No migration, ACL, RLS, function or Edge Function deployment occurred during this inventory.
+
+
+## 9. Session 37 production runtime inventory — read-only
+
+Production Edge Function metadata:
+- `feed-fetcher` ACTIVE v8, `verify_jwt=false`.
+- `mail-lifeline` ACTIVE v4, `verify_jwt=false`.
+- `push-lifeline` ACTIVE v3, `verify_jwt=false`.
+- Validation project has no deployed Edge Functions.
+
+The deployed source for each production function was retrieved and compared byte-for-byte with the corresponding repository file; all three match exactly.
+
+Authentication and dependency contract:
+- `feed-fetcher` and `mail-lifeline` enforce `x-apexia-key` / `APEXIA_FEED_KEY` before using service_role.
+- `push-lifeline` exposes public `subscribe` and `heartbeat` modes; privileged `test`, `news` and `reengage` modes require the custom key. It uses service_role for public subscription writes and push operations.
+- Keep service_role grants required by these functions. Do not apply blanket revokes to `mail_log`, `push_log`, `push_subscriptions`, `feed_items`, `sources`, `profiles` or `audit_logs` without a function-by-function replacement.
+
+Production cron registrations are active:
+- `apexia-feed`: every 30 minutes.
+- `apexia-mail-digest`: daily 02:30 UTC.
+- `apexia-mail-instant`: minutes 15 and 45 each hour.
+- `apexia-push-news`: minutes 5 and 35 each hour.
+- `apexia-push-reengage`: daily 03:30 UTC.
+
+Read-only trigger catalog confirms profile role-escalation BEFORE INSERT/UPDATE, syllabus-map touch BEFORE UPDATE and Jobs notice live-version AFTER INSERT/UPDATE/DELETE triggers.
+
+Limitations:
+- Catalog presence and source parity do not prove successful recent invocations or runtime delivery.
+- The public push subscribe/heartbeat paths write using service_role without a user JWT. This is an intentional contract but rate-limit, endpoint validation and abuse controls require separate review.
+- External API consumers remain unknown.
+- No production functions, cron schedules, triggers, database data, ACLs, RLS or settings were changed.
