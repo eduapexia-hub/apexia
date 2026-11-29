@@ -1,0 +1,114 @@
+export const MAX_PUSH_BODY_BYTES = 8 * 1024;
+export const MAX_PUSH_TARGETS = 12;
+
+export type PushSubscription = {
+  endpoint: string;
+  expirationTime: number | null;
+  keys: { p256dh: string; auth: string };
+};
+
+export type ParsedPushBody =
+  | { ok: true; value: Record<string, unknown> }
+  | { ok: false; status: number; message: string };
+
+const ALLOWED_PUSH_HOSTS = new Set([
+  "fcm.googleapis.com",
+  "updates.push.services.mozilla.com",
+  "push.services.mozilla.com",
+  "web.push.apple.com",
+]);
+
+export function isAllowedPushEndpoint(value: unknown): value is string {
+  if (typeof value !== "string" || value.length < 20 || value.length > 2048) return false;
+  try {
+    const url = new URL(value);
+    const host = url.hostname.toLowerCase();
+    const hostAllowed = ALLOWED_PUSH_HOSTS.has(host) || host.endsWith(".notify.windows.com");
+    return url.protocol === "https:" &&
+      hostAllowed &&
+      !url.username &&
+      !url.password &&
+      (url.port === "" || url.port === "443") &&
+      !url.hash;
+  } catch {
+    return false;
+  }
+}
+
+export function normalizePushSubscription(value: unknown): PushSubscription | null {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+  const candidate = value as Record<string, unknown>;
+  if (!isAllowedPushEndpoint(candidate.endpoint)) return null;
+  const keys = candidate.keys;
+  if (!keys || typeof keys !== "object" || Array.isArray(keys)) return null;
+  const keyRecord = keys as Record<string, unknown>;
+  if (typeof keyRecord.p256dh !== "string" || keyRecord.p256dh.length < 32 || keyRecord.p256dh.length > 256) return null;
+  if (typeof keyRecord.auth !== "string" || keyRecord.auth.length < 16 || keyRecord.auth.length > 256) return null;
+  const expirationTime = candidate.expirationTime;
+  if (expirationTime !== undefined && expirationTime !== null &&
+      (typeof expirationTime !== "number" || !Number.isFinite(expirationTime) || expirationTime <= 0)) return null;
+  return {
+    endpoint: candidate.endpoint,
+    expirationTime: typeof expirationTime === "number" ? expirationTime : null,
+    keys: { p256dh: keyRecord.p256dh, auth: keyRecord.auth },
+  };
+}
+
+export function normalizePushTargets(value: unknown): string[] | null {
+  if (value === undefined || value === null) return [];
+  if (!Array.isArray(value) || value.length > MAX_PUSH_TARGETS) return null;
+  const targets: string[] = [];
+  for (const raw of value) {
+    if (typeof raw !== "string") return null;
+    const target = raw.trim().toLowerCase();
+    if (!/^[a-z0-9][a-z0-9_-]{0,79}$/.test(target)) return null;
+    if (!targets.includes(target)) targets.push(target);
+  }
+  return targets;
+}
+
+export async function parsePushRequest(req: Request): Promise<ParsedPushBody> {
+  if (req.method !== "POST") return { ok: false, status: 405, message: "method not allowed" };
+  const contentType = req.headers.get("content-type") ?? "";
+  if (!/^application\/json(?:\s*;|$)/i.test(contentType)) {
+    return { ok: false, status: 415, message: "application/json required" };
+  }
+  const declaredLength = req.headers.get("content-length");
+  if (declaredLength !== null) {
+    const length = Number(declaredLength);
+    if (!Number.isSafeInteger(length) || length < 0) return { ok: false, status: 400, message: "invalid content length" };
+    if (length > MAX_PUSH_BODY_BYTES) return { ok: false, status: 413, message: "request too large" };
+  }
+  let bytes: Uint8Array;
+  try {
+    bytes = new Uint8Array(await req.arrayBuffer());
+  } catch {
+    return { ok: false, status: 400, message: "invalid request body" };
+  }
+  if (bytes.byteLength > MAX_PUSH_BODY_BYTES) return { ok: false, status: 413, message: "request too large" };
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
+  } catch {
+    return { ok: false, status: 400, message: "invalid JSON" };
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    return { ok: false, status: 400, message: "JSON object required" };
+  }
+  return { ok: true, value: parsed as Record<string, unknown> };
+}
+
+export function getTrustedClientIp(req: Request): string | null {
+  const value = req.headers.get("cf-connecting-ip")?.trim();
+  if (!value || value.length > 64 || /[\s,\u0000-\u001f]/.test(value)) return null;
+  return value;
+}
+
+export async function sha256Hex(value: string): Promise<string> {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+export function sameSubscriptionKeys(a: PushSubscription, b: PushSubscription): boolean {
+  return a.endpoint === b.endpoint && a.keys.p256dh === b.keys.p256dh && a.keys.auth === b.keys.auth;
+}
