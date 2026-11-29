@@ -130,3 +130,9 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md](SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md) | Senior — B2F G-09/G-11/G-12/G-13 independent review | Recovered exact PR #12 state; rechecked validation policy/counts and production operations; hardened validation-only JWT/persistence harness and added seven guard tests; completed risk-disclosure report; G-09/G-11 partial, G-12 report complete, G-13 awaiting owner O1–O7 decision. |
+
+## New reports — 2026-11-29 (Session 40)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md](SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) | Senior — B2F live-state reconciliation | Re-read master protocol and Session 39; verified PR #12 live HEAD 401a9a8, established ten subsequent commits are documentation-only, rechecked validation migration/policies and zero fixture counts. G-09/G-11 remain partial; exact-SHA CI, JWT/REST, backup/restore and O1–O7 owner decisions remain open. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
