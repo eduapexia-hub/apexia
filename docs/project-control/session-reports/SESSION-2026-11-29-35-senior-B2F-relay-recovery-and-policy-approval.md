@@ -78,7 +78,7 @@ The production project was not modified.
 
 ## 7. Owner approval required — one focused decision
 
-May the senior apply the narrowly scoped **validation-project-only** RLS correction in `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz)) by replacing the mixed `resources_public_read` policy with:
+May the senior apply the narrowly scoped **validation-project-only** RLS correction in `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`) by replacing the mixed `resources_public_read` policy with:
 1. `anon` SELECT using only `status = 'published'`;
 2. `authenticated` SELECT using `status = 'published' OR is_owner_admin()`;
 3. retaining `resources_owner_write` as authenticated-only?
