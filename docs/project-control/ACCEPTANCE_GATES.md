@@ -1,3 +1,13 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 49)
+
+- R-018 source-lock issue resolved without weakening the guard: protected `components/PushSetup.tsx` and `lib/push.ts` restored byte-for-byte; R-018 browser code moved to `app/push/`; `R018_PUSH_ENABLED=false` keeps new UI disabled until matching function deployment/integration. Source lock verified across 595 files in candidate build.
+- Full M5/M4 candidate run #70 / `46284724965` PASS on source-identical app SHA `37efdee...`: 227 M5 tests; M4/M3/M2B regression; anonymous PostgREST; full Next.js build; count, gallery, bundle, route and bank checks. Bank: 31 subjects, 51,027 entries, 0 duplicate IDs. Admin chunk warnings remain but budget gate passed.
+- Push security run #61 / `46284876219` PASS on current PR head `aed99ef...`: 9/9 Deno tests and Edge Function type-check. Run #71 rechecks workflow-only head; candidate build was IN_PROGRESS at report time. Cloudflare Pages preview remains IN_PROGRESS.
+- Validation JWT/Stage 1/Stage 2 PostgREST integration passed on run #69 / `46284410643`; three exact synthetic Stage 1/2 fixture pairs remain in validation DB pending owner-approved cleanup. Each has exactly one matching row per table; both immutability triggers are enabled. Resource/Auth cleanup verified. Do not claim current rerun fully clean until these rows are removed and zero-row verification is recorded.
+- R-018 migration/ACL/concurrency PASS in validation only. Trusted-IP ingress provenance and hosted function integration OPEN; no Edge Function deployed/invoked.
+- G-09: prior JWT/PostgREST checks PASS; current rerun cleanup pending. G-10: PASS for full M5/M4 candidate regression/build on `37efdee...` / run #70. G-11 PARTIAL / OPEN. G-12 complete for risk-report deliverable only. G-13 NOT ACCEPTED; O1–O7 owner decisions and explicit M5 acceptance pending.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production untouched. See [Session 49 report](session-reports/SESSION-2026-11-29-49-senior-B2F-R018-frozen-source-safe-regression.md).
+
 ## Latest B2F gate review — 2026-11-29 (Senior Session 48)
 
 - R-018 student-facing unsubscribe control is implemented on the Notifications page and calls the existing server-first unsubscribe helper. It is candidate-only and must not be released before the matching Edge Function is deployed and integration-verified.
