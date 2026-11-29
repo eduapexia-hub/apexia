@@ -120,3 +120,67 @@ GitHub Actions run [#48 / 46268947176](https://github.com/eduapexia-hub/apexia/a
 - Raw artifact ID: `15313780241`; SHA-256: `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
 
 This confirms the offline reader/persistence suite on the then-current candidate branch HEAD. It does not close the complete G-10 gate: relevant M4 regression/build checks and the broader M5 acceptance matrix remain outstanding.
+
+
+## 12. Expanded B2F candidate CI and live anonymous PostgREST evidence — run #61
+
+**Exact candidate implementation/test SHA:** `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`  
+**GitHub Actions run:** [#61 / 46269981463](https://github.com/eduapexia-hub/apexia/actions/runs/46269981463) — **SUCCESS**, all four jobs completed successfully.
+
+### 12.1 M5 offline reader/persistence suite
+- `python -m compileall -q app/jobs/_watch app/jobs/_tests/m5`: PASS.
+- `python -m unittest discover -s app/jobs/_tests/m5 -p 'test_*.py' -v`: **220 passed, 0 failed, 0 errors**.
+- Persistence adapter cases: **9/9 passed**, including replay idempotency, Stage 1/Stage 2 read-back verification via adapter mock, conflicting payload rejection, incomplete batch rejection, HTTPS/service-key requirements and separate Stage 2 version idempotency.
+- Raw test artifact ID: `15313757726`; SHA-256: `5576c4ad34d16a4765cca26e8d7ad60ae52de8a1771214acbaaabd3af2d3ec0c`.
+
+### 12.2 M4 and cross-milestone regressions
+- M4 feeds/CSV/RSS/vacancy-detail Node tests: **30/30 passed**.
+- M3 Life Engine unit tests carried through M4: **189/189 passed**.
+- M2B composite break-it checks: **31/31 passed**.
+- M2B roles regression: **6/6 passed**.
+- No UI/list/route source files are changed in the PR #12 diff; these are the relevant M4 regressions for the B2F persistence/security change. The previously accepted T12 browser/list campaign is not reclassified or claimed as rerun.
+
+### 12.3 Full static build and integrity checks
+- `npm ci`: PASS.
+- `npm run build`: PASS. Next.js 15.5.29 compiled, type/lint checks passed, and all **1,300** static pages were generated/exported.
+- `assert-numbers`: PASS — 138 numbers, 11 identities, six source files agree.
+- `assert-perf`: PASS — Jobs chunk 1,084 B gzip; M2 total 6,453 B gzip; no third-party requests in measured Jobs route set.
+- `assert-r18`: PASS — 58 typed counts across 728 Jobs pages.
+- Gallery gate: PASS.
+- Preserved-lesson source lock: PASS — 595 source files verified; 88 previously deployed lesson HTML files and 243 total preserved artifacts verified.
+- `scripts/check-bundle.mjs`: PASS. Non-blocking owner/admin chunk warnings: 1,865 KB and 1,864 KB; practice HTML 22,666 B.
+- `scripts/check-routes.mjs`: PASS — 31 subject shards, 51,027 questions, 51,027 unique IDs, zero duplicates.
+- Build used the isolated validation Supabase URL and its public publishable key for the syllabus-map read path. It did not read from or write to production. The workflow's public key is a publishable/anon key, not a service-role secret.
+- Build artifact ID: `15313537338`; SHA-256: `1d730f4c3ccbf285144b3a97e0e0ec86b6911574a15a4e1aa0e4c6c976d2619a`.
+
+### 12.4 Real anonymous PostgREST HTTP probes
+A new `validation-postgrest-anon` job used the validation project's public anon key over HTTPS:
+- `GET /rest/v1/resources?select=id,status&limit=5`: **HTTP 200**, JSON array.
+- `GET /rest/v1/m5_stage1_cards?select=*&limit=1`: **HTTP 401**, denied.
+- `GET /rest/v1/m5_stage2_enrichments?select=*&limit=1`: **HTTP 401**, denied.
+
+These are real PostgREST requests, not SQL role impersonation. The validation resources table currently has no fixture rows, so this proves endpoint access/no helper execution error and does not independently prove published-vs-draft row filtering over HTTP. The prior SQL RLS matrix provides the published/draft role cases. Student/owner Auth-issued JWT HTTP tests remain OPEN.
+
+### 12.5 CI and cost discipline
+- Workflow now has four jobs: Python M5, M4/Life/M2B regressions, isolated validation-backed static build, and anonymous PostgREST probes.
+- Project-control-only edits were removed from workflow path filters so archive updates do not trigger expensive full builds. Application reader/test changes, M5 docs, Supabase migrations and workflow changes still trigger CI.
+- The first M4 workflow attempt used unsupported Node directory syntax; it was corrected to a test-file glob. The corrected run passed 189/189. This was a CI command issue, not an application regression.
+- No Codespace or paid service was used.
+
+### 12.6 Updated gate disposition
+- **G-09:** PARTIAL / OPEN — validation schema and SQL tests pass; anonymous HTTP access/denial passes; student/owner JWT and Stage 1/Stage 2 REST write/read-back remain open.
+- **G-10:** PASS for the B2F candidate regression/build scope on exact SHA `a154d8c`; see all run #61 jobs above. No UI/list source files changed in this candidate diff.
+- **G-11:** PARTIAL — CI and relay continuity improved, but complete live lifecycle, monitoring, backup/restore and rollback evidence remain open.
+- **G-12:** NOT COMPLETE — final risk/acceptance report and independent senior review still required.
+- **G-13:** NOT ACCEPTED — M5 owner acceptance is separate and remains pending.
+- **B2F:** IN PROGRESS — NOT SEALED.
+- **B2G:** BLOCKED.
+- **M5:** NOT ACCEPTED.
+- **M6:** CLOSED.
+- **Production:** untouched. No database writes, migrations, Auth changes, Storage changes, production configuration or deployments in Session 37.
+
+### 12.7 Remaining actions
+1. Obtain a safe, non-repository credential route for real student/owner JWT tests and Stage 1/Stage 2 service-role PostgREST write/read-back. Never commit service-role keys or user passwords.
+2. Complete a trusted-computer encrypted production application-schema backup and isolated PostgreSQL 17 restore/rollback drill per the runbook. Do not use GitHub Actions artifacts as backup storage.
+3. Complete external/legacy consumer compatibility inventory and verify triggers/Edge Functions before any production migration.
+4. Produce the final B2F risk/acceptance report and independent review. Keep B2G blocked until B2F gates are satisfied.

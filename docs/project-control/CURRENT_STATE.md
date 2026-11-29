@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 final expanded candidate verification)
+
+- PR #12 head/test SHA: `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`; PR remains OPEN / DRAFT / UNMERGED.
+- GitHub Actions run #61 (`46269981463`) SUCCESS, all four jobs: Python M5 **220/220**, M4 feeds/vacancy **30/30**, Life Engine **189/189**, M2B composites **31/31**, roles regression **6/6**, full `npm run build`, bundle and route integrity.
+- Static build: 1,300 pages exported; assert-numbers 138 values/11 identities/six files PASS; assert-perf PASS; R18 58 typed counts/728 Jobs pages PASS; gallery and preserved-source gates PASS; 595 source files checked; 88 lesson HTML / 243 preserved artifacts verified. Bundle check passes with non-blocking owner/admin chunk warnings (1,865 KB / 1,864 KB); practice HTML 22,666 B. Route check PASS: 31 shards, 51,027 questions, zero duplicate IDs.
+- Real anonymous PostgREST probes: resources GET HTTP 200; Stage 1 and Stage 2 persistence SELECT HTTP 401 each. This is real HTTP evidence, but no student/owner JWT was used and no REST write/read-back was performed.
+- G-10 PASS for the B2F candidate regression/build scope on exact SHA `a154d8c`. G-09 PARTIAL / OPEN; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED.
+- No database SQL writes or migrations in Session 37; validation HTTP reads only. Production remains untouched.
+- Outstanding: real student/owner JWT and persistence REST integration, production compatibility/external consumer inventory, trusted encrypted backup/restore/rollback, independent acceptance review. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 final candidate-head CI confirmation)
 
 - GitHub Actions run #48 (`46268947176`) completed SUCCESS on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; full offline M5 suite **220/220 PASS**, including 9/9 persistence adapter tests. Artifact ID `15313780241`, SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.

@@ -26,7 +26,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | R5 | Official syllabus handoff | Preserve official scheme/syllabus documents and map stage → paper → subject → topic/subtopic for the separate syllabus engine | NOT STARTED — EXISTING SUBJECT TEXT UNVERIFIED |
 | R6 | Reader-family and capture completion | Evidence-backed dispositions and readers for applicable S3WaaS, WordPress, custom, NIC and archive routes, with pagination proof | PARTIAL |
 | R7 | Classifier ground truth | Independently labelled representative real notices and metrics; uncertain titles remain unclassified | BLOCKED |
-| R8 | Stage 1 / Stage 2 persistence | Actual deployed schema inventory and owner-approved immutable/additive persistence contract; non-production integration proof | IN PROGRESS — owner approved contract; validation-only migration and SQL acceptance passed; REST/JWT and recovery evidence remain open |
+| R8 | Stage 1 / Stage 2 persistence | Actual deployed schema inventory and owner-approved immutable/additive persistence contract; non-production integration proof | IN PROGRESS — owner-approved contract, validation migration, SQL acceptance and anon PostgREST denial on persistence tables verified; student/owner JWT, service-role REST write/read-back and recovery evidence remain open |
 | R9 | Integration and regression | Reproducible final-candidate tests, source evidence, operational boundary and regression checks | NOT STARTED |
 | R10 | M5 acceptance | Gate-by-gate evidence report, risks and owner acceptance record | NOT STARTED |
 | R11 | M6 proposal | Separate scope, architecture, cost/safety and owner approval after M5 acceptance | CLOSED / NOT ELIGIBLE |

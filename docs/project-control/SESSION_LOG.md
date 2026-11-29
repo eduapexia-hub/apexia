@@ -358,3 +358,13 @@
 - Run #48 (`46268947176`) passed on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; 220/220 offline M5 tests PASS, including persistence 9/9.
 - Artifact ID `15313780241`; SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
 - G-10 remains IN PROGRESS pending relevant M4 regression/build checks and full acceptance reconciliation. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+### Session 37 final expanded verification — run #61
+
+- Exact candidate SHA `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`; GitHub Actions run #61 (`46269981463`) SUCCESS, all four jobs.
+- Python M5: 220/220 (persistence 9/9). M4 feeds/vacancy: 30/30. Life Engine: 189/189. M2B composites: 31/31. Roles regression: 6/6.
+- `npm ci`, `npm run build`, bundle budget and route/question-bank integrity checks all PASS. Build generated/exported 1,300 static pages; 31 shards, 51,027 questions, 0 duplicate IDs; R18 58/728; assert-numbers/perf/gallery/preserved-source checks PASS. Non-blocking admin chunk warnings: 1,865/1,864 KB.
+- Real validation PostgREST anon probes: resources HTTP 200; Stage1/Stage2 SELECT HTTP 401 each. Student/owner JWT and persistence REST write/read-back still OPEN.
+- G-10 PASS for candidate regression/build scope; G-09 PARTIAL; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED. Production untouched.
+- Detailed report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
