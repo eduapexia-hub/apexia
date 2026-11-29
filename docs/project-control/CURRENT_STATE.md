@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 production runtime log review)
+
+- Recent 24-hour production function-edge logs: feed-fetcher v8 48/48 HTTP 200 (avg 16.2s; max 30.9s); mail-lifeline v4 49/49 HTTP 200 (avg 2.2s; max 4.1s); push-lifeline v3 49/49 HTTP 200 (avg 2.7s; max 5.6s).
+- Function runtime logs for these function IDs showed only level=log events; no warning/error-level events were returned in the queried window.
+- This verifies successful HTTP responses and scheduled runtime execution, not successful end-user mail/push delivery. Feed-fetcher latency is retained as a monitoring baseline.
+- No production function was invoked or modified by this session; log inspection was read-only. Public push subscribe/heartbeat abuse controls remain unverified (R-018).
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 production runtime inventory)
 
 - Read-only production inspection found three ACTIVE Edge Functions: feed-fetcher v8; mail-lifeline v4; push-lifeline v3. Deployed source matches the repository byte-for-byte for all three.
