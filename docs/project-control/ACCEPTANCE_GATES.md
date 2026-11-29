@@ -1,3 +1,12 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 48)
+
+- R-018 student-facing unsubscribe control is implemented on the Notifications page and calls the existing server-first unsubscribe helper. It is candidate-only and must not be released before the matching Edge Function is deployed and integration-verified.
+- PR #13 exact head `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`: run #53 / `46284190712` passed 9/9 Deno tests and Edge Function type-check. Cloudflare Pages preview build on this SHA was IN_PROGRESS at report time.
+- R-018 validation migration and DB ACL/concurrency checks PASS only in `apexia-b2f-validation`; no Edge Function deployed/invoked. Trusted-IP ingress provenance remains OPEN.
+- Full M5/M4 regression on the final R-018 candidate, hosted/mock function integration, backup/restore, external consumers, monitoring/lifecycle and real student delivery remain OPEN. G-13 O1–O7 owner decisions and explicit M5 acceptance remain NOT ACCEPTED.
+- G-09 PASS only for its prior defined validation scope; G-10 PASS only on earlier exact SHA `7829316...` / run #65; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 48 report](session-reports/SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md).
+
 ## Latest B2F gate review — 2026-11-29 (Senior Session 47: R-018 validation migration)
 
 - Owner-approved migration `20261129161814_r018_push_rate_limits_validation` applied only to `apexia-b2f-validation`; migration ledger now has 11 entries. Table/RPC ownership, RLS/no policies, no direct client/service_role table privileges and service_role-only RPC EXECUTE independently verified.
