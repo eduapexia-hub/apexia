@@ -5,7 +5,7 @@
 **Owner approval:** Explicit approval received in-chat for the exact proposed `push_rate_limits` table and `consume_push_rate_limit` RPC migration in `apexia-b2f-validation` only. Production must remain untouched.  
 **Repository:** `eduapexia-hub/apexia`  
 **Working branch:** `senior/b2f-r018-hardening-2026-11-29`  
-**Ending branch HEAD (verified from PR #13):** `f82da406031811e302722d470bdc9467713bb7e7`  
+**Pre-finalization branch checkpoint (verified from PR #13):** `f82da406031811e302722d470bdc9467713bb7e7` (subsequent archive/control updates are documented commits).  
 **PR #13:** OPEN / DRAFT / UNMERGED; PR description reconciled to actual migration and CI evidence.  
 **Migration version:** `20261129161814`  
 **Migration name:** `r018_push_rate_limits_validation_20261129`  
@@ -48,6 +48,7 @@ Read-only catalog and ACL inspection confirmed:
 - No direct SELECT/INSERT/UPDATE/DELETE table privileges for `anon`, `authenticated` or `service_role`.
 - RPC exists, is owned by `postgres`, and is SECURITY DEFINER.
 - RPC has configured search_path `public, pg_temp`.
+- Exact ACL expansion confirmed the table ACL contains only postgres owner privileges (no PUBLIC grant), and the RPC ACL contains postgres + service_role EXECUTE only (no PUBLIC EXECUTE).
 - EXECUTE is false for `anon` and `authenticated`; true for `service_role`.
 - Migration is present in the migration ledger; total migrations are now eleven.
 
