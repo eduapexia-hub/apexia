@@ -1,4 +1,4 @@
-# Senior Session 46 — B2F hardened validation handler preparation and deployment
+# Senior Session 46 — B2F hardened validation handler preparation and deployment readiness
 
 - Date: 2026-11-30 (Asia/Kolkata)
 - Repository: `eduapexia-hub/apexia`
@@ -26,7 +26,7 @@ Controls:
 
 Added Deno unit tests for allowed/blocked endpoints, URL tricks, cryptographic key validation, subscription shape and target bounds. The current execution environment does not have Deno installed, and the available Supabase connector does not provide an HTTP invoke action. Therefore these unit tests and hosted POST integration cases must not be reported as executed until run in a Deno-capable environment and through the deployed function endpoint.
 
-Before deployment, confirm the target project is the validation project and that no function with the same slug exists. Deploy only to `pvrkpqtajiitmogvorwz`, `verify_jwt=false` because browser subscription calls are public and the handler enforces its own strict method/origin/body/mode controls. Production is never targeted.
+Deployment is pending at this report checkpoint. Confirm the target project is the validation project and that no function with the same slug exists. Deploy only to `pvrkpqtajiitmogvorwz`, `verify_jwt=false` because browser subscription calls are public and the handler enforces its own strict method/origin/body/mode controls. Production is never targeted.
 
 Hosted test matrix after deployment: OPTIONS from approved origin; reject unapproved Origin; reject GET; reject invalid JSON; reject body >8KiB; reject non-HTTPS/unknown-host endpoints; subscribe valid synthetic endpoint; heartbeat with correct keys; heartbeat with wrong keys returns 404; unsubscribe correct keys removes only that synthetic endpoint; rate-limit threshold and concurrency; send modes return 503; spoofed `cf-connecting-ip` does not alter rate-limit bucket; verify synthetic subscription row removed and no real pushes emitted.
 
