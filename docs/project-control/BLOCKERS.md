@@ -227,3 +227,8 @@ Statuses are not closure claims. A blocker remains open until the stated evidenc
 
 - Added direct unit tests for fail-closed rate limiting (missing trusted IP, returned/thrown RPC failure, denied bucket, expected bucket caps). Push-security runs #66/#67 pass 13/13 Deno tests and Edge Function type-check on `c7d2691...`.
 - Run #76 M5 227 / M4 / anonymous PostgREST checks pass; full candidate build and Cloudflare preview still in progress. No function deployment or DB changes.
+
+
+## Session 50 additional blocker — R-018 browser endpoint targets production
+
+- `app/push/client.ts` hardcodes `PUSH_FN` to production project ref `grpljrehqhauydoxvgwx`. If `R018_PUSH_ENABLED` is enabled in a validation/preview build, subscribe/heartbeat/unsubscribe calls target production, not validation. The flag is currently false and no request was sent. Fix with explicit environment-specific endpoint configuration, fail closed when unset, and test that validation preview cannot resolve to production before deploying/invoking the validation function. No code changes in Session 50.
