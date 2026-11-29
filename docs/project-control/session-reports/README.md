@@ -144,3 +144,10 @@ Newest reports appear first.
 | [SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md](SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) | Senior — B2F live-state reconciliation | Re-read master protocol and Session 39; verified PR #12 live HEAD 401a9a8, established ten subsequent commits are documentation-only, rechecked validation migration/policies and zero fixture counts. G-09/G-11 remain partial; exact-SHA CI, JWT/REST, backup/restore and O1–O7 owner decisions remain open. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
 
 | [SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md](SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) | Senior — B2F authenticated validation | Confirmed validation-only Actions secret; all five CI jobs passed on SHA 7829316; real anon/student/owner JWT and Stage 1/Stage 2 PostgREST integration passed. Two immutable synthetic validation rows remain pending owner-approved cleanup. Production untouched; B2F NOT SEALED. |
+
+
+## New reports — 2026-11-29 (Session 45)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md](SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md) | Senior — B2F R-018 source hardening and gate recheck | Read master protocol and Session 44; prepared isolated PR #13 source-only push hardening; Deno 8/8 and type-check passed; validation migration remains proposal-only; no DB writes/deployments; G-11 partial, G-13 pending, B2F not sealed. |
