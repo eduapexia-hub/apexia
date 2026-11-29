@@ -89,6 +89,10 @@ jobs:
         run: |
           set -o pipefail
           npm run build 2>&1 | tee candidate-build.log
+      - name: Verify generated client bundle budgets
+        run: node scripts/check-bundle.mjs
+      - name: Verify static routes and question-bank integrity
+        run: node scripts/check-routes.mjs
       - name: Preserve candidate build log
         if: always()
         uses: actions/upload-artifact@v4
