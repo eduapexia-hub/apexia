@@ -256,3 +256,12 @@ Limitations:
 - The public push subscribe/heartbeat paths write using service_role without a user JWT. This is an intentional contract but rate-limit, endpoint validation and abuse controls require separate review.
 - External API consumers remain unknown.
 - No production functions, cron schedules, triggers, database data, ACLs, RLS or settings were changed.
+
+
+Recent production runtime log evidence (read-only 24-hour query):
+- `feed-fetcher` v8: 48 requests; all HTTP 200; avg 16.2 s; max 30.9 s.
+- `mail-lifeline` v4: 49 requests; all HTTP 200; avg 2.2 s; max 4.1 s.
+- `push-lifeline` v3: 49 requests; all HTTP 200; avg 2.7 s; max 5.6 s.
+- Function runtime logs for these IDs contained only `level=log`; no warning/error-level events were returned.
+
+This is evidence of successful function HTTP responses and active cron execution, not proof of end-user delivery or all business effects. No production invocation was initiated by this session. Feed-fetcher latency should remain a monitoring baseline.
