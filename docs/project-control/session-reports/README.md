@@ -40,6 +40,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md](SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md) | Senior — validation push-lifeline deployment | Validation function v1 deployed ACTIVE; 16 Node helper assertions passed; Deno/hosted HTTP tests remain not run; zero test rows; production untouched. |
+
 | [SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md](SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md) | Senior — hardened push-lifeline | Owner-approved validation-only hardening, disabled delivery, tests added, execution limitations recorded. |
 
 | [SESSION-2026-11-30-45-senior-B2F-relay-bootstrap-and-validation-audit.md](SESSION-2026-11-30-45-senior-B2F-relay-bootstrap-and-validation-audit.md) | Senior — B2F relay bootstrap and validation audit | Recovered governing prompt and Sessions 42–44; verified PR #12 head, run #65, validation PostgreSQL 17.12, R-018 table/RPC, absence of validation Edge Functions and missing migration source file; G-11/G-13 remain open. No database/deployment/production changes. |

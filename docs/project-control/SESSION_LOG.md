@@ -471,3 +471,11 @@
 - Controls: 8 KiB body cap; strict origin/method; provider HTTPS host allowlist; cryptographic key validation; ownership proof; rate limit via R-018; ignores client IP headers; fail closed.
 - Deno not installed and no connector HTTP invocation action is available, so unit/hosted tests are explicitly NOT RUN until a suitable runner and invoke route are available.
 - Production untouched; G-11/G-13 open; B2F not sealed.
+
+
+## 2026-11-30 — Senior Session 47: validation push-lifeline deployment
+
+- Deployed `push-lifeline` version 1 ACTIVE to validation project `pvrkpqtajiitmogvorwz`, function ID `82591af3-3a6b-4ce0-a767-0e76d17c4c69`, bundle SHA-256 `24cbdcf0d5b505a82117cfd8953e97b4388738c0bd958280c844f6df9825ff1c`. No previous function existed.
+- Hardened lifecycle only; all delivery modes 503; no VAPID/feed key use or outgoing pushes. Node helper smoke test 16 assertions PASS; deployment bundle/status/source retrieval PASS. Deno suite and hosted HTTP tests NOT RUN (no invoke path).
+- Database post-check: push_subscriptions, push_rate_limits, push_log all zero. No synthetic writes, production untouched, client remains pointed at production endpoint.
+- G-11/G-13 open; B2F not sealed; B2G blocked.
