@@ -1,18 +1,13 @@
 /* 🔔 Web Push (Step 531) — VAPID public key is safe in code (it is the PUBLIC
    half). The private half lives only in the Supabase secret VAPID_PRIVATE_KEY. */
-import { resolvePushFunctionUrl } from "./endpoint";
+import { getPushFunctionUrl } from "./endpoint";
 
 export const VAPID_PUBLIC_KEY = "BCNHfnzcf5hUO5jiF70y76lzkuo0j-klvXP5zQBN_cnlzrliLR3XZYrcIuoHlqUgp6hZDms_5srAw8z6YtUY744";
 
 /**
- * Build-time, environment-scoped endpoint. Missing, malformed or cross-project
- * configuration returns null and disables every browser request; never fall
- * back to the production Supabase URL.
+ * Resolve on demand so the browser's actual origin is checked as well as the
+ * explicit build-time environment. Never fall back to the production URL.
  */
-export const PUSH_FN = resolvePushFunctionUrl(
-  process.env.NEXT_PUBLIC_PUSH_FUNCTION_URL,
-  process.env.NEXT_PUBLIC_APEXIA_ENV,
-);
 
 export function urlB64ToUint8(base64: string): Uint8Array {
   const pad = "=".repeat((4 - (base64.length % 4)) % 4);
@@ -22,12 +17,13 @@ export function urlB64ToUint8(base64: string): Uint8Array {
 
 /** Remove the server-side subscription first, then revoke it in this browser. */
 export async function disablePushNotifications(): Promise<boolean> {
-  if (!PUSH_FN || typeof window === "undefined" || !("serviceWorker" in navigator)) return false;
+  const pushFn = getPushFunctionUrl();
+  if (!pushFn || typeof window === "undefined" || !("serviceWorker" in navigator)) return false;
   try {
     const registration = await navigator.serviceWorker.ready;
     const subscription = await registration.pushManager.getSubscription();
     if (!subscription) return true;
-    const response = await fetch(PUSH_FN, {
+    const response = await fetch(pushFn, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ mode: "unsubscribe", subscription: subscription.toJSON() }),

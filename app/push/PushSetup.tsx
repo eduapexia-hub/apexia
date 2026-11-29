@@ -3,7 +3,7 @@
    student taps "allow" — that is the law of the web, so we ask at a value
    moment with a clear promise. Subscribers also get the gentle 5-day win-back. */
 import { useEffect, useState } from "react";
-import { PUSH_FN, VAPID_PUBLIC_KEY, urlB64ToUint8 } from "./client";
+import { getPushFunctionUrl, VAPID_PUBLIC_KEY, urlB64ToUint8 } from "./client";
 import { R018_PUSH_ENABLED } from "./config";
 import { getProfile, profileTargets, getFollows } from "@/lib/student";
 
@@ -15,7 +15,8 @@ export default function PushSetup() {
   const [done, setDone] = useState(false);
 
   useEffect(() => {
-    if (!R018_PUSH_ENABLED || !PUSH_FN) return;
+    const pushFn = getPushFunctionUrl();
+    if (!R018_PUSH_ENABLED || !pushFn) return;
     let t: ReturnType<typeof setTimeout>;
     try {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) return;
@@ -25,8 +26,8 @@ export default function PushSetup() {
         void (async () => {
           const reg = await navigator.serviceWorker.ready;
           const sub = await reg.pushManager.getSubscription();
-          if (sub && PUSH_FN) {
-            await fetch(PUSH_FN, {
+          if (sub && pushFn) {
+            await fetch(pushFn, {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ mode: "heartbeat", subscription: sub.toJSON() }),
@@ -44,7 +45,8 @@ export default function PushSetup() {
   }, []);
 
   const enable = async () => {
-    if (!PUSH_FN) { setShow(false); return; }
+    const pushFn = getPushFunctionUrl();
+    if (!pushFn) { setShow(false); return; }
     setBusy(true);
     try {
       const perm = await Notification.requestPermission();
@@ -68,7 +70,7 @@ export default function PushSetup() {
     setBusy(false);
   };
 
-  if (!R018_PUSH_ENABLED || !PUSH_FN || !show) return null;
+  if (!R018_PUSH_ENABLED || !getPushFunctionUrl() || !show) return null;
   return (
     <div style={{ bottom: 156, zIndex: 9997 }} className="fixed right-4 max-w-[320px] rounded-[1.3rem] border border-[var(--color-gold)] bg-[#FFFDF5] p-4 shadow-[0_18px_40px_rgba(146,64,14,.35)]" role="dialog" aria-label="Turn on exam alerts">
       {done ? (

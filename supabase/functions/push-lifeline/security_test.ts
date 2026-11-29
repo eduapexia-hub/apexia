@@ -159,8 +159,11 @@ Deno.test("resolves only the exact push function for the declared Apexia environ
   const production = "https://grpljrehqhauydoxvgwx.supabase.co/functions/v1/push-lifeline";
 
   if (resolvePushFunctionUrl(validation, "validation") !== validation) throw new Error("validation endpoint should resolve");
+  if (resolvePushFunctionUrl(validation, "validation", "https://senior-b2f-r018-hardening-20.apexiawb.pages.dev") !== validation) throw new Error("validation runtime origin should resolve");
   if (resolvePushFunctionUrl(production, "validation") !== null) throw new Error("validation build must reject production endpoint");
   if (resolvePushFunctionUrl(production, "production") !== production) throw new Error("production endpoint should resolve only in production");
+  if (resolvePushFunctionUrl(production, "production", "https://senior-b2f-r018-hardening-20.apexiawb.pages.dev") !== null) throw new Error("validation browser origin must reject production endpoint even with production build variables");
+  if (resolvePushFunctionUrl(validation, "validation", "https://apexiawb.pages.dev") !== null) throw new Error("production browser origin must reject validation endpoint");
   if (resolvePushFunctionUrl(validation, "production") !== null) throw new Error("production build must reject validation endpoint");
   if (resolvePushFunctionUrl(undefined, "validation") !== null) throw new Error("missing endpoint must fail closed");
   if (resolvePushFunctionUrl(validation, undefined) !== null) throw new Error("missing environment must fail closed");
