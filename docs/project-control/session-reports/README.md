@@ -40,6 +40,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md](SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md) | Senior — independent B2F validation checkpoint | Rechecked live PR stack, exact-SHA run #62, validation resources policies and persistence ACLs; confirmed zero fixtures. G-10 PASS; G-09/G-11 partial, G-12 incomplete, G-13 not accepted. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
+
+
 | [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Run #62 on exact SHA 7626955 passed 220 M5 tests, M4/Life/M2B regressions and full build; real anon PostgREST confirmed published visible/draft hidden and Stage1/Stage2 denied; fixtures cleaned; student/owner JWT and backup/restore remain open. Production untouched; B2F NOT SEALED. |
 
 
