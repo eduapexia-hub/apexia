@@ -107,3 +107,12 @@
 7. Only when every B2F gate is evidenced and owner-accepted may PRs be marked ready/merged and B2G unblocked.
 
 **Handover:** Continue on branch `senior/b2f-r018-hardening-2026-11-29`. Current branch head before this report was `aed99ef541e6124f6757bd72138ec47f011a890c`. No merge/deploy authority is granted.
+
+
+## Session 49 close-out addendum — 2026-11-29
+
+- Run #71 (`46284876274`) completed successfully on workflow-only head `aed99ef541e6124f6757bd72138ec47f011a890c`: 227/227 offline M5 tests, M4 regressions, anonymous PostgREST and full candidate build passed. Run #70 on source SHA `37efdee...` had already passed the same candidate build, 595-file source lock, bundle, route, R-018 count, gallery and bank checks.
+- Push security run #61 (`46284876219`) passed 9/9 Deno tests and Edge Function type-check on `aed99ef...`.
+- The branch then advanced to `f3a2f8cd978df315a0d2b574e773ee452d8b5395` through documentation-only Session 49 records. Runs #72 and #73 are rechecking the cumulative PR diff; their authenticated fixture-creating job is skipped on this R-018 branch. At addendum time, #72/#73 were still in progress.
+- Cloudflare Pages preview on `aed99ef...` remained IN_PROGRESS; do not claim it passed until its check completes.
+- The three exact validation-only Stage 1/2 fixture pairs remain pending explicit owner cleanup approval. Trusted-IP ingress, hosted function integration, G-11 and G-13 remain open. B2F NOT SEALED; B2G BLOCKED; production untouched.
