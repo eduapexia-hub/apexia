@@ -424,3 +424,14 @@
 - Exact SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`; GitHub Actions run #63 (`46272313786`) SUCCESS.
 - M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build; bundle and route checks; anon PostgREST smoke all passed.
 - Optional authenticated JWT/Stage1/Stage2 REST job compiled the harness but skipped live execution because `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured.
+
+
+## 2026-11-29 — Senior Session 39: B2F G-09 / G-11 / G-12 / G-13 independent review
+
+- Starting candidate HEAD `825fa597d32476fdec1032e3ae2d59007c3cfb77`; ending candidate HEAD `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`; PR #12 OPEN / DRAFT / UNMERGED, PR #11 OPEN / DRAFT / UNMERGED.
+- G-09: validation policies and zero fixture counts rechecked; protected secret absent at run #63, so live student/owner JWT and Stage1/Stage2 REST step remains skipped. Hardened harness exact project allowlist and fail-closed cleanup; added seven offline guard tests. Current HEAD CI status pending.
+- G-11: production cron (5 active schedules), Edge Functions (feed-fetcher v8, mail-lifeline v4, push-lifeline v3) and 24h request/latency counts rechecked read-only. Backup/restore/rollback and full lifecycle/monitoring remain open.
+- G-12: independent risk-disclosure report published; G-12 complete for the report deliverable, not M5 acceptance.
+- G-13: NOT ACCEPTED; exact O1–O7 checklist not found in accessible repo/library records; owner decision pending.
+- No production writes, validation database writes, migrations, Auth users, deployments or merges. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md`.
