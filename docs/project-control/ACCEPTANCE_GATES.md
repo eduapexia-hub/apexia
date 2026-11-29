@@ -1,3 +1,16 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 47: R-018 validation migration)
+
+- Owner-approved migration `20261129161814_r018_push_rate_limits_validation` applied only to `apexia-b2f-validation`; migration ledger now has 11 entries. Table/RPC ownership, RLS/no policies, no direct client/service_role table privileges and service_role-only RPC EXECUTE independently verified.
+- Concurrent test: 8 simultaneous calls at limit 3 => 3 allowed / 5 denied; invalid argument rejection and expired-window reset passed; synthetic test bucket rows cleaned (0 remaining).
+- Matching SQL artifact added to isolated R-018 branch. No Edge Function deployed. Production untouched.
+- **G-09 PASS** for prior accepted validation/JWT/PostgREST/fixture-cleanup scope. This R-018 database test is supplemental and does not expand G-09 to production.
+- **G-10 PASS only on exact prior SHA** `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65. Full M5/M4 regression/build has not yet run on current R-018 candidate.
+- **G-11 PARTIAL / OPEN.** Database dependency is applied/verified, but R46-01 bounded streaming fix, trusted-IP provenance, hosted/mocked Edge Function integration, unsubscribe UI, backup/restore, external consumers, lifecycle/monitoring and real student delivery remain open.
+- **G-12 COMPLETE for independent risk-report deliverable only. G-13 NOT ACCEPTED**; O1–O7 owner decisions and explicit M5 acceptance remain pending.
+- PR #12 and PR #13 remain OPEN / DRAFT / UNMERGED. No Edge Function deployed; production untouched.
+
+**B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See [Session 47 report](session-reports/SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md).
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 45: R-018 source hardening)
 
 - **G-09 PASS** for the defined validation/JWT/PostgREST/fixture-cleanup scope (Sessions 41–43; run #65). This does not establish production compatibility.
