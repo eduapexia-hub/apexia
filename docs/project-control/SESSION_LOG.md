@@ -402,3 +402,10 @@
 - Runtime function logs contained only level=log for the three function IDs; no warning/error-level events returned.
 - This confirms HTTP/runtime responses, not successful user-visible delivery. No function was invoked by this session; logs were inspected read-only.
 - Feed-fetcher latency retained as monitoring baseline. Public push subscribe/heartbeat abuse controls remain OPEN under R-018.
+
+
+### Session 37 validation advisor review — read-only
+
+- Security advisor: 15 INFO RLS-enabled/no-policy findings are intentional internal/service-only objects; one WARN for authenticated SECURITY DEFINER `is_owner_admin()` is the documented owner-policy helper; no anon SECURITY DEFINER warning.
+- Performance advisor: 24 unindexed foreign keys, 11 unused indexes and 16 multiple-permissive-policy findings. Resources overlap is expected from owner FOR ALL plus authenticated published/owner SELECT; no policy changes.
+- Findings recorded for separate disposition. No database changes.
