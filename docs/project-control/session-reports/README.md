@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md](SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md) | Senior — B2F production compatibility investigation | Identified eight exposed Jobs views plus three directly exposed Jobs base tables, public RPC/function grants and service-only table grants; mapped reviewed app dependencies and documented a policy-aware, design-only remediation plan. Production unchanged; B2F NOT SEALED. |
+
 | [SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md](SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md) | Senior — B2F independent persistence/runtime review | Rechecked validation ACLs and production view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected migration/status records; B2F remains NOT SEALED. |
 | [SESSION-2026-11-29-31-senior-B2F-approved-persistence-validation.md](SESSION-2026-11-29-31-senior-B2F-approved-persistence-validation.md) | Senior — B2F approved Stage 1 / Stage 2 validation implementation | Owner approved Option A. Added dedicated validation-only tables and server-side Python adapter; SQL acceptance checks passed, fixtures cleaned. Offline tests and REST integration remain unexecuted; production untouched; B2F NOT SEALED. |
 
