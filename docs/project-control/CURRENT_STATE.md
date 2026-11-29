@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-30 (Senior Session 45: B2F relay bootstrap and validation audit)
+
+- Verified PR #12 remains OPEN / DRAFT / UNMERGED at candidate head `e5214702397edeb8da295342fd034efb7231cd7d`, stacked on PR #11. Compare from implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` shows 49 documentation/control-only commits; no later application, migration, harness or test-source changes were found.
+- Independently inspected GitHub Actions run #65 / `46272954725`, attempt 2: all five jobs SUCCESS on exact SHA `7829316...`; authenticated JWT and Stage 1/Stage 2 service-role REST integration passed. G-10 PASS remains scoped to that exact SHA.
+- Validation project `pvrkpqtajiitmogvorwz` is ACTIVE_HEALTHY, PostgreSQL 17.12, with 11 migrations. R-018 migration is recorded in the database; `push_rate_limits` and service_role-only `consume_push_rate_limit(text,integer,integer)` exist. No Edge Functions are deployed in validation.
+- Repository source `supabase/functions/push-lifeline/index.ts` is still the older public subscribe/heartbeat implementation without evident body-size cap, endpoint allowlist, rate-limit RPC call, heartbeat ownership proof or unsubscribe mode. Do not deploy this unmodified source. The R-018 migration SQL file is absent from the current GitHub tree despite the applied database migration; reconcile provenance.
+- G-09 PASS for validation persistence/JWT/PostgREST/fixture-cleanup scope; G-10 PASS on `7829316...`; G-11 PARTIAL / OPEN; G-12 complete for risk-review report deliverable only; G-13 NOT ACCEPTED because original O1–O7 wording/owner decisions remain unrecovered.
+- G-11 encrypted backup/isolated PostgreSQL 17 restore/rollback remains NOT EXECUTED. Session 44 operations evidence and end-user delivery limitations remain current as inherited; no fresh production query or mutation in Session 45.
+- No database writes, migrations, deployments, secret updates, cron changes, billing actions, PR merge or production changes in Session 45. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+- Session 45 report: `session-reports/SESSION-2026-11-30-45-senior-B2F-relay-bootstrap-and-validation-audit.md`.
+
 ## Latest verified update — 2026-11-29 (Senior Session 44: G-11 operations and continuity recheck)
 
 - Production read-only recheck: project `grpljrehqhauydoxvgwx` ACTIVE_HEALTHY PostgreSQL 17.11; three Edge Functions ACTIVE (feed-fetcher v8, mail-lifeline v4, push-lifeline v3), all `verify_jwt=false`; five cron schedules active. Seven-day cron run history: 1,022 scheduled executions, 0 failed. Last 24h function-edge logs: 48 feed-fetcher, 49 mail-lifeline, 49 push-lifeline invocations; feed fetcher avg 16.3s/p95 ~30.0s/max 30.9s.
