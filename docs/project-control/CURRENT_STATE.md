@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 28: B2F validation authorization audit)
+
+- Continued read-only SQL/catalog/security-advisor inspection in isolated validation project `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`). Production `grpljrehqhauydoxvgwx` was not modified.
+- Confirmed `public.is_owner_admin()` is SECURITY DEFINER with fixed `search_path = public, pg_temp`, has no anon EXECUTE grant, and is referenced by owner-only RLS policies. Authenticated execution is required; helper returned false for missing JWT subject and synthetic non-existent UUID. Retain it; do not remove authenticated EXECUTE merely to silence the advisor.
+- Confirmed profile role helper is SECURITY INVOKER with fixed search_path; enabled profile trigger rejects untrusted privileged role assignment/change.
+- Thirteen validation RLS-without-policy INFO findings correspond to tables with no direct anon/authenticated table privileges. Public content and student-owned policies were inspected. Anon read smoke test on lessons/exams/tests returned zero rows.
+- Validation has zero profiles, lessons, exams, tests, attempts, test_questions and questions. Thus real owner/student JWT, row-filter-with-real-data and persistence tests cannot yet pass; synthetic validation accounts/fixtures and actual API tests are still required.
+- No validation or production DDL/DML, migrations, Auth users, fixtures, settings, billing changes or merges were made.
+- Session 28 report records evidence and next actions. B2F remains NOT SEALED; B2G remains blocked.
+
 ## Latest verified update — 2026-11-29 (Senior Session 27: B2F no-cost backup and restore procedure)
 
 - Verified Supabase organisation `apexia` is on the Free plan; production project `grpljrehqhauydoxvgwx` is ACTIVE_HEALTHY on PostgreSQL 17.11.
