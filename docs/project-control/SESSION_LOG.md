@@ -343,3 +343,11 @@
 - Fixed literal escaped newline in migration recovery README. Refined CI path filters for `supabase/migrations/**`. Follow-up docs/workflow commits: `db9bee764b55ac04a83906ac9b8cf2606b29356f`, `9b923df127406cd7ddc31a7ef08c36164301354a`.
 - The 220-test run is not on the latest final candidate SHA; G-10 remains NOT RUN ON FINAL CANDIDATE. No DB changes; production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 - Detailed evidence and limitations: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 follow-up — exact candidate regression evidence
+
+- GitHub Actions run #47 (`46268752787`) completed SUCCESS on `9b923df127406cd7ddc31a7ef08c36164301354a`: compileall PASS; offline M5 unittest suite **220 passed, 0 failed, 0 errors**, including 9/9 persistence tests.
+- Raw artifact ID `15313162137`; SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
+- The next commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes workflow path filters only. R-016 updated: offline suite PASS, remaining M4 checks and G-10 reconciliation OPEN.
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
