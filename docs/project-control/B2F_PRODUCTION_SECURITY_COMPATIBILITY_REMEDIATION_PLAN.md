@@ -134,23 +134,22 @@ The current validation security advisor reports:
 
 The 15 no-policy findings are not automatically defects: the objects have no client grants and are intentionally deny-by-default. Preserve an object-by-object disposition.
 
-## 3. Known validation candidate defect requiring correction
+## 3. Validation resources policy correction and HTTP verification
 
-`public.resources_public_read` in validation currently has:
-- roles `anon, authenticated`;
-- predicate `status = 'published' OR is_owner_admin()`;
-- anon EXECUTE on `is_owner_admin()` revoked.
+The known mixed-policy defect has been corrected in `apexia-b2f-validation` only, under owner approval. The validation migration:
+1. Drops the mixed `resources_public_read` policy.
+2. Creates `resources_public_read_anon` for anon using only `status = 'published'`.
+3. Creates `resources_public_read_authenticated` for authenticated using `status = 'published' OR public.is_owner_admin()`.
+4. Preserves `resources_owner_write` unchanged.
 
-The validation `public.resources` table has zero rows, so a real anon query has not exercised this predicate. Do not assume short-circuit evaluation makes it safe.
+Verification:
+- Session 36 SQL RLS matrix: anonymous, student and owner read cases passed; owner-write and student-write cases passed; synthetic users/resources were cleaned.
+- Session 37 actual anonymous PostgREST: a published synthetic resource was returned and a draft synthetic resource was hidden (HTTP 200).
+- Anonymous SELECT on `m5_stage1_cards` and `m5_stage2_enrichments` returned HTTP 401.
+- Both synthetic resource fixtures were deleted after testing; the validation resources table returned to zero rows.
+- Real Auth-issued student/owner JWT HTTP tests remain OPEN. SQL role impersonation is not represented as HTTP/JWT proof.
 
-Required correction in a follow-up validation migration:
-1. Drop/replace the mixed policy.
-2. Create `resources_public_read_anon` for anon using only `status = 'published'`.
-3. Create `resources_public_read_authenticated` for authenticated using `status = 'published' OR is_owner_admin()`.
-4. Keep `resources_owner_write` authenticated-only.
-5. Test anon published and unpublished resource cases, authenticated student and owner cases using real JWTs. If the validation project lacks representative rows, create only approved synthetic fixtures in a transaction or approved isolated test setup, then clean them.
-
-No such migration or fixture was applied in this session.
+Production was not changed. Do not port the validation migration to production without production-specific schema/ACL reconciliation, backup/restore, consumer inventory, independent review and explicit owner approval.
 
 ## 4. Application compatibility findings
 
@@ -183,7 +182,7 @@ Do not apply validation SQL files to production verbatim. The resources policy c
 
 - Production still exposes eight legacy SECURITY DEFINER views, three direct Jobs base tables, `jobs.search` as SECURITY DEFINER, three client-granted service-only public tables and seven SECURITY DEFINER function advisor findings.
 - Production still has two mutable search_path warnings, pg_net in public with 28 dependent objects, and leaked-password protection disabled.
-- Validation's resources policy split is open; real owner/student JWT and PostgREST tests remain open.
+- Validation's resources policy split is applied; real anon PostgREST confirmed published-visible/draft-hidden and persistence-table denial. Real student/owner JWT and service-role persistence REST write/read-back remain open.
 - External/legacy API consumer inventory is incomplete.
 - No production backup/restore/rollback evidence exists.
 - No production or validation database changes occurred during Sessions 33–34.
