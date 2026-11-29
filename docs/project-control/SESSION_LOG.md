@@ -394,3 +394,11 @@
 - Five active cron schedules and the profile role-escalation, syllabus-map touch and Jobs notice live-version triggers were verified via read-only catalog queries.
 - Public push subscribe/heartbeat uses service_role without user JWT; rate-limit/abuse controls were not established by source review. R-018 added for separate review.
 - No production code, data, ACL, RLS, function, cron or trigger changes. Successful recent function invocations and external consumers remain unverified.
+
+
+### Session 37 production runtime log verification — read-only
+
+- Recent 24-hour production Edge Function HTTP logs: feed-fetcher 48/48 HTTP 200 (avg 16.2s, max 30.9s); mail-lifeline 49/49 HTTP 200 (avg 2.2s, max 4.1s); push-lifeline 49/49 HTTP 200 (avg 2.7s, max 5.6s).
+- Runtime function logs contained only level=log for the three function IDs; no warning/error-level events returned.
+- This confirms HTTP/runtime responses, not successful user-visible delivery. No function was invoked by this session; logs were inspected read-only.
+- Feed-fetcher latency retained as monitoring baseline. Public push subscribe/heartbeat abuse controls remain OPEN under R-018.
