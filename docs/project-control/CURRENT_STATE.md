@@ -1,6 +1,6 @@
 ## Latest verified update — 2026-11-29 (Senior Session 42: B2F relay recovery and post-integration recheck)
 
-- Live PR #12: `senior/m5-b2f-acceptance-2026-11-29`, HEAD `63aed434cb68cd6721e36ddecc432b1a86eb4738`; OPEN / DRAFT / UNMERGED, stacked on PR #11 branch `senior/m5-b2f-supabase-audit-2026-11-29` at `c7931fd5e334353daaa5e7bb02611507c4ad1b69`.
+- Session 42 started with PR #12 head `63aed434cb68cd6721e36ddecc432b1a86eb4738`; after the Session 42 report/control-record commits, the final verified checkpoint head was `6515998a823e54fd3f10289e77c2f78420cb7dd7`. PR #12 remained OPEN / DRAFT / UNMERGED, stacked on PR #11 branch `senior/m5-b2f-supabase-audit-2026-11-29` at `c7931fd5e334353daaa5e7bb02611507c4ad1b69`.
 - Compared exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` to current PR head: 22 commits ahead; changes limited to project-control/session-report paths. No application, migration, integration-harness or test source changed after the tested SHA.
 - GitHub Actions run #65 / `46272954725`, attempt 2: all five jobs SUCCESS. Auth-issued anon/student/owner JWT matrix, student denial, owner write, Stage1/Stage2 service-role REST write/read-back/idempotency and immutability checks passed on exact SHA `7829316...`. G-10 PASS on that SHA.
 - Validation project `pvrkpqtajiitmogvorwz` is ACTIVE_HEALTHY with ten migrations. Read-only counts: resources 0; exact synthetic Stage1 card 1; exact Stage2 enrichment 1; both immutability triggers enabled. Cleanup SQL was NOT run and requires explicit owner approval.
