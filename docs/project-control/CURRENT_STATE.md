@@ -386,3 +386,14 @@ No canonical authority/exam data changes, public UI count changes, reader-family
 - B1/R1 remains PARTIAL / OPEN. PC-B-001 remains OPEN due 26 IGOD results not individually enumerated, dynamic Panchayat Samiti/Gram Panchayat selectors, non-exhaustive PSU index and 186 primary +44 secondary unresolved identity crosswalks.
 - PC-B-005 remains an owner decision: whether to include central-government employers/institutions located in or recruiting for West Bengal.
 - No canonical authority JSON or application code changes. B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+
+## Latest verified update — 2026-11-29 (Senior Session 36: approved validation resources RLS split)
+
+- Owner explicitly approved the validation-only `public.resources` policy correction. Applied migration `20261129132705_b2f_validation_resources_public_read_role_split_20261129` to `apexia-b2f-validation` only; exact SQL is archived at `supabase/migrations/20261129132705_b2f_validation_resources_public_read_role_split_20261129.sql`.
+- Replaced the mixed anon/authenticated policy with anon published-only SELECT and authenticated published-or-owner SELECT. `resources_owner_write` remains authenticated-only and unchanged.
+- Synthetic SQL RLS role/JWT-claim-context tests passed: anon sees 1 published / 0 draft; authenticated student sees 1 / 0; authenticated owner sees 1 / 1. Anon EXECUTE on `is_owner_admin()` remains false. This is database-level role impersonation, not yet an actual PostgREST HTTP request with Auth-issued JWTs.
+- All synthetic Auth users, profiles and resource rows were deleted; final cleanup counts were zero. Validation migration ledger now has ten entries. Security advisor remains at 15 deny-by-default INFO findings and one authenticated owner-helper WARN.
+- Read-only production catalog comparison confirms its original mixed `resources_public_read` and `resources_owner_write` policies remain unchanged. No production database operation was performed.
+- PR #12 remains OPEN / DRAFT / UNMERGED, stacked on PR #11. Candidate branch before this control-record update: `senior/m5-b2f-acceptance-2026-11-29@b8e07fefd46f7f6b72905f01692bd51e9c92f6ec`; canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Real Auth-issued JWT/PostgREST tests, full persistence REST read-back/runtime proof, exact-SHA regression, production compatibility/backup/restore/rollback, and independent review remain open.
