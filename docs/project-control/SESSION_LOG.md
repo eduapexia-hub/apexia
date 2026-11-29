@@ -368,3 +368,11 @@
 - Real validation PostgREST anon probes: resources HTTP 200; Stage1/Stage2 SELECT HTTP 401 each. Student/owner JWT and persistence REST write/read-back still OPEN.
 - G-10 PASS for candidate regression/build scope; G-09 PARTIAL; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED. Production untouched.
 - Detailed report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 repository-local production consumer inventory
+
+- Static Jobs search uses generated JSON endpoints, not `jobs.search(text)` or legacy Jobs public views.
+- Inspected `lib/bridge.ts` and `lib/feed.ts`: public-schema contracts only, with owner-session/publishable-key RLS access.
+- Inspected Edge Functions: `mail-lifeline`, `push-lifeline`, `feed-fetcher` use server-side service_role and public operational tables; preserve these calls during any future ACL remediation.
+- No production changes. External/legacy API consumers remain unenumerated and are a production rollout blocker.

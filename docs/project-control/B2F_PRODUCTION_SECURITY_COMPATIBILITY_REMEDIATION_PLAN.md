@@ -209,3 +209,20 @@ Do not apply validation SQL files to production verbatim. The resources policy c
 - Supabase Row Level Security: https://supabase.com/docs/guides/database/postgres/row-level-security
 - Supabase Database Advisors: https://supabase.com/docs/guides/observability/advisors
 - Supabase Database Functions: https://supabase.com/docs/guides/database/functions
+
+
+## 8. Session 37 repository-local consumer inventory (read-only)
+
+The current repository source was inspected for compatibility with the proposed Jobs-schema security remediation:
+
+- `app/jobs/pages/search.js` fetches static `/jobs/search.json` and `/jobs/search-terms.json`; it does not call `jobs.search(text)` or the legacy `jobs.*_public` views.
+- `app/jobs/pages/jobs.js` is presentation-only in the inspected file.
+- `lib/bridge.ts` uses the browser-safe publishable key and the owner's signed-in session for public-schema tables (`site_settings`, `plans`, `profiles`, `audit_logs`, `exams`, `exam_families`, `resources`, etc.). Resource reads filter published rows; writes rely on RLS. No Jobs-schema dependency was found.
+- `lib/feed.ts` uses public `feed_items` and `sources`.
+- `mail-lifeline`, `push-lifeline` and `feed-fetcher` use server-side `SUPABASE_SERVICE_ROLE_KEY`. They access public `mail_log`, `push_subscriptions`, `push_log`, `feed_items`, `sources`, `profiles` and `audit_logs`; `mail-lifeline` calls `mail_sent_today()`.
+
+Disposition:
+- No repository-local caller of `jobs.search(text)` or the legacy Jobs public views was found in the inspected app paths.
+- Preserve server-side service_role access for the Edge Functions; do not use blanket revocation.
+- This does not prove absence of external/legacy consumers, old app builds, third-party integrations or direct API clients. The external consumer inventory remains OPEN and is a precondition to any production rollout.
+- Production remains untouched. No migration, ACL, RLS, function or Edge Function deployment occurred during this inventory.

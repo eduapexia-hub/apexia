@@ -184,3 +184,20 @@ These are real PostgREST requests, not SQL role impersonation. The validation re
 2. Complete a trusted-computer encrypted production application-schema backup and isolated PostgreSQL 17 restore/rollback drill per the runbook. Do not use GitHub Actions artifacts as backup storage.
 3. Complete external/legacy consumer compatibility inventory and verify triggers/Edge Functions before any production migration.
 4. Produce the final B2F risk/acceptance report and independent review. Keep B2G blocked until B2F gates are satisfied.
+
+
+## 13. Repository-local production consumer inventory — read-only
+
+A further source scan was completed to narrow production compatibility risk. This is a repository-local inventory only; it does not prove that no external/legacy consumer exists.
+
+- The static Jobs search UI (`app/jobs/pages/search.js`) loads generated `/jobs/search.json` and `/jobs/search-terms.json` with `credentials: omit`. It does not call `jobs.search(text)` or query the legacy `jobs.*_public` views.
+- `app/jobs/pages/jobs.js` is presentation/interaction code; no Jobs schema RPC/view call was found in the inspected file.
+- `lib/bridge.ts` uses the browser-safe publishable key and the signed-in owner's session for public-schema tables such as `site_settings`, `plans`, `profiles`, `audit_logs`, `exams`, `exam_families` and `resources`. It uses Postgres/Storage RLS for writes; it does not reference the Jobs schema. Its resource read path filters `status='published'`.
+- `lib/feed.ts` uses public-schema `feed_items` and `sources`, not Jobs views/RPC.
+- `mail-lifeline` creates its Supabase client with server-side `SUPABASE_SERVICE_ROLE_KEY`; it calls `mail_sent_today()` and accesses `profiles`, `feed_items` and `mail_log`.
+- `push-lifeline` creates its Supabase client with server-side `SUPABASE_SERVICE_ROLE_KEY`; it accesses `push_subscriptions`, `push_log` and `feed_items`.
+- `feed-fetcher` uses server-side `SUPABASE_SERVICE_ROLE_KEY`; it accesses `sources`, `feed_items` and `audit_logs`.
+
+**Compatibility implication:** retain the validation-proven service_role Edge Function access and the curated public-schema app contracts. Do not apply blanket revokes to the service-role functions or to unrelated public tables. The current validation RLS changes are limited to `public.resources`; the production Jobs security remediation remains a separate, unauthorised change.
+
+**Residual limitation:** the repository scan cannot enumerate unknown external API clients, deployed-but-untracked consumers, old mobile builds, third-party integrations, or direct PostgREST consumers. Those remain an explicit production rollout blocker and require a separate owner-approved consumer inventory. Production remains untouched.

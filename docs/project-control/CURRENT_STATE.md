@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 repository consumer inventory)
+
+- Read-only repository inventory found the Jobs browser search uses static `/jobs/search.json` and `/jobs/search-terms.json`; no caller of `jobs.search(text)` or legacy Jobs public views was found in the inspected app paths.
+- `lib/bridge.ts` and `lib/feed.ts` use public-schema tables with browser publishable key / signed-in owner session and RLS. `mail-lifeline`, `push-lifeline`, `feed-fetcher` use server-side service_role for their public operational tables; preserve these service_role paths.
+- This is repository-local evidence only; external/legacy consumers remain unenumerated and block production rollout.
+- PR #12 latest branch HEAD: `84ec2e05614dfb94696b0697c4635fa191690917` (before this inventory report commit); exact candidate implementation/test SHA remains `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`.
+- Run #61 on exact candidate SHA passed all four CI jobs; G-10 PASS. G-09 PARTIAL, G-11 PARTIAL, G-12 NOT COMPLETE, G-13 NOT ACCEPTED.
+- Production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 final expanded candidate verification)
 
 - PR #12 latest branch HEAD: `28b63d6c7ef50698e163eff20f22708ecaf15454` (documentation/control-record sync only); exact candidate implementation/test SHA: `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`. PR remains OPEN / DRAFT / UNMERGED.
