@@ -333,3 +333,13 @@
 - Found one untested policy defect: `resources_public_read` still includes `is_owner_admin()` for anon even though anon EXECUTE is revoked; validation resources table is empty. Split policy before production port.
 - Superseded Session 33's broad-revocation recommendation with the validation chain as primary design reference. No production or validation DDL/DML/ACL/RLS/Auth/extension/settings changes.
 - B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 37: B2F candidate CI and regression verification
+
+- Starting verified PR #12 candidate HEAD: `46bbaf84084e87089b1efc86a88921f2c86a82c6`; branch remains `senior/m5-b2f-acceptance-2026-11-29`, PR #12 OPEN / DRAFT / UNMERGED.
+- Updated `.github/workflows/m5-reader-tests.yml` so the candidate branch triggers the offline M5 suite. GitHub Actions run #46 (`46268700643`) passed on SHA `86a387a0a4159d9f78b510200e022f1da847b269`: compileall PASS; unittest discovery **220 passed**. Persistence adapter tests included (9/9).
+- Artifact `m5-reader-tests-86a387a0a4159d9f78b510200e022f1da847b269`, ID `15313391373`, SHA-256 `9aad4d7eac53e219122a5e298173d45534076cc70dac90d14c99a93787ee1b37`.
+- Fixed literal escaped newline in migration recovery README. Refined CI path filters for `supabase/migrations/**`. Follow-up docs/workflow commits: `db9bee764b55ac04a83906ac9b8cf2606b29356f`, `9b923df127406cd7ddc31a7ef08c36164301354a`.
+- The 220-test run is not on the latest final candidate SHA; G-10 remains NOT RUN ON FINAL CANDIDATE. No DB changes; production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Detailed evidence and limitations: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
