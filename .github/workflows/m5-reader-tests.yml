@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - jobs/m5-primary-recovery
+      - senior/m5-b2f-acceptance-2026-11-29
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
