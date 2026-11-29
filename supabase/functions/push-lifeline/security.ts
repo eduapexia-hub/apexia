@@ -60,9 +60,10 @@ export function normalizePushTargets(value: unknown): string[] | null {
   const targets: string[] = [];
   for (const raw of value) {
     if (typeof raw !== "string") return null;
-    const target = raw.trim().toLowerCase();
-    if (!/^[a-z0-9][a-z0-9_-]{0,79}$/.test(target)) return null;
-    if (!targets.includes(target)) targets.push(target);
+    const target = raw.trim().replace(/\s+/g, " ");
+    if (!target || target.length > 80 || /[\u0000-\u001f\u007f]/.test(target)) return null;
+    if (!/^[a-z0-9][a-z0-9 _()./&+-]{0,79}$/i.test(target)) return null;
+    if (!targets.some((existing) => existing.toLowerCase() === target.toLowerCase())) targets.push(target);
   }
   return targets;
 }
