@@ -8,7 +8,6 @@ import { PUSH_FN, VAPID_PUBLIC_KEY, urlB64ToUint8 } from "@/lib/push";
 import { getProfile, profileTargets, getFollows } from "@/lib/student";
 
 const DISMISS = "apexia-push-dismiss";
-const SUBKEY = "apexia-push-sub";
 
 export default function PushSetup() {
   const [show, setShow] = useState(false);
@@ -21,8 +20,17 @@ export default function PushSetup() {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) return;
       if (Notification.permission === "granted") {
         // heartbeat: keeps the 5-day re-engagement rule honest
-        const ep = localStorage.getItem(SUBKEY);
-        if (ep) void fetch(PUSH_FN, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mode: "heartbeat", endpoint: ep }) }).catch(() => {});
+        void (async () => {
+          const reg = await navigator.serviceWorker.ready;
+          const sub = await reg.pushManager.getSubscription();
+          if (sub) {
+            void fetch(PUSH_FN, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ mode: "heartbeat", endpoint: sub.endpoint, subscription: sub.toJSON() }),
+            }).catch(() => {});
+          }
+        })();
         return;
       }
       if (Notification.permission === "denied") return;
@@ -50,7 +58,6 @@ export default function PushSetup() {
         body: JSON.stringify({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys }),
       });
       if (res.ok) {
-        try { localStorage.setItem(SUBKEY, sub.endpoint); } catch {}
         setDone(true);
         setTimeout(() => setShow(false), 4000);
       } else setShow(false);
