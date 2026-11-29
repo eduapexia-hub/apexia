@@ -67,8 +67,3 @@ REVOKE ALL ON FUNCTION public.consume_push_rate_limit(text, integer, integer)
   FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.consume_push_rate_limit(text, integer, integer)
   TO service_role;
-
-COMMENT ON TABLE public.push_rate_limits IS
-  'Validation-only endpoint-derived push rate-limit buckets; no client-role table access.';
-COMMENT ON FUNCTION public.consume_push_rate_limit(text, integer, integer) IS
-  'Atomic validation-only push request counter; callable only by service_role.';
