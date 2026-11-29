@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 51: approved validation fixture cleanup)
+
+- Owner explicitly approved the exact cleanup limited to validation project `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`). A guarded transaction deleted only the three approved Stage 1 fixture rows and their three matching Stage 2 rows, after checking exact pre-counts and temporarily disabling only `m5_stage1_immutable` and `m5_stage2_append_only`; both were re-enabled before completion.
+- Independent post-cleanup read-only verification: matching Stage 1 rows **0**, matching Stage 2 rows **0**; both named triggers state `O` (enabled).
+- Production project `grpljrehqhauydoxvgwx` was not queried or modified. No migration, function deployment/invocation, secret/config change, feature-flag enablement, PR merge or production deployment.
+- The exact fixture-cleanup prerequisite is resolved; this alone does not constitute full G-09 acceptance. R-018 remains hard-off. The hardcoded production function URL in `app/push/client.ts` remains a release blocker; trusted-IP ingress proof/hostile-header validation also remains open and requires separate approval for hosted probing.
+- G-11 remains PARTIAL / OPEN; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions. **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 51 report](session-reports/SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 50: live branch, CI and validation recheck)
 
 - Verified PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`, PR #13 OPEN / DRAFT / UNMERGED, stacked on PR #12; PR #12 remains OPEN / DRAFT / UNMERGED.
