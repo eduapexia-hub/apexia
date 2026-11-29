@@ -196,3 +196,8 @@ The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is
 - New injectable `enforcePublicRateLimit()` unit coverage: missing trusted IP fails closed before RPC; RPC error/throw returns 503; denied bucket returns 429 and stops; shared and heartbeat limits use the expected distinct buckets and 600-second window.
 - Push-security runs #66/#67 (`46285352245` / `46285357421`) on `c7d2691...`: **13/13 Deno tests and Edge Function type-check PASS**.
 - M5 227 tests, M4 regression and anonymous PostgREST pass on run #76 (`46285357428`); candidate build and Cloudflare preview on `c7d2691...` still IN_PROGRESS at this addendum. No function deployment or DB writes.
+
+
+## Session 50 additional R-018 integration finding — 2026-11-29
+
+- Source review found `app/push/client.ts` hardcodes the production Supabase Edge Function URL. Enabling the hard-off flag in a validation preview would direct browser requests to production. This is a blocker to hosted validation integration; require explicit environment-specific URL configuration and a fail-closed preview assertion before any enablement. No code changed; production untouched.
