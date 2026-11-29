@@ -114,3 +114,16 @@ export async function sha256Hex(value: string): Promise<string> {
 export function sameSubscriptionKeys(a: PushSubscription, b: PushSubscription): boolean {
   return a.endpoint === b.endpoint && a.keys.p256dh === b.keys.p256dh && a.keys.auth === b.keys.auth;
 }
+
+export const PUBLIC_APP_ORIGIN = "https://apexiawb.pages.dev";
+
+export function corsHeadersForOrigin(origin: string | null): Record<string, string> | null {
+  if (!origin) return {};
+  if (origin !== PUBLIC_APP_ORIGIN) return null;
+  return {
+    "Access-Control-Allow-Origin": PUBLIC_APP_ORIGIN,
+    "Access-Control-Allow-Methods": "POST, OPTIONS",
+    "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+    "Vary": "Origin",
+  };
+}
