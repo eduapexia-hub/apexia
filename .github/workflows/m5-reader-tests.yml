@@ -99,3 +99,36 @@ jobs:
           path: candidate-build.log
           if-no-files-found: warn
           retention-days: 14
+
+  validation-postgrest-anon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
+      SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
+    steps:
+      - name: Verify anonymous resources endpoint through real PostgREST
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=$(curl --silent --show-error --output resources-anon.json --write-out '%{http_code}' \
+            -H "apikey: ${SUPABASE_ANON_KEY}" \
+            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
+            "${SUPABASE_URL}/rest/v1/resources?select=id,status&limit=5")
+          test "$status" = "200"
+          jq -e 'type == "array"' resources-anon.json >/dev/null
+          echo "PASS anonymous resources GET: HTTP 200; JSON array returned."
+      - name: Verify anonymous role cannot read private persistence tables
+        shell: bash
+        run: |
+          set -euo pipefail
+          for table in m5_stage1_cards m5_stage2_enrichments; do
+            status=$(curl --silent --show-error --output /tmp/"$table".json --write-out '%{http_code}' \
+              -H "apikey: ${SUPABASE_ANON_KEY}" \
+              -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
+              "${SUPABASE_URL}/rest/v1/${table}?select=*&limit=1")
+            case "$status" in
+              401|403) echo "PASS anonymous SELECT denied: $table HTTP $status" ;;
+              *) echo "FAIL anonymous SELECT unexpectedly returned HTTP $status for $table"; exit 1 ;;
+            esac
+          done
