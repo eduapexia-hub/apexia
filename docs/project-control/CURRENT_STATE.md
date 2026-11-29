@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 52: R-018 endpoint isolation and exact-SHA regression)
+
+- Removed the hardcoded production function URL from `app/push/client.ts`. New `app/push/endpoint.ts` requires explicit `NEXT_PUBLIC_APEXIA_ENV` + `NEXT_PUBLIC_PUSH_FUNCTION_URL` and permits only the exact matching production or validation project. Missing/malformed/cross-project configuration fails closed; push UI/helper makes no request when unresolved.
+- Exact candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`: push-security run #82 PASS (14/14 Deno tests and Edge Function type-check); M5 run #89 PASS (227/227 M5, M4 30/30, M3 189/189, M2B 31/31 break-its, roles 6/6, anonymous PostgREST, 1,300-page Next build, 595-file source lock, bundle/routes/question-bank checks).
+- Candidate build used validation Supabase URL and validation push endpoint. Authenticated JWT/Stage1/Stage2 job was intentionally skipped on this R-018 branch to avoid accumulating immutable fixtures; prior run #65 remains the authenticated integration evidence.
+- Read-only validation recheck: 11 migrations including R-018; rate-limit table/RPC exists with RLS, service-role-only RPC EXECUTE and zero rate-limit rows; exact Stage1/Stage2 fixture counts 0/0; both immutability triggers enabled; no validation Edge Functions deployed.
+- Cloudflare Pages branch-preview check for this exact SHA remained IN_PROGRESS at report time. It is not production.
+- `R018_PUSH_ENABLED=false`; no function deployed/invoked, no database writes/migrations, no secrets changed, no PR merge, and production was not queried or modified.
+- G-09 PASS for its defined validation/JWT/PostgREST/cleanup scope; G-10 PASS for exact candidate run #89 + push-security #82; G-11 PARTIAL/OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED because authoritative O1–O7 wording/decisions are absent from accessible records.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 52 report](session-reports/SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 51: approved validation fixture cleanup)
 
 - Owner explicitly approved the exact cleanup limited to validation project `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`). A guarded transaction deleted only the three approved Stage 1 fixture rows and their three matching Stage 2 rows, after checking exact pre-counts and temporarily disabling only `m5_stage1_immutable` and `m5_stage2_append_only`; both were re-enabled before completion.

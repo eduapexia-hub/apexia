@@ -1,3 +1,13 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 52)
+
+- R-018 browser endpoint source blocker is resolved on exact candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`: explicit environment/project allowlist, no production fallback, and fail-closed behavior when missing or mismatched. Feature flag remains false.
+- Push-security run #82 PASS: 14/14 Deno tests and Edge Function type-check. Candidate run #89 PASS on the same exact SHA: M5 227/227; M4 30/30; M3 189/189; M2B break-its 31/31; roles 6/6; anonymous PostgREST; full Next.js build; 1,300 static pages; 595-file source lock; bundle, routes and question-bank checks. Cloudflare Pages branch-preview check was IN_PROGRESS at report time.
+- Validation-only database recheck: exact Stage1/Stage2 fixture counts 0/0; both immutable triggers enabled; 11 migrations including R-018; rate-limit table/RPC present with service-role-only execute; no Edge Functions deployed.
+- Authenticated JWT/Stage1/Stage2 CI job was intentionally skipped on the R-018 branch; prior run #65 remains its evidence. No new fixtures created.
+- **G-09 PASS** for defined validation persistence/JWT/PostgREST/fixture-cleanup scope. **G-10 PASS** for exact candidate source/build/regression scope on `5f97146164e83d65f48739f618c4305a6236cab4` (runs #89 and #82). **G-11 PARTIAL / OPEN** (backup/restore, external consumers, lifecycle/monitoring, end-user delivery). **G-12 COMPLETE** for risk-report deliverable only. **G-13 NOT ACCEPTED**; authoritative O1–O7 list and owner decisions remain absent.
+- R-018 hosted function integration, validation-only deployment and trusted-IP/hostile-header probe remain open and require separate explicit approval. Keep `R018_PUSH_ENABLED=false`.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 52 report](session-reports/SESSION-2026-11-29-52-senior-B2F-R018-endpoint-isolation-and-CI.md).
+
 ## Latest B2F gate review — 2026-11-29 (Senior Session 51)
 
 - Owner-approved cleanup executed only in validation project `pvrkpqtajiitmogvorwz`: exactly 3 Stage 2 rows and 3 Stage 1 rows deleted for the three previously identified hashes. Independent read-only verification: 0 matching rows in both tables; `m5_stage1_immutable` and `m5_stage2_append_only` both enabled (`tgenabled='O'`).

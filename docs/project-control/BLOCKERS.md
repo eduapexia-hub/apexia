@@ -1,3 +1,13 @@
+## Session 52 — 2026-11-29 R-018 endpoint isolation and candidate CI
+
+- **RESOLVED — source-level endpoint risk:** `app/push/client.ts` no longer hardcodes the production function URL. Exact environment/project allowlist in `app/push/endpoint.ts` rejects production URL in validation and fails closed when configuration is missing/malformed. `PushSetup` and unsubscribe helper make no request when endpoint resolution fails.
+- **AUTOMATED PASS:** run #82 (14/14 Deno tests + Edge Function type-check) and run #89 (227 M5, 30 M4, 189 M3, 31 M2B break-its, 6 roles; full Next.js build, anonymous PostgREST, source lock, bundle/routes/question-bank) on exact candidate SHA `5f97146164e83d65f48739f618c4305a6236cab4`. Cloudflare branch preview was still in progress at report time.
+- **OPEN hosted integration:** no Edge Function deployed to validation; trusted `cf-connecting-ip` ingress provenance and hostile-header probe remain open. The hosted probe and validation-only deployment require separate explicit owner approval. Keep `R018_PUSH_ENABLED=false`.
+- **OPEN G-11:** trusted-computer encrypted production backup/off-site copy and isolated PG17 restore/rollback, external/legacy consumer inventory, lifecycle/monitoring and consented end-user delivery remain outstanding.
+- **OPEN G-13:** authoritative O1–O7 checklist and explicit owner decisions remain unavailable in accessible repository/Library records.
+- Validation-only database state independently rechecked: exact Stage1/Stage2 fixture counts 0/0, both immutable triggers enabled, rate-limit table/RPC secured, no Edge Functions deployed. Production not queried or modified.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.**
+
 ## Session 51 — 2026-11-29 approved fixture cleanup
 
 - **RESOLVED:** The exact three synthetic Stage 1 / Stage 2 fixture pairs from Session 49 were removed from validation project `pvrkpqtajiitmogvorwz` under explicit owner approval. Independent verification: 0 matching rows in both tables; both named immutability triggers enabled. No other rows targeted.
