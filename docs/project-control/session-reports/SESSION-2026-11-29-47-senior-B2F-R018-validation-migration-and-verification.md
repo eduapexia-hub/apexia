@@ -5,6 +5,8 @@
 **Owner approval:** Explicit approval received in-chat for the exact proposed `push_rate_limits` table and `consume_push_rate_limit` RPC migration in `apexia-b2f-validation` only. Production must remain untouched.  
 **Repository:** `eduapexia-hub/apexia`  
 **Working branch:** `senior/b2f-r018-hardening-2026-11-29`  
+**Ending branch HEAD (verified from PR #13):** `f82da406031811e302722d470bdc9467713bb7e7`  
+**PR #13:** OPEN / DRAFT / UNMERGED; PR description reconciled to actual migration and CI evidence.  
 **Migration version:** `20261129161814`  
 **Migration name:** `r018_push_rate_limits_validation_20261129`  
 **Validation project:** `pvrkpqtajiitmogvorwz` (`apexia-b2f-validation`)  
