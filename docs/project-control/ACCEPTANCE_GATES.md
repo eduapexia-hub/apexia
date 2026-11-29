@@ -1,3 +1,11 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 51)
+
+- Owner-approved cleanup executed only in validation project `pvrkpqtajiitmogvorwz`: exactly 3 Stage 2 rows and 3 Stage 1 rows deleted for the three previously identified hashes. Independent read-only verification: 0 matching rows in both tables; `m5_stage1_immutable` and `m5_stage2_append_only` both enabled (`tgenabled='O'`).
+- The cleanup prerequisite for the related G-09 rerun is resolved; full G-09 acceptance is not inferred from cleanup alone.
+- No production project query/change; no Edge Function deployment/invocation; `R018_PUSH_ENABLED=false`. The hardcoded production endpoint in `app/push/client.ts` must be fixed and preview isolation proven before any validation feature enablement.
+- Trusted `cf-connecting-ip` ingress provenance and separately approved hostile-header validation remain open. G-11 PARTIAL / OPEN; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 51 report](session-reports/SESSION-2026-11-29-51-senior-B2F-approved-fixture-cleanup.md).
+
 ## Latest B2F gate review — 2026-11-29 (Senior Session 50)
 
 - Exact current R-018 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`: run #77 (`46285534736`) PASS with 227/227 M5 tests, anonymous PostgREST, full candidate build and M4/M3/M2B regression; authenticated Stage1/Stage2 fixture-creating job intentionally skipped.
