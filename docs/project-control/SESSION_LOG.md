@@ -313,3 +313,14 @@
 
 
 - 2026-11-29 — Senior Session 32: independently rechecked PR #12 stack and both Supabase projects; confirmed validation Stage 1/Stage 2 ACLs and production public-view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected B2F migration/status continuity records. B2F NOT SEALED; B2G BLOCKED.
+
+
+## 2026-11-29 — Senior Session 33: B2F production compatibility investigation
+
+- Verified PR #12 remains open/draft/unmerged; continued on `senior/m5-b2f-acceptance-2026-11-29`.
+- Read-only production review found eight exposed Jobs SECURITY DEFINER views plus direct anon/auth SELECT on `jobs.job_notices`, `jobs.job_sources`, and `jobs.jobs_live_version`; the direct base-table grants expose additional operational columns.
+- Reviewed static Jobs search and Supabase consumers. Jobs browser uses generated JSON; inspected app clients use public schema; `mail_sent_today()` is called by the mail Edge Function via service_role. External/legacy consumer inventory remains open.
+- Triaged seven SECURITY DEFINER functions and 21 RLS policies using `is_owner_admin()`; policy-aware role conversion and resources public-read split are prerequisites to revoking anon/PUBLIC helper execution.
+- Found client grants on three RLS/no-policy service-only public tables; Edge Functions use service_role. Identified two trigger search_path warnings, pg_net's 28 dependencies and disabled leaked-password protection.
+- Added design-only compatibility/remediation plan and Session 33 report. No production or validation DDL/DML, ACL, RLS, Auth, extension or deployment changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
