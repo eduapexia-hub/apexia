@@ -7,9 +7,16 @@ on:
     branches:
       - jobs/m5-primary-recovery
       - senior/m5-b2f-acceptance-2026-11-29
+      - senior/b2f-r018-hardening-2026-11-29
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "app/notifications/**"
+      - "components/PushSetup.tsx"
+      - "lib/push.ts"
+      - "supabase/functions/push-lifeline/**"
+      - "package.json"
+      - "package-lock.json"
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
       - "supabase/migrations/**"
@@ -17,8 +24,15 @@ on:
   pull_request:
     branches:
       - main
+      - senior/m5-b2f-acceptance-2026-11-29
     paths:
       - "app/jobs/_watch/**"
+      - "app/notifications/**"
+      - "components/PushSetup.tsx"
+      - "lib/push.ts"
+      - "supabase/functions/push-lifeline/**"
+      - "package.json"
+      - "package-lock.json"
       - "app/jobs/_tests/m5/**"
       - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
