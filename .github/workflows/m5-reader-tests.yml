@@ -29,6 +29,8 @@ on:
     paths:
       - "app/jobs/_watch/**"
       - "app/notifications/**"
+      - "app/push/**"
+      - "app/layout.tsx"
       - "components/PushSetup.tsx"
       - "lib/push.ts"
       - "supabase/functions/push-lifeline/**"
