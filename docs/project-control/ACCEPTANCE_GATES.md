@@ -31,7 +31,7 @@ J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 ent
 
 **Current verdict:** M5 NOT ACCEPTED. M6 CLOSED.
 
-## B2F security/runtime acceptance overlay — 2026-11-29 (Senior Session 33)
+## B2F security/runtime acceptance overlay — 2026-11-29 (Senior Session 34; supersedes Session 33's initial proposal)
 
 This is an owner-directed operational overlay, not a redefinition of the canonical M5 A–P work register. Production remains unchanged. The eight Jobs SECURITY DEFINER views, three directly readable Jobs base tables, `jobs.search` RPC, three service-only public-table client grants and seven SECURITY DEFINER function advisor findings are documented in `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md`. The compatibility investigation found no dependency in the reviewed static Jobs browser path, but external/legacy consumer inventory remains open. Policy-aware restriction of `is_owner_admin()`, preservation of service-role Edge Function calls and trigger behaviour must be validated before rollout. Backup/restore, REST/JWT, exact-SHA regression and independent review remain OPEN. B2F NOT SEALED; B2G BLOCKED.  
 **Rule:** Evidence state, implementation state and owner acceptance are separate. No gate is passed by activity count or a green build alone.
