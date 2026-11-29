@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md](SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md) | Senior — B2F relay recovery and validation-policy approval gate | Re-read master protocol and current relay records; verified canonical/candidate GitHub state and validation Supabase policy/helper ACLs. No DB changes; awaiting explicit approval for isolated validation-only RLS split. B2F NOT SEALED; B2G BLOCKED. |
+
 | [SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md](SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md) | Senior — independent review of validation security-remediation candidate | Reconciled production findings against the five validation security migrations; confirmed curated invoker v2 views, least-privilege column grants, invoker RPCs and service-only tables; identified an untested resources policy defect. No DB changes; B2F NOT SEALED. |
 
 | [SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md](SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md) | Senior — B2F production compatibility investigation | Identified eight exposed Jobs views plus three directly exposed Jobs base tables, public RPC/function grants and service-only table grants; mapped reviewed app dependencies and documented a policy-aware, design-only remediation plan. Production unchanged; B2F NOT SEALED. |
