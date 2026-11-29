@@ -1,3 +1,10 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 40)
+
+- Live PR #12 head is `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`. Compare from implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` shows ten commits and only seven project-control/report paths changed; no code, migration, harness or test source changed after `7829316...`.
+- No exact-SHA CI success for `7829316...` was independently established in this session. G-10 therefore remains PASS only on previously recorded SHA `28ad177...`; current implementation/test SHA verification remains pending.
+- Validation project read-only recheck confirms ten migrations, resources policy split and preserved owner-write policy; resources, Stage 1 and Stage 2 tables are empty.
+- G-09 PARTIAL / OPEN; G-11 PARTIAL / OPEN; G-12 COMPLETE for Session 39 independent risk report only; G-13 NOT ACCEPTED pending authoritative O1–O7 and explicit owner decisions.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED. Production unchanged.** See Session 40 report for exact evidence and next actions.
 # M5 Acceptance Gates
 
 ## Latest B2F gate review — 2026-11-29 (Senior Session 39)
