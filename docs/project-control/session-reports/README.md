@@ -42,6 +42,10 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-30-senior-B2F-production-security-recheck.md](SESSION-2026-11-29-30-senior-B2F-production-security-recheck.md) | Senior — B2F production security exposure recheck | Fresh advisor/catalog audit confirmed public SECURITY DEFINER views expose contact/notes across 268 authority rows; seven anon/authenticated SECURITY DEFINER RPC grants and other findings remain. Read-only; production unchanged; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-29-senior-B2F-persistence-design-review.md](SESSION-2026-11-29-29-senior-B2F-persistence-design-review.md) | Senior — B2F Stage 1 / Stage 2 persistence design review | Reconciled the in-memory contract against legacy persistence; proposed dedicated immutable Stage 1 and append-only Stage 2 tables with server-only writes and validation gates. Design only; owner decision required; no DB changes. B2F NOT SEALED. |
+
 | [SESSION-2026-11-29-28-senior-B2F-validation-authz-audit.md](SESSION-2026-11-29-28-senior-B2F-validation-authz-audit.md) | Senior — B2F validation authorization audit | Inspected owner helper grants/dependencies, profile role guard, RLS policies and table grants; authenticated helper tests fail closed; anon smoke test returned zero rows. Validation has no profiles/content fixtures, so real owner/student JWT and persistence tests remain blocked. No DB changes; B2F NOT SEALED. |
 
 | [SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md](SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md) | Senior — B2F no-cost backup and restore procedure | Verified the organisation is on Free plan; documented CLI role/schema/data export, encryption, checksum, isolated Postgres 17 restore drill and excluded Auth/Storage/platform assets. No backup or restore executed; gate remains OPEN. |
