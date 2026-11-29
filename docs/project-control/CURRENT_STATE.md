@@ -1,3 +1,10 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 validation advisor disposition)
+
+- Validation security advisor: 15 INFO RLS-enabled/no-policy findings are intentional deny-by-default internal/service-only tables; one WARN remains for authenticated SECURITY DEFINER `is_owner_admin()`, the intentional owner-policy helper. No anon SECURITY DEFINER warning.
+- Validation performance advisor: 24 unindexed foreign keys; 11 unused indexes; 16 multiple-permissive-policy findings. The resources overlap is expected from preserving owner FOR ALL plus authenticated public-read policy; no change made.
+- These advisor findings are recorded for disposition; no validation or production schema/index/policy change was made.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 production runtime log review)
 
 - Recent 24-hour production function-edge logs: feed-fetcher v8 48/48 HTTP 200 (avg 16.2s; max 30.9s); mail-lifeline v4 49/49 HTTP 200 (avg 2.2s; max 4.1s); push-lifeline v3 49/49 HTTP 200 (avg 2.7s; max 5.6s).
