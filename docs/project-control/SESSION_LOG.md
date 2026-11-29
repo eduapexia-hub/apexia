@@ -376,3 +376,12 @@
 - Inspected `lib/bridge.ts` and `lib/feed.ts`: public-schema contracts only, with owner-session/publishable-key RLS access.
 - Inspected Edge Functions: `mail-lifeline`, `push-lifeline`, `feed-fetcher` use server-side service_role and public operational tables; preserve these calls during any future ACL remediation.
 - No production changes. External/legacy API consumers remain unenumerated and are a production rollout blocker.
+
+
+### Session 37 final real PostgREST published/draft test — run #62
+
+- Exact candidate SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`; run #62 (`46270655637`) SUCCESS, all four jobs.
+- Two synthetic resources (one published, one draft) were created in validation only. Actual anon PostgREST returned published and hid draft (HTTP 200). Stage1 and Stage2 anon SELECT returned HTTP 401.
+- Both fixtures were deleted after test; verification returned zero remaining resources and zero remaining synthetic fixtures.
+- Full run #62: M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build, bundle and route checks PASS.
+- G-10 PASS; G-09 PARTIAL (student/owner JWT and Stage1/Stage2 REST write/read-back still open); G-11 PARTIAL; G-12 NOT COMPLETE. Production untouched.
