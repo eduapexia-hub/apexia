@@ -18,7 +18,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -148,9 +148,28 @@ def delete_auth_user(user_id: str):
     require_status(status, (200, 204, 404), "delete synthetic Auth user")
 
 
-def main():
-    if not SUPABASE_URL.startswith("https://") or not ANON_KEY or not SERVICE_KEY:
+def validate_target():
+    if not SUPABASE_URL or not ANON_KEY or not SERVICE_KEY:
         raise RuntimeError("SUPABASE_URL, SUPABASE_ANON_KEY and SUPABASE_SERVICE_ROLE_KEY are required")
+    parsed = urlsplit(SUPABASE_URL)
+    if (
+        parsed.scheme != "https"
+        or parsed.hostname != "pvrkpqtajiitmogvorwz.supabase.co"
+        or parsed.port not in (None, 443)
+        or parsed.username is not None
+        or parsed.password is not None
+        or parsed.path not in ("", "/")
+        or parsed.query
+        or parsed.fragment
+    ):
+        raise RuntimeError("Refusing to run: SUPABASE_URL is not the exact approved B2F validation project")
+    if ANON_KEY == SERVICE_KEY:
+        raise RuntimeError("Refusing to run: anon and service-role credentials must be distinct")
+
+
+def main():
+    # Validate the exact target before making any Auth or PostgREST request.
+    validate_target()
 
     users = []
     resource_ids = []
@@ -306,28 +325,69 @@ def main():
         print(f"PERSISTENCE_CLEANUP_ENRICHMENT_VERSION={ENRICHMENT_VERSION}")
         print("PERSISTENCE_CLEANUP_REQUIRED=true")
     finally:
+        cleanup_errors = []
         if resource_ids:
             try:
                 query = urlencode({"id": f"in.({','.join(resource_ids)})"})
                 status, _ = request("DELETE", f"/rest/v1/resources?{query}", SERVICE_KEY)
                 if status not in (200, 204):
-                    print(f"WARNING resource fixture cleanup returned HTTP {status}")
-            except Exception:
-                print("WARNING resource fixture cleanup needs follow-up")
+                    cleanup_errors.append(f"resource DELETE returned HTTP {status}")
+                verify_status, remaining = request(
+                    "GET", f"/rest/v1/resources?{query}&select=id", SERVICE_KEY,
+                )
+                require_status(verify_status, (200,), "verify resource fixture cleanup")
+                if not isinstance(remaining, list) or remaining:
+                    cleanup_errors.append("resource fixtures remain after cleanup")
+            except Exception as exc:
+                cleanup_errors.append(f"resource fixture cleanup/verification failed: {type(exc).__name__}")
+
         for user in reversed(users):
             try:
                 delete_auth_user(user["id"])
-            except Exception:
-                print("WARNING synthetic Auth user cleanup needs follow-up")
+                user_path = f"/auth/v1/admin/users/{user['id']}"
+                verify_status, _ = request("GET", user_path, SERVICE_KEY)
+                if verify_status != 404:
+                    cleanup_errors.append(f"Auth user deletion not verified for synthetic user {user['id']}")
+                profile_query = urlencode({"id": f"eq.{user['id']}"})
+                profile_status, profiles = request(
+                    "GET", f"/rest/v1/profiles?{profile_query}&select=id&limit=1", SERVICE_KEY,
+                )
+                require_status(profile_status, (200,), "verify synthetic profile cleanup")
+                if not isinstance(profiles, list) or profiles:
+                    cleanup_errors.append(f"profile remains for synthetic user {user['id']}")
+            except Exception as exc:
+                cleanup_errors.append(f"Auth/profile cleanup failed for synthetic user {user['id']}: {type(exc).__name__}")
+
         if persistence_hash:
-            print(
-                "PERSISTENCE_CLEANUP_SQL=DELETE FROM public.m5_stage2_enrichments "
-                "WHERE stage1_card_sha256 = '" + persistence_hash +
-                "' AND enrichment_version = '" + ENRICHMENT_VERSION + "'; "
-                "DELETE FROM public.m5_stage1_cards WHERE card_sha256 = '" +
-                persistence_hash + "';"
+            cleanup_sql = (
+                "-- Run only in the SQL editor for apexia-b2f-validation (pvrkpqtajiitmogvorwz).\n"
+                "-- Narrowly disables only the two M5 immutability triggers for this exact synthetic key.\n"
+                "BEGIN;\n"
+                "ALTER TABLE public.m5_stage2_enrichments DISABLE TRIGGER m5_stage2_append_only;\n"
+                "ALTER TABLE public.m5_stage1_cards DISABLE TRIGGER m5_stage1_immutable;\n"
+                "DELETE FROM public.m5_stage2_enrichments WHERE stage1_card_sha256 = '" + persistence_hash +
+                "' AND enrichment_version = '" + ENRICHMENT_VERSION + "';\n"
+                "DELETE FROM public.m5_stage1_cards WHERE card_sha256 = '" + persistence_hash + "';\n"
+                "ALTER TABLE public.m5_stage1_cards ENABLE TRIGGER m5_stage1_immutable;\n"
+                "ALTER TABLE public.m5_stage2_enrichments ENABLE TRIGGER m5_stage2_append_only;\n"
+                "COMMIT;\n"
+                "SELECT 'm5_stage1_cards' AS table_name, count(*) AS remaining FROM public.m5_stage1_cards WHERE card_sha256 = '" + persistence_hash + "' "
+                "UNION ALL SELECT 'm5_stage2_enrichments', count(*) FROM public.m5_stage2_enrichments WHERE stage1_card_sha256 = '" + persistence_hash +
+                "' AND enrichment_version = '" + ENRICHMENT_VERSION + "';"
             )
-        print("RESOURCE_AND_AUTH_FIXTURE_CLEANUP=attempted")
+            print("PERSISTENCE_CLEANUP_SQL_BEGIN")
+            print(cleanup_sql)
+            print("PERSISTENCE_CLEANUP_SQL_END")
+            print("PERSISTENCE_FIXTURE_CLEANUP=REQUIRES_VALIDATION_DB_OWNER_SQL_AND_ZERO_ROW_VERIFICATION")
+
+        if cleanup_errors:
+            for error in cleanup_errors:
+                print(f"FAIL CLEANUP: {error}")
+            # Preserve an earlier test exception; otherwise fail the workflow.
+            if sys.exc_info()[0] is None:
+                raise RuntimeError("Synthetic resource/Auth/profile cleanup was not fully verified")
+        else:
+            print("RESOURCE_AND_AUTH_FIXTURE_CLEANUP=VERIFIED")
 
 
 if __name__ == "__main__":
