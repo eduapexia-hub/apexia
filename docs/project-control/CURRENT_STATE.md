@@ -1,6 +1,6 @@
 ## Latest verified update — 2026-11-29 (Senior Session 32: B2F independent persistence/runtime review)
 
-- Recovered PR stack: PR #12 remains open/draft at `9bedaa36ea9434fb7cf7fd20d4512c4d7881cc48`, stacked on PR #11; canonical development branch `jobs/m5-primary-recovery` remains at `271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated into the canonical branch.
+- Recovered PR stack: PR #12 remains open/draft at `39c0561c3f8b4fba8aae4d250777523661689d5e`, stacked on PR #11; canonical development branch `jobs/m5-primary-recovery` remains at `271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated into the canonical branch.
 - Validation project `pvrkpqtajiitmogvorwz` has nine migration entries including the Stage 1/Stage 2 migration; both persistence tables exist, RLS enabled, no anon/authenticated privileges, service_role SELECT/INSERT only, no UPDATE/DELETE, and both tables are empty.
 - Validation advisor: 15 intentional RLS/no-policy INFO findings and one reviewed authenticated `public.is_owner_admin()` SECURITY DEFINER warning.
 - Fresh production catalog check reconfirmed all eight `jobs.*_public` views grant SELECT to anon/authenticated and are not security-invoker. `authority_public` includes contact and notes columns; prior anon test exposed 268 rows with non-null values in those fields. No values retrieved in this session; production unchanged.
