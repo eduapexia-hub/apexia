@@ -42,8 +42,8 @@ export function normalizePushSubscription(value: unknown): PushSubscription | nu
   const keys = candidate.keys;
   if (!keys || typeof keys !== "object" || Array.isArray(keys)) return null;
   const keyRecord = keys as Record<string, unknown>;
-  if (typeof keyRecord.p256dh !== "string" || keyRecord.p256dh.length < 32 || keyRecord.p256dh.length > 256) return null;
-  if (typeof keyRecord.auth !== "string" || keyRecord.auth.length < 16 || keyRecord.auth.length > 256) return null;
+  if (typeof keyRecord.p256dh !== "string" || keyRecord.p256dh.length < 32 || keyRecord.p256dh.length > 256 || !/^[A-Za-z0-9_-]+$/.test(keyRecord.p256dh)) return null;
+  if (typeof keyRecord.auth !== "string" || keyRecord.auth.length < 16 || keyRecord.auth.length > 256 || !/^[A-Za-z0-9_-]+$/.test(keyRecord.auth)) return null;
   const expirationTime = candidate.expirationTime;
   if (expirationTime !== undefined && expirationTime !== null &&
       (typeof expirationTime !== "number" || !Number.isFinite(expirationTime) || expirationTime <= 0)) return null;
