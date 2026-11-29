@@ -1,3 +1,12 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 41)
+
+- Run #65 attempt 2 succeeded on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`: all five jobs passed.
+- G-09 authenticated evidence now passes: real anon/student/owner JWT visibility matrix, student write denial, owner write success, Stage 1/Stage 2 service-role REST write/read-back/idempotent retry, immutable UPDATE/DELETE denial. Secret presence was confirmed by GitHub Actions without exposing the value.
+- G-09 remains PARTIAL / OPEN because one exact synthetic Stage 1/Stage 2 fixture pair remains in validation tables. Cleanup requires explicit owner approval for the narrowly scoped trigger-toggle/delete transaction and post-cleanup zero-row verification.
+- G-10 PASS on exact SHA `7829316...`.
+- G-11 PARTIAL / OPEN; G-12 COMPLETE for independent report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED. Production untouched.** See Session 41 report.
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 40)
 
 - Live PR #12 head is `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`. Compare from implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` shows ten commits and only seven project-control/report paths changed; no code, migration, harness or test source changed after `7829316...`.
