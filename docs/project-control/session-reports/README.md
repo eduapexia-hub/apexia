@@ -40,6 +40,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-30-48-senior-B2F-acceptance-recovery-and-G11-feasibility.md](SESSION-2026-11-30-48-senior-B2F-acceptance-recovery-and-G11-feasibility.md) | Senior — B2F acceptance recovery and G-11 feasibility | Recovered R-018 migration source provenance from validation catalog; verified RLS/ACL/RPC and zero push rows; found four hosted POST logs (3×200, 1×400) but not case-level test proof; confirmed Free-plan backup limitation. G-11/G-13 and hosted matrix remain open; production untouched. |
+
 | [SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md](SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md) | Senior — validation push-lifeline deployment | Validation function v1 deployed ACTIVE; 16 Node helper assertions passed; Deno/hosted HTTP tests remain not run; zero test rows; production untouched. |
 
 | [SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md](SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md) | Senior — hardened push-lifeline | Owner-approved validation-only hardening, disabled delivery, tests added, execution limitations recorded. |
