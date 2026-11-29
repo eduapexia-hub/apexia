@@ -109,3 +109,14 @@ After the workflow path-filter refinement, GitHub Actions run [#47 / 46268752787
 - The subsequent commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes only workflow path-filter configuration. No application code or tests changed after the tested SHA.
 
 This gives an exact-SHA full offline suite result for the candidate application/test tree at `9b923df`. It does not pass the broader G-10 gate by itself: required M4 regressions/build checks and the remaining integration/operational acceptance evidence still need reconciliation.
+
+
+## 11. Final candidate-head CI confirmation — run #48
+
+GitHub Actions run [#48 / 46268947176](https://github.com/eduapexia-hub/apexia/actions/runs/46268947176) completed SUCCESS on branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`:
+- Compile step: PASS.
+- Full offline M5 suite: **220 passed, 0 failed, 0 errors**.
+- Persistence adapter tests: included in the full suite; 9/9 pass.
+- Raw artifact ID: `15313780241`; SHA-256: `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
+
+This confirms the offline reader/persistence suite on the then-current candidate branch HEAD. It does not close the complete G-10 gate: relevant M4 regression/build checks and the broader M5 acceptance matrix remain outstanding.

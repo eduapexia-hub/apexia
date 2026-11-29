@@ -351,3 +351,10 @@
 - Raw artifact ID `15313162137`; SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
 - The next commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes workflow path filters only. R-016 updated: offline suite PASS, remaining M4 checks and G-10 reconciliation OPEN.
 - Session report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 final candidate-head CI confirmation
+
+- Run #48 (`46268947176`) passed on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; 220/220 offline M5 tests PASS, including persistence 9/9.
+- Artifact ID `15313780241`; SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
+- G-10 remains IN PROGRESS pending relevant M4 regression/build checks and full acceptance reconciliation. B2F NOT SEALED; B2G BLOCKED; production untouched.

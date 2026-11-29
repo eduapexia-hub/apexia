@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 37 final candidate-head CI confirmation)
+
+- GitHub Actions run #48 (`46268947176`) completed SUCCESS on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; full offline M5 suite **220/220 PASS**, including 9/9 persistence adapter tests. Artifact ID `15313780241`, SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
+- Run #47 on `9b923df` also passed 220/220. The #48 run confirms the full suite on the then-current candidate HEAD after the CI/control-record updates.
+- G-10 remains IN PROGRESS: relevant M4 regression/build checks and full gate reconciliation remain open. Offline M5 suite success is not complete M5 acceptance.
+- PR #12 remains OPEN / DRAFT / UNMERGED. Production untouched; no Supabase SQL/DDL/DML in Session 37.
+- Real Auth-issued JWT/PostgREST, REST persistence/runtime wiring, backup/restore/rollback, external consumer inventory, production compatibility and independent review remain open. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 follow-up: exact candidate regression)
 
 - GitHub Actions run #47 (`46268752787`) completed SUCCESS on candidate application/test SHA `9b923df127406cd7ddc31a7ef08c36164301354a`: compileall PASS; full offline M5 suite **220/220 PASS**, including 9/9 persistence adapter tests. Raw artifact ID `15313162137`, SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
