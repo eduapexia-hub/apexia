@@ -5,12 +5,14 @@ on:
     branches:
       - senior/b2f-r018-hardening-2026-11-29
     paths:
+      - "app/push/**"
       - "supabase/functions/push-lifeline/**"
       - ".github/workflows/push-security-tests.yml"
   pull_request:
     branches:
       - senior/m5-b2f-acceptance-2026-11-29
     paths:
+      - "app/push/**"
       - "supabase/functions/push-lifeline/**"
       - ".github/workflows/push-security-tests.yml"
 
@@ -26,7 +28,7 @@ jobs:
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-      - name: Test bounded public push request validation
+      - name: Test environment-scoped browser endpoint and public push request validation
         run: deno test supabase/functions/push-lifeline/security_test.ts
       - name: Type-check the Edge Function source
         run: deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts
