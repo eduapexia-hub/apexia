@@ -275,7 +275,12 @@ def main():
         second = persister.persist_batch(result, enrichment_version=ENRICHMENT_VERSION)
         if first.get("state") != "PERSISTED" or second.get("state") != "PERSISTED":
             raise RuntimeError("Stage 1/Stage 2 REST persistence did not complete")
-        if first.get("stage1_inserted_or_verified") != 1 or second.get("stage2_inserted_or_verified") != 1:
+        if (
+            first.get("stage1_inserted_or_verified") != 1
+            or first.get("stage2_inserted_or_verified") != 1
+            or second.get("stage1_inserted_or_verified") != 1
+            or second.get("stage2_inserted_or_verified") != 1
+        ):
             raise RuntimeError("Stage 1/Stage 2 REST write/read-back counts are incorrect")
         print("PASS Stage 1/Stage 2 service-role PostgREST write/read-back and idempotent retry")
 
@@ -302,10 +307,13 @@ def main():
         print("PERSISTENCE_CLEANUP_REQUIRED=true")
     finally:
         if resource_ids:
-            query = urlencode({"id": f"in.({','.join(resource_ids)})"})
-            status, _ = request("DELETE", f"/rest/v1/resources?{query}", SERVICE_KEY)
-            if status not in (200, 204):
-                print(f"WARNING resource fixture cleanup returned HTTP {status}")
+            try:
+                query = urlencode({"id": f"in.({','.join(resource_ids)})"})
+                status, _ = request("DELETE", f"/rest/v1/resources?{query}", SERVICE_KEY)
+                if status not in (200, 204):
+                    print(f"WARNING resource fixture cleanup returned HTTP {status}")
+            except Exception:
+                print("WARNING resource fixture cleanup needs follow-up")
         for user in reversed(users):
             try:
                 delete_auth_user(user["id"])
