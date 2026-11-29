@@ -8,3 +8,22 @@ export function urlB64ToUint8(base64: string): Uint8Array {
   const raw = atob((base64 + pad).replace(/-/g, "+").replace(/_/g, "/"));
   return Uint8Array.from([...raw].map((c) => c.charCodeAt(0)));
 }
+
+/** Remove the server-side subscription first, then revoke it in this browser. */
+export async function disablePushNotifications(): Promise<boolean> {
+  if (typeof window === "undefined" || !("serviceWorker" in navigator)) return false;
+  try {
+    const registration = await navigator.serviceWorker.ready;
+    const subscription = await registration.pushManager.getSubscription();
+    if (!subscription) return true;
+    const response = await fetch(PUSH_FN, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "unsubscribe", subscription: subscription.toJSON() }),
+    });
+    if (!response.ok) return false;
+    return await subscription.unsubscribe();
+  } catch {
+    return false;
+  }
+}
