@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 37: real PostgREST published/draft proof)
+
+- Exact candidate SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`; GitHub Actions run #62 (`46270655637`) SUCCESS, all four jobs.
+- M5 Python: 220/220 (persistence 9/9); M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6.
+- Full static build and bundle/route checks PASS: 1,300 pages; R18 58/728; 31 subject shards; 51,027 questions; zero duplicate IDs. Admin-only chunk warnings (1,865/1,864 KB) remain non-blocking.
+- Real anon PostgREST row filtering: published resource fixture visible; draft fixture hidden (HTTP 200). Anonymous SELECT on Stage 1 and Stage 2 persistence tables denied (HTTP 401 each).
+- Both synthetic resource fixtures were deleted after testing; validation resources count returned to zero. No Auth users or persistence rows created.
+- G-09 PARTIAL / OPEN; G-10 PASS on exact SHA; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED.
+- Repository-local consumer scan: static Jobs search uses generated JSON, no local legacy Jobs view/RPC consumer found in inspected paths; Edge Functions use server-side service_role and must retain it. External consumers remain unenumerated.
+- No production modifications. Validation-only DML was limited to two synthetic resource fixtures and their cleanup; no schema/migration/auth/storage/settings changes. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 37 repository consumer inventory)
 
 - Read-only repository inventory found the Jobs browser search uses static `/jobs/search.json` and `/jobs/search-terms.json`; no caller of `jobs.search(text)` or legacy Jobs public views was found in the inspected app paths.
