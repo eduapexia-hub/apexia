@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 48: R-018 unsubscribe UI and candidate verification)
+
+- Added a student-facing “Turn Off Phone Alerts” control to `app/notifications/page.tsx`, wired to the existing server-first `disablePushNotifications()` helper in `lib/push.ts`. The UI reports success/failure and scopes the message to the current browser/device. This is candidate code only; it must not be released until the matching Edge Function version is deployed and integration-verified.
+- PR #13 head is `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`; PR #13 remains OPEN / DRAFT / UNMERGED and stacked on PR #12 at `e5214702397edeb8da295342fd034efb7231cd7d`.
+- GitHub Actions run #53 / `46284190712` on the exact PR merge candidate passed: 9/9 Deno security tests and `deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts`. The full Cloudflare Pages branch-preview build for this SHA was still IN_PROGRESS at the time of this update; it is not production.
+- R-018 database migration remains applied and verified only in `apexia-b2f-validation` (migration `20261129161814`); no Edge Function was deployed or invoked. The trusted `cf-connecting-ip` anti-spoofing guarantee at Supabase hosted ingress remains unverified.
+- Full M5/M4 regression on this final R-018 candidate is still not established. G-11 backup/restore, external consumer inventory, monitoring/lifecycle and real student delivery remain open. G-13 O1–O7 owner decisions and explicit M5 acceptance remain pending.
+- G-09 PASS only for the defined validation/JWT/PostgREST/fixture-cleanup scope; G-10 PASS only on the earlier exact SHA `7829316...` / run #65. G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** Production project `grpljrehqhauydoxvgwx` remains untouched. See [Session 48 report](session-reports/SESSION-2026-11-29-48-senior-B2F-R018-unsubscribe-ui-and-candidate-verification.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 47: R-018 validation migration applied)
 
 - Owner explicitly approved the exact R-018 `push_rate_limits` / `consume_push_rate_limit` migration for `apexia-b2f-validation` only. Applied via Supabase migration operation to project `pvrkpqtajiitmogvorwz`; migration version `20261129161814`, name `r018_push_rate_limits_validation_20261129`; validation ledger now has 11 migrations.
