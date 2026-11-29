@@ -1,3 +1,13 @@
+## Latest B2F gate review — 2026-11-29 (Senior Session 50)
+
+- Exact current R-018 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`: run #77 (`46285534736`) PASS with 227/227 M5 tests, anonymous PostgREST, full candidate build and M4/M3/M2B regression; authenticated Stage1/Stage2 fixture-creating job intentionally skipped.
+- Push-security run #68 (`46285534751`) PASS on the same exact head; run #67 on code-bearing SHA `c7d2691...` records 13/13 Deno tests and Edge Function type-check PASS.
+- Cloudflare check `141418748344` PASS on exact head; branch preview only.
+- Validation DB read-only recheck: three exact pending fixture pairs still exist (3 Stage1 + 3 Stage2); both immutability triggers enabled. No cleanup executed. No Edge Function deployed. R-018 feature flag remains hard-off.
+- Trusted `cf-connecting-ip` ingress overwrite guarantee is not explicit in official Supabase material retrieved; validation spoofed-header probe remains necessary and requires separate approval.
+- G-09 current rerun cleanup remains blocked; G-10 exact-head regression/build PASS; G-11 PARTIAL / OPEN; G-12 complete for risk-report deliverable only; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 50 report](session-reports/SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md).
+
 ## Latest B2F gate review — 2026-11-29 (Senior Session 49)
 
 - R-018 source-lock issue resolved without weakening the guard: protected `components/PushSetup.tsx` and `lib/push.ts` restored byte-for-byte; R-018 browser code moved to `app/push/`; `R018_PUSH_ENABLED=false` keeps new UI disabled until matching function deployment/integration. Source lock verified across 595 files in candidate build.

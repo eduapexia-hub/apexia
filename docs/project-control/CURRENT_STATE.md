@@ -1,3 +1,14 @@
+## Latest verified update — 2026-11-29 (Senior Session 50: live branch, CI and validation recheck)
+
+- Verified PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`, PR #13 OPEN / DRAFT / UNMERGED, stacked on PR #12; PR #12 remains OPEN / DRAFT / UNMERGED.
+- Exact branch-head run #77 (`46285534736`) PASS: M5 227/227, anonymous PostgREST, candidate build, M4/M3/M2B regressions. The authenticated Stage 1/Stage 2 job is intentionally skipped on the R-018 branch to avoid creating more immutable fixtures.
+- Exact branch-head push-security run #68 (`46285534751`) PASS; prior code-bearing run #67 records 13/13 Deno tests and Edge Function type-check PASS.
+- Cloudflare check `141418748344` PASS on exact branch HEAD; branch preview only. No production deployment.
+- Validation project `pvrkpqtajiitmogvorwz` rechecked read-only: 11 migrations including R-018 rate-limit migration; push_rate_limits table exists; no Edge Functions deployed. The three exact pending fixture hashes still match 3 Stage 1 and 3 Stage 2 rows; both immutability triggers remain enabled.
+- No fixture cleanup, function deployment/invocation, database write, production query/change, PR merge or feature-flag enablement occurred. R-018 remains hard-off.
+- Trusted-IP provenance remains unproven by official Supabase docs; a validation-only spoofed-header probe requires separate approval. G-11 remains PARTIAL / OPEN; G-13 NOT ACCEPTED because authoritative O1–O7 wording/decisions remain unavailable.
+- **B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.** See [Session 50 report](session-reports/SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md).
+
 ## Latest verified update — 2026-11-29 (Senior Session 49: frozen-source-safe R-018 integration and full candidate regression)
 
 - Diagnosed the failed candidate build: `scripts/assert-preserved-lesson-source.mjs` correctly rejected R-018 modifications to frozen `components/PushSetup.tsx` and `lib/push.ts`. Did not weaken or update the 595-file source lock.

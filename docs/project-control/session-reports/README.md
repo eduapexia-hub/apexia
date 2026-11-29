@@ -1,3 +1,4 @@
+| [SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md](SESSION-2026-11-29-50-senior-B2F-live-recovery-and-validation-recheck.md) | Senior — Session 50 B2F live recovery and validation recheck | Recovered the live PR stack; exact-head M5 227/227, M4/M3/M2B, anonymous PostgREST, build, push-security and Cloudflare preview pass; read-only validation check confirms three pending fixture pairs and both triggers enabled; no destructive action or deployment; G-11/G-13 remain open. |
 # Apexia Jobs — Session Reports Archive
 
 This folder is the cumulative, append-only session-report archive for Apexia Jobs.

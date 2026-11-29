@@ -1,3 +1,11 @@
+## Session 50 — 2026-11-29 live candidate and validation recheck
+
+- Exact PR #13 branch HEAD `55d869e2a9186b2cd04783421c39bc5fa543d21d`; run #77 PASS (227 M5 tests, M4/M3/M2B, anonymous PostgREST, candidate build); run #68 push-security PASS; Cloudflare check `141418748344` PASS on exact head (preview only).
+- Validation-only project read-only check confirms three exact synthetic Stage1/Stage2 fixture pairs remain (3 rows in each table); both immutability triggers enabled. Cleanup not executed; explicit approval for the exact keys remains required.
+- No Edge Function deployed; `R018_PUSH_ENABLED=false`. Official Supabase docs retrieved do not conclusively establish that caller-supplied `cf-connecting-ip` is overwritten before hosted Deno runtime. Validation spoofed-header probe requires separate approval.
+- G-11 remains PARTIAL / OPEN: trusted-computer encrypted backup and isolated PG17 restore, external consumer inventory, lifecycle/monitoring and consented real delivery evidence remain outstanding. G-13 remains NOT ACCEPTED: exact O1–O7 checklist absent from accessible records.
+- Production remains untouched; PR #12/#13 remain draft/open/unmerged. B2F NOT SEALED; B2G BLOCKED.
+
 ## Session 49 — 2026-11-29 frozen-source-safe R-018 and full candidate regression
 
 - Candidate build failure was traced to the frozen-source guard rejecting modifications to `components/PushSetup.tsx` and `lib/push.ts`. Fixed correctly by restoring those files byte-for-byte and moving R-018 code into `app/push/`; no lock/script weakening. Feature flag hard-off until matching Edge Function deployment and integration.
