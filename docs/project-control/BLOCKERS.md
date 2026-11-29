@@ -1,3 +1,10 @@
+## Session 48 — 2026-11-29 R-018 unsubscribe UI and candidate CI
+
+- Added a student-facing phone-alert opt-out control to the Notifications page, wired to the existing server-first unsubscribe helper. This is not production-ready until the matching Edge Function version is deployed and integration-tested.
+- PR #13 head `dbf72908ccd99499e913bcd9ef2f0018d39ab7b2`; Actions run #53 passed 9/9 Deno tests and Edge Function type-check. Cloudflare Pages branch preview build was still in progress at report time.
+- R-018 validation migration/ACL/concurrency checks pass in validation only. Trusted-IP ingress provenance and hosted function/RPC integration remain open; no Edge Function deployment or invocation occurred.
+- Full M5/M4 candidate regression, G-11 backup/restore, external consumer inventory, monitoring/lifecycle, real student delivery, and G-13 O1–O7 owner decisions remain open. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Production untouched.
+
 ## Session 45 — 2026-11-29 B2F R-018 source hardening update
 
 - R-018 source-only hardening is prepared on PR #13, branch `senior/b2f-r018-hardening-2026-11-29`, head `abe9966884db139464b44a6650631492380d5df8`, stacked on PR #12. Deno 8/8 and Edge Function type-check passed; Cloudflare Pages preview was in progress at report time.
