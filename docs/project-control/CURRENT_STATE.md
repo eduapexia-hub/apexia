@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 42: B2F relay recovery and post-integration recheck)
+
+- Live PR #12: `senior/m5-b2f-acceptance-2026-11-29`, HEAD `63aed434cb68cd6721e36ddecc432b1a86eb4738`; OPEN / DRAFT / UNMERGED, stacked on PR #11 branch `senior/m5-b2f-supabase-audit-2026-11-29` at `c7931fd5e334353daaa5e7bb02611507c4ad1b69`.
+- Compared exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` to current PR head: 22 commits ahead; changes limited to project-control/session-report paths. No application, migration, integration-harness or test source changed after the tested SHA.
+- GitHub Actions run #65 / `46272954725`, attempt 2: all five jobs SUCCESS. Auth-issued anon/student/owner JWT matrix, student denial, owner write, Stage1/Stage2 service-role REST write/read-back/idempotency and immutability checks passed on exact SHA `7829316...`. G-10 PASS on that SHA.
+- Validation project `pvrkpqtajiitmogvorwz` is ACTIVE_HEALTHY with ten migrations. Read-only counts: resources 0; exact synthetic Stage1 card 1; exact Stage2 enrichment 1; both immutability triggers enabled. Cleanup SQL was NOT run and requires explicit owner approval.
+- Fresh production security advisor still flags eight SECURITY DEFINER Jobs views, seven anon/auth callable SECURITY DEFINER functions, two mutable search_path warnings, pg_net in public, leaked-password protection disabled and 20 RLS-no-policy INFO findings. Validation advisor: 15 no-policy INFO and one authenticated `is_owner_admin()` warning. Production unchanged; no validation writes this session.
+- G-09 PARTIAL / OPEN pending approved validation-only cleanup and zero-row/trigger verification; G-10 PASS on `7829316...`; G-11 PARTIAL / OPEN (backup/restore/rollback, lifecycle/monitoring, external consumers, end-user delivery and R-018 remain); G-12 complete for report artifact only; G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- Session 42 report: `session-reports/SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md`. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
 ## Latest verified update — 2026-11-29 (Senior Session 41: authenticated B2F integration)
 
 - Live PR #12 at Session 41 start: candidate branch `senior/m5-b2f-acceptance-2026-11-29`, HEAD `63a867994148abd77989fe53e731a091e46121d4`; OPEN / DRAFT / UNMERGED, stacked on PR #11.
