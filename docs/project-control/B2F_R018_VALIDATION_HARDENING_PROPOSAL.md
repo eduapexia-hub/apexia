@@ -20,7 +20,7 @@ The current validation project has no deployed Edge Functions. The production de
 
 ## 2. Candidate code changes
 
-1. Bound all requests to 8 KiB, require POST + JSON, reject malformed/non-object JSON.
+1. Bound all requests to 8 KiB, require POST + JSON, reject malformed/non-object JSON, and answer browser CORS preflight only for the canonical Apexia app origin.
 2. Validate subscription endpoint HTTPS scheme, known Web Push provider hostname, port, credentials and maximum length.
 3. Validate Web Push key material and cap/normalise targets (maximum 12).
 4. Rate-limit public operations atomically through a server-only database RPC, keyed by a SHA-256 digest of the Cloudflare client-IP header and operation. The raw IP is not stored.
@@ -28,6 +28,7 @@ The current validation project has no deployed Edge Functions. The production de
 6. Require the browser's complete subscription object for heartbeat/unsubscribe, then compare endpoint + p256dh + auth against the stored row before update/delete.
 7. Add explicit unsubscribe server mode and a client helper; change heartbeat to send the full browser subscription.
 8. Revalidate stored endpoints before attempting outbound Web Push delivery.
+9. Prevent an existing endpoint's key material from being overwritten by a caller that only knows its endpoint; duplicate endpoint registration is accepted only when the browser keys match.
 
 Initial rate-limit ceilings proposed for owner review: 120 total public requests / 10 minutes / client IP; subscribe 5 / 10 minutes; heartbeat 60 / 10 minutes; unsubscribe 5 / 10 minutes. These are conservative initial values, not production-validated traffic thresholds.
 
