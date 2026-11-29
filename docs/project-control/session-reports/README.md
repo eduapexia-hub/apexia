@@ -42,6 +42,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md](SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md) | Senior — independent review of validation security-remediation candidate | Reconciled production findings against the five validation security migrations; confirmed curated invoker v2 views, least-privilege column grants, invoker RPCs and service-only tables; identified an untested resources policy defect. No DB changes; B2F NOT SEALED. |
+
 | [SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md](SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md) | Senior — B2F production compatibility investigation | Identified eight exposed Jobs views plus three directly exposed Jobs base tables, public RPC/function grants and service-only table grants; mapped reviewed app dependencies and documented a policy-aware, design-only remediation plan. Production unchanged; B2F NOT SEALED. |
 
 | [SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md](SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md) | Senior — B2F independent persistence/runtime review | Rechecked validation ACLs and production view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected migration/status records; B2F remains NOT SEALED. |
