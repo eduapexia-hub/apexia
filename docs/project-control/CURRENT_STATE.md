@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 32: B2F independent persistence/runtime review)
+
+- Recovered PR stack: PR #12 remains open/draft at `9bedaa36ea9434fb7cf7fd20d4512c4d7881cc48`, stacked on PR #11; canonical development branch `jobs/m5-primary-recovery` remains at `271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated into the canonical branch.
+- Validation project `pvrkpqtajiitmogvorwz` has nine migration entries including the Stage 1/Stage 2 migration; both persistence tables exist, RLS enabled, no anon/authenticated privileges, service_role SELECT/INSERT only, no UPDATE/DELETE, and both tables are empty.
+- Validation advisor: 15 intentional RLS/no-policy INFO findings and one reviewed authenticated `public.is_owner_admin()` SECURITY DEFINER warning.
+- Fresh production catalog check reconfirmed all eight `jobs.*_public` views grant SELECT to anon/authenticated and are not security-invoker. `authority_public` includes contact and notes columns; prior anon test exposed 268 rows with non-null values in those fields. No values retrieved in this session; production unchanged.
+- Local source-reproduction run of the nine persistence unit cases: 9/9 passed. This was not a repository checkout, exact-SHA test, full M5 suite, or REST/JWT test. No workflow run was returned for the candidate.
+- B8/R8 persistence advanced to IN_PROGRESS/PARTIAL following owner approval and validation implementation. G-09 is PARTIAL; G-10 remains NOT RUN ON FINAL CANDIDATE. REST integration, real owner/student JWT, backup/restore/rollback, production compatibility/remediation and independent review remain open.
+- B2F remains NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. No production or validation database changes occurred in this session.
+
 ## Latest verified update — 2026-11-29 (Senior Session 31: approved M5 persistence validation)
 
 - Owner approved Option A for dedicated M5 Stage 1 / Stage 2 persistence. Scope implemented in validation project `pvrkpqtajiitmogvorwz` only.
