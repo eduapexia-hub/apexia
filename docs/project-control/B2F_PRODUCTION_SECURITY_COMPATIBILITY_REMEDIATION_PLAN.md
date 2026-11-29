@@ -265,3 +265,13 @@ Recent production runtime log evidence (read-only 24-hour query):
 - Function runtime logs for these IDs contained only `level=log`; no warning/error-level events were returned.
 
 This is evidence of successful function HTTP responses and active cron execution, not proof of end-user delivery or all business effects. No production invocation was initiated by this session. Feed-fetcher latency should remain a monitoring baseline.
+
+
+## 10. Session 37 validation advisor disposition — read-only
+
+Security advisor snapshot (2026-11-29 14:15:09 UTC):
+- 15 INFO `rls_enabled_no_policy` findings are intentional deny-by-default internal tables and service-role-only objects, including Stage 1/Stage 2 persistence and `push_log`.
+- One WARN remains for authenticated execution of `public.is_owner_admin()`. This is the documented SECURITY DEFINER helper used by authenticated owner RLS policies; anon EXECUTE remains revoked. No anonymous SECURITY DEFINER warning was returned.
+- The resources multiple-permissive-policy warning is due to the intentionally preserved owner `FOR ALL` policy overlapping with authenticated SELECT. No policy was changed.
+
+Performance advisor: 24 unindexed foreign keys, 11 unused indexes and 16 multiple-permissive-policy findings. These are not automatically security defects; track for separate performance review. No validation or production index/policy changes were made.
