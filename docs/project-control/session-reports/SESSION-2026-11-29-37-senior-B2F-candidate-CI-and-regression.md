@@ -221,7 +221,7 @@ The GitHub Actions anon PostgREST job queried both IDs using the validation endp
 
 The same job confirmed anonymous SELECT on `m5_stage1_cards` and `m5_stage2_enrichments` returned HTTP 401.
 
-**Cleanup:** both synthetic resource fixtures were deleted after the HTTP job completed. A subsequent SQL count returned `remaining_resources=0` and `remaining_synthetic_fixtures=0`. No Auth users or persistence records were created. Production was not queried or modified.
+**Cleanup:** both synthetic resource fixtures were deleted after the HTTP job completed. A subsequent SQL count returned `remaining_resources=0` and `remaining_synthetic_fixtures=0`. No Auth users or persistence records were created. Production was not modified; a later read-only metadata/catalog inspection is recorded in Section 15.
 
 This is actual PostgREST proof of the anon published-only policy, not merely a successful empty-table query. Session 36 SQL role-matrix evidence continues to cover student/owner/owner-write cases. Real student/owner Auth-issued JWT HTTP tests remain OPEN.
 
@@ -246,3 +246,44 @@ Run #62 reran all four workflow jobs on exact SHA `76269553c85809ac5b1516eb34ca7
 - G-12: NOT COMPLETE — final independent acceptance review remains open.
 - G-13: NOT ACCEPTED — separate M5 owner acceptance.
 - B2F remains NOT SEALED; B2G remains BLOCKED.
+
+
+## 15. Production Edge Function, cron and trigger inventory — read-only
+
+A read-only production inventory was performed after the validation tests. No function was deployed, changed, invoked, or reconfigured; no production SQL writes or DDL occurred.
+
+### Deployed Edge Functions
+
+Production lists three ACTIVE functions; validation lists none:
+- `feed-fetcher` — version 8; `verify_jwt=false`.
+- `mail-lifeline` — version 4; `verify_jwt=false`.
+- `push-lifeline` — version 3; `verify_jwt=false`.
+
+Retrieved deployed source for all three functions and compared it byte-for-byte with the corresponding repository files. All three deployed sources exactly match the candidate repository source.
+
+Authentication behaviour in deployed source:
+- `feed-fetcher`: checks `x-apexia-key` against `APEXIA_FEED_KEY` before creating/using the service-role client.
+- `mail-lifeline`: checks `x-apexia-key` against `APEXIA_FEED_KEY` before its mail modes; uses service_role and calls `mail_sent_today()`.
+- `push-lifeline`: `subscribe` and `heartbeat` are intentionally public modes; `test`, `news` and `reengage` require `x-apexia-key`. It uses service_role for subscription and push-log operations.
+
+The public `push-lifeline` subscribe/heartbeat path writes through service_role without a user JWT. This is an intentional public subscription contract in the deployed code, but rate-limiting, endpoint validation and abuse controls were not proven by this read-only source inspection. Preserve the function's required service-role grants; do not blanket-revoke its tables. Record public subscription abuse controls for a separate review.
+
+### Active production cron jobs
+
+Read-only `cron.job` inspection found five active schedules:
+- `apexia-feed`: every 30 minutes; invokes `feed-fetcher`.
+- `apexia-mail-digest`: daily at 02:30 UTC; invokes `mail-lifeline`.
+- `apexia-mail-instant`: minutes 15 and 45 each hour; invokes `mail-lifeline`.
+- `apexia-push-news`: minutes 5 and 35 each hour; invokes `push-lifeline`.
+- `apexia-push-reengage`: daily at 03:30 UTC; invokes `push-lifeline`.
+
+Only job names, schedules, active flags and function-target booleans were selected; command text and embedded secrets were not retrieved.
+
+### Production trigger catalog
+
+Read-only `information_schema.triggers` inspection confirmed:
+- `public.profiles.trg_prevent_profile_role_escalation`: BEFORE INSERT and BEFORE UPDATE.
+- `public.syllabus_map.syllabus_map_touch`: BEFORE UPDATE.
+- `jobs.job_notices.trg_job_notices_version`: AFTER INSERT, UPDATE and DELETE, calling `jobs.bump_live_version()`.
+
+These catalog checks prove the triggers and cron registrations exist; they do not prove successful recent invocations or end-to-end runtime behaviour. No production data, functions, schedules, ACLs, RLS or settings were changed.
