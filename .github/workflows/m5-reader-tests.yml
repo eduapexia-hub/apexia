@@ -64,7 +64,7 @@ jobs:
       - name: M4 feeds, CSV, RSS and vacancy-detail regressions
         run: node --test app/jobs/_tests/m4/feeds.test.mjs app/jobs/_tests/m4/vacancy_detail.test.mjs
       - name: M3 Life Engine unit regressions carried through M4
-        run: node --test app/jobs/life/_tests/
+        run: node --test app/jobs/life/_tests/*.test.mjs
       - name: M2B composites and role regressions
         run: |
           node app/jobs/_tests/m2b/composites.mjs
