@@ -115,8 +115,17 @@ Deno.serve(async (req) => {
       targets,
       alerts: true,
       last_seen_at: new Date().toISOString(),
-    }, { onConflict: "endpoint" });
+    }, { onConflict: "endpoint", ignoreDuplicates: true });
     if (error) return new Response("subscription could not be saved", { status: 503 });
+    // Never let knowledge of an existing endpoint replace its browser keys.
+    const owned = await loadOwnedSubscription(subscription);
+    if (!owned) return new Response("subscription conflict", { status: 409 });
+    const { error: updateError } = await sb.from("push_subscriptions").update({
+      targets,
+      alerts: true,
+      last_seen_at: new Date().toISOString(),
+    }).eq("id", owned.id);
+    if (updateError) return new Response("subscription could not be updated", { status: 503 });
     return Response.json({ ok: true });
   }
 
