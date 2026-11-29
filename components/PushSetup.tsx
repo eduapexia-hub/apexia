@@ -30,7 +30,7 @@ export default function PushSetup() {
               body: JSON.stringify({ mode: "heartbeat", endpoint: sub.endpoint, subscription: sub.toJSON() }),
             }).catch(() => {});
           }
-        })();
+        })().catch(() => {});
         return;
       }
       if (Notification.permission === "denied") return;
