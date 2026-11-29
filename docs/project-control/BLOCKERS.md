@@ -1,3 +1,10 @@
+## Session 41 — 2026-11-29 authenticated integration update
+
+- **G-09 cleanup approval:** authenticated JWT and Stage 1/Stage 2 PostgREST integration passed on exact SHA `7829316...`. One synthetic immutable Stage 1/Stage 2 fixture pair remains in validation project `pvrkpqtajiitmogvorwz` (one row in each table). Resource/Auth/profile cleanup was verified. The workflow emitted narrowly scoped SQL that temporarily disables/re-enables only `m5_stage1_immutable` and `m5_stage2_append_only`, deleting only card SHA `88294075361165a3dc92ae1236d75d258d6cdd5417e6f9dbe9a15e5f6f9f6172` and enrichment version `b2f-http-integration-1`. SQL NOT executed. Requires explicit owner approval, then exact-key zero-row verification and trigger-enabled verification. Validation project only; never production.
+- **G-11:** encrypted backup, isolated PostgreSQL 17 restore/rollback, lifecycle/monitoring, external consumer inventory, end-user delivery, and R-018 push-abuse review remain open.
+- **G-13:** authoritative O1–O7 owner checklist/decisions remain outstanding.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Session 40 — 2026-11-29 live B2F state reconciliation
 
 - PR #12 live head is `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`; ten commits after implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` modify only project-control/report paths. The earlier CURRENT_STATE head `3a4a244...` is stale.
