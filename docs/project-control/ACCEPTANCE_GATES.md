@@ -1,5 +1,20 @@
 # M5 Acceptance Gates
 
+## Latest B2F gate review — 2026-11-29 (Senior Session 39)
+
+Independent review report: [Session 39 report](session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md). This update supersedes earlier B2F overlay status where exact candidate SHA or evidence has since changed; it does not waive canonical M5 gates.
+
+| Gate | Current disposition | Latest evidence / next action |
+|---|---|---|
+| G-09 | PARTIAL / OPEN | Validation resources policies and anon PostgREST checks pass; all three validation tables are at zero rows. Auth-issued student/owner JWT and Stage 1/Stage 2 service-role REST tests remain skipped pending protected validation secret. Harness is fail-closed to the exact validation project and cleanup-verified; seven offline guard tests added, awaiting CI on current HEAD. |
+| G-10 | PASS on SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`; current candidate rerun PENDING | Run #63 passed the prior tested SHA. Current candidate HEAD `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` adds validation guard code/tests and has no reported CI status yet; do not carry forward PASS to current HEAD until rerun. |
+| G-11 | PARTIAL / OPEN | Five production cron jobs and three ACTIVE functions remain; recent 24h function-edge request counts/latencies rechecked. Backup/restore/rollback, full lifecycle, monitoring, end-user delivery, external consumer inventory and R-018 abuse controls remain open. |
+| G-12 | COMPLETE — independent risk-disclosure report produced | Session 39 records G-01–G-13 dispositions, evidence, uncertainty and deferred risks. This does not accept M5 or pass other gates. |
+| G-13 | NOT ACCEPTED | Explicit owner M5 acceptance and O1–O7 decisions remain pending. Exact O1–O7 checklist wording was not found in accessible project-control records; owner must provide/identify the authoritative list and decide it explicitly. |
+
+**B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED. Production unchanged.**
+
+
 ## Latest B0 recovery / B1 additions update — 2026-11-27 (Senior Session 18)
 
 The recovered historical 214-row parser baseline is ACCEPTED WITH QUALIFICATIONS. It matches all 214 current `origin=corpus` rows on host, slug, name, entry/source_url and lifecycle status; 14 core extracted source files independently match the supplied SHA-256 manifest. B0's historical source-recovery deliverable is now COMPLETED WITH QUALIFICATIONS, not BLOCKED for missing artifact.
