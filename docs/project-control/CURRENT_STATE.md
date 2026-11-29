@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 34: independent validation security-remediation review)
+
+- GitHub PR #12 remains OPEN / DRAFT / UNMERGED; Session 34 report-creation checkpoint head was `3140e8d2e914b2a4ab59ba1a8977b3f6f8d666bc`, base `senior/m5-b2f-supabase-audit-2026-11-29@c7931fd5e334353daaa5e7bb02611507c4ad1b69`; stacked on PR #11. Canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`. No merge.
+- Reviewed the five existing B2F security migrations applied to validation. Fresh validation snapshot confirms eight legacy Jobs views are security_invoker and inaccessible to anon/auth; seven curated v2 views are security_invoker and client-readable; base-table column grants exclude authority contact/notes, notice payload/signature and source watch/parser/egress/diagnostic fields.
+- Validation `jobs.search(text)` is SECURITY INVOKER and remains anon/auth callable. `mail_sent_today()` and `push_sub_count()` are guarded invoker functions for authenticated owner/service_role. `is_owner_admin()` remains SECURITY DEFINER for authenticated owner policies; trigger functions have no direct client/service_role EXECUTE and remain attached.
+- Validation service-only `mail_log`, `push_log`, `push_subscriptions` deny anon/auth table SELECT and retain service_role. Validation advisor now reports 15 deny-by-default no-policy INFO findings and one intentional authenticated `is_owner_admin()` warning; no SECURITY DEFINER view errors or anon SECURITY DEFINER function warnings.
+- Identified an untested candidate defect: `resources_public_read` still includes `is_owner_admin()` in an anon policy even though anon EXECUTE is revoked. Validation resources table has zero rows; split into anon published-only and authenticated published-or-owner policies before production port.
+- Revised `B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md`; Session 33 broad-revocation proposal is superseded by the validation migration pattern. No production or validation changes in Sessions 33–34.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Real REST/JWT tests, resources policy correction, external consumer inventory, backup/restore, exact-SHA regression and independent review remain open.
+
 ## Latest verified update — 2026-11-29 (Senior Session 33: B2F production compatibility investigation)
 
 - GitHub: PR #12 is OPEN / DRAFT / UNMERGED, last verified pre-archive-index-sync head `707e20525422adc0b75df7b55d0f0b462693b017`, base `senior/m5-b2f-supabase-audit-2026-11-29@c7931fd5e334353daaa5e7bb02611507c4ad1b69`; stacked on PR #11. Canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`. PR #12 is not integrated.
