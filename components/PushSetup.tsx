@@ -1,14 +1,12 @@
 "use client";
 /* 🔔 One-tap phone alerts (Step 531). Browsers only allow push after the
    student taps "allow" — that is the law of the web, so we ask at a value
-   moment with a clear promise, never on first page load. Subscribers also
-   get the gentle 5-day win-back if they drift away. */
+   moment with a clear promise. Subscribers also get the gentle 5-day win-back. */
 import { useEffect, useState } from "react";
 import { PUSH_FN, VAPID_PUBLIC_KEY, urlB64ToUint8 } from "@/lib/push";
 import { getProfile, profileTargets, getFollows } from "@/lib/student";
 
 const DISMISS = "apexia-push-dismiss";
-const SUBKEY = "apexia-push-sub";
 
 export default function PushSetup() {
   const [show, setShow] = useState(false);
@@ -20,18 +18,25 @@ export default function PushSetup() {
     try {
       if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) return;
       if (Notification.permission === "granted") {
-        // heartbeat: keeps the 5-day re-engagement rule honest
-        const ep = localStorage.getItem(SUBKEY);
-        if (ep) void fetch(PUSH_FN, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mode: "heartbeat", endpoint: ep }) }).catch(() => {});
+        // Send the browser's full subscription so the server can bind the
+        // heartbeat to the stored endpoint and key material, not a bare URL.
+        void (async () => {
+          const reg = await navigator.serviceWorker.ready;
+          const sub = await reg.pushManager.getSubscription();
+          if (sub) {
+            await fetch(PUSH_FN, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ mode: "heartbeat", subscription: sub.toJSON() }),
+            });
+          }
+        })().catch(() => {});
         return;
       }
       if (Notification.permission === "denied") return;
-      // Owner's 10-day respect rule: a dismissed ask may return once per 10
-      // days (never sooner, never nagging) — the only lawful way to win back
-      // a visitor who has not subscribed yet.
       const dismissedAt = Number(localStorage.getItem(DISMISS) ?? 0);
       if (dismissedAt && Date.now() - dismissedAt < 10 * 864e5) return;
-      t = setTimeout(() => setShow(true), 25000); // ask only after they have seen real value
+      t = setTimeout(() => setShow(true), 25000);
     } catch { /* unsupported device — silent */ }
     return () => clearTimeout(t);
   }, []);
@@ -50,10 +55,12 @@ export default function PushSetup() {
         body: JSON.stringify({ mode: "subscribe", subscription: sub.toJSON(), targets: journeys }),
       });
       if (res.ok) {
-        try { localStorage.setItem(SUBKEY, sub.endpoint); } catch {}
         setDone(true);
         setTimeout(() => setShow(false), 4000);
-      } else setShow(false);
+      } else {
+        await sub.unsubscribe().catch(() => false);
+        setShow(false);
+      }
     } catch { setShow(false); }
     setBusy(false);
   };
