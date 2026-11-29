@@ -48,6 +48,8 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 Newest reports appear first. This index is updated with each new report.
 
+| [SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md](SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md) | Senior — B2F relay recovery and post-integration recheck | Independently verified run #65 all five jobs and authenticated JWT/Stage1/Stage2 REST tests on SHA 7829316; two exact immutable validation fixtures remain pending approval. Rechecked production/validation advisors, PR #12 and backup/owner-decision blockers. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
+
 | [SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md](SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md) | Senior — approved validation-only resources RLS split and tests | Applied migration 20261129132705 in isolated validation; anon/student see published only, owner sees published + draft; owner-write preserved; synthetic fixtures cleaned. Real REST/JWT still open; production untouched; B2F NOT SEALED. |
 
 | [SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md](SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md) | Senior — B2F relay recovery and validation-policy approval gate | Re-read master protocol and current relay records; verified canonical/candidate GitHub state and validation Supabase policy/helper ACLs. No DB changes; awaiting explicit approval for isolated validation-only RLS split. B2F NOT SEALED; B2G BLOCKED. |
