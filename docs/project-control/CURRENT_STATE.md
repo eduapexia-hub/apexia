@@ -1,3 +1,12 @@
+## Latest verified update — 2026-11-29 (Senior Session 31: approved M5 persistence validation)
+
+- Owner approved Option A for dedicated M5 Stage 1 / Stage 2 persistence. Scope implemented in validation project `pvrkpqtajiitmogvorwz` only.
+- Applied migration `20261129125309_m5_stage1_stage2_persistence`, matching repository file `supabase/migrations/20261129125309_m5_stage1_stage2_persistence.sql`. Creates immutable `m5_stage1_cards`, append-only versioned `m5_stage2_enrichments`, restrictive FK, checksum/JSON consistency checks, RLS and service_role SELECT/INSERT only.
+- SQL acceptance checks passed: exact Stage 1 read-back, idempotent replay, two Stage 2 versions, anon/authenticated SELECT/INSERT denied, service_role read/write works, update/delete denied, invalid checksum/reference and missing FK rejected. Temporary synthetic rows cleaned; both tables empty.
+- Added server-only adapter `app/jobs/_watch/persistence.py` and offline tests `app/jobs/_tests/m5/test_persistence.py`. These tests are authored but not yet executed; REST integration and runtime wiring remain open.
+- No production changes, Auth users, secrets, Storage changes, deployment, scheduling, billing changes or Codespaces. Production remains separate.
+- B2F remains NOT SEALED; B2G blocked. End-to-end persistence, owner/student JWT, backup/restore/rollback and independent review remain open. See Session 31 report and approved persistence proposal.
+
 ## Latest verified update — 2026-11-29 (Senior Session 30: B2F production security exposure recheck)
 
 - Fresh production security advisor: 20 RLS-enabled/no-policy INFO findings; eight SECURITY DEFINER views flagged ERROR; two mutable search_path warnings; pg_net in public; seven anon and seven authenticated SECURITY DEFINER RPC warnings; leaked-password protection disabled.
