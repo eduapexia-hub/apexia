@@ -1,3 +1,11 @@
+## Latest verified update — 2026-11-29 (Senior Session 40: live B2F state reconciliation)
+
+- Live PR #12 metadata confirms candidate branch `senior/m5-b2f-acceptance-2026-11-29` HEAD `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`; PR OPEN / DRAFT / UNMERGED, 182 commits / 42 changed files at check. It remains stacked on PR #11 and is not integrated into the canonical development branch.
+- Compare `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` → `401a9a8d7b4c0b0977a33acf9b0a23c94bea1cf7`: ten commits ahead; exactly seven changed paths, all project-control/report files. No application, migration, harness or test source changed. `7829316...` remains the latest reported implementation/test SHA; `401a9a8...` is documentation-only.
+- Validation project `pvrkpqtajiitmogvorwz` is ACTIVE_HEALTHY, PostgreSQL 17.12; ten migrations are recorded. Fresh read-only policy inspection confirms anon published-only, authenticated published-or-owner, and preserved authenticated owner-write policy. Fresh counts: resources 0; Stage 1 0; Stage 2 0.
+- No exact-SHA CI pass for `7829316...` was established in this session. Connector workflow-run lookup returned no PR-triggered run entries for the checked SHAs; its scope is limited to PR-triggered runs, so this is not proof no push run exists. Do not claim guard tests passed.
+- G-09 PARTIAL / OPEN; G-10 PASS only on previously recorded SHA `28ad177...`; G-11 PARTIAL / OPEN; G-12 complete for report artifact only; G-13 NOT ACCEPTED pending authoritative O1–O7 and owner decisions.
+- Session 40 report: `session-reports/SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md`. Production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
 ## Latest verified update — 2026-11-29 (Senior Session 39: G-09/G-11/G-12/G-13 review)
 
 - Candidate branch `senior/m5-b2f-acceptance-2026-11-29` current HEAD: `3a4a244ee46ae1e3c7db9c4af7c315620e22cc05`; latest implementation/test SHA: `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` (seven subsequent commits are documentation/control-record-only); PR #12 remains OPEN / DRAFT / UNMERGED, stacked on PR #11 (also OPEN / DRAFT / UNMERGED).
