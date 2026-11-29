@@ -6,6 +6,7 @@
 - **Repository:** `eduapexia-hub/apexia`
 - **Branch:** `senior/m5-b2f-acceptance-2026-11-29`
 - **Verified starting HEAD:** `9bedaa36ea9434fb7cf7fd20d4512c4d7881cc48`
+- **Ending substantive-work checkpoint:** `39c0561c3f8b4fba8aae4d250777523661689d5e` (subsequent commits only archive/index the session and correct continuity records).
 - **PR:** #12, open/draft, 40 commits / 24 changed files at bootstrap; base `senior/m5-b2f-supabase-audit-2026-11-29`, head `senior/m5-b2f-acceptance-2026-11-29`.
 - **Canonical development branch:** `jobs/m5-primary-recovery` at `271595d05963fc1414fd3edf3afd3d057475b30e`; PR #11 remains open/draft and is the parent continuity PR.
 - **Validation Supabase:** `apexia-b2f-validation` / `pvrkpqtajiitmogvorwz`, ACTIVE_HEALTHY.
