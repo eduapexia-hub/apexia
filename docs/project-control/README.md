@@ -2,7 +2,7 @@
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-29 (Senior Session 34 — independent validation security-remediation review; no database changes)
+**Last verified:** 2026-11-29 (Senior Session 45 — R-018 source hardening and B2F gate recheck; no database or production changes)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -92,3 +92,8 @@ Session 34 supersedes Session 33's initial broad-revocation recommendation. The 
 ## B2F continuity update — 2026-11-29
 
 The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-33 head is `fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
+
+
+## B2F continuity update — 2026-11-29 (Senior Session 45)
+
+PR #13 is a draft, source-only R-018 hardening branch stacked on PR #12. Deno tests (8/8) and Edge Function type-check pass; Cloudflare Pages preview was still in progress at report time. The validation rate-limit table/RPC are absent and the migration remains proposal-only pending explicit owner approval. No validation writes, Edge Function deployments, production changes or merges. G-11 remains PARTIAL / OPEN; G-13 remains NOT ACCEPTED; B2F NOT SEALED and B2G BLOCKED. See `session-reports/SESSION-2026-11-29-45-senior-B2F-R018-push-hardening-and-gate-recheck.md` and `B2F_R018_VALIDATION_HARDENING_PROPOSAL.md`.
