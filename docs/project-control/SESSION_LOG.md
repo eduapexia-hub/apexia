@@ -385,3 +385,12 @@
 - Both fixtures were deleted after test; verification returned zero remaining resources and zero remaining synthetic fixtures.
 - Full run #62: M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build, bundle and route checks PASS.
 - G-10 PASS; G-09 PARTIAL (student/owner JWT and Stage1/Stage2 REST write/read-back still open); G-11 PARTIAL; G-12 NOT COMPLETE. Production untouched.
+
+
+### Session 37 production runtime inventory — read-only
+
+- Production Edge Functions feed-fetcher v8, mail-lifeline v4 and push-lifeline v3 are ACTIVE; deployed source exactly matches repository source.
+- All have verify_jwt=false. Feed-fetcher/mail-lifeline enforce the custom x-apexia-key; push-lifeline exposes public subscribe/heartbeat and protects privileged modes.
+- Five active cron schedules and the profile role-escalation, syllabus-map touch and Jobs notice live-version triggers were verified via read-only catalog queries.
+- Public push subscribe/heartbeat uses service_role without user JWT; rate-limit/abuse controls were not established by source review. R-018 added for separate review.
+- No production code, data, ACL, RLS, function, cron or trigger changes. Successful recent function invocations and external consumers remain unverified.
