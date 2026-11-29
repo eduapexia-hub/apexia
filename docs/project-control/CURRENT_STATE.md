@@ -1,6 +1,6 @@
 ## Latest verified update — 2026-11-29 (Senior Session 37 final expanded candidate verification)
 
-- PR #12 head/test SHA: `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`; PR remains OPEN / DRAFT / UNMERGED.
+- PR #12 latest branch HEAD: `28b63d6c7ef50698e163eff20f22708ecaf15454` (documentation/control-record sync only); exact candidate implementation/test SHA: `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`. PR remains OPEN / DRAFT / UNMERGED.
 - GitHub Actions run #61 (`46269981463`) SUCCESS, all four jobs: Python M5 **220/220**, M4 feeds/vacancy **30/30**, Life Engine **189/189**, M2B composites **31/31**, roles regression **6/6**, full `npm run build`, bundle and route integrity.
 - Static build: 1,300 pages exported; assert-numbers 138 values/11 identities/six files PASS; assert-perf PASS; R18 58 typed counts/728 Jobs pages PASS; gallery and preserved-source gates PASS; 595 source files checked; 88 lesson HTML / 243 preserved artifacts verified. Bundle check passes with non-blocking owner/admin chunk warnings (1,865 KB / 1,864 KB); practice HTML 22,666 B. Route check PASS: 31 shards, 51,027 questions, zero duplicate IDs.
 - Real anonymous PostgREST probes: resources GET HTTP 200; Stage 1 and Stage 2 persistence SELECT HTTP 401 each. This is real HTTP evidence, but no student/owner JWT was used and no REST write/read-back was performed.
