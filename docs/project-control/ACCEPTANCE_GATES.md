@@ -5,7 +5,7 @@
 - Matching SQL artifact added to isolated R-018 branch. No Edge Function deployed. Production untouched.
 - **G-09 PASS** for prior accepted validation/JWT/PostgREST/fixture-cleanup scope. This R-018 database test is supplemental and does not expand G-09 to production.
 - **G-10 PASS only on exact prior SHA** `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` / run #65. Full M5/M4 regression/build has not yet run on current R-018 candidate.
-- **G-11 PARTIAL / OPEN.** Database dependency is applied/verified, but R46-01 bounded streaming fix, trusted-IP provenance, hosted/mocked Edge Function integration, unsubscribe UI, backup/restore, external consumers, lifecycle/monitoring and real student delivery remain open.
+- **G-11 PARTIAL / OPEN.** Database dependency is applied/verified. R46-01 is resolved in the candidate with a bounded streaming reader and chunk-cancellation test; run #46 passed 9/9 Deno tests and Edge Function type-check. Trusted-IP provenance, hosted/mocked Edge Function integration, unsubscribe UI, backup/restore, external consumers, lifecycle/monitoring and real student delivery remain open.
 - **G-12 COMPLETE for independent risk-report deliverable only. G-13 NOT ACCEPTED**; O1–O7 owner decisions and explicit M5 acceptance remain pending.
 - PR #12 and PR #13 remain OPEN / DRAFT / UNMERGED. No Edge Function deployed; production untouched.
 
