@@ -8,6 +8,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import webpush from "npm:web-push@3.6.7";
 import {
   getTrustedClientIp,
+  corsHeadersForOrigin,
   normalizePushSubscription,
   normalizePushTargets,
   parsePushRequest,
@@ -97,7 +98,7 @@ async function sendTo(subs: Sub[], payload: object): Promise<number> {
   return sent;
 }
 
-Deno.serve(async (req) => {
+async function handlePushRequest(req: Request): Promise<Response> {
   const parsed = await parsePushRequest(req);
   if (!parsed.ok) return new Response(parsed.message, { status: parsed.status });
   const body = parsed.value;
@@ -212,4 +213,18 @@ Deno.serve(async (req) => {
   }
 
   return new Response("unknown mode", { status: 400 });
+}
+
+function withCors(req: Request, response: Response): Response {
+  const cors = corsHeadersForOrigin(req.headers.get("origin"));
+  if (cors === null) return new Response("forbidden origin", { status: 403 });
+  const headers = new Headers(response.headers);
+  for (const [key, value] of Object.entries(cors)) headers.set(key, value);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return withCors(req, new Response(null, { status: 204 }));
+  const response = await handlePushRequest(req);
+  return withCors(req, response);
 });
