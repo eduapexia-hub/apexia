@@ -300,3 +300,19 @@ Supabase unified logs were queried read-only for production `function_edge_logs`
 The request pattern is consistent with the five active cron schedules. This proves successful HTTP responses and runtime boot/shutdown events, not successful end-user email/push delivery or complete business-level processing. Feed-fetcher latency (16.2 s average; 30.9 s maximum) is retained as a monitoring baseline.
 
 No production invocation was initiated by this session. The logs were inspected only; production remains unchanged.
+
+
+## 17. Fresh validation Supabase advisor review — read-only
+
+Security advisor snapshot (observed 2026-11-29 14:15:09 UTC):
+- 15 INFO `rls_enabled_no_policy` findings. These are the intentionally deny-by-default internal Jobs tables and service-role-only tables, including Stage 1/Stage 2 persistence, editorial upload/version tables and `push_log`; client grants remain absent.
+- One WARN: authenticated users can execute `public.is_owner_admin()` as SECURITY DEFINER. This is the intentional owner-policy helper documented in the production compatibility plan; it is not granted to anon. No anonymous SECURITY DEFINER execution warning was returned.
+- The resources authenticated SELECT advisor warning is a multiple-permissive-policy performance finding caused by the preserved owner `FOR ALL` policy overlapping the authenticated published/owner SELECT policy. This is intentional; no policy change was made.
+
+Performance advisor snapshot:
+- 24 unindexed foreign-key findings.
+- 11 unused-index findings.
+- 16 multiple-permissive-policy findings, including the intentional resources owner/public read overlap.
+These are recorded as separate performance review items; no index or policy changes were made in Session 37.
+
+No production advisor was queried for this step. Validation only; no schema, data, ACL, RLS or function changes.
