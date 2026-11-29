@@ -120,3 +120,16 @@ Next:
 ## 10. Handover
 
 Start from this report, the approved proposal and the exact validation migration. The database tables are empty after cleanup. The service-role key must remain in Supabase server secrets or another trusted server secret store and must never be requested in chat or committed. Production remains completely separate.
+
+
+## 11. Repository commit and test-runner evidence
+
+- Migration file corrected to match Supabase's applied version: `20261129125309_m5_stage1_stage2_persistence.sql` (the initially created mismatched timestamp filename was removed).
+- Server adapter commit: `aed5726d1c23f6ef6612bfd64419d29bbd6fe508`.
+- Offline test file commit: `29e7c173ac074a581c703b8611759973354279ee`.
+- Proposal approval/evidence update: `1fd161ac66f13c9ff10e146c565add3469f6a37f`.
+- Session report first committed: `3c21cccf345eda5a5b1867a66c1377e8fa239a36`.
+- Session index update: `4145d38349d160c4ec39413aadd64daf2602567a`.
+- Current-state update: `0e01c55dabbd3ca8db28a330af1b4089b7042d5a`.
+- The repository's existing `m5-reader-tests.yml` workflow triggers only on pushes to `jobs/m5-primary-recovery` or pull requests targeting `main`; it does not run for this senior branch. No PR was opened and no CI result is claimed. Offline tests remain authored but unexecuted.
+- At this point the verified branch tree was `0e01c55dabbd3ca8db28a330af1b4089b7042d5a`; a subsequent report-only update may advance HEAD.
