@@ -40,6 +40,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md](SESSION-2026-11-29-47-senior-B2F-R018-validation-migration-and-verification.md) | Senior — R-018 validation migration and verification | Owner-approved validation-only rate-limit migration applied; RLS/ACL and 8-way concurrent limiter tests pass; synthetic rows cleaned; no Edge Function deployed; production untouched; B2F remains NOT SEALED. |
+
+
 | [SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md](SESSION-2026-11-29-46-senior-B2F-relay-takeover-and-R018-review.md) | Senior — B2F relay takeover and R-018 independent review | Re-read master protocol; independently rechecked validation DB and R-018 source/tests; found unbounded post-buffer body-size enforcement and unverified trusted-IP boundary; no DB writes or deployments. B2F NOT SEALED; awaiting exact validation migration approval. |
 
 | [SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md](SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md) | Senior — independent B2F validation checkpoint | Rechecked live PR stack, exact-SHA run #62, validation resources policies and persistence ACLs; confirmed zero fixtures. G-10 PASS; G-09/G-11 partial, G-12 incomplete, G-13 not accepted. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
