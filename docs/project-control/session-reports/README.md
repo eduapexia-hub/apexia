@@ -40,6 +40,9 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
+| [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Enabled candidate-branch GitHub Actions; exact tested commit 86a387a passed compileall and 220/220 offline tests including persistence; later docs/workflow commits not yet rerun on exact latest HEAD. Production untouched; B2F NOT SEALED. |
+
+
 Newest reports appear first. This index is updated with each new report.
 
 | [SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md](SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md) | Senior — approved validation-only resources RLS split and tests | Applied migration 20261129132705 in isolated validation; anon/student see published only, owner sees published + draft; owner-write preserved; synthetic fixtures cleaned. Real REST/JWT still open; production untouched; B2F NOT SEALED. |
