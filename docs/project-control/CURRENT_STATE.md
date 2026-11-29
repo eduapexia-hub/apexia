@@ -1,3 +1,13 @@
+## Latest verified update — 2026-11-29 (Senior Session 37: candidate CI and regression verification)
+
+- Verified PR #12 OPEN / DRAFT / UNMERGED; candidate branch `senior/m5-b2f-acceptance-2026-11-29`. Session start HEAD `46bbaf84084e87089b1efc86a88921f2c86a82c6`.
+- Added candidate branch push trigger to `.github/workflows/m5-reader-tests.yml`. GitHub Actions run #46 (`46268700643`) compiled all M5 reader/test modules and passed the full offline suite: **220 tests, 0 failures, 0 errors**, including nine persistence adapter tests. Tested SHA: `86a387a0a4159d9f78b510200e022f1da847b269`. Raw artifact SHA-256: `9aad4d7eac53e219122a5e298173d45534076cc70dac90d14c99a93787ee1b37`.
+- Repaired one literal escaped newline in `supabase/migrations/README-B2F-RECOVERY.md`. Refined workflow path filters to include `supabase/migrations/**`.
+- The later commits `db9bee764b55ac04a83906ac9b8cf2606b29356f` and `9b923df127406cd7ddc31a7ef08c36164301354a` are documentation/workflow-only. A successful run on the latest branch SHA has not yet been observed; do not call G-10 passed.
+- No Supabase SQL, Auth, Storage, settings, production, deployment or billing changes in this session. No junior assignment.
+- Real Auth-issued JWT/PostgREST, REST persistence/runtime wiring, verified backup/restore/rollback, external consumer inventory, production-specific compatibility and independent acceptance remain open.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED. Production untouched.
+
 ## Latest verified update — 2026-11-29 (Senior Session 34: independent validation security-remediation review)
 
 - GitHub PR #12 remains OPEN / DRAFT / UNMERGED; Session 34 report-creation checkpoint head was `3140e8d2e914b2a4ab59ba1a8977b3f6f8d666bc`, base `senior/m5-b2f-supabase-audit-2026-11-29@c7931fd5e334353daaa5e7bb02611507c4ad1b69`; stacked on PR #11. Canonical development branch remains `jobs/m5-primary-recovery@271595d05963fc1414fd3edf3afd3d057475b30e`. No merge.
