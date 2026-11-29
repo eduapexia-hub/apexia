@@ -1,3 +1,11 @@
+## Session 43 — 2026-11-29 owner-approved B2F fixture cleanup
+
+- **G-09 / R-012/R-013:** owner approved the exact validation-only cleanup. Deleted exactly one Stage 1 row for card SHA `88294075361165a3dc92ae1236d75d258d6cdd5417e6f9dbe9a15e5f6f9f6172` and exactly its Stage 2 row at enrichment version `b2f-http-integration-1`. Temporarily disabled and re-enabled only `m5_stage1_immutable` and `m5_stage2_append_only`. Independent verification returned 0/0 matching rows and both triggers enabled. **G-09 PASS for the B2F validation/JWT/PostgREST/fixture-cleanup scope.**
+- Validation project only: `pvrkpqtajiitmogvorwz`. Production project `grpljrehqhauydoxvgwx` untouched; no production SQL was issued.
+- **G-10:** PASS on exact implementation/test SHA `7829316...` (run #65 all five jobs).
+- **G-11:** remains PARTIAL / OPEN; backup/restore/rollback, lifecycle/monitoring, external consumer inventory, end-user delivery and R-018 abuse controls remain. **G-13:** authoritative O1–O7 checklist/decisions remain unavailable; no criteria waived.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Session 42 — 2026-11-29 B2F post-integration recheck
 
 - **G-09 / R-012/R-013:** run #65 passed real Auth-issued anon/student/owner JWT checks and Stage1/Stage2 service-role REST write/read-back/idempotency/immutability on SHA `7829316...`. Validation resources and Auth/profile fixtures are cleaned; exactly one synthetic immutable Stage1 row and one Stage2 row remain. Both relevant triggers are enabled. Exact-key trigger-toggle cleanup is NOT executed and requires explicit owner approval, then zero-row verification.
