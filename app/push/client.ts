@@ -1,6 +1,7 @@
 /* 🔔 Web Push (Step 531) — VAPID public key is safe in code (it is the PUBLIC
    half). The private half lives only in the Supabase secret VAPID_PRIVATE_KEY. */
 import { getPushFunctionUrl } from "./endpoint";
+export { getPushFunctionUrl };
 
 export const VAPID_PUBLIC_KEY = "BCNHfnzcf5hUO5jiF70y76lzkuo0j-klvXP5zQBN_cnlzrliLR3XZYrcIuoHlqUgp6hZDms_5srAw8z6YtUY744";
 
