@@ -62,9 +62,70 @@ as $$
 declare
   v_count integer;
 begin
-  if p_bucket_key is null or p_bucket_key !~ '^[0-9a-f]{64}$'
-     or p_max_requests < 1 or p_max_requests > 1000
-     or p_window_seconds < 10 or p_window_seconds > 3600 then
+  if p_bucket_key is null or p_bucket_key !~ '^[0-9a-f]{64}
+    raise exception 'invalid rate-limit arguments';
+  end if;
+
+  insert into public.push_rate_limits(bucket_key, window_started_at, request_count)
+  values (p_bucket_key, now(), 1)
+  on conflict (bucket_key) do update
+    set window_started_at = case
+          when public.push_rate_limits.window_started_at <= now() - make_interval(secs => p_window_seconds)
+          then now()
+          else public.push_rate_limits.window_started_at
+        end,
+        request_count = case
+          when public.push_rate_limits.window_started_at <= now() - make_interval(secs => p_window_seconds)
+          then 1
+          else public.push_rate_limits.request_count + 1
+        end,
+        updated_at = now()
+  returning request_count into v_count;
+
+  delete from public.push_rate_limits
+  where window_started_at < now() - interval '24 hours';
+
+  return v_count <= p_max_requests;
+end;
+$$;
+
+revoke all on function public.consume_push_rate_limit(text, integer, integer)
+  from public, anon, authenticated;
+grant execute on function public.consume_push_rate_limit(text, integer, integer)
+  to service_role;
+```
+
+The function's atomic upsert serialises concurrent updates to a bucket. The table has RLS enabled, no client policies and no direct client/service-role table grants; only the SECURITY DEFINER RPC is executable by service_role. The function must be reviewed against the actual validation owner/default privileges and advisor output before application.
+
+## 4. Required validation before any deployment
+
+- Apply the reviewed migration to `apexia-b2f-validation` only, after owner approval.
+- Verify table RLS, zero anon/authenticated/service_role direct table privileges, no policies, and service_role-only RPC EXECUTE.
+- Test allowed and rejected endpoints, invalid/malformed/oversized bodies, target bounds, heartbeat ownership mismatch, unsubscribe ownership mismatch, successful unsubscribe, and atomic concurrent rate-limit exhaustion.
+- Verify RPC failure and missing trusted-IP header fail closed.
+- Run the Edge Function in a disposable local/validation harness with mocked push delivery; do not send real push notifications.
+- Run the full M5/M4/build workflow on the exact resulting candidate SHA.
+- Compare function source with deployed production only as a read-only parity check. Do not deploy.
+
+## 5. Important limits
+
+- No end-user delivery is proven by this patch.
+- The unsubscribe helper is exported but no settings UI control is wired yet; a user-facing control must be added and reviewed before calling the feature complete.
+- Rate-limit thresholds need observation against legitimate traffic before any production use.
+- The current validation project has no deployed Edge Functions, so validation DB migration alone cannot prove a hosted function deployment.
+- The backup/restore, external consumer inventory, production security compatibility and explicit owner acceptance gates remain independent blockers.
+
+## 6. Approval boundary
+
+Owner approval is required before:
+- applying the new validation schema/function migration;
+- deploying or invoking any Edge Function;
+- changing production function code, cron, credentials, ACLs, RLS or settings.
+
+Production must remain untouched. PR #12 must remain open/draft/unmerged until the wider B2F acceptance review and owner decision.
+
+     or p_max_requests is null or p_max_requests < 1 or p_max_requests > 1000
+     or p_window_seconds is null or p_window_seconds < 10 or p_window_seconds > 3600 then
     raise exception 'invalid rate-limit arguments';
   end if;
 
