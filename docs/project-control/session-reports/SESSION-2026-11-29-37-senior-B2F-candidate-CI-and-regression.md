@@ -201,3 +201,48 @@ A further source scan was completed to narrow production compatibility risk. Thi
 **Compatibility implication:** retain the validation-proven service_role Edge Function access and the curated public-schema app contracts. Do not apply blanket revokes to the service-role functions or to unrelated public tables. The current validation RLS changes are limited to `public.resources`; the production Jobs security remediation remains a separate, unauthorised change.
 
 **Residual limitation:** the repository scan cannot enumerate unknown external API clients, deployed-but-untracked consumers, old mobile builds, third-party integrations, or direct PostgREST consumers. Those remain an explicit production rollout blocker and require a separate owner-approved consumer inventory. Production remains untouched.
+
+
+## 14. Published-versus-draft anonymous PostgREST row-filter proof — run #62
+
+**Exact candidate branch SHA:** `76269553c85809ac5b1516eb34ca711c1ff5cc45`  
+**GitHub Actions run:** [#62 / 46270655637](https://github.com/eduapexia-hub/apexia/actions/runs/46270655637) — **SUCCESS**, all four jobs.
+
+### 14.1 Real HTTP row-filter test
+
+Two synthetic resource fixtures were inserted into `apexia-b2f-validation` only:
+- Published fixture: `f0000000-0000-4000-8000-000000000001`.
+- Draft fixture: `f0000000-0000-4000-8000-000000000002`.
+
+The GitHub Actions anon PostgREST job queried both IDs using the validation endpoint and public anon key:
+- HTTP 200.
+- Published fixture returned with `status='published'`.
+- Draft fixture was absent from returned rows.
+
+The same job confirmed anonymous SELECT on `m5_stage1_cards` and `m5_stage2_enrichments` returned HTTP 401.
+
+**Cleanup:** both synthetic resource fixtures were deleted after the HTTP job completed. A subsequent SQL count returned `remaining_resources=0` and `remaining_synthetic_fixtures=0`. No Auth users or persistence records were created. Production was not queried or modified.
+
+This is actual PostgREST proof of the anon published-only policy, not merely a successful empty-table query. Session 36 SQL role-matrix evidence continues to cover student/owner/owner-write cases. Real student/owner Auth-issued JWT HTTP tests remain OPEN.
+
+### 14.2 Full candidate regression rerun on exact SHA
+
+Run #62 reran all four workflow jobs on exact SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`:
+- M5 Python suite: **220/220 passed**, including persistence 9/9.
+- M4 feeds/vacancy: **30/30 passed**.
+- M3 Life Engine: **189/189 passed**.
+- M2B composites: **31/31 passed**; roles: **6/6 passed**.
+- `npm ci`, `npm run build`, bundle budget and route/question-bank checks: PASS.
+- Static build: 1,300 pages exported; R18 58 typed counts across 728 Jobs pages; 31 subject shards / 51,027 questions / zero duplicate IDs.
+- Non-blocking bundle warnings remain for the two admin-only chunks (1,865 KB / 1,864 KB). All checks exit successfully.
+- M5 test artifact ID `15313629455`; SHA-256: `40f707d7f87c6c3dc32988ab43f826283cae197eee765aa5b42c4d80b522d928`.
+- Build artifact ID `15314231234`; SHA-256: `0c25a25173725afe844db2329e769dca3a07cc75e773dfccf0dbe072373f2438`.
+
+### 14.3 Gate disposition after run #62
+
+- G-09: PARTIAL / OPEN — anon published/draft HTTP filtering and persistence-table denial verified; student/owner JWT and Stage 1/Stage 2 service-role REST write/read-back remain open.
+- G-10: PASS — complete candidate regression/build suite passed on exact SHA `7626955`.
+- G-11: PARTIAL — continuity and CI improved; trusted backup/restore/rollback and full live lifecycle remain open.
+- G-12: NOT COMPLETE — final independent acceptance review remains open.
+- G-13: NOT ACCEPTED — separate M5 owner acceptance.
+- B2F remains NOT SEALED; B2G remains BLOCKED.
