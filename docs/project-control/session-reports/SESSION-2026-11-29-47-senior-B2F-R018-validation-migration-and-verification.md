@@ -101,7 +101,7 @@ This removes the new rate-limit state and its index with the table. The Supabase
 
 ## 7. Remaining R-018 / B2F blockers
 
-- R46-01 remains OPEN: body-size check currently happens after full `arrayBuffer()` buffering; replace with bounded streaming reader and tests for chunked/no-Content-Length oversized bodies.
+- R46-01 RESOLVED in the isolated candidate: bounded streaming reader replaces full-body buffering; chunked/no-Content-Length cancellation test passes in run #46.
 - Trusted Cloudflare client-IP header provenance at the actual Supabase Edge Function ingress remains unverified.
 - Edge Function integration/deployment has not been performed; validation project currently has no Edge Functions deployed.
 - Need hosted/mocked integration coverage for RPC failure, missing trusted IP, endpoint validation, heartbeat ownership, unsubscribe ownership, outbound endpoint revalidation and CORS.
@@ -120,14 +120,34 @@ This removes the new rate-limit state and its index with the table. The Supabase
 
 **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.**
 
+
+## 10. Follow-on R-018 source correction and CI (same session)
+
+After the database migration passed, the independent review finding R46-01 was corrected on the same isolated branch:
+
+- Replaced full `req.arrayBuffer()` buffering with a bounded streaming reader.
+- The parser retains at most 8 KiB, rejects as soon as a chunk would exceed the remaining budget, cancels the request stream and releases the reader lock.
+- Added a regression test using a chunked ReadableStream with no Content-Length; it verifies HTTP 413 and that the source stream is cancelled.
+- GitHub Actions run #46 (`46283687202`) completed SUCCESS on PR #13 merge commit `9e5744d90cd52989d105c8d8fef89b80c8c0fb7b`, containing test commit `247739de9fe6f05e06302922584a1763617d4397`.
+- Exact log evidence: 9/9 Deno tests passed; `deno check --node-modules-dir=auto supabase/functions/push-lifeline/index.ts` passed.
+- This resolves R46-01 for the tested code path. It does not establish a hosted function deployment or full M5/M4 regression.
+
+## 11. Trusted client-IP boundary research
+
+Reviewed Cloudflare's current HTTP header documentation and Supabase's current Edge Function logging/header references.
+
+- Cloudflare states `CF-Connecting-IP` is sent from Cloudflare edge to the origin and reflects the client connected to Cloudflare under the documented non-Worker path: https://developers.cloudflare.com/fundamentals/reference/http-headers/
+- Supabase's log-field reference confirms the API gateway captures `cf-connecting-ip` among request headers: https://supabase.com/docs/guides/observability/log-field-reference
+- These documents do not by themselves explicitly guarantee that Supabase's managed ingress always strips/overwrites a caller-supplied `cf-connecting-ip` header before the hosted Edge Function receives it. Community discussion is not sufficient proof of a security boundary.
+- Therefore R-018 continues to fail closed if the header is absent, and the ingress anti-spoofing guarantee remains OPEN pending official Supabase confirmation or an owner-approved disposable validation ingress probe. No Edge Function was deployed or probed in this session.
+
 ## 9. Handover / exact next actions
 
-1. Fix R46-01 bounded streaming body reader on the isolated R-018 branch and add oversized-stream tests.
-2. Verify the trusted-IP header guarantee for this exact Supabase function ingress.
-3. Add validation integration harness using the new RPC; exercise rate-limit failure and missing-IP fail-closed behaviour.
-4. Add and test a user-facing unsubscribe settings control.
-5. Do not deploy any Edge Function or change production without separate explicit owner approval.
-6. Run full M5/M4/build regression on the exact final candidate SHA.
-7. Continue G-11 backup/restore, external consumer inventory, monitoring and real delivery evidence; recover O1–O7 for G-13.
+1. Verify the trusted-IP header guarantee for this exact Supabase function ingress; official docs reviewed do not conclusively establish caller-supplied header overwrite.
+2. Add validation integration harness using the new RPC; exercise rate-limit failure and missing-IP fail-closed behaviour.
+3. Add and test a user-facing unsubscribe settings control.
+4. Do not deploy any Edge Function or change production without separate explicit owner approval.
+5. Run full M5/M4/build regression on the exact final candidate SHA.
+6. Continue G-11 backup/restore, external consumer inventory, monitoring and real delivery evidence; recover O1–O7 for G-13.
 
 **No production project was queried or changed. No Edge Function was deployed.**
