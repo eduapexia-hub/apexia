@@ -1,3 +1,13 @@
+## Latest B2F gate recheck — 2026-11-29 (Senior Session 44: G-11)
+
+- G-09 PASS for validation/JWT/PostgREST/fixture-cleanup scope (Session 43); G-10 PASS on exact SHA `7829316...` (run #65, five jobs).
+- **G-11 PARTIAL / OPEN.** Fresh read-only production evidence: five active cron jobs; 1,022 successful scheduled executions / 0 failures in seven days; three active Edge Functions; 146 function-edge invocations in 24 hours (48 feed, 49 mail, 49 push); 24/24 enabled sources checked within 24 hours. This is scheduler/runtime evidence, not student delivery proof.
+- Delivery not verified: zero push subscriptions and 1,555 news push-log records with aggregate sends 0; one profile with zero opted-in email addresses; one historical test-email log row only. No student email/push delivery established.
+- R-018 remains open: deployed public subscribe/heartbeat lacks evident rate limiting, payload-size guard, endpoint allowlist/ownership validation and explicit unsubscribe path; operational push tables have RLS/no policies but broad client grants. Shared internal invocation credential appears as literal cron command text; no value recorded. No production changes.
+- Backup/restore remains unperformed; no encrypted off-site dump or isolated PostgreSQL 17 restore. External/legacy consumers remain unenumerated. Production security advisor findings remain unresolved (8 SECURITY DEFINER views, 7 anon + 7 authenticated SECURITY DEFINER function findings, two mutable search paths, pg_net in public, leaked-password protection disabled, 20 RLS/no-policy INFO).
+- G-12 COMPLETE for independent risk-review report deliverable only. G-13 NOT ACCEPTED pending authoritative O1–O7 checklist and owner decisions.
+- **B2F NOT SEALED. B2G BLOCKED. M5 NOT ACCEPTED. M6 CLOSED.** See Session 44 report.
+
 ## Latest B2F gate recheck — 2026-11-29 (Senior Session 43)
 
 - Owner-approved exact validation-only cleanup completed in project `pvrkpqtajiitmogvorwz`. One exact Stage 1 fixture and its one exact Stage 2 enrichment were deleted; only the two named immutability triggers were temporarily disabled and then re-enabled. A separate read-only query confirmed Stage 1 count 0, Stage 2 count 0, `m5_stage1_immutable` enabled and `m5_stage2_append_only` enabled. Production project `grpljrehqhauydoxvgwx` received no SQL or changes.
