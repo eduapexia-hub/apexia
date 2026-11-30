@@ -116,8 +116,11 @@ function runRegressionFixtures() {
   const sampleJson = [{ slug: "x", description: "line one\nline two" }];
   const sampleCsv = 'slug,description\r\nx,"line one\nline two"\r\n';
   const strict = compareParityForFixture(sampleJson, sampleCsv, false);
-  const normalised = compareParityForFixture(sampleJson, 'slug,description\r\nx,"line one line two"\r\n', true);
+  const flattened = 'slug,description\r\nx,"line one line two"\r\n';
+  const strictRejectsFlattened = compareParityForFixture(sampleJson, flattened, false);
+  const normalised = compareParityForFixture(sampleJson, flattened, true);
   assert.equal(strict, true, "strict parity accepts identical multiline values");
+  assert.equal(strictRejectsFlattened, false, "strict parity rejects flattened multiline content");
   assert.equal(normalised, true, "whitespace-tolerant authority fixture accepts equivalent whitespace");
   ok("regression fixtures: RFC-4180 quoting, multiline cells, malformed quotes and strict calendar dates PASS");
 }
@@ -142,6 +145,10 @@ const posts = readJson("public/data/jobs/posts.json");
 const registers = readJson("public/data/jobs/registers.json");
 const relations = readJson("public/data/jobs/relations.json");
 const notices = readJson("public/data/jobs/notices.json");
+if (notices.length !== relations.notices.length) fail(`notices: public projection has ${notices.length} rows; internal source has ${relations.notices.length}`);
+for (const [i, notice] of notices.entries()) {
+  for (const field of ["start_date", "end_date"]) if (!validDate(notice[field])) fail(`notices: public row ${i + 1} has invalid ${field}: ${notice[field]}`);
+}
 
 const authorityIds = uniqueIndex(authorities, "slug", "authorities");
 const examIds = uniqueIndex(exams, "slug", "exams");
