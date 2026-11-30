@@ -1,3 +1,11 @@
+## B2G-1 Session 74 blockers — 2026-12-01
+
+- **B2G1-F11 (HIGH):** exam JSON/CSV parity fails: 41 field differences across 35 records (stages 25, subjects 12, posts_covered 4). No export regeneration or canonical edit until generator and fixture correction is reviewed.
+- **B2G1-F12 (MEDIUM):** WB-DA total=21, named=8, members=21; register denominator semantics unresolved.
+- All 35 exam and 348 public post rows have null source_url; historical post reconciliation lists 27 untraced rows. Source lineage remains incomplete.
+- Department discrepancy remains 50 DB / 46 NUMBERS / 47 handover; department data stays withheld. Vacancy-post relation remains 0.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED. Full details: docs/b2g/B2G-1_ROW_LEVEL_AUDIT_2026-12-01.md.
 ## B2G-1 data-foundation blockers / open findings — 2026-12-01
 
 B2G-1 inventory has identified ten open findings (see `docs/b2g/B2G-1_DATA_FOUNDATION_FINDINGS.csv`). High-impact items include missing exam/post provenance, authority host/route gaps, absent vacancy-post links, notice identity semantics and unresolved department counts (50 DB / 46 NUMBERS / 47 prior handover). No canonical data change or department publication is allowed while these remain unresolved. B2G-1 is IN PROGRESS, not sealed. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
