@@ -328,3 +328,19 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** Accept the observed Neon PostgreSQL 17.12 native manual-snapshot restore-to-new-branch as a successful synthetic provider-capability rehearsal only. Do not equate it with `pg_dump`/`pg_restore`, independent encrypted backup, or Supabase managed-service recovery. Keep both test computes suspended after the rehearsal. No production/validation data transfer.
 - **Evidence:** `SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md`; project `floral-base-53086575`; snapshot `snap-rapid-morning-bij9uux8`; restored branch `br-patient-firefly-bix54bo0`.
 - **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
+
+
+## D-B2F-G11-008 — Box Free retention is non-immutable; ciphertext-only unique artifacts
+
+- **Date:** 2026-11-30
+- **Authority:** Verified connected Box account profile plus official Box plan/support documentation.
+- **Decision:** Treat Box Individual Free as a private off-site ciphertext destination only, not immutable/WORM retention. Free tier provides 10 GB, 250 MB maximum file size and one saved version. Never overwrite backup files; use unique timestamped names and separate manifest/checksum/restore-report files. Prefer direct Box Android/web upload for binary archives; do not route production backup data through ChatGPT's 50 MB attachment upload action. Confirm Account Settings max file size before first production upload. No public links/collaborators.
+- **Evidence:** Session 68 report and Box addendum file id `2624864627482`.
+- **Status:** ACTIVE.
+
+## D-B2F-G11-009 — No production dump until compliant native export runtime and data-processing review
+
+- **Date:** 2026-11-30
+- **Authority:** Senior safety adjudication under zero-cost and production-protection constraints.
+- **Decision:** Supabase CLI db dump is not presently executable in the available environment because its pg_dump path runs inside a container and current Docker/Codespaces/Actions/PRoot routes are unavailable or prohibited. A native PostgreSQL 17 client route may be researched on a private interactive Colab runtime, but Colab processing production data requires specific privacy review and separate explicit owner approval. Until then, no production export, Auth export, or production-data transfer to any third party.
+- **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
