@@ -295,3 +295,18 @@ Official Colab FAQ confirms free compute is non-guaranteed/dynamic, private acco
 
 No account/runtime creation or execution, package installation, Supabase access, production export, encryption, Box transfer, Actions run, restore, rollback, billing/secret change, merge or deployment. Full report: `docs/project-control/session-reports/SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md`. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 
+## 9. Additional candidate — Neon Free (Session 66; not approved for project data)
+
+Official documentation reviewed 2026-11-30:
+- Free plan and quota limits: https://neon.com/docs/introduction/free-tier and https://neon.com/docs/introduction/plans
+- PostgreSQL 17.12 support: https://neon.com/blog/category/changelog
+- Import using pg_dump/pg_restore: https://neon.com/docs/import/migrate-from-postgres
+- Security: https://neon.com/security
+
+Published Free limits: 1 GB PostgreSQL storage/project, 100 CU-hours/project/month, up to 2 CU, 10 branches/project and 5 GB monthly public network transfer. Quota exhaustion suspends compute; storage writes beyond the Free cap fail. Never upgrade or add payment. Neon’s November 2026 changelog lists PostgreSQL 17.12.
+
+**Permitted next evaluation:** only after the owner connects the Neon integration, inspect account/plan state read-only and propose a synthetic-fixture-only PG17.12 test. No project creation until exact Free limits and cleanup are reviewed.
+
+**Strict limitations:** Neon is not Supabase. A successful Neon pg_restore can evidence only the supported PostgreSQL/application-schema portion. It cannot prove Supabase Auth service, signing keys, Storage platform, Realtime, Edge Functions, Supabase-managed schemas, Vault, cron/pg_net or full managed-service recovery. Extension availability and object compatibility must be tested individually.
+
+**Data boundary:** no production or validation data may be transferred to Neon on the strength of the existing manifest approval alone. A separate explicit owner decision and data-processing/privacy review are required. No Neon account/project, database, credential, dump or data transfer was created in Session 66.
