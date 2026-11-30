@@ -194,3 +194,10 @@ Newest reports appear first.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md](SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md) | Senior — B2F G-11 split staging plan and Android Codespaces limitation | Recorded owner-authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PostgreSQL 17 restore direction; excluded Android Codespaces and PRoot retries. Quota, Actions hard-stop, encrypted dump size, independent retention and exact production export approval remain open. No resource or data changes; G-11 remains blocked. |
+
+
+## New report — 2026-11-30 (Session 55)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md](SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md) | Senior — B2F G-11 free-tier clarification and GitHub runner boundary | Records owner confirmation of personal/free-tier services and existing billing screenshot recovery; identifies Actions path-trigger and workflow_dispatch/default-branch constraints. No workflow run or resource/data change; G-11 remains blocked pending quota, encryption, export approval and independent retention. |
