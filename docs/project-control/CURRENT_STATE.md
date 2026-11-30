@@ -159,3 +159,11 @@ The default Supabase CLI db dump excludes managed auth/storage/extension schemas
 ## Session 58 export-manifest disposition — 2026-11-30
 
 Prepared docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4) for owner review. It proposes the exact public/jobs application data scope, separate Auth migration, managed Storage/Realtime/extension/cron/Vault handling, and role/RLS/function/trigger recovery. It is NOT APPROVED FOR EXPORT. No row values, Auth data, secrets or Storage objects have been read; no dump, encryption, checksum, upload, workflow, restore or rollback has occurred. Next required owner decision is approval or revision of the exact manifest; zero-cost runner and credential gates remain separate.
+
+
+### Session 59 repository boundary
+
+- Candidate branch: senior/m5-b2f-acceptance-2026-11-29.
+- Session 59 starting SHA: 903cc2a188835bb023dbf7ed3d51d203f325448d.
+- Session 59 ending SHA: ed4f96c4f0a7594059db1779eb5a500d9865198e (confirmed as PR #12 head SHA after documentation commits).
+- PR #12 OPEN / DRAFT / UNMERGED; PR #13 OPEN / DRAFT / UNMERGED. No merge or deployment.
