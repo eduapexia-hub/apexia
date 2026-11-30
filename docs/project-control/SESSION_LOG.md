@@ -574,3 +574,8 @@ A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL ty
 - Start: 903cc2a188835bb023dbf7ed3d51d203f325448d.
 - End: ed4f96c4f0a7594059db1779eb5a500d9865198e, confirmed as PR #12 head SHA.
 - PR #12 and PR #13 remain open/draft/unmerged.
+
+
+### Session 59 Supabase organization metadata correction
+
+The first get_organization call used the slug instead of the organization ID and returned a permission error. Retried with exact ID wuybwxrpvosubgrekkdt returned organization apexia, plan=free. list_projects returned exactly production apexia Project and apexia-b2f-validation. Organization-wide Storage usage/headroom is not exposed by these metadata calls and remains unverified. No project/bucket/billing changes.
