@@ -88,3 +88,10 @@ After the initial report commit, the archive index and canonical project-control
 - SESSION_LOG: `47e538110baa97fc49dc127fd48187b62ccbcf89`, followed by commit-reference correction `4456fcb946e752a1dd37847da7b03180f5342ff6`.
 
 Read-back verification fetched the design document, this report, archive README and all four control records from the named candidate branch. The connector did not provide the branch parent/start SHA; no unsupported starting-HEAD claim is made.
+
+
+## Stage A query proposal addendum
+
+Prepared `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` (commit `87b04f184c77e578ec51117242a8fa0d34b545ea`). It contains nine exact metadata-only SELECT statements and explicitly excludes application row reads, secrets/credential fields, data export and writes. The query proposal is committed for owner review only; no production query has been executed. The proposal requires separate approval for Q1–Q9 exactly as written and does not authorise a dump/export or subsequent action.
+
+Follow-on control-record commits: CURRENT_STATE `444c2b9f54bd246d5028ee336947a9817fcac3c8`; BLOCKERS `d8da516ec794d6d8afa04c868de547b4f5db5724`; ACCEPTANCE_GATES `69a0132f471be0b7c0b79cbfc2608b5d296618f9`; SESSION_LOG `36d860d7937c8fc27a09bb4824c0602a04baa88e`; archive README refinement recorded by the commit returned after this addendum was authored.
