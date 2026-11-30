@@ -228,7 +228,7 @@ Read-only Auth metadata: 27 base tables / 275 columns; sensitive field names inc
 
 Remaining critical blockers:
 1. GitHub Actions current usage and enforceable $0 hard-stop setting are not verified. No Actions workflow may run.
-2. Supabase organization details permission was denied; organization-wide Storage quota/headroom is unknown. Do not create a bucket/project.
+2. Supabase organization apexia was verified Free using organization ID wuybwxrpvosubgrekkdt; list_projects shows only production and apexia-b2f-validation. Organization-wide Storage usage/headroom is not exposed by the connected metadata calls and remains unknown. Do not create a bucket/project.
 3. No approved least-privilege production export credential/path; do not alter production roles/grants yet.
 4. No tested PG17 client-only export process, encryption/key custody or Box binary transfer/retrieval.
 5. No isolated PG17 restore/rollback environment. Do not restore into the live validation project.
