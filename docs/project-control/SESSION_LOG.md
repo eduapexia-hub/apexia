@@ -524,3 +524,8 @@
 - No production writes, validation DB operation, dump/export, encryption/checksum, Storage operation, workflow run/change, restore, rollback, secret/billing change, deployment or app-code change.
 - G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 last recorded OPEN / DRAFT / UNMERGED; no merge.
 - Full report: session-reports/SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md.
+
+
+### Session 58 catalog arithmetic correction — 2026-11-30
+
+A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL types (auth 9 + net 4 + realtime 5 + storage 1), not 17; and 38 unique constraints (auth 12 + cron 1 + jobs 12 + public 12 + storage 1), not 37. The detailed inventory and mutable control summaries were corrected; the Session 58 report carries this correction addendum. Other reported totals are unchanged.
