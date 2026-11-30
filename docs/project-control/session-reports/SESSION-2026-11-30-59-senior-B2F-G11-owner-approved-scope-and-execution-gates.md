@@ -90,3 +90,11 @@ No code, migration, workflow, credential, billing, production database, validati
 7. Run actual backup, checksum, restore, object-level verification and rollback rehearsal only after all above gates pass.
 
 **Status:** G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 and PR #13 remain open/draft/unmerged.
+
+
+## End-of-session repository verification
+
+- Starting candidate branch SHA (verified from PR #12 before Session 59 writes): 903cc2a188835bb023dbf7ed3d51d203f325448d.
+- Ending candidate branch SHA (verified from PR #12 after Session 59 writes): ed4f96c4f0a7594059db1779eb5a500d9865198e.
+- PR #12 remains OPEN / DRAFT / UNMERGED, head branch senior/m5-b2f-acceptance-2026-11-29, base senior/m5-b2f-supabase-audit-2026-11-29.
+- Session 59 report and archive README index were fetched from the candidate branch after commit and verified present.
