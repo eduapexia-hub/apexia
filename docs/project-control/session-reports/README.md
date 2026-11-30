@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 73)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-73-senior-B2G-1-data-foundation-inventory.md](SESSION-2026-12-01-73-senior-B2G-1-data-foundation-inventory.md) | Senior — B2G-1 data foundation | Inspected the current canonical JSON/CSV entities, relation export, generators and historical post evidence; documented the logical model, ten findings and acceptance plan; performed a read-only duplicate/dangling-edge/missing-field scan. B2G-1 remains IN_PROGRESS. |
+
 ## New report — 2026-12-01 (Session 72)
 
 | Report | Agent / task | Summary |
