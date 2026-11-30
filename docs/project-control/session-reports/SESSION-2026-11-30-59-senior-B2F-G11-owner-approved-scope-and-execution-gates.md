@@ -113,3 +113,10 @@ The initial get_organization request used the organization slug rather than its 
 ## Final closeout SHA correction — after Supabase organization verification
 
 Subsequent read-only organization verification and control-record corrections completed after the previous SHA note. The final substantive project-control content head was verified from the candidate branch commit history as **2e3f432755c21a05b09b6fc59fcaa2887bb18505**. This report-only addendum is archival bookkeeping; it makes no application, workflow, database, credential, billing, Storage or deployment change.
+
+
+## Cron and Edge Function metadata follow-on — 2026-11-30
+
+A read-only cron.job query selected jobid, jobname, schedule, database, username, active, nodename and nodeport only; command bodies were not selected. Five active schedules were returned: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres.
+
+Supabase Edge Function metadata lists feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all three report verify_jwt=false. Deployment source hashes are documented in the export manifest and catalog inventory. No function source, command body, secret value or user data was read. No cron schedule/function deployment was changed.
