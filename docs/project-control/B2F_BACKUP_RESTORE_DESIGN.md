@@ -181,3 +181,10 @@ The inventory is a proposal only, not an approved export allowlist. Column-level
 Box is now the selected independent-retention candidate. The connected account reports 10 GiB capacity and 0 used; the private APEXIA-B2F-Backups vault and seven subfolders were verified, with zero collaborations and no current shared link returned. The ChatGPT-to-Box binary attachment route is limited to 50 MB. No encrypted backup has been created or uploaded.
 
 No production write, export, encryption, checksum, Storage operation, Actions workflow, restore, rollback, validation DB operation, secret change, billing change or deployment occurred. Current Actions hard-stop/headroom and organization-wide Supabase Storage headroom remain unverified. Do not proceed to Stage B until the exact manifest, export credential/path, zero-cost runner boundary, encryption/key custody and transfer route are approved and verified.
+
+
+### Session 58 follow-on — column-level metadata risk classification
+
+A read-only information_schema.columns inventory of public/jobs returned 535 column definitions across 54 relations (46 tables and eight views). No row values, defaults, function bodies or secrets were read. Candidate sensitive data includes personal profiles, student attempts/activity, email queues/logs, push subscription endpoints/keys, audit details, editorial upload/document content, site_settings JSONB, jobs contact/payload/diagnostic/config JSONB, and Storage object references. Full details and table-specific classification are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md.
+
+This review does not prove whether any JSONB/text field contains a secret. public.site_settings.value, public.push_subscriptions.subscription, jobs.watch_config.methods/TLS configuration, Vault and cron command bodies remain uninspected at the value level. Exact allowlist remains NOT APPROVED; owner must decide inclusion/reissue/retention of personal, operational and credential-like data. No application rows were read and no export occurred.
