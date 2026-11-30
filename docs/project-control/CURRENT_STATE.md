@@ -5,7 +5,7 @@
 - Read-only Auth metadata: 27 base tables / 275 columns. Full table names and sensitive field classes recorded in the manifest/inventory; no Auth values, hashes, tokens, MFA secrets or provider secrets read.
 - Read-only Storage metadata: one public bucket resources, 20 MiB object limit, PDF/PNG/JPEG/WebP allowlist; exact count one bucket / zero storage.objects. Four bucket-scoped policies documented. No object bytes or names read.
 - Box active, 10 GiB / 0 used; backup vault contains seven subfolders and no files; no backup uploaded.
-- GitHub Actions $0 stop/budget and current usage/headroom cannot be independently verified through the connector. No Actions run/rerun/workflow change. Supabase organization details call denied; org-wide Storage headroom unknown. No new project/bucket.
+- GitHub Actions $0 stop/budget and current usage/headroom cannot be independently verified through the connector. No Actions run/rerun/workflow change. Supabase organization apexia verified Free (organization ID wuybwxrpvosubgrekkdt); list_projects shows only production and apexia-b2f-validation. Org-wide Storage usage/headroom is not returned by the connector and remains unverified. No new project/bucket.
 - Three latest observed candidate M5 workflow runs failed. Run #46303021099: Python/M4/validation anon and authenticated jobs passed; candidate build failed at preserved-lesson source guard due changed components/PushSetup.tsx. This is a separate candidate integration blocker; no code fix in Session 59.
 - PR #12 OPEN / DRAFT / UNMERGED; PR #13 OPEN / DRAFT / UNMERGED. No merge or deployment.
 - G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
