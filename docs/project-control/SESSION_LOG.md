@@ -1,6 +1,10 @@
 # Session Log
 
 | Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
+| 2026-12-01 | 71 | Senior — B2F G-11 native Termux PG17 client feasibility | Returned to native Termux; confirmed F-Droid 0.119.0-beta.3 / aarch64 and PostgreSQL 18.7-only package candidate; no install/build/DB access. Native PG17 build feasibility pending. G-11 remains OPEN/BLOCKED. | [Session 71 report](session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) |
+
+| Date | Session | Focus | Outcome | Report |
 | 2026-11-30 | 70 | Senior — B2F G-11 Colab result and Cloud Shell alternative | Owner executed the sanitized Colab diagnostic: BLOCKED because pg_dump/pg_restore/psql are absent; architecture, disk and gpg passed. Official research selected Google Cloud Shell as preferred $0 interactive Linux candidate; not yet activated/tested. No package install, DB access, production data, billing, Actions, Box transfer, restore, merge or deployment. G-11 remains OPEN/BLOCKED. | [Session 70 report](session-reports/SESSION-2026-11-30-70-senior-B2F-G11-Colab-result-and-Cloud-Shell-alternative.md) |
 |---|---:|---|---|---|
 | 2026-11-30 | 69 | Senior — B2F G-11 sanitized PostgreSQL client preflight | Hardened the private Colab notebook into a single-cell read-only capability diagnostic; Python syntax check passed; notebook NOT RUN. Reconciled Session 67/68 archive index; no production/validation data, DB connection, package install, Box binary transfer, Actions, billing, merge or deployment. G-11 remains OPEN/BLOCKED. Implementation commit: `018914dbe145526e06814fdc60dd9be1d8dc8128`. | [Session 69 report](session-reports/SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md) |
