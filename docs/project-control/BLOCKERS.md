@@ -1,3 +1,7 @@
+## B2F-BACKUP-001 update — 2026-11-30 (Senior Session 49)
+
+The owner has no computer access and is testing a zero-cost Android route. Termux + Ubuntu 24.04 PRoot is operational; PGDG ARM64 offers PostgreSQL 17.12. However, current install simulations still propose four core-library upgrades and full `systemd`, so PostgreSQL was not installed. Native Termux provides only PostgreSQL 18.7, which is not an acceptable substitute. The next bounded action is a simulation using `systemd-standalone-sysusers` and `systemd-standalone-tmpfiles`; see Session 49 report. No backup, export, encryption, restore or rollback has occurred. G-11 remains OPEN/BLOCKED. Production untouched.
+
 # Blockers and Open Risks
 
 Statuses are not closure claims. A blocker remains open until the stated evidence is reviewed and its status is updated by the senior.
