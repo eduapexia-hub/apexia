@@ -1,0 +1,33 @@
+{
+  "purpose": "Regression fixtures for the B2G-1 offline validator; synthetic only, not canonical APEXIA records.",
+  "csvParser": {
+    "valid": "id,description,quoted\r\n1,\"first line\nsecond line\",\"say \"\"hello\"\"\"\r\n",
+    "expected": [
+      [
+        "id",
+        "description",
+        "quoted"
+      ],
+      [
+        "1",
+        "first line\nsecond line",
+        "say \"hello\""
+      ]
+    ],
+    "invalid": "id,value\r\n1,\"unterminated"
+  },
+  "dates": {
+    "valid": [
+      "2024-02-29",
+      "2026-12-01",
+      "2000-01-01"
+    ],
+    "invalid": [
+      "2025-02-29",
+      "2026-02-30",
+      "2026-13-01",
+      "01-12-2026",
+      ""
+    ]
+  }
+}
