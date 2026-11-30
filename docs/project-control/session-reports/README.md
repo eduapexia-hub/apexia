@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 58)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md](SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md) | Senior — B2F G-11 catalog manifest and Box retention verification | Recovered Sessions 54–57; collected read-only production catalog inventory and dependencies; verified Box 10 GiB / 0 used and private vault structure. Exact export allowlist, column sensitivity, zero-cost runner, encryption, transfer, restore and rollback remain open; no backup/upload/workflow/production write. |
+
 ## New report — 2026-11-30 (Session 56)
 
 | Report | Agent / task | Summary |
