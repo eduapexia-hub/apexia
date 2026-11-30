@@ -1,3 +1,8 @@
+
+
+## Senior Session 71 — native Termux dependency inventory (2026-12-01)
+
+Owner supplied read-only native Termux preflight: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; pkg-config reports Readline 8.2, zlib 1.3.1, ICU not detected, OpenSSL 3.6.5, libxml2 2.15.4. `df` reports 98 GB available on the underlying device filesystem, not a Termux app quota or PG17 build-size guarantee. No package versions for compilers, install/update, source download, compilation or database connection occurred. Missing build tools plus the official Termux PostgreSQL recipe's on-device-build guard make native PG17 compilation uncertain and low-confidence. Next: research PostgreSQL 17 release-tarball vs Git build requirements and Android/Bionic constraints; no installation/build until a minimal reversible plan is proven. See Session 71 report. G-11 PARTIAL/OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 ## Senior Session 71 research addendum — native Termux build caution (2026-12-01)
 
 Official Termux PostgreSQL packaging recipe contains Android-specific patches/configuration and explicitly aborts on-device builds; Termux build docs expect host-build/NDK tooling. PostgreSQL upstream build requirements include make, C11 compiler, Flex, Bison, Perl and archive tools. The Termux package build system must not be run on the phone. A manual PG17 compile remains unproven. Next: read-only dependency inventory only; no package install/update, source download, compile or DB connection. See Session 71 report for source links and rationale.
