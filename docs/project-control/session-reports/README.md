@@ -1,3 +1,10 @@
+## New report — 2026-11-30 (Session 50)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md](SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md) | Senior — Android PostgreSQL 17 installation-safety investigation | Recorded exact-version-constrained PG17.12 simulation (0 upgrades/24 new/0 removals), inspected postgresql-common package scripts and preserved policy-rc.d; version-specific automatic cluster creation remains unverified. No install or database operation. |
+
+
 # New reports — 2026-11-30 (Session 49)
 
 | Report | Agent / task | Summary |
