@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 78)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-78-senior-B2G-1-six-download-audit-and-validator-expansion.md](SESSION-2026-12-01-78-senior-B2G-1-six-download-audit-and-validator-expansion.md) | Senior — B2G-1 six-download audit and validator expansion | All six public CSV downloads audited; zero residual differences under declared projections/serializers; vacancies.csv exact byte match to pure feeds builder. Validator expanded; runtime rerun pending. F15 records missing static exporter. No canonical edits. |
+
 ## New report — 2026-12-01 (Session 77)
 
 | Report | Agent / task | Summary |
