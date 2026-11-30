@@ -125,3 +125,10 @@ Official references:
 The Auth export would contain sensitive identity and password-hash material. Preserve user IDs and identity links before restoring public rows, then recreate/verify the custom auth.users trigger that invokes public.handle_new_user. Project signing keys are separate; if the destination key differs, existing tokens become invalid and users reauthenticate. Do not attempt to export/reuse asymmetric signing-key private material.
 
 No Auth rows, identities, password hashes, sessions, MFA secrets, provider credentials or signing keys were queried. No export/import or restore was performed. The exact Auth scope and target restore method remain unapproved and must be included in the owner-reviewed manifest.
+
+
+## Export manifest proposal created — 2026-11-30
+
+Created docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4). It provides the proposed table-by-table public/jobs scope, separate Auth export/import, Storage/Realtime/cron/extension/Vault treatment, role/RLS/function/trigger requirements, Box retention constraints and explicit approval boundaries.
+
+Status is NOT APPROVED FOR EXPORT. The proposal includes personal/profile/performance, communication, push subscription, audit and editorial data only inside an encrypted backup boundary and flags secret-bearing JSONB/config for approved redaction review. It does not authorize any row-value read, production role/grant change, Actions run, export, upload or restore.
