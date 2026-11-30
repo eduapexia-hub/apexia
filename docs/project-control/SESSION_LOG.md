@@ -579,3 +579,10 @@ A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL ty
 ### Session 59 Supabase organization metadata correction
 
 The first get_organization call used the slug instead of the organization ID and returned a permission error. Retried with exact ID wuybwxrpvosubgrekkdt returned organization apexia, plan=free. list_projects returned exactly production apexia Project and apexia-b2f-validation. Organization-wide Storage usage/headroom is not exposed by these metadata calls and remains unverified. No project/bucket/billing changes.
+
+
+### Session 59 follow-on — cron and Edge Function metadata
+
+Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
+
+Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
