@@ -172,3 +172,47 @@ Missing-value counts from complete arrays:
 - Observed vacancy kinds: panel, application-window, cancellation. Observed notice kinds: panel, recruitment, cancellation.
 
 The scan found no duplicate primary slugs/keys in these six JSON collections and no dangling endpoints in the five tested relation families. This does **not** establish official-source correctness, complete population coverage, semantic validity, date correctness, source provenance, CSV↔JSON parity or that every intended relation has been modelled. In particular, zero dangling links can coexist with incomplete or wrongly assigned links.
+
+
+## 8. Row-level reconciliation and export parity audit — 2026-12-01 (Session 74)
+
+**Snapshot:** B2G-1 working branch before this documentation-only audit; source arrays were fetched in full and inspected in memory. No source dataset or application file was edited.
+
+### 8.1 Identity and relation audit
+
+- Primary IDs are unique: 268 authority slugs, 35 exam slugs, 348 post slugs, 4 register keys, 7 vacancy slugs and 7 immutable notice keys. No duplicate authority host values were found among populated hosts.
+- All tested endpoints resolve and no duplicate edge tuples were found: authority_post 380/380; exam_post 145/145; exam_authority 59/59; register_member 70/70; notice_vacancy 7/7. All 7 vacancy authority slugs resolve. Date values in the 7 vacancy and 7 internal notice records pass strict YYYY-MM-DD calendar-date validation where populated.
+- Exam authority_slugs free-text values all resolve to authority slugs; every one of the 35 exams has at least one corresponding exam_authority relation. The relation role observed is conducting (59 edges).
+- The 7 notice-vacancy links resolve against relations.notices[].notice_key and vacancy slug. Each vacancy resolves to exactly one notice under the generator's current rule: exact normalized memo/notice_ref; for records with no memo, exact normalized title. No fuzzy slug join was used.
+- Two Purulia health recruitment notices share the same truncated display slug (recruitment-notification-under-department-of-health-family-welfare-office-of-the) but have distinct notice_key values ending 4a3377cc and 98584f30, and distinct memo references. This is a confirmed collision in display slug, not an orphan; notice_key is the only safe identity key for these records.
+- All four register member arrays match the exported register_member relation sets exactly (70 total members, no duplicate members or dangling authority slugs). However, WB-DA declares total=21, named=8, and lists 21 member slugs while the other registers list 7/7, 11/11 and 31/31 respectively. The data does not explain what named means, so denominator semantics remain unresolved and must not be inferred.
+- vacancy_post remains empty (0 edges); every vacancy's posts array is empty. This is an absent relationship population, not a dangling-reference defect.
+
+### 8.2 CSV ↔ JSON parity
+
+The CSV files were parsed with an RFC-4180-style in-memory parser and compared field-by-field against the paired JSON projection:
+
+| Pair | Rows | Strict field differences | Whitespace-only differences | Result |
+|---|---:|---:|---:|---|
+| authorities JSON ↔ CSV | 268 | 5 | 5 | Equivalent after line-ending/whitespace normalisation; exact byte-value parity not established |
+| exams JSON ↔ CSV | 35 | 41 | 0 | **FAIL — substantive field divergence** |
+| posts JSON ↔ CSV | 348 | 0 | 0 | PASS for compared fields |
+
+Exam CSV differences: stages 25 fields, subjects 12 fields, posts_covered 4 fields. Examples include embedded newline content being replaced by a separator or omitted (Written Exam, newline Interview versus Written Exam, pipe Interview; Written Exam, Typing newline Test versus Written Exam, Typing pipe Test). Do not treat these as harmless whitespace differences; the exported field values differ. Authority CSV's five differences are in address and disappear after whitespace/line-ending normalisation. No CSV was regenerated and no JSON/CSV values were changed.
+
+vacancies.csv has 7 data rows matching the 7 vacancy records by population; this audit did not certify every generated output field against a fresh local invocation of the feed generator. Its source is relations.vacancy[], not a nonexistent vacancies.json.
+
+### 8.3 Source lineage and provenance
+
+- All 35 exam rows have source_url=null; their authority links resolve, but no first-party source evidence is attached in this public export. Stages, subjects and posts covered remain free text.
+- All 348 public post rows have source_url=null. All 348 slugs match the historical 348-row DB post export one-to-one; that historical artifact contains corpus_id, origin, source_file, snapshot_at, exam_link_state and other fields. The historical reconciliation records 27 post rows as untraced_csv_rows; those 27 slugs remain explicitly listed in post_reconciliation.json. Exact identity match to a historical export is not the same as first-party source verification.
+- docs/NUMBERS.json records 132 posts linked to at least one examination, 216 without an exam link, 145 exam-post edges and only 16 exam-post edges carrying a file and line. The public relation export omits those evidence details; do not claim the remaining links are independently source-verified from the public files alone.
+- Authority gaps remain 50/268 without host and 42/268 without source_url. These are missing-value counts, not proof those authorities are invalid.
+
+### 8.4 Department discrepancy — still blocked
+
+docs/NUMBERS.json gives 46 authorities in category departments; relation metadata records 50 rows in jobs.department; earlier handover states 47. The same numbers file records 37 department corpus blocks and 3 rows added in W1, but that arithmetic alone does not reconcile the database's 50 department identities or the 47 handover count. relations.departments and post_department remain withheld from the public export. No attempt was made to unhide or infer the missing rows.
+
+### 8.5 Disposition
+
+The row-level identity and tested edge checks pass with the qualifications above. CSV/JSON parity fails for exams. Exam/post source evidence remains incomplete; 27 post records remain listed as untraced; register denominator semantics and department identities remain unresolved; vacancy-post links remain absent. B2G-1 therefore remains **IN PROGRESS / NOT ACCEPTED**. Next: implement deterministic offline validators and fixtures, run them on a locally available exact snapshot, define versioned schema contracts and compatibility policy, and disposition findings. No canonical data edits, database queries/writes, schema migration, Actions, paid resources, merge or deployment were performed.
