@@ -9,7 +9,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { csvParse, noticeFor } from "../_gen/feeds.mjs";
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..", "..");
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const readText = (p) => readFileSync(resolve(ROOT, p), "utf8");
 const readJson = (p) => JSON.parse(readText(p));
 const failures = [];
