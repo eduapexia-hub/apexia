@@ -547,3 +547,10 @@ A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL ty
 - Restore implications: preserve Auth UUIDs/identity links before restoring public data; recreate/verify auth.users on_auth_user_created → public.handle_new_user; plan for user reauthentication if destination signing keys differ; do not copy asymmetric signing-key private material.
 - No Auth rows, identities, password hashes, sessions, MFA data, signing keys or provider secrets were queried. No export/import or restore occurred.
 - References: https://supabase.com/docs/reference/cli/supabase-db-dump ; https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects ; https://supabase.com/docs/guides/auth/managing-user-data .
+
+
+### Session 58 export-manifest proposal
+
+- Created docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4) for owner review.
+- Proposal enumerates 27 public tables, 19 jobs tables, eight jobs views, seven sequences, separate Auth export/import, Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and sensitive-data handling.
+- Proposal status: NOT APPROVED FOR EXPORT. No row-value read, production role/grant change, Actions run, export, encryption, checksum, upload, restore or rollback.
