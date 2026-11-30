@@ -1,3 +1,7 @@
+## Session 75 follow-on — contract design (2026-12-01)
+
+Added [B2G-1_DATA_CONTRACT_V1.md](../../b2g/B2G-1_DATA_CONTRACT_V1.md), a design-only proposal for existing Jobs JSON/CSV shapes, compatibility/versioning, evidence and approval boundaries. Not owner-approved or enforced; no canonical data changed.
+
 ## New report — 2026-12-01 (Session 75)
 
 | Report | Agent / task | Summary |
