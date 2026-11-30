@@ -1,3 +1,5 @@
+| 2026-11-30 | 51 | Senior — Android PostgreSQL 17 package-script and install-safety review | Downloaded/extracted PG17.12 and matching common packages only; inspected cluster creation and service-start code, policy-rc.d/systemd state, prerm/postrm rollback behaviour and exact APT simulation (0 upgrades/24 new/0 removals). No installation or database access. Next: verify libpq5 constraints and inspect standalone helper/common postinst configuration ordering. | [Session 51 report](session-reports/SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md) |
+
 | 2026-11-30 | 50 | Senior — Android PostgreSQL 17 installation-safety investigation | Constrained exact-version simulation achieved 0 upgrades/24 new/0 removals for PostgreSQL 17.12, but package scripts still need review. Inspected postgresql-common postinst; cluster creation by postgresql-17 remains unverified. No install, cluster, service, dump or database access. Next: download-only PostgreSQL 17 package and inspect its scripts. | [Session 50 report](session-reports/SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md) |
 
 
