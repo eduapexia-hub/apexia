@@ -152,3 +152,10 @@ Owner-review proposal: docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md 
 ### G-11 Session 59 — owner scope approval and remaining execution gates
 
 Owner approval of B2F_G11_EXPORT_MANIFEST_PROPOSAL.md recorded on 2026-11-30. Scope approval is PASS; execution readiness remains BLOCKED. Read-only Auth inventory: 27 tables / 275 columns; Storage: one public resources bucket / zero objects / four policies. Box vault verified, empty. No production export, secret-value scan, encryption, checksum, upload, restore or rollback. GitHub Actions hard $0 stop/current allowance and Supabase organization Storage headroom remain unverified. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED.
+
+
+### Session 59 follow-on — cron and Edge Function metadata
+
+Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
+
+Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
