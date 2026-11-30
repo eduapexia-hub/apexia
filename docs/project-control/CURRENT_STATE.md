@@ -1,3 +1,7 @@
+## Senior Session 66 — Neon Free restore-route assessment (2026-11-30)
+
+Verified PR #12 remains OPEN / DRAFT / UNMERGED at `40cb108cdbd1c04ecb2a7ac727a92a525f147ead`; PR #13 remains OPEN / DRAFT / UNMERGED at `909ba00915523fe4f136942a7415e8941855232a`, separate and not integrated. Official Neon documentation identifies a potential $0 PostgreSQL 17.12 restore-test candidate: Free plan 1 GB/project, 100 CU-hours/project/month, 2 CU maximum and quota suspension rather than automatic overage. It is not connected or tested. Neon is a synthetic-only candidate until separate owner authorization for any production-data transfer. It cannot validate Supabase-managed Auth/Storage/Realtime/Edge Function recovery. No account/project, data transfer, DB operation, Actions, billing, Box upload, restore, merge or deployment occurred. Full report: `session-reports/SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md`. G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 
 
 ## Senior Session 65 — owner involvement correction (2026-11-30)
