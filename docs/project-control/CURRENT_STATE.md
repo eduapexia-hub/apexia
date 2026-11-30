@@ -1,3 +1,8 @@
+
+
+## Senior Session 65 — owner involvement correction (2026-11-30)
+
+Withdrawn: the prior request that the owner run the Colab notebook and send "notebook output". Session 64 says the notebook is committed but NOT RUN and no owner action was requested; the subsequent ask contradicted that report. Notebook output means printed runtime diagnostics (OS, architecture, Python, memory/disk and PostgreSQL binary/package-candidate presence), not backup data or restore evidence. Owner is not expected to interpret raw technical output. Future seniors must inspect repo records first, exhaust agent-owned options, and only ask for one clearly explained minimum owner action when genuinely unavoidable. Never ask for secrets or unredacted logs. Do not treat missing notebook output as owner delay. Full correction: `docs/project-control/session-reports/SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md`.
 ## Senior Session 64 — private Colab preflight artifact (2026-11-30)
 
 Created `tools/backup-restore-preflight/colab_pg17_runtime_preflight.ipynb`. This is a committed, NOT RUN, read-only runtime capability check: OS/architecture/RAM/disk, PostgreSQL binary presence and cached APT package candidate only. It does not install/refresh packages, start services, connect to projects, access secrets, mount Drive, download/export/decrypt data, or invoke Actions.
