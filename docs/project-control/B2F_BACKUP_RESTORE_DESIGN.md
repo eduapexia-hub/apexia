@@ -283,3 +283,15 @@ A non-executing feasibility review was completed. Owner's screenshot shows Actio
 Smallest blockers: no validated safe isolated PG17 restore runtime; no trusted production export runtime/path; ciphertext size and Box binary upload not rehearsed; secret/PII redaction review incomplete; actual owner-controlled encryption/key custody not rehearsed. No Actions, notebook, Supabase, production, Box, billing, secret, workflow, export, restore, merge or deployment action occurred. Full report: `docs/project-control/session-reports/SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md`. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 
 See route matrix, official source references and restrictions in `docs/project-control/session-reports/SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md`. Box remains retention-only; Colab/Kaggle are unvalidated candidates and must not receive project data or credentials. No Actions runner is available under the current $0 Usage blocked control. Do not pause or repurpose the live Supabase validation project.
+
+
+## Senior Session 64 — private Colab preflight artifact (2026-11-30)
+
+## Senior Session 64 — private Colab preflight artifact (2026-11-30)
+
+Created `tools/backup-restore-preflight/colab_pg17_runtime_preflight.ipynb`. This is a committed, NOT RUN, read-only runtime capability check: OS/architecture/RAM/disk, PostgreSQL binary presence and cached APT package candidate only. It does not install/refresh packages, start services, connect to projects, access secrets, mount Drive, download/export/decrypt data, or invoke Actions.
+
+Official Colab FAQ confirms free compute is non-guaranteed/dynamic, private account VM, idle deletion, max 12h depending on availability, sharing exposes notebook code/output/comments, and Drive mount grants code access to Drive. Managed runtimes prohibit unrelated web services, remote proxies and containerization to circumvent policy. No PostgreSQL server use is assumed approved; any future test must be separately reviewed as synthetic-data-only, interactive, loopback-only with no external service/tunnel, and stopped if policy is unclear. Colab AI must not be used with project data. Kaggle's official notebook docs describe Docker-based notebook containers and saved/versioned outputs; not selected for sensitive restore until privacy/output handling is resolved.
+
+No account/runtime creation or execution, package installation, Supabase access, production export, encryption, Box transfer, Actions run, restore, rollback, billing/secret change, merge or deployment. Full report: `docs/project-control/session-reports/SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md`. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
