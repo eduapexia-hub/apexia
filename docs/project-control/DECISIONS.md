@@ -257,3 +257,166 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Next-workstream boundary:** B2 is the next dependent workstream but remains OPEN / NOT STARTED. This decision does not authorise B2 execution in this session, canonical data changes, application changes, database/migration writes, deployment, M5 acceptance or M6.
 - **Integration authority:** PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after the owner-authorised exact-head check (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). The diff contained no application/canonical-data paths. GitHub rejected an APPROVE review from the PR author account (self-approval is disallowed); no review threads existed, and the owner explicitly authorised integration.
 - **Evidence:** B1.1–B1.6 ledger package; Session 21/22 reports; Senior Session 23 closeout report; normalized J-SOURCE-001 derivative; updated project-control records.
+
+
+## D-B2F-G11-001 — Box selected as independent encrypted-retention candidate
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's selection/connection of Box for the B2F backup vault; verified connected account and folder metadata.
+- **Decision:** Use the connected Box account as the independent-retention candidate for encrypted backup artifacts, with encryption performed before transfer and key custody kept separately. Keep the APEXIA-B2F-Backups folder private; do not create shared links or invite collaborators.
+- **Verified facts:** Box account reports 10 GiB capacity and 0 bytes used. The parent folder and seven subfolders exist; parent and subfolders returned zero collaborations, and parent metadata returned no current shared link. ChatGPT-to-Box binary attachment upload is limited to 50 MB.
+- **Limitations:** No backup artifact has been created or uploaded. The final archive size, chunking/transfer path and retrieval/decryption rehearsal remain unverified. Box selection does not approve a production export or waive the exact manifest, zero-cost, encryption, restore and rollback gates.
+- **Status:** ACTIVE — independent-retention destination selected; transfer not yet implemented or tested.
+
+
+## D-B2F-G11-002 — Owner approval of production backup export scope
+
+- **Date:** 2026-11-30
+- **Authority:** Explicit owner approval in chat: "Yes, approved, please. Everything is approved so that you can continue your development."
+- **Decision:** Approve the scope defined in docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md for G-11 archival: public/jobs application tables, full 27-table Auth schema snapshot (275 column definitions) inside the encrypted archive, Storage bucket configuration and policies, extensions/cron/Realtime, reviewed roles/RLS/functions/triggers, Edge Function source/configuration recovery, and independent Box retention.
+- **Auth restore safety:** preserve the encrypted full Auth snapshot, but do not reactivate ephemeral sessions, refresh tokens, flow states, challenges, one-time tokens, OAuth authorizations/client states or SAML relay states. Plan forced reauthentication. Provider/SCIM credentials and project signing keys are reissued/reconfigured rather than automatically replayed.
+- **Storage evidence:** one public bucket named resources; 20 MiB maximum object size; PDF/PNG/JPEG/WebP allowlist; zero storage.objects rows; four bucket-scoped read/write/update/delete policies recorded in the manifest.
+- **Limits:** Approval does not waive verified $0 hard-stop and current GitHub Actions headroom, least-privilege export credential/path, encrypted processing and separate key custody, Box transfer/retrieval rehearsal, isolated PostgreSQL 17 restore and rollback evidence. No production role/grant change, unencrypted upload, live validation/production restore, PR merge or deployment is authorized by this decision.
+- **Status:** OWNER APPROVED SCOPE — EXECUTION GATES OPEN.
+
+
+## D-B2F-G11-003 — Preserve completed Termux work; discontinue PRoot PostgreSQL server route
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's explicit continuity instruction in this session, supported by Senior Sessions 49–52 and 54; owner reports more than one day spent on the existing Android/Termux/Ubuntu work.
+- **Decision:** Treat Termux F-Droid and Ubuntu 24.04.5 ARM64 PRoot setup, PGDG source/key configuration, baseline utilities, package simulations and package-script investigation as already completed historical work. Do not ask the owner to reinstall/recreate this environment or repeat setup/diagnostics. Do not install PostgreSQL 17 server/client, create/start/stop a PG cluster/service, or repeat package-script experiments in this PRoot environment on current evidence. Session 52 explicitly discontinued this route because the maintainer-script service-start path and rollback safety could not be proven. Session 54 reinforced the no-repeat instruction.
+- **Session 61 correction:** withdraw the generic `apt-get -s install --no-install-recommends postgresql-client-17` next-step request. The captured Library output proposes 4 core-library upgrades and 71 new packages, including the PostgreSQL 17 server, systemd, cron, DBus and service components. It is not client-only and must not be executed. The earlier Session 50 pinned simulation (0 upgrades / 24 new / 0 removed) was simulation-only, included the server, and does not override the Session 52 no-install decision.
+- **Reopening condition:** only materially new evidence that resolves service-start and rollback safety may justify reconsideration; any distinct alternative must first be researched against the complete prior reports and approved explicitly by the owner before a new terminal action. Prefer the split hosted restore route only after all zero-cost, hard-stop, encryption, independent-retention and isolated-restore gates pass.
+- **Reason:** avoid destructive/repetitive work, protect the owner's existing environment and effort, and preserve the zero-cost/production-safety boundary.
+- **Status:** ACTIVE — standing continuity constraint.
+- **Evidence:** Sessions 49, 50, 51, 52, 54, 61, 62; Library `Pasted text.txt` simulation output; full reconciliation in Session 62 report.
+
+
+## D-B2F-G11-004 — No Actions compute; no repurposing live Supabase validation; notebook runtimes research-only
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's explicit $0/no-payment constraint and existing GitHub billing screenshot; existing Supabase project inventory; official platform documentation.
+- **Decision:** Treat GitHub Actions as unavailable while the owner's Actions budget displays $0.00 and Usage blocked. Do not raise/disable the budget or attempt a workflow workaround. Treat both Supabase Free project slots as occupied by production and the live validation project; do not pause, reset, delete or repurpose validation as a restore target. Box may be used as independent encrypted retention after file-size and transfer rehearsal, but it is not compute. Colab and Kaggle are research candidates only; no account/runtime or data transfer is approved by this feasibility note. Keep PRoot PG17 installation route discontinued under D-B2F-G11-003.
+- **Reopening condition:** A distinct free, policy-compliant, private, ephemeral PG17 restore route must be demonstrated with synthetic data and no credentials/data, plus safe cleanup, before any owner data or production export is considered. Must not incur payment or require a payment method.
+- **Status:** ACTIVE — zero-cost safety boundary.
+- **Evidence:** Session 63 report; owner GitHub screenshot; official GitHub, Supabase, Box, Colab and Kaggle documentation cited therein.
+
+
+## D-B2F-G11-005 — Colab preflight only; no production data or PostgreSQL service authorization
+
+- **Date:** 2026-11-30
+- **Authority:** Senior technical/policy review under owner's $0 and data-protection constraints.
+- **Decision:** Commit a read-only Colab runtime preflight notebook only. It is not run. No Colab/Kaggle account/runtime, package install, PostgreSQL server, service, project connection, production data, credential, Drive mount or Actions compute is authorized by this decision. A future synthetic PG17 lifecycle test requires a separate policy/technical review and must be interactive, loopback-only, with no external service/tunnel/worker; if platform policy is unclear, reject the route.
+- **Reason:** establish harmless runtime facts before any state-changing operation and avoid treating free notebook compute as an unrestricted hosted server.
+- **Status:** ACTIVE — preflight artifact only.
+- **Evidence:** Session 64 report; official Colab FAQ and Kaggle Notebooks documentation.
+
+## D-B2F-G11-006 — Neon Free is a synthetic-test candidate only
+
+- **Date:** 2026-11-30
+- **Authority:** Senior working decision based on official Neon documentation; no owner approval for a Neon project or production-data transfer has been given.
+- **Decision:** Treat Neon Free as a candidate for a synthetic-only PostgreSQL 17.12 restore capability test. Do not create a Neon project or transfer production/validation data until provider connection, account/plan limits, security/privacy review and separate explicit owner authorization are complete.
+- **Rationale:** Published Free quotas and PG17.12 support may provide an isolated restore engine without GitHub Actions or consuming Supabase project slots. Neon is not Supabase and cannot validate managed Auth, Storage, Realtime, Edge Functions, secrets or the Supabase control plane.
+- **Alternatives:** Colab/Kaggle remain unvalidated notebook candidates; Actions remains blocked by the owner's $0 usage stop; live validation and PRoot remain prohibited as restore routes.
+- **Status:** ACTIVE — candidate only; no resource or data created/transferred.
+
+
+## D-B2F-G11-007 — Neon synthetic snapshot/restore rehearsal only
+
+- **Date:** 2026-11-30
+- **Authority:** Senior execution under owner's G-11 continuation approval; bounded to a dedicated Neon Free synthetic-only project.
+- **Decision:** Accept the observed Neon PostgreSQL 17.12 native manual-snapshot restore-to-new-branch as a successful synthetic provider-capability rehearsal only. Do not equate it with `pg_dump`/`pg_restore`, independent encrypted backup, or Supabase managed-service recovery. Keep both test computes suspended after the rehearsal. No production/validation data transfer.
+- **Evidence:** `SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md`; project `floral-base-53086575`; snapshot `snap-rapid-morning-bij9uux8`; restored branch `br-patient-firefly-bix54bo0`.
+- **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
+
+
+## D-B2F-G11-008 — Box Free retention is non-immutable; ciphertext-only unique artifacts
+
+- **Date:** 2026-11-30
+- **Authority:** Verified connected Box account profile plus official Box plan/support documentation.
+- **Decision:** Treat Box Individual Free as a private off-site ciphertext destination only, not immutable/WORM retention. Free tier provides 10 GB, 250 MB maximum file size and one saved version. Never overwrite backup files; use unique timestamped names and separate manifest/checksum/restore-report files. Prefer direct Box Android/web upload for binary archives; do not route production backup data through ChatGPT's 50 MB attachment upload action. Confirm Account Settings max file size before first production upload. No public links/collaborators.
+- **Evidence:** Session 68 report and Box addendum file id `2624864627482`.
+- **Status:** ACTIVE.
+
+## D-B2F-G11-009 — No production dump until compliant native export runtime and data-processing review
+
+- **Date:** 2026-11-30
+- **Authority:** Senior safety adjudication under zero-cost and production-protection constraints.
+- **Decision:** Supabase CLI db dump is not presently executable in the available environment because its pg_dump path runs inside a container and current Docker/Codespaces/Actions/PRoot routes are unavailable or prohibited. A native PostgreSQL 17 client route may be researched on a private interactive Colab runtime, but Colab processing production data requires specific privacy review and separate explicit owner approval. Until then, no production export, Auth export, or production-data transfer to any third party.
+- **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
+
+
+## D-B2F-G11-010 — Colab is an interactive-client candidate only; no production data without separate review
+
+- **Date:** 2026-11-30
+- **Authority:** Senior policy assessment of official Google Colab FAQ/TOS and existing owner zero-cost/production-protection constraints.
+- **Decision:** A private, actively used Colab notebook invoking a native PostgreSQL client interactively, without Docker, database server, tunnel, proxy, remote desktop, public web service or background worker, is a candidate for synthetic-only rehearsal. Colab free resources are dynamic/non-guaranteed and runtime lifetime is limited. Keep notebooks private, do not save/share outputs, do not mount Drive for project data, and do not use Colab AI with project material. Any production dump processed in Google's runtime requires separate privacy/data-handling review and explicit owner approval. Do not treat the general instruction to continue G-11 as authorization for third-party production-data processing.
+- **Evidence:** Session 68 report; official Colab FAQ https://research.google.com/colaboratory/faq.html and TOS https://research.google.com/colaboratory/tos_v6.html.
+- **Status:** ACTIVE; no Colab runtime executed.
+
+
+## D-B2F-G11-011 — Colab preflight restricted to sanitized local capability inspection
+
+- **Date:** 2026-11-30
+- **Authority:** Senior safety decision under the owner's strict $0 budget, production-protection constraints and official Google Colab FAQ/TOS.
+- **Decision:** The repository notebook is limited to local, read-only inspection of architecture, PostgreSQL 17 client binary versions, encryption-utility presence and free disk. It must not install packages, refresh package indexes, access networks/databases/credentials/project files, mount Drive, write files, start services or invoke Actions. If run, use only a private ordinary free CPU runtime; do not save/share outputs or use Colab AI with project material. No production data may be processed in Colab or another third-party runtime without separate privacy/data-handling review and explicit owner approval.
+- **Evidence:** Session 69 report; official Google Colab FAQ https://research.google.com/colaboratory/faq.html and TOS https://research.google.com/colaboratory/tos_v6.html.
+- **Status:** ACTIVE; the owner later executed the diagnostic in Session 70 and it returned BLOCKED because all three PostgreSQL 17 client tools were absent. Colab is not selected for further PG17 work.
+
+
+## D-B2F-G11-012 — Google Cloud Shell is the preferred zero-cost PG17 client candidate
+
+- **Date:** 2026-11-30
+- **Authority:** Senior recommendation based on official Google Cloud Shell pricing/runtime documentation, official PostgreSQL Debian package documentation, and the owner's strict $0 and minimum-involvement constraints.
+- **Decision:** Prefer Google Cloud Shell for the next bounded synthetic-only PG17 client preflight. It is free for Google Cloud account holders, provides a Debian-based interactive shell with sudo/root, 5 GB private persistent HOME and a published 50-hour weekly quota; Debian package installation is supported. Use only the official `postgresql-client-17` package if a read-only OS/package inspection and simulation-only APT plan show no unrelated upgrades or service packages. Do not create GCP projects, VMs, buckets, Cloud Workstations, Cloud Run resources, or enable billing/payment/trial. If any billing prompt appears, stop. No production or validation data, credentials or connection strings may enter Cloud Shell without separate privacy review and explicit owner approval. Cloud Shell is not yet activated or tested; only owner action is to open the existing free shell, after which senior directs the read-only preflight.
+- **Evidence:** Session 70 report; https://cloud.google.com/shell/pricing; https://docs.cloud.google.com/shell/docs/how-cloud-shell-works; https://docs.cloud.google.com/shell/docs/quotas-limits; https://docs.cloud.google.com/shell/docs/configuring-cloud-shell; https://www.postgresql.org/download/linux/debian/; https://packages.debian.org/stable/postgresql-client-17.
+- **Status:** ACTIVE / CANDIDATE ONLY; no Cloud Shell session, install, database connection or data transfer has occurred.
+
+## D-B2F-G11-013 — Resume native Termux-only PG17 client feasibility investigation
+
+- **Date:** 2026-12-01
+- **Authority:** Senior working decision within existing owner constraints; no owner scope/acceptance change.
+- **Decision:** Resume read-only investigation in the already-installed native Termux F-Droid environment, separate from Ubuntu/PRoot. Investigate an upstream PostgreSQL 17 client build for Android ARM64/Bionic. Do not install Termux PostgreSQL 18.7, update packages, compile, connect to databases or transfer data until a documented dependency/build plan is reviewed.
+- **Evidence:** Owner exited Ubuntu with `exit` and returned to `~ $`. `termux-info` reported F-Droid `0.119.0-beta.3`; `uname -m` reported `aarch64`; no PostgreSQL package or `pg_dump`/`pg_restore`/`psql` binaries installed. `apt-cache policy postgresql` reported candidate `18.7`; package search listed `libpq 18.7` and did not show a PG17 client.
+- **Reason:** Native Termux is already installed and familiar; it avoids PRoot's unresolved service-start/rollback hazard and Cloud Shell's poor mobile usability. PG18 cannot be assumed to provide a safe PG17 restore artifact.
+- **Alternatives rejected/held:** Ubuntu/PRoot remains discontinued under D-B2F-G11-003 (Sessions 52/62); Colab blocked (Session 70); Cloud Shell fallback only; Codespaces setup failure; Actions blocked by $0 stop; new Supabase project unavailable; Neon is synthetic snapshot rehearsal only.
+- **Safety:** No database/production access, secrets, package installation, source build, export, encryption, Box upload, billing, merge or deployment.
+- **Status:** Investigation authorized within existing scope; installation/build/DB access not authorized by this decision. G-11 remains OPEN/BLOCKED.
+- **Affected records:** Session 71 report, CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES, WORK_REGISTER, SESSION_LOG, project-control README and session archive index.
+
+
+### D-B2F-G11-013 addendum — official Termux build recipe rejects on-device PostgreSQL builds
+
+- **Date:** 2026-12-01
+- **Evidence:** Official Termux PostgreSQL build recipe contains Android-specific configuration and an explicit `TERMUX_ON_DEVICE_BUILD` guard that exits with “not safe for on-device builds”; Termux build docs describe host build/NDK requirements. PostgreSQL upstream build requirements include make, C11 compiler, Flex, Bison, Perl and archive tools.
+- **Decision refinement:** Do not use the official Termux package build system on the phone. A separate manual upstream PG17 compile remains only a feasibility hypothesis; perform read-only dependency inventory before deciding whether it is viable. No install/download/compile is authorized by this refinement.
+- **Sources:** https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/Build-environment ; https://github.com/termux/termux-packages/wiki/Building-packages ; https://www.postgresql.org/docs/current/install-requirements.html .
+
+
+### D-B2F-G11-013 inventory addendum — native Termux build prerequisites incomplete
+
+- **Date:** 2026-12-01
+- **Evidence:** Owner's read-only native Termux inventory: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; ICU not detected; Readline 8.2, zlib 1.3.1, OpenSSL 3.6.5, libxml2 2.15.4. Device filesystem reports 98 GB available, not a Termux quota/build guarantee.
+- **Decision refinement:** No package install/update, source download or compilation. Research release-tarball vs Git build requirements, ICU optionality and Android/Bionic portability first. The missing tools plus Termux package recipe's on-device guard make the native route low-confidence until proven otherwise.
+- **Status:** Feasibility research only; no build or database authorization.
+
+
+### D-B2F-G11-013 final refinement — reject direct native Termux PG17 build route
+
+- **Date:** 2026-12-01
+- **Evidence:** PostgreSQL 17 official build requirements list Flex, Bison and Perl as required; native inventory lacks all three. ICU is optional only if disabled (losing ICU collation); zlib must be retained for compressed dump archives. Official Termux PostgreSQL recipe uses Android-specific build handling and host-built patched zic, and explicitly rejects on-device builds as unsafe. Termux official build guide expects host build/NDK environment and notes not all packages can be built on-device.
+- **Decision:** Do not install missing packages, clone Termux package build system, download PostgreSQL source or attempt a manual PG17 build on the phone. Native Termux remains available for other safe local tasks but is not the selected PG17 client-build route.
+- **Next candidate:** Existing Cloud Shell for synthetic-only PG17 client verification, subject to confirming no project/billing/resource creation and workable Android interaction. No production data or credentials without separate privacy review and explicit owner approval.
+- **Status:** Native Termux PG17 build route REJECTED; G-11 remains PARTIAL/OPEN/BLOCKED. No install/build/DB access occurred.
+- **Sources:** https://www.postgresql.org/docs/17/install-requirements.html ; https://www.postgresql.org/docs/17/install-make.html ; https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/build-environment .
+
+
+### D-B2F-G11-014 — defer G-11 execution; preserve safe recovery evidence (2026-12-01)
+
+- **Owner decision:** Defer G-11 for now because the available PostgreSQL 17 export/restore routes are not practical on the owner's Android-only workflow.
+- **Disposition:** G-11 DEFERRED / OPEN / NOT SEALED. No gate is passed or waived; the full backup/restore acceptance criteria remain intact.
+- **Permitted preservation:** retain non-sensitive repository migrations/source, catalog metadata, function/cron/security inventories, export manifest proposal, restore runbook, synthetic-only Neon rehearsal evidence and private Box recovery documentation. A text-only Box register may document what exists and what is missing.
+- **Not authorised by this deferral:** production row export, Auth data/credential extraction, Storage object export, secrets/cron command export, transfer of production data to Neon/Colab/Cloud Shell/Box, encryption/key changes, DB writes, restore/rollback, paid resources or GitHub Actions execution.
+- **Rationale:** Supabase Free has no automatic downloadable daily backups; CLI `db dump` uses containerised `pg_dump` and excludes managed Auth/Storage/extension schemas by default; Box is a ciphertext destination candidate, not immutable retention; synthetic Neon snapshot restore is not a Supabase backup.
+- **Next:** resume only when a mobile-usable, verified zero-cost PostgreSQL 17 export/restore route and all privacy, credential, encryption, independent-retention and rollback controls are established. The requested next-stage label “M2-G” is ambiguous against the recorded B2G sequence; clarify exact work ID before activation.
+- **Affected records:** CURRENT_STATE, BLOCKERS, WORK_REGISTER, ACCEPTANCE_GATES, MASTER_ROADMAP, SESSION_LOG, archive README and Session 72 report.

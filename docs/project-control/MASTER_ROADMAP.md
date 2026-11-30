@@ -26,7 +26,7 @@ Do not force these two views into the same dataset. Also preserve a separately l
 | R5 | Official syllabus handoff | Preserve official scheme/syllabus documents and map stage → paper → subject → topic/subtopic for the separate syllabus engine | NOT STARTED — EXISTING SUBJECT TEXT UNVERIFIED |
 | R6 | Reader-family and capture completion | Evidence-backed dispositions and readers for applicable S3WaaS, WordPress, custom, NIC and archive routes, with pagination proof | PARTIAL |
 | R7 | Classifier ground truth | Independently labelled representative real notices and metrics; uncertain titles remain unclassified | BLOCKED |
-| R8 | Stage 1 / Stage 2 persistence | Actual deployed schema inventory and owner-approved immutable/additive persistence contract; non-production integration proof | BLOCKED — NO SCHEMA DESIGN/WRITE AUTHORISED |
+| R8 | Stage 1 / Stage 2 persistence | Actual deployed schema inventory and owner-approved immutable/additive persistence contract; non-production integration proof | IN PROGRESS — owner-approved contract, validation migration, SQL acceptance and real anon PostgREST published/draft row filter plus Stage1/Stage2 denial verified; synthetic fixtures cleaned; student/owner JWT, service-role REST write/read-back and recovery evidence remain open |
 | R9 | Integration and regression | Reproducible final-candidate tests, source evidence, operational boundary and regression checks | NOT STARTED |
 | R10 | M5 acceptance | Gate-by-gate evidence report, risks and owner acceptance record | NOT STARTED |
 | R11 | M6 proposal | Separate scope, architecture, cost/safety and owner approval after M5 acceptance | CLOSED / NOT ELIGIBLE |
@@ -235,3 +235,8 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
 
 The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.
+
+
+## Senior Session 72 — owner-directed G-11 deferral (2026-12-01)
+
+G-11 backup/restore execution is deferred by the owner because the available PostgreSQL 17 export/restore options are not practical on the Android-only workflow. Preserve the current repository-based recovery evidence and Box documentation register; do not claim production records have been backed up. G-11 remains OPEN / NOT SEALED and all acceptance criteria remain. B2F remains NOT SEALED; M5 NOT ACCEPTED. Any next stage formally dependent on B2F/M5 acceptance remains gated. The owner's next-stage label “M2-G” requires clarification against the current B2G sequence before work is activated.

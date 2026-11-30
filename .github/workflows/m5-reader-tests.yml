@@ -1,13 +1,18 @@
 name: M5 reader tests
 
+# Candidate branch regression is intentionally enabled for B2F handover; keep migration and project-control changes in the test path filters.
+
 on:
   push:
     branches:
       - jobs/m5-primary-recovery
+      - senior/m5-b2f-acceptance-2026-11-29
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
+      - "supabase/migrations/**"
       - ".github/workflows/m5-reader-tests.yml"
   pull_request:
     branches:
@@ -15,7 +20,9 @@ on:
     paths:
       - "app/jobs/_watch/**"
       - "app/jobs/_tests/m5/**"
+      - "scripts/b2f_postgrest_integration.py"
       - "docs/m5/**"
+      - "supabase/migrations/**"
       - ".github/workflows/m5-reader-tests.yml"
 
 permissions:
@@ -32,6 +39,8 @@ jobs:
           python-version: "3.13"
       - name: Compile all reader and test modules
         run: python -m compileall -q app/jobs/_watch app/jobs/_tests/m5
+      - name: Compile optional authenticated PostgREST integration probe
+        run: python -m py_compile scripts/b2f_postgrest_integration.py
       - name: Run complete offline M5 test suite
         shell: bash
         run: |
@@ -45,3 +54,115 @@ jobs:
           path: m5-unittest-raw.txt
           if-no-files-found: warn
           retention-days: 14
+
+  m4-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: M4 feeds, CSV, RSS and vacancy-detail regressions
+        run: node --test app/jobs/_tests/m4/feeds.test.mjs app/jobs/_tests/m4/vacancy_detail.test.mjs
+      - name: M3 Life Engine unit regressions carried through M4
+        run: node --test app/jobs/life/_tests/*.test.mjs
+      - name: M2B composites and role regressions
+        run: |
+          node app/jobs/_tests/m2b/composites.mjs
+          node app/jobs/_tests/m2b/roles_regression.mjs
+
+  candidate-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_fX9w4CmmrUaguiG0Jd3efQ_RiHa5nlB
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run full candidate build and integrated assertions
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee candidate-build.log
+      - name: Verify generated client bundle budgets
+        run: node scripts/check-bundle.mjs
+      - name: Verify static routes and question-bank integrity
+        run: node scripts/check-routes.mjs
+      - name: Preserve candidate build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-build-${{ github.sha }}
+          path: candidate-build.log
+          if-no-files-found: warn
+          retention-days: 14
+
+  validation-postgrest-anon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
+      SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
+    steps:
+      - name: Verify anonymous resources endpoint through real PostgREST
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=$(curl --silent --show-error --output resources-anon.json --write-out '%{http_code}' \
+            -H "apikey: ${SUPABASE_ANON_KEY}" \
+            -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
+            "${SUPABASE_URL}/rest/v1/resources?select=id,status&limit=5")
+          test "$status" = "200"
+          jq -e 'type == "array"' resources-anon.json >/dev/null
+          echo "PASS anonymous resources GET: HTTP 200; JSON array returned."
+      - name: Verify anonymous role cannot read private persistence tables
+        shell: bash
+        run: |
+          set -euo pipefail
+          for table in m5_stage1_cards m5_stage2_enrichments; do
+            status=$(curl --silent --show-error --output /tmp/"$table".json --write-out '%{http_code}' \
+              -H "apikey: ${SUPABASE_ANON_KEY}" \
+              -H "Authorization: Bearer ${SUPABASE_ANON_KEY}" \
+              "${SUPABASE_URL}/rest/v1/${table}?select=*&limit=1")
+            case "$status" in
+              401|403) echo "PASS anonymous SELECT denied: $table HTTP $status" ;;
+              *) echo "FAIL anonymous SELECT unexpectedly returned HTTP $status for $table"; exit 1 ;;
+            esac
+          done
+
+  validation-auth-postgrest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Detect validation-only service-role secret without exposing it
+        id: validation-secret
+        shell: bash
+        env:
+          SERVICE_ROLE_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -n "$SERVICE_ROLE_KEY" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+            echo "Validation service-role secret is configured."
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Authenticated JWT and persistence REST tests are skipped. Add repository Actions secret APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY using the validation project's service-role key only."
+            echo "Authenticated JWT/PostgREST integration is pending the validation-only GitHub Actions secret." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Run real student/owner JWT and Stage 1/Stage 2 PostgREST integration
+        if: steps.validation-secret.outputs.available == 'true'
+        env:
+          SUPABASE_URL: https://pvrkpqtajiitmogvorwz.supabase.co
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB2cmtwcXRhamlpdG1vZ3Zvcnd6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzQ4NDUsImV4cCI6MjExMTQ1MDg0NX0.rHQ1KZ1mOBr-erzqYA8zwyF29AbsveytmmkbTlkvDHc
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY }}
+        run: python scripts/b2f_postgrest_integration.py

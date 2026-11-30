@@ -1,3 +1,129 @@
+## New report — 2026-12-01 (Session 71)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md](SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) | Senior — G-11 native Termux route resumption | Recovered native Termux shell after exiting Ubuntu; confirmed F-Droid 0.119.0-beta.3 / aarch64 and PG18.7-only repository candidate. Documents prior route failures, zero-cost/privacy constraints, explicit non-actions and next PG17 source-build feasibility gates. |
+
+## New report — 2026-11-30 (Session 70)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-70-senior-B2F-G11-Colab-result-and-Cloud-Shell-alternative.md](SESSION-2026-11-30-70-senior-B2F-G11-Colab-result-and-Cloud-Shell-alternative.md) | Senior — G-11 Colab result and zero-cost runtime alternative | Owner-run Colab diagnostic returned BLOCKED (PG17 client binaries absent). Official research selected free Google Cloud Shell as the preferred interactive Linux candidate; not yet activated/tested. No install, database access, production data, billing or deployment. |
+
+## New report — 2026-11-30 (Session 69)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md](SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md) | Senior — G-11 sanitized PostgreSQL client preflight | Hardened the private Colab notebook into a one-cell read-only capability diagnostic; syntax validated, NOT RUN. No DB access, project data, package install, export, Box binary transfer, Actions or production action. G-11 remains OPEN/BLOCKED. |
+
+## New report — 2026-11-30 (Session 68)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md](SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md) | Senior — G-11 Box retention and zero-cost export route assessment | Verified Box Free limits and vault; added retention addendum and manifest template; reviewed Supabase CLI exclusions/Docker requirement and Colab policy. No production export or binary upload. |
+
+## New report — 2026-11-30 (Session 67)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md](SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) | Senior — G-11 Neon synthetic PostgreSQL 17 snapshot/restore rehearsal | Synthetic-only Neon PG17.12 native snapshot restored to a separate branch and verified; this is not pg_dump/pg_restore or Supabase managed-service recovery. |
+
+## New report — 2026-11-30 (Session 66)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md](SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md) | Senior — G-11 Neon Free restore-route assessment | Recovered PR #12/#13 and Sessions 62–65; identified Neon Free as a synthetic-only PG17.12 restore candidate; documented quota, compatibility and third-party data boundaries. No account/project, export, data transfer, Actions, billing, Box, restore or production operation. |
+
+## New report — 2026-11-30 (Session 65)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md](SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md) | Senior — owner involvement correction | Withdraws unexplained notebook-output request and establishes agent-owned-first, minimal owner involvement rules. |
+
+## New report — 2026-11-30 (Session 64)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md](SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md) | Senior — G-11 private Colab preflight | Added a read-only, not-run runtime capability notebook; reviewed Colab/Kaggle official policy; no runtime, install, credentials, project data or Actions. |
+
+## New report — 2026-11-30 (Session 63)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md](SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md) | Senior — G-11 zero-cost restore-route feasibility | Confirmed Actions $0/Usage blocked; Supabase Free project limit and both occupied slots; Box retention-only cap; Colab/Kaggle unvalidated candidates. No account/runtime, project-data, Actions or production operation. |
+
+## New report — 2026-11-30 (Session 62)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md](SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md) | Senior — G-11 Termux history reconciliation and route freeze | Recovered Sessions 49–52 and 54; recorded existing Termux/Ubuntu setup as completed; Session 52's explicit decision to stop PRoot PG17 installation/package experiments; Session 54 no-repeat instruction; withdrew Session 61 generic client-only APT command after captured output showed server/systemd/cron/DBus and core upgrades. No terminal action, DB access, Actions, export, restore or production change. |
+
+## New report — 2026-11-30 (Session 61)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md](SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md) | Senior — G-11 client-only PostgreSQL export and crypto rehearsal | Official research identifies an ARM64 PG17 client-only package candidate, distinct from the rejected server install; Supabase IPv6/pooler constraints documented; non-secret GPG AES256 round-trip and tamper rejection passed in model container; Box manual encrypted upload remains conditional. No package install, DB export, upload, Actions, restore or production change. |
+
+## New report — 2026-11-30 (Session 60)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md](SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md) | Senior — GitHub $0 Actions budget screenshot reconciliation | Screenshots show an existing account Actions budget at $0.00 / Usage blocked; duplicate budget creation was unnecessary and triggered a missing-payment-method warning. Owner declines payment setup; no Actions run or billing change. |
+
+
+## New report — 2026-11-30 (Session 59)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-59-senior-B2F-G11-owner-approved-scope-and-execution-gates.md](SESSION-2026-11-30-59-senior-B2F-G11-owner-approved-scope-and-execution-gates.md) | Senior — B2F G-11 owner-approved scope and execution gate review | Owner approved the manifest. Read-only Auth inventory: 27 tables / 275 columns; Storage: one public resources bucket / zero objects / four policies; five cron schedules and three active Edge Function versions inventoried without reading command bodies or source/secrets. Box vault verified empty. Supabase org Free confirmed; GitHub Actions $0 stop/current headroom remain unverified; no export, upload, workflow run, restore or production write. |
+
+## New report — 2026-11-30 (Session 58)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md](SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md) | Senior — B2F G-11 catalog manifest and Box retention verification | Recovered Sessions 54–57; collected read-only production catalog inventory and dependencies; verified Box 10 GiB / 0 used and private vault structure. Exact export allowlist, column sensitivity, zero-cost runner, encryption, transfer, restore and rollback remain open; no backup/upload/workflow/production write. |
+
+## New report — 2026-11-30 (Session 56)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md](SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md) | Senior — B2F G-11 backup/restore runbook design | Added documentation-only staged runbook and nine-query Stage A catalog proposal for owner review. Query set is not executed; export-scope manifest remains unresolved. No production export, workflow, Storage or billing action; G-11 remains blocked. |
+
+## Session 53 addendum — 2026-11-30
+
+The Session 53 report was extended with recovered GitHub billing evidence and a read-only Supabase validation-project resource assessment. It documents Actions compute $7.70/$12, $0 billable Actions, 0/0.5 GB artifact storage, Free Supabase organization, healthy PG17.12 validation project (~15 MB DB, empty Storage), and the decision to consider Supabase Storage only for encrypted temporary staging—not sole off-site retention. No Dropbox account is required for staging. No resources or data were changed.
+
+## New report — 2026-11-30 (Session 53)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md](SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) | Senior — B2F G-11 hosted PostgreSQL 17 route assessment | Assessed ephemeral GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 service-container route. Private-repo included compute, artifact/storage quota and hard-stop remain unverified; Dropbox Basic 2 GB is only a conditional encrypted-copy destination. No workflow run/change, production export, DB access or upload. G-11 remains blocked. |
+
+## New report — 2026-11-30 (Session 52)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md](SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md) | Senior — B2F G-11 Android PRoot service-policy safety boundary | Inspected the exact PG17 helper and service lifecycle; confirmed cluster-creation skip does not suppress service-start request. Policy query returned 101 but was confounded by missing init script/runlevel. policy-rc.d verified intact. No install; PG17 in this PRoot environment rejected on current evidence; G-11 remains open. |
+
+## New report — 2026-11-30 (Session 51)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md](SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md) | Senior — Android PostgreSQL 17 package-script and install-safety review | Inspected PG17 postinst/preinst/prerm/postrm and cluster-creation helper; verified create_main_cluster=off gate, separate invoke-rc.d start call, policy-rc.d=101 and absent systemd runtime. Exact simulation is 0 upgrades/24 new/0 removals; libpq5 19.0 constraints and safe ucf preconfiguration remain open. No installation or database access. |
+
+## New report — 2026-11-30 (Session 50)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md](SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md) | Senior — Android PostgreSQL 17 installation-safety investigation | Recorded exact-version-constrained PG17.12 simulation (0 upgrades/24 new/0 removals), inspected postgresql-common package scripts and preserved policy-rc.d; version-specific automatic cluster creation remains unverified. No install or database operation. |
+
+
+# New reports — 2026-11-30 (Session 49)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md](SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md) | Senior — Android Termux feasibility investigation for G-11 | Established Android ARM64 Termux + Ubuntu 24.04 PRoot; verified PGDG source offers PostgreSQL 17.12; native Termux offers only PostgreSQL 18.7. Installation simulations still propose core-library upgrades and full systemd, so no PostgreSQL install was run. Pending constrained simulation; production untouched; G-11 remains OPEN. |
+
 # Apexia Jobs — Session Reports Archive
 
 This folder is the cumulative, append-only session-report archive for Apexia Jobs.
@@ -40,7 +166,50 @@ Preserve the project story across chats, agent sessions and handovers. It is sep
 
 ## Session index
 
-Newest reports appear first. This index is updated with each new report.
+| [SESSION-2026-11-30-48-senior-B2F-acceptance-recovery-and-G11-feasibility.md](SESSION-2026-11-30-48-senior-B2F-acceptance-recovery-and-G11-feasibility.md) | Senior — B2F acceptance recovery and G-11 feasibility | Recovered R-018 migration source provenance from validation catalog; verified RLS/ACL/RPC and zero push rows; found four hosted POST logs (3×200, 1×400) but not case-level test proof; confirmed Free-plan backup limitation. G-11/G-13 and hosted matrix remain open; production untouched. |
+
+| [SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md](SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md) | Senior — validation push-lifeline deployment | Validation function v1 deployed ACTIVE; 16 Node helper assertions passed; Deno/hosted HTTP tests remain not run; zero test rows; production untouched. |
+
+| [SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md](SESSION-2026-11-30-46-senior-B2F-hardened-push-validation.md) | Senior — hardened push-lifeline | Owner-approved validation-only hardening, disabled delivery, tests added, execution limitations recorded. |
+
+| [SESSION-2026-11-30-45-senior-B2F-relay-bootstrap-and-validation-audit.md](SESSION-2026-11-30-45-senior-B2F-relay-bootstrap-and-validation-audit.md) | Senior — B2F relay bootstrap and validation audit | Recovered governing prompt and Sessions 42–44; verified PR #12 head, run #65, validation PostgreSQL 17.12, R-018 table/RPC, absence of validation Edge Functions and missing migration source file; G-11/G-13 remain open. No database/deployment/production changes. |
+
+| [SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md](SESSION-2026-11-29-38-senior-B2F-independent-checkpoint.md) | Senior — independent B2F validation checkpoint | Rechecked live PR stack, exact-SHA run #62, validation resources policies and persistence ACLs; confirmed zero fixtures. G-10 PASS; G-09/G-11 partial, G-12 incomplete, G-13 not accepted. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
+
+
+| [SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md](SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md) | Senior — candidate CI enablement and regression verification | Run #62 on exact SHA 7626955 passed 220 M5 tests, M4/Life/M2B regressions and full build; real anon PostgREST confirmed published visible/draft hidden and Stage1/Stage2 denied; fixtures cleaned; student/owner JWT and backup/restore remain open. Production untouched; B2F NOT SEALED. |
+
+
+Newest reports appear first.
+
+| [SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md](SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md) | Senior — G-11 operations and continuity recheck | Read-only production scheduler/runtime, feed freshness, end-user delivery, R-018 push abuse, security advisor and backup/restore review. No production changes; G-11 remains partial/open. |
+
+| [SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md](SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md) | Senior — owner-approved B2F validation fixture cleanup | Executed the exact approved validation-only deletion of one Stage 1 and one matching Stage 2 fixture; independent verification confirms zero matches and both immutability triggers enabled. Production untouched. G-09 validation scope PASS; B2F remains NOT SEALED pending G-11/G-13. | This index is updated with each new report.
+
+| [SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md](SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md) | Senior — B2F relay recovery and post-integration recheck | Independently verified run #65 all five jobs and authenticated JWT/Stage1/Stage2 REST tests on SHA 7829316; two exact immutable validation fixtures remain pending approval. Rechecked production/validation advisors, PR #12 and backup/owner-decision blockers. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
+
+| [SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md](SESSION-2026-11-29-36-senior-B2F-approved-resources-RLS-split.md) | Senior — approved validation-only resources RLS split and tests | Applied migration 20261129132705 in isolated validation; anon/student see published only, owner sees published + draft; owner-write preserved; synthetic fixtures cleaned. Real REST/JWT still open; production untouched; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md](SESSION-2026-11-29-35-senior-B2F-relay-recovery-and-policy-approval.md) | Senior — B2F relay recovery and validation-policy approval gate | Re-read master protocol and current relay records; verified canonical/candidate GitHub state and validation Supabase policy/helper ACLs. No DB changes; awaiting explicit approval for isolated validation-only RLS split. B2F NOT SEALED; B2G BLOCKED. |
+
+| [SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md](SESSION-2026-11-29-34-senior-B2F-validation-remediation-review.md) | Senior — independent review of validation security-remediation candidate | Reconciled production findings against the five validation security migrations; confirmed curated invoker v2 views, least-privilege column grants, invoker RPCs and service-only tables; identified an untested resources policy defect. No DB changes; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md](SESSION-2026-11-29-33-senior-B2F-production-compatibility-investigation.md) | Senior — B2F production compatibility investigation | Identified eight exposed Jobs views plus three directly exposed Jobs base tables, public RPC/function grants and service-only table grants; mapped reviewed app dependencies and documented a policy-aware, design-only remediation plan. Production unchanged; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md](SESSION-2026-11-29-32-senior-B2F-independent-runtime-review.md) | Senior — B2F independent persistence/runtime review | Rechecked validation ACLs and production view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected migration/status records; B2F remains NOT SEALED. |
+| [SESSION-2026-11-29-31-senior-B2F-approved-persistence-validation.md](SESSION-2026-11-29-31-senior-B2F-approved-persistence-validation.md) | Senior — B2F approved Stage 1 / Stage 2 validation implementation | Owner approved Option A. Added dedicated validation-only tables and server-side Python adapter; SQL acceptance checks passed, fixtures cleaned. Offline tests and REST integration remain unexecuted; production untouched; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-30-senior-B2F-production-security-recheck.md](SESSION-2026-11-29-30-senior-B2F-production-security-recheck.md) | Senior — B2F production security exposure recheck | Fresh advisor/catalog audit confirmed public SECURITY DEFINER views expose contact/notes across 268 authority rows; seven anon/authenticated SECURITY DEFINER RPC grants and other findings remain. Read-only; production unchanged; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-29-senior-B2F-persistence-design-review.md](SESSION-2026-11-29-29-senior-B2F-persistence-design-review.md) | Senior — B2F Stage 1 / Stage 2 persistence design review | Reconciled the in-memory contract against legacy persistence; proposed dedicated immutable Stage 1 and append-only Stage 2 tables with server-only writes and validation gates. Design only; owner decision required; no DB changes. B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-28-senior-B2F-validation-authz-audit.md](SESSION-2026-11-29-28-senior-B2F-validation-authz-audit.md) | Senior — B2F validation authorization audit | Inspected owner helper grants/dependencies, profile role guard, RLS policies and table grants; authenticated helper tests fail closed; anon smoke test returned zero rows. Validation has no profiles/content fixtures, so real owner/student JWT and persistence tests remain blocked. No DB changes; B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md](SESSION-2026-11-29-27-senior-B2F-no-cost-backup-restore.md) | Senior — B2F no-cost backup and restore procedure | Verified the organisation is on Free plan; documented CLI role/schema/data export, encryption, checksum, isolated Postgres 17 restore drill and excluded Auth/Storage/platform assets. No backup or restore executed; gate remains OPEN. |
+
+| [SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md](SESSION-2026-11-29-26-senior-B2F-production-and-persistence-recheck.md) | Senior — B2F production security and persistence recheck | Rechecked production/validation grants, views, functions, RLS policies, migration ledgers and the Stage 1/Stage 2 contract. Confirmed production view exposure and outstanding backup/JWT/persistence gates; no database changes. B2F NOT SEALED. |
+
+| [SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md](SESSION-2026-11-29-25-senior-B2F-acceptance-gate-review.md) | Senior — B2F migration recovery and acceptance gate review | Recovered and verified all eight validation migrations in GitHub; confirmed validation access controls and service-role RPC behaviour; found production still exposes eight SECURITY DEFINER views and seven SECURITY DEFINER functions; backup/restore, JWT and persistence gates remain open. B2F NOT SEALED; production unchanged. |
 
 | [SESSION-2026-11-29-24-senior-B2F-supabase-recovery-audit.md](SESSION-2026-11-29-24-senior-B2F-supabase-recovery-audit.md) | Senior — B2F Supabase recovery and independent audit | Recovered validation migrations and runtime ACL state; identified repo/control-plane drift, production/validation view differences, remaining advisor findings and missing persistence/backup/rollback evidence. B2F remains NOT SEALED; production unchanged. |
 
@@ -94,3 +263,53 @@ Newest reports appear first. This index is updated with each new report.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md](SESSION-2026-11-27-18-senior-B0-recovery-acceptance-and-B1-B5-review.md) | Senior — B0 historical baseline review and B1/B5 intake | Accepted the recovered 214 historical parser register with qualifications; separated 54 non-corpus audit, 25 judiciary/Board leads and 21 syllabus-source leads; B2/CF-M5-07 remains open and no canonical data changed. |
+
+
+## New reports — 2026-11-29 (Session 39)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md](SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md) | Senior — B2F G-09/G-11/G-12/G-13 independent review | Recovered exact PR #12 state; rechecked validation policy/counts and production operations; hardened validation-only JWT/persistence harness and added seven guard tests; completed risk-disclosure report; G-09/G-11 partial, G-12 report complete, G-13 awaiting owner O1–O7 decision. |
+
+## New reports — 2026-11-29 (Session 40)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md](SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) | Senior — B2F live-state reconciliation | Re-read master protocol and Session 39; verified PR #12 live HEAD 401a9a8, established ten subsequent commits are documentation-only, rechecked validation migration/policies and zero fixture counts. G-09/G-11 remain partial; exact-SHA CI, JWT/REST, backup/restore and O1–O7 owner decisions remain open. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
+
+| [SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md](SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) | Senior — B2F authenticated validation | Confirmed validation-only Actions secret; all five CI jobs passed on SHA 7829316; real anon/student/owner JWT and Stage 1/Stage 2 PostgREST integration passed. Two immutable synthetic validation rows remain pending owner-approved cleanup. Production untouched; B2F NOT SEALED. |
+
+
+## New report — 2026-11-30 (Session 54)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md](SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md) | Senior — B2F G-11 split staging plan and Android Codespaces limitation | Recorded owner-authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PostgreSQL 17 restore direction; excluded Android Codespaces and PRoot retries. Quota, Actions hard-stop, encrypted dump size, independent retention and exact production export approval remain open. No resource or data changes; G-11 remains blocked. |
+
+
+## New report — 2026-11-30 (Session 55)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md](SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md) | Senior — B2F G-11 free-tier clarification and GitHub runner boundary | Records owner confirmation of personal/free-tier services and existing billing screenshot recovery; identifies Actions path-trigger and workflow_dispatch/default-branch constraints. No workflow run or resource/data change; G-11 remains blocked pending quota, encryption, export approval and independent retention. |
+\n\n## New report — 2026-11-30 (Session 57)\n\n| Report | Agent / task | Summary |\n|---|---|---|\n| [SESSION-2026-11-30-57-senior-B2F-G11-stage-A-catalog-inventory.md](SESSION-2026-11-30-57-senior-B2F-G11-stage-A-catalog-inventory.md) | Senior — B2F G-11 Stage A production catalog inventory | Executed approved Q1–Q9 catalog SELECTs and aggregate summaries against the confirmed production project; records the redacted schema/object inventory and the postgres-role/read-only-control qualification. Stages B–F remain blocked by manifest, zero-cost/quota, independent retention and isolated restore prerequisites; no production writes or validation changes. |\n
+
+## New report — 2026-11-30 (Session 67)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md](SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) | Senior — G-11 Neon synthetic PG17.12 snapshot/restore rehearsal | Created bounded Neon Free synthetic project; restored manual snapshot to separate branch and verified data/schema/indexes/constraints; suspended computes. Native snapshot test only; production backup and pg_dump/pg_restore gates remain open. |
+
+
+## New report — 2026-11-30 (Session 68)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md](SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md) | Senior — G-11 Box retention and export route assessment | Verified Box Free account/vault and retention limits; added Box-side transfer addendum; clarified Supabase CLI Docker and managed-schema exclusions; Colab remains a production-data processing candidate requiring separate review/approval. No export or backup artifact. |
+
+
+## Senior Session 72 — G-11 deferred; safe preservation inventory (2026-12-01)
+
+Owner elected to defer G-11 because no available PostgreSQL 17 export/restore route is sufficiently mobile-friendly and verified at $0. Status is DEFERRED / OPEN / NOT SEALED; no acceptance criterion is waived. Preserved evidence remains in GitHub: repository migrations/source, production catalog metadata inventory, export-scope proposal, restore design, function/source hashes, cron schedule metadata, security/policy/trigger metadata and synthetic Neon PG17.12 snapshot rehearsal. Box private vault remains documentation-only; a non-sensitive preservation register is added. No production row data, Auth values, Storage bytes, secrets or database binary were copied. No export, encryption, checksum, data upload, DB write, restore, rollback, Actions run, billing/resource change, merge or deployment. B2F NOT SEALED; M5 NOT ACCEPTED. The next-stage reference “M2-G” needs owner clarification because current sequence names B2G.
+
+Full report: [Session 72](session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md).

@@ -1,3 +1,79 @@
+
+
+## Senior Session 71 — native Termux PG17 build route disposition (2026-12-01)
+
+PostgreSQL 17 docs require Flex, Bison and Perl; these are missing from native Termux. ICU can be disabled only at the cost of ICU collation support; retain zlib for compressed dump archives. Official Termux PG recipe explicitly refuses on-device builds and uses Android-specific host-build steps; Termux build docs describe host/NDK setup and note not all packages build on-device. Native Termux direct PG17 build route is rejected; no package install or source compile. Next candidate: synthetic-only PG17 client verification in existing Cloud Shell after confirming no project/billing/resource creation and mobile usability. Production data/credentials remain prohibited without separate privacy review and explicit owner approval. G-11 remains OPEN/BLOCKED.
+
+
+## Senior Session 71 — native Termux dependency gate update (2026-12-01)
+
+Native Termux inventory shows flex/bison/perl missing and ICU not detected. clang/gcc/make/pkg-config, archive utilities and Readline/zlib/OpenSSL/libxml2 are present. Underlying device filesystem has 98 GB available, not an app quota or build guarantee. Do not install missing tools or compile yet. First establish PostgreSQL 17 release-tarball requirements, ICU optionality and Android/Bionic portability from official/maintained sources. If no safe minimal plan exists, reject native Termux PG17 build. G-11 remains OPEN/BLOCKED.
+## Senior Session 71 research addendum — Android build feasibility (2026-12-01)
+
+The official Termux PostgreSQL package recipe explicitly rejects on-device builds and contains Android-specific patches/configuration, including unnamed POSIX semaphores and a host-built patched zic. Termux's build-system docs expect host-build/NDK tooling and note some packages cannot be built on-device. PostgreSQL upstream also requires make, C11 compiler, Flex, Bison, Perl and archive tools. Do not run the Termux package build script on the phone or assume a direct manual compile will work. Next and only next owner-assisted step: a read-only dependency inventory in native Termux; no package update/install, source download, compile, DB connection or data transfer. Sources: official Termux recipe/docs and PostgreSQL build requirements linked in Session 71 report. G-11 remains OPEN/BLOCKED.
+
+## Senior Session 71 — native Termux PostgreSQL 17 toolchain gate (2026-12-01)
+
+Native Termux environment reached and inspected read-only: F-Droid `0.119.0-beta.3`, Android `aarch64`; no PostgreSQL tools installed; inspected repository candidate is PostgreSQL/libpq 18.7 only. Do not install PG18 as the production backup client because PG18 dump-to-PG17 restore compatibility is not guaranteed. Native Termux is a new investigation path only; it does not reopen Ubuntu/PRoot installation, Colab workarounds, Codespaces, Actions or any paid service. Next gate: establish from official PostgreSQL/Termux sources that PG17 client binaries can be built for Android/Bionic ARM64 with an auditable dependency set and no unsafe system upgrades/services. No install or compilation until reviewed. Synthetic local dump/restore must pass before any project connection; production data requires separate privacy review and explicit owner approval. G-11 remains OPEN/BLOCKED.
+
+## Senior Session 70 — Colab diagnostic and Cloud Shell candidate gate (2026-11-30)
+
+The Colab diagnostic executed and returned BLOCKED: architecture, disk and gpg passed; pg_dump/pg_restore/psql were absent. Do not install packages or work around this in Colab. Google Cloud Shell is the preferred $0 interactive Linux candidate, not yet tested. Its official documented free status, Debian-based shell, sudo, 5 GB HOME and 50-hour weekly quota make it suitable for a read-only environment/package preflight. Before any install, inspect OS/codename and simulate the exact package plan; reject unrelated upgrades/services. No billing, project/resource creation, production data or credentials. Production processing requires separate privacy review and explicit owner approval. G-11 remains OPEN/BLOCKED.
+
+
+
+## Owner-effort and diagnostic-output gate
+
+Do not ask the owner to interpret or transcribe raw notebook, shell, SQL or build output. First exhaust agent-owned connected tools and repo research. If a user-operated action is genuinely unavoidable, explain its purpose and risk in plain language, request only the minimum evidence (prefer screenshot or yes/no), and record why the agent cannot do it. The owner executed the Colab diagnostic in Session 70; it returned BLOCKED because PostgreSQL 17 client tools were absent. No further Colab action is required. Session 65's owner-effort rule remains active. Never request credentials or unredacted production output.
+## Senior Session 64 — Colab preflight gate (2026-11-30)
+
+Committed but NOT RUN: `tools/backup-restore-preflight/colab_pg17_runtime_preflight.ipynb`. It is read-only and synthetic/no-data: environment facts and locally cached package candidate only. No package index refresh, install, service start, project connection, secret, Drive mount, data transfer or Actions. Official Colab policy prohibits unrelated web-service offerings, remote proxies and containerization to circumvent controls. A future local PG17 test is only a candidate if policy permits an actively used, interactive, loopback-only synthetic test; no external service/tunnel/worker and no ambiguity. Keep notebook private; never share outputs; do not use Colab AI with project data. Preflight success is not export or restore authorization.
+## Senior Session 63 — restore-runtime feasibility (2026-11-30)
+
+- GitHub Actions: OWNER SCREENSHOT SHOWS $0 BUDGET / USAGE BLOCKED. No Actions runner use or bypass. Published Free included compute is not treated as available while this stop is active.
+- Supabase: Free plan permits two active projects; both current slots are occupied by production and live validation. Validation is not a disposable restore target; do not pause/reset/repurpose it.
+- Termux/Ubuntu PRoot: PG17 route remains discontinued under D-B2F-G11-003; no terminal steps.
+- Box: retention candidate only; previously verified 10 GiB account capacity, official Free Personal max single-file size 250 MB; no binary upload rehearsal or production archive.
+- Colab/Kaggle: research candidates only. No account/runtime created, no data/credentials sent. Colab free runtime is dynamic/non-guaranteed and governed by interactive-compute restrictions; no persistent service, file hosting, Docker workaround or unattended worker.
+- G-11 remains OPEN/BLOCKED until a trusted export path, isolated PG17 restore runtime, owner-controlled encryption/key custody, ciphertext size/Box transfer proof, and secret/PII redaction review are independently verified.
+## Senior Session 62 — G-11 execution route continuity (2026-11-30)
+
+Termux/Ubuntu 24.04.5 ARM64 PRoot setup is already complete; no reinstall or repeated terminal onboarding. Sessions 49–52 record extensive PG17 package simulation and maintainer-script investigation. Session 52 explicitly rejected installing PG17 in this PRoot environment because the service-start path was not proven safe; Session 54 explicitly prohibited repeating those experiments. Session 61's generic client-only APT simulation is withdrawn: Library `Pasted text.txt` shows 4 upgrades / 71 new / 0 removed, including PG17 server, systemd/cron/DBus/service components and core-library upgrades. Do not execute it.
+
+The Session 50 pinned simulation (0 upgrades / 24 new / 0 removed) was simulation-only, included PG17 server+client and did not resolve Session 52's service-start safety boundary. It is not installation approval. No Termux work is currently assigned to the owner. Continue with non-billable repository-level analysis of the split hosted restore route; do not run GitHub Actions until zero-cost compute and hard-stop are independently verified. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+## Senior Session 61 — G-11 client-only export / encryption feasibility (2026-11-30)
+
+Official PostgreSQL 17 docs confirm client tools such as pg_dump/pg_restore run independently of the database server. PGDG lists an ARM64 PostgreSQL 17.12 client package, separate from the server package. The proposed Android PRoot route is therefore now **client-only package feasibility**, not server installation. No package installed. The next gate is a simulation-only `apt-get -s install --no-install-recommends postgresql-client-17` followed by package-script review; no installation until a clean dependency plan is confirmed.
+
+Supabase direct DB connections are recommended for pg_dump but Free direct endpoints are IPv6-only unless a paid IPv4 add-on is enabled; shared pooler session mode is IPv4. No add-on will be enabled. GPG AES256 encryption/decryption and tamper rejection passed on a non-secret model-container fixture only; no project data/key. Box manual upload of locally encrypted ciphertext is a candidate; account-specific max file size remains to be verified. No export, upload, Actions run, restore or rollback. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+## Senior Session 53 addendum — owner-recovered billing and Supabase staging assessment (2026-11-30)
+
+Recovered existing GitHub billing screenshot: GitHub Free $0/month; Actions compute $7.70 of $12 included, billable Actions $0, storage 0/0.5 GB, overall included usage $8.14, no payment due; detailed budget stop-usage setting is not shown. Read-only Supabase inspection: organization `apexia` Free; `apexia-b2f-validation` ACTIVE_HEALTHY, PostgreSQL 17.12.0.002, database ~15 MB, Storage 0 buckets/objects. Current Supabase Free quotas are 500 MB DB/project, 1 GB Storage/org, 50 MB max object, 5 GB egress; no automatic daily backups. Supabase Storage is a possible encrypted temporary staging location only, not a sole off-site backup; same organization/account dependency remains. Do not overwrite the live validation DB with production restore. No bucket, upload, workflow, production DB query/export or billing change. G-11 remains PARTIAL / OPEN / BLOCKED.
+
+## Senior Session 53 — G-11 hosted PostgreSQL 17 route assessment (2026-11-30)
+
+A dedicated ephemeral GitHub-hosted Ubuntu 24.04 runner with PostgreSQL 17 service container is technically plausible for isolated restore verification. The repository is private; current GitHub Free documentation lists $12/month included compute and 500 MB artifact storage, but actual remaining compute/storage and the account's hard-stop budget setting are unverified. Existing 14-day workflow artifacts are not durable backup storage. Dropbox Basic's 2 GB free quota is a possible destination only if the user's actual remaining quota is confirmed; no connection/upload occurred. No workflow was added or run. Do not trigger Actions or export production until cost hard-stop, storage capacity, encryption/key custody, schema exclusions and exact approval are resolved. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+## Senior Session 52 — G-11 Android PRoot service-policy safety boundary (2026-11-30)
+
+The exact `maintscripts-functions` helper is now inspected. `create_main_cluster=off` suppresses default cluster creation, but `configure_version()` still calls `invoke-rc.d postgresql start 17`; `stop_version()` uses `invoke-rc.d postgresql stop 17` in the no-systemd environment, and PostgreSQL 17 `prerm` calls it. The policy query returned 101 but also reported missing `/etc/init.d/postgresql` and an unknown runlevel, so it does not prove the policy script alone blocks a real package-triggered service action. `/usr/sbin/policy-rc.d` is executable, root-owned and still contains `exit 101`; unchanged. **Do not install PG17 in this PRoot environment on current evidence.** No package install, service, cluster, DB access, dump, encryption, restore or rollback. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+## Senior Session 51 — G-11 PostgreSQL 17 package-script safety update (2026-11-30)
+
+The downloaded PostgreSQL 17.12 package scripts were inspected without installation. The supported no-auto-cluster switch is `create_main_cluster=off` in `/etc/postgresql-common/createcluster.conf`, but the helper's `configure_version()` still invokes `invoke-rc.d postgresql start 17`; service-start prevention therefore remains a separate requirement. Current `policy-rc.d` is executable and returns 101, and `/run/systemd/system` is absent. The common package postinst creates the configuration file, so safe preconfiguration and ucf ordering must be proven before install. The PostgreSQL 17 `prerm` stops the version; `postrm purge` can delete cluster data, so purge is not an acceptable rollback. Exact APT simulation remains 0 upgrades / 24 new / 0 removals. `libpq5` is a required dependency selected at 19.0; package version constraints remain unchecked. No package installation, cluster, service, dump, encryption, restore or rollback has occurred. G-11 remains PARTIAL / OPEN / BLOCKED; no gate is passed by this environment investigation. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+
+## Senior Session 50 — G-11 Android PostgreSQL 17 feasibility update (2026-11-30)
+
+An exact-version-constrained Ubuntu PRoot APT simulation for PostgreSQL 17.12 reports 0 upgraded, 24 newly installed and 0 removed, preserving the installed versions of libc6, libc-bin, libsystemd0 and libudev1 and avoiding full systemd. The simulation has not been executed. The downloaded postgresql-common 297.pgdg24.04+1 postinst was inspected: it generates createcluster.conf, invokes standalone sysusers/tmpfiles and has SysV/systemd service-start paths. Existing policy-rc.d returns 101 and was left unchanged. The PostgreSQL 17 version-specific package script has not yet been inspected, so automatic cluster creation remains unresolved. G-11 remains PARTIAL / OPEN / BLOCKED; no backup, encryption, checksum, decryption, restore or rollback evidence was produced. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+## Senior Session 49 — Android-only G-11 feasibility update (2026-11-30)
+
+The owner has Android-only access. Termux + Ubuntu 24.04 PRoot is now available; signed PGDG ARM64 metadata offers PostgreSQL 17.12. Termux native repository offers PostgreSQL 18.7 only and does not offer PG17 packages. Ubuntu PostgreSQL installation simulations still proposed four core-library upgrades and full systemd, so installation was stopped. The constrained standalone-helper simulation remains pending. No dump, encryption/checksum, decrypt verification, isolated restore, rollback drill or off-device retained copy exists. Therefore G-11 remains PARTIAL / OPEN / BLOCKED; this environment investigation does not pass the gate. Production and validation remain untouched. See Session 49 report for exact commands and next action.
+
 # M5 Acceptance Gates
 
 ## Latest B0 recovery / B1 additions update — 2026-11-27 (Senior Session 18)
@@ -29,7 +105,11 @@ B0 remains BLOCKED: the original 214-authority parser crosswalk and associated p
 J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 entries and merged at `56d85cd127a41dfea307d94be6c065db01cd7056`. This contributes one bounded source-discovery batch only. G-01 remains PARTIAL / FAIL FOR COMPLETENESS CLAIM; G-02 remains FAIL; G-03 remains FAIL. The 268/145/62 populations are not reconciled, the original 214-authority crosswalk remains unavailable, and no canonical source-family or recruitment-role assignments were changed. The source review and limitations are in `docs/project-control/evidence/J-SOURCE-003/SENIOR_REVIEW.md`. All other gate states remain unchanged; M5 is NOT ACCEPTED and M6 remains CLOSED.
 
 
-**Current verdict:** M5 NOT ACCEPTED. M6 CLOSED.  
+**Current verdict:** M5 NOT ACCEPTED. M6 CLOSED.
+
+## B2F security/runtime acceptance overlay — 2026-11-29 (Senior Session 34; supersedes Session 33's initial proposal)
+
+This is an owner-directed operational overlay, not a redefinition of the canonical M5 A–P work register. Production remains unchanged. The eight Jobs SECURITY DEFINER views, three directly readable Jobs base tables, `jobs.search` RPC, three service-only public-table client grants and seven SECURITY DEFINER function advisor findings are documented in `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md`. The compatibility investigation found no dependency in the reviewed static Jobs browser path, but external/legacy consumer inventory remains open. Policy-aware restriction of `is_owner_admin()`, preservation of service-role Edge Function calls and trigger behaviour must be validated before rollout. Backup/restore, REST/JWT, exact-SHA regression and independent review remain OPEN. B2F NOT SEALED; B2G BLOCKED.  
 **Rule:** Evidence state, implementation state and owner acceptance are separate. No gate is passed by activity count or a green build alone.
 
 | Gate | Required evidence | Current status | Reason / next action |
@@ -42,11 +122,11 @@ J-SOURCE-003 / PR #5 is accepted with qualifications for 18 direct IGOD E051 ent
 | G-06 Classification accuracy | Frozen independently labelled real notice sample; per-class precision/recall and FP/FN | FAIL | No representative labelled dataset; real-world accuracy unknown |
 | G-07 Exam/recruitment-route inventory | Distinct exam/post/route/cycle records with official source and verified fields | FAIL | 35 existing exam rows, all `source_url=null`; completeness not established |
 | G-08 Official syllabus coverage | Official sources mapped by stage/paper/subject/topic, gaps explicit | FAIL | Topics missing from corpus for all 35 records; 17 PASS / 18 PARTIAL stage-subject checks |
-| G-09 Stage 1/Stage 2 persistence | Owner-approved contract, actual deployed schema/migrations, permissions and non-production proof | BLOCKED | Deployed Supabase not inspected; no approved contract; no DDL/live write authorised |
-| G-10 Integration and regression | Full suite and relevant M4 checks on exact final candidate SHA; error/boundary tests | NOT RUN ON FINAL CANDIDATE | 211 tests passed on 5a63b1ec, not current 362ca593 |
-| G-11 Operations and continuity | Approved lifecycle boundary, freshness/error/monitoring/recovery evidence, continuity records | PARTIAL | Offline readers exist; no complete live lifecycle; project-control bootstrap pending merge |
-| G-12 Risk disclosure and independence | All gates reported with evidence; unresolved risks and deferred work visible; senior independent review | NOT COMPLETE | Final gate report not produced |
-| G-13 Owner acceptance | Explicit owner decision on M5 criteria/exceptions and a separate M5 acceptance record | NOT ACCEPTED | M4 authorization is not M5 acceptance; owner confirmation of O1–O7 pending |
+| G-09 Stage 1/Stage 2 persistence | Owner-approved contract, actual deployed schema/migrations, permissions and non-production proof | PASS — validation scope | Sessions 41–43 and run #65 attempt 2 verified Auth-issued student/owner JWT RLS behaviour, Stage 1/Stage 2 service-role REST write/read-back, idempotency/immutability and exact fixture cleanup on validation. This does not imply production compatibility or production rollout approval. |
+| G-10 Integration and regression | Full suite and relevant M4 checks on exact final candidate SHA; error/boundary tests | PASS — B2F candidate regression/build scope | GitHub Actions run #65 attempt 2 on exact implementation/test SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` completed all five jobs SUCCESS: authenticated validation JWT + Stage 1/Stage 2 REST integration, anonymous PostgREST, M5 220/220, M4 30/30, Life Engine 189/189, M2B composites 31/31, roles 6/6 and candidate build. Later commits in the recorded range were documentation/control-record-only; they were not represented as a fresh application regression run. Session 47 push handler helper tests are separate; its Deno suite and hosted case-by-case HTTP matrix were not run.
+| G-11 Operations and continuity | Owner-approved encrypted production backup scope, independent retention, PostgreSQL 17 restore, integrity verification and rollback/recovery evidence | PARTIAL / OPEN / BLOCKED | Session 59: owner approved the manifest scope; full Auth 27-table/275-column encrypted snapshot, public/jobs data, Storage config and Box retention are in approved scope. Auth and Storage metadata read-only inventory completed; no sensitive values or object bytes read. Box 10 GiB / 0 used, seven vault folders, no backup. Actions $0 hard stop/current usage not verified; Supabase organization is Free; org-wide Storage headroom not exposed; no approved least-privilege export path, encryption/key custody, transfer, isolated PG17 restore or rollback. No export or write. |
+| G-12 Risk disclosure and independence | All gates reported with evidence; unresolved risks and deferred work visible; senior independent review | PARTIAL | Risk-review report and session-level gate disclosures exist; final independent B2F gate reconciliation and acceptance report remain outstanding. |
+| G-13 Owner acceptance | Explicit owner decision on M5 criteria/exceptions and a separate M5 acceptance record | NOT ACCEPTED | Authoritative original O1–O7 wording and verbatim owner decisions remain unrecovered; no replacement criteria or acceptance was invented. |
 
 ## Acceptance rules
 
@@ -70,3 +150,88 @@ The 23-Nov-2026 M5 A–P execution directive contains additional evidence groups
 ## Senior Session 23 — B1 phase seal versus global acceptance gates (2026-11-27)
 
 The owner explicitly authorised sealing B1 after a full B1.1–B1.6 audit. B1 is now **COMPLETE WITH QUALIFICATIONS** as a bounded evidence phase. This does **not** pass G-01: the global source universe remains non-exhaustive, PC-B-001 and PC-B-005 remain open, the 268/145/62 identity reconciliation is still a separate B2/CF-M5-07 dependency, and no exhaustive recruitment-site coverage is claimed. G-02 through G-13 are unchanged. M5 remains NOT ACCEPTED; M6 remains CLOSED. B2 is next but NOT STARTED in Session 23, per owner instruction.
+
+
+## Senior Session 48 — B2F evidence reconciliation (2026-11-30)
+
+Session 48 reconciled the validation migration ledger with the repository and restored the missing R-018 SQL source as a catalog-derived provenance file; it was not replayed. Validation R-018 ACL/RLS/function state and zero fixture counts were checked read-only. Four hosted POST log records were found, but they do not establish the full request matrix. Supabase Free-plan backup limitations were confirmed against current Supabase documentation. G-09 remains PASS for the bounded validation persistence/JWT/REST scope; G-10 remains PASS only for exact SHA `7829316...`; G-11 remains PARTIAL/OPEN; G-12 PARTIAL; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Production was not modified.
+
+
+## Senior Session 54 — G-11 split staging plan and Android execution constraint (2026-11-30)
+
+Owner authorised the proposed split approach: encrypted temporary staging in the existing validation project's Supabase Storage, with restore verification on a disposable GitHub-hosted PostgreSQL 17 runner. Owner reports GitHub Support confirmed a recurring Android/mobile Codespaces setup issue; Codespaces is therefore excluded from the execution plan. The live validation database must not be overwritten. Supabase Storage in the same organization/account is not an independent retained backup. Organization-wide Storage headroom, dump size, GitHub Actions current allowance and zero-dollar stop-usage setting remain unverified; available connectors did not expose Storage bucket/object management or the budget stop control. No export, upload, workflow or database operation occurred. Production export requires a reviewed exact manifest and final explicit approval. **G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.** See Session 54 report.
+
+
+## Senior Session 55 — owner free-tier clarification and GitHub runner boundary (2026-11-30)
+
+Owner reiterates GitHub and Supabase are personal/free-tier accounts with no payment method/banking details; owner accepts free-quota service stop/throttle. Treat this as owner-provided account context. The existing GitHub billing screenshot was recovered in Session 53; it showed $7.70/$12 included Actions compute, $0 billable Actions, 0/0.5 GB Actions storage and no payment due at screenshot time, but did not show the stop-usage control and may be stale. Re-review of candidate `.github/workflows/m5-reader-tests.yml` confirms that changing it can trigger the full regression/build suite. A candidate-only workflow_dispatch file cannot be dispatched until present on default branch, while PR #12 must remain unmerged. No workflow or resource was changed/run. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. See Session 55 report.
+
+## Senior Session 56 addendum — G-11 backup/restore design (2026-11-30)
+
+A documentation-only runbook is available at `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md`. It defines the evidence bundle for G-11 PASS but does not satisfy any execution gate. Stage A production catalog inventory/export manifest has not been approved or run; no backup, encryption, independent retention, PostgreSQL 17 restore, rollback or managed-service recovery proof exists. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+## Senior Session 56 — Stage A query proposal (2026-11-30)
+
+The exact Q1–Q9 metadata-only production catalog query proposal is recorded at `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md`. It is NOT EXECUTED and passes no backup/restore acceptance criterion. Owner approval is required before these queries may be run; approval is scoped only to these queries and not to export, upload, restore or writes. G-11 remains PARTIAL / OPEN / BLOCKED.
+\n\n## Senior Session 57 — G-11 Stage A execution (2026-11-30)\n\n- Q1–Q9 catalog-only SELECTs returned against production project `apexia Project` (`grpljrehqhauydoxvgwx`), PostgreSQL 17.11. Redacted aggregate inventory is recorded in the Session 57 report. No application row data, Auth identities, Storage object bytes, credentials or secrets were queried; no writes were issued. Validation project untouched.\n- Q1 identity returned `postgres` for both current and session roles. Since the connector did not enforce a restricted read-only role/session, **Stage A is PARTIAL / QUALIFIED, not PASS**. Object-level export manifest remains incomplete.\n- Stages B–F not executed; export/encryption, quota and independent-retention preflight, isolated restore, integrity verification and rollback evidence remain open. Zero-cost gate is not satisfied while current resource headroom and a hard $0 stop control are unverified.\n- G-11 remains PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 remains OPEN / DRAFT / UNMERGED.\n\n\n### Stage A read-only transaction revalidation — 2026-11-30\n\nAfter the initial query batch, Q1–Q9 were each rerun with the exact SELECT statement enclosed in `BEGIN TRANSACTION READ ONLY; ... COMMIT;`. A separate probe confirmed `transaction_read_only=on` while the connector role remained `postgres`. All nine wrapped queries returned successfully: Q1 1 row; Q2 12 schemas; Q3 114 relation objects; Q4 7 extensions; Q5 136 routines; Q6 51 policies; Q7 31 roles; Q8 29 default-privilege records; Q9 1 publication record. This enforces a read-only transaction boundary despite the elevated role and supersedes the earlier concern that no read-only execution boundary had been verified.\n\n**Correction:** the inventory contains **12**, not 11, non-system schemas. Q3 returned 114 catalog relation objects. The initial Stage A summary/report wording is corrected by this addendum. The object-level include/exclude manifest is still not complete; Stage A remains PARTIAL / OPEN until classification and dependencies are documented. No application rows, Auth identities, Storage object bytes, credentials or secrets were queried; no writes occurred.\n
+
+## Senior Session 58 — G-11 catalog manifest and Box retention verification (2026-11-30)
+
+Stage A is PARTIAL: supplementary catalog-only queries were executed in explicit READ ONLY transactions; transaction-level read-only mode is the execution boundary, while the connector role remains postgres. Inventory is recorded in docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. Critical dependencies include four public-table FKs to auth.users and the auth.users on_auth_user_created trigger invoking public.handle_new_user. The exact per-object include/exclude allowlist and column-level sensitivity classification are not yet approved.
+
+Box is the selected independent-retention candidate; account quota 10 GiB / 0 used and the private vault structure/no collaborations were verified. No encrypted backup/upload exists. Stages B–F remain NOT STARTED / BLOCKED pending exact manifest approval, read-only export credential/path, zero-cost Actions boundary, encryption/key custody, transfer and isolated PG17 restore. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+### G-11 Session 58 follow-on — column metadata review
+
+Read-only information_schema.columns returned 535 column definitions across 54 public/jobs relations (46 tables and eight views). Potentially sensitive data classes and secret-bearing candidates are documented in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. No row values or secrets were read. Exact export allowlist remains unapproved. G-11 PARTIAL / OPEN / BLOCKED; no export or restore gate passed.
+
+
+### G-11 Session 58 Auth recovery clarification
+
+The default Supabase CLI db dump excludes auth/storage/extension-managed schemas; the separate Supabase Auth migration KB documents migration of the full auth schema (including users and password hashes) through a full backup or SQL export/import. Auth export must be explicitly scoped, encrypted and restored before public data because four public FKs reference auth.users. Recreate/verify the custom auth.users trigger after restoring public.handle_new_user. Destination signing-key differences invalidate existing tokens and require reauthentication. No Auth rows or secrets were read; exact Auth export/restore scope remains unapproved. G-11 remains PARTIAL / OPEN / BLOCKED.
+
+
+### G-11 Session 58 export-manifest proposal
+
+Owner-review proposal: docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4). The proposal separates application public/jobs data, Auth migration, Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and secret handling. It is NOT APPROVED FOR EXPORT. No row-value read, export, encryption, checksum, upload, workflow run, restore or rollback occurred. G-11 remains PARTIAL / OPEN / BLOCKED.
+
+
+### G-11 Session 59 — owner scope approval and remaining execution gates
+
+Owner approval of B2F_G11_EXPORT_MANIFEST_PROPOSAL.md recorded on 2026-11-30. Scope approval is PASS; execution readiness remains BLOCKED. Read-only Auth inventory: 27 tables / 275 columns; Storage: one public resources bucket / zero objects / four policies. Box vault verified, empty. No production export, secret-value scan, encryption, checksum, upload, restore or rollback. GitHub Actions hard $0 stop/current allowance and Supabase organization Storage headroom remain unverified. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED.
+
+
+### Session 59 follow-on — cron and Edge Function metadata
+
+Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
+
+Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
+
+## Senior Session 66 — Neon Free candidate gate (2026-11-30)
+
+Official Neon documentation now provides a potential $0 PostgreSQL 17.12 target for synthetic-only testing: Free plan 1 GB storage/project, 100 CU-hours/project/month, up to 2 CU and 5 GB monthly public transfer. Quota exhaustion suspends compute; writes beyond the storage cap fail. Verify live account/plan state before any use; never upgrade or add payment. Neon restore evidence is limited to supported PostgreSQL/application objects and cannot count as Supabase-managed Auth/Storage/Realtime/Edge Function recovery. No production or validation data may be sent to Neon without a separate explicit owner decision and data-processing review. No account/project was created in Session 66.
+
+
+## Senior Session 67 — Neon synthetic restore evidence (2026-11-30)
+
+PASS, limited scope: dedicated Neon Free PG17.12 synthetic project created with bounded project quotas; two-row JSONB fixture, table constraints, index and view snapshot restored to a separate branch with finalize=false; all restored objects/data independently queried; both compute endpoints suspended afterward. Account refused custom suspend interval, so provider default retained. This is a native Neon snapshot test, not a PostgreSQL dump archive rehearsal. It does not close the production backup, encryption, checksum, independent Box retention, full pg_restore, Supabase managed services or rollback gates. See Session 67 report. G-11 remains PARTIAL / OPEN / BLOCKED.
+
+
+## Senior Session 68 — Box retention and export gates (2026-11-30)
+
+Box Free account profile confirms 10 GiB quota, 2,431 bytes used; official Free Individual plan is 250 MB/file and one saved version. It is private and has no collaborations; seven vault folders inspected, no backup files. Treat as off-site ciphertext storage, not immutable retention. Use unique timestamped artifact names; never overwrite; keep manifests/checksums/reports separately. Direct Box Android/web UI is the preferred binary upload path (250 MB account cap subject to owner Account Settings confirmation); ChatGPT attachment uploader cap is 50 MB and must not be used to transit production backup data. Supabase Free has no automatic daily backup. CLI db dump uses pg_dump in a container and excludes auth/storage/extension-created schemas by default; data and roles require explicit flags. No current runtime can produce a complete archive. Native PG17 client + private Colab remains candidate only; production data handling in Colab requires separate privacy review and explicit owner approval. No production export until the complete path is reviewed and accepted. G-11 remains PARTIAL / OPEN / BLOCKED.
+
+
+Colab policy gate: official FAQ/TOS make interactive use the priority and prohibit file hosting, unrelated web services, remote proxies and containerization to circumvent restrictions; free compute is dynamic and at most 12 hours per notebook run. A native PG17 client used interactively without Docker/server/tunnel/proxy/background worker is only a candidate. Keep notebook private; do not save/share outputs, mount Drive for project data or use Colab AI with project information. Production data processing in Colab requires a separate privacy review and explicit owner approval. Box manifest template is in 06-Recovery-Documentation, file id `2624875269099`.
+
+
+## Senior Session 69 — Colab capability preflight is diagnostic only (2026-11-30)
+
+The notebook now performs only local, read-only checks for supported architecture, PostgreSQL 17 client tools, encryption utility presence and at least 1 GiB free disk. It is NOT RUN. Even a PASS does not establish a dump/restore lifecycle, network reachability, archive encryption/integrity, Box transfer, Supabase-managed service recovery or rollback. Do not install packages, connect to any database or send production data based on this diagnostic. G-11 remains PARTIAL / OPEN / BLOCKED until the full approved backup, independent retention, isolated compatible restore, integrity and rollback criteria are evidenced.
+
+
+## Senior Session 72 — G-11 deferred, criteria retained (2026-12-01)
+
+Owner-directed deferral changes scheduling only. G-11 remains DEFERRED / OPEN / NOT SEALED. Its gate still requires an owner-approved object scope, safe least-privilege export, complete logical archive including separately handled Auth and Storage dependencies, encryption/key custody, independent retained ciphertext, integrity checks, PostgreSQL 17 isolated restore, Supabase-managed service recovery and rollback evidence. Existing catalog inventory, migration/source files, runbook, Box text files and Neon synthetic snapshot are supporting evidence only; they do not pass G-11. B2F remains NOT SEALED and M5 NOT ACCEPTED. Do not waive dependencies or mark later acceptance gates passed because G-11 is deferred.

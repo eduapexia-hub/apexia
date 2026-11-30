@@ -1,5 +1,45 @@
 # Session Log
 
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
+| 2026-12-01 | 71 | Senior — B2F G-11 native Termux PG17 client feasibility | Returned to native Termux; confirmed F-Droid 0.119.0-beta.3 / aarch64 and PostgreSQL 18.7-only package candidate; no install/build/DB access. Native PG17 build feasibility pending. G-11 remains OPEN/BLOCKED. | [Session 71 report](session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) |
+
+| Date | Session | Focus | Outcome | Report |
+| 2026-11-30 | 70 | Senior — B2F G-11 Colab result and Cloud Shell alternative | Owner executed the sanitized Colab diagnostic: BLOCKED because pg_dump/pg_restore/psql are absent; architecture, disk and gpg passed. Official research selected Google Cloud Shell as preferred $0 interactive Linux candidate; not yet activated/tested. No package install, DB access, production data, billing, Actions, Box transfer, restore, merge or deployment. G-11 remains OPEN/BLOCKED. | [Session 70 report](session-reports/SESSION-2026-11-30-70-senior-B2F-G11-Colab-result-and-Cloud-Shell-alternative.md) |
+|---|---:|---|---|---|
+| 2026-11-30 | 69 | Senior — B2F G-11 sanitized PostgreSQL client preflight | Hardened the private Colab notebook into a single-cell read-only capability diagnostic; Python syntax check passed; notebook NOT RUN. Reconciled Session 67/68 archive index; no production/validation data, DB connection, package install, Box binary transfer, Actions, billing, merge or deployment. G-11 remains OPEN/BLOCKED. Implementation commit: `018914dbe145526e06814fdc60dd9be1d8dc8128`. | [Session 69 report](session-reports/SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md) |
+| 2026-11-30 | 68 | Senior — B2F G-11 Box retention and zero-cost export route assessment | Verified Box Free account/vault limits and contents; uploaded retention addendum and manifest template; reviewed Supabase CLI dump exclusions/Docker requirement and Colab policy boundaries; no compliant production export runtime yet. No production data/export/Box binary upload/restore. G-11 remains OPEN/BLOCKED. | [Session 68 report](session-reports/SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md) |
+
+| 2026-11-30 | 67 | Senior — B2F G-11 Neon synthetic PostgreSQL 17 snapshot/restore rehearsal | Connected Neon; inspected Free account; created bounded synthetic-only PG17 project; verified PostgreSQL 17.12; snapshot restored to separate branch; independently verified rows/view/indexes/constraints; suspended both computes. No production/validation data, export, encryption, Box, Actions, billing or deployment. Native Neon snapshot only; G-11 remains OPEN/BLOCKED. | [Session 67 report](session-reports/SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) |
+| 2026-11-30 | 66 | Senior — B2F G-11 Neon Free restore-route assessment | Recovered PR #12/#13 and Sessions 62–65; researched official Neon Free quotas, PostgreSQL 17.12 support, pg_restore and security claims. Identified Neon as a synthetic-only candidate, not a Supabase managed-service substitute; production data transfer requires separate owner authorization. No account/project, DB, export, Actions, billing, Box, restore or deployment action. G-11 remains OPEN/BLOCKED. | [Session 66 report](session-reports/SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md) |
+| 2026-11-30 | 65 | Senior — owner involvement / notebook output correction | Withdrew unexplained request for owner to run Colab notebook and supply diagnostics; clarified output meaning; established owner-minimization and agent-owned-work rules. Notebook remains NOT RUN; no technical or production operation. | [Session 65 report](session-reports/SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md) |
+| 2026-11-30 | 64 | Senior — B2F G-11 Colab preflight artifact | Reviewed official Colab and Kaggle notebook docs; created read-only, not-run Colab runtime preflight notebook (OS/arch/RAM/disk/binaries/cached package candidate only); documented privacy and policy limits; added D-B2F-G11-005. No runtime, package install, service, project data, secrets, Supabase, Box, Actions or production action. | [Session 64 report](session-reports/SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md) |
+| 2026-11-30 | 63 | Senior — B2F G-11 zero-cost restore-route feasibility | Confirmed current Actions $0/Usage blocked UI; Supabase Free two-project limit with both slots occupied; validation remains live and cannot be repurposed; Box retention cap; Colab/Kaggle only unvalidated research candidates. Recorded D-B2F-G11-004. No runtime, Actions, Supabase, Box upload, export, restore or production operation. | [Session 63 report](session-reports/SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md) |
+| 2026-11-30 | 62 | Senior — B2F G-11 Termux history reconciliation and route freeze | Recovered Sessions 49–52 and 54 plus Library simulation output. Recorded that Termux/Ubuntu 24.04.5 ARM64 PRoot setup is already complete; Session 52 explicitly discontinued PG17 install in PRoot due unproven service-start/rollback safety; Session 54 prohibits repeating package experiments/Codespaces. Withdrawn Session 61 generic client-only APT command: output proposes 4 upgrades/71 new incl. PG17 server, systemd/cron/DBus and core upgrades. Added D-B2F-G11-003 and no-repeat instructions. No terminal/DB/Actions/billing/production action. G-11 remains OPEN/BLOCKED. | [Session 62 report](session-reports/SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md) |
+| 2026-11-30 | 61 | Senior — B2F G-11 client-only PostgreSQL export and crypto rehearsal | Recovered master protocol and Sessions 59–60; official research establishes a separate PG17 client-only ARM64 package candidate; Supabase direct IPv6/pooler constraints documented; GPG AES256 non-secret round-trip/tamper test passed in model container; Box manual encrypted upload route remains conditional. No package install, DB connection/export, upload, Actions, restore or production change. Next: simulation-only client package APT plan in PRoot. G-11 OPEN/BLOCKED. | [Session 61 report](session-reports/SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md) |
+| 2026-11-30 | 60 | Senior — B2F GitHub $0 Actions budget screenshot reconciliation | Existing account Actions budget already shows $0.00 and Usage blocked; duplicate creation attempt was unnecessary and blocked by missing payment method. Owner declines adding payment details. No further billing setup or Actions runs; no project changes. G-11 remains OPEN/BLOCKED. | [Session 60 report](session-reports/SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md) |
+
+| 2026-11-30 | 53 addendum | Senior — recovered billing and Supabase validation resources | Recovered existing Library billing screenshot (Actions $7.70/$12 included, $0 billable, 0/0.5 GB storage, $8.14 overall included, no payment due). Read-only Supabase inspection: Free org; validation PG17.12 healthy, DB ~15 MB, Storage empty. Supabase Storage considered only for encrypted temporary staging, not independent off-site backup; no Dropbox account required. No bucket/upload/workflow/production DB access or settings changes. | [Session 53 report](session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) |
+
+| 2026-11-30 | 53 | Senior — B2F G-11 hosted PostgreSQL 17 route assessment | Read-only assessment of GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 restore candidate. Repository is private; current Free-plan included compute and 500 MB artifact storage documented, but actual remaining allowance and hard-stop setting unverified. Dropbox Basic 2 GB identified as possible encrypted-copy destination only if actual free quota is confirmed. No workflow run/change, billing action, DB access/export, Dropbox upload or PRoot install. G-11 remains blocked. | [Session 53 report](session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) |
+
+| 2026-11-30 | 52 | Senior — B2F G-11 Android PRoot service-policy safety boundary | Inspected the exact PostgreSQL maintainer helper: cluster creation can be disabled but package configuration still requests service start; stop/prerm path and purge risk reviewed. Policy query returned 101 but was confounded by missing init script/runlevel; policy-rc.d verified intact. Decision: no PG17 install in this PRoot environment on current evidence. No DB access or backup/restore. | [Session 52 report](session-reports/SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md) |
+
+| 2026-11-30 | 51 | Senior — Android PostgreSQL 17 package-script and install-safety review | Downloaded/extracted PG17.12 and matching common packages only; inspected cluster creation and service-start code, policy-rc.d/systemd state, prerm/postrm rollback behaviour and exact APT simulation (0 upgrades/24 new/0 removals). No installation or database access. Next: verify libpq5 constraints and inspect standalone helper/common postinst configuration ordering. | [Session 51 report](session-reports/SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md) |
+
+| 2026-11-30 | 50 | Senior — Android PostgreSQL 17 installation-safety investigation | Constrained exact-version simulation achieved 0 upgrades/24 new/0 removals for PostgreSQL 17.12, but package scripts still need review. Inspected postgresql-common postinst; cluster creation by postgresql-17 remains unverified. No install, cluster, service, dump or database access. Next: download-only PostgreSQL 17 package and inspect its scripts. | [Session 50 report](session-reports/SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md) |
+
+
+| 2026-11-30 | 49 | Senior — Android Termux feasibility investigation for G-11 | Established Android ARM64 Termux + Ubuntu 24.04 PRoot; verified PGDG ARM64 source offers PostgreSQL 17.12 while native Termux offers only PostgreSQL 18.7. Two install simulations still proposed four core-library upgrades and full systemd; no PostgreSQL install was run. Pending constrained simulation using standalone sysusers/tmpfiles. Production and validation untouched; G-11 remains OPEN. | [Session 49 report](session-reports/SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md) |
+
+| 2026-11-29 | 44 | Senior — G-11 operations and continuity recheck | Read-only production audit: 1,022 cron runs/0 failures in 7d; 146 function invocations in 24h; all 24 enabled sources checked in 24h; no student delivery evidence (0 push subscriptions, 0 aggregate push sends, no opted-in email profiles). Reviewed R-018 public push endpoint abuse gaps, broad operational table grants, shared cron credential hygiene, security advisor and repo-local consumer surface. Backup/restore still requires trusted CLI/Docker environment. No production changes. G-11 remains partial/open. | [Session 44 report](session-reports/SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md) |
+
+| 2026-11-29 | 43 | Senior — owner-approved B2F validation fixture cleanup | Executed the exact owner-approved validation-only transaction: deleted one Stage 1 fixture and its exact Stage 2 enrichment, temporarily disabling/re-enabling only the two named immutability triggers. Independent query confirmed 0/0 rows and both triggers enabled. Production untouched. G-09 validation scope PASS; G-11 partial and G-13 not accepted; B2F not sealed. | [Session 43 report](session-reports/SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md) |
+
+| 2026-11-29 | 41 | Senior — B2F authenticated validation | Recovered master protocol and Session 40; reran previously skipped authenticated CI job #65 attempt 2 on SHA 7829316. GitHub detected validation-only secret; all five workflow jobs passed. Real anon/student/owner JWT and Stage 1/Stage 2 REST persistence/immutability tests passed. Resource/Auth/profile cleanup verified; one immutable persistence fixture pair remains pending explicit owner-approved validation-only cleanup SQL. Production untouched; B2F not sealed. | [Session 41 report](session-reports/SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) |
+
+# Session Log
+
 ## 2026-11-25 — Senior bootstrap and foundation audit
 
 - **Starting repository:** `eduapexia-hub/apexia`
@@ -310,3 +350,270 @@
 - **B1.6:** 495-row ledger structurally valid and unique; 13-row gap register retained. Corrected B1 work register status; normalized the pre-existing PC-001 row so WORK_REGISTER.csv now conforms to its 11-column header.
 - **GitHub:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after owner authorization and exact-head check against 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b. Diff contained documentation/evidence and project-control paths only. GitHub rejected a formal APPROVE review from the PR author account (self-approval disallowed); no review threads existed. No canonical/application/database/deployment changes. No application tests/build claimed.
 - **Stop point:** B2 remains OPEN / NOT STARTED. No B2 task or identity adjudication performed in Session 23. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+
+- 2026-11-29 — Senior Session 32: independently rechecked PR #12 stack and both Supabase projects; confirmed validation Stage 1/Stage 2 ACLs and production public-view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected B2F migration/status continuity records. B2F NOT SEALED; B2G BLOCKED.
+
+
+## 2026-11-29 — Senior Session 33: B2F production compatibility investigation
+
+- Verified PR #12 remains open/draft/unmerged; continued on `senior/m5-b2f-acceptance-2026-11-29`.
+- Read-only production review found eight exposed Jobs SECURITY DEFINER views plus direct anon/auth SELECT on `jobs.job_notices`, `jobs.job_sources`, and `jobs.jobs_live_version`; the direct base-table grants expose additional operational columns.
+- Reviewed static Jobs search and Supabase consumers. Jobs browser uses generated JSON; inspected app clients use public schema; `mail_sent_today()` is called by the mail Edge Function via service_role. External/legacy consumer inventory remains open.
+- Triaged seven SECURITY DEFINER functions and 21 RLS policies using `is_owner_admin()`; policy-aware role conversion and resources public-read split are prerequisites to revoking anon/PUBLIC helper execution.
+- Found client grants on three RLS/no-policy service-only public tables; Edge Functions use service_role. Identified two trigger search_path warnings, pg_net's 28 dependencies and disabled leaked-password protection.
+- Added design-only compatibility/remediation plan and Session 33 report. No production or validation DDL/DML, ACL, RLS, Auth, extension or deployment changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 34: independent validation security-remediation review
+
+- Reviewed the five B2F security migrations already applied to validation and independently checked current validation views, column grants, RLS policies, function modes/ACLs, service-table ACLs, default privileges and security advisor.
+- Confirmed the validation candidate has eight hidden legacy invoker views, seven curated invoker v2 views, safe column-level Jobs grants, invoker `jobs.search`, guarded owner/service count functions, authenticated-only owner helper, trigger functions with no direct client execution, and service-only mail/push tables.
+- Found one untested policy defect: `resources_public_read` still includes `is_owner_admin()` for anon even though anon EXECUTE is revoked; validation resources table is empty. Split policy before production port.
+- Superseded Session 33's broad-revocation recommendation with the validation chain as primary design reference. No production or validation DDL/DML/ACL/RLS/Auth/extension/settings changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 37: B2F candidate CI and regression verification
+
+- Starting verified PR #12 candidate HEAD: `46bbaf84084e87089b1efc86a88921f2c86a82c6`; branch remains `senior/m5-b2f-acceptance-2026-11-29`, PR #12 OPEN / DRAFT / UNMERGED.
+- Updated `.github/workflows/m5-reader-tests.yml` so the candidate branch triggers the offline M5 suite. GitHub Actions run #46 (`46268700643`) passed on SHA `86a387a0a4159d9f78b510200e022f1da847b269`: compileall PASS; unittest discovery **220 passed**. Persistence adapter tests included (9/9).
+- Artifact `m5-reader-tests-86a387a0a4159d9f78b510200e022f1da847b269`, ID `15313391373`, SHA-256 `9aad4d7eac53e219122a5e298173d45534076cc70dac90d14c99a93787ee1b37`.
+- Fixed literal escaped newline in migration recovery README. Refined CI path filters for `supabase/migrations/**`. Follow-up docs/workflow commits: `db9bee764b55ac04a83906ac9b8cf2606b29356f`, `9b923df127406cd7ddc31a7ef08c36164301354a`.
+- The 220-test run is not on the latest final candidate SHA; G-10 remains NOT RUN ON FINAL CANDIDATE. No DB changes; production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Detailed evidence and limitations: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 follow-up — exact candidate regression evidence
+
+- GitHub Actions run #47 (`46268752787`) completed SUCCESS on `9b923df127406cd7ddc31a7ef08c36164301354a`: compileall PASS; offline M5 unittest suite **220 passed, 0 failed, 0 errors**, including 9/9 persistence tests.
+- Raw artifact ID `15313162137`; SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
+- The next commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes workflow path filters only. R-016 updated: offline suite PASS, remaining M4 checks and G-10 reconciliation OPEN.
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 final candidate-head CI confirmation
+
+- Run #48 (`46268947176`) passed on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; 220/220 offline M5 tests PASS, including persistence 9/9.
+- Artifact ID `15313780241`; SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
+- G-10 remains IN PROGRESS pending relevant M4 regression/build checks and full acceptance reconciliation. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+### Session 37 final expanded verification — run #61
+
+- Exact candidate SHA `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`; GitHub Actions run #61 (`46269981463`) SUCCESS, all four jobs.
+- Python M5: 220/220 (persistence 9/9). M4 feeds/vacancy: 30/30. Life Engine: 189/189. M2B composites: 31/31. Roles regression: 6/6.
+- `npm ci`, `npm run build`, bundle budget and route/question-bank integrity checks all PASS. Build generated/exported 1,300 static pages; 31 shards, 51,027 questions, 0 duplicate IDs; R18 58/728; assert-numbers/perf/gallery/preserved-source checks PASS. Non-blocking admin chunk warnings: 1,865/1,864 KB.
+- Real validation PostgREST anon probes: resources HTTP 200; Stage1/Stage2 SELECT HTTP 401 each. Student/owner JWT and persistence REST write/read-back still OPEN.
+- G-10 PASS for candidate regression/build scope; G-09 PARTIAL; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED. Production untouched.
+- Detailed report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 repository-local production consumer inventory
+
+- Static Jobs search uses generated JSON endpoints, not `jobs.search(text)` or legacy Jobs public views.
+- Inspected `lib/bridge.ts` and `lib/feed.ts`: public-schema contracts only, with owner-session/publishable-key RLS access.
+- Inspected Edge Functions: `mail-lifeline`, `push-lifeline`, `feed-fetcher` use server-side service_role and public operational tables; preserve these calls during any future ACL remediation.
+- No production changes. External/legacy API consumers remain unenumerated and are a production rollout blocker.
+
+
+### Session 37 final real PostgREST published/draft test — run #62
+
+- Exact candidate SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`; run #62 (`46270655637`) SUCCESS, all four jobs.
+- Two synthetic resources (one published, one draft) were created in validation only. Actual anon PostgREST returned published and hid draft (HTTP 200). Stage1 and Stage2 anon SELECT returned HTTP 401.
+- Both fixtures were deleted after test; verification returned zero remaining resources and zero remaining synthetic fixtures.
+- Full run #62: M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build, bundle and route checks PASS.
+- G-10 PASS; G-09 PARTIAL (student/owner JWT and Stage1/Stage2 REST write/read-back still open); G-11 PARTIAL; G-12 NOT COMPLETE. Production untouched.
+
+
+### Session 37 production runtime inventory — read-only
+
+- Production Edge Functions feed-fetcher v8, mail-lifeline v4 and push-lifeline v3 are ACTIVE; deployed source exactly matches repository source.
+- All have verify_jwt=false. Feed-fetcher/mail-lifeline enforce the custom x-apexia-key; push-lifeline exposes public subscribe/heartbeat and protects privileged modes.
+- Five active cron schedules and the profile role-escalation, syllabus-map touch and Jobs notice live-version triggers were verified via read-only catalog queries.
+- Public push subscribe/heartbeat uses service_role without user JWT; rate-limit/abuse controls were not established by source review. R-018 added for separate review.
+- No production code, data, ACL, RLS, function, cron or trigger changes. Successful recent function invocations and external consumers remain unverified.
+
+
+### Session 37 production runtime log verification — read-only
+
+- Recent 24-hour production Edge Function HTTP logs: feed-fetcher 48/48 HTTP 200 (avg 16.2s, max 30.9s); mail-lifeline 49/49 HTTP 200 (avg 2.2s, max 4.1s); push-lifeline 49/49 HTTP 200 (avg 2.7s, max 5.6s).
+- Runtime function logs contained only level=log for the three function IDs; no warning/error-level events returned.
+- This confirms HTTP/runtime responses, not successful user-visible delivery. No function was invoked by this session; logs were inspected read-only.
+- Feed-fetcher latency retained as monitoring baseline. Public push subscribe/heartbeat abuse controls remain OPEN under R-018.
+
+
+### Session 37 validation advisor review — read-only
+
+- Security advisor: 15 INFO RLS-enabled/no-policy findings are intentional internal/service-only objects; one WARN for authenticated SECURITY DEFINER `is_owner_admin()` is the documented owner-policy helper; no anon SECURITY DEFINER warning.
+- Performance advisor: 24 unindexed foreign keys, 11 unused indexes and 16 multiple-permissive-policy findings. Resources overlap is expected from owner FOR ALL plus authenticated published/owner SELECT; no policy changes.
+- Findings recorded for separate disposition. No database changes.
+
+
+### Session 37 authenticated integration harness prepared
+
+- Added `scripts/b2f_postgrest_integration.py`: random temporary Auth users; real JWT student/owner RLS reads and writes; actual M5 persistence adapter Stage1/Stage2 REST write/read-back and idempotent retry; REST immutability checks; resource/Auth cleanup.
+- Added optional `validation-auth-postgrest` CI job. Python syntax compile passed on run #63.
+- The real integration step was skipped because protected GitHub Actions secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. No credentials were logged or committed.
+- Owner action required: add validation project's service-role key as that repository secret only; do not use production key or paste it into chat.
+
+
+### Session 37 exact-SHA CI run #63
+
+- Exact SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`; GitHub Actions run #63 (`46272313786`) SUCCESS.
+- M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build; bundle and route checks; anon PostgREST smoke all passed.
+- Optional authenticated JWT/Stage1/Stage2 REST job compiled the harness but skipped live execution because `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured.
+
+
+## 2026-11-29 — Senior Session 39: B2F G-09 / G-11 / G-12 / G-13 independent review
+
+- Starting candidate HEAD `825fa597d32476fdec1032e3ae2d59007c3cfb77`; ending candidate HEAD `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`; PR #12 OPEN / DRAFT / UNMERGED, PR #11 OPEN / DRAFT / UNMERGED.
+- G-09: validation policies and zero fixture counts rechecked; protected secret absent at run #63, so live student/owner JWT and Stage1/Stage2 REST step remains skipped. Hardened harness exact project allowlist and fail-closed cleanup; added seven offline guard tests. Current HEAD CI status pending.
+- G-11: production cron (5 active schedules), Edge Functions (feed-fetcher v8, mail-lifeline v4, push-lifeline v3) and 24h request/latency counts rechecked read-only. Backup/restore/rollback and full lifecycle/monitoring remain open.
+- G-12: independent risk-disclosure report published; G-12 complete for the report deliverable, not M5 acceptance.
+- G-13: NOT ACCEPTED; exact O1–O7 checklist not found in accessible repo/library records; owner decision pending.
+- No production writes, validation database writes, migrations, Auth users, deployments or merges. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md`.
+
+| 2026-11-29 | 40 | Senior — B2F live-state reconciliation | Recovered master protocol and Session 39; verified live PR #12 HEAD 401a9a8 and ten documentation-only commits after implementation SHA 7829316; rechecked validation migration ledger, policies and zero fixture counts. Updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and archive index. No code/DB/production changes. G-09/G-11 partial; G-13 pending owner O1–O7. B2F NOT SEALED; B2G BLOCKED. | [Session 40 report](session-reports/SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) |
+
+
+## 2026-11-29 — Senior Session 42: B2F relay recovery and post-integration recheck
+
+- Starting PR #12 head `63aed434cb68cd6721e36ddecc432b1a86eb4738`; branch `senior/m5-b2f-acceptance-2026-11-29`; PR remains OPEN / DRAFT / UNMERGED, stacked on PR #11.
+- Compared tested SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` to current head: 22 commits ahead, project-control/session-report-only paths.
+- Independently inspected run #65 / `46272954725`, attempt 2: all five jobs passed; authenticated JWT and Stage1/Stage2 service-role REST integration succeeded on exact SHA `7829316...`.
+- Read-only validation counts: resources 0; exact Stage1 synthetic fixture 1; exact Stage2 fixture 1; both immutability triggers enabled. Cleanup remains unexecuted pending explicit owner approval.
+- Rechecked production/validation security advisors and backup runbook. Production unchanged; backup/restore, external consumers, end-user delivery, R-018 and O1–O7 owner decisions remain open.
+- Added Session 42 report and indexed it. Updated CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER and MASTER_ROADMAP. No application, migration, database, deployment or merge changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `session-reports/SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md`. Report file commit: `b15ead3bd4e03e75a77fffca798f77e557056727`. The final control-record commit SHA is the ending branch SHA for this session.
+
+
+## 2026-11-30 — Senior Session 45: B2F relay bootstrap and validation audit
+
+- Re-read governing master prompt, project-control records, archive README and Sessions 42–44.
+- Verified PR #12 head `e5214702397edeb8da295342fd034efb7231cd7d`; 49 commits beyond tested SHA `7829316...` are documentation/control-only. Run #65 attempt 2 independently fetched; all five jobs SUCCESS on `7829316...`.
+- Validation Supabase is ACTIVE_HEALTHY PostgreSQL 17.12 with 11 migrations; R-018 table/RPC exist, but no Edge Functions are deployed. R-018 migration file is absent from current GitHub tree; checked-in push-lifeline source lacks the proposed abuse controls. No deployment performed.
+- G-09 PASS (validation scope); G-10 PASS on exact tested SHA; G-11 PARTIAL / OPEN; G-12 report deliverable complete only; G-13 NOT ACCEPTED pending O1–O7. B2F NOT SEALED; B2G BLOCKED.
+- No DB writes, deployments, secrets, cron, billing, merge or production changes. Session report indexed; next action is validation-only R-018 source hardening subject to owner approval, then G-11 backup/restore and G-13 checklist recovery.
+
+
+## 2026-11-30 — Senior Session 46: hardened push-lifeline
+
+- Owner approved preparation/testing/deployment to validation only. Prepared hardened public subscription lifecycle handler and Deno unit tests. All send modes return 503; no VAPID/feed secret needed for validation-only mode and no notifications can be sent.
+- Controls: 8 KiB body cap; strict origin/method; provider HTTPS host allowlist; cryptographic key validation; ownership proof; rate limit via R-018; ignores client IP headers; fail closed.
+- Deno not installed and no connector HTTP invocation action is available, so unit/hosted tests are explicitly NOT RUN until a suitable runner and invoke route are available.
+- Production untouched; G-11/G-13 open; B2F not sealed.
+
+
+## 2026-11-30 — Senior Session 47: validation push-lifeline deployment
+
+- Deployed `push-lifeline` version 1 ACTIVE to validation project `pvrkpqtajiitmogvorwz`, function ID `82591af3-3a6b-4ce0-a767-0e76d17c4c69`, bundle SHA-256 `24cbdcf0d5b505a82117cfd8953e97b4388738c0bd958280c844f6df9825ff1c`. No previous function existed.
+- Hardened lifecycle only; all delivery modes 503; no VAPID/feed key use or outgoing pushes. Node helper smoke test 16 assertions PASS; deployment bundle/status/source retrieval PASS. Deno suite and hosted HTTP tests NOT RUN (no invoke path).
+- Database post-check: push_subscriptions, push_rate_limits, push_log all zero. No synthetic writes, production untouched, client remains pointed at production endpoint.
+- G-11/G-13 open; B2F not sealed; B2G blocked.
+
+| 2026-11-30 | 54 | Senior — B2F G-11 split staging plan / Android Codespaces limitation | Owner authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PG17 restore design; owner reports GitHub Support confirmed recurring Android Codespaces blank setup issue, so no further Codespaces/PRoot attempts. Read governing prompt, current control records, Sessions 52–53, candidate workflow and branch. No bucket/upload/export/workflow/DB/billing/secret change. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md`.
+
+| 2026-11-30 | 55 | Senior — B2F G-11 free-tier clarification / GitHub runner boundary | Owner reiterates personal/free-tier GitHub and Supabase with no payment method; existing GitHub billing screenshot already recovered from Library in Session 53. Re-reviewed candidate M5 workflow: avoid modifying it because selected paths trigger full regression/build jobs; candidate-only workflow_dispatch requires default-branch availability while PR #12 remains unmerged. No workflow/resource/data/billing/secret changes or runs. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md`.
+
+## 2026-11-30 — Senior Session 56 — B2F G-11 backup/restore runbook design
+
+- Added `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md` and indexed the session report.
+- Scope: documentation-only. No production/validation SQL, export, Storage operation, workflow run/change, secret/billing change, restore, rollback or deployment.
+- Design commit: `8be6a72117c5654b4fac324377a7e6129b0ff546`; session report commit: `51bf84df29ed3cd8aead7143ca754fca5a835e34`; archive index commit: `cb8f96cbdf66b0e6c06a9f847e6e532c926e0f6e`; control-record commits: CURRENT_STATE `f995416fb949ee4bb4cddd11b20a21fb7ed4395a`, BLOCKERS `02db4e2ad51aed97136b98ca1e6bc763aa6d750b`, ACCEPTANCE_GATES `a09c720a9cccbd23a1001e9f64092c408a224709`.
+- Gate: G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Next: prepare exact Stage A read-only catalog query set and obtain explicit owner approval before any production query.
+
+
+### Session 56 follow-on — Stage A query proposal
+
+- Added `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` with nine exact metadata-only SELECT statements for owner review; no production query was run.
+- Proposal commit: `87b04f184c77e578ec51117242a8fa0d34b545ea`.
+- Owner decision needed: approve or decline Q1–Q9 exactly as written. This approval does not include dump/export, application row reads, DDL, writes, Storage/Auth extraction, upload, workflow or restore.
+\n\n## 2026-11-30 — Senior Session 57: B2F G-11 Stage A production catalog inventory\n\n- Owner explicitly approved work across G-11 Stages A–F. Confirmed production project metadata as `apexia Project` (`grpljrehqhauydoxvgwx`, PostgreSQL 17.11) and kept `apexia-b2f-validation` untouched.\n- Executed Q1–Q9 metadata-only SELECTs and six aggregate catalog summaries. Redacted results: 12 non-system schemas; public 27 tables; jobs 19 tables/8 views/7 sequences; auth 27 tables; storage 10 tables; 7 extensions; 136 routines/13 SECURITY DEFINER; 51 RLS policies; 31 roles/5 BYPASSRLS/1 SUPERUSER; 29 default ACL records; Realtime publication with no membership rows.\n- Important qualification: connector reported `postgres` for current/session role, so query text was read-only but role privilege was not restricted. Stage A PARTIAL / QUALIFIED pending strict read-only revalidation and object-level export manifest.\n- No application rows, Auth identities, Storage object bytes, credentials or secrets queried. No production write, dump, encryption, Storage operation, Actions workflow, restore, rollback, billing/secret change or deployment.\n- Stages B–F remain NOT STARTED/BLOCKED by export-path/manifest, unverified quota and zero-dollar stop, independent retention, and isolated runner constraints. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 OPEN / DRAFT / UNMERGED.\n- Report: `session-reports/SESSION-2026-11-30-57-senior-B2F-G11-stage-A-catalog-inventory.md`.\n\n\n### Stage A read-only transaction revalidation — 2026-11-30\n\nAfter the initial query batch, Q1–Q9 were each rerun with the exact SELECT statement enclosed in `BEGIN TRANSACTION READ ONLY; ... COMMIT;`. A separate probe confirmed `transaction_read_only=on` while the connector role remained `postgres`. All nine wrapped queries returned successfully: Q1 1 row; Q2 12 schemas; Q3 114 relation objects; Q4 7 extensions; Q5 136 routines; Q6 51 policies; Q7 31 roles; Q8 29 default-privilege records; Q9 1 publication record. This enforces a read-only transaction boundary despite the elevated role and supersedes the earlier concern that no read-only execution boundary had been verified.\n\n**Correction:** the inventory contains **12**, not 11, non-system schemas. Q3 returned 114 catalog relation objects. The initial Stage A summary/report wording is corrected by this addendum. The object-level include/exclude manifest is still not complete; Stage A remains PARTIAL / OPEN until classification and dependencies are documented. No application rows, Auth identities, Storage object bytes, credentials or secrets were queried; no writes occurred.\n
+
+## 2026-11-30 — Senior Session 58 — B2F G-11 catalog manifest and Box retention
+
+- Read ApexjobmasterGPT.md v2.0 and recovered Sessions 54–57 from the candidate branch; the supplied handover ended at Session 53.
+- Verified production project metadata (PostgreSQL 17.11, ACTIVE_HEALTHY) and Supabase organization Free. Validation project untouched.
+- Ran supplementary catalog-only queries in explicit READ ONLY transactions. Inventory: 12 non-system schemas; 114 relations; 46 public/jobs base tables; eight jobs views; seven installed extensions; 136 routines / 13 SECURITY DEFINER; 17 enabled user triggers; 17 custom types; 71 FKs; 37,828,275-byte database (~36 MB), ~22 MB public/jobs base-table storage.
+- Identified four public-table FKs to auth.users and auth.users custom trigger on_auth_user_created → public.handle_new_user. Exact export allowlist and column sensitivity review remain open.
+- Created inventory proposal at docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md (commit 5fc5de09a64926fd724d22dfb0697d460a8cf9fc).
+- Verified Box account capacity 10 GiB / 0 used; APEXIA-B2F-Backups and seven subfolders; zero collaborations and no current shared link returned. Binary attachment upload route max 50 MB. No upload.
+- No production writes, validation DB operation, dump/export, encryption/checksum, Storage operation, workflow run/change, restore, rollback, secret/billing change, deployment or app-code change.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 last recorded OPEN / DRAFT / UNMERGED; no merge.
+- Full report: session-reports/SESSION-2026-11-30-58-senior-B2F-G11-catalog-manifest-and-Box-retention.md.
+
+
+### Session 58 catalog arithmetic correction — 2026-11-30
+
+A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL types (auth 9 + net 4 + realtime 5 + storage 1), not 17; and 38 unique constraints (auth 12 + cron 1 + jobs 12 + public 12 + storage 1), not 37. The detailed inventory and mutable control summaries were corrected; the Session 58 report carries this correction addendum. Other reported totals are unchanged.
+
+
+### Session 58 follow-on — column-level metadata risk classification
+
+- Read-only information_schema.columns query (BEGIN TRANSACTION READ ONLY / COMMIT) returned 535 column definitions across 54 public/jobs relations (46 base tables + eight views).
+- Identified metadata-based sensitivity candidates: personal profiles and DOB/location/qualification; student attempts/answers and activity; email queue/log recipient/body; push endpoint/subscription JSONB; audit detail; editorial upload/version content; site_settings JSONB; jobs contact/payload/diagnostic/watch configuration; feed raw payload; Storage path references.
+- No row values, defaults, function bodies, secret values, Auth identities, Storage bytes or cron command bodies were read. No export or writes.
+- Full table-specific classification: docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. Exact export allowlist remains unapproved.
+
+
+### Session 58 follow-on — official Supabase Auth migration route review
+
+- Reviewed current official Supabase CLI db dump reference: default CLI dump filters out managed auth/storage/extension schemas; default schema dump omits data and custom roles unless explicit flags are used.
+- Reviewed current Supabase Auth migration KB (updated 2026-11-23): the full auth schema, including users and password hashes, can be migrated between projects using a full dashboard backup or SQL export/import via pg_dump/psql; no universal auth-only script is provided.
+- Reviewed User Management docs: auth.users and auth.identities can be exported via SQL Editor CSV.
+- Restore implications: preserve Auth UUIDs/identity links before restoring public data; recreate/verify auth.users on_auth_user_created → public.handle_new_user; plan for user reauthentication if destination signing keys differ; do not copy asymmetric signing-key private material.
+- No Auth rows, identities, password hashes, sessions, MFA data, signing keys or provider secrets were queried. No export/import or restore occurred.
+- References: https://supabase.com/docs/reference/cli/supabase-db-dump ; https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects ; https://supabase.com/docs/guides/auth/managing-user-data .
+
+
+### Session 58 export-manifest proposal
+
+- Created docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4) for owner review.
+- Proposal enumerates 27 public tables, 19 jobs tables, eight jobs views, seven sequences, separate Auth export/import, Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and sensitive-data handling.
+- Proposal status: NOT APPROVED FOR EXPORT. No row-value read, production role/grant change, Actions run, export, encryption, checksum, upload, restore or rollback.
+
+
+## 2026-11-30 — Senior Session 59 — G-11 owner approval and Auth/Storage inventory
+
+- Owner explicitly approved the B2F G-11 export manifest scope. Manifest status changed to OWNER APPROVED SCOPE — EXECUTION GATES OPEN.
+- Read ApexJobMasterGPT.md v2.0 and recovered Session 58 plus current control records; owner has discontinued junior work; senior/sole developer workflow continues.
+- Production Auth read-only metadata: 27 base tables / 275 columns; no Auth values, identities, password hashes, tokens, MFA secrets or provider secrets queried. Full Auth table list and restore safety treatment added to manifest.
+- Production Storage read-only metadata: one public resources bucket, 20 MiB limit, PDF/PNG/JPEG/WebP MIME allowlist; exact count one bucket / zero storage.objects; four bucket-scoped policies. No object bytes/names read.
+- Box account active, 10 GiB / 0 used; APEXIA-B2F-Backups has seven subfolders and no files. No backup upload.
+- GitHub Actions current $0 hard stop/usage headroom not verifiable; no workflow run/rerun/change. Supabase org detail query denied; org Storage headroom unknown.
+- Latest observed candidate M5 workflow #46303021099: Python/M4/validation anon/authenticated jobs passed; candidate build failed at preserved-lesson source lock due components/PushSetup.tsx. No fix/run performed.
+- PR #12 and #13 remain OPEN / DRAFT / UNMERGED. No production writes, exports, encryption, checksum, upload, restore, rollback, billing/secret changes or deployment.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: session-reports/SESSION-2026-11-30-59-senior-B2F-G11-owner-approved-scope-and-execution-gates.md.
+
+
+### Session 59 end-of-session SHA verification
+
+- Start: 903cc2a188835bb023dbf7ed3d51d203f325448d.
+- End: ed4f96c4f0a7594059db1779eb5a500d9865198e, confirmed as PR #12 head SHA.
+- PR #12 and PR #13 remain open/draft/unmerged.
+
+
+### Session 59 Supabase organization metadata correction
+
+The first get_organization call used the slug instead of the organization ID and returned a permission error. Retried with exact ID wuybwxrpvosubgrekkdt returned organization apexia, plan=free. list_projects returned exactly production apexia Project and apexia-b2f-validation. Organization-wide Storage usage/headroom is not exposed by these metadata calls and remains unverified. No project/bucket/billing changes.
+
+
+### Session 59 follow-on — cron and Edge Function metadata
+
+Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
+
+Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
+
+
+| 2026-11-30 | 60 | Senior — B2F GitHub $0 Actions budget screenshot reconciliation | Owner supplied screenshots showing existing Actions $0 budget / Usage blocked; a second budget creation attempt was blocked by missing payment method. Confirmed no payment method will be added, no further budget setup is needed, and no Actions runs should occur without verified free allowance. Corrected process: prior duplicate-budget instruction was unnecessary. No Actions/billing/secret/Supabase/export/restore/merge/deployment action. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: [Session 60](session-reports/SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md) |
+
+| 2026-12-01 | 71 (follow-on) | Senior — native Termux PostgreSQL 17 dependency inventory | Owner ran consolidated read-only inventory: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; ICU not detected; Readline 8.2, zlib 1.3.1, OpenSSL 3.6.5, libxml2 2.15.4; 98 GB underlying filesystem available (not app quota). No package changes/source build/DB access. Native build remains unproven; next is research-only on release-tarball dependencies and Android/Bionic portability. | [Session 71 report](session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) |
+
+| 2026-12-01 | 71 (route disposition) | Senior — reject native Termux PG17 source build | PostgreSQL 17 official docs require Flex/Bison/Perl (missing); ICU can be disabled with feature loss, zlib should remain. Official Termux PG recipe refuses on-device build and uses Android-specific host build; Termux guide expects host/NDK and warns not all packages build on-device. Do not install/build on phone. Next candidate: synthetic-only PG17 client verification in existing Cloud Shell, subject to zero-billing/project and mobile checks. G-11 remains OPEN/BLOCKED. | [Session 71 report](session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) |
+
+
+| 2026-12-01 | 72 | Senior — owner-directed G-11 deferral and safe preservation | G-11 moved to DEFERRED / OPEN / NOT SEALED; retained existing GitHub catalog/source/runbook evidence and added a non-sensitive Box preservation register. No production data, Auth values, Storage bytes, secrets or binary archive copied; no export/encryption/checksum/DB write/restore/Actions/billing/deployment. B2F NOT SEALED; M5 NOT ACCEPTED. “M2-G” needs clarification against B2G before next-stage activation. | [Session 72 report](session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md) |

@@ -1,8 +1,29 @@
+## Session 71 native Termux build research — 2026-12-01
+
+Official Termux PostgreSQL package recipe explicitly rejects on-device builds and contains Android-specific configuration/patches; Termux build docs expect host build/NDK tooling. Do not run the package build system on-device. A direct upstream PG17 compile is unproven; next step is read-only dependency inventory only. See Session 71 report and D-B2F-G11-013 addendum.
+
+## Senior Session 71 — Native Termux route resumed (2026-12-01)
+
+The owner exited the existing Ubuntu PRoot shell with `exit` and returned to the original Termux F-Droid shell (`0.119.0-beta.3`, `aarch64`). Read-only checks confirm no PostgreSQL package or `pg_dump`/`pg_restore`/`psql` binaries are installed; the configured native Termux mirror offers PostgreSQL 18.7 and `libpq` 18.7, not PG17 in the inspected results. Do NOT install PG18: Supabase databases are PG17.11/17.12 and a newer-major dump is not a safe assumed restore path into an older major server. The native shell is a distinct route from Ubuntu/PRoot; this does NOT reverse D-B2F-G11-003 or authorize PRoot experiments. Investigate a native Android ARM64/Bionic PostgreSQL 17 client build from official sources first; no package update/install, source download, compile, database access or data transfer yet. Preserve all prior Colab/Cloud Shell/Codespaces/Actions/Supabase/Neon/Box constraints in Session 71 report. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md`.
+
+## G-11 Android/Termux continuity — Senior Session 62 (2026-11-30)
+
+**IMPORTANT — DO NOT RESTART TERMUX SETUP OR PRoot PG17 EXPERIMENTS.** The owner already completed Termux F-Droid + Ubuntu 24.04.5 ARM64 PRoot setup and more than one day of related work (owner-reported). Sessions 49–52 document environment setup, PGDG configuration, APT simulations and package-script review. Session 52 explicitly decided not to install PG17 in this PRoot environment because the package helper still requests service start and the policy/rollback path could not be proven safe. Session 54 explicitly says not to repeat PRoot package experiments or Codespaces setup. Session 61's generic client-only APT simulation is withdrawn: the captured output proposes 4 upgrades / 71 new packages including PostgreSQL server, systemd, cron, DBus and core-library upgrades. Do not run it. See Session 62 and D-B2F-G11-003. Any reconsideration requires materially new evidence, complete prior-history review and explicit owner approval. Continue via repository-level alternative route analysis; no owner terminal action is currently required.
+
+## B2F Android-only G-11 continuity — Senior Session 50 (2026-11-30)
+
+Session 50 achieved a zero-upgrade PostgreSQL 17.12 package simulation (0 upgrades, 24 new packages, 0 removals) by explicitly pinning the four installed core-library versions. This is simulation only. The downloaded postgresql-common maintainer script was inspected; it creates createcluster.conf and contains guarded service-start paths. The existing policy-rc.d (exit 101) remains unchanged. The version-specific postgresql-17 package script must still be inspected for automatic cluster creation. Resume with download-only `apt-get download postgresql-17` inside the existing Ubuntu PRoot shell. No PostgreSQL installation, cluster, service, database export or restore has occurred. Production/validation remain untouched; G-11 OPEN; B2F not sealed.
+
+
+## B2F Android-only G-11 continuity — Senior Session 49 (2026-11-30)
+
+The owner is using Android/Termux only and requires zero cost. Session 49 established Ubuntu 24.04 PRoot and configured signed PGDG ARM64 package metadata for PostgreSQL 17.12. Termux's native repository exposes PostgreSQL 18.7 only, not PG17. Ubuntu installation simulations still require four core library upgrades and full systemd; no PostgreSQL install was run. The next agent must resume from the pending constrained simulation recorded in Session 49. Production and validation remain untouched; G-11 is still OPEN and B2F is not sealed.
+
 # Apexia Jobs — Project Control Centre
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
 **Bootstrap merge:** `a783d659443953086eeda0f5bfd82b35f5542788` (PR #2)  
-**Last verified:** 2026-11-27 (Senior Session 23 — B1 evidence phase sealed COMPLETE WITH QUALIFICATIONS; B2 not started)
+**Last verified:** 2026-11-29 (Senior Session 34 — independent validation security-remediation review; no database changes)
 ## Purpose
 
 This directory is the durable, working project memory for Apexia Jobs. It coordinates the job-source catalogue, competitive-examination inventory, syllabus research handoff, reader engine, evidence, risks, junior assignments and milestone acceptance.
@@ -70,6 +91,10 @@ The senior controls task selection, scope, allowlisted files, priority, branch/b
 
 Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain language, mobile-first navigation, readable typography, meaningful grouping, accessible tap targets and clear evidence/status language. Avoid a visual redesign until the underlying authority, route and exam records have been audited; do not make an unreliable catalogue look complete through design.
 
+## B2F continuity — Session 34
+
+Session 34 supersedes Session 33's initial broad-revocation recommendation. The existing validation security migration chain is the primary design reference: old Jobs views are security_invoker and hidden; seven curated v2 views use column-limited grants; jobs.search and owner count functions are invoker; is_owner_admin remains authenticated-only; internal mail/push tables are service-only. One validation gap remains: resources_public_read still calls is_owner_admin from an anon policy while anon EXECUTE is revoked, and validation resources has zero rows. Split/test this before production. The latest owner-directed B2F work remains on draft PR #12 (`707e20525422adc0b75df7b55d0f0b462693b017` at the last pre-archive-index-sync check; open, unmerged, stacked on PR #11). Session 33 added `docs/project-control/B2F_PRODUCTION_SECURITY_COMPATIBILITY_REMEDIATION_PLAN.md`; Session 34 revised it to match the validation migration chain and documented the resources policy defect. Both reports are indexed. The review found exposure beyond the eight Jobs views: three Jobs base tables and three service-only public tables also have anon/auth grants. Static Jobs search uses generated JSON; no dependency on the legacy Jobs views/RPC was found in reviewed source, but external/legacy consumers still require inventory. Policy-aware `is_owner_admin()` restrictions, trigger preservation, service_role Edge Function access, backup/restore, real JWT/REST and exact-SHA tests remain open. Production and validation are unchanged; B2F NOT SEALED and B2G BLOCKED.
+
 ## Key files
 
 - `session-reports/README.md` — indexed session archive and report requirements. Each meaningful agent session adds a separate dated report; this is distinct from task submissions and implementation files.
@@ -83,3 +108,8 @@ Keep the owner-locked gold/yellow and warm-cream visual system. Prioritise plain
 **Current B1 disposition:** B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under owner instruction. Global R1 completeness remains PARTIAL / OPEN under PC-B-001 and PC-B-005; G-01 is not passed. B2 is next but has not been started.
 
 **B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07. B2 remains not started.
+
+
+## B2F continuity update — 2026-11-29
+
+The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-33 head is `fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
