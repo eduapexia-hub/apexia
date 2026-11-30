@@ -27,12 +27,12 @@ The command is standalone and is deliberately not wired into `npm run build` or 
 - Strict calendar-date validation for populated vacancy and notice dates; null/empty dates remain allowed.
 - Notice-to-vacancy matching using the existing exact memo/reference rule, with exact no-memo title fallback only. Display slugs are not join keys.
 - Register member-array equality with relation rows, without inventing the meaning of `total` or `named`.
-- CSV/JSON identity and field parity. Authorities allow whitespace-equivalent values only; exams and posts require strict field equality.
+- CSV/JSON identity and field parity against explicit ordered public CSV projections, using the documented legacy `cell()` serializer. JSON-only fields are allowed outside each declared projection.
 - Regression fixtures for RFC-4180 quoted/multiline cells, escaped quotes, malformed quotes, optional dates, leap days and invalid calendar dates.
 
 ## Expected current disposition
 
-The Session 76 owner-run execution on Node.js v24.22.3 at SHA `d8cad70001b9a48d4de221022497d0d78c292a06` returned BLOCKED (8 checks passed, 4 warnings, 16 failures). In addition to 41 substantive exam JSON/CSV differences (25 `stages`, 12 `subjects`, 4 `posts_covered`), the validator found header mismatches: authorities JSON includes `name_bn` and `contact_source` absent from CSV; posts JSON includes `department_slug` absent from CSV. Session 74 previously reported authority whitespace-only differences and posts parity PASS; reconcile that historical result against the exact snapshot history rather than silently replacing it. The validator is intentionally fail-closed and does not rewrite either source.
+Session 76's initial validator run returned BLOCKED (8 passed, 4 warnings, 16 failures), but Session 77's read-only source audit established that two header failures were false positives: authorities and posts CSVs are declared projections, not full JSON mirrors. It also established that all 41 raw exam differences are exactly the legacy `cell()` newline-to-` | ` serialization, already present in the initial M1b export. At SHA `d8cad70001b9a48d4de221022497d0d78c292a06`, all three datasets have exact declared projection headers and zero residual value differences after the legacy serializer. The validator has been corrected to encode those contracts; its corrected runtime execution is pending and must be captured before acceptance.
 
 The validator also reports missing exam/post source URLs, unresolved WB-DA denominator semantics and absent vacancy-post links as warnings. Those warnings remain B2G-1 acceptance issues; they are not evidence that the underlying facts are verified.
 
@@ -40,6 +40,7 @@ The validator also reports missing exam/post source URLs, unresolved WB-DA denom
 
 - The validator never edits canonical JSON/CSV or generated pages.
 - Do not run `app/jobs/_gen/feeds.mjs` or the full build as a substitute for this read-only check; feed generation writes outputs.
-- Do not update exam CSV from JSON, normalise source text, publish departments, create vacancy-post edges or alter trust labels as part of validator work.
+- Do not update exam CSV from JSON, rewrite canonical strings, publish departments, create vacancy-post edges or alter trust labels as part of validator work.
+- The validator checks the ordered projection headers and the legacy `cell()` output; it does not claim CSV is lossless or a complete mirror of every JSON field.
 - A passing validator would establish only the implemented structural checks and parity. It would not prove official-source correctness, completeness, source provenance, register denominator meaning or department reconciliation.
-- Session 76 recorded the exact commit SHA, Node version, commands and result. The shell exit code was not separately captured; the validator source sets exitCode=1 on failures, so 1 is expected but not independently confirmed. Full output and details are in `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. B2G-1 remains BLOCKED / NOT ACCEPTED.
+- Session 76 recorded the exact commit SHA, Node version, commands and result. The shell exit code was not separately captured; the validator source sets exitCode=1 on failures, so 1 is expected but not independently confirmed. Full output and details are in `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED; corrected validator runtime evidence is pending.
