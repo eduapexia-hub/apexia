@@ -202,3 +202,8 @@ References:
 The four public-table FKs require the matching Auth UUIDs to exist before application data is restored. The custom auth.users trigger on_auth_user_created must be recreated and verified after public.handle_new_user is restored. Auth exports include highly sensitive user/identity/password-hash data; no Auth rows or secret material were read. Project signing keys are separate and may invalidate existing sessions/tokens after migration; plan for user reauthentication rather than copying private signing keys.
 
 Auth table scope, identity/session/MFA preservation, destination compatibility and the exact export/import method remain open for owner approval. Do not infer that the default CLI dump alone is a complete platform backup.
+
+
+### Session 58 — owner-review export manifest prepared
+
+The proposed object-level export scope is now written in B2F_G11_EXPORT_MANIFEST_PROPOSAL.md. It separates public/jobs application data, sensitive Auth migration, Storage configuration/objects, extension-owned schemas, cron schedules, Vault secrets, roles/RLS, functions and managed-service configuration. The proposal is NOT APPROVED FOR EXPORT. Do not run any dump, row-value scan, credential change, Actions workflow or upload until the owner approves the exact scope and the zero-cost/export/crypto/restore preconditions pass.
