@@ -1,3 +1,16 @@
+## New report — 2026-11-30 (Session 61)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md](SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md) | Senior — G-11 client-only PostgreSQL export and crypto rehearsal | Official research identifies an ARM64 PG17 client-only package candidate, distinct from the rejected server install; Supabase IPv6/pooler constraints documented; non-secret GPG AES256 round-trip and tamper rejection passed in model container; Box manual encrypted upload remains conditional. No package install, DB export, upload, Actions, restore or production change. |
+
+## New report — 2026-11-30 (Session 60)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md](SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md) | Senior — GitHub $0 Actions budget screenshot reconciliation | Screenshots show an existing account Actions budget at $0.00 / Usage blocked; duplicate budget creation was unnecessary and triggered a missing-payment-method warning. Owner declines payment setup; no Actions run or billing change. |
+
+
 ## New report — 2026-11-30 (Session 59)
 
 | Report | Agent / task | Summary |
