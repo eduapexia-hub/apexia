@@ -384,3 +384,10 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Status:** Investigation authorized within existing scope; installation/build/DB access not authorized by this decision. G-11 remains OPEN/BLOCKED.
 - **Affected records:** Session 71 report, CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES, WORK_REGISTER, SESSION_LOG, project-control README and session archive index.
 
+
+### D-B2F-G11-013 addendum — official Termux build recipe rejects on-device PostgreSQL builds
+
+- **Date:** 2026-12-01
+- **Evidence:** Official Termux PostgreSQL build recipe contains Android-specific configuration and an explicit `TERMUX_ON_DEVICE_BUILD` guard that exits with “not safe for on-device builds”; Termux build docs describe host build/NDK requirements. PostgreSQL upstream build requirements include make, C11 compiler, Flex, Bison, Perl and archive tools.
+- **Decision refinement:** Do not use the official Termux package build system on the phone. A separate manual upstream PG17 compile remains only a feasibility hypothesis; perform read-only dependency inventory before deciding whether it is viable. No install/download/compile is authorized by this refinement.
+- **Sources:** https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/Build-environment ; https://github.com/termux/termux-packages/wiki/Building-packages ; https://www.postgresql.org/docs/current/install-requirements.html .
