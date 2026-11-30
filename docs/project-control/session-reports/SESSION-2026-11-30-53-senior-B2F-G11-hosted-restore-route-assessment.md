@@ -9,6 +9,8 @@
 **Verified candidate HEAD after control-record updates (before this final report metadata commit):** `648498bf4aeaf5660c1b1378d142220fea142604`  
 **Workstream:** M5 → B2 → B2F → G-11 / B2F-BACKUP-001  
 **Change scope:** Project-control documentation only. No workflow, source, database, secret, deployment, billing or production change.
+**Candidate branch HEAD after billing/Supabase project-control synchronization (before this report metadata commit):** `f05dd9fd5edf4eb8196b97664734bf828285a6dc`  
+
 
 ## Objective and scope
 
