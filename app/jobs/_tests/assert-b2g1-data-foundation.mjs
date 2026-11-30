@@ -138,6 +138,10 @@ function compareParityForFixture(jsonRows, csv, whitespaceEquivalent) {
 }
 
 runRegressionFixtures();
+if (process.argv.includes("--fixtures-only")) {
+  console.log("B2G-1 regression fixtures: PASS");
+  process.exit(0);
+}
 
 const authorities = readJson("public/data/jobs/authorities.json");
 const exams = readJson("public/data/jobs/exams.json");
