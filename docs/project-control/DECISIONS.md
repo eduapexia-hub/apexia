@@ -278,3 +278,15 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Storage evidence:** one public bucket named resources; 20 MiB maximum object size; PDF/PNG/JPEG/WebP allowlist; zero storage.objects rows; four bucket-scoped read/write/update/delete policies recorded in the manifest.
 - **Limits:** Approval does not waive verified $0 hard-stop and current GitHub Actions headroom, least-privilege export credential/path, encrypted processing and separate key custody, Box transfer/retrieval rehearsal, isolated PostgreSQL 17 restore and rollback evidence. No production role/grant change, unencrypted upload, live validation/production restore, PR merge or deployment is authorized by this decision.
 - **Status:** OWNER APPROVED SCOPE — EXECUTION GATES OPEN.
+
+
+## D-B2F-G11-003 — Preserve completed Termux work; discontinue PRoot PostgreSQL server route
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's explicit continuity instruction in this session, supported by Senior Sessions 49–52 and 54; owner reports more than one day spent on the existing Android/Termux/Ubuntu work.
+- **Decision:** Treat Termux F-Droid and Ubuntu 24.04.5 ARM64 PRoot setup, PGDG source/key configuration, baseline utilities, package simulations and package-script investigation as already completed historical work. Do not ask the owner to reinstall/recreate this environment or repeat setup/diagnostics. Do not install PostgreSQL 17 server/client, create/start/stop a PG cluster/service, or repeat package-script experiments in this PRoot environment on current evidence. Session 52 explicitly discontinued this route because the maintainer-script service-start path and rollback safety could not be proven. Session 54 reinforced the no-repeat instruction.
+- **Session 61 correction:** withdraw the generic `apt-get -s install --no-install-recommends postgresql-client-17` next-step request. The captured Library output proposes 4 core-library upgrades and 71 new packages, including the PostgreSQL 17 server, systemd, cron, DBus and service components. It is not client-only and must not be executed. The earlier Session 50 pinned simulation (0 upgrades / 24 new / 0 removed) was simulation-only, included the server, and does not override the Session 52 no-install decision.
+- **Reopening condition:** only materially new evidence that resolves service-start and rollback safety may justify reconsideration; any distinct alternative must first be researched against the complete prior reports and approved explicitly by the owner before a new terminal action. Prefer the split hosted restore route only after all zero-cost, hard-stop, encryption, independent-retention and isolated-restore gates pass.
+- **Reason:** avoid destructive/repetitive work, protect the owner's existing environment and effort, and preserve the zero-cost/production-safety boundary.
+- **Status:** ACTIVE — standing continuity constraint.
+- **Evidence:** Sessions 49, 50, 51, 52, 54, 61, 62; Library `Pasted text.txt` simulation output; full reconciliation in Session 62 report.
