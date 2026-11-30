@@ -76,3 +76,15 @@ Prepare the exact Stage A read-only catalog query set and manifest template for 
 ## Handover
 
 A fresh senior should read this report and `B2F_BACKUP_RESTORE_DESIGN.md` before any G-11 execution. Continue with documentation/review until the owner approves the exact Stage A production query set. Do not assume that the current branch HEAD, PR metadata, Actions headroom or budget stop setting has been independently reverified here.
+
+
+## Repository-record verification addendum
+
+After the initial report commit, the archive index and canonical project-control records were updated on the same candidate branch:
+- Archive README index: `cb8f96cbdf66b0e6c06a9f847e6e532c926e0f6e`.
+- CURRENT_STATE: `f995416fb949ee4bb4cddd11b20a21fb7ed4395a`.
+- BLOCKERS: `02db4e2ad51aed97136b98ca1e6bc763aa6d750b`.
+- ACCEPTANCE_GATES: `a09c720a9cccbd23a1001e9f64092c408a224709`.
+- SESSION_LOG: `47e538110baa97fc49dc127fd48187b62ccbcf89`, followed by commit-reference correction `4456fcb946e752a1dd37847da7b03180f5342ff6`.
+
+Read-back verification fetched the design document, this report, archive README and all four control records from the named candidate branch. The connector did not provide the branch parent/start SHA; no unsupported starting-HEAD claim is made.
