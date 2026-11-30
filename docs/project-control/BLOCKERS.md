@@ -197,3 +197,10 @@ The object-level classification identifies four public-table FKs to auth.users a
 Box is selected as the independent-retention candidate. Account metadata reports 10 GiB capacity and 0 used; the backup vault and seven subfolders are verified with zero collaborations and no current shared link returned. The ChatGPT-to-Box binary attachment route is limited to 50 MB. No encrypted backup has been created or uploaded.
 
 The production database remains unchanged. No dump/export, encryption, checksum, Storage operation, Actions workflow, restore, rollback, secret/billing change or deployment occurred. GitHub Actions hard-stop/current headroom and organization-wide Supabase Storage headroom remain unverified. G-11 remains PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+### Session 58 follow-on — column metadata risk findings
+
+A read-only information_schema.columns inventory returned 535 column definitions across 54 public/jobs relations (46 tables and eight views). No row values, defaults, function bodies or secret values were read. Sensitive/operational candidates include public.profiles, attempts, follows, lesson_progress, email_jobs, mail_log, push_subscriptions, audit_logs, push_log, editorial blueprint upload/version tables, site_settings.value JSONB, jobs.authority.contact, jobs.job_notices.payload, jobs.job_sources.diag_detail, jobs.jobs_audit.detail, jobs.watch_config.methods/TLS configuration, feed_items.raw and resources.storage_path.
+
+This is a schema-based risk classification, not proof of values. Do not inspect values in site_settings, push_subscriptions, jobs.watch_config, Vault or cron commands without a separate approved redaction/recovery procedure. Exact export allowlist and owner approval remain outstanding; no row export occurred. B2F-BACKUP-001 remains OPEN / CRITICAL.
