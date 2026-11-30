@@ -1,3 +1,15 @@
+## Latest update — 2026-11-30 (Senior Session 61: G-11 client-only export and crypto rehearsal)
+
+- Recovered the master operating prompt v2.0, archive README, Sessions 59–60, approved export manifest, backup/restore design and catalog inventory. PR #12 was OPEN / DRAFT / UNMERGED at starting SHA `f02a921cfc47c2d1a59a163a3b0e6cd18b11f115`; PR #13 remains OPEN / DRAFT / UNMERGED. No merge/deployment.
+- Official PostgreSQL docs confirm client utilities run independently of the database server; PGDG lists ARM64 PostgreSQL 17.12 client package (~2.03 MB). This enables a client-only PRoot candidate distinct from the previously rejected server-install route. Exact APT client-only simulation and package-script inspection are still pending; **nothing installed**.
+- Supabase recommends direct connections for pg_dump; Free direct connections are IPv6-only unless an IPv4 add-on is enabled. Shared pooler session mode supports IPv4. Phone/PRoot network reachability and pooler suitability remain unverified; no paid IPv4 add-on.
+- Non-secret GnuPG 2.4.7 rehearsal in model container: AES256 symmetric encrypt/decrypt round-trip PASS; byte comparison PASS; tampered ciphertext rejected; SHA-256 calculated. No project data/key used; Android GPG availability/key custody unverified.
+- Box direct upload docs: 50 MB direct limit, chunked API for larger files; Free Personal max file size documented as 250 MB. ChatGPT Box attachment action remains 50 MB. Manual Box Android upload of locally encrypted ciphertext is a candidate, subject to account-specific limit check; no upload.
+- No production DB connection/data read, dump/export, role/grant/credential change, project-data encryption, Box upload, Actions run, restore, rollback, validation DB operation, billing/secret/payment change, merge or deployment.
+- Session 60 report indexing gap corrected in archive README; Session 61 report created. G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Exact next owner step: simulation only in existing Ubuntu PRoot: `apt-get -s install --no-install-recommends postgresql-client-17`. Do not install. Review output for no PostgreSQL server/systemd/service package, no core-library upgrades/removals, and exact dependency versions.
+- Full report: `docs/project-control/session-reports/SESSION-2026-11-30-61-senior-B2F-G11-client-only-export-and-crypto-rehearsal.md`.
+
 ## Latest update — 2026-11-30 (Senior Session 59: owner-approved G-11 scope)
 
 - Owner explicitly approved the B2F G-11 export manifest on 2026-11-30. Manifest status is now OWNER APPROVED SCOPE — EXECUTION GATES OPEN; see B2F_G11_EXPORT_MANIFEST_PROPOSAL.md. Approval covers the listed public/jobs data, full encrypted 27-table Auth snapshot, Storage configuration, extensions/cron/Realtime, reviewed roles/RLS/functions/triggers and Box retention, but does not waive the separate $0 hard-stop, least-privilege credential, encryption/key custody, transfer, isolated PG17 restore and rollback gates.
