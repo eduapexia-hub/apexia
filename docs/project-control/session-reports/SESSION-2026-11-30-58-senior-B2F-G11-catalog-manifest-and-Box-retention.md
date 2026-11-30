@@ -111,3 +111,17 @@ Sensitive/operational candidates include:
 - public.feed_items.raw and public.resources.storage_path.
 
 This is metadata-based risk classification only. It does not establish what values are present. No values were inspected. site_settings, push_subscriptions, jobs.watch_config, Vault and cron command bodies remain excluded from value inspection until a separate approved redaction/recovery procedure exists. The exact export allowlist remains NOT APPROVED.
+
+
+## Official Auth recovery documentation addendum — 2026-11-30
+
+Reviewed current Supabase documentation after identifying public-table FKs to auth.users. The Supabase CLI db dump reference says the default CLI dump excludes managed schemas including auth, storage and extension-created schemas; it also omits data/custom roles unless the corresponding explicit flags are used. Supabase's Auth migration KB (updated 2026-11-23) separately states that the auth schema, including users and hashed passwords, can be migrated between Supabase projects using a full dashboard backup or SQL export/import via pg_dump and psql; there is no universal auth-only script. Supabase User Management docs describe exporting auth.users and auth.identities through SQL Editor CSV.
+
+Official references:
+- https://supabase.com/docs/reference/cli/supabase-db-dump
+- https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects
+- https://supabase.com/docs/guides/auth/managing-user-data
+
+The Auth export would contain sensitive identity and password-hash material. Preserve user IDs and identity links before restoring public rows, then recreate/verify the custom auth.users trigger that invokes public.handle_new_user. Project signing keys are separate; if the destination key differs, existing tokens become invalid and users reauthenticate. Do not attempt to export/reuse asymmetric signing-key private material.
+
+No Auth rows, identities, password hashes, sessions, MFA secrets, provider credentials or signing keys were queried. No export/import or restore was performed. The exact Auth scope and target restore method remain unapproved and must be included in the owner-reviewed manifest.
