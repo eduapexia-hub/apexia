@@ -1,3 +1,7 @@
+# Session Log
+
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
 
 | 2026-11-30 | 67 | Senior — B2F G-11 Neon synthetic PostgreSQL 17 snapshot/restore rehearsal | Connected Neon; inspected Free account; created bounded synthetic-only PG17 project; verified PostgreSQL 17.12; snapshot restored to separate branch; independently verified rows/view/indexes/constraints; suspended both computes. No production/validation data, export, encryption, Box, Actions, billing or deployment. Native Neon snapshot only; G-11 remains OPEN/BLOCKED. | [Session 67 report](session-reports/SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) |
 | 2026-11-30 | 66 | Senior — B2F G-11 Neon Free restore-route assessment | Recovered PR #12/#13 and Sessions 62–65; researched official Neon Free quotas, PostgreSQL 17.12 support, pg_restore and security claims. Identified Neon as a synthetic-only candidate, not a Supabase managed-service substitute; production data transfer requires separate owner authorization. No account/project, DB, export, Actions, billing, Box, restore or deployment action. G-11 remains OPEN/BLOCKED. | [Session 66 report](session-reports/SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md) |
