@@ -188,3 +188,17 @@ No production write, export, encryption, checksum, Storage operation, Actions wo
 A read-only information_schema.columns inventory of public/jobs returned 535 column definitions across 54 relations (46 tables and eight views). No row values, defaults, function bodies or secrets were read. Candidate sensitive data includes personal profiles, student attempts/activity, email queues/logs, push subscription endpoints/keys, audit details, editorial upload/document content, site_settings JSONB, jobs contact/payload/diagnostic/config JSONB, and Storage object references. Full details and table-specific classification are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md.
 
 This review does not prove whether any JSONB/text field contains a secret. public.site_settings.value, public.push_subscriptions.subscription, jobs.watch_config.methods/TLS configuration, Vault and cron command bodies remain uninspected at the value level. Exact allowlist remains NOT APPROVED; owner must decide inclusion/reissue/retention of personal, operational and credential-like data. No application rows were read and no export occurred.
+
+
+### Session 58 follow-on — Auth export is a separate managed-schema workstream
+
+The default Supabase CLI db dump filters out managed schemas including auth, storage and extension-created schemas. The default schema dump also omits application data and custom roles unless explicit flags are used. The current Supabase Auth migration KB separately states that the full auth schema (including users and hashed passwords) can be migrated between projects using a full dashboard backup or SQL export/import via pg_dump/psql; it does not provide a universal auth-only script. Supabase User Management docs describe exporting auth.users and auth.identities via SQL Editor CSV.
+
+References:
+- https://supabase.com/docs/reference/cli/supabase-db-dump
+- https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects
+- https://supabase.com/docs/guides/auth/managing-user-data
+
+The four public-table FKs require the matching Auth UUIDs to exist before application data is restored. The custom auth.users trigger on_auth_user_created must be recreated and verified after public.handle_new_user is restored. Auth exports include highly sensitive user/identity/password-hash data; no Auth rows or secret material were read. Project signing keys are separate and may invalidate existing sessions/tokens after migration; plan for user reauthentication rather than copying private signing keys.
+
+Auth table scope, identity/session/MFA preservation, destination compatibility and the exact export/import method remain open for owner approval. Do not infer that the default CLI dump alone is a complete platform backup.
