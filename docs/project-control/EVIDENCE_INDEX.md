@@ -1,3 +1,12 @@
+## B2G-1 Session 74 row-level audit — 2026-12-01
+
+| Evidence | Location | Supports |
+|---|---|---|
+| B2G-1 row-level audit | docs/b2g/B2G-1_ROW_LEVEL_AUDIT_2026-12-01.md | Exact ID/edge checks, notice-key joins, CSV/JSON parity results, post lineage qualifications, register and department discrepancies |
+| B2G-1 updated reconciliation | docs/b2g/B2G-1_DATA_FOUNDATION_RECONCILIATION.md | Full audit addendum and current B2G-1 disposition |
+| B2G-1 updated findings | docs/b2g/B2G-1_DATA_FOUNDATION_FINDINGS.csv | F-11 exam CSV parity and F-12 register denominator blockers |
+| Session 74 report | docs/project-control/session-reports/SESSION-2026-12-01-74-senior-B2G-1-row-level-audit.md | Work performed, exact results and safety boundary |
+
 ## B2G-1 data foundation evidence — 2026-12-01
 
 | Evidence | Location | Supports |
