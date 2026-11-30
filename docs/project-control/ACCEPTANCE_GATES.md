@@ -1,3 +1,6 @@
+## Senior Session 64 — Colab preflight gate (2026-11-30)
+
+Committed but NOT RUN: `tools/backup-restore-preflight/colab_pg17_runtime_preflight.ipynb`. It is read-only and synthetic/no-data: environment facts and locally cached package candidate only. No package index refresh, install, service start, project connection, secret, Drive mount, data transfer or Actions. Official Colab policy prohibits unrelated web-service offerings, remote proxies and containerization to circumvent controls. A future local PG17 test is only a candidate if policy permits an actively used, interactive, loopback-only synthetic test; no external service/tunnel/worker and no ambiguity. Keep notebook private; never share outputs; do not use Colab AI with project data. Preflight success is not export or restore authorization.
 ## Senior Session 63 — restore-runtime feasibility (2026-11-30)
 
 - GitHub Actions: OWNER SCREENSHOT SHOWS $0 BUDGET / USAGE BLOCKED. No Actions runner use or bypass. Published Free included compute is not treated as available while this stop is active.
