@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 74)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-74-senior-B2G-1-row-level-audit.md](SESSION-2026-12-01-74-senior-B2G-1-row-level-audit.md) | Senior — B2G-1 row-level audit | Full ID/edge and notice-key join audit; exam CSV parity failure (41 fields); post provenance, register denominator and department discrepancy qualifications. B2G-1 remains IN_PROGRESS. |
+
 ## New report — 2026-12-01 (Session 73)
 
 | Report | Agent / task | Summary |
