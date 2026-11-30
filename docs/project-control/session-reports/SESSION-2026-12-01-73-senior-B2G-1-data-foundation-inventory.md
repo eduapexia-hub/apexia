@@ -40,3 +40,12 @@ No canonical dataset, app code, schema, database, secrets, CI workflow, billing 
 ## Current disposition and next action
 
 **B2G-1: IN PROGRESS, not sealed.** Initial inventory and target logical contract are documented; row-level identity/edge reconciliation, source provenance audit, schema/version plan and offline validators remain. Next senior action: inspect the entire current relations and source artifacts, implement read-only offline deterministic validators on this isolated branch, run them against exact candidate data, and record findings. Do not modify canonical data or unhide departments. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain unaccepted.
+
+## Additional read-only integrity scan
+
+A full-array scan of the exact B2G-0 source snapshot was performed after the initial inventory:
+- No duplicate authority/exam/post/register/vacancy slugs or notice keys.
+- No dangling endpoints across authority_post (380), exam_post (145), exam_authority (59), register_member (70), or notice_vacancy (7).
+- Missing values: authorities host 50/268, source_url 42/268; exams source_url 35/35; posts source_url 348/348, group_code 234/348, department_slug 133/348.
+- Vacancy_post links: 0; observed vacancy kinds include panel, application-window and cancellation.
+This scan is diagnostic only; it does not prove completeness or factual correctness and is not a reusable committed validator.
