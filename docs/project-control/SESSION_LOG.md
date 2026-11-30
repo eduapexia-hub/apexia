@@ -492,3 +492,5 @@
 - Hardened lifecycle only; all delivery modes 503; no VAPID/feed key use or outgoing pushes. Node helper smoke test 16 assertions PASS; deployment bundle/status/source retrieval PASS. Deno suite and hosted HTTP tests NOT RUN (no invoke path).
 - Database post-check: push_subscriptions, push_rate_limits, push_log all zero. No synthetic writes, production untouched, client remains pointed at production endpoint.
 - G-11/G-13 open; B2F not sealed; B2G blocked.
+
+| 2026-11-30 | 54 | Senior — B2F G-11 split staging plan / Android Codespaces limitation | Owner authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PG17 restore design; owner reports GitHub Support confirmed recurring Android Codespaces blank setup issue, so no further Codespaces/PRoot attempts. Read governing prompt, current control records, Sessions 52–53, candidate workflow and branch. No bucket/upload/export/workflow/DB/billing/secret change. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md`.
