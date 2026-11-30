@@ -1,3 +1,12 @@
+## B2G-1 Session 76 — exact-snapshot execution evidence (2026-12-01)
+
+| Evidence | Location | Supports |
+|---|---|---|
+| Pinned repository snapshot | `d8cad70001b9a48d4de221022497d0d78c292a06` | Exact ZIP archive downloaded and integrity-tested; local Termux execution target |
+| Fixture-only execution | `node app/jobs/_tests/assert-b2g1-data-foundation.mjs --fixtures-only` | PASS on Node.js v24.22.3 |
+| Full offline execution | `node app/jobs/_tests/assert-b2g1-data-foundation.mjs` | BLOCKED — 8 passed, 4 warnings, 16 failures; complete interpretation in Session 76 report |
+| Session 76 report | `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md` | Runtime, exact results, independent header/difference inspection, safety and next actions |
+
 ## B2G-1 Session 75 — validator and contract design (2026-12-01)
 
 | Evidence | Location | Supports |
