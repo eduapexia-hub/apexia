@@ -235,3 +235,10 @@ Official references:
 The documented Docker Desktop requirement makes the standard CLI workflow unsuitable for the user's Android-only PRoot environment. Do not retry the failed PRoot PostgreSQL-server installation or Codespaces. A PG17 client-only direct pg_dump route is a candidate for export (no local database server needed), but it is not yet verified for Supabase-managed Auth objects, custom auth.users trigger capture, and the exact selected schema/data boundaries. Pin the PostgreSQL 17 client, validate all required schemas and ACL behaviour, and prove a dry-run against a non-production fixture before production export. Any direct DB URL/password must be entered locally and never pasted into ChatGPT or logs.
 
 The Supabase CLI v3 breaking change makes the CLI local-by-default and removes/deprecates older remote-target flags; if the CLI is reconsidered, inspect the installed version and its --help first, and use an explicit remote target. Do not rely on v2 command syntax from older runbooks.
+
+
+### Session 59 — cron and Edge Function metadata inventory
+
+Five active pg_cron jobs were inventoried without selecting command bodies: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. Do not read or replay command text until an encrypted, no-logging secret-redaction process is approved.
+
+Current Edge Function deployments are feed-fetcher v8, mail-lifeline v4 and push-lifeline v3, all ACTIVE with verify_jwt=false. Source hashes are recorded in the catalog inventory and export manifest. No deployed source or secret values were read; verify repo source parity separately. No schedule or deployment changes.
