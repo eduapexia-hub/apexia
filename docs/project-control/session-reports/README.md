@@ -306,3 +306,10 @@ Newest reports appear first.
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md](SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md) | Senior — G-11 Box retention and export route assessment | Verified Box Free account/vault and retention limits; added Box-side transfer addendum; clarified Supabase CLI Docker and managed-schema exclusions; Colab remains a production-data processing candidate requiring separate review/approval. No export or backup artifact. |
+
+
+## Senior Session 72 — G-11 deferred; safe preservation inventory (2026-12-01)
+
+Owner elected to defer G-11 because no available PostgreSQL 17 export/restore route is sufficiently mobile-friendly and verified at $0. Status is DEFERRED / OPEN / NOT SEALED; no acceptance criterion is waived. Preserved evidence remains in GitHub: repository migrations/source, production catalog metadata inventory, export-scope proposal, restore design, function/source hashes, cron schedule metadata, security/policy/trigger metadata and synthetic Neon PG17.12 snapshot rehearsal. Box private vault remains documentation-only; a non-sensitive preservation register is added. No production row data, Auth values, Storage bytes, secrets or database binary were copied. No export, encryption, checksum, data upload, DB write, restore, rollback, Actions run, billing/resource change, merge or deployment. B2F NOT SEALED; M5 NOT ACCEPTED. The next-stage reference “M2-G” needs owner clarification because current sequence names B2G.
+
+Full report: [Session 72](session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md).
