@@ -2,6 +2,10 @@
 
 | Date | Session | Focus | Outcome | Report |
 |---|---:|---|---|---|
+| 2026-12-01 | 73 | Senior — B2G-1 data foundation inventory | Inspected current JSON/CSV model, relation export, generators and historical post evidence; created logical model, 10-finding register and acceptance plan; read-only scan: no duplicate IDs or dangling tested edges, but missing provenance and vacancy-post linkage confirmed. B2G-1 IN PROGRESS. | [Session 73 report](session-reports/SESSION-2026-12-01-73-senior-B2G-1-data-foundation-inventory.md) |
+
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
 | 2026-12-01 | 72 | Senior — B2G-0 blueprint adoption and repository reconciliation | Full 13-page Jobs blueprint and operating protocol reviewed; repository branch/HEAD and existing Jobs footprint verified; discrepancies registered; additive B2G track documented; B2G-0 SEALED for docs-only scope. B2F G-11 remains deferred/open; B2F/M5 not accepted. No code/data/DB/Actions/billing/production/deploy changes. | [Session 72 report](session-reports/SESSION-2026-12-01-72-senior-B2G-0-blueprint-adoption-and-reconciliation.md) |
 
 | Date | Session | Focus | Outcome | Report |
