@@ -174,7 +174,12 @@ for (const [name, rows, keys, endpoints] of relationSpecs) {
 for (const [i, exam] of exams.entries()) {
   const linked = String(exam.authority_slugs ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   for (const id of linked) if (!authorityIds.has(id)) fail(`exams: unresolved authority_slugs "${id}" on ${exam.slug}`);
-  if (!relations.exam_authority.some((r) => r.exam_slug === exam.slug)) fail(`exams: no exam_authority edge for ${exam.slug} (row ${i + 1})`);
+  const relationAuthorities = relations.exam_authority.filter((r) => r.exam_slug === exam.slug).map((r) => r.authority_slug);
+  if (!relationAuthorities.length) fail(`exams: no exam_authority edge for ${exam.slug} (row ${i + 1})`);
+  if (new Set(linked).size !== linked.length || linked.length !== relationAuthorities.length ||
+      linked.some((id) => !relationAuthorities.includes(id)) || relationAuthorities.some((id) => !linked.includes(id))) {
+    fail(`exams: authority_slugs does not exactly match exam_authority edges for ${exam.slug}`);
+  }
 }
 for (const vacancy of relations.vacancy) {
   if (vacancy.authority_slug && !authorityIds.has(vacancy.authority_slug)) fail(`vacancies: unresolved authority_slug "${vacancy.authority_slug}" on ${vacancy.slug}`);
@@ -185,7 +190,20 @@ for (const notice of relations.notices) {
 }
 for (const vacancy of relations.vacancy) {
   const match = noticeFor(vacancy, relations.notices);
-  if (!match) fail(`notice-vacancy: no unique memo/reference or no-memo title match for ${vacancy.slug}`);
+  if (!match) {
+    fail(`notice-vacancy: no unique memo/reference or no-memo title match for ${vacancy.slug}`);
+    continue;
+  }
+  const edges = relations.notice_vacancy.filter((r) => r.vacancy_slug === vacancy.slug);
+  if (edges.length !== 1 || edges[0].notice_key !== match.notice_key) {
+    fail(`notice-vacancy: explicit edge for ${vacancy.slug} does not uniquely match notice_key ${match.notice_key}`);
+  }
+  const linkedPosts = relations.vacancy_post.filter((r) => r.vacancy_slug === vacancy.slug).map((r) => r.post_slug);
+  const declaredPosts = vacancy.posts ?? [];
+  if (new Set(declaredPosts).size !== declaredPosts.length || declaredPosts.length !== linkedPosts.length ||
+      declaredPosts.some((id) => !linkedPosts.includes(id)) || linkedPosts.some((id) => !declaredPosts.includes(id))) {
+    fail(`vacancies: posts[] does not match vacancy_post edges for ${vacancy.slug}`);
+  }
 }
 for (const register of registers) {
   const memberRows = relations.register_member.filter((r) => r.register_key === register.key).map((r) => r.authority_slug);
