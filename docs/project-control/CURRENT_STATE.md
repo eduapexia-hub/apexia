@@ -1,3 +1,15 @@
+## Latest update — 2026-11-30 (Senior Session 49: Android Termux G-11 feasibility)
+
+- Owner has Android-only access and requires a genuinely zero-cost G-11 route. Termux ARM64 is installed; Ubuntu 24.04.5 LTS runs successfully under PRoot. Approximately 98 GB free storage was observed at initial inspection.
+- Termux native repository offers PostgreSQL 18.7 only; explicit checks found no `postgresql-17`, `postgresql17` or `postgresql-client-17` package. Do not substitute PostgreSQL 18 for the required PostgreSQL 17 restore target.
+- Ubuntu PGDG repository is configured with its signing key/fingerprint checked; ARM64 index offers PostgreSQL 17.12. PostgreSQL itself is NOT installed.
+- Both PostgreSQL install simulations proposed four core library upgrades (`libc6`, `libc-bin`, `libsystemd0`, `libudev1`) and full `systemd`; first plan: 71 new packages/4 upgrades; constrained no-upgrade/no-recommends plan: 32 new packages/4 upgrades. Both were stopped before installation.
+- `postgresql-common` dependency inspection revealed standalone sysusers/tmpfiles alternatives. The owner has not yet run the next simulation using those packages. Exact next command and safety criteria are in Session 49 report.
+- No production/validation Supabase access, dump, database change, PostgreSQL install/start, GitHub Actions run, secret change, billing action or paid resource. G-11 remains PARTIAL/OPEN/BLOCKED; no backup/restore evidence has been produced.
+- PR #12 remains OPEN / DRAFT / UNMERGED. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+[Full handover: `session-reports/SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md`]
+
 ## Latest update — 2026-11-30 (Senior Session 48: acceptance recovery and G-11 feasibility)
 
 ## Session 48 update — 2026-11-30
