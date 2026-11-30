@@ -1,3 +1,13 @@
+## Session 77 — export-contract audit and validator correction (2026-12-01)
+
+Session 76's initial validator run is retained as observed runtime evidence, but its CSV failure interpretation is superseded. The authorities and posts CSVs are ordered public projections, not full JSON mirrors: authorities omits `name_bn` and `contact_source`; posts omits `department_slug`. The M4 `regen_public_posts.py` script explicitly writes the four-column posts projection and reproduces the legacy `m1c_exports.cell()` serializer (split lines, trim, drop empty lines, join with ` | `).
+
+At exact data SHA `d8cad70001b9a48d4de221022497d0d78c292a06`, an independent read-only comparison using those declared projections and the exact cell rule found 0 residual differences: authorities 268/268, exams 35/35, posts 348/348. The 41 raw exam differences are all the legacy newline-to-` | ` representation, and already existed in the original M1b export commit `dab028c1a04bbfcf51ca3ceec5be45cc7654ebaa`. Session 74's five authority whitespace-only and zero post differences are consistent with the common-field comparison. Session 76's two header failures were false positives from requiring full JSON headers.
+
+The validator now declares ordered projection headers and compares via legacy `cell()`; fixtures cover projection omissions and newline encoding. **Corrected runtime execution is pending**; do not claim a validator PASS until the owner runs the updated snapshot. The original `apexia_kit/tools/m1c_exports.py` is not present in the current tree, so in-repo regeneration of all three legacy CSVs remains a maintainability finding. No canonical data or CSV was modified. See `session-reports/SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md`.
+
+---
+
 ## Session 76 — exact-snapshot validator execution addendum (2026-12-01)
 
 The owner executed the committed offline validator locally in native Termux with Node.js v24.22.3 against pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06`. ZIP integrity and extraction passed; fixture-only mode returned PASS. Full validation returned BLOCKED — 8 checks passed, 4 warnings, 16 failures. Six relation families were scanned (authority_post 380, exam_post 145, exam_authority 59, register_member 70, notice_vacancy 7, vacancy_post 0); departments remain withheld.
