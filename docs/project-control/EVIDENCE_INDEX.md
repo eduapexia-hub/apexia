@@ -1,3 +1,15 @@
+## B2G-1 Session 77 — export-contract audit and validator correction (2026-12-01)
+
+| Evidence | Location | Supports |
+|---|---|---|
+| Exact source snapshot | `d8cad70001b9a48d4de221022497d0d78c292a06` | Data/CSV snapshot audited without writes |
+| Historical M1b export commit | `dab028c1a04bbfcf51ca3ceec5be45cc7654ebaa` | JSON and CSV files first committed together; 41 raw exam differences already present |
+| Legacy serializer / post projection | `docs/m4/evidence/reconciliation/regen_public_posts.py` | Explicit four-column posts CSV projection and legacy `cell()` line-joining behavior |
+| Consumer map | `app/jobs/_gen/build.mjs`; `app/jobs/pages/search.js`; `app/jobs/_gen/feeds.mjs` | Pages/search read JSON-derived data; CSVs are download artifacts; feeds generator only creates vacancies.csv/RSS/sitemap |
+| Independent parity audit | Session 77 report | 268/268 authorities, 35/35 exams, 348/348 posts; zero residual differences under projection + cell() |
+| Corrected validator and fixtures | `app/jobs/_tests/assert-b2g1-data-foundation.mjs`; `app/jobs/_tests/fixtures/b2g1-data-foundation.json` | Explicit ordered projections and legacy cell() checks; corrected runtime rerun pending |
+| Session 77 report | `session-reports/SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md` | Full source lineage, historical reconciliation, safety boundary and next action |
+
 ## B2G-1 Session 76 — exact-snapshot execution evidence (2026-12-01)
 
 | Evidence | Location | Supports |
