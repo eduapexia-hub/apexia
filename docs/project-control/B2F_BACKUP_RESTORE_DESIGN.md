@@ -1,0 +1,170 @@
+# B2F G-11 — Backup, restore and rollback runbook (design baseline)
+
+**Status:** DESIGN ONLY — NOT EXECUTED  
+**Date:** 2026-11-30 (Asia/Kolkata)  
+**Repository branch:** `senior/m5-b2f-acceptance-2026-11-29`  
+**Owner constraints:** zero-cost only; production untouched until exact scope is reviewed and explicitly approved; PR #12 remains OPEN / DRAFT / UNMERGED.
+
+## 1. Purpose and acceptance boundary
+
+This runbook defines the evidence required to close `B2F-BACKUP-001` and G-11. A successful SQL export alone is not a backup acceptance. G-11 requires:
+
+1. A consistent, encrypted backup of the approved application-database scope.
+2. A checksum and independent decryptability check.
+3. A retained encrypted copy outside the same Supabase organization/account.
+4. A restore into an isolated, disposable PostgreSQL 17 target—not the live validation project.
+5. Catalog, schema, data-integrity and application-level verification.
+6. A documented rollback/recovery decision, including limitations for Supabase-managed services.
+7. Evidence that the procedure can be repeated without production writes and without paid usage.
+
+No item in this document claims that any of these execution steps has occurred.
+
+## 2. Non-negotiable safety controls
+
+- No production SQL, catalog query, export or write until the exact read-only inventory/export manifest is separately presented and approved by the owner.
+- No DDL, migration, restore, reset, delete, trigger change or write against production.
+- Do not restore over `apexia-b2f-validation`; it is a live B2F validation environment.
+- Do not use Android PRoot for PostgreSQL 17 installation; the prior package-script investigation rejected that route.
+- Do not modify or trigger `.github/workflows/m5-reader-tests.yml` as a restore probe. Its path filters can launch the full regression/build suite.
+- Do not add or run a hosted restore workflow until cost, quota, trigger isolation, secrets, encryption and export-scope gates are independently satisfied.
+- No plaintext dump, encryption key, credential, connection URI or sensitive row content may enter Git, Actions artifacts, logs, chat or Supabase Storage.
+- Supabase Storage in the same organization/account is temporary staging only, not the independent retained copy.
+- No assumption that a missing payment method guarantees service continuity or a hard spending stop. Keep the design within verified included quotas and do not intentionally exceed them.
+- PR #12 remains OPEN / DRAFT / UNMERGED.
+
+## 3. Export-scope manifest — deliberately unresolved
+
+A schema allowlist must be produced from a reviewed, read-only production catalog inventory before any dump. Do not assume that `public` alone is complete, or that all non-public schemas are safe to include.
+
+The manifest must contain, for each schema/object family:
+
+| Field | Required evidence |
+|---|---|
+| Schema and object name | Exact catalog identity and object type |
+| Ownership | Application-owned, Supabase-managed, extension-managed, or unknown |
+| Dependency | Referenced types, functions, extensions, sequences and foreign keys |
+| Data class | Configuration, application records, audit/history, user content, secrets/credentials, or unknown |
+| Export decision | Include, exclude, or unresolved—with rationale |
+| Restore treatment | Restore, recreate through supported platform setup, or explicitly out of scope |
+| Risk/approval | Data sensitivity, impact, owner decision and date |
+
+At minimum, separately assess:
+- Application-owned tables, views, materialized views, sequences, functions, triggers, types and policies.
+- Supabase-managed Auth schema and identity/provider configuration.
+- Supabase Storage metadata and the actual object bytes (database dumps do not include object bytes).
+- Extension installation state, extension-owned objects and required PostgreSQL extensions.
+- Roles, grants, ownership, RLS policies and default privileges.
+- Realtime/publication settings, Edge Functions, secrets, project settings, scheduled jobs and external integrations.
+
+A logical PostgreSQL dump does not by itself back up the entire Supabase project. Auth, Storage objects, Edge Functions, secrets, project configuration and external provider state need separate, explicitly documented recovery plans. Never include password hashes, tokens or secrets in a routine application-data export by default.
+
+## 4. Staged execution plan
+
+### Stage A — Read-only inventory (not yet approved or run)
+
+Deliverables:
+- Exact production project identity, confirmed through the connected Supabase project metadata.
+- Catalog-only inventory of schemas, object counts/types, extension names/versions, roles/grants and dependency references.
+- No application row contents unless a later approved manifest specifically requires a bounded aggregate.
+- A proposed include/exclude list, managed-service gap list and estimated dump size method.
+- Query text, timestamp, project identifier and result evidence.
+
+Gate: owner approves the exact catalog query set and resulting export manifest before Stage B. No production catalog query has been performed as part of this design.
+
+### Stage B — Backup generation and encryption
+
+Only after Stage A approval:
+- Use a trusted, isolated export environment with PostgreSQL client tools compatible with server major version 17.
+- Use a transactionally consistent logical dump; document exact command, client version, server version, selected schemas, exclusions and exit status.
+- Avoid broad role/global exports unless separately justified; do not copy Supabase platform roles blindly into an isolated restore.
+- Encrypt locally before any upload or transfer. Use an authenticated encryption format; retain the key separately under owner control. The key must never be stored beside the ciphertext.
+- Compute SHA-256 over the ciphertext and record file size, checksum, encryption method/version, timestamp and manifest identifier.
+- Verify decryption into a protected temporary location and verify the plaintext dump's integrity without printing or uploading plaintext.
+- Securely remove temporary plaintext only after verification; record the cleanup method and its limitations.
+
+### Stage C — Storage and cost preflight
+
+Before any upload or Actions run:
+- Verify actual organization-wide Supabase Storage usage and remaining Free quota. The validation project's empty Storage does not prove organization-wide headroom.
+- Verify encrypted archive total size and split it into objects below the documented 50 MB per-object Free limit if Supabase temporary staging is used.
+- Verify a separate, independent, free retention destination and its actual available quota. Same-account Supabase Storage is not independent.
+- Verify current GitHub Actions compute/storage allowance and effective zero-dollar stop-usage control from the account UI. The recovered screenshot is historical and does not prove current headroom or the stop setting.
+- Do not use Actions artifacts as durable backup retention.
+- If any cost/quota fact is unknown, stop before upload or workflow execution.
+
+### Stage D — Isolated PostgreSQL 17 restore
+
+Candidate only: a narrowly triggered, ephemeral GitHub-hosted Ubuntu 24.04 runner with a PostgreSQL 17 service container. This is not yet implemented or authorised to run.
+
+The workflow must:
+- Have no ordinary push, pull-request or schedule trigger.
+- Be unreachable from untrusted PR code and fork contexts.
+- Require an explicit, reviewed dispatch/commit marker and a default-false execution guard; validate inputs before starting services.
+- Use least-privilege permissions, short job timeout and no persistent volumes.
+- Fetch ciphertext only, decrypt inside the ephemeral runner, and never print the key or plaintext.
+- Restore only to the disposable service container, never to a Supabase endpoint.
+- Avoid exporting dump files or database contents as artifacts. Emit only redacted verification summaries.
+- Run integrity checks and terminate the disposable environment at job completion.
+- Be cost-cleared and reviewed before first run. Do not alter the existing M5 regression workflow to enable it.
+
+### Stage E — Restore verification
+
+Record exact server/client versions, restore command, exit status, duration and resource bounds. Verify:
+- Expected schemas and object types exist.
+- Required extensions are available and versions are compatible.
+- Tables, indexes, constraints, sequences, views, functions, triggers and RLS policy definitions match the approved manifest.
+- Row counts or deterministic per-table checksums for the approved in-scope tables match the source-side manifest; sensitive row data must not be logged.
+- Referential integrity and sequence state are valid.
+- Application-specific read-only smoke checks pass.
+- Explicitly excluded managed services are listed as NOT RESTORED, not silently treated as recovered.
+- A second restore rehearsal is reproducible from the retained encrypted copy, not only from a transient staging object.
+
+### Stage F — Rollback and recovery record
+
+A restore rehearsal must never write to production. Rollback evidence must show:
+- The disposable restore target was destroyed and no persistent test data remains.
+- Any temporary encrypted staging objects were removed only after retention and verification were confirmed and after separate approval where required.
+- No production schema, row, setting, secret or deployment changed.
+- The retained encrypted copy remains independently retrievable and decryptable by the owner.
+- Recovery limitations for Auth, Storage objects, Edge Functions, secrets, project settings and external services are explicit.
+- The recovery operator can identify the approved manifest, ciphertext checksum, key custody procedure and restore instructions without relying on chat history.
+
+## 5. Candidate technical choices — not yet implementation decisions
+
+- Dump format: PostgreSQL custom archive is a candidate because it supports selective restore and archive listing; exact flags depend on the approved schema manifest.
+- Restore engine: PostgreSQL 17 service container on an ephemeral hosted runner is technically plausible, but Actions cost controls are not yet verified.
+- Temporary transfer: private Supabase Storage in `apexia-b2f-validation` is a candidate only after organization-wide quota and archive size are verified.
+- Independent retention: must be a separate provider/account with confirmed free quota; no provider or user account is currently verified for this purpose.
+- Encryption: authenticated client-side encryption with separate key custody is mandatory; algorithm, tool version and key-handling procedure must be selected and tested before production export.
+
+These are design candidates, not claims of completed setup.
+
+## 6. Evidence bundle required for G-11 PASS
+
+The final evidence bundle must include:
+1. Owner-approved export manifest and approval timestamp.
+2. Production source project identity and approved query/export audit log.
+3. Dump tool/server versions, exact redacted command, exit status and dump size.
+4. Ciphertext SHA-256, encryption metadata and verified decryptability result.
+5. Independent retention location/provider, quota evidence and retrieval proof (no secrets).
+6. Restore runner/workflow commit, trigger review, permissions, timeout and cost preflight.
+7. PostgreSQL 17 restore result, exact-SHA workflow run, duration and redacted logs.
+8. Schema/object comparison and approved table-level integrity evidence.
+9. Application smoke-test results and explicit exclusions.
+10. Disposable-target teardown and no-production-change confirmation.
+11. Independent copy retrieval/decryption rehearsal.
+12. Senior review and owner acceptance.
+
+## 7. Current gate disposition
+
+- G-11: PARTIAL / OPEN / BLOCKED.
+- B2F-BACKUP-001: OPEN / CRITICAL.
+- B2F: NOT SEALED.
+- B2G: BLOCKED.
+- M5: NOT ACCEPTED.
+- Production: untouched by this design session.
+- PR #12: keep OPEN / DRAFT / UNMERGED.
+
+## 8. Next safe action
+
+Prepare the proposed Stage A catalog-only query set and an export-manifest template for senior review. Before any production query, present the exact query set, purpose, fields read, expected output, sensitivity and impact to the owner and obtain explicit approval. Do not proceed to a dump or workflow run merely because the design is complete.
