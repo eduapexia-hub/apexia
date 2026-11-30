@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { csvParse, noticeFor } from "../_gen/feeds.mjs";
+import { csvParse, noticeFor, vacancyRows, buildVacanciesCsv } from "../_gen/feeds.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const readText = (p) => readFileSync(resolve(ROOT, p), "utf8");
@@ -24,6 +24,8 @@ const CSV_PROJECTIONS = Object.freeze({
   authorities: ["slug", "name", "host", "category", "roles", "public_label", "status", "origin", "phone", "email", "address", "source_url"],
   exams: ["slug", "name", "authority_slugs", "stages", "subjects", "posts_covered", "source_url"],
   posts: ["slug", "name", "group_code", "source_url"],
+  notices: ["host", "kind", "title", "memo", "href", "start_date", "end_date", "public_state"],
+  registers: ["key", "title", "total", "named", "members"],
 });
 
 // Match the legacy m1c_exports.cell() serializer documented and reproduced by
@@ -37,6 +39,14 @@ function csvCell(value) {
     .map((part) => part.trim())
     .filter(Boolean)
     .join(" | ");
+}
+
+function csvValueMatches(value, actual) {
+  if (value !== null && typeof value === "object") {
+    try { return JSON.stringify(JSON.parse(String(actual))) === JSON.stringify(value); }
+    catch { return false; }
+  }
+  return csvCell(value) === String(actual ?? "");
 }
 
 function uniqueIndex(rows, key, label) {
@@ -124,7 +134,7 @@ function compareCsvJson(jsonRows, csvText, idKey, label, expectedHeaders) {
     for (const field of expectedHeaders) {
       const expected = csvCell(json[field]);
       const actual = String(csv[field] ?? "");
-      if (expected === actual) continue;
+      if (csvValueMatches(json[field], actual)) continue;
       differences++;
       if (differences <= 12) {
         fail(`${label}: ${id}.${field} differs after legacy cell() serialization (expected ${JSON.stringify(expected.slice(0, 100))}; CSV ${JSON.stringify(actual.slice(0, 100))})`);
@@ -134,6 +144,60 @@ function compareCsvJson(jsonRows, csvText, idKey, label, expectedHeaders) {
   if (differences > 12) fail(`${label}: ${differences - 12} additional field difference(s) omitted`);
   if (!differences) ok(`${label}: ${jsonRows.length} rows; declared projection and legacy cell() parity PASS`);
   else fail(`${label}: parity FAIL — ${differences} field difference(s) after legacy cell() serialization`);
+}
+
+function compareCsvJsonInOrder(jsonRows, csvText, label, expectedHeaders) {
+  const parsed = csvParse(csvText);
+  if (!parsed.length) { fail(`${label}: CSV is empty`); return; }
+  const header = parsed[0];
+  if (new Set(header).size !== header.length) { fail(`${label}: CSV has duplicate header columns`); return; }
+  if (JSON.stringify(header) !== JSON.stringify(expectedHeaders)) {
+    fail(`${label}: CSV header does not match the declared ordered projection`);
+    return;
+  }
+  const jsonFields = new Set(Object.keys(jsonRows[0] ?? {}));
+  const missingFields = expectedHeaders.filter((field) => !jsonFields.has(field));
+  if (missingFields.length) {
+    fail(`${label}: declared projection fields missing from JSON: ${missingFields.join(", ")}`);
+    return;
+  }
+  const rows = parsed.slice(1).filter((r) => !(r.length === 1 && r[0] === ""));
+  if (rows.length !== jsonRows.length) {
+    fail(`${label}: CSV has ${rows.length} rows; JSON has ${jsonRows.length}`);
+    return;
+  }
+  let differences = 0;
+  for (let i = 0; i < jsonRows.length; i++) {
+    const row = rows[i];
+    if (row.length !== header.length) {
+      fail(`${label}: CSV row ${i + 2} has ${row.length} fields; expected ${header.length}`);
+      continue;
+    }
+    for (let j = 0; j < expectedHeaders.length; j++) {
+      const field = expectedHeaders[j];
+      if (!csvValueMatches(jsonRows[i][field], row[j])) {
+        differences++;
+        if (differences <= 12) fail(`${label}: row ${i + 1} field ${field} differs from legacy projection`);
+      }
+    }
+  }
+  if (differences > 12) fail(`${label}: ${differences - 12} additional field difference(s) omitted`);
+  if (!differences) ok(`${label}: ${jsonRows.length} rows; ordered projection and legacy cell() parity PASS (public stable ID absent)`);
+  else fail(`${label}: parity FAIL — ${differences} field difference(s)`);
+}
+
+function compareParityInOrderForFixture(jsonRows, csv, expectedHeaders) {
+  const rows = csvParse(csv);
+  if (!rows.length || JSON.stringify(rows[0]) !== JSON.stringify(expectedHeaders)) return false;
+  const records = rows.slice(1).filter((r) => !(r.length === 1 && r[0] === ""));
+  if (records.length !== jsonRows.length) return false;
+  for (let i = 0; i < jsonRows.length; i++) {
+    if (records[i].length !== expectedHeaders.length) return false;
+    for (let j = 0; j < expectedHeaders.length; j++) {
+      if (!csvValueMatches(jsonRows[i][expectedHeaders[j]], records[i][j])) return false;
+    }
+  }
+  return true;
 }
 
 function runRegressionFixtures() {
@@ -172,7 +236,7 @@ function compareParityForFixture(jsonRows, csv, expectedHeaders) {
     const csvRecord = byId.get(json[expectedHeaders[0]]);
     if (!csvRecord) return false;
     for (const field of expectedHeaders) {
-      if (csvCell(json[field]) !== String(csvRecord[field] ?? "")) return false;
+      if (!csvValueMatches(json[field], csvRecord[field])) return false;
     }
   }
   return true;
@@ -262,6 +326,15 @@ for (const register of registers) {
 compareCsvJson(authorities, readText("public/data/jobs/authorities.csv"), "slug", "authorities JSON/CSV", CSV_PROJECTIONS.authorities);
 compareCsvJson(exams, readText("public/data/jobs/exams.csv"), "slug", "exams JSON/CSV", CSV_PROJECTIONS.exams);
 compareCsvJson(posts, readText("public/data/jobs/posts.csv"), "slug", "posts JSON/CSV", CSV_PROJECTIONS.posts);
+compareCsvJsonInOrder(notices, readText("public/data/jobs/notices.csv"), "notices JSON/CSV", CSV_PROJECTIONS.notices);
+compareCsvJson(registers, readText("public/data/jobs/registers.csv"), "key", "registers JSON/CSV", CSV_PROJECTIONS.registers);
+const expectedVacanciesCsv = buildVacanciesCsv(vacancyRows({ ...relations, authorities }));
+const committedVacanciesCsv = readText("public/data/jobs/vacancies.csv");
+if (expectedVacanciesCsv === committedVacanciesCsv) {
+  ok(`vacancies.csv: ${relations.vacancy.length} rows; pure feeds projection byte parity PASS`);
+} else {
+  fail("vacancies.csv: committed file differs from pure feeds projection of relations.json and authorities.json");
+}
 
 // Missing provenance and unresolved denominators are explicit warnings, never silently promoted to PASS.
 const missingExamSources = exams.filter((r) => !r.source_url).length;
