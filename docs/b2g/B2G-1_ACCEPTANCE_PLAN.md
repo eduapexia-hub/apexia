@@ -9,14 +9,15 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Register denominator reconciliation and department count investigation (50 DB / 46 NUMBERS / 47 prior handover).
 - Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation (proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`; design-only, not approved or enforced).
 - Evidence-led source/trust model and explicit uncertainty states.
-- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); executed on pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` with Node.js v24.22.3; fixtures PASS, initial validator BLOCKED due false-positive header/raw-string parity assumptions; Session 77 corrected the validator to compare declared CSV projections using legacy cell() serialization. Corrected runtime execution is pending; see Session 77 report.
+- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); executed on pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` with Node.js v24.22.3; fixtures PASS, initial validator BLOCKED due false-positive header/raw-string parity assumptions; Sessions 77–78 corrected and expanded the validator to compare all six downloadable CSVs: five static projections using legacy cell() serialization and vacancies.csv against the pure feeds.mjs builder. Corrected runtime execution is pending; see Session 78 report.
+- Reproducible in-repository export path or a documented freeze/maintenance decision for the five static CSVs (F15).
 - Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
 
 ## Acceptance gates
 1. All observed populations have defined denominators and immutable source snapshots.
 2. No duplicate stable IDs; all relation endpoints resolve or are explicitly listed as unresolved exceptions.
-3. CSV/JSON parity is proven against each declared ordered projection and the documented legacy cell() serialization for all paired source datasets.
+3. All six public CSV downloads are validated: five static CSVs against declared projections/legacy cell() serialization, and vacancies.csv against the pure feeds.mjs builder.
 4. All date fields validate; missing/invalid values remain null/unpublished.
 5. Every exam/post fact is linked to source evidence or remains explicitly unverified.
 6. Notice/vacancy joins use stable IDs and explicit links; no fuzzy title/slug guessing.
