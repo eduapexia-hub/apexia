@@ -300,3 +300,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Reopening condition:** A distinct free, policy-compliant, private, ephemeral PG17 restore route must be demonstrated with synthetic data and no credentials/data, plus safe cleanup, before any owner data or production export is considered. Must not incur payment or require a payment method.
 - **Status:** ACTIVE — zero-cost safety boundary.
 - **Evidence:** Session 63 report; owner GitHub screenshot; official GitHub, Supabase, Box, Colab and Kaggle documentation cited therein.
+
+
+## D-B2F-G11-005 — Colab preflight only; no production data or PostgreSQL service authorization
+
+- **Date:** 2026-11-30
+- **Authority:** Senior technical/policy review under owner's $0 and data-protection constraints.
+- **Decision:** Commit a read-only Colab runtime preflight notebook only. It is not run. No Colab/Kaggle account/runtime, package install, PostgreSQL server, service, project connection, production data, credential, Drive mount or Actions compute is authorized by this decision. A future synthetic PG17 lifecycle test requires a separate policy/technical review and must be interactive, loopback-only, with no external service/tunnel/worker; if platform policy is unclear, reject the route.
+- **Reason:** establish harmless runtime facts before any state-changing operation and avoid treating free notebook compute as an unrestricted hosted server.
+- **Status:** ACTIVE — preflight artifact only.
+- **Evidence:** Session 64 report; official Colab FAQ and Kaggle Notebooks documentation.
