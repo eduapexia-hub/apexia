@@ -72,3 +72,14 @@ Owner-run updated Termux execution:
 3. Capture the full output and shell exit code.
 
 Even if corrected structural/parity checks pass, B2G-1 remains IN PROGRESS / NOT ACCEPTED while provenance, WB-DA denominator, department reconciliation, vacancy-post linkage, source evidence and the export-generator reproducibility finding remain open.
+
+
+## Additional Session 78 follow-on — remaining public CSV downloads
+
+A further read-only inventory found six CSV downloads in `app/jobs/_gen/build.mjs`, not only the three core entity exports. At SHA `d8cad70001b9a48d4de221022497d0d78c292a06`:
+- `notices.csv` matches all 7 public notice JSON rows and the eight-field header in row order; the public projection has no stable ID, while internal `notice_key` is retained in relations.
+- `registers.csv` matches all 4 JSON rows and the five-field header; `members` is JSON-encoded in one cell and parses to the exact same array.
+- `vacancies.csv` has 7 rows and matches byte-for-byte the output reconstructed from the pure `vacancyRows()` + `buildVacanciesCsv()` functions in `feeds.mjs`. The validator imports only these pure functions; it does not call the write/delete `generate()` entry point.
+- Combined with the earlier Session 77 checks, all six downloads match their observed projection/serialization contracts with zero residual differences at the audited SHA.
+
+The validator now checks all six public downloads. Corrected Termux runtime execution remains pending. This follow-on is read-only; no CSV, JSON, generated page, RSS, sitemap or other canonical artifact was written.
