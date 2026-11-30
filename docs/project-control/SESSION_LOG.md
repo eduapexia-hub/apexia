@@ -1,3 +1,11 @@
+## Senior Session 76 — B2G-1 exact-snapshot validation execution (2026-12-01)
+
+Owner-run native Termux Node.js 24.22.3 execution against pinned snapshot `d8cad70001b9a48d4de221022497d0d78c292a06`. ZIP integrity and extraction passed; fixture-only command returned PASS. Full offline validator returned BLOCKED — 8 checks passed, 4 warnings, 16 failures. Failures: authority CSV omits JSON fields `name_bn` and `contact_source`; posts CSV omits `department_slug`; exams have 41 strict field differences (25 stages, 12 subjects, 4 posts_covered). All 35 exams/348 posts lack source_url; WB-DA denominator unresolved; vacancy_post empty. Exact output and caveats in session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md. No canonical data, database, generated files, production, billing, Actions, deployment or merge changes. B2G-1 remains IN_PROGRESS / NOT ACCEPTED.
+
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
+| 2026-12-01 | 76 | Senior — B2G-1 exact-snapshot validation execution | Fixtures PASS; exact-snapshot full validator BLOCKED (8/4/16); schema and exam parity blockers confirmed; no canonical edits. | [Session 76 report](session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md) |
+
 ### Session 75 follow-on — proposed v1 data contract (2026-12-01)
 
 Added design-only `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` covering current entity/relationship field inventory, CSV serialization, stable identity, compatibility/versioning and provenance/trust constraints. Linked from acceptance plan. No canonical schema/data or consumer changed; contract is NOT owner-approved or enforced. Validator execution remains NOT VERIFIED.
