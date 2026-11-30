@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 77)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md](SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md) | Senior — B2G-1 export-contract audit and validator correction | Traced declared CSV projections and legacy cell() serializer; exact-SHA comparison found zero residual differences across authorities/exams/posts. Corrected validator/fixtures; runtime rerun pending. F15 records missing in-repo exporter; no canonical edits. |
+
 ## New report — 2026-12-01 (Session 76)
 
 | Report | Agent / task | Summary |
