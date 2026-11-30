@@ -1,3 +1,7 @@
+## B2G-1 Session 74 evidence update — 2026-12-01
+
+B2G-1 row-level audit: unique IDs and tested relationship endpoints pass; notice-vacancy joins resolve using notice_key/memo; exam CSV/JSON parity fails (41 field differences); 35 exams and 348 posts lack public source_url; 27 post rows remain marked untraced; WB-DA denominator semantics and department counts remain unresolved; vacancy_post remains empty. B2G-1 IN PROGRESS / NOT ACCEPTED. No canonical data changes. See docs/b2g/B2G-1_ROW_LEVEL_AUDIT_2026-12-01.md.
+
 ## B2G-1 data foundation status — 2026-12-01
 
 B2G-1 is IN PROGRESS. Initial schema inventory, logical entity model, ten-finding register and acceptance plan are committed on `senior/b2g-1-data-foundation-2026-12-01`. Read-only row scan found no duplicate stable slugs/keys and no dangling endpoints in five checked relation families; it found 35/35 exams and 348/348 posts without source_url, 50 authorities without host, 42 without source_url, and zero vacancy_post links. These are data-quality observations, not source verification or completeness proof. See `docs/b2g/B2G-1_DATA_FOUNDATION_RECONCILIATION.md`. Do not modify canonical data, migrate schemas or unhide departments until evidence and separate approvals.
