@@ -106,7 +106,23 @@ No PostgreSQL 18 package installation, Termux package update/upgrade, source dow
 6. Reconcile encryption/key custody, value-level redaction, archive size, Box file-size limits and retrieval/integrity test before any production export.
 7. If native Termux build proves impractical, report the evidence and compare Cloud Shell as a synthetic-only alternative; do not silently revert to PRoot, Colab, Codespaces or Actions.
 
-## 7. Exact status at session end
+
+## 8. Official-source research after initial repository update — native build caveat
+
+Official PostgreSQL build requirements list GNU make, a C11 compiler, tar plus gzip/bzip2, Flex, Bison and Perl; optional/default features may require Readline, zlib, ICU and OpenSSL. Source: https://www.postgresql.org/docs/current/install-requirements.html and https://www.postgresql.org/docs/current/install-make.html.
+
+The current official Termux package recipe for PostgreSQL contains Android-specific adaptations: unnamed POSIX semaphores (System V semaphores are disabled on Android), a host-built patched `zic` because Android does not support hard links, special linker feature checks, and Android dependency libraries. It also explicitly aborts when `TERMUX_ON_DEVICE_BUILD` is true, with the message that PostgreSQL is not safe for on-device builds. Source: https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh (the browsed GitHub view showed an older 18.2 revision; owner-installed package metadata independently reports 18.7). Termux package build documentation describes a host build environment and Android NDK setup; it notes that not all packages can be built on-device: https://github.com/termux/termux-packages/wiki/Build-environment and https://github.com/termux/termux-packages/wiki/Building-packages.
+
+**Implication:** do not clone the Termux packaging repository and run its build script on the phone; the PostgreSQL recipe deliberately rejects on-device builds and expects host-build tooling. A manual upstream PostgreSQL 17 compile directly inside Termux is not yet proven and would need a separately researched Android compatibility patch/configuration plan. This makes the native build route uncertain and potentially impractical, but not yet conclusively impossible. No source archive was downloaded and no build was attempted.
+
+Sources reviewed: PostgreSQL build requirements; Termux official package recipe; Termux official build-environment/building-packages documentation. All source-based statements in this addendum are qualified to the browsed revision/date.
+
+## 9. Revised immediate next step
+
+Before any installation or compilation, perform one consolidated **read-only native Termux dependency inventory**: report presence/version of `clang`, `gcc`, `make`, `flex`, `bison`, `perl`, `pkg-config`, `tar`, `bzip2`, `readline`, `zlib`, `icu`, `openssl`, `libxml2`, and free HOME storage. No `pkg update`, `pkg upgrade`, package install, source download, compile, service start or DB connection. Use the output only to decide if a minimal synthetic build feasibility test is sensible. If key Android compatibility requirements cannot be satisfied without unsupported build-system modifications or large/risky package changes, stop the native route and document it as impractical.
+
+
+## 10. Exact status at session end
 
 - Native Termux shell: REACHED / READ-ONLY INSPECTED.
 - Termux PostgreSQL package candidate: 18.7 only; NOT INSTALLED.
