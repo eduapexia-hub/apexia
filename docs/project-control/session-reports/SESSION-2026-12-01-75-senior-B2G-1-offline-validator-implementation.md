@@ -4,7 +4,9 @@
 **Repository:** eduapexia-hub/apexia  
 **Branch:** senior/b2g-1-data-foundation-2026-12-01  
 **PR:** https://github.com/eduapexia-hub/apexia/pull/15  
-**Starting snapshot:** 56884182fda59daa3eef1ab37826f718226ebb74 (Session 74 report commit)
+**Starting SHA:** `56884182fda59daa3eef1ab37826f718226ebb74` (Session 74 report commit)  
+**Implementation snapshot SHA:** `e5c8520cb5279ccb2f211541e235592d40c1b86e` (validator, fixtures, runbook, proposed contract and control-record updates present)  
+**PR state at final review:** OPEN / DRAFT / UNMERGED; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`.
 
 ## Work performed
 
