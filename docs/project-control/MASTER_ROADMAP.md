@@ -1,3 +1,7 @@
+## Additive owner-authorized B2G Jobs track — 2026-12-01
+
+The owner adopted the uploaded *05 — Grand Blueprint: The APEXIA Jobs Universe* as Jobs product/UX north star and authorized independent B2G progress while B2F G-11 remains deferred. B2G-0 (blueprint adoption and repository reconciliation) is SEALED for documentation-only scope. The additive proposed sequence is B2G-1 data foundation; B2G-2 design system; B2G-3 Jobs hub/search; B2G-4 detail routes; B2G-5 watchdog Tier 1 architecture/implementation subject to cost/security approval; B2G-6 watchdog Tier 2 subject to Actions prohibition; B2G-7 syllabus handoff; B2G-8 PWA/offline; B2G-9 final QA. See `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md`. These IDs do not replace existing B0–B11/R0–R11 or M5 G-01…G-13. Existing R1–R11 states and dependencies remain unchanged. B2F G-11 is DEFERRED / OPEN / NOT SEALED; B2F/M5 are not accepted.
+
 # Apexia Jobs — Master Roadmap
 
 **Planning status:** Senior working plan derived from the independent M5 audit; owner approval remains required for scope changes and M5 exit criteria.  

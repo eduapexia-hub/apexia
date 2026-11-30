@@ -1,3 +1,7 @@
+## B2G-0 disposition — 2026-12-01
+
+B2G-0 is SEALED for documentation/reconciliation only. Its reconciliation report lists unresolved data/model and architecture discrepancies that remain future work, not B2G-0 blockers. B2G-1 may now be scoped. B2F G-11 remains owner-deferred, OPEN and NOT SEALED; no criteria waived. Strict $0 budget, no Actions runs, no production changes and no merge/deploy without explicit approval remain active.
+
 
 
 ## Senior Session 71 — native Termux PG17 build route rejected (2026-12-01)

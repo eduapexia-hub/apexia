@@ -1,3 +1,13 @@
+## B2G-0 blueprint and reconciliation evidence — 2026-12-01
+
+| Evidence | Location | Supports |
+|---|---|---|
+| Owner-supplied Jobs Grand Blueprint | Conversation upload: `05_GRAND_BLUEPRINT_JOBS (1).pdf` (13 pages) | Product IA, source universe summary, trust model, UX, watchdog proposal, data model, performance targets and M1–M9 plan |
+| B2G-0 reconciliation | `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md` | Full blueprint-to-repository mapping, unresolved denominators and architecture/safety discrepancies |
+| B2G-0 acceptance | `docs/b2g/B2G-0_ACCEPTANCE.md` | Documentation-only acceptance decision and scope limits |
+| Repository base | `senior/m5-b2f-acceptance-2026-11-29` @ `6caed65ead9599740e3024f808a75fb2370aae56` | Exact source tree reviewed for B2G-0 |
+| B2G-0 session report | `docs/project-control/session-reports/SESSION-2026-12-01-72-senior-B2G-0-blueprint-adoption-and-reconciliation.md` | Session actions, evidence, limitations and next action |
+
 # Evidence Index
 
 This index is a navigation aid. Historical findings remain in their immutable source documents; new source records must point to the exact evidence and date.

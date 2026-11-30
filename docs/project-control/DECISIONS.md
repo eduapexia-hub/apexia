@@ -1,3 +1,27 @@
+## D-B2G-001 — Adopt Jobs Grand Blueprint as product north star; preserve repository governance
+
+- **Date:** 2026-12-01
+- **Authority:** Explicit owner instruction in this session.
+- **Decision:** Adopt the uploaded *05 — Grand Blueprint: The APEXIA Jobs Universe* as the primary Jobs product/UX reference. Repository project-control records, approved decisions, code, canonical datasets, security controls and evidence remain authoritative for implementation truth and acceptance. Blueprint M1–M9 labels are not repository M5 gates or existing B0–B11/R0–R11 IDs.
+- **Reason:** Establish a coherent Jobs product direction without discarding the substantial existing implementation or historical evidence.
+- **Status:** OWNER-APPROVED.
+
+## D-B2G-002 — Permit B2G to proceed independently while B2F G-11 remains deferred
+
+- **Date:** 2026-12-01
+- **Authority:** Explicit owner approval.
+- **Decision:** B2G may proceed independently; B2F G-11 remains DEFERRED / OPEN / NOT SEALED. No G-11 criteria are waived, and B2F/M5 must not be marked sealed/accepted by virtue of B2G progress.
+- **Reason:** Decouple Jobs product planning from the deferred backup/restore acceptance work.
+- **Status:** OWNER-APPROVED.
+
+## D-B2G-003 — B2G identifiers are additive and documentation-only B2G-0 is sealed
+
+- **Date:** 2026-12-01
+- **Authority:** Senior disposition under owner authorization.
+- **Decision:** Introduce B2G-0…B2G-9 as an additive Jobs blueprint execution track. Do not rename, overwrite or conflate B0–B11/R0–R11 or M5 G-01…G-13. B2G-0 is SEALED for documentation/reconciliation only; B2G-1 may be scoped independently.
+- **Reason:** Existing identifiers represent different workstreams and acceptance contracts.
+- **Status:** ACTIVE; B2G-0 acceptance evidence linked in `docs/b2g/`.
+
 # Decisions and Adjudications
 
 This file records project-control decisions. Owner approval is distinguished from senior working decisions and recommendations.

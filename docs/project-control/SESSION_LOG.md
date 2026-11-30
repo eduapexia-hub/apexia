@@ -2,6 +2,10 @@
 
 | Date | Session | Focus | Outcome | Report |
 |---|---:|---|---|---|
+| 2026-12-01 | 72 | Senior — B2G-0 blueprint adoption and repository reconciliation | Full 13-page Jobs blueprint and operating protocol reviewed; repository branch/HEAD and existing Jobs footprint verified; discrepancies registered; additive B2G track documented; B2G-0 SEALED for docs-only scope. B2F G-11 remains deferred/open; B2F/M5 not accepted. No code/data/DB/Actions/billing/production/deploy changes. | [Session 72 report](session-reports/SESSION-2026-12-01-72-senior-B2G-0-blueprint-adoption-and-reconciliation.md) |
+
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
 | 2026-12-01 | 71 | Senior — B2F G-11 native Termux PG17 client feasibility | Returned to native Termux; confirmed F-Droid 0.119.0-beta.3 / aarch64 and PostgreSQL 18.7-only package candidate; no install/build/DB access. Native PG17 build feasibility pending. G-11 remains OPEN/BLOCKED. | [Session 71 report](session-reports/SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) |
 
 | Date | Session | Focus | Outcome | Report |
