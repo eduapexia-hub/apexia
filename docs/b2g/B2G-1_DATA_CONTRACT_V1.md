@@ -9,7 +9,7 @@
 ## 1. Contract principles
 
 1. Stable identity is carried by the explicit key field for each entity; display names, hosts, titles and truncated slugs are not substitute keys.
-2. JSON is the structured record representation. CSV is a tabular projection and must preserve field values exactly except explicitly documented whitespace equivalence for the legacy authorities export.
+2. JSON is the exact structured record representation. CSV is a tabular projection; legacy `cell()` normalization intentionally converts multiline text into a single cell string, so consumers requiring exact line breaks must use JSON.
 3. Empty CSV cells represent null/empty optional values in the current export. This legacy ambiguity is documented; future contracts must not collapse null, unknown, not-applicable and empty-string meanings.
 4. Existing free-text fields remain verbatim legacy strings. Do not split or normalise them into inferred semantic records.
 5. Source evidence and verification status are separate from entity identity. A missing source URL means unverified, not false and not verified.
@@ -106,7 +106,7 @@ CSV is a **tabular projection**, not a byte-for-byte mirror of every JSON proper
 | Registers | `key,title,total,named,members` | None; members array is JSON text in one CSV cell |
 | Vacancies | `slug,title,kind,authority_slug,authority_name,posted_on,deadline,notice_start_date,notice_end_date,notice_memo,notice_reference,selection_method,source_url,detail_url` | Generated from relations and authorities; no canonical vacancies.json |
 
-The row identity population remains the same in each pair and is joined by `slug`. The post projection is explicitly reproduced by `docs/m4/evidence/reconciliation/regen_public_posts.py`; it emits only `slug,name,group_code,source_url`. The authority projection is established by its stable committed header from the initial M1b export through the current snapshot. Notices have no public stable ID, so their JSON/CSV parity is positional; the internal `notice_key` remains in `relations.json`. Registers have a stable `key`; the `members` array is JSON-encoded within its CSV cell. Vacancies are generated from `relations.vacancy[]`, `relations.notices[]` and `authorities.json`. Do not infer that omitted JSON properties are missing from JSON or delete them to make schemas equal.
+Where a public stable key exists, row identity is joined by `slug` or `key`; notices have no public stable ID and are checked in source row order; vacancies are keyed by `slug` and generated from relations. The post projection is explicitly reproduced by `docs/m4/evidence/reconciliation/regen_public_posts.py`; it emits only `slug,name,group_code,source_url`. The authority projection is established by its stable committed header from the initial M1b export through the current snapshot. Notices have no public stable ID, so their JSON/CSV parity is positional; the internal `notice_key` remains in `relations.json`. Registers have a stable `key`; the `members` array is JSON-encoded within its CSV cell. Vacancies are generated from `relations.vacancy[]`, `relations.notices[]` and `authorities.json`. Do not infer that omitted JSON properties are missing from JSON or delete them to make schemas equal.
 
 The legacy `m1c_exports.cell()` serialization is reproduced in `docs/m4/evidence/reconciliation/regen_public_posts.py`:
 
@@ -129,7 +129,7 @@ This conformance finding does not establish factual source correctness, provenan
 - Fields containing comma, quote, CR or LF are quoted.
 - Records are CRLF-terminated; quoted fields may contain line breaks.
 - Empty cell is the current legacy representation for null/empty values.
-- Row order is not identity; validators compare by stable key.
+- Row order is not identity where a stable key exists; notices are the explicit exception because the public projection has no stable ID and is validated positionally.
 - `vacancies.csv` is a deterministic generated projection from `relations.vacancy[]`, `relations.notices[]` and `authorities.json`; it is not an independent source of truth.
 
 ## 5. Compatibility and versioning policy (proposal)
