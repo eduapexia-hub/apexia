@@ -1,3 +1,13 @@
+## Latest update — 2026-11-30 (Senior Session 50: PostgreSQL 17 package-script safety)
+
+- Exact-version-constrained Ubuntu PRoot simulation for PostgreSQL 17.12 now proposes **0 upgrades, 24 new packages, 0 removals**; it keeps installed versions of libc6/libc-bin/libsystemd0/libudev1 and avoids full systemd. This remains simulation-only, not approval to install.
+- Downloaded and inspected `postgresql-common` 297.pgdg24.04+1 control scripts. Its postinst generates `/etc/postgresql-common/createcluster.conf`, calls sysusers/tmpfiles, and has guarded SysV/systemd service-start paths. Existing `/usr/sbin/policy-rc.d` contains `exit 101` and was preserved.
+- Automatic cluster creation by the version-specific `postgresql-17` package is still unverified. No PostgreSQL packages installed, no cluster/service created or started.
+- Exact next action: download-only `apt-get download postgresql-17`, then inspect its package scripts and the createcluster template before any installation decision. Details in Session 50 report.
+- No production/validation Supabase access, dump, database change, secret/workflow change, billing action or paid resource. G-11 remains PARTIAL/OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+[Full handover: `session-reports/SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md`]
+
 ## Latest update — 2026-11-30 (Senior Session 49: Android Termux G-11 feasibility)
 
 - Owner has Android-only access and requires a genuinely zero-cost G-11 route. Termux ARM64 is installed; Ubuntu 24.04.5 LTS runs successfully under PRoot. Approximately 98 GB free storage was observed at initial inspection.
