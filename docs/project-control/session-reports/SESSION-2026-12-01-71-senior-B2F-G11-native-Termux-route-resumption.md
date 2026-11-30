@@ -138,3 +138,20 @@ Before any installation or compilation, perform one consolidated **read-only nat
 - Production and validation Supabase: untouched in this session.
 - Start SHA: `a23004c0954fe97d34c7b5b8ff1e1f1e63457237`.
 - End SHA after Session 71 documentation updates: `122114309d85df3f5a9183e89adf8755d5f750d6` (verified commit created for the G-11 work-register update; final branch head is subject to PR metadata recheck).
+
+
+## 10. Owner-run native Termux dependency inventory — result
+
+Owner executed the consolidated read-only command in native Termux. Findings: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; pkg-config reports Readline 8.2, zlib 1.3.1, ICU not detected, OpenSSL 3.6.5, libxml2 2.15.4. `df -h "$HOME"` reported 227G total / 129G used / 98G available on the underlying device filesystem; this is not a measured Termux app quota or build-size guarantee. No compiler versions were queried; no packages installed or updated.
+
+## 11. PostgreSQL 17 upstream build requirements — research result and route disposition
+
+PostgreSQL 17 documentation lists GNU make, a C compiler, tar plus gzip/bzip2, Flex 2.5.35+, Bison 2.3+ and Perl 5.14+ as required build tools. The owner's inventory lacks Flex, Bison and Perl. ICU is enabled by default but can be disabled with `--without-icu`, which removes ICU collation support. Readline can be disabled, but zlib should be retained because disabling it removes compressed archive support needed by pg_dump/pg_restore. Sources: https://www.postgresql.org/docs/17/install-requirements.html ; https://www.postgresql.org/docs/17/install-make.html.
+
+The official Termux PostgreSQL recipe uses Android-specific build settings, a host-built patched `zic` (Android does not support the ordinary hard-link behavior), unnamed POSIX semaphores and explicitly aborts on-device builds as unsafe. The Termux build guide describes host/NDK requirements and says not all packages can be built on-device. Sources: https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/build-environment.
+
+**Route decision:** Native Termux direct PG17 build is rejected as the current supported/reproducible G-11 toolchain route. This does not claim that no expert could ever port PG17 to Android; it means the supported Termux route requires host-build machinery and platform adaptations not present/approved on the owner's phone. Do not install Flex/Bison/Perl, clone the Termux build system, download PostgreSQL source or attempt manual compilation on-device.
+
+**Next candidate:** Re-evaluate the existing Google Cloud Shell for synthetic-only PG17 client verification. Earlier owner-observed environment had Ubuntu Noble x86_64, sudo and a PG17.11 package candidate. First confirm a no-project/no-billing path and mobile usability. No production data or credentials may be used there without separate privacy review and explicit owner approval.
+
+**No action occurred:** no Termux package install/update, source download, build, service, DB connection, export, encryption, Box transfer, cloud resource creation, billing or production-data movement.
