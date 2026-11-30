@@ -11,6 +11,7 @@
 - Added `app/jobs/_tests/assert-b2g1-data-foundation.mjs`, a standalone Node.js read-only validator. It checks stable IDs, duplicate relation edges, endpoint integrity, exam authority references, strict populated dates, exact notice-vacancy matching, register-member relation parity, and JSON/CSV parity.
 - Added synthetic regression fixtures at `app/jobs/_tests/fixtures/b2g1-data-foundation.json` for RFC-4180 quoted/multiline fields, escaped quotes, malformed quoted input, optional dates, leap dates and invalid calendar dates.
 - Added `docs/b2g/B2G-1_OFFLINE_VALIDATION.md` with invocation, scope, safety boundary and interpretation rules.
+- Added the design-only `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` proposal covering current entity fields, CSV serialization, compatibility/versioning rules, provenance and explicit approval boundaries. Linked it from the B2G-1 acceptance plan.
 - The validator deliberately treats exam CSV differences as failures; it does not repair canonical records or alter the CSV/JSON exports.
 - The check is standalone and is not added to `npm run build`, GitHub Actions or any workflow.
 
@@ -26,4 +27,4 @@ No canonical JSON/CSV row changed. No generated page/feed was written. No databa
 
 ## Disposition / next work
 
-B2G-1 remains **IN PROGRESS / NOT ACCEPTED**. First obtain a genuine local execution of the validator against this exact branch snapshot and preserve the complete output/runtime/exit code. Then review any implementation defects, define versioned JSON/CSV contracts and compatibility rules, complete source-lineage and register/department reconciliation, and produce the reviewed rollback/implementation proposal. Do not modify canonical data to make the validator pass.
+B2G-1 remains **IN PROGRESS / NOT ACCEPTED**. First obtain a genuine local execution of the validator against this exact branch snapshot and preserve the complete output/runtime/exit code. Then execute the validator on the exact snapshot, review any implementation defects, obtain owner/consumer review of the proposed v1 contract, complete source-lineage and register/department reconciliation, and produce the reviewed rollback/implementation proposal. Do not modify canonical data to make the validator pass.
