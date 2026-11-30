@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 65)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md](SESSION-2026-11-30-65-senior-owner-involvement-and-notebook-output-correction.md) | Senior — owner involvement correction | Withdraws unexplained notebook-output request and establishes agent-owned-first, minimal owner involvement rules. |
+
 ## New report — 2026-11-30 (Session 64)
 
 | Report | Agent / task | Summary |
