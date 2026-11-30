@@ -1,3 +1,16 @@
+## Latest update — 2026-11-30 (Senior Session 59: owner-approved G-11 scope)
+
+- Owner explicitly approved the B2F G-11 export manifest on 2026-11-30. Manifest status is now OWNER APPROVED SCOPE — EXECUTION GATES OPEN; see B2F_G11_EXPORT_MANIFEST_PROPOSAL.md. Approval covers the listed public/jobs data, full encrypted 27-table Auth snapshot, Storage configuration, extensions/cron/Realtime, reviewed roles/RLS/functions/triggers and Box retention, but does not waive the separate $0 hard-stop, least-privilege credential, encryption/key custody, transfer, isolated PG17 restore and rollback gates.
+- Production remains ACTIVE_HEALTHY PostgreSQL 17.11.0.018; validation project remains ACTIVE_HEALTHY PostgreSQL 17.12.0.002. No validation DB operation or production write.
+- Read-only Auth metadata: 27 base tables / 275 columns. Full table names and sensitive field classes recorded in the manifest/inventory; no Auth values, hashes, tokens, MFA secrets or provider secrets read.
+- Read-only Storage metadata: one public bucket resources, 20 MiB object limit, PDF/PNG/JPEG/WebP allowlist; exact count one bucket / zero storage.objects. Four bucket-scoped policies documented. No object bytes or names read.
+- Box active, 10 GiB / 0 used; backup vault contains seven subfolders and no files; no backup uploaded.
+- GitHub Actions $0 stop/budget and current usage/headroom cannot be independently verified through the connector. No Actions run/rerun/workflow change. Supabase organization details call denied; org-wide Storage headroom unknown. No new project/bucket.
+- Three latest observed candidate M5 workflow runs failed. Run #46303021099: Python/M4/validation anon and authenticated jobs passed; candidate build failed at preserved-lesson source guard due changed components/PushSetup.tsx. This is a separate candidate integration blocker; no code fix in Session 59.
+- PR #12 OPEN / DRAFT / UNMERGED; PR #13 OPEN / DRAFT / UNMERGED. No merge or deployment.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Next: verify $0 hard stop and remaining compute/artifact allowance; prepare version-pinned PG17 client-only export route, credential/key custody and Box binary transfer; then isolated PG17 restore. No export until all prerequisites pass.
+
 ## Latest update — 2026-11-30 (Senior Session 58: B2F G-11 catalog manifest and Box retention)
 
 - Recovered repository progress through Session 57; the user-supplied handover ended at Session 53. Read the master Library operating prompt and candidate-branch control records/reports.
