@@ -1,3 +1,9 @@
+# New reports — 2026-11-30 (Session 49)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md](SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md) | Senior — Android Termux feasibility investigation for G-11 | Established Android ARM64 Termux + Ubuntu 24.04 PRoot; verified PGDG source offers PostgreSQL 17.12; native Termux offers only PostgreSQL 18.7. Installation simulations still propose core-library upgrades and full systemd, so no PostgreSQL install was run. Pending constrained simulation; production untouched; G-11 remains OPEN. |
+
 # Apexia Jobs — Session Reports Archive
 
 This folder is the cumulative, append-only session-report archive for Apexia Jobs.
