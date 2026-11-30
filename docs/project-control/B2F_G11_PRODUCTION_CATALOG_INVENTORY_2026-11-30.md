@@ -238,3 +238,21 @@ Production has one bucket: resources, public=true, maximum object size 20,971,52
 ### Execution status
 
 No export, row dump, secret-value scan, encryption, checksum, upload, restore or rollback has occurred. GitHub Actions remains prohibited until the account's $0 hard-stop/budget control and remaining included compute/artifact headroom are verified. The connected Supabase organization details call returned a permission error, so current organization-wide Storage headroom is not independently verified. Do not create a staging bucket or new project. Production remains read-only.
+Five active cron schedules were inventoried without selecting or reading the command column:
+
+| Job ID | Job name | Schedule | Database / role | Active |
+|---:|---|---|---|---|
+| 2 | apexia-feed | */30 * * * * | postgres / postgres | true |
+| 3 | apexia-mail-instant | 15,45 * * * * | postgres / postgres | true |
+| 4 | apexia-mail-digest | 30 2 * * * | postgres / postgres | true |
+| 5 | apexia-push-news | 5,35 * * * * | postgres / postgres | true |
+| 6 | apexia-push-reengage | 30 3 * * * | postgres / postgres | true |
+
+The five job names, schedules, active flags and connection metadata are recovery-manifest evidence. Cron command bodies were not read because they may contain secrets or privileged SQL. The exact command bodies must be exported only through an encrypted, no-logging path with a secret scan/redaction procedure. No schedule was modified.
+
+Supabase Edge Function metadata lists three active deployments:
+- feed-fetcher v8, verify_jwt=false, deployed source SHA-256 5a8e5e052b3fcd65f4363a00b8f5f00483408adf88ffc60e75e5657511806b2b
+- mail-lifeline v4, verify_jwt=false, deployed source SHA-256 ffb778e4dd6eb587d5f1d00d1d32a444d460ed49244d5a7bafe4d7d92b094669
+- push-lifeline v3, verify_jwt=false, deployed source SHA-256 bec4218d315565d24a2be9a1af9f75249356a3ba949e9e7b27d50665df827a0c
+
+Only function names, deployment versions, status, verify_jwt flag and source hashes were read. No function source or secret values were retrieved. Verify repository source parity and record deployment configuration separately before treating source recovery as complete.
