@@ -141,3 +141,8 @@ A branch-targeting mistake briefly created five project-control documentation co
 ## Session 58 Auth recovery qualification — 2026-11-30
 
 The default Supabase CLI db dump excludes managed auth/storage/extension schemas; Supabase's current Auth migration KB separately documents migration of the full auth schema, including users/password hashes, through a full backup or SQL export/import. Auth data must be treated as a separate sensitive export, restored before public rows to preserve four FKs, with the custom auth.users trigger recreated. Project signing-key differences invalidate existing tokens and require reauthentication. No Auth rows or secrets were read. Exact Auth export scope and restore method remain unapproved.
+
+
+## Session 58 export-manifest disposition — 2026-11-30
+
+Prepared docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4) for owner review. It proposes the exact public/jobs application data scope, separate Auth migration, managed Storage/Realtime/extension/cron/Vault handling, and role/RLS/function/trigger recovery. It is NOT APPROVED FOR EXPORT. No row values, Auth data, secrets or Storage objects have been read; no dump, encryption, checksum, upload, workflow, restore or rollback has occurred. Next required owner decision is approval or revision of the exact manifest; zero-cost runner and credential gates remain separate.
