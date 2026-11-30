@@ -137,3 +137,8 @@ Box is the selected independent-retention candidate; account quota 10 GiB / 0 us
 ### G-11 Session 58 follow-on — column metadata review
 
 Read-only information_schema.columns returned 535 column definitions across 54 public/jobs relations (46 tables and eight views). Potentially sensitive data classes and secret-bearing candidates are documented in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. No row values or secrets were read. Exact export allowlist remains unapproved. G-11 PARTIAL / OPEN / BLOCKED; no export or restore gate passed.
+
+
+### G-11 Session 58 Auth recovery clarification
+
+The default Supabase CLI db dump excludes auth/storage/extension-managed schemas; the separate Supabase Auth migration KB documents migration of the full auth schema (including users and password hashes) through a full backup or SQL export/import. Auth export must be explicitly scoped, encrypted and restored before public data because four public FKs reference auth.users. Recreate/verify the custom auth.users trigger after restoring public.handle_new_user. Destination signing-key differences invalidate existing tokens and require reauthentication. No Auth rows or secrets were read; exact Auth export/restore scope remains unapproved. G-11 remains PARTIAL / OPEN / BLOCKED.
