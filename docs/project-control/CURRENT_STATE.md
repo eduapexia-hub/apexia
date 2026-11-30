@@ -1,3 +1,7 @@
+## Senior Session 72 — B2G-0 sealed; independent Jobs track opened (2026-12-01)
+
+Owner adopted the uploaded 13-page *05 — Grand Blueprint: The APEXIA Jobs Universe* as the Jobs product/UX north star and authorized B2G to proceed independently while B2F G-11 stays deferred. B2G-0 documentation/reconciliation is SEALED on isolated branch `senior/b2g-0-blueprint-reconciliation-2026-12-01`, based on verified source SHA `6caed65ead9599740e3024f808a75fb2370aae56`. See `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md` and `docs/b2g/B2G-0_ACCEPTANCE.md`. B2G-1 is eligible to start separately. Existing B0–B11/R0–R11 and M5 G-01…G-13 IDs are preserved. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F and M5 remain NOT ACCEPTED. No application/data/database/security/runtime/billing/Actions/production/deployment changes were made; $0 stop remains binding.
+
 
 
 ## Senior Session 71 — native Termux PG17 route disposition (2026-12-01)
