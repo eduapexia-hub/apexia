@@ -1,5 +1,10 @@
 
 
+## Senior Session 71 — native Termux PG17 build route disposition (2026-12-01)
+
+PostgreSQL 17 docs require Flex, Bison and Perl; these are missing from native Termux. ICU can be disabled only at the cost of ICU collation support; retain zlib for compressed dump archives. Official Termux PG recipe explicitly refuses on-device builds and uses Android-specific host-build steps; Termux build docs describe host/NDK setup and note not all packages build on-device. Native Termux direct PG17 build route is rejected; no package install or source compile. Next candidate: synthetic-only PG17 client verification in existing Cloud Shell after confirming no project/billing/resource creation and mobile usability. Production data/credentials remain prohibited without separate privacy review and explicit owner approval. G-11 remains OPEN/BLOCKED.
+
+
 ## Senior Session 71 — native Termux dependency gate update (2026-12-01)
 
 Native Termux inventory shows flex/bison/perl missing and ICU not detected. clang/gcc/make/pkg-config, archive utilities and Readline/zlib/OpenSSL/libxml2 are present. Underlying device filesystem has 98 GB available, not an app quota or build guarantee. Do not install missing tools or compile yet. First establish PostgreSQL 17 release-tarball requirements, ICU optionality and Android/Bionic portability from official/maintained sources. If no safe minimal plan exists, reject native Termux PG17 build. G-11 remains OPEN/BLOCKED.
