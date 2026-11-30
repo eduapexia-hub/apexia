@@ -149,3 +149,8 @@ The existing validation project is a live B2F validation environment. It is alre
 2. Determine the encrypted production dump's size before choosing Supabase Storage staging; if larger than 50 MB, assess safe multipart splitting while remaining under the verified 1 GB organization quota.
 3. Verify GitHub Budgets and alerts stop-usage settings using the already available account UI only if needed; do not ask the owner to re-upload the existing screenshot.
 4. Prepare a disabled-by-default GitHub-hosted PostgreSQL 17 restore workflow only after actual cost and storage headroom are known and the exact workflow is approved.
+
+
+## Repository bookkeeping correction (2026-11-30)
+
+During synchronization of the new project-control addenda, five documentation files were briefly written to the repository's default `main` branch because the branch parameter was omitted from those five update calls. The mistake was identified immediately. The exact five newly created paths were deleted from `main`; read-only fetches then returned 404 for all five paths, confirming they are absent from the current default-branch tree. The same intended updates were then applied to the candidate branch `senior/m5-b2f-acceptance-2026-11-29` with the branch explicitly specified. No application source, workflow, migration, database, secret or deployment file was touched. GitHub's commit history on `main` contains the transient add/delete bookkeeping commits, but the final `main` tree has none of those five paths.
