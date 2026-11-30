@@ -98,3 +98,8 @@ No code, migration, workflow, credential, billing, production database, validati
 - Ending candidate branch SHA (verified from PR #12 after Session 59 writes): ed4f96c4f0a7594059db1779eb5a500d9865198e.
 - PR #12 remains OPEN / DRAFT / UNMERGED, head branch senior/m5-b2f-acceptance-2026-11-29, base senior/m5-b2f-supabase-audit-2026-11-29.
 - Session 59 report and archive README index were fetched from the candidate branch after commit and verified present.
+
+
+## Final SHA reconciliation addendum
+
+The earlier end-of-session note recorded ed4f96c4f0a7594059db1779eb5a500d9865198e, which was the branch head immediately after the first archive-index update. Additional closeout updates to CURRENT_STATE.md and SESSION_LOG.md followed. The final project-control content head before this report-only correction was verified as **8d6dbab269ed266590b1d579952def63a42db14c** via PR #12. This correction is archival only; no application/workflow/database changes.
