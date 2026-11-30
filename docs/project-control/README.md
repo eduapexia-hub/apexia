@@ -1,3 +1,7 @@
+## B2G Jobs blueprint track — 2026-12-01
+
+The owner adopted `05_GRAND_BLUEPRINT_JOBS (1).pdf` as the Jobs product/UX north star and authorized B2G to proceed independently while B2F G-11 remains deferred. B2G-0 is SEALED for documentation/reconciliation only. Read `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md` and `docs/b2g/B2G-0_ACCEPTANCE.md` before starting B2G-1. B2G IDs are additive; they do not replace B0–B11/R0–R11 or M5 G-01…G-13. G-11 remains OPEN / DEFERRED / NOT SEALED; B2F/M5 are not accepted. $0 budget and no-Actions/no-production/no-merge/deploy constraints remain binding.
+
 ## Session 71 native Termux build research — 2026-12-01
 
 Official Termux PostgreSQL package recipe explicitly rejects on-device builds and contains Android-specific configuration/patches; Termux build docs expect host build/NDK tooling. Do not run the package build system on-device. A direct upstream PG17 compile is unproven; next step is read-only dependency inventory only. See Session 71 report and D-B2F-G11-013 addendum.
