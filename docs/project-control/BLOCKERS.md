@@ -213,3 +213,8 @@ Official Supabase docs clarify that the default Supabase CLI db dump excludes ma
 This means Auth must be an explicit separate export/import workstream, not silently assumed to be in the public/jobs dump. The four public FKs to auth.users require matching UUIDs before public data is restored; the auth.users on_auth_user_created trigger must be recreated after public.handle_new_user. Auth export contains highly sensitive identities/password hashes. Different destination signing keys invalidate existing tokens and require reauthentication; do not copy asymmetric signing-key private material.
 
 No Auth rows, password hashes, identities, sessions, MFA data, signing keys or provider secrets were read. Exact Auth scope and restore method remain unapproved. References: https://supabase.com/docs/reference/cli/supabase-db-dump ; https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects ; https://supabase.com/docs/guides/auth/managing-user-data .
+
+
+### Session 58 follow-on — export manifest proposal prepared
+
+The owner-review proposal is available at docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4). It enumerates application public/jobs tables, Auth export/import, managed Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and sensitive-data handling. It is NOT APPROVED FOR EXPORT. No row-value read or export is authorized by this proposal. Exact owner approval, zero-cost Actions hard stop, approved read-only export credential/path, encryption/key custody, Box transfer and isolated PG17 restore remain blockers.
