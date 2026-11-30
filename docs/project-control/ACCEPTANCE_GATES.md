@@ -230,3 +230,8 @@ Colab policy gate: official FAQ/TOS make interactive use the priority and prohib
 ## Senior Session 69 — Colab capability preflight is diagnostic only (2026-11-30)
 
 The notebook now performs only local, read-only checks for supported architecture, PostgreSQL 17 client tools, encryption utility presence and at least 1 GiB free disk. It is NOT RUN. Even a PASS does not establish a dump/restore lifecycle, network reachability, archive encryption/integrity, Box transfer, Supabase-managed service recovery or rollback. Do not install packages, connect to any database or send production data based on this diagnostic. G-11 remains PARTIAL / OPEN / BLOCKED until the full approved backup, independent retention, isolated compatible restore, integrity and rollback criteria are evidenced.
+
+
+## Senior Session 72 — G-11 deferred, criteria retained (2026-12-01)
+
+Owner-directed deferral changes scheduling only. G-11 remains DEFERRED / OPEN / NOT SEALED. Its gate still requires an owner-approved object scope, safe least-privilege export, complete logical archive including separately handled Auth and Storage dependencies, encryption/key custody, independent retained ciphertext, integrity checks, PostgreSQL 17 isolated restore, Supabase-managed service recovery and rollback evidence. Existing catalog inventory, migration/source files, runbook, Box text files and Neon synthetic snapshot are supporting evidence only; they do not pass G-11. B2F remains NOT SEALED and M5 NOT ACCEPTED. Do not waive dependencies or mark later acceptance gates passed because G-11 is deferred.
