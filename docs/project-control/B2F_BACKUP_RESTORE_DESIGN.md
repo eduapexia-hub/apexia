@@ -221,3 +221,17 @@ No backup/export has begun. GitHub Actions remains blocked until a hard $0 stop 
 ### Session 59 Supabase organization verification correction
 
 The initial organization lookup used the slug and failed. A retry using the exact organization ID from production project metadata succeeded: apexia organization, plan Free. Project listing returned exactly the production project and apexia-b2f-validation. This confirms the free-tier organization context; it does not reveal organization-wide Storage bytes/quota headroom. Do not create a staging bucket or new project until quota is verified.
+
+
+### Session 59 official CLI workflow feasibility note
+
+Current Supabase Backup and Restore using CLI documentation describes three separate logical artifacts: roles (role-only), schema, and data (data-only). The documented CLI path requires Docker Desktop. The default supabase db dump filters managed schemas including auth, storage and extension-created schemas; it therefore cannot by itself satisfy the approved full Auth archive or Storage configuration recovery. Supabase separately recommends diffing auth/storage customizations with db diff --schema auth,storage, which captures customizations rather than a complete Auth data export. Auth user/password-hash migration remains a distinct supported procedure.
+
+Official references:
+- https://supabase.com/docs/guides/platform/migrating-within-supabase/backup-restore
+- https://supabase.com/docs/reference/cli/supabase-db-dump
+- https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects
+
+The documented Docker Desktop requirement makes the standard CLI workflow unsuitable for the user's Android-only PRoot environment. Do not retry the failed PRoot PostgreSQL-server installation or Codespaces. A PG17 client-only direct pg_dump route is a candidate for export (no local database server needed), but it is not yet verified for Supabase-managed Auth objects, custom auth.users trigger capture, and the exact selected schema/data boundaries. Pin the PostgreSQL 17 client, validate all required schemas and ACL behaviour, and prove a dry-run against a non-production fixture before production export. Any direct DB URL/password must be entered locally and never pasted into ChatGPT or logs.
+
+The Supabase CLI v3 breaking change makes the CLI local-by-default and removes/deprecates older remote-target flags; if the CLI is reconsidered, inspect the installed version and its --help first, and use an explicit remote target. Do not rely on v2 command syntax from older runbooks.
