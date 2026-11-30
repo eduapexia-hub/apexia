@@ -1,3 +1,7 @@
+## Senior Session 49 — Android-only G-11 feasibility update (2026-11-30)
+
+The owner has Android-only access. Termux + Ubuntu 24.04 PRoot is now available; signed PGDG ARM64 metadata offers PostgreSQL 17.12. Termux native repository offers PostgreSQL 18.7 only and does not offer PG17 packages. Ubuntu PostgreSQL installation simulations still proposed four core-library upgrades and full systemd, so installation was stopped. The constrained standalone-helper simulation remains pending. No dump, encryption/checksum, decrypt verification, isolated restore, rollback drill or off-device retained copy exists. Therefore G-11 remains PARTIAL / OPEN / BLOCKED; this environment investigation does not pass the gate. Production and validation remain untouched. See Session 49 report for exact commands and next action.
+
 # M5 Acceptance Gates
 
 ## Latest B0 recovery / B1 additions update — 2026-11-27 (Senior Session 18)
