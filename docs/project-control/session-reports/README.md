@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 53)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md](SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) | Senior — B2F G-11 hosted PostgreSQL 17 route assessment | Assessed ephemeral GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 service-container route. Private-repo included compute, artifact/storage quota and hard-stop remain unverified; Dropbox Basic 2 GB is only a conditional encrypted-copy destination. No workflow run/change, production export, DB access or upload. G-11 remains blocked. |
+
 ## New report — 2026-11-30 (Session 52)
 
 | Report | Agent / task | Summary |
