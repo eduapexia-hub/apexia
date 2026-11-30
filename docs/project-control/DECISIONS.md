@@ -409,3 +409,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Next candidate:** Existing Cloud Shell for synthetic-only PG17 client verification, subject to confirming no project/billing/resource creation and workable Android interaction. No production data or credentials without separate privacy review and explicit owner approval.
 - **Status:** Native Termux PG17 build route REJECTED; G-11 remains PARTIAL/OPEN/BLOCKED. No install/build/DB access occurred.
 - **Sources:** https://www.postgresql.org/docs/17/install-requirements.html ; https://www.postgresql.org/docs/17/install-make.html ; https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/build-environment .
+
+
+### D-B2F-G11-014 — defer G-11 execution; preserve safe recovery evidence (2026-12-01)
+
+- **Owner decision:** Defer G-11 for now because the available PostgreSQL 17 export/restore routes are not practical on the owner's Android-only workflow.
+- **Disposition:** G-11 DEFERRED / OPEN / NOT SEALED. No gate is passed or waived; the full backup/restore acceptance criteria remain intact.
+- **Permitted preservation:** retain non-sensitive repository migrations/source, catalog metadata, function/cron/security inventories, export manifest proposal, restore runbook, synthetic-only Neon rehearsal evidence and private Box recovery documentation. A text-only Box register may document what exists and what is missing.
+- **Not authorised by this deferral:** production row export, Auth data/credential extraction, Storage object export, secrets/cron command export, transfer of production data to Neon/Colab/Cloud Shell/Box, encryption/key changes, DB writes, restore/rollback, paid resources or GitHub Actions execution.
+- **Rationale:** Supabase Free has no automatic downloadable daily backups; CLI `db dump` uses containerised `pg_dump` and excludes managed Auth/Storage/extension schemas by default; Box is a ciphertext destination candidate, not immutable retention; synthetic Neon snapshot restore is not a Supabase backup.
+- **Next:** resume only when a mobile-usable, verified zero-cost PostgreSQL 17 export/restore route and all privacy, credential, encryption, independent-retention and rollback controls are established. The requested next-stage label “M2-G” is ambiguous against the recorded B2G sequence; clarify exact work ID before activation.
+- **Affected records:** CURRENT_STATE, BLOCKERS, WORK_REGISTER, ACCEPTANCE_GATES, MASTER_ROADMAP, SESSION_LOG, archive README and Session 72 report.
