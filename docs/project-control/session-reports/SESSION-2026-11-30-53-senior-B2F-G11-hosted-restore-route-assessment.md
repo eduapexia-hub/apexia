@@ -6,6 +6,7 @@
 **Repository:** `eduapexia-hub/apexia`  
 **Working branch:** `senior/m5-b2f-acceptance-2026-11-29`  
 **Verified starting HEAD:** `eda44fcf505109c558bda5b9a49c19c40de4fe42`  
+**Verified candidate HEAD after control-record updates (before this final report metadata commit):** `648498bf4aeaf5660c1b1378d142220fea142604`  
 **Workstream:** M5 → B2 → B2F → G-11 / B2F-BACKUP-001  
 **Change scope:** Project-control documentation only. No workflow, source, database, secret, deployment, billing or production change.
 
