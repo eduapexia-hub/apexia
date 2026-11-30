@@ -89,3 +89,15 @@ A branch-targeting mistake briefly created five project-control documentation co
 - G-11 OPEN; G-13 NOT ACCEPTED; hosted function tests OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 - Session report: `session-reports/SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md`.
 
+
+
+## Latest update — 2026-11-30 (Senior Session 54: Android Codespaces constraint and split G-11 plan)
+
+- Owner authorised the split Supabase-staging + GitHub-hosted PostgreSQL 17 restore approach and reported GitHub Support confirmed a recurring Android/mobile Codespaces blank setup-screen issue. Treat Codespaces as unavailable from the owner's Android device; do not ask for retries. This is owner-reported support guidance.
+- Candidate branch start commit independently fetched: `8914aebfe2315a64b411d9d1118bc3379769411b`. Session 54 report committed at `347fb40b875c3a0b8d875c3036162b5e9b7d0fe0` (control-record synchronization follows).
+- Existing `.github/workflows/m5-reader-tests.yml` inspected; it is not a backup workflow. No workflow was modified or run.
+- Design direction: encrypted temporary staging in existing validation project's Supabase Storage, with restore only into a disposable GitHub-hosted PostgreSQL 17 service; never overwrite the live validation database. Same-organization Supabase Storage is not independent off-site retention.
+- Actual organization-wide Supabase Storage usage, encrypted dump size, GitHub Actions current remaining allowance and zero-dollar stop-usage setting remain unverified. Available connectors do not expose Supabase Storage object management or GitHub budget-stop configuration. No bucket, upload, export, database query, workflow, billing or secret change occurred.
+- Production remains untouched. Final reviewed export manifest and explicit production-export approval are still required.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 must remain OPEN / DRAFT / UNMERGED.
+- Full handover: `session-reports/SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md`.
