@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 76)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md](SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md) | Senior — B2G-1 exact-snapshot validation execution | Owner-run Termux Node 24.22.3 fixture test PASS; exact SHA `d8cad70001b9a48d4de221022497d0d78c292a06` full validator BLOCKED (8 passes, 4 warnings, 16 failures). Confirmed authority/posts CSV header omissions and 41 exam field differences. B2G-1 remains IN_PROGRESS / NOT ACCEPTED; no canonical edits. |
+
 ## Session 75 follow-on — contract design (2026-12-01)
 
 Added [B2G-1_DATA_CONTRACT_V1.md](../../b2g/B2G-1_DATA_CONTRACT_V1.md), a design-only proposal for existing Jobs JSON/CSV shapes, compatibility/versioning, evidence and approval boundaries. Not owner-approved or enforced; no canonical data changed.
