@@ -1,3 +1,7 @@
+## Session 53 addendum — 2026-11-30
+
+The Session 53 report was extended with recovered GitHub billing evidence and a read-only Supabase validation-project resource assessment. It documents Actions compute $7.70/$12, $0 billable Actions, 0/0.5 GB artifact storage, Free Supabase organization, healthy PG17.12 validation project (~15 MB DB, empty Storage), and the decision to consider Supabase Storage only for encrypted temporary staging—not sole off-site retention. No Dropbox account is required for staging. No resources or data were changed.
+
 ## New report — 2026-11-30 (Session 53)
 
 | Report | Agent / task | Summary |
