@@ -117,3 +117,9 @@ A branch-targeting mistake briefly created five project-control documentation co
 - Candidate PG17 hosted runner remains design-only pending current Actions cost/quota controls, independent encrypted retention, encryption/key custody, exact export manifest and trigger isolation.
 - G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 must remain OPEN / DRAFT / UNMERGED.
 - Session report: `session-reports/SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md`.
+
+
+## Latest addendum — 2026-11-30 (Senior Session 56: Stage A query proposal)
+
+- Prepared `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` containing nine explicit metadata-only SELECT statements (server/session identity, schemas, relations/RLS flags, extensions, routine SECURITY DEFINER metadata, policies, role attributes without credential fields, default ACLs and publications).
+- The proposal is committed for owner review only. No query has been run against production. Approval is limited to Q1–Q9 exactly as written; it does not approve a dump/export, row reads, writes, Storage/Auth extraction, upload, workflow or restore.
