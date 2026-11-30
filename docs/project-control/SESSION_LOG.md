@@ -504,3 +504,10 @@
 - Design commit: `8be6a72117c5654b4fac324377a7e6129b0ff546`; session report commit: `51bf84df29ed3cd8aead7143ca754fca5a835e34`; archive index commit: `cb8f96cbdf66b0e6c06a9f847e6e532c926e0f6e`; control-record commits: CURRENT_STATE `f995416fb949ee4bb4cddd11b20a21fb7ed4395a`, BLOCKERS `02db4e2ad51aed97136b98ca1e6bc763aa6d750b`, ACCEPTANCE_GATES `a09c720a9cccbd23a1001e9f64092c408a224709`.
 - Gate: G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 - Next: prepare exact Stage A read-only catalog query set and obtain explicit owner approval before any production query.
+
+
+### Session 56 follow-on — Stage A query proposal
+
+- Added `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` with nine exact metadata-only SELECT statements for owner review; no production query was run.
+- Proposal commit: `87b04f184c77e578ec51117242a8fa0d34b545ea`.
+- Owner decision needed: approve or decline Q1–Q9 exactly as written. This approval does not include dump/export, application row reads, DDL, writes, Storage/Auth extraction, upload, workflow or restore.
