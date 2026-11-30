@@ -190,3 +190,8 @@ Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE
 ## Senior Session 66 — Neon Free candidate gate (2026-11-30)
 
 Official Neon documentation now provides a potential $0 PostgreSQL 17.12 target for synthetic-only testing: Free plan 1 GB storage/project, 100 CU-hours/project/month, up to 2 CU and 5 GB monthly public transfer. Quota exhaustion suspends compute; writes beyond the storage cap fail. Verify live account/plan state before any use; never upgrade or add payment. Neon restore evidence is limited to supported PostgreSQL/application objects and cannot count as Supabase-managed Auth/Storage/Realtime/Edge Function recovery. No production or validation data may be sent to Neon without a separate explicit owner decision and data-processing review. No account/project was created in Session 66.
+
+
+## Senior Session 67 — Neon synthetic restore evidence (2026-11-30)
+
+PASS, limited scope: dedicated Neon Free PG17.12 synthetic project created with bounded project quotas; two-row JSONB fixture, table constraints, index and view snapshot restored to a separate branch with finalize=false; all restored objects/data independently queried; both compute endpoints suspended afterward. Account refused custom suspend interval, so provider default retained. This is a native Neon snapshot test, not a PostgreSQL dump archive rehearsal. It does not close the production backup, encryption, checksum, independent Box retention, full pg_restore, Supabase managed services or rollback gates. See Session 67 report. G-11 remains PARTIAL / OPEN / BLOCKED.
