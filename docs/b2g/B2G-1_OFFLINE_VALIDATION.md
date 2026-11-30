@@ -1,6 +1,6 @@
 # B2G-1 Offline Data-Foundation Validator
 
-**Status:** IMPLEMENTED IN REPOSITORY / EXECUTED ON PINNED SNAPSHOT / BLOCKED  
+**Status:** IMPLEMENTED / SESSION 76 EXECUTED WITH INITIAL CONTRACT DEFECT / SESSION 77 CORRECTED / RERUN PENDING  
 **Scope:** Read-only inspection of the committed Jobs JSON/CSV snapshot. No network, database, credentials, writes, generated output, Actions or paid service.
 
 ## Run
@@ -15,7 +15,7 @@ node app/jobs/_tests/assert-b2g1-data-foundation.mjs --fixtures-only
 node app/jobs/_tests/assert-b2g1-data-foundation.mjs
 ```
 
-The fixtures-only mode exits independently of current source-data blockers. The full audit is expected to exit non-zero while the known exam CSV divergence remains.
+The fixtures-only mode exits independently of current source-data blockers. The exact-snapshot projection audit shows zero residual CSV differences after the legacy cell() serializer. The corrected validator must still be executed locally; its full output and shell exit code are not yet recorded.
 
 The command is standalone and is deliberately not wired into `npm run build` or a GitHub Actions workflow. A non-zero exit means a data-integrity/parity blocker was detected. Warnings describe known unresolved evidence or model gaps and are not silently upgraded to passes.
 
@@ -43,4 +43,4 @@ The validator also reports missing exam/post source URLs, unresolved WB-DA denom
 - Do not update exam CSV from JSON, rewrite canonical strings, publish departments, create vacancy-post edges or alter trust labels as part of validator work.
 - The validator checks the ordered projection headers and the legacy `cell()` output; it does not claim CSV is lossless or a complete mirror of every JSON field.
 - A passing validator would establish only the implemented structural checks and parity. It would not prove official-source correctness, completeness, source provenance, register denominator meaning or department reconciliation.
-- Session 76 recorded the exact commit SHA, Node version, commands and result. The shell exit code was not separately captured; the validator source sets exitCode=1 on failures, so 1 is expected but not independently confirmed. Full output and details are in `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED; corrected validator runtime evidence is pending.
+- Session 76 recorded the exact commit SHA, Node version, commands and result. The shell exit code for Session 76 was not separately captured. Its initial 16 failures included false-positive projection/header assumptions and raw-vs-cell() comparisons. The corrected interpretation and source evidence are in `docs/project-control/session-reports/SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md`; Session 76's raw output remains preserved. B2G-1 remains IN PROGRESS / NOT ACCEPTED; corrected validator runtime evidence is pending.
