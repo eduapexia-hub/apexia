@@ -88,3 +88,8 @@ The ChatGPT-to-Box binary attachment upload route has a documented 50 MB maximum
 5. Only after all preconditions pass, generate the approved dump, checksum, transfer the encrypted copy to Box, restore to an isolated disposable PostgreSQL 17 target, verify, tear down and document recovery limitations.
 6. Keep production untouched, do not modify/run the existing M5 workflow, do not overwrite the live validation database, and keep PR #12 open/draft/unmerged.
 
+
+
+## Correction addendum — 2026-11-30
+
+A cross-check of the per-schema catalog aggregates corrected two arithmetic totals in the inventory summary: **19 custom PostgreSQL types**, not 17 (auth 9 + net 4 + realtime 5 + storage 1), and **38 unique constraints**, not 37 (auth 12 + cron 1 + jobs 12 + public 12 + storage 1). The schema-level counts and all other inventory figures are unchanged. The inventory document and mutable control summaries have been corrected; this addendum preserves the correction history.
