@@ -85,3 +85,17 @@ No production or validation database was queried or modified. No production data
 - Supabase backup/restore: https://supabase.com/docs/guides/platform/migrating-within-supabase/backup-restore
 - Supabase Auth migration: https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects
 - Supabase Storage download/export: https://supabase.com/docs/guides/storage/management/download-objects
+
+
+## 8. Follow-on Colab policy review and owner-effort path
+
+Official Colab FAQ/TOS reviewed after the Box assessment:
+- Free Colab is interactive compute with dynamic, non-guaranteed resource limits; free notebooks can run at most 12 hours, and VMs are private to the user's account but are deleted after idle periods.
+- Managed runtimes prohibit file hosting, media serving, unrelated web services, remote proxies, and containerization to circumvent anti-abuse controls. Do not run a PostgreSQL server, tunnel, proxy, remote desktop, public service or background worker there.
+- A one-off, actively used notebook that invokes a native PostgreSQL client interactively (without Docker/server/tunnel) is not explicitly listed as prohibited in the reviewed FAQ; it remains a candidate only, not an approval or guarantee.
+- Notebook sharing exposes code, output and comments. Keep it private, do not save outputs, do not mount Drive for project data, and do not use Colab AI features with project information.
+- A Colab runtime would process production data on Google's infrastructure. The owner must separately approve that specific third-party processing after privacy/data-handling review before any production connection or export. The broad instruction to continue investigation does not waive this gate.
+
+If the route passes privacy review, the proposed workflow is: interactive native PG17 client; secure secret prompt / temporary credential file; custom-format dump; local authenticated encryption; SHA-256; download ciphertext directly to Android; upload via Box app/web UI; retrieve and verify; restore to a disposable isolated PG17 target. Synthetic-only rehearsal comes first. No Drive mount or production data has been used.
+
+A Box-side manifest template was also created in 06-Recovery-Documentation: `BACKUP-SET-MANIFEST-TEMPLATE.md`, Box file id `2624875269099`. It contains placeholders only and explicitly forbids storing secrets or encryption keys. No backup data was added.
