@@ -1,3 +1,14 @@
+## Latest update — 2026-11-30 (Senior Session 53: G-11 hosted PostgreSQL 17 route assessment)
+
+- User clarified the Android diagnostics were run inside Ubuntu PRoot after a prior agent had exited/re-entered the container. Confirmed environment: Ubuntu 24.04.5 LTS, aarch64, 8 processors, approximately 2.8 GiB available RAM and 98 GiB free storage at inspection. This clarification does not overturn Session 52's decision not to install PG17 in PRoot.
+- Read-only review confirmed repository `eduapexia-hub/apexia` is private; PR #12 remains OPEN / DRAFT / UNMERGED at head `eda44fcf505109c558bda5b9a49c19c40de4fe42`.
+- Assessed a dedicated ephemeral GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 service-container workflow as a technically plausible restore-test route. No workflow was added or run.
+- Current GitHub Free documentation lists $12/month included compute usage and 500 MB artifact storage for private repositories; usage beyond included allowance can be billed. Actual remaining allowance and effective budget stop-usage setting were not available from the repository connector and remain unverified.
+- Existing candidate workflow artifacts are logs with 14-day retention, not durable backup storage. Dropbox Basic offers 2 GB according to official docs, but user quota/connection is unverified; any retained dump must be client-side encrypted before upload.
+- No Actions run, billing change, secret change, Supabase access, database dump, encryption, restore, rollback, Dropbox upload, PRoot install, app source change or deployment. Production untouched.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; PR #12 OPEN / DRAFT / UNMERGED.
+- Full handover: `session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md`.
+
 ## Latest update — 2026-11-30 (Senior Session 52: G-11 PRoot service-policy safety boundary)
 
 - Located and inspected `maintscripts-functions` from the downloaded `postgresql-client-common 297.pgdg24.04+1` archive. `create_main_cluster=off` suppresses default cluster creation only; `configure_version()` still requests `invoke-rc.d postgresql start 17`.
