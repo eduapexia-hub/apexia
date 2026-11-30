@@ -1,3 +1,11 @@
+## Senior Session 63 — restore-runtime feasibility (2026-11-30)
+
+- GitHub Actions: OWNER SCREENSHOT SHOWS $0 BUDGET / USAGE BLOCKED. No Actions runner use or bypass. Published Free included compute is not treated as available while this stop is active.
+- Supabase: Free plan permits two active projects; both current slots are occupied by production and live validation. Validation is not a disposable restore target; do not pause/reset/repurpose it.
+- Termux/Ubuntu PRoot: PG17 route remains discontinued under D-B2F-G11-003; no terminal steps.
+- Box: retention candidate only; previously verified 10 GiB account capacity, official Free Personal max single-file size 250 MB; no binary upload rehearsal or production archive.
+- Colab/Kaggle: research candidates only. No account/runtime created, no data/credentials sent. Colab free runtime is dynamic/non-guaranteed and governed by interactive-compute restrictions; no persistent service, file hosting, Docker workaround or unattended worker.
+- G-11 remains OPEN/BLOCKED until a trusted export path, isolated PG17 restore runtime, owner-controlled encryption/key custody, ciphertext size/Box transfer proof, and secret/PII redaction review are independently verified.
 ## Senior Session 62 — G-11 execution route continuity (2026-11-30)
 
 Termux/Ubuntu 24.04.5 ARM64 PRoot setup is already complete; no reinstall or repeated terminal onboarding. Sessions 49–52 record extensive PG17 package simulation and maintainer-script investigation. Session 52 explicitly rejected installing PG17 in this PRoot environment because the service-start path was not proven safe; Session 54 explicitly prohibited repeating those experiments. Session 61's generic client-only APT simulation is withdrawn: Library `Pasted text.txt` shows 4 upgrades / 71 new / 0 removed, including PG17 server, systemd/cron/DBus/service components and core-library upgrades. Do not execute it.
