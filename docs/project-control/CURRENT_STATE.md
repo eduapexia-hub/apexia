@@ -1,3 +1,12 @@
+## Latest addendum — 2026-11-30 (Session 53: recovered billing and Supabase staging assessment)
+
+- Recovered the owner's existing 2026-11-30 GitHub billing screenshot from Library; no re-upload required. Visible: GitHub Free $0/month; Actions $7.70 compute used of $12.00 included; $0 billable Actions usage; 0/0.5 GB Actions storage; $8.14 overall included usage; no payment due; usage resets in one day. Detailed budget stop-usage setting is not visible in the screenshot.
+- Read-only Supabase inspection confirms organization `apexia` is Free; `apexia-b2f-validation` is ACTIVE_HEALTHY on PostgreSQL 17.12.0.002; DB size 15,546,035 bytes (~15 MB); Storage 0 buckets / 0 objects / 0 bytes. Production DB was not queried.
+- Supabase Free docs: 500 MB database/project, 1 GB Storage/org, 50 MB max object, 5 GB egress; no automatic daily backups. Supabase Storage can be considered for encrypted temporary staging, not as sole off-site backup because both projects share the same Supabase organization/account. Owner has no Dropbox account; Dropbox is not required for the staging candidate.
+- Validation project is a live B2F test environment; do not overwrite/reset/restore into its current database without an explicit isolation plan and approval. Preferred restore target remains an ephemeral, bounded PostgreSQL 17 runner; Supabase Storage staging only if org quota and archive size are confirmed.
+- No bucket/object created, no project settings/data/secrets changed, no Actions workflow run/modified, no production DB query/export, no billing action, no backup/restore. Full details in Session 53 report addendum.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
 ## Latest update — 2026-11-30 (Senior Session 53: G-11 hosted PostgreSQL 17 route assessment)
 
 - User clarified the Android diagnostics were run inside Ubuntu PRoot after a prior agent had exited/re-entered the container. Confirmed environment: Ubuntu 24.04.5 LTS, aarch64, 8 processors, approximately 2.8 GiB available RAM and 98 GiB free storage at inspection. This clarification does not overturn Session 52's decision not to install PG17 in PRoot.
