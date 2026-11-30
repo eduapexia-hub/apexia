@@ -263,3 +263,9 @@ Newest reports appear first.
 |---|---|---|
 | [SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md](SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md) | Senior — B2F G-11 free-tier clarification and GitHub runner boundary | Records owner confirmation of personal/free-tier services and existing billing screenshot recovery; identifies Actions path-trigger and workflow_dispatch/default-branch constraints. No workflow run or resource/data change; G-11 remains blocked pending quota, encryption, export approval and independent retention. |
 \n\n## New report — 2026-11-30 (Session 57)\n\n| Report | Agent / task | Summary |\n|---|---|---|\n| [SESSION-2026-11-30-57-senior-B2F-G11-stage-A-catalog-inventory.md](SESSION-2026-11-30-57-senior-B2F-G11-stage-A-catalog-inventory.md) | Senior — B2F G-11 Stage A production catalog inventory | Executed approved Q1–Q9 catalog SELECTs and aggregate summaries against the confirmed production project; records the redacted schema/object inventory and the postgres-role/read-only-control qualification. Stages B–F remain blocked by manifest, zero-cost/quota, independent retention and isolated restore prerequisites; no production writes or validation changes. |\n
+
+## New report — 2026-11-30 (Session 67)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md](SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) | Senior — G-11 Neon synthetic PG17.12 snapshot/restore rehearsal | Created bounded Neon Free synthetic project; restored manual snapshot to separate branch and verified data/schema/indexes/constraints; suspended computes. Native snapshot test only; production backup and pg_dump/pg_restore gates remain open. |
