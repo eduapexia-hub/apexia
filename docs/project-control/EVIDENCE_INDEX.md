@@ -1,3 +1,13 @@
+## B2G-1 data foundation evidence — 2026-12-01
+
+| Evidence | Location | Supports |
+|---|---|---|
+| B2G-1 data foundation reconciliation | `docs/b2g/B2G-1_DATA_FOUNDATION_RECONCILIATION.md` | Observed data contracts, relationship counts, row-level integrity scan and unresolved data-model gaps |
+| B2G-1 finding register | `docs/b2g/B2G-1_DATA_FOUNDATION_FINDINGS.csv` | Ten actionable data foundation findings |
+| B2G-1 acceptance plan | `docs/b2g/B2G-1_ACCEPTANCE_PLAN.md` | Objective deliverables and exit gates |
+| Exact source datasets | `public/data/jobs/{authorities,exams,posts,registers,relations,notices}.json` at B2G-0 base SHA | Read-only data population and relation endpoints |
+| B2G-1 session report | `docs/project-control/session-reports/SESSION-2026-12-01-73-senior-B2G-1-data-foundation-inventory.md` | Source recovery, findings, scan results, scope and next actions |
+
 ## B2G-0 blueprint and reconciliation evidence — 2026-12-01
 
 | Evidence | Location | Supports |
