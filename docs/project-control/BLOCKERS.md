@@ -323,3 +323,8 @@ Box Free Individual is a plausible off-site ciphertext destination but not immut
 
 
 Session 68 follow-on: Colab is only a possible interactive native-client runtime for synthetic rehearsal; no runtime has been executed. Do not use Docker, database server, tunnel, proxy, remote desktop, public service or background worker. Keep notebook private, no saved/shared outputs, no Drive mount for project data and no Colab AI. Production-data processing on Google's infrastructure requires separate privacy review and explicit owner approval. Box manifest template file id `2624875269099`; no production artifact.
+
+
+## Senior Session 72 — owner-directed G-11 deferral (2026-12-01)
+
+G-11 is DEFERRED / OPEN / NOT SEALED at owner direction because the available PostgreSQL 17 export/restore paths are not sufficiently mobile-friendly and verified at $0. Do not treat this as a pass, waiver or closure. Remaining: production application data archive; separate sensitive Auth recovery; Storage object bytes (prior inventory found zero objects in `resources`, recheck before any future export); encrypted archive and key custody; integrity/checksum; independent Box ciphertext transfer/retrieval; isolated PG17 `pg_restore`; Supabase-managed service recovery; rollback. Existing GitHub catalog/source/runbook evidence and Box documentation register are not a full backup. No production data movement or database operation occurred in Session 72. Session report: `session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md`.
