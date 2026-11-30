@@ -1,0 +1,90 @@
+# Senior Session 58 — B2F G-11 catalog manifest and Box retention verification
+
+**Date:** 2026-11-30  
+**Timezone:** Asia/Kolkata (UTC+05:30)  
+**Role:** Senior / sole developer  
+**Repository:** eduapexia-hub/apexia (private)  
+**Working branch:** senior/m5-b2f-acceptance-2026-11-29  
+**Workstream:** M5 → B2 → B2F → G-11 / B2F-BACKUP-001  
+**Scope:** Read-only production catalog inventory, independent-retention verification and project-control documentation only.
+
+## 1. Owner instruction and constraints
+
+The owner asked the incoming senior to read ApexjobmasterGPT.md (v2.0), follow the session relay protocol, consult the repository when uncertain, and finish B2F comprehensively before B2G. Prior-session context confirms owner approval to work across G-11 Stages A–F, subject to the exact manifest, zero-cost and safety gates. Standing constraints remain: zero budget, no unexpected paid usage, no production writes, do not overwrite the live validation project, do not retry Android Codespaces or PRoot PostgreSQL installation, and keep PR #12 OPEN / DRAFT / UNMERGED.
+
+## 2. Context recovered
+
+Read the Library operating prompt and candidate-branch records, including CURRENT_STATE.md, BLOCKERS.md, ACCEPTANCE_GATES.md, SESSION_LOG.md, WORK_REGISTER.csv, DECISIONS.md, session archive README, Sessions 54–57, B2F_BACKUP_RESTORE_DESIGN.md and B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md.
+
+The supplied previous-agent message ended at Session 53, but the repository archive had advanced through Session 57. No repeat of Sessions 54–57 was required. Session 57 records Q1–Q9 execution and a subsequent explicit read-only transaction revalidation with transaction_read_only=on. The connector role remained postgres; no least-privilege export role was provisioned.
+
+The candidate branch exists. The connector did not expose an independently verifiable current branch HEAD/parent SHA in this session; no unsupported starting-HEAD claim is made. PR #12 was last recorded in Session 57 as OPEN / DRAFT / UNMERGED at head 10d00afb3708c79c75abf37249786a3a7fe83b82; this session did not independently retrieve live PR metadata and did not merge or change the PR.
+
+## 3. Production catalog inspection
+
+Confirmed production project metadata: apexia Project, project ref grpljrehqhauydoxvgwx, ACTIVE_HEALTHY, PostgreSQL 17.11.0.018, region ap-northeast-2. Supabase organization apexia is Free. The validation project apexia-b2f-validation was not queried or changed.
+
+This session ran supplementary catalog-only queries, each enclosed in BEGIN TRANSACTION READ ONLY / COMMIT. No application row contents, Auth identities, Storage object bytes, password hashes, credential fields, Vault secret values, cron command bodies or function source bodies were queried.
+
+Observed metadata:
+- 12 non-system schemas.
+- 114 relation objects across nine relation-bearing schemas.
+- 46 application base tables across public and jobs; jobs also has eight views and seven sequences.
+- Seven installed extensions.
+- 136 routines, 13 SECURITY DEFINER routines.
+- 17 non-internal user triggers, all enabled.
+- 17 custom PostgreSQL types.
+- 71 foreign keys, including four public-table references to auth.users.
+- 93 catalog view-dependency rows; these include repeated column-level edges and are not 93 distinct view dependencies.
+- Database size 37,828,275 bytes (approximately 36 MB); public/jobs base-table storage approximately 22 MB.
+- Production Storage metadata summary reported one bucket and zero storage.objects rows; no bucket name or object bytes were read.
+
+Critical dependencies:
+1. Four public application-table foreign keys reference auth.users. A public/jobs-only data restore must preserve corresponding Auth identity IDs or use an explicitly approved remapping/recovery plan.
+2. The custom auth.users trigger on_auth_user_created invokes application-owned public.handle_new_user. A generic application-schema dump does not by itself prove that this trigger on the managed Auth table will be restored.
+3. The eight jobs views depend on jobs base tables.
+4. Vault and cron command bodies were not read; treat secret-bearing and schedule command content as restricted.
+
+The detailed schema/object classification, relation lists, extension versions, routine/trigger/type/constraint summaries, dependencies and proposed export treatment are recorded in:
+- docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md
+- Inventory commit: 5fc5de09a64926fd724d22dfb0697d460a8cf9fc
+
+The inventory is deliberately NOT an approved export allowlist. public/jobs candidate objects still require column-level sensitivity review and per-object include/exclude decisions. Auth, Storage, Realtime, extension-owned objects, schedules, Vault and platform configuration require separate restore treatment.
+
+## 4. Box independent-retention verification
+
+The connected Box account is active and reports 10 GiB capacity with 0 bytes used. Verified APEXIA-B2F-Backups, all seven subfolders and README-BACKUP-VAULT.md. Parent folder and all seven subfolders returned zero collaborations; parent folder metadata returned no current shared link. No public link or collaborator was created.
+
+The ChatGPT-to-Box binary attachment upload route has a documented 50 MB maximum. The encrypted archive size is not yet known; use smaller chunks if this connector route is used. Box is the selected independent-retention candidate, but no backup file has been uploaded and no transfer path from a hosted runner to Box has been proven.
+
+## 5. Cost and execution boundary
+
+- Supabase organization apexia is Free. Organization-wide Storage usage/headroom remains unavailable through the connected tools.
+- The previously recovered GitHub screenshot showed $7.70/$12 included Actions compute, $0 billable Actions, 0/0.5 GB Actions artifact storage and no payment due at that time. It did not show the effective stop-usage control and may be stale.
+- No GitHub Actions workflow was added, modified, dispatched or run. The existing m5-reader-tests workflow path filters do not include docs/project-control; these documentation-only commits are outside its listed path filters.
+- No trusted production pg_dump/export client path or approved least-privilege export credential exists yet. The connector supports SQL/catalog reads but does not provide a verified binary production dump path.
+- No archive-size measurement, encryption/key-custody rehearsal, checksum, independent-copy transfer, isolated PG17 restore or rollback evidence exists.
+- No production write, DDL, migration, Storage upload, validation DB operation, secret change, billing action, deployment or application-code change occurred.
+
+## 6. Gate disposition
+
+- Stage A: PARTIAL. Catalog inventory and transaction-level read-only execution are verified. Object-level export allowlist, column sensitivity, Auth identity/FK handling and managed-service recovery decisions remain unresolved.
+- Stages B–F: NOT STARTED / BLOCKED.
+- G-11: PARTIAL / OPEN / BLOCKED.
+- B2F-BACKUP-001: OPEN / CRITICAL.
+- B2F: NOT SEALED.
+- B2G: BLOCKED.
+- M5: NOT ACCEPTED.
+- Production: no writes or schema changes.
+- Validation: untouched.
+- PR #12: last recorded OPEN / DRAFT / UNMERGED; no merge.
+
+## 7. Next actions
+
+1. Complete the exact object-level export manifest, including column-level sensitivity review for public/jobs, explicit Auth identity handling, custom Auth trigger recreation, Storage treatment, schedules, extension setup and all managed-service exclusions.
+2. Present that exact manifest and obtain owner approval before any production dump or application-row export.
+3. Verify a genuinely zero-cost export/restore execution path, current GitHub Actions headroom and hard-stop setting, any Supabase Storage requirement/quota, Box chunking/transfer path, and a safe read-only export credential.
+4. Select and rehearse authenticated encryption and separate key custody.
+5. Only after all preconditions pass, generate the approved dump, checksum, transfer the encrypted copy to Box, restore to an isolated disposable PostgreSQL 17 target, verify, tear down and document recovery limitations.
+6. Keep production untouched, do not modify/run the existing M5 workflow, do not overwrite the live validation database, and keep PR #12 open/draft/unmerged.
+
