@@ -257,3 +257,18 @@ Box official docs describe 50 MB direct uploads and chunked upload for larger fi
 No production connection, row read, dump, export, role/grant change, credential action, project-data encryption, Box upload, workflow/Actions run, restore, rollback, validation DB operation, billing/payment/secret change, merge or deployment occurred.
 
 Next safe step: owner runs only `apt-get -s install --no-install-recommends postgresql-client-17` in the existing Ubuntu PRoot. This is a simulation, not an installation. Review the complete output for absence of postgresql-17 server, systemd/service packages, core-library upgrades and removals; then inspect client package scripts before any install decision. Do not connect or dump until all separate gates pass.
+
+
+## Senior Session 62 — Android/Termux route continuity and safety decision (2026-11-30)
+
+The owner has already completed Termux F-Droid + Ubuntu 24.04.5 ARM64 PRoot setup and more than one day of related work (owner-reported). Do not request reinstallation, recreation or repeated baseline diagnostics.
+
+Historical sequence:
+- Session 49: Termux/PRoot environment established; PGDG source/key configured; first PG17 simulations unsafe (core-library upgrades, full systemd).
+- Session 50: pinned PG17.12 server+client simulation reached 0 upgrades / 24 new / 0 removals (simulation only); common package script inspected; no installation.
+- Session 51: helper/package scripts inspected; `create_main_cluster=off` skips default cluster creation, but `configure_version()` still requests `invoke-rc.d postgresql start 17`; policy-rc.d and rollback questions remained.
+- Session 52: policy query was confounded by missing init script/runlevel; explicit senior decision: do not install PG17 in this PRoot environment; stop package-script experiments and find another zero-cost isolated PG17 route.
+- Session 54: explicitly says do not repeat PRoot experiments or Codespaces setup.
+- Session 61's generic client-only command is withdrawn. Library `Pasted text.txt` output shows 4 upgrades / 71 new / 0 removals and pulls in `postgresql-17` server, systemd, cron, DBus, service packages and core-library upgrades. Do not execute. The Session 50 pinned simulation was server+client, not a safe client-only route, and does not supersede Session 52.
+
+Standing rule: no more owner terminal steps in Termux/Ubuntu for this route. Reconsider only with materially new evidence resolving service-start and rollback safety, full review of Sessions 49–52/54/61/62, a distinct alternative, and explicit owner approval. Continue G-11 through repository-level assessment of the previously designed split hosted restore route, subject to verified zero-cost compute, encryption, independent retention and isolated restore. No Actions run or paid resource until those gates pass.
