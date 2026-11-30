@@ -38,7 +38,7 @@ The Q1–Q9 outputs were not copied wholesale into the repository because they i
 
 ## Redacted inventory summary
 
-- 11 non-system schemas were visible in Q2.
+- 12 non-system schemas were visible in Q2.
 - Q3 aggregate relation inventory:
   - `public`: 27 ordinary tables.
   - `jobs`: 19 ordinary tables, 8 views, 7 sequences.
@@ -95,3 +95,4 @@ PR #12 was rechecked through GitHub metadata and remains OPEN / DRAFT / UNMERGED
 4. Implement and review a narrowly isolated PostgreSQL 17 restore workflow only after all preflight controls pass. Do not modify the existing M5 workflow.
 5. Complete restore verification and teardown/recovery evidence; only then request G-11 review and consider B2F sealing.
 
+\n\n### Stage A read-only transaction revalidation — 2026-11-30\n\nAfter the initial query batch, Q1–Q9 were each rerun with the exact SELECT statement enclosed in `BEGIN TRANSACTION READ ONLY; ... COMMIT;`. A separate probe confirmed `transaction_read_only=on` while the connector role remained `postgres`. All nine wrapped queries returned successfully: Q1 1 row; Q2 12 schemas; Q3 114 relation objects; Q4 7 extensions; Q5 136 routines; Q6 51 policies; Q7 31 roles; Q8 29 default-privilege records; Q9 1 publication record. This enforces a read-only transaction boundary despite the elevated role and supersedes the earlier concern that no read-only execution boundary had been verified.\n\n**Correction:** the inventory contains **12**, not 11, non-system schemas. Q3 returned 114 catalog relation objects. The initial Stage A summary/report wording is corrected by this addendum. The object-level include/exclude manifest is still not complete; Stage A remains PARTIAL / OPEN until classification and dependencies are documented. No application rows, Auth identities, Storage object bytes, credentials or secrets were queried; no writes occurred.\n
