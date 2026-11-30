@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md](SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md) | Senior — B2F G-11 backup/restore runbook design | Added documentation-only staged runbook and export-scope manifest template. Explicitly separates Supabase-managed recovery gaps, quota/encryption gates and isolated PG17 restore. No production query/export, workflow, Storage or billing action; G-11 remains blocked. |
+| [SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md](SESSION-2026-11-30-56-senior-B2F-G11-backup-restore-runbook-design.md) | Senior — B2F G-11 backup/restore runbook design | Added documentation-only staged runbook and nine-query Stage A catalog proposal for owner review. Query set is not executed; export-scope manifest remains unresolved. No production export, workflow, Storage or billing action; G-11 remains blocked. |
 
 ## Session 53 addendum — 2026-11-30
 
