@@ -77,8 +77,8 @@ The relation inventory identified extension-owned relations in cron (4), extensi
 - 13 SECURITY DEFINER routines: jobs 1, pgbouncer 1, public 6, storage 3, vault 2.
 - 73 routines were identified as extension-owned: cron 7, extensions 49, net 12, vault 5.
 - 17 non-internal user triggers were observed; all 17 were enabled and none were disabled.
-- 17 custom types were observed: auth 9 enums; net 1 enum, 1 domain and 2 composites; realtime 2 enums and 3 composites; storage 1 enum.
-- Constraint inventory: 89 primary keys, 37 unique constraints, 71 foreign keys and 108 check constraints; no exclusion constraints were returned.
+- 19 custom types were observed: auth 9 enums; net 1 enum, 1 domain and 2 composites; realtime 2 enums and 3 composites; storage 1 enum.
+- Constraint inventory: 89 primary keys, 38 unique constraints, 71 foreign keys and 108 check constraints; no exclusion constraints were returned.
 
 ### Application and cross-service trigger dependencies
 
