@@ -1,3 +1,11 @@
+## Senior Session 75 — B2G-1 offline validator implementation (2026-12-01)
+
+Added standalone read-only Node validator, synthetic regression fixtures and runbook. Covers stable IDs, duplicate/dangling relation edges, exam-authority references, strict dates, memo/title notice-vacancy joins, register member parity and JSON/CSV parity. The known 41-field exam CSV mismatch is deliberately a failure; no canonical repair. Execution NOT RUN / NOT VERIFIED because repository connector has no local Node runtime; no Codespace or Actions used. B2G-1 remains IN_PROGRESS / NOT ACCEPTED. Report: session-reports/SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md.
+
+| Date | Session | Focus | Outcome | Report |
+|---|---:|---|---|---|
+| 2026-12-01 | 75 | Senior — B2G-1 offline validator implementation | Added offline validator, regression fixtures and runbook; execution not verified; no canonical data edits. B2G-1 IN PROGRESS. | [Session 75 report](session-reports/SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md) |
+
 ## Senior Session 74 — B2G-1 row-level reconciliation audit (2026-12-01)
 
 Fetched full source arrays/CSV exports and historical post reconciliation; verified unique IDs and tested edge integrity, exam authority mappings, register membership, notice-vacancy joins and dates. Exam CSV parity fails with 41 substantive field differences; authorities have five whitespace-only differences; posts match. All 35 exams/348 posts lack source_url; 27 post rows remain untraced; WB-DA denominator semantics and department 50/46/47 discrepancy remain unresolved; vacancy_post is empty. Added row audit, findings F-11/F-12 and project-control updates. Read-only in-memory audit only; no reusable validator committed/run, no canonical data edits, DB, Actions, billing, merge or deploy. B2G-1 IN PROGRESS / NOT ACCEPTED. Report: session-reports/SESSION-2026-12-01-74-senior-B2G-1-row-level-audit.md.
