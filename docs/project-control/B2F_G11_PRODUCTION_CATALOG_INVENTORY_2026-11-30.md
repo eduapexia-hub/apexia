@@ -155,3 +155,42 @@ This is a classification proposal, not an export allowlist. No dump command may 
 - Production schema/data: unchanged by this inventory. Validation project: untouched.
 
 Next: convert this inventory into an exact object-level include/exclude manifest with data classes, dependency/restore treatment and owner approval. Only after that may a separate read-only export credential/path, zero-cost runner boundary, encryption/key custody, Box transfer/chunking and isolated PostgreSQL 17 restore be implemented and reviewed.
+
+
+## 4A. Column-level metadata review (Session 58 follow-on)
+
+A read-only information_schema.columns inventory was run for public and jobs. It returned 535 column definitions across 54 relations (46 base tables and eight views). Only column names, PostgreSQL types and nullability were read; no row values, defaults, function bodies or secret values were read.
+
+### Sensitive or operationally restricted candidates
+
+| Table(s) | Metadata indicators | Backup classification |
+|---|---|---|
+| public.profiles | DOB, signup city/region, district, qualification, target exam(s), email preferences and alert email | Personal/profile data; encrypt and include only under explicit owner-approved scope |
+| public.attempts | user_id, answers JSONB, score and max_score | Student activity/performance data; restricted |
+| public.follows, public.lesson_progress | user_id and activity relationships | User activity data; restricted |
+| public.email_jobs | user_id, recipient email, subject and body_html | Personal communications/queue content; restricted |
+| public.mail_log | recipient email and subject | Communications/audit metadata; restricted |
+| public.push_subscriptions | endpoint and subscription JSONB | Credential-like push endpoint/key material; exclude from ordinary export unless explicitly approved, or separately encrypt/reissue |
+| public.push_log | push delivery metadata | Operational log; retention decision required |
+| public.audit_logs, jobs.jobs_audit | actor and detail JSONB | Audit/operational data; detail values not inspected |
+| public.apexia_editorial_blueprint_upload_chunks | contents text | Uploaded source/document content; restricted |
+| public.apexia_editorial_blueprint_versions | document and layer_mapping JSONB | Editorial document/configuration content; restricted |
+| public.site_settings | value JSONB | Potential secret-bearing configuration; do not export until value-level secret review/redaction |
+| jobs.authority | contact JSONB and notes | Contact information/operational notes; restricted pending review |
+| jobs.job_notices | payload JSONB | Source notice payload; data-value review required |
+| jobs.job_sources | watch_urls and diag_detail JSONB | Operational source configuration/diagnostics; review before export |
+| jobs.watch_config | methods JSONB, tls_profile, listing_url, deep_links, verified_by and route_note | Operational request configuration; possible header/credential material; do not export until reviewed |
+| public.feed_items | body and raw JSONB | Source-content payload; review retention and provenance |
+| public.resources | file_url and storage_path | External/Storage object references; reconcile with Storage inventory |
+
+Other public/jobs tables contain educational, exam, syllabus, recruitment, source and reference content. Their column names alone do not prove that all values are public or non-sensitive.
+
+### Column review disposition
+
+- This is metadata-based risk classification, not a value scan. It does not prove whether any JSONB/text field contains a secret, token, personal data or third-party content.
+- Do not read values from site_settings, push_subscriptions, jobs.watch_config, Vault, cron commands or other secret-bearing candidates merely to classify them.
+- For a comprehensive recovery copy, the owner must decide which personal/user/audit/editorial data is required. If included, the entire archive must be encrypted before leaving the export environment.
+- Push subscription credentials may be safer to reissue after restore rather than restore as-is; this requires a product/operations decision.
+- public.site_settings and jobs.watch_config require a source-level or separately approved secret-redaction review before inclusion.
+- public.resources.storage_path references need reconciliation: production Storage metadata reported one bucket and zero storage.objects rows, but no paths or object contents were read.
+- Exact export allowlist remains NOT APPROVED. No row-level query or export is authorised by this metadata review.
