@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 75)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md](SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md) | Senior — B2G-1 offline validator implementation | Added read-only offline validator, synthetic regression fixtures and runbook; execution remains NOT VERIFIED; known exam CSV parity blocker preserved. B2G-1 remains IN_PROGRESS. |
+
 ## New report — 2026-12-01 (Session 74)
 
 | Report | Agent / task | Summary |
