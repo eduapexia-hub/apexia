@@ -216,3 +216,14 @@ docs/NUMBERS.json gives 46 authorities in category departments; relation metadat
 ### 8.5 Disposition
 
 The row-level identity and tested edge checks pass with the qualifications above. CSV/JSON parity fails for exams. Exam/post source evidence remains incomplete; 27 post records remain listed as untraced; register denominator semantics and department identities remain unresolved; vacancy-post links remain absent. B2G-1 therefore remains **IN PROGRESS / NOT ACCEPTED**. Next: implement deterministic offline validators and fixtures, run them on a locally available exact snapshot, define versioned schema contracts and compatibility policy, and disposition findings. No canonical data edits, database queries/writes, schema migration, Actions, paid resources, merge or deployment were performed.
+
+
+## 9. Offline validator implementation — Session 75
+
+Added `app/jobs/_tests/assert-b2g1-data-foundation.mjs` as a standalone, read-only Node.js validator, with synthetic regression fixtures at `app/jobs/_tests/fixtures/b2g1-data-foundation.json`. Coverage includes stable IDs, duplicate relation edges, endpoint integrity, exam-authority assignments, populated date validity, exact memo/reference and no-memo title notice matching, register member-array parity, and paired JSON/CSV field parity. Authority parity permits whitespace-equivalent differences only; exam and post parity are strict.
+
+The validator is intentionally fail-closed on the known 41 exam JSON/CSV field differences and never edits or regenerates canonical data. Missing exam/post provenance, unresolved register denominator semantics and absent vacancy-post links are emitted as warnings, not silently accepted. Departments must remain withheld.
+
+**Execution status: NOT RUN / NOT VERIFIED.** The repository connector provides file operations, not a local Node.js runtime. No Codespace or Actions workflow was started. The prior Session 74 parity numbers are baseline audit evidence, not output from this new validator. Invocation and interpretation are documented in `docs/b2g/B2G-1_OFFLINE_VALIDATION.md`.
+
+B2G-1 remains **IN PROGRESS / NOT ACCEPTED** until the validator is executed against an exact snapshot and the remaining provenance, register, department, compatibility and rollback gates are resolved. No canonical JSON/CSV, generated output, application behavior, database, schema, production, billing or deployment changes were made.
