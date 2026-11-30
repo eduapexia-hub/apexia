@@ -391,3 +391,11 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Evidence:** Official Termux PostgreSQL build recipe contains Android-specific configuration and an explicit `TERMUX_ON_DEVICE_BUILD` guard that exits with “not safe for on-device builds”; Termux build docs describe host build/NDK requirements. PostgreSQL upstream build requirements include make, C11 compiler, Flex, Bison, Perl and archive tools.
 - **Decision refinement:** Do not use the official Termux package build system on the phone. A separate manual upstream PG17 compile remains only a feasibility hypothesis; perform read-only dependency inventory before deciding whether it is viable. No install/download/compile is authorized by this refinement.
 - **Sources:** https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/Build-environment ; https://github.com/termux/termux-packages/wiki/Building-packages ; https://www.postgresql.org/docs/current/install-requirements.html .
+
+
+### D-B2F-G11-013 inventory addendum — native Termux build prerequisites incomplete
+
+- **Date:** 2026-12-01
+- **Evidence:** Owner's read-only native Termux inventory: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; ICU not detected; Readline 8.2, zlib 1.3.1, OpenSSL 3.6.5, libxml2 2.15.4. Device filesystem reports 98 GB available, not a Termux quota/build guarantee.
+- **Decision refinement:** No package install/update, source download or compilation. Research release-tarball vs Git build requirements, ICU optionality and Android/Bionic portability first. The missing tools plus Termux package recipe's on-device guard make the native route low-confidence until proven otherwise.
+- **Status:** Feasibility research only; no build or database authorization.
