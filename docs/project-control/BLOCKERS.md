@@ -1,3 +1,12 @@
+## B2G-1 Session 77 — export-contract correction (2026-12-01)
+
+- Session 76's initial header failures were false positives: authorities/posts CSVs are ordered public projections, not full JSON mirrors.
+- All 41 raw exam differences are exactly the legacy `cell()` newline-to-` | ` serialization; they existed in the initial M1b export. Exact-SHA projection/cell audit: 268/268 authorities, 35/35 exams, 348/348 posts; zero residual differences.
+- F11 reclassified as resolved by the declared serialization contract; F13/F14 closed as expected projections. F15 remains OPEN: original `apexia_kit/tools/m1c_exports.py` is absent from current repo tree; all-three-CSV regeneration lacks a maintained in-repo generator.
+- Corrected validator and fixtures are committed; corrected Termux runtime execution is still pending. Do not claim PASS until complete output and exit code are captured.
+- Other B2G-1 blockers remain: 35/35 exams and 348/348 posts lack source_url; 27 historical post rows remain untraced; WB-DA denominator semantics unresolved; departments 50/46/47 and withheld; vacancy_post empty; evidence/source model and rollback plan open.
+- Report: `session-reports/SESSION-2026-12-01-77-senior-B2G-1-export-contract-audit-and-validator-correction.md`. B2G-1 remains IN_PROGRESS / NOT ACCEPTED.
+
 ## B2G-1 Session 76 — exact-snapshot execution blockers (2026-12-01)
 
 - Fixture-only regression command PASS on Node.js v24.22.3; full offline validator executed against pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` and returned BLOCKED (8 passed, 4 warnings, 16 failures).
