@@ -33,7 +33,7 @@ function csvCell(value) {
   if (value === null || value === undefined) return "";
   if (Array.isArray(value) || typeof value === "object") value = JSON.stringify(value);
   return String(value)
-    .split(/\\r\\n|[\\n\\r\\v\\f\\x1c-\\x1e\\x85\\u2028\\u2029]/)
+    .split(/\r\n|[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]/)
     .map((part) => part.trim())
     .filter(Boolean)
     .join(" | ");
