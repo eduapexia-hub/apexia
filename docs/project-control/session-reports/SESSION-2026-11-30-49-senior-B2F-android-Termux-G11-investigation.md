@@ -37,7 +37,7 @@ Inside Ubuntu:
 - Ubuntu 24.04.5 LTS, ARM64.
 - Official Ubuntu ports sources configured; `apt-get update` completed.
 - Installed `ca-certificates curl gnupg openssl` from Ubuntu sources (37 new packages in that bounded install; no package removal was reported).
-- Retrieved PostgreSQL Debian repository signing key from `https://www.postgresql.org/media/keys/ACCC4CF8.asc`; inspected fingerprint and confirmed `B97B 0AFC AA1A 47F2 44A0 7FCC 7D46 ACCC 4CF8` as transcribed in the terminal output. **Verification note:** recheck the fingerprint from the original output before relying on it; the canonical expected fingerprint is `B97B 0AFC AA1A 47F2 44A0 7FCC 7D46 ACCC 4CF8`.
+- Retrieved PostgreSQL Debian repository signing key from `https://www.postgresql.org/media/keys/ACCC4CF8.asc`; inspected fingerprint and confirmed `B97B 0AFC AA1A 47F0 44F2 44A0 7FCC 7D46 ACCC 4CF8` as transcribed in the terminal output. **Verification note:** recheck the fingerprint from the original output before relying on it; the canonical expected fingerprint is `B97B 0AFC AA1A 47F2 44A0 7FCC 7D46 ACCC 4CF8`.
 - Added the signed PGDG APT source for `noble-pgdg` and refreshed indexes.
 - PGDG ARM64 package index offers PostgreSQL server/client 17.12 (also 17.11 and 17.10).
 
