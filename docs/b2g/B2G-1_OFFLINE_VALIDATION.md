@@ -8,8 +8,14 @@
 From the repository root, with a supported Node.js runtime:
 
 ```sh
+# Run only the synthetic parser/date regression fixtures:
+node app/jobs/_tests/assert-b2g1-data-foundation.mjs --fixtures-only
+
+# Run the complete read-only snapshot audit:
 node app/jobs/_tests/assert-b2g1-data-foundation.mjs
 ```
+
+The fixtures-only mode exits independently of current source-data blockers. The full audit is expected to exit non-zero while the known exam CSV divergence remains.
 
 The command is standalone and is deliberately not wired into `npm run build` or a GitHub Actions workflow. A non-zero exit means a data-integrity/parity blocker was detected. Warnings describe known unresolved evidence or model gaps and are not silently upgraded to passes.
 
