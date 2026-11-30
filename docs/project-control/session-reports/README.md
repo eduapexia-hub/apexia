@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 63)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md](SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md) | Senior — G-11 zero-cost restore-route feasibility | Confirmed Actions $0/Usage blocked; Supabase Free project limit and both occupied slots; Box retention-only cap; Colab/Kaggle unvalidated candidates. No account/runtime, project-data, Actions or production operation. |
+
 ## New report — 2026-11-30 (Session 62)
 
 | Report | Agent / task | Summary |
