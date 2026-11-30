@@ -1,3 +1,7 @@
+### Session 75 follow-on — proposed v1 data contract (2026-12-01)
+
+Added design-only `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` covering current entity/relationship field inventory, CSV serialization, stable identity, compatibility/versioning and provenance/trust constraints. Linked from acceptance plan. No canonical schema/data or consumer changed; contract is NOT owner-approved or enforced. Validator execution remains NOT VERIFIED.
+
 ## Senior Session 75 — B2G-1 offline validator implementation (2026-12-01)
 
 Added standalone read-only Node validator, synthetic regression fixtures and runbook. Covers stable IDs, duplicate/dangling relation edges, exam-authority references, strict dates, memo/title notice-vacancy joins, register member parity and JSON/CSV parity. The known 41-field exam CSV mismatch is deliberately a failure; no canonical repair. Execution NOT RUN / NOT VERIFIED because repository connector has no local Node runtime; no Codespace or Actions used. B2G-1 remains IN_PROGRESS / NOT ACCEPTED. Report: session-reports/SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md.
