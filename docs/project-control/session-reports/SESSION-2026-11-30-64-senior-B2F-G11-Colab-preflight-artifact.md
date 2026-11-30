@@ -64,3 +64,8 @@ No Colab account/runtime was created or executed. No Kaggle runtime was created.
 - B2F: NOT SEALED.
 - B2G: BLOCKED.
 - M5: NOT ACCEPTED.
+
+
+## Session 65 correction
+
+The notebook remains NOT RUN. The later request for the owner to run it and send output was withdrawn because it contradicted this report's statement that no owner action had been requested. See Session 65 report for standing owner-minimization rules.
