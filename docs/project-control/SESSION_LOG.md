@@ -496,3 +496,11 @@
 | 2026-11-30 | 54 | Senior — B2F G-11 split staging plan / Android Codespaces limitation | Owner authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PG17 restore design; owner reports GitHub Support confirmed recurring Android Codespaces blank setup issue, so no further Codespaces/PRoot attempts. Read governing prompt, current control records, Sessions 52–53, candidate workflow and branch. No bucket/upload/export/workflow/DB/billing/secret change. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md`.
 
 | 2026-11-30 | 55 | Senior — B2F G-11 free-tier clarification / GitHub runner boundary | Owner reiterates personal/free-tier GitHub and Supabase with no payment method; existing GitHub billing screenshot already recovered from Library in Session 53. Re-reviewed candidate M5 workflow: avoid modifying it because selected paths trigger full regression/build jobs; candidate-only workflow_dispatch requires default-branch availability while PR #12 remains unmerged. No workflow/resource/data/billing/secret changes or runs. G-11 remains OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md`.
+
+## 2026-11-30 — Senior Session 56 — B2F G-11 backup/restore runbook design
+
+- Added `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md` and indexed the session report.
+- Scope: documentation-only. No production/validation SQL, export, Storage operation, workflow run/change, secret/billing change, restore, rollback or deployment.
+- Design commit: `8be6a72117c5654b4fac324377a7e6129b0ff546`; session report commit: `51bf84df29ed3cd8aead7143ca754fca5a835e34`; archive index commit: pending at log authoring (verified separately after update).
+- Gate: G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Next: prepare exact Stage A read-only catalog query set and obtain explicit owner approval before any production query.
