@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 64)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md](SESSION-2026-11-30-64-senior-B2F-G11-Colab-preflight-artifact.md) | Senior — G-11 private Colab preflight | Added a read-only, not-run runtime capability notebook; reviewed Colab/Kaggle official policy; no runtime, install, credentials, project data or Actions. |
+
 ## New report — 2026-11-30 (Session 63)
 
 | Report | Agent / task | Summary |
