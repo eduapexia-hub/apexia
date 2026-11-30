@@ -194,3 +194,22 @@ Other public/jobs tables contain educational, exam, syllabus, recruitment, sourc
 - public.site_settings and jobs.watch_config require a source-level or separately approved secret-redaction review before inclusion.
 - public.resources.storage_path references need reconciliation: production Storage metadata reported one bucket and zero storage.objects rows, but no paths or object contents were read.
 - Exact export allowlist remains NOT APPROVED. No row-level query or export is authorised by this metadata review.
+
+
+## 10. Auth-specific recovery route — official Supabase documentation review
+
+The default Supabase CLI db dump applies Supabase-specific filtering and excludes managed schemas including auth, storage and extension-created schemas. Its default schema dump also does not include application data or custom roles; data-only and role-only exports are explicit options. See the [Supabase CLI db dump reference](https://supabase.com/docs/reference/cli/supabase-db-dump).
+
+Supabase's current Auth migration knowledge-base article (updated 2026-11-23) states that all tables in the auth schema, including users and hashed passwords, can be migrated between Supabase projects using a full dashboard .backup or SQL export/import via pg_dump and psql. It does not provide a universal auth-only script. Supabase's User Management documentation separately says auth.users and auth.identities can be exported from SQL Editor to CSV:
+- https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects
+- https://supabase.com/docs/guides/auth/managing-user-data
+
+Recovery implications:
+- Do not assume the default supabase db dump contains Auth. Auth requires a separate explicitly designed export/import path.
+- Preserve auth.users IDs and auth.identities links if owner-approved; restore Auth identities before public application rows so the four public FKs to auth.users remain valid.
+- The Auth migration source includes password hashes and identity data; these are highly sensitive and must remain inside the encrypted backup boundary.
+- Supabase signing keys are project-specific. When the destination signing key differs, existing access tokens become invalid and users must authenticate again. The current signing-key system does not permit exporting an asymmetric private key for reuse. Plan for reauthentication; do not attempt to copy signing-key material.
+- The auth.users on_auth_user_created trigger is custom application integration and must be recreated/verified after public.handle_new_user is restored. Supabase docs warn that a failing signup trigger can block new signups.
+- Whether to preserve the full auth schema (sessions, MFA, SSO and provider state) or only the minimum user/identity data is still a target-specific decision. No Auth rows, password hashes, identities, signing keys or provider secrets were read or exported.
+- This official-doc review does not approve any Auth export. Owner approval of the exact Auth table/data scope and isolated restore method remains required.
+
