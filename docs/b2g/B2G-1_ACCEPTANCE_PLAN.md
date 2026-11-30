@@ -9,7 +9,7 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Register denominator reconciliation and department count investigation (50 DB / 46 NUMBERS / 47 prior handover).
 - Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation (proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`; design-only, not approved or enforced).
 - Evidence-led source/trust model and explicit uncertainty states.
-- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); exact-snapshot execution evidence still outstanding.
+- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); executed on pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` with Node.js v24.22.3; fixtures PASS, full validation BLOCKED (8 passed, 4 warnings, 16 failures); see Session 76 report.
 - Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
 
