@@ -1,3 +1,8 @@
+## Senior Session 63 — G-11 zero-cost restore-route feasibility (2026-11-30)
+
+A non-executing feasibility review was completed. Owner's screenshot shows Actions $0.00/$0.00 and Usage blocked: do not run Actions. Supabase Free allows two active projects and both verified slots are occupied by production and the live validation project; do not pause/reset/repurpose validation. PRoot PostgreSQL route remains discontinued under D-B2F-G11-003. Box is a retention candidate only (10 GiB account capacity verified previously; official Free Personal per-file ceiling 250 MB; no upload). Google Colab Free and Kaggle Notebooks are unvalidated research candidates only, not approved runtimes. Colab free compute is dynamic, non-guaranteed, idle-terminated and limited to at most 12 hours depending on availability; policy prohibits file hosting and containerization to circumvent controls. No project data or credentials were sent to either service.
+
+Smallest blockers: no validated safe isolated PG17 restore runtime; no trusted production export runtime/path; ciphertext size and Box binary upload not rehearsed; secret/PII redaction review incomplete; actual owner-controlled encryption/key custody not rehearsed. No Actions, notebook, Supabase, production, Box, billing, secret, workflow, export, restore, merge or deployment action occurred. Full report: `docs/project-control/session-reports/SESSION-2026-11-30-63-senior-B2F-G11-zero-cost-restore-route-feasibility.md`. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 ## Latest update — 2026-11-30 (Senior Session 62: Termux history reconciled; PRoot route frozen)
 
 ## Senior Session 62 — Termux/Ubuntu continuity correction (2026-11-30)
