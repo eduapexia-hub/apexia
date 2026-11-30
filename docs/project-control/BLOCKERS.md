@@ -1,3 +1,13 @@
+## B2G-1 Session 76 — exact-snapshot execution blockers (2026-12-01)
+
+- Fixture-only regression command PASS on Node.js v24.22.3; full offline validator executed against pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` and returned BLOCKED (8 passed, 4 warnings, 16 failures).
+- **Schema mismatch:** authorities JSON contains `name_bn` and `contact_source` absent from authorities.csv; posts JSON contains `department_slug` absent from posts.csv.
+- **B2G1-F11:** exam JSON/CSV strict parity remains failed with 41 differences (25 stages, 12 subjects, 4 posts_covered).
+- Warnings remain: 35/35 exams and 348/348 posts lack source_url; WB-DA denominator semantics unresolved; vacancy_post relation population is empty. Departments remain withheld.
+- Session 74 reported authority whitespace-only differences and posts parity PASS; reconcile that historical result with Session 76's header failures against exact snapshot history. Do not silently overwrite the earlier evidence.
+- No source repair, CSV regeneration, canonical edit or consumer change is approved by this execution. B2G-1 remains IN_PROGRESS / NOT ACCEPTED.
+- Report: `session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`.
+
 ## B2G-1 Session 75 — validator execution gate (2026-12-01)
 
 - Added a standalone read-only offline validator and synthetic regression fixtures; documented command and interpretation in `docs/b2g/B2G-1_OFFLINE_VALIDATION.md`.
