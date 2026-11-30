@@ -1,3 +1,7 @@
+## B2F Android-only G-11 continuity — Senior Session 49 (2026-11-30)
+
+The owner is using Android/Termux only and requires zero cost. Session 49 established Ubuntu 24.04 PRoot and configured signed PGDG ARM64 package metadata for PostgreSQL 17.12. Termux's native repository exposes PostgreSQL 18.7 only, not PG17. Ubuntu installation simulations still require four core library upgrades and full systemd; no PostgreSQL install was run. The next agent must resume from the pending constrained simulation recorded in Session 49. Production and validation remain untouched; G-11 is still OPEN and B2F is not sealed.
+
 # Apexia Jobs — Project Control Centre
 
 **Control-centre status:** LIVE on `jobs/m5-primary-recovery` after merged PR #2  
