@@ -501,6 +501,6 @@
 
 - Added `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md` and indexed the session report.
 - Scope: documentation-only. No production/validation SQL, export, Storage operation, workflow run/change, secret/billing change, restore, rollback or deployment.
-- Design commit: `8be6a72117c5654b4fac324377a7e6129b0ff546`; session report commit: `51bf84df29ed3cd8aead7143ca754fca5a835e34`; archive index commit: pending at log authoring (verified separately after update).
+- Design commit: `8be6a72117c5654b4fac324377a7e6129b0ff546`; session report commit: `51bf84df29ed3cd8aead7143ca754fca5a835e34`; archive index commit: `cb8f96cbdf66b0e6c06a9f847e6e532c926e0f6e`; control-record commits: CURRENT_STATE `f995416fb949ee4bb4cddd11b20a21fb7ed4395a`, BLOCKERS `02db4e2ad51aed97136b98ca1e6bc763aa6d750b`, ACCEPTANCE_GATES `a09c720a9cccbd23a1001e9f64092c408a224709`.
 - Gate: G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
 - Next: prepare exact Stage A read-only catalog query set and obtain explicit owner approval before any production query.
