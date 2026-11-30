@@ -93,3 +93,21 @@ The ChatGPT-to-Box binary attachment upload route has a documented 50 MB maximum
 ## Correction addendum — 2026-11-30
 
 A cross-check of the per-schema catalog aggregates corrected two arithmetic totals in the inventory summary: **19 custom PostgreSQL types**, not 17 (auth 9 + net 4 + realtime 5 + storage 1), and **38 unique constraints**, not 37 (auth 12 + cron 1 + jobs 12 + public 12 + storage 1). The schema-level counts and all other inventory figures are unchanged. The inventory document and mutable control summaries have been corrected; this addendum preserves the correction history.
+
+
+## Column-level metadata review addendum — 2026-11-30
+
+A read-only information_schema.columns query was executed inside BEGIN TRANSACTION READ ONLY / COMMIT for public and jobs. It returned 535 column definitions across 54 relations (46 base tables and eight views). Only column names, data types and nullability were inspected; no row values, defaults, function bodies or secret values were read.
+
+Sensitive/operational candidates include:
+- public.profiles (DOB, region/district, qualification, exam targets and email preferences);
+- public.attempts, follows and lesson_progress (user-linked learning activity and performance);
+- public.email_jobs and mail_log (recipient email and message content/subject);
+- public.push_subscriptions (endpoint and subscription JSONB; credential-like material);
+- public.audit_logs and jobs.jobs_audit (actor/detail JSONB);
+- public.apexia_editorial_blueprint_upload_chunks and public.apexia_editorial_blueprint_versions (uploaded/editorial content);
+- public.site_settings.value JSONB (possible secret-bearing configuration);
+- jobs.authority.contact, jobs.job_notices.payload, jobs.job_sources.diag_detail and jobs.watch_config.methods/TLS/listing configuration;
+- public.feed_items.raw and public.resources.storage_path.
+
+This is metadata-based risk classification only. It does not establish what values are present. No values were inspected. site_settings, push_subscriptions, jobs.watch_config, Vault and cron command bodies remain excluded from value inspection until a separate approved redaction/recovery procedure exists. The exact export allowlist remains NOT APPROVED.
