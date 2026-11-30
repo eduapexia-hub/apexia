@@ -1,3 +1,18 @@
+## B2F-BACKUP-001 update — 2026-11-30 (Senior Session 62: Android/Termux route frozen)
+
+## Senior Session 62 — Termux/Ubuntu continuity correction (2026-11-30)
+
+The owner has already completed the Android/Termux + Ubuntu 24.04.5 ARM64 PRoot setup and more than one day of related work (owner-reported duration). Do not ask the owner to reinstall Termux, PRoot-Distro, Ubuntu, PGDG source/key, or baseline utilities; do not repeat initial setup or prior diagnostics.
+
+Sessions 49–52 document the full prior PG17 investigation. Session 50 achieved an exact-version-pinned **simulation only** of 0 upgrades / 24 new / 0 removals for PG17.12 server+client and standalone sysusers/tmpfiles. Sessions 51–52 inspected package/helper scripts: `create_main_cluster=off` prevents default cluster creation, but the package still requests `invoke-rc.d postgresql start 17`; the policy query was confounded by missing init script/runlevel and did not prove safe suppression. Session 52's explicit senior decision was **do not install PostgreSQL 17 in this PRoot environment; stop further package-script experiments and use a different zero-cost isolated PG17 route**. Session 54 reiterates not to repeat PRoot package experiments or Codespaces setup.
+
+Session 61's proposed generic client-only simulation command is withdrawn. The Library file `Pasted text.txt` records that `apt-get -s install --no-install-recommends postgresql-client-17` proposed 4 upgrades, 71 new packages, 0 removals, including `postgresql-17` server, full systemd, cron, DBus, network/service components and upgrades to libc6/libc-bin/libsystemd0/libudev1. This is simulation-only and unsafe; do not execute. The earlier pinned 0-upgrade simulation does not supersede the Session 52 no-install decision and was not a client-only plan.
+
+Standing instruction: do not ask for further Termux commands or revisit the PRoot server route unless materially new evidence resolves the specific service-start/rollback issue. Any distinct portable client concept must be researched without installing packages or connecting to production, and must be separately justified and approved before any owner action. Prefer the already documented split hosted restore design only if $0 compute, quota, encryption, independent retention and isolated restore gates are proven. No paid resource, payment method, workflow run, production access or data export is authorized by this continuity note.
+
+Full history and exact handover: `docs/project-control/session-reports/SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md`. Read Sessions 49, 50, 51, 52, 54, 61 and 62 before proposing any Android/Termux work.
+
+- Immediate next step is repository-level evaluation of the previously designed split hosted restore route; do not ask owner to reopen Termux or repeat setup. Do not trigger Actions until free allowance and hard-stop are verified.
 ## B2F-BACKUP-001 update — 2026-11-30 (Senior Session 61)
 
 A client-only PostgreSQL 17 route is now a viable candidate for further safety review: official PostgreSQL docs confirm client utilities run independently of the server, and PGDG lists an ARM64 PostgreSQL 17.12 client package. This is distinct from the rejected PostgreSQL server install in PRoot. **No installation has occurred.** The exact `apt-get -s install --no-install-recommends postgresql-client-17` simulation and client package-script review are the next gates. Reject any plan that adds server/systemd/service packages, upgrades core libraries or removes packages.
