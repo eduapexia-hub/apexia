@@ -1,3 +1,14 @@
+## Latest update — 2026-11-30 (Senior Session 52: G-11 PRoot service-policy safety boundary)
+
+- Located and inspected `maintscripts-functions` from the downloaded `postgresql-client-common 297.pgdg24.04+1` archive. `create_main_cluster=off` suppresses default cluster creation only; `configure_version()` still requests `invoke-rc.d postgresql start 17`.
+- Confirmed the no-systemd stop path calls `invoke-rc.d postgresql stop 17`; PostgreSQL 17 `prerm` invokes that path. The purge path can drop clusters/delete data and is not an acceptable rollback.
+- A non-executing `invoke-rc.d --query --disclose-deny postgresql start 17` returned 101, but also reported that `/etc/init.d/postgresql` is absent and the runlevel cannot be determined. This does not prove that the policy script alone would block a real package-triggered service action.
+- Re-inspected `/usr/sbin/policy-rc.d`: executable, root-owned, contents `#!/bin/sh\nexit 101`; unchanged. No real service action, init-script fabrication, install, package configuration or cluster creation was attempted.
+- Safety decision: do not install PostgreSQL 17 in this Android PRoot environment on current evidence. Stop further package-script experiments here; assess a different zero-cost isolated PostgreSQL 17 restore route.
+- No Supabase production/validation access, dump, encryption, checksum, restore, rollback, GitHub Actions run, secret, billing, paid resource, app source, workflow or deployment change. Production untouched.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 remains OPEN / DRAFT / UNMERGED.
+- Full handover: `session-reports/SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md`.
+
 ## Latest update — 2026-11-30 (Senior Session 51: PostgreSQL 17 package-script and install-safety review)
 
 - Continued Android-only Termux/Ubuntu 24.04 PRoot G-11 feasibility work from candidate branch HEAD `64d078211a593c17e61c71289543e1eddb9aac07` (PR #12 head verified OPEN / DRAFT / UNMERGED; base `senior/m5-b2f-supabase-audit-2026-11-29`). All changes in this session are documentation-only.
