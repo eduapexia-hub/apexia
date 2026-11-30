@@ -20,9 +20,9 @@
 
 | Dataset | Current path | Shape / identity | CSV relationship |
 |---|---|---|---|
-| Authorities | `public/data/jobs/authorities.json` | Array; `slug` unique | `authorities.csv`, same identity population |
-| Exams | `public/data/jobs/exams.json` | Array; `slug` unique | `exams.csv`; known substantive divergence, currently non-conformant |
-| Posts | `public/data/jobs/posts.json` | Array; `slug` unique | `posts.csv`, strict parity observed |
+| Authorities | `public/data/jobs/authorities.json` | Array; `slug` unique | `authorities.csv`, 12-column public projection; omits `name_bn` and `contact_source` |
+| Exams | `public/data/jobs/exams.json` | Array; `slug` unique | `exams.csv`, all seven fields; multiline values use legacy `cell()` serialization |
+| Posts | `public/data/jobs/posts.json` | Array; `slug` unique | `posts.csv`, 4-column public projection; omits `department_slug` |
 | Registers | `public/data/jobs/registers.json` | Array; `key` unique; members array | No paired CSV in this contract |
 | Relations | `public/data/jobs/relations.json` | Object; relation arrays and metadata | Source for internal vacancy and relationship projections |
 | Notices | `public/data/jobs/notices.json` | Public projection array; no public stable key field | Internal source `relations.notices[]` carries `notice_key` |
@@ -93,20 +93,41 @@ Top-level keys currently include `meta`, `departments`, `post_department`, `auth
 
 `notices.json` currently exposes `host`, `kind`, `title`, `memo`, `href`, `start_date`, `end_date` and `public_state`. The internal stable identity `notice_key` is not exposed in this public projection. The truncated display `slug` is not a safe join key.
 
-## 4. CSV serialization contract
+## 4. CSV serialization and projection contract
+
+CSV is a **tabular projection**, not a byte-for-byte mirror of every JSON property. The following ordered headers are the observed legacy v1 download contracts:
+
+| Dataset | Ordered CSV columns | JSON-only fields omitted |
+|---|---|---|
+| Authorities | `slug,name,host,category,roles,public_label,status,origin,phone,email,address,source_url` | `name_bn,contact_source` |
+| Exams | `slug,name,authority_slugs,stages,subjects,posts_covered,source_url` | None |
+| Posts | `slug,name,group_code,source_url` | `department_slug` |
+
+The row identity population remains the same in each pair and is joined by `slug`. The post projection is explicitly reproduced by `docs/m4/evidence/reconciliation/regen_public_posts.py`; it emits only `slug,name,group_code,source_url`. The authority projection is established by its stable committed header from the initial M1b export through the current snapshot. Do not infer that omitted JSON properties are missing from JSON or delete them to make schemas equal.
+
+The legacy `m1c_exports.cell()` serialization is reproduced in `docs/m4/evidence/reconciliation/regen_public_posts.py`:
+
+- `None` becomes an empty cell.
+- Lists/dicts are JSON-encoded.
+- Text is split into lines; each line is trimmed; empty lines are dropped; remaining lines are joined with ` | `.
+- The CSV writer then applies standard CSV quoting and CRLF records.
+
+Thus CSV text may intentionally differ from the exact JSON string while preserving the documented one-line-cell projection. JSON remains the exact structured source; do not overwrite JSON with CSV-normalized values. The original `apexia_kit/tools/m1c_exports.py` implementation is referenced by the M4 regeneration script but is not present in the current repository tree; the M4 script preserves the relevant `cell()` behavior and posts column projection.
+
+**Consumer map:** `app/jobs/_gen/build.mjs` reads authorities/exams/posts JSON to build pages and the search index. It uses the CSVs for download links and RFC-4180 row counts, not as page-generation inputs. `app/jobs/pages/search.js` reads generated `/jobs/search.json`. `app/jobs/_gen/feeds.mjs` reads relations and authorities JSON and generates only `vacancies.csv`, RSS and sitemap outputs; it does not generate authorities/exams/posts CSVs.
+
+**Current conformance at SHA `d8cad70001b9a48d4de221022497d0d78c292a06`:** all three headers match their declared projections and all rows have zero value differences after applying the documented legacy `cell()` serializer (authorities 268/268; exams 35/35; posts 348/348). The 41 raw exam differences (25 stages, 12 subjects, 4 posts_covered) are exactly the line-to-` | ` conversion: they were already present in the original M1b commit `dab028c1a04bbfcf51ca3ceec5be45cc7654ebaa`, not introduced by B2G-1. Session 74's five authority whitespace-only differences and zero post differences are consistent with its common-field comparison; the initial Session 76 header failures were false positives from treating CSV projections as full JSON mirrors.
+
+This conformance finding does not establish factual source correctness, provenance or lossless round-tripping of line breaks. A new in-repository generator for all three legacy exports remains desirable; until then do not regenerate or rewrite canonical files without a reviewed, reproducible plan.
 
 - Encoding: UTF-8.
 - Delimiter: comma.
 - Quote: double quote; embedded quotes doubled.
 - Fields containing comma, quote, CR or LF are quoted.
 - Records are CRLF-terminated; quoted fields may contain line breaks.
-- Header names identify fields; identity is joined by `slug`.
 - Empty cell is the current legacy representation for null/empty values.
 - Row order is not identity; validators compare by stable key.
-- `authorities.csv` has a legacy whitespace-equivalence qualification only. `exams.csv` and `posts.csv` require strict field equality.
 - `vacancies.csv` is a deterministic generated projection from `relations.vacancy[]`, `relations.notices[]` and `authorities.json`; it is not an independent source of truth.
-
-**Current conformance:** authorities have five whitespace-only field differences; posts pass strict parity; exams fail with 41 substantive field differences. Therefore the current export set is not wholly conformant to the proposed v1 contract.
 
 ## 5. Compatibility and versioning policy (proposal)
 
@@ -125,7 +146,7 @@ A source URL is not, by itself, sufficient evidence for every field. Future evid
 
 ## 7. Open conformance blockers
 
-- 41 exam JSON/CSV substantive differences.
+- Original exporter implementation `apexia_kit/tools/m1c_exports.py` is not present in the current repository; the M4 post-regeneration script preserves the `cell()` serializer and posts projection, but authorities/exams CSV regeneration is not currently reproducible from an in-repository generator.
 - 35/35 exams and 348/348 public posts currently have null `source_url`.
 - 27 historical post identities remain marked untraced in the reconciliation artifact.
 - WB-DA `total=21`, `named=8`, `members=21`; denominator semantics unresolved.
