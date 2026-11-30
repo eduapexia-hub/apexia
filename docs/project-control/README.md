@@ -1,3 +1,8 @@
+## B2F Android-only G-11 continuity — Senior Session 50 (2026-11-30)
+
+Session 50 achieved a zero-upgrade PostgreSQL 17.12 package simulation (0 upgrades, 24 new packages, 0 removals) by explicitly pinning the four installed core-library versions. This is simulation only. The downloaded postgresql-common maintainer script was inspected; it creates createcluster.conf and contains guarded service-start paths. The existing policy-rc.d (exit 101) remains unchanged. The version-specific postgresql-17 package script must still be inspected for automatic cluster creation. Resume with download-only `apt-get download postgresql-17` inside the existing Ubuntu PRoot shell. No PostgreSQL installation, cluster, service, database export or restore has occurred. Production/validation remain untouched; G-11 OPEN; B2F not sealed.
+
+
 ## B2F Android-only G-11 continuity — Senior Session 49 (2026-11-30)
 
 The owner is using Android/Termux only and requires zero cost. Session 49 established Ubuntu 24.04 PRoot and configured signed PGDG ARM64 package metadata for PostgreSQL 17.12. Termux's native repository exposes PostgreSQL 18.7 only, not PG17. Ubuntu installation simulations still require four core library upgrades and full systemd; no PostgreSQL install was run. The next agent must resume from the pending constrained simulation recorded in Session 49. Production and validation remain untouched; G-11 is still OPEN and B2F is not sealed.
