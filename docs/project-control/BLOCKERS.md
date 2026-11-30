@@ -181,3 +181,8 @@ Owner reiterates both services are personal/free-tier accounts with no payment m
 ## B2F-BACKUP-001 addendum — 2026-11-30 (Senior Session 56)
 
 A documentation-only G-11 backup/restore runbook and unresolved export-scope manifest template were added at `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md`. It requires a separately approved read-only production catalog query set before export; distinguishes application DB objects from Supabase-managed Auth, Storage bytes, extensions, Edge Functions, secrets, configuration and external services; and defines encryption, independent retention, isolated PostgreSQL 17 restore, verification and teardown evidence. No Stage A query, dump, encryption, upload, restore, rollback, workflow or production operation occurred. The blocker remains OPEN / CRITICAL.
+
+
+## B2F-BACKUP-001 addendum — 2026-11-30 (Session 56 Stage A proposal)
+
+Prepared `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` with nine read-only catalog SELECTs and explicit output/sensitivity/limitation notes. Not executed. A separate owner approval is required for these exact Q1–Q9 statements before any production catalog inspection. Approval would not authorise export or any write. B2F-BACKUP-001 remains OPEN / CRITICAL.
