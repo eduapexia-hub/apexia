@@ -344,3 +344,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Authority:** Senior safety adjudication under zero-cost and production-protection constraints.
 - **Decision:** Supabase CLI db dump is not presently executable in the available environment because its pg_dump path runs inside a container and current Docker/Codespaces/Actions/PRoot routes are unavailable or prohibited. A native PostgreSQL 17 client route may be researched on a private interactive Colab runtime, but Colab processing production data requires specific privacy review and separate explicit owner approval. Until then, no production export, Auth export, or production-data transfer to any third party.
 - **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
+
+
+## D-B2F-G11-010 — Colab is an interactive-client candidate only; no production data without separate review
+
+- **Date:** 2026-11-30
+- **Authority:** Senior policy assessment of official Google Colab FAQ/TOS and existing owner zero-cost/production-protection constraints.
+- **Decision:** A private, actively used Colab notebook invoking a native PostgreSQL client interactively, without Docker, database server, tunnel, proxy, remote desktop, public web service or background worker, is a candidate for synthetic-only rehearsal. Colab free resources are dynamic/non-guaranteed and runtime lifetime is limited. Keep notebooks private, do not save/share outputs, do not mount Drive for project data, and do not use Colab AI with project material. Any production dump processed in Google's runtime requires separate privacy/data-handling review and explicit owner approval. Do not treat the general instruction to continue G-11 as authorization for third-party production-data processing.
+- **Evidence:** Session 68 report; official Colab FAQ https://research.google.com/colaboratory/faq.html and TOS https://research.google.com/colaboratory/tos_v6.html.
+- **Status:** ACTIVE; no Colab runtime executed.
