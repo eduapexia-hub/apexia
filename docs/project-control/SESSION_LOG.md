@@ -529,3 +529,11 @@
 ### Session 58 catalog arithmetic correction — 2026-11-30
 
 A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL types (auth 9 + net 4 + realtime 5 + storage 1), not 17; and 38 unique constraints (auth 12 + cron 1 + jobs 12 + public 12 + storage 1), not 37. The detailed inventory and mutable control summaries were corrected; the Session 58 report carries this correction addendum. Other reported totals are unchanged.
+
+
+### Session 58 follow-on — column-level metadata risk classification
+
+- Read-only information_schema.columns query (BEGIN TRANSACTION READ ONLY / COMMIT) returned 535 column definitions across 54 public/jobs relations (46 base tables + eight views).
+- Identified metadata-based sensitivity candidates: personal profiles and DOB/location/qualification; student attempts/answers and activity; email queue/log recipient/body; push endpoint/subscription JSONB; audit detail; editorial upload/version content; site_settings JSONB; jobs contact/payload/diagnostic/watch configuration; feed raw payload; Storage path references.
+- No row values, defaults, function bodies, secret values, Auth identities, Storage bytes or cron command bodies were read. No export or writes.
+- Full table-specific classification: docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. Exact export allowlist remains unapproved.
