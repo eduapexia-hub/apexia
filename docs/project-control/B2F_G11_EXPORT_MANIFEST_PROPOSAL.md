@@ -1,12 +1,12 @@
 # B2F G-11 — Production export manifest proposal
 
-**Status:** OWNER REVIEW REQUIRED — NOT APPROVED FOR EXPORT  
+**Status:** OWNER APPROVED SCOPE — EXECUTION GATES OPEN  
 **Date:** 2026-11-30  
 **Production project:** apexia Project / grpljrehqhauydoxvgwx / PostgreSQL 17.11  
 **Inventory source:** B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md  
 **Independent retention candidate:** Box / APEXIA-B2F-Backups
 
-This proposal converts the read-only catalog and column metadata into a candidate backup scope. It is not an export command, not permission to read application rows, and not permission to create a production credential or run GitHub Actions. The owner must approve the exact scope and the zero-cost execution method separately.
+This owner-approved manifest defines the G-11 archival scope. Approval was explicitly given by the owner on 2026-11-30. It is not an export command and does not waive the separate execution gates: verified $0 hard stop, approved least-privilege export credential/path, encrypted processing and separate key custody, safe Box transfer, isolated PG17 restore and rollback evidence. Production remains read-only until those gates pass.
 
 ## 1. Proposed application database dump
 
@@ -105,4 +105,29 @@ Approval of this proposal would authorize only the listed data/object scope afte
 - restoring into the live validation project or production;
 - merging PR #12 or changing production.
 
-**Current disposition:** NOT APPROVED FOR EXPORT. G-11 PARTIAL / OPEN / BLOCKED. B2F NOT SEALED. B2G BLOCKED.
+**Current disposition:** OWNER APPROVED SCOPE — EXECUTION GATES OPEN. G-11 PARTIAL / OPEN / BLOCKED. B2F NOT SEALED. B2G BLOCKED.
+
+
+## 7. Owner approval and exact Auth/Storage scope — Session 59 (2026-11-30)
+
+The owner explicitly approved the G-11 export manifest in chat on 2026-11-30. The approved scope is the manifest's public/jobs application data, separate Auth recovery, Storage configuration, extension/cron/Realtime configuration, reviewed roles/RLS/functions/triggers, Edge Function source/configuration recovery and independent encrypted Box retention. Approval does not waive the zero-cost, encryption, key-custody, least-privilege, restore-isolation and rollback gates in §6.
+
+### Auth inventory — read-only metadata
+
+Production information_schema.tables reports 27 Auth base tables and information_schema.columns reports 275 column definitions. Exact table names:
+
+audit_log_entries, custom_oauth_providers, flow_state, identities, instances, mfa_amr_claims, mfa_challenges, mfa_factors, mfa_recovery_code_sets, mfa_recovery_codes, oauth_authorizations, oauth_client_states, oauth_clients, oauth_consents, one_time_tokens, refresh_tokens, saml_providers, saml_relay_states, schema_migrations, scim_tokens, scim_users, sessions, sso_domains, sso_providers, users, webauthn_challenges, webauthn_credentials
+
+Sensitive field names observed in metadata include auth.users.encrypted_password and confirmation/recovery tokens; custom_oauth_providers.client_secret; flow_state authorization/provider tokens; MFA factor secrets and challenge OTP data; refresh/session token material; one-time-token hashes; SCIM token hashes; SAML/OAuth provider configuration; WebAuthn credentials and challenge state. No values were read.
+
+**Approved archival scope:** include the full 27-table Auth schema snapshot only inside the encrypted archive, subject to a compatible direct PostgreSQL export/restore path. Keep raw Auth artifacts encrypted end-to-end. Do not emit Auth values in logs, reports or ChatGPT.
+
+**Restore policy:** restore user UUIDs, identities and required MFA/WebAuthn state under the approved isolated recovery procedure. Treat sessions, refresh tokens, flow states, challenges, one-time tokens, OAuth authorizations/client states and SAML relay states as ephemeral; do not reactivate them on a recovered project. Plan forced reauthentication. Provider/SCIM client secrets and project signing keys must be reissued/reconfigured through their owning consoles; do not automatically replay archived secret values into a destination.
+
+### Storage inventory — read-only metadata
+
+Production has one bucket: resources, public=true, maximum object size 20,971,520 bytes (20 MiB), allowed MIME types application/pdf, image/png, image/jpeg and image/webp. Exact count query returned one bucket and zero rows in storage.objects. Four Storage object policies were observed: resources_storage_read (SELECT for bucket resources), resources_storage_write (INSERT restricted by is_owner_admin()), resources_storage_update (UPDATE restricted by is_owner_admin()) and resources_storage_delete (DELETE restricted by is_owner_admin()). Policy definitions are configuration evidence, not object content.
+
+### Execution status
+
+No export, row dump, secret-value scan, encryption, checksum, upload, restore or rollback has occurred. GitHub Actions remains prohibited until the account's $0 hard-stop/budget control and remaining included compute/artifact headroom are verified. The connected Supabase organization details call returned a permission error, so current organization-wide Storage headroom is not independently verified. Do not create a staging bucket or new project. Production remains read-only.
