@@ -1,3 +1,8 @@
+## Senior Session 50 — G-11 Android PostgreSQL 17 feasibility update (2026-11-30)
+
+An exact-version-constrained Ubuntu PRoot APT simulation for PostgreSQL 17.12 reports 0 upgraded, 24 newly installed and 0 removed, preserving the installed versions of libc6, libc-bin, libsystemd0 and libudev1 and avoiding full systemd. The simulation has not been executed. The downloaded postgresql-common 297.pgdg24.04+1 postinst was inspected: it generates createcluster.conf, invokes standalone sysusers/tmpfiles and has SysV/systemd service-start paths. Existing policy-rc.d returns 101 and was left unchanged. The PostgreSQL 17 version-specific package script has not yet been inspected, so automatic cluster creation remains unresolved. G-11 remains PARTIAL / OPEN / BLOCKED; no backup, encryption, checksum, decryption, restore or rollback evidence was produced. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
 ## Senior Session 49 — Android-only G-11 feasibility update (2026-11-30)
 
 The owner has Android-only access. Termux + Ubuntu 24.04 PRoot is now available; signed PGDG ARM64 metadata offers PostgreSQL 17.12. Termux native repository offers PostgreSQL 18.7 only and does not offer PG17 packages. Ubuntu PostgreSQL installation simulations still proposed four core-library upgrades and full systemd, so installation was stopped. The constrained standalone-helper simulation remains pending. No dump, encryption/checksum, decrypt verification, isolated restore, rollback drill or off-device retained copy exists. Therefore G-11 remains PARTIAL / OPEN / BLOCKED; this environment investigation does not pass the gate. Production and validation remain untouched. See Session 49 report for exact commands and next action.
