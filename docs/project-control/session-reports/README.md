@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 62)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md](SESSION-2026-11-30-62-senior-B2F-G11-Termux-history-reconciliation-and-route-freeze.md) | Senior — G-11 Termux history reconciliation and route freeze | Recovered Sessions 49–52 and 54; recorded existing Termux/Ubuntu setup as completed; Session 52's explicit decision to stop PRoot PG17 installation/package experiments; Session 54 no-repeat instruction; withdrew Session 61 generic client-only APT command after captured output showed server/systemd/cron/DBus and core upgrades. No terminal action, DB access, Actions, export, restore or production change. |
+
 ## New report — 2026-11-30 (Session 61)
 
 | Report | Agent / task | Summary |
