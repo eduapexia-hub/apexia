@@ -1,3 +1,7 @@
+## Repository bookkeeping note — 2026-11-30
+
+A branch-targeting mistake briefly created five project-control documentation copies on default `main`; the five newly created paths were deleted and then verified absent from the current `main` tree (404). The intended updates are present on the candidate branch only. No application source, workflow, migration, database, secret or deployment files were touched. The transient add/delete commits remain visible in `main` history and are disclosed in the Session 53 report.
+
 ## Latest addendum — 2026-11-30 (Session 53: recovered billing and Supabase staging assessment)
 
 - Recovered the owner's existing 2026-11-30 GitHub billing screenshot from Library; no re-upload required. Visible: GitHub Free $0/month; Actions $7.70 compute used of $12.00 included; $0 billable Actions usage; 0/0.5 GB Actions storage; $8.14 overall included usage; no payment due; usage resets in one day. Detailed budget stop-usage setting is not visible in the screenshot.
