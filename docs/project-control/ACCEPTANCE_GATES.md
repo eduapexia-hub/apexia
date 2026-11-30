@@ -1,3 +1,7 @@
+## B2G-0 — Jobs blueprint adoption and repository reconciliation (2026-12-01)
+
+**Status: SEALED — documentation-only scope.** The owner-approved 13-page Jobs Grand Blueprint was reviewed in full; the exact repository base and existing Jobs implementation footprint were inventoried; blueprint requirements were mapped to existing code/data/tests/workstreams; denominator, trust-tier, architecture, automation and performance discrepancies were recorded; strict $0/security/production/Actions/merge/deploy boundaries were preserved. Acceptance evidence: `docs/b2g/B2G-0_ACCEPTANCE.md` and `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md`. No code tests were run because no executable code changed and Actions usage is prohibited. B2G-1 may be scoped. This does not seal B2F or accept M5; G-11 remains DEFERRED / OPEN / NOT SEALED.
+
 
 
 ## Senior Session 71 — native Termux PG17 build route disposition (2026-12-01)
