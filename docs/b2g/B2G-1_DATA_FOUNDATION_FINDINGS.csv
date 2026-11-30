@@ -1,0 +1,11 @@
+finding_id,severity,area,observed_state,impact,required_action,status
+B2G1-F01,HIGH,authority-host-route,One authority row has a single host/source_url; shared hosts and multiple recruitment routes need explicit assignments,Identity and route conflation,Define host/route/authority relation with evidence,OPEN
+B2G1-F02,HIGH,trust-provenance,public_label Official and status/origin do not carry verification evidence and review history,False assurance risk,Internal evidence ledger and derived public trust projection,OPEN
+B2G1-F03,HIGH,exam-model,35 exam rows use free-text stages/subjects/posts and source_url null,Not verified and not queryable by stage,First-party evidence and structured sourced child records,OPEN
+B2G1-F04,HIGH,post-model,348 post rows are sparse; historical export has richer fields but not canonical public contract,Qualification/selection claims cannot be trusted from sparse rows,Reconcile identity and provenance,OPEN
+B2G1-F05,HIGH,vacancy-linkage,7 vacancy rows and vacancy_post=0; no vacancies.json,Opportunity-to-post relation absent,Define recruitment-cycle and explicit reviewed links,OPEN
+B2G1-F06,HIGH,notice-identity,Notice keys and vacancy slugs differ; truncated notice slugs may collide,Unsafe fuzzy joins,Stable notice IDs and explicit foreign keys,OPEN
+B2G1-F07,MEDIUM,role-taxonomy,Authority roles are comma-delimited string; exam_authority has role relation,Role semantics inconsistent,Normalised evidence-backed role assignments,OPEN
+B2G1-F08,MEDIUM,register-counts,Four registers mix declared totals, named counts and members arrays,Public denominator ambiguity,Source and define denominator semantics,OPEN
+B2G1-F09,MEDIUM,integrity-validation,Build checks counts and relation endpoints but not source accuracy/semantic parity,False completeness assumption,Offline deterministic data validators,OPEN
+B2G1-F10,HIGH,departments,50 DB vs 46 NUMBERS vs 47 handover; hidden from public,Incorrect publication/count,Row-level reconciliation and owner approval before unhide,OPEN
