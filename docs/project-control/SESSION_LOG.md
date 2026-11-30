@@ -554,3 +554,16 @@ A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL ty
 - Created docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4) for owner review.
 - Proposal enumerates 27 public tables, 19 jobs tables, eight jobs views, seven sequences, separate Auth export/import, Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and sensitive-data handling.
 - Proposal status: NOT APPROVED FOR EXPORT. No row-value read, production role/grant change, Actions run, export, encryption, checksum, upload, restore or rollback.
+
+
+## 2026-11-30 — Senior Session 59 — G-11 owner approval and Auth/Storage inventory
+
+- Owner explicitly approved the B2F G-11 export manifest scope. Manifest status changed to OWNER APPROVED SCOPE — EXECUTION GATES OPEN.
+- Read ApexJobMasterGPT.md v2.0 and recovered Session 58 plus current control records; owner has discontinued junior work; senior/sole developer workflow continues.
+- Production Auth read-only metadata: 27 base tables / 275 columns; no Auth values, identities, password hashes, tokens, MFA secrets or provider secrets queried. Full Auth table list and restore safety treatment added to manifest.
+- Production Storage read-only metadata: one public resources bucket, 20 MiB limit, PDF/PNG/JPEG/WebP MIME allowlist; exact count one bucket / zero storage.objects; four bucket-scoped policies. No object bytes/names read.
+- Box account active, 10 GiB / 0 used; APEXIA-B2F-Backups has seven subfolders and no files. No backup upload.
+- GitHub Actions current $0 hard stop/usage headroom not verifiable; no workflow run/rerun/change. Supabase org detail query denied; org Storage headroom unknown.
+- Latest observed candidate M5 workflow #46303021099: Python/M4/validation anon/authenticated jobs passed; candidate build failed at preserved-lesson source lock due components/PushSetup.tsx. No fix/run performed.
+- PR #12 and #13 remain OPEN / DRAFT / UNMERGED. No production writes, exports, encryption, checksum, upload, restore, rollback, billing/secret changes or deployment.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: session-reports/SESSION-2026-11-30-59-senior-B2F-G11-owner-approved-scope-and-execution-gates.md.
