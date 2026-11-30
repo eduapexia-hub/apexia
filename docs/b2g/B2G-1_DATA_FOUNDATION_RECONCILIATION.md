@@ -1,3 +1,13 @@
+## Session 78 — six-download export audit and validator expansion (2026-12-01)
+
+The Session 77 audit was extended to all six public CSV downloads listed in `app/jobs/_gen/build.mjs`. At data SHA `d8cad70001b9a48d4de221022497d0d78c292a06`, all six conform to their observed export contracts: authorities 268/268, exams 35/35, posts 348/348, notices 7/7 (row-order comparison because the public projection has no stable ID), registers 4/4 (members JSON parsed to the same array), and vacancies 7/7 (byte-for-byte match to the pure `vacancyRows()` + `buildVacanciesCsv()` output). The feed generator's write/delete `generate()` function was not called.
+
+The offline validator now checks all six downloads. Static CSVs use declared ordered projections and legacy `cell()` serialization; vacancies.csv is compared with the pure in-memory feeds builder. Synthetic fixtures now cover projection omissions, multiline normalization, JSON-array cells and positional notice rows. **Corrected six-download Termux execution remains pending.**
+
+The original `apexia_kit/tools/m1c_exports.py` is absent from the current tree. The M4 script reproduces its `cell()` behavior and posts projection, but no maintained in-repository generator exists for the five static CSV downloads. F15 remains OPEN. Do not regenerate or hand-edit those files without a separately reviewed maintenance plan. No canonical JSON/CSV, RSS, sitemap, HTML, database or production file was changed. See `docs/project-control/session-reports/SESSION-2026-12-01-78-senior-B2G-1-six-download-audit-and-validator-expansion.md`.
+
+---
+
 ## Session 77 — export-contract audit and validator correction (2026-12-01)
 
 Session 76's initial validator run is retained as observed runtime evidence, but its CSV failure interpretation is superseded. The authorities and posts CSVs are ordered public projections, not full JSON mirrors: authorities omits `name_bn` and `contact_source`; posts omits `department_slug`. The M4 `regen_public_posts.py` script explicitly writes the four-column posts projection and reproduces the legacy `m1c_exports.cell()` serializer (split lines, trim, drop empty lines, join with ` | `).
@@ -242,7 +252,7 @@ The row-level identity and tested edge checks pass with the qualifications above
 
 Added `app/jobs/_tests/assert-b2g1-data-foundation.mjs` as a standalone, read-only Node.js validator, with synthetic regression fixtures at `app/jobs/_tests/fixtures/b2g1-data-foundation.json`. Coverage includes stable IDs, duplicate relation edges, endpoint integrity, exam-authority assignments, populated date validity, exact memo/reference and no-memo title notice matching, register member-array parity, and paired JSON/CSV field parity. Authority parity permits whitespace-equivalent differences only; exam and post parity are strict.
 
-The validator is intentionally fail-closed on the known 41 exam JSON/CSV field differences and never edits or regenerates canonical data. Missing exam/post provenance, unresolved register denominator semantics and absent vacancy-post links are emitted as warnings, not silently accepted. Departments must remain withheld.
+The initial validator treated raw multiline JSON values as strict CSV mismatches. Sessions 77–78 corrected this by enforcing declared CSV projections and the legacy `cell()` serializer across all six downloads; the independent exact-SHA audit found zero residual export differences. The validator remains read-only. Missing exam/post provenance, unresolved register denominator semantics and absent vacancy-post links remain warnings, not silently accepted. Departments must remain withheld.
 
 **Execution status: NOT RUN / NOT VERIFIED.** The repository connector provides file operations, not a local Node.js runtime. No Codespace or Actions workflow was started. The prior Session 74 parity numbers are baseline audit evidence, not output from this new validator. Invocation and interpretation are documented in `docs/b2g/B2G-1_OFFLINE_VALIDATION.md`.
 
