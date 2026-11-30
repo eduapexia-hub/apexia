@@ -187,3 +187,10 @@ Newest reports appear first.
 | [SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md](SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) | Senior — B2F live-state reconciliation | Re-read master protocol and Session 39; verified PR #12 live HEAD 401a9a8, established ten subsequent commits are documentation-only, rechecked validation migration/policies and zero fixture counts. G-09/G-11 remain partial; exact-SHA CI, JWT/REST, backup/restore and O1–O7 owner decisions remain open. Production untouched; B2F NOT SEALED; B2G BLOCKED. |
 
 | [SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md](SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) | Senior — B2F authenticated validation | Confirmed validation-only Actions secret; all five CI jobs passed on SHA 7829316; real anon/student/owner JWT and Stage 1/Stage 2 PostgREST integration passed. Two immutable synthetic validation rows remain pending owner-approved cleanup. Production untouched; B2F NOT SEALED. |
+
+
+## New report — 2026-11-30 (Session 54)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md](SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md) | Senior — B2F G-11 split staging plan and Android Codespaces limitation | Recorded owner-authorised Supabase encrypted temporary staging + GitHub-hosted ephemeral PostgreSQL 17 restore direction; excluded Android Codespaces and PRoot retries. Quota, Actions hard-stop, encrypted dump size, independent retention and exact production export approval remain open. No resource or data changes; G-11 remains blocked. |
