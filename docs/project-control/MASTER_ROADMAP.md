@@ -235,3 +235,8 @@ Twenty-one public syllabus-source rows are accepted as B5 discovery leads only. 
 B1.1–B1.6 are formally sealed as COMPLETE WITH QUALIFICATIONS under the owner's explicit instruction. The phase delivers the 154-row prior-source consolidation, 232 primary official-index candidates, 105 secondary IGOD observations, 15 shared-route observations, 40 PSU/SPSE route observations, 232-row first-pass identity crosswalk, 24-row alias/shared-host/non-merge register, 495-row master source ledger and 13-row known-gap register. J-SOURCE-001 source normalization and master-ledger provenance corrections are included.
 
 The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Panchayat enumeration, non-exhaustive Finance PSU index, unmatched identity observations) or PC-B-005 (central-government scope decision). G-01 remains NOT PASSED for global source-universe completeness. B2 is the next dependent workstream but remains OPEN / NOT STARTED; no B2 execution was performed in Session 23.
+
+
+## Senior Session 72 — owner-directed G-11 deferral (2026-12-01)
+
+G-11 backup/restore execution is deferred by the owner because the available PostgreSQL 17 export/restore options are not practical on the Android-only workflow. Preserve the current repository-based recovery evidence and Box documentation register; do not claim production records have been backed up. G-11 remains OPEN / NOT SEALED and all acceptance criteria remain. B2F remains NOT SEALED; M5 NOT ACCEPTED. Any next stage formally dependent on B2F/M5 acceptance remains gated. The owner's next-stage label “M2-G” requires clarification against the current B2G sequence before work is activated.
