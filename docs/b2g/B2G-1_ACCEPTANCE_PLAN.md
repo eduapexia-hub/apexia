@@ -7,9 +7,9 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Row-level duplicate/orphan/ambiguous-link reports for authorities, exams, posts, registers, notices and vacancies.
 - Provenance/source coverage assessment for the 35 exam records and 348 post records.
 - Register denominator reconciliation and department count investigation (50 DB / 46 NUMBERS / 47 prior handover).
-- Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation.
+- Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation (proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`; design-only, not approved or enforced).
 - Evidence-led source/trust model and explicit uncertainty states.
-- Offline deterministic validation scripts and fixtures, executed on exact candidate SHA.
+- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); exact-snapshot execution evidence still outstanding.
 - Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
 
