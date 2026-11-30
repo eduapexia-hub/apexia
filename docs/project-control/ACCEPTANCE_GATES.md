@@ -186,3 +186,7 @@ Owner approval of B2F_G11_EXPORT_MANIFEST_PROPOSAL.md recorded on 2026-11-30. Sc
 Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
 
 Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
+
+## Senior Session 66 — Neon Free candidate gate (2026-11-30)
+
+Official Neon documentation now provides a potential $0 PostgreSQL 17.12 target for synthetic-only testing: Free plan 1 GB storage/project, 100 CU-hours/project/month, up to 2 CU and 5 GB monthly public transfer. Quota exhaustion suspends compute; writes beyond the storage cap fail. Verify live account/plan state before any use; never upgrade or add payment. Neon restore evidence is limited to supported PostgreSQL/application objects and cannot count as Supabase-managed Auth/Storage/Realtime/Edge Function recovery. No production or validation data may be sent to Neon without a separate explicit owner decision and data-processing review. No account/project was created in Session 66.
