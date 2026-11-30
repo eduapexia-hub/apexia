@@ -1,3 +1,21 @@
+## New report — 2026-11-30 (Session 69)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md](SESSION-2026-11-30-69-senior-B2F-G11-Colab-sanitized-client-preflight.md) | Senior — G-11 sanitized PostgreSQL client preflight | Hardened the private Colab notebook into a one-cell read-only capability diagnostic; syntax validated, NOT RUN. No DB access, project data, package install, export, Box binary transfer, Actions or production action. G-11 remains OPEN/BLOCKED. |
+
+## New report — 2026-11-30 (Session 68)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md](SESSION-2026-11-30-68-senior-B2F-G11-Box-retention-and-export-route-assessment.md) | Senior — G-11 Box retention and zero-cost export route assessment | Verified Box Free limits and vault; added retention addendum and manifest template; reviewed Supabase CLI exclusions/Docker requirement and Colab policy. No production export or binary upload. |
+
+## New report — 2026-11-30 (Session 67)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md](SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md) | Senior — G-11 Neon synthetic PostgreSQL 17 snapshot/restore rehearsal | Synthetic-only Neon PG17.12 native snapshot restored to a separate branch and verified; this is not pg_dump/pg_restore or Supabase managed-service recovery. |
+
 ## New report — 2026-11-30 (Session 66)
 
 | Report | Agent / task | Summary |

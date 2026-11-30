@@ -203,3 +203,8 @@ Box Free account profile confirms 10 GiB quota, 2,431 bytes used; official Free 
 
 
 Colab policy gate: official FAQ/TOS make interactive use the priority and prohibit file hosting, unrelated web services, remote proxies and containerization to circumvent restrictions; free compute is dynamic and at most 12 hours per notebook run. A native PG17 client used interactively without Docker/server/tunnel/proxy/background worker is only a candidate. Keep notebook private; do not save/share outputs, mount Drive for project data or use Colab AI with project information. Production data processing in Colab requires a separate privacy review and explicit owner approval. Box manifest template is in 06-Recovery-Documentation, file id `2624875269099`.
+
+
+## Senior Session 69 — Colab capability preflight is diagnostic only (2026-11-30)
+
+The notebook now performs only local, read-only checks for supported architecture, PostgreSQL 17 client tools, encryption utility presence and at least 1 GiB free disk. It is NOT RUN. Even a PASS does not establish a dump/restore lifecycle, network reachability, archive encryption/integrity, Box transfer, Supabase-managed service recovery or rollback. Do not install packages, connect to any database or send production data based on this diagnostic. G-11 remains PARTIAL / OPEN / BLOCKED until the full approved backup, independent retention, isolated compatible restore, integrity and rollback criteria are evidenced.

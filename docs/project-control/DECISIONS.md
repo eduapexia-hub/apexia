@@ -353,3 +353,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Decision:** A private, actively used Colab notebook invoking a native PostgreSQL client interactively, without Docker, database server, tunnel, proxy, remote desktop, public web service or background worker, is a candidate for synthetic-only rehearsal. Colab free resources are dynamic/non-guaranteed and runtime lifetime is limited. Keep notebooks private, do not save/share outputs, do not mount Drive for project data, and do not use Colab AI with project material. Any production dump processed in Google's runtime requires separate privacy/data-handling review and explicit owner approval. Do not treat the general instruction to continue G-11 as authorization for third-party production-data processing.
 - **Evidence:** Session 68 report; official Colab FAQ https://research.google.com/colaboratory/faq.html and TOS https://research.google.com/colaboratory/tos_v6.html.
 - **Status:** ACTIVE; no Colab runtime executed.
+
+
+## D-B2F-G11-011 — Colab preflight restricted to sanitized local capability inspection
+
+- **Date:** 2026-11-30
+- **Authority:** Senior safety decision under the owner's strict $0 budget, production-protection constraints and official Google Colab FAQ/TOS.
+- **Decision:** The repository notebook is limited to local, read-only inspection of architecture, PostgreSQL 17 client binary versions, encryption-utility presence and free disk. It must not install packages, refresh package indexes, access networks/databases/credentials/project files, mount Drive, write files, start services or invoke Actions. If run, use only a private ordinary free CPU runtime; do not save/share outputs or use Colab AI with project material. No production data may be processed in Colab or another third-party runtime without separate privacy/data-handling review and explicit owner approval.
+- **Evidence:** Session 69 report; official Google Colab FAQ https://research.google.com/colaboratory/faq.html and TOS https://research.google.com/colaboratory/tos_v6.html.
+- **Status:** ACTIVE; notebook NOT RUN; no runtime capability verified.
