@@ -1,3 +1,8 @@
+
+
+## Owner-effort and diagnostic-output gate
+
+Do not ask the owner to interpret or transcribe raw notebook, shell, SQL or build output. First exhaust agent-owned connected tools and repo research. If a user-operated action is genuinely unavoidable, explain its purpose and risk in plain language, request only the minimum evidence (prefer screenshot or yes/no), and record why the agent cannot do it. The Session 64 Colab notebook remains NOT RUN; the request for notebook output was withdrawn in Session 65. Never request credentials or unredacted production output.
 ## Senior Session 64 — Colab preflight gate (2026-11-30)
 
 Committed but NOT RUN: `tools/backup-restore-preflight/colab_pg17_runtime_preflight.ipynb`. It is read-only and synthetic/no-data: environment facts and locally cached package candidate only. No package index refresh, install, service start, project connection, secret, Drive mount, data transfer or Actions. Official Colab policy prohibits unrelated web-service offerings, remote proxies and containerization to circumvent controls. A future local PG17 test is only a candidate if policy permits an actively used, interactive, loopback-only synthetic test; no external service/tunnel/worker and no ambiguity. Keep notebook private; never share outputs; do not use Colab AI with project data. Preflight success is not export or restore authorization.
