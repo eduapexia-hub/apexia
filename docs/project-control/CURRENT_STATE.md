@@ -1,5 +1,10 @@
 
 
+## Senior Session 71 — native Termux PG17 route disposition (2026-12-01)
+
+Research against PostgreSQL 17 docs confirms Flex 2.5.35+, Bison 2.3+ and Perl 5.14+ are required build tools; owner inventory lacks all three. ICU can be disabled, but that removes ICU collation support; zlib should be retained to preserve compressed pg_dump/pg_restore archive support. Official Termux PostgreSQL recipe requires Android-specific handling (host-built patched zic, unnamed POSIX semaphores and other platform configuration) and explicitly aborts on-device builds as unsafe; official Termux build guide expects host build/NDK setup and notes not all packages build on-device. Native Termux direct PG17 build is therefore rejected as the current supported/reproducible route. Do not install Flex/Bison/Perl, clone Termux build system, download PG source or attempt manual compilation on the phone. Next candidate is existing Cloud Shell for synthetic-only PG17 client verification, subject to no-project/no-billing confirmation and mobile usability. No production data/credentials there without separate privacy review and explicit approval. See Session 71 report. G-11 PARTIAL/OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
 ## Senior Session 71 — native Termux dependency inventory (2026-12-01)
 
 Owner supplied read-only native Termux preflight: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; pkg-config reports Readline 8.2, zlib 1.3.1, ICU not detected, OpenSSL 3.6.5, libxml2 2.15.4. `df` reports 98 GB available on the underlying device filesystem, not a Termux app quota or PG17 build-size guarantee. No package versions for compilers, install/update, source download, compilation or database connection occurred. Missing build tools plus the official Termux PostgreSQL recipe's on-device-build guard make native PG17 compilation uncertain and low-confidence. Next: research PostgreSQL 17 release-tarball vs Git build requirements and Android/Bionic constraints; no installation/build until a minimal reversible plan is proven. See Session 71 report. G-11 PARTIAL/OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
