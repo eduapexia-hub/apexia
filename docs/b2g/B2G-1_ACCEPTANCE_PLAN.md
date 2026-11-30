@@ -1,0 +1,30 @@
+# B2G-1 Acceptance Plan
+
+B2G-1 is the data foundation reconciliation package. It is not accepted by the initial inventory alone.
+
+## Required deliverables
+- Exact-source schema inventory and logical entity/relationship model.
+- Row-level duplicate/orphan/ambiguous-link reports for authorities, exams, posts, registers, notices and vacancies.
+- Provenance/source coverage assessment for the 35 exam records and 348 post records.
+- Register denominator reconciliation and department count investigation (50 DB / 46 NUMBERS / 47 prior handover).
+- Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation.
+- Evidence-led source/trust model and explicit uncertainty states.
+- Offline deterministic validation scripts and fixtures, executed on exact candidate SHA.
+- Senior review, findings disposition and rollback/implementation plan.
+- Updated project-control records and session report.
+
+## Acceptance gates
+1. All observed populations have defined denominators and immutable source snapshots.
+2. No duplicate stable IDs; all relation endpoints resolve or are explicitly listed as unresolved exceptions.
+3. CSV/JSON parity is proven for all paired source datasets.
+4. All date fields validate; missing/invalid values remain null/unpublished.
+5. Every exam/post fact is linked to source evidence or remains explicitly unverified.
+6. Notice/vacancy joins use stable IDs and explicit links; no fuzzy title/slug guessing.
+7. Trust tiers are derived from evidence and do not override verification status.
+8. Department data remains withheld until exact reconciliation and owner-approved publication.
+9. Validators are deterministic, offline, and run successfully without Actions or paid services.
+10. No compatibility regression, destructive edit, production write or unapproved schema change.
+11. Implementation and rollback proposal reviewed and linked to evidence.
+
+## Explicit exclusions
+No production Supabase read/write requiring credentials, no schema migration, no canonical data edits, no trust badge promotion, no public department unhide, no Worker/Actions/cron, no new paid/free-tier resources, no deployment, no PR merge. Any such step requires a separate scoped review and approval.
