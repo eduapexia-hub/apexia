@@ -537,3 +537,13 @@ A per-schema cross-check corrected the inventory totals: 19 custom PostgreSQL ty
 - Identified metadata-based sensitivity candidates: personal profiles and DOB/location/qualification; student attempts/answers and activity; email queue/log recipient/body; push endpoint/subscription JSONB; audit detail; editorial upload/version content; site_settings JSONB; jobs contact/payload/diagnostic/watch configuration; feed raw payload; Storage path references.
 - No row values, defaults, function bodies, secret values, Auth identities, Storage bytes or cron command bodies were read. No export or writes.
 - Full table-specific classification: docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. Exact export allowlist remains unapproved.
+
+
+### Session 58 follow-on — official Supabase Auth migration route review
+
+- Reviewed current official Supabase CLI db dump reference: default CLI dump filters out managed auth/storage/extension schemas; default schema dump omits data and custom roles unless explicit flags are used.
+- Reviewed current Supabase Auth migration KB (updated 2026-11-23): the full auth schema, including users and password hashes, can be migrated between projects using a full dashboard backup or SQL export/import via pg_dump/psql; no universal auth-only script is provided.
+- Reviewed User Management docs: auth.users and auth.identities can be exported via SQL Editor CSV.
+- Restore implications: preserve Auth UUIDs/identity links before restoring public data; recreate/verify auth.users on_auth_user_created → public.handle_new_user; plan for user reauthentication if destination signing keys differ; do not copy asymmetric signing-key private material.
+- No Auth rows, identities, password hashes, sessions, MFA data, signing keys or provider secrets were queried. No export/import or restore occurred.
+- References: https://supabase.com/docs/reference/cli/supabase-db-dump ; https://supabase.com/kb/troubleshooting/migrating-auth-users-between-projects ; https://supabase.com/docs/guides/auth/managing-user-data .
