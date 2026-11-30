@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 51)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md](SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md) | Senior — Android PostgreSQL 17 package-script and install-safety review | Inspected PG17 postinst/preinst/prerm/postrm and cluster-creation helper; verified create_main_cluster=off gate, separate invoke-rc.d start call, policy-rc.d=101 and absent systemd runtime. Exact simulation is 0 upgrades/24 new/0 removals; libpq5 19.0 constraints and safe ucf preconfiguration remain open. No installation or database access. |
+
 ## New report — 2026-11-30 (Session 50)
 
 | Report | Agent / task | Summary |
