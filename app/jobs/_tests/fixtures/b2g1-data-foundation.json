@@ -29,5 +29,28 @@
       "2026-13-01",
       "01-12-2026"
     ]
+  },
+  "csvProjection": {
+    "json": [
+      {
+        "slug": "fixture-post",
+        "name": "Example post",
+        "group_code": "C",
+        "department_slug": "department-x",
+        "source_url": null,
+        "note": "line one\\n\\n line two  "
+      }
+    ],
+    "headers": [
+      "slug",
+      "name",
+      "group_code",
+      "source_url",
+      "note"
+    ],
+    "csv": "slug,name,group_code,source_url,note\\r\\nfixture-post,Example post,C,,\"line one | line two\"\\r\\n",
+    "multilineJson": "line one\\n\\n line two  ",
+    "multilineCsv": "line one | line two",
+    "flattenedCsv": "line one line two"
   }
 }
