@@ -1,3 +1,13 @@
+## Session 76 — exact-snapshot validator execution addendum (2026-12-01)
+
+The owner executed the committed offline validator locally in native Termux with Node.js v24.22.3 against pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06`. ZIP integrity and extraction passed; fixture-only mode returned PASS. Full validation returned BLOCKED — 8 checks passed, 4 warnings, 16 failures. Six relation families were scanned (authority_post 380, exam_post 145, exam_authority 59, register_member 70, notice_vacancy 7, vacancy_post 0); departments remain withheld.
+
+Exact-snapshot inspection confirmed three parity/schema blockers: (1) authorities JSON has `name_bn` and `contact_source` fields absent from authorities.csv; (2) posts JSON has `department_slug` absent from posts.csv; (3) exams have 41 strict field differences: 25 stages, 12 subjects and 4 posts_covered. The validator's console truncates field values to 100 characters; independent parsing of the exact snapshot confirmed the difference count and distribution. Session 74 had reported five authority whitespace-only differences and posts parity PASS, so that discrepancy must be reconciled against snapshot/history and not silently overwritten.
+
+Warnings remain: all 35 exams and 348 posts lack source_url; WB-DA total=21/named=8/members=21 semantics unresolved; no vacancy-post edges exist. No canonical JSON/CSV, relation, generated output, database, production, billing, Actions or deployment change occurred. Do not regenerate or repair exports until schema authority, generator path, consumers and rollback are reviewed. Full evidence: `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+
+---
+
 # B2G-1 — Data Foundation Reconciliation
 
 **Date:** 2026-12-01  
