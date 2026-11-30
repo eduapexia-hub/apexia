@@ -1,0 +1,87 @@
+## Latest addendum — 2026-11-30 (Session 53: recovered billing and Supabase staging assessment)
+
+- Recovered the owner's existing 2026-11-30 GitHub billing screenshot from Library; no re-upload required. Visible: GitHub Free $0/month; Actions $7.70 compute used of $12.00 included; $0 billable Actions usage; 0/0.5 GB Actions storage; $8.14 overall included usage; no payment due; usage resets in one day. Detailed budget stop-usage setting is not visible in the screenshot.
+- Read-only Supabase inspection confirms organization `apexia` is Free; `apexia-b2f-validation` is ACTIVE_HEALTHY on PostgreSQL 17.12.0.002; DB size 15,546,035 bytes (~15 MB); Storage 0 buckets / 0 objects / 0 bytes. Production DB was not queried.
+- Supabase Free docs: 500 MB database/project, 1 GB Storage/org, 50 MB max object, 5 GB egress; no automatic daily backups. Supabase Storage can be considered for encrypted temporary staging, not as sole off-site backup because both projects share the same Supabase organization/account. Owner has no Dropbox account; Dropbox is not required for the staging candidate.
+- Validation project is a live B2F test environment; do not overwrite/reset/restore into its current database without an explicit isolation plan and approval. Preferred restore target remains an ephemeral, bounded PostgreSQL 17 runner; Supabase Storage staging only if org quota and archive size are confirmed.
+- No bucket/object created, no project settings/data/secrets changed, no Actions workflow run/modified, no production DB query/export, no billing action, no backup/restore. Full details in Session 53 report addendum.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+## Latest update — 2026-11-30 (Senior Session 53: G-11 hosted PostgreSQL 17 route assessment)
+
+- User clarified the Android diagnostics were run inside Ubuntu PRoot after a prior agent had exited/re-entered the container. Confirmed environment: Ubuntu 24.04.5 LTS, aarch64, 8 processors, approximately 2.8 GiB available RAM and 98 GiB free storage at inspection. This clarification does not overturn Session 52's decision not to install PG17 in PRoot.
+- Read-only review confirmed repository `eduapexia-hub/apexia` is private; PR #12 remains OPEN / DRAFT / UNMERGED at head `eda44fcf505109c558bda5b9a49c19c40de4fe42`.
+- Assessed a dedicated ephemeral GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 service-container workflow as a technically plausible restore-test route. No workflow was added or run.
+- Current GitHub Free documentation lists $12/month included compute usage and 500 MB artifact storage for private repositories; usage beyond included allowance can be billed. Actual remaining allowance and effective budget stop-usage setting were not available from the repository connector and remain unverified.
+- Existing candidate workflow artifacts are logs with 14-day retention, not durable backup storage. Dropbox Basic offers 2 GB according to official docs, but user quota/connection is unverified; any retained dump must be client-side encrypted before upload.
+- No Actions run, billing change, secret change, Supabase access, database dump, encryption, restore, rollback, Dropbox upload, PRoot install, app source change or deployment. Production untouched.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; PR #12 OPEN / DRAFT / UNMERGED.
+- Full handover: `session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md`.
+
+## Latest update — 2026-11-30 (Senior Session 52: G-11 PRoot service-policy safety boundary)
+
+- Located and inspected `maintscripts-functions` from the downloaded `postgresql-client-common 297.pgdg24.04+1` archive. `create_main_cluster=off` suppresses default cluster creation only; `configure_version()` still requests `invoke-rc.d postgresql start 17`.
+- Confirmed the no-systemd stop path calls `invoke-rc.d postgresql stop 17`; PostgreSQL 17 `prerm` invokes that path. The purge path can drop clusters/delete data and is not an acceptable rollback.
+- A non-executing `invoke-rc.d --query --disclose-deny postgresql start 17` returned 101, but also reported that `/etc/init.d/postgresql` is absent and the runlevel cannot be determined. This does not prove that the policy script alone would block a real package-triggered service action.
+- Re-inspected `/usr/sbin/policy-rc.d`: executable, root-owned, contents `#!/bin/sh\nexit 101`; unchanged. No real service action, init-script fabrication, install, package configuration or cluster creation was attempted.
+- Safety decision: do not install PostgreSQL 17 in this Android PRoot environment on current evidence. Stop further package-script experiments here; assess a different zero-cost isolated PostgreSQL 17 restore route.
+- No Supabase production/validation access, dump, encryption, checksum, restore, rollback, GitHub Actions run, secret, billing, paid resource, app source, workflow or deployment change. Production untouched.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 remains OPEN / DRAFT / UNMERGED.
+- Full handover: `session-reports/SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md`.
+
+## Latest update — 2026-11-30 (Senior Session 51: PostgreSQL 17 package-script and install-safety review)
+
+- Continued Android-only Termux/Ubuntu 24.04 PRoot G-11 feasibility work from candidate branch HEAD `64d078211a593c17e61c71289543e1eddb9aac07` (PR #12 head verified OPEN / DRAFT / UNMERGED; base `senior/m5-b2f-supabase-audit-2026-11-29`). All changes in this session are documentation-only.
+- Downloaded, but did not install, exact PGDG packages `postgresql-17 17.12-1.pgdg24.04+1`, `postgresql-common 297.pgdg24.04+1` and `postgresql-client-common 297.pgdg24.04+1`. Extracted package control scripts under `/tmp` for inspection; no package configuration was run.
+- Inspected PostgreSQL 17 `postinst`: it delegates to `configure_version`; `preinst` performs catalog-version check on upgrade. Inspected helper: `create_main_cluster()` skips automatic cluster creation when `pg_conftool /etc/postgresql-common/createcluster.conf show -bs create_main_cluster` returns `off`; otherwise it may call `pg_createcluster`. `configure_version` subsequently invokes `invoke-rc.d postgresql start 17` regardless of the cluster-creation skip.
+- Verified current `/usr/sbin/policy-rc.d` is executable and contains `#!/bin/sh\nexit 101`; `/run/systemd/system` is absent. Existing `/etc/postgresql-common/createcluster.conf` and `createcluster.d` are absent. The common package postinst generates the config; the exact safe preconfiguration/ucf interaction and complete helper dependency script path still require review before installation.
+- Inspected `postgresql-17` `prerm`: always calls `stop_version 17`; on remove it calls `remove_version`. Inspected `postrm`: purge path can drop clusters and delete data/config/logs. Do not use purge as rollback; ordinary removal also attempts service stop. No package was installed, so no rollback has been performed.
+- Fresh APT simulation for exact PostgreSQL 17.12 and standalone sysusers/tmpfiles: **0 upgraded, 24 newly installed, 0 removed, 0 not upgraded**. Core library versions remain pinned at installed versions; full systemd is not proposed. Three queried dependencies (standalone sysusers/tmpfiles and libpq5) are not installed. `postgresql-client-17` and `postgresql-17` both depend on `libpq5`; APT candidate is `19.0-2.pgdg24.04+1`. This is a required dependency, but version constraints and ABI compatibility have not yet been independently assessed.
+- Exact next action: run `apt-cache show postgresql-client-17 postgresql-17 libpq5 | grep -E '^(Package|Version|Depends|Breaks|Conflicts):'` and review the version constraints; then inspect standalone sysusers/tmpfiles package maintainer scripts and `postgresql-common` postinst/ucf behaviour to prove a no-cluster preconfiguration and service-start block. Repeat the simulation after any plan change. Do not install until all checks pass and owner gives a separate explicit approval.
+- No PostgreSQL installation, cluster, service, database connection, production dump, encryption/checksum, decrypt check, restore, rollback drill or off-device copy exists. No Supabase production/validation access or writes, secrets, GitHub Actions runs, billing actions, paid resources, app source, deployments or workflows changed. `policy-rc.d` was not modified.
+- G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Production remains untouched.
+
+## Latest update — 2026-11-30 (Senior Session 50: PostgreSQL 17 package-script safety)
+
+- Exact-version-constrained Ubuntu PRoot simulation for PostgreSQL 17.12 now proposes **0 upgrades, 24 new packages, 0 removals**; it keeps installed versions of libc6/libc-bin/libsystemd0/libudev1 and avoids full systemd. This remains simulation-only, not approval to install.
+- Downloaded and inspected `postgresql-common` 297.pgdg24.04+1 control scripts. Its postinst generates `/etc/postgresql-common/createcluster.conf`, calls sysusers/tmpfiles, and has guarded SysV/systemd service-start paths. Existing `/usr/sbin/policy-rc.d` contains `exit 101` and was preserved.
+- Automatic cluster creation by the version-specific `postgresql-17` package is still unverified. No PostgreSQL packages installed, no cluster/service created or started.
+- Exact next action: download-only `apt-get download postgresql-17`, then inspect its package scripts and the createcluster template before any installation decision. Details in Session 50 report.
+- No production/validation Supabase access, dump, database change, secret/workflow change, billing action or paid resource. G-11 remains PARTIAL/OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+[Full handover: `session-reports/SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md`]
+
+## Latest update — 2026-11-30 (Senior Session 49: Android Termux G-11 feasibility)
+
+- Owner has Android-only access and requires a genuinely zero-cost G-11 route. Termux ARM64 is installed; Ubuntu 24.04.5 LTS runs successfully under PRoot. Approximately 98 GB free storage was observed at initial inspection.
+- Termux native repository offers PostgreSQL 18.7 only; explicit checks found no `postgresql-17`, `postgresql17` or `postgresql-client-17` package. Do not substitute PostgreSQL 18 for the required PostgreSQL 17 restore target.
+- Ubuntu PGDG repository is configured with its signing key/fingerprint checked; ARM64 index offers PostgreSQL 17.12. PostgreSQL itself is NOT installed.
+- Both PostgreSQL install simulations proposed four core library upgrades (`libc6`, `libc-bin`, `libsystemd0`, `libudev1`) and full `systemd`; first plan: 71 new packages/4 upgrades; constrained no-upgrade/no-recommends plan: 32 new packages/4 upgrades. Both were stopped before installation.
+- `postgresql-common` dependency inspection revealed standalone sysusers/tmpfiles alternatives. The owner has not yet run the next simulation using those packages. Exact next command and safety criteria are in Session 49 report.
+- No production/validation Supabase access, dump, database change, PostgreSQL install/start, GitHub Actions run, secret change, billing action or paid resource. G-11 remains PARTIAL/OPEN/BLOCKED; no backup/restore evidence has been produced.
+- PR #12 remains OPEN / DRAFT / UNMERGED. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+[Full handover: `session-reports/SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md`]
+
+## Latest update — 2026-11-30 (Senior Session 48: acceptance recovery and G-11 feasibility)
+
+## Session 48 update — 2026-11-30
+
+- Confirmed the Supabase organization remains Free; production PostgreSQL 17.11 and validation PostgreSQL 17.12 are ACTIVE_HEALTHY. Free plan has no automatic downloadable daily backup. G-11 is still blocked because the available environment has no trusted CLI/Docker/PostgreSQL 17 export-and-restore workstation or off-device backup destination. No production restore or write was attempted.
+- Recovered the missing R-018 migration source file from the already-applied validation catalog into `supabase/migrations/20261129161814_r018_push_rate_limits_validation_20261129.sql`; updated migration recovery README to eleven entries. This is catalog-derived provenance only; no migration replay.
+- Verified validation R-018 table/RPC grants, RLS, constraints, fixed search_path and service_role-only EXECUTE. Rate-limit table and push subscriptions/log tables all have zero rows. Stage 1/Stage 2 immutability triggers are present.
+- Validation security advisor: 16 RLS-enabled/no-policy INFO findings and one authenticated `is_owner_admin()` SECURITY DEFINER warning. Performance advisor: 24 unindexed foreign-key findings. No remediation applied.
+- Fresh unified logs found four POST records for validation push-lifeline (3 HTTP 200, 1 HTTP 400) from Node, 2026-11-29 19:19:42–19:28:54 UTC. Request bodies/case identities are unavailable, so the full hosted HTTP test matrix remains unverified; Deno suite not run.
+- Gate disposition: G-09 PASS for prior validation persistence/JWT/PostgREST/cleanup evidence; G-10 PASS on exact tested SHA `7829316...`; G-11 OPEN/BLOCKED; G-12 PARTIAL pending final independent gate review; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Production, secrets, billing, cron and production deployments untouched. PR #12 remains OPEN / DRAFT / UNMERGED.
+
+
+
+- Successfully deployed validation-only Edge Function `push-lifeline` to `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`), version 1, ACTIVE, `verify_jwt=false`, bundle SHA-256 `24cbdcf0d5b505a82117cfd8953e97b4388738c0bd958280c844f6df9825ff1c`. No function existed before deployment; no overwrite.
+- Deployed source commit `7c9356a2b7883170375dbe1ee2947d72ddda5bba`. Current branch head `ba10f153b5644d24ba76db10c61a9cd3265c57ea`; includes client heartbeat request contract update and error handling.
+- Handler supports subscribe/heartbeat/unsubscribe only; send modes return 503, no VAPID/feed key or outgoing push calls. Uses 8 KiB cap, strict origin/method, provider HTTPS allowlist, key ownership proof, endpoint-derived R-018 rate limiting, ignores client IP headers.
+- Node 22.16 helper smoke test: 16 assertions PASS. Supabase bundle/deployment ACTIVE and source retrieval PASS. Deno unit suite NOT RUN; hosted HTTP tests NOT RUN because no HTTP invocation action is available. No request logs since deployment.
+- Post-deploy validation counts: `push_subscriptions=0`, `push_rate_limits=0`, `push_log=0`; no test rows or pushes. Production untouched. Client `PUSH_FN` remains production URL; no app traffic routed to validation.
+- G-11 OPEN; G-13 NOT ACCEPTED; hosted function tests OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Session report: `session-reports/SESSION-2026-11-30-47-senior-B2F-validation-deployment-verification.md`.
+
