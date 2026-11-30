@@ -19,6 +19,26 @@ const fail = (s) => failures.push(s);
 const warn = (s) => warnings.push(s);
 const ok = (s) => pass.push(s);
 
+// Ordered public CSV download projections. These are deliberately narrower than the JSON records.
+const CSV_PROJECTIONS = Object.freeze({
+  authorities: ["slug", "name", "host", "category", "roles", "public_label", "status", "origin", "phone", "email", "address", "source_url"],
+  exams: ["slug", "name", "authority_slugs", "stages", "subjects", "posts_covered", "source_url"],
+  posts: ["slug", "name", "group_code", "source_url"],
+});
+
+// Match the legacy m1c_exports.cell() serializer documented and reproduced by
+// docs/m4/evidence/reconciliation/regen_public_posts.py. JSON remains the exact
+// structured source; CSV is a one-line-per-cell projection.
+function csvCell(value) {
+  if (value === null || value === undefined) return "";
+  if (Array.isArray(value) || typeof value === "object") value = JSON.stringify(value);
+  return String(value)
+    .split(/\\r\\n|[\\n\\r\\v\\f\\x1c-\\x1e\\x85\\u2028\\u2029]/)
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .join(" | ");
+}
+
 function uniqueIndex(rows, key, label) {
   const map = new Map();
   for (const [i, row] of rows.entries()) {
@@ -57,16 +77,29 @@ function validDate(value) {
   return date.getUTCFullYear() === y && date.getUTCMonth() === m - 1 && date.getUTCDate() === d;
 }
 
-function compareCsvJson(jsonRows, csvText, idKey, label, whitespaceEquivalent = false) {
+function compareCsvJson(jsonRows, csvText, idKey, label, expectedHeaders) {
   const parsed = csvParse(csvText);
   if (!parsed.length) { fail(`${label}: CSV is empty`); return; }
   const header = parsed[0];
-  if (new Set(header).size !== header.length) fail(`${label}: CSV has duplicate header columns`);
-  const expectedHeaders = Object.keys(jsonRows[0] ?? {});
-  if (header.length !== expectedHeaders.length || header.some((h) => !expectedHeaders.includes(h))) {
-    fail(`${label}: CSV header does not match JSON fields`);
+  if (new Set(header).size !== header.length) {
+    fail(`${label}: CSV has duplicate header columns`);
     return;
   }
+  if (JSON.stringify(header) !== JSON.stringify(expectedHeaders)) {
+    fail(`${label}: CSV header does not match the declared ordered projection`);
+    return;
+  }
+  if (!expectedHeaders.includes(idKey)) {
+    fail(`${label}: declared projection omits identity field ${idKey}`);
+    return;
+  }
+  const jsonFields = new Set(Object.keys(jsonRows[0] ?? {}));
+  const missingFields = expectedHeaders.filter((field) => !jsonFields.has(field));
+  if (missingFields.length) {
+    fail(`${label}: declared projection fields missing from JSON: ${missingFields.join(", ")}`);
+    return;
+  }
+
   const csvRows = parsed.slice(1).filter((r) => !(r.length === 1 && r[0] === ""));
   const csvById = new Map();
   for (const [i, row] of csvRows.entries()) {
@@ -85,25 +118,22 @@ function compareCsvJson(jsonRows, csvText, idKey, label, whitespaceEquivalent = 
   for (const id of csvById.keys()) if (!jsonById.has(id)) fail(`${label}: CSV row "${id}" missing from JSON`);
 
   let differences = 0;
-  let whitespaceOnly = 0;
-  const normalise = (v) => String(v ?? "").replace(/\r\n?/g, "\n").replace(/[\t ]+/g, " ").replace(/ *\n */g, " ").replace(/\n+/g, " ").trim();
   for (const [id, json] of jsonById) {
     const csv = csvById.get(id);
     if (!csv) continue;
-    for (const field of header) {
-      const left = String(json[field] ?? "");
-      const right = String(csv[field] ?? "");
-      if (left === right) continue;
-      if (whitespaceEquivalent && normalise(left) === normalise(right)) whitespaceOnly++;
-      else {
-        differences++;
-        if (differences <= 12) fail(`${label}: ${id}.${field} differs (JSON ${JSON.stringify(left.slice(0, 100))}; CSV ${JSON.stringify(right.slice(0, 100))})`);
+    for (const field of expectedHeaders) {
+      const expected = csvCell(json[field]);
+      const actual = String(csv[field] ?? "");
+      if (expected === actual) continue;
+      differences++;
+      if (differences <= 12) {
+        fail(`${label}: ${id}.${field} differs after legacy cell() serialization (expected ${JSON.stringify(expected.slice(0, 100))}; CSV ${JSON.stringify(actual.slice(0, 100))})`);
       }
     }
   }
   if (differences > 12) fail(`${label}: ${differences - 12} additional field difference(s) omitted`);
-  if (!differences) ok(`${label}: ${jsonRows.length} rows; parity PASS${whitespaceOnly ? ` (${whitespaceOnly} whitespace-equivalent field(s))` : ""}`);
-  else fail(`${label}: parity FAIL — ${differences} substantive field difference(s), ${whitespaceOnly} whitespace-equivalent difference(s)`);
+  if (!differences) ok(`${label}: ${jsonRows.length} rows; declared projection and legacy cell() parity PASS`);
+  else fail(`${label}: parity FAIL — ${differences} field difference(s) after legacy cell() serialization`);
 }
 
 function runRegressionFixtures() {
@@ -113,26 +143,37 @@ function runRegressionFixtures() {
   assert.throws(() => csvParse(fixture.csvParser.invalid), /unterminated quoted field/, "unterminated CSV quote is rejected");
   for (const value of fixture.dates.valid) assert.equal(validDate(value), true, `valid date fixture ${value}`);
   for (const value of fixture.dates.invalid) assert.equal(validDate(value), false, `invalid date fixture ${value}`);
-  const sampleJson = [{ slug: "x", description: "line one\nline two" }];
-  const sampleCsv = 'slug,description\r\nx,"line one\nline two"\r\n';
-  const strict = compareParityForFixture(sampleJson, sampleCsv, false);
-  const flattened = 'slug,description\r\nx,"line one line two"\r\n';
-  const strictRejectsFlattened = compareParityForFixture(sampleJson, flattened, false);
-  const normalised = compareParityForFixture(sampleJson, flattened, true);
-  assert.equal(strict, true, "strict parity accepts identical multiline values");
-  assert.equal(strictRejectsFlattened, false, "strict parity rejects flattened multiline content");
-  assert.equal(normalised, true, "whitespace-tolerant authority fixture accepts equivalent whitespace");
-  ok("regression fixtures: RFC-4180 quoting, multiline cells, malformed quotes and strict calendar dates PASS");
+
+  const projection = fixture.csvProjection;
+  assert.equal(csvCell(projection.multilineJson), projection.multilineCsv, "legacy cell() multiline serialization");
+  assert.equal(compareParityForFixture(projection.json, projection.csv, projection.headers), true,
+    "a declared CSV projection may omit JSON-only fields and uses legacy cell() serialization");
+  assert.equal(compareParityForFixture(projection.json, projection.csv, Object.keys(projection.json[0])), false,
+    "the complete JSON shape is not the declared CSV projection");
+  const wrongFlattening = projection.csv.replace(projection.multilineCsv, projection.flattenedCsv);
+  assert.equal(compareParityForFixture(projection.json, wrongFlattening, projection.headers), false,
+    "uncontracted newline flattening is rejected");
+  ok("regression fixtures: RFC-4180 quoting, multiline parsing, projection headers, legacy cell() encoding and strict calendar dates PASS");
 }
 
-function compareParityForFixture(jsonRows, csv, whitespaceEquivalent) {
+function compareParityForFixture(jsonRows, csv, expectedHeaders) {
   const rows = csvParse(csv);
-  const headers = rows[0];
-  const record = Object.fromEntries(headers.map((h, i) => [h, rows[1][i]]));
-  for (const field of headers) {
-    const a = String(jsonRows[0][field] ?? "");
-    const b = String(record[field] ?? "");
-    if (a !== b && !(whitespaceEquivalent && a.replace(/\s+/g, " ").trim() === b.replace(/\s+/g, " ").trim())) return false;
+  if (!rows.length || JSON.stringify(rows[0]) !== JSON.stringify(expectedHeaders)) return false;
+  const records = rows.slice(1).filter((r) => !(r.length === 1 && r[0] === ""));
+  if (records.length !== jsonRows.length) return false;
+  const byId = new Map();
+  for (const row of records) {
+    if (row.length !== expectedHeaders.length) return false;
+    const record = Object.fromEntries(expectedHeaders.map((h, i) => [h, row[i]]));
+    if (!record[expectedHeaders[0]] || byId.has(record[expectedHeaders[0]])) return false;
+    byId.set(record[expectedHeaders[0]], record);
+  }
+  for (const json of jsonRows) {
+    const csvRecord = byId.get(json[expectedHeaders[0]]);
+    if (!csvRecord) return false;
+    for (const field of expectedHeaders) {
+      if (csvCell(json[field]) !== String(csvRecord[field] ?? "")) return false;
+    }
   }
   return true;
 }
@@ -218,9 +259,9 @@ for (const register of registers) {
   }
 }
 
-compareCsvJson(authorities, readText("public/data/jobs/authorities.csv"), "slug", "authorities JSON/CSV", true);
-compareCsvJson(exams, readText("public/data/jobs/exams.csv"), "slug", "exams JSON/CSV", false);
-compareCsvJson(posts, readText("public/data/jobs/posts.csv"), "slug", "posts JSON/CSV", false);
+compareCsvJson(authorities, readText("public/data/jobs/authorities.csv"), "slug", "authorities JSON/CSV", CSV_PROJECTIONS.authorities);
+compareCsvJson(exams, readText("public/data/jobs/exams.csv"), "slug", "exams JSON/CSV", CSV_PROJECTIONS.exams);
+compareCsvJson(posts, readText("public/data/jobs/posts.csv"), "slug", "posts JSON/CSV", CSV_PROJECTIONS.posts);
 
 // Missing provenance and unresolved denominators are explicit warnings, never silently promoted to PASS.
 const missingExamSources = exams.filter((r) => !r.source_url).length;
