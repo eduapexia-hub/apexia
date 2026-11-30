@@ -290,3 +290,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Reason:** avoid destructive/repetitive work, protect the owner's existing environment and effort, and preserve the zero-cost/production-safety boundary.
 - **Status:** ACTIVE — standing continuity constraint.
 - **Evidence:** Sessions 49, 50, 51, 52, 54, 61, 62; Library `Pasted text.txt` simulation output; full reconciliation in Session 62 report.
+
+
+## D-B2F-G11-004 — No Actions compute; no repurposing live Supabase validation; notebook runtimes research-only
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's explicit $0/no-payment constraint and existing GitHub billing screenshot; existing Supabase project inventory; official platform documentation.
+- **Decision:** Treat GitHub Actions as unavailable while the owner's Actions budget displays $0.00 and Usage blocked. Do not raise/disable the budget or attempt a workflow workaround. Treat both Supabase Free project slots as occupied by production and the live validation project; do not pause, reset, delete or repurpose validation as a restore target. Box may be used as independent encrypted retention after file-size and transfer rehearsal, but it is not compute. Colab and Kaggle are research candidates only; no account/runtime or data transfer is approved by this feasibility note. Keep PRoot PG17 installation route discontinued under D-B2F-G11-003.
+- **Reopening condition:** A distinct free, policy-compliant, private, ephemeral PG17 restore route must be demonstrated with synthetic data and no credentials/data, plus safe cleanup, before any owner data or production export is considered. Must not incur payment or require a payment method.
+- **Status:** ACTIVE — zero-cost safety boundary.
+- **Evidence:** Session 63 report; owner GitHub screenshot; official GitHub, Supabase, Box, Colab and Kaggle documentation cited therein.
