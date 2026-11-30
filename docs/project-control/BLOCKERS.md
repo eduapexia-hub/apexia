@@ -1,3 +1,7 @@
+## Senior Session 78 — B2G-1 six-download audit and validator expansion (2026-12-01)
+
+Read-only audit extended from the three core entity CSVs to all six public downloads listed by the Jobs build. At data SHA `d8cad70001b9a48d4de221022497d0d78c292a06`: authorities 268/268, exams 35/35, posts 348/348, notices 7/7 (row-order check; public stable ID absent), registers 4/4 (members array parsed as JSON), and vacancies 7/7 (byte-for-byte match to pure `feeds.mjs` builder). Zero residual differences across all six. Validator now covers all six, including no-write vacancy builder comparison; corrected Termux execution is pending. F15: original `m1c_exports.py` is absent; five static CSVs lack maintained in-repo regeneration path. No canonical or generated file writes, build, DB, production, Actions, billing, deployment or merge. B2G-1 remains IN_PROGRESS / NOT ACCEPTED. Report: `session-reports/SESSION-2026-12-01-78-senior-B2G-1-six-download-audit-and-validator-expansion.md`.
+
 ## B2G-1 Session 77 — export-contract correction (2026-12-01)
 
 - Session 76's initial header failures were false positives: authorities/posts CSVs are ordered public projections, not full JSON mirrors.
