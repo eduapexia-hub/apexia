@@ -95,3 +95,55 @@ GitHub Actions artifacts may be used only as a temporary transfer mechanism if t
 ## Handover
 
 Do not return to PostgreSQL package installation in Android PRoot. Do not trigger Actions until the actual included allowance and hard-stop settings are confirmed. Do not treat a successful ephemeral restore as a durable backup unless the encrypted dump is independently retained and its integrity/decryption checks pass. Keep production untouched and B2G blocked.
+
+
+## Addendum — owner-recovered GitHub billing evidence and Supabase validation-project resource assessment (2026-11-30)
+
+### Existing GitHub billing screenshot recovered from Library
+
+The owner correctly pointed out that the latest billing screenshot had already been supplied earlier on 2026-11-30. It was recovered from the Library as `Screenshot_20261130-145157.png` (created 2026-11-30 09:22 UTC / 14:52 IST). Visible values:
+- GitHub Free subscription: $0.00/month.
+- Current metered usage and included usage: $8.14 for November 1–30, 2026.
+- Actions billable usage: $0.
+- Actions usage: $7.70 consumed, offset by $7.70 discounts.
+- Actions included compute: $7.70 used / $12.00 included.
+- Actions storage: 0 GB used / 0.5 GB included.
+- Next payment due: none.
+- Usage allowance reset in one day.
+The screenshot is the existing evidence; the owner was not asked to re-upload it. It does not display the detailed Budgets and alerts stop-usage configuration, so that setting remains unverified.
+
+### Read-only Supabase organization and validation project inspection
+
+Supabase tools confirmed:
+- Organization `apexia` (`wuybwxrpvosubgrekkdt`) is on the Free plan.
+- Validation project `apexia-b2f-validation` (`pvrkpqtajiitmogvorwz`) is ACTIVE_HEALTHY, PostgreSQL 17.12.0.002.
+- Its current Postgres database size is 15,546,035 bytes (~15 MB).
+- Its Storage currently has 0 buckets, 0 objects and 0 stored bytes.
+- The production project was not queried; it was only visible in the project-list metadata. No production database operation occurred.
+
+Current official Supabase documentation lists Free-plan allowances of 500 MB database per project, 1 GB Storage quota at organization level, 50 MB maximum individual Storage file size, and 5 GB egress. Free projects do not receive automatic daily database backups; Supabase recommends manual CLI dumps and off-site copies.
+
+### Updated route assessment
+
+The user has no Dropbox account; Dropbox is not required for the proposed test route.
+
+A private Storage bucket in `apexia-b2f-validation` could technically hold a client-side encrypted dump as a temporary transfer/staging object, subject to the organization's remaining 1 GB quota, the 50 MB per-object limit (larger archives would require splitting), and egress. However, it is not independent off-site protection: both projects and the Storage object would remain under the same Supabase organization/account. It must not be represented as the sole durable backup.
+
+The existing validation project is a live B2F validation environment. It is already PostgreSQL 17.12, but restoring a production dump over its existing database could destroy validation state. Do not overwrite, reset, or restore into this project without a separately reviewed isolation plan and explicit owner approval. A disposable PostgreSQL 17 service on a tightly bounded GitHub-hosted runner remains the safer candidate for the actual restore rehearsal, while Supabase Storage could be considered only for encrypted temporary staging if quota and security controls are verified.
+
+### Updated decisions and non-actions
+
+- No Dropbox account or upload is required for the temporary staging candidate.
+- No Supabase bucket was created; no Storage object was uploaded.
+- No project settings, schema, data, migrations, secrets, functions, billing settings or add-ons were changed.
+- No GitHub Actions workflow was run or modified.
+- No production DB connection/query/export was made.
+- No backup, decryption verification, restore or rollback was performed.
+- G-11 remains PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 remains OPEN; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+### Next actions
+
+1. Confirm the organization's actual remaining Supabase Storage quota without querying or changing production data; this is an organization-level allowance and the validation project's zero objects do not prove the other project's usage is zero.
+2. Determine the encrypted production dump's size before choosing Supabase Storage staging; if larger than 50 MB, assess safe multipart splitting while remaining under the verified 1 GB organization quota.
+3. Verify GitHub Budgets and alerts stop-usage settings using the already available account UI only if needed; do not ask the owner to re-upload the existing screenshot.
+4. Prepare a disabled-by-default GitHub-hosted PostgreSQL 17 restore workflow only after actual cost and storage headroom are known and the exact workflow is approved.
