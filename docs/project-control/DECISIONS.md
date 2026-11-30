@@ -319,3 +319,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Rationale:** Published Free quotas and PG17.12 support may provide an isolated restore engine without GitHub Actions or consuming Supabase project slots. Neon is not Supabase and cannot validate managed Auth, Storage, Realtime, Edge Functions, secrets or the Supabase control plane.
 - **Alternatives:** Colab/Kaggle remain unvalidated notebook candidates; Actions remains blocked by the owner's $0 usage stop; live validation and PRoot remain prohibited as restore routes.
 - **Status:** ACTIVE — candidate only; no resource or data created/transferred.
+
+
+## D-B2F-G11-007 — Neon synthetic snapshot/restore rehearsal only
+
+- **Date:** 2026-11-30
+- **Authority:** Senior execution under owner's G-11 continuation approval; bounded to a dedicated Neon Free synthetic-only project.
+- **Decision:** Accept the observed Neon PostgreSQL 17.12 native manual-snapshot restore-to-new-branch as a successful synthetic provider-capability rehearsal only. Do not equate it with `pg_dump`/`pg_restore`, independent encrypted backup, or Supabase managed-service recovery. Keep both test computes suspended after the rehearsal. No production/validation data transfer.
+- **Evidence:** `SESSION-2026-11-30-67-senior-B2F-G11-Neon-synthetic-snapshot-restore-rehearsal.md`; project `floral-base-53086575`; snapshot `snap-rapid-morning-bij9uux8`; restored branch `br-patient-firefly-bix54bo0`.
+- **Status:** ACTIVE; G-11 remains OPEN/BLOCKED.
