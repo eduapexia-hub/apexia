@@ -9,3 +9,5 @@ B2G1-F07,MEDIUM,role-taxonomy,Authority roles are comma-delimited string; exam_a
 B2G1-F08,MEDIUM,register-counts,Four registers mix declared totals, named counts and members arrays,Public denominator ambiguity,Source and define denominator semantics,OPEN
 B2G1-F09,MEDIUM,integrity-validation,Build checks counts and relation endpoints but not source accuracy/semantic parity,False completeness assumption,Offline deterministic data validators,OPEN
 B2G1-F10,HIGH,departments,50 DB vs 46 NUMBERS vs 47 handover; hidden from public,Incorrect publication/count,Row-level reconciliation and owner approval before unhide,OPEN
+B2G1-F11,HIGH,csv-json-parity,35 exam rows have 41 strict JSON/CSV field differences across stages subjects and posts_covered,Consumers receive altered or inconsistent exam content,Correct deterministic CSV export generation and add regression fixtures before regenerating exports,OPEN
+B2G1-F12,MEDIUM,register-denominator,WB-DA declares total=21 named=8 but lists 21 members; meaning of named is undocumented,Counts can be misrepresented as completeness,Trace register field definitions and source denominator before publishing claims,OPEN
