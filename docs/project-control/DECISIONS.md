@@ -267,3 +267,14 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Verified facts:** Box account reports 10 GiB capacity and 0 bytes used. The parent folder and seven subfolders exist; parent and subfolders returned zero collaborations, and parent metadata returned no current shared link. ChatGPT-to-Box binary attachment upload is limited to 50 MB.
 - **Limitations:** No backup artifact has been created or uploaded. The final archive size, chunking/transfer path and retrieval/decryption rehearsal remain unverified. Box selection does not approve a production export or waive the exact manifest, zero-cost, encryption, restore and rollback gates.
 - **Status:** ACTIVE — independent-retention destination selected; transfer not yet implemented or tested.
+
+
+## D-B2F-G11-002 — Owner approval of production backup export scope
+
+- **Date:** 2026-11-30
+- **Authority:** Explicit owner approval in chat: "Yes, approved, please. Everything is approved so that you can continue your development."
+- **Decision:** Approve the scope defined in docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md for G-11 archival: public/jobs application tables, full 27-table Auth schema snapshot (275 column definitions) inside the encrypted archive, Storage bucket configuration and policies, extensions/cron/Realtime, reviewed roles/RLS/functions/triggers, Edge Function source/configuration recovery, and independent Box retention.
+- **Auth restore safety:** preserve the encrypted full Auth snapshot, but do not reactivate ephemeral sessions, refresh tokens, flow states, challenges, one-time tokens, OAuth authorizations/client states or SAML relay states. Plan forced reauthentication. Provider/SCIM credentials and project signing keys are reissued/reconfigured rather than automatically replayed.
+- **Storage evidence:** one public bucket named resources; 20 MiB maximum object size; PDF/PNG/JPEG/WebP allowlist; zero storage.objects rows; four bucket-scoped read/write/update/delete policies recorded in the manifest.
+- **Limits:** Approval does not waive verified $0 hard-stop and current GitHub Actions headroom, least-privilege export credential/path, encrypted processing and separate key custody, Box transfer/retrieval rehearsal, isolated PostgreSQL 17 restore and rollback evidence. No production role/grant change, unencrypted upload, live validation/production restore, PR merge or deployment is authorized by this decision.
+- **Status:** OWNER APPROVED SCOPE — EXECUTION GATES OPEN.
