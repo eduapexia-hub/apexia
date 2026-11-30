@@ -103,3 +103,8 @@ No code, migration, workflow, credential, billing, production database, validati
 ## Final SHA reconciliation addendum
 
 The earlier end-of-session note recorded ed4f96c4f0a7594059db1779eb5a500d9865198e, which was the branch head immediately after the first archive-index update. Additional closeout updates to CURRENT_STATE.md and SESSION_LOG.md followed. The final project-control content head before this report-only correction was verified as **8d6dbab269ed266590b1d579952def63a42db14c** via PR #12. This correction is archival only; no application/workflow/database changes.
+
+
+## Supabase organization metadata correction — 2026-11-30
+
+The initial get_organization request used the organization slug rather than its ID and returned a permission error. Repeating with the exact organization ID returned by get_project succeeded: organization apexia, ID wuybwxrpvosubgrekkdt, plan=free. list_projects returned exactly the production project and apexia-b2f-validation. This corrects the earlier permission-error statement. Organization-wide Storage usage/quota headroom is still not included in the returned metadata, so it remains unverified. No project, bucket, setting or billing change occurred.
