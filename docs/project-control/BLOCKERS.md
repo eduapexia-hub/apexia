@@ -218,3 +218,20 @@ No Auth rows, password hashes, identities, sessions, MFA data, signing keys or p
 ### Session 58 follow-on — export manifest proposal prepared
 
 The owner-review proposal is available at docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a00c374dd459b51548c1b5f076432089ed4). It enumerates application public/jobs tables, Auth export/import, managed Storage/Realtime/extension/cron/Vault treatment, roles/RLS/functions/triggers and sensitive-data handling. It is NOT APPROVED FOR EXPORT. No row-value read or export is authorized by this proposal. Exact owner approval, zero-cost Actions hard stop, approved read-only export credential/path, encryption/key custody, Box transfer and isolated PG17 restore remain blockers.
+
+
+## B2F-BACKUP-001 addendum — 2026-11-30 (Senior Session 59: owner approval recorded)
+
+Owner explicitly approved the G-11 export manifest on 2026-11-30. The manifest now records OWNER APPROVED SCOPE — EXECUTION GATES OPEN and the full 27-table Auth archive scope. This removes owner scope approval as a blocker, but does not clear execution gates.
+
+Read-only Auth metadata: 27 base tables / 275 columns; sensitive field names include password hashes, confirmation/recovery tokens, OAuth client_secret, flow-state tokens, MFA factor secrets/challenge OTP, refresh/session tokens, SCIM token hashes and WebAuthn credentials. No values were read. Read-only Storage metadata: one public resources bucket, 20 MiB limit, PDF/PNG/JPEG/WebP MIME allowlist, zero objects, four bucket-scoped policies. Box active 10 GiB / 0 used; seven vault subfolders; no backup artifact.
+
+Remaining critical blockers:
+1. GitHub Actions current usage and enforceable $0 hard-stop setting are not verified. No Actions workflow may run.
+2. Supabase organization details permission was denied; organization-wide Storage quota/headroom is unknown. Do not create a bucket/project.
+3. No approved least-privilege production export credential/path; do not alter production roles/grants yet.
+4. No tested PG17 client-only export process, encryption/key custody or Box binary transfer/retrieval.
+5. No isolated PG17 restore/rollback environment. Do not restore into the live validation project.
+6. Existing candidate M5 workflow latest run #46303021099 failed at preserved-lesson source guard because components/PushSetup.tsx changed; separate code/lock review required.
+
+No dump/export, row-value scan, encryption, checksum, upload, restore, rollback, workflow run/change, secret/billing change, production write or deployment occurred. G-11 PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
