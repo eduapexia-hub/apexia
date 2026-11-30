@@ -1,3 +1,16 @@
+## Latest update — 2026-11-30 (Senior Session 58: B2F G-11 catalog manifest and Box retention)
+
+- Recovered repository progress through Session 57; the user-supplied handover ended at Session 53. Read the master Library operating prompt and candidate-branch control records/reports.
+- Production project metadata rechecked: apexia Project, PostgreSQL 17.11, ACTIVE_HEALTHY. Supabase organization apexia is Free. Validation project was not queried or changed.
+- Supplementary catalog-only queries ran inside explicit READ ONLY transactions. Inventory: 12 non-system schemas; 114 relation objects; 46 public/jobs application base tables; eight jobs views; seven installed extensions; 136 routines / 13 SECURITY DEFINER; 17 enabled user triggers; 17 custom types; 71 FKs; database 37,828,275 bytes (~36 MB), public/jobs base-table storage ~22 MB.
+- Critical restore dependencies: four public-table FKs reference auth.users; custom auth.users trigger on_auth_user_created calls public.handle_new_user. Exact per-object export allowlist and column sensitivity review remain unresolved. Inventory: docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md.
+- Box account verified active with 10 GiB capacity / 0 used. APEXIA-B2F-Backups and seven subfolders verified; zero collaborations and no current shared link returned. ChatGPT-to-Box binary attachment upload limit is 50 MB. No backup artifact uploaded.
+- Production Storage metadata summary reported one bucket and zero storage.objects rows; no object bytes or bucket names read. Organization-wide Supabase Storage headroom remains unverified.
+- GitHub Actions current allowance and effective zero-dollar stop setting remain unverified. No workflow added/modified/run. No dump, export, encryption, checksum, upload, restore or rollback. No production writes, validation DB operation, secrets/billing changes, deployment or application-code change.
+- Stage A PARTIAL (read-only catalog execution verified; export allowlist/dependency classification incomplete). Stages B–F NOT STARTED / BLOCKED. G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- PR #12 last recorded in Session 57 as OPEN / DRAFT / UNMERGED; not independently rechecked in this session. No merge.
+- Next: complete and present exact object-level include/exclude manifest for owner approval; then verify zero-cost export path, read-only credential, encryption/key custody, Box transfer/chunking and isolated PG17 restore before any export.
+
 ## Repository bookkeeping note — 2026-11-30
 
 A branch-targeting mistake briefly created five project-control documentation copies on default `main`; the five newly created paths were deleted and then verified absent from the current `main` tree (404). The intended updates are present on the candidate branch only. No application source, workflow, migration, database, secret or deployment files were touched. The transient add/delete commits remain visible in `main` history and are disclosed in the Session 53 report.
