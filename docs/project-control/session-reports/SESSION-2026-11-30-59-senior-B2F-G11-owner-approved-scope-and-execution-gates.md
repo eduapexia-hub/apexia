@@ -120,3 +120,8 @@ Subsequent read-only organization verification and control-record corrections co
 A read-only cron.job query selected jobid, jobname, schedule, database, username, active, nodename and nodeport only; command bodies were not selected. Five active schedules were returned: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres.
 
 Supabase Edge Function metadata lists feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all three report verify_jwt=false. Deployment source hashes are documented in the export manifest and catalog inventory. No function source, command body, secret value or user data was read. No cron schedule/function deployment was changed.
+
+
+## Final content-head reconciliation after cron/function inventory
+
+The subsequent read-only cron and Edge Function metadata inventory and its control-record updates completed after the prior closeout note. The final substantive project-control content head is **a2d9ca2ab47fca1b0b0b37753055ee0418047dbe**, verified from the candidate branch commit history. This final report-only reconciliation is archival bookkeeping; no production or application change.
