@@ -1,3 +1,7 @@
+## Senior Session 74 — B2G-1 row-level reconciliation audit (2026-12-01)
+
+Fetched full source arrays/CSV exports and historical post reconciliation; verified unique IDs and tested edge integrity, exam authority mappings, register membership, notice-vacancy joins and dates. Exam CSV parity fails with 41 substantive field differences; authorities have five whitespace-only differences; posts match. All 35 exams/348 posts lack source_url; 27 post rows remain untraced; WB-DA denominator semantics and department 50/46/47 discrepancy remain unresolved; vacancy_post is empty. Added row audit, findings F-11/F-12 and project-control updates. Read-only in-memory audit only; no reusable validator committed/run, no canonical data edits, DB, Actions, billing, merge or deploy. B2G-1 IN PROGRESS / NOT ACCEPTED. Report: session-reports/SESSION-2026-12-01-74-senior-B2G-1-row-level-audit.md.
+
 # Session Log
 
 | Date | Session | Focus | Outcome | Report |
