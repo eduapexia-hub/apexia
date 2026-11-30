@@ -40,4 +40,4 @@ No production SQL was run in this session. No application rows, Auth values, Sto
 - Prior repository evidence: `B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md`, `B2F_G11_EXPORT_MANIFEST_PROPOSAL.md`, `B2F_BACKUP_RESTORE_DESIGN.md`, Sessions 57–71.
 
 ## Verification
-This report records the work performed and boundaries; it does not claim a backup, restore, B2F seal or M5 acceptance. The repository control records and Box file listing are to be re-fetched after the writes for visibility verification.
+This report records the work performed and boundaries; it does not claim a backup, restore, B2F seal or M5 acceptance. Visibility verification completed: CURRENT_STATE contains the G-11 deferral; WORK_REGISTER marks B2F-BACKUP-001 DEFERRED; archive README indexes this report; Box folder 442625059058 lists the new register `G11-PRESERVATION-AND-DEFERRAL-REGISTER-2026-12-01.md` (file id `2625107702154`, 3,125 bytes). PR #12 was verified OPEN / DRAFT / UNMERGED before this final report update. The GitHub commit SHA returned for this final report update is the session's ending commit.
