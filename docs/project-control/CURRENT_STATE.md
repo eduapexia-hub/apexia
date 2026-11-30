@@ -1,3 +1,7 @@
+## B2G-1 Session 76 — exact-snapshot validator execution (2026-12-01)
+
+The owner ran the committed validator locally in native Termux with Node.js v24.22.3 against archive pinned to `d8cad70001b9a48d4de221022497d0d78c292a06`. ZIP integrity passed; fixture-only test PASS. Full validator: **BLOCKED — 8 checks passed, 4 warnings, 16 failures**. JSON/CSV header mismatches: authorities JSON has `name_bn` and `contact_source` absent from CSV; posts JSON has `department_slug` absent from CSV. Exams have 41 strict differences (25 stages, 12 subjects, 4 posts_covered). Warnings: 35/35 exams and 348/348 posts lack source_url; WB-DA total=21/named=8/members=21 semantics unresolved; vacancy_post has zero edges. Departments remain withheld. Full exact output, scope and exit-code caveat: `session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. No canonical data, generated output, DB, production, billing, Actions, deployment or merge change. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+
 ## B2G-1 Session 75 addendum — proposed v1 contract (2026-12-01)
 
 Added design-only `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` and linked it from the acceptance plan. It inventories current entity/relationship fields, CSV serialization, compatibility/versioning rules, provenance and approval boundaries. It is NOT owner-approved or enforced; no schema or canonical data change. Validator execution remains NOT VERIFIED; B2G-1 remains IN PROGRESS / NOT ACCEPTED.
