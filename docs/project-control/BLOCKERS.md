@@ -1,3 +1,7 @@
+## Senior Session 66 — Neon candidate and remaining G-11 blockers (2026-11-30)
+
+Neon Free is a newly identified candidate for an isolated synthetic PostgreSQL 17.12 restore test (officially documented 1 GB/project, 100 CU-hours/project/month, 2 CU maximum; quota exhaustion suspends compute). No Neon account is connected and no project was created. The provider is not Supabase and cannot prove managed Auth/Storage/Realtime/Edge Function recovery. No production data may be transferred to Neon without separate explicit owner approval and data-processing/privacy review. Remaining gates: connected provider/account inspection; synthetic PG17.12 restore and extension compatibility; trusted production export path; value-level secret/PII review; owner-controlled encryption/key custody; actual archive size and Box upload/retrieval; independent retention; complete managed-service recovery and rollback.
+
 
 
 ## Owner communication / notebook output correction — Session 65
