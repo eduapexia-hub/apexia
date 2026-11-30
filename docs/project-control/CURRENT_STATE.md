@@ -101,3 +101,11 @@ A branch-targeting mistake briefly created five project-control documentation co
 - Production remains untouched. Final reviewed export manifest and explicit production-export approval are still required.
 - G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. PR #12 must remain OPEN / DRAFT / UNMERGED.
 - Full handover: `session-reports/SESSION-2026-11-30-54-senior-B2F-G11-mobile-constraint-and-split-staging-plan.md`.
+
+
+## Latest update — 2026-11-30 (Senior Session 55: owner free-tier clarification and runner boundary)
+
+- Owner reiterates GitHub and Supabase are personal/free-tier accounts with no payment method/banking details attached; owner accepts that a free quota may stop/throttle service. This is owner-provided, not an independent billing-profile inspection. Existing GitHub billing screenshot was recovered from Library in Session 53; no re-upload needed. It showed $7.70/$12 included Actions compute, $0 billable Actions, 0/0.5 GB Actions storage and no payment due at that time; budget stop control and post-reset current headroom remain unverified.
+- Re-reviewed candidate `.github/workflows/m5-reader-tests.yml`: its push path filters include itself and selected M5/migration paths; a change could launch the full regression/build suite. Do not modify it to probe PG17. A candidate-branch workflow_dispatch-only file is not immediately dispatchable until it exists on default branch; PR #12 must remain open/draft/unmerged. No workflow modified or run.
+- Proceed with design/control-record work only until org-wide Supabase Storage usage, archive size, encryption/key custody, exact production export manifest/approval, independent encrypted retention destination, and narrowly gated disposable PG17 workflow are resolved.
+- No export, upload, workflow run, secret/billing change, encryption, restore or rollback. G-11 OPEN/BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Full report: `session-reports/SESSION-2026-11-30-55-senior-B2F-G11-free-tier-and-runner-boundary.md`.
