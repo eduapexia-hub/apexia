@@ -174,3 +174,14 @@ Prepared docs/project-control/B2F_G11_EXPORT_MANIFEST_PROPOSAL.md (commit 9e905a
 Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
 
 Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
+
+
+## Latest addendum — 2026-11-30 (Senior Session 60: GitHub $0 Actions budget screenshot reconciliation)
+
+- Owner supplied two screenshots. The New Actions budget form showed Actions / Account / $0, stop-usage checked, but GitHub blocked creation/edit with “Payment method is missing”. The existing Budgets and alerts list already shows five budgets (Git LFS, Actions, Codespaces, Packages, All AI Credit SKUs), each $0.00 / $0.00 spent and “Usage blocked”. In particular, an Actions $0 budget is already present; creating another is unnecessary.
+- Owner explicitly declines adding any payment method. Do not request or add card, bank, UPI or other payment details; do not retry budget creation/edit.
+- Screenshot evidence confirms GitHub's displayed $0 Actions budget / Usage blocked state, but does not independently prove remaining included Actions quota. Official GitHub docs say personal user-level budgets enforce a hard stop and Actions without a valid payment method is blocked after included quota is exhausted. This does not justify running CI without verifying free quota.
+- Corrective process note: the prior instruction to create another $0 budget should not have been given before checking the existing list. Avoid further unnecessary billing setup or owner steps.
+- No Actions run/rerun/workflow dispatch/change, billing/payment change, secret change, Supabase operation, export, upload, restore, merge or deployment. Production untouched.
+- G-11 PARTIAL / OPEN / BLOCKED; B2F-BACKUP-001 OPEN / CRITICAL; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Continue with non-billable repository/control review and a no-cost export/restore route; do not run Actions until free allowance and need are established.
+- Full report: `docs/project-control/session-reports/SESSION-2026-11-30-60-senior-B2F-GitHub-zero-dollar-budget-screenshot-reconciliation.md`.
