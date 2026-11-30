@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 52)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md](SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md) | Senior — B2F G-11 Android PRoot service-policy safety boundary | Inspected the exact PG17 helper and service lifecycle; confirmed cluster-creation skip does not suppress service-start request. Policy query returned 101 but was confounded by missing init script/runlevel. policy-rc.d verified intact. No install; PG17 in this PRoot environment rejected on current evidence; G-11 remains open. |
+
 ## New report — 2026-11-30 (Session 51)
 
 | Report | Agent / task | Summary |
