@@ -399,3 +399,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Evidence:** Owner's read-only native Termux inventory: aarch64; clang/gcc/make/pkg-config/tar/bzip2/gzip present; flex/bison/perl missing; ICU not detected; Readline 8.2, zlib 1.3.1, OpenSSL 3.6.5, libxml2 2.15.4. Device filesystem reports 98 GB available, not a Termux quota/build guarantee.
 - **Decision refinement:** No package install/update, source download or compilation. Research release-tarball vs Git build requirements, ICU optionality and Android/Bionic portability first. The missing tools plus Termux package recipe's on-device guard make the native route low-confidence until proven otherwise.
 - **Status:** Feasibility research only; no build or database authorization.
+
+
+### D-B2F-G11-013 final refinement — reject direct native Termux PG17 build route
+
+- **Date:** 2026-12-01
+- **Evidence:** PostgreSQL 17 official build requirements list Flex, Bison and Perl as required; native inventory lacks all three. ICU is optional only if disabled (losing ICU collation); zlib must be retained for compressed dump archives. Official Termux PostgreSQL recipe uses Android-specific build handling and host-built patched zic, and explicitly rejects on-device builds as unsafe. Termux official build guide expects host build/NDK environment and notes not all packages can be built on-device.
+- **Decision:** Do not install missing packages, clone Termux package build system, download PostgreSQL source or attempt a manual PG17 build on the phone. Native Termux remains available for other safe local tasks but is not the selected PG17 client-build route.
+- **Next candidate:** Existing Cloud Shell for synthetic-only PG17 client verification, subject to confirming no project/billing/resource creation and workable Android interaction. No production data or credentials without separate privacy review and explicit owner approval.
+- **Status:** Native Termux PG17 build route REJECTED; G-11 remains PARTIAL/OPEN/BLOCKED. No install/build/DB access occurred.
+- **Sources:** https://www.postgresql.org/docs/17/install-requirements.html ; https://www.postgresql.org/docs/17/install-make.html ; https://github.com/termux/termux-packages/blob/master/packages/postgresql/build.sh ; https://github.com/termux/termux-packages/wiki/build-environment .
