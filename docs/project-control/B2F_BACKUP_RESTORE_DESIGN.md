@@ -216,3 +216,8 @@ Owner approval of the export scope is recorded in D-B2F-G11-002 and B2F_G11_EXPO
 Production Storage has one public bucket, resources, with a 20 MiB max object size, PDF/PNG/JPEG/WebP allowlist and zero objects. Four bucket-scoped object policies are documented in the inventory/manifest. No Storage object bytes or names were read.
 
 No backup/export has begun. GitHub Actions remains blocked until a hard $0 stop and current usage/headroom are verified. Supabase organization-wide Storage quota remains unknown because the organization details call was denied. No new bucket/project or production role/grant change. Do not retry the previously failed Android Codespaces/PRoot PostgreSQL-server route; continue designing a PG17 client-only export and a separate isolated restore environment.
+
+
+### Session 59 Supabase organization verification correction
+
+The initial organization lookup used the slug and failed. A retry using the exact organization ID from production project metadata succeeded: apexia organization, plan Free. Project listing returned exactly the production project and apexia-b2f-validation. This confirms the free-tier organization context; it does not reveal organization-wide Storage bytes/quota headroom. Do not create a staging bucket or new project until quota is verified.
