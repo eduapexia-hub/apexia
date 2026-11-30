@@ -1,3 +1,7 @@
+## B2G-1 Session 75 addendum — proposed v1 contract (2026-12-01)
+
+Added design-only `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` and linked it from the acceptance plan. It inventories current entity/relationship fields, CSV serialization, compatibility/versioning rules, provenance and approval boundaries. It is NOT owner-approved or enforced; no schema or canonical data change. Validator execution remains NOT VERIFIED; B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+
 ## B2G-1 Session 75 — offline validator implementation (2026-12-01)
 
 Added standalone read-only validator `app/jobs/_tests/assert-b2g1-data-foundation.mjs`, synthetic regression fixtures, and runbook `docs/b2g/B2G-1_OFFLINE_VALIDATION.md`. It checks IDs, relation endpoints/duplicates, date validity, exact notice-vacancy matching, register membership and JSON/CSV parity. Execution is **NOT RUN / NOT VERIFIED**; GitHub file connector does not provide a Node runtime, and no Codespace/Actions was used. Known exam CSV parity remains a blocker. No canonical data, generated output, DB, production, billing or deployment changes. B2G-1 IN PROGRESS / NOT ACCEPTED.
