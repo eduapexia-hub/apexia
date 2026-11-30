@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 71)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md](SESSION-2026-12-01-71-senior-B2F-G11-native-Termux-route-resumption.md) | Senior — G-11 native Termux route resumption | Recovered native Termux shell after exiting Ubuntu; confirmed F-Droid 0.119.0-beta.3 / aarch64 and PG18.7-only repository candidate. Documents prior route failures, zero-cost/privacy constraints, explicit non-actions and next PG17 source-build feasibility gates. |
+
 ## New report — 2026-11-30 (Session 70)
 
 | Report | Agent / task | Summary |
