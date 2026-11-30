@@ -1,3 +1,14 @@
+## B2G-1 Session 78 — six-download export audit (2026-12-01)
+
+| Evidence | Location | Supports |
+|---|---|---|
+| Six-download inventory | `app/jobs/_gen/build.mjs` | Authorities, exams, posts, notices, registers and vacancies are the public CSV downloads |
+| Notices/registers projections | `public/data/jobs/notices.json`, `notices.csv`, `registers.json`, `registers.csv` | 7 notices match in row order (no public stable ID); 4 register rows match, including parsed members arrays |
+| Vacancy generator | `app/jobs/_gen/feeds.mjs` pure `vacancyRows()` / `buildVacanciesCsv()` | Reconstructed output matches committed vacancies.csv byte-for-byte; write/delete `generate()` not called |
+| Expanded validator | `app/jobs/_tests/assert-b2g1-data-foundation.mjs` | Checks all six downloads without writing outputs |
+| Expanded fixtures | `app/jobs/_tests/fixtures/b2g1-data-foundation.json` | Projection omissions, newline normalization, JSON array cells and positional notice parity |
+| Session 78 report | `session-reports/SESSION-2026-12-01-78-senior-B2G-1-six-download-audit-and-validator-expansion.md` | Exact counts, safety boundary, F15 and required runtime rerun |
+
 ## B2G-1 Session 77 — export-contract audit and validator correction (2026-12-01)
 
 | Evidence | Location | Supports |
