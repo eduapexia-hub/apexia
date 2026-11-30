@@ -145,3 +145,30 @@ B2G-1 remains IN PROGRESS. To seal it, the senior must:
 8. Produce a reviewed implementation plan with exact files and rollback path. Any canonical dataset/schema migration remains a separate approval boundary.
 
 **Current disposition:** IN PROGRESS — foundational inventory and logical contract design documented; no canonical data changes; no validation suite yet added/run. B2G-2 and later packages must wait for B2G-1 acceptance unless a recorded dependency review says otherwise.
+
+## 7. Read-only row-level integrity scan — exact base snapshot
+
+A deterministic in-memory scan was run over the complete JSON arrays fetched from the exact B2G-0 base ref (no repository data was changed). This is a read-only diagnostic, not yet a committed reusable validator or full CSV parity test.
+
+| Check | Result |
+|---|---:|
+| Authority rows / duplicate slugs | 268 / 0 |
+| Exam rows / duplicate slugs | 35 / 0 |
+| Post rows / duplicate slugs | 348 / 0 |
+| Register rows / duplicate keys | 4 / 0 |
+| Notice keys / duplicate keys | 7 / 0 |
+| Vacancy rows / duplicate slugs | 7 / 0 |
+| authority_post dangling endpoints | 0 / 380 |
+| exam_post dangling endpoints | 0 / 145 |
+| exam_authority dangling endpoints | 0 / 59 |
+| register_member dangling endpoints | 0 / 70 |
+| notice_vacancy dangling notice/vacancy endpoints | 0 / 7 |
+
+Missing-value counts from complete arrays:
+- Authorities: 50/268 have no host; 42/268 have no source_url.
+- Exams: 35/35 have no source_url.
+- Posts: 348/348 have no source_url; 234/348 have no group_code; 133/348 have no department_slug.
+- Vacancy-post links: 0/7.
+- Observed vacancy kinds: panel, application-window, cancellation. Observed notice kinds: panel, recruitment, cancellation.
+
+The scan found no duplicate primary slugs/keys in these six JSON collections and no dangling endpoints in the five tested relation families. This does **not** establish official-source correctness, complete population coverage, semantic validity, date correctness, source provenance, CSV↔JSON parity or that every intended relation has been modelled. In particular, zero dangling links can coexist with incomplete or wrongly assigned links.
