@@ -172,7 +172,7 @@ Prepare the proposed Stage A catalog-only query set and an export-manifest templ
 
 ## Session 58 — production catalog classification and independent-retention update (2026-11-30)
 
-The read-only production catalog inventory is recorded in [B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md](B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md). It records 12 non-system schemas, 114 relation objects, 46 public/jobs application base tables, eight jobs views, seven installed extensions, 136 routines (13 SECURITY DEFINER), 17 enabled user triggers, 17 custom types and 71 foreign keys. The production database size observed was 37,828,275 bytes (~36 MB), with public/jobs base-table storage approximately 22 MB.
+The read-only production catalog inventory is recorded in [B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md](B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md). It records 12 non-system schemas, 114 relation objects, 46 public/jobs application base tables, eight jobs views, seven installed extensions, 136 routines (13 SECURITY DEFINER), 17 enabled user triggers, 19 custom types and 71 foreign keys. The production database size observed was 37,828,275 bytes (~36 MB), with public/jobs base-table storage approximately 22 MB.
 
 The inventory identifies two important restore dependencies: four public-table foreign keys to auth.users, and the auth.users on_auth_user_created trigger invoking application-owned public.handle_new_user. Auth, Storage, Realtime, Vault, extension-owned objects, schedules, Edge Functions, secrets and project settings are not automatically covered by a public/jobs logical dump.
 
