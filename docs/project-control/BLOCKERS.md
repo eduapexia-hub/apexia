@@ -284,3 +284,8 @@ No dump/export, row-value scan, encryption, checksum, upload, restore, rollback,
 Read-only cron.job metadata query excluded the command column and returned five active schedules: apexia-feed (*/30 * * * *), apexia-mail-instant (15,45 * * * *), apexia-mail-digest (30 2 * * *), apexia-push-news (5,35 * * * *) and apexia-push-reengage (30 3 * * *), all database postgres / role postgres. No command bodies were read.
 
 Supabase Edge Function metadata: feed-fetcher v8 ACTIVE, mail-lifeline v4 ACTIVE and push-lifeline v3 ACTIVE; all verify_jwt=false. Deployment source hashes are in B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md and the approved export manifest. No function source or secret values were read; no cron/function configuration changed.
+
+
+## Senior Session 67 — updated G-11 blockers (2026-11-30)
+
+Neon Free account and synthetic PG17.12 project are now connected/created. Native manual snapshot -> separate branch restore passed for a two-row synthetic fixture; restored view, JSONB rows, indexes and constraints verified. Both compute endpoints were suspended after test. This does not satisfy G-11: no pg_dump/pg_restore archive, production export, encryption/key custody, checksum, Box upload/retrieval, full production schema/extension compatibility, Supabase-managed Auth/Storage/Realtime/Functions/cron/Vault/control-plane recovery or rollback rehearsal. Production-data transfer to Neon still requires separate explicit authorization and privacy review. Project quota settings and account's refusal of custom suspend timeout are recorded in Session 67 report. G-11 remains PARTIAL / OPEN / BLOCKED.
