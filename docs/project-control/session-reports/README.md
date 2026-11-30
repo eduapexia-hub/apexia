@@ -1,3 +1,9 @@
+## New report — 2026-11-30 (Session 66)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md](SESSION-2026-11-30-66-senior-B2F-G11-Neon-Free-restore-route-assessment.md) | Senior — G-11 Neon Free restore-route assessment | Recovered PR #12/#13 and Sessions 62–65; identified Neon Free as a synthetic-only PG17.12 restore candidate; documented quota, compatibility and third-party data boundaries. No account/project, export, data transfer, Actions, billing, Box, restore or production operation. |
+
 ## New report — 2026-11-30 (Session 65)
 
 | Report | Agent / task | Summary |
