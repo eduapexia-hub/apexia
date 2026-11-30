@@ -1,0 +1,494 @@
+| 2026-11-30 | 53 addendum | Senior — recovered billing and Supabase validation resources | Recovered existing Library billing screenshot (Actions $7.70/$12 included, $0 billable, 0/0.5 GB storage, $8.14 overall included, no payment due). Read-only Supabase inspection: Free org; validation PG17.12 healthy, DB ~15 MB, Storage empty. Supabase Storage considered only for encrypted temporary staging, not independent off-site backup; no Dropbox account required. No bucket/upload/workflow/production DB access or settings changes. | [Session 53 report](session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) |
+
+| 2026-11-30 | 53 | Senior — B2F G-11 hosted PostgreSQL 17 route assessment | Read-only assessment of GitHub-hosted Ubuntu 24.04 + PostgreSQL 17 restore candidate. Repository is private; current Free-plan included compute and 500 MB artifact storage documented, but actual remaining allowance and hard-stop setting unverified. Dropbox Basic 2 GB identified as possible encrypted-copy destination only if actual free quota is confirmed. No workflow run/change, billing action, DB access/export, Dropbox upload or PRoot install. G-11 remains blocked. | [Session 53 report](session-reports/SESSION-2026-11-30-53-senior-B2F-G11-hosted-restore-route-assessment.md) |
+
+| 2026-11-30 | 52 | Senior — B2F G-11 Android PRoot service-policy safety boundary | Inspected the exact PostgreSQL maintainer helper: cluster creation can be disabled but package configuration still requests service start; stop/prerm path and purge risk reviewed. Policy query returned 101 but was confounded by missing init script/runlevel; policy-rc.d verified intact. Decision: no PG17 install in this PRoot environment on current evidence. No DB access or backup/restore. | [Session 52 report](session-reports/SESSION-2026-11-30-52-senior-B2F-G11-PRoot-service-policy-safety-boundary.md) |
+
+| 2026-11-30 | 51 | Senior — Android PostgreSQL 17 package-script and install-safety review | Downloaded/extracted PG17.12 and matching common packages only; inspected cluster creation and service-start code, policy-rc.d/systemd state, prerm/postrm rollback behaviour and exact APT simulation (0 upgrades/24 new/0 removals). No installation or database access. Next: verify libpq5 constraints and inspect standalone helper/common postinst configuration ordering. | [Session 51 report](session-reports/SESSION-2026-11-30-51-senior-B2F-android-PostgreSQL17-package-script-safety.md) |
+
+| 2026-11-30 | 50 | Senior — Android PostgreSQL 17 installation-safety investigation | Constrained exact-version simulation achieved 0 upgrades/24 new/0 removals for PostgreSQL 17.12, but package scripts still need review. Inspected postgresql-common postinst; cluster creation by postgresql-17 remains unverified. No install, cluster, service, dump or database access. Next: download-only PostgreSQL 17 package and inspect its scripts. | [Session 50 report](session-reports/SESSION-2026-11-30-50-senior-B2F-android-PostgreSQL17-install-safety.md) |
+
+
+| 2026-11-30 | 49 | Senior — Android Termux feasibility investigation for G-11 | Established Android ARM64 Termux + Ubuntu 24.04 PRoot; verified PGDG ARM64 source offers PostgreSQL 17.12 while native Termux offers only PostgreSQL 18.7. Two install simulations still proposed four core-library upgrades and full systemd; no PostgreSQL install was run. Pending constrained simulation using standalone sysusers/tmpfiles. Production and validation untouched; G-11 remains OPEN. | [Session 49 report](session-reports/SESSION-2026-11-30-49-senior-B2F-android-Termux-G11-investigation.md) |
+
+| 2026-11-29 | 44 | Senior — G-11 operations and continuity recheck | Read-only production audit: 1,022 cron runs/0 failures in 7d; 146 function invocations in 24h; all 24 enabled sources checked in 24h; no student delivery evidence (0 push subscriptions, 0 aggregate push sends, no opted-in email profiles). Reviewed R-018 public push endpoint abuse gaps, broad operational table grants, shared cron credential hygiene, security advisor and repo-local consumer surface. Backup/restore still requires trusted CLI/Docker environment. No production changes. G-11 remains partial/open. | [Session 44 report](session-reports/SESSION-2026-11-29-44-senior-G11-operations-continuity-recheck.md) |
+
+| 2026-11-29 | 43 | Senior — owner-approved B2F validation fixture cleanup | Executed the exact owner-approved validation-only transaction: deleted one Stage 1 fixture and its exact Stage 2 enrichment, temporarily disabling/re-enabling only the two named immutability triggers. Independent query confirmed 0/0 rows and both triggers enabled. Production untouched. G-09 validation scope PASS; G-11 partial and G-13 not accepted; B2F not sealed. | [Session 43 report](session-reports/SESSION-2026-11-29-43-senior-B2F-approved-fixture-cleanup.md) |
+
+| 2026-11-29 | 41 | Senior — B2F authenticated validation | Recovered master protocol and Session 40; reran previously skipped authenticated CI job #65 attempt 2 on SHA 7829316. GitHub detected validation-only secret; all five workflow jobs passed. Real anon/student/owner JWT and Stage 1/Stage 2 REST persistence/immutability tests passed. Resource/Auth/profile cleanup verified; one immutable persistence fixture pair remains pending explicit owner-approved validation-only cleanup SQL. Production untouched; B2F not sealed. | [Session 41 report](session-reports/SESSION-2026-11-29-41-senior-B2F-authenticated-validation.md) |
+
+# Session Log
+
+## 2026-11-25 — Senior bootstrap and foundation audit
+
+- **Starting repository:** `eduapexia-hub/apexia`
+- **Verified branch:** `jobs/m5-primary-recovery`
+- **Verified starting HEAD:** `362ca5939d7d1e3e086837abc5cf0c3972450c0c`
+- **M4/main reference:** `39f0929b5b389dfee6036e9c20e69b67d5449327`
+- **Audit branch/PR:** `audit/m5-independent-dossier`; PR #1 open/unmerged; actual PR head SHA `55924701ece555411c59841dba9770cd59bc0558`.
+- **Working branch created:** `work/senior-project-control-bootstrap`, based exactly on the verified M5 HEAD.
+- **Bootstrap content commit:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7`.
+- **Bootstrap PR:** [PR #2](https://github.com/eduapexia-hub/apexia/pull/2), open/unmerged, 12 documentation files changed, no application/data deletions.
+- **Repository access:** Admin / maintain / push / pull permissions verified.
+- **Local working tree:** Not observable through GitHub connector.
+- **Project-control directory:** absent on development branch at bootstrap; now proposed on the isolated senior branch.
+- **Audit review:** README, executive report, methodology, technical findings, architecture, source coverage, pagination, classification, persistence, testing/acceptance, risk register, remediation roadmap, open questions and evidence index reviewed. Audit branch untouched.
+- **Data audit:** 268 authorities; 50 null hosts; 42 null source URLs; 35 exams; 35 null official exam source URLs; 35/35 syllabus topics recorded missing; 28/240 authority role split; 62 reconstructed M5 assignments.
+- **Important UI finding:** Current generated Jobs pages already separate the all-websites directory from the competitive examination index and distinguish bodies that conduct exams from those that do not. No redesign was made; the existing gold/cream tokens are owner-locked. A clearer two-entry public navigation is a later, evidence-led UX decision.
+- **Reader baseline:** Four verified WP profiles; five custom assignment dispositions but no complete custom reader; two NIC assignments not inspected; S3WaaS/Bankura and WBCSC pagination issues persist.
+- **Classifier/persistence:** classifier ground truth absent; Stage 1/Stage 2 are in-memory; deployed Supabase catalog not inspected; no writes or schema changes.
+- **Test evidence:** latest known 211-test run is on `5a63b1ec...`, not current development HEAD.
+- **Changes in this session:** 12 documentation files prepared on an isolated branch. No application source/data, audit files, database or deployment changed.
+- **Commit trail:** `3f14aa4bd86e75bbfd24efee248d38cc082777c7` (control-centre content), `cdd9139a031a34d21e7ceae6c47a2f9242e2f768` (session/work-register bookkeeping), and `9e8f315efd3515b83e269eec55eefb2ce629cf5a` (CSV quoting correction). The exact final branch HEAD is verified from the PR #2 head ref and repeated in the session handover.
+- **Next action:** Owner reviews/merges the documentation-only project-control PR into `jobs/m5-primary-recovery`; then the senior refreshes the exact development HEAD and activates J-SOURCE-001. Do not start junior work while task status is PROPOSED.
+
+
+## 2026-11-25 — Post-merge verification and J-SOURCE-001 activation
+
+- **Owner update:** Owner confirmed PR #2 was merged.
+- **PR #2 verified:** CLOSED / MERGED at 2026-11-25 14:06:36 UTC; base `jobs/m5-primary-recovery`; head `work/senior-project-control-bootstrap`; head SHA `bb2e86eca8bfa8e1bd34bea9ccc0e9f55eda3037`; merge commit `a783d659443953086eeda0f5bfd82b35f5542788`.
+- **Development branch:** GitHub branch listing showed `jobs/m5-primary-recovery` at exactly the merge commit immediately after merge.
+- **PR #1:** Still OPEN / UNMERGED; no audit-branch changes or rebase performed.
+- **Changed-file scope of PR #2:** 14 files, 1,028 additions, zero deletions; project-control bootstrap and archive only.
+- **Official-source preflight (2026-11-25):** IGOD West Bengal departments URL surfaced 53 results. Both WB Government department pages surfaced at `https://wb.gov.in/government-departments.aspx` and `https://wb.gov.in/government-departments-page.aspx`; their labels/order/grouping differ. Search-indexed page content is not substituted for direct row-by-row capture. Junior task must capture entries, destinations and evidence itself.
+- **Task-control decision:** J-SOURCE-001 advanced from PROPOSED to READY. Its bounded scope and allowlisted outputs remain unchanged. The senior execution prompt supplies the exact live development HEAD as starting SHA after the control-record synchronization is complete.
+- **No app/data work:** No application code, canonical datasets, reader code, tests, database, secrets or deployment files changed. No application tests were run.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Issue the bounded J-SOURCE-001 prompt using the final verified development HEAD; review the junior's submission independently; keep the 214-record crosswalk and remaining M5 gates open.
+
+
+
+## 2026-11-25 — Senior independent review of J-SOURCE-001 / PR #3
+
+- **Reviewed PR:** [#3](https://github.com/eduapexia-hub/apexia/pull/3), OPEN / UNMERGED; base `jobs/m5-primary-recovery@ca71f78c3b49da2f2d092758afaf9aa3812ad66b`; head `work/junior-m5-J-SOURCE-001@d8d81ca330b8fc705f9474f4cbaf44aaf2969b8a`.
+- **Changed paths:** Exactly three permitted files: task register, 53-row CSV and evidence README. No app or canonical data files changed.
+- **Independent CSV structural checks:** 53 data rows, 18 columns per row, zero duplicate exact rows, valid enumerations and capture date on every row. PASS for structure only.
+- **Independent evidence review:** Chief Electoral Officer already exists in the base corpus as `wbceo-in` (plus a distinct `ceowestbengal-wb-gov-in` application-portal record), so the NO_MATCH/six-gaps claim is false. MEELS advertisements do not establish staff recruitment. Transport notice is for WBTIDCL and has a 2021 deadline. P&RD examples name WBSRLM, a separate society. Blocked/no-page rows use the wrong role disposition. Archive replay URLs are in the canonical URL field. WB indexes' counts and Food Processing cross-list narrative do not reconcile. The blocked-site list contradicts the CSV. A 2024-06-09 archived gambling-spam capture is described too broadly as current live defacement.
+- **Senior decision:** `REWORK_REQUIRED`, NOT ACCEPTED. PR #3 remains open/unmerged and must not be merged.
+- **PR review communication:** Detailed correction checklist posted as PR comment [#7168780934](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7168780934). Formal REQUEST_CHANGES review submission returned GitHub 422 because the connected repository author cannot request changes on its own PR; outcome is preserved as a conversation comment and in project-control records.
+- **No implementation work:** No application source, canonical data, reader/parser, contracts, DB, migration, deployment or production changes. No application tests run; independent structural CSV checks only.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Junior corrects the same three allowed paths, submits a new commit/updated PR, and senior repeats source/row review. Keep source-universe and exam/syllabus gates open.
+
+
+
+## 2026-11-25 — Second senior independent review of J-SOURCE-001 corrected resubmission
+
+- **PR:** [#3](https://github.com/eduapexia-hub/apexia/pull/3), OPEN / UNMERGED, mergeable; exactly 3 changed files.
+- **Reviewed head/base:** `8a8e662adbabd3af00218b7019b1ba02c0ee2eb7` / `jobs/m5-primary-recovery@0239c14c597f840345b99c860277a2b4395ecb97`.
+- **Independent CSV checks:** 53 rows, 18 columns per row, zero duplicates. Counts reproduced: match 34/9/5/5; roles 26/22/3/2; evidence 30/17/3/2/1. All EXACT/ALIAS slug values exist in the base corpus.
+- **Corrections that substantially pass:** CEO identity match; issuer distinctions; blocked/no-page role semantics; canonical URL separation; reconciled blocked breakdown; time-bounded Minorities archive statement; reproducible basic CSV validation.
+- **Remaining defects:** Food Processing Industries and Horticulture is already in the base 268-row corpus as `wbfpih-gov-in`, so README's “absent from corpus” claim is false. The purported row-level A↔B crosswalk enumerates only categories/aliases/splits, not all 36 exact pairs. Several ALIAS relationships are not proven by first-party identity evidence (blocked, no-link, service portal, archive wrapper/compromised capture). PR body still states first-submission SHA and obsolete counts/security wording.
+- **Decision:** `REWORK_REQUIRED`, NOT ACCEPTED. Detailed comment [#7170111227](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7170111227). PR #3 not to be merged.
+- **No app/canonical data work:** only independent review; no code, canonical data, DB, migrations or deployment changed. No application tests run.
+- **M5 remains NOT ACCEPTED; M6 remains CLOSED.**
+- **Next:** junior fixes the same three files and PR metadata; senior repeats exact-head review.
+
+
+## 2026-11-26 — Third senior review, completion and merge of J-SOURCE-001
+
+- **User direction:** After repeated junior rework cycles, senior should accept the bounded work where supportable, perform remaining corrections directly, preserve audit history, update GitHub continuity records and state any owner action.
+- **Context reviewed:** Uploaded `J-SOURCE-001-senior-handover.md`; PR #3 metadata, PR patch, README, CSV, task register, prior review comments #7168780934 and #7170111227, current project-control records, and Cloudflare bot comment #7168400663.
+- **Repository:** `eduapexia-hub/apexia`; development branch `jobs/m5-primary-recovery`; base before integration `7ba45ffb681274c33c03ea5b232cf0dc980c4703`.
+- **Junior resubmission:** PR #3 head `a64cb23860363abd62a551e3d98867dd57876695`; exactly three changed paths. Independent compare confirmed no files outside `JUNIOR_TASKS.md`, the task CSV and README.
+- **Senior audit:** 53 CSV records × 18 columns; zero duplicate rows; expected match counts 35/7/7/4, role counts 30/15/5/3/0 and evidence counts 37/10/3/2/1 independently reproduced. Confirmed no stray whitespace, excerpt ellipses or non-HTTPS routes. Reviewed the 49 A-row / 54 B-entry crosswalk (36 exact, 9 label variants, 3 splits, 1 scope difference; 2 B-only) and the 268-row corpus comparison including Food Processing `wbfpih-gov-in`.
+- **Evidence refinements made by senior:** CID reviewer wording now treats recruitment notices as an archived 2026-09-11 observation, with current live status unverified. S&T&BT remains PUBLISHES on the rendered recruitment-labelled homepage link, but the issuer/employer of the image-only 2026 Project Fellow PDF is UNVERIFIED; the distinct 2023 JRF/SRF notice is no longer used to attribute the 2026 notice. README §0/§9 also discloses that the raw 60-capture junior bundle was not committed and the senior did not independently byte-verify all 39 junior-reported quotations.
+- **Senior overlay commit:** `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0`, parent `a64cb23860363abd62a551e3d98867dd57876695`. Updated only the same three permitted task paths; no force update.
+- **Review outcome:** ACCEPTED WITH QUALIFICATIONS for the bounded 53-IGOD-department discovery register. Four NO_MATCH cases remain unadjudicated research candidates; no canonical records added. Two no-hyperlink IGOD cases remain ambiguous; blocked/unverified and archive limitations remain explicit.
+- **PR metadata/comment:** PR description updated; senior acceptance comment [#7172590362](https://github.com/eduapexia-hub/apexia/pull/3#issuecomment-7172590362).
+- **Merge:** Standard GitHub merge API succeeded with expected head `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0`; PR #3 CLOSED / MERGED. Merge commit and development branch HEAD `1fdfea7d01810e5997fbd1e62b682f4d7ab80dae`. Compare from base reports the three expected changed paths (task register, CSV, README); no application/canonical/DB/deployment configuration change.
+- **Cloudflare:** Cloudflare Workers and Pages app bot comment #7168400663 reports Build failed for commit `84c842b`. Check suite conclusion FAILURE; commit status endpoint had zero individual statuses. Failure log not accessible through the repository connector. The merge was not forced and no check bypass was used. Track PC-B-008; owner may need to open the bot's View logs link and share the first error block.
+- **Validation scope:** Junior reports README suites §8.1–§8.4 all PASS with embedded outputs matching fresh runs. Senior independently re-parsed the committed CSV and reviewed count/crosswalk consistency. No application/unit test suite or Cloudflare log was run by senior in this session.
+- **M5/M6:** M5 remains IN PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **Next:** Continue broad official-source discovery beyond departments; recover the historical 214-authority parser/family crosswalk and reconcile the distinct 268/145/62 populations; proceed to official exam and syllabus source inventories only with explicit evidence and denominators.
+
+
+**Final read-back correction addendum — 2026-11-26:** The first control-centre synchronization commit `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c` was built from a pre-overlay tree and unintentionally reverted the three J-SOURCE-001 task files. Senior caught this during final verification and restored the exact reviewed senior-overlay blobs in corrective commit `38a94c3c42389472e7326114a83caf5cae0df329` (parent `6a3ca1b589dd75eb9657d96634bc0bb390bcec1c`), while retaining all project-control and archive changes. This follow-up is explicitly documented in the session report. No history was rewritten or force-pushed.
+
+
+## 2026-11-26 — Cloudflare root cause confirmed, tree restored and recovery build passed
+
+- **Owner upload:** `apexiawb.3bd99592-bf61-4bb3-a0ad-c6238d867ba9.log.txt`. Cloudflare clone of `84c842b86c76efbfa5b67bbf6f5df23a5f5136e0` succeeded; root `npm run build` failed only because `/opt/buildhome/repo/package.json` was absent (ENOENT). No application compile was reached.
+- **Cause:** commit `7ba45ffb681274c33c03ea5b232cf0dc980c4703`, parent `0239c14c597f840345b99c860277a2b4395ecb97`, truncated the project tree from 3,703 tracked entries to 11 docs/project-control entries. It removed package.json and app/, components/, public/, scripts/, supabase/ and wrangler.toml. This predates PR #3; PR #3 did not delete source files.
+- **Repair:** recovery commit `858688166dc12d9c9418cc809422f5a920951f14` restored the intact parent tree and overlaid the latest project-control/evidence docs. Final tree: 3,708 entries, 209 app files, 40 component files; package.json, package-lock.json, next.config.ts and wrangler.toml are restored. Comparison from `0239c14c` to recovery shows only project-control/evidence paths changed.
+- **Recovery check results:** Cloudflare Pages PASS at 2026-11-25 20:05:57Z. `python-readers` PASS. Three capture checks PASS.
+- **Automated evidence commits triggered after recovery:** `31b756d697f177649cda2f92e04b21a0a748569d` (Bidhannagar Municipal Corporation source capture, run 45691273613); `2f77228c4f647cf16b56bfe9b9afc61a2b02763c` (four custom-host listing sources, run 45691273691); `c9ae801533360a35e7af7c514c67ab5137b71501` (WordPress host source captures, run 45691273663). They add evidence files and are not application source changes.
+- **Current verification:** branch head `c9ae801533360a35e7af7c514c67ab5137b71501`; Cloudflare check on that latest head is IN_PROGRESS. Do not close PC-B-008 until it completes.
+- **Supabase connection:** not needed for the build diagnosis. The repository's WP-M5.6 / CF-M5-15 records require a read-only deployed schema/migration inventory before Stage 1/Stage 2 persistence design. Supabase integration is available but not yet connected in ChatGPT. Owner should connect it before WP-M5.6; use least-privilege/read-only access if available. No DDL, migration, data write or policy change is authorised without separate approval.
+
+
+**Post-report project-control sync — 2026-11-26:** After the automated capture commits `31b756d`, `2f77228` and `c9ae801`, the session report and control centre were synchronized in commits `557b8d70c61d059d982088e760301522544a7309` and follow-up current-head bookkeeping. Verify live `jobs/m5-primary-recovery` before further work; at the start of this final sync the branch HEAD was `557b8d70c61d059d982088e760301522544a7309`. Cloudflare on `c9ae801` was still IN_PROGRESS; a further documentation sync may trigger a new check on the resulting head.
+
+
+**Final branch bookkeeping note — 2026-11-26:** The latest verified branch HEAD before this final control-record sync was `87921da8882603c0b4670a8bb69719b48ed970a3`; that commit retained the restored full project tree and the session-07 records. This sync updates only the four project-control records to point at that verified predecessor. The live development branch ref must be checked at the beginning of the next session; do not infer its final SHA from this note.
+
+## 2026-11-26 — Senior Session 08: live state, audit and crosswalk recovery
+- **Starting repository state:** jobs/m5-primary-recovery at 8943cfb4f375066f7242d681bbcf06dee228958b; main/M4 reference 39f0929b5b389dfee6036e9c20e69b67d5449327; audit branch 55924701ece555411c59841dba9770cd59bc0558; PR #1 OPEN / UNMERGED.
+- **Project records recovered:** README, CURRENT_STATE, MASTER_ROADMAP, WORK_REGISTER, JUNIOR_TASKS, BLOCKERS, DECISIONS, EVIDENCE_INDEX, ACCEPTANCE_GATES, SESSION_LOG and session-reports README plus sessions 06 and 07.
+- **Audit review:** independent dossier reports and both registers reviewed. Coverage register has 62 rows; findings register has 23 findings, all OPEN at audit snapshot. Distinct populations remain 268 identities / 145 P4 hosts / 62 reconstructed assignments.
+- **B9/B10/B11:** these are final integration, owner-acceptance and M6 authorization entries; B0–B8 are nine unfinished upstream work packages. B9 depends on B3–B8 and cannot substitute for them.
+- **B0:** original 214 parser/family crosswalk not recovered. Relevant remote trees, pre-truncation tree, main/M4 and selected branches inspected; historical workspace archive unavailable in this runtime and no original JSON/Git bundle surfaced in Library. B0 remains BLOCKED; no replacement inferred.
+- **Cloudflare:** latest-head Pages check on 8943cfb4 passed and has commit/branch preview URLs. PC-B-008 closed for branch-preview verification only; production not verified.
+- **New captures:** commits 31b756d, 2f77228 and c9ae801 and their manifests/selected HTML inspected. Evidence only: WBMSC page candidate improved; WBCSC pagination still partial; Siliguri/Anagraha remain robots-blocked; SHG capture is historical; BMC P4 route remains civic content; WordPress captures provide route/REST evidence but not end-to-end proof.
+- **Junior:** J-SOURCE-001 remains accepted only for 53 department entries. J-SOURCE-002 is the next independent source-discovery slice: IGOD Boards/Undertakings plus WB Government Corporations/Boards cross-check and 268-row comparison.
+- **Legacy directive:** began A–P carry-forward mapping to R2/R6/R7/R8/R9. No legacy requirement silently dropped; scope exceptions require owner approval.
+- **Testing:** no app code changed; no M5 suite run on 8943cfb4; historical 211-test result remains on 5a63b1ec only.
+- **Supabase:** no connection needed in this session; notify owner before B8 read-only deployed catalog/migration inspection.
+- **Next:** junior executes J-SOURCE-002 within allowlist; senior continues B0 artifact recovery and independently reviews source evidence; B9 remains gated by B3–B8.
+
+
+## 2026-11-26 — Senior Session 09: current-head Cloudflare and B0 recovery
+
+- **Starting HEAD:** `9aadc4be55508d1cceb81b0e65bf730b6f68601d` on `jobs/m5-primary-recovery`.
+- **Cloudflare:** exact-head check run `139765201979` / suite `123853667922` completed SUCCESS at 2026-11-26 07:45:20 UTC (“Deployed successfully”). Commit preview `https://6cfc81fa.apexiawb.pages.dev`; branch preview `https://jobs-m5-primary-recovery.apexiawb.pages.dev`. This is preview/build evidence only; production and route-level smoke checks are not established.
+- **B0 recovery:** recursively inspected five complete Git trees (development, main/M4, pre-truncation, audit and M0 skeleton); no original 214-authority parser/family crosswalk was found. Current 268 catalogue and 62-row P4-derived reconstruction are not substitutes. Fresh Library continuation and mounted-runtime check found no original JSON, archive tar or Git bundle. B0 remains BLOCKED.
+- **Owner action:** provide original `data/authorities.json` or sanitised original Git bundle/object archive, or separately approve a replacement-crosswalk plan.
+- **Junior queue:** J-SOURCE-002 remains READY, independent of B0, on `work/junior-m5-J-SOURCE-002@8943cfb4f375066f7242d681bbcf06dee228958b`. The two commits between that base and current development HEAD affect only project-control/continuity records, not its allowlisted evidence outputs. Owner should issue the bounded prompt; junior submits only; senior independently reviews.
+- **No implementation/tests/DB writes:** this session was read-only inspection plus project-control bookkeeping; no app tests or Supabase action. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** junior J-SOURCE-002 execution, then independent senior review; B0 recovery remains separately blocked.
+
+
+## 2026-11-26 — Senior Session 10: independent J-SOURCE-002 review and integration
+
+- **Starting development HEAD:** `59eb99052120d5fd9cf8aacbb11376bb45b88cb2` on `jobs/m5-primary-recovery`.
+- **Junior submission:** PR #4, branch `work/junior-m5-J-SOURCE-002`, final head `ff782d6e5697e03a50f07d6ae75e19c516b416ee`; exact starting SHA `8943cfb4f375066f7242d681bbcf06dee228958b`.
+- **Independent review:** 21-row/18-column CSV parsed; all 21 names matched the 21 extracted IGOD entries; retained route captures inspected; official sources independently checked for WBIDC/WBIIDC and WBTC. Junior-reported RFC4180/hash validator PASS retained as a junior result; senior did not rerun the full Python/hash validator in a local checkout.
+- **Senior adjudication:** WBIDC and WBIIDC are distinct; the archived WB directory row labelled WBIIDC but linking to `www.wbidc.com` remains a conflicted directory record. WBIIDC is NO_MATCH against the current 268-row corpus; the junior CSV is preserved as the original submission snapshot and the senior overlay is controlling for future reconciliation. WBTC portal/corporation distinction remains; Sabooj Sathi remains outside the direct 21 denominator.
+- **Route findings:** WBJEEB OSD (2025), WBKVIB retired-employee contractual selection (2026; PDF not opened), and WBSAPCS pCoE/ART MCH notice (2024) are historical; none proves a current open application.
+- **Merge:** PR #4 merged into development branch at `ddfc33119c7bf4c5dc5d22316a4944a926067172`. PR #4 comment records senior review. Formal GitHub APPROVE was rejected because the connected identity is also the PR author; no separate approval is claimed.
+- **Cloudflare:** branch preview for `ff782d6...` reported successful at https://work-junior-m5-j-source-002.apexiawb.pages.dev. No status check/workflow run was returned for merge commit `ddfc331...`; no production deployment is claimed.
+- **Changes:** session review addendum and project-control records updated; no canonical authority/exam data, app code, reader/parser code, database, migration or production config changed.
+- **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. Legacy A–P directive remains a carry-forward obligation. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** continue bounded B1 source discovery; B0 can move only with the original crosswalk/sanitized Git bundle or explicit owner approval of a separately documented replacement plan. No J-SOURCE-002 junior rework required.
+
+
+## 2026-11-26 — Senior Session 11: activate J-SOURCE-003
+
+- **Development base verified before activation:** `6278e65f4ea61181cd89db4b814994b060aa8af4` on `jobs/m5-primary-recovery` (Session 10 senior review report commit).
+- **Task branch created:** `work/junior-m5-J-SOURCE-003`, created directly from exact SHA `6278e65f4ea61181cd89db4b814994b060aa8af4`; branch head verified at the same SHA.
+- **Task:** IGOD West Bengal Statutory / Autonomous Bodies category, source URL https://igod.gov.in/sg/WB/E051/organizations. The 18-result count is a discovery lead, not an assumed live denominator; junior must reproduce it.
+- **Boundaries:** compare against the 268-row authority corpus, accepted J-SOURCE-001 (53 departments) and J-SOURCE-002 (21 Boards / Undertakings) only. No re-audit of those batches, no WB Government directory expansion, no canonical data, source-family, reader/parser, app, DB or deployment changes.
+- **Control updates:** J-SOURCE-003 task packet added to `JUNIOR_TASKS.md` and `WORK_REGISTER.csv` as READY. Task packet commit `668ba986be37b852204d7d83931c75151fd85650`; work-register commit `ed0bf3d40a982ab3f89504e5fcf19e8a62176374`.
+- **M5:** B0 remains BLOCKED; B1 remains OPEN / IN PROGRESS; B2–B8 statuses unchanged; B9 remains gated by B3–B8. No owner approval to replace the missing 214-row crosswalk is recorded.
+- **Next:** owner supplies the self-contained J-SOURCE-003 prompt to the junior console. Junior executes only the task packet and returns SUBMITTED; senior independently reviews before acceptance.
+
+
+## 2026-11-26 — Senior Session 12: independent J-SOURCE-003 review and merge
+
+- **Starting development HEAD:** `758463b532968362398e862b6e4d6033641a2dd2` on `jobs/m5-primary-recovery`.
+- **Owner direction:** senior assumes B0–B8; no further junior assignments/rework; short sequential sprints; project-control and session archive must remain current.
+- **Context:** master protocol v84173 and session archive requirement; archive README; senior reports 10 and 11; junior J-SOURCE-003 report; current project-control; J-SOURCE-002 senior review; independent M5 audit dossier at `audit/m5-independent-dossier@55924701ece555411c59841dba9770cd59bc0558`.
+- **PR #5:** junior head `ce08d9326e0c5654d41ce9b4e6109ac0bec96e70`, assigned start `6278e65f4ea61181cd89db4b814994b060aa8af4`; 12 allowlisted evidence/report paths only. PR #5 accepted with qualifications and merged at `56d85cd127a41dfea307d94be6c065db01cd7056`; live branch ref read back at the merge SHA.
+- **Independent validation:** CSV 18×18, 18 unique labels; manifest 23 records/18 directory entries; all nine capture SHA-256 references match; match/role/evidence counts reconcile; all five referenced slugs exist in the 268-row authority corpus.
+- **Senior follow-up:** independent browser/search evidence for Jalpaiguri, Barasat, Bidhannagar, Murshidabad, KMDA, West Bengal Police, Kolkata Police, Purba Medinipur, ADDA, IPGME&R, M. R. Bangur and NKDA. Bankura surfaced PDF belongs to District Judge/Recruitment Committee, not Police. Veterinary Council remains unlinked. Source URLs and limitations are in `SENIOR_REVIEW.md`.
+- **Adjudications:** NKDA candidate is the same named authority despite spacing; no canonical host/family assignment. ADDA prior spam-like content not reproduced on fresh senior retrieval but retained as a time-bounded concern. Employer, publisher, exam authority and application host remain distinct.
+- **Qualifications:** 12 original tool errors remain unresolved/non-negative; one no-link; exact capture time unavailable and 24/26 November date discrepancy remains; JSON captures are rendered text, not raw HTML. No canonical data, application, reader/parser, DB or migration changes.
+- **Cloudflare:** PR bot reported success for junior head preview; no status checks returned for merge commit `56d85cd...`; no production claim.
+- **M5:** B0 BLOCKED; B1 OPEN; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated by B3–B8; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** senior-only B0 recovery sprint; re-read detailed audit B0 findings and legacy A–P directive; search for original 214 crosswalk/Git bundle; no inferred replacement; keep B0 blocked if not recovered; continue B1 senior discovery and independent work where dependencies permit.
+
+
+## 2026-11-26 — Senior Session 13: B0 original crosswalk recovery investigation
+
+- **Starting development HEAD:** `65e85f341ff9f808dc6dc26e37f4f76798256495` on `jobs/m5-primary-recovery`.
+- **Scope:** B0 recovery of historical `data/authorities.json` (214 records with parser/family provenance) and associated crosswalk, family reconciliation, adjudication, host-profile and watch-config artifacts.
+- **Sources read:** current M5_BASELINE, M5_CARRY_FORWARD CF-M5-07, M5_DECISIONS AD-M5-02/05/12, NEXT_RUN, M5_FAMILY_ASSIGNMENTS.csv, P4_PARSE_READINESS, build_register.py, M5_ASSIGNMENT_OVERLAYS.json, Library M5_PROGRESS_REPORT.pdf, M5 final execution directive snippets, independent audit F-002/R-002/B0 roadmap.
+- **GitHub recovery search:** 19 reachable branch refs enumerated; all 19 recursive trees fetched untruncated. No original `data/authorities.json`, crosswalk_v2, family_reconciliation, adjudication_register, db_watch_config, host_profiles, register_62_reconstructed, .bundle/.pack/.idx or `jobs/m5-readers` branch found. Path-history checks for six key missing paths on current development and five paths across five core refs returned zero commits.
+- **Surviving current data:** 268-row authority JSON, no parser field; P4 historical 145-host snapshot; 62-row P4-derived assignment CSV, 23 columns, 62 unique IDs/slugs/hosts, all 62 slugs match current 268 corpus, no authority_id/corpus_id; family totals 25/7/14/14/2; all shared_host flags false. These counts do not prove population equivalence or family authority.
+- **Historical local report:** Library M5_PROGRESS_REPORT.pdf describes local/unpushed `jobs/m5-readers@54ea50b` recovery chain and says original .git/bundles/reflogs absent. Its 62-row Option B reconstruction is not the missing 214 source and is not replacement approval.
+- **Decision:** B0 remains BLOCKED. No replacement crosswalk, new IDs, family mapping or canonical data changes made. See `docs/project-control/evidence/B0-ORIGINAL-CROSSWALK-RECOVERY/RECOVERY_AUDIT.md` and D-PC-021.
+- **Dependencies:** B2 global 268/145/62 reconciliation remains open and cannot close while B0 is unresolved. B1 official-source discovery can proceed independently.
+- **Next:** senior-only B1 source-universe discovery beyond the accepted IGOD E051 slice. Keep candidates in a separate evidence inventory and do not modify canonical records.
+
+
+## 2026-11-26 — Senior Session 14: B1 WBSCHE State University source discovery
+
+- **Starting development HEAD:** `7fdcb7c9b130ac23b3b74ed4c1308f1f9f3b9a1e` on `jobs/m5-primary-recovery`.
+- **Owner direction:** senior-only B0–B8 execution; short sprints; no further junior assignments/rework.
+- **Primary source:** WBSCHE official universities directory `https://wbsche.wb.gov.in/universities`, identifying 31 State Universities, 11 Private Universities, 1 Deemed-to-be University and 6 universities under departmental purview.
+- **Corpus comparison:** current `public/data/jobs/authorities.json` contains 31 `state university` records; 28 have `source_url=null`, three already have source URLs (Alipurduar, Rabindra Bharati, Rani Rashmoni Green). All 31 retain `origin=named-no-URL` as historical provenance; this is not overwritten.
+- **B1 output:** `docs/project-control/evidence/B1-UNIVERSITY-SOURCE-DISCOVERY/BATCH-01-WBSCHE-STATE-UNIVERSITIES.md` records all 31 WBSCHE-linked website candidates, existing URLs, recruitment route evidence, host discrepancies and unverified rows. No canonical URL/host/role changes.
+- **Recruitment routes:** CBPBU `/recruitment.php` lists 2026 project staff/JRF notices; Hindi University `.ac.in/category/recruitment/` lists 2026 employment notices; RRGU `.ac.in` homepage exposes Career and 2025/2026 employment notices; Bankura official archive has 2026 recruitment entries; Jadavpur's `.in` recruitment archive has 2026 notices but domain mismatch remains; Darjeeling Hills `.edu.in/notices/` has 2026 recruitment/engagement notices but WBSCHE-listed `.dhuniv.in` relationship remains unresolved.
+- **Source-integrity issue:** WBSCHE's RRGU `rrgu.org` link currently serves unrelated spam-like content. Existing `ranirashmonigreenuniversity.ac.in` site is the current first-party candidate; never use the `.org` link.
+- **Other limitations:** Alipurduar homepage exposes Job Openings but detailed route could not be fetched; DDU homepage menu exposes Recruitment but listing not inspected; BSAEU reviewed homepage has no verified recruitment route; HGU returned 502; DHWU returned 403. These are not source-negative findings.
+- **Population boundary:** 11 private, one deemed and six under-department universities remain separate. Next B1 batch is the six under-department universities.
+- **Tests/changes:** no application tests; no canonical data or code changes; evidence and project-control documentation only.
+- **M5:** B0 BLOCKED; B1 IN_PROGRESS; B2 OPEN; B3 OPEN; B4 PARTIAL; B5 OPEN; B6 PARTIAL; B7 OPEN; B8 BLOCKED; B9 gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED.
+
+
+## 2026-11-26 — Senior Session 15: B1 departmental universities and B2 identity conflict
+
+- **Starting development HEAD:** `80f72b1696f0e15dc5be214ce3255e75bb8814e5` on `jobs/m5-primary-recovery`.
+- **WBSCHE source:** official directory lists six universities under departmental purview: BCKV, WBUAFS, WBNUJS, UBKV, WBUHS and Aliah University. None has a matching record in the current 268-row authority JSON.
+- **First-party routes:** BCKV recruitment index (403 but official-domain indexed notices); WBUAFS employment routes on `wbuafscl.ac.in` and `wbuafs.ac.in`; NUJS Careers index (direct timeout); UBKV Recruitment page (direct); WBUHS current `.ac.in` notices (WBSCHE `.org` under construction); Aliah Recruitment page (direct). Details and current/cancelled/third-party distinctions are in B1 Batch 02 report.
+- **B2 conflict:** `M5-FA-023` labels `msduniv.ac.in` as MAKAUT. An official PDF on that host identifies Murshidabad University; MAKAUT's first-party site is `makautwb.ac.in`. The 268 corpus has separate `makaut` and `murshidabad-university` records with no hosts/URLs, plus the MAKAUT-labelled `msduniv-ac-in` row. The 62-row assignment slug match is syntactic only. See `docs/project-control/evidence/B2-IDENTITY-RECONCILIATION/CONFLICT-001-MAKAUT-MURSHIDABAD.md`.
+- **B0 correction:** appended a post-audit correction to `RECOVERY_AUDIT.md` to clarify that M5-FA-023 invalidates interpreting all 62 slug matches as verified identity matches.
+- **Changes:** created B1 Batch 02 report and B2 Conflict 001 report; updated B0 audit addendum, B1/B2 work register rows, blockers, decisions (D-PC-023), evidence index, roadmap, current state and session log. No canonical data, app code, readers, database or migrations changed.
+- **Tests:** no application tests run; evidence/documentation sprint only.
+- **Next:** continue B1 source-universe discovery; maintain the six under-department institutions as a separate population; keep M5-FA-023 unresolved until B0/B2 row-level adjudication.
+
+
+## 2026-11-26 — Senior Session 16: B0 recovery handoff access check
+
+- **Starting development HEAD:** `ebd789039da8d156bdf23fa5004d9aef6dc35b05`.
+- **Owner-reported new handoff:** `/var/tmp/apexia_scratch/junior-J-SOURCE-003/docs/project-control/evidence/research-recovery-20261124/` and `research-recovery-20261124.zip`, described as containing a 214-row historical recovery, separate 54-row audit, AB0/BB0 review, original ZIPs, 25 candidate additions and syllabus research.
+- **Access result:** exact folder/ZIP/prompt absent from this session's runtime, mounted `/var/tmp` and `/mnt/data`, conversation Files and accessible Library. No copy was found at the corresponding path in the current GitHub development tree.
+- **Older archive distinguished:** Library `APEXIA_M5_RECONCILIATION_PACKAGE.zip` was inspected. It contains a 37,614-byte Git bundle with only the `jobs/m5-readers` ref at `1c7276b78b12c27570519dab64507440c9820939`, on top of M4 base `39f0929...`. GitHub confirms the head commit changes only `M5_DECISIONS.md`, `M5_PROGRESS.md` and `M6_FREE_TIER_FEASIBILITY.md`; exact historical 214-row and crosswalk file fetches at that ref return NOT_FOUND. It is not the new B0 package.
+- **Decision:** B0 remains BLOCKED pending the actual new package and senior verification. This is an access limitation, not rejection of the reported recovery. The 214 rows, 54 audit, AB0/BB0, 25 additions and syllabus files must remain separate evidence sets. Three missing CAG files stay missing; no substitutes were created.
+- **Repository changes:** added Session 16 report; updated CURRENT_STATE, WORK_REGISTER B0 row and BLOCKERS note. No canonical data, assignments, family, aliases, source URLs, roles, exam/syllabus data, application code, reader/parser, database or deployment changes.
+- **M5:** B1 remains IN_PROGRESS; B2 OPEN; B0 BLOCKED; remaining B3–B8 statuses unchanged; B9 remains gated; B10 NOT_STARTED; B11 DEFERRED. M5 NOT ACCEPTED; M6 CLOSED.
+- **Next:** owner attaches `research-recovery-20261124.zip` and prompt if separate. Senior first verifies exact archive SHA and inventory, then conducts row-level provenance and conflict review.
+
+
+## 2026-11-26 — Senior Session 17: B0 external recovery link retrieval check
+
+- **Starting development HEAD:** `6ee557a563fa951298172a3382d9b7dfa025c724`, confirmed from live branch ref `refs/heads/jobs/m5-primary-recovery`.
+- **Owner input:** direct ZIP URL `https://8766-ibperpyuasgd8ztf6t0g6.e2b.app/research-recovery-20261124.zip`; owner-provided expected SHA-256 `0dc8db963532c53717b0b115c538870a1b69a2ade8bb3986b24050c7df4598a7`. Claimed package populations: 214 historical rows, 54 audit rows, AB0/BB0, original ZIPs, 25 candidate additions and syllabus research.
+- **Retrieval attempts:** `curl -fL --retry 2 --connect-timeout 20` failed with curl exit 6 / hostname resolution failure; direct container download failed; direct web open returned cache miss; exact-host web search returned no results; local destination directory remained empty. No ZIP bytes or senior prompt were received.
+- **Integrity status:** owner-provided SHA-256 is recorded but **not verified**. ZIP integrity, inventory, nested archives and all contents are unreviewed. Owner's estimate that around 40 of 54 audit rows may be validated remains an unverified estimate; denominator and criteria have not been inspected.
+- **Decision:** B0 remains BLOCKED due to inaccessible artifact and pending provenance review. This is not a negative finding about the junior's work. Three missing CAG files remain unresolved unless delivered inside the actual archive. Preserve 214, 54, 25 and syllabus sets separately from the existing 268/145/62 populations.
+- **Changes:** Session 17 report and continuity records updated. No canonical data, source URL, host, family, role, alias, exam/syllabus, application, reader/parser, database, migration or deployment changes. No app tests. No junior task or rework issued.
+- **Next:** owner attaches exact `research-recovery-20261124.zip` directly in chat; include `SENIOR_REVIEW_PROMPT.md` separately only if absent from the ZIP. Senior verifies hash, ZIP integrity and manifest before row-level review.
+
+
+## 2026-11-27 — Senior Session 18: B0 historical baseline recovery acceptance and B1/B5 review
+
+- **Development base:** `jobs/m5-primary-recovery@dc34a04ebebd4bb651974a77edcc022ad2509623`, verified from the live branch ref before creating `senior/m5-b0-recovered-baseline-review`.
+- **Junior evidence submission:** `work/junior-m5-J-SOURCE-003@9405dd946a91817b1274475d127448eba754c621`, based on the existing J-SOURCE-003 submission branch. The full recursive tree was available and untruncated. It added the 5.59 MB handoff ZIP and unpacked recovery folder; no application changes.
+- **B0 result:** historical 214 parser register ACCEPTED WITH QUALIFICATIONS; B0's historic-source-recovery work item is completed. Recovered JSON 214 unique hosts/slugs; exact 214/214 match to the current `origin=corpus` cohort on host, slug, name, entry/source_url and lifecycle status. Fourteen core extracted files independently SHA-256 matched `recovery_source_manifest.json`.
+- **Integrity qualifications:** source manifest cites a 443 MB workspace ZIP with its SHA-256 and successful CRC test, but the source archive was not included and those whole-archive claims were not independently recomputed. The generator replay was not rerun by senior. No current canonical data was updated.
+- **Residuals:** CF-M5-07/B2 remains OPEN for 13 family +2 listing decisions; 19 literal historical parser/M5 family differences (separate denominator); seven historical public-label differences; M5-FA-023 identity conflict. G-02 remains FAIL; 62 P4 rows remain reconstructed; do not infer modern reader family for the other 152 historic authorities.
+- **54 audit:** 54/54 exact non-corpus slug match. 31 named-no-URL and 19 UDMA-membership-only rows are not verified sites; 40 is not a validated-site count.
+- **B1:** accepted 25 exact-host leads for discovery only (22 district judiciary, two special courts, one WBKVIB). City Civil is already in the 268 set; no canonical additions. Court sites are not automatically 25 recruiting authorities or 25 live vacancies.
+- **B5:** accepted 21 syllabus-source rows as starter leads only; B5 OPEN.
+- **AB0/BB0:** design/evidence only; no integration/deployment. AB0 conflicts with static-export/B8 security model; BB0 requires HTML/URL hardening, full integrity manifests and view-consistency testing before public exposure.
+- **CAG files:** three files still absent; exact names not in the submitted handoff. No substitutes.
+- **Files created:** B0 senior review, B1 judiciary/WBKVIB report, B5 syllabus starter report and this Session 18 report. Updated work register, blockers, current state, decisions and acceptance gates. No tests, no generator replay, no database, app, reader, migration, Cloudflare or production changes.
+- **Next:** B1 continues senior-only with non-duplicative official-source populations; B2/B6 adjudicate identity/family/route data; B5 versions and extracts official syllabus sources. M5 remains NOT ACCEPTED; M6 CLOSED.
+
+
+### Senior Session 18 post-merge verification
+
+- PR #6 merged senior evidence review and control updates into `jobs/m5-primary-recovery` at `d566cc0e131516f15b9daa64260b0355e2167b5a`.
+- A post-merge recursive tree audit found the outer 5,585,596-byte ZIP was a sibling of the unpacked folder and had not been copied in PR #6. PR #7 copied its exact original Git blob SHA `ece4e3319d260a6042824e47d23b0df22887d893` to `docs/project-control/evidence/research-recovery-20261124.zip` and merged at `e353c70107c4ac6c09a49a9698e434b992dad515`.
+- Final development-tree check: all 120 unpacked recovery files (9,684,508 bytes) and the original outer ZIP are present; senior review and B1/B5 overlays are present; recursive tree not truncated.
+- Combined status is empty and no PR-triggered workflow runs were returned for the merge commit. No Cloudflare build, preview, deployment or test pass is claimed.
+- Final verified development HEAD before this log update: `e353c70107c4ac6c09a49a9698e434b992dad515`.
+
+
+## 2026-11-27 — Senior Session 19: B0 recovery recheck and B1 transition
+
+- **Verified starting development HEAD:** `e57f0e9febc27aba69b74f7e1823795984926ec0` on `jobs/m5-primary-recovery`.
+- **Merge verification:** PR #6 merged at `d566cc0e131516f15b9daa64260b0355e2167b5a`; PR #7 merged at `e353c70107c4ac6c09a49a9698e434b992dad515`. The latter preserves the original 5,585,596-byte outer ZIP as Git blob `ece4e3319d260a6042824e47d23b0df22887d893`. The current tree contains the 120-file/9,684,508-byte unpacked recovery evidence and outer ZIP.
+- **B0 independent verification:** recovered historical JSON contains 214 rows, 214 unique hosts/slugs and all parser fields populated (custom 101, NIC 91, S3WaaS 22). Compared to the 214 current `origin=corpus` rows by slug: 214/214 host, slug, name, historical entry vs current source_url, and lifecycle-status matches; zero mismatches. Historical CSV contains 214 rows × 28 columns.
+- **Hashes:** recomputed SHA-256 for 14 core extracted files against `recovery_source_manifest.json`; all 14 match. The 443,860,271-byte original source workspace ZIP is not in the handoff; its whole-archive hash/CRC remains manifest-reported, not independently checked. The historical generator was not rerun by senior.
+- **B0 decision:** CONFIRMED COMPLETED WITH QUALIFICATIONS for historical source recovery only. The earlier blocked-search reports remain preserved as historical; Session 19 adds a supersession note rather than rewriting them.
+- **Residuals:** CF-M5-07 remains OPEN; 13 family + 2 listing adjudications, 19 literal historic-parser/M5-family differences, seven public-label differences and M5-FA-023 remain for B2/B6. B2 OPEN, B6 PARTIAL, G-02 FAIL.
+- **Population guardrail:** current 268 = 214 corpus + 40 named-no-URL + 14 research-added. The 54-row audit is not 54 verified sites; the 25 B1 host candidates are separate evidence-only additions. The arithmetic total 293 must not be reported as 293 verified unique websites.
+- **B1:** IN_PROGRESS and senior-owned. Consolidate accepted source batches and continue non-duplicative discovery with source-backed organisation/host deduplication. No junior tasks or rework issued.
+- **No application/canonical/DB/deployment change:** this session involved read-only repository/file validation and documentation updates only. No application tests, generator replay, Supabase access or deployment is claimed.
+- **M5/M6:** M5 remains NOT ACCEPTED; M6 remains CLOSED.
+
+
+## 2026-11-27 — Senior Session 21: B1 source-universe development and final assessment
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Evidence branch:** `senior/m5-b1-source-universe`.
+- **Stages:** B1.1 COMPLETE; B1.2 COMPLETE; B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1.5 COMPLETE FIRST-PASS; B1.6 COMPLETE.
+- **Master ledger:** 495 source observations (154 prior accepted, 232 new official-index candidates, 105 secondary IGOD observations, four PEIR minority-share JVs). These are not unique employers/websites.
+- **Crosswalk:** 232 candidates =31 exact matches,15 curated aliases,186 no exact/curated alias; 105 secondary observations =31 current catalogue matches,25 duplicate new candidates,5 duplicate prior evidence,44 no exact match.
+- **Route verification:** shared routes for WBMSC/UDMA, P&RD/WBPRMS, WBPSC, WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC and WBERC; separate 40-row PSU/SPSE matrix; six PEIR SPSEs under winding-up excluded from active recruiter count; four minority-share JVs separated.
+- **B1/R1 status:** PARTIAL / OPEN; PC-B-001 remains OPEN (26 IGOD rows not individually exposed, P&RD lower-tier selectors, non-exhaustive PSU index, unresolved identities). PC-B-005 central-government scope remains owner decision. Do not claim exhaustive source coverage.
+- **M5/M6:** B2/CF-M5-07 remains OPEN; M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+- **Changes:** documentation/evidence-only on isolated senior branch. No canonical authority JSON, app code, parser/reader, database, migration, Cloudflare config, build or deployment changed. No tests or deployment claimed. No junior involvement.
+- **Next:** owner review of PR; decide whether central-government institutions/jobs in West Bengal are in product scope. Do not merge without approval.
+
+
+## 2026-11-27 — Senior Session 22: B1.3 completion and B1.4 independent route verification
+
+- **Development base:** `jobs/m5-primary-recovery@06eae4effcdafcb11f50de1636e66e7bb10bea91`.
+- **Session branch:** `senior/m5-b1-3-4-verification-2026-11-27`, created from the existing `senior/m5-b1-source-universe` evidence branch. After verification, the original evidence branch was fast-forwarded with an exact expected-head check to the Session 22 report commit, updating PR #9; no merge to development.
+- **B1.3 validation:** primary candidate CSV 232×20; secondary IGOD triage 105×24; B1.6 master ledger 495×20; crosswalk 232×16; known-gap register 12×6. RFC4180-aware structural validation found consistent widths and no duplicate IDs across checked registers.
+- **B1.4 validation:** shared-route map 15×12; PSU/SPSE route matrix 40×14. WBMSC application root returned 404; the WBMSC-branded Webel-hosted `/login.aspx` landing page was opened and the route map was corrected to that URL, with cached-content freshness caveat. The earlier `ApplicationDoc/02of2026.pdf` evidence URL also returned 404 and was replaced with readable Advertisement 09 of 2025 PDF; its application deadline (31-10-2025) is expired and is not represented as a current vacancy. P&RD homepage link to WBPRMS was confirmed; WBPRMS direct page still has no readable lines, so route remains PARTIALLY_VERIFIED.
+- **Control CSV note:** normalized the B1 work-register row to the 11-column header after removing a duplicate trailing date. A separate pre-existing PC-001 row still has 12 values against the 11-column header and was left unchanged as outside B1 scope.
+- **Other links:** WBPSC, WBPHIDCL, WBSIDCL, WBSEDCL, WBSETCL, Saraswaty Press and WBAIC historical recruitment sources were readable. UDMA recruitment page is search-indexed but direct fetch inconsistent; other timeouts/403/406/no-readable-lines are not classified as dead links.
+- **Control updates:** corrected stale B1 evidence README and B1.3 next-stage handoff; updated B1.4 route map/report; updated CURRENT_STATE and B1 work register; added Session 22 report and index entry; updated PR #9 branch in place through fast-forward only, without merging to development.
+- **Boundaries:** no canonical data, application code, reader/parser, database, migration, Cloudflare config, build or deployment changes. No application tests. B1.3 COMPLETE WITH INDEX-VISIBILITY QUALIFICATIONS; B1.4 COMPLETE WITH ROUTE QUALIFICATIONS; B1/R1 remains PARTIAL / OPEN; M5 NOT ACCEPTED; M6 CLOSED.
+- **Stop point:** B1.4. No B1.5/B1.6 work was started in this session. Owner review/approval is required before merge.
+
+
+## 2026-11-27 — Senior Session 23: B1 formal closeout and integrity audit
+
+- **Owner instruction:** audit all B1.1–B1.6, correct remaining defects, formally seal B1 and stop before B2.
+- **Disposition:** B1.1–B1.6 evidence phase SEALED as COMPLETE WITH QUALIFICATIONS. Global R1 source completeness remains PARTIAL / OPEN; PC-B-001 and PC-B-005 remain open and unwaived; G-01 remains NOT PASSED.
+- **Counts:** 154 prior source observations +232 primary official-index candidates +105 secondary IGOD observations +4 minority-share JVs =495 source observations. Supporting registers: 15 shared routes; 40 PSU/SPSE route observations; 232 candidate crosswalk rows; 24 alias/shared-host/non-merge rows; 13 known gaps.
+- **B1.1 integrity:** RFC4180 parse found one malformed 19-field row in the raw 53-row J-SOURCE-001 CSV. Raw file preserved; corrected 53×18 working copy added. The affected B1.1 and B1.6 issue/note fields corrected. All 495 master-ledger source-evidence pointers now reference their specific batch evidence files.
+- **B1.2/B1.3 denominator audit:** UDMA's 121 municipality/NAA candidates are a cross-index union: 119 current English-page rows, 120 legacy English-route rows including Tamralipta, plus Old Malda on UDMA's Bengali directory. P&RD shows 20 static names, while PIB/eGramSwaraj reports 23 Zila Panchayat equivalents, 345 Block Panchayat equivalents and 3,339 Gram Panchayat equivalents. IGOD Academies page remains 33 declared /25 visible; Others remains 42 declared /24 visible; 26 rows remain unexposed.
+- **B1.4:** 15 shared routes and 40 PSU/SPSE observations checked. WBMSC root and stale 02of2026.pdf references repaired to observed /login.aspx and readable historical 09of2025.pdf. Direct route checks confirmed UDMA, WBPSC, WBPRB, WBSSC, WBCSC, WBBPE, WBHRB, WBIC and Clinical Establishment pages; P&RD/WBPRMS and several hosts retain reader limitations, not dead-link conclusions.
+- **B1.5:** 232-row crosswalk matches 232 candidate IDs: 31 exact, 15 curated aliases, 186 unmatched. Secondary triage: 31 exact catalogue matches, 25 duplicates of B1.3 candidates, five duplicates of earlier WBSCHE rows, 44 unmatched. Unmatched identities remain carry-forward, not canonical additions.
+- **B1.6:** 495-row ledger structurally valid and unique; 13-row gap register retained. Corrected B1 work register status; normalized the pre-existing PC-001 row so WORK_REGISTER.csv now conforms to its 11-column header.
+- **GitHub:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after owner authorization and exact-head check against 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b. Diff contained documentation/evidence and project-control paths only. GitHub rejected a formal APPROVE review from the PR author account (self-approval disallowed); no review threads existed. No canonical/application/database/deployment changes. No application tests/build claimed.
+- **Stop point:** B2 remains OPEN / NOT STARTED. No B2 task or identity adjudication performed in Session 23. M5 remains IN_PROGRESS / NOT ACCEPTED; M6 remains CLOSED.
+
+
+- 2026-11-29 — Senior Session 32: independently rechecked PR #12 stack and both Supabase projects; confirmed validation Stage 1/Stage 2 ACLs and production public-view exposure; reproduced 9/9 persistence unit cases locally (not repository-native); corrected B2F migration/status continuity records. B2F NOT SEALED; B2G BLOCKED.
+
+
+## 2026-11-29 — Senior Session 33: B2F production compatibility investigation
+
+- Verified PR #12 remains open/draft/unmerged; continued on `senior/m5-b2f-acceptance-2026-11-29`.
+- Read-only production review found eight exposed Jobs SECURITY DEFINER views plus direct anon/auth SELECT on `jobs.job_notices`, `jobs.job_sources`, and `jobs.jobs_live_version`; the direct base-table grants expose additional operational columns.
+- Reviewed static Jobs search and Supabase consumers. Jobs browser uses generated JSON; inspected app clients use public schema; `mail_sent_today()` is called by the mail Edge Function via service_role. External/legacy consumer inventory remains open.
+- Triaged seven SECURITY DEFINER functions and 21 RLS policies using `is_owner_admin()`; policy-aware role conversion and resources public-read split are prerequisites to revoking anon/PUBLIC helper execution.
+- Found client grants on three RLS/no-policy service-only public tables; Edge Functions use service_role. Identified two trigger search_path warnings, pg_net's 28 dependencies and disabled leaked-password protection.
+- Added design-only compatibility/remediation plan and Session 33 report. No production or validation DDL/DML, ACL, RLS, Auth, extension or deployment changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 34: independent validation security-remediation review
+
+- Reviewed the five B2F security migrations already applied to validation and independently checked current validation views, column grants, RLS policies, function modes/ACLs, service-table ACLs, default privileges and security advisor.
+- Confirmed the validation candidate has eight hidden legacy invoker views, seven curated invoker v2 views, safe column-level Jobs grants, invoker `jobs.search`, guarded owner/service count functions, authenticated-only owner helper, trigger functions with no direct client execution, and service-only mail/push tables.
+- Found one untested policy defect: `resources_public_read` still includes `is_owner_admin()` for anon even though anon EXECUTE is revoked; validation resources table is empty. Split policy before production port.
+- Superseded Session 33's broad-revocation recommendation with the validation chain as primary design reference. No production or validation DDL/DML/ACL/RLS/Auth/extension/settings changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED; M6 CLOSED.
+
+
+## 2026-11-29 — Senior Session 37: B2F candidate CI and regression verification
+
+- Starting verified PR #12 candidate HEAD: `46bbaf84084e87089b1efc86a88921f2c86a82c6`; branch remains `senior/m5-b2f-acceptance-2026-11-29`, PR #12 OPEN / DRAFT / UNMERGED.
+- Updated `.github/workflows/m5-reader-tests.yml` so the candidate branch triggers the offline M5 suite. GitHub Actions run #46 (`46268700643`) passed on SHA `86a387a0a4159d9f78b510200e022f1da847b269`: compileall PASS; unittest discovery **220 passed**. Persistence adapter tests included (9/9).
+- Artifact `m5-reader-tests-86a387a0a4159d9f78b510200e022f1da847b269`, ID `15313391373`, SHA-256 `9aad4d7eac53e219122a5e298173d45534076cc70dac90d14c99a93787ee1b37`.
+- Fixed literal escaped newline in migration recovery README. Refined CI path filters for `supabase/migrations/**`. Follow-up docs/workflow commits: `db9bee764b55ac04a83906ac9b8cf2606b29356f`, `9b923df127406cd7ddc31a7ef08c36164301354a`.
+- The 220-test run is not on the latest final candidate SHA; G-10 remains NOT RUN ON FINAL CANDIDATE. No DB changes; production untouched. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Detailed evidence and limitations: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 follow-up — exact candidate regression evidence
+
+- GitHub Actions run #47 (`46268752787`) completed SUCCESS on `9b923df127406cd7ddc31a7ef08c36164301354a`: compileall PASS; offline M5 unittest suite **220 passed, 0 failed, 0 errors**, including 9/9 persistence tests.
+- Raw artifact ID `15313162137`; SHA-256 `fa4333709375d134f5daf67eb653c6e7c78bde2b4008ca2b09a559e8a76b6e68`.
+- The next commit `17606f05efe4d1a447f55f2de4322dace0155a24` changes workflow path filters only. R-016 updated: offline suite PASS, remaining M4 checks and G-10 reconciliation OPEN.
+- Session report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 final candidate-head CI confirmation
+
+- Run #48 (`46268947176`) passed on candidate branch HEAD `e8b6cfcce3aa0907f79597f4883eaccfb32befc0`: compileall PASS; 220/220 offline M5 tests PASS, including persistence 9/9.
+- Artifact ID `15313780241`; SHA-256 `d4ccc6d3e63deaff2afd0b5b47acc309ad0accc6cddad16ea045ddeb05da3d09`.
+- G-10 remains IN PROGRESS pending relevant M4 regression/build checks and full acceptance reconciliation. B2F NOT SEALED; B2G BLOCKED; production untouched.
+
+
+### Session 37 final expanded verification — run #61
+
+- Exact candidate SHA `a154d8ce5fe5ca32748c835652a88c97cc4e81b1`; GitHub Actions run #61 (`46269981463`) SUCCESS, all four jobs.
+- Python M5: 220/220 (persistence 9/9). M4 feeds/vacancy: 30/30. Life Engine: 189/189. M2B composites: 31/31. Roles regression: 6/6.
+- `npm ci`, `npm run build`, bundle budget and route/question-bank integrity checks all PASS. Build generated/exported 1,300 static pages; 31 shards, 51,027 questions, 0 duplicate IDs; R18 58/728; assert-numbers/perf/gallery/preserved-source checks PASS. Non-blocking admin chunk warnings: 1,865/1,864 KB.
+- Real validation PostgREST anon probes: resources HTTP 200; Stage1/Stage2 SELECT HTTP 401 each. Student/owner JWT and persistence REST write/read-back still OPEN.
+- G-10 PASS for candidate regression/build scope; G-09 PARTIAL; G-11 PARTIAL; G-12 NOT COMPLETE; G-13 NOT ACCEPTED. B2F NOT SEALED; B2G BLOCKED. Production untouched.
+- Detailed report: `docs/project-control/session-reports/SESSION-2026-11-29-37-senior-B2F-candidate-CI-and-regression.md`.
+
+
+### Session 37 repository-local production consumer inventory
+
+- Static Jobs search uses generated JSON endpoints, not `jobs.search(text)` or legacy Jobs public views.
+- Inspected `lib/bridge.ts` and `lib/feed.ts`: public-schema contracts only, with owner-session/publishable-key RLS access.
+- Inspected Edge Functions: `mail-lifeline`, `push-lifeline`, `feed-fetcher` use server-side service_role and public operational tables; preserve these calls during any future ACL remediation.
+- No production changes. External/legacy API consumers remain unenumerated and are a production rollout blocker.
+
+
+### Session 37 final real PostgREST published/draft test — run #62
+
+- Exact candidate SHA `76269553c85809ac5b1516eb34ca711c1ff5cc45`; run #62 (`46270655637`) SUCCESS, all four jobs.
+- Two synthetic resources (one published, one draft) were created in validation only. Actual anon PostgREST returned published and hid draft (HTTP 200). Stage1 and Stage2 anon SELECT returned HTTP 401.
+- Both fixtures were deleted after test; verification returned zero remaining resources and zero remaining synthetic fixtures.
+- Full run #62: M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build, bundle and route checks PASS.
+- G-10 PASS; G-09 PARTIAL (student/owner JWT and Stage1/Stage2 REST write/read-back still open); G-11 PARTIAL; G-12 NOT COMPLETE. Production untouched.
+
+
+### Session 37 production runtime inventory — read-only
+
+- Production Edge Functions feed-fetcher v8, mail-lifeline v4 and push-lifeline v3 are ACTIVE; deployed source exactly matches repository source.
+- All have verify_jwt=false. Feed-fetcher/mail-lifeline enforce the custom x-apexia-key; push-lifeline exposes public subscribe/heartbeat and protects privileged modes.
+- Five active cron schedules and the profile role-escalation, syllabus-map touch and Jobs notice live-version triggers were verified via read-only catalog queries.
+- Public push subscribe/heartbeat uses service_role without user JWT; rate-limit/abuse controls were not established by source review. R-018 added for separate review.
+- No production code, data, ACL, RLS, function, cron or trigger changes. Successful recent function invocations and external consumers remain unverified.
+
+
+### Session 37 production runtime log verification — read-only
+
+- Recent 24-hour production Edge Function HTTP logs: feed-fetcher 48/48 HTTP 200 (avg 16.2s, max 30.9s); mail-lifeline 49/49 HTTP 200 (avg 2.2s, max 4.1s); push-lifeline 49/49 HTTP 200 (avg 2.7s, max 5.6s).
+- Runtime function logs contained only level=log for the three function IDs; no warning/error-level events returned.
+- This confirms HTTP/runtime responses, not successful user-visible delivery. No function was invoked by this session; logs were inspected read-only.
+- Feed-fetcher latency retained as monitoring baseline. Public push subscribe/heartbeat abuse controls remain OPEN under R-018.
+
+
+### Session 37 validation advisor review — read-only
+
+- Security advisor: 15 INFO RLS-enabled/no-policy findings are intentional internal/service-only objects; one WARN for authenticated SECURITY DEFINER `is_owner_admin()` is the documented owner-policy helper; no anon SECURITY DEFINER warning.
+- Performance advisor: 24 unindexed foreign keys, 11 unused indexes and 16 multiple-permissive-policy findings. Resources overlap is expected from owner FOR ALL plus authenticated published/owner SELECT; no policy changes.
+- Findings recorded for separate disposition. No database changes.
+
+
+### Session 37 authenticated integration harness prepared
+
+- Added `scripts/b2f_postgrest_integration.py`: random temporary Auth users; real JWT student/owner RLS reads and writes; actual M5 persistence adapter Stage1/Stage2 REST write/read-back and idempotent retry; REST immutability checks; resource/Auth cleanup.
+- Added optional `validation-auth-postgrest` CI job. Python syntax compile passed on run #63.
+- The real integration step was skipped because protected GitHub Actions secret `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured. No credentials were logged or committed.
+- Owner action required: add validation project's service-role key as that repository secret only; do not use production key or paste it into chat.
+
+
+### Session 37 exact-SHA CI run #63
+
+- Exact SHA `28ad177ee3085c2582ff835c5f01a9e92e6dec6e`; GitHub Actions run #63 (`46272313786`) SUCCESS.
+- M5 220/220; M4 feeds/vacancy 30/30; Life Engine 189/189; M2B composites 31/31; roles 6/6; full static build; bundle and route checks; anon PostgREST smoke all passed.
+- Optional authenticated JWT/Stage1/Stage2 REST job compiled the harness but skipped live execution because `APEXIA_B2F_VALIDATION_SERVICE_ROLE_KEY` is not configured.
+
+
+## 2026-11-29 — Senior Session 39: B2F G-09 / G-11 / G-12 / G-13 independent review
+
+- Starting candidate HEAD `825fa597d32476fdec1032e3ae2d59007c3cfb77`; ending candidate HEAD `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388`; PR #12 OPEN / DRAFT / UNMERGED, PR #11 OPEN / DRAFT / UNMERGED.
+- G-09: validation policies and zero fixture counts rechecked; protected secret absent at run #63, so live student/owner JWT and Stage1/Stage2 REST step remains skipped. Hardened harness exact project allowlist and fail-closed cleanup; added seven offline guard tests. Current HEAD CI status pending.
+- G-11: production cron (5 active schedules), Edge Functions (feed-fetcher v8, mail-lifeline v4, push-lifeline v3) and 24h request/latency counts rechecked read-only. Backup/restore/rollback and full lifecycle/monitoring remain open.
+- G-12: independent risk-disclosure report published; G-12 complete for the report deliverable, not M5 acceptance.
+- G-13: NOT ACCEPTED; exact O1–O7 checklist not found in accessible repo/library records; owner decision pending.
+- No production writes, validation database writes, migrations, Auth users, deployments or merges. B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+- Report: `docs/project-control/session-reports/SESSION-2026-11-29-39-senior-B2F-G09-G11-G12-G13-independent-review.md`.
+
+| 2026-11-29 | 40 | Senior — B2F live-state reconciliation | Recovered master protocol and Session 39; verified live PR #12 HEAD 401a9a8 and ten documentation-only commits after implementation SHA 7829316; rechecked validation migration ledger, policies and zero fixture counts. Updated CURRENT_STATE, BLOCKERS, ACCEPTANCE_GATES and archive index. No code/DB/production changes. G-09/G-11 partial; G-13 pending owner O1–O7. B2F NOT SEALED; B2G BLOCKED. | [Session 40 report](session-reports/SESSION-2026-11-29-40-senior-B2F-live-state-reconciliation.md) |
+
+
+## 2026-11-29 — Senior Session 42: B2F relay recovery and post-integration recheck
+
+- Starting PR #12 head `63aed434cb68cd6721e36ddecc432b1a86eb4738`; branch `senior/m5-b2f-acceptance-2026-11-29`; PR remains OPEN / DRAFT / UNMERGED, stacked on PR #11.
+- Compared tested SHA `7829316f4c3e4d3d0358eeb92e42b6a38b9f4388` to current head: 22 commits ahead, project-control/session-report-only paths.
+- Independently inspected run #65 / `46272954725`, attempt 2: all five jobs passed; authenticated JWT and Stage1/Stage2 service-role REST integration succeeded on exact SHA `7829316...`.
+- Read-only validation counts: resources 0; exact Stage1 synthetic fixture 1; exact Stage2 fixture 1; both immutability triggers enabled. Cleanup remains unexecuted pending explicit owner approval.
+- Rechecked production/validation security advisors and backup runbook. Production unchanged; backup/restore, external consumers, end-user delivery, R-018 and O1–O7 owner decisions remain open.
+- Added Session 42 report and indexed it. Updated CURRENT_STATE, ACCEPTANCE_GATES, BLOCKERS, WORK_REGISTER and MASTER_ROADMAP. No application, migration, database, deployment or merge changes.
+- B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED. Report: `session-reports/SESSION-2026-11-29-42-senior-B2F-recovery-recheck.md`. Report file commit: `b15ead3bd4e03e75a77fffca798f77e557056727`. The final control-record commit SHA is the ending branch SHA for this session.
+
+
+## 2026-11-30 — Senior Session 45: B2F relay bootstrap and validation audit
+
+- Re-read governing master prompt, project-control records, archive README and Sessions 42–44.
+- Verified PR #12 head `e5214702397edeb8da295342fd034efb7231cd7d`; 49 commits beyond tested SHA `7829316...` are documentation/control-only. Run #65 attempt 2 independently fetched; all five jobs SUCCESS on `7829316...`.
+- Validation Supabase is ACTIVE_HEALTHY PostgreSQL 17.12 with 11 migrations; R-018 table/RPC exist, but no Edge Functions are deployed. R-018 migration file is absent from current GitHub tree; checked-in push-lifeline source lacks the proposed abuse controls. No deployment performed.
+- G-09 PASS (validation scope); G-10 PASS on exact tested SHA; G-11 PARTIAL / OPEN; G-12 report deliverable complete only; G-13 NOT ACCEPTED pending O1–O7. B2F NOT SEALED; B2G BLOCKED.
+- No DB writes, deployments, secrets, cron, billing, merge or production changes. Session report indexed; next action is validation-only R-018 source hardening subject to owner approval, then G-11 backup/restore and G-13 checklist recovery.
+
+
+## 2026-11-30 — Senior Session 46: hardened push-lifeline
+
+- Owner approved preparation/testing/deployment to validation only. Prepared hardened public subscription lifecycle handler and Deno unit tests. All send modes return 503; no VAPID/feed secret needed for validation-only mode and no notifications can be sent.
+- Controls: 8 KiB body cap; strict origin/method; provider HTTPS host allowlist; cryptographic key validation; ownership proof; rate limit via R-018; ignores client IP headers; fail closed.
+- Deno not installed and no connector HTTP invocation action is available, so unit/hosted tests are explicitly NOT RUN until a suitable runner and invoke route are available.
+- Production untouched; G-11/G-13 open; B2F not sealed.
+
+
+## 2026-11-30 — Senior Session 47: validation push-lifeline deployment
+
+- Deployed `push-lifeline` version 1 ACTIVE to validation project `pvrkpqtajiitmogvorwz`, function ID `82591af3-3a6b-4ce0-a767-0e76d17c4c69`, bundle SHA-256 `24cbdcf0d5b505a82117cfd8953e97b4388738c0bd958280c844f6df9825ff1c`. No previous function existed.
+- Hardened lifecycle only; all delivery modes 503; no VAPID/feed key use or outgoing pushes. Node helper smoke test 16 assertions PASS; deployment bundle/status/source retrieval PASS. Deno suite and hosted HTTP tests NOT RUN (no invoke path).
+- Database post-check: push_subscriptions, push_rate_limits, push_log all zero. No synthetic writes, production untouched, client remains pointed at production endpoint.
+- G-11/G-13 open; B2F not sealed; B2G blocked.
