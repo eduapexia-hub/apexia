@@ -1,6 +1,6 @@
 # B2G-1 Offline Data-Foundation Validator
 
-**Status:** IMPLEMENTED IN REPOSITORY / EXECUTION NOT YET VERIFIED  
+**Status:** IMPLEMENTED IN REPOSITORY / EXECUTED ON PINNED SNAPSHOT / BLOCKED  
 **Scope:** Read-only inspection of the committed Jobs JSON/CSV snapshot. No network, database, credentials, writes, generated output, Actions or paid service.
 
 ## Run
@@ -32,7 +32,7 @@ The command is standalone and is deliberately not wired into `npm run build` or 
 
 ## Expected current disposition
 
-The last completed row-level audit found 41 substantive exam JSON/CSV field differences (25 `stages`, 12 `subjects`, 4 `posts_covered`). This validator is intentionally fail-closed and should report the mismatch rather than rewrite either source. The historical audit found five authority whitespace-only differences and no post parity differences.
+The Session 76 owner-run execution on Node.js v24.22.3 at SHA `d8cad70001b9a48d4de221022497d0d78c292a06` returned BLOCKED (8 checks passed, 4 warnings, 16 failures). In addition to 41 substantive exam JSON/CSV differences (25 `stages`, 12 `subjects`, 4 `posts_covered`), the validator found header mismatches: authorities JSON includes `name_bn` and `contact_source` absent from CSV; posts JSON includes `department_slug` absent from CSV. Session 74 previously reported authority whitespace-only differences and posts parity PASS; reconcile that historical result against the exact snapshot history rather than silently replacing it. The validator is intentionally fail-closed and does not rewrite either source.
 
 The validator also reports missing exam/post source URLs, unresolved WB-DA denominator semantics and absent vacancy-post links as warnings. Those warnings remain B2G-1 acceptance issues; they are not evidence that the underlying facts are verified.
 
@@ -42,4 +42,4 @@ The validator also reports missing exam/post source URLs, unresolved WB-DA denom
 - Do not run `app/jobs/_gen/feeds.mjs` or the full build as a substitute for this read-only check; feed generation writes outputs.
 - Do not update exam CSV from JSON, normalise source text, publish departments, create vacancy-post edges or alter trust labels as part of validator work.
 - A passing validator would establish only the implemented structural checks and parity. It would not prove official-source correctness, completeness, source provenance, register denominator meaning or department reconciliation.
-- Record the exact commit SHA, Node version, command, exit code and complete output when the validator is run. Until then, execution status remains NOT VERIFIED and B2G-1 cannot be accepted.
+- Session 76 recorded the exact commit SHA, Node version, commands and result. The shell exit code was not separately captured; the validator source sets exitCode=1 on failures, so 1 is expected but not independently confirmed. Full output and details are in `docs/project-control/session-reports/SESSION-2026-12-01-76-senior-B2G-1-exact-snapshot-validation.md`. B2G-1 remains BLOCKED / NOT ACCEPTED.
