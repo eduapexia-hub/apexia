@@ -257,3 +257,13 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Next-workstream boundary:** B2 is the next dependent workstream but remains OPEN / NOT STARTED. This decision does not authorise B2 execution in this session, canonical data changes, application changes, database/migration writes, deployment, M5 acceptance or M6.
 - **Integration authority:** PR #9 was merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 after the owner-authorised exact-head check (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). The diff contained no application/canonical-data paths. GitHub rejected an APPROVE review from the PR author account (self-approval is disallowed); no review threads existed, and the owner explicitly authorised integration.
 - **Evidence:** B1.1–B1.6 ledger package; Session 21/22 reports; Senior Session 23 closeout report; normalized J-SOURCE-001 derivative; updated project-control records.
+
+
+## D-B2F-G11-001 — Box selected as independent encrypted-retention candidate
+
+- **Date:** 2026-11-30
+- **Authority:** Owner's selection/connection of Box for the B2F backup vault; verified connected account and folder metadata.
+- **Decision:** Use the connected Box account as the independent-retention candidate for encrypted backup artifacts, with encryption performed before transfer and key custody kept separately. Keep the APEXIA-B2F-Backups folder private; do not create shared links or invite collaborators.
+- **Verified facts:** Box account reports 10 GiB capacity and 0 bytes used. The parent folder and seven subfolders exist; parent and subfolders returned zero collaborations, and parent metadata returned no current shared link. ChatGPT-to-Box binary attachment upload is limited to 50 MB.
+- **Limitations:** No backup artifact has been created or uploaded. The final archive size, chunking/transfer path and retrieval/decryption rehearsal remain unverified. Box selection does not approve a production export or waive the exact manifest, zero-cost, encryption, restore and rollback gates.
+- **Status:** ACTIVE — independent-retention destination selected; transfer not yet implemented or tested.
