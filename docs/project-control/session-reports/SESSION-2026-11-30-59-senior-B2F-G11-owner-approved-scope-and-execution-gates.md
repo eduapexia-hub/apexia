@@ -108,3 +108,8 @@ The earlier end-of-session note recorded ed4f96c4f0a7594059db1779eb5a500d9865198
 ## Supabase organization metadata correction — 2026-11-30
 
 The initial get_organization request used the organization slug rather than its ID and returned a permission error. Repeating with the exact organization ID returned by get_project succeeded: organization apexia, ID wuybwxrpvosubgrekkdt, plan=free. list_projects returned exactly the production project and apexia-b2f-validation. This corrects the earlier permission-error statement. Organization-wide Storage usage/quota headroom is still not included in the returned metadata, so it remains unverified. No project, bucket, setting or billing change occurred.
+
+
+## Final closeout SHA correction — after Supabase organization verification
+
+Subsequent read-only organization verification and control-record corrections completed after the previous SHA note. The final substantive project-control content head was verified from the candidate branch commit history as **2e3f432755c21a05b09b6fc59fcaa2887bb18505**. This report-only addendum is archival bookkeeping; it makes no application, workflow, database, credential, billing, Storage or deployment change.
