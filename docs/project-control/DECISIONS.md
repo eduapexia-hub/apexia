@@ -310,3 +310,12 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Reason:** establish harmless runtime facts before any state-changing operation and avoid treating free notebook compute as an unrestricted hosted server.
 - **Status:** ACTIVE — preflight artifact only.
 - **Evidence:** Session 64 report; official Colab FAQ and Kaggle Notebooks documentation.
+
+## D-B2F-G11-006 — Neon Free is a synthetic-test candidate only
+
+- **Date:** 2026-11-30
+- **Authority:** Senior working decision based on official Neon documentation; no owner approval for a Neon project or production-data transfer has been given.
+- **Decision:** Treat Neon Free as a candidate for a synthetic-only PostgreSQL 17.12 restore capability test. Do not create a Neon project or transfer production/validation data until provider connection, account/plan limits, security/privacy review and separate explicit owner authorization are complete.
+- **Rationale:** Published Free quotas and PG17.12 support may provide an isolated restore engine without GitHub Actions or consuming Supabase project slots. Neon is not Supabase and cannot validate managed Auth, Storage, Realtime, Edge Functions, secrets or the Supabase control plane.
+- **Alternatives:** Colab/Kaggle remain unvalidated notebook candidates; Actions remains blocked by the owner's $0 usage stop; live validation and PRoot remain prohibited as restore routes.
+- **Status:** ACTIVE — candidate only; no resource or data created/transferred.
