@@ -120,3 +120,8 @@ Owner reiterates GitHub and Supabase are personal/free-tier accounts with no pay
 ## Senior Session 56 addendum — G-11 backup/restore design (2026-11-30)
 
 A documentation-only runbook is available at `docs/project-control/B2F_BACKUP_RESTORE_DESIGN.md`. It defines the evidence bundle for G-11 PASS but does not satisfy any execution gate. Stage A production catalog inventory/export manifest has not been approved or run; no backup, encryption, independent retention, PostgreSQL 17 restore, rollback or managed-service recovery proof exists. G-11 remains PARTIAL / OPEN / BLOCKED; B2F NOT SEALED; B2G BLOCKED; M5 NOT ACCEPTED.
+
+
+## Senior Session 56 — Stage A query proposal (2026-11-30)
+
+The exact Q1–Q9 metadata-only production catalog query proposal is recorded at `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md`. It is NOT EXECUTED and passes no backup/restore acceptance criterion. Owner approval is required before these queries may be run; approval is scoped only to these queries and not to export, upload, restore or writes. G-11 remains PARTIAL / OPEN / BLOCKED.
