@@ -1,3 +1,13 @@
+## B2G-1 Session 75 — validator and contract design (2026-12-01)
+
+| Evidence | Location | Supports |
+|---|---|---|
+| Offline validator | `app/jobs/_tests/assert-b2g1-data-foundation.mjs` | Read-only identity, edge, endpoint, date, notice join, register membership and JSON/CSV parity checks; execution not yet verified |
+| Regression fixtures | `app/jobs/_tests/fixtures/b2g1-data-foundation.json` | Synthetic CSV quoting/multiline, malformed quote and calendar-date cases |
+| Validator runbook | `docs/b2g/B2G-1_OFFLINE_VALIDATION.md` | Command, safety, coverage and evidence requirements |
+| Proposed v1 data contract | `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` | Current entity/CSV inventory, compatibility/versioning and provenance rules; design only, not approved |
+| Session 75 report | `docs/project-control/session-reports/SESSION-2026-12-01-75-senior-B2G-1-offline-validator-implementation.md` | Implementation scope, exact execution limitation and disposition |
+
 ## B2G-1 Session 74 row-level audit — 2026-12-01
 
 | Evidence | Location | Supports |
