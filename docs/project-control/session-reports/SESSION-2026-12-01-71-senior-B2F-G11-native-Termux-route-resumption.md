@@ -121,4 +121,4 @@ No PostgreSQL 18 package installation, Termux package update/upgrade, source dow
 - PR #12: OPEN / DRAFT / UNMERGED; PR #13 remains separate / OPEN / DRAFT / UNMERGED.
 - Production and validation Supabase: untouched in this session.
 - Start SHA: `a23004c0954fe97d34c7b5b8ff1e1f1e63457237`.
-- End SHA: to be filled after GitHub documentation commits are verified.
+- End SHA after Session 71 documentation updates: `122114309d85df3f5a9183e89adf8755d5f750d6` (verified commit created for the G-11 work-register update; final branch head is subject to PR metadata recheck).
