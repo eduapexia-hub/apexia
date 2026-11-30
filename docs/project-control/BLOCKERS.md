@@ -1,3 +1,10 @@
+## B2G-1 Session 75 — validator execution gate (2026-12-01)
+
+- Added a standalone read-only offline validator and synthetic regression fixtures; documented command and interpretation in `docs/b2g/B2G-1_OFFLINE_VALIDATION.md`.
+- **Execution remains NOT RUN / NOT VERIFIED.** The known exam CSV parity failure remains an expected blocker; no source repair or regeneration was performed.
+- Next: execute against exact candidate SHA with recorded Node version/output/exit code, then resolve provenance, register denominator, department and compatibility/rollback gates. No Actions/Codespaces route used.
+- B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+
 ## B2G-1 Session 74 blockers — 2026-12-01
 
 - **B2G1-F11 (HIGH):** exam JSON/CSV parity fails: 41 field differences across 35 records (stages 25, subjects 12, posts_covered 4). No export regeneration or canonical edit until generator and fixture correction is reviewed.
