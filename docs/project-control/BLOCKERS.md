@@ -190,7 +190,7 @@ Prepared `docs/project-control/B2F_G11_STAGE_A_READ_ONLY_QUERY_PROPOSAL.md` with
 
 ## B2F-BACKUP-001 addendum — 2026-11-30 (Senior Session 58)
 
-The repository was recovered through Session 57; the user-supplied handover ended at Session 53. Supplementary production catalog inventory was collected inside explicit READ ONLY transactions. The inventory reports 12 non-system schemas, 114 relation objects, 46 public/jobs application base tables, eight jobs views, seven installed extensions, 136 routines (13 SECURITY DEFINER), 17 enabled user triggers, 17 custom types and 71 foreign keys. Database size is 37,828,275 bytes (~36 MB); public/jobs base-table storage is ~22 MB.
+The repository was recovered through Session 57; the user-supplied handover ended at Session 53. Supplementary production catalog inventory was collected inside explicit READ ONLY transactions. The inventory reports 12 non-system schemas, 114 relation objects, 46 public/jobs application base tables, eight jobs views, seven installed extensions, 136 routines (13 SECURITY DEFINER), 17 enabled user triggers, 19 custom types and 71 foreign keys. Database size is 37,828,275 bytes (~36 MB); public/jobs base-table storage is ~22 MB.
 
 The object-level classification identifies four public-table FKs to auth.users and the custom auth.users on_auth_user_created trigger calling public.handle_new_user. These dependencies must be resolved before defining an export allowlist. Full inventory: docs/project-control/B2F_G11_PRODUCTION_CATALOG_INVENTORY_2026-11-30.md. The inventory is not owner-approved for export; column-level sensitivity and exact include/exclude decisions remain open.
 
