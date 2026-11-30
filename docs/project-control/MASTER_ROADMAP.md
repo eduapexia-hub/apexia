@@ -1,3 +1,7 @@
+## B2G-1 Session 75 implementation update — 2026-12-01
+
+Added standalone read-only offline validator and synthetic regression fixtures; documented exact invocation and safety boundary. Added a design-only proposed v1 JSON/CSV data contract and compatibility policy. Validator execution is NOT RUN / NOT VERIFIED; known 41-field exam CSV parity failure remains a blocker. No canonical data, generated outputs, schema, DB, production, Actions, billing or deployment changes. B2G-1 IN PROGRESS / NOT ACCEPTED. See `docs/b2g/B2G-1_OFFLINE_VALIDATION.md` and `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`.
+
 ## B2G-1 Session 74 evidence update — 2026-12-01
 
 B2G-1 row-level audit: unique IDs and tested relationship endpoints pass; notice-vacancy joins resolve using notice_key/memo; exam CSV/JSON parity fails (41 field differences); 35 exams and 348 posts lack public source_url; 27 post rows remain marked untraced; WB-DA denominator semantics and department counts remain unresolved; vacancy_post remains empty. B2G-1 IN PROGRESS / NOT ACCEPTED. No canonical data changes. See docs/b2g/B2G-1_ROW_LEVEL_AUDIT_2026-12-01.md.
