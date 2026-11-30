@@ -1,7 +1,7 @@
 # B2F G-11 — Production catalog inventory and export-scope classification
 
 **Observed:** 2026-11-30 (Asia/Kolkata)  
-**Status:** READ-ONLY INVENTORY — NOT AN APPROVED EXPORT ALLOWLIST  
+**Status:** READ-ONLY INVENTORY — OWNER-APPROVED SCOPE RECORDED IN EXPORT MANIFEST  
 **Target:** Supabase production project “apexia Project”  
 **Project ref:** grpljrehqhauydoxvgwx  
 **Region / engine:** ap-northeast-2 / PostgreSQL 17.11.0.018  
@@ -213,3 +213,28 @@ Recovery implications:
 - Whether to preserve the full auth schema (sessions, MFA, SSO and provider state) or only the minimum user/identity data is still a target-specific decision. No Auth rows, password hashes, identities, signing keys or provider secrets were read or exported.
 - This official-doc review does not approve any Auth export. Owner approval of the exact Auth table/data scope and isolated restore method remains required.
 
+
+
+## 7. Owner approval and exact Auth/Storage scope — Session 59 (2026-11-30)
+
+The owner explicitly approved the G-11 export manifest in chat on 2026-11-30. The approved scope is the manifest's public/jobs application data, separate Auth recovery, Storage configuration, extension/cron/Realtime configuration, reviewed roles/RLS/functions/triggers, Edge Function source/configuration recovery and independent encrypted Box retention. Approval does not waive the zero-cost, encryption, key-custody, least-privilege, restore-isolation and rollback gates in §6.
+
+### Auth inventory — read-only metadata
+
+Production information_schema.tables reports 27 Auth base tables and information_schema.columns reports 275 column definitions. Exact table names:
+
+audit_log_entries, custom_oauth_providers, flow_state, identities, instances, mfa_amr_claims, mfa_challenges, mfa_factors, mfa_recovery_code_sets, mfa_recovery_codes, oauth_authorizations, oauth_client_states, oauth_clients, oauth_consents, one_time_tokens, refresh_tokens, saml_providers, saml_relay_states, schema_migrations, scim_tokens, scim_users, sessions, sso_domains, sso_providers, users, webauthn_challenges, webauthn_credentials
+
+Sensitive field names observed in metadata include auth.users.encrypted_password and confirmation/recovery tokens; custom_oauth_providers.client_secret; flow_state authorization/provider tokens; MFA factor secrets and challenge OTP data; refresh/session token material; one-time-token hashes; SCIM token hashes; SAML/OAuth provider configuration; WebAuthn credentials and challenge state. No values were read.
+
+**Approved archival scope:** include the full 27-table Auth schema snapshot only inside the encrypted archive, subject to a compatible direct PostgreSQL export/restore path. Keep raw Auth artifacts encrypted end-to-end. Do not emit Auth values in logs, reports or ChatGPT.
+
+**Restore policy:** restore user UUIDs, identities and required MFA/WebAuthn state under the approved isolated recovery procedure. Treat sessions, refresh tokens, flow states, challenges, one-time tokens, OAuth authorizations/client states and SAML relay states as ephemeral; do not reactivate them on a recovered project. Plan forced reauthentication. Provider/SCIM client secrets and project signing keys must be reissued/reconfigured through their owning consoles; do not automatically replay archived secret values into a destination.
+
+### Storage inventory — read-only metadata
+
+Production has one bucket: resources, public=true, maximum object size 20,971,520 bytes (20 MiB), allowed MIME types application/pdf, image/png, image/jpeg and image/webp. Exact count query returned one bucket and zero rows in storage.objects. Four Storage object policies were observed: resources_storage_read (SELECT for bucket resources), resources_storage_write (INSERT restricted by is_owner_admin()), resources_storage_update (UPDATE restricted by is_owner_admin()) and resources_storage_delete (DELETE restricted by is_owner_admin()). Policy definitions are configuration evidence, not object content.
+
+### Execution status
+
+No export, row dump, secret-value scan, encryption, checksum, upload, restore or rollback has occurred. GitHub Actions remains prohibited until the account's $0 hard-stop/budget control and remaining included compute/artifact headroom are verified. The connected Supabase organization details call returned a permission error, so current organization-wide Storage headroom is not independently verified. Do not create a staging bucket or new project. Production remains read-only.
