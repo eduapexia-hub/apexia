@@ -207,3 +207,12 @@ Auth table scope, identity/session/MFA preservation, destination compatibility a
 ### Session 58 — owner-review export manifest prepared
 
 The proposed object-level export scope is now written in B2F_G11_EXPORT_MANIFEST_PROPOSAL.md. It separates public/jobs application data, sensitive Auth migration, Storage configuration/objects, extension-owned schemas, cron schedules, Vault secrets, roles/RLS, functions and managed-service configuration. The proposal is NOT APPROVED FOR EXPORT. Do not run any dump, row-value scan, credential change, Actions workflow or upload until the owner approves the exact scope and the zero-cost/export/crypto/restore preconditions pass.
+
+
+### Senior Session 59 — owner-approved scope and exact managed-service metadata
+
+Owner approval of the export scope is recorded in D-B2F-G11-002 and B2F_G11_EXPORT_MANIFEST_PROPOSAL.md. Production Auth has 27 base tables / 275 columns; the full encrypted snapshot is in scope. Do not reactivate ephemeral sessions, refresh tokens, flow states, challenges, one-time tokens, OAuth authorization/client state or SAML relay state during restore; plan forced reauthentication. Provider/SCIM credentials and signing keys must be reissued/reconfigured.
+
+Production Storage has one public bucket, resources, with a 20 MiB max object size, PDF/PNG/JPEG/WebP allowlist and zero objects. Four bucket-scoped object policies are documented in the inventory/manifest. No Storage object bytes or names were read.
+
+No backup/export has begun. GitHub Actions remains blocked until a hard $0 stop and current usage/headroom are verified. Supabase organization-wide Storage quota remains unknown because the organization details call was denied. No new bucket/project or production role/grant change. Do not retry the previously failed Android Codespaces/PRoot PostgreSQL-server route; continue designing a PG17 client-only export and a separate isolated restore environment.
