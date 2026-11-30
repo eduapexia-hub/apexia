@@ -273,3 +273,8 @@ Connected Box identity is active; profile reports 10 GiB total storage and 2,431
 
 
 Session 68 follow-on: official Colab FAQ/TOS indicate a private, actively used native-client notebook (without Docker/server/tunnel/proxy/background worker) is not expressly prohibited, but free runtime limits are dynamic and VMs are ephemeral. Keep notebooks private, do not save/share outputs, do not mount Drive for project data, and do not use Colab AI with project material. Production-data processing on Google requires a separate privacy review and explicit approval. Box manifest template created in 06-Recovery-Documentation (file id `2624875269099`); placeholders only.
+
+
+## Senior Session 72 — G-11 deferral and safe preservation (2026-12-01)
+
+Owner-directed disposition: G-11 is DEFERRED / OPEN / NOT SEALED due to the lack of a verified, mobile-usable, zero-cost PostgreSQL 17 export/restore route. The acceptance gate is not waived. Existing preservation is documentation/source evidence only: production catalog metadata inventory, repository migrations and Edge Function source, RLS/grant/policy/routine/trigger/cron metadata, export manifest proposal, restore design, Box recovery documentation and Neon synthetic-only snapshot rehearsal. No production row data, Auth values, Storage bytes, credentials, secrets or binary archive are independently backed up. Box remains documentation-only and is not immutable retention. No export, encryption, checksum, DB write, upload of database data, restore, rollback, Actions run, billing/resource change, merge or deployment occurred. B2F NOT SEALED; M5 NOT ACCEPTED. Session 72 report: `session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md`.
