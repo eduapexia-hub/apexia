@@ -1,3 +1,14 @@
+## Session 83 — B2G-1 current blocker disposition (2026-12-01)
+
+- F03 HIGH: six PSC exam content/cycle corrections proposed; full 35-exam semantic review and owner approval remain.
+- F07 HIGH: authority-role model/edge proposal prepared; co-op bank MSCWB→WEBCSC, KPS WBSSC→PSC, GP/PS, power JE/OE and High Court portal roles require cycle-scoped disposition.
+- Post provenance: external ledger 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six/27 internal-untraced co-operative roles still have no external source record; all 348 public source_url fields null. Special-education original WBSSC notice now recovered, but generic row still requires split from WBBPE primary stream.
+- F04/F10: department count populations and hidden 238-row post_department endpoints remain unreconciled; departments withheld.
+- F05: 12 candidate vacancy_post edges/seven candidate new post identities not applied; two official attachments unreadable.
+- F16: notice public_state semantics/freshness unresolved.
+- F15: guarded exporter and enhanced validator await owner-run Termux checks on pinned SHA.
+- Data contract, consumer compatibility, trust/evidence and rollback gates remain open.
+
 ## Session 81 — remaining B2G-1 acceptance blockers (2026-12-01)
 
 - F03 HIGH: six PSC exam cycle/content rows require source-backed corrections; full 35-exam audit still open.
