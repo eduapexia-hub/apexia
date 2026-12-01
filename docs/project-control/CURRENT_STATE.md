@@ -1,3 +1,7 @@
+### Session 141 project-control integrity check
+
+WORK_REGISTER.csv formatting was repaired for four malformed legacy rows; no data/status values changed. RFC4180-aware parse now returns 28 data rows, 11 fields per row, zero malformed rows. Session 141 report records the correction.
+
 ## Senior Session 141 — B2G-1 post source proposal revalidation (2026-12-01)
 
 Revalidated all 12 exact rows in the existing post source_url proposal against first-party issuer sources. DCRT, WBSSC, three WBCSC ads, WBSETCL and WBHIDCO were directly inspected; WBBPE's official indexed PDF text confirms the Primary Assistant Teacher notice but direct PDF retrieval timed out. Upper Primary is supported by statutory Rules 2025, not a current recruitment notice. No canonical rows changed. Exact 12-field patch and v1 field semantics still require explicit owner approval. All 348 canonical post source_url values remain null. Report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md. Session 140 freshness runtime PASS and Session 135 validator/parity applicability remain as recorded.
