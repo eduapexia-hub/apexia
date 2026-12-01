@@ -1,3 +1,10 @@
+## Session 152 — F15 static CSV exporter gate (2026-12-01)
+
+- **PASS:** exact-candidate owner-run `static-csv.mjs --check`; five projections byte-identical (authorities 44,915 B; exams 13,298 B; posts 19,938 B; notices 2,614 B; registers 2,469 B).
+- **PASS by source review:** check/write mutual exclusion; write requires both `--write` and `--confirm-static-csv-overwrite`; confirmation-only and unknown flags rejected; only five named CSV outputs can be written; imported feed helper does not execute generation on import.
+- Write mode was not run and is not authorised by this review. Normal site build is not read-only.
+- **OPEN:** rollback/recovery rehearsal, snapshot atomicity, external consumer/trust inventory, current Cloudflare preview, independent review and owner acceptance. No gate waived.
+
 ## Session 151 — F03/F07 exact-candidate validation (2026-12-01)
 
 - **PASS:** owner-run Termux validation at exact application/data candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`.
