@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 88)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-88-senior-B2G-1-F16-and-F03-followup.md](SESSION-2026-12-01-88-senior-B2G-1-F16-and-F03-followup.md) | Senior — F16 disposition and F03 source follow-up | Confirmed official Purulia Memo 990 dates and separate Memo 1039 cycle; traced stored state into CSV vs derived UI state; prepared narrow un-applied correction; recovered official PSC MVI Technical 18/2024 indicative ad and calendar distinction. F16 partially resolved; F03 open. |
+
 ## New reports — 2026-12-01 (Sessions 86–87)
 
 | Report | Agent / task | Summary |
