@@ -1,3 +1,9 @@
+## Session 81 authority-role patch proposal
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_AUTHORITY_ROLE_PATCH_PROPOSAL_2026-12-01.md` | Candidate controlled role vocabulary and exact high-risk relation dispositions for coop-bank, KPS, GP/PS, power JE/OE and High Court portal edges; NOT APPLIED pending owner approval. |
+
 ## Session 81 exam content patch proposal
 
 | Evidence | Purpose / status |
