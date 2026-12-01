@@ -1,3 +1,13 @@
+## New report — 2026-12-01 (Session 149)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-149-senior-B2G-1-bounded-closure-review.md](SESSION-2026-12-01-149-senior-B2G-1-bounded-closure-review.md) | Sole Senior — bounded B2G-1 closure review | Reconciles exact-head Termux validation (18 checks, 6 warnings, 0 failures; five CSV projections byte-identical), validates WB-DA patch, classifies remaining mandatory gates and sets a two-round closure plan. No code/canonical mutation; B2G-1 remains unsealed. |
+
+## New report — 2026-12-01 (Session 148)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-148-senior-B2G-1-WBDA-evidence-url-patch.md](SESSION-2026-12-01-148-senior-B2G-1-WBDA-evidence-url-patch.md) | Sole Senior — WB-DA evidence_url patch | Applied exact owner-approved 13-row identity/listing-only evidence_url patch; exact-head runtime validation subsequently passed in Session 149. |
+
 ## New report — 2026-12-01 (Session 147)
 | Report | Agent / task | Summary |
 |---|---|---|
