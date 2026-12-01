@@ -8,8 +8,8 @@ const digest=(b)=>createHash("sha256").update(b).digest("hex");
 export function createFixtureBundle(root){
 mkdirSync(join(root,"tables"),{recursive:true});const tables=[];
 for(const [name,pk] of Object.entries(TABLE_KEYS)){
-const columns=[...pk,"fixture_value"].sort();
-const rows=["fixture-a","fixture-b"].map(s=>{const r={fixture_value:"synthetic-"+s};for(const k of pk)r[k]=name.replaceAll(".","-")+"-"+k+"-"+s;return r;});
+const columns=[...pk].sort();
+const rows=["fixture-a","fixture-b"].map(s=>{const r={};for(const k of pk)r[k]=name.replaceAll(".","-")+"-"+k+"-"+s;return r;});
 rows.sort((a,b)=>{const x=JSON.stringify(pk.map(k=>a[k])),y=JSON.stringify(pk.map(k=>b[k]));return x<y?-1:x>y?1:0;});
 const bytes=Buffer.from(rows.map(canon).join("\n")+"\n","utf8"),file="tables/"+name+".jsonl";writeFileSync(join(root,file),bytes);
 tables.push({name,file,columns,primary_key:pk,row_count:rows.length,byte_count:bytes.length,sha256:digest(bytes)});
