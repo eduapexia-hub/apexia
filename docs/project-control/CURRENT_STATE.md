@@ -1,3 +1,9 @@
+## Session 169 — exact-head snapshot guard Cloudflare validation PASS (2026-12-02)
+
+Owner supplied Cloudflare log cloned exact branch HEAD `2e694e281915941b1afcb5e1fda5f452c238538c`. Both pre-build and post-build checks passed: ten committed artifacts matched exact Git blob hashes; each success retained the explicit `NOT_PROVEN_NON_ATOMIC` limitation. Next.js 15.5.29 compile/lint/types, 1,300 static pages/export, R18, gallery, editable reasoning export 88/88, asset validation and publication all passed. Cloudflare uploaded 2,593 files (863 already present) and reported deployment success. npm audit reported 8 advisories (1 moderate, 7 high); no forced fix/dependency change.
+
+This closes the Session 168 snapshot-integrity runtime gate and confirms the branch preview build/deployment at this SHA. It does **not** prove atomic source-database consistency, clean-checkout generation reproducibility, or rollback/recovery. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Data provenance, F03/F07, departments/vacancy relationships, external consumers, recovery rehearsal, independent review and owner acceptance remain open. See Session 169 report.
+
 ## Session 168 — snapshot integrity guard implemented; runtime pending (2026-12-02)
 
 Implementation checkpoint `29adb73df30886555cc1fba5c58b7d43612f851f` adds a ten-artifact Git-blob SHA-1 manifest for the committed public Jobs snapshot, a deterministic validator with a known-object self-test, exact inventory/path/hash checks, and npm build integration both before and after build. The manifest explicitly records `NOT_PROVEN_NON_ATOMIC` and `NOT_REPRODUCIBLE_FROM_CLEAN_REPOSITORY`; it is an integrity baseline, not proof of shared DB snapshot or a generator. Cloudflare runtime validation for this new checkpoint is PENDING; no local Node test was run. Rollback/recovery, clean generation, data semantics, external consumers, independent review and owner acceptance remain open. See Session 168 report.
