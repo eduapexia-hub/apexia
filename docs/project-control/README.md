@@ -1,3 +1,7 @@
+## Session 80 addendum — PSC exam content status (2026-12-01)
+
+Six PSC-linked exam records need cycle/content correction; F03 HIGH / OPEN. The evidence-backed review is `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. No canonical exam rows were changed. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+ 
 ## Session 80 addendum — vacancy/post status (2026-12-01)
 
 The seven notices have been reviewed against official sources. A candidate 12-edge vacancy_post mapping and seven new post identities are documented but NOT applied. Two notice attachments remain unreadable; department context conflicts and stale notice-state findings remain open. See `docs/b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
