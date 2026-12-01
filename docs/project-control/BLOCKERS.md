@@ -1,3 +1,10 @@
+## Session 152 — F15 exporter safety disposition (2026-12-01)
+
+- **F15 read-only parity: PASS** at candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`; all five CSV projections byte-identical in owner-run `--check`.
+- **F15 write guard: PASS by source review.** Write requires both explicit flags; no write-mode invocation was made and no regeneration is authorised.
+- **Rollback/recovery remains OPEN / NOT TESTED.** PR #15 remains unmerged; no scratch-branch revert rehearsal has been performed.
+- Snapshot atomicity, external consumer/trust, current-head Cloudflare preview, independent review and owner acceptance remain open. B2G-1 NOT SEALED.
+
 ## Session 151 — exact-HEAD validation update (2026-12-01)
 
 - **F03/F07 implementation validation: CLOSED / PASS** for candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. Owner-run syntax, focused contract, five CSV parity, freshness, full validator (20 pass / 6 warnings / 0 failures), 688-page build and five generated HTML assertions all passed. See Session 151 report.
