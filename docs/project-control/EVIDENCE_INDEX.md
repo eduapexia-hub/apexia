@@ -1,3 +1,15 @@
+## Session 113 — High Court / district judiciary evidence (2026-12-01)
+
+- High Court at Calcutta Notification 6785-RG (01-08-2024), 291 Appellate/Original Side LDA posts, three-phase scheme: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994.
+- Notification 8310-R(R&M) (13-09-2024), Phase-I date 29-09-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338.
+- Provisional answer key and confirmation Phase-I held: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12578.
+- Notification 306-R(R&M) (15-01-2025) final answer key/results: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/13199.
+- Notification 422-R(R&M) (18-01-2025), 2,947 candidates eligible for Phase-II: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/13237.
+- City Civil Court Calcutta Employment Notification 02-2025, LDA and Summon Bailiff: https://cdnbbs.s3waas.gov.in/s3ec056915849303a3fe93657587cb9c46/uploads/2025/01/2025012984.pdf.
+- City Civil Court Employment Notification 01-2024 Stenographer/Group-D exam date notice: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12397.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md`.
+
 ## Session 112 — municipal SAE 2023 evidence (2026-12-01)
 
 WBMSC issuer-authored signed notice copy dated 18-03-2023, Ads 01/2023 SAE Civil (67 KMC posts), 02/2023 SAE Electrical (10) and 05/2023 SAE Mechanical (10): OMR written 200 (100 MCQs × 2, 2h, −1 wrong) + Personality Test 40; final merit combined; AICTE-approved diploma-level branch-specific syllabus; no GK. Third-party mirror: https://blogmedia.testbook.com/blog/wp-content/uploads/2023/04/wbmsc-recruitment-8de961a0.pdf. First-party source URL not recovered; do not set canonical source_url from mirror.
