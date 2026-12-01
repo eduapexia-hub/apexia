@@ -1,5 +1,16 @@
 
 
+## Senior Session 116 — WBHRB recruitment cycle separation (2026-12-01)
+
+### Staff Nurse Grade-II (GNM), Advt. R/Staff Nurses, Gr. II/GNM/7/2025 (07-08-2025)
+Issuer-authored 9-page ad copy: initial marks distribution Academic 75 + healthcare experience 10 + Interview 15; no initial written marks. Advertisement expressly reserves Board discretion to hold written/CBT later for shortlisting or overall performance list and says distribution may change. Subsequent notices establish CBT actually held 31-12-2025 and 01-01-2026; Memo 179 (30-01-2026) scorecard contains raw marks /100, pro-rated raw /85 and normalized marks; Memo 278 (16-02-2026) confirms interview shortlist based on CBT. Bengali/Nepali spoken/written ability tested by dictation on interview date; failure excludes interview evaluation. Thus specific 2025 GNM cycle used CBT and an 85-point normalized score before interview; not a generic conditional written-test template. Third-party copies: https://examfinder.in/wp-content/uploads/2025/08/download-wbhrb-5018-staff-nurse-grade-ii-gnm-recruitment-2025-notification.pdf ; https://www.scribd.com/document/983516896/notice-695cc3e3ba413-1 ; https://cdn.testbook.com/1769841346977-notice_697cc3e9844bb.pdf/1769841349.pdf ; https://www.scribd.com/document/1005944080/notice-6992bf38772f5.
+
+### Pharmacist Grade III, Advt. R/Pharmacist Grade III/10/2023 (24-03-2023)
+Issuer-authored 8-page notice copy: direct recruitment; base marking Academic 75 (HS Science 60; B.Pharm 15 or D.Pharm 13 as specified) + relevant A-category Pharmacist experience 10 + interview 15; written marks 0 in initial pattern. Board may hold preliminary examination if many applications for shortlisting; later notice permits shortlisting based on academic score, written test if later decided, or both, and may alter distribution if written test held. Source: https://pharmastuff.org.in/wp-content/uploads/2023/03/WPHRB-Pharmacist-Grade-III-recruitment-Notification.pdf.
+
+Current `hrb-services` merges Staff Nurse, Medical Officer, Pharmacist, Homoeopathic MO and Physiotherapist into a single generic written-if-high-applications/interview scheme and degree-plus-GK subjects. No universal GK paper evidenced; different HRB cycles have distinct selection rules. Medical Officer, Homoeopathic MO and Physiotherapist remain unreviewed. No canonical changes/runtime tests. All recovered notices are third-party hosted; original official archive files remain outstanding.
+
+
 ## Senior Session 115 — power utility cycles (2026-12-01)
 
 ### WBSETCL REC/2026/04 (23-11-2026), first-party
