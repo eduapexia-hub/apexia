@@ -1,3 +1,7 @@
+## Senior Session 84 — B2G-1 legacy register CSV serializer correction (2026-12-01)
+
+Compared the M1b committed register CSV with current JSON and the M4 legacy serializer reproduction. Implemented Python-style JSON comma/colon spacing in the guarded exporter; validator now uses the shared serializer and exact cell comparison, with an explicit array-spacing fixture assertion. Code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`. PR #15 verified OPEN / DRAFT / UNMERGED. Runtime syntax/exporter/fixtures/full validator NOT RUN; updated Termux handover. No canonical data or generated outputs changed. B2G-1 NOT ACCEPTED; B2G-2 blocked. Report: `session-reports/SESSION-2026-12-01-84-senior-B2G-1-legacy-register-csv-serializer.md`.
+
 ## Senior Session 83 — original special-education source and pinned validation (2026-12-01)
 
 Recovered original WBSSC special-education notice Memo 1702/7002/CSSC/ESTT/2025 dated 09-09-2025; generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. External ledger remains 21/27 records: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six no-source co-operative posts. Pinned enhanced validator/static exporter four-file overlay to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner-run Termux check pending. 12-row post source_url, six-exam content and authority-role proposals remain NOT APPLIED. No canonical data changes. Report: `session-reports/SESSION-2026-12-01-83-senior-B2G-1-original-special-education-source-and-pinned-validation.md`.
