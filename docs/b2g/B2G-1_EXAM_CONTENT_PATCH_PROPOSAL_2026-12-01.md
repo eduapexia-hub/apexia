@@ -1,0 +1,43 @@
+# B2G-1 — Exam content and cycle patch proposal
+
+**Status:** PROPOSAL ONLY / NOT APPLIED  
+**Evidence base:** `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`  
+**Scope:** Six PSC-linked exam records flagged F03 HIGH / OPEN.
+
+## Proposed changes
+
+| Current slug | Proposed treatment | Evidence-backed correction | Remaining qualification |
+|---|---|---|---|
+| `sae-psc` | Retain stable slug; correct display name and content. | Rename to **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**. Written exam: one 200-mark, two-hour paper covering engineering subjects only; interview 100 marks. Remove unsupported GK/English from written subjects. | Preserve branch-specific syllabi and exact advertisement 09/2022 link. |
+| `mvi` | Split into cycle-specific records; do not merge streams. | Candidate records: **Motor Vehicles Inspector (Non-Technical), 2019** (Advt. 32/2019) and **Motor Vehicle Inspector (Technical), 2024** (Advt. 18/2024). | Agree new stable slugs and historical alias handling; retrieve exact 2024 scheme before populating detailed subjects/stages. |
+| `icds-supervisor` | Retain stable slug only if it represents the 2019 cycle; otherwise create cycle-specific slug. | Rename/scope to **ICDS Supervisor (Female Only) Recruitment Examination, 2019 (for AWWs/CWs)**. Official evidence supports written examination and viva-voce; generic prelims/mains sequence is not established by the sources reviewed. | Confirm exact stage wording from original notification before edit; do not infer a prelims/mains sequence. |
+| `kps` | Preserve the 2016 cycle and correct exam scheme; redesign authority edges only after role vocabulary approval. | Written test 150 marks: Part I 120-mark MCQ with negative marking; Part II 30-mark précis from an English passage; interview. Original recruitment/conducting body was WBSSC; PSC later finalized the recruitment. | Requires cycle-scoped authority roles; do not add/change `exam_authority` edges until role taxonomy and exact owner-approved diff are settled. Remove unsupported “Agriculture Science” subject variant unless original notice confirms it. |
+| `misc-services` | Keep cycle-specific 2024 content separate from older cycles. | For **Miscellaneous Services Recruitment Examination, 2024** (Advt. 13/2024), stage sequence is Preliminary Objective, Final Conventional Written, Personality Test. The detailed ad lists 19 post categories: Assistant Child Development Project Officer; Disaster Management Officer/Block Disaster Management Officer; Block Youth Officer/Municipal Youth Officer/Borough Youth Officer; Block Welfare Officer/Welfare Officer; Inspector, Backward Classes Welfare; Assistant Agricultural Marketing Officer (Administrative); Assistant Programme Officer; Controller of Correctional Services; Inspector of Agricultural Income Tax; Consumer Welfare Officer; Savings Development Officer; posts in West Bengal Subordinate Labour Service; Auditor of Co-operative Societies; Assistant Auditor, Board of Revenue; Extension Officer, Mass Education Extension; Lady Extension Officer, Mass Education Extension; Assistant Controller of Correctional Services; Investigating Inspector; Revenue Inspector. | Preserve older cycle post lists in separate cycle records rather than mixing them into 2024. |
+| `forest-service` | Correct the combined service title; do not guess post coverage. | Rename to **West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service Examination, 2018** (Advt. 14/2018). | Original detailed advertisement is still required to confirm whether “Deputy Conservator” is a direct-entry post; retain post coverage as review-required until verified. |
+
+## Primary sources
+
+- SAE / Junior Engineers Advt. 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement
+- SAE official scheme: https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement
+- MVI Non-Technical Advt. 32/2019 syllabus: https://psc.wb.gov.in/Download?param1=An_20200911142417_32_2019syllabus.pdf&param2=advertisement
+- MVI Technical Advt. 18/2024: https://psc.wb.gov.in/notification_announcement.jsp
+- ICDS Female Only AWW/CW notice: https://psc.wb.gov.in/Download?param1=An_20231228153933_CorriICDS281223.pdf&param2=advertisement
+- ICDS final recommendation: https://psc.wb.gov.in/Download?param1=20240412162452_ICDSpromo2.pdf&param2=advertisement
+- KPS WBAT judgment: https://www.wbat.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf
+- KPS PSC final result: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf
+- Miscellaneous Services detailed Advt. 13/2024: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement
+- Forest Service 2018 combined service title: https://psc.wb.gov.in/recommendation.jsp and https://psc.wb.gov.in/Interview_PT.jsp
+
+## Preconditions before applying
+
+1. Owner explicitly approves the exact exam-content patch.
+2. Confirm whether the data contract should add an explicit `cycle_year` / `advertisement_no` field or use separate cycle-specific rows; the existing v1 contract remains DESIGN ONLY / NOT OWNER-APPROVED / NOT ENFORCED.
+3. Approve stable slugs and alias/backward-compatibility treatment for the MVI split and any ICDS cycle-specific row.
+4. Approve an authority-role vocabulary before any KPS relation changes; do not encode original conducting and successor/finalising roles as duplicate `conducting` edges.
+5. Confirm the exact original ICDS stages and Forest Service post list before applying those fields.
+6. Apply only the approved exam fields/relations on the draft PR branch; run the enhanced offline validator, static CSV `--check`, and relevant consumer compatibility tests on the exact candidate SHA.
+7. Preserve all historical source evidence and avoid changing any unrelated exam, authority, post or vacancy row.
+
+## Safety
+
+This is a review artifact only. No canonical `exams.json`, `relations.json`, generated CSV or consumer code has been changed. A general instruction to continue B2G-1 is not treated as approval to mutate canonical exam data.
