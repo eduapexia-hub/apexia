@@ -200,3 +200,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md](SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md) | Sole Senior — F07 power utilities | WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 confirm distinct company recruitment cycles; WBERC is regulator, not conductor. WBSETCL edges missing; exam families overbroad. No canonical changes/tests. |
+
+## New report — 2026-12-01 (Session 128)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md](SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md) | Sole Senior — F07 WBHRB | Current WBHRB site self-identifies wbhealthprotal.org as its only official website; alternate domains remain unverified. Official archive proves separate health-post ads/cycles, not one universal scheme. No canonical changes/tests. |
