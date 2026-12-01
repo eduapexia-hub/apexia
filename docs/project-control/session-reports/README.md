@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md](SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md) | Senior — B2G-1 KPS 2016 authority succession | 2017 repeal Act, WBAT judgment and PSC final result inspected; KPS original WBSSC conductor and PSC successor/finalizer confirmed. PSC detailed Advertisement 14/2018 recovered for Forest Service + Sub-ordinate Forest Service scope/stages. Exact cycle-aware and exam-content proposals documented; no canonical changes or runtime tests. |
+| [SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md](SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md) | Senior — B2G-1 KPS 2016 authority succession | 2017 repeal Act, WBAT judgment and PSC final result inspected; KPS original WBSSC conductor and PSC successor/finalizer confirmed. PSC detailed Advertisement 14/2018 recovered for Forest Service + Sub-ordinate Forest Service scope/stages; PSC 2023/2024 records confirm ICDS Female Only AWW/CW Written->Viva stages. Exact cycle-aware and exam-content proposals documented; no canonical changes or runtime tests. |
 
 ## New report — 2026-12-01 (Session 92)
 
