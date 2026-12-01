@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-01  
 **Branch:** `senior/b2g-1-data-foundation-2026-12-01`  
-**Implementation candidate HEAD:** `5348791b3fbf909a9565492c19ab00d154a0437e`  
+**Implementation candidate HEAD:** `1ce43c36d8c7b52f312878b82c28c1714cb535ab`  
 **PR:** #15 — OPEN / DRAFT / UNMERGED  
 **Owner approval:** received for the F03 family-source and F07 additive cycle-role implementation plan.  
 **Runtime status:** owner-run exact-HEAD validation PENDING.
@@ -53,7 +53,7 @@ Implementation commits:
 `d302052f4dd03c4b9b552d271987e7605fdc087e`,
 `d00c40e036c2830d425bba0d7e09fb729f3a1e66`,
 `70830491f48fd91fe728e679d343464fe2845314`,
-`5348791b3fbf909a9565492c19ab00d154a0437e`.
+`1ce43c36d8c7b52f312878b82c28c1714cb535ab`.
 
 ## 6. Required owner-side validation
 
@@ -64,8 +64,8 @@ set -e
 BRANCH="senior/b2g-1-data-foundation-2026-12-01"
 if [ -n "$(git status --porcelain)" ]; then echo "STOP: checkout is not clean"; exit 1; fi
 git fetch origin "$BRANCH"
-git checkout --detach "5348791b3fbf909a9565492c19ab00d154a0437e"
-test "$(git rev-parse HEAD)" = "5348791b3fbf909a9565492c19ab00d154a0437e"
+git checkout --detach "1ce43c36d8c7b52f312878b82c28c1714cb535ab"
+test "$(git rev-parse HEAD)" = "1ce43c36d8c7b52f312878b82c28c1714cb535ab"
 node --check app/jobs/_gen/exam-contract.mjs
 node --check app/jobs/_gen/build.mjs
 node --check app/jobs/_tests/assert-b2g1-exam-cycle-contract.mjs
