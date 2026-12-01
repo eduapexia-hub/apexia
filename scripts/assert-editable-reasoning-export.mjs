@@ -22,11 +22,17 @@ const oldLayoutAsset = oldLayoutAssets[0];
 
 function mainMarkup(html, label) {
   const mains = [...html.matchAll(/<main\b[\s\S]*?<\/main>/gi)].map((match) => match[0]);
-  // The root app/loading.tsx fallback is also a <main>. Compare the actual
-  // subject-page landmark, not that transient loading shell.
-  const lessonMain = mains.find((main) => main.startsWith('<main class="mx-auto max-w-6xl px-4 pt-6 pb-16">'));
-  if (!lessonMain) throw new Error(`No subject lesson main element found in ${label}; found ${mains.length} main element(s).`);
-  return lessonMain;
+  // app/loading.tsx contributes a transient <main>. Select the stable,
+  // source-owned landmark for either archived route type: subject index
+  // (max-w-6xl) or individual lesson (max-w-3xl).
+  const contentMain = mains.find((main) =>
+    main.startsWith('<main class="mx-auto max-w-6xl px-4 pt-6 pb-16">') ||
+    main.startsWith('<main class="mx-auto max-w-3xl px-4 pt-6 pb-16">')
+  );
+  if (!contentMain) {
+    throw new Error(\`No recognized reasoning content main element found in \${label}; found \${mains.length} main element(s).\`);
+  }
+  return contentMain;
 }
 
 for (const [url] of entries) {
