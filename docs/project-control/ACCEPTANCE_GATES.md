@@ -1,3 +1,7 @@
+## Session 154 follow-on — latest validator candidate (2026-12-01)
+
+WB-DA canonical evidence pointers: 13/13 present. Warning remains OPEN for source qualification (21-name table vs narrative wording that may imply 22 including KMDA; source capture dated 2025-10-10; no proof of current operation or statewide completeness). Validator output correction committed at 58a2eaf439ae357683350ba45bae23c3ee7c91ec. Exact-SHA validation of the changed test file is PENDING; do not claim the previous candidate PASS covers this commit.
+
 ## Session 154 — exact current-tree evidence and remaining gates (2026-12-01)
 
 - **PASS, owner-run local, candidate-to-current-tree applicable:** exam/cycle contract; data-foundation validator (20 checks, 6 warnings, 0 failures); freshness; five CSV projection parity checks; isolated 688-page build; generated About disclosure assertion. Candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`.
