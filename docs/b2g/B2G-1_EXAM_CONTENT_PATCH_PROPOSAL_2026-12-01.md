@@ -1,3 +1,13 @@
+## Session 117 — municipal cycle / F07 proposal (NOT APPLIED)
+
+| Record / cycle | Candidate disposition | Evidence / safeguard |
+|---|---|---|
+| `municipal-mazdoor` — KMC Advt. 04/2025 | Distinct KMC Conservancy Mazdoor cycle; do not use generic all-municipality label or inherit 2020/2022 scheme. | UDMA Order 127(Law), 03-03-2025; one-page issuer-authored ad mirror; official notice and addendum URLs identified but download unavailable. Scheme, marks, syllabus and final application date remain unresolved. |
+| `municipal-mazdoor` — Paribesh Bandhu Advt. 05/2025 | Separate post/recruitment, not a synonym or covered Mazdoor post. | Separate issuer notice copy from prior research; consumer/post taxonomy review required before canonical edit. |
+| F07 KMC cycle roles | `kmcgov-in` employer; `mscwb-org` conducting; `mscwbonline-applythrunet-co-in` application portal; UDMA/DLB requisition route context. | UDMA Order 127 distinguishes municipal corporation requisition via UDMA from municipalities/NAAs via DLB. Do not make UDMA employer/conducting body. Model cycle-specific roles; no blanket role mutation. |
+
+Official UDMA order: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf. WBMSC official notice locator: https://www.mscwb.org/home/download/Y0Fvd1N6NHRWYk51M3lFeDh3MFRhaGVqTmlCZ1hjekliWitqSmZTK1dTYWtXdU1SZ2F3MzdHdUNMZ3lLR0svcWtScXBKNmZiblYwbTMzdGdaV2d0WjJhYlplOUZGRk9mNHo0NG4wVkJMQkJtQ2pyc2trWU04dlE0dUFucnl0Skk%3D. Addendum locator: https://www.mscwb.org/home/download/ZmtRbWdsY1k1UFVWcWxsbWxlWFY1Y2hsbnp1SG9ZaHhsYWduMVoxU2cvenlMaGJhcUs0YmhCK0p1c3BETGYrWVBJYS9pK082eldkRG9vNWZpOWVkZTZCOG00aXVWNzFTcjQ5cko2QjV5T28rZUJVcGpxWDZsVzQ1MzJtUmdCUW0%3D. Download attempts failed; source URLs are locators only, not verified document content.
+
 
 
 ## Session 116 — WBHRB cycle-specific proposal (NOT APPLIED)
