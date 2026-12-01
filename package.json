@@ -8,6 +8,7 @@
     "start": "next start -H 0.0.0.0 -p 3000",
     "check:bundle": "node scripts/check-bundle.mjs",
     "check:routes": "node scripts/check-routes.mjs",
+    "test:b2g1-source-bundle": "node scripts/test-b2g1-source-bundle.mjs",
     "check:b2g1-snapshot": "node scripts/assert-b2g1-snapshot-manifest.mjs"
   },
   "dependencies": {
