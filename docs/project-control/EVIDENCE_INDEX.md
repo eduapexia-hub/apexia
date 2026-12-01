@@ -1,3 +1,10 @@
+## Session 154 — owner-run exact-candidate evidence and current preview (2026-12-01)
+
+- Exact candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` owner Termux run: 7 syntax checks PASS; exam-source/cycle-authority contract PASS; data validator 20 PASS / 6 WARN / 0 FAIL; freshness PASS; five CSV projections byte-identical; isolated build PASS (688 pages, counts match NUMBERS, no dangling relation slugs); About disclosure assertion PASS.
+- Current PR head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`; compare from tested candidate: 8 commits / 8 paths, all documentation/project-control. Application/test/canonical data tree unchanged since tested candidate.
+- Cloudflare preview exact-head bot comment: Build failed. No combined status checks, workflow runs or PR reviews returned. Preview/independent-review gates remain open.
+- WB-DA 13/13 canonical evidence pointers present; qualification warning retained. Six validator warning classes remain substantive/unwaived.
+
 ## Session 154 — WB-DA evidence warning and latest candidate (2026-12-01)
 
 - Session 153 owner-run Termux evidence at 05658d01: contract, 20-check/6-warning validator, freshness, five CSV parity, isolated 688-page build and About assertion PASS.
