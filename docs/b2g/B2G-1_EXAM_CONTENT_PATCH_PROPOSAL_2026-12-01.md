@@ -86,3 +86,14 @@ Proposal only. No canonical row/relationship/source_url changed. Cycle-aware con
 - `jail-warder`: exact Warder/Female Warder 2023 WBPRB scheme verified. Written 90 (GA/GK 25, English 25, Elementary Mathematics 20, Reasoning 10, Computer Literacy 10); PMT/PET qualifying; Interview 10; final merit = written + interview. Preserve 2023 cycle title and service scope. Source: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf.
 
 Evidence-backed refinements only; proposal not applied. No canonical JSON/CSV or source_url changed.
+
+
+## Session 107 modelling addendum — Panchayat, co-operative and municipal cycles
+
+| Current row | Evidence-led proposal (NOT APPLIED) |
+|---|---|
+| `gp-ps` | Replace generic statewide stage/syllabus assumptions with district/drive/post-specific cycle records. P&RD notification I/488949/2024 routes direct recruitment to DLSCs under extant post rules; 5198-PN order defines DLSC composition. Secretary (GP) 2024–25 is one example (MCQ 85 + interview 15), not a template for all GP/PS/ZP roles. |
+| `coop-bank` | Do not present one standard statewide exam. Represent employer/society, post/group, statutory recruitment route, Commission coverage, cycle and notice. WBCS Rules 2011 allow distinct methods; credit-structure entities have their own recruitment policy; Group D selection differs. |
+| `municipal-mazdoor` | Split 2020 and 2025 cycles. 2020 Advt. 11/2020 says written + Personality Test, then qualifying field test; syllabus to follow later, so no subject list verified. 2025 Advt. 04/2025 original scheme not yet recovered. |
+
+Sources and retrieval qualifications: `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. No canonical changes. Requires cycle-aware contract, stable alias/consumer review and exact owner approval before application.
