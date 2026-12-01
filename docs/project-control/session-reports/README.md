@@ -41,3 +41,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md](SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md) | Senior — ICDS and MVI cycle audit | First-party PSC sources distinguish ICDS direct recruitment vs AWW/CW promotion routes and MVI Technical vs Non-Technical cycles; no canonical changes. F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 104)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md](SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md) | Senior — Forest syllabus and SAE/Junior Engineer cycle review | Full PSC-hosted Forest Service 2018 syllabus inspected; cycle subject/syllabus subgap closed. Junior Engineers 09/2022 title and engineering-only scheme reconfirmed. No canonical changes; F03 remains open. |
