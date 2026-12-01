@@ -1,3 +1,7 @@
+## Session 144 — F07 gate measurement (2026-12-01)
+
+Gate 13 remains OPEN. Machine-readable ledger reconciles all 59 current edges with zero mismatches, but only five rows have bounded cycle/alias dispositions and 54/59 remain unbound to exact cycle/notice. Four first-party URLs support two contradicted Panchayat assignments, KPS successor finalisation, and a partial WBSEDCL JE cycle. F07 acceptance still requires exact cycle/notice, source URL, supported role, evidence grade, scope, role-aware consumer migration, legacy `exams.authority_slugs` crosswalk, exact 59-edge disposition and owner approval. No criteria waived.
+
 ## Session 143 — F07 acceptance gate refinement (2026-12-01)
 
 Gate 13 remains OPEN. It now explicitly requires: (a) cycle/notice-scoped authority relationships and exact first-party role evidence; (b) role-aware consumers so portals/regulators/employers/issuers/committees/aliases are not rendered as exam conductors; (c) validator enum/cycle/source/scope checks; (d) coordinated legacy `exams.authority_slugs` compatibility crosswalk; (e) exact 59-edge before/after reconciliation and rollback; (f) owner approval before schema, code or canonical relation mutation. See Session 143 F07 consumer compatibility audit. No criteria waived; F07 HIGH/OPEN.

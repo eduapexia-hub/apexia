@@ -1,3 +1,12 @@
+## Session 144 — F07 59-edge cycle/evidence ledger
+
+- Artifact: `docs/b2g/B2G-1_F07_59_EDGE_CYCLE_EVIDENCE_LEDGER_SESSION144_2026-12-01.csv` and companion README.
+- 59 rows / 15 columns; 59 unique edge keys; exact one-to-one match to canonical relation membership and roles; zero mismatches.
+- 30 evidence artifact pointers verified to exist.
+- Four exact first-party source URLs populated for edges 13, 14, 30 and 41; edge 31 marked alias-only without a relationship URL.
+- Five bounded rows total; 54 remain `UNBOUND_TO_EXACT_CYCLE_OR_NOTICE`.
+- No canonical/code mutation or runtime tests. F07 remains HIGH/OPEN.
+
 ## Session 143 — F07 consumer compatibility audit
 
 - Starting SHA: `13fc5903c37ceb70c04b1d57df3cf54b5568c6df`; substantive audit commit: `48aa21a0d0e54e9de18c630d79854c6b6500cf95`.

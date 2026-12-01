@@ -1,3 +1,7 @@
+## Session 144 — F07 cycle-evidence coverage
+
+The 59-edge machine-readable ledger now makes per-edge evidence gaps explicit. Reconciled 59/59 legacy edges with zero mismatches; 30 evidence artifact pointers resolve. Four exact first-party URLs support bounded scope/role dispositions (P&RD DLSC 2024, PSC KPS 2016 finalisation, WBSEDCL MPP/2025/04); KPS PSC legacy domain is alias-only. **54/59 rows remain unbound to exact cycle/notice.** Do not treat candidate cycle IDs or role notes as approved canonical identifiers/roles. Next: exact notice binding for remaining edges and owner-reviewed additive cycle/role contract. See Session 144 ledger and report. No canonical/code changes.
+
 ## Session 143 — F07 consumer compatibility blocker
 
 F07 is blocked not only by cycle/notice evidence but by public consumer semantics. At current code, every `exam_authority` relation is rendered as a conducting body, regardless of role. Authority profiles list all linked exams as “Examinations run”; exam pages render all linked authorities under “Run by”; the conduct directory counts any linked authority. The validator also requires exact parity with legacy `exams.authority_slugs`. A role-string-only change is ineffective and an edge-only deletion breaks parity. Required before canonical migration: owner-approved additive cycle-scoped relation model, role-aware UI/validator, explicit alias handling, legacy crosswalk and rollback. Evidence: `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`. No code/canonical mutation. F07 HIGH/OPEN.

@@ -1,3 +1,7 @@
+## Session 144 — F07 edge evidence ledger (2026-12-01)
+
+A machine-readable 59-edge ledger is now available at `docs/b2g/B2G-1_F07_59_EDGE_CYCLE_EVIDENCE_LEDGER_SESSION144_2026-12-01.csv`, with companion instructions. Exact one-to-one reconciliation against the current canonical `exam_authority` population: 59 rows, 15 columns, 59 unique keys, zero mismatches; 30 evidence artifact pointers resolve. Four first-party source URLs support bounded evidence for edges 13, 14, 30 and 41; edge 31 is alias-only; 54 rows remain unbound to exact cycle/notice. No canonical/code change. Gate 13 remains OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.
+
 ## Session 143 — F07 consumer compatibility gate (2026-12-01)
 
 Read-only audit of `app/jobs/_gen/build.mjs` and `assert-b2g1-data-foundation.mjs` confirms every current `exam_authority` edge is treated as a conducting body in directory/profile/exam detail output; relation.role is ignored. The validator enforces legacy membership parity with `exams.authority_slugs` but not role vocabulary or cycle/notice evidence. Therefore role-aware UI, validator, additive cycle-scoped contract, alias model and legacy crosswalk must be reviewed together before F07 canonical changes. New evidence: `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`. No code/canonical mutation. Gate 13 remains OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.

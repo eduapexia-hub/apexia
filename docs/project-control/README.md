@@ -1,3 +1,7 @@
+# Current B2G-1 checkpoint — Session 144 (2026-12-01)
+
+Branch `senior/b2g-1-data-foundation-2026-12-01`; final substantive ledger SHA `d448ebf34385d02ed307539881460130d0eacc7c`; PR #15 OPEN / DRAFT / UNMERGED. F07 59-edge cycle/evidence ledger created and reconciled: 59 rows, 15 columns, 59 unique keys, zero mismatches to canonical edges; 30 evidence pointers resolve. Four first-party URLs are attached to bounded edge evidence; edge 31 is alias-only; 54/59 rows remain unbound to exact cycle/notice. No canonical/code changes or runtime tests. F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED/OPEN/NOT SEALED; M5 NOT ACCEPTED. See Session 144 report.
+
 # Current B2G-1 checkpoint — Session 143 (2026-12-01)
 
 Branch `senior/b2g-1-data-foundation-2026-12-01`; substantive F07 audit commit `48aa21a0d0e54e9de18c630d79854c6b6500cf95`; PR #15 OPEN / DRAFT / UNMERGED. Session 143 confirms the 59-edge role problem is also a consumer problem: all `exam_authority` memberships are rendered as conducting bodies regardless of `role`; validator enforces legacy `exams.authority_slugs` parity. Role-aware consumers, cycle/notice schema and migration crosswalk must be approved and designed together. New audit: `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`. No canonical/code changes or tests. F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED/OPEN/NOT SEALED; M5 NOT ACCEPTED.

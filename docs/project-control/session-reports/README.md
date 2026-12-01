@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 144)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-144-senior-B2G-1-F07-59-edge-cycle-evidence-ledger.md](SESSION-2026-12-01-144-senior-B2G-1-F07-59-edge-cycle-evidence-ledger.md) | Sole Senior — F07 59-edge cycle/evidence ledger | Created 59-row machine-readable ledger; zero mismatch to canonical edges; 4 first-party source URLs; 54/59 still unbound to exact cycle/notice. No canonical mutation. |
+
 ## New report — 2026-12-01 (Session 143)
 | Report | Agent / task | Summary |
 |---|---|---|
