@@ -48,3 +48,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md](SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md) | Senior — Forest syllabus and SAE/Junior Engineer cycle review | Full PSC-hosted Forest Service 2018 syllabus inspected; cycle subject/syllabus subgap closed. Junior Engineers 09/2022 title and engineering-only scheme reconfirmed. No canonical changes; F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 105)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md](SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md) | Senior — Primary TET eligibility semantics | WBBPE Primary TET-2022 confirmed as eligibility-only; Upper Primary TET row conflates eligibility with SLST recruitment. No canonical changes; F03 remains open. |
