@@ -50,11 +50,39 @@ for (const [url] of entries) {
   const archivedMain = mainMarkup(archived, archivedPath);
   const generatedMain = mainMarkup(generated, generatedPath);
 
-  // This lesson was already present in editable source before the preserved
-  // production snapshot, but was added after that snapshot was captured.
-  // Permit only this documented additive card on the subject index: remove
-  // that exact anchor for comparison. The rendered site and lesson route are
-  // unchanged; all archived bytes must still match after this one delta.
+  // Two exact, pre-existing content deltas are documented by commit
+  // cae1afd453d5a6ed827cd063983f9373742ad8a4 in lib/lessons.ts. That commit
+  // removed an unsupported "90%" frequency claim and a rushed heuristic,
+  // replacing them with qualified rule-testing guidance. Normalize only
+  // those exact archived strings; fail closed if any expected old string is
+  // missing or duplicated. The generated source remains untouched.
+  const documentedNumberSeriesEdits = [
+    [
+      "A number series is just a hidden rule. First check differences, then multiplication, then squares/cubes. 90% of exam series use only these three ideas.",
+      "A number series may follow different rules. Try differences, multiplication or squares, then check your candidate against every given term.",
+    ],
+    [
+      "Mixed patterns like ×2+1 are very common: 2, 5, 11, 23 (×2+1) → next 47.",
+      "One possible mixed pattern is ×2+1: 2, 5, 11, 23 (×2+1) → next 47.",
+    ],
+    [
+      "💡 Trick: Growth slow = add. Growth fast = multiply. Numbers exploding = squares/cubes. Decide in 3 seconds!",
+      "💡 Try differences, multiplication or powers as candidates. Growth alone does not prove a rule; check every term and take the time you need.",
+    ],
+  ];
+  let comparableArchivedMain = archivedMain;
+  if (url === "/learn/reasoning/number-series/number-series-basics.html") {
+    for (const [oldText, approvedText] of documentedNumberSeriesEdits) {
+      const occurrences = comparableArchivedMain.split(oldText).length - 1;
+      if (occurrences !== 1) {
+        throw new Error("Expected exactly one archived occurrence of a documented Number Series content revision on " + url + "; found " + occurrences + ".");
+      }
+      comparableArchivedMain = comparableArchivedMain.replace(oldText, approvedText);
+    }
+  }
+
+  // The subject index has one known additive lesson absent from the archive.
+  // Remove only that exact card from the generated comparison; require one.
   const additiveLessonPattern = /<a class="card-gold flex items-center gap-3 p-4" href="\/learn\/reasoning\/rx-nonverbal-lab\/counting-squares-and-line-segments-r8">[\s\S]*?<\/a>/g;
   let comparableGeneratedMain = generatedMain;
   if (url === "/learn/reasoning.html") {
@@ -65,19 +93,19 @@ for (const [url] of entries) {
     comparableGeneratedMain = generatedMain.replace(additiveLessonPattern, "");
   }
 
-  if (archivedMain !== comparableGeneratedMain) {
+  if (comparableArchivedMain !== comparableGeneratedMain) {
     let offset = 0;
-    while (offset < archivedMain.length && offset < comparableGeneratedMain.length && archivedMain[offset] === comparableGeneratedMain[offset]) offset++;
+    while (offset < comparableArchivedMain.length && offset < comparableGeneratedMain.length && comparableArchivedMain[offset] === comparableGeneratedMain[offset]) offset++;
     const context = (value) => value.slice(Math.max(0, offset - 180), Math.min(value.length, offset + 260));
     const generatedMains = [...generated.matchAll(/<main\b[\s\S]*?<\/main>/gi)].map((match) => match[0]);
     const exactArchivePresent = generated.includes(archivedMain);
     throw new Error([
-      "Rendered lesson content differs from the preserved production baseline after accounting for the one documented additive lesson: " + url,
-      "First differing character in comparable main: " + offset + "; archived length: " + archivedMain.length + "; comparable generated length: " + comparableGeneratedMain.length + "; rendered generated length: " + generatedMain.length + ".",
+      "Rendered lesson content differs from the preserved production baseline after exact documented content deltas: " + url,
+      "First differing character in comparable main: " + offset + "; normalized archived length: " + comparableArchivedMain.length + "; comparable generated length: " + comparableGeneratedMain.length + "; rendered generated length: " + generatedMain.length + ".",
       "Generated document length: " + generated.length + "; main elements found: " + generatedMains.length + "; main lengths: " + generatedMains.map((main) => main.length).join(", ") + ".",
-      "Archived main occurs verbatim in full generated document: " + exactArchivePresent + ".",
+      "Unmodified archived main occurs verbatim in full generated document: " + exactArchivePresent + ".",
       "Generated main opening tags: " + generatedMains.map((main) => main.slice(0, 180)).join(" | ") + ".",
-      "ARCHIVED MAIN: " + JSON.stringify(context(archivedMain)),
+      "NORMALIZED ARCHIVED MAIN: " + JSON.stringify(context(comparableArchivedMain)),
       "COMPARABLE GENERATED MAIN: " + JSON.stringify(context(comparableGeneratedMain)),
     ].join("\n"));
   }
