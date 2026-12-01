@@ -122,3 +122,8 @@ The current Board site https://wbhealthprotal.org/ labels itself 'Only Official 
 ## Consequence for F07
 
 PSC legacy alias is now supported as a distinct legacy-host provenance record but not a second authority; WBBPE alias remains unresolved due exact-domain spelling mismatch; WBSSC old host is confirmed as an official notice host for specific cycles, not a second conductor; WBHRB's alternate host remains unresolved because source evidence conflicts. These findings refine the provisional edge matrix only. No canonical authority or relation row was changed.
+
+
+## Session 130 — WBMSC employer and cycle boundary addendum
+
+UDMA Order 127(Law)/UDMA, 03-03-2025, confirms WBMSC's statutory remit for covered ULB/Development Authority recruitment and distinguishes requisition routes: municipalities/Notified Area Authorities through DLB; Municipal Corporations/Development Authorities through UDMA. It describes examination conduct “where necessary,” so the matrix must not infer a universal written-test format. Issuer-authored Ads 09/2025 (NKDA), 12/2025 (Changrabandha Development Authority) and 02/2026 (13 Development Authorities) show WBMSC as Commission-level recruiter and the named establishment(s) as employer(s), with advertisement-specific schemes. Ad 09 copy is secondary-mirror hosted; Ads 12 and 02 copies are ApplyThruNet-hosted; first-party mscwb.org source retrieval remains open. Do not conflate WBMSC with WBMSCL: wbmsc.gov.in identifies West Bengal Medical Services Corporation Ltd., not the Municipal Service Commission. No canonical edge changes approved. Full evidence: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`.
