@@ -63,3 +63,10 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 
 ## Explicit exclusions
 No production Supabase read/write requiring credentials, no schema migration, no canonical data edits, no trust badge promotion, no public department unhide, no Worker/Actions/cron, no new paid/free-tier resources, no deployment, no PR merge. Any such step requires a separate scoped review and approval.
+
+## Session 94 — additional primary-source retrieval (2026-12-01)
+
+- F16: official Purulia Memo 990 corrigendum link and exact attachment URL recovered; two attempts timed out, so contents remain uninspected. F16 stays PARTIALLY RESOLVED / OPEN; no public_state/date patch.
+- F03 Miscellaneous 13/2024: PSC syllabus index confirms an official scheme/syllabus entry uploaded 25-04-2026 and exact PDF URL; PDF fetch timed out, so paper contents remain unverified.
+- MVI Technical 18/2024 was not present in the inspected PSC syllabus index; this is not a proof of non-existence.
+- These findings narrow source discovery only. They do not close F03/F16 or change canonical rows. All acceptance gates remain in force.
