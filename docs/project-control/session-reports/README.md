@@ -194,3 +194,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md](SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md) | Sole Senior — F07 court authority | First-party notices distinguish High Court establishment, district DRCs and City Civil Court Registrar; Formflix is verified only for High Court LDA 2024. Composite exam families remain cycle-split blockers; no canonical changes/tests. |
+
+## New report — 2026-12-01 (Session 127)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md](SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md) | Sole Senior — F07 power utilities | WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 confirm distinct company recruitment cycles; WBERC is regulator, not conductor. WBSETCL edges missing; exam families overbroad. No canonical changes/tests. |
