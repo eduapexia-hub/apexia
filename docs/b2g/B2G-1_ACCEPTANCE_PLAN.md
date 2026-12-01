@@ -1,3 +1,7 @@
+## Session 115 — power utility acceptance update
+
+Power utility schemes now have first-party cycle-specific evidence: WBSETCL 2026 JE/OE, WBSEDCL 2025 JE Electrical, WBSEDCL 2017 OE. Current generic power-je/power-oe merges employers and incompatible schemes. F07 relationship gap: WBERC regulator role vs employer and omitted WBSETCL edge. Consumer, provenance, and full edge-by-edge review remain open; no canonical changes/runtime tests.
+
 ## Session 114 — WBSSC non-teaching acceptance update
 
 3rd RLST (NT) 2016 Clerk and Group D schemes now have separate score breakdowns; 2025 Rules supersede prior framework and change components. Actual 2016 syllabus not recovered; 2025 syllabus delegated to Central Commission. Current canonical wssc-group-cd generic stage/subject/post model remains incomplete. First-party source URLs and cycle-aware consumer representation unresolved. No canonical change/runtime tests.
