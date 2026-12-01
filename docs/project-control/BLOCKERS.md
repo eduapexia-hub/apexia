@@ -1,3 +1,7 @@
+## Session 168 — snapshot integrity guard status (2026-12-02)
+
+The repository now contains a committed ten-file snapshot integrity manifest and deterministic Node guard, wired into npm build before and after the build. This protects against accidental changes to the committed artifact bytes and detects build-time mutation. **It does not close atomicity or generation reproducibility:** manifest status is explicitly `NOT_PROVEN_NON_ATOMIC`; legacy relations exporter still depends on untracked external q.py/workspace and writes directly; NUMBERS generator remains untracked. Cloudflare runtime validation is PENDING for implementation checkpoint `29adb73df30886555cc1fba5c58b7d43612f851f`. Rollback rehearsal not run. Do not mark snapshot/recovery gate PASS yet.
+
 ## Session 167 — exact current data-gap reconciliation (2026-12-02)
 
 This entry supersedes older blocker wording where counts or Cloudflare status have changed. Exact-head read-only inspection at `83b12ee77b2e6be957282a993c81984a500bfe47` confirms:
