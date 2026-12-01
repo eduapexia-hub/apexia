@@ -615,3 +615,11 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - Excise Constable 2019: separate qualifying Preliminary (Bengali/Nepali + GA/Reasoning) and Final Written (GA/GK, English, Math, Reasoning); PMT/PET qualifying; interview 10; final merit excludes preliminary marks.
 - Warder/Female Warder 2023: written 90, qualifying PMT/PET, interview 10; final merit = written + interview. Current broad record needs cycle title/marks/negative-marking semantics.
 - No canonical mutation. F03 HIGH / OPEN. See Session 106 report.
+
+
+## Session 107 — exam-family modelling blockers (2026-12-01)
+
+- `gp-ps`: district/drive/post-specific rules and cycles required; DLSC role must not be conflated with department/conducting authority. Secretary (GP) bulletin is a single post-specific example.
+- `coop-bank`: generic record conflates society-run, Commission-covered, credit-structure-entity and group-specific routes; employer/post/cycle not identified, so common syllabus/authority cannot be asserted.
+- `municipal-mazdoor`: 2020 notice defers syllabus to later notification; 2025 original scheme not recovered. Third-party-hosted 2020 copy has qualified provenance.
+- F03 HIGH / OPEN; F07 HIGH / OPEN. See Session 107 report. No canonical changes.
