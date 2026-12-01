@@ -1,4 +1,4 @@
-# B2G-1 Session 81 — pinned Termux validation handover (supersedes Session 80)
+# B2G-1 Session 83 — pinned Termux validation handover (supersedes Sessions 80–82)
 
 This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 81's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
 
