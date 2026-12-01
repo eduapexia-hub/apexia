@@ -1,3 +1,7 @@
+## Session 83 addendum — B2G-1 current status
+
+Original WBSSC Special Education Teacher notice recovered; generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. External ledger: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source. Enhanced validator/static exporter pinned to exact candidate SHA; owner-run Termux pending. Post source_url, exam content and authority-role proposals remain NOT APPLIED. B2G-1 NOT ACCEPTED.
+ 
 ## Session 82 addendum — B2G-1 current status
 
 Official WBBPE and WBCSSC evidence establishes separate Special Education Teacher recruitment streams; the original WBCSSC 09-09-2025 notice remains necessary for exact level mapping. The generic special-education row remains unverified for canonical provenance. Session 82 triage and report are indexed. B2G-1 remains IN PROGRESS / NOT ACCEPTED; enhanced validator and static exporter still require owner-run Termux checks.
