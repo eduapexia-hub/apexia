@@ -85,3 +85,8 @@ Official Memo 1018 (06.11.2026) inspected from the owner-uploaded PDF. It correc
 ## Session 98 — F16 Purulia public_state correction implemented
 
 Owner-approved snapshot-at-export semantics are documented in Data Contract v1. Memo 990 `public_state` is now `closed` in internal relations and public notices JSON; notices.csv regenerated. Memo 1039 and Memo 3158 remain separate `open` notices. Exact parity for all five static CSV projections was independently reconstructed and passed. F16 Purulia state discrepancy is resolved. This is not B2G-1 acceptance: exact final-SHA Node validator/build, source/provenance, F03/F07, vacancy/department, consumer/trust/rollback and other acceptance gates remain open.
+
+
+## Session 100 — PSC exam-cycle evidence recheck (2026-12-01)
+
+Targeted first-party evidence now distinguishes Clerkship 2023, Food SI 2022, Judicial Service 2023/2024, WBCS 2024/2025, Audit & Accounts open recruitment vs limited departmental examination, and Fire Operator 15/2018 stages. MVI Technical 18/2024 remains distinct from Non-Technical 17/2024; its detailed technical scheme is still unverified. These subfindings do not satisfy F03 gate 12: all 35 exams still require complete cycle/field-level source review and approved corrections. No canonical mutation or runtime validation. See Session 100 report.
