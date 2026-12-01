@@ -1,3 +1,12 @@
+## Session 81 evidence additions
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md` | Six PSC-linked exam content/cycle discrepancies with first-party evidence. |
+| `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` | 16 external source records for internal-untraced posts: 12 VERIFIED, four REVIEW_REQUIRED. |
+| `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md` | Eleven remaining internal-untraced posts with no external source record, triaged. |
+| `docs/project-control/session-reports/SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md` | Session 81 full handover and open actions. |
+
 ## Session 80 remaining post provenance triage
 
 | Evidence | Purpose / status |
