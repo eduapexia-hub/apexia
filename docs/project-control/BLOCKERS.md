@@ -1,3 +1,10 @@
+## Session 141 — post source_url approval boundary (2026-12-01)
+
+- The 12-row source_url proposal has been rechecked against issuer sources. Exact URL evidence and limitations are recorded in Session 141 report.
+- **Still blocked on owner decision:** explicit approval of the exact 12 source_url values and the field's v1 meaning (one first-party source supporting post identity/scope; not a current-open or live-monitoring claim). Upper Primary uses statutory Rules 2025; WBBPE PDF bytes timed out, though official indexed text confirms the notice. Do not mutate canonical posts.json until both decisions are explicit.
+- Existing eight REVIEW_REQUIRED, one CANDIDATE_ONLY and six no-external-source records remain excluded. All 348 canonical source_url values remain null.
+- F03/F07, vacancy/post, snapshot, external consumer, trust, rollback, Cloudflare preview and independent acceptance remain open.
+
 ## Session 140 — freshness runtime verification disposition (2026-12-01)
 
 - **Freshness runtime gate: PASS for exact SHA `f4d16562055e4e34af0650a0fe85818d1fb4a2de`.** Owner-run in isolated Termux archive checkout; Node v24.22.3; four exact Git blob hashes verified; all four syntax checks passed; focused regression output: `B2G-1 freshness semantics: PASS`. Original local checkout preserved; no branch reset/overwrite.
