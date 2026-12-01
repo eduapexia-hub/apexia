@@ -1,3 +1,7 @@
+# Current B2G-1 checkpoint — Session 137 (2026-12-01)
+
+Branch `senior/b2g-1-data-foundation-2026-12-01`, starting HEAD `2020ffe7d5af0d3c2cc77056191cf21f4a575448`; PR #15 is still in the open review set. Session 135 owner-run validation remains applicable: compare against its exact tested SHA shows documentation-only changes (55 paths; zero code/data paths). Session 136 exam dispositions are retained. Remaining independent blockers: F03 source/cycle completeness and null-preserving MVI Technical; 12-row post source_url patch and field semantics await approval; F07 59/59 roles remain `conducting`; vacancy_post 0 with 12 candidates / 7 new post identities; unreadable attachments, department conflicts, trust/consumer/rollback acceptance. No canonical mutation. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; G-11 DEFERRED / OPEN; M5 NOT ACCEPTED. Read Session 137 report and latest controls before continuing.
+
 ## Session 83 addendum — B2G-1 current status
 
 Original WBSSC Special Education Teacher notice recovered; generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. External ledger: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source. Enhanced validator/static exporter pinned to exact candidate SHA; owner-run Termux pending. Post source_url, exam content and authority-role proposals remain NOT APPLIED. B2G-1 NOT ACCEPTED.
