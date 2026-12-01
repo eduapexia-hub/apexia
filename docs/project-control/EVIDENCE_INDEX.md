@@ -1,3 +1,18 @@
+## Session 87 — F16, F03, F07 and WB-DA evidence additions
+
+| Evidence | What it establishes | Limitation |
+|---|---|---|
+| Official Purulia recruitment category: https://purulia.gov.in/notice_category/recruitment/ | Memo CMOH/Samiti/990 runs 05-11-2026 to 19-11-2026; separate Memo 1039 runs 19-11-2026 to 03-12-2026. | Original PDF and linked corrigendum timed out; public_state semantics still require contract decision. |
+| Official UDMA Development Authority Information: https://udma.wb.gov.in/Main/development_authorites | Lists 21 Development Authorities; all 13 research-added WB-DA authority names match entries. | Evidence URLs remain null in canonical relations until approved patch. |
+| PSC official SAE Advertisement 09/2022 and scheme: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement and https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement | Junior Engineer exam title and written/interview scheme. | Does not itself authorise a canonical cycle split. |
+| PSC official MVI Non-Technical syllabus and 2024 Technical advertisement index: https://psc.wb.gov.in/Download?param1=20200306164417_MVI-Syllabus.pdf&param2=advertisement and https://psc.wb.gov.in/notification_announcement.jsp | Separate 2019 Non-Technical and 2024 Technical cycles. | Detailed 2024 Technical notice still needs capture. |
+| PSC ICDS recommendation: https://psc.wb.gov.in/Download?param1=20240412162452_ICDSpromo2.pdf&param2=advertisement | Female Only examination for AWWs/CWs, 2019. | Full scheme/stage mapping still requires review. |
+| PSC KPS result: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf | KPS Recruitment Examination 2016 conducted by erstwhile WBSSC and finalized by WBPSC. | Original WBSSC advertisement/scheme and Tribunal judgment capture still required. |
+| PSC Miscellaneous Services detailed Advertisement 13/2024: https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement | 19 post categories and three examination stages. | Current generic exam record requires cycle-specific correction proposal. |
+| PSC Forest Service official material: https://psc.wb.gov.in/Download?param1=20191212101332_2728026.pdf&param2=advertisement | Official title includes WB Forest Service and WB Sub-Ordinate Forest Service. | Exact post mapping still needs original advertisement review. |
+| Co-operation Department, P&RD, WBERC, WBSETCL, WBSEDCL and Calcutta High Court official sources listed in Session 87 report | Support F07 role distinctions: statutory Commission scope, district selection committees, regulator vs employer, separate power-company recruitment cycles and application portal. | Controlled role vocabulary/cycle scoping not yet owner-approved; no relation edits. |
+| Session 86/87 reports | Preserve runtime handover and read-only review. | Session 86 is explicitly reconstructed from owner-provided handover. |
+
 ## Session 85 — co-operative recruitment statutory scope
 
 | Evidence | What it establishes | Limitation |
