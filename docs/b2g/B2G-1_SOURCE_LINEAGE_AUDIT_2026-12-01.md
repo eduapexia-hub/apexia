@@ -44,7 +44,7 @@ Counts in `post_provenance.csv`:
   - 5 `M3-token-set`;
   - 3 `M2-normalised`.
 - **27/348 UNTRACED** under the historical trace rules. The separate `untraced_posts.csv` matches this exact 27-row set.
-- The 27-row audit includes alias-only matches and cases where tokens occur but not as a designation on one source line. These remain UNTRACED; token presence is not exact evidence.
+- Of the 27 UNTRACED rows, 14 have no matching line in the 20-file corpus and 13 matched only through an alias; the alias designation itself is not on the matching line. The separate untraced ledger labels all 27 as “all tokens present but not on one line (wording differs)”. These remain UNTRACED; token presence or an alias-only match is not exact evidence.
 - All 348 current public post slugs match the historical 348-row DB export population one-to-one, but that identity match alone does not establish official-source correctness.
 - Current public `source_url` is null for 348/348 posts.
 
