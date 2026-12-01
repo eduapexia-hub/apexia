@@ -169,3 +169,10 @@ Repository evidence indicates `public_state` is a **snapshot classification as o
 ## Session 98 — owner-approved public_state semantics
 
 **Decision:** The owner approved this field-level semantic rule on 2026-12-01. For ordinary application-window notices, `public_state` is the status at `relations.meta.exported_on` (the dataset snapshot date), not a live value. Derive the snapshot classification from the notice's dates using the approved application-window rules; preserve explicit terminal classifications such as `cancelled` and `panel`. A separate later notice does not extend an earlier notice unless primary evidence explicitly establishes the extension. The generated UI may continue to derive live status from its build/view date and must not treat this stored snapshot field as live. The narrow approved Memo 990 correction has been applied and its public CSV regenerated. This approval is limited to the `public_state` semantics and this correction; the rest of Data Contract v1 remains DESIGN ONLY / NOT OWNER-APPROVED / NOT ENFORCED pending its other reviews.
+
+
+## Session 150 — owner-approved additive F03/F07 implementation boundary
+
+The owner approved the bounded F03/F07 implementation plan on 2026-12-01. Existing v1 fields and all 59 legacy `exam_authority` edges remain unchanged. Two optional additive arrays, `exam_cycles[]` and `exam_cycle_authority[]`, are now present in `relations.json` as empty collections pending exact evidence-backed rows. Their fields, controlled role vocabulary, exact-primary public assertion threshold, legacy compatibility behavior and tests are specified in `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md`.
+
+F03 semantics are now explicit: scalar `exams.source_url` is family-level only; cycle-specific notices/schemes do not populate it. The HTML exam consumer renders a family-level official link only when an HTTPS source is present, otherwise it states that no family-level source is recorded. All 35 current values remain null. Runtime validation is pending; this addendum does not claim the candidate has passed tests or that B2G-1 is sealed.
