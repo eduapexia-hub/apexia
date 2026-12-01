@@ -1,0 +1,40 @@
+// Offline positive/negative regression suite. Every generated row is synthetic.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { validateBundle } from "./assert-b2g1-source-bundle.mjs";
+import { createFixtureBundle } from "./fixtures/b2g1-source-bundle/fixture.mjs";
+const root=mkdtempSync(join(tmpdir(),"b2g1-source-fixture-"));let passed=0;
+const test=(name,fn)=>{try{fn();passed++;console.log("PASS "+name);}catch(e){console.error("FAIL "+name+": "+e.message);throw e;}};
+const fresh=(name)=>{const d=join(root,name);createFixtureBundle(d);return d;};
+const manifest=(d)=>JSON.parse(readFileSync(join(d,"manifest.json"),"utf8"));
+const save=(d,m)=>writeFileSync(join(d,"manifest.json"),JSON.stringify(m,null,2)+"\n");
+const digest=(b)=>createHash("sha256").update(b).digest("hex");
+try{
+test("accepts complete 14-table synthetic bundle",()=>{const d=fresh("valid");assert.equal(validateBundle(d).tables,14);assert.equal(validateBundle(d).rows,28);});
+test("produces byte-identical fixture bundles from identical inputs",()=>{const a=fresh("det-a"),b=fresh("det-b");assert.equal(readFileSync(join(a,"manifest.json"),"utf8"),readFileSync(join(b,"manifest.json"),"utf8"));for(const t of manifest(a).tables)assert.deepEqual(readFileSync(join(a,t.file)),readFileSync(join(b,t.file));});
+test("rejects missing manifest",()=>{const d=fresh("no-manifest");rmSync(join(d,"manifest.json"));assert.throws(()=>validateBundle(d),/manifest missing/);});
+test("rejects malformed manifest JSON",()=>{const d=fresh("bad-json");writeFileSync(join(d,"manifest.json"),"{");assert.throws(()=>validateBundle(d),/manifest missing or malformed/);});
+test("rejects missing table entry",()=>{const d=fresh("missing-entry"),m=manifest(d);m.tables.pop();save(d,m);assert.throws(()=>validateBundle(d),/exactly the expected 14 tables/);});
+test("rejects duplicate table entry",()=>{const d=fresh("duplicate-entry"),m=manifest(d);m.tables[1]={...m.tables[0]};save(d,m);assert.throws(()=>validateBundle(d),/duplicate table entry/);});
+test("rejects missing table file",()=>{const d=fresh("missing-file"),m=manifest(d);rmSync(join(d,m.tables[0].file));assert.throws(()=>validateBundle(d),/table file missing/);});
+test("rejects unexpected JSONL file",()=>{const d=fresh("extra-file");writeFileSync(join(d,"tables","unexpected.jsonl"),"{}\n");assert.throws(()=>validateBundle(d),/unexpected or missing JSONL/);});
+test("rejects schema-reference pin mismatch",()=>{const d=fresh("schema-pin"),m=manifest(d);m.source_schema_reference.blob_sha1="0".repeat(40);save(d,m);assert.throws(()=>validateBundle(d),/schema reference pin mismatch/);});
+test("rejects malformed schema fingerprint",()=>{const d=fresh("schema-fingerprint"),m=manifest(d);m.source_schema_reference.live_schema_fingerprint="bad";save(d,m);assert.throws(()=>validateBundle(d),/invalid live schema fingerprint/);});
+test("rejects SHA-256 mismatch",()=>{const d=fresh("hash-mismatch"),m=manifest(d);m.tables[0].sha256="0".repeat(64);save(d,m);assert.throws(()=>validateBundle(d),/SHA-256 mismatch/);});
+test("rejects byte-count mismatch",()=>{const d=fresh("byte-mismatch"),m=manifest(d);m.tables[0].byte_count++;save(d,m);assert.throws(()=>validateBundle(d),/byte count mismatch/);});
+test("rejects row-count mismatch",()=>{const d=fresh("row-mismatch"),m=manifest(d);m.tables[0].row_count++;save(d,m);assert.throws(()=>validateBundle(d),/row count mismatch/);});
+test("rejects duplicate primary key even with recomputed digest",()=>{const d=fresh("duplicate-key"),m=manifest(d),e=m.tables[0],p=join(d,e.file);const lines=readFileSync(p,"utf8").trimEnd().split("\n");lines[1]=lines[0];const b=Buffer.from(lines.join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/duplicate primary key/);});
+test("rejects unsorted primary keys even with recomputed digest",()=>{const d=fresh("unsorted"),m=manifest(d),e=m.tables[0],p=join(d,e.file),lines=readFileSync(p,"utf8").trimEnd().split("\n").reverse(),b=Buffer.from(lines.join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/primary-key order/);});
+test("rejects non-canonical JSONL",()=>{const d=fresh("noncanonical"),m=manifest(d),e=m.tables[0],p=join(d,e.file),row=JSON.parse(readFileSync(p,"utf8").split("\n")[0]),reversed=Object.fromEntries(Object.entries(row).reverse()),b=Buffer.from(JSON.stringify(reversed)+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);e.row_count=1;save(d,m);assert.throws(()=>validateBundle(d),/not canonical JSON/);});
+test("rejects non-repeatable-read or writable metadata claim",()=>{const d=fresh("unsafe-claims"),m=manifest(d);m.read_only=false;save(d,m);assert.throws(()=>validateBundle(d),/capture claims/);});
+test("rejects incomplete metadata",()=>{const d=fresh("missing-meta"),m=manifest(d);delete m.exporter;save(d,m);assert.throws(()=>validateBundle(d),/missing required field: exporter/);});
+test("rejects credential-bearing database identifier",()=>{const d=fresh("secret-id"),m=manifest(d);m.database_id="postgresql://user:password@host/db";save(d,m);assert.throws(()=>validateBundle(d),/non-secret identifier/);});
+test("rejects invalid declared primary key",()=>{const d=fresh("bad-pk"),m=manifest(d);m.tables[0].primary_key=["wrong"];save(d,m);assert.throws(()=>validateBundle(d),/primary key declaration mismatch/);});
+test("rejects null primary-key value",()=>{const d=fresh("null-pk"),m=manifest(d),e=m.tables[0],p=join(d,e.file),rows=readFileSync(p,"utf8").trimEnd().split("\n").map(JSON.parse);rows[0][e.primary_key[0]]=null;const b=Buffer.from(rows.map(r=>JSON.stringify(Object.fromEntries(Object.entries(r).sort(([a],[z])=>a.localeCompare(z))))).join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/null\/missing primary key/);});
+test("rejects truncated JSONL without terminal newline",()=>{const d=fresh("truncated"),m=manifest(d),e=m.tables[0],p=join(d,e.file),b=readFileSync(p).subarray(0,-1);writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/must end with newline/);});
+console.log("B2G-1 source bundle fixture tests: "+passed+"/"+passed+" PASS");
+console.log("SCOPE: synthetic local mechanics only; no database, SQL, credentials, network or production data");
+}finally{rmSync(root,{recursive:true,force:true});}
