@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 147)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-147-senior-B2G-1-F03-exam-source-consumer-audit.md](SESSION-2026-12-01-147-senior-B2G-1-F03-exam-source-consumer-audit.md) | Sole Senior — F03 exam source_url consumer compatibility audit | Confirmed 35/35 null; CSV includes source_url but HTML ignores it and hardcodes no link; authority homepage candidates are not exam evidence; family/cycle semantics needed. No code/data change. |
+
 ## New report — 2026-12-01 (Session 146)
 | Report | Agent / task | Summary |
 |---|---|---|

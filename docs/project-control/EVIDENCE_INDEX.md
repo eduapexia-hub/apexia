@@ -1,3 +1,12 @@
+## Session 147 — F03 exam source_url consumer compatibility
+
+- 35/35 exam records currently have `source_url: null`.
+- `static-csv.mjs` includes source_url in exams.csv; enhanced validator requires field and checks JSON/CSV parity.
+- `app/jobs/_gen/build.mjs` does not read `e.source_url`; exam detail pages hardcode “The database holds no official link for the examination itself.”
+- Authority-homepage route candidates are explicitly `AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE`.
+- Family-vs-cycle source semantics and conditional HTML link proposal: `docs/b2g/B2G-1_F03_EXAM_SOURCE_URL_CONSUMER_COMPATIBILITY_SESSION147_2026-12-01.md`.
+- No code/canonical changes or tests.
+
 ## Session 146 — WB-DA 13-row evidence_url proposal
 
 - Proposal CSV/MD: `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv` and companion.

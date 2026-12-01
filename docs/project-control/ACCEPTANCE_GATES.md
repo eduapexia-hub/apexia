@@ -1,3 +1,7 @@
+## Session 147 — F03 acceptance gate refinement
+
+F03 acceptance must verify both data and presentation: (a) family-scope `exams.source_url` semantics are explicit; (b) no authority homepage is misused as exam evidence; (c) composite/multi-cycle families retain cycle-specific sources separately; (d) HTML consumer renders a verified family source link when populated and an accurate null disclosure otherwise; (e) exams.csv parity and generated HTML are checked on exact SHA. Owner approval required before shared schema or code changes. 35/35 current values remain null.
+
 ## Session 146 — WB-DA evidence pointer gate (2026-12-01)
 
 The WB-DA 13/13 null evidence_url gate now has an exact patch proposal, but remains OPEN until owner approval and exact-SHA implementation validation. Proposed scope is exactly 13 existing research-added WB-DA evidence rows; no denominator/member/register changes. Source limitations (2025-10-10 footer, no raw HTML archive, 21-vs-22 narrative/table wording) remain mandatory qualifications. No acceptance waiver.

@@ -1,3 +1,7 @@
+## Session 147 — F03 exam source_url consumer audit (2026-12-01)
+
+All 35 exam source_url values remain null. The static CSV projection includes the field, but the Jobs HTML renderer does not read it and hardcodes the “no official examination link” statement. Authority-homepage candidates are not exam evidence. Composite/multi-cycle families require a family-scope-only scalar URL policy and cycle-scoped evidence for individual notices/schemes. Conditional HTML link rendering and field semantics are proposed but not implemented; owner approval required. See `docs/b2g/B2G-1_F03_EXAM_SOURCE_URL_CONSUMER_COMPATIBILITY_SESSION147_2026-12-01.md`. No canonical/code changes.
+
 ## Session 146 — WB-DA canonical evidence_url proposal (2026-12-01)
 
 Exact 13-row proposal is prepared at `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv`. It changes only 13 existing `relations.research_added_evidence[].evidence_url` nulls to the UDMA official identity-list page, subject to owner approval. The page's 21-row table matches all 13 names, but its narrative may imply 22 total; raw HTML is not archived and footer last updated 2025-10-10. Keep total/member/denominator unchanged. AWAITING OWNER APPROVAL / NOT APPLIED.

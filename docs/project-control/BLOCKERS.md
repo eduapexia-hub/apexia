@@ -1,3 +1,7 @@
+## Session 147 — F03 exam source URL/consumer blocker
+
+All 35 exam source_url values remain null. A populated source_url would currently appear in exams.csv but not in the HTML exam page, which hardcodes “no official link”. Authority homepage URLs are not exam evidence. Several canonical exam families span multiple employers/cycles; do not set a scalar family URL from one cycle notice. Required: owner-approved family-vs-cycle field semantics, cycle-level evidence for composites, and conditional HTML consumer update. See Session 147 audit. No code/canonical changes.
+
 ## Session 146 — WB-DA evidence-pointer blocker
 
 The 13/13 null canonical `evidence_url` blocker now has an exact 13-row proposal: populate only those WB-DA research-added rows with the official UDMA history page. Proposal CSV/MD: `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv` and companion. Source supports exact listed identity, not operational status or statewide denominator. Raw HTML is not archived; page last updated 2025-10-10. **AWAITING OWNER APPROVAL / NOT APPLIED.** Do not modify the CEO row, 8 original-source members, WB-DA membership, register totals or any other field.

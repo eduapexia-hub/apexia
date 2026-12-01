@@ -1,3 +1,7 @@
+# Current B2G-1 checkpoint — Session 147 (2026-12-01)
+
+Branch `senior/b2g-1-data-foundation-2026-12-01`; F03 source consumer audit commit `286d9e464318579e5ade49252ae7d4176da16970`; PR #15 OPEN / DRAFT / UNMERGED. All 35 exam source_url values remain null. Static CSV carries the field, but Jobs HTML ignores `e.source_url` and hardcodes no official exam link; authority-homepage candidates are not exam evidence. Composite/multi-cycle records require family-vs-cycle source semantics. Proposed conditional HTML link and cycle-scoped evidence; no code/canonical changes or runtime tests. F03/F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.
+
 # Current B2G-1 checkpoint — Session 146 (2026-12-01)
 
 Branch `senior/b2g-1-data-foundation-2026-12-01`; proposal commit `106f554afe3ca00e650f2240bf94997d4594a4fa`; PR #15 OPEN / DRAFT / UNMERGED. Exact 13-row WB-DA evidence_url patch proposal prepared (13 research-added member rows, null → official UDMA identity-list URL); exact-SHA checked, no canonical relation changed. Proposal AWAITING OWNER APPROVAL / NOT APPLIED. Source limitation: page last updated 2025-10-10, raw HTML not archived, and narrative/table denominator wording remains qualified. F07 ledger has 37/59 exact cycle/notice rows unbound. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; G-11 deferred/open/not sealed; M5 not accepted.
