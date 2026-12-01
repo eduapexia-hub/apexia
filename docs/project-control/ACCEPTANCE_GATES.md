@@ -427,3 +427,8 @@ A 12-row proposal is prepared in `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-0
 ## Session 83 source adjudication addendum
 
 The original WBSSC Special Education Teacher notice (Memo 1702/7002/CSSC/ESTT/2025, 09-09-2025) is now recovered. It covers Upper Primary/Secondary/Higher Secondary; WBBPE primary recruitment is separate. The generic post remains REVIEW_REQUIRED until the owner approves a split/canonical identity. External ledger counts: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source co-operative roles. No canonical source_url has been populated.
+
+
+## Session 156 — editable reasoning export parity clarification
+
+The Cloudflare failure at `e8051f7` is currently an unresolved assertion-selection vs application-rendering question. The 360-character generated first `<main>` is the exact global `app/loading.tsx` fallback; archived main is 81,760 characters. Do not waive the 88-route exact-content parity gate. On exact candidate `b6159d7964e489567a5eab0fe3a38f960e14febb`, inspect full generated-document diagnostics. If the archived main is present as a later rendered main, update the assertion to select the actual content main and retain exact equality for all 88 pages. If absent, correct the app's static rendering source. No B2G-1 acceptance until the exact candidate Cloudflare preview and all other required gates pass.
