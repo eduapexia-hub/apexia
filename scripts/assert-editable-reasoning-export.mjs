@@ -123,20 +123,46 @@ for (const [url] of entries) {
       }
     }
 
-    // The shadow/clock/facing legacy lesson received an exact, source-backed
-    // editorial revision in a40c442aff80212d8ad201287d76ebd37ac5ca9d.
-    // reasoningUniverse's universeLesson() intentionally renders its hook in
-    // BOTH inShort and the first "The Hook" section. Therefore the archived
-    // main must contain exactly two copies; normalize both, not one. The
-    // subsequent strict full-main equality verifies both generated positions.
-    const documentedShadowFacingEdit = [
-      "Morning shadows fall west, evening east — free marks if the compass is already in your head.",
-      "If the horizontal light-source direction is stated, the shadow points in the opposite direction under the idealised model.",
+    // The shadow/clock/facing legacy lesson received exact, source-backed
+    // editorial revisions in a40c442aff80212d8ad201287d76ebd37ac5ca9d.
+    // The hook is intentionally rendered twice (inShort + first Hook section).
+    // The Idea and Example are rendered once; the Golden Rule is rendered twice
+    // (Golden Rule + One-Line Revision). Guard every archived occurrence before
+    // normalizing. Strict full-main equality below remains the acceptance test.
+    const documentedShadowFacingEdits = [
+      {
+        oldText: "Morning shadows fall west, evening east — free marks if the compass is already in your head.",
+        newText: "If the horizontal light-source direction is stated, the shadow points in the opposite direction under the idealised model.",
+        expectedOccurrences: 2,
+        label: "hook",
+      },
+      {
+        oldText: "At sunrise, shadows point west; a person&#x27;s shadow falls to their left/right depending on facing. Clock-direction hybrids: at 3 pm the hour hand points east-style mappings as stated. Solve by placing the compass first, then the person.",
+        newText: "Use the problem’s stated or idealised source direction. A shadow is horizontally opposite the source; left and right depend on the person’s facing. Clock-direction mappings must also be stated.",
+        expectedOccurrences: 1,
+        label: "Idea",
+      },
+      {
+        oldText: "Shadow direction is opposite the Sun: morning Sun in east → shadow west.",
+        newText: "Under the explicit assumption that the Sun is due east, the horizontal shadow points west.",
+        expectedOccurrences: 2,
+        label: "Golden Rule / One-Line Revision",
+      },
+      {
+        oldText: "📌 In the morning, Ram&#x27;s shadow falls to his left. Shadow = west, left = west → he faces south? Left of a south-facing person is east; left of north-facing is west ✔ — he faces north.",
+        newText: "📌 If the Sun is specified due east and a shadow lies on a person’s left, the shadow points west and the person faces north.",
+        expectedOccurrences: 1,
+        label: "Solved Example",
+      },
     ];
     if (url === "/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html") {
-      const occurrences = comparableArchivedMain.split(documentedShadowFacingEdit[0]).length - 1;
-      if (occurrences !== 2) throw new Error("Expected exactly two archived occurrences (inShort + Hook section) of the source-backed shadow/facing revision on " + url + "; found " + occurrences + ".");
-      comparableArchivedMain = comparableArchivedMain.split(documentedShadowFacingEdit[0]).join(documentedShadowFacingEdit[1]);
+      for (const edit of documentedShadowFacingEdits) {
+        const occurrences = comparableArchivedMain.split(edit.oldText).length - 1;
+        if (occurrences !== edit.expectedOccurrences) {
+          throw new Error("Expected exactly " + edit.expectedOccurrences + " archived occurrence(s) of the source-backed shadow/facing " + edit.label + " revision on " + url + "; found " + occurrences + ".");
+        }
+        comparableArchivedMain = comparableArchivedMain.split(edit.oldText).join(edit.newText);
+      }
     }
 
     // The subject index has one known additive lesson absent from the archive.
