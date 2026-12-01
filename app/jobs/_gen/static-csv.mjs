@@ -34,7 +34,7 @@ export function legacyCsvCell(value) {
   if (value === null || value === undefined) return "";
   if (typeof value === "object") value = JSON.stringify(value);
   return String(value)
-    .split(/\\r\\n|[\\n\\r\\v\\f\\x1c-\\x1e\\x85\\u2028\\u2029]/)
+    .split(/\r\n|[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]/)
     .map((part) => part.trim())
     .filter(Boolean)
     .join(" | ");
@@ -90,7 +90,7 @@ function main(argv) {
   const args = new Set(argv);
   const allowed = new Set(["--check", "--write", "--confirm-static-csv-overwrite"]);
   for (const arg of args) {
-    if (!allowed.has(arg)) throw new Error(`Unknown argument: ${arg}`);
+    if (!allowed.has(arg)) throw new Error(\`Unknown argument: \${arg}\`);
   }
   if (args.has("--check") && args.has("--write")) throw new Error("Choose --check or --write, not both");
   const write = args.has("--write");
@@ -105,12 +105,12 @@ function main(argv) {
   const results = checkStaticCsvs(outputs, { write });
   console.log("APEXIA static CSV export " + (write ? "write" : "read-only check"));
   for (const r of results) {
-    if (write) console.log(`WRITTEN ${r.filename}: ${r.bytes} bytes`);
-    else console.log(`${r.status} ${r.filename}: expected=${r.expectedBytes} actual=${r.actualBytes} bytes`);
+    if (write) console.log(\`WRITTEN \${r.filename}: \${r.bytes} bytes\`);
+    else console.log(\`\${r.status} \${r.filename}: expected=\${r.expectedBytes} actual=\${r.actualBytes} bytes\`);
   }
   const failed = results.filter((r) => r.status === "DIFF");
   if (failed.length) {
-    console.error(`FAIL: ${failed.length} static CSV file(s) differ; no files were written in --check mode`);
+    console.error(\`FAIL: \${failed.length} static CSV file(s) differ; no files were written in --check mode\`);
     process.exitCode = 1;
   } else {
     console.log(write ? "PASS: all five static CSV projections regenerated" : "PASS: all five static CSV projections are byte-identical");
@@ -121,7 +121,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   try {
     main(process.argv.slice(2));
   } catch (error) {
-    console.error(`ERROR: ${error.message}`);
+    console.error(\`ERROR: \${error.message}\`);
     process.exitCode = 1;
   }
 }
