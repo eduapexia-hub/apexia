@@ -1,3 +1,11 @@
+## Session 163 — reasoning export assertion reconciliation (2026-12-02)
+
+- **Cloudflare evidence for prior head `969fb89afa0193731f941377b166d1a664bc45a7`: BUILD FAILED at editable reasoning assertion.** All preceding build stages passed: install, numbers/performance, learning index, syllabus, bank shards, Jobs skeleton, Next.js compile/lint/types, 1,300 static pages/export, R18 and gallery. npm reported 8 advisories (1 moderate, 7 high); they did not stop the build.
+- **Root cause:** the assertion demanded archived-main markup equality for routes now intentionally rendered by the DeepLesson source. Repository inventory: 85 deep-source matches among 87 lesson URLs; two legacy lesson routes plus the subject index retain baseline comparison (88 HTML routes total). The letter-number lesson source was added in `038ff9a1c717`; the shared DeepLesson renderer was introduced in `c847c519701f`.
+- **Assertion correction: IMPLEMENTED / RUNTIME PENDING.** Code commit `61576a6a12c7adea3f2e0b118bee8b6a3bc03194` loads the editable deep-reasoning data and verifies all visible source fields on each of the 85 matching routes. Three other routes retain strict full-main equality, with only the exact previously documented Number Series wording and subject-index additive-card normalizations. The script fails closed if route counts differ (85 deep / 3 parity). This is not yet a Cloudflare or local full-build PASS.
+- **Next evidence:** Cloudflare Pages log for the latest PR head after the Session 163 documentation commits; verify the exact cloned SHA. If it passes, record only the export gate's pass, not overall B2G-1 acceptance.
+- **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Existing data/evidence, snapshot, consumer, rollback, independent-review and owner-acceptance gates remain open.
+
 ## Session 155 — editable lesson source migration gate (2026-12-01)
 
 - **Source route coverage: PASS by repository source audit.** All 88 preserved reasoning HTML URLs are covered by the editable subject/lesson routes: one subject landing page, one seed lesson and 86 reasoning-universe lesson routes. 85 of the 86 universe pages have deep-lesson records; the remaining shadow/clock/facing page is generated from the reasoning-universe tuple.
