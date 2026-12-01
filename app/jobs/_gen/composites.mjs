@@ -108,7 +108,13 @@ export function emptyState(message) { return `<p class="jb-empty">${esc(message)
 export function skeletonState(label) { return `<div class="jb-skel" aria-busy="true" aria-label="${esc(label)}"><span></span><span></span><span></span></div>`; }
 export function errorState(message) { return `<div class="jb-error" role="alert"><p>${esc(message)}</p></div>`; }
 export function offlineState() { return `<div class="jb-offline" role="status"><p>${esc(FRESHNESS.offline)}</p></div>`; }
-export function staleState(asOf) { return `<p class="jb-stale">${esc(FRESHNESS.stale.replace("{date}", asOf))}</p>`; }
+export function snapshotState({ relationsExportedOn, numbersGeneratedAt, buildDate }) {
+  const message = FRESHNESS.snapshot
+    .replace("{relationsExportedOn}", relationsExportedOn)
+    .replace("{numbersGeneratedAt}", numbersGeneratedAt)
+    .replace("{buildDate}", buildDate);
+  return `<p class="jb-stale">${esc(message)}</p>`;
+}
 export function countLine({ corpus, added, label }) {
   return `${orNotPublished(corpus)} ${esc(label)} from the corpus + ${orNotPublished(added)} added by Apexia`;
 }
