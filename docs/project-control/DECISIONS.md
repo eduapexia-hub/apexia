@@ -496,3 +496,8 @@ Evidence: primary-source review of 12 PSC-linked records identifies six needing 
 
 Ten of 27 internally UNTRACED posts now have separate official external source records (Child Helpline, school teaching and college service). The historical internal corpus classification remains 321/348 TRACED and 27/348 UNTRACED. Decision: retain the original internal ledger unchanged; maintain the external source audit as a separate evidence layer; do not populate canonical `posts.json.source_url` until cycle/identity scope and owner-approved data contract are settled. Seventeen internal-untraced posts remain without external source evidence.
 
+
+## D-B2G-011 addendum — expanded external post evidence (2026-12-01)
+
+The external ledger now has 12 official-source records for internally untraced posts: Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1. Fifteen internal-untraced rows remain without external evidence. Keep the internal trace ledger unchanged and do not populate public `source_url` fields until cycle/identity scope and owner-approved data contract are settled.
+
