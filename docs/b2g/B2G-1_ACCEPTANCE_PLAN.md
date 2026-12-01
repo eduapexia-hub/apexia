@@ -105,3 +105,8 @@ First-party WBSSC 2025 Rules/FAQ establish the 2nd SLST (AT) 2025 selection stru
 ## Session 103 — ICDS and MVI cycle evidence (2026-12-01)
 
 ICDS Supervisor 2019 has separate direct recruitment Advt. 8/2019 and AWW/CW promotion-selection routes, with different written-stage structures; MVI Non-Technical and Technical advertisements/schemes must remain distinct. Technical 18/2024 scheme is not verified by the currently inspected PSC syllabus index. These are evidence subtask updates only; cycle-aware modelling, full 35-exam coverage and owner-approved canonical diffs remain open. See Session 103 report.
+
+
+## Session 104 — Forest Service syllabus evidence and Junior Engineer confirmation (2026-12-01)
+
+The complete PSC-hosted Forest Service 2018 scheme/syllabus is now inspected. This closes that cycle's previously open subject/syllabus evidence subgap: Preliminary 200-mark screening paper; three 100-mark compulsory Main papers; service-specific optional-subject count (two WBFS / one WBSFS) from the 14-subject list; Personality Test 200 WBFS / 100 WBSFS. The existing SAE-PSC proposal is reaffirmed by PSC's Junior Engineers 09/2022 advertisement/scheme: 200-mark branch-specific engineering-only written paper and 100-mark interview; no GK/English in the written scheme. No canonical changes. F03 remains open pending complete 35-exam review, exact cycle-aware modelling, source attachment and owner-approved corrections. See Session 104 report.
