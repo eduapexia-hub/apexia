@@ -1,10 +1,14 @@
+## Session 82 — B2G-1 special-education source adjudication (2026-12-01)
+
+Official WBBPE notice index confirms a primary-school Special Education Teacher recruitment stream; an official WBCSSC follow-up confirms a separate 1st SLST 2025 Special Education Teachers recruitment and cites its 09-09-2025 original notice. The original notice is still needed for exact level mapping. The generic special-education post remains unverified; no canonical data changed. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+
 ## Session 81 — B2G-1 content and provenance audit (2026-12-01)
 
 F03 HIGH: six PSC exam rows need cycle/title/scope/content correction. F07 HIGH: co-op bank authority should be WEBCSC for covered posts, not MSCWB; KPS originally WBSSC-conducted and PSC-finalized. Post external source ledger: 12 exact VERIFIED, four REVIEW_REQUIRED, 11/27 internal-untraced without source records; all 348 public source_url null. Vacancy candidate mapping and F16 remain open. Enhanced validator/static exporter owner-run pending. B2G-1 NOT ACCEPTED; B2G-2 blocked.
  
 ## B2G-1 Session 80 addendum — external post-source count update (2026-12-01)
 
-External official-source ledger now verifies 16/27 internal-untraced post rows (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1); 11/27 remain without external evidence. All 348 public source_url fields remain null; no canonical post edits. Enhanced validator check pending owner run.
+External-source ledger contains 16/27 internal-untraced rows: 12 exact VERIFIED (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1), four REVIEW_REQUIRED and 11 with no external source record. All 348 public source_url fields remain null; no canonical post edits. Enhanced validator check pending owner run.
 
 ## B2G-1 Session 80 addendum — external post-source coverage (2026-12-01)
 
