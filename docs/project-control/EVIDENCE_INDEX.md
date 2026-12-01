@@ -1,3 +1,10 @@
+## Session 141 — post source_url proposal revalidation (2026-12-01)
+
+- Revalidated exact 12 rows in docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.csv against first-party DCRT Memo 1273/CRT, WBBPE Memo 2141/WBBPE/2025/59R-09/2024, WBSSC 2nd SLST(AT) 2025 page / Rules 2025, WBCSC Ads 1/2026, 2/2024, 1/2024, WBSETCL REC/2026/04 and WBHIDCO Memo 2396/HIDCO/Admn-4185/2023.
+- WBBPE direct PDF retrieval timed out; official indexed PDF text confirms the post and 13,421 sanctioned posts. Upper Primary's source is statutory Rules, not a live recruitment notice.
+- No canonical source_url populated; 12-row patch and source_url semantics remain awaiting owner approval.
+- Report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md.
+
 ## Session 140 — owner-run freshness runtime evidence (2026-12-01)
 
 - Exact tested commit: `f4d16562055e4e34af0650a0fe85818d1fb4a2de`; branch `senior/b2g-1-data-foundation-2026-12-01`.
