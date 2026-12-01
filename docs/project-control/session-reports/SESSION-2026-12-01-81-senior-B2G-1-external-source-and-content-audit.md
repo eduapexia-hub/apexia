@@ -106,3 +106,5 @@ Created `docs/b2g/B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md` with exact so
 ## 13. Authority-role patch proposal prepared
 
 Created `docs/b2g/B2G-1_AUTHORITY_ROLE_PATCH_PROPOSAL_2026-12-01.md` covering the five high-risk exam groups: co-operative bank, KPS, GP/PS, Power JE/OE and Calcutta High Court portal edges. It proposes a controlled role vocabulary and cycle-scoped relation dispositions. It is **NOT APPLIED** pending owner approval of the role vocabulary, cycle model and exact edge diff. No canonical `relations.json` or `authorities.json` data changed.
+
+Post-documentation verification: after the handover/runbook and proposal documentation commits advanced the branch head to `06f2014cedf35eb91bf21acd5201c2766b28ba48`, all four overlay file blob SHAs were re-fetched and confirmed identical to those at pinned commit `8dd415c58a41ea694b0d27fd2c2aaf4c874a6b9d`. The pinned four-file overlay remains current and reproducible.
