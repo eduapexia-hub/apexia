@@ -55,3 +55,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md](SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md) | Senior — Primary TET eligibility semantics | WBBPE Primary TET-2022 confirmed as eligibility-only; Upper Primary TET row conflates eligibility with SLST recruitment. No canonical changes; F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 106)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md](SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md) | Senior — Excise Constable and Warder cycle audit | Official WBPRB sources verify 2019 Excise and 2023 Warder schemes, marks, subjects, qualifying physical tests and final-merit bases. No canonical changes; F03 remains open. |
