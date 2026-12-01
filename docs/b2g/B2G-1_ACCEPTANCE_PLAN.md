@@ -1,3 +1,7 @@
+## Session 114 — WBSSC non-teaching acceptance update
+
+3rd RLST (NT) 2016 Clerk and Group D schemes now have separate score breakdowns; 2025 Rules supersede prior framework and change components. Actual 2016 syllabus not recovered; 2025 syllabus delegated to Central Commission. Current canonical wssc-group-cd generic stage/subject/post model remains incomplete. First-party source URLs and cycle-aware consumer representation unresolved. No canonical change/runtime tests.
+
 ## Session 113 — High Court / district judiciary acceptance update
 
 High Court LDA 2024 is now first-party evidenced as three-phase (screening 100, written 300, viva 100) with final merit from written + viva and no typing stage. City Civil Court 2025 district judiciary LDA and Summon Bailiff have separate verified schemes; City Civil 2024 Steno/Group-D notice only verifies exam dates. Broad canonical court records still require cycle-/judgeship-specific mapping and consumer review. F03 remains OPEN; no canonical changes/runtime tests.
