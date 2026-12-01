@@ -94,3 +94,7 @@ The Termux overlay is pinned to commit `99c6583e4511652af963812b861621f2e8443110
 - `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`: `043ac58e9183bab44cae0395c310f18bf738b06e`
 
 This makes the four-file overlay reproducible even though documentation-only commits have advanced the branch head since the pin. Owner-run validation is still pending.
+
+## 11. Exact 12-row post source_url proposal prepared
+
+Created `docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md` and its CSV. The proposal contains only the 12 external-ledger rows marked VERIFIED and maps each post slug to its official source URL. It is **NOT APPLIED**. It requires explicit owner approval of the exact 12-field patch and approval of the v1 `source_url` contract semantics. Eight REVIEW_REQUIRED, one CANDIDATE_ONLY and six no-source rows are excluded. No canonical `posts.json` field changed.
