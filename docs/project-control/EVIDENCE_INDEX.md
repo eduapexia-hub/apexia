@@ -1,3 +1,14 @@
+## Session 110 — municipal cycle evidence index (2026-12-01)
+
+- WBMSC Advt. 21/2018, Food Safety Officer (Food Inspector) under KMC: notice says method and syllabus to be notified later; references applicants to Advt. 12/2018 as not needing to reapply. Third-party copy: https://examfinder.in/wp-content/uploads/2016/06/Notification-Municipal-Service-Commission-WB-Food-Safety-Officer-Food-Inspector-Posts.pdf.
+- WBMSC Advt. 3/2022, Food Safety Officer under KMC: signed three-page issuer-authored notice copy, 300 OMR + 60 Personality Test. Third-party mirror: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf.
+- WBMSC Advt. 4/2022, Conservancy Mazdoor under KMC: 104 posts; Read & Write ability + time-based Field Test. Third-party aggregator copy: https://www.mysarkarinaukri.com/find/municipal-service-commission-jobs/109176.
+- WBMSC Advt. 04/2025, Conservancy Mazdoor under KMC: 675 posts; first-page copy only; selection/syllabus unresolved. https://www.scribd.com/document/905697537/A.
+- WBMSC Advt. 05/2025, Paribesh Bandhu under KMC: 64 posts; separate role/duties. 12-page issuer-authored notice copy: https://www.scribd.com/document/1044803165/emp-notice-paribesh-bandhu-advt-no-05-of-2025.
+- WBMSC Advt. 11/2020 Mazdoor evidence remains as recorded in Sessions 107/109; separate from 2022 and 2025.
+
+All Session 110 copies are third-party hosted. WBMSC first-party URL not recovered (HTTP 406). Do not populate canonical source_url with mirror URLs. Report: `docs/project-control/session-reports/SESSION-2026-12-01-110-senior-B2G-1-municipal-cycle-separation.md`.
+
 ## Session 109 — municipal Food Safety Officer / Conservancy Mazdoor evidence (2026-12-01)
 
 - WBMSC Advertisement No. 3 of 2022, Food Safety Officer under KMC, dated 17-03-2022. Complete signed issuer-authored three-page copy inspected via third-party mirror. Evidence: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf. First-party original URL not recovered; do not use mirror as canonical source_url.
