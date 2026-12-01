@@ -1,3 +1,7 @@
+## Session 113 — High Court / district judiciary acceptance update
+
+High Court LDA 2024 is now first-party evidenced as three-phase (screening 100, written 300, viva 100) with final merit from written + viva and no typing stage. City Civil Court 2025 district judiciary LDA and Summon Bailiff have separate verified schemes; City Civil 2024 Steno/Group-D notice only verifies exam dates. Broad canonical court records still require cycle-/judgeship-specific mapping and consumer review. F03 remains OPEN; no canonical changes/runtime tests.
+
 ## Session 112 — municipal SAE acceptance update
 
 KMC SAE 2023 Ads 01 Civil, 02 Electrical, 05 Mechanical have documented cycle-specific schemes: OMR 200 + Personality Test 40, branch-specific AICTE diploma syllabus; no GK. Existing `municipal-sae` generic interview/GK row requires cycle-aware reconciliation. First-party source URL and consumer/contract impact unresolved; no canonical change/runtime tests. F03 remains OPEN.
