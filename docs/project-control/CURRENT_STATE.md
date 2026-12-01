@@ -1,3 +1,11 @@
+## Senior Session 88 — B2G-1 F16 and F03 follow-up (2026-12-01)
+
+F16: official Purulia recruitment listing confirms Memo CMOH/Samiti/990 date 02-11-2026, window 05-11-2026–19-11-2026 and a separate corrigendum attachment. Memo 1039 is separately listed for 19-11-2026–03-12-2026; it is not an extension of Memo 990. Internal exported_on=2026-11-22 while Memo 990 public_state remains closing-soon, stale at snapshot. Build-generated UI derives current status from date and does not consume stored public_state; notices.csv does expose the stored value. F16 PARTIALLY RESOLVED / OPEN; exact closed-state patch proposal documented, NOT APPLIED pending primary corrigendum capture and owner approval.
+
+F03: official PSC indicative Advertisement 18/2024 and 2025 recruitment calendar confirm MVI Technical Advt 18/2024 and MVI Non-Technical Advt 17/2024 are separate cycles. Detailed MVI Technical scheme/ad remains outstanding; no exam rows changed. F03 HIGH / OPEN.
+
+Session 88 report: session-reports/SESSION-2026-12-01-88-senior-B2G-1-F16-and-F03-followup.md. F16 disposition: docs/b2g/B2G-1_F16_NOTICE_STATE_DISPOSITION_2026-12-01.md. MVI source addendum recorded in exam semantic review. No canonical data/code/database/Supabase/production changes. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 87 — B2G-1 read-only acceptance review (2026-12-01)
 
 Session 86 owner-provided handover reports all five Termux runtime checks PASS at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`: both syntax checks, static CSV byte parity (5/5), regression fixtures and full validator (18 checks, 7 warnings, 0 failures). Branch HEAD reported as `815018a6fe04628c5b5314187e733dc8d396473a`; intervening compare to code SHA shows documentation-only changes. Session 86 report is reconstructed from the supplied handover, not a raw transcript.
