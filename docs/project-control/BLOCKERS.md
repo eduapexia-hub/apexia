@@ -1,3 +1,9 @@
+## Session 111 — municipal Junior Assistant blocker
+
+- Advt. 1/2022 KMC Junior Assistant (21 posts) explicitly defers method/syllabus; generic Written Exam + Typing Test and GK/English/Arithmetic are not evidenced for that cycle.
+- Advt. 15/2024 KMC Junior Assistant (200 posts) secondary reporting confirms offline MCQ written tests on three February dates; typing and full scheme remain unverified.
+- Current `municipal-ja` “Clerk under Municipalities” scope may conflate KMC Junior Assistant with district/municipal LDC recruitment. Need cycle identity, first-party scheme, and consumer review before canonical edits.
+
 ## Session 110 — municipal cycle and post-identity blockers
 
 - FSO: Advt. 21/2018 expressly defers method/syllabus; Advt. 3/2022 has a distinct confirmed detailed scheme. First-party originals and cycle-aware representation unresolved. Do not project 2022 scheme backward.
