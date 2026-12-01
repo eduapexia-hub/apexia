@@ -100,3 +100,20 @@ PR #15 was rechecked OPEN / DRAFT / UNMERGED. No combined status checks, Actions
 5. Keep unresolved consumer, snapshot, rollback and evidence gaps OPEN unless direct evidence or a permitted, explicit owner-approved disposition exists.
 
 **Verdict:** F03/F07 and F15 prior candidate gates remain historically PASS for `1ce43c3...`; Session 153 About disclosure correction is IMPLEMENTED / RUNTIME VALIDATION PENDING. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-2 BLOCKED. B2F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED.
+
+## Session 153 exact-candidate owner-run validation — PASS (2026-12-01)
+
+**Evidence supplied by repository owner from Termux; not GitHub Actions CI and not independent review.** The isolated detached worktree was created at exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`; the command `test "$(git rev-parse HEAD)" = "05658d01e058571797aa2343cf4b06d5f3fb9fab"` passed before validation.
+
+Observed output:
+- `assert-b2g1-exam-cycle-contract.mjs`: PASS.
+- `assert-b2g1-data-foundation.mjs`: **20 checks passed, 6 warnings, 0 failures**.
+- `assert-b2g1-freshness.mjs`: PASS.
+- `static-csv.mjs --check`: PASS; authorities, exams, posts, notices and registers CSV projections byte-identical.
+- `build.mjs`: PASS; 688 pages; counts match `docs/NUMBERS.json`; no dangling relation slugs.
+- `assert-b2g1-about-disclosure.mjs`: command returned no error after build; PASS.
+- User also supplied five legacy F03/F07 generated-page grep assertions and final success marker `SESSION 150 EXACT-HEAD F03/F07 VALIDATION FINISHED`. This is separately recorded as owner-supplied output; it is not proof of current branch HEAD and should not be substituted for the exact candidate above.
+
+The six data warnings remain open and unwaived: UDMA canonical evidence_url gaps (0/13 research-added rows); six PSC-linked exam semantic reviews; 59 legacy exam_authority associations with zero verified cycle-scoped role edges; 35/35 exams with no first-party family source_url; 336/348 posts with no public first-party source_url (12 exact verified external sources, 8 identity/scope review, 1 candidate-only, 6/27 internally untraced without external source record); and zero vacancy_post edges. The validator PASS means contract/consistency checks pass with these explicit warnings, not that the underlying evidence gaps are resolved.
+
+**Scope:** owner-run local validation of application/test candidate `05658d01...`. It does not validate a later application change; the subsequent branch commits through current HEAD `c2d576465b22d62287fec77e54337a80f81a6a66` are documented as project-control-only. PR #15 remains OPEN / DRAFT / UNMERGED. Cloudflare current-head preview success, rollback rehearsal, snapshot atomicity, third-party consumer inventory, independent review and owner acceptance remain OPEN.
