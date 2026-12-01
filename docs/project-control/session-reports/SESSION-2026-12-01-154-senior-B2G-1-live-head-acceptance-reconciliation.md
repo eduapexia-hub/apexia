@@ -77,3 +77,13 @@ No canonical JSON/CSV or application code changed in this session. No production
 A targeted review found that all 13 research-added WB-DA canonical evidence_url pointers are populated. The validator warning remains only because the official UDMA source qualification is present: the table enumerates 21 names, nearby narrative wording may imply 22 including KMDA, the source footer is dated 2025-10-10, and the source does not prove current operational status or statewide completeness. The previous warning text misleadingly suggested that 0/13 pointers were populated.
 
 The validator output was corrected in app/jobs/_tests/assert-b2g1-data-foundation.mjs at candidate 58a2eaf439ae357683350ba45bae23c3ee7c91ec to report missing pointers separately from source qualification. The warning remains open; no warning was waived and no canonical data changed. Exact-SHA syntax, full-validator, CSV and isolated-build revalidation is required for this new candidate. Session 153 PASS at 05658d01 is prior-candidate evidence only.
+
+
+## Session 154 — exact-candidate validation evidence (2026-12-01)
+
+Owner supplied complete Termux output from detached worktree pinned to `58a2eaf439ae357683350ba45bae23c3ee7c91ec`. Exact SHA assertion passed. Seven Node syntax checks passed; exam-source/cycle-authority contract passed; data-foundation validator passed 20 checks with six substantive warnings and zero failures; freshness passed; all five static CSV projections were byte-identical; isolated build passed (688 pages, displayed counts match docs/NUMBERS.json, no dangling relation slugs); generated About disclosure assertion passed. This is owner-run local evidence, not GitHub Actions CI or independent review.
+
+GitHub compare confirms eight commits/eight paths between `58a2eaf439ae357683350ba45bae23c3ee7c91ec` and live PR head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`, all project-control documentation only; no app/test/canonical-data paths changed. Cloudflare bot reports **Build failed** for exact current head. No combined status checks, workflow runs or PR reviews returned. Preview is not accepted. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
+WB-DA correction: all 13 canonical evidence_url pointers are present; remaining source qualification warning concerns 21-name table vs narrative possible 22 including KMDA and 2025-10-10 source capture, without current operational/statewide completeness proof.
+
