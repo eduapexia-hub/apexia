@@ -281,7 +281,7 @@ The separate external-source ledger must be reconciled against post identity and
 
 ## B2G-1 external-source coverage update
 
-Current separate external-source ledger verifies 16/27 internally untraced posts; 11/27 remain without external evidence. The internal corpus classification remains 321 traced / 27 untraced, and all 348 public `source_url` fields remain null. Review the external ledger and exact post identity/cycle scope before canonical updates.
+Current separate external-source ledger has 21/27 internal-untraced records: 12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six/27 have no external source record. The internal corpus classification remains 321 traced / 27 untraced, and all 348 public `source_url` fields remain null. Review the external ledger and exact post identity/cycle scope before canonical updates.
 
 
 
