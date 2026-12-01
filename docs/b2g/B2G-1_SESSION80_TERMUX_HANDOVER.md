@@ -7,7 +7,6 @@ This handover updates the existing Session 79 extracted snapshot with only the f
 
 **Source branch:** `senior/b2g-1-data-foundation-2026-12-01`  
 **Pinned source commit for the four-file overlay:** `8dd415c58a41ea694b0d27fd2c2aaf4c874a6b9d`  
-**Pinned source commit:** `99c6583e4511652af963812b861621f2e8443110`
 
 ## 1. Copy-paste Termux command
 
