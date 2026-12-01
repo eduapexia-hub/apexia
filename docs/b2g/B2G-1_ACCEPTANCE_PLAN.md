@@ -1,3 +1,7 @@
+## Session 120 — court stenographer acceptance update
+
+First-party sources confirm three distinct cycles and employers under the broad hc-steno slug: High Court Appellate Side PA/Stenographer Grade-C 2024 (two shorthand phases); City Civil Court English Stenographer Group-B 2024 (English qualifying paper, dictation, typing, PT, computer operation); Jhargram Judgeship Grade-II/III 2024/25 (dictation, typing, PT, grade-specific speeds). Canonical generic written/skill and subject labels are not universal. F07 roles/authority gaps remain; no canonical changes/runtime tests.
+
 ## Session 119 — SLST acceptance update
 
 First-party WBSSC FAQ and Gazette Rules 2025 clarify 2nd SLST (AT) 2025 is IX-X/XI-XII only: written 60 + academic10 + experience10 + oral10 + lecture demo10; 60 MCQ, 90m, no negative. Upper Primary is a distinct Rules 2025 route with TET40 + written25 and different weighting; separate SPL EDU and NTS SLST families also exist. Canonical slst generic PT/Subject Paper/Interview and PT/Mains subjects are unsupported for 2nd SLST AT 2025. F07 distinction: Central Commission conducts; old site notices only; Regional Commissions verify/counsel/recommend. No canonical changes/runtime tests; F03/F07 remain open.
