@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { validateBundle } from "./assert-b2g1-source-bundle.mjs";
+import { validateBundle, computeSnapshotId } from "./assert-b2g1-source-bundle.mjs";
 import { createFixtureBundle } from "./fixtures/b2g1-source-bundle/fixture.mjs";
 const root=mkdtempSync(join(tmpdir(),"b2g1-source-fixture-"));let passed=0;
 const test=(name,fn)=>{try{fn();passed++;console.log("PASS "+name);}catch(e){console.error("FAIL "+name+": "+e.message);throw e;}};
@@ -29,7 +29,7 @@ test("rejects byte-count mismatch",()=>{const d=fresh("byte-mismatch"),m=manifes
 test("rejects row-count mismatch",()=>{const d=fresh("row-mismatch"),m=manifest(d);m.tables[0].row_count++;save(d,m);assert.throws(()=>validateBundle(d),/row count mismatch/);});
 test("rejects duplicate primary key even with recomputed digest",()=>{const d=fresh("duplicate-key"),m=manifest(d),e=m.tables[0],p=join(d,e.file);const lines=readFileSync(p,"utf8").trimEnd().split("\n");lines[1]=lines[0];const b=Buffer.from(lines.join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/duplicate primary key/);});
 test("rejects unsorted primary keys even with recomputed digest",()=>{const d=fresh("unsorted"),m=manifest(d),e=m.tables[0],p=join(d,e.file),lines=readFileSync(p,"utf8").trimEnd().split("\n").reverse(),b=Buffer.from(lines.join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/primary-key order/);});
-test("rejects non-canonical JSONL",()=>{const d=fresh("noncanonical"),m=manifest(d),e=m.tables[0],p=join(d,e.file),row=JSON.parse(readFileSync(p,"utf8").split("\n")[0]),reversed=Object.fromEntries(Object.entries(row).reverse()),b=Buffer.from(JSON.stringify(reversed)+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);e.row_count=1;save(d,m);assert.throws(()=>validateBundle(d),/not canonical JSON/);});
+test("rejects non-canonical JSONL",()=>{const d=fresh("noncanonical"),m=manifest(d),e=m.tables.find(t=>t.columns.length>1);assert.ok(e,"fixture must include a multi-column table");const p=join(d,e.file),row=JSON.parse(readFileSync(p,"utf8").split("\n")[0]),reversed=Object.fromEntries(Object.entries(row).reverse()),b=Buffer.from(JSON.stringify(reversed)+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);e.row_count=1;m.snapshot_id=computeSnapshotId(m);save(d,m);assert.throws(()=>validateBundle(d),/not canonical JSON/);});
 test("rejects non-repeatable-read or writable metadata claim",()=>{const d=fresh("unsafe-claims"),m=manifest(d);m.read_only=false;save(d,m);assert.throws(()=>validateBundle(d),/capture claims/);});
 test("rejects incomplete metadata",()=>{const d=fresh("missing-meta"),m=manifest(d);delete m.exporter;save(d,m);assert.throws(()=>validateBundle(d),/missing required field: exporter/);});
 test("rejects invalid exporter commit identity",()=>{const d=fresh("bad-exporter-commit"),m=manifest(d);m.exporter.commit="bad";save(d,m);assert.throws(()=>validateBundle(d),/invalid exporter commit/);});
