@@ -2,7 +2,7 @@
 
 - Contract: `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md`.
 - Implementation report and exact detached-SHA validation command: `docs/project-control/session-reports/SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md`.
-- Code candidate: `5348791b3fbf909a9565492c19ab00d154a0437e`.
+- Code candidate: `1ce43c36d8c7b52f312878b82c28c1714cb535ab`.
 - Runtime evidence: pending owner-run Termux validation; do not treat implementation source review as a test pass.
 
 ## Session 147 — F03 exam source_url consumer compatibility
