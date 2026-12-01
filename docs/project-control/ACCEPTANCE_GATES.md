@@ -1,3 +1,13 @@
+## Session 169 — snapshot guard and Cloudflare runtime gate PASS (2026-12-02)
+
+- **Exact tested SHA:** `2e694e281915941b1afcb5e1fda5f452c238538c`; Cloudflare clone matches.
+- **Snapshot integrity:** PASS; both pre-build and post-build checks confirm all ten committed artifacts match Git blob hashes.
+- **Build/export:** PASS; Next.js 15.5.29 compile/lint/types, 1,300 static pages, export 2/2, R18, gallery and editable reasoning export 88/88.
+- **Preview publication:** PASS; Cloudflare validated and published assets (2,593 uploaded, 863 already present).
+- **Limitation retained:** snapshot consistency remains `NOT_PROVEN_NON_ATOMIC`; historical generation remains non-reproducible from clean checkout.
+- **Still OPEN:** rollback/recovery rehearsal, provenance/data semantics, F03/F07, withheld departments, vacancy/post joins, external consumers, independent review and owner acceptance.
+- **Overall:** B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED.
+
 ## Session 168 — committed snapshot integrity guard (2026-12-02)
 
 - **Implemented, runtime pending:** `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` pins exact Git blob SHA-1s for ten canonical public data artifacts.
