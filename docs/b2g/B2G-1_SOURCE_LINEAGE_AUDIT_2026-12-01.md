@@ -27,7 +27,7 @@ Observed result:
 - Historical `unmappedRows` is empty.
 - Current exam `source_url` remains null for 35/35 records.
 
-The source files are part of the recovered research corpus, not proof that an issuing authority published the current stages, subjects or post coverage. The 56 row references establish internal discovery lineage only. Each field still requires an official primary source and a field-level evidence record before publication as verified.
+The source files are part of the recovered research corpus, not proof that an issuing authority published the current stages, subjects or post coverage. The 56 row references establish internal discovery lineage only. Each field still requires an official primary source and a field-level evidence record before publication as verified. All 35 exams do have at least one associated authority-level `source_url` candidate across 59 `exam_authority` edges; a 59-row discovery matrix is preserved in `B2G-1_EXAM_SOURCE_ROUTE_CANDIDATES_2026-12-01.csv`. These are authority landing routes, not exam-specific evidence. All 59 current edges use the role `conducting`; semantic review has found high-risk misassignments and is recorded separately in `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
 
 ## 3. Posts — 321 internal traces and 27 explicitly untraced
 
