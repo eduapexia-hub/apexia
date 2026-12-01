@@ -383,3 +383,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md](SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md) | Sole Senior — clean-checkout generation reproducibility audit | Read-only audit confirms missing relations query helper and NUMBERS generator, 90 DB-backed metrics, historical/missing inputs, and limits of existing assertions. Defines a safe read-only snapshot pipeline proposal and next source-only query/table mapping. |
+
+
+## New report — 2026-12-02 (Session 172)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md](SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md) | Sole Senior — NUMBERS query-to-table coverage map | Maps all 90 DB-labelled metrics to 14 source tables and current committed artifact coverage; identifies missing watch_config, omitted source fields and withheld relations. Query inventory subtask complete; generation remains open. |
