@@ -1,3 +1,14 @@
+## Session 116 — WBHRB evidence (2026-12-01)
+
+- WBHRB Staff Nurse Grade-II GNM Advt. R/Staff Nurses, Gr. II/GNM/7/2025 (07-08-2025), issuer-authored notice copy: https://examfinder.in/wp-content/uploads/2025/08/download-wbhrb-5018-staff-nurse-grade-ii-gnm-recruitment-2025-notification.pdf.
+- WBHRB Memo 26 (06-01-2026) CBT answer key/shift notice: https://www.scribd.com/document/983516896/notice-695cc3e3ba413-1.
+- WBHRB Memo 179 (30-01-2026), CBT scorecard normalized/pro-rated marks out of 85: https://cdn.testbook.com/1769841346977-notice_697cc3e9844bb.pdf/1769841349.pdf.
+- WBHRB Memo 278 (16-02-2026), scorecard/interview shortlist follow-up: https://www.scribd.com/document/1005944080/notice-6992bf38772f5.
+- WBHRB Pharmacist Grade III Advt. R/Pharmacist Grade III/10/2023 (24-03-2023), academic/experience/interview scheme and conditional preliminary test: https://pharmastuff.org.in/wp-content/uploads/2023/03/WPHRB-Pharmacist-Grade-III-recruitment-Notification.pdf.
+- WBHRB official site identifies its own website and notice archive: https://wbhealthprotal.org/ (archive endpoint timed out during retrieval).
+
+All recovered notice PDFs are third-party hosted; first-party archive files remain to be recovered. No canonical source_url assigned. Report: `docs/project-control/session-reports/SESSION-2026-12-01-116-senior-B2G-1-WBHRB-cycle-audit.md`.
+
 ## Session 115 — power utility evidence (2026-12-01)
 
 - WBSETCL Employment Notification REC/2026/04, dated 23-11-2026, JE Electrical Gr-II and Office Executive schemes: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf ; official career index https://www.wbsetcl.in/career.php.
