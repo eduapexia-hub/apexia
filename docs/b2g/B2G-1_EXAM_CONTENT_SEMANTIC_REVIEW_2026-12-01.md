@@ -1,3 +1,17 @@
+## Senior Session 117 — WBMSC municipal cycle and role evidence (2026-12-01)
+
+### Statutory recruitment route — first-party UDMA Order 127(Law), 03-03-2025
+https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf
+Order cites WBMSC Act 2018 s.7 and WBMSC Rules 2022 r.9; reiterates that all ULB and relevant UDMA-organisation recruitments are to be made through WBMSC. Municipalities/Notified Area Authorities send requisitions through Director of Local Bodies; Municipal Corporations/Development Authorities through UDMA. For a KMC cycle, this supports KMC as employer and WBMSC as conducting authority; UDMA is requisition/administrative route context, not the employer/conductor.
+
+### Conservancy Mazdoor KMC Advt. 04/2025
+Official notice locator exposed on https://www.schools360.in/wbmsc-conservancy-mazdoor-recruitment/ : https://www.mscwb.org/home/download/Y0Fvd1N6NHRWYk51M3lFeDh3MFRhaGVqTmlCZ1hjekliWitqSmZTK1dTYWtXdU1SZ2F3MzdHdUNMZ3lLR0svcWtScXBKNmZiblYwbTMzdGdaV2d0WjJhYlplOUZGRk9mNHo0NG4wVkJMQkJtQ2pyc2trWU04dlE0dUFucnl0Skk%3D ; official addendum locator: https://www.mscwb.org/home/download/ZmtRbWdsY1k1UFVWcWxsbWxlWFY1Y2hsbnp1SG9ZaHhsYWduMVoxU2cvenlMaGJhcUs0YmhCK0p1c3BETGYrWVBJYS9pK082eldkRG9vNWZpOWVkZTZCOG00aXVWNzFTcjQ5cko2QjV5T28rZUJVcGpxWDZsVzQ1MzJtUmdCUW0%3D . Both official downloads failed with cache-miss in browser; official root returned HTTP 406. Do not treat URL discovery as file inspection.
+
+One-page issuer-authored ad copy on third-party mirror https://www.scribd.com/document/905697537/A identifies WBMSC Advt. 04/2025 dated 14-08-2025, Conservancy Mazdoor under KMC, 675 posts, Read and Write qualification, age 18–40, ROPA 2019 Level 1 and KMC operational duties. Only page 1 is available; it has no selection stages, marks, duration, subjects or syllabus. Secondary reports disagree on closing date (17 vs 21 September) and stage description (written test vs “Merit and Physical Fitness”). Keep scheme/deadline unresolved pending full official notice/addendum or official follow-up. Schools360 link page: https://www.schools360.in/wbmsc-conservancy-mazdoor-recruitment/.
+
+### Cycle and relationship disposition
+Mazdoor 11/2020 (written + Personality Test + qualifying field test), 4/2022 (Read & Write + time-based field test), and 04/2025 (scheme unresolved from available evidence) must remain separate. Paribesh Bandhu Advt. 05/2025 is a distinct KMC post, not a Mazdoor synonym; current municipal-mazdoor.posts_covered cross-includes it. Candidate F07 roles for KMC 2025: `kmcgov-in` employer, `mscwb-org` conducting, `mscwbonline-applythrunet-co-in` application portal, UDMA/DLB as requisition route context. Proposal only; no canonical edits/runtime tests.
+
 
 
 ## Senior Session 116 — WBHRB recruitment cycle separation (2026-12-01)
