@@ -1,6 +1,6 @@
 ## Session 150 — F03/F07 implementation status (2026-12-01)
 
-- **Implementation candidate created:** `5348791b3fbf909a9565492c19ab00d154a0437e`; owner-run exact-SHA validation pending.
+- **Implementation candidate created:** `1ce43c36d8c7b52f312878b82c28c1714cb535ab`; owner-run exact-SHA validation pending.
 - **F03:** family-level HTTPS source consumer implemented; null disclosure implemented; all 35 source_url values remain null. No cycle notice or authority homepage was substituted.
 - **F07:** additive `exam_cycles[]` / `exam_cycle_authority[]` contract implemented as empty arrays; 11 controlled roles and exact-primary verification threshold added. Legacy 59 `exam_authority` rows and parallel `authority_slugs` unchanged; UI labels them role-unverified. No cycle/authority rows populated without exact evidence.
 - **Runtime blocker:** Termux syntax, focused contract test, exporter parity, freshness test, full validator, static build and generated HTML assertions still need to pass at exact candidate SHA.
