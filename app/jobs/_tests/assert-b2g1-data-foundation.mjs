@@ -9,6 +9,14 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { csvParse, noticeFor, vacancyRows, buildVacanciesCsv } from "../_gen/feeds.mjs";
 import { legacyCsvCell } from "../_gen/static-csv.mjs";
+import {
+  EXAM_AUTHORITY_ROLES,
+  EXAM_EVIDENCE_GRADES,
+  EXAM_VERIFICATION_STATUSES,
+  isHttpsSource,
+  isVerifiedExamCycle,
+  isVerifiedCycleAuthority,
+} from "../_gen/exam-contract.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const readText = (p) => readFileSync(resolve(ROOT, p), "utf8");
@@ -278,7 +286,43 @@ for (const [name, rows, keys, endpoints] of relationSpecs) {
   ok(`${name}: ${rows.length} edge(s) scanned`);
 }
 
+const examCycles = relations.exam_cycles;
+const examCycleAuthority = relations.exam_cycle_authority;
+if (!Array.isArray(examCycles)) fail("exam_cycles: collection is missing or not an array");
+if (!Array.isArray(examCycleAuthority)) fail("exam_cycle_authority: collection is missing or not an array");
+const cycleRows = Array.isArray(examCycles) ? examCycles : [];
+const cycleAuthorityRows = Array.isArray(examCycleAuthority) ? examCycleAuthority : [];
+const cycleIds = uniqueIndex(cycleRows, "cycle_id", "exam_cycles");
+const cycleById = new Map(cycleRows.map((cycle) => [cycle.cycle_id, cycle]));
+endpoint(cycleRows, "exam_slug", examIds, "exam_cycles");
+for (const [i, cycle] of cycleRows.entries()) {
+  if (typeof cycle.cycle_label !== "string" || !cycle.cycle_label.trim()) fail(`exam_cycles: missing cycle_label at row ${i + 1}`);
+  if (typeof cycle.cycle_type !== "string" || !cycle.cycle_type.trim()) fail(`exam_cycles: missing cycle_type at row ${i + 1}`);
+  if (!EXAM_EVIDENCE_GRADES.includes(cycle.evidence_grade)) fail(`exam_cycles: invalid evidence_grade at row ${i + 1}`);
+  if (!EXAM_VERIFICATION_STATUSES.includes(cycle.verification_status)) fail(`exam_cycles: invalid verification_status at row ${i + 1}`);
+  if (cycle.source_url !== null && cycle.source_url !== undefined && !isHttpsSource(cycle.source_url)) fail(`exam_cycles: source_url must be HTTPS or null at row ${i + 1}`);
+  if (cycle.notice_key && !noticeIds.has(cycle.notice_key)) fail(`exam_cycles: unresolved notice_key ${cycle.notice_key} at row ${i + 1}`);
+  if (cycle.verification_status === "verified" && !isVerifiedExamCycle(cycle)) fail(`exam_cycles: verified cycle lacks exact primary source/scope at row ${i + 1}`);
+  for (const field of ["published_on", "valid_from", "valid_to"]) if (!validDate(cycle[field])) fail(`exam_cycles: invalid ${field} at row ${i + 1}`);
+}
+edgeUniqueness(cycleAuthorityRows, ["cycle_id", "authority_slug", "role"], "exam_cycle_authority");
+endpoint(cycleAuthorityRows, "cycle_id", cycleIds, "exam_cycle_authority");
+endpoint(cycleAuthorityRows, "authority_slug", authorityIds, "exam_cycle_authority");
+for (const [i, edge] of cycleAuthorityRows.entries()) {
+  const cycle = cycleById.get(edge.cycle_id);
+  if (!EXAM_AUTHORITY_ROLES.includes(edge.role)) fail(`exam_cycle_authority: unsupported role "${edge.role}" at row ${i + 1}`);
+  if (!EXAM_EVIDENCE_GRADES.includes(edge.evidence_grade)) fail(`exam_cycle_authority: invalid evidence_grade at row ${i + 1}`);
+  if (!EXAM_VERIFICATION_STATUSES.includes(edge.verification_status)) fail(`exam_cycle_authority: invalid verification_status at row ${i + 1}`);
+  if (typeof edge.scope_note !== "string" || !edge.scope_note.trim()) fail(`exam_cycle_authority: missing scope_note at row ${i + 1}`);
+  if (edge.source_url !== null && edge.source_url !== undefined && !isHttpsSource(edge.source_url)) fail(`exam_cycle_authority: source_url must be HTTPS or null at row ${i + 1}`);
+  if (edge.verification_status === "verified" && !isVerifiedCycleAuthority(edge, cycle)) fail(`exam_cycle_authority: verified edge lacks exact primary cycle/role evidence at row ${i + 1}`);
+  for (const field of ["valid_from", "valid_to"]) if (!validDate(edge[field])) fail(`exam_cycle_authority: invalid ${field} at row ${i + 1}`);
+}
+ok(`exam_cycles: ${cycleRows.length} cycle(s) schema-checked`);
+ok(`exam_cycle_authority: ${cycleAuthorityRows.length} cycle-scoped role edge(s) schema-checked`);
+
 for (const [i, exam] of exams.entries()) {
+  if (exam.source_url !== null && exam.source_url !== undefined && !isHttpsSource(exam.source_url)) fail(`exams: source_url must be HTTPS or null on ${exam.slug}`);
   const linked = String(exam.authority_slugs ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   for (const id of linked) if (!authorityIds.has(id)) fail(`exams: unresolved authority_slugs "${id}" on ${exam.slug}`);
   const relationAuthorities = relations.exam_authority.filter((r) => r.exam_slug === exam.slug).map((r) => r.authority_slug);
@@ -442,8 +486,11 @@ if (staleAtSnapshot.length) {
 // All-conducting role assignment is a semantic warning, not a structural pass.
 const examAuthorityEdges = relations.exam_authority ?? [];
 const conductingOnly = examAuthorityEdges.length > 0 && examAuthorityEdges.every((edge) => edge.role === "conducting");
-if (conductingOnly) {
-  warn(`authority semantics: all ${examAuthorityEdges.length}/${examAuthorityEdges.length} exam_authority edges use role=conducting; see the evidence-backed semantic review before public authority claims`);
+const verifiedCycleAuthorityCount = cycleAuthorityRows.filter((edge) =>
+  isVerifiedCycleAuthority(edge, cycleById.get(edge.cycle_id))
+).length;
+if (conductingOnly || verifiedCycleAuthorityCount === 0) {
+  warn(`authority semantics: ${examAuthorityEdges.length} legacy exam_authority edge(s) remain compatibility-only; ${verifiedCycleAuthorityCount} exact verified cycle-scoped role edge(s) are available for public role claims`);
 }
 
 // Missing primary-source URLs remain explicit warnings even where historical internal corpus traces exist.
