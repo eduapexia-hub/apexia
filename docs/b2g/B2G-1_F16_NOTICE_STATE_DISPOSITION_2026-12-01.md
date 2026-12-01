@@ -78,3 +78,17 @@ Still open:
 - Rerun static CSV parity and full validator on the final exact SHA.
 
 No canonical JSON/CSV, DB, Supabase, production, build output, deployment, billing or PR merge was changed in this review.
+
+## Session 89 — official original notice recovered; corrigendum still outstanding
+
+The original Memo 990 notice is now available in the official West Bengal Health & Family Welfare Department file host:
+https://hr.wbhealth.gov.in/Files/Recruitment%20Notice%20AYUSH%201%202026.pdf
+
+It confirms Memo CMOH/Samiti/990 dated 02-11-2026, application dates 05-11-2026 through 19-11-2026, and registration deadline 18-11-2026. The notice itself has a wording inconsistency: the Ayush Doctor qualification states BHMS, while one selection-score line refers to BAMS.
+
+The official Purulia district index still lists 05-11-2026–19-11-2026 and shows a separate CORRIGENDUM ORDER attachment:
+https://purulia.gov.in/notice_category/recruitment/
+
+The linked corrigendum PDF itself has not been retrieved or inspected. Secondary reports identify Memo CMOH/Samiti/1018 dated 06-11-2026 and describe a BAMS-to-BHMS wording correction, but this is not accepted as primary evidence. No primary evidence yet certifies that the corrigendum leaves the deadline unchanged.
+
+**Updated disposition:** F16 remains PARTIALLY RESOLVED / OPEN. Original notice dates now have official Health Department PDF support. Do not apply the proposed public_state correction until the actual corrigendum is inspected, the field contract is confirmed and the owner approves the exact canonical patch.
