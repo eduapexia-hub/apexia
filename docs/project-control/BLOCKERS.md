@@ -1,3 +1,11 @@
+## Session 85 — co-operative recruitment source/scope blocker (2026-12-01)
+
+- Six co-operative post rows remain UNTRACED; all have `source_url: null`. Five are currently tagged Group C without first-party cadre proof; officer-cadre row has no group code.
+- Official WBCS Act Section 94(5)/Fifth Schedule gives general Commission selection scope, but Chapter XIIIA has overriding effect. The 09-07-2026 Calcutta High Court judgment held Section 94/2011 Rules did not govern recruitment by the respondent CCE. Verify each actual employer's CCE status before assigning WEBCSC.
+- The explicit Central Co-operative Bank/State Co-operative Bank row names entity types in the CCE definition; do not automatically assign WEBCSC. Generic other rows lack employer identity.
+- The composite coop-bank exam still has an unsupported MSCWB edge, but no global deletion/substitution is authorized until employer/cycle scope is established.
+- No canonical changes. B2G-1 remains NOT ACCEPTED; B2G-2 blocked.
+
 ## Session 84 — B2G-1 exporter runtime gate (2026-12-01)
 
 - F15 source correction committed at `695eda0cca629964ad060b9a8d5fad247f004c83`: exporter now serializes arrays/objects with legacy Python JSON spacing; validator enforces exact serialized cell parity and includes a spaced-array regression assertion.
