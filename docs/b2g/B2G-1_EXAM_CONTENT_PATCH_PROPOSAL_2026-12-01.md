@@ -1,5 +1,15 @@
 
 
+## Session 114 — WBSSC non-teaching cycle/rule proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Safeguards |
+|---|---|---|
+| `wssc-group-cd` | Separate historical 3rd RLST (NT) 2016 scheme from 2025 rules framework. 2016 Clerk: written 60 + academic 10 + personality 5 + typing/computer 25 = 100; Group D: written 45 + personality 5 = 50. 2025 Clerk: OMR 60 + academic 10 + experience 5 + interview 10 + typing/computer 15 = 100; Group D: OMR 40 + experience 5 + interview 5 = 50. | Do not assume 2025 rule framework is a completed recruitment cycle. 2016 syllabus file not recovered; 2025 Rules leave syllabus to Commission. Retain cycle-specific source/provenance. |
+| `wssc-group-cd.posts_covered` | Reconcile Clerk vs Group D taxonomy. 2016 notice lists Peon, Laboratory Attendant, Night Guard, Matron, Helper; 2016 Gazette amendment also refers to Cook. | Do not silently add/remove role names without checking all post IDs and consumer relationships. |
+
+Sources: 2016 notice https://www.adda247.com/jobs/wp-content/uploads/sites/7/2021/06/19101126/Notification-NTRLST-2016_final_revised.pdf ; 2016 Gazette amendment https://www.wbsschelpdesk.com/info/downloads/rulesNT/NT_Rules_Amendments.pdf ; 2025 Gazette copy https://govtexamupdate.com/wp-content/uploads/2025/08/WBSSC-Group-C-and-D-Official-Gazette-2025-PDF.pdf ; Supreme Court judgment https://www.sci.gov.in/sci-get-pdf/?diary_no=188222024&from=latest_judgements_order&order_date=2025-04-03&type=j. No canonical changes or runtime tests.
+
+
 ## Session 113 — High Court / district judiciary cycle-specific proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led candidate disposition | Safeguards |
