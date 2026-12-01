@@ -1146,3 +1146,8 @@ Drafted `docs/b2g/B2G-1_OFFLINE_SOURCE_SNAPSHOT_CONTRACT_PROPOSAL_2026-12-02.md`
 ## Senior Session 176 — Termux source-bundle test diagnosis and repair (2026-12-02)
 
 Owner-run Termux recovery successfully switched from detached `1ce43c36` to the intended B2G-1 branch and fast-forwarded to exact head `6d0bd51c37e88373de9cbb05879c9d491d502750`. Node v24.22.3; both source-bundle `node --check` commands passed. Test suite printed 15 PASS cases then failed at non-canonical JSONL: the test selected a single-column fixture row, so reversing its sole key did not make it non-canonical; it also left snapshot_id stale, causing a later snapshot-ID error. Fixed the test to use a multi-column fixture, recompute table metadata and recompute snapshot ID before asserting the canonical-JSON error. Commit `53333914da46bf4b3015ac98433400b9d033b0b7`; Session 176 report indexed. **Post-fix runtime is pending; no 26/26 pass claimed.** No OAuth/memory issue evidenced, no DB/production/canonical/Cloudflare/billing/Actions/merge activity. Next: owner-run syntax checks and `npm run test:b2g1-source-bundle` at exact post-fix head. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 180 — 2026-12-02
+
+Owner-supplied Termux validation confirms exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0`, both Node syntax checks PASS, `npm run test:b2g1-source-bundle` 26/26 PASS (including recomputed-ID captured-status rejection), and clean worktree. Scope is synthetic/local only. See Session 180 report.
