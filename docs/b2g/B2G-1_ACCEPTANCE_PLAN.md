@@ -1,3 +1,7 @@
+## Session 112 — municipal SAE acceptance update
+
+KMC SAE 2023 Ads 01 Civil, 02 Electrical, 05 Mechanical have documented cycle-specific schemes: OMR 200 + Personality Test 40, branch-specific AICTE diploma syllabus; no GK. Existing `municipal-sae` generic interview/GK row requires cycle-aware reconciliation. First-party source URL and consumer/contract impact unresolved; no canonical change/runtime tests. F03 remains OPEN.
+
 ## Session 111 — Junior Assistant acceptance update
 
 Municipal Junior Assistant evidence distinguishes Advt. 1/2022 (21 KMC posts; method/syllabus explicitly deferred) from Advt. 15/2024 (200 KMC posts; secondary reporting confirms offline MCQ written tests on three dates, but not typing/full syllabus). Existing generic typing and subject labels remain unsupported as universal. First-party sources and cycle-aware consumer representation unresolved. F03 remains OPEN; no canonical changes or runtime tests.
