@@ -781,3 +781,13 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Entity disambiguation: https://www.wbmsc.gov.in/recruitment-notice.php — identifies West Bengal Medical Services Corporation Ltd. (WBMSCL), not Municipal Service Commission.
 - Evidence note: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-130-senior-B2G-1-F07-WBMSC-employer-cycle-boundary-audit.md`.
 - Qualification: no canonical mutation or runtime validation; first-party mscwb.org source recovery remains open.
+
+
+## Session 131 — MVI Technical 18/2024
+
+- WBPSC Indicative Advertisement 18/2024, 31-12-2024: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement — direct recruitment to MVI Technical under Transport Department; detailed terms deferred.
+- WBPSC Annual Calendar updated 16-01-2025: https://psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement — separate MVI Technical 18/2024 and Non-Technical 17/2024 tentative test slots; calendar lines 104–107 qualify all dates as tentative.
+- WBPSC syllabus index: https://psc.wb.gov.in/syllabus.jsp — no 18/2024 technical entry surfaced in search result; direct open timed out, so not conclusive.
+- WBPSC results index: https://psc.wb.gov.in/results.jsp — no 18/2024 technical result surfaced in search result; direct open timed out, so not conclusive.
+- Historical Non-Technical MVI 32/2019 scheme: https://psc.wb.gov.in/Download?param1=20200306164417_MVI-Syllabus.pdf&param2=advertisement — explicitly Non-Technical; must not be applied to Technical 18/2024.
+- Evidence note: `docs/b2g/B2G-1_F03_MVI_TECHNICAL_18_2024_SOURCE_STATUS_SESSION131_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md`.
