@@ -30,6 +30,21 @@ The focused regression test is present at `node app/jobs/_tests/assert-b2g1-fres
 - The previous Session 134 seven-file validation overlay is pinned to an older code/data candidate and does not include the four freshness files. Do not use it as proof of this code revision.
 - Normal Jobs site build remains a write operation; do not use it as a read-only validation shortcut.
 
+## Session 135 validation applicability recheck
+
+Compared the exact files used by Session 135 owner-run validation SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8` with the current branch code candidate. All nine relevant blobs are byte-identical:
+- Exporter `app/jobs/_gen/static-csv.mjs`: `a890affb518f3ee953b34c39e634e21cfc1342be`.
+- Validator `app/jobs/_tests/assert-b2g1-data-foundation.mjs`: `d729dc635f681a1aea80b155d20e039b236feb02`.
+- Canonical `authorities.json`: `49b08381ec2af26409c3714860d9a094c4295b2d`.
+- Canonical `exams.json`: `5bf9c33877578fe0a68d1574d2ffad488296071b`.
+- Canonical `posts.json`: `452cc48959af428d2994a44c1d4d87c96f4b4682`.
+- Canonical `notices.json`: `406ce92b9b746565e20d445059361c0389318651`.
+- Canonical `registers.json`: `895fffc3e082649ad4153d1741be93e64d83cac3`.
+- Canonical `relations.json`: `0c331758a5a079ee294236c1e0b404a16c56d2b1`.
+- `docs/NUMBERS.json`: `c4611c9ce4e35dd5e24383f62a30dd05f35aaebb`.
+
+Therefore Session 135's owner-run 18-check validator result (six warnings, zero failures) and five static CSV projection parity result remain applicable to these unchanged validator/exporter/data inputs. This does **not** validate the new freshness UI/helper code or its new regression test; that focused Node test still requires execution. No need to rerun the unchanged full data validator solely because of the freshness-only code change. Any future change to one of the nine blobs invalidates this applicability conclusion and requires a fresh pinned validation.
+
 ## Other acceptance gaps retained
 - F03: six PSC-linked exam records retain their Session 136 evidence dispositions; MVI Technical 18/2024 remains intentionally incomplete/null-preserving.
 - F07: 59/59 `exam_authority` edges remain `role=conducting`; no blanket conversion is authorized.
