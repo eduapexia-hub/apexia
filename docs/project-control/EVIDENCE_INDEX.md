@@ -1,3 +1,13 @@
+## Session 90 — official PSC evidence rechecks (2026-12-01)
+
+| Source | Evidence captured | Limitation |
+|---|---|---|
+| PSC detailed Advertisement 09/2022: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement | Exact Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022 title and service/cadre scope. | Supports the specific 2022 cycle; does not by itself define every generic SAE-like recruitment. |
+| PSC detailed Advertisement 13/2024: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement | 19 post categories and Preliminary Objective → Final Conventional Written → Personality Test stages. | Keep this 2024 cycle distinct from older Miscellaneous cycles. |
+| PSC recommendation page: https://psc.wb.gov.in/recommendation.jsp | Confirms combined West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service Examination, 2018 title (Advt. 14/2018). | Original detailed advertisement still needed for exact post coverage. |
+| Purulia official notice: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/ | Memo 990 date window and separate Corrigendum Order attachment. | Corrigendum attachment bytes still not retrieved; secondary correction claim not primary evidence. |
+| Session 90 report | F03/F07/F16 follow-up, PR state and limitations. | Documentation-only; no runtime/canonical changes.
+
 ## Session 89 — official notice and MVI source follow-up (2026-12-01)
 
 | Source | Evidence captured | Limitation |
