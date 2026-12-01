@@ -492,3 +492,8 @@ Official WBPRB/WB Police records establish that `prb-constable` currently combin
 ## Senior Session 102 — SLST and SET cycle audit (2026-12-01)
 
 Official WBSSC evidence establishes that 2nd SLST (AT) 2025 uses OMR written test 60 + academic score 10 + prior teaching experience 10 + oral interview 10 + lecture demonstration 10 for IX-X/XI-XII; the 2025 Rules define a separate Upper Primary route with TET weighting. Current generic SLST PT/subject-paper labels and generic subject list are not verified for this cycle. Official WBCSC 27th SET (Advt. 27/SET, 2025) confirms SET is eligibility for Assistant Professor (not direct recruitment), with objective Paper I 100 marks and Paper II 200 marks. No canonical changes or runtime tests. Full evidence: `docs/project-control/session-reports/SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked.
+
+
+## Senior Session 103 — ICDS and MVI cycle audit (2026-12-01)
+
+First-party PSC evidence distinguishes ICDS direct recruitment Advt. 8/2019 (qualifying prelim 100, mains 400, viva 50) from AWW/CW promotion selection under Notification 1128-SW/O/3E-16/15 (descriptive written 400, viva 50, no preliminary stage in the scheme). MVI Non-Technical 32/2019 scheme must not be transferred to Technical 18/2024; current syllabus-index inspection did not surface the Technical scheme. No canonical changes/runtime tests. See `docs/project-control/session-reports/SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
