@@ -1,3 +1,15 @@
+## Session 153 — B2G-1 residual blockers (2026-12-01)
+
+- New About-page evidence disclosure correction is implemented on candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`; focused and generated-page tests are added but NOT RUN. Session 151 PASS evidence applies only to earlier candidate `1ce43c3...`.
+- Rollback/recovery remains OPEN / NOT TESTED. PR #15 is unmerged; no scratch-branch rehearsal has occurred.
+- Snapshot atomicity/provenance remains OPEN: relations exported 2026-11-22; NUMBERS generated 2026-11-21; no shared manifest or reproducible in-repository complete snapshot generator established.
+- External/third-party consumers remain UNKNOWN. Internal JSON/HTML/search/CSV/RSS/sitemap consumers are mapped in Session 153.
+- `build.mjs` deletes/recreates `public/jobs/`; the committed `.gitignore` does not ignore the whole tree. Use only a disposable/clean checkout for build validation.
+- Current-head Cloudflare preview success, independent review and owner acceptance remain OPEN. Available bot comments refer to older commits, not the current candidate.
+- Six Session 151 data warnings remain substantive and unwaived; 238 post_department relationships remain withheld; vacancy_post remains 0.
+
+No source, relationship, vacancy, department or denominator invention; no waiver; no production/database write, deployment, Actions run or merge.
+
 ## Session 152 — F15 exporter safety disposition (2026-12-01)
 
 - **F15 read-only parity: PASS** at candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`; all five CSV projections byte-identical in owner-run `--check`.
