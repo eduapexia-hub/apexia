@@ -886,3 +886,8 @@ P&RD notification 27-02-2024 and DLSC order 28-08-2023 establish district-level/
 ## Senior Session 108 — Fire Operator 15/2018 scheme verification (2026-12-01)
 
 PSC-hosted written scheme inspected: 80 MCQ/80 marks/1h, English 20, GS 40, Arithmetic 20; Madhyamik standard. Original Advt. 15/2018 copy describes written → PMT → endurance → personality and 80/10/10 merit split (desirable qualifications 5+3+2); official PSC recommendation result independently confirms the marks. No canonical JSON/CSV/source_url/relations, app code, DB/Supabase, secret, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 122 — B2G-1 takeover and F07 59-edge audit (2026-12-01)
+
+Recovered ApexJobMasterGPT.md, Session 120 archive, live branch/PR and current B2G-1 control records. Starting HEAD e6c488162f2772574a7af41894667ef44e60886d. Parsed exact relations/exams/authorities snapshot: 59 edges, 35 exams, 268 authority identities; 59/59 roles conducting. Created and fetched back docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md (59 numbered dispositions) and archived this report. No canonical JSON/CSV, app, database, production, security, deployment, secrets, billing or merge changes; no runtime tests/Termux validation. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED/NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED/OPEN; M5 NOT ACCEPTED.
