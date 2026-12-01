@@ -239,3 +239,19 @@ The notebook now performs only local, read-only checks for supported architectur
 ## Senior Session 72 — G-11 deferred, criteria retained (2026-12-01)
 
 Owner-directed deferral changes scheduling only. G-11 remains DEFERRED / OPEN / NOT SEALED. Its gate still requires an owner-approved object scope, safe least-privilege export, complete logical archive including separately handled Auth and Storage dependencies, encryption/key custody, independent retained ciphertext, integrity checks, PostgreSQL 17 isolated restore, Supabase-managed service recovery and rollback evidence. Existing catalog inventory, migration/source files, runbook, Box text files and Neon synthetic snapshot are supporting evidence only; they do not pass G-11. B2F remains NOT SEALED and M5 NOT ACCEPTED. Do not waive dependencies or mark later acceptance gates passed because G-11 is deferred.
+
+## B2G-1 — Jobs data foundation acceptance gate (2026-12-01)
+
+**Status: IN PROGRESS / NOT ACCEPTED. B2G-2 is blocked.**
+
+Required before B2G-1 can be sealed:
+1. Owner-run static exporter `node app/jobs/_gen/static-csv.mjs --check` PASS and enhanced offline validator fixture/full runs recorded with exact exit codes.
+2. All exam/post facts either supported by field-level first-party sources or explicitly retained as unresolved; 35 exams and 348 posts currently have no public source_url, 27 posts remain internally untraced.
+3. Exam-authority semantic review resolved by cycle-scoped roles and owner-approved exact relation diff; F07 is HIGH / OPEN.
+4. WB-DA evidence and count qualifications preserved; canonical relation evidence pointers and UDMA count wording resolved/dispositioned.
+5. Department row-level identity and endpoint reconciliation completed; departments and post_department remain withheld until evidence and owner approval.
+6. Vacancy-post relationships verified from readable official notice attachments; current edge population is zero.
+7. Proposed v1 data contract owner-approved or formally dispositioned; source/trust model, consumer compatibility, export maintenance and rollback plan complete.
+8. Every finding and acceptance deliverable reviewed; senior recommendation and explicit owner acceptance recorded.
+
+Session 79 runtime evidence applies only to the validator version executed then. Session 80's enhanced checks have not yet been owner-run. No warning or unverified row may be promoted to PASS by relabelling. No canonical JSON/CSV, relation, database, schema or production edit without explicit approval. B2G-2 begins only after B2G-1 is formally accepted.
