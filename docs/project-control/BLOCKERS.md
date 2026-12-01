@@ -573,3 +573,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - Clerkship 2023 and Food SI 2022 stages/subjects are now directly supported by exact PSC sources. Fire Operator 15/2018 stage sequence is supported, but subjects remain unverified.
 - MVI Technical 18/2024 is separately identified from Non-Technical 17/2024; detailed Technical scheme remains unverified after bounded official-source search.
 - No canonical changes or runtime tests. F03 remains HIGH / OPEN; complete 35-exam source coverage and cycle-aware model remain open. See Session 100 report and updated semantic review.
+
+
+## Session 101 — F03 police-cycle conflation (2026-12-01)
+
+- `prb-constable` conflates WBP Constables 2024 (one written exam → PMT/PET → interview) and KP Constables/Lady Constables 2024 (preliminary → PMT/PET → final written → interview).
+- `prb-si` conflates WBP SI UB/AB 2024 and KP SI/Inspectress/Sergeant 2023. Their post scopes and cycle identities differ even though the broad stage sequence is similar.
+- Exact first-party WBPRB/WB Police evidence is documented in Session 101. Keep canonical rows unchanged pending cycle-aware contract, consumer review and explicit approval. F03 HIGH / OPEN; no runtime tests.
