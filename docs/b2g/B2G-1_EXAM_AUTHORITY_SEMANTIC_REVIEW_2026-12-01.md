@@ -31,7 +31,21 @@ Assessment:
 - WEBCSC is the supported candidate authority for the portion of cooperative recruitment that falls under Commission jurisdiction. Rule 105 also shows that not every cooperative vacancy is necessarily handled by WEBCSC, so the broad exam row may need to be split by cooperative type/role rather than attaching one universal conducting authority.
 - Proposed treatment: remove the unsupported `mscwb-org` edge; map only the Commission-governed cycle(s) to `webcsc-org` with a recruiting/exam-conductor role after exact cycle/advertisement scope is established. Keep the current broad record qualified until then.
 
-### 2.2 Gram Panchayat / Panchayat Samiti Recruitment (`gp-ps`)
+### 2.2 Krishi Prayukti Sahayak (`kps`) — original WBSSC / PSC succession is missing
+
+Current edges:
+- PSC West Bengal and its legacy application-domain authority, both role `conducting`.
+- No WBSSC authority edge.
+
+First-party evidence:
+- West Bengal Administrative Tribunal judgment O.A. 536/2018 records original Advertisement 04/WBSSC/2016 by the West Bengal Staff Selection Commission, the written exam structure, and that PSC West Bengal took charge after WBSSC was repealed: https://www.wbat.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf (lines 90–136).
+- PSC's official result explicitly says KPS Recruitment Examination 2016 was “conducted by erstwhile WBSSC & finalized by WBPSC”: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf.
+
+Assessment:
+- The current graph omits the original recruiting/conducting body and collapses WBSSC and PSC succession into a single `conducting` role.
+- Proposed treatment: add WBSSC as original recruiting/conducting authority and retain PSC as successor/finalising authority using cycle-scoped role semantics. Do not treat the legacy PSC application domain as a second conducting authority.
+
+### 2.3 Gram Panchayat / Panchayat Samiti Recruitment (`gp-ps`)
 
 Current edges:
 - `dlsasouth24pgns-org` — role `conducting`.
