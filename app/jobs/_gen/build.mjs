@@ -4,7 +4,7 @@
 //   public/data/jobs/{authorities,exams,posts,registers}.json  (existing, unchanged)
 //   public/data/jobs/relations.json                             (relations exported from the jobs schema)
 //   docs/NUMBERS.json                                           (counts; every count shown is checked against it)
-// Writes generated pages to public/jobs/** (gitignored; rebuilt on every build).
+// Recreates generated pages under public/jobs/**. The repo .gitignore does not ignore this whole tree; run only in a disposable/clean worktree after checking for user files.
 // Fails the build (exit 1) on any count mismatch, dangling relation, or unexpected JS.
 //
 // Rules applied: no data invented; "Official" is the only trust word; missing data is
