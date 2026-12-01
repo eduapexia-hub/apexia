@@ -1,3 +1,13 @@
+## Session 139 — freshness implementation evidence (2026-12-01)
+
+- Current PR branch head at Session 139 documentation completion: `8efc316d87f7e55cb8e21cbb0ff81508aab80a93`; PR #15 OPEN / DRAFT / UNMERGED.
+- `app/jobs/_gen/build.mjs` blob `d302eca586d3046525ccf601c8bf87ea0f47729f`.
+- `app/jobs/_gen/composites.mjs` blob `00b762e531c92c011e52c42245b46d7018e05850`.
+- `app/jobs/_gen/freshness.mjs` blob `62ed144fe11710c880f1ea69a4d9797941f689da`.
+- `app/jobs/_tests/assert-b2g1-freshness.mjs` blob `a5ef62bc9a80af86c699c2584736e175f7104147`.
+- Implementation distinguishes relations export date, NUMBERS generated timestamp and site build date; explicitly discloses static committed snapshots/no live DB or site monitoring and no snapshot refresh on rebuild; application-window status remains build-date-derived.
+- Source-level review only. Exact-current-HEAD Node syntax/regression execution remains NOT RUN; no workflow run or commit status checks found. See `docs/project-control/session-reports/SESSION-2026-12-01-139-senior-B2G-1-freshness-implementation-verification.md`.
+
 ## Session 120 — court stenographer evidence (2026-12-01)
 
 - High Court at Calcutta Appellate Side PA/Stenographer Grade-C Employment Notice 2026-RG, 22-02-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771. Two shorthand phases; 120wpm, 5m dictation + 45m handwritten transcription; Phase II 120wpm + computer transcription30wpm. Follow-up Notification 10774-R(R&M), 27-11-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12813 confirms Phase-I full marks600 and 01-12-2024 exam.
