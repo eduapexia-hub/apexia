@@ -15,7 +15,7 @@ node app/jobs/_tests/assert-b2g1-data-foundation.mjs --fixtures-only
 node app/jobs/_tests/assert-b2g1-data-foundation.mjs
 ```
 
-The fixtures-only mode exits independently of current source-data blockers. The exact-snapshot projection audit shows zero residual CSV differences after the legacy cell() serializer. Session 79 owner-run Termux execution: fixtures PASS (exit 0); full validator PASS (14 checks, 4 warnings, 0 failures; exit 0) on supplied repository snapshot `2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`. Session 80 then added historical source-lineage and WB-DA denominator checks; that enhanced version has not yet been run by the owner. See the Session 79 report and `B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md`.
+The fixtures-only mode exits independently of current source-data blockers. The exact-snapshot projection audit shows zero residual CSV differences after the legacy cell() serializer. Session 79 owner-run Termux execution: fixtures PASS (exit 0); full validator PASS (14 checks, 4 warnings, 0 failures; exit 0) on supplied repository snapshot `2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`. Session 80 then added historical source-lineage, official UDMA WB-DA list and authority-role checks; that enhanced version has not yet been run by the owner. Use `B2G-1_SESSION80_TERMUX_HANDOVER.md` for the small three-file overlay and copyable read-only commands. See also the Session 79/80 reports and `B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md`.
 
 The command is standalone and is deliberately not wired into `npm run build` or a GitHub Actions workflow. A non-zero exit means a data-integrity/parity blocker was detected. Warnings describe known unresolved evidence or model gaps and are not silently upgraded to passes.
 
