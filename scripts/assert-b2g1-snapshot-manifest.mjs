@@ -13,7 +13,7 @@ const manifest = JSON.parse(readFileSync(resolve(ROOT, MANIFEST_PATH), "utf8"));
 
 function gitBlobSha1(bytes) {
   const body = Buffer.isBuffer(bytes) ? bytes : Buffer.from(bytes);
-  const header = Buffer.from(`blob ${body.length}\\0`, "utf8");
+  const header = Buffer.from(`blob ${body.length}\0`, "utf8");
   return createHash("sha1").update(header).update(body).digest("hex");
 }
 assert.equal(gitBlobSha1(Buffer.from("hello", "utf8")), "b6fc4c620b67d95f953a5c1c1230aaab5db5a1b0",
