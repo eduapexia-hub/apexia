@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md](SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md) | Sole Senior — live-head and acceptance reconciliation | Verified current PR head and 24-commit docs-only delta from tested candidate; reconciled owner-run PASS scope, six open warnings, no current-head CI/review/preview success, and remaining rollback/snapshot/consumer gates. B2G-1 remains unsealed. |
+| [SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md](SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md) | Sole Senior — live-head and acceptance reconciliation | Verified live-head docs-only delta; corrected WB-DA warning interpretation (13/13 evidence pointers present, source qualification remains) and validator output at 58a2eaf; exact-SHA rerun pending. CI/review/current-head preview and rollback/snapshot/consumer gates remain open. B2G-1 remains unsealed. |
 
 ## New report — 2026-12-01 (Session 153)
 
