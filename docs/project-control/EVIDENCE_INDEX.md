@@ -1,3 +1,13 @@
+## Senior Session 93 — KPS authority succession evidence (2026-12-01)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| West Bengal Act XXIII of 2017, Repealing Act and 01-09-2017 commencement notification | https://wbpar.gov.in/writereaddata/WB%20SC-247_b.pdf | Section 3 statutory transfer of WBSSC processes to PSC West Bengal and PSC execution of remaining process |
+| WBAT O.A. 536/2018 judgment (07-09-2018) | https://www.wbat.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf | Advertisement 04/WBSSC/2016; 150-mark written scheme; 18-12-2016 exam; PSC takeover |
+| PSC KPS final result (06-10-2018) | https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf | Explicitly says conducted by erstwhile WBSSC and finalized by WBPSC |
+| Original KPS detailed advertisement reproduction (secondary) | https://jobslab.in/wp-content/uploads/2016/02/wbssc-KPS16_detailed_adv.pdf | Corroborates Part I subject split, DV and interview; not first-party evidence |
+| Session 93 KPS authority succession proposal | docs/b2g/B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md | Current state, exact candidate edge diff, identity guard and source limitations |
+
 ## Senior Session 92 — F07 first-party source recheck (2026-12-01)
 
 | Evidence | Location / URL | Supports |
