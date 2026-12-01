@@ -1,3 +1,10 @@
+## Session 117 — municipal F03/F07 blockers
+
+- WBMSC Ad 04/2025 official notification and addendum direct download endpoints identified, but browser retrieval failed (cache miss); WBMSC root returned HTTP 406. One-page issuer-authored mirror contains only identity/vacancy/eligibility/duties, not selection scheme or syllabus. Scheme remains unresolved; conflicting secondary closing dates/stage summaries are not accepted as proof.
+- UDMA Order 127(Law), 03-03-2025 (first-party), establishes WBMSC as the channel for ULB recruitment and differentiates requisition paths: municipalities/NAAs via DLB; municipal corporations/development authorities via UDMA.
+- KMC Mazdoor 2025 cycle role candidate: KMC employer, WBMSC conducts, ApplyThruNet application portal; UDMA/DLB are requisition context. Existing municipal-mazdoor exam edge only lists WBMSC; cycle-aware role model required.
+- Mazdoor 2020, 2022, 2025 schemes remain separate; Paribesh Bandhu 05/2025 is a distinct post, not a Mazdoor alias. No canonical changes.
+
 ## Session 116 — WBHRB cycle blockers
 
 - Staff Nurse GNM 2025: initial academic/experience/interview scheme but subsequent official-notice copies confirm CBT held and score normalized to 85 before interview shortlisting; Bengali/Nepali dictation gate. Need official archive originals/final marks rule.
