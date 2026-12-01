@@ -1,3 +1,12 @@
+## Session 153 — generator, consumer and trust-boundary evidence
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md`.
+- Branch application/test candidate: `05658d01e058571797aa2343cf4b06d5f3fb9fab`; later Data Contract v1 count-only documentation commit: `06f1a96eb54caf6ae0779b7cf71b298261311d3e`.
+- Source files reviewed: `app/jobs/_gen/build.mjs` blob `9a3754cff7f6d02178dced5c8b88cb0888d22c44`; `exam-contract.mjs` blob `53863cf78cda16d79158d3929c10476f2271aa8a`; `feeds.mjs` blob `164fd24d22645c6a3c65b11075786570d59eaa8d`; focused contract test blob `fa1520bb765493a64102b81977efeb8f13671e43`; generated About assertion blob `40a9ac931761f1cd43387e23eb3f84bb2558c316`.
+- Current snapshot files: `relations.json` blob `15126f62c5949d16818bf230d8bd8d9212abd0c1`; `docs/NUMBERS.json` blob `c4611c9ce4e35dd5e24383f62a30dd05f35aaebb`. Counts recomputed: 35 exams / 0 family HTTPS sources; 348 posts / 12 HTTPS sources; 59 legacy authority edges / 0 verified cycle roles; 7 vacancies / 0 vacancy_post; 238 withheld post_department.
+- Source-reviewed generator scope: build deletes/recreates `public/jobs/`; feeds writes vacancies CSV/RSS/sitemap and removes retired Jobs sitemap; static-csv write guard remains dual-flag and five-file scoped. No generator/rollback execution in Session 153.
+- No runtime test or generated output assertion has yet passed on the new candidate. Session 151 runtime evidence remains scoped to `1ce43c3...`.
+
 ## Session 152 — F15 exporter safety evidence
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-01-152-senior-B2G-1-F15-exporter-safety-review.md`.
