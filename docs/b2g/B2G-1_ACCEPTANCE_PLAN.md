@@ -13,7 +13,9 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Reproducible in-repository export path for the five static CSVs added as guarded `app/jobs/_gen/static-csv.mjs`; default `--check` is read-only and requires owner runtime verification (F15).
 - External post-source audit: 16/27 internally untraced rows have source records (12 exact VERIFIED, four REVIEW_REQUIRED for identity/title normalization); 11/27 have no external source record. All 348 public source_url fields remain null. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` and `B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`.
 - Vacancy/post review: 12 candidate edges across five vacancies and seven candidate new post identities; none applied. Two official attachments remain unreadable. Resolve F05/F16 and the department-context conflicts before any canonical patch.
-- Evidence-backed semantic review of all 59 exam-authority edges, role taxonomy (recruiter/conductor/employer/issuer/portal/oversight), and exact owner-approved relation diff for known misassignments. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.\n- Cycle/title/stage/subject/post review of the six flagged PSC exam rows and source-backed corrections by advertisement number. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.\n- Senior review, findings disposition and rollback/implementation plan.
+- Evidence-backed semantic review of all 59 exam-authority edges, role taxonomy (recruiter/conductor/employer/issuer/portal/oversight), and exact owner-approved relation diff for known misassignments. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
+- Cycle/title/stage/subject/post review of the six flagged PSC exam rows and source-backed corrections by advertisement number. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
+- Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
 
 ## Acceptance gates
