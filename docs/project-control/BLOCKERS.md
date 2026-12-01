@@ -2,7 +2,7 @@
 
 - F03 HIGH: six PSC exam cycle/content rows require source-backed corrections; full 35-exam audit still open.
 - F07 HIGH: all 59 exam_authority edges use conducting; coop-bank→MSCWB and KPS WBSSC→PSC succession require cycle-level role correction; GP/PS, power and High Court portal issues remain.
-- Post provenance: 16 external source records (12 exact VERIFIED, four REVIEW_REQUIRED); 11/27 internal-untraced rows have no external source record; all 348 public source_url fields null.
+- Post provenance: 21 external source records (12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY); six/27 internal-untraced rows have no external source record; all 348 public source_url fields null.
 - F04/F10: department context conflicts and hidden 238-row post_department population remain unreconciled; departments withheld.
 - F05: 12 candidate vacancy_post edges and seven candidate new post identities not applied; two source attachments unreadable.
 - F16: stale notice public_state semantics unresolved.
