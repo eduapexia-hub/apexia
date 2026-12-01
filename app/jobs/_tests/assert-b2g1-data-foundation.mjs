@@ -407,6 +407,13 @@ if (wbdaSemanticsReconciled) {
   warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source/list reconciliation incomplete`);
 }
 
+// Known PSC exam rows with cycle/content scope findings remain explicit warnings.
+const examContentReviewSlugs = ["sae-psc", "mvi", "icds-supervisor", "kps", "misc-services", "forest-service"];
+const examContentReviewPresent = examContentReviewSlugs.filter((slug) => exams.some((row) => row.slug === slug));
+if (examContentReviewPresent.length) {
+  warn(`exam content semantics: ${examContentReviewPresent.length} PSC-linked records require cycle/title/stage/subject/post review (${examContentReviewPresent.join(", ")}); see B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`);
+}
+
 // Stored notice state must not already be stale at the dataset's own export date.
 const noticeSnapshotDate = relations.meta?.exported_on;
 const staleAtSnapshot = noticeSnapshotDate
