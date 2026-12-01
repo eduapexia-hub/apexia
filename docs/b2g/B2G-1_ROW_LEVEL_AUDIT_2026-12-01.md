@@ -1,3 +1,11 @@
+## Session 80 addendum — historical source lineage and denominator reconciliation (2026-12-01)
+
+- Exams: 35/35 current records map to 35 historical internal exam records and 56 source-row references; none has a first-party `source_url`.
+- Posts: 348/348 current IDs reconcile to the historical DB-export population; the provenance ledger classifies 321 as internally traced and 27 as untraced. None has a first-party `source_url`.
+- WB-DA: original source list has eight names; these match current `named=8`. Current `total=21` and `members=21`; 13 additional members are research-added with null evidence URLs. Semantics resolved with qualifications; 13 additions remain unverified.
+- Departments: 50 DB department rows, 46 authority-category rows, 53 IGOD observations and 40 corpus blocks are distinct populations; prior 47 handover count remains untraced. No row-level DB identities were available; public department exports remain withheld.
+- See `B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md` for evidence paths and limitations.
+
 # Senior Session 74 — B2G-1 Row-Level Reconciliation Audit
 
 **Date:** 2026-12-01  
