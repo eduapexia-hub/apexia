@@ -1,3 +1,7 @@
+## Session 80 remaining post triage
+
+The 11 posts still without external source evidence are itemised in `B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`: six co-operative roles lacking exact official notices; composite/alias or scope issues for combined assistant-teacher, LDC, special-education and SDO rows; and one ML Engineer with no first-party source found. All remain unverified; no canonical data changed.
+
 ## Session 80 external post-source verification addendum
 
 Sixteen of the 27 posts that remain UNTRACED in the historical internal corpus now have separate official source records: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC) and three college-service roles (WBCSC). Eleven of 27 still lack external source evidence. This does not change the internal lineage classification or the 348/348 null public `source_url` state. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical posts were edited.
