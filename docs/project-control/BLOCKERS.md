@@ -1,3 +1,11 @@
+## Session 92 — F07 first-party source recheck (2026-12-01)
+
+- PSC migration: official 01-02-2024 notice supports one PSC authority identity; legacy wbpsc.gov.in is host history, not a second Commission.
+- GP/PS: P&RD Order 5198 (28-08-2023) confirms district-level DLSCs for GP/PS/ZP recruitment; existing DLSA/WBSLSA conducting edges remain unsupported. Exact district/cycle notices still required.
+- Power: WBSETCL REC/2026/04 directly evidences its own JE Electrical Grade-II and Office Executive recruitment/selection; WBERC's official section 86 functions are regulatory. Separate WBSEDCL cycles remain distinct. No canonical edge change.
+- KPS succession remains HIGH / OPEN: original WBSSC advertisement, WBAT judgment and PSC final result still need direct inspection and exact 2016 cycle reconciliation.
+- No runtime tests rerun; all other B2G-1 gates remain open. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 91 — F07 role vocabulary and edge inventory (2026-12-01)
 
 - **F07 HIGH / OPEN:** full read-only inventory reconciles 59 `exam_authority` edges across 35 exams; all 59 roles remain `conducting`. Created a documentation-only role vocabulary and complete per-exam disposition proposal at `docs/b2g/B2G-1_AUTHORITY_ROLE_VOCABULARY_AND_EDGE_DIFF_PROPOSAL_2026-12-01.md`.

@@ -1,3 +1,13 @@
+## Senior Session 92 — F07 first-party source recheck (2026-12-01)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| PSC website migration announcement (01-02-2024) | https://www.psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement | One PSC identity; wbpsc.gov.in is legacy host history |
+| P&RD Order 5198-PN/O/III/2E-12/2012 (28-08-2023) | https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf | District-level DLSC framework for GP/PS/ZP recruitment; exact cycle mapping still needed |
+| WBSETCL REC/2026/04 career listing and detailed notice | https://www.wbsetcl.in/career.php ; https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf | WBSETCL recruitment/selection for JE Electrical Grade-II and Office Executive |
+| WBERC section 86 functions | https://www.wberc.gov.in/objectives_and_functions | Regulatory functions; no recruitment evidence |
+| Session 92 evidence addendum | docs/b2g/B2G-1_F07_PRIMARY_SOURCE_RECHECK_SESSION92_2026-12-01.md | Findings, source inspection detail, limitations and next actions |
+
 ## Session 91 — F07 role vocabulary and 59-edge inventory (2026-12-01)
 
 | Evidence | Location / URL | Supports |
