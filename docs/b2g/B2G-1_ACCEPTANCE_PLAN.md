@@ -80,3 +80,8 @@ The full official two-page PSC scheme/syllabus PDF for Advt. 13/2024 is now insp
 ## Session 96 — F16 corrigendum evidence closure
 
 Official Memo 1018 (06.11.2026) inspected from the owner-uploaded PDF. It corrects “BAMS” to “BHMS” in Mode of Selection for Ayush Doctor Sl. Nos. 2 and 5; original BHMS eligibility was already explicit. It preserves all other terms and does not extend the original application window (05.11.2026–19.11.2026) or registration deadline (18.11.2026). This resolves the corrigendum source/interpretation subtask only. F16 acceptance gate remains open pending `public_state` contract confirmation, exact owner-approved narrow canonical correction, CSV parity and exact-SHA runtime validation. See `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`. No canonical mutation performed.
+
+
+## Session 98 — F16 Purulia public_state correction implemented
+
+Owner-approved snapshot-at-export semantics are documented in Data Contract v1. Memo 990 `public_state` is now `closed` in internal relations and public notices JSON; notices.csv regenerated. Memo 1039 and Memo 3158 remain separate `open` notices. Exact parity for all five static CSV projections was independently reconstructed and passed. F16 Purulia state discrepancy is resolved. This is not B2G-1 acceptance: exact final-SHA Node validator/build, source/provenance, F03/F07, vacancy/department, consumer/trust/rollback and other acceptance gates remain open.
