@@ -809,3 +809,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Corrected owner-run validation packet: `docs/b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md` — exact seven-file manifest and authenticated GitHub CLI retrieval pinned to candidate SHA `75790f4cd816aaa147bdb4c3ebcff076e489e424`; local snapshot refresh and blob verification required before tests.
 - First-party MVI Technical sources: PSC indicative Advertisement 18/2024 (31-12-2024) and 2025 annual calendar (tentative 16-11-2025 slot). Actual examination occurrence, detailed advertisement, scheme and syllabus remain unverified. Do not infer from the tentative calendar.
 - Miscellaneous Services 13/2024 first-party scheme evidence remains recorded in Session 95; no repeat research or canonical change.
+
+
+## Session 135 — owner-run exact-head validation
+
+- Owner-run Termux checkout fast-forwarded cleanly to branch commit `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8`; expected/actual SHA matched.
+- Full offline validator: 18 checks passed, 6 warnings, 0 failures; syntax checks and regression fixtures passed.
+- Static CSV read-only parity: all five projections byte-identical (authorities 44,915; exams 13,298; posts 19,155; notices 2,614; registers 2,469 bytes).
+- Snapshot: 268 authorities, 35 exams, 348 posts, 4 registers, 7 notices, 7 vacancies. Six warning classes and their exact scope are preserved in the Session 135 report; no waiver or canonical change.
+- Evidence report: `docs/project-control/session-reports/SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md`.
