@@ -14,7 +14,7 @@ const save=(d,m)=>writeFileSync(join(d,"manifest.json"),JSON.stringify(m,null,2)
 const digest=(b)=>createHash("sha256").update(b).digest("hex");
 try{
 test("accepts complete 14-table synthetic bundle",()=>{const d=fresh("valid");assert.equal(validateBundle(d).tables,14);assert.equal(validateBundle(d).rows,28);});
-test("produces byte-identical fixture bundles from identical inputs",()=>{const a=fresh("det-a"),b=fresh("det-b");assert.equal(readFileSync(join(a,"manifest.json"),"utf8"),readFileSync(join(b,"manifest.json"),"utf8"));for(const t of manifest(a).tables)assert.deepEqual(readFileSync(join(a,t.file)),readFileSync(join(b,t.file));});
+test("produces byte-identical fixture bundles from identical inputs",()=>{const a=fresh("det-a"),b=fresh("det-b");assert.equal(readFileSync(join(a,"manifest.json"),"utf8"),readFileSync(join(b,"manifest.json"),"utf8"));for(const t of manifest(a).tables)assert.deepEqual(readFileSync(join(a,t.file)),readFileSync(join(b,t.file)));});
 test("rejects missing manifest",()=>{const d=fresh("no-manifest");rmSync(join(d,"manifest.json"));assert.throws(()=>validateBundle(d),/manifest missing/);});
 test("rejects malformed manifest JSON",()=>{const d=fresh("bad-json");writeFileSync(join(d,"manifest.json"),"{");assert.throws(()=>validateBundle(d),/manifest missing or malformed/);});
 test("rejects missing table entry",()=>{const d=fresh("missing-entry"),m=manifest(d);m.tables.pop();save(d,m);assert.throws(()=>validateBundle(d),/exactly the expected 14 tables/);});
