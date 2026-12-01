@@ -1,3 +1,12 @@
+## Session 82 evidence additions
+
+| Evidence | Purpose / status |
+|---|---|
+| Official WBBPE notice index — https://wbbpe.wb.gov.in/pages/notice.aspx | Primary-school Special Education Teacher recruitment notices (15-09-2025 and subsequent 12-03-2026 verification/interview notice). |
+| Official WBCSSC follow-up — https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Special_Education_Teacher_2_November_2026.pdf | Confirms separate 1st SLST 2025 Special Education Teachers recruitment and cites original 09-09-2025 notice; exact level mapping remains pending. |
+| `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md` | Updated special-education row with first-party stream evidence and unresolved canonical mapping. |
+| `docs/project-control/session-reports/SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md` | Session 82 findings, limits and next action. |
+
 ## Session 81 evidence additions
 
 | Evidence | Purpose / status |
