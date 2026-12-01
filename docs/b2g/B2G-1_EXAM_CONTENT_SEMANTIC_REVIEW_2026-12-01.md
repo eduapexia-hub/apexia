@@ -1,5 +1,14 @@
 
 
+## Senior Session 111 — municipal Junior Assistant cycle audit (2026-12-01)
+
+- **WBMSC Advt. 1/2022 (14-03-2022):** issuer-authored two-page notice copy for 21 Junior Assistant posts under KMC. Higher Secondary essential (with specific Madhyamik proviso for certain reserved/ex-serviceman cases); computer knowledge desirable. Notice explicitly says method of recruitment and syllabus will be notified later on WBMSC website. Thus no written/typing stage or subject list can be attributed to this cycle from the ad. Third-party copy: https://fr.scribd.com/document/567674692/emp-notice-wbmsc-web-03-direct-i-dated-14032022.
+- **WBMSC Advt. 15/2024:** secondary reporting identifies a separate 200-post KMC Junior Assistant cycle and offline MCQ written tests held 03/02, 17/02 and 24/02/2024. It does not verify typing test, full syllabus or marks. Source: https://jobsandhan.com/mscwb-junior-assistant-answer-key/.
+- Current `municipal-ja` generic Written Exam + Typing Test / GK-English-Arithmetic row and “Clerk under Municipalities” coverage are not supported as universal facts. Available evidence is KMC Junior Assistant cycle-specific; 2022 scheme explicitly deferred, 2024 written MCQ is secondary-only, and typing remains unverified. No canonical changes.
+
+Third-party copies only; first-party original not recovered. Direct mscwb.org retrieval previously returned HTTP 406; WBMSC government-domain index retrieval was unsuccessful. Do not populate canonical source_url with mirrors.
+
+
 ## Senior Session 110 — municipal cycle separation (2026-12-01)
 
 ### Food Safety Officer
