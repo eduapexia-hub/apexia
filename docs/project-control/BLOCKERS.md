@@ -1,3 +1,10 @@
+## Session 140 — freshness runtime verification disposition (2026-12-01)
+
+- **Freshness runtime gate: PASS for exact SHA `f4d16562055e4e34af0650a0fe85818d1fb4a2de`.** Owner-run in isolated Termux archive checkout; Node v24.22.3; four exact Git blob hashes verified; all four syntax checks passed; focused regression output: `B2G-1 freshness semantics: PASS`. Original local checkout preserved; no branch reset/overwrite.
+- This closes only the focused freshness syntax/regression blocker. Session 135's validator/parity results remain applicable to the unchanged nine-file scope; six warnings are not waived.
+- Snapshot pairing, F03, F07, post provenance, vacancy/post, external consumer, trust, rollback/recovery, Cloudflare preview and independent acceptance remain open. No canonical changes.
+- B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN.
+
 ## Session 139 — freshness implementation verification (2026-12-01)
 
 - **Freshness implementation:** present on current PR head. Four current blob SHAs and exact behavior are recorded in Session 139 report. Snapshot export date, NUMBERS generation timestamp and site build date are distinct; no-live-DB/no-live-site-monitoring and rebuild-does-not-refresh disclosures are present; application-window status remains build-date-derived.
