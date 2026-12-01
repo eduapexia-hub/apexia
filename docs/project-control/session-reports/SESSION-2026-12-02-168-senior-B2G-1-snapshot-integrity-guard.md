@@ -1,4 +1,6 @@
-# Senior Session 168 — B2G-1 snapshot integrity guard
+\n\n## 6. Superseding runtime validation — Session 169
+
+The owner supplied the completed Cloudflare log for exact branch HEAD `2e694e281915941b1afcb5e1fda5f452c238538c`. Both pre-build and post-build invocations of `check:b2g1-snapshot` passed for all ten artifacts, and both emitted the explicit `NOT_PROVEN_NON_ATOMIC` limitation. The complete Next.js build/export, R18, gallery, editable reasoning 88/88, asset validation and branch deployment also passed. This supersedes the runtime-pending statement in Sections 3–4; implementation details and limitations above remain valid. Full evidence is recorded in Session 169 report.\n# Senior Session 168 — B2G-1 snapshot integrity guard
 
 **Date:** 2026-12-02  
 **Role:** Sole Senior Developer  
