@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — PSC exam content review (2026-12-01)
+
+Targeted first-party review of 12 PSC-linked exam records found six requiring cycle/content correction: `sae-psc` (official Junior Engineers 2022 title/subjects), `mvi` (2019 Non-Technical vs 2024 Technical cycles), `icds-supervisor` (Female Only AWW/CW scope), `kps` (WBSSC original / PSC finalization and written scheme), `misc-services` (2024 official detailed ad lists 19 posts, current list incomplete), and `forest-service` (official 2018 title includes Sub-Ordinate Forest Service). F03 HIGH / OPEN. Enhanced validator warns for these six rows. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
+
 ## Senior Session 80 addendum — vacancy/post evidence and status freshness (2026-12-01)
 
 Official-source review of all seven notices produced 12 candidate vacancy_post edges across five vacancies and seven candidate new post identities; none applied. vac-003 attachment and original vac-005 Memo 5863 attachment remain unreadable. Two existing post department assignments conflict with specific official notice contexts: staff-nurse→UDMA vs Health recruitment; additional-inspector-bcw-td→ARD vs BCW & TD. Hidden post_department has 238 DB rows / 0 public rows. F16 MEDIUM / OPEN: vac-007 public_state was already stale at exported_on 2026-11-22; vac-006 became expired by audit date 2026-12-01. Enhanced validator now checks stale state at export date. See `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
