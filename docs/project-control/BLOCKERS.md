@@ -1,3 +1,9 @@
+## Session 120 — court stenographer F03/F07 blockers
+
+- `hc-steno` merges High Court Appellate Side, City Civil Court and district judgeship cycles with different schemes. High Court 2024 has two shorthand phases only; City Civil Court 2024 has English MCQ100 qualifying + dictation400 + typing100 + PT + Computer Operation; Jhargram 2024/25 has dictation200 + typing100 + PT30.
+- Grade-specific speeds differ: High Court 120/30; City Civil Court 80/30; Jhargram Grade-II 100/40 and Grade-III 80/30.
+- F07: City Civil Court authority exists but is missing from hc-steno row; Jhargram District Court identity absent (do not substitute Jhargram district administration); High Court Formflix role not proven for paper application. All 59 conducting edges still need review. No canonical changes.
+
 ## Session 119 — SLST F03/F07 blockers
 
 - Current `slst` canonical stages (PT, Subject Paper, Interview) and subjects (PT GK/current affairs/English/arithmetic; Mains subject/pedagogy) do not describe 2nd SLST (AT) 2025. Official scheme is OMR 60 MCQ / 60 marks / 90m / no negative + academic 10 + experience 10 + oral interview 10 + lecture demonstration 10.
