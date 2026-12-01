@@ -570,3 +570,8 @@ P&RD's 27-02-2024 notification routes three-tier Panchayat direct recruitment to
 ## Senior Session 108 — Fire Operator 2018 scheme (2026-12-01)
 
 PSC-hosted scheme closes Fire Operator Advt. 15/2018 written syllabus gap: 80 MCQs/80 marks/1h; English 20, General Studies 40, Arithmetic 20; Madhyamik standard. Original advertisement copy plus official PSC recommendation result support written → PMT → endurance → Personality Test and merit 80 written + 10 desirable qualifications + 10 personality. Four of six endurance events required. See `docs/project-control/session-reports/SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md`. Evidence proposal only; no canonical changes/runtime test. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Senior Session 122 — takeover and F07 59-edge audit (2026-12-01)
+
+Recovered the full operating prompt and Session 120 archive trail. Live PR #15 confirmed starting branch HEAD e6c488162f2772574a7af41894667ef44e60886d. Parsed the exact committed relations/exams/authorities snapshot: 59 exam_authority edges across 35 exams and 268 authority identities; all 59 roles remain conducting. Added docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md with 59 numbered edge dispositions. The audit is preliminary: authority-homepage URLs remain discovery-only, and cycle/notice-level first-party evidence, role contract, aliases and composite families remain open. Session report: docs/project-control/session-reports/SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md. No canonical changes or runtime tests. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; F03/F07 HIGH / OPEN; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
