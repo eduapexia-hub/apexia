@@ -1,3 +1,19 @@
+## Session 167 — current data warning source reconciliation (2026-12-02)
+
+Exact-head GitHub repository evidence at `83b12ee77b2e6be957282a993c81984a500bfe47` (read-only; no runtime test):
+- `public/data/jobs/authorities.json` — 268 rows.
+- `public/data/jobs/exams.json` — 35 rows; 0 HTTPS family-level `source_url`.
+- `public/data/jobs/posts.json` — 348 rows; 12 HTTPS `source_url`, 336 null.
+- `public/data/jobs/relations.json` — metadata export date 2026-11-22; 59 legacy exam_authority, 0 exam_cycles, 0 exam_cycle_authority, 7 vacancies, 0 vacancy_post; DB counts record 50 departments and 238 post_department, both intentionally withheld from public arrays.
+- `docs/NUMBERS.json` — generated 2026-11-21T06:45:56Z, source commit f6844f1, database unknown; no shared atomic manifest with relations snapshot.
+- `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` — 21 rows for 27 internally untraced posts: 12 VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY; six untraced posts lack an external-source row.
+- `docs/w2/post_provenance.csv` / `docs/w2/untraced_posts.csv` — 321/348 internally traced, 27 explicitly untraced.
+- `docs/b2g/evidence/wbda-udma-source-2026-12-01.json` and relation `research_added_evidence` — 13/13 WB-DA research-added pointers populated; separate ceowestbengal-wb-gov-in evidence row has null URL.
+- `docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md` — six PSC-linked exam dispositions; five correction proposals, MVI Technical 18/2024 null-preserving.
+- `app/jobs/_tests/assert-b2g1-data-foundation.mjs` — current validator rules inspected; no execution performed.
+
+Detailed denominators, limitations and next actions: `docs/project-control/session-reports/SESSION-2026-12-02-167-senior-B2G-1-current-data-warning-reconciliation.md`.
+
 Correction to Session 154 interpretation: commit 58a2eaf439ae357683350ba45bae23c3ee7c91ec changes only a validator comment; it does not change validator logic or emitted warning text. The exact-candidate output already correctly reports the UDMA source qualification. The earlier Session 154 wording that called this a validator-output/logic correction was inaccurate and is superseded. The 13/13 evidence_url pointers are present; the warning remains due solely to source qualification.
 
 ## Session 154 — owner-run exact-candidate evidence and current preview (2026-12-01)
