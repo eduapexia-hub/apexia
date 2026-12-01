@@ -183,3 +183,12 @@ Official WBPRB schemes now establish the exact 2019 Excise Constable preliminary
 ## Session 108 — Fire Operator 15/2018 syllabus evidence
 
 PSC-hosted scheme recovered: written 80 MCQ marks/1h (English 20, GS 40, Arithmetic 20; Madhyamik standard). Original advertisement copy and official recommendation result corroborate written → PMT → endurance → Personality Test and 80/10/10 written/desirable/PT merit allocation. Four of six endurance events are required. This closes the Fire Operator 2018 syllabus subgap only; F03 remains open. No canonical changes.
+
+
+## Session 134 — current candidate and validation recovery (2026-12-01)
+
+- Live PR #15 remains OPEN / DRAFT / UNMERGED. Current head at this checkpoint is `9e9c6bb2a0f7d01d26c5451f2d2681d74c24382c`; application/data candidate SHA remains `75790f4cd816aaa147bdb4c3ebcff076e489e424`, with only control-record/documentation commits after that candidate. Live PR metadata: 886 commits ahead and 120 changed files; do not rely on earlier 28/14 figures.
+- Preserve the exact owner-approved Session 98 Memo 990 snapshot-state correction in `relations.json`, `notices.json` and `notices.csv` (`closing-soon` → `closed`). No other canonical exam/post/authority mutation is claimed.
+- Miscellaneous Services 13/2024 scheme evidence is complete in Session 95; do not repeat. MVI Technical 18/2024 remains unresolved: official indicative advertisement confirms the post/cycle, but the 16-11-2025 calendar slot is tentative; detailed advertisement, actual occurrence and technical scheme/syllabus remain unverified. F03 stays HIGH / OPEN.
+- The old Session 85 four-file overlay is insufficient for the 2d99 local snapshot: `relations.json`, `notices.json` and `notices.csv` are stale against the approved Session 98 data. Use `docs/b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md`, which refreshes all seven code/evidence/data files through authenticated GitHub CLI API, verifies exact blobs at candidate SHA `75790f4...`, then runs syntax, exporter `--check`, fixtures and full offline validation. No Termux execution has occurred; no PASS is claimed.
+- F07 remains HIGH / OPEN (59/59 current exam-authority edges still `conducting`); B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED. No acceptance gate is passed by this session.
