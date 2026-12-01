@@ -1,3 +1,12 @@
+## Session 153 — generator, consumer and disclosure gates (2026-12-01)
+
+- **Source-review finding:** internal consumer chain mapped; third-party consumers remain UNKNOWN.
+- **OPEN:** snapshot atomicity; rollback/recovery rehearsal; current-head Cloudflare preview; independent review; owner acceptance.
+- **IMPLEMENTED / VALIDATION PENDING:** dynamic About-page source/role disclosure now reflects the current snapshot (0/35 exam family sources; 12/348 post source links; 0 verified cycle roles; 59 legacy associations explicitly compatibility-only). Added helper regression and generated About-page assertion. Exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab` has not yet been syntax-checked or runtime-tested.
+- Feed/build comments now describe actual write/delete behavior. The Jobs builder's `public/jobs/` destructive boundary is documented; build must run only in an isolated disposable checkout.
+- Data Contract v1 current post-source count corrected to 12 populated / 336 null. No canonical data changed.
+- No prior PASS is transferred from Session 151's `1ce43c3...` candidate to this new code candidate. No gate waived; B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
 ## Session 152 — F15 static CSV exporter gate (2026-12-01)
 
 - **PASS:** exact-candidate owner-run `static-csv.mjs --check`; five projections byte-identical (authorities 44,915 B; exams 13,298 B; posts 19,938 B; notices 2,614 B; registers 2,469 B).
