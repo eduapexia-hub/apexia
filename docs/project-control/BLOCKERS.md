@@ -731,3 +731,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - P&RD Order 5198 (28-08-2023) and Notification I/488949/2024 (27-02-2024) establish district DLSCs for covered Panchayat recruitment.
 - DLSA South 24 Parganas and WBSLSA are not those selection committees; current graph relationships are contradicted for the stated `gp-ps` scope.
 - Need district/post/cycle-specific employer and DLSC mapping; do not globally assign P&RD or WBPRMS as exam conductor. No canonical changes; F07 HIGH / OPEN.
+
+## Session 125 — KPS authority identity/succession clarified
+
+- WBAT O.A. 536/2018 and PSC's 06-10-2018 result establish former West Bengal Staff Selection Commission as original KPS 2016 conducting body and PSC West Bengal as successor/finalizer.
+- Former Staff Selection Commission must not be confused with present West Bengal Central School Service Commission (`westbengalssc-com`). No distinct former-authority row exists in current authority table.
+- Exact authority identity/repeal metadata and cycle-aware original-conductor / successor roles need approved contract and exact diff. PSC legacy domain is not a second conductor. No canonical changes.
