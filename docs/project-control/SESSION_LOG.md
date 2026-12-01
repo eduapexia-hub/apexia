@@ -1,3 +1,7 @@
+## Senior Session 82 — B2G-1 special-education source adjudication (2026-12-01)
+
+Inspected official WBBPE notice index and WBCSSC follow-up PDF. Confirmed separate primary-school and 1st SLST 2025 special-education streams; original WBCSSC 09-09-2025 notice still required for exact level mapping. Updated remaining-post triage; no canonical changes. Session 79 runtime pass remains limited to the earlier validator; enhanced validator and static exporter still need owner-run checks. Report: `session-reports/SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md`.
+
 ## Senior Session 81 — B2G-1 external-source and content audit (2026-12-01)
 
 Six PSC-linked exam content/cycle findings recorded (F03 HIGH); co-op authority misassignment and KPS WBSSC→PSC succession added to authority review (F07 HIGH). External post-source ledger expanded to 16 records: 12 exact VERIFIED, four REVIEW_REQUIRED; 11 internal-untraced posts still have no source record and are triaged. Added stale notice state validator warning; 12 candidate vacancy_post edges/seven new posts remain unapplied. Updated control docs and PR #15; no canonical data changes. Enhanced validator/static exporter owner-run pending. Report: `session-reports/SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md`.
