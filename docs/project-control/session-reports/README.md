@@ -76,3 +76,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md](SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md) | Senior — Fire Operator 2018 scheme | PSC-hosted written syllabus recovered; marks, topic scope, PMT/endurance and merit split verified. Evidence proposal only. |
+
+
+## New report — 2026-12-01 (Session 109)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-109-senior-B2G-1-municipal-FSO-cycle-audit.md](SESSION-2026-12-01-109-senior-B2G-1-municipal-FSO-cycle-audit.md) | Senior — municipal FSO and Mazdoor cycle audit | WBMSC KMC FSO Advt. 3/2022 scheme reviewed; canonical mismatch and first-party source-host gap documented. Mazdoor 2025 remains scheme-unverified. No canonical changes/runtime tests. |
