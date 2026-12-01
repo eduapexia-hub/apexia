@@ -38,6 +38,7 @@ Command executed in the isolated working copy:
 node --check scripts/assert-b2g1-source-bundle.mjs
 node --check scripts/test-b2g1-source-bundle.mjs
 node scripts/test-b2g1-source-bundle.mjs
+npm run test:b2g1-source-bundle
 ```
 
 Result: **22/22 PASS** — one valid 14-table bundle, deterministic byte-identical fixture generation, and negative tests for missing/malformed manifests, incomplete/duplicate table inventory, missing/unexpected files, schema pin/fingerprint errors, SHA-256/byte/row count mismatches, duplicate/null primary keys, unsorted keys, non-canonical JSONL, invalid capture declarations, missing metadata, credential-like database identifiers, invalid PK declarations and truncated JSONL.
