@@ -1,4 +1,4 @@
-# B2G-1 Acceptance Plan
+- Exact 12-row post `source_url` patch proposal prepared from VERIFIED sources; not applied pending owner approval and data-contract approval. See `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md/.csv`.# B2G-1 Acceptance Plan
 
 B2G-1 is the data foundation reconciliation package. It is not accepted by the initial inventory alone.
 
