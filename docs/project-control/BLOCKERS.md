@@ -749,3 +749,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 confirm distinct direct recruitment cycles by separate companies.
 - Current `power-je`/`power-oe` records merge both employers; WBSETCL identity exists but is missing from exam-authority relationships.
 - WBERC is statutory regulator under Electricity Act section 86, not employer/conductor for these utility recruitments; authority master role metadata is also mislabeled as employer. No canonical changes until cycle split and role contract are approved.
+
+## Session 128 — WBHRB current host and composite-cycle blocker
+
+- Current WBHRB first-party website `wbhealthprotal.org` self-identifies as “Only Official Website”; existing authority identity is not linked to `hrb-services` exam row.
+- `hrb.wb.gov.in` and `wbhrb.in` lack recovered first-party migration/redirect evidence; keep UNVERIFIED, do not call fraudulent or count as separate conductors.
+- Board archive lists distinct GDMO, MO Specialist, HMO, Physiotherapist, Pharmacist and Staff Nurse advertisements. HMO/Physio source PDFs currently 404; exact schemes remain open. Split exam by advertisement/cycle.
