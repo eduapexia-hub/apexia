@@ -1,3 +1,12 @@
+## Session 168 — committed snapshot integrity guard (2026-12-02)
+
+- **Implemented, runtime pending:** `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` pins exact Git blob SHA-1s for ten canonical public data artifacts.
+- **Implemented, runtime pending:** `scripts/assert-b2g1-snapshot-manifest.mjs` validates Git blob framing, self-test fixture, exact ten-path inventory, safe paths, hashes and file presence.
+- **Integrated, runtime pending:** `npm run check:b2g1-snapshot` runs before and after `npm run build`.
+- **Not closed:** historical generation is still not reproducible from a clean checkout; relations and NUMBERS do not have proven atomic snapshot identity. The manifest explicitly preserves `NOT_PROVEN_NON_ATOMIC`.
+- **Next evidence required:** Cloudflare preview log for the implementation commit must show both pre-build and post-build manifest checks PASS and all previous build gates PASS. Then separately rehearse rollback/recovery in an isolated disposable checkout.
+- **Overall:** B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
 ## Session 167 — current canonical data and provenance recheck (2026-12-02)
 
 - **Read-only exact-head audit:** PASS as an inspection only at `83b12ee77b2e6be957282a993c81984a500bfe47`; no Node validator, CSV parity, build or rollback test was run.
