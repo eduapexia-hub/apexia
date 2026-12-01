@@ -1,3 +1,11 @@
+## Session 139 — freshness implementation verification (2026-12-01)
+
+- **Freshness implementation:** present on current PR head. Four current blob SHAs and exact behavior are recorded in Session 139 report. Snapshot export date, NUMBERS generation timestamp and site build date are distinct; no-live-DB/no-live-site-monitoring and rebuild-does-not-refresh disclosures are present; application-window status remains build-date-derived.
+- **Runtime verification:** OPEN. The actual Node syntax checks and `node app/jobs/_tests/assert-b2g1-freshness.mjs` have not yet run against current HEAD `6121e8048b92229868a88b67c791778d628ce943`. No GitHub Actions run or commit status checks were found. Existing Session 135 tests on an earlier candidate do not prove this new code path.
+- **Snapshot pairing:** remains OPEN; relations export `2026-11-22` and NUMBERS generated `2026-11-21T06:45:56Z` lack a shared atomic snapshot manifest.
+- All previously recorded F03, F07, post-source, vacancy/post, unreadable-attachment, department, external-consumer, trust and rollback gaps remain open as recorded in Session 137/138. No canonical changes or gate waivers.
+- B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN.
+
 
 - **Snapshot pairing:** relation data export (`2026-11-22`) and count snapshot (`2026-11-21T06:45:56Z`, database metadata unknown) have no shared manifest/snapshot ID. Build-time count checks do not prove an atomic source snapshot. A future export-bundle manifest is required before claiming atomic snapshot provenance; no canonical metadata added.
 ## Session 138 — freshness and consumer compatibility (2026-12-01)
