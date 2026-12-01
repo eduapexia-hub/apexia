@@ -15,7 +15,6 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import * as C from "./composites.mjs";
-import { FRESHNESS } from "./freshness.mjs";
 import { generate as generateFeeds, csvParse } from "./feeds.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
@@ -23,7 +22,7 @@ import { generate as generateFeeds, csvParse } from "./feeds.mjs";
 const ROOT = process.env.APEXIA_BUILD_ROOT ? resolve(process.env.APEXIA_BUILD_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 // Departments are WITHHELD from every public page until their count is reconciled (owner ruling).
 const DEPTS_PUBLISHED = false;
-// "Today" for status (M3): the build date in Asia/Kolkata, yyyy-mm-dd.
+// Build date (Asia/Kolkata): used only for time-relative application-window status (M3).
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const OUT = join(ROOT, "public", "jobs");
 const rd = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
@@ -242,7 +241,7 @@ ${body}
   <nav aria-label="Footer">
     <a href="/jobs/">Jobs home</a>${DEPTS_PUBLISHED ? '<a href="/jobs/departments/">Departments</a>' : ""}<a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/">About this data</a>
   </nav>
-  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the Jobs database and are checked at build time. Apexia additions are labelled as additions.</p>
+  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the committed NUMBERS snapshot and are checked against committed data at build time. Apexia additions are labelled as additions.</p>
 </footer>
 </main>
 ${js ? '<script src="/jobs/assets/search.js" defer></script>' : ""}${enh ? '<script src="/jobs/assets/jobs.js" defer></script>' : ""}
@@ -612,7 +611,7 @@ layout({
   lead: `${REL.notices.length} notices. Application windows, panels and cancellations are listed separately, because they mean different things. A window is open only until its deadline.`,
   body: `
 ${C.bottomSheet({ id: "how-status", title: "How a status is worked out", openerLabel: "How is the status worked out?", body: "<p>A window's status is worked out from the date the page was built, using the deadline stated in its notice. It is not stored. A window with a deadline 0 to 7 days away is shown as Closing soon. Panels and cancellations have no deadline and no closing status.</p>" })}
-${C.staleState(TODAY)}
+${C.snapshotState({ relationsExportedOn: REL.meta.exported_on, numbersGeneratedAt: rd("docs/NUMBERS.json").meta.generated_at, buildDate: TODAY })}
 <h2>Application windows (${sectionFor("application-window").length})</h2>
 <p class="jb-sub">Deadlines are the dates stated in the notice.</p>
 ${sectionFor("application-window").map(vacCard).join("") || C.emptyState("No application window in the database.")}
@@ -741,7 +740,7 @@ layout({
   <li>No syllabus topics. Subjects are shown as the corpus states them.</li>
 </ul>
 <h2>Freshness</h2>
-<p>This section shows the records as stored in the database when the site was built. It does not check sites live, so a status can be out of date. The site build date is not a data update date.</p>
+<p>This static site reads committed JSON and count snapshots; it does not query the live Jobs database or check recruitment sites live. The relations export date and count-generation timestamp are recorded separately above. The static site build date is also separate: rebuilding the site does not refresh either snapshot. Application-window labels are calculated from the build date and the deadline recorded in the notice, not from a live check.</p>
 `,
 });
 
