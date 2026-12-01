@@ -497,3 +497,8 @@ Official WBSSC evidence establishes that 2nd SLST (AT) 2025 uses OMR written tes
 ## Senior Session 103 — ICDS and MVI cycle audit (2026-12-01)
 
 First-party PSC evidence distinguishes ICDS direct recruitment Advt. 8/2019 (qualifying prelim 100, mains 400, viva 50) from AWW/CW promotion selection under Notification 1128-SW/O/3E-16/15 (descriptive written 400, viva 50, no preliminary stage in the scheme). MVI Non-Technical 32/2019 scheme must not be transferred to Technical 18/2024; current syllabus-index inspection did not surface the Technical scheme. No canonical changes/runtime tests. See `docs/project-control/session-reports/SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Senior Session 104 — Forest Service syllabus and Junior Engineer review (2026-12-01)
+
+The complete four-page PSC-hosted WB Forest Service + WB Subordinate Forest Service 2018 scheme/syllabus is now inspected. Preliminary: 200-mark objective GS & Arithmetic screening paper; Main: three 100-mark compulsory papers plus two optional subjects for WBFS / one for WBSFS (two 100-mark papers each); Personality Test 200 WBFS / 100 WBSFS. This closes the Forest Service cycle's subject/syllabus evidence subgap. PSC's Junior Engineers 09/2022 advertisement and scheme reconfirm the exact cycle title, Civil/Mechanical/Electrical branches, engineering-only 200-mark written paper and 100-mark interview; generic GK/English are unsupported. No canonical data or source_url changed. Full report: `docs/project-control/session-reports/SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
