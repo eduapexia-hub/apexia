@@ -6,6 +6,7 @@
 **Branch:** `senior/b2g-1-data-foundation-2026-12-01`  
 **PR:** #15 — OPEN / DRAFT / UNMERGED  
 **Starting HEAD:** `65a2aa4dc24424fc82b87338038122b7cc1617f8`  
+**Ending work HEAD before final report metadata commit:** `8ab30453f80d0e22ae2ba1f69b57b8de2c1aac6a`  
 **Documentation change:** `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md` updated in commit `dfcfb76a88c86fed76ed63316503fb436a9c27ec`
 
 ## 1. Scope and recovered state
