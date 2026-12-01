@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 93)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md](SESSION-2026-12-01-93-senior-B2G-1-KPS-2016-authority-succession.md) | Senior — B2G-1 KPS 2016 authority succession | 2017 repeal Act, WBAT judgment and PSC final result inspected; KPS original WBSSC conductor and PSC successor/finalizer confirmed. Exact cycle-aware diff proposed; no canonical changes or runtime tests. |
+
 ## New report — 2026-12-01 (Session 92)
 
 | Report | Agent / task | Summary |
