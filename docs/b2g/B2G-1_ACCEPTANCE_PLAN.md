@@ -1,3 +1,7 @@
+## Session 117 — municipal acceptance update
+
+First-party UDMA Order 127(Law), 03-03-2025, establishes WBMSC's ULB recruitment channel and distinguishes requisition routes via DLB vs UDMA. KMC Mazdoor 2025 official notice/addendum locators recovered but download failed; visible one-page issuer-authored copy confirms post identity/vacancies/eligibility/duties only, not selection scheme/syllabus. 2020/2022/2025 Mazdoor cycles remain separate; Paribesh Bandhu 05/2025 is separate. KMC employer/WBMSC conducting/ApplyThruNet application roles proposed for cycle-level F07. No canonical changes/runtime tests; F03/F07 remain open.
+
 ## Session 116 — WBHRB acceptance update
 
 WBHRB evidence distinguishes Staff Nurse GNM 2025 (later CBT actually held, normalized to 85, interview shortlist, dictation gate) from Pharmacist Grade III 2023 (academic/experience/interview base; conditional preliminary test only). Current `hrb-services` broad multi-post scheme/subjects remain unsupported as universal. Medical Officer, Homoeopathic MO and Physiotherapist still need separate review; first-party originals and contract/consumer representation unresolved. No canonical changes/runtime tests.
