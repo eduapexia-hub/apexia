@@ -797,3 +797,7 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - **Runtime gate OPEN:** no owner-run validation for the enhanced candidate is recorded. Old local snapshot 2d99 is stale for approved Session 98 `relations.json`, `notices.json`, `notices.csv`; use the seven-file exact-SHA overlay in `docs/b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md`. It requires existing authenticated `gh` CLI and stops safely if unavailable. No tokens, package installs or Actions.
 - Supplied Session 133 handover is not represented by a Session 133 report in the repository archive (indexed through 132); reconcile only when an actual report is supplied/recovered.
 - B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 remains BLOCKED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
+
+## Session 135 validation disposition (2026-12-01)
+
+Owner-run offline validation now passes on exact SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8` (18 checks, 6 warnings, 0 failures; syntax/fixtures and five CSV byte-parity checks pass). This removes the owner-run execution evidence gap for this candidate, but does not resolve the six warnings: missing canonical register evidence URLs; six PSC exam-cycle semantic reviews; 59/59 generic conducting roles; missing first-party exam/post source URLs; absent vacancy_post population. F03/F07 remain HIGH / OPEN and B2G-1 remains NOT ACCEPTED / NOT SEALED. See Session 135 report.
