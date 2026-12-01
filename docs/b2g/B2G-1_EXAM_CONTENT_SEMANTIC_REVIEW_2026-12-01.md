@@ -1,3 +1,19 @@
+## Senior Session 118 — WBMSC multi-employer cycle evidence (2026-12-01)
+
+### WBMSC Advertisement 09/2025 — Newtown Kolkata Development Authority (first-party portal PDF)
+https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf
+Advertisement dated 22-09-2025 covers 11 post categories: AE Civil, SAE Electrical, SAE Mechanical, Accountant, Sanitary Inspector, Work Assistant, Sanitary Assistant, Assessment Inspector, Store Keeper, Surveyor, Draftsman. Written objective MCQ test -> Personality Test; final merit is combined written + PT. No marks, duration, negative marking or subject distribution is stated in the inspected advertisement; it explicitly says syllabus will be notified later on WBMSC website. Do not infer generic GK/English/Arithmetic. Employer/requiring body is NKDA; WBMSC conducts; ApplyThruNet is application portal.
+
+### WBMSC Advertisement 12/2025 — Changrabandha Development Authority (first-party portal PDF)
+https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf
+Advertisement dated 24-11-2025 covers AE Civil, SAE Civil and Draftsman (one vacancy each). Written OMR 200 marks, 100 MCQ × 2, −1 wrong, English, 90 minutes; Personality Test 40 marks; up to 3× vacancies shortlisted after document verification; qualifying thresholds General 45%, OBC 40%, SC/ST/PwD 35%; final merit written + PT. Syllabus is post-specific: AE Civil = AICTE degree Civil course; SAE Civil = AICTE diploma Civil course; Draftsman = Madhyamik-level GK, English, Current Affairs, Maths plus AICTE Architecture/Civil Draftsmanship diploma course. This is a Development Authority cycle; do not automatically merge with KMC/municipality SAE. Employer Changrabandha Development Authority; WBMSC conducts; ApplyThruNet portal.
+
+### WBMSC Draft Advertisement 14/2025 — KMC AE Mechanical (NOT FINAL)
+https://mscwbonline.applythrunet.co.in/ApplicationDoc/14of2025.pdf
+PDF explicitly says “Draft Advertisement No. 14 of 2025” and undated header xx-xx-2025. It concerns 13 KMC AE Mechanical posts and contains draft Written 200 + Personality Test 40, with AICTE degree-level Mechanical Engineering syllabus. Keep candidate/draft only; do not treat as issued final notice or populate canonical scheme without final signed version.
+
+Current `wbmsc-services` catch-all row has generic Written -> PT/Interview and GK/English/Arithmetic + technical syllabus, but the verified cycles show no universal syllabus and materially different post-specific requirements. Proposed disposition: WBMSC is conducting authority/family index; model individual employer/ad/post/cycle/post-syllabus records. No canonical changes/runtime tests.
+
 ## Senior Session 117 — WBMSC municipal cycle and role evidence (2026-12-01)
 
 ### Statutory recruitment route — first-party UDMA Order 127(Law), 03-03-2025
