@@ -57,7 +57,7 @@ No canonical vacancy/post or notice state changed.
 ## 6. Validator and Termux handover changes
 
 Enhanced `app/jobs/_tests/assert-b2g1-data-foundation.mjs` now:
-- checks the 16-row external post-source ledger (12 VERIFIED, four REVIEW_REQUIRED);
+- checks the 21-row external post-source ledger (12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY);
 - warns for six PSC exam-content/cycle rows;
 - warns for notice `public_state` already stale at `relations.meta.exported_on`;
 - preserves existing source provenance, WB-DA, authority-role and vacancy-post warnings.
@@ -75,7 +75,7 @@ No canonical `exams.json`, `posts.json`, `relations.json`, JSON/CSV public expor
 ## 9. Next actions
 
 1. Owner runs the updated four-file Termux handover, including static CSV `--check`, `node --check` and the enhanced full offline validator; provide complete output and exit codes.
-2. Resolve the 11 post rows with no external source record; obtain first-party WEBCSC notices for the six cooperative roles, decide the alias/scope rows, and retrieve the original WBPDCL ML Engineer notice if applicable.
+2. Obtain first-party WEBCSC notices for the six cooperative roles; disposition the eight REVIEW_REQUIRED identity/scope rows; retrieve the original WBPDCL ML Engineer notice for the one CANDIDATE_ONLY lead if applicable.
 3. Complete the full 35-exam source/cycle review; prepare exact owner-approved corrections for F03/F07 only after source and role semantics are settled.
 4. Obtain read-only row-level evidence for the 50 department rows and 238 `post_department` endpoints; keep departments withheld until reconciliation.
 5. Resolve vacancy attachment gaps and prepare a separate exact approval patch for the 12 candidate edges/seven posts; do not apply them without owner approval.
