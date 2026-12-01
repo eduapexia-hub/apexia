@@ -197,3 +197,8 @@ PSC-hosted scheme recovered: written 80 MCQ marks/1h (English 20, GS 40, Arithme
 ## Session 135 — owner-run final-head validation (2026-12-01)
 
 Owner-run Termux validation on exact branch SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8`: syntax checks and regression fixtures PASS; full offline validator PASS with 18 checks, 6 warnings, 0 failures; all five static CSV projections byte-identical. This closes the owner-run technical execution subtask for this exact candidate only. It does not close F03/F07, provenance, register evidence, vacancy/post joins, department withholding, trust, consumer compatibility or rollback acceptance. Preserve all six warnings; no blanket role conversion or canonical edits. See Session 135 report. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
+
+## Session 136 — F03 six PSC-linked exam records bounded disposition (2026-12-01)
+
+Six warning-bearing records were reviewed once and dispositioned in the dedicated evidence note. Five have defensible identity/cycle decisions; MVI Technical 18/2024 is retained as a separate null-preserving cycle pending any further first-party source. No canonical JSON/CSV edits are made in this session. Broad repeat research on these six is closed; do not let this subtask block progress indefinitely. One optional owner manual check for MVI Technical is documented. Canonical corrections still require exact before/after proposal and owner approval. See docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md.
