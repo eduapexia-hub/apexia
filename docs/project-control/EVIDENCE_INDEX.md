@@ -791,3 +791,13 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - WBPSC results index: https://psc.wb.gov.in/results.jsp — no 18/2024 technical result surfaced in search result; direct open timed out, so not conclusive.
 - Historical Non-Technical MVI 32/2019 scheme: https://psc.wb.gov.in/Download?param1=20200306164417_MVI-Syllabus.pdf&param2=advertisement — explicitly Non-Technical; must not be applied to Technical 18/2024.
 - Evidence note: `docs/b2g/B2G-1_F03_MVI_TECHNICAL_18_2024_SOURCE_STATUS_SESSION131_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md`.
+
+
+## Session 132 — WBCS scheme reconciliation
+
+- PSC Notice 1, 14-08-2025 (cancellation of prior two-paper scheme): https://www.psc.wb.gov.in/Download?param1=An_20250816135235_WBCS_NOTICE_1.pdf&param2=advertisement.
+- PSC Notice 2, 14-08-2025 (WBCS 2024 under 2014; Notification 695 applies from 2025): https://psc.wb.gov.in/Download?param1=An_20250816135627_WBCS_NOTICE_2.pdf&param2=advertisement.
+- P&AR Gazette Notification 695, 17-06-2025: https://par.wb.gov.in/writereaddata/WBCSdirectory/WBCS%20Gazette%20notification.pdf — one-paper 200-mark prelim; six compulsory main papers; group-specific optional and PT.
+- Cancelled prior two-paper PDF, retained only for cancellation provenance: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement.
+- WBCS 2024 Advt. 08/2024 scheme: https://psc.wb.gov.in/Download?param1=20251114121546_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement.
+- Evidence note: `docs/b2g/B2G-1_F03_WBCS_SCHEME_CANCELLATION_EFFECTIVE_DATE_SESSION132_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md`.
