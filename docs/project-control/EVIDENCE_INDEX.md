@@ -1,3 +1,10 @@
+## Senior Session 93 — Forest Service 2018 first-party source
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| PSC detailed Advertisement 14/2018 — WBFS and WBSFS | https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf | Exact combined title, service scope, Preliminary/Main/Personality Test stages, 10 WBFS + 172 WBSFS vacancies |
+| Session 93 Forest Service source recheck | docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md | Canonical row assessment, exact proposed correction and remaining subject-syllabus limitation |
+
 ## Senior Session 93 — KPS authority succession evidence (2026-12-01)
 
 | Evidence | Location / URL | Supports |
