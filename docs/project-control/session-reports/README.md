@@ -34,3 +34,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md](SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md) | Senior — SLST and SET cycle audit | Official WBSSC 2nd SLST (AT) 2025 scheme and WBCSC 27th SET eligibility-test semantics recorded; no canonical changes. F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 103)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md](SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md) | Senior — ICDS and MVI cycle audit | First-party PSC sources distinguish ICDS direct recruitment vs AWW/CW promotion routes and MVI Technical vs Non-Technical cycles; no canonical changes. F03 remains open. |
