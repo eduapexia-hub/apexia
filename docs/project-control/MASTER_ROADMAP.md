@@ -1,3 +1,7 @@
+## Session 83 — B2G-1 source adjudication (2026-12-01)
+
+Recovered original WBSSC Special Education Teacher notice Memo 1702/7002/CSSC/ESTT/2025 (09-09-2025), covering Upper Primary/Secondary/Higher Secondary; WBBPE primary stream is separate, so generic post remains REVIEW_REQUIRED. External ledger 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source co-op posts. Enhanced validator/exporter pinned to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner-run Termux pending. Three owner-review patch proposals prepared, none applied. B2G-1 NOT ACCEPTED; B2G-2 blocked.
+
 ## Session 82 — B2G-1 special-education source adjudication (2026-12-01)
 
 Official WBBPE notice index confirms a primary-school Special Education Teacher recruitment stream; an official WBCSSC follow-up confirms a separate 1st SLST 2025 Special Education Teachers recruitment and cites its 09-09-2025 original notice. The original notice is still needed for exact level mapping. The generic special-education post remains unverified; no canonical data changed. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
