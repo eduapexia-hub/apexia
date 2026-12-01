@@ -100,3 +100,12 @@ The official Purulia notice page was opened and its “CORRIGENDUM ORDER” link
 `https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17945590181881.pdf`
 
 The official attachment timed out on two fetch attempts. Its contents, memo identity and any effect on eligibility, selection wording or dates remain uninspected. The secondary claim that Memo CMOH/Samiti/1018 changes BAMS to BHMS is not accepted as primary evidence. No canonical `public_state`, date or eligibility changes are applied. F16 remains PARTIALLY RESOLVED / OPEN. Full Session 94 note: `docs/b2g/B2G-1_F16_AND_MISC_SERVICES_SOURCE_RECOVERY_SESSION94_2026-12-01.md`.
+
+
+## Session 96 — official Memo 1018 corrigendum inspected
+
+Owner supplied the five-page combined PDF (SHA-256 `d5f877d3a3a7854b475c3e2cfad883cff76e6c2ef32fd87ef1a4c0229dc9c3b4`). Page 1 is Corrigendum Memo CMOH/Samiti/1018 dated 06.11.2026; pages 2–5 are original Memo CMOH/Samiti/990 dated 02.11.2026. The corrigendum explicitly changes “BAMS” to “BHMS” under Mode of Selection for Sl. No. 2 (Ayush Doctor, Mobile Medical Unit — Tribal Dominated Population) and Sl. No. 5 (Ayush Doctor — Lymphatic Filariasis). Original eligibility for both already specifies BHMS. It says all other terms/conditions remain unchanged and is integral to the original notice.
+
+The original application window 05.11.2026–19.11.2026 and registration deadline 18.11.2026 therefore remain unchanged; no extension is stated. Memo 1039 remains a separate notice. The exact corrigendum retrieval/interpretation subtask is RESOLVED. Detailed note: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`.
+
+**F16 overall remains PARTIALLY RESOLVED / OPEN:** the stale stored `public_state=closing-soon` at `exported_on=2026-11-22` is a separate contract/approval issue. Proposed narrow correction remains closing-soon→closed on the Memo 990 internal notice and public projection only, preserving dates and Memo 1039. Do not apply without explicit owner approval and confirmation of `public_state` semantics. No canonical changes or runtime tests in Session 96.
