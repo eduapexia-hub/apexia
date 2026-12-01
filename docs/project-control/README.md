@@ -1,3 +1,23 @@
+## Session 175 — source-bundle contract review and allowlist hardening (2026-12-02)
+
+Starting HEAD `217d14111f8402585078e7143da10589e8920c5b`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 remains open/draft/unmerged.
+
+Recovered and read the Library copy of `ApexJobMasterGPT.md`, the live project-control records, archive index, Sessions 171–174 evidence, the full Session 173 source-bundle contract proposal and current Session 174 validator/fixture/test code.
+
+Independent senior code review found the validator did not enforce the contract's per-table source-column allowlist: arbitrary columns could be declared if the PK was present. Hardened the validator with explicit allowed-column sets for all 14 tables derived from the Session 173 proposal. Synthetic fixtures now use only declared PK columns. The deterministic snapshot ID now includes bundle `status`, preventing an unpinned fixture-only→captured status change. Added negative tests for an unapproved column and status tampering. New suite contains 26 cases.
+
+Commits in this session:
+- `c6bc9f27ef8f2bcd128f916829fdcc1d91448e72` — approved source-column allowlist.
+- `c9129e7326184bdc5d7d7345f7b86941f7859e50` — schema-allowed synthetic fixture columns.
+- `5d3f32716d564cea074b2d3e46889e53aad9484c` — allowlist/status regression cases.
+- `2d6c7b346fc6e09057da7c73411d18a8322b8862` — canonicalization helper for the new negative fixture.
+
+**Runtime validation status: PENDING.** This environment cannot resolve `raw.githubusercontent.com` (curl DNS failure), and no GitHub Actions workflow runs are associated with the new commit. The previous Session 174 24/24 PASS applies to the earlier validator version only; it must not be presented as a pass for this 26-case refinement. Syntax checks and the revised suite have not yet been executed. Exact owner-side command is `npm run test:b2g1-source-bundle` after fetching the latest branch.
+
+Owner gave broad authority to proceed with engineering decisions and safe repository changes. This is recorded as approval for offline implementation/review/documentation, not as the specific capture approval required by the Session 173 contract. No Supabase/PostgreSQL connection, SQL, credentials, production data, schema, canonical data, Cloudflare, billing or Actions run occurred.
+
+Final PR head at report preparation: `2d6c7b346fc6e09057da7c73411d18a8322b8862`; PR #15 OPEN / DRAFT / UNMERGED. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Do not capture or seal until runtime evidence, independent review and all substantive data/acceptance gates are addressed.
+
 # Current B2G-1 checkpoint — Session 174 (2026-12-02)
 
 Branch `senior/b2g-1-data-foundation-2026-12-01`; starting HEAD `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`; PR #15 remains open/draft/unmerged. Session 174 added a separate fixture-only private source-bundle validator and synthetic 24-case suite (24/24 PASS locally), with `npm run test:b2g1-source-bundle`. This does not alter canonical Jobs data or NUMBERS, and is not a database capture. Sessions 171–173 are now indexed in the report archive. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
