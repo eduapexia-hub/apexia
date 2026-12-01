@@ -1,3 +1,12 @@
+## Session 119 — WBSSC SLST evidence (2026-12-01)
+
+- Official WBSSC recruitment FAQ / 2nd SLST (AT) 2025: https://www.westbengalssc.com/otr/recruitment/ . OMR 60 MCQ, 60 marks, 90 minutes, no negative; academic10 + experience10 + oral interview10 + lecture demonstration10; IX-X and XI-XII only; syllabus/equivalence separately forthcoming.
+- Official Gazette Rules 2025, Notification 764-SE/S/10M-03/2025, 29-05-2025: https://www.westbengalssc.com/otr/downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf . Supersedes 2019 Rules; Upper Primary route distinct (academic10 + TET40 + written25 + oral15 + lecture demo5 + experience5); IX-X and XI-XII 60+10+10+10+10.
+- Official WBSSC answer key page: https://www.westbengalssc.com/otr/answerkey/ . Lists preliminary model keys for 11 IX-X and 36 XI-XII subjects.
+- Official WBSSC portal separately lists 1st SLST (SPL EDU) 2025 and 1st SLST (NTS) 2025, distinct from 2nd SLST (AT) 2025.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-01-119-senior-B2G-1-SLST-cycle-and-authority-audit.md`.
+
 ## Session 118 — WBMSC first-party advertisement evidence (2026-12-01)
 
 - WBMSC Ad 09/2025, NKDA, 22-09-2025: https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf. 11 post categories; written objective MCQ + Personality Test; combined merit; syllabus expressly to be notified later; no marks/duration/subjects in the advertisement.
