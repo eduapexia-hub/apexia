@@ -1,3 +1,7 @@
+## Senior Session 93 addendum — ICDS Supervisor source recovery (2026-12-01)
+
+PSC first-party records confirm ICDS Supervisor (Female Only) Examination (for AWWs/CWs), 2019 / Advt. 08/2019 and Written Examination -> Viva-Voce. The generic Preliminary/Mains stages are unsupported; subject/syllabus remains open. Proposed correction documented in docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md. No canonical changes or runtime tests; F03 remains HIGH / OPEN.
+
 ## Senior Session 93 addendum — F03 Forest Service source recovery (2026-12-01)
 
 PSC detailed Advertisement 14/2018 recovered and inspected. The 2018 Forest Service examination is explicitly a combined WBFS + WBSFS recruitment cycle, with Preliminary objective MCQ, Main conventional written and Personality Test; 10 WBFS and 172 WBSFS vacancies. Proposed title/scope/stage correction is documented; existing Forest Ranger / Deputy Conservator labels are unsupported by this notice. Paper-wise subjects remain unverified. F03 remains HIGH / OPEN. No canonical changes or runtime tests. See docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md.
