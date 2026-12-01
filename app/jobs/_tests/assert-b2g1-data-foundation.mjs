@@ -463,9 +463,14 @@ const wbdaSemanticsReconciled = Boolean(wbda) && wbda.total === 21 && wbda.named
   (wbda.members ?? []).length === 21 && originalWbdaNamesMatch && wbdaAdded.length === 13 && officialWbdaNamesMatch;
 if (wbdaSemanticsReconciled) {
   ok("WB-DA register: 21/21 member names match the official UDMA enumerated list; named=8 matches the original source subset");
-  if (wbdaAddedMissingEvidence || wbdaOfficialSource.qualification) {
-    warn(`register evidence: ${wbdaAddedMissingEvidence}/${wbdaAdded.length} research-added rows still have null canonical evidence_url; official source capture is indexed, but UDMA page count wording is qualified`);
+  const wbdaEvidenceWarnings = [];
+  if (wbdaAddedMissingEvidence) {
+    wbdaEvidenceWarnings.push(`${wbdaAddedMissingEvidence}/${wbdaAdded.length} research-added rows still have null canonical evidence_url`);
   }
+  if (wbdaOfficialSource.qualification) {
+    wbdaEvidenceWarnings.push("UDMA source qualification limits statewide denominator and currentness claims; enumerated-name matches support identity/listing only");
+  }
+  if (wbdaEvidenceWarnings.length) warn(`register evidence: ${wbdaEvidenceWarnings.join("; ")}`);
 } else {
   warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source/list reconciliation incomplete`);
 }
