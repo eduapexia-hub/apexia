@@ -1,3 +1,7 @@
+## B2G-1 Session 80 addendum — external post-source coverage (2026-12-01)
+
+Ten of 27 internal-untraced post rows now have separate official external source records (three Child Helpline, four school-teaching, three college-service); 17 remain without external source evidence. All 348 public posts still have null source_url. Validator checks the external source ledger; canonical post rows unchanged.
+ 
 ## B2G-1 Session 80 addendum — PSC exam content/cycle audit (2026-12-01)
 
 Targeted primary-source review of 12 PSC-linked exams identified six requiring correction: SAE title/subjects, MVI technical/non-technical cycle split, ICDS female-only AWW/CW scope, KPS WBSSC→PSC succession and written scheme, Miscellaneous 2024 post list (19 official categories vs incomplete current list), and Forest/Sub-Ordinate Forest Service combined title. F03 HIGH / OPEN; no canonical rows changed. Enhanced validator warns for these six records. Full 35-exam semantic audit remains open.
