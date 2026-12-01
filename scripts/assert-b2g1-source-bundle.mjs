@@ -41,7 +41,7 @@ const root=resolve(dir);let m;try{m=JSON.parse(readFileSync(join(root,"manifest.
 if(!obj(m))fail("manifest must be a JSON object");
 const req=["contract_id","contract_version","status","source_schema_reference","source_repository_commit","exporter","capture_started_at","capture_transaction_timestamp","transaction_isolation","read_only","same_connection","single_transaction","database_id","snapshot_id","tables"];
 for(const k of req)if(!(k in m))fail("manifest missing required field: "+k);
-if(m.contract_id!=="apexia.b2g1.private-source-bundle"||m.contract_version!==1||!["fixture-only","captured"].includes(m.status))fail("unsupported contract identity/version/status");
+if(m.contract_id!=="apexia.b2g1.private-source-bundle"||m.contract_version!==1||m.status!=="fixture-only")fail("fixture validator accepts fixture-only bundles only; captured status requires a separate approved capture verifier");
 if(!obj(m.source_schema_reference)||m.source_schema_reference.path!==SCHEMA_REFERENCE.path||m.source_schema_reference.blob_sha1!==SCHEMA_REFERENCE.blob_sha1)fail("schema reference pin mismatch");
 if(!/^[a-f0-9]{64}$/.test(m.source_schema_reference.reference_schema_fingerprint||"")||!/^[a-f0-9]{64}$/.test(m.source_schema_reference.live_schema_fingerprint||""))fail("invalid schema fingerprint metadata");
 if(m.source_schema_reference.live_schema_fingerprint!==m.source_schema_reference.reference_schema_fingerprint)fail("schema fingerprint mismatch");
