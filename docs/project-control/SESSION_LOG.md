@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — external post-source verification (2026-12-01)
+
+Added a separate official-source audit for ten posts still internally UNTRACED: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC), and three college-service roles (WBCSC). Seventeen of 27 internal-untraced posts remain without external evidence; all 348 public posts still have null source_url. Enhanced validator checks the ledger; no canonical posts changed. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+
 ## Senior Session 80 addendum — PSC exam content review (2026-12-01)
 
 Primary-source review of 12 PSC-linked exam records identified six cycle/content findings (F03 HIGH/OPEN): SAE title/subject mismatch; MVI 2019 Non-Technical vs 2024 Technical cycle conflation; ICDS Supervisor Female Only AWW/CW scope omitted; KPS original WBSSC / PSC succession and 150-mark two-part written scheme omitted; Miscellaneous 2024 post list incomplete vs 19 official categories; Forest Service title omits Sub-Ordinate Forest Service. Added evidence-backed review and validator warning; no canonical exams/relations changed. See `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
