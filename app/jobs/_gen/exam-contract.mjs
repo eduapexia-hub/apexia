@@ -90,5 +90,5 @@ export function renderDataCoverageDisclosure({
     `<li>${familySourceCount} of ${examCount} exam families have a family-level HTTPS source link recorded. Cycle-specific sources are tracked separately.</li>`,
     `<li>${postSourceCount} of ${postCount} posts have an HTTPS source link recorded; ${postCount - postSourceCount} do not.</li>`,
     `<li>${verifiedCycleRoleCount} verified cycle-scoped authority roles are recorded. ${legacyAssociationCount} legacy exam-authority associations remain for compatibility and do not establish conducting or recruiting roles.</li>`,
-  ].join("\\n");
+  ].join("\n");
 }
