@@ -1,3 +1,9 @@
+## Senior Session 153 — B2G-1 rollback, snapshot, consumer and disclosure audit (2026-12-01)
+
+Started at verified branch HEAD `aafedcc165da248fb836cde6557ae3c67c669a92`; PR #15 OPEN/DRAFT/UNMERGED. Compared prior tested candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab` to start HEAD: 23 documentation/control-only commits. Source-reviewed generator order/write scope, snapshot dates and consumers; found `public/jobs/` is destructively recreated but not wholly ignored by committed .gitignore. Snapshot atomicity, rollback rehearsal and external consumers remain open.
+
+Applied evidence-based About-page disclosure helper and generated-page assertion; corrected generator comments and stale Data Contract v1 post source count. Application/test candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`; subsequent count-only contract doc commit `06f1a96eb54caf6ae0779b7cf71b298261311d3e`. No runtime tests/build executed after code changes. Exact-SHA Termux validation is the next action; build only in isolated disposable checkout. Full report: `docs/project-control/session-reports/SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md`. B2G-1 NOT ACCEPTED/NOT SEALED.
+
 ## Session 152 — F15 exporter safety review (2026-12-01)
 
 Owner-run exact-candidate `static-csv.mjs --check` passed with all five static CSV projections byte-identical. Source review confirms dual-flag write authorization and constrained five-file write scope; write mode was not run. Normal site build remains non-read-only. Rollback/recovery remains untested and open. See Session 152 report. B2G-1 remains not accepted/not sealed.
