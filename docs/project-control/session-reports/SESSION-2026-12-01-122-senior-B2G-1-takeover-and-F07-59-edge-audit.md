@@ -59,3 +59,13 @@ B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED. F03 HIGH / OPEN. F07 HIGH / OPEN
 ## Repository control-centre checkpoint
 
 After the report was archived, the Session 122 entry was added to the archive README, CURRENT_STATE, BLOCKERS, SESSION_LOG and EVIDENCE_INDEX; the F07 subtask was registered in WORK_REGISTER.csv. All six records were fetched back and verified. The verified branch/PR head after those control-centre updates was `8d753bc1c29b77bd07e0eb94c9f3cb57d964c433`. This is the end-of-work checkpoint SHA; the final report amendment is a subsequent documentation-only commit.
+
+## Additional first-party domain recheck
+
+Inspected the PSC migration announcement and WBBPE website-change notice; also compared the live WBSSC new/old portals and WBHRB current site. Findings were added to the F07 59-edge matrix:
+- PSC Announcement 122/2024 (01-02-2024) explicitly migrates to psc.wb.gov.in and says wbpsc.gov.in no longer exists as the Commission website.
+- WBBPE Notice 1082/WBBPE/2025 (23-05-2025) discontinues wbbpe.org and wbbprimaryeducation.org, replacing them with wbbpe.wb.gov.in. The canonical edge host is exactly wbbeprimary.org, a different spelling/domain; its official relationship remains unresolved.
+- The current WBSSC portal explicitly directs 2nd SLST(AT) 2025 candidates to old.westbengalssc.com; that host carries active 2026 notices. It is the same Commission's official cycle-specific notice host, not a second conductor.
+- WBHRB's current site identifies wbhealthprotal.org as its only official website; hrb.wb.gov.in times out and wbhrb.in fails direct retrieval. A third-party copy of Memo 1902 alleges wbhrb.in is spurious, but the original first-party memo remains unverified. Keep the domain conflict open.
+
+These are documentation/evidence refinements only; no canonical edge or authority row was changed.
