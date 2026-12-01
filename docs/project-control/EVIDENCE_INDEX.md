@@ -965,3 +965,7 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Internal consumer map and narrow correction proposal: `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`.
 
 - Session 138 refinement: no shared snapshot manifest/transaction ID ties the 2026-11-22 relations export to the 2026-11-21 NUMBERS count snapshot; count parity is not proof of atomic export provenance. Preserve as open.
+
+## Latest observed PR and preview status
+
+PR #15 current observed head at time of this evidence-index update: `5b258de46d713e5484a25cb8aa538af2a5b8196e`, OPEN / DRAFT / UNMERGED. The latest Cloudflare bot comment available identifies `b124791` and reports Build in progress; it does not establish successful preview for current head. Combined status, PR-triggered workflow runs and review submissions returned empty results.
