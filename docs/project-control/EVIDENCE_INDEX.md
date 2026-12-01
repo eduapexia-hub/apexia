@@ -1,3 +1,12 @@
+## Session 114 — WBSSC non-teaching evidence (2026-12-01)
+
+- 3rd RLST (NT) 2016, Advertisement 01/NT/2016 (third-party-hosted issuer notice): https://www.adda247.com/jobs/wp-content/uploads/sites/7/2021/06/19101126/Notification-NTRLST-2016_final_revised.pdf.
+- Kolkata Gazette Notification 727-SE(S), 02-06-2016 amendment to 2009 Non-Teaching Staff Rules (third-party hosted): https://www.wbsschelpdesk.com/info/downloads/rulesNT/NT_Rules_Amendments.pdf.
+- Supreme Court of India judgment 2025 INSC 437 corroborating historical Group C/D recruitment and stages: https://www.sci.gov.in/sci-get-pdf/?diary_no=188222024&from=latest_judgements_order&order_date=2025-04-03&type=j.
+- Kolkata Gazette Notification 1127-SL/5S/241/2025, 04-08-2025, new Non-Teaching Staff Rules (third-party-hosted Gazette copy): https://govtexamupdate.com/wp-content/uploads/2025/08/WBSSC-Group-C-and-D-Official-Gazette-2025-PDF.pdf. First-party Gazette URL not recovered.
+
+No canonical source_url assigned from mirrors. Report: `docs/project-control/session-reports/SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md`.
+
 ## Session 113 — High Court / district judiciary evidence (2026-12-01)
 
 - High Court at Calcutta Notification 6785-RG (01-08-2024), 291 Appellate/Original Side LDA posts, three-phase scheme: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994.
