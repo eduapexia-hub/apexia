@@ -11,6 +11,20 @@ Evidence progress:
 - F15: guarded five-static-CSV exporter added; default --check read-only; owner runtime check pending.
 
 See Session 80 report and B2G-1 lineage/semantic audit documents. PR #15 remains DRAFT / OPEN / UNMERGED. B2G-2 remains blocked until B2G-1 acceptance. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain unaccepted. No production/DB/CSV/JSON changes, paid resources, Actions, billing, deployment or merge.
+
+## Senior Session 80 — B2G-1 lineage and authority semantic audit (2026-12-01)
+
+B2G-1 remains IN_PROGRESS / NOT ACCEPTED. Session 79's owner-run corrected validator remains a valid PASS for its version (14 checks, 4 warnings, 0 failures, exit 0). Session 80 added historical-lineage and official-source checks; enhanced validator runtime and the new guarded static CSV exporter still require owner-run Termux checks.
+
+Evidence progress:
+- Exams: 35/35 map to 35 historical internal corpus records and 56 source-row references; 35/35 have an authority-level source URL candidate, but 0/35 have an exam-specific public source_url.
+- Posts: 348/348 reconcile to historical population; 321 internally traced, 27 explicitly untraced; 0/348 have public source_url.
+- WB-DA: original named=8 subset reconciled; all 21 current member names match official UDMA enumerated list. Page narrative count wording is qualified; 13 canonical relation evidence_url fields remain null.
+- Departments: 50 department-table rows, 46 authority-category rows, 53 IGOD observations and 40 corpus blocks are distinct populations; prior 47 handover count remains untraced. No row-level DB export; departments remain withheld.
+- Exam-authority semantics: all 59 edges use role conducting. Official evidence flags high-risk misassignments for coop-bank, gp-ps, power-je/power-oe and High Court portal edges. F07 HIGH / OPEN; no canonical edges changed.
+- F15: guarded five-static-CSV exporter added; default --check read-only; owner runtime check pending.
+
+See Session 80 report and B2G-1 lineage/semantic audit documents. PR #15 remains DRAFT / OPEN / UNMERGED. B2G-2 remains blocked until B2G-1 acceptance. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain unaccepted. No production/DB/CSV/JSON changes, paid resources, Actions, billing, deployment or merge.
  
 ## Senior Session 79 — B2G-1 corrected validator runtime pass (2026-12-01)
 
