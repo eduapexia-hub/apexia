@@ -1,3 +1,14 @@
+## Session 174 — fixture-only source-bundle mechanics PASS (2026-12-02)
+
+- Isolated validator, synthetic fixture factory and local test command added.
+- Positive bundle validation: exact 14-table inventory / 28 synthetic rows PASS.
+- Deterministic fixture generation PASS.
+- Negative/fail-closed cases PASS for manifest, schema pin, hashes, byte/row counts, table/file inventory, PK uniqueness/nulls/order, canonical JSONL, metadata and truncation.
+- Exact test result: 22/22 PASS in local Node v22.16.0 runtime.
+- **Scope limitation:** this is a fixture mechanics subtask only. Read-only/repeatable-read/same-connection/single-transaction are metadata claims and were not observed or verified against a database.
+- **Still OPEN:** atomic snapshot, reproducible generation, owner-approved source capture, incomplete source fields/watch_config, withheld departments, NUMBERS provenance, F03/F07, vacancy_post, external consumers, rollback/recovery, independent review and owner acceptance.
+- Overall B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED.
+
 ## Session 169 — snapshot guard and Cloudflare runtime gate PASS (2026-12-02)
 
 - **Exact tested SHA:** `2e694e281915941b1afcb5e1fda5f452c238538c`; Cloudflare clone matches.
