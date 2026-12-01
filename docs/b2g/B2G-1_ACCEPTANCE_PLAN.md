@@ -1,4 +1,13 @@
-- Authority-role patch proposal prepared for the five high-risk exam groups; NOT APPLIED pending owner approval of role vocabulary, cycle scoping and exact relation diff. See `B2G-1_AUTHORITY_ROLE_PATCH_PROPOSAL_2026-12-01.md`.- Six PSC exam content/cycle corrections proposed in `B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md`; NOT APPLIED pending owner approval, cycle dimension/slug decision and authority-role vocabulary.- Exact 12-row post `source_url` patch proposal prepared from VERIFIED sources; not applied pending owner approval and data-contract approval. See `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md/.csv`.# B2G-1 Acceptance Plan
+# B2G-1 Acceptance Plan
+
+B2G-1 is the data foundation reconciliation package. It is not accepted by the initial inventory alone.
+
+## Session 81 patch proposals — NOT APPLIED
+
+- Authority-role patch proposal prepared for the five high-risk exam groups; pending owner approval of role vocabulary, cycle scoping and exact relation diff. See `B2G-1_AUTHORITY_ROLE_PATCH_PROPOSAL_2026-12-01.md`.
+- Six PSC exam content/cycle corrections proposed; pending owner approval, cycle dimension/slug decision and authority-role vocabulary. See `B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md`.
+- Exact 12-row post `source_url` patch proposal prepared from VERIFIED sources; pending owner approval and data-contract approval. See `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md` and `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.csv`.
+
 
 B2G-1 is the data foundation reconciliation package. It is not accepted by the initial inventory alone.
 
