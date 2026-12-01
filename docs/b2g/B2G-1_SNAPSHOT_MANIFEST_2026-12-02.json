@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "manifest_id": "apexia-b2g1-snapshot-2026-12-02",
+  "captured_from_commit": "83b12ee77b2e6be957282a993c81984a500bfe47",
+  "captured_on": "2026-12-02",
+  "integrity_algorithm": "git-blob-sha1",
+  "snapshot_consistency": "NOT_PROVEN_NON_ATOMIC",
+  "generation": {
+    "status": "NOT_REPRODUCIBLE_FROM_CLEAN_REPOSITORY",
+    "relations_exporter": "docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py",
+    "relations_exporter_limitations": [
+      "imports untracked external /home/user/apexia_kit/tools/q.py",
+      "default output points outside repository",
+      "writes destination directly rather than atomically staging the complete artifact set"
+    ],
+    "numbers_generator": "apexia_kit/tools/gen_numbers.py",
+    "numbers_generator_status": "not tracked in repository",
+    "note": "This manifest pins and verifies the committed artifact bytes only. It does not claim that relations.json and NUMBERS.json were generated from one atomic database snapshot or that the original generation is reproducible."
+  },
+  "files": [
+    {
+      "path": "public/data/jobs/authorities.json",
+      "git_blob_sha1": "49b08381ec2af26409c3714860d9a094c4295b2d"
+    },
+    {
+      "path": "public/data/jobs/authorities.csv",
+      "git_blob_sha1": "25e2824bb6d97bf622dc29d704bec1409fae96ec"
+    },
+    {
+      "path": "public/data/jobs/exams.json",
+      "git_blob_sha1": "5bf9c33877578fe0a68d1574d2ffad488296071b"
+    },
+    {
+      "path": "public/data/jobs/exams.csv",
+      "git_blob_sha1": "3eb35720641aa5fe87fc5948a6b2a17a6b9b8a5f"
+    },
+    {
+      "path": "public/data/jobs/posts.json",
+      "git_blob_sha1": "bd99acaf4fae5c03b448df3c0c6951c5c90119df"
+    },
+    {
+      "path": "public/data/jobs/posts.csv",
+      "git_blob_sha1": "a3d76b0701412543891bbb6b098d6dc5c2cfc701"
+    },
+    {
+      "path": "public/data/jobs/notices.json",
+      "git_blob_sha1": "406ce92b9b746565e20d445059361c0389318651"
+    },
+    {
+      "path": "public/data/jobs/registers.json",
+      "git_blob_sha1": "895fffc3e082649ad4153d1741be93e64d83cac3"
+    },
+    {
+      "path": "public/data/jobs/relations.json",
+      "git_blob_sha1": "15126f62c5949d16818bf230d8bd8d9212abd0c1"
+    },
+    {
+      "path": "docs/NUMBERS.json",
+      "git_blob_sha1": "c4611c9ce4e35dd5e24383f62a30dd05f35aaebb"
+    }
+  ]
+}
