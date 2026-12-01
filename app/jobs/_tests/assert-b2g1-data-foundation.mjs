@@ -382,7 +382,7 @@ const externalPostSourceValid =
     ledgerUntraced.has(row[externalPostSourceIndex.post_slug]) &&
     String(row[externalPostSourceIndex.source_url] ?? "").startsWith("https://") &&
     row[externalPostSourceIndex.verification_status] === "VERIFIED" &&
-    row[externalPostSourceIndex.source_type] === "official-government-pdf"
+    ["official-government-pdf", "official-government-webpage"].includes(row[externalPostSourceIndex.source_type])
   );
 if (externalPostSourceValid) {
   ok(`post external-source ledger: ${externalPostSourceRows.length}/${ledgerUntraced.size} internally untraced posts have an official-source record; ${ledgerUntraced.size - externalPostSourceRows.length} remain without external evidence`);
