@@ -1,3 +1,7 @@
+## Senior Session 114 — WBSSC non-teaching rules audit (2026-12-01)
+
+Inspected 3rd RLST (NT) 2016 notice and Gazette amendment: Clerk 60 written + 10 academic + 5 personality + 25 typing/computer; Group D 45 written + 5 personality; both 1h MCQ/no negative. Actual 2016 syllabus not recovered. 2025 Non-Teaching Staff Rules supersede prior rules: Clerk 60 written + 10 academic + 5 experience + 10 oral interview + 15 typing/computer; Group D 40 written + 5 experience + 5 interview. Subject syllabus/duration left to Central Commission. Current wssc-group-cd row omits components and cycle distinction. No canonical changes/runtime tests. Report: SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md.
+
 ## Senior Session 113 — High Court / district judiciary LDA audit (2026-12-01)
 
 Recovered first-party High Court Notification 6785-RG (2024) and official follow-ups: LDA Phase-I OMR 100/90m, Phase-II competitive written 300/3h, Phase-III viva 100; final merit Phase-II + viva, no typing test. City Civil Court 2025 official notification is a distinct district judiciary cycle: LDA two written phases + personality 30 + computer proficiency 20; Summon Bailiff written 100 + personality 30. City Civil Court 2024 notice confirms Stenographer and Group-D exam dates only; detailed scheme open. Broad hc-ldc/hc-clerical/hc-groupd rows require cycle separation. No canonical changes/runtime tests. Report: SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md. B2G-1 remains not accepted/sealed.
