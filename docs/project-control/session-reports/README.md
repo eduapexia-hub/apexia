@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 155)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-155-senior-B2G-1-editable-reasoning-migration.md](SESSION-2026-12-01-155-senior-B2G-1-editable-reasoning-migration.md) | Sole Senior — editable reasoning lesson migration / Cloudflare build repair | Diagnosed source-lock mismatch (not credits/billing); confirmed all 88 pages have editable routes; retired frozen overlay, added 88-page content parity gate and source-owned mobile header fix. Node syntax + fixture PASS; exact-head Cloudflare build pending. B2G-1 remains unsealed. |
+
 ## New report — 2026-12-01 (Session 154)
 
 | Report | Agent / task | Summary |

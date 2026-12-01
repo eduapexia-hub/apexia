@@ -1,3 +1,12 @@
+## Session 155 — editable lesson source migration gate (2026-12-01)
+
+- **Source route coverage: PASS by repository source audit.** All 88 preserved reasoning HTML URLs are covered by the editable subject/lesson routes: one subject landing page, one seed lesson and 86 reasoning-universe lesson routes. 85 of the 86 universe pages have deep-lesson records; the remaining shadow/clock/facing page is generated from the reasoning-universe tuple.
+- **Overlay retirement: IMPLEMENTED.** Build no longer copies archived HTML, RSC sidecars or old hashed assets over Next output. The archive and source lock are retained unchanged for provenance/comparison. The legacy apply script now fails safely.
+- **Content parity gate: IMPLEMENTED / RUNTIME PENDING.** New post-build assertion requires all 88 generated pages, exact `<main>` markup equality with the archive, current root-layout asset references and the source-owned narrow-screen header fix.
+- **Assertion syntax + synthetic 88-route fixture: PASS.** This is not a full application build.
+- **Exact-head Cloudflare preview: PENDING.** Head `d1300889b61513fddc64a885f9b42c506036e40f`; bot last reported BUILD IN PROGRESS. No preview success claimed.
+- **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Existing data/evidence, snapshot, consumer, rollback, independent-review and owner-acceptance gates remain open.
+
 ## Session 154 live-head refresh — 85a86bc (2026-12-01)
 
 GitHub PR #15 is OPEN / DRAFT / UNMERGED at `85a86bc88df3fe5849dad61e43080f615cb6fa0b`. Compare from tested candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` is 24 commits across eight paths, all project-control documentation; no application/test/canonical-data paths changed. Cloudflare bot for this exact head reports **Build in progress** at last check (previous head `550ced9` had failed); do not infer success until a completed exact-SHA result is observed. Combined status and workflow-run collections are empty; PR review collection is empty. Rollback/recovery and snapshot/consumer/independent-review/owner-acceptance gates remain open.

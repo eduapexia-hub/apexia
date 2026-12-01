@@ -1,3 +1,15 @@
+## Senior Session 155 — editable reasoning lesson migration and Cloudflare build repair (2026-12-01)
+
+Starting PR head `43a26bcb7b4e128d98d717c436fa0dd8f3f7b5e4`; implementation head `d1300889b61513fddc64a885f9b42c506036e40f`. PR #15 remains OPEN / DRAFT / UNMERGED.
+
+Read-only diagnosis of Cloudflare's failed build found no credits/billing/quota error. The build stopped at the preservation source-lock guard because current `components/PushSetup.tsx` differs from the locked source version; the archived layout chunk still implements the older localStorage endpoint heartbeat. All 88 frozen lesson URLs were confirmed to map to editable source routes (one subject page, one seed lesson, 86 reasoning-universe lessons; 85 deep lesson records and one generic generated lesson).
+
+Owner approved the migration. The build now exports editable source pages and runs a new assertion over all 88 routes, requiring main markup to match the archive exactly, current root-layout bundles to exist/be referenced, the old layout chunk not to be referenced, and the source-owned mobile header fix to be present. The narrow-screen CSS fix was moved into `app/globals.css` and enabled by a `Header` prop only for reasoning pages. The old overlay apply script was retired; archive files were not changed.
+
+Node syntax check and synthetic 88-route assertion fixture PASS. Actual full repository build is pending. Cloudflare bot reports BUILD IN PROGRESS for exact head `d1300889...`; no successful result yet. Combined GitHub status checks, Actions workflow runs and submitted PR reviews remain empty. No production/Supabase/canonical-data/secret/billing change, Actions trigger, production deployment, merge or PR closure. Detailed report: `docs/project-control/session-reports/SESSION-2026-12-01-155-senior-B2G-1-editable-reasoning-migration.md`.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 ## Session 154 live-head refresh — 85a86bc (2026-12-01)
 
 GitHub PR #15 is OPEN / DRAFT / UNMERGED at `85a86bc88df3fe5849dad61e43080f615cb6fa0b`. Compare from tested candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` is 24 commits across eight paths, all project-control documentation; no application/test/canonical-data paths changed. Cloudflare bot for this exact head reports **Build in progress** at last check (previous head `550ced9` had failed); do not infer success until a completed exact-SHA result is observed. Combined status and workflow-run collections are empty; PR review collection is empty. Rollback/recovery and snapshot/consumer/independent-review/owner-acceptance gates remain open.

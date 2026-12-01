@@ -1,3 +1,11 @@
+## Session 155 — editable reasoning lesson migration / Cloudflare build repair (2026-12-01)
+
+PR #15 is OPEN / DRAFT / UNMERGED at exact head `d1300889b61513fddc64a885f9b42c506036e40f`. The Cloudflare failure at prior head `43a26bc` was a fail-closed frozen-lesson source-lock mismatch for `components/PushSetup.tsx`, not a credits/billing error. All 88 preserved reasoning URLs were confirmed to have editable source routes. The old 243-file HTML/RSC/static-asset overlay is no longer part of the build; source-generated pages are authoritative. A post-build assertion compares the main content of all 88 pages with the read-only archive, checks the current root-layout bundle and the source-owned 480px header fix. The legacy apply script now fails safely if invoked.
+
+The new code's Node syntax check and synthetic 88-route assertion fixture passed. The actual repository build and Cloudflare preview remain PENDING; Cloudflare bot reported BUILD IN PROGRESS for exact head `d1300889...`. No GitHub combined statuses, Actions workflow runs or independent reviews were returned. No production/Supabase, canonical data, billing, secret, deployment, merge or PR-close action. See Session 155 report.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. All pre-existing data, snapshot, consumer, rollback and independent acceptance gates remain open.
+
 ## Session 154 live-head refresh — 85a86bc (2026-12-01)
 
 GitHub PR #15 is OPEN / DRAFT / UNMERGED at `85a86bc88df3fe5849dad61e43080f615cb6fa0b`. Compare from tested candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` is 24 commits across eight paths, all project-control documentation; no application/test/canonical-data paths changed. Cloudflare bot for this exact head reports **Build in progress** at last check (previous head `550ced9` had failed); do not infer success until a completed exact-SHA result is observed. Combined status and workflow-run collections are empty; PR review collection is empty. Rollback/recovery and snapshot/consumer/independent-review/owner-acceptance gates remain open.

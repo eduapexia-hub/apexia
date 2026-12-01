@@ -1,3 +1,11 @@
+## Session 155 — lesson overlay blocker disposition (2026-12-01)
+
+The former Cloudflare build blocker was traced to the intentional source-preservation guard rejecting a changed shared root-layout component. This was not a Cloudflare credits/quota/billing failure. All 88 preserved lesson URLs already have editable source routes. The frozen overlay has been removed from the build path; the archive remains read-only. A new assertion requires all 88 source-generated pages to exist and their main lesson markup to match the archived baseline, with current root-layout assets and source-owned mobile header CSS.
+
+**Implementation committed:** `d1300889b61513fddc64a885f9b42c506036e40f`. Node syntax and 88-route fixture checks PASS. Actual Next build and exact-head Cloudflare preview remain PENDING; last bot state BUILD IN PROGRESS. This blocker is not closed until the actual exact-head build succeeds and the 88-page assertion passes.
+
+Other B2G-1 blockers remain unchanged and open: six substantive data warnings, 238 withheld post_department relationships, zero vacancy_post edges, unresolved vacancy/post evidence, snapshot atomicity/provenance, rollback/recovery, external consumers, independent review and owner acceptance.
+
 ## Session 154 live-head refresh — 85a86bc (2026-12-01)
 
 GitHub PR #15 is OPEN / DRAFT / UNMERGED at `85a86bc88df3fe5849dad61e43080f615cb6fa0b`. Compare from tested candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` is 24 commits across eight paths, all project-control documentation; no application/test/canonical-data paths changed. Cloudflare bot for this exact head reports **Build in progress** at last check (previous head `550ced9` had failed); do not infer success until a completed exact-SHA result is observed. Combined status and workflow-run collections are empty; PR review collection is empty. Rollback/recovery and snapshot/consumer/independent-review/owner-acceptance gates remain open.
