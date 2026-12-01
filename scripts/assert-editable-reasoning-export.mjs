@@ -44,11 +44,16 @@ for (const [url] of entries) {
     let offset = 0;
     while (offset < archivedMain.length && offset < generatedMain.length && archivedMain[offset] === generatedMain[offset]) offset++;
     const context = (value) => value.slice(Math.max(0, offset - 180), Math.min(value.length, offset + 260));
+    const generatedMains = [...generated.matchAll(/<main\\b[\\s\\S]*?<\\/main>/gi)].map((match) => match[0]);
+    const exactArchivePresent = generated.includes(archivedMain);
     throw new Error([
       `Rendered lesson content differs from the preserved production baseline: ${url}`,
-      `First differing character: ${offset}; archived length: ${archivedMain.length}; generated length: ${generatedMain.length}.`,
-      `ARCHIVED: ${JSON.stringify(context(archivedMain))}`,
-      `GENERATED: ${JSON.stringify(context(generatedMain))}`,
+      `First differing character in first main: ${offset}; archived length: ${archivedMain.length}; first generated main length: ${generatedMain.length}.`,
+      `Generated document length: ${generated.length}; main elements found: ${generatedMains.length}; main lengths: ${generatedMains.map((main) => main.length).join(", ")}.`,
+      `Archived main occurs verbatim in full generated document: ${exactArchivePresent}.`,
+      `Generated main opening tags: ${generatedMains.map((main) => main.slice(0, 180)).join(" | ")}.`,
+      `ARCHIVED FIRST MAIN: ${JSON.stringify(context(archivedMain))}`,
+      `GENERATED FIRST MAIN: ${JSON.stringify(context(generatedMain))}`,
     ].join("\\n"));
   }
   if (!generated.includes("apexia-mobile-wrap")) {
