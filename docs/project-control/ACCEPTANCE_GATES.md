@@ -1,3 +1,12 @@
+## Session 178 — schema contract review (2026-12-02)
+
+- **PASS (limited):** owner-supplied 26/26 synthetic source-bundle fixture tests at exact SHA `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`; both syntax checks passed; final worktree clean. This is fixture mechanics only.
+- **PASS (static comparison):** all 14 TABLE_COLUMNS arrays and TABLE_KEYS arrays match the corresponding table columns and primary-key constraints in the pinned schema-only migration.
+- **NOT PASS / HIGH:** independent schema fingerprint is not implemented; manifest-supplied equal fingerprint strings can be self-asserted.
+- **NOT PASS / HIGH:** snapshot digest is not authenticity; `captured` status can be promoted with a recomputed digest.
+- **OPEN:** schema type/nullability/default/constraint/index/FK conformance, transaction proof, live schema identity, source capture, reproducibility, data/provenance completeness, external consumers, rollback, independent review and owner acceptance.
+- Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 ## Session 175 — private source-bundle validator hardening (2026-12-02)
 
 - Source-column allowlists added for all 14 tables from the Session 173 proposal.
