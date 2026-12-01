@@ -8,6 +8,7 @@ import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { csvParse, noticeFor, vacancyRows, buildVacanciesCsv } from "../_gen/feeds.mjs";
+import { legacyCsvCell } from "../_gen/static-csv.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const readText = (p) => readFileSync(resolve(ROOT, p), "utf8");
@@ -32,20 +33,10 @@ const CSV_PROJECTIONS = Object.freeze({
 // docs/m4/evidence/reconciliation/regen_public_posts.py. JSON remains the exact
 // structured source; CSV is a one-line-per-cell projection.
 function csvCell(value) {
-  if (value === null || value === undefined) return "";
-  if (Array.isArray(value) || typeof value === "object") value = JSON.stringify(value);
-  return String(value)
-    .split(/\r\n|[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]/)
-    .map((part) => part.trim())
-    .filter(Boolean)
-    .join(" | ");
+  return legacyCsvCell(value);
 }
 
 function csvValueMatches(value, actual) {
-  if (value !== null && typeof value === "object") {
-    try { return JSON.stringify(JSON.parse(String(actual))) === JSON.stringify(value); }
-    catch { return false; }
-  }
   return csvCell(value) === String(actual ?? "");
 }
 
@@ -210,6 +201,7 @@ function runRegressionFixtures() {
 
   const projection = fixture.csvProjection;
   assert.equal(csvCell(projection.multilineJson), projection.multilineCsv, "legacy cell() multiline serialization");
+  assert.equal(legacyCsvCell(projection.json[0].members), '["body-a", "body-b"]', "legacy Python JSON array spacing");
   assert.equal(compareParityForFixture(projection.json, projection.csv, projection.headers), true,
     "a declared CSV projection may omit JSON-only fields and uses legacy cell() serialization");
   assert.equal(compareParityForFixture(projection.json, projection.csv, Object.keys(projection.json[0])), false,
