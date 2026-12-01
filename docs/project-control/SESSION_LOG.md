@@ -910,3 +910,7 @@ Inspected official WBAT O.A. 536/2018 judgment and PSC West Bengal's 06-10-2018 
 ## Senior Session 126 — F07 court / district judiciary authority scope (2026-12-01)
 
 First-party Calcutta High Court-hosted notices establish separate recruitment actors: Bankura 2024 staff recruitment by District Judge/DRC; City Civil Court 2024 Stenographer/Group-D by Registrar, City Civil Court; Dakshin Dinajpur 2026 FTC notice by its District Recruitment Committee. High Court Formflix portal is verified for 2024 LDA recruitment on Appellate/Original Side only. The generic hc-clerical/groupd/ldc/steno exam families are overbroad; High Court not universal district conductor; Formflix portal not universal. Evidence: `docs/b2g/B2G-1_F07_COURT_DISTRICT_JUDICIARY_AUTHORITY_SCOPE_SESSION126_2026-12-01.md`. No canonical changes/tests.
+
+## Senior Session 127 — F07 power utility authority scope (2026-12-01)
+
+First-party WBSEDCL MPP/2025/04 (24-11-2025) confirms recruitment under WBSEDCL for JE Electrical; WBSETCL REC/2026/04 (25-11-2026) confirms direct recruitment by WBSETCL including JE Electrical and Office Executive. WBERC's official section 86 functions are statutory regulation, not company recruitment. Existing WBERC conducting edges contradicted; WBSETCL authority identity exists but is absent from the two composite exam rows. Split by company/notice/cycle; no canonical changes/tests. Evidence: `docs/b2g/B2G-1_F07_POWER_UTILITY_AUTHORITY_SCOPE_SESSION127_2026-12-01.md`.
