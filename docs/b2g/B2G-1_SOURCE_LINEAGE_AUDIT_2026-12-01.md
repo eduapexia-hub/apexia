@@ -131,3 +131,6 @@ No canonical JSON/CSV, department export, vacancy/post relation, database, Supab
 6. Run `node app/jobs/_gen/static-csv.mjs --check` and the enhanced full validator in Termux; record exact output and exit codes.
 7. Complete the evidence/trust model, consumer compatibility review, data contract owner approval, and implementation/rollback plan.
 8. Reconcile all acceptance gates and obtain a senior decision before any B2G-1 acceptance recommendation. B2G-1 is not sealed by this audit.
+
+
+Remaining-post triage: the 11 rows without external source records are itemised in `B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`. They comprise six co-operative posts without exact official notices, one composite school-teacher alias, one LDC alias, one generic special-education role spanning levels, one SDO posting/assignment and one ML Engineer with no first-party source found. Do not infer or merge them.
