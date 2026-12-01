@@ -1011,3 +1011,8 @@ PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c0177403
 ## Session 172 — DB metric source coverage
 
 The 90 DB-labelled NUMBERS queries are now inventoried in `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`. They reference 14 unique `jobs.*` tables; one metric is a literal constant query with no table. The largest uncovered area is `jobs.watch_config` (20 metrics; no committed row snapshot). Other partial coverage: authority query columns `url_found_by`, `confidence`, `read_url`; post `source_file` / `exam_link_state`; exam `variants`; exam_post `evidence_file`; departments (50) and post_department (238) remain intentionally withheld as rows. Their relation metadata carries counts only. Do not expose withheld data or infer fields. Next: design a private offline input contract that can carry the required fields without publishing withheld rows.
+
+
+## Session 173 — source snapshot contract proposal
+
+A private/offline source snapshot contract has been drafted at `docs/b2g/B2G-1_OFFLINE_SOURCE_SNAPSHOT_CONTRACT_PROPOSAL_2026-12-02.md`. It pins the schema-only reference blob, lists the 14 source tables, proposes one read-only repeatable-read capture, private JSONL bundle, deterministic offline transforms, withheld-data boundary and one-commit publication/rollback. **NOT OWNER-APPROVED / NOT EXECUTABLE.** The 2026-11-28 schema reconstruction is structural evidence only, not proof of current live schema. No database access is permitted until the owner explicitly approves the capture boundary. If approved, prototype fixture-only offline generation first.
