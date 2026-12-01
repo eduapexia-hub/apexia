@@ -1,3 +1,19 @@
+## Session 178 — schema fingerprint and 14-table contract review (2026-12-02)
+
+Starting HEAD: `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 OPEN / DRAFT / UNMERGED.
+
+Read-only review of the validator, fixture factory, 26-case tests, source snapshot proposal and pinned schema-only migration. Programmatic comparison confirms all 14 declared table column inventories and all 14 declared primary keys match the migration's corresponding definitions. The migration contains 19 Jobs tables; the 14-table set is specifically the NUMBERS query-source scope, not all Jobs tables.
+
+**HIGH finding:** validator compares manifest-supplied `reference_schema_fingerprint` and `live_schema_fingerprint` strings for equality but does not compute either from a canonical schema representation or pin an independent expected fingerprint. A self-consistent arbitrary pair can pass if the snapshot ID is recomputed. The schema-only migration's pinned Git blob SHA is not itself a live-schema fingerprint.
+
+**HIGH finding:** snapshot ID is an unkeyed hash, not authenticity/approval. Status promotion to `captured` can be made self-consistent by recomputing the ID; existing test only detects a changed status with stale digest. Do not treat manifest status as capture proof.
+
+Other gaps: no schema type/nullability/default/constraint/index/FK conformance; primary-key values are not checked against PostgreSQL types; metadata transaction claims are declarations only. The validator remains fixture/local-only and no live capture path exists. No code changes made because canonical schema representation and trust boundary must be defined before a safe fix.
+
+Session 177 owner-supplied fresh-session Termux evidence is recorded separately: exact HEAD `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`, both Node syntax checks PASS, `npm run test:b2g1-source-bundle` 26/26 PASS, clean worktree. This closes synthetic mechanics runtime only.
+
+Next: define versioned canonical schema representation and independently pinned fingerprint; add self-consistent forged-fingerprint/status-promotion tests; then re-run all fixture tests. No DB capture without specific owner-approved scope and safe zero-cost procedure. See Sessions 177–178 reports.
+
 ## Session 175 — source-bundle contract review and allowlist hardening (2026-12-02)
 
 Starting HEAD `217d14111f8402585078e7143da10589e8920c5b`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 remains open/draft/unmerged.
