@@ -1,3 +1,7 @@
+## Session 141 control-register integrity check
+
+Final RFC4180-aware validation of WORK_REGISTER.csv found and corrected four malformed legacy rows (B2F G-11, F07 59-edge, Session 135 validator and Session 136 PSC review) by quoting comma-containing fields and removing whitespace before field quotes. No field values/statuses changed. Final register parses as 28 data rows × 11 columns, zero malformed rows. Session 141 report records the repair.
+
 ## Senior Session 141 — B2G-1 post source proposal revalidation (2026-12-01)
 
 Revalidated all 12 exact post source_url proposal rows against issuer sources. DCRT/WBSSC/WBCSC/WBSETCL/WBHIDCO evidence inspected; WBBPE official indexed text confirmed but direct PDF timed out; Upper Primary source is Rules 2025, not a recruitment notice. No canonical data changed. Exact patch and field semantics remain awaiting explicit owner approval. Report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md. B2G-1 remains NOT ACCEPTED / NOT SEALED; F03/F07 and other acceptance gates remain open.
