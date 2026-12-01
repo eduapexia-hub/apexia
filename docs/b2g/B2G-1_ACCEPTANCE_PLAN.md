@@ -90,3 +90,8 @@ Owner-approved snapshot-at-export semantics are documented in Data Contract v1. 
 ## Session 100 — PSC exam-cycle evidence recheck (2026-12-01)
 
 Targeted first-party evidence now distinguishes Clerkship 2023, Food SI 2022, Judicial Service 2023/2024, WBCS 2024/2025, Audit & Accounts open recruitment vs limited departmental examination, and Fire Operator 15/2018 stages. MVI Technical 18/2024 remains distinct from Non-Technical 17/2024; its detailed technical scheme is still unverified. These subfindings do not satisfy F03 gate 12: all 35 exams still require complete cycle/field-level source review and approved corrections. No canonical mutation or runtime validation. See Session 100 report.
+
+
+## Session 101 — police recruitment cycle evidence (2026-12-01)
+
+First-party WBPRB/WB Police evidence now establishes that WBP Constables 2024 and KP Constables/Lady Constables 2024 have different selection sequences, and that WBP SI 2024 and KP SI/Inspectress/Sergeant 2023 are separate recruitment cycles/post scopes. These findings reinforce the need for a cycle-aware exam model and exact source links. They do not close F03 gate 12 or authorize canonical mutation. See Session 101 report.
