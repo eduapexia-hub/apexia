@@ -40,6 +40,8 @@
  },
  "departments": [],
  "post_department": [],
+ "exam_cycles": [],
+ "exam_cycle_authority": [],
  "authority_post": [
   {
    "authority_slug": "calcuttahighcourt-gov-in",
