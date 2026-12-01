@@ -462,3 +462,9 @@ Full report: [Session 72](session-reports/SESSION-2026-12-01-72-senior-G11-defer
 | File | Purpose |
 |---|---|
 | [HANDOVER-NEXT-SENIOR-B2G-1-SEALING-2026-12-01.md](HANDOVER-NEXT-SENIOR-B2G-1-SEALING-2026-12-01.md) | Short operational takeover for the next senior: exact starting point, first-read order, remaining work sequence, evidence gaps, zero-cost/approval boundaries and sealing criteria. |
+
+## New report — 2026-12-01 (Session 95)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-95-senior-B2G-1-Misc-Syllabus-and-F16-Recheck.md](SESSION-2026-12-01-95-senior-B2G-1-Misc-Syllabus-and-F16-Recheck.md) | Senior — B2G-1 PSC Miscellaneous 13/2024 syllabus inspection and Purulia F16 recheck | Successfully opened and inspected the full official PSC 13/2024 two-page scheme/syllabus PDF; recorded stage, marks, papers and syllabus. Purulia Memo 990 corrigendum still times out; F16 remains open. Documentation/evidence only; no canonical changes or runtime validation. |
