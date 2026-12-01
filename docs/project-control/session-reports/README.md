@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md](SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md) | Sole Senior — fixture-only private source-bundle validator | Adds isolated JSONL bundle validator and synthetic fixture suite; 22/22 PASS. Tests metadata claims only and do not prove database transaction behavior. B2G-1 remains unaccepted. |
+| [SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md](SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md) | Sole Senior — fixture-only private source-bundle validator | Adds isolated JSONL bundle validator and synthetic fixture suite; 24/24 PASS. Tests metadata claims only and do not prove database transaction behavior. B2G-1 remains unaccepted. |
 
 ## New report — 2026-12-02 (Session 173)
 
