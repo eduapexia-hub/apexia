@@ -95,7 +95,7 @@ for (const [url] of entries) {
   const archivedMain = mainMarkup(archived, archivedPath);
   const generatedMain = mainMarkup(generated, generatedPath);
 
-  const deepKey = relative.replace(/\.html$/, "");
+  const deepKey = relative.replace(/^learn\//, "").replace(/\.html$/, "");
   const deepLesson = deepReasoningLessons[deepKey];
   if (deepLesson) {
     // Deep lessons intentionally replace legacy tuple/reader markup with
