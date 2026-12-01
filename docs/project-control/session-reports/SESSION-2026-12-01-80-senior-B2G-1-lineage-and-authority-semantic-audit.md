@@ -138,7 +138,7 @@ The full evidence and proposed treatments are in `docs/b2g/B2G-1_EXAM_CONTENT_SE
 
 ## 15. External official-source evidence for internally untraced posts
 
-The internal corpus result remains 321/348 TRACED and 27/348 UNTRACED. A separate first-party source ledger now verifies 12 of those 27 internally untraced rows:
+The internal corpus result remains 321/348 TRACED and 27/348 UNTRACED. A separate first-party source ledger now has source records for 16 of those 27 internally untraced rows: 12 exact VERIFIED and four PSC service-role aliases marked REVIEW_REQUIRED for identity/title normalization;
 - Three Child Helpline roles (Child Helpline Administrator, Project Coordinator, Counselor) from Government of West Bengal DCRT/SCPCR Memo 1273/CRT dated 04-08-2023.
 - Four school-teaching roles: Assistant Teacher Primary (WBBPE), Assistant Teacher Secondary IX-X, Higher Secondary XI-XII and Upper Primary (WBSSC).
 - Three college-service roles: Assistant Professor (WBCSC Ad 1/2026), Principal (Ad 2/2024) and Librarian (Ad 1/2024).
