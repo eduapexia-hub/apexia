@@ -1,3 +1,11 @@
+## Senior Session 163 — deep reasoning export reconciliation (2026-12-02)
+
+Cloudflare log for exact SHA `969fb89afa0193731f941377b166d1a664bc45a7` passed install, numbers/performance, learning index, syllabus, bank shards, Jobs skeleton, Next.js compile/lint/types, 1,300-page static export, R18 and gallery gates; it failed at the reasoning assertion on the letter-number lesson because 85 reasoning routes now intentionally render source-owned DeepLesson records rather than their older archived LessonReader markup. Repository inventory found 85 deep records among 87 archived lesson URLs; the remaining two lesson routes stay on legacy parity, alongside the subject index (88 total HTML routes).
+
+Source provenance: shared DeepLesson renderer commit `c847c519701f`; letter-number record commit `038ff9a1c717`. The assertion was changed narrowly: 85 routes must render every visible source field from `lib/deepLessonsReasoning1.ts`; the three remaining routes retain strict baseline equality with only exact documented Number Series and subject-index deltas. Commits: implementation `88ed08873925233c2b3a3281dc6efc5747010197`; route-key correction `61576a6a12c7adea3f2e0b118bee8b6a3bc03194`. Implementation has not yet run in Cloudflare/local full build; next evidence required is Cloudflare log for the latest PR head after the report/control commits. No acceptance or seal claimed.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-02-163-senior-B2G-1-deep-lesson-export-reconciliation.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred/open; M5 not accepted.
+
 ## Senior Session 155 — editable reasoning lesson migration and Cloudflare build repair (2026-12-01)
 
 Starting PR head `43a26bcb7b4e128d98d717c436fa0dd8f3f7b5e4`; implementation head `d1300889b61513fddc64a885f9b42c506036e40f`. PR #15 remains OPEN / DRAFT / UNMERGED.
