@@ -718,3 +718,10 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - WBBPE alternate authority slug wbbeprimary-org maps exactly to wbbeprimary.org. Do not confuse it with wbbpeprimary.org or the two domains discontinued by official Notice 1082/WBBPE/2025 (wbbpe.org and wbbprimaryeducation.org). Exact official status/redirect for wbbeprimary.org remains unresolved.
 - WBSSC old.westbengalssc.com is still expressly used by the current official portal for 2nd SLST(AT) 2025 notices and carries active 2026 notices. It is not a second Commission/conductor; it is a cycle-specific official notice host. Preserve this distinction in the relationship model.
 - WBHRB host identity remains unresolved: wbhealthprotal.org claims only official status; hrb.wb.gov.in timed out on direct retrieval; wbhrb.in failed direct retrieval and the purported Memo 1902 warning is available only via a third-party copy. Original Board memo/redirect evidence required before changing either edge.
+
+## Session 123 — co-operative authority scope clarified, edge remains open
+
+- Official Rules 104A–106 and Appendix clauses 1/6/7 establish Commission-reportable, society-run, CCE-autonomous and Group-D Board selection routes.
+- Current MSCWB relationship is unsupported for co-operative recruitment; WEBCSC is not a universal replacement.
+- Exact employer, CCE status, post group, notice and Commission reportability remain unverified for the generic composite row. Six co-operative post rows still lack external source records.
+- Do not delete/replace the canonical edge until cycle-level evidence, approved role contract, exact diff, consumer review and explicit approval exist. F07 HIGH / OPEN; no canonical changes.
