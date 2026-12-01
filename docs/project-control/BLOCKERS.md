@@ -737,3 +737,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - WBAT O.A. 536/2018 and PSC's 06-10-2018 result establish former West Bengal Staff Selection Commission as original KPS 2016 conducting body and PSC West Bengal as successor/finalizer.
 - Former Staff Selection Commission must not be confused with present West Bengal Central School Service Commission (`westbengalssc-com`). No distinct former-authority row exists in current authority table.
 - Exact authority identity/repeal metadata and cycle-aware original-conductor / successor roles need approved contract and exact diff. PSC legacy domain is not a second conductor. No canonical changes.
+
+## Session 126 — judicial recruitment authority / portal scope
+
+- Bankura 2024 notice identifies District Judge/DRC; City Civil Court 2024 notice is Registrar-issued; Dakshin Dinajpur 2026 notice identifies its DRC. High Court is not the universal conducting body for district judiciary recruitment.
+- Formflix is first-party verified for High Court LDA 2024 Appellate/Original Side only; not established for all district clerical/Group-D/stenographer cycles.
+- `hc-clerical`, `hc-groupd`, `hc-ldc`, `hc-steno` are composite families requiring establishment/district/cycle split; DRC and employer identities are cycle-specific. No canonical changes.
