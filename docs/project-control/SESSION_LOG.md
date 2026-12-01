@@ -922,3 +922,8 @@ Current WBHRB homepage/About page self-identify `wbhealthprotal.org` as “Only 
 ## Senior Session 129 — F07 WBBPE domain and portal scope (2026-12-01)
 
 WBBPE Notice 1082/WBBPE/2025 (23-05-2025) expressly discontinues `wbbpe.org` and `wbbprimaryeducation.org` from 26-05-2025 and replaces them with `wbbpe.wb.gov.in`; it does not name `wbbeprimary.org`. No first-party link/redirect authenticating `wbbeprimary.org` found; keep unverified, not official and not proven fraudulent. WBBPE Notification 121/WBBPE/2026 (19-01-2026) directs Primary Teacher Recruitment 2025 candidates to `wbbpeonline.com/dashboard` for call letters; this is a separate recruitment portal, not TET 2022. Evidence: `docs/b2g/B2G-1_F07_WBBPE_DOMAIN_AND_PORTAL_SCOPE_SESSION129_2026-12-01.md`. No canonical changes/tests.
+
+
+## Senior Session 130 — F07 WBMSC employer/cycle boundary (2026-12-01)
+
+UDMA Order 127(Law), 03-03-2025, and issuer-authored WBMSC Ads 09/2025 (NKDA), 12/2025 (Changrabandha DA) and 02/2026 (13 Development Authorities) were compared. They establish WBMSC as Commission-level recruiter for covered cycles, named ULB/DA as employer, and DLB/UDMA as distinct requisition routes. The order says examination occurs “where necessary”; no universal written scheme is inferred. Ad 09 copy is secondary-mirror hosted; Ads 12/02 are portal-hosted copies; first-party mscwb.org source recovery remains open. wbmsc.gov.in is WBMSCL, not WBMSC. Evidence: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`. No canonical changes/runtime tests.
