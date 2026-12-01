@@ -241,3 +241,5 @@
 | [B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md](../../b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md) | Senior — exact-SHA owner-run validation | Seven-file overlay pinned to 75790f4; uses authenticated GitHub CLI API, refreshes approved Session 98 data changes, verifies Git blob SHAs, then runs offline checks. Not yet executed. |
 
 **Continuity note:** The archive is indexed through Session 134. No Session 133 report was found in the branch; the Session 133 handover supplied by the owner remains external continuity input. The malformed leading `[object Object]` line was removed from this index.
+
+- [Session 135 — owner-run B2G-1 final-head validation](SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md) — exact-SHA Termux validation, 18 checks passed, six warnings retained; B2G-1 remains unsealed.
