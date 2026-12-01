@@ -1,5 +1,14 @@
 
 
+## Session 111 — Junior Assistant cycle proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led disposition | Safeguards |
+|---|---|---|
+| `municipal-ja` | Separate KMC Junior Assistant Advt. 1/2022 (21 posts; method/syllabus explicitly deferred) from Advt. 15/2024 (200 posts; secondary evidence reports offline MCQ written tests on 03/02, 17/02, 24/02/2024). Current generic written + typing and GK/English/Arithmetic cannot be applied to both. | Do not assert typing stage or subject list without cycle-specific official scheme. Distinguish KMC Junior Assistant from municipality/district LDC roles. First-party original URLs remain unresolved. |
+
+Evidence: 2022 issuer-authored notice copy (third-party hosted) https://fr.scribd.com/document/567674692/emp-notice-wbmsc-web-03-direct-i-dated-14032022 ; 2024 secondary written-test report https://jobsandhan.com/mscwb-junior-assistant-answer-key/. No canonical change, no source_url population, no runtime tests.
+
+
 ## Session 110 — municipal cycle identity and post-scope proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led candidate disposition | Required safeguards |
