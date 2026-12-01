@@ -1,3 +1,15 @@
+## Senior Session 153 — bounded B2G-1 acceptance audit (2026-12-01)
+
+The Session 153 report records Batch A generation/rollback and snapshot-integrity findings, Batch B internal consumer/trust inventory, and a targeted About-page disclosure correction. Starting HEAD was `aafedcc165da248fb836cde6557ae3c67c669a92`; previous tested application/data candidate remains `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. New application/test candidate is `05658d01e058571797aa2343cf4b06d5f3fb9fab`; Session 153 changes are not runtime-validated.
+
+The current source snapshot has 35 exams / 0 HTTPS family sources; 348 posts / 12 HTTPS source links / 336 null; 59 legacy exam-authority associations / 0 verified cycle roles; 7 vacancies / 0 vacancy-post edges; and 238 withheld post-department relationships. `relations.json` and `NUMBERS.json` have different recorded generation dates and no demonstrated shared atomic manifest.
+
+The Jobs builder recreates `public/jobs/`; the repository ignore file does not ignore that whole tree. It must run only in an isolated disposable checkout. Feed and static CSV generators write multiple files sequentially; no rollback rehearsal or atomic snapshot proof exists. Third-party consumers remain unknown.
+
+A dynamic evidence disclosure helper, About-page consumer correction, focused unit test, generated-page assertion, generator-comment corrections and Data Contract v1 count correction are committed. Exact-SHA syntax, focused tests, validator, read-only CSV parity, isolated build and generated About assertion remain pending. No gate is waived.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. PR #15 remains OPEN / DRAFT / UNMERGED. See `docs/project-control/session-reports/SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md`.
+
 ## Senior Session 152 — F15 exporter safety review (2026-12-01)
 
 F15's read-only static CSV parity gate is PASS for candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`: owner-run `static-csv.mjs --check` confirmed all five projections byte-identical. Source review confirms `--write` requires the additional `--confirm-static-csv-overwrite` flag, check/write are mutually exclusive, confirmation-only and unknown flags are rejected, and only the five named CSVs are written in write mode. The pure `csvText` import does not execute feed generation. Write mode was not run; no regeneration permission is implied. See Session 152 report.
