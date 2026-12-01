@@ -77,3 +77,5 @@ No canonical `posts.json`, `exams.json`, `relations.json`, `authorities.json`, g
 5. Continue department/post_department reconciliation, vacancy attachment resolution, F16 notice-state semantics, F15 exporter verification, consumer compatibility, trust/evidence and rollback gates.
 
 **Disposition:** B2G-1 remains IN PROGRESS / NOT ACCEPTED. B2G-2 must not start until all B2G-1 acceptance gates are satisfied and a formal acceptance decision is recorded.
+
+Post-documentation verification: branch head advanced to `b3b666b22ccf3f5b4435d2ad30721bf1e43c0452`. The four overlay file blob SHAs were re-fetched at both pinned commit `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee` and this latest branch head; all four were identical. The pinned overlay remains reproducible.
