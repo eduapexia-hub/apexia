@@ -20,6 +20,7 @@ import {
   EXAM_AUTHORITY_ROLE_LABELS,
   isVerifiedCycleAuthority,
   renderFamilyExamSource,
+  renderDataCoverageDisclosure,
 } from "./exam-contract.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
@@ -754,6 +755,14 @@ layout({
 });
 
 // ---------------------------------------------------------------- ABOUT
+const sourceCoverageDisclosure = renderDataCoverageDisclosure({
+  examCount: E.length,
+  familySourceCount: E.filter((exam) => /^https:\/\//i.test(exam.source_url || "")).length,
+  postCount: P.length,
+  postSourceCount: P.filter((post) => /^https:\/\//i.test(post.source_url || "")).length,
+  legacyAssociationCount: REL.exam_authority.length,
+  verifiedCycleRoleCount: VERIFIED_CYCLE_AUTHORITY.length,
+});
 layout({
   file: "about/index.html",
   title: "About this data",
@@ -767,10 +776,10 @@ layout({
 <p>Counts read “N from the corpus + M added by Apexia”. Apexia additions are kept apart from corpus counts and labelled on each record.</p>
 <h2>Posts, windows, panels and cancellations</h2>
 <p>A <strong>post</strong> is a listing in the corpus. It is not an open vacancy. An <strong>application window</strong> is a notice that takes applications until its deadline. A <strong>panel</strong> is a list of people approved for a post. A <strong>cancellation</strong> withdraws a notice. These are shown in separate places.</p>
-<h2>What the database does not hold</h2>
+<h2>Examination, post and authority evidence</h2>
 <ul>
-  <li>No official link for an examination itself. The body that runs it is linked instead.</li>
-  <li>No post has a source link of its own.</li>
+  ${sourceCoverageDisclosure}
+  <li>Source links do not independently verify every other field on a record.</li>
   <li>No Bengali names for bodies or examinations, because none is in the corpus.</li>
   <li>No syllabus topics. Subjects are shown as the corpus states them.</li>
 </ul>
@@ -871,6 +880,6 @@ console.log(`jobs-build: PASS — ${htmlCount} pages · every count shown equals
 console.log(`jobs-build: css ${report.css_raw} B raw / ${report.css_gz} B gz · search.js ${report.search_js_gz} B gz · search.json ${report.search_json_gz} B gz`);
 console.log(`jobs-build: largest page gz ${htmlMaxGz} B (${htmlMaxFile}) · scripts only on ${scriptPages.join(", ")}`);
 
-// M4 P2–P4: vacancies CSV, RSS feed and sitemap (deletes nothing; deterministic).
+// M4 P2–P4: vacancies CSV, RSS and sitemap (deterministic; removes retired Jobs-only sitemap if present).
 const feeds = generateFeeds(ROOT);
 console.log(`jobs-build: feeds — ${feeds.rows} vacancy rows (CSV, RSS) · ${feeds.urls} sitemap URLs`);
