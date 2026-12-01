@@ -512,3 +512,8 @@ WBBPE's official TET-2022 guide establishes Primary TET as a Classes I-V eligibi
 ## Senior Session 106 — Excise Constable and Warder cycle audit (2026-12-01)
 
 Official WBPRB sources verify Excise Constable 2019: qualifying Preliminary 100 (Bengali/Nepali 50 + GA/Reasoning 50), qualifying PMT/PET, Final Written 90 (GA/GK 30, English 30, Math 20, Reasoning 10), Interview 10; final merit uses final written + interview. Warder/Female Warder 2023: written 90 (GA/GK 25, English 25, Math 20, Reasoning 10, Computer Literacy 10), qualifying PMT/PET, Interview 10; merit uses written + interview. No canonical changes/runtime tests. Report: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 107 — Panchayat, co-operative and municipal cycle audit (2026-12-01)
+
+P&RD's 27-02-2024 notification routes three-tier Panchayat direct recruitment to district-level selection committees under extant post-specific rules; 28-08-2023 order defines DLSC composition. A Secretary (GP) 2024–25 bulletin has one specific MCQ 85 + interview 15 scheme; not universal. WBCS Rules 2011 establish multiple co-operative recruitment routes (Commission-covered vs society-run, credit-structure entities' own policies, group-specific selection), so generic `coop-bank` one-exam/syllabus is not defensible. WBMSC Advt. 11/2020 copy states written + personality + qualifying field test and defers syllabus; original 2025 scheme not recovered. See `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. No canonical changes or runtime test. F03/F07 remain HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
