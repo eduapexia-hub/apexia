@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 168)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-168-senior-B2G-1-snapshot-integrity-guard.md](SESSION-2026-12-02-168-senior-B2G-1-snapshot-integrity-guard.md) | Sole Senior — committed snapshot integrity guard | Added ten-artifact Git-blob SHA-1 manifest and read-only Node guard; integrated before/after npm build. Explicitly does not claim atomic DB snapshot or clean-checkout generation. Cloudflare runtime validation pending; rollback remains open. |
+
 ## New report — 2026-12-02 (Session 167)
 
 | Report | Agent / task | Summary |
