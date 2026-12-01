@@ -1,0 +1,216 @@
+{
+  "evidence_id": "B2G1-EV-WBDA-001",
+  "publisher": "Department of Urban Development & Municipal Affairs, Government of West Bengal",
+  "source_url": "https://udma.wb.gov.in/bengali/history",
+  "capture_date": "2026-12-01",
+  "source_page_last_updated": "2025-10-10",
+  "evidence_location": "Development Authorities table, extracted page lines 246-269; contextual narrative at lines 79-81; page last-updated footer lines 298-302",
+  "capture_method": "Official webpage text extraction via browser retrieval; names transcribed from the enumerated table and matched to current authority slugs",
+  "raw_capture_archived": false,
+  "normalized_excerpt_sha256": "581a7ea5ddcb5f3d25fe446b864a87a04bac1e59e0d9f6f962137c056740b574",
+  "excerpt_lines": [
+    "Development Authorities",
+    "Sl. No. | Development Authorities",
+    "1 | Asansol Durgapur Development Authority",
+    "2 | Bakreswar Development Authority",
+    "3 | Birsingha Development Authority",
+    "4 | Burdwan Development Authority",
+    "5 | Changra Bandha Development Authority",
+    "6 | Digha Sankarpur Development Authority",
+    "7 | Furfura Sharif Development Authority",
+    "8 | Gangasagar Bakkhali Development Authority",
+    "9 | Gazoldoba Development Authority",
+    "10 | Haldia Development Authority",
+    "11 | Jaigaon Development Authority",
+    "12 | Kolkata metropolitan Development Authority",
+    "13 | Midnapore Kharagpur Development Authority",
+    "14 | Mohabani Development Authority",
+    "15 | Mukutmanipur Development Authority",
+    "16 | Newtown Kolkata Development Authority",
+    "17 | Patharchapuri Development Authority",
+    "18 | Siliguri Jalpaiguri Development Authority",
+    "19 | Sriniketan Santiniketan Development Authority",
+    "20 | Tarapith Rampurhat Development Authority",
+    "21 | Tarkeshwar Development Authority"
+  ],
+  "entries": [
+    {
+      "source_list_number": 1,
+      "source_name": "Asansol Durgapur Development Authority",
+      "current_authority_name": "Asansol Durgapur Development Authority",
+      "authority_slug": "asansol-durgapur-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 2,
+      "source_name": "Bakreswar Development Authority",
+      "current_authority_name": "Bakreswar Development Authority",
+      "authority_slug": "bakreswar-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 3,
+      "source_name": "Birsingha Development Authority",
+      "current_authority_name": "Birsingha Development Authority",
+      "authority_slug": "birsingha-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 4,
+      "source_name": "Burdwan Development Authority",
+      "current_authority_name": "Burdwan Development Authority",
+      "authority_slug": "burdwan-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 5,
+      "source_name": "Changra Bandha Development Authority",
+      "current_authority_name": "Changra Bandha Development Authority",
+      "authority_slug": "changra-bandha-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 6,
+      "source_name": "Digha Sankarpur Development Authority",
+      "current_authority_name": "Digha Sankarpur Development Authority",
+      "authority_slug": "digha-sankarpur-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 7,
+      "source_name": "Furfura Sharif Development Authority",
+      "current_authority_name": "Furfura Sharif Development Authority",
+      "authority_slug": "furfura-sharif-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 8,
+      "source_name": "Gangasagar Bakkhali Development Authority",
+      "current_authority_name": "Gangasagar Bakkhali Development Authority",
+      "authority_slug": "gangasagar-bakkhali-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 9,
+      "source_name": "Gazoldoba Development Authority",
+      "current_authority_name": "Gazoldoba Development Authority",
+      "authority_slug": "gazoldoba-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 10,
+      "source_name": "Haldia Development Authority",
+      "current_authority_name": "Haldia Development Authority",
+      "authority_slug": "hda-gov-in",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 11,
+      "source_name": "Jaigaon Development Authority",
+      "current_authority_name": "Jaigaon Development Authority",
+      "authority_slug": "jaigaon-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 12,
+      "source_name": "Kolkata metropolitan Development Authority",
+      "current_authority_name": "Kolkata Metropolitan Development Authority",
+      "authority_slug": "kmda-wb-gov-in",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 13,
+      "source_name": "Midnapore Kharagpur Development Authority",
+      "current_authority_name": "Midnapore Kharagpur Development Authority",
+      "authority_slug": "midnapore-kharagpur-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 14,
+      "source_name": "Mohabani Development Authority",
+      "current_authority_name": "Mohabani Development Authority",
+      "authority_slug": "mohabani-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 15,
+      "source_name": "Mukutmanipur Development Authority",
+      "current_authority_name": "Mukutmanipur Development Authority",
+      "authority_slug": "mukutmanipur-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 16,
+      "source_name": "Newtown Kolkata Development Authority",
+      "current_authority_name": "Newtown Kolkata Development Authority",
+      "authority_slug": "newtown-kolkata-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 17,
+      "source_name": "Patharchapuri Development Authority",
+      "current_authority_name": "Patharchapuri Development Authority",
+      "authority_slug": "patharchapuri-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 18,
+      "source_name": "Siliguri Jalpaiguri Development Authority",
+      "current_authority_name": "Siliguri Jalpaiguri Development Authority",
+      "authority_slug": "siliguri-jalpaiguri-development-authority",
+      "member_origin": "original_source_subset",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 19,
+      "source_name": "Sriniketan Santiniketan Development Authority",
+      "current_authority_name": "Sriniketan Santiniketan Development Authority",
+      "authority_slug": "sriniketan-santiniketan-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 20,
+      "source_name": "Tarapith Rampurhat Development Authority",
+      "current_authority_name": "Tarapith Rampurhat Development Authority",
+      "authority_slug": "tarapith-rampurhat-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    },
+    {
+      "source_list_number": 21,
+      "source_name": "Tarkeshwar Development Authority",
+      "current_authority_name": "Tarkeshwar Development Authority",
+      "authority_slug": "tarkeshwar-development-authority",
+      "member_origin": "research_added",
+      "canonical_evidence_url": null
+    }
+  ],
+  "reconciliation": {
+    "official_enumerated_names": 21,
+    "current_wbda_member_slugs": 21,
+    "exact_normalized_name_matches": 21,
+    "original_source_subset_names": 8,
+    "research_added_names": 13,
+    "research_added_canonical_evidence_url_missing": 13
+  },
+  "qualification": "The same page's narrative at lines 79-81 says the Department set up 'the 21 other Development Authorities' after describing KMDA, which could imply 22 including KMDA; the enumerated table at lines 246-269 lists 21 names including KMDA. Treat the 21 enumerated names as verified identities, but do not use this page alone to assert the statewide total is exactly 21. The page footer says last updated 10 October 2025; currentness must be rechecked before future completeness claims. This source capture is not a raw HTML archive.",
+  "no_canonical_data_change": true
+}
