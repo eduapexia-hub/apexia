@@ -1,5 +1,24 @@
 
 
+## Senior Session 110 — municipal cycle separation (2026-12-01)
+
+### Food Safety Officer
+- **Advt. 21/2018 (10-09-2018):** issuer-authored Municipal Service Commission notice copy for Food Safety Officer (Food Inspector) under KMC Health Department, 15 vacancies. It explicitly says method of recruitment and syllabus will be notified later on the WBMSC website. It references applicants to Advt. 12/2018 as not needing to reapply, so treat 12/2018 and 21/2018 as related/revised advertisement lineage pending original records, not two independent cycles. Do not apply 2022 scheme to 2018. Third-party copy: https://examfinder.in/wp-content/uploads/2016/06/Notification-Municipal-Service-Commission-WB-Food-Safety-Officer-Food-Inspector-Posts.pdf.
+- **Advt. 3/2022 (17-03-2022):** KMC Food Safety Officer, six vacancies; OMR written 300 (150 MCQs × 2, 2½ hours, −1 wrong) → Personality Test 60; General Studies + detailed Food Science/Food Safety syllabus as recorded in Session 109. Complete signed issuer-authored copy is third-party mirrored: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf.
+- Current `municipal-fso` is not cycle-safe: the 2018 notice defers method/syllabus, while 2022 defines a detailed two-stage scheme. Keep as proposal only; first-party source provenance remains unresolved.
+
+### Conservancy Mazdoor
+- **Advt. 11/2020:** previous Sessions 107/109 evidence: Written Examination + Personality Test + qualifying Field Test; syllabus to be notified later.
+- **Advt. 4/2022:** KMC 104 posts. Secondary-hosted notice states Read & Write ability test (own-handwritten prescribed format) followed by time-based Field Test (manual waste removal/handling/loading/unloading; PWD field-test provision includes sweeping). No generic academic subject list or interview is evidenced by the inspected copy. Source: https://www.mysarkarinaukri.com/find/municipal-service-commission-jobs/109176.
+- **Advt. 04/2025:** KMC 675 posts; first-page issuer-authored copy confirms post, eligibility and duties, but not selection pages. Aggregator snippets mention a possible high-turnout screening test before interview; this remains unverified and must not be treated as a confirmed scheme. Copy: https://www.scribd.com/document/905697537/A.
+- The three cycles are distinct; current generic Written Exam + Interview/subjects row is not an accurate universal model.
+
+### Paribesh Bandhu
+WBMSC Advt. 05/2025 is a separate KMC recruitment (64 posts) with physically fit/outdoor-duty requirements and duties including public-toilet and street/animal-waste cleaning. Source copy: https://www.scribd.com/document/1044803165/emp-notice-paribesh-bandhu-advt-no-05-of-2025. Current `municipal-mazdoor.posts_covered` includes Paribesh Bandhu, an unsupported cross-post merge. Propose separate post/exam identity or proper umbrella relationship after contract/consumer review.
+
+All above copies are third-party-hosted issuer-authored notices; original WBMSC URLs were not recovered. WBMSC site returned HTTP 406 on direct retrieval. Do not populate canonical source_url from mirror/aggregator. No canonical changes or runtime tests.
+
+
 ## Session 109 — Municipal Food Safety Officer, KMC, Advertisement 3/2022
 
 An issuer-authored, signed WBMSC Advertisement No. 3 of 2022 dated 17-03-2022 was recovered and inspected as a complete three-page PDF through a third-party mirror. The document identifies Food Safety Officer under Kolkata Municipal Corporation (KMC), six vacancies and WBMSC as recruiting body. It prescribes objective OMR Written Test (150 MCQs × 2 = 300 marks; 2½ hours; English; −1 for each wrong answer) followed by Personality Test (60 marks). About three times the vacancies are called subject to minimum qualifying percentages: General 45%, OBC-A/B 40%, SC/ST/PH 35%.
