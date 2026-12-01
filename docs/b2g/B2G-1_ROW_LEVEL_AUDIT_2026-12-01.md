@@ -4,7 +4,7 @@ The 11 posts still without external source evidence are itemised in `B2G-1_POST_
 
 ## Session 80 external post-source verification addendum
 
-Sixteen of the 27 posts that remain UNTRACED in the historical internal corpus now have separate official source records: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC) and three college-service roles (WBCSC). Twelve have exact role/source matches, four have source evidence but require identity/title review, and eleven of 27 still have no external source record. This does not change the internal lineage classification or the 348/348 null public `source_url` state. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical posts were edited.
+Twenty-one of the 27 posts that remain UNTRACED in the historical internal corpus now have separate official source records: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC) and three college-service roles (WBCSC). Twelve have exact role/source matches, eight have source evidence but require identity/scope review, one is candidate-only, and six of 27 still have no external source record. This does not change the internal lineage classification or the 348/348 null public `source_url` state. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical posts were edited.
 
 ## Session 80 PSC exam content/cycle addendum (2026-12-01)
 
