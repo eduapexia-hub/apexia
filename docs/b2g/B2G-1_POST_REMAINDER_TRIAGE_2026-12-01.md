@@ -35,6 +35,20 @@ These rows have official source records in `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_202
 
 - `machine-learning-engineer`: secondary discovery sources report a WBPDCL **Senior Machine Learning Engineer** walk-in on 12-03-2026 and point to the official WBPDCL careers page. The official page/notice could not be retrieved. The current row omits “Senior” and the employer. Status remains CANDIDATE_ONLY; obtain the original WBPDCL notice before matching or updating.
 
+## Statutory scope addendum — co-operative posts (Session 85)
+
+The six generic co-operative post rows remain UNTRACED and all have `source_url: null`. Five currently have `group_code: "C"`; the officer-cadre row has no group code. None of these classifications is first-party verified.
+
+The official WBCS Act/Rules establish both a general Commission-selection regime and a critical CCE qualification:
+- Section 94(5) covers non-Group-D/non-promotion posts in Fifth Schedule societies.
+- Chapter XIIIA Section 134A has overriding effect. Section 134B(1)(a) includes WB State Co-operative Bank, District Central Co-operative Banks, Primary Agricultural Credit Co-operative Societies, WB State ARD Bank and Primary Co-operative ARD Banks as CCEs.
+- The 09-07-2026 Calcutta High Court decision *Sk. Rajibul Islam & Ors. v. State of West Bengal & Others* (WPA 2023/2026; 2026:CHC-AS:1004) holds, for the respondent CCE, that Chapter XIIIA overrides Section 94 and recruitment is not governed by Section 94/2011 Rules. Verify each employer before applying the decision.
+- Rules 104A/105/106 and the Appendix distinguish direct recruitment, Commission-reportable vacancies and Group A/B/C/D categories.
+
+Official sources: WBCS Act https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Act%202006.pdf ; WBCS Rules https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf ; judgment https://indiankanoon.org/doc/123413187/.
+
+**Disposition:** the officer-cadre row naming Central Co-operative Banks and the State Co-operative Bank must not automatically be assigned to WEBCSC; those named bank types appear in the CCE definition. The other five rows have no employer identity. Do not infer group_code C from the title. The composite `coop-bank` exam's current MSCWB edge remains unsupported, but neither global deletion nor global WEBCSC substitution is approved until employer/cycle scope is known. No canonical changes.
+ 
 ## 4. Evidence boundary
 
 - WEBCSC: the official Co-operation Department Rules 2011 establish the Co-operative Service Commission's role and Rule 105 exceptions; a 2026 Calcutta High Court judgment clarifies Commission selection for covered posts other than Group D. These sources support the authority correction for `coop-bank`, but do not prove each of the six post titles above. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
