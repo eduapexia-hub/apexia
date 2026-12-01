@@ -1,3 +1,9 @@
+# Project control — current operating status (2026-12-01)
+
+**Current focus:** B2G-1 Jobs data foundation reconciliation. PR #15 remains draft/open/unmerged. Session 79's corrected validator version passed owner-run Termux (14 checks, 4 warnings, 0 failures); Session 80 added lineage and semantic checks that await owner runtime execution. B2G-1 is not accepted; B2G-2 cannot start until B2G-1 is accepted. B2F G-11 remains deferred/open/not sealed; B2F/M5 remain unaccepted.
+
+Read next: `CURRENT_STATE.md`, `MASTER_ROADMAP.md`, `WORK_REGISTER.csv`, `BLOCKERS.md`, `ACCEPTANCE_GATES.md`, `EVIDENCE_INDEX.md`, `DECISIONS.md`, `SESSION_LOG.md`, and the Session 80 report.
+
 ## B2G Jobs blueprint track — 2026-12-01
 
 The owner adopted `05_GRAND_BLUEPRINT_JOBS (1).pdf` as the Jobs product/UX north star and authorized B2G to proceed independently while B2F G-11 remains deferred. B2G-0 is SEALED for documentation/reconciliation only. Read `docs/b2g/B2G-0_BLUEPRINT_ADOPTION_AND_REPOSITORY_RECONCILIATION.md` and `docs/b2g/B2G-0_ACCEPTANCE.md` before starting B2G-1. B2G IDs are additive; they do not replace B0–B11/R0–R11 or M5 G-01…G-13. G-11 remains OPEN / DEFERRED / NOT SEALED; B2F/M5 are not accepted. $0 budget and no-Actions/no-production/no-merge/deploy constraints remain binding.
