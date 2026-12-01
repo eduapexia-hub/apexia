@@ -62,3 +62,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md](SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md) | Senior — Excise Constable and Warder cycle audit | Official WBPRB sources verify 2019 Excise and 2023 Warder schemes, marks, subjects, qualifying physical tests and final-merit bases. No canonical changes; F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 107)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md](SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md) | Senior — Panchayat, co-operative and municipal audit | Documents DLSC/post-specific Panchayat recruitment, statutory co-operative pathways and WBMSC Mazdoor 2020 scheme/syllabus gap. No canonical changes. |
