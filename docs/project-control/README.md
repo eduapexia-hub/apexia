@@ -1,3 +1,7 @@
+## Session 80 addendum — external post source coverage update (2026-12-01)
+
+Twelve of 27 internally untraced posts now have official external source evidence (3 Child Helpline, 4 school, 3 college, 1 WBSETCL, 1 WBHIDCO); 15 remain without external evidence. All 348 public source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+ 
 ## Session 80 addendum — external post source evidence (2026-12-01)
 
 Ten of 27 internally untraced posts now have official external source evidence; 17 remain without external evidence. All 348 public post source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical post rows changed.
