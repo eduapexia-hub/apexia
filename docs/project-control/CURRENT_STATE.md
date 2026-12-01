@@ -587,3 +587,7 @@ F07 edge #5 (`coop-bank` → `mscwb-org`) received a first-party statutory-scope
 ## Session 124 — F07 Panchayat authority checkpoint (2026-12-01)
 
 First-party P&RD Order 5198 (28-08-2023) and 27-02-2024 notification establish district DLSCs as recruitment committees for covered three-tier Panchayat posts; the latter directs DLSCs to undertake the identified 6,652-vacancy direct-recruitment programme. Current DLSA South 24 Parganas and WBSLSA edges are contradicted for this Panchayat scope. P&RD is framework issuer; DLSC is district-specific committee; Panchayat institution is employer. WBPRMS role requires exact notice proof. Exact district/post/cycle splits remain open. Evidence: `docs/b2g/B2G-1_F07_PANCHAYAT_DLSC_AUTHORITY_SCOPE_SESSION124_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 125 — F07 KPS succession checkpoint (2026-12-01)
+
+First-party WBAT judgment O.A. 536/2018 and PSC's KPS 2016 result confirm the former West Bengal Staff Selection Commission conducted the original cycle and PSC West Bengal finalized it after the former body's repeal. This is not the current West Bengal Central School Service Commission (`westbengalssc-com`). Existing graph omits the former authority; PSC legacy domain is host provenance, not a second conductor. Exact authority identity and cycle-aware roles remain design-only. Evidence: `docs/b2g/B2G-1_F07_KPS_WBSSC_PSC_SUCCESSION_SESSION125_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
