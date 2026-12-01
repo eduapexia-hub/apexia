@@ -1,3 +1,10 @@
+## Senior Session 93 — additional F03 source closure updates
+
+- ICDS Supervisor: PSC first-party 2023 written-result/viva records and 2024 notice establish Female Only / AWW-CW 2019 scope and Written Examination -> Viva-Voce. Subject/syllabus remains open.
+- Forest Service: PSC detailed Advertisement 14/2018 establishes combined WBFS + WBSFS scope and Preliminary -> Main -> Personality Test. Subject/syllabus remains open.
+- KPS: 2017 repeal Act, WBAT judgment and PSC result establish original WBSSC process and PSC successor/finalizer; some detailed subjects remain secondary-only.
+- These are subtask closures only. F03 remains HIGH / OPEN and no canonical changes have been applied.
+
 ## Senior Session 93 — F03 source closure updates (2026-12-01)
 
 - KPS 2016 authority succession evidence is resolved by the 2017 Repealing Act, WBAT O.A. 536/2018 and PSC's official final result; cycle-aware role/model and canonical application remain pending approval.
