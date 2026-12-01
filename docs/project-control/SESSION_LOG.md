@@ -823,3 +823,8 @@ Inspected complete PSC-hosted WBFS/WBSFS 2018 scheme and syllabus; resolved this
 ## Senior Session 105 — Primary TET eligibility semantics (2026-12-01)
 
 Inspected WBBPE official TET-2022 guidelines, official notice/event pages and WBSSC Upper Primary SLST merit evidence. Confirmed Primary TET is a Classes I-V eligibility test (150 marks/150 minutes, five equal sections, no negative marking) and qualification alone does not confer appointment; current Primary TET row wrongly appends interview/viva and aptitude. Current Upper Primary TET row conflates eligibility with SLST recruitment and adds IX-X/XI-XII posts; TET is a weighted input in the official 1st SLST 2016 Upper Primary merit. No canonical JSON/CSV/source_url/relations/code/database/Supabase/Actions/billing/deployment/merge changes. No runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 106 — Excise Constable and Warder cycle audit (2026-12-01)
+
+Inspected official WBPRB Excise Constable 2019 applicant information and recruitment archive, and Warder/Female Warder 2023 applicant information. Verified stage order, written marks/subjects, negative marking, qualifying PMT/PET, interview marks and final merit calculation. No canonical JSON/CSV/source_url/relations/code/database/Supabase/Actions/billing/deployment/merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`. F03 HIGH / OPEN.
