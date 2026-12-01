@@ -752,3 +752,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - WBERC Functions of the Commission: https://wberc.gov.in/objectives_and_functions — Electricity Act section 86 regulatory functions. WBERC RTI: https://www.wberc.gov.in/rti — State Commission statutory identity.
 - Evidence note: `docs/b2g/B2G-1_F07_POWER_UTILITY_AUTHORITY_SCOPE_SESSION127_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md`.
 - Qualification: exact cycles only; no canonical mutation or runtime validation.
+
+## Session 128 — WBHRB domain and health-cycle scope
+
+- WBHRB current homepage: https://www.wbhealthprotal.org/ — self-labelled “Only Official Website”; current notice hub includes GDMO and HMO follow-ups.
+- WBHRB About Us: https://www.wbhealthprotal.org/about-us — Board selects/recommends for direct recruitment under H&FW appointing authorities.
+- WBHRB first-party archive: https://www.wbhealthprotal.org/archive — distinct HMO R/HMO/5/2024, Physiotherapist R/Physio/03/2021, GDMO R/GDMO/43/2022, MO Specialist R/MO(Specialist)/44/2022, Pharmacist and Staff Nurse cycles.
+- HMO/Physio original advertisement links from archive returned 404; no selection scheme inferred.
+- Evidence note: `docs/b2g/B2G-1_F07_WBHRB_DOMAIN_AND_CYCLE_SCOPE_SESSION128_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md`.
+- Qualification: current host supported; alternate domains historically unresolved; no canonical mutation or runtime validation.
