@@ -1,3 +1,9 @@
+## Session 109 — municipal FSO cycle evidence update
+
+WBMSC KMC Food Safety Officer Advt. 3/2022 now has a detailed issuer-authored signed scheme copy inspected (third-party mirror): written 300 (150 MCQs, 2½ hours, −1 wrong) → Personality Test 60; detailed GS and Food Science/Food Safety syllabus. This identifies a material title/post/stage/syllabus mismatch in `municipal-fso`. F03 subtask is **PARTIALLY EVIDENCED / OPEN** pending first-party original PDF and cycle-aware contract/consumer representation. Do not assign mirror URL as canonical source_url.
+
+Conservancy Mazdoor Advt. 04/2025 is a distinct KMC cycle; only first page is available, so selection/syllabus remain unverified. Do not inherit 2020 scheme. No canonical changes or runtime tests; all acceptance gates remain in force.
+
 ## Senior Session 93 — additional F03 source closure updates
 
 - ICDS Supervisor: PSC first-party 2023 written-result/viva records and 2024 notice establish Female Only / AWW-CW 2019 scope and Written Examination -> Viva-Voce. Subject/syllabus remains open.
