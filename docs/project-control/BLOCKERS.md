@@ -996,3 +996,13 @@ PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c0177403
 - **Isolated manifest/tamper/restore rehearsal: PASS** at exact tested SHA `2e694e281915941b1afcb5e1fda5f452c238538c`. Ten-artifact clean check passed; intentional `authorities.json` corruption failed closed with exact expected/actual Git blob hashes; restoring the tracked artifact returned the manifest check to PASS; disposable checkout ended clean.
 - This verifies artifact-integrity detection and tracked-file restoration in a disposable clone. It does **not** test historical DB restore, atomic snapshot generation, or clean-checkout exporter reproducibility.
 - Atomicity and reproducible generation remain OPEN; no change to canonical data or production state. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
+
+## Session 171 — generation reproducibility audit findings
+
+- **Relations exporter not clean-checkout runnable:** imports untracked external `/home/user/apexia_kit/tools/q.py`; default output is outside the repository; transaction semantics cannot be inspected; uses wall-clock date metadata; writes directly to final destination rather than staging the full artifact set.
+- **NUMBERS generator missing:** `apexia_kit/tools/gen_numbers.py` is not tracked. Current `docs/NUMBERS.json` records database `unknown`, generator timestamp 2026-11-21 and source commit `f6844f1`.
+- **Mixed inputs:** 138 entries / 11 identities = 90 DB-backed SQL metrics, 14 explicitly historical entries and 33 file-sourced/derived entries. Several file references point to absent historical or absolute workspace paths.
+- **Build assertion scope:** `assert-numbers.mjs` validates arithmetic identities and selected committed-file counts; it does not regenerate the 138 entries or query the DB.
+- **No safe source snapshot:** single-transaction semantics, full reproducibility and atomic publication are not established. Do not recreate missing helpers by guesswork or run historical seed scripts.
+- Next bounded step: map all 90 DB-backed metric IDs and SQL to exact source tables, identify which tables are absent from current public snapshots, then draft a versioned offline input contract. No DB credentials or production access required for that mapping.
