@@ -1,3 +1,11 @@
+## Session 154 — exact current-tree evidence and remaining gates (2026-12-01)
+
+- **PASS, owner-run local, candidate-to-current-tree applicable:** exam/cycle contract; data-foundation validator (20 checks, 6 warnings, 0 failures); freshness; five CSV projection parity checks; isolated 688-page build; generated About disclosure assertion. Candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`.
+- **Equivalence verified:** compare candidate to current head `d26b15e039afb9973e6ff79936e18660129183da`: 24 commits, nine changed paths, all documentation/project-control. No application/test/canonical-data paths changed. This preserves applicability of candidate results but does not mean tests executed with current SHA checked out.
+- **OPEN:** six substantive data/evidence warnings; 238 withheld post_department relationships; vacancy_post zero and unresolved candidate links; snapshot atomicity/provenance; rollback/recovery rehearsal; external consumer inventory; exact-current-head Cloudflare preview; independent review; owner acceptance.
+- **CI/review:** current head has no returned combined status checks, PR workflow runs, or submitted reviews. Only returned Cloudflare bot result is failed for older `0cf505e`; current-head preview not verified.
+- No warning waived; no criteria lowered. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
 ## Session 153 exact-candidate validation update — 2026-12-01
 
 - **PASS (owner-run local evidence at exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`):** exam/cycle contract; freshness regression; static CSV --check for all five projections; isolated Jobs build (688 pages, NUMBERS counts match, no dangling slugs); generated About-page disclosure assertion.
