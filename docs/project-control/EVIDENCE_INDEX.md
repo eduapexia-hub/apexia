@@ -702,3 +702,11 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - New numbered edge inventory and preliminary dispositions: `docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md`.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md`.
 - Qualification: source-route CSV URLs are authority-level discovery candidates, not exam/edge evidence. No canonical mutation or runtime validation.
+
+## Session 122 — first-party legacy-domain recheck (2026-12-01)
+
+- PSC Important Announcement No. 122/2024, 01-02-2024: https://www.psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement. Official migration to psc.wb.gov.in; wbpsc.gov.in no longer exists as the Commission website.
+- WBBPE Notice 1082/WBBPE/2025, 23-05-2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf. Discontinues wbbpe.org and wbbprimaryeducation.org; new official host wbbpe.wb.gov.in. Do not conflate these with canonical alternate host wbbeprimary.org.
+- Current WBSSC recruitment portal: https://westbengalssc.com/otr/recruitment/; explicitly directs 2nd SLST(AT) 2025 notice seekers to old site. Old official notice host: https://old.westbengalssc.com/sscorg/wbssc/home/; carries active 2026 notices. Same Commission, not second conductor.
+- WBHRB current site: https://wbhealthprotal.org/ and About page https://wbhealthprotal.org/about-us; identifies itself as only official site and describes the Board's selection/recommendation role. Direct retrieval of hrb.wb.gov.in timed out; wbhrb.in failed. Third-party Memo 1902 copy is a lead only, not first-party proof.
+- Updated F07 matrix: docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md. Domain status remains qualified; no canonical mutation.
