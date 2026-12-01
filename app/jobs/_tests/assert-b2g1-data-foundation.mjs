@@ -325,6 +325,7 @@ ok(`exam_cycles: ${cycleRows.length} cycle(s) schema-checked`);
 ok(`exam_cycle_authority: ${cycleAuthorityRows.length} cycle-scoped role edge(s) schema-checked`);
 
 for (const [i, exam] of exams.entries()) {
+  if (!Object.hasOwn(exam, "source_url")) fail(`exams: source_url field is missing on ${exam.slug}`);
   if (exam.source_url !== null && exam.source_url !== undefined && !isHttpsSource(exam.source_url)) fail(`exams: source_url must be HTTPS or null on ${exam.slug}`);
   const linked = String(exam.authority_slugs ?? "").split(",").map((s) => s.trim()).filter(Boolean);
   for (const id of linked) if (!authorityIds.has(id)) fail(`exams: unresolved authority_slugs "${id}" on ${exam.slug}`);
