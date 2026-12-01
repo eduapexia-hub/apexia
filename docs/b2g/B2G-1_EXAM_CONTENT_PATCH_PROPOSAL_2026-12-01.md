@@ -1,5 +1,17 @@
 
 
+## Session 113 — High Court / district judiciary cycle-specific proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Safeguards |
+|---|---|---|
+| `hc-ldc` | Add distinct High Court Appellate/Original Side LDA 2024 cycle: Phase-I OMR screening 100 (90m, −1 wrong; marks not carried), Phase-II written 300 (3 subjects × 100; 3h), Phase-III viva 100; final merit Phase-II + viva. No typing test. | Use first-party High Court notice and follow-ups; do not apply to district judgeships. |
+| `hc-clerical` | Separate City Civil Court LDA 2025: Phase-I MCQ 100/90m (−0.5); Phase-II descriptive English 50 + Bengali/Hindi 50; Personality 30 + Computer Proficiency 20. | Computer proficiency is not interchangeable with typing test; keep district recruitment committee and cycle identity. |
+| `hc-groupd` | City Civil Court 2025 Summon Bailiff is a separate 100-mark MCQ written + Personality 30 scheme. City Civil Court 2024 Group-D has an official exam-date notice but detailed scheme remains unverified. | Do not generalize one judgeship's scheme across all district courts. |
+| `hc-steno` | City Civil Court 2024 Stenographer examination date confirmed, but detailed stages/syllabus not established by the retrieved notice. | Keep scheme unresolved until its own notice/skill test evidence is found. |
+
+Primary sources: High Court LDA 2024 notification https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994 and follow-up https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338 ; City Civil Court 2025 notice https://cdnbbs.s3waas.gov.in/s3ec056915849303a3fe93657587cb9c46/uploads/2025/01/2025012984.pdf ; City Civil Court 2024 exam-date notice https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12397. No canonical changes or runtime tests.
+
+
 ## Session 112 — municipal SAE branch-cycle proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led candidate disposition | Safeguards |
