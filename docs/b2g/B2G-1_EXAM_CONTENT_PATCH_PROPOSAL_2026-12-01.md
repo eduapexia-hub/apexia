@@ -1,5 +1,16 @@
 
 
+## Session 115 — power utility cycle and authority-role proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Safeguards |
+|---|---|---|
+| `power-je` | Separate WBSEDCL JE Electrical Gr-II MPP/2025/04 (CBT 85 + PI 15; domain 50, English 5, quant 10, MS Office 10, vernacular 10) from WBSETCL JE Electrical Gr-II REC/2026/04 (CBT 85 + PI 15; domain 50, vernacular 10, English 10, aptitude 15). Do not infer Civil scheme from these cycles. | Separate employer/cycle IDs and exact source URLs. Check historical Civil cycles separately. |
+| `power-oe` | Separate WBSEDCL OE MPP/2017/04 (written 100 + CPT 20 + Viva 30) from WBSETCL OE REC/2026/04 (CBT 85 + PI 15 with Bengali/Nepali, English, Arithmetic, Reasoning, GK, MS Office). | No common stage/subject template; retain exact cycle identity. |
+| Power authority relationships | Candidate F07 diff: WBERC is a regulator and current `wberc-gov-in` employer role/edges are unsupported for WBSEDCL/WBSETCL jobs; add WBSETCL to relevant exam-authority relationships; keep WBSEDCL and WBSETCL distinct employers. | Do not alter edges without full 59-edge evidence review and owner approval. Validate employer, conducting body, regulator, notice publisher, portal roles separately. |
+
+Official sources: WBSETCL 2026 REC/2026/04 https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf ; WBSEDCL 2025 MPP/2025/04 https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notification%20w.r.t%20Notification%20No.%20MPP-2025-04%20Dt.%2024.11.2025_27_11.pdf ; WBSEDCL OE 2017 MPP/2017/04 https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Advertisement.Office%20Executive.Notification%20No.-MPP-2017-04...dt...26.04.2017.pdf. No canonical edits/runtime tests.
+
+
 ## Session 114 — WBSSC non-teaching cycle/rule proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led candidate disposition | Safeguards |
