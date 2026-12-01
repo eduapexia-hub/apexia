@@ -1,3 +1,11 @@
+## Session 150 — approved F03/F07 implementation candidate (2026-12-01)
+
+- **F03 implementation:** family-only HTTPS `exams.source_url` semantics and conditional HTML source link implemented; null disclosure explicit; 35/35 values remain null. Exact-candidate runtime/HTML validation pending.
+- **F07 implementation:** additive `exam_cycles[]` and `exam_cycle_authority[]` schema, controlled 11-role vocabulary, exact-primary source threshold, cycle-aware consumers and validator implemented. Collections empty; 59 legacy edges and 35 `authority_slugs` values unchanged and shown as role-unverified. Exact-candidate runtime/HTML validation pending.
+- Candidate: `5348791b3fbf909a9565492c19ab00d154a0437e`. See Session 150 report for the exact detached-SHA Termux command.
+- **Not yet PASS:** owner-run syntax/focused tests/full validator/static build/HTML assertions; no test result is inferred from source inspection.
+- All other gates remain as previously recorded. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 ## Session 149 — exact-head validation and bounded closure decision (2026-12-01)
 
 - **PASS:** exact owner-run Termux checks at `e43ade77a64ff7690ba4001f7e6f6ef3e8f2c9c6`: syntax checks; five static CSV byte-parity projections; focused freshness regression; full data-foundation validator (18 checks, 6 warnings, 0 failures). No GitHub Actions run is claimed.
