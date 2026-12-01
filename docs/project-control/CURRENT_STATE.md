@@ -1,3 +1,7 @@
+## Senior Session 81 — B2G-1 external-source and content audit (2026-12-01)
+
+Targeted PSC exam content review: six records flagged F03 HIGH / OPEN. Authority review: `coop-bank` MSCWB edge unsupported; WEBCSC statutory role evidenced for covered posts; KPS original WBSSC→PSC succession missing. External post-source ledger: 16/27 internal-untraced source records (12 exact VERIFIED, four REVIEW_REQUIRED); 11 no-source rows triaged. All 348 public post source_url fields remain null. Vacancy audit: 12 candidate edges/seven new post identities not applied; F16 notice freshness open. Enhanced validator and static CSV exporter require owner-run Termux check. See Session81 report. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+
 ## Senior Session 80 addendum — external post-source coverage update (2026-12-01)
 
 The external-source ledger now verifies 16/27 historical internal-untraced post rows: three Child Helpline, four school-teaching, three college-service, one WBSETCL Junior Engineer Electrical Grade-II and one WBHIDCO Senior Accountant. Fifteen still lack external source evidence. The internal corpus classification remains 321/348 traced and 27/348 untraced; all 348 public `posts.json.source_url` fields remain null pending scope/owner review. Validator checks the 12-row external ledger.
