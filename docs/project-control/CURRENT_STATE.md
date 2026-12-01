@@ -1,3 +1,7 @@
+## Senior Session 85 — co-operative recruitment statutory scope (2026-12-01)
+
+Read-only review of official WBCS Act/Rules and 09-07-2026 Calcutta High Court CCE judgment. Section 94(5) general Commission selection scope must be qualified by Chapter XIIIA/CCE status; the Court held that Chapter XIIIA overrides Section 94 for the respondent CCE's recruitment. Six co-operative post rows remain UNTRACED; five group_code C values remain unverified; no canonical mutation. Authority review and post triage updated. Session 84 exporter code SHA remains `695eda0cca629964ad060b9a8d5fad247f004c83`; Termux runtime checks still pending. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+
 ## Senior Session 84 — legacy register CSV serializer correction (2026-12-01)
 
 Resolved the source-level `registers.csv` formatting mismatch: original M1b CSV and M4 legacy serializer evidence use Python JSON spacing; guarded exporter now reproduces comma/colon spacing and validator checks exact serialized cells with a regression assertion. Code SHA: `695eda0cca629964ad060b9a8d5fad247f004c83`; PR #15 remains OPEN / DRAFT / UNMERGED. Runtime syntax, five-file CSV check, fixtures and enhanced validator are NOT RUN / pending owner Termux execution. No canonical JSON/CSV or generated outputs changed. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
