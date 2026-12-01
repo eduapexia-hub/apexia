@@ -601,3 +601,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - Forest Service 2018: full PSC-hosted syllabus inspected. Subject/syllabus evidence subgap CLOSED for this cycle, including Preliminary subjects, Main compulsory/optional subjects, WBFS/WBSFS optional-subject counts, service-specific Personality Test marks. Cycle-aware schema still needed; do not flatten stage/service detail.
 - SAE-PSC: PSC 09/2022 evidence confirms Junior Engineers Civil/Mechanical/Electrical, engineering-only 200-mark written paper plus 100-mark interview. GK/English generic written-subject labels are unsupported; proposal remains unapplied.
 - No canonical mutation. F03 HIGH / OPEN overall; B2G-1 not accepted/sealed. See Session 104 report.
+
+
+## Session 105 — F03 TET/SLST entity conflation (2026-12-01)
+
+- `primary-tet` currently appends interview/viva and aptitude to a Primary TET eligibility exam; WBBPE TET-2022 guide says it is eligibility only and does not itself confer appointment. Separate recruitment from eligibility test.
+- `upper-primary-tet` conflates TET with SLST recruitment and includes IX-X/XI-XII posts; official WBSSC evidence shows TET is a weighted component in the 1st SLST 2016 Upper Primary recruitment merit. Exact historical Upper Primary TET cycle/syllabus remains unresolved.
+- No canonical mutation. F03 HIGH / OPEN; see Session 105 report.
