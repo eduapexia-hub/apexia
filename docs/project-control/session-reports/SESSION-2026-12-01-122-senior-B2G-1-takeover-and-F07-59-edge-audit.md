@@ -54,3 +54,8 @@ F03 remains HIGH / OPEN. Remaining examples include MVI Technical 18/2024 and WB
 ## 6. Honest status at checkpoint
 
 B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED. F03 HIGH / OPEN. F07 HIGH / OPEN. B2G-2 BLOCKED. B2F G-11 DEFERRED / OPEN / NOT SEALED. M5 NOT ACCEPTED. PR #15 OPEN / DRAFT / UNMERGED. No unresolved blocker has been waived.
+
+
+## Repository control-centre checkpoint
+
+After the report was archived, the Session 122 entry was added to the archive README, CURRENT_STATE, BLOCKERS, SESSION_LOG and EVIDENCE_INDEX; the F07 subtask was registered in WORK_REGISTER.csv. All six records were fetched back and verified. The verified branch/PR head after those control-centre updates was `8d753bc1c29b77bd07e0eb94c9f3cb57d964c433`. This is the end-of-work checkpoint SHA; the final report amendment is a subsequent documentation-only commit.
