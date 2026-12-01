@@ -28,7 +28,7 @@ These rows have official source records in `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_202
 | `west-bengal-legal-service-officer` | Official PSC result confirms West Bengal Legal Service; normalize the current “Officer” label to the exact official service/post name. |
 | `assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii` | Official WBSSC source confirms IX-X and XI-XII streams separately; current row is a combined umbrella alias and should be split or deduplicated against level-specific rows. |
 | `clerk-lower-division-clerk` | Official PSC Clerkship 2023 ad confirms LDA/LDC; current row overlaps existing `lower-division-clerk-ldc` and needs canonical alias/deduplication. |
-| `special-education-teacher-school` | Official WBBPE and WBSSC sources show separate primary vs secondary/higher-secondary streams; generic row must be split by level/cycle. |
+| `special-education-teacher-school` | Original WBSSC Memo 1702/7002/CSSC/ESTT/2025 dated 09-09-2025 identifies Special Education Teacher for Upper Primary, Secondary and Higher Secondary (Classes V-X or V-XII); WBBPE separately lists direct recruitment of Special Education Teachers in Primary Schools under its 2025 rules. Current generic row conflates recruiting body/level scope. |
 | `sub-divisional-officer-various` | WBCS source confirms the Executive service family, but SDO appears to be a posting/assignment rather than a distinct direct-entry post; model as assignment or provide a separate recruitment source. |
 
 ## 3. One candidate-only source
