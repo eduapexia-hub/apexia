@@ -1,3 +1,7 @@
+### PSC exam content/cycle review — Session 80
+
+Targeted first-party review of 12 PSC-linked exam records identified six rows requiring cycle/content correction: `sae-psc` title/subjects conflict with official Junior Engineers Advt. 09/2022; `mvi` conflates 2019 Non-Technical and 2024 Technical cycles; `icds-supervisor` omits Female Only and AWW/CW scope; `kps` omits original WBSSC authority and the 150-mark two-part written scheme; `misc-services` current post list is incomplete against the 19-post 2024 detailed advertisement; `forest-service` omits the Sub-Ordinate Forest Service in the official 2018 cycle title. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 remains HIGH / OPEN; no canonical exam rows changed.
+
 ### Vacancy/post reconciliation and notice freshness — Session 80
 
 All seven vacancy notices were reviewed against official district/department pages. The official CMOH/Samiti/1039 PDF lists four Purulia Health roles and names the District Level Selection Committee; CMOH/Samiti/990 lists eight AYUSH roles and also names the District Level Selection Committee. The official Bankura and Purulia notice pages confirm the other notice titles/date windows. A candidate matrix proposes 12 vacancy_post edges across five vacancies and seven new post identities, but no canonical edge or post was added. vac-003's 2 MB attachment and the original Bankura Memo 5863 PDF could not be read; no mapping is inferred. Full details: `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
