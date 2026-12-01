@@ -1,3 +1,9 @@
+## Session 80 addendum — external post source coverage (2026-12-01)
+
+- Ten of 27 historical internal-untraced post rows now have official external source evidence; 17/27 remain without external source records.
+- All 348 public post rows still have null `source_url`; 321 internal corpus traces are not first-party verification. No canonical post changes applied.
+- The validator now checks the external source audit ledger; owner-run Termux check pending.
+
 ## Session 80 addendum — PSC exam content/cycle issues (2026-12-01)
 
 - F03 HIGH / OPEN: six PSC-linked exam records require cycle/title/stage/subject/post corrections; exact first-party evidence and proposed disposition are documented. No canonical exam row edited.
