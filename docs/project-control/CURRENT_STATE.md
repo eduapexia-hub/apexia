@@ -1,3 +1,7 @@
+## Senior Session 112 — municipal SAE 2023 branch audit (2026-12-01)
+
+WBMSC KMC SAE Advt. 01/2023 Civil (67), 02/2023 Electrical (10) and 05/2023 Mechanical (10) prescribe a common OMR written 200 (100 MCQs, 2h, −1 wrong) + Personality Test 40, combined merit 240. Syllabi are AICTE-approved diploma-level content for each respective branch; no GK is prescribed. Existing `municipal-sae` generic “Written Exam, Interview” and inclusion of GK are not cycle-accurate. Third-party-hosted issuer-authored signed notice copy; first-party source URL unresolved. Documentation-only, no canonical changes/runtime tests. F03 remains HIGH / OPEN.
+
 ## Senior Session 111 — WBMSC Junior Assistant cycle audit (2026-12-01)
 
 WBMSC Advt. 1/2022 for 21 KMC Junior Assistant posts explicitly states method and syllabus will be notified later; the current generic Written Exam + Typing Test / GK-English-Arithmetic cannot be assigned to this cycle. Separate Advt. 15/2024 is reported by secondary source as 200 KMC posts with offline MCQ written tests on 03/02, 17/02 and 24/02/2024; typing stage and full syllabus remain unverified. Current `municipal-ja` scope “Clerk under Municipalities” may conflate KMC Junior Assistant with municipal/district LDC. Third-party copies only; first-party WBMSC original not recovered. No canonical changes/runtime tests. F03 HIGH / OPEN.
