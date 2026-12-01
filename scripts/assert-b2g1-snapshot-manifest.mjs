@@ -22,7 +22,24 @@ assert.equal(manifest.schema_version, 1, "unsupported snapshot manifest schema")
 assert.equal(manifest.integrity_algorithm, "git-blob-sha1", "unexpected integrity algorithm");
 assert.equal(manifest.snapshot_consistency, "NOT_PROVEN_NON_ATOMIC",
   "do not silently upgrade historical snapshot consistency to atomic");
-assert.ok(Array.isArray(manifest.files) && manifest.files.length >= 8, "manifest inventory is incomplete");
+assert.ok(Array.isArray(manifest.files), "manifest inventory is missing");
+const REQUIRED_PATHS = [
+  "public/data/jobs/authorities.json",
+  "public/data/jobs/authorities.csv",
+  "public/data/jobs/exams.json",
+  "public/data/jobs/exams.csv",
+  "public/data/jobs/posts.json",
+  "public/data/jobs/posts.csv",
+  "public/data/jobs/notices.json",
+  "public/data/jobs/registers.json",
+  "public/data/jobs/relations.json",
+  "docs/NUMBERS.json",
+];
+assert.deepEqual(
+  [...manifest.files.map((item) => item?.path)].sort(),
+  [...REQUIRED_PATHS].sort(),
+  "manifest inventory must contain exactly the required B2G-1 snapshot artifacts",
+);
 
 const seen = new Set();
 const failures = [];
@@ -39,6 +56,7 @@ for (const item of manifest.files) {
   let bytes;
   try { bytes = readFileSync(absolute); }
   catch { failures.push(`missing snapshot artifact: ${path}`); continue; }
+  if (!/^[a-f0-9]{40}$/.test(item.git_blob_sha1 ?? "")) { failures.push(`${path}: invalid Git blob SHA-1 in manifest`); continue; }
   const actual = gitBlobSha1(bytes);
   if (actual !== item.git_blob_sha1) {
     failures.push(`${path}: Git blob SHA-1 mismatch; expected ${item.git_blob_sha1}, got ${actual}`);
