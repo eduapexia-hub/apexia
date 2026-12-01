@@ -704,3 +704,11 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 ## Session 108 — Fire Operator syllabus subgap closed (2026-12-01)
 
 PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 80 (English 20, GS 40, Arithmetic 20), Madhyamik standard. Original advertisement copy and official result support PMT/endurance/personality sequence and 80/10/10 merit split. Detailed evidence in Session 108 report. No canonical changes; F03 overall remains HIGH / OPEN.
+
+
+## Session 122 — F07 59-edge audit checkpoint (2026-12-01)
+
+- Exact snapshot confirms 59/59 exam_authority edges still use the generic role conducting. A numbered preliminary disposition for all 59 is in docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md.
+- This is inventory/triage, not evidence closure: generic authority homepage candidates are explicitly not exam-specific evidence. Every edge still needs exact cycle/notice scope, first-party source location and evidence grade before acceptance.
+- Priority unresolved cases: co-op employer/CCE/group jurisdiction; district Panchayat selection committees; KPS WBSSC→PSC succession; duplicate/legacy domains; High Court vs district judiciary and Formflix portal; WBHRB/WBBPE alternate domains; WBMSC employer/cycle; WBERC regulator and missing WBSETCL; composite WBP/KP and WBSSC cycles.
+- No canonical relationship mutation. F07 remains HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
