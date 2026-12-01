@@ -587,3 +587,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - Generic `slst` record does not match the verified 2nd SLST (AT) 2025 selection structure: OMR 60, academics 10, experience 10, oral interview 10, lecture demonstration 10. Do not assume PT/Mains or generic GK/English subjects for this cycle; subject syllabus requires cycle-specific official evidence. Upper Primary route under 2025 Rules is distinct from the 2nd SLST (AT) IX-X/XI-XII advertisement.
 - Generic `set` record's two-paper outline is broadly aligned, but entity type must distinguish eligibility testing for Assistant Professor from direct recruitment.
 - No canonical mutation or runtime test. F03 HIGH / OPEN; see Session 102 report.
+
+
+## Session 103 — F03 ICDS/MVI cycle identity (2026-12-01)
+
+- ICDS generic row conflates direct recruitment Advt. 8/2019 with separate AWW/CW promotion selection under Notification 1128-SW/O/3E-16/15; stage sequences differ. Requires separate cycle scope.
+- MVI Technical Advt. 18/2024 must not inherit Non-Technical 32/2019 or 17/2024 scheme/stage claims. Technical detailed scheme remains unverified; absence from the inspected index is not proof of non-existence.
+- No canonical changes. F03 HIGH / OPEN. See Session 103 report.
