@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 81)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md](SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md) | Senior — B2G-1 external-source and content audit | Six PSC exam content/cycle findings; KPS and co-operative authority-role evidence; 16 external post-source records (12 VERIFIED, four REVIEW_REQUIRED), 11 no-source rows triaged; vacancy/F16 findings retained. Enhanced validator and static exporter owner-run still pending. B2G-1 NOT ACCEPTED. |
+
 ## Session 80 evidence addendum — vacancy/post review
 
 | Evidence | Purpose / status |
