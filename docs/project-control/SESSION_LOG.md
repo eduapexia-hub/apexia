@@ -808,3 +808,8 @@ Official WBSSC recruitment FAQ and 2025 Gazette Rules inspected for 2nd SLST (AT
 ### Session 102 repository-routing correction
 
 A WORK_REGISTER update initially omitted the feature-branch argument and briefly created that file on default branch `main`. The error was detected immediately and fully reversed by commit `61ed1cda078a942ee586802a542f4a5adc4b24df`; a fresh read confirmed `docs/project-control/WORK_REGISTER.csv` is absent from `main` again. The intended update is committed only on the B2G-1 feature branch at `8358d9b6df6e02ca046790848b59eeb8afeff0d0`. The Session 102 report records this correction. No lasting content change on `main`.
+
+
+## Senior Session 103 — ICDS and MVI cycle audit (2026-12-01)
+
+PSC first-party sources distinguish ICDS direct recruitment Advt. 8/2019 from AWW/CW promotion selection Notification 1128-SW/O/3E-16/15; the schemes differ materially. MVI Non-Technical 32/2019 and Technical 18/2024 must remain separate; current syllabus-index inspection did not surface Technical 18/2024 scheme. No canonical JSON/CSV, source_url, application code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md`. F03 HIGH / OPEN.
