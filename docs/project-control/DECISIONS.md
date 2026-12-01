@@ -491,3 +491,8 @@ Evidence: relations.meta.exported_on=2026-11-22; vac-007 end_date=2026-11-19 but
 
 Evidence: primary-source review of 12 PSC-linked records identifies six needing cycle/title/scope corrections: `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, `forest-service`. Decision: keep F03 HIGH / OPEN; use advertisement number/year as the exam-cycle identity; preserve distinct technical/non-technical and historical cycles; no canonical exam or authority relation edit without exact source-backed diff and owner approval. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
 
+
+## D-B2G-011 — External evidence does not silently rewrite post provenance (Senior working decision, 2026-12-01)
+
+Ten of 27 internally UNTRACED posts now have separate official external source records (Child Helpline, school teaching and college service). The historical internal corpus classification remains 321/348 TRACED and 27/348 UNTRACED. Decision: retain the original internal ledger unchanged; maintain the external source audit as a separate evidence layer; do not populate canonical `posts.json.source_url` until cycle/identity scope and owner-approved data contract are settled. Seventeen internal-untraced posts remain without external source evidence.
+
