@@ -27,3 +27,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md](SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md) | Senior — police recruitment cycle reconciliation | Primary WBPRB evidence distinguishes WBP/KP constable 2024 schemes and WBP SI 2024 vs KP SI 2023. Canonical rows unchanged; F03 remains open. |
+
+
+## New report — 2026-12-01 (Session 102)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md](SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md) | Senior — SLST and SET cycle audit | Official WBSSC 2nd SLST (AT) 2025 scheme and WBCSC 27th SET eligibility-test semantics recorded; no canonical changes. F03 remains open. |
