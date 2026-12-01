@@ -1,3 +1,12 @@
+## Session 84 evidence additions
+
+| Evidence | Purpose / status |
+|---|---|
+| Original M1b commit `dab028c1a04bbfcf51ca3ceec5be45cc7654ebaa` — committed `registers.csv` | Confirms legacy members arrays use JSON spacing after commas; four rows and member ordering match current source. |
+| `docs/m4/evidence/reconciliation/regen_public_posts.py` | Documents legacy `m1c_exports.cell()` using Python `json.dumps(..., ensure_ascii=False)`; original source file is absent from current tree. |
+| Exporter and validator at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83` | Corrected legacy JSON spacing and exact serializer regression assertion; runtime verification pending. |
+| `docs/project-control/session-reports/SESSION-2026-12-01-84-senior-B2G-1-legacy-register-csv-serializer.md` | Full findings, commit list, limitations and next action. |
+
 ## Session 83 evidence additions
 
 | Evidence | Purpose / status |
