@@ -1,3 +1,12 @@
+## Session 85 — co-operative recruitment statutory scope
+
+| Evidence | What it establishes | Limitation |
+|---|---|---|
+| WBCS Act, 2006, official consolidated PDF: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Act%202006.pdf | Sections 4, 94, 134A–134C and Fifth Schedule: Commission scope; named CCE categories; Chapter XIIIA overriding effect. | Does not identify the employer behind five generic post rows. |
+| WBCS Rules, 2011, official consolidated PDF: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf | Rules 104A/105/106 and Appendix groupings/selection procedures. | Does not prove a specific post's cadre or employer. |
+| *Sk. Rajibul Islam & Ors. v. State of West Bengal & Others*, WPA 2023/2026, 09-07-2026: https://indiankanoon.org/doc/123413187/ | Calcutta High Court's fact-specific holding that Chapter XIIIA overrides Section 94 for respondent CCE recruitment. | Must verify each employer's CCE status; do not generalize without legal review. |
+| Session 85 report: `session-reports/SESSION-2026-12-01-85-senior-B2G-1-cooperative-recruitment-statutory-scope.md` | Detailed findings and no-mutation disposition. | Six post rows remain UNTRACED. |
+
 ## Session 84 evidence additions
 
 | Evidence | Purpose / status |
