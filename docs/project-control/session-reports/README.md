@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 164)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md](SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md) | Sole Senior — B2G-1 shadow/clock/facing Cloudflare source provenance | Traced the legacy route to its exact reasoning-universe tuple and source commit a40c442; confirmed it is not aliased to the separate rx-direction-lab deep lesson; added one exact count-guarded archive normalization in assertion commit 9952922. Cloudflare for 9952922 is BUILD IN PROGRESS, not passed; B2G-1 remains unsealed. |
+
 ## New report — 2026-12-01 (Session 155)
 
 | Report | Agent / task | Summary |
