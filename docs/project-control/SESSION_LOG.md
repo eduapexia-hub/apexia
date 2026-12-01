@@ -818,3 +818,8 @@ PSC first-party sources distinguish ICDS direct recruitment Advt. 8/2019 from AW
 ## Senior Session 104 — Forest Service syllabus and SAE-PSC review (2026-12-01)
 
 Inspected complete PSC-hosted WBFS/WBSFS 2018 scheme and syllabus; resolved this cycle's subject/syllabus evidence gap, recording Preliminary subject allocation, Main compulsory and optional papers, service-specific optional count and Personality Test marks. Revalidated PSC Junior Engineers Advt. 09/2022 and scheme: exact title, three engineering branches, engineering-only written paper 200 marks/2 hours and interview 100 marks; no GK/English written components. No canonical data/source_url/code/database/Supabase/Actions/billing/deployment/merge changes. No Termux/runtime tests. Report: `docs/project-control/session-reports/SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 105 — Primary TET eligibility semantics (2026-12-01)
+
+Inspected WBBPE official TET-2022 guidelines, official notice/event pages and WBSSC Upper Primary SLST merit evidence. Confirmed Primary TET is a Classes I-V eligibility test (150 marks/150 minutes, five equal sections, no negative marking) and qualification alone does not confer appointment; current Primary TET row wrongly appends interview/viva and aptitude. Current Upper Primary TET row conflates eligibility with SLST recruitment and adds IX-X/XI-XII posts; TET is a weighted input in the official 1st SLST 2016 Upper Primary merit. No canonical JSON/CSV/source_url/relations/code/database/Supabase/Actions/billing/deployment/merge changes. No runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md`. F03 HIGH / OPEN.
