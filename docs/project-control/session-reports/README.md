@@ -219,3 +219,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-130-senior-B2G-1-F07-WBMSC-employer-cycle-boundary-audit.md](SESSION-2026-12-01-130-senior-B2G-1-F07-WBMSC-employer-cycle-boundary-audit.md) | Sole Senior — F07 WBMSC employer/cycle boundary | UDMA Order 127(Law) and issuer-authored Ads 09/2025, 12/2025 and 02/2026 distinguish WBMSC conducting role from named ULB/Development Authority employers and requisition routes. wbmsc.gov.in is WBMSCL, not WBMSC. Documentation-only; no canonical changes/tests. |
+
+
+## New report — 2026-12-01 (Session 131)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md](SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md) | Sole Senior — F03 MVI Technical 18/2024 | First-party indicative ad confirms distinct Technical stream; official calendar lists tentative 16-11-2025 test date; actual occurrence, detailed advertisement and technical syllabus remain unverified. No canonical changes/tests. |
