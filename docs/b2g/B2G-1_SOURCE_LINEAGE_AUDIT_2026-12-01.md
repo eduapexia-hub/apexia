@@ -50,6 +50,15 @@ Counts in `post_provenance.csv`:
 
 Therefore, 321 rows have internal corpus traceability, not first-party verification. The 27 explicitly untraced rows remain a distinct unresolved subset. No source URL is to be inferred from `source_file`, `authority_label`, `exam_hint` or a matching alias.
 
+### 3.1 External official-source verification of internally untraced posts
+
+A separate official-source audit verifies ten of the 27 rows that remain UNTRACED in the historical 20-file corpus. These are:
+- Three Child Helpline roles — Child Helpline Administrator, Project Coordinator and Counselor — in Government of West Bengal DCRT/SCPCR Memo 1273/CRT dated 04-08-2023: https://dcrtrecruitment.in/public/notices/1273_CRT_04_08_2023.pdf (PDF lines 33–39 and 56–60).
+- Four school-teaching roles — Assistant Teacher Primary (WBBPE 2025 PDF), Assistant Teacher Secondary IX-X, Higher Secondary XI-XII and Upper Primary (official WBSSC recruitment/rules page): https://wbbpe.wb.gov.in/file/d5d7c9af-8475-4ec2-9448-1ca3b99dace6.pdf and https://www.westbengalssc.com/otr/recruitment/.
+- Three college-service roles — Assistant Professor (WBCSC Ad 1/2026), Principal (Ad 2/2024) and Librarian (Ad 1/2024): https://www.wbcsconline.in/.
+
+Exact slug-to-source mapping is recorded in `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. This does **not** change the internal corpus count: 321/348 remain internally traced and 27/348 remain internally untraced. It means 10/27 internally untraced posts now have separate official external source evidence; 17/27 still lack an external source record. The public `posts.json` `source_url` field remains null for all 348 rows pending cycle/identity review and owner approval.
+
 ## 4. WB-DA register — denominator field meaning reconciled with qualifications
 
 The recovered historical source record is:
