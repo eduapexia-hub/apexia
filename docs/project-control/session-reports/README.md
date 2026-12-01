@@ -182,3 +182,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md](SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md) | Sole Senior — F07 Panchayat authority | First-party P&RD Order 5198 and 2024 notification establish district DLSCs; DLSA/WBSLSA contradicted for Panchayat recruitment. Exact district/cycle mapping open; no canonical changes/tests. |
+
+## New report — 2026-12-01 (Session 125)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md](SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md) | Sole Senior — F07 KPS authority succession | WBAT judgment and PSC result confirm former West Bengal Staff Selection Commission conducted KPS 2016; PSC finalized it. Distinguishes former Staff Selection Commission from current Central School Service Commission. No canonical changes/tests. |
