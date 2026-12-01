@@ -1,3 +1,9 @@
+## Session 80 remaining post provenance triage
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md` | Explicit triage of the 11 remaining internal-untraced posts: six co-operative roles, four composite/alias/scope issues, and one unverified ML Engineer role. All remain unresolved; no canonical changes. |
+
 ## Session 80 external post-source additions — 2026-12-01
 
 | Evidence | Purpose / status |
