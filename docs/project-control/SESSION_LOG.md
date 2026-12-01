@@ -1,3 +1,7 @@
+## Senior Session 115 — power utility cycle/authority audit (2026-12-01)
+
+Verified first-party WBSETCL REC/2026/04 JE Electrical and Office Executive schemes, WBSEDCL MPP/2025/04 JE Electrical scheme, and WBSEDCL MPP/2017/04 Office Executive scheme. The two utilities have materially different subject/stage structures; generic power-je/power-oe records cannot be treated as universal. F07: WBERC is a regulator, not evidenced as employer for these jobs; WBSETCL employer is missing from exam authority_slugs. Documentation-only proposal; no canonical changes/runtime tests. Report: SESSION-2026-12-01-115-senior-B2G-1-power-utility-cycle-and-authority-audit.md.
+
 ## Senior Session 114 — WBSSC non-teaching rules audit (2026-12-01)
 
 Inspected 3rd RLST (NT) 2016 notice and Gazette amendment: Clerk 60 written + 10 academic + 5 personality + 25 typing/computer; Group D 45 written + 5 personality; both 1h MCQ/no negative. Actual 2016 syllabus not recovered. 2025 Non-Teaching Staff Rules supersede prior rules: Clerk 60 written + 10 academic + 5 experience + 10 oral interview + 15 typing/computer; Group D 40 written + 5 experience + 5 interview. Subject syllabus/duration left to Central Commission. Current wssc-group-cd row omits components and cycle distinction. No canonical changes/runtime tests. Report: SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md.
