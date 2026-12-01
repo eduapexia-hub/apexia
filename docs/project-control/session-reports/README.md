@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 167)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-167-senior-B2G-1-current-data-warning-reconciliation.md](SESSION-2026-12-02-167-senior-B2G-1-current-data-warning-reconciliation.md) | Sole Senior — exact current canonical data-warning reconciliation | Re-parsed current 268/35/348 snapshots and reconciled post provenance, 59 legacy authority edges, zero vacancy_post/cycle-role edges, withheld department relationships, WB-DA evidence and Session 136 F03 dispositions. Identified six untraced posts without external evidence rows and the separate CEO-WB null evidence pointer. No canonical changes or runtime tests; snapshot/rollback/independent review remain open. |
+
 ## New report — 2026-12-02 (Session 166)
 
 | Report | Agent / task | Summary |
