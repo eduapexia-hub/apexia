@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — PSC exam content review (2026-12-01)
+
+Primary-source review of 12 PSC-linked exam records identified six cycle/content findings (F03 HIGH/OPEN): SAE title/subject mismatch; MVI 2019 Non-Technical vs 2024 Technical cycle conflation; ICDS Supervisor Female Only AWW/CW scope omitted; KPS original WBSSC / PSC succession and 150-mark two-part written scheme omitted; Miscellaneous 2024 post list incomplete vs 19 official categories; Forest Service title omits Sub-Ordinate Forest Service. Added evidence-backed review and validator warning; no canonical exams/relations changed. See `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
+
 ## Senior Session 80 addendum — vacancy/post reconciliation (2026-12-01)
 
 Reviewed all seven official notice records and accessible primary attachments. Candidate mapping: 12 vacancy_post edges across five vacancies, requiring seven new post identities; no edges or posts applied. Two official attachments remain unreadable (Purulia BCW&TD 3158 and original Bankura AYUSH Memo 5863). Found department-context conflicts for staff-nurse and additional-inspector-bcw-td against the official notice contexts; hidden post_department has 238 DB rows / 0 public rows. F16: vac-007 public_state stale at export date 2026-11-22; vac-006 expired by audit date 2026-12-01. Enhanced validator now checks snapshot-date staleness. Report details: `docs/b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`. No canonical data changes.
