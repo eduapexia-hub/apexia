@@ -591,3 +591,7 @@ First-party P&RD Order 5198 (28-08-2023) and 27-02-2024 notification establish d
 ## Session 125 — F07 KPS succession checkpoint (2026-12-01)
 
 First-party WBAT judgment O.A. 536/2018 and PSC's KPS 2016 result confirm the former West Bengal Staff Selection Commission conducted the original cycle and PSC West Bengal finalized it after the former body's repeal. This is not the current West Bengal Central School Service Commission (`westbengalssc-com`). Existing graph omits the former authority; PSC legacy domain is host provenance, not a second conductor. Exact authority identity and cycle-aware roles remain design-only. Evidence: `docs/b2g/B2G-1_F07_KPS_WBSSC_PSC_SUCCESSION_SESSION125_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 126 — F07 court authority checkpoint (2026-12-01)
+
+First-party notices distinguish High Court Appellate/Original Side recruitment from district judiciary cycles handled by named District Recruitment Committees/District Judges and City Civil Court Registrar-issued cycles. Formflix is verified as application/admit-card portal for High Court LDA 2024 only, not a generic district-court conductor/portal. Four current exam families are overbroad and require establishment/district/cycle decomposition. Evidence: `docs/b2g/B2G-1_F07_COURT_DISTRICT_JUDICIARY_AUTHORITY_SCOPE_SESSION126_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
