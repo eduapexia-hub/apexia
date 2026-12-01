@@ -1,11 +1,12 @@
-# B2G-1 Session 80 — Termux validation handover
+# B2G-1 Session 81 — pinned Termux validation handover (supersedes Session 80)
 
-This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 80's checks. It avoids downloading the full repository archive on mobile data.
+This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 81's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
 
 **Target local snapshot (the directory used in Session 79):**
 `$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`
 
-**Source branch:** `senior/b2g-1-data-foundation-2026-12-01`
+**Source branch:** `senior/b2g-1-data-foundation-2026-12-01`  
+**Pinned source commit:** `99c6583e4511652af963812b861621f2e8443110`
 
 ## 1. Copy-paste Termux command
 
@@ -19,8 +20,8 @@ It then runs syntax checks, a read-only CSV projection check, fixtures-only test
 
 ```sh
 ROOT="$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231"
-BRANCH="senior/b2g-1-data-foundation-2026-12-01"
-BASE="https://raw.githubusercontent.com/eduapexia-hub/apexia/$BRANCH"
+SOURCE_SHA="99c6583e4511652af963812b861621f2e8443110"
+BASE="https://raw.githubusercontent.com/eduapexia-hub/apexia/$SOURCE_SHA"
 
 if command -v curl >/dev/null 2>&1; then
   fetch_file() { curl -fsSL "$1" -o "$2"; }
@@ -39,6 +40,8 @@ fetch_file "$BASE/docs/b2g/evidence/wbda-udma-source-2026-12-01.json" "$ROOT/doc
 fetch_file "$BASE/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" "$ROOT/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" || exit 1
 
 cd "$ROOT" || exit 1
+echo "SOURCE_COMMIT_SHA=$SOURCE_SHA"
+node --version
 
 node --check app/jobs/_gen/static-csv.mjs
 printf 'STATIC_EXPORT_SYNTAX_EXIT_CODE=%s\n' "$?"
@@ -62,7 +65,7 @@ printf 'FULL_VALIDATOR_EXIT_CODE=%s\n' "$?"
 - The validator is offline/read-only. It reads the snapshot and historical evidence only.
 - Only the four listed code/evidence files are overlaid into the local extracted snapshot. The JSON/CSV datasets are not edited.
 - This does not commit anything to GitHub. The repository branch already contains the committed source files.
-- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 80's enhanced version requires this new run.
+- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 81's enhanced version and the static CSV exporter require this new run on the pinned SHA above.
 
 ## 3. What to return
 
