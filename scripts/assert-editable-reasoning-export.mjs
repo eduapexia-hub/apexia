@@ -30,7 +30,7 @@ function mainMarkup(html, label) {
     main.startsWith('<main class="mx-auto max-w-3xl px-4 pt-6 pb-16">')
   );
   if (!contentMain) {
-    throw new Error(\`No recognized reasoning content main element found in \${label}; found \${mains.length} main element(s).\`);
+    throw new Error(`No recognized reasoning content main element found in ${label}; found ${mains.length} main element(s).`);
   }
   return contentMain;
 }
