@@ -1,3 +1,7 @@
+## Session 80 addendum — external post-source count update (2026-12-01)
+
+Twelve of 27 historical internal-untraced posts now have separate official external source records (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1); 15/27 remain without external evidence. The internal trace classification and 348 null public source_url values are unchanged. Owner-run enhanced validator remains pending.
+
 ## Session 80 addendum — external post source coverage (2026-12-01)
 
 - Ten of 27 historical internal-untraced post rows now have official external source evidence; 17/27 remain without external source records.
