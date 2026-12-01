@@ -1,3 +1,9 @@
+## Session 80 external post-source additions — 2026-12-01
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` | Ten official external sources for posts still untraced in the historical corpus: three Child Helpline, four school-teaching and three college-service roles; 17/27 internal-untraced remain without external evidence. |
+
 ## Session 80 PSC exam content evidence additions — 2026-12-01
 
 | Evidence | Purpose / status |
