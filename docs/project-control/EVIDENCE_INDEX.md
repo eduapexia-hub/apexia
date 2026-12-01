@@ -1,3 +1,8 @@
+### Session 141 — project-control register integrity
+
+- WORK_REGISTER.csv: corrected four malformed legacy rows' CSV quoting only; no field values/statuses changed. RFC4180-aware parse: 28 data rows, 11 columns, zero malformed rows.
+- Report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md.
+
 ## Session 141 — post source_url proposal revalidation (2026-12-01)
 
 - Revalidated exact 12 rows in docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.csv against first-party DCRT Memo 1273/CRT, WBBPE Memo 2141/WBBPE/2025/59R-09/2024, WBSSC 2nd SLST(AT) 2025 page / Rules 2025, WBCSC Ads 1/2026, 2/2024, 1/2024, WBSETCL REC/2026/04 and WBHIDCO Memo 2396/HIDCO/Admn-4185/2023.
