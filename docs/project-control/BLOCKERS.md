@@ -1,3 +1,12 @@
+## Session 178 — schema trust and fingerprint blockers (2026-12-02)
+
+- **HIGH / OPEN — schema fingerprint is not independently computed.** The validator only compares two 64-hex values supplied by the manifest. No canonical schema representation, independently pinned expected fingerprint, migration-derived fingerprint or live catalog fingerprint computation exists. The pinned migration blob SHA identifies the file, not the current live schema.
+- **HIGH / OPEN — snapshot digest is not authenticity.** Snapshot ID is an unkeyed SHA-256. A manifest editor can change `status` to `captured` and recompute the digest. Current status-tampering test checks only stale-digest detection. No capture approval or provenance authentication is implemented.
+- **MEDIUM / OPEN — incomplete schema conformance.** Column names and PK arrays match the 14-table contract, but SQL types, nullability, defaults, unique/check/FK constraints and indexes are not validated. PK value types are not bound to PostgreSQL types.
+- **MEDIUM / OPEN — capture metadata is declarative.** UTC syntax and declared repeatable-read/read-only/same-connection/single-transaction fields are checked, but actual transaction behavior, source database identity and exporter commit existence cannot be proven by this offline validator.
+
+The 26/26 synthetic fixture suite passed in owner-supplied fresh-session Termux validation at `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`; this closes fixture mechanics runtime only. It does not reduce live schema, source snapshot, provenance, reproducibility or capture-approval blockers. No database access or capture.
+
 ## Session 175 — allowlist hardening; revised test run pending (2026-12-02)
 
 The source-bundle validator now enforces the 14-table column allowlists from the Session 173 contract and pins bundle status in the snapshot ID. Added two negative cases; suite is now 26 tests. **The revised 26-case suite has NOT been run** in this environment: raw GitHub source retrieval failed due DNS resolution, and no PR workflow runs exist for the latest commit. The earlier 24/24 result applies only to the earlier validator.
