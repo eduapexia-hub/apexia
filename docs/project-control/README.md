@@ -1,3 +1,7 @@
+## Session 80 addendum — vacancy/post status (2026-12-01)
+
+The seven notices have been reviewed against official sources. A candidate 12-edge vacancy_post mapping and seven new post identities are documented but NOT applied. Two notice attachments remain unreadable; department context conflicts and stale notice-state findings remain open. See `docs/b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`. B2G-1 remains IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+ 
 # Project control — current operating status (2026-12-01)
 
 **Current focus:** B2G-1 Jobs data foundation reconciliation. PR #15 remains draft/open/unmerged. Session 79's corrected validator version passed owner-run Termux (14 checks, 4 warnings, 0 failures); Session 80 added lineage and semantic checks that await owner runtime execution. B2G-1 is not accepted; B2G-2 cannot start until B2G-1 is accepted. B2F G-11 remains deferred/open/not sealed; B2F/M5 remain unaccepted.
