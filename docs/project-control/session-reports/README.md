@@ -160,3 +160,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-120-senior-B2G-1-court-stenographer-cycle-audit.md](SESSION-2026-12-01-120-senior-B2G-1-court-stenographer-cycle-audit.md) | Senior — court stenographer cycle audit | High Court Appellate Side, City Civil Court and Jhargram Judgeship schemes differ materially; generic hc-steno row requires cycle/employer separation. City Civil Court employer edge missing; Jhargram court authority absent; Formflix role unproven. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 122)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md](SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md) | Sole Senior — takeover and F07 audit | Recovered operating prompt, live branch/PR and Session 120 trail; parsed all 59 authority edges and added a numbered evidence-led disposition matrix. Documentation-only; F07/F03 remain open, no canonical changes or runtime tests. |
