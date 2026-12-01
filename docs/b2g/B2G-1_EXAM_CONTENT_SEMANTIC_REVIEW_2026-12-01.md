@@ -181,3 +181,12 @@ This is a search limitation, not proof that no detailed notice exists. Do not in
 PSC's official syllabus index (https://psc.wb.gov.in/syllabus.jsp) lists “Scheme and Syllabus for Miscellaneous Services Recruitment Examination, 2024 (Advt. No. 13/2024)” uploaded 25-04-2026. Exact PDF URL: https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement. Following the link timed out before PDF bytes were returned. This is a primary-source pointer, not inspected syllabus content. Keep the current undated umbrella `misc-services` row unchanged until the 2024 cycle is explicitly normalised and the PDF is inspected; do not conflate its 19-post 2024 cycle with older Miscellaneous Services cycles.
 
 The visible PSC syllabus index does not list MVI Technical Advt. 18/2024. This is only a bounded index observation; detailed MVI Technical advertisement/scheme remains OPEN and must not be merged with Non-Technical Advt. 17/2024.
+
+
+## Session 95 addendum — Miscellaneous Services 13/2024 scheme PDF inspected
+
+The official PSC syllabus index (https://psc.wb.gov.in/syllabus.jsp) lists Advt. 13/2024 with upload date 25-04-2026. The exact official two-page PDF was successfully opened and inspected in full: https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement.
+
+It establishes Preliminary Objective 200 marks (100 MCQs; General Studies 150 and Arithmetic 50; screening-only, excluded from final merit); Final conventional written 450 marks across English 150, one selected language 150 and General Studies/Arithmetic 150 (100/50); and Personality Test 100 marks. The three final papers are held on the same day. General Studies is broad general knowledge; Arithmetic follows Madhyamik standard. English and selected-language paper topics and Higher Secondary standard are specified in the two-page PDF. Full extraction: docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md.
+
+This closes the PDF retrieval/inspection gap for the 2024 cycle only. Keep Advt. 13/2024 distinct from the existing undated umbrella misc-services row and older cycles. Do not mutate canonical rows or infer that the full 35-exam F03 gate is closed. No canonical changes or runtime tests.
