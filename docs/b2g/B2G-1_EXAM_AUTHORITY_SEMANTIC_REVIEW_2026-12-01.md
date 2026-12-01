@@ -62,7 +62,7 @@ Assessment:
 - The actual recruitment committee is district-level and may vary by district/notice. A single statewide exam row may be the wrong abstraction.
 - Proposed treatment: remove DLSA/WBSLSA from this exam's conducting edges; model P&RD as the issuing/oversight department and district DLSCs as the recruiting committees, with `wbprms-in` represented as an application/notice portal only if the exact workflow confirms it. Consider splitting the record into district/notice recruitment cycles rather than implying one statewide examination.
 
-### 2.3 Power Junior Engineer / Office Executive (`power-je`, `power-oe`)
+### 2.4 Power Junior Engineer / Office Executive (`power-je`, `power-oe`)
 
 Current edges for both records:
 - `wberc-gov-in` — role `conducting`.
@@ -79,7 +79,7 @@ Assessment:
 - WBSEDCL is a valid employer/recruiter for its own JE cycle; the reviewed career page does not establish an Office Executive cycle there.
 - Proposed treatment: remove WBERC from both exam edges; add WBSETCL for the 2026 WBSETCL cycle; retain WBSEDCL only for separately evidenced WBSEDCL cycles. Split the broad combined records by employer/cycle and preserve each notification as the source of truth.
 
-### 2.4 Calcutta High Court recruitment portal edges
+### 2.5 Calcutta High Court recruitment portal edges
 
 Current edges for `hc-clerical`, `hc-groupd`, `hc-ldc` and `hc-steno`:
 - `calcuttahighcourt-gov-in` — role `conducting`.
