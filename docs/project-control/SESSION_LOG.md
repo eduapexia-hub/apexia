@@ -1,3 +1,7 @@
+## Senior Session 141 — B2G-1 post source proposal revalidation (2026-12-01)
+
+Revalidated all 12 exact post source_url proposal rows against issuer sources. DCRT/WBSSC/WBCSC/WBSETCL/WBHIDCO evidence inspected; WBBPE official indexed text confirmed but direct PDF timed out; Upper Primary source is Rules 2025, not a recruitment notice. No canonical data changed. Exact patch and field semantics remain awaiting explicit owner approval. Report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md. B2G-1 remains NOT ACCEPTED / NOT SEALED; F03/F07 and other acceptance gates remain open.
+
 ## Senior Session 140 — owner-run freshness runtime validation (2026-12-01)
 
 Owner fetched exact target commit `f4d16562055e4e34af0650a0fe85818d1fb4a2de` into Git and validated an isolated `git archive` extraction, leaving the original checkout untouched. Four file blob hashes matched; Node v24.22.3; all four `node --check` commands passed; `node app/jobs/_tests/assert-b2g1-freshness.mjs` returned **B2G-1 freshness semantics: PASS**. Freshness runtime evidence gap closed for this exact SHA only. Session 135 validator/parity evidence remains applicable to its unchanged nine-file scope; six warnings remain. No canonical/production/DB/Actions/deployment/billing/secret/merge changes. B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred/open. Report: `docs/project-control/session-reports/SESSION-2026-12-01-140-senior-B2G-1-owner-run-freshness-runtime-validation.md`.
