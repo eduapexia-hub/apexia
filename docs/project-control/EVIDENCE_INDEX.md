@@ -733,3 +733,13 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - PSC KPS 2016 recommendation result, 06-10-2018: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf — expressly says “conducted by erstwhile WBSSC & finalized by WBPSC”.
 - Evidence note: `docs/b2g/B2G-1_F07_KPS_WBSSC_PSC_SUCCESSION_SESSION125_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md`.
 - Distinction: former West Bengal Staff Selection Commission is not the current West Bengal Central School Service Commission. No canonical mutation or runtime validation.
+
+## Session 126 — court and district judiciary authority scope
+
+- Bankura Judgeship Employment Notification 01-2024, 22-05-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/11482 — posts, exam scheme, DRC discretion and District Judge-cum-Chairman signatory.
+- Bankura continuation 01/A-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12568; exam schedule 01/C-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/13395.
+- City Civil Court 2024 notice: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12343; Registrar-issued follow-up: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12397.
+- Dakshin Dinajpur DRC notice: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/16454.
+- High Court Formflix instructions (Notification 6785-RG, 01-08-2024): https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994; admit-card notice 8310-R(R&M), 13-09-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338.
+- Evidence note: `docs/b2g/B2G-1_F07_COURT_DISTRICT_JUDICIARY_AUTHORITY_SCOPE_SESSION126_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md`.
+- Qualification: proves selected cycles/roles; exhaustive district cycle decomposition remains open. No canonical mutation or runtime validation.
