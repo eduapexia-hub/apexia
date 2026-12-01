@@ -16,6 +16,11 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import * as C from "./composites.mjs";
 import { generate as generateFeeds, csvParse } from "./feeds.mjs";
+import {
+  EXAM_AUTHORITY_ROLE_LABELS,
+  isVerifiedCycleAuthority,
+  renderFamilyExamSource,
+} from "./exam-contract.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -32,6 +37,18 @@ const E = rd("public/data/jobs/exams.json");
 const P = rd("public/data/jobs/posts.json");
 const R = rd("public/data/jobs/registers.json");
 const REL = rd("public/data/jobs/relations.json");
+const EXAM_CYCLES = Array.isArray(REL.exam_cycles) ? REL.exam_cycles : [];
+const EXAM_CYCLE_AUTHORITY = Array.isArray(REL.exam_cycle_authority) ? REL.exam_cycle_authority : [];
+const CYCLE_BY_ID = new Map(EXAM_CYCLES.map((cycle) => [cycle.cycle_id, cycle]));
+const VERIFIED_CYCLE_AUTHORITY = EXAM_CYCLE_AUTHORITY.filter((edge) =>
+  isVerifiedCycleAuthority(edge, CYCLE_BY_ID.get(edge.cycle_id))
+);
+const cycleRolesForExam = (slug) => VERIFIED_CYCLE_AUTHORITY.filter((edge) =>
+  CYCLE_BY_ID.get(edge.cycle_id)?.exam_slug === slug
+);
+const cycleRolesForAuthority = (slug) => VERIFIED_CYCLE_AUTHORITY.filter((edge) =>
+  edge.authority_slug === slug
+);
 const NUMS = rd("docs/NUMBERS.json").numbers;
 const num = (id) => {
   const x = NUMS.find((n) => n.id === id);
@@ -90,6 +107,18 @@ dangling("exam_post.exam", REL.exam_post, (r) => examSlugs.has(r.exam_slug));
 dangling("exam_post.post", REL.exam_post, (r) => postSlugs.has(r.post_slug));
 dangling("exam_authority.exam", REL.exam_authority, (r) => examSlugs.has(r.exam_slug));
 dangling("exam_authority.auth", REL.exam_authority, (r) => authSlugs.has(r.authority_slug));
+for (const cycle of EXAM_CYCLES) {
+  if (!cycle.cycle_id || !examSlugs.has(cycle.exam_slug)) fails.push(`exam_cycles: invalid cycle identity or exam endpoint for ${cycle.cycle_id ?? "(missing id)"}`);
+}
+for (const edge of EXAM_CYCLE_AUTHORITY) {
+  const cycle = CYCLE_BY_ID.get(edge.cycle_id);
+  if (!cycle) fails.push(`exam_cycle_authority: unresolved cycle_id ${edge.cycle_id}`);
+  if (!authSlugs.has(edge.authority_slug)) fails.push(`exam_cycle_authority: unresolved authority_slug ${edge.authority_slug}`);
+  if (!EXAM_AUTHORITY_ROLE_LABELS[edge.role]) fails.push(`exam_cycle_authority: unsupported role ${edge.role}`);
+  if (edge.verification_status === "verified" && !isVerifiedCycleAuthority(edge, cycle)) {
+    fails.push(`exam_cycle_authority: verified edge lacks exact primary evidence/scope: ${edge.cycle_id} / ${edge.authority_slug}`);
+  }
+}
 dangling("register_member.reg", REL.register_member, (r) => regKeys.has(r.register_key));
 dangling("register_member.auth", REL.register_member, (r) => authSlugs.has(r.authority_slug));
 dangling("vacancy.auth", REL.vacancy, (r) => !r.authority_slug || authSlugs.has(r.authority_slug));
@@ -141,24 +170,25 @@ const windowState = (v) => {
   return key[C.windowStatus(v, TODAY).label] ?? null;
 };
 
-// Conducting bodies: linked to an examination in the database OR stated as "conducts" in the corpus role.
-// AGENT DECISION AD-P-1 (reversal: use the exam link only, 17 bodies).
-const examLinked = new Set(REL.exam_authority.map((r) => r.authority_slug));
-const roleConducts = new Set(A.filter((a) => a.roles.split(",").map((t) => t.trim()).includes("conducts")).map((a) => a.slug));
-const conductsBasis = (slug) => {
-  const l = examLinked.has(slug), r = roleConducts.has(slug);
-  if (l && r) return "linked to an examination and stated as conducting in the corpus";
-  if (l) return "linked to an examination in the database";
-  if (r) return "stated as conducting in the corpus (no examination in the database links to it)";
-  return null;
-};
-const conducts = A.filter((a) => examLinked.has(a.slug) || roleConducts.has(a.slug)).sort(byName);
-const publishesOnly = A.filter((a) => !(examLinked.has(a.slug) || roleConducts.has(a.slug))).sort(byName);
-eq("conducts + publishes-only", conducts.length + publishesOnly.length, A.length);
-eq("authorities.conducts (NUMBERS)", conducts.length, num("authorities.conducts"));
-eq("authorities.publishes_only (NUMBERS)", publishesOnly.length, num("authorities.publishes_only"));
+// Only exact, first-party, cycle-scoped exam_conducting_body edges count as verified conductors.
+// The legacy v1 graph and corpus role strings remain compatibility-only, not public role proof.
+const verifiedConductorSlugs = new Set(VERIFIED_CYCLE_AUTHORITY
+  .filter((edge) => edge.role === "exam_conducting_body")
+  .map((edge) => edge.authority_slug));
+const conductsBasis = (slug) => verifiedConductorSlugs.has(slug)
+  ? "supported by an exact first-party, cycle-scoped relationship"
+  : null;
+const conducts = A.filter((a) => verifiedConductorSlugs.has(a.slug)).sort(byName);
+const otherAuthorities = A.filter((a) => !verifiedConductorSlugs.has(a.slug)).sort(byName);
+eq("conducts + other authorities", conducts.length + otherAuthorities.length, A.length);
 
-const ROLE_LABEL = { notices: "Publishes notices", employer: "Employer", conducts: "Conducts exams", apply: "Takes applications", master: "Master (corpus role)" };
+const ROLE_LABEL = {
+  notices: "Publishes notices",
+  employer: "Employer",
+  conducts: "Corpus role: conducts (not cycle-verified)",
+  apply: "Takes applications",
+  master: "Master (corpus role)",
+};
 // legacy = a retired domain (Blueprint: "6 retired domains"; F2 task 3 badge "Retired domain").
 const STATUS_LABEL = { active: "Active", declared: "Declared", legacy: "Retired domain", "merger-pending": "Merger pending" };
 const categories = [...new Set(A.map((a) => a.category))].sort((x, y) => x.localeCompare(y, "en"));
@@ -346,23 +376,23 @@ ${openWindows.length ? `<ul class="jb-list">${openWindows.map((v) => {
 });
 
 // ---------------------------------------------------------------- SITES
-const conductsBasisNote = `Bodies are listed as conducting exams when the database links them to an examination, or when the corpus states that role. The basis is shown on each body's page.`;
+const conductsBasisNote = `Only an exact, first-party, cycle-scoped exam_conducting_body relationship is counted as verified conduct. Legacy exam links and corpus role strings are retained for compatibility but are not proof of a conducting role.`;
 layout({
   file: "sites/index.html",
   title: "Job websites",
-  desc: `All ${A.length} West Bengal job websites and bodies in the Jobs database, with ${conducts.length} that conduct examinations.`,
+  desc: `All ${A.length} West Bengal job websites and bodies in the Jobs database, with ${conducts.length} verified cycle-scoped exam-conducting relationships.`,
   h1: "Job websites",
   crumbs: [["/jobs/sites/", "Job websites"]],
   current: "/jobs/sites/",
   enh: true,
-  lead: `${A.length} bodies in total. <a href="#conducts">${conducts.length} conduct examinations</a>; <a href="#publishes">${publishesOnly.length} publish jobs and do not conduct examinations</a>.`,
+  lead: `${A.length} bodies in total. <a href="#conducts">${conducts.length} have verified cycle-scoped exam-conducting evidence</a>; <a href="#publishes">${otherAuthorities.length} have no verified exam-conducting relationship recorded</a>.`,
   body: `
-${C.switcher({ current: "", items: [{ href: "#conducts", label: `Conduct exams (${conducts.length})` }, { href: "#publishes", label: `Do not conduct (${publishesOnly.length})` }, { href: "#categories", label: "Categories" }] })}
+${C.switcher({ current: "", items: [{ href: "#conducts", label: `Conduct exams (${conducts.length})` }, { href: "#publishes", label: `No verified conductor link (${otherAuthorities.length})` }, { href: "#categories", label: "Categories" }] })}
 ${C.scamShieldLine()}
 <div class="jb-note"><p>${esc(conductsBasisNote)}</p></div>
 <h2 id="conducts">Bodies that conduct exams (${conducts.length})</h2>
 ${letterGroups(conducts, "c-")}
-${C.folder({ id: "publishes", title: "Job websites that do not conduct exams", count: publishesOnly.length, body: letterGroups(publishesOnly, "p-") })}
+${C.folder({ id: "publishes", title: "Other job websites and bodies (no verified conducting link recorded)", count: otherAuthorities.length, body: letterGroups(otherAuthorities, "p-") })}
 <h2 id="categories">By category</h2>
 <ul class="jb-chips">${categories.map((c) => `<li><a class="chip" href="/jobs/category/${catSlug.get(c)}/">${esc(c)} (${A.filter((a) => a.category === c).length})</a></li>`).join("")}</ul>
 `,
@@ -394,11 +424,11 @@ for (const c of categories) {
 layout({
   file: "sites/conducts/index.html",
   title: "Bodies that conduct exams",
-  desc: `${conducts.length} bodies in the Jobs database that conduct examinations.`,
+  desc: `${conducts.length} bodies have an exact, verified cycle-scoped exam-conducting relationship recorded.`,
   h1: "Bodies that conduct exams",
   crumbs: [["/jobs/sites/", "Job websites"], ["/jobs/sites/conducts/", "Conduct exams"]],
   current: "/jobs/sites/",
-  lead: `${conducts.length} bodies. The full list, with the letter index, is on <a href="/jobs/sites/#conducts">the job websites page</a>.`,
+  lead: `${conducts.length} verified bodies. The list remains empty until exact cycle-scoped first-party evidence is recorded.`,
   body: `<div class="jb-note"><p>${esc(conductsBasisNote)}</p></div>${letterGroups(conducts, "c-")}`,
 });
 
@@ -406,7 +436,8 @@ layout({
 const contactState = new Map(REL.authority_contact.map((r) => [r.slug, r.contact_state]));
 for (const a of A) {
   const regs = REL.register_member.filter((m) => m.authority_slug === a.slug).map((m) => regBy.get(m.register_key).title);
-  const exams = REL.exam_authority.filter((r) => r.authority_slug === a.slug).map((r) => examBy.get(r.exam_slug)).sort(byName);
+  const legacyExamAssociations = REL.exam_authority.filter((r) => r.authority_slug === a.slug).map((r) => examBy.get(r.exam_slug)).sort(byName);
+  const verifiedCycleRoles = cycleRolesForAuthority(a.slug);
   const posts = REL.authority_post.filter((r) => r.authority_slug === a.slug).map((r) => postBy.get(r.post_slug)).sort(byName);
   const vacs = REL.vacancy.filter((v) => v.authority_slug === a.slug);
   const origin = a.origin === "corpus" ? "Named in the corpus"
@@ -429,7 +460,8 @@ ${site}
   ${basis ? `<dt>Conducts exams</dt><dd>Yes: ${esc(basis)}</dd>` : ""}
 </dl>
 ${C.contactBlock({ state: contactState.get(a.slug), phone: a.phone, email: a.email, address: a.address, source: a.contact_source, name: a.name })}
-${exams.length ? `<h2>Examinations run (${exams.length})</h2><ul class="jb-list">${exams.map((e) => `<li class="jb-row">${examLink(e.slug)}</li>`).join("")}</ul>` : ""}
+${verifiedCycleRoles.length ? `<h2>Verified cycle-scoped roles (${verifiedCycleRoles.length})</h2><ul class="jb-list">${verifiedCycleRoles.map((edge) => { const cycle = CYCLE_BY_ID.get(edge.cycle_id); return `<li class="jb-row">${examLink(cycle.exam_slug)} — ${esc(cycle.cycle_label)} — ${esc(EXAM_AUTHORITY_ROLE_LABELS[edge.role])} ${officialLink(edge.source_url, "Evidence source")}</li>`; }).join("")}</ul>` : ""}
+${legacyExamAssociations.length ? `<h2>Legacy exam associations — role not verified (${legacyExamAssociations.length})</h2><p class="jb-sub">These older links are retained for compatibility. They do not establish that this body conducted or recruited for each examination.</p><ul class="jb-list">${legacyExamAssociations.map((e) => `<li class="jb-row">${examLink(e.slug)}</li>`).join("")}</ul>` : ""}
 ${regs.length ? `<h2>Registers</h2><ul class="jb-list">${regs.map((t) => `<li class="jb-row">${esc(t)}</li>`).join("")}</ul>` : ""}
 ${vacs.length ? `<h2>Notices and windows (${vacs.length})</h2>${vacs.map((v) => vacCard(v)).join("")}` : ""}
 <h2>Posts linked in the database (${posts.length})</h2>
@@ -454,7 +486,8 @@ function vacCard(v) {
 }
 
 // ---------------------------------------------------------------- EXAMS
-const examConductors = (slug) => REL.exam_authority.filter((r) => r.exam_slug === slug).map((r) => authBy.get(r.authority_slug)).sort(byName);
+const examConductors = (slug) => [...new Set(cycleRolesForExam(slug).filter((edge) => edge.role === "exam_conducting_body").map((edge) => edge.authority_slug))]
+  .map((authoritySlug) => authBy.get(authoritySlug)).filter(Boolean).sort(byName);
 function examLetterGroups(list, idPrefix) {
   const groups = new Map();
   for (const e of list) { const L = letterOf(e.name); if (!groups.has(L)) groups.set(L, []); groups.get(L).push(e); }
@@ -476,6 +509,8 @@ layout({
 });
 for (const e of E) {
   const conductors = examConductors(e.slug);
+  const cycleRoles = cycleRolesForExam(e.slug);
+  const legacyAssociations = REL.exam_authority.filter((edge) => edge.exam_slug === e.slug);
   const posts = examPosts(e.slug);
   const stages = e.stages.split(" | "), subjects = e.subjects.split(" | "), covered = e.posts_covered.split(" | ");
   const aligned = stages.length === subjects.length && subjects.length === covered.length;
@@ -488,11 +523,12 @@ for (const e of E) {
     : `<section class="jb-note"><p class="jb-sub">The stages, subjects and posts for this examination have different row counts in the corpus, so they are shown exactly as stated.</p>
         <dl class="jb-facts"><dt>Stages</dt><dd>${esc(e.stages)}</dd><dt>Subjects</dt><dd>${esc(e.subjects)}</dd><dt>Posts covered</dt><dd>${esc(e.posts_covered)}</dd></dl></section>`;
   const body = `
-<h2>Run by</h2>
-<ul class="jb-list">${conductors.map((a) => `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(a.slug)}/">${esc(a.name)}</a> ${a.source_url ? officialLink(a.source_url, "Official site") : `<span class="jb-sub">official site not provided</span>`}</li>`).join("") || `<li class="jb-empty">No body is linked in the database.</li>`}</ul>
+<h2>Verified cycle-scoped authority roles</h2>
+${cycleRoles.length ? `<ul class="jb-list">${cycleRoles.map((edge) => { const cycle = CYCLE_BY_ID.get(edge.cycle_id); const authority = authBy.get(edge.authority_slug); return `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(authority.slug)}/">${esc(authority.name)}</a> — ${esc(EXAM_AUTHORITY_ROLE_LABELS[edge.role])} — ${esc(cycle.cycle_label)} ${officialLink(edge.source_url, "Evidence source")}</li>`; }).join("")}</ul>` : `<p class="jb-empty">No verified cycle-scoped authority role is recorded for this examination.</p>`}
+${legacyAssociations.length ? `<h2>Legacy authority associations — role not verified</h2><p class="jb-sub">These compatibility links do not establish that each listed organisation conducted or recruited for this examination.</p><ul class="jb-list">${legacyAssociations.map((edge) => { const authority = authBy.get(edge.authority_slug); return `<li class="jb-row">${authLink(authority.slug, authority.name)}</li>`; }).join("")}</ul>` : ""}
 <h2>Stages, subjects and posts</h2>
 ${variants}
-<p class="jb-sub">The database holds no official link for the examination itself. The official site of the body that runs it is linked above.</p>
+${renderFamilyExamSource(e.source_url, officialLink)}
 <h2>Eligibility and preparation</h2>
 <p>${LIFE_LINK(e.slug, e.name)}. The Life Engine works out eligibility from the official rules recorded for the current recruitment cycle, using only the profile you keep on this device.</p>
 <h2>Recruitment notices and application windows</h2>
@@ -503,7 +539,7 @@ ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a 
   layout({
     file: `exam/${e.slug}/index.html`,
     title: e.name,
-    desc: `${e.name}: the bodies that run it, its stages and subjects as stated in the corpus, and linked posts.`,
+    desc: `${e.name}: verified cycle-scoped authority roles, stages and subjects as stated in the corpus, and linked posts.`,
     h1: e.name,
     crumbs: [["/jobs/exams/", "Examinations"], [`/jobs/exam/${e.slug}/`, e.name]],
     current: "/jobs/exams/",
