@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 89)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-89-senior-B2G-1-official-notice-and-MVI-followup.md](SESSION-2026-12-01-89-senior-B2G-1-official-notice-and-MVI-followup.md) | Senior — official notice recovery and MVI source follow-up | Recovered official original Purulia Memo 990 PDF and confirmed application/registration dates; separate corrigendum attachment still not retrieved, so F16 remains open. Reconfirmed MVI Technical vs Non-Technical cycles; detailed Technical scheme remains unavailable. PR #15 independently verified open/draft/unmerged. Docs-only; no canonical changes or runtime rerun. |
+
 ## New report — 2026-12-01 (Session 88)
 
 | Report | Agent / task | Summary |
