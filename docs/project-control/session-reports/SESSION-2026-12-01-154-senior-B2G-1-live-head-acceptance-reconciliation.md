@@ -37,7 +37,7 @@ No workflow was triggered, no Cloudflare configuration changed, and no deploymen
 
 ## 4. Remaining acceptance blockers — unchanged, not waived
 
-1. Six validator warnings: (a) UDMA denominator/operational-status scope and canonical evidence pointer gap; (b) six PSC exam semantic dispositions; (c) 59 legacy exam-authority associations remain compatibility-only and zero verified cycle-role edges; (d) 35/35 exam family source URLs null; (e) 336/348 post source URLs null with remaining ledger statuses (12 exact verified, eight review-required, one candidate-only, six internal-untraced with no external source record); (f) zero vacancy_post edges.
+1. Six validator warnings: (a) UDMA source qualification limits denominator/currentness claims; 13/13 canonical evidence pointers are present; (b) six PSC exam semantic dispositions; (c) 59 legacy exam-authority associations remain compatibility-only and zero verified cycle-role edges; (d) 35/35 exam family source URLs null; (e) 336/348 post source URLs null with remaining ledger statuses (12 exact verified, eight review-required, one candidate-only, six internal-untraced with no external source record); (f) zero vacancy_post edges.
 2. 238 post_department relationships remain unreconciled and withheld; do not publish or infer them.
 3. Vacancy/post candidate joins, two unreadable official attachments and department-context conflicts remain unresolved; no fuzzy title matching.
 4. Snapshot provenance/atomicity is unproven: relations export date and NUMBERS generation timestamp differ; no shared immutable manifest or complete reproducible snapshot generator was established.
@@ -70,3 +70,10 @@ No canonical JSON/CSV or application code changed in this session. No production
 5. Obtain genuine independent review, then present the complete gate matrix for explicit owner acceptance. Do not seal or start B2G-2 before acceptance.
 
 **Report commit SHA:** to be verified after creation. Subsequent archive-index commit is recorded by the final GitHub head check.
+
+
+## Session 154 follow-on — WB-DA validator warning correction (2026-12-01)
+
+A targeted review found that all 13 research-added WB-DA canonical evidence_url pointers are populated. The validator warning remains only because the official UDMA source qualification is present: the table enumerates 21 names, nearby narrative wording may imply 22 including KMDA, the source footer is dated 2025-10-10, and the source does not prove current operational status or statewide completeness. The previous warning text misleadingly suggested that 0/13 pointers were populated.
+
+The validator output was corrected in app/jobs/_tests/assert-b2g1-data-foundation.mjs at candidate 58a2eaf439ae357683350ba45bae23c3ee7c91ec to report missing pointers separately from source qualification. The warning remains open; no warning was waived and no canonical data changed. Exact-SHA syntax, full-validator, CSV and isolated-build revalidation is required for this new candidate. Session 153 PASS at 05658d01 is prior-candidate evidence only.
