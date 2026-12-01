@@ -34,11 +34,11 @@ The command is standalone and is deliberately not wired into `npm run build` or 
 
 Session 76's initial validator run returned BLOCKED (8 passed, 4 warnings, 16 failures), but Session 77's read-only source audit established that two header failures were false positives: authorities and posts CSVs are declared projections, not full JSON mirrors. It also established that all 41 raw exam differences are exactly the legacy `cell()` newline-to-` | ` serialization, already present in the initial M1b export. At SHA `d8cad70001b9a48d4de221022497d0d78c292a06`, all five static CSV datasets match their declared projections/legacy cell() serialization with zero residual differences, and vacancies.csv matches the pure feeds.mjs projection byte-for-byte. The validator has been extended to cover all six downloadable CSVs (five static projections plus vacancies.csv pure-builder byte parity); its corrected runtime execution is now recorded in Session 79. The four runtime warnings and other acceptance gaps remain open; a validator PASS alone does not accept B2G-1. See Session 78 report.
 
-The enhanced validator reports missing first-party exam/post source URLs, the 13 WB-DA research-added members without evidence URLs, and absent vacancy-post links as warnings. WB-DA `total`/`named` meaning is now reconciled with the historical eight-name source list, but the 13 added member identities remain unverified. These warnings remain B2G-1 acceptance issues.
+The enhanced validator reports missing first-party exam/post source URLs, the 13 WB-DA research-added members without evidence URLs, and absent vacancy-post links as warnings. WB-DA `total`/`named` meaning is reconciled with the historical eight-name source list, and all 21 member identities match the official UDMA list capture. The page's narrative count wording is ambiguous, and 13 canonical relation evidence_url fields remain null; these are still qualifications for acceptance.
 
 ## Safety / interpretation
 
-- The validator never edits canonical JSON/CSV or generated pages.
+- The validator never edits canonical JSON/CSV or generated pages. It also checks the checked-in official UDMA WB-DA source extraction; it does not fetch the live web.
 - Do not run `app/jobs/_gen/feeds.mjs` or the full build as a substitute for this read-only check; feed generation writes outputs.
 - Do not update exam CSV from JSON, rewrite canonical strings, publish departments, create vacancy-post edges or alter trust labels as part of validator work.
 - The validator checks ordered projection headers and legacy cell() output; it does not claim CSV is lossless or a complete mirror of every JSON field. Vacancies CSV is compared with a pure in-memory builder; the file-writing `generate()` entry point is never called.
