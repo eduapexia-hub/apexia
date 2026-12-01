@@ -1,3 +1,12 @@
+## Session 93 additional F03 investigation — ICDS Supervisor 2019
+
+PSC first-party records were opened and inspected:
+- Important Announcement No. 95 P.S.C./Con., 12-04-2023: https://psc.wb.gov.in/Download?param1=An_20230413121946_AnnICDSAWW.pdf&param2=advertisement
+- Schedule of Viva-Voce Test, 03-03-2023: https://psc.wb.gov.in/Download?param1=20230303124048_SCHEDULE.pdf&param2=advertisement
+- Notice A-108-P.S.C.(A), 21-08-2024: https://psc.wb.gov.in/Download?param1=An_20240821144114_ICDS_19.pdf&param2=advertisement
+
+They establish ICDS Supervisor (Female Only) Examination (for AWWs/CWs), 2019 / Advt. 08/2019 and Written Examination -> Viva-Voce. The generic Preliminary/Mains stages in the current exam row are unsupported. Subject/syllabus remains open pending the original detailed notification. Exact evidence: docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md. F03 ICDS title/scope/stage evidence resolved; no canonical row or runtime changes.
+
 ## Session 93 additional F03 investigation — Forest Service 2018
 
 After the KPS evidence work, a separate first-party source recovery was completed for the flagged forest-service row. PSC detailed Advertisement 14/2018 was opened and inspected:
