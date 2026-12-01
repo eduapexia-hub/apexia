@@ -1,0 +1,120 @@
+# B2G-1 — Exam content and cycle semantic review
+
+**Audit date:** 2026-12-01  
+**Scope:** Targeted primary-source review of the 12 PSC-linked exam records among the 35 current exam rows. This is a partial review, not a claim that all 35 exams are source-verified.  
+**Disposition:** Evidence-backed discrepancies are recorded; no canonical `exams.json`, `relations.json` or CSV data was changed.
+
+## 1. High-confidence content/cycle issues
+
+### 1.1 `sae-psc` — title and subjects do not match the official examination
+
+Current row:
+- Name: `Sub-Assistant Engineer Examination`.
+- Posts covered: `Junior Engineer (Civil, Mech, Elec)`.
+- Subjects: `Core Engineering Discipline, General Knowledge, English`.
+
+First-party PSC evidence:
+- Official Advertisement No. 09/2022 is titled **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022** and recruits Junior Engineers in the West Bengal Sub-ordinate Service of Engineers: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement.
+- The official scheme states a 200-mark, two-hour written examination consisting of one paper covering Engineering subjects only, followed by a 100-mark interview: https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement.
+- The official PSC syllabus page lists Advt. 09/2022 under the Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination: https://psc.wb.gov.in/syllabus.jsp.
+
+Assessment:
+- The current title `Sub-Assistant Engineer` is not the official title of the cycle described by its own `posts_covered` value.
+- General Knowledge and English are not part of the official written scheme for Advt. 09/2022.
+- Proposed treatment: rename the cycle to the exact official Junior Engineers title, remove unsupported GK/English subjects, and retain branch-specific engineering syllabi. Do not change the canonical row until owner approval.
+
+### 1.2 `mvi` — 2019 Non-Technical and 2024 Technical cycles are conflated
+
+Current row:
+- Name: `Motor Vehicles Inspector Examination`.
+- Posts covered: `MVI (Technical & Non-Technical)`.
+- Subjects combine Non-Tech GS/Arithmetic with Technical Automobile/Mechanical Engineering.
+
+First-party PSC evidence:
+- PSC's 2019 syllabus/notice is specifically for **Motor Vehicles Inspector (Non-Technical)**, Advt. 32/2019: https://psc.wb.gov.in/Download?param1=An_20200911142417_32_2019syllabus.pdf&param2=advertisement.
+- PSC's notification archive separately records recruitment to **Motor Vehicle Inspector (Technical)**, Advt. 18/2024, under the Transport Department: https://psc.wb.gov.in/notification_announcement.jsp.
+- PSC's 2019/2023 notice history also labels the earlier post specifically as Motor Vehicles Inspector (Non-Technical): https://psc.wb.gov.in/notification_announcement.jsp.
+
+Assessment:
+- Both streams exist, but they are different cycles and qualification/syllabus tracks.
+- Proposed treatment: split into cycle-specific exam records for 2019 Non-Technical and 2024 Technical; do not store them as two subject variants of one generic exam record.
+
+### 1.3 `icds-supervisor` — female-only, AWW/CW scope is missing
+
+Current row:
+- Name: `ICDS Supervisor Examination`.
+- Stages: generic Prelims → Mains → Interview variants.
+- Posts covered: generic ICDS Supervisor.
+
+First-party PSC evidence:
+- PSC identifies the cycle as **ICDS Supervisor (Female Only) Recruitment Examination, 2019**, Advt. 08/2019: https://psc.wb.gov.in/Download?param1=An_20240212172012_notice%281%29.pdf&param2=advertisement.
+- The official PSC record explicitly names the examination as “ICDS Supervisor (Female only) Examination (for AWWs/CWs), 2019” under Notification 1128-SW/O/3E-16/15: https://psc.wb.gov.in/Download?param1=An_20231228153933_CorriICDS281223.pdf&param2=advertisement.
+- PSC's final recommendation also identifies the post as Female Only and for AWWs/CWs: https://psc.wb.gov.in/Download?param1=20240412162452_ICDSpromo2.pdf&param2=advertisement.
+
+Assessment:
+- The current generic name omits a material eligibility/scope restriction.
+- The official evidence located describes a female-only selection for Anganwadi Workers/Case Workers; the current generic prelims/mains sequence is not established by the sources reviewed, which refer to written examination and viva-voce.
+- Proposed treatment: scope the record to the 2019 Female Only AWW/CW examination and verify exact written/viva stages against the original notification before retaining a prelims/mains sequence.
+
+### 1.4 `kps` — authority succession and written scheme are misrepresented
+
+Current row:
+- Name: `Krishi Prayukti Sahayak (KPS)`.
+- Current exam-authority edges point to PSC and a legacy PSC application domain; no WBSSC edge.
+- Subjects contain two variants, including “Agriculture Science” in one and no précis-writing paper.
+
+First-party evidence:
+- West Bengal Administrative Tribunal judgment O.A. 536/2018 records that the original Advertisement 04/WBSSC/2016 was issued by West Bengal Staff Selection Commission; written examination was 150 marks, Part I 120 marks (MCQ with negative marking) and Part II 30 marks (a précis from an English passage); the written exam was held 18-12-2016. The judgment records that after WBSSC was repealed, PSC West Bengal took charge in 2018: https://www.wbat.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf (lines 90–136).
+- PSC's official final result explicitly says the KPS Recruitment Examination 2016 was “conducted by erstwhile WBSSC & finalized by WBPSC”: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf.
+
+Assessment:
+- A single `conducting` edge to PSC loses the original WBSSC role and the later PSC succession/finalisation.
+- Current subject strings omit the 30-mark précis paper; the “Agriculture Science” variant is not supported by the judgment/result sources reviewed and must be verified against the original 2016 notice.
+- Proposed treatment: add WBSSC as original recruiting/conducting body and PSC as successor/finalising authority using cycle-scoped roles; preserve the two-part written scheme and interview. Do not bulk-change the canonical edge before role vocabulary and owner approval.
+
+### 1.5 `misc-services` — 2024 post coverage is materially incomplete
+
+Current row:
+- `posts_covered` contains two partial variants (seven posts and three posts).
+- Stages currently indicate Preliminary → Mains → Interview.
+
+First-party PSC evidence:
+- The detailed Advertisement 13/2024 lists 19 post categories, including Assistant Child Development Project Officer, Disaster Management Officer/Block Disaster Management Officer, Block/Municipal/Borough Youth Officer, Block Welfare Officer/Welfare Officer, Inspector BCW, Assistant Agricultural Marketing Officer, Assistant Programme Officer, Controller/Assistant Controller of Correctional Services, Inspector of Agricultural Income Tax, Consumer Welfare Officer, Savings Development Officer, Subordinate Labour Service posts, Auditor of Co-operative Societies, Assistant Auditor Board of Revenue, Extension/Lady Extension Officer Mass Education Extension, Investigating Inspector and Revenue Inspector: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement.
+- The same detailed advertisement defines three stages: Preliminary Objective, Final Conventional Written Examination and Personality Test.
+
+Assessment:
+- The current stage sequence is broadly aligned, but the current post list is not a complete representation of the 2024 detailed advertisement.
+- The row may also carry older 2018/2019 post lists. Preserve cycle-specific post coverage rather than merging historical cycles into the 2024 record.
+
+### 1.6 `forest-service` — combined service title is incomplete
+
+Current row:
+- Name: `West Bengal Forest Service Examination`.
+- Posts covered: `Forest Ranger, Deputy Conservator`.
+
+First-party PSC evidence:
+- PSC's recommendation page identifies the 2018 examination as **West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service Examination, 2018**, Advt. 14/2018: https://psc.wb.gov.in/recommendation.jsp.
+- PSC's interview schedule page uses the same combined title: https://psc.wb.gov.in/Interview_PT.jsp.
+
+Assessment:
+- The current title omits the Sub-Ordinate Forest Service component.
+- The `Deputy Conservator` post coverage needs verification against the original 14/2018 advertisement; do not assume it is a direct-entry post from the current title.
+- Proposed treatment: use the exact combined cycle title and verify post coverage from the advertisement before canonical edit.
+
+## 2. Records with useful primary-source confirmation
+
+- `food-si`: PSC Advt. 04/2023 for the 2022 Food SI examination specifies one written paper of General Studies and Arithmetic (50 marks each), followed by a 20-mark Personality Test. The current GS/Arithmetic subjects are supported; do not add English: https://www.psc.wb.gov.in/Download?param1=An_20230822152428_Advt4-2023SIfood.pdf&param2=advertisement.
+- `clerkship`: official PSC syllabus/announcement sources support the Part-I, Part-II and computer typing test structure for Clerkship 2023.
+- `fire-operator`: official PSC sources show written examination, PMT/endurance testing and interview/personality-test stages for Advt. 15/2018.
+- `judicial-service`, `wbcs` and `audit-accounts`: PSC has cycle-specific 2023/2024 or 2022 schemes and announcements; keep each cycle distinct and link the matching scheme rather than merging versions.
+
+## 3. Disposition and required actions
+
+1. Treat `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services` and `forest-service` as **REVIEW REQUIRED / NOT READY FOR CANONICAL PUBLICATION**.
+2. Add a cycle dimension (advertisement number/year) to the exam model, or split records by cycle where stages, subjects, posts or authority roles differ.
+3. Add source URLs at the exam-cycle level, not only authority homepages.
+4. Resolve the KPS WBSSC→PSC succession with separate original-conductor and finalising-authority roles.
+5. Correct the exact title/scope/subjects/post coverage only after owner approval and preserve the historical source evidence.
+6. Extend semantic validation to detect known cycle/content mismatches after the approved patch.
+
+This is a targeted review of PSC-linked records only; the remaining PSC and non-PSC exam records still require source verification. No canonical exam, authority, relation or CSV data was edited.
