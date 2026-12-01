@@ -120,3 +120,11 @@ WBBPE's official Primary TET-2022 guide establishes a 150-mark/150-minute eligib
 ## Session 106 — Excise Constable and Warder cycle evidence (2026-12-01)
 
 Official WBPRB schemes now establish the exact 2019 Excise Constable preliminary/final written split, qualifying PMT/PET, 10-mark interview and final-merit basis, and the 2023 Warder/Female Warder 90-mark written scheme, qualifying PMT/PET and 10-mark interview. Current rows are broadly aligned but require cycle-aware detail and source linkage. No canonical changes; full 35-exam review, contract/consumer approval and remaining acceptance gates remain open. See Session 106 report.
+
+
+## Session 107 — Panchayat / co-operative / municipal semantic gaps (2026-12-01)
+
+- `gp-ps`: DLSC district/drive and post-specific route verified; one Secretary (GP) 2024–25 scheme is not a universal syllabus. Per-post/per-district cycle mapping remains open.
+- `coop-bank`: statutory rules demonstrate multiple recruitment pathways and society-specific methods; generic single-exam/syllabus abstraction is invalid without employer/post/cycle identity.
+- `municipal-mazdoor`: 2020 notice copy confirms written + personality + qualifying field test and explicitly defers syllabus to later notice; 2025 original scheme remains unverified.
+- These evidence subtasks narrow F03/F07 but do not close either. No canonical changes; all acceptance gates remain.
