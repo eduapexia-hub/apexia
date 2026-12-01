@@ -1,3 +1,13 @@
+## Session 89 — official notice and MVI source follow-up (2026-12-01)
+
+| Source | Evidence captured | Limitation |
+|---|---|---|
+| West Bengal Health & Family Welfare Department, original Memo CMOH/Samiti/990 PDF: https://hr.wbhealth.gov.in/Files/Recruitment%20Notice%20AYUSH%201%202026.pdf | Original memo dated 02-11-2026; applications 05-11-2026–19-11-2026; registration deadline 18-11-2026; BHMS qualification vs BAMS selection-score wording inconsistency. | Does not itself contain the later corrigendum. |
+| Purulia District official recruitment index: https://purulia.gov.in/notice_category/recruitment/ | Continues to list Memo 990 dates and a separate CORRIGENDUM ORDER attachment; Memo 1039 is a distinct notice. | Actual linked corrigendum PDF still not retrieved; no conclusion about amendment contents. |
+| Secondary Memo 1018 references | Discovery lead that corrigendum dated 06-11-2026 corrects BAMS to BHMS. | Secondary-only; do not treat as primary evidence or canonical approval. |
+| PSC official indicative MVI Technical Advt. 18/2024 and 2025 calendar | Confirms Technical and Non-Technical are separate cycles. | Detailed Technical eligibility/scheme still not recovered. |
+| Session 89 report | Captures source recovery, limitations, PR status and next actions. | No runtime or canonical-data changes.
+
 ## Session 88 — new primary-source evidence (2026-12-01)
 
 | Source | Evidence captured | Limitation |
