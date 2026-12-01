@@ -1,3 +1,9 @@
+## Session 109 — F03 municipal FSO and Mazdoor provenance gaps
+
+- `municipal-fso`: WBMSC Advt. 3/2022 issuer-authored signed copy inspected via third-party mirror. KMC FSO cycle, written 300 + Personality Test 60, negative marking and detailed GS/Food Science syllabus contradict the generic canonical row/post label. Candidate patch is documentation-only. **Blocker:** recover original first-party WBMSC/application-archive PDF and decide cycle-aware identity/consumer representation before canonical edit; do not assign mirror URL as canonical source_url.
+- `municipal-mazdoor`: first page of Advt. 04/2025 found; 675 KMC posts and basic eligibility confirmed, but no selection/syllabus pages. Keep distinct from Advt. 11/2020; 2025 scheme unresolved.
+- F03 remains HIGH / OPEN; no canonical changes or runtime tests.
+
 ## Session 93 — F03 ICDS Supervisor 2019 source update
 
 - **F03 ICDS title/scope/stages RESOLVED:** PSC first-party records identify the 2019 Female Only AWW/CW examination and explicitly show Written Examination results leading to Viva-Voce. Generic Preliminary/Mains sequence is unsupported. Subject/syllabus remains OPEN pending original detailed notice. Evidence: docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md.
