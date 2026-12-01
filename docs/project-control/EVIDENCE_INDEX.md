@@ -761,3 +761,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - HMO/Physio original advertisement links from archive returned 404; no selection scheme inferred.
 - Evidence note: `docs/b2g/B2G-1_F07_WBHRB_DOMAIN_AND_CYCLE_SCOPE_SESSION128_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md`.
 - Qualification: current host supported; alternate domains historically unresolved; no canonical mutation or runtime validation.
+
+## Session 129 — WBBPE domain and portal
+
+- WBBPE Notice 1082/WBBPE/2025, 23-05-2025: https://wbbpe.wb.gov.in/file/Notice_change_website_23052025.pdf — discontinues wbbpe.org and wbbprimaryeducation.org from 26-05-2025; replacement wbbpe.wb.gov.in.
+- Current official WBBPE site: https://wbbpe.wb.gov.in/.
+- WBBPE Notification 121/WBBPE/2026, 19-01-2026: https://wbbpe.wb.gov.in/file/6663e309-f2ff-4347-af91-b4b537c57f9e.pdf — Primary Teacher Recruitment 2025 call-letter portal wbbpeonline.com/dashboard.
+- Disputed host: https://wbbeprimary.org/ — Board-branded archive observed, but no first-party WBBPE link/redirect recovered; retain unverified.
+- Evidence note: `docs/b2g/B2G-1_F07_WBBPE_DOMAIN_AND_PORTAL_SCOPE_SESSION129_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-129-senior-B2G-1-F07-WBBPE-domain-portal-audit.md`.
+- Qualification: WBBPE 2025 recruitment portal is distinct from TET 2022; no canonical mutation or runtime validation.
