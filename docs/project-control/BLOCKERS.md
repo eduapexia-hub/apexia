@@ -1,3 +1,10 @@
+## Session 80 addendum — vacancy/post and status issues (2026-12-01)
+
+- F05 remains OPEN: 0 canonical vacancy_post edges. 12 candidate edges/7 new post identities documented, but none applied; vac-003 and vac-005 remain unresolved due unreadable official attachments.
+- F04/F10 remain OPEN: staff-nurse and additional-inspector-bcw-td have apparent department-context conflicts; hidden post_department contains 238 DB edges and public export contains 0.
+- F16 MEDIUM / OPEN: vac-007 public_state was stale at snapshot export date 2026-11-22; vac-006 is now expired as of 2026-12-01 although state=open was valid at export.
+- Do not patch canonical posts, relations or notice state until role/department semantics and owner approval are resolved.
+
 ## Senior Session 80 — B2G-1 open-item disposition (2026-12-01)
 
 - **Runtime:** Session 79 corrected validator PASS applies to prior version; Session 80 enhanced validator and F15 exporter need owner-run Termux check.
