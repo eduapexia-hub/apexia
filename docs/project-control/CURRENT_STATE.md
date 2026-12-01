@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — vacancy/post evidence and status freshness (2026-12-01)
+
+Official-source review of all seven notices produced 12 candidate vacancy_post edges across five vacancies and seven candidate new post identities; none applied. vac-003 attachment and original vac-005 Memo 5863 attachment remain unreadable. Two existing post department assignments conflict with specific official notice contexts: staff-nurse→UDMA vs Health recruitment; additional-inspector-bcw-td→ARD vs BCW & TD. Hidden post_department has 238 DB rows / 0 public rows. F16 MEDIUM / OPEN: vac-007 public_state was already stale at exported_on 2026-11-22; vac-006 became expired by audit date 2026-12-01. Enhanced validator now checks stale state at export date. See `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
+
 ## Senior Session 80 — B2G-1 lineage and authority semantic audit (2026-12-01)
 
 B2G-1 remains IN_PROGRESS / NOT ACCEPTED. Session 79's owner-run corrected validator remains a valid PASS for its version (14 checks, 4 warnings, 0 failures, exit 0). Session 80 added historical-lineage and official-source checks; enhanced validator runtime and the new guarded static CSV exporter still require owner-run Termux checks.
