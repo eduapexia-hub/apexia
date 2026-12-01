@@ -847,3 +847,5 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - `docs/NUMBERS.json` metadata: `generated_at=2026-11-21T06:45:56Z`, `database=unknown`; blob `c4611c9ce4e35dd5e24383f62a30dd05f35aaebb`.
 - Build reads committed JSON/NUMBERS snapshots and derives window status from Asia/Kolkata build date. `freshness.mjs` stale helper is passed build date, not export date; helper comments imply DB read not present in observed build source.
 - Internal consumer map and narrow correction proposal: `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`.
+
+- Session 138 refinement: no shared snapshot manifest/transaction ID ties the 2026-11-22 relations export to the 2026-11-21 NUMBERS count snapshot; count parity is not proof of atomic export provenance. Preserve as open.
