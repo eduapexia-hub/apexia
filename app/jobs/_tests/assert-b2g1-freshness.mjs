@@ -19,6 +19,9 @@ assert.match(rendered, /A new build does not refresh these snapshots/);
 const build = readFileSync(resolve("app/jobs/_gen/build.mjs"), "utf8");
 assert.match(build, /C\.snapshotState\(\{ relationsExportedOn: REL\.meta\.exported_on/);
 assert.match(build, /windowStatus\(v, TODAY\)/);
+assert.match(build, /Snapshot metadata — relations exported:/);
+assert.match(build, /counts generated:.*meta\.generated_at/s);
+assert.doesNotMatch(build, /records as stored in the database when the site was built/);
 assert.doesNotMatch(build, /staleState\(TODAY\)/);
 
 // Window state remains a build-date calculation, independent of snapshot metadata.
