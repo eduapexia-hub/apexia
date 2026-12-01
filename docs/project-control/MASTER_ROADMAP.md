@@ -4,7 +4,7 @@ Official WBBPE notice index confirms a primary-school Special Education Teacher 
 
 ## Session 81 — B2G-1 content and provenance audit (2026-12-01)
 
-F03 HIGH: six PSC exam rows need cycle/title/scope/content correction. F07 HIGH: co-op bank authority should be WEBCSC for covered posts, not MSCWB; KPS originally WBSSC-conducted and PSC-finalized. Post external source ledger: 12 exact VERIFIED, four REVIEW_REQUIRED, 11/27 internal-untraced without source records; all 348 public source_url null. Vacancy candidate mapping and F16 remain open. Enhanced validator/static exporter owner-run pending. B2G-1 NOT ACCEPTED; B2G-2 blocked.
+F03 HIGH: six PSC exam rows need cycle/title/scope/content correction. F07 HIGH: co-op bank authority should be WEBCSC for covered posts, not MSCWB; KPS originally WBSSC-conducted and PSC-finalized. Post external source ledger: 12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six/27 internal-untraced without external source records; all 348 public source_url null. Vacancy candidate mapping and F16 remain open. Enhanced validator/static exporter owner-run pending. B2G-1 NOT ACCEPTED; B2G-2 blocked.
  
 ## B2G-1 Session 80 addendum — external post-source count update (2026-12-01)
 
