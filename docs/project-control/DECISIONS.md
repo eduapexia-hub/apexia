@@ -499,5 +499,5 @@ Ten of 27 internally UNTRACED posts now have separate official external source r
 
 ## D-B2G-011 addendum — expanded external post evidence (2026-12-01)
 
-The external ledger now has 12 official-source records for internally untraced posts: Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1. Fifteen internal-untraced rows remain without external evidence. Keep the internal trace ledger unchanged and do not populate public `source_url` fields until cycle/identity scope and owner-approved data contract are settled.
+The external ledger now has 16 source records for internally untraced posts: 12 exact VERIFIED and four PSC service-role aliases REVIEW_REQUIRED for identity/title normalization. Eleven internal-untraced rows remain without an external source record. Keep the internal trace ledger unchanged and do not populate public `source_url` fields until cycle/identity scope and owner-approved data contract are settled.
 
