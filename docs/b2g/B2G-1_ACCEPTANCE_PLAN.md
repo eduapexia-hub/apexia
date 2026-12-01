@@ -70,3 +70,8 @@ No production Supabase read/write requiring credentials, no schema migration, no
 - F03 Miscellaneous 13/2024: PSC syllabus index confirms an official scheme/syllabus entry uploaded 25-04-2026 and exact PDF URL; PDF fetch timed out, so paper contents remain unverified.
 - MVI Technical 18/2024 was not present in the inspected PSC syllabus index; this is not a proof of non-existence.
 - These findings narrow source discovery only. They do not close F03/F16 or change canonical rows. All acceptance gates remain in force.
+
+
+## Session 95 — PSC Miscellaneous Services 13/2024 scheme inspected
+
+The full official two-page PSC scheme/syllabus PDF for Advt. 13/2024 is now inspected. Verified cycle-specific stages and marks: Preliminary 200 (screening only), Final written 450 across three conventional papers, Personality Test 100. Full paper/syllabus extraction is recorded in docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md. This closes one source-retrieval subtask only. F03 remains HIGH / OPEN; the undated umbrella exam row must not be silently changed or conflated with the 2024 cycle. No canonical mutation or runtime validation was performed.
