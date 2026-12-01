@@ -1,3 +1,9 @@
+## Session 163 — current B2G-1 checkpoint (2026-12-02)
+
+PR #15 remains OPEN / DRAFT / UNMERGED. Deep reasoning export assertion implementation is at code commit `61576a6a12c7adea3f2e0b118bee8b6a3bc03194`; subsequent commits in this checkpoint are documentation-only. Cloudflare's supplied log for prior head `969fb89afa0193731f941377b166d1a664bc45a7` passed all earlier build gates and failed only because the exact-main parity assertion treated 85 intentionally deepened source lessons as if they must retain old archived markup. The current assertion now source-verifies every visible field for those 85 lessons and retains strict parity for the other three routes. This correction is committed but **runtime-pending**; no Cloudflare/local full-build pass is claimed. Request the next Cloudflare log for the latest PR head after this documentation update.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. All pre-existing Jobs provenance, F03/F07, department/vacancy, snapshot/reproducibility, external-consumer, rollback/recovery, independent-review and owner-acceptance gates remain open. See Session 163 report.
+
 ## Session 155 — editable reasoning lesson migration / Cloudflare build repair (2026-12-01)
 
 PR #15 is OPEN / DRAFT / UNMERGED at exact head `d1300889b61513fddc64a885f9b42c506036e40f`. The Cloudflare failure at prior head `43a26bc` was a fail-closed frozen-lesson source-lock mismatch for `components/PushSetup.tsx`, not a credits/billing error. All 88 preserved reasoning URLs were confirmed to have editable source routes. The old 243-file HTML/RSC/static-asset overlay is no longer part of the build; source-generated pages are authoritative. A post-build assertion compares the main content of all 88 pages with the read-only archive, checks the current root-layout bundle and the source-owned 480px header fix. The legacy apply script now fails safely if invoked.
