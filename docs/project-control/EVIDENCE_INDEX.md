@@ -1,3 +1,12 @@
+## Session 143 — F07 consumer compatibility audit
+
+- Starting SHA: `13fc5903c37ceb70c04b1d57df3cf54b5568c6df`; substantive audit commit: `48aa21a0d0e54e9de18c630d79854c6b6500cf95`.
+- `build.mjs` treats every `exam_authority` edge as a conductor for the conduct directory, authority profiles and exam detail pages; relation.role is ignored.
+- Validator checks only the legacy relation triple/endpoints and exact parity with `exams.authority_slugs`; no enum, cycle/notice, source or scope validation.
+- 59 edges / 35 exam families / 17 distinct linked authority identities; all 59 roles remain `conducting`.
+- New audit: `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`; existing 59-edge matrix and Sessions 123–130 remain source basis.
+- Documentation only; no canonical/code mutation or tests. F07 HIGH/OPEN.
+
 ## Session 142 — owner-approved 12-row post source_url patch and exact-SHA validation (2026-12-01)
 
 Owner approved the exact 12-row patch and Session 141 field semantics. Data commit `54399477938b8fad95a826f5813cdffc1f35efaf` changes only posts.json/posts.csv, 12 additions/12 deletions each; only the 12 approved JSON source_url fields changed. Exact-SHA owner Termux validation (Node v24.22.3): three syntax checks PASS; all five static CSV projections byte-identical; enhanced validator 18 checks PASS, 6 warnings, 0 failures. Twelve URLs applied; 336/348 remain null. Focused freshness regression not rerun at this SHA; Session 140 PASS remains separate evidence for unchanged code/test. Report: docs/project-control/session-reports/SESSION-2026-12-01-142-senior-B2G-1-approved-post-source-patch-validation.md. No merge/deploy/production/DB/Actions/billing/secret action.

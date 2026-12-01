@@ -1,3 +1,7 @@
+## Session 143 — F07 acceptance gate refinement (2026-12-01)
+
+Gate 13 remains OPEN. It now explicitly requires: (a) cycle/notice-scoped authority relationships and exact first-party role evidence; (b) role-aware consumers so portals/regulators/employers/issuers/committees/aliases are not rendered as exam conductors; (c) validator enum/cycle/source/scope checks; (d) coordinated legacy `exams.authority_slugs` compatibility crosswalk; (e) exact 59-edge before/after reconciliation and rollback; (f) owner approval before schema, code or canonical relation mutation. See Session 143 F07 consumer compatibility audit. No criteria waived; F07 HIGH/OPEN.
+
 ## Session 142 — owner-approved post source patch and exact-SHA validation (2026-12-01)
 
 The explicit owner-approval blocker for the exact 12-row source_url proposal and Session 141 field semantics is resolved. The approved 12 values were applied in data commit `54399477938b8fad95a826f5813cdffc1f35efaf`; compare confirms only posts.json and posts.csv changed, 12 additions/12 deletions each. Owner-run exact-SHA Termux validation: three syntax checks PASS; all five static CSV projections byte-identical; enhanced validator 18 checks passed, 6 warnings, 0 failures. Twelve of 348 posts now have source_url; 336 remain null. Focused freshness regression was not rerun in Session 142; Session 140 PASS remains separate evidence for unchanged code/test.

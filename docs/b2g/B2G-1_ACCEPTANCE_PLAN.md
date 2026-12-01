@@ -1,3 +1,7 @@
+## Session 143 — F07 consumer compatibility gate (2026-12-01)
+
+Read-only audit of `app/jobs/_gen/build.mjs` and `assert-b2g1-data-foundation.mjs` confirms every current `exam_authority` edge is treated as a conducting body in directory/profile/exam detail output; relation.role is ignored. The validator enforces legacy membership parity with `exams.authority_slugs` but not role vocabulary or cycle/notice evidence. Therefore role-aware UI, validator, additive cycle-scoped contract, alias model and legacy crosswalk must be reviewed together before F07 canonical changes. New evidence: `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`. No code/canonical mutation. Gate 13 remains OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.
+
 ## Session 142 — owner-approved post source patch and exact-SHA validation (2026-12-01)
 
 The explicit owner-approval blocker for the exact 12-row source_url proposal and Session 141 field semantics is resolved. The approved 12 values were applied in data commit `54399477938b8fad95a826f5813cdffc1f35efaf`; compare confirms only posts.json and posts.csv changed, 12 additions/12 deletions each. Owner-run exact-SHA Termux validation: three syntax checks PASS; all five static CSV projections byte-identical; enhanced validator 18 checks passed, 6 warnings, 0 failures. Twelve of 348 posts now have source_url; 336 remain null. Focused freshness regression was not rerun in Session 142; Session 140 PASS remains separate evidence for unchanged code/test.

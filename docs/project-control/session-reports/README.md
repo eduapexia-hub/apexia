@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 143)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-143-senior-B2G-1-F07-consumer-compatibility-audit.md](SESSION-2026-12-01-143-senior-B2G-1-F07-consumer-compatibility-audit.md) | Sole Senior — F07 consumer compatibility and cycle-scoped migration audit | Confirmed build.mjs ignores relation.role and renders all 59 links as conducting; validator ties edges to legacy exam authority_slugs. Added additive cycle-model and role-aware migration proposal; documentation only. |
+
 ## New report — 2026-12-01 (Session 142)
 | Report | Agent / task | Summary |
 |---|---|---|
