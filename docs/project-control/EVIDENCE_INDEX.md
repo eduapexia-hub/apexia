@@ -569,3 +569,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 | PSC Miscellaneous 13/2024 scheme PDF | https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement | Exact first-party scheme/syllabus URL. | Link-follow timed out; contents not inspected. |
 | Session 94 evidence note | docs/b2g/B2G-1_F16_AND_MISC_SERVICES_SOURCE_RECOVERY_SESSION94_2026-12-01.md | Exact findings, retrieval attempts, limits and next actions. | Evidence-only; no canonical change. |
 | Session 94 report | docs/project-control/session-reports/SESSION-2026-12-01-94-senior-B2G-1-F16-and-Misc-Services-source-recovery.md | Session scope, inventory counts, non-changes and next actions. | No runtime validation in this session. |
+
+
+## Session 95 — official PSC Miscellaneous Services 13/2024 scheme
+
+- Evidence note: docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md
+- Official index: https://psc.wb.gov.in/syllabus.jsp (Advt. 13/2024, uploaded 25-04-2026)
+- Official full PDF (2 pages inspected): https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement
+- Supports: exact cycle identity, Preliminary/Final/Personality Test stages, marks, papers and syllabus detail. Does not by itself close F03 or authorize canonical cycle changes.
+- F16 official corrigendum route: https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17945590181881.pdf — repeated timeout; contents NOT INSPECTED.
