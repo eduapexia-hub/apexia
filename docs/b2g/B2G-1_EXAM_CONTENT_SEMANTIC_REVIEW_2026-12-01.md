@@ -175,3 +175,9 @@ This confirms two separate cycles/post tracks; it does not establish the detaile
 A further targeted search of the official PSC download and notification archive did not recover a detailed advertisement or scheme for MVI Technical Advt. 18/2024. The official indicative advertisement still establishes only the distinct direct-recruitment post identity; the official calendar separately lists Advt. 17/2024 Non-Technical and Advt. 18/2024 Technical with different screening dates.
 
 This is a search limitation, not proof that no detailed notice exists. Do not infer eligibility, syllabus or stages from the indicative advertisement or third-party summaries. F03 remains HIGH / OPEN; no canonical exam row was changed.
+
+## Session 94 addendum — Miscellaneous Services 13/2024 syllabus URL recovered
+
+PSC's official syllabus index (https://psc.wb.gov.in/syllabus.jsp) lists “Scheme and Syllabus for Miscellaneous Services Recruitment Examination, 2024 (Advt. No. 13/2024)” uploaded 25-04-2026. Exact PDF URL: https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement. Following the link timed out before PDF bytes were returned. This is a primary-source pointer, not inspected syllabus content. Keep the current undated umbrella `misc-services` row unchanged until the 2024 cycle is explicitly normalised and the PDF is inspected; do not conflate its 19-post 2024 cycle with older Miscellaneous Services cycles.
+
+The visible PSC syllabus index does not list MVI Technical Advt. 18/2024. This is only a bounded index observation; detailed MVI Technical advertisement/scheme remains OPEN and must not be merged with Non-Technical Advt. 17/2024.
