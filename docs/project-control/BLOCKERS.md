@@ -1,3 +1,16 @@
+## Senior Session 80 — B2G-1 open-item disposition (2026-12-01)
+
+- **Runtime:** Session 79 corrected validator PASS applies to prior version; Session 80 enhanced validator and F15 exporter need owner-run Termux check.
+- **First-party provenance:** 35/35 exams and 348/348 posts still lack public source_url. Internal corpus trace is 35/35 exams and 321/348 posts; 27 posts remain untraced.
+- **WB-DA:** all 21 current names match official UDMA enumerated list; named=8 historical subset reconciled. UDMA page count narrative conflicts with its 21-row table; 13 relation evidence_url pointers remain null. Keep denominator qualified.
+- **Departments:** 50/46/53/40 are different populations; prior 47 remains untraced; exact 50-row DB identity export unavailable; keep departments/post_department withheld.
+- **Authority semantics:** 59/59 exam_authority edges role=conducting; confirmed candidate misassignments documented in semantic review. F07 HIGH / OPEN; no relation patch without owner approval.
+- **Vacancy-post:** still zero edges; source attachments require readable primary evidence before mapping.
+- **F15:** guarded exporter implemented; exact-byte check pending; write mode must not be run without separate approval.
+- **Data contract, consumer compatibility, evidence/trust model and rollback plan remain open.
+
+B2G-1 remains IN_PROGRESS / NOT ACCEPTED. B2G-2 must not start until all B2G-1 gates pass and owner/senior acceptance is recorded. See Session 80 report.
+ 
 ## Senior Session 79 — corrected validator runtime evidence (2026-12-01)
 
 The owner-run corrected full validator now PASSes: 14 checks, 4 warnings, 0 failures, exit 0; fixtures also PASS, exit 0. This closes only the pending runtime-execution evidence item. It does not close the four warnings: 35/35 exam source_url missing; 348/348 post source_url missing; WB-DA total/named/member semantics unresolved; vacancy_post has zero edges. Retain 27 historical untraced post identities, department count disagreement 50/46/47 and withheld departments, F15 missing static exporter, source lineage, evidence/trust and rollback/implementation gaps. B2G-1 remains IN_PROGRESS / NOT ACCEPTED. See Session 79 report.
