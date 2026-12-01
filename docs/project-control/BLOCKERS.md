@@ -555,3 +555,8 @@ G-11 is DEFERRED / OPEN / NOT SEALED at owner direction because the available Po
 ## Session 97 update — F16 public_state
 
 The owner screenshots resolve the apparent Purulia date conflict: Memo 990, Memo 1039 and Memo 3158 are separate notices with 19 Nov, 3 Dec and 7 Dec end dates respectively. At the 22 Nov export, only Memo 990 had ended; its `closing-soon` snapshot value should be `closed`. Existing validator behaviour supports snapshot-at-export semantics; live UI status is derived separately at build time. Remaining blocker is owner approval for the proposed contract interpretation and exact Memo 990 two-JSON-field correction plus generated CSV update. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_SCREENSHOT_REVIEW_SESSION97_2026-12-01.md`. No canonical change made.
+
+
+## Session 98 update — F16 Purulia public_state blocker RESOLVED
+
+Owner approved snapshot-at-export semantics and the narrow correction. Memo 990 now has `public_state=closed` in internal relations, public JSON and regenerated CSV; dates and later separate notices remain unchanged. Five static CSV projections independently reconstructed and exact-parity checked. The F16 stale-state discrepancy is resolved. Remaining B2G-1 blockers are the broader F03/F07/provenance/vacancy/department/contract/runtime acceptance items and exact-SHA owner-run validator/build; this does not seal B2G-1. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_CORRECTION_SESSION98_2026-12-01.md`.
