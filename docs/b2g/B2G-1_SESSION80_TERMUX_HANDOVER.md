@@ -6,7 +6,7 @@ This handover updates the existing Session 79 extracted snapshot with only the f
 `$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`
 
 **Source branch:** `senior/b2g-1-data-foundation-2026-12-01`  
-**Pinned source commit for the four-file overlay:** `8dd415c58a41ea694b0d27fd2c2aaf4c874a6b9d`  
+**Pinned source commit for the four-file overlay:** `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`  
 
 ## 1. Copy-paste Termux command
 
