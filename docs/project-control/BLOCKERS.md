@@ -608,3 +608,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - `primary-tet` currently appends interview/viva and aptitude to a Primary TET eligibility exam; WBBPE TET-2022 guide says it is eligibility only and does not itself confer appointment. Separate recruitment from eligibility test.
 - `upper-primary-tet` conflates TET with SLST recruitment and includes IX-X/XI-XII posts; official WBSSC evidence shows TET is a weighted component in the 1st SLST 2016 Upper Primary recruitment merit. Exact historical Upper Primary TET cycle/syllabus remains unresolved.
 - No canonical mutation. F03 HIGH / OPEN; see Session 105 report.
+
+
+## Session 106 — F03 Excise/Warder cycle detail (2026-12-01)
+
+- Excise Constable 2019: separate qualifying Preliminary (Bengali/Nepali + GA/Reasoning) and Final Written (GA/GK, English, Math, Reasoning); PMT/PET qualifying; interview 10; final merit excludes preliminary marks.
+- Warder/Female Warder 2023: written 90, qualifying PMT/PET, interview 10; final merit = written + interview. Current broad record needs cycle title/marks/negative-marking semantics.
+- No canonical mutation. F03 HIGH / OPEN. See Session 106 report.
