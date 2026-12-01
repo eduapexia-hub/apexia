@@ -70,3 +70,11 @@ The prior candidate title, stage and service-scope correction remains; this new 
 ## Session 104 evidence refinement — Junior Engineers 09/2022 (2026-12-01)
 
 PSC's detailed Advertisement 09/2022 and scheme confirm the existing proposal: exact title **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**, branches Civil/Mechanical/Electrical, one branch-specific objective engineering paper (100 questions × 2 = 200 marks; two hours), and interview 100 marks. The scheme says Engineering subjects only; remove unsupported GK/English from any cycle-specific written-subject representation. This is evidence confirmation, not approval to mutate the canonical `sae-psc` row. Sources: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement.
+
+
+## Session 105 — Teacher Eligibility Test and SLST entity separation (2026-12-01)
+
+- `primary-tet`: WBBPE TET-2022 is an eligibility test for Classes I-V, 150 MCQs/150 marks/150 minutes, no negative marking; five sections of 30 marks each (Child Development & Pedagogy, Language I, English Language II, Mathematics, Environmental Studies). Passing does not confer a right to appointment. Candidate correction: remove interview/viva and aptitude stages from the TET entity; represent recruitment separately. Source: https://wbbpe.wb.gov.in/file/InformationandGuidelineforTET-2022_K_26102022.pdf.
+- `upper-primary-tet`: current row conflates TET eligibility with SLST recruitment and includes IX-X/XI-XII posts. Official WBSSC 1st SLST 2016 Upper Primary merit evidence shows TET 40 + academic 50 + Personality Test 10; 2025 WBSSC route is rule-defined and separately scoped. Candidate correction: separate TET and SLST cycle entities; do not include IX-X/XI-XII posts in Upper Primary TET. Exact historical Upper Primary TET cycle/syllabus remains open. Sources: https://old.westbengalssc.com/sscorg/wbssc/download/notice/WAITING_PANEL_SLST1_UPLEVEL_EMARKSHEET__26_September_2024.pdf ; https://www.westbengalssc.com/otr/recruitment/.
+
+Proposal only. No canonical row/relationship/source_url changed. Cycle-aware contract and owner approval remain prerequisites.
