@@ -1056,3 +1056,8 @@ A private/offline source snapshot contract has been drafted at `docs/b2g/B2G-1_O
 ## Session 176 — source-bundle test correction awaiting runtime confirmation
 
 The owner-run test at exact pre-fix head `6d0bd51c37e88373de9cbb05879c9d491d502750` failed in the non-canonical JSONL test after 15 prior cases passed. Root cause was a faulty test setup: it reversed a one-column object (which remains canonical) and did not recompute snapshot_id after changing the table hash. Corrected in `53333914da46bf4b3015ac98433400b9d033b0b7` to use a multi-column fixture and recompute all dependent manifest metadata. **Must rerun exact post-fix suite; no pass claimed yet.** This is a synthetic test defect, not a DB/OAuth/memory failure. No live capture or production action.
+
+
+## Session 180 update
+
+Session 179 runtime validation is now PASS at exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0` (26/26 synthetic tests; clean worktree). The fixture-only status hardening is validated. HIGH schema-fingerprint design gap remains open; no capture/authenticity or production schema proof. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
