@@ -1,3 +1,11 @@
+## Session 118 — WBMSC first-party advertisement evidence (2026-12-01)
+
+- WBMSC Ad 09/2025, NKDA, 22-09-2025: https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf. 11 post categories; written objective MCQ + Personality Test; combined merit; syllabus expressly to be notified later; no marks/duration/subjects in the advertisement.
+- WBMSC Ad 12/2025, Changrabandha Development Authority, 24-11-2025: https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf. AE Civil, SAE Civil, Draftsman; OMR 200 (100 MCQ ×2, −1 wrong, 90m) + Personality Test 40; post-specific syllabus (AICTE degree Civil, AICTE diploma Civil, Draftsman with Madhyamik GK/English/Current Affairs/Maths + AICTE Draftsmanship course).
+- WBMSC Draft Ad 14/2025, KMC AE Mechanical: https://mscwbonline.applythrunet.co.in/ApplicationDoc/14of2025.pdf. Explicitly draft and undated; 200+40 and AICTE degree-level Mechanical content are draft only, not final recruitment evidence.
+
+Authority roles: NKDA and Changrabandha Development Authority are employer records; WBMSC conducts; ApplyThruNet is application portal; UDMA is requisition/approval context. Report: `docs/project-control/session-reports/SESSION-2026-12-01-118-senior-B2G-1-WBMSC-authority-advertisement-cycle-audit.md`.
+
 ## Session 117 — WBMSC municipal evidence (2026-12-01)
 
 - First-party UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf. States ULB recruitments are through WBMSC; municipalities/NAAs route requisitions via Director of Local Bodies; municipal corporations/development authorities via UDMA.
