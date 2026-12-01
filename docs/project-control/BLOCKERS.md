@@ -594,3 +594,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - ICDS generic row conflates direct recruitment Advt. 8/2019 with separate AWW/CW promotion selection under Notification 1128-SW/O/3E-16/15; stage sequences differ. Requires separate cycle scope.
 - MVI Technical Advt. 18/2024 must not inherit Non-Technical 32/2019 or 17/2024 scheme/stage claims. Technical detailed scheme remains unverified; absence from the inspected index is not proof of non-existence.
 - No canonical changes. F03 HIGH / OPEN. See Session 103 report.
+
+
+## Session 104 — F03 Forest Service and SAE-PSC evidence update (2026-12-01)
+
+- Forest Service 2018: full PSC-hosted syllabus inspected. Subject/syllabus evidence subgap CLOSED for this cycle, including Preliminary subjects, Main compulsory/optional subjects, WBFS/WBSFS optional-subject counts, service-specific Personality Test marks. Cycle-aware schema still needed; do not flatten stage/service detail.
+- SAE-PSC: PSC 09/2022 evidence confirms Junior Engineers Civil/Mechanical/Electrical, engineering-only 200-mark written paper plus 100-mark interview. GK/English generic written-subject labels are unsupported; proposal remains unapplied.
+- No canonical mutation. F03 HIGH / OPEN overall; B2G-1 not accepted/sealed. See Session 104 report.
