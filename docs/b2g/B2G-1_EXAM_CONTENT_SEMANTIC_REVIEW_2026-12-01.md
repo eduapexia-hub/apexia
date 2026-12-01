@@ -266,3 +266,35 @@ WBBPE's official TET-2022 guide explicitly scopes the test to Classes I-V (Prima
 Current `upper-primary-tet` row mixes TET with SLST subject-specific recruitment and assigns Upper Primary, IX-X and XI-XII post scopes together. WBSSC's official 1st SLST (AT), 2016 Upper Primary merit evidence records TET weightage 40, academic marks 50 and Personality Test 10; this is a recruitment merit process using TET as one input, not an interview stage of TET. WBSSC's 2025 recruitment page separately describes its rule-defined Upper Primary, IX-X and XI-XII selection process. Sources: https://old.westbengalssc.com/sscorg/wbssc/download/notice/WAITING_PANEL_SLST1_UPLEVEL_EMARKSHEET__26_September_2024.pdf ; https://www.westbengalssc.com/otr/recruitment/.
 
 **Disposition:** Separate eligibility-test entity from SLST recruitment cycle(s); do not attach IX-X/XI-XII posts to an Upper Primary TET record. Exact historical Upper Primary TET cycle/syllabus remains unresolved. No canonical data changed. Full report: `docs/project-control/session-reports/SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md`.
+
+
+## Session 106 addendum — Excise Constable 2019 and Warder 2023 (2026-12-01)
+
+### Excise Constable (including Lady Excise Constable), 2019
+
+Official WBPRB applicant information and recruitment archive:
+- https://wbpolice.gov.in/writereaddata/wbp/Information%20to%20applicanats%20Online%20for%20Excise%20Constable-2019.pdf
+- https://prb.wb.gov.in/recruitments/651f1b18125e52cc
+
+Verified sequence:
+- Preliminary Written Test: 100 marks / 100 MCQs / 1 hour; qualifying only, excluded from final merit. Bengali/Nepali 50; General Awareness & Reasoning 50. One-quarter negative marking.
+- PMT then PET, both qualifying. Male: 1,600 m / 6 min 30 sec; female: 400 m / 2 min.
+- Final Written Test: 90 marks / 90 MCQs / 1 hour 30 min. General Awareness & General Knowledge 30; English 30; Elementary Mathematics 20; Reasoning 10. One-quarter negative marking.
+- Interview: 10 marks. Final merit = Final Written Test + Interview.
+
+The current `excise-constable` row's broad order is supported, but its scheme should distinguish Preliminary vs Final Written subjects and qualifying PMT/PET. English and Mathematics are in the Final Written Test, not Preliminary.
+
+### Warders/Female Warders, Correctional Administration, 2023
+
+Official WBPRB applicant information: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf.
+
+Verified:
+- Written test 90 marks / 90 MCQs / 1 hour.
+- General Awareness & General Knowledge 25; English 25; Elementary Mathematics 20; Reasoning 10; Computer Literacy 10.
+- One-quarter negative marking.
+- PMT/PET qualifying; Warder 1,600 m / 6 min 30 sec; Female Warder 400 m / 1 min 50 sec.
+- Interview 10 marks; merit = Written Test + Interview.
+
+The current `jail-warder` subjects and broad sequence match the 2023 record, but exact cycle title, marks, negative marking, qualifying PMT/PET and interview merit weighting should be represented. Keep other cycles separate.
+
+No canonical rows/source_url/relations changed. Full evidence: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`.
