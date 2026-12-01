@@ -1039,3 +1039,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - 89 queries reference 14 distinct Jobs tables; `authorities.duplicate_removed` is a constant `select 1::int as v` and has no table.
 - Missing/partial inputs identified: no `watch_config` snapshot (20 metrics); authority/post/exam omitted query columns; `exam_post.evidence_file`; department and post_department rows intentionally withheld (counts only).
 - Detailed report: `docs/project-control/session-reports/SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md`. This closes inventory only; no DB query or canonical data write.
+
+
+## Session 173 — private offline source snapshot contract proposal
+
+- Proposal: `docs/b2g/B2G-1_OFFLINE_SOURCE_SNAPSHOT_CONTRACT_PROPOSAL_2026-12-02.md`.
+- Pins structural schema reference `supabase/migrations/20261128183255_b2f_schema_only_reconstruction_20261128.sql`, blob `b5cf29aae63cc21d15372d62198e318718a2d7b0`; reference is schema-only, captured 2026-11-28, no data and not a historical migration chain.
+- Specifies 14 source tables, private local JSONL bundle, read-only repeatable-read capture metadata, deterministic transforms, withheld department/post_department public boundary, staging and single-commit publication/rollback.
+- Status: NOT OWNER-APPROVED / NOT EXECUTABLE. No database/production access or canonical changes. Session report: `docs/project-control/session-reports/SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md`.
