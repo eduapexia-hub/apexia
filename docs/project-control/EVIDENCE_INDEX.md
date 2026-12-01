@@ -1,3 +1,9 @@
+## Session 109 — municipal Food Safety Officer / Conservancy Mazdoor evidence (2026-12-01)
+
+- WBMSC Advertisement No. 3 of 2022, Food Safety Officer under KMC, dated 17-03-2022. Complete signed issuer-authored three-page copy inspected via third-party mirror. Evidence: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf. First-party original URL not recovered; do not use mirror as canonical source_url.
+- WBMSC Advertisement No. 04 of 2025, Conservancy Mazdoor under KMC, dated 14-08-2025. One-page third-party copy only; selection/syllabus pages absent. Evidence: https://www.scribd.com/document/905697537/A. Scheme remains unverified; distinct from 2020.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-01-109-senior-B2G-1-municipal-FSO-cycle-audit.md`.
+
 ## Senior Session 93 — ICDS Supervisor 2019 first-party sources
 
 | Evidence | Location / URL | Supports |
