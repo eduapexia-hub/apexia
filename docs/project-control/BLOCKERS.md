@@ -1,3 +1,10 @@
+## Session 110 — municipal cycle and post-identity blockers
+
+- FSO: Advt. 21/2018 expressly defers method/syllabus; Advt. 3/2022 has a distinct confirmed detailed scheme. First-party originals and cycle-aware representation unresolved. Do not project 2022 scheme backward.
+- Mazdoor: Advt. 11/2020, 4/2022 and 04/2025 are distinct cycles with different/unknown selection schemes. Advt. 4/2022 secondary copy states Read & Write + Field Test; 2025 scheme remains unresolved. No common written/interview subject template.
+- Paribesh Bandhu Advt. 05/2025 is separate from Conservancy Mazdoor; canonical `municipal-mazdoor.posts_covered` cross-includes it. Resolve entity/umbrella mapping and consumers before canonical patch.
+- WBMSC official host returned HTTP 406; all inspected notice copies in Session 110 are third-party-hosted. Do not assign mirror URLs as canonical source_url.
+
 ## Session 109 — F03 municipal FSO and Mazdoor provenance gaps
 
 - `municipal-fso`: WBMSC Advt. 3/2022 issuer-authored signed copy inspected via third-party mirror. KMC FSO cycle, written 300 + Personality Test 60, negative marking and detailed GS/Food Science syllabus contradict the generic canonical row/post label. Candidate patch is documentation-only. **Blocker:** recover original first-party WBMSC/application-archive PDF and decide cycle-aware identity/consumer representation before canonical edit; do not assign mirror URL as canonical source_url.
