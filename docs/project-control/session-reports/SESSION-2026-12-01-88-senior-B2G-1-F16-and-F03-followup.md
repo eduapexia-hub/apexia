@@ -61,3 +61,7 @@ No application code, canonical JSON/CSV, generated output, database, Supabase, s
 5. Complete data-contract, compatibility, trust/evidence and rollback gates; rerun exact-SHA validation and obtain owner acceptance.
 
 **Status:** B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-2 BLOCKED. B2F G-11 DEFERRED / OPEN / NOT SEALED.
+
+## 6. Ending repository checkpoint
+
+After the Session 88 report, F16 memo, exam semantic addendum and project-control updates were committed, the branch was independently re-read from GitHub. The verified checkpoint HEAD was `16ad5c92bfd353d7b00daa049fc57d1fcac4f32a`. Comparing this checkpoint with the tested application-code SHA `695eda0cca629964ad060b9a8d5fad247f004c83` showed 38 commits ahead, zero behind, and only documentation/project-control paths changed (16 paths; no application-code or canonical-data path). This comparison is repository evidence, not a rerun of the Termux validators. The report-index and session-report finalization commit follows this checkpoint.
