@@ -289,6 +289,6 @@ Current separate external-source ledger has 21/27 internal-untraced records: 12 
 
 - Close F03 with cycle-specific official source evidence for all 35 exam records and owner-approved corrections to six PSC rows.
 - Close F07 with a role taxonomy and exact owner-approved cycle-scoped authority edge diff, including WEBCSC/MSCWB and WBSSC/PSC distinctions.
-- Resolve the 11 remaining no-source post rows; disposition the four REVIEW_REQUIRED service aliases; decide the canonical source_url contract.
+- Obtain first-party notices for the six co-operative posts with no external source record; disposition the eight REVIEW_REQUIRED identity/scope rows and one CANDIDATE_ONLY WBPDCL lead; decide the canonical source_url contract.
 - Complete vacancy/post source resolution, department/post_department reconciliation, F16 notice-state semantics, F15 exporter verification, consumer compatibility and rollback.
 - Owner-run the enhanced validator and static exporter checks; record full output before formal B2G-1 acceptance.
