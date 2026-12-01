@@ -8,7 +8,7 @@ Six PSC exam content/cycle findings (F03 HIGH), co-op/KPS authority-role finding
  
 ## Session 80 addendum — external post source coverage update (2026-12-01)
 
-The external ledger has 16 source records for 27 internally untraced posts: 12 exact VERIFIED (3 Child Helpline, 4 school, 3 college, 1 WBSETCL, 1 WBHIDCO) and four REVIEW_REQUIRED; 11 have no external source record. All 348 public source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+The external ledger has 21 source records for 27 internally untraced posts: 12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six have no external source record. All 348 public source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
  
 ## Session 80 addendum — external post source evidence (2026-12-01)
 
