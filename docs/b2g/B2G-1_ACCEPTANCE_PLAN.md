@@ -33,7 +33,7 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 12. F03 six PSC exam content/cycle findings closed with exact advertisement-level sources and approved corrections; complete semantic review of all 35 exams.
 13. F07 authority-role taxonomy and exact cycle-scoped authority edge diff reviewed and owner-approved.
 14. F16 notice public_state semantics and freshness resolved; F15 exporter --check passes on the exact candidate SHA.
-15. All 11 remaining post source rows are sourced or formally dispositioned; four REVIEW_REQUIRED service aliases normalized; 50 department rows and 238 post_department endpoints reconciled.
+15. All 11 remaining post source rows are sourced or formally dispositioned; four REVIEW_REQUIRED service aliases normalized; the generic Special Education Teacher row is resolved into evidence-backed recruitment-cycle identities or explicitly retained as unverified. 50 department rows and 238 post_department endpoints reconciled.
 
 ## Explicit exclusions
 No production Supabase read/write requiring credentials, no schema migration, no canonical data edits, no trust badge promotion, no public department unhide, no Worker/Actions/cron, no new paid/free-tier resources, no deployment, no PR merge. Any such step requires a separate scoped review and approval.
