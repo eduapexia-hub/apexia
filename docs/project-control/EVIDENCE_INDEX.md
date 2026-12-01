@@ -1,3 +1,9 @@
+## Session 81 post source_url proposal
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md` and `docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.csv` | Exact 12-row proposed source_url patch from VERIFIED sources; owner approval and v1 source_url contract approval required; NOT APPLIED. |
+
 ## Session 82 evidence additions
 
 | Evidence | Purpose / status |
