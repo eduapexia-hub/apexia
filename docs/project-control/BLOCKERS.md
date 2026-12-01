@@ -580,3 +580,10 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - `prb-constable` conflates WBP Constables 2024 (one written exam → PMT/PET → interview) and KP Constables/Lady Constables 2024 (preliminary → PMT/PET → final written → interview).
 - `prb-si` conflates WBP SI UB/AB 2024 and KP SI/Inspectress/Sergeant 2023. Their post scopes and cycle identities differ even though the broad stage sequence is similar.
 - Exact first-party WBPRB/WB Police evidence is documented in Session 101. Keep canonical rows unchanged pending cycle-aware contract, consumer review and explicit approval. F03 HIGH / OPEN; no runtime tests.
+
+
+## Session 102 — F03 SLST/SET cycle and entity semantics (2026-12-01)
+
+- Generic `slst` record does not match the verified 2nd SLST (AT) 2025 selection structure: OMR 60, academics 10, experience 10, oral interview 10, lecture demonstration 10. Do not assume PT/Mains or generic GK/English subjects for this cycle; subject syllabus requires cycle-specific official evidence. Upper Primary route under 2025 Rules is distinct from the 2nd SLST (AT) IX-X/XI-XII advertisement.
+- Generic `set` record's two-paper outline is broadly aligned, but entity type must distinguish eligibility testing for Assistant Professor from direct recruitment.
+- No canonical mutation or runtime test. F03 HIGH / OPEN; see Session 102 report.
