@@ -486,3 +486,8 @@ Evidence: official district/department pages and PDFs support 12 candidate vacan
 
 Evidence: relations.meta.exported_on=2026-11-22; vac-007 end_date=2026-11-19 but public_state=closing-soon (stale at export); vac-006 end_date=2026-11-26 and public_state=open (valid at export, expired by audit date 2026-12-01). Decision: treat stored public_state as potentially state-at-export, audit consumers, and prefer date-derived current state with explicit as-of/build date. Do not rewrite notice rows until owner approves semantics. F16 MEDIUM / OPEN.
 
+
+## D-B2G-010 — PSC exam cycle/content correction (Senior working decision, 2026-12-01)
+
+Evidence: primary-source review of 12 PSC-linked records identifies six needing cycle/title/scope corrections: `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, `forest-service`. Decision: keep F03 HIGH / OPEN; use advertisement number/year as the exam-cycle identity; preserve distinct technical/non-technical and historical cycles; no canonical exam or authority relation edit without exact source-backed diff and owner approval. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
+
