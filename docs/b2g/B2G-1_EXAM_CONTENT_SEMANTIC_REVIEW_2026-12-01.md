@@ -298,3 +298,11 @@ Verified:
 The current `jail-warder` subjects and broad sequence match the 2023 record, but exact cycle title, marks, negative marking, qualifying PMT/PET and interview merit weighting should be represented. Keep other cycles separate.
 
 No canonical rows/source_url/relations changed. Full evidence: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`.
+
+
+## Session 107 addendum — Panchayat, co-operative and municipal recruitment semantics (2026-12-01)
+
+- **`gp-ps`:** P&RD notification I/488949/2024 dated 27-02-2024 directs district-level selection committees to recruit across three-tier Panchayat bodies under extant post-specific rules; order 5198-PN/O/III/2E-12/2012 dated 28-08-2023 defines DLSC composition. Official 2024–25 Secretary (GP) bulletin specifies MCQ 85 (English 25, Bengali 25, Arithmetic 25, GK/rural development 10) + interview 15. This is one post-specific scheme, not a universal GP/PS syllabus. Do not equate P&RD, DLSC and all post-level authorities as one conducting role.
+- **`coop-bank`:** official WBCS Rules 2011 distinguish Commission-covered vacancies, society-run recruitment, credit-structure entities with their own policies, selection committees by society type, and Group D selection. No single common syllabus/authority/stage sequence can be asserted for the generic bank/society row. Six internally untraced co-operative post records must not be blanket-assigned to WEBCSC.
+- **`municipal-mazdoor`:** original WBMSC Advt. 11/2020 copy states Written Examination + Personality Test, then qualifying Field Test; syllabus to be notified later. Subject syllabus therefore remains unverified. The copy is hosted on a third-party archive, not issuer domain. WBMSC official 2025 Advt. 04/2025 scheme not recovered; do not conflate 2020 and 2025.
+- Full source and qualification detail: `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. No canonical rows/source_url/relations changed.
