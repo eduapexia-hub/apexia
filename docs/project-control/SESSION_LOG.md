@@ -1,3 +1,7 @@
+## Senior Session 85 — co-operative recruitment statutory scope (2026-12-01)
+
+Read-only statutory review of WBCS Act Sections 94/134A–134C and Fifth Schedule, WBCS Rules 104A/105/106, and the 09-07-2026 Calcutta High Court judgment in *Sk. Rajibul Islam & Ors. v. State of West Bengal & Others*. Confirmed CCE scope is a critical qualification to the generic WEBCSC assumption; Section 94(5) alone is not sufficient. Six co-operative post rows remain UNTRACED with no source_url; five Group-C codes remain unverified. No canonical post/authority/relationship changed. Updated authority semantic review, post triage and evidence index. Report: `session-reports/SESSION-2026-12-01-85-senior-B2G-1-cooperative-recruitment-statutory-scope.md`. B2G-1 NOT ACCEPTED / NOT SEALED.
+
 ## Senior Session 84 — B2G-1 legacy register CSV serializer correction (2026-12-01)
 
 Compared the M1b committed register CSV with current JSON and the M4 legacy serializer reproduction. Implemented Python-style JSON comma/colon spacing in the guarded exporter; validator now uses the shared serializer and exact cell comparison, with an explicit array-spacing fixture assertion. Code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`. PR #15 verified OPEN / DRAFT / UNMERGED. Runtime syntax/exporter/fixtures/full validator NOT RUN; updated Termux handover. No canonical data or generated outputs changed. B2G-1 NOT ACCEPTED; B2G-2 blocked. Report: `session-reports/SESSION-2026-12-01-84-senior-B2G-1-legacy-register-csv-serializer.md`.
