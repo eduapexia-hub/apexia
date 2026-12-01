@@ -55,3 +55,8 @@ Official WBCSC 27th SET Advertisement No. 27/SET PDF: https://www.wbcsconline.in
 - No canonical data, app code, database, Supabase, secrets, Actions, billing, deployment, PR metadata or merge changed.
 - No Termux command or runtime test was run.
 - F03 remains HIGH / OPEN; B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 remains blocked. B2F G-11 remains separate and deferred/open.
+
+
+## Repository-routing correction
+
+During the final WORK_REGISTER update, the GitHub file-update call omitted its branch argument and briefly created the feature-branch copy of `WORK_REGISTER.csv` on the repository default branch `main`. This was detected immediately. The accidental file addition was fully reversed by deletion commit `61ed1cda078a942ee586802a542f4a5adc4b24df`; a subsequent read of `main` returned 404 for that path, confirming the file is absent again. The intended Session 102 WORK_REGISTER update was then committed explicitly to the B2G-1 feature branch at `8358d9b6df6e02ca046790848b59eeb8afeff0d0`. No lasting WORK_REGISTER content change remains on `main`; no merge, deployment, canonical data change or production operation occurred.
