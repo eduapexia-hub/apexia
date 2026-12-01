@@ -3,7 +3,7 @@
 - Session 171: clean-checkout relations/NUMBERS generation NOT REPRODUCIBLE; atomic snapshot NOT PROVEN.
 - Session 172: 90 DB-labelled queries inventoried; inventory completion is not query execution. 20 watch_config metrics lack committed rows; other table/field projections are partial or withheld.
 - Session 173: private source-bundle contract drafted only; no owner-approved capture.
-- Session 174: synthetic offline bundle mechanics PASS 22/22; no real capture, schema-currentness or transaction proof.
+- Session 174: synthetic offline bundle mechanics PASS 24/24; no real capture, schema-currentness or transaction proof.
 - Required before B2G-1 acceptance: approved demonstrable read-only repeatable-read source capture, reproducible or transparently reclassified metrics, resolved source/relationship semantics, rollback, external consumer inventory, independent review and owner acceptance.
 
 ## Session 174 — fixture-only source-bundle mechanics PASS (2026-12-02)
@@ -12,7 +12,7 @@
 - Positive bundle validation: exact 14-table inventory / 28 synthetic rows PASS.
 - Deterministic fixture generation PASS.
 - Negative/fail-closed cases PASS for manifest, schema pin, hashes, byte/row counts, table/file inventory, PK uniqueness/nulls/order, canonical JSONL, metadata and truncation.
-- Exact test result: 22/22 PASS in local Node v22.16.0 runtime.
+- Exact test result: 24/24 PASS in local Node v22.16.0 runtime.
 - **Scope limitation:** this is a fixture mechanics subtask only. Read-only/repeatable-read/same-connection/single-transaction are metadata claims and were not observed or verified against a database.
 - **Still OPEN:** atomic snapshot, reproducible generation, owner-approved source capture, incomplete source fields/watch_config, withheld departments, NUMBERS provenance, F03/F07, vacancy_post, external consumers, rollback/recovery, independent review and owner acceptance.
 - Overall B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED.
