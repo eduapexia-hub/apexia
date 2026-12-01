@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — external post-source coverage (2026-12-01)
+
+The 27 post rows remain UNTRACED in the historical internal corpus, but 10/27 now have separate official external source records: three Child Helpline roles, four school-teaching roles and three college-service roles. Seventeen still lack external evidence. The 348 public `posts.json` rows still have null `source_url`; no canonical post data was edited. Validator checks the external source ledger. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+
 ## Senior Session 80 addendum — PSC exam content review (2026-12-01)
 
 Targeted first-party review of 12 PSC-linked exam records found six requiring cycle/content correction: `sae-psc` (official Junior Engineers 2022 title/subjects), `mvi` (2019 Non-Technical vs 2024 Technical cycles), `icds-supervisor` (Female Only AWW/CW scope), `kps` (WBSSC original / PSC finalization and written scheme), `misc-services` (2024 official detailed ad lists 19 posts, current list incomplete), and `forest-service` (official 2018 title includes Sub-Ordinate Forest Service). F03 HIGH / OPEN. Enhanced validator warns for these six rows. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`.
