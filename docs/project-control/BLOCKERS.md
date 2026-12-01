@@ -1,3 +1,7 @@
+## Session 154 follow-on — WB-DA warning disposition (2026-12-01)
+
+All 13 research-added WB-DA canonical evidence_url pointers are present. The remaining validator warning is due to source qualification, not missing pointers: the UDMA table lists 21 names while nearby narrative wording may imply 22 including KMDA; capture footer is 2025-10-10; current operational status and statewide completeness are not proven. Validator output correction committed at 58a2eaf439ae357683350ba45bae23c3ee7c91ec; exact-SHA rerun is required. No canonical data changed.
+
 ## Session 154 — verified live-head disposition (2026-12-01)
 
 - Tested candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab` is 24 commits behind current PR head `d26b15e039afb9973e6ff79936e18660129183da`; GitHub compare shows exactly nine changed paths, all docs/project-control. No app/test/canonical-data paths changed, so candidate runtime results remain applicable to current app/data tree (not a test rerun at current SHA).
