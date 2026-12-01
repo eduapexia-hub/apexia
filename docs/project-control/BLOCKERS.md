@@ -771,3 +771,12 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Ad 09/2025 source copy remains secondary-mirror hosted; Ads 12/2025 and 02/2026 are portal-hosted issuer-authored copies. Recover first-party mscwb.org notice URLs before treating source hosting as fully verified.
 - wbmsc.gov.in is WBMSCL (West Bengal Medical Services Corporation Ltd.), not WBMSC; no alias relationship.
 - No canonical changes until exact cycle/role contract and owner-approved before/after diff.
+
+
+## Session 131 — MVI Technical 18/2024 F03 gap
+
+- WBPSC first-party indicative notice establishes direct recruitment to MVI (Technical), Transport Department, but defers all detailed terms.
+- Official annual calendar assigns a tentative test slot 16-11-2025; the same document says all dates are tentative. Do not mark the test as held based on the calendar alone.
+- Separate MVI Non-Technical 17/2024; do not inherit the 32/2019 Non-Technical scheme.
+- Detailed ad, eligibility, vacancies, actual test notice/occurrence, technical scheme/syllabus and result remain open. Official index searches did not surface them; direct index fetch timed out.
+- No canonical changes. F03 remains HIGH / OPEN.
