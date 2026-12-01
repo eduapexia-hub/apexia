@@ -1,3 +1,16 @@
+## Senior Session 87 — B2G-1 read-only acceptance review (2026-12-01)
+
+Session 86 owner-provided handover reports all five Termux runtime checks PASS at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`: both syntax checks, static CSV byte parity (5/5), regression fixtures and full validator (18 checks, 7 warnings, 0 failures). Branch HEAD reported as `815018a6fe04628c5b5314187e733dc8d396473a`; intervening compare to code SHA shows documentation-only changes. Session 86 report is reconstructed from the supplied handover, not a raw transcript.
+
+Session 87 read-only review:
+- F16: official Purulia Memo CMOH/Samiti/990 confirms end date 2026-11-19; stored `closing-soon` was stale at export date 2026-11-22. Memo 1039 is a separate notice ending 2026-12-03. Snapshot/current-state semantics remain unresolved; no mutation.
+- F03: six PSC-linked records have independently corroborated title/cycle/scope issues; no canonical exam changes.
+- F07: all 59 exam_authority edges use `conducting`; evidence supports role distinctions and cycle scoping; no edge changes.
+- WB-DA: official UDMA register matches 13/13 research-added Development Authority identities; all 13 canonical evidence_url pointers remain null; exact source-link patch not applied.
+- 35/35 exam and 348/348 post public source_url fields remain null; 321 posts internally traced and 27 untraced. Vacancy/post, department, contract, consumer compatibility, trust/evidence and rollback gates remain open.
+
+No canonical JSON/CSV, generated outputs, DB, Supabase production, secrets, deployment, billing or merge changes. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 blocked. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. See Session 87 report and updated blockers.
+
 ## Senior Session 85 — co-operative recruitment statutory scope (2026-12-01)
 
 Read-only review of official WBCS Act/Rules and 09-07-2026 Calcutta High Court CCE judgment. Section 94(5) general Commission selection scope must be qualified by Chapter XIIIA/CCE status; the Court held that Chapter XIIIA overrides Section 94 for the respondent CCE's recruitment. Six co-operative post rows remain UNTRACED; five group_code C values remain unverified; no canonical mutation. Authority review and post triage updated. Session 84 exporter code SHA remains `695eda0cca629964ad060b9a8d5fad247f004c83`; Termux runtime checks still pending. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
