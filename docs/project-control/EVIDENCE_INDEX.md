@@ -1016,3 +1016,8 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 ## Latest observed PR and preview status
 
 PR #15 current observed head at time of this evidence-index update: `5b258de46d713e5484a25cb8aa538af2a5b8196e`, OPEN / DRAFT / UNMERGED. The latest Cloudflare bot comment available identifies `b124791` and reports Build in progress; it does not establish successful preview for current head. Combined status, PR-triggered workflow runs and review submissions returned empty results.
+
+
+## Session 170 — isolated recovery rehearsal
+
+Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c`: ten-artifact manifest PASS on clean checkout; deliberate corruption of `public/data/jobs/authorities.json` rejected (expected blob `49b08381ec2af26409c3714860d9a094c4295b2d`, actual `150dbce5b5959b384b5d632b62a5bfd2695c18d0`); tracked-file restoration followed by manifest PASS; final disposable clone clean. Evidence proves the manifest guard detects byte changes and tracked-file restoration works. It is not atomicity or database-recovery proof. Full transcript and limits: `docs/project-control/session-reports/SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md`.
