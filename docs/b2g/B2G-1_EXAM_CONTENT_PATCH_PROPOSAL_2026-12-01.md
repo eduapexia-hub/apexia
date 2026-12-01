@@ -1,3 +1,14 @@
+## Session 119 — SLST cycle / authority proposal (NOT APPLIED)
+
+| Record / cycle | Candidate disposition | Safeguard |
+|---|---|---|
+| `slst` — 2nd SLST (AT) 2025 | OMR 60 MCQ / 60 marks / 90m / no negative + academic 10 + experience 10 + oral interview 10 + lecture demonstration 10; IX-X and XI-XII only. | No PT or separate Mains stage. Detailed subject syllabus/equivalence remains open pending official publication. |
+| SLST Upper Primary under Rules 2025 | Separate route: academic10 + TET40 + written25 + oral15 + lecture demo5 + experience5. | Not part of 2nd SLST AT 2025 advertisement. |
+| 1st SLST SPL EDU 2025 / 1st SLST NTS 2025 / historical 1st SLST AT 2016 | Separate recruitment families/cycles. | Do not merge into 2nd SLST AT 2025; obtain each own notice/scheme. |
+| F07 `slst` relationships | `westbengalssc-com` conducts; `old-westbengalssc-com` notices/legacy host only. Central Commission vs Regional Commission roles must remain distinct. | Correct only after 59-edge diff and role vocabulary/contract approval. |
+
+Official sources: WBSSC FAQ https://www.westbengalssc.com/otr/recruitment/ ; Gazette Rules 2025 https://www.westbengalssc.com/otr/downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf ; official answer keys https://www.westbengalssc.com/otr/answerkey/. No canonical edits.
+
 ## Session 118 — WBMSC catch-all and development-authority cycle proposal (NOT APPLIED)
 
 | Record / cycle | Evidence-led disposition | Safeguard |
