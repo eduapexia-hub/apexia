@@ -1,3 +1,14 @@
+
+
+## Session 109 — municipal FSO 2022 cycle proposal (NOT APPLIED)
+
+| Current row | Evidence-led candidate disposition |
+|---|---|
+| `municipal-fso` | Existing row says “Food Safety Inspector” and generic Written Exam/Interview with Food Technology, Agricultural Science and GK. WBMSC Advt. 3/2022 is specifically **Food Safety Officer under Kolkata Municipal Corporation**: OMR written 300 (150 MCQs, 2½ hours, −1 wrong) → Personality Test 60; General Studies plus the detailed Food Science/Food Safety topic list recorded in Session 109 semantic review. Require a cycle-specific identity (Advt. 3/2022), correct requiring employer KMC, and preserve the issuer-host provenance gap. Do not silently rewrite a potentially multi-cycle umbrella row. |
+
+Related municipal-mazdoor lead: Advt. 04/2025 is a distinct KMC Conservancy Mazdoor cycle from Advt. 11/2020. Only first-page copy was available; stages and syllabus are NOT VERIFIED. No inference from 2020 scheme. No canonical change; owner approval, stable cycle/alias decision, data-contract and consumer review remain prerequisites.
+
+Evidence copies: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf ; https://www.scribd.com/document/905697537/A.
 ## Session 93 ICDS Supervisor evidence update — 2026-12-01
 
 PSC's first-party 2023 written-result/viva records and 2024 notice establish the exact 2019 cycle as **ICDS Supervisor (Female Only) Recruitment Examination, 2019 (for AWWs/CWs)**, Notification 1128-SW/O/3E-16/15 / Advt. 08/2019. Candidate correction: scope to female-only AWWs/CWs and stages Written Examination -> Viva-Voce; remove unsupported generic Preliminary/Mains sequence. Subject/syllabus remains review-required until the original notification/detailed syllabus is recovered. Sources and line-level findings: docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md. Proposal only; no canonical mutation.
