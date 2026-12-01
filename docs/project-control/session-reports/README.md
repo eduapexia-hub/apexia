@@ -13,3 +13,10 @@
 |---|---|---|
 | [SESSION-2026-12-01-99-senior-B2G-1-Termux-OAuth-and-continuity-handover.md](SESSION-2026-12-01-99-senior-B2G-1-Termux-OAuth-and-continuity-handover.md) | Senior — Termux OAuth and continuity | Records owner-confirmed Termux↔GitHub OAuth, local checkout/cwd recovery issue, owner-supplied unpinned validator evidence and operating rules. |
 | [HANDOVER-NEXT-SENIOR-B2G-1-SESSION99-2026-12-01.md](HANDOVER-NEXT-SENIOR-B2G-1-SESSION99-2026-12-01.md) | Next senior — B2G-1 | Concise takeover packet with read-first order, exact state, remaining agent-owned work, Termux reset/OAuth rule, safety boundaries and next actions. |
+
+
+## New report — 2026-12-01 (Session 100)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-100-senior-B2G-1-PSC-exam-cycle-evidence-recheck.md](SESSION-2026-12-01-100-senior-B2G-1-PSC-exam-cycle-evidence-recheck.md) | Senior — PSC exam-cycle evidence recheck | First-party cycle distinctions for Clerkship, Food SI, Judicial Service, WBCS, Audit & Accounts, Fire Operator and MVI; no canonical changes or runtime tests. F03 remains HIGH / OPEN. |
