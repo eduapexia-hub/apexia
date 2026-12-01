@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 94)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-94-senior-B2G-1-F16-and-Misc-Services-source-recovery.md](SESSION-2026-12-01-94-senior-B2G-1-F16-and-Misc-Services-source-recovery.md) | Senior — B2G-1 F16 and PSC Miscellaneous syllabus source recovery | Recovered exact official Purulia corrigendum URL (PDF timed out) and PSC Miscellaneous 13/2024 scheme URL (PDF timed out); updated F16/F03 evidence and blockers. Evidence-only; no canonical or runtime changes; B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 93)
 
 | Report | Agent / task | Summary |
