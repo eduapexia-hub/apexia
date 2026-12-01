@@ -1,3 +1,10 @@
+## Session 154 — validation and preview update (2026-12-01)
+
+- **PASS:** exact pinned candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec`: syntax (7 files), exam/cycle contract, validator (20 checks / 6 warnings / 0 failures), freshness, five CSV parity, isolated build (688 pages), generated About disclosure assertion. Owner-run Termux evidence only.
+- **Applicable to current PR app/test tree:** GitHub compare shows 8 commits / 8 files between tested candidate and live head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`; every changed path is project-control documentation, none application/test/canonical data.
+- **PREVIEW FAIL / OPEN:** Cloudflare bot reports build failed for exact current head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`. No returned GitHub combined status checks, workflow runs or submitted reviews. Do not call preview gate passed.
+- **OPEN:** rollback/recovery; snapshot atomicity/provenance; third-party consumer inventory; six data/evidence warnings; withheld department links and zero vacancy_post edges; independent review; owner acceptance.
+
 ## Session 154 follow-on — latest validator candidate (2026-12-01)
 
 WB-DA canonical evidence pointers: 13/13 present. Warning remains OPEN for source qualification (21-name table vs narrative wording that may imply 22 including KMDA; source capture dated 2025-10-10; no proof of current operation or statewide completeness). Validator output correction committed at 58a2eaf439ae357683350ba45bae23c3ee7c91ec. Exact-SHA validation of the changed test file is PENDING; do not claim the previous candidate PASS covers this commit.
