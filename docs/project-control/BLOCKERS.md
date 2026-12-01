@@ -743,3 +743,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Bankura 2024 notice identifies District Judge/DRC; City Civil Court 2024 notice is Registrar-issued; Dakshin Dinajpur 2026 notice identifies its DRC. High Court is not the universal conducting body for district judiciary recruitment.
 - Formflix is first-party verified for High Court LDA 2024 Appellate/Original Side only; not established for all district clerical/Group-D/stenographer cycles.
 - `hc-clerical`, `hc-groupd`, `hc-ldc`, `hc-steno` are composite families requiring establishment/district/cycle split; DRC and employer identities are cycle-specific. No canonical changes.
+
+## Session 127 — power utility authority mismatch
+
+- WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 confirm distinct direct recruitment cycles by separate companies.
+- Current `power-je`/`power-oe` records merge both employers; WBSETCL identity exists but is missing from exam-authority relationships.
+- WBERC is statutory regulator under Electricity Act section 86, not employer/conductor for these utility recruitments; authority master role metadata is also mislabeled as employer. No canonical changes until cycle split and role contract are approved.
