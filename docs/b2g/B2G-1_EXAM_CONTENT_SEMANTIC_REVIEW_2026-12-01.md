@@ -1,5 +1,18 @@
 
 
+## Senior Session 113 — High Court / district judiciary LDA cycle separation (2026-12-01)
+
+### High Court at Calcutta LDA 2024 — first-party evidence
+Official Notification No. 6785-RG (01-08-2024) establishes 291 LDA posts on Appellate and Original Side. Scheme: Phase I OMR preliminary screening 100 marks / 100 questions / 90 minutes; Arithmetic, GK & Computer Proficiency, General Intelligence, English; −1 wrong; screening marks not carried forward; 50% qualifying and up to 10× vacancies to Phase II. Phase II competitive written 300 marks / 3 hours: Arithmetic 100, English essay/précis 100, GK 100; 40% each subject and 50% aggregate. Phase III viva-voce 100; final merit from Phase II + viva, not Phase I. Official Notification 8310-R(R&M) sets Phase I on 29-09-2024, 12:00–13:30. Official provisional answer key confirms held; Notification 306-R(R&M) records Phase-I result; Notification 422-R(R&M) lists 2,947 eligible for Phase II. First-party URLs: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994 ; https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338 ; https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12578 ; https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/13237.
+
+### City Civil Court, Calcutta — district judiciary cycles
+Official Employment Notification 02-2025 (27-01-2025) covers LDA and Summon Bailiff under City Civil Court, not the High Court LDA. LDA Phase I MCQ 100/90min (English, GK/current affairs, Arithmetic; −0.5 wrong); Phase II descriptive English 50 + Bengali/Hindi 50; then Personality Test 30 + Computer Proficiency 20 (OS Ubuntu). Summon Bailiff has a separate MCQ 100/90min in Arithmetic, English, GK/current affairs; −0.5 wrong, then Personality Test 30. Source: https://cdnbbs.s3waas.gov.in/s3ec056915849303a3fe93657587cb9c46/uploads/2025/01/2025012984.pdf.
+
+Official City Civil Court notice for Employment Notification 01-2024 confirms separate Stenographer exam (28-09-2024) and Group-D exam (29-09-2024), but not detailed scheme. Source: https://www.calcuttahighcourt.gov.in/Notice-Files/district-recruiment-notice/12397.
+
+Current `hc-ldc`, `hc-clerical`, `hc-groupd` generic rows conflate High Court establishment recruitment with distinct Judgeship/District Court cycles. High Court 2024 LDA does not have typing test; City Civil Court 2025 LDA has computer proficiency test after written papers; Summon Bailiff has its own scheme. Split/cycle-key proposal only. No canonical edits.
+
+
 ## Senior Session 112 — municipal SAE 2023 branch-specific scheme (2026-12-01)
 
 WBMSC issuer-authored Advertisement Nos. 01/2023, 02/2023 and 05/2023 for KMC SAE Civil, Electrical and Mechanical were inspected in one PDF copy (third-party mirror; WBMSC Secretary signature/stamp visible). All three have OMR written 200 (100 MCQs × 2, 2 hours, English, −1 per wrong) + Personality Test 40; final merit is combined 240. Four times vacancies called for document verification subject to category qualifying marks; eligible three times called for Personality Test. Branch-specific syllabus is AICTE-approved Diploma Level course content: Civil (67 vacancies), Electrical (10), Mechanical (10). The advertisements do not prescribe GK. Current `municipal-sae` generic “Written Exam, Interview” and “Core Engineering Discipline, General Knowledge” is under-specified and GK is unsupported for these cycles. Source copy: https://blogmedia.testbook.com/blog/wp-content/uploads/2023/04/wbmsc-recruitment-8de961a0.pdf. First-party original URL not recovered; do not assign mirror as canonical source_url. No canonical change/runtime test.
