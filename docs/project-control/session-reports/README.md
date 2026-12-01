@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 165)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-165-senior-B2G-1-shadow-lesson-full-content-delta-reconciliation.md](SESSION-2026-12-02-165-senior-B2G-1-shadow-lesson-full-content-delta-reconciliation.md) | Sole Senior — exact shadow lesson archive/source parity | Cloudflare exact-head ff760ed passed all earlier build stages and the corrected two-hook guard, then strict parity failed on a second source-backed content delta (Idea, Golden Rule, Solved Example; 74-character net difference). Added exact route-only, count-guarded normalization for all four revised fields while retaining strict full-main equality. New exact-head Cloudflare validation pending; B2G-1 remains unsealed. |
+
 ## New report — 2026-12-02 (Session 164)
 
 | Report | Agent / task | Summary |
