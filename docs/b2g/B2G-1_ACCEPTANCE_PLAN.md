@@ -11,7 +11,7 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Evidence-led source/trust model and explicit uncertainty states.
 - Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); corrected six-download validator executed by owner in Termux against repository snapshot `2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`: fixtures PASS (exit 0); full validator PASS (14 checks, 4 warnings, 0 failures; exit 0). Sessions 77–78 corrected and expanded the validator to compare all six downloads. See Session 79 report. The four Session 79 warnings and remaining acceptance deliverables are still open. Session 80 added historical-lineage and WB-DA official-list checks; the enhanced validator requires a new owner-run Termux execution.
 - Reproducible in-repository export path for the five static CSVs added as guarded `app/jobs/_gen/static-csv.mjs`; default `--check` is read-only and requires owner runtime verification (F15).
-- Senior review, findings disposition and rollback/implementation plan.
+- Evidence-backed semantic review of all 59 exam-authority edges, role taxonomy (recruiter/conductor/employer/issuer/portal/oversight), and exact owner-approved relation diff for known misassignments. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.\n- Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
 
 ## Acceptance gates
