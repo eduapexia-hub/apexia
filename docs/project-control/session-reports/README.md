@@ -104,3 +104,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md](SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md) | Senior — WBMSC municipal SAE scheme audit | Civil/Electrical/Mechanical KMC 2023 schemes verified: 200 OMR + 40 Personality, branch-specific AICTE diploma syllabus, no GK. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 113)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md](SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md) | Senior — High Court / district judiciary LDA cycles | First-party High Court LDA 2024 three-phase scheme and separate City Civil Court 2025 LDA/Summon Bailiff schemes recovered; broad generic court records require cycle separation. No canonical changes/runtime tests. |
