@@ -21,30 +21,17 @@ Repository evidence:
 - `webcsc-org` already exists in `authorities.json` as West Bengal Co-operative Service Commission.
 - `mscwb-org` is West Bengal Municipal Service Commission.
 
-First-party evidence:
-- The Co-operation Department, Government of West Bengal identifies the West Bengal Co-operative Service Commission as one of its statutory parastatals: https://cooperation.wb.gov.in/organizational-structure (page lines 104–107).
-- The West Bengal Co-operative Societies Rules, 2011, Rule 105, distinguishes vacancies that must be reported to the Co-operative Service Commission; Rule 105A addresses selection committees for cooperative societies and central cooperative banks: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf (PDF extraction lines 1109–1144).
-- By contrast, the UDMA order dated 03-03-2025 defines the Municipal Service Commission's examination/recruitment remit for Urban Local Bodies, Development Authorities and organisations under UDMA: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf (lines 8–36).
-
-Assessment:
-- The existing MSCWB edge is inconsistent with the stated Co-operative Bank/Society exam scope.
-- WEBCSC is the supported candidate authority for the portion of cooperative recruitment that falls under Commission jurisdiction. Rule 105 also shows that not every cooperative vacancy is necessarily handled by WEBCSC, so the broad exam row may need to be split by cooperative type/role rather than attaching one universal conducting authority.
-- Proposed treatment: remove the unsupported `mscwb-org` edge; map only the Commission-governed cycle(s) to `webcsc-org` with a recruiting/exam-conductor role after exact cycle/advertisement scope is established. Keep the current broad record qualified until then.
-
-### 2.1 Co-operative Bank & Society Recruitment (`coop-bank`) — Municipal Service Commission is the wrong authority
-
-Current edge:
-- `coop-bank` → `mscwb-org` (West Bengal Municipal Service Commission), role `conducting`.
-
 First-party statutory evidence:
-- The official West Bengal Co-operative Societies Rules, 2011 (Co-operation Department PDF) distinguishes vacancies required to be reported to the Co-operative Service Commission from other direct recruitment under Rule 105; Rule 106 and the Appendix define recruitment/service conditions; the rules also assign the Commission responsibility for recruitment rules/guidelines: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf (PDF pages 40–43 and 66).
+- The Co-operation Department, Government of West Bengal identifies the West Bengal Co-operative Service Commission as one of its statutory parastatals: https://cooperation.wb.gov.in/organizational-structure (page lines 104–107).
+- The official West Bengal Co-operative Societies Rules, 2011 (Co-operation Department PDF) distinguishes vacancies required to be reported to the Co-operative Service Commission from other direct recruitment under Rule 105; Rule 106 and the Appendix define recruitment/service conditions; the Commission's functions include fixing recruitment rules/guidelines: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf (PDF pages 40–43 and 66).
 - A 09-07-2026 Calcutta High Court judgment explains that, for posts covered by the Commission, selection other than Group D is by the Co-operative Service Commission, while Group D selection follows the society's own process: https://indiankanoon.org/doc/123413187/ (page 5, paragraphs 11–13).
-- The authority catalogue already contains `webcsc-org` (West Bengal Co-operative Service Commission) and `mscwb-org` (West Bengal Municipal Service Commission) as distinct authorities.
+- By contrast, the UDMA order dated 03-03-2025 defines the Municipal Service Commission's recruitment remit for Urban Local Bodies, Development Authorities and organisations under UDMA: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf (lines 8–36).
 
 Assessment:
-- A municipal recruitment commission is not the statutory co-operative recruitment body. The current `mscwb-org` edge is a high-confidence misassignment.
-- The current `coop-bank` exam record is itself a composite (Clerk-cum-Typist, Assistant Manager, Supervisor, Field Officer) and does not identify each society, group or whether a vacancy is reportable to the Commission. Rule 105 has exceptions; some co-operative credit structure entities may have independent recruitment.
-- Proposed treatment: remove the MSCWB edge and add a cycle/employer-scoped WEBCSC role only for vacancies covered by the Commission, with the society as appointing employer. Do not map all six untraced co-operative post rows to WEBCSC without their exact official notices.
+- The existing MSCWB edge is inconsistent with the stated Co-operative Bank/Society exam scope; MSCWB is not the co-operative recruitment commission.
+- WEBCSC is the supported candidate authority for the portion of cooperative recruitment that falls under Commission jurisdiction. Rule 105 has exceptions; some cooperative credit-structure entities and Group D roles may have independent recruitment.
+- The current `coop-bank` exam row is composite (Clerk-cum-Typist, Assistant Manager, Supervisor, Field Officer) and does not identify each society, group or whether a vacancy is reportable to the Commission. The six related co-operative post rows also remain without exact first-party advertisement evidence.
+- Proposed treatment: remove the unsupported `mscwb-org` edge and map only Commission-governed cycle(s) to `webcsc-org` with a cycle-scoped recruiting/conducting role after exact advertisement/employer scope is established. Do not assign all six co-operative post rows to WEBCSC without their exact notices.
 
 ### 2.2 Krishi Prayukti Sahayak (`kps`) — original WBSSC / PSC succession is missing
 
