@@ -62,10 +62,9 @@ Run from the clean Termux checkout after fast-forwarding to the branch head. Thi
 ```sh
 set -e
 BRANCH="senior/b2g-1-data-foundation-2026-12-01"
-git status --short
+if [ -n "$(git status --porcelain)" ]; then echo "STOP: checkout is not clean"; exit 1; fi
 git fetch origin "$BRANCH"
-git checkout "$BRANCH"
-git pull --ff-only origin "$BRANCH"
+git checkout --detach "5348791b3fbf909a9565492c19ab00d154a0437e"
 test "$(git rev-parse HEAD)" = "5348791b3fbf909a9565492c19ab00d154a0437e"
 node --check app/jobs/_gen/exam-contract.mjs
 node --check app/jobs/_gen/build.mjs
