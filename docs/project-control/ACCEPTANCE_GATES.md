@@ -1,3 +1,11 @@
+## Sessions 171–174 — source reproducibility gates (2026-12-02)
+
+- Session 171: clean-checkout relations/NUMBERS generation NOT REPRODUCIBLE; atomic snapshot NOT PROVEN.
+- Session 172: 90 DB-labelled queries inventoried; inventory completion is not query execution. 20 watch_config metrics lack committed rows; other table/field projections are partial or withheld.
+- Session 173: private source-bundle contract drafted only; no owner-approved capture.
+- Session 174: synthetic offline bundle mechanics PASS 22/22; no real capture, schema-currentness or transaction proof.
+- Required before B2G-1 acceptance: approved demonstrable read-only repeatable-read source capture, reproducible or transparently reclassified metrics, resolved source/relationship semantics, rollback, external consumer inventory, independent review and owner acceptance.
+
 ## Session 174 — fixture-only source-bundle mechanics PASS (2026-12-02)
 
 - Isolated validator, synthetic fixture factory and local test command added.
