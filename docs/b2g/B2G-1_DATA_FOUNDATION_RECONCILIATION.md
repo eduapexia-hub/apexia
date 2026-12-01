@@ -1,3 +1,17 @@
+## Session 80 — historical lineage, WB-DA semantics and export maintenance (2026-12-01)
+
+Read-only historical source reconciliation now distinguishes internal corpus trace from first-party verification. All 35 current exams map by normalized name to 35 historical exam records with 56 source-row references (32 in `1stSearch__CSV.pdf.txt`, 24 in `2search__CSV.txt`); current `source_url` remains null for 35/35. The 348-row post provenance ledger reconciles exactly to the public post population: 321 internally traced (263 W2-source-line, 50 M1-exact, 5 M3-token-set, 3 M2-normalised) and 27 explicitly UNTRACED (14 no matching line in the corpus; 13 alias-only). Current `source_url` remains null for 348/348. Internal corpus matches are not official-source verification. Full detail: `B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md`.
+
+WB-DA denominator semantics are reconciled: historical `registers_m1.json` contains the original eight named authorities, matching current `named=8`; current `total=21` and `members=21`. The 13 additional members are research-added and have null `evidence_url`; their identities remain unverified. F08/F12 are RESOLVED WITH QUALIFICATIONS; the 13-member evidence gap remains under F02.
+
+Department counts are distinct observed populations: 50 `jobs.department` rows (also 50 recovered seed tuples), 46 authority rows with category `departments`, 53 IGOD directory observations, 40 corpus blocks (37+3), and an untraced prior 47 count. These are not interchangeable denominators. Exact 50-row DB identity/relation reconciliation remains unavailable; departments and `post_department` remain withheld. F10 stays OPEN.
+
+A guarded static exporter was added at `app/jobs/_gen/static-csv.mjs`. Default `--check` is read-only; writes require both `--write` and `--confirm-static-csv-overwrite`. It was not run in this session. F15 is IMPLEMENTED / AWAITING OWNER CHECK. The offline validator now checks historical exam/post lineage and WB-DA semantics; Session 79's runtime PASS applies to the prior validator version, so the enhanced version needs a fresh owner-run Termux execution.
+
+No canonical JSON/CSV, generated output, DB, Supabase, production, secrets, Actions, billing or deployment changes. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
+
+---
+
 ## Session 78 — six-download export audit and validator expansion (2026-12-01)
 
 The Session 77 audit was extended to all six public CSV downloads listed in `app/jobs/_gen/build.mjs`. At data SHA `d8cad70001b9a48d4de221022497d0d78c292a06`, all six conform to their observed export contracts: authorities 268/268, exams 35/35, posts 348/348, notices 7/7 (row-order comparison because the public projection has no stable ID), registers 4/4 (members JSON parsed to the same array), and vacancies 7/7 (byte-for-byte match to the pure `vacancyRows()` + `buildVacanciesCsv()` output). The feed generator's write/delete `generate()` function was not called.
