@@ -1,3 +1,7 @@
+## Session 80 addendum — external post source evidence (2026-12-01)
+
+Ten of 27 internally untraced posts now have official external source evidence; 17 remain without external evidence. All 348 public post source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical post rows changed.
+ 
 ## Session 80 addendum — PSC exam content status (2026-12-01)
 
 Six PSC-linked exam records need cycle/content correction; F03 HIGH / OPEN. The evidence-backed review is `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. No canonical exam rows were changed. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
