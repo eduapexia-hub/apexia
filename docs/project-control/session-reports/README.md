@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 83)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-83-senior-B2G-1-original-special-education-source-and-pinned-validation.md](SESSION-2026-12-01-83-senior-B2G-1-original-special-education-source-and-pinned-validation.md) | Senior — B2G-1 original special-education source and pinned validation | Recovered original WBSSC 09-09-2025 special-education notice; generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. External ledger 12 VERIFIED / 8 REVIEW_REQUIRED / 1 CANDIDATE_ONLY / 6 no-source. Pinned enhanced validator/exporter to exact SHA; owner-run Termux check pending. B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 82)
 
 | Report | Agent / task | Summary |
