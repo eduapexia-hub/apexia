@@ -444,3 +444,19 @@ This file records project-control decisions. Owner approval is distinguished fro
 - **Rationale:** Supabase Free has no automatic downloadable daily backups; CLI `db dump` uses containerised `pg_dump` and excludes managed Auth/Storage/extension schemas by default; Box is a ciphertext destination candidate, not immutable retention; synthetic Neon snapshot restore is not a Supabase backup.
 - **Next:** resume only when a mobile-usable, verified zero-cost PostgreSQL 17 export/restore route and all privacy, credential, encryption, independent-retention and rollback controls are established. The requested next-stage label “M2-G” is ambiguous against the recorded B2G sequence; clarify exact work ID before activation.
 - **Affected records:** CURRENT_STATE, BLOCKERS, WORK_REGISTER, ACCEPTANCE_GATES, MASTER_ROADMAP, SESSION_LOG, archive README and Session 72 report.
+## D-B2G-004 — WB-DA named/member semantics (Senior working decision, 2026-12-01)
+
+Evidence: historical `registers_m1.json` has eight source-listed WB-DA names matching current `named=8`; current `total=21` and `members=21`; official UDMA history page enumerates 21 names and all current member names match. The source page narrative says “21 other” after KMDA while the table enumerates 21 including KMDA. Decision: interpret `named` as original source-listed subset, not current member count; mark F08/F12 RESOLVED WITH QUALIFICATIONS; preserve count ambiguity and null canonical `evidence_url` pointers. No canonical JSON/relations edit without owner approval.
+
+## D-B2G-005 — Department population distinction (Senior working decision, 2026-12-01)
+
+Evidence: 50 `jobs.department` rows / 50 recovered seed tuples; 46 authority rows with category departments; 53 IGOD discovery observations; 40 corpus blocks; prior 47 handover untraced. Decision: these are distinct populations until row-level identity mapping proves otherwise. Keep departments and `post_department` withheld; no count substitution or public release.
+
+## D-B2G-006 — Static CSV maintenance path (Senior working decision, 2026-12-01)
+
+Added `app/jobs/_gen/static-csv.mjs`; default `--check` is read-only and `--write` requires `--confirm-static-csv-overwrite` too. Decision: F15 is IMPLEMENTED / AWAITING OWNER CHECK; do not run write mode or overwrite canonical CSVs without a separate owner-approved regeneration decision.
+
+## D-B2G-007 — Exam-authority edge semantics (Senior working decision, 2026-12-01)
+
+Evidence-backed review found all 59 edges currently role=conducting and high-risk misassignments in coop-bank, gp-ps, power-je/power-oe and High Court application portal. Decision: F07 HIGH / OPEN; no bulk edge patch. Define cycle-scoped role taxonomy and present an exact evidence-backed diff for owner approval before canonical relation changes.
+
