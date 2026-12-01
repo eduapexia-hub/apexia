@@ -1,3 +1,7 @@
+### External official post-source verification — Session 80
+
+The historical corpus remains 321/348 internally traced and 27/348 internally untraced. A separate official-source audit now verifies 10 of those 27 internal-untraced rows: three Child Helpline posts (DCRT Memo 1273/CRT), four school-teaching posts (WBBPE/WBSSC), and three college-service posts (WBCSC). Seventeen internal-untraced posts still lack external source records. The public `posts.json` `source_url` remains null for all 348 rows; no canonical post data changed. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+
 ### PSC exam content/cycle review — Session 80
 
 Targeted first-party review of 12 PSC-linked exam records identified six rows requiring cycle/content correction: `sae-psc` title/subjects conflict with official Junior Engineers Advt. 09/2022; `mvi` conflates 2019 Non-Technical and 2024 Technical cycles; `icds-supervisor` omits Female Only and AWW/CW scope; `kps` omits original WBSSC authority and the 150-mark two-part written scheme; `misc-services` current post list is incomplete against the 19-post 2024 detailed advertisement; `forest-service` omits the Sub-Ordinate Forest Service in the official 2018 cycle title. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 remains HIGH / OPEN; no canonical exam rows changed.
