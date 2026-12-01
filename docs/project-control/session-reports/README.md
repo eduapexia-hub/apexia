@@ -369,3 +369,10 @@
 | [SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md](SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md) | Sole Senior — freshness and consumer compatibility | Maps repository-internal JSON/HTML/search/CSV/feed consumers; identifies snapshot-date vs build-date mismatch; proposes minimal copy/helper correction and rollback/test plan without changing code or canonical data. |
 - `SESSION-2026-12-01-151-senior-B2G-1-F03-F07-exact-head-validation.md` — owner-run exact-candidate syntax, focused contract, CSV parity, freshness, data-foundation, build and generated HTML validation; F03/F07 local gate PASS; B2G-1 remains unsealed.
 - `SESSION-2026-12-01-152-senior-B2G-1-F15-exporter-safety-review.md` — exact-candidate read-only CSV parity and exporter write-guard source review; rollback remains untested.
+
+
+## New report — 2026-12-02 (Session 170)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md](SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md) | Sole Senior — isolated manifest recovery rehearsal | Records owner-run clean-checkout verification, intentional artifact tamper rejection, tracked-file restoration and clean-worktree PASS. Explicitly limits evidence to manifest integrity/restoration; atomicity and database recovery remain unproven. |
