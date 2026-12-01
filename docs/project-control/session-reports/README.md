@@ -90,3 +90,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-110-senior-B2G-1-municipal-cycle-separation.md](SESSION-2026-12-01-110-senior-B2G-1-municipal-cycle-separation.md) | Senior — WBMSC municipal cycle separation | FSO 2018/2022, Mazdoor 2020/2022/2025 and Paribesh Bandhu 2025 separated; canonical cross-post and cycle-neutral stage defects documented. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 111)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md](SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md) | Senior — WBMSC Junior Assistant cycle audit | Advt. 1/2022 expressly defers method/syllabus; separate Advt. 15/2024 written MCQ cycle identified; generic typing/post scope not verified. No canonical changes/runtime tests. |
