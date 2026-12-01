@@ -1,3 +1,7 @@
+## Senior Session 111 — municipal Junior Assistant audit (2026-12-01)
+
+Inspected WBMSC Advt. 1/2022 notice copy for 21 KMC Junior Assistant posts; method/syllabus expressly deferred. Separate Advt. 15/2024 secondary report identifies 200 KMC Junior Assistant posts and offline MCQ written tests on 03/02, 17/02 and 24/02/2024; typing/full scheme not confirmed. Existing municipal-ja generic typing/syllabus and broad municipal-LDC coverage remain unsupported as universal. Documentation-only; no canonical changes/runtime tests. First-party WBMSC source remains unresolved. B2G-1 not accepted/sealed; F03 open; B2G-2 blocked; B2F G-11 deferred. Report: SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md.
+
 ## Senior Session 110 — municipal cycle separation (2026-12-01)
 
 Verified feature branch unchanged from Session 109 SHA before work. Research established FSO Advt. 21/2018 (method/syllabus deferred; related to Advt. 12/2018) vs FSO Advt. 3/2022 (300 OMR + 60 Personality Test); Mazdoor Advt. 11/2020 vs 4/2022 (Read & Write + time-based Field Test) vs 04/2025 (selection scheme unresolved); and distinct Paribesh Bandhu Advt. 05/2025. Canonical municipal-mazdoor currently includes Paribesh Bandhu in posts_covered. Third-party copies only; first-party WBMSC source not recovered (HTTP 406). Documentation-only proposal; no canonical changes/runtime tests. F03 remains HIGH / OPEN. B2G-1 not accepted/sealed; B2G-2 blocked; B2F G-11 deferred. Session report: SESSION-2026-12-01-110-senior-B2G-1-municipal-cycle-separation.md.
