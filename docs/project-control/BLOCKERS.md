@@ -1,3 +1,10 @@
+## Session 84 — B2G-1 exporter runtime gate (2026-12-01)
+
+- F15 source correction committed at `695eda0cca629964ad060b9a8d5fad247f004c83`: exporter now serializes arrays/objects with legacy Python JSON spacing; validator enforces exact serialized cell parity and includes a spaced-array regression assertion.
+- Runtime remains NOT VERIFIED. Owner-run syntax checks for both files, static CSV `--check`, fixtures-only validator and full enhanced validator remain required on the updated pinned overlay.
+- Do not run `--write`; do not edit canonical JSON or generated CSVs to force parity.
+- All Session 83 data/provenance/semantic/department/vacancy/F16 blockers remain open. B2G-1 NOT ACCEPTED; B2G-2 blocked.
+
 ## Session 83 — B2G-1 current blocker disposition (2026-12-01)
 
 - F03 HIGH: six PSC exam content/cycle corrections proposed; full 35-exam semantic review and owner approval remain.
