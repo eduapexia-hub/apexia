@@ -376,3 +376,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md](SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md) | Sole Senior — isolated manifest recovery rehearsal | Records owner-run clean-checkout verification, intentional artifact tamper rejection, tracked-file restoration and clean-worktree PASS. Explicitly limits evidence to manifest integrity/restoration; atomicity and database recovery remain unproven. |
+
+
+## New report — 2026-12-02 (Session 171)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md](SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md) | Sole Senior — clean-checkout generation reproducibility audit | Read-only audit confirms missing relations query helper and NUMBERS generator, 90 DB-backed metrics, historical/missing inputs, and limits of existing assertions. Defines a safe read-only snapshot pipeline proposal and next source-only query/table mapping. |
