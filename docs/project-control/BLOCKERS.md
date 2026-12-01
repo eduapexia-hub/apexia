@@ -1,3 +1,10 @@
+## Session 154 — exact-candidate validation and current preview (2026-12-01)
+
+- Exact candidate `58a2eaf439ae357683350ba45bae23c3ee7c91ec` owner-run Termux rerun **PASS**: seven Node syntax checks, exam/cycle contract, data-foundation 20 checks / 6 warnings / 0 failures, freshness, five CSV byte-parity checks, isolated 688-page build, generated About assertion.
+- Candidate-to-live-PR-head compare: 8 commits / 8 paths, all project-control docs only; current head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`. No app/test/canonical data changes since tested candidate.
+- Cloudflare bot reports **Build failed** for exact current head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`; no current-head CI status/workflow runs or submitted reviews. Preview is not accepted.
+- Remaining: branch-only rollback/recovery rehearsal; snapshot atomicity/provenance; external consumer inventory; six warnings and withheld/unlinked relationship populations; independent review; owner acceptance.
+
 ## Session 154 follow-on — WB-DA warning disposition (2026-12-01)
 
 All 13 research-added WB-DA canonical evidence_url pointers are present. The remaining validator warning is due to source qualification, not missing pointers: the UDMA table lists 21 names while nearby narrative wording may imply 22 including KMDA; capture footer is 2025-10-10; current operational status and statewide completeness are not proven. Validator output correction committed at 58a2eaf439ae357683350ba45bae23c3ee7c91ec; exact-SHA rerun is required. No canonical data changed.
