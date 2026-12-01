@@ -922,3 +922,7 @@ Owner-run offline validation now passes on exact SHA `24f15e7ee7ce4db6ca18cd8aae
 ## Session 136 — F03 six-exam loop breaker (2026-12-01)
 
 The six PSC-linked semantic-review records now have bounded dispositions. Five have evidence-based identity/cycle decisions; only MVI Technical 18/2024 lacks detailed scheme/actual occurrence evidence. Keep unsupported fields null, do not inherit Non-Technical MVI 32/2019, and do not repeat broad searches. One optional owner check against four official PSC indexes is documented. This is not a B2G-1 acceptance waiver; remaining F03 exam/post source coverage and F07/other gates continue independently. Evidence note: docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md.
+
+## Post-validation preview check — 2026-12-01
+
+PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c01774031d9f51a7`. Cloudflare's bot comment identifies this exact commit and reports **Build in progress**; this is not preview success. GitHub combined status and PR-triggered workflow-run queries returned no results; PR review query returned no submissions. Current-head preview and independent review remain OPEN.
