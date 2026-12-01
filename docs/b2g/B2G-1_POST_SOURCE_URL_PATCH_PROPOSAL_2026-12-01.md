@@ -1,3 +1,9 @@
+## Session 141 — first-party URL revalidation (2026-12-01)
+
+Rechecked all 12 exact proposal rows against current first-party endpoints. DCRT Memo 1273/CRT PDF, WBSSC recruitment page, WBCSC Ads 1/2026, 2/2024 and 1/2024, WBSETCL REC/2026/04 and WBHIDCO Memo 2396/HIDCO/Admn-4185/2023 were directly inspected (WBHIDCO PDF visually). WBBPE Memo 2141/WBBPE/2025/59R-09/2024 is confirmed by official indexed PDF text; direct PDF retrieval timed out during this recheck. Upper Primary remains supported by the Rules 2025 PDF as a statutory category source, not a current recruitment notice. Exact URLs and scope are in Session 141 report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md.
+
+**Disposition:** 12 rows remain in the proposal; no row added/removed and no canonical source_url changed. All rows remain AWAITING_OWNER_APPROVAL. Owner must approve both (a) exact 12-field patch and (b) source_url semantics: one first-party source supporting post identity/scope (including a clearly labelled governing rule where appropriate), not a current vacancy/live-monitoring claim or full cycle coverage. If not approved, keep canonical nulls. Session 141 does not authorise a canonical write.
+
 # B2G-1 — Proposed post source_url additions (owner approval required)
 
 **Status:** PROPOSAL ONLY / NOT APPLIED  
