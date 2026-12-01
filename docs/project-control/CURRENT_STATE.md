@@ -1,3 +1,7 @@
+## Session 154 follow-on — validator warning correction candidate (2026-12-01)
+
+The WB-DA validator warning was inspected against the current canonical relations and validator condition. All 13 research-added canonical evidence_url pointers are populated. The warning remains because the UDMA source qualification is nonempty: its table lists 21 names while nearby narrative wording may imply 22 including KMDA; its footer is dated 2025-10-10; it does not establish current operational status or statewide completeness. A minimal validator-message correction is committed at candidate 58a2eaf439ae357683350ba45bae23c3ee7c91ec and is limited to app/jobs/_tests/assert-b2g1-data-foundation.mjs. No canonical data changed. Exact-SHA validation is now pending for this modified validator; Session 153 PASS at 05658d01 remains prior-candidate evidence only. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
 ## Session 154 — live-head and acceptance reconciliation (2026-12-01)
 
 - Verified PR #15 head: `d26b15e039afb9973e6ff79936e18660129183da`; PR remains OPEN / DRAFT / UNMERGED, base `senior/b2g-0-blueprint-reconciliation-2026-12-01`.
