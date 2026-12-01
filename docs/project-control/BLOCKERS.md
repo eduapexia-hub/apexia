@@ -560,3 +560,8 @@ The owner screenshots resolve the apparent Purulia date conflict: Memo 990, Memo
 ## Session 98 update — F16 Purulia public_state blocker RESOLVED
 
 Owner approved snapshot-at-export semantics and the narrow correction. Memo 990 now has `public_state=closed` in internal relations, public JSON and regenerated CSV; dates and later separate notices remain unchanged. Five static CSV projections independently reconstructed and exact-parity checked. The F16 stale-state discrepancy is resolved. Remaining B2G-1 blockers are the broader F03/F07/provenance/vacancy/department/contract/runtime acceptance items and exact-SHA owner-run validator/build; this does not seal B2G-1. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_CORRECTION_SESSION98_2026-12-01.md`.
+
+
+## Session 99 — Termux checkout identity / OAuth continuity
+
+Owner confirms Termux↔GitHub OAuth is already configured. Do not request credentials or repeat OAuth setup. OAuth does not automatically update the extracted local checkout. Current Termux checkout root, SHA and dirty state are UNKNOWN because the owner's Git command ran from `/` and failed; owner has not run the read-only location search. Before further local checks, locate and verify the repository root, explicitly cd, then capture root/HEAD/branch/status. Reconcile local files against GitHub before repeating validator. Owner-supplied validator reports 18 PASS / 7 warnings / 0 failures and CSV parity PASS, but results are not SHA-pinned. Handover: `HANDOVER-NEXT-SENIOR-B2G-1-SESSION99-2026-12-01.md`.
