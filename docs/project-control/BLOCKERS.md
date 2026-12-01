@@ -1,3 +1,9 @@
+## Session 169 — exact-head Cloudflare and snapshot guard PASS (2026-12-02)
+
+Owner-supplied Cloudflare log cloned exact HEAD `2e694e281915941b1afcb5e1fda5f452c238538c`. Both pre-build and post-build manifest checks PASS for all ten committed artifacts. Next.js compile/lint/types, 1,300 static pages/export, R18, gallery, editable reasoning export 88/88, asset validation and branch preview publication all PASS. Cloudflare reports deployment success. This supersedes Session 168's runtime-pending status.
+
+**Still OPEN:** atomic source snapshot (`NOT_PROVEN_NON_ATOMIC`), clean-checkout generation reproducibility, rollback/recovery rehearsal, source/provenance and F03/F07 semantics, 238 withheld post_department relationships, zero vacancy_post edges, external consumer inventory, independent review and owner acceptance. The preview is not production-main. npm audit reports 8 advisories (1 moderate, 7 high); do not run forced fixes. See Session 169 report.
+
 ## Session 168 — snapshot integrity guard status (2026-12-02)
 
 The repository now contains a committed ten-file snapshot integrity manifest and deterministic Node guard, wired into npm build before and after the build. This protects against accidental changes to the committed artifact bytes and detects build-time mutation. **It does not close atomicity or generation reproducibility:** manifest status is explicitly `NOT_PROVEN_NON_ATOMIC`; legacy relations exporter still depends on untracked external q.py/workspace and writes directly; NUMBERS generator remains untracked. Cloudflare runtime validation is PENDING for implementation checkpoint `29adb73df30886555cc1fba5c58b7d43612f851f`. Rollback rehearsal not run. Do not mark snapshot/recovery gate PASS yet.
