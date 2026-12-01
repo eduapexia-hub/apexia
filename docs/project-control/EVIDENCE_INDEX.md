@@ -1,3 +1,10 @@
+## Session 168 — snapshot integrity implementation (2026-12-02)
+
+- `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` — exact Git blob SHA-1 baseline for ten committed public Jobs data artifacts; explicitly labels non-atomic consistency and non-reproducible historical generation.
+- `scripts/assert-b2g1-snapshot-manifest.mjs` — read-only local validator with known Git-object fixture, exact path inventory, path-traversal rejection and raw-byte hash checks.
+- `package.json` — `check:b2g1-snapshot` runs before and after `npm run build`.
+- Implementation checkpoint: `29adb73df30886555cc1fba5c58b7d43612f851f`; runtime validation pending. Detailed scope and limitations: `docs/project-control/session-reports/SESSION-2026-12-02-168-senior-B2G-1-snapshot-integrity-guard.md`.
+
 ## Session 167 — current data warning source reconciliation (2026-12-02)
 
 Exact-head GitHub repository evidence at `83b12ee77b2e6be957282a993c81984a500bfe47` (read-only; no runtime test):
