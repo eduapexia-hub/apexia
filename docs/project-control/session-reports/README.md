@@ -226,3 +226,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md](SESSION-2026-12-01-131-senior-B2G-1-F03-MVI-technical-source-status-audit.md) | Sole Senior — F03 MVI Technical 18/2024 | First-party indicative ad confirms distinct Technical stream; official calendar lists tentative 16-11-2025 test date; actual occurrence, detailed advertisement and technical syllabus remain unverified. No canonical changes/tests. |
+
+
+## New report — 2026-12-01 (Session 132)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md](SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md) | Sole Senior — F03 WBCS effective-date reconciliation | PSC Notice 1 cancels the earlier two-paper scheme; Gazette Notification 695 sets one 200-mark prelim for 2025; WBCS 2024 remains old 2014 scheme. Corrected semantic review; no canonical changes/tests. |
