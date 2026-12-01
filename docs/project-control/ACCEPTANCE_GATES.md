@@ -1,3 +1,11 @@
+## Session 164 — shadow/clock/facing assertion correction (2026-12-02)
+
+- **Source provenance: VERIFIED.** Failing route `/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html` resolves through the legacy reasoning-universe tuple and LessonReader; no deep-lesson alias exists. The similar Direction Split Lab deep record is a separate key/route.
+- **Source revision: VERIFIED.** Commit `a40c442aff80212d8ad201287d76ebd37ac5ca9d` contains the exact old-to-new tuple wording change.
+- **Assertion correction: IMPLEMENTED.** Commit `9952922b8788ae2e79f761d45d95fcda778c7e8c` normalizes exactly one archived sentence on exactly this route and fails closed unless the old sentence occurs once. Strict full-main equality remains mandatory after normalization.
+- **Runtime: PENDING.** Cloudflare bot reports BUILD IN PROGRESS for exact `9952922`. Require completed log for exact SHA; no Cloudflare pass or local full-build pass claimed.
+- **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Other provenance, F03/F07, departments/vacancy, snapshot/reproducibility, consumers, rollback/recovery, independent review and owner acceptance remain open.
+
 ## Session 163 — reasoning export assertion reconciliation (2026-12-02)
 
 - **Cloudflare evidence for prior head `969fb89afa0193731f941377b166d1a664bc45a7`: BUILD FAILED at editable reasoning assertion.** All preceding build stages passed: install, numbers/performance, learning index, syllabus, bank shards, Jobs skeleton, Next.js compile/lint/types, 1,300 static pages/export, R18 and gallery. npm reported 8 advisories (1 moderate, 7 high); they did not stop the build.
