@@ -1,3 +1,7 @@
+## Session 145 — F07 PSC/WBSSC legacy-domain evidence (2026-12-01)
+
+PSC Announcement 122/2024 supports treating `wbpsc.gov.in` as legacy-domain provenance for the same Commission, not a second authority; this evidence is recorded against 12 legacy edges. WBSSC current/old sites are the same Commission's hosts; the old site is an official notice publisher for 2nd SLST(AT) 2025, but other broad old/current host edges still need exact cycle/role binding. The 59-edge ledger now has 22 bounded identity/cycle/alias dispositions and 22 source URLs; 37 rows remain unbound. No canonical or code changes. F07 remains HIGH/OPEN.
+
 ## Session 144 — F07 edge evidence ledger (2026-12-01)
 
 A machine-readable 59-edge ledger is now available at `docs/b2g/B2G-1_F07_59_EDGE_CYCLE_EVIDENCE_LEDGER_SESSION144_2026-12-01.csv`, with companion instructions. Exact one-to-one reconciliation against the current canonical `exam_authority` population: 59 rows, 15 columns, 59 unique keys, zero mismatches; 30 evidence artifact pointers resolve. Four first-party source URLs support bounded evidence for edges 13, 14, 30 and 41; edge 31 is alias-only; 54 rows remain unbound to exact cycle/notice. No canonical/code change. Gate 13 remains OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.

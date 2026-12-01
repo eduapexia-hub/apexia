@@ -1,3 +1,7 @@
+## Session 145 — F07 alias/host evidence gate update (2026-12-01)
+
+Gate 13 remains OPEN. First-party domain evidence now covers 12 PSC legacy-domain rows and six WBSSC old/current host rows. Alias/host identity is not cycle-role evidence. Exact cycle binding remains open for 37/59 rows; role-aware consumers and the additive cycle contract remain mandatory. Upper Primary TET must be separated from SLST recruitment before role assignment. No owner approval or acceptance waiver.
+
 ## Session 144 — F07 gate measurement (2026-12-01)
 
 Gate 13 remains OPEN. Machine-readable ledger reconciles all 59 current edges with zero mismatches, but only five rows have bounded cycle/alias dispositions and 54/59 remain unbound to exact cycle/notice. Four first-party URLs support two contradicted Panchayat assignments, KPS successor finalisation, and a partial WBSEDCL JE cycle. F07 acceptance still requires exact cycle/notice, source URL, supported role, evidence grade, scope, role-aware consumer migration, legacy `exams.authority_slugs` crosswalk, exact 59-edge disposition and owner approval. No criteria waived.

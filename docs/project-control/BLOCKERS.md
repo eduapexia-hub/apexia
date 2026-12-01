@@ -1,3 +1,7 @@
+## Session 145 — F07 alias and host identity refinement
+
+PSC legacy domain `wbpsc.gov.in` is supported only as alias/legacy-host provenance by first-party Announcement 122/2024; do not count 12 relation rows as 12 independent conductors. WBSSC old and current websites are the same Commission's hosts; old site is a notice publisher for 2nd SLST(AT) 2025 and official continuing host, not a second conductor. Current site identity is supported, but three current-host legacy edges still lack exact cycle/role binding. This resolves domain identity classification only, not the underlying 59-cycle relationship problem. Remaining 37 ledger rows unbound. No canonical/code changes.
+
 ## Session 144 — F07 cycle-evidence coverage
 
 The 59-edge machine-readable ledger now makes per-edge evidence gaps explicit. Reconciled 59/59 legacy edges with zero mismatches; 30 evidence artifact pointers resolve. Four exact first-party URLs support bounded scope/role dispositions (P&RD DLSC 2024, PSC KPS 2016 finalisation, WBSEDCL MPP/2025/04); KPS PSC legacy domain is alias-only. **54/59 rows remain unbound to exact cycle/notice.** Do not treat candidate cycle IDs or role notes as approved canonical identifiers/roles. Next: exact notice binding for remaining edges and owner-reviewed additive cycle/role contract. See Session 144 ledger and report. No canonical/code changes.

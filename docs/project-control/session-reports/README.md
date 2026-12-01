@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 145)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-145-senior-B2G-1-F07-legacy-domain-evidence-binding.md](SESSION-2026-12-01-145-senior-B2G-1-F07-legacy-domain-evidence-binding.md) | Sole Senior — F07 PSC/WBSSC legacy-domain evidence binding | First-party PSC migration announcement bound 12 alias rows; WBSSC current/old host evidence bound six rows. Ledger now 22 bounded identity/cycle/alias dispositions, 22 URLs; 37 cycle/notice rows remain unbound. No canonical mutation. |
+
 ## New report — 2026-12-01 (Session 144)
 | Report | Agent / task | Summary |
 |---|---|---|

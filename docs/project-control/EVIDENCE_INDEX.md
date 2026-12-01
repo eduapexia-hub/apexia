@@ -1,3 +1,10 @@
+## Session 145 — F07 legacy-domain evidence binding
+
+- PSC legacy-domain edges: #2, #4, #8, #10, #12, #26, #29, #31, #33, #39, #49, #56. First-party PSC Important Announcement 122/2024 confirms migration to psc.wb.gov.in; classify wbpsc.gov.in as alias/legacy-host provenance, not a separate authority.
+- WBSSC edges #51–54, #58–59: current portal and old site establish same Commission identity and official legacy notice-host use. #51 binds to 2nd SLST(AT) 2025 notice-host scope; #53/#58 remain cycle-unbound; #52/#54/#59 current identity only.
+- Ledger final SHA `0eaa2f6cbb35fd6f1d4047c3d7172b8ef9672e86`: 59 rows, 22 bounded identity/cycle/alias dispositions, 22 source URLs, 37 unbound.
+- No canonical/code changes. Report: `docs/project-control/session-reports/SESSION-2026-12-01-145-senior-B2G-1-F07-legacy-domain-evidence-binding.md`.
+
 ## Session 144 — F07 59-edge cycle/evidence ledger
 
 - Artifact: `docs/b2g/B2G-1_F07_59_EDGE_CYCLE_EVIDENCE_LEDGER_SESSION144_2026-12-01.csv` and companion README.
