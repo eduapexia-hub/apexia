@@ -37,7 +37,7 @@ Commit `97aceb8d489f2364c94d786360ac01b727458be2` (then path-safety correction `
 - New assertion script syntax check (`node --check`): **PASS** in an isolated local Node check.
 - New assertion script 88-route fixture test: **PASS** — all pages, main-content comparisons, current layout asset references and mobile CSS checks passed.
 - Full application build against the actual repository: **PENDING**.
-- Cloudflare Pages preview for exact current head `d1300889b61513fddc64a885f9b42c506036e40f`: bot reported **BUILD IN PROGRESS** at last check. No success/failure is inferred.
+- Cloudflare Pages preview: an earlier poll showed **BUILD IN PROGRESS** for migration commit `d1300889b61513fddc64a885f9b42c506036e40f`. The latest returned single bot comment now reports **BUILD FAILED** for older commit `97aceb8`, not the current PR head `110a1459f9ec867ffbef6265738c681e52caea41`. Exact-current-head preview is **UNVERIFIED**; no success/failure is inferred for the current head.
 - GitHub combined status checks: none returned. PR-triggered GitHub Actions workflow runs: none returned. Submitted independent PR reviews: none returned.
 
 The fixture test is not a substitute for the actual Next.js build or exact-head Cloudflare preview. If the actual assertion detects any content mismatch, the migration must stop and the affected source page must be reconciled; do not weaken or bypass the assertion.
