@@ -1,3 +1,7 @@
+## Session 93 — KPS exact-cycle authority disposition (2026-12-01)
+
+KPS 2016 succession is now primary-source supported by the 2017 Repealing Act, WBAT O.A. 536/2018 and PSC final result dated 06-10-2018. Candidate cycle-aware rows are: (1) new distinct historical West Bengal Staff Selection Commission entity wb-staff-selection-commission-2011 as recruiting_authority and exam_conducting_body; (2) canonical PSC psc-wb-gov-in as successor_finalising_authority; (3) remove wbpsc-gov-in duplicate-domain edge. The historical WB Staff Selection Commission must not be confused with the West Bengal Central School Service Commission represented by westbengalssc.com / wbsschelpdesk.com. Full evidence and exact proposed before/after rows: docs/b2g/B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md. This remains an unapproved proposal pending cycle-aware contract/role vocabulary and exact owner approval; current relations.json remains untouched.
+
 # B2G-1 — Authority role vocabulary and 59-edge disposition proposal
 
 **Prepared:** 2026-12-01  
