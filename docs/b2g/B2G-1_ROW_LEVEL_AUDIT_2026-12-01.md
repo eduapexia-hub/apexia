@@ -1,3 +1,7 @@
+## Session 80 external post-source verification addendum
+
+Ten of the 27 posts that remain UNTRACED in the historical internal corpus now have separate official source records: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC) and three college-service roles (WBCSC). Seventeen of 27 still lack external source evidence. This does not change the internal lineage classification or the 348/348 null public `source_url` state. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. No canonical posts were edited.
+
 ## Session 80 PSC exam content/cycle addendum (2026-12-01)
 
 Primary-source review of 12 PSC-linked exam records found six requiring cycle/title/content correction: `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, `forest-service`. The official PSC sources identify a Junior Engineers 2022 exam rather than “Sub-Assistant Engineer”, separate MVI Technical/Non-Technical cycles, ICDS Supervisor Female Only for AWWs/CWs, KPS as originally WBSSC-conducted then PSC-finalized, 19 Miscellaneous Services 2024 post categories, and the combined Forest/Sub-Ordinate Forest Service 2018 exam. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 HIGH / OPEN; no canonical changes.
