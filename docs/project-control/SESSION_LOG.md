@@ -763,3 +763,8 @@ Opened the official Purulia Memo 990 notice page, followed the separate Corrigen
 ## Senior Session 95 — B2G-1 next-senior sealing handover (2026-12-01)
 
 Created `docs/project-control/session-reports/HANDOVER-NEXT-SENIOR-B2G-1-SEALING-2026-12-01.md` as the concise operational takeover. It pins the expected Session 94 starting branch/HEAD, gives mandatory first-read order, reconciles the last recorded denominators, sequences remaining F16/F03/F07/post/vacancy/department/contract/runtime gates, preserves zero-cost and explicit-approval boundaries, and defines the exact conditions for B2G-1 to be called sealed. No canonical data, code, runtime, database, Supabase, production, secrets, Actions, billing, deployment, merge or base-branch changes. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Handover commit: 9e505a03f28c9c0539180a481c173f43c234f251.
+
+
+## Session 95 — 2026-12-01
+
+Branch: senior/b2g-1-data-foundation-2026-12-01. Starting recorded commit: 99b07d2b6a2f924db7c0e8127c29cdf4755a3b59. Read master operating prompt, handover, archive and B2G-1 control/evidence records. Confirmed branch exists and PR #15 is OPEN. Inspected full official PSC Miscellaneous Services 2024 Advt. 13/2024 scheme/syllabus PDF; added evidence note and session report. Rechecked official Purulia Memo 990 corrigendum; PDF still times out, so F16 remains open. Documentation-only; no canonical changes, no runtime tests, no deployment/merge/paid use. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred. Next: continue 35-exam/348-post evidence, F07, F16 and remaining acceptance gates; final pinned Termux run required.
