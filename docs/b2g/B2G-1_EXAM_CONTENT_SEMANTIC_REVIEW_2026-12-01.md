@@ -1,3 +1,12 @@
+## Session 90 addendum — official PSC source rechecks
+
+Further official PSC retrieval confirms:
+- Advt. 09/2022 detailed advertisement uses the exact cycle title **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**; it is not generically titled Sub-Assistant Engineer. Official PDF: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement
+- Advt. 13/2024 detailed Miscellaneous Services advertisement enumerates 19 post categories and specifies Preliminary Objective, Final Conventional Written and Personality Test stages. Official PDF: https://psc.wb.gov.in/Download?param1=Cur_20260425130515_DetailedAdvt132024.pdf&param2=advertisement
+- PSC's recommendation page confirms the combined 2018 title **West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service Examination, 2018**, Advt. 14/2018. https://psc.wb.gov.in/recommendation.jsp
+
+These strengthen the existing cycle/title/post-scope findings. The Forest Service original detailed advertisement is still needed to establish exact post coverage. MVI Technical detailed scheme remains unresolved; ICDS Female Only AWW/CW and KPS WBSSC→PSC cycle scope remain as previously documented. No canonical exam row or source_url field changed. F03 remains HIGH / OPEN; review is still not a full 35-exam source audit.
+
 # B2G-1 — Exam content and cycle semantic review
 
 **Audit date:** 2026-12-01  
