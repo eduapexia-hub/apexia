@@ -109,3 +109,12 @@ Owner supplied the five-page combined PDF (SHA-256 `d5f877d3a3a7854b475c3e2cfad8
 The original application window 05.11.2026–19.11.2026 and registration deadline 18.11.2026 therefore remain unchanged; no extension is stated. Memo 1039 remains a separate notice. The exact corrigendum retrieval/interpretation subtask is RESOLVED. Detailed note: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`.
 
 **F16 overall remains PARTIALLY RESOLVED / OPEN:** the stale stored `public_state=closing-soon` at `exported_on=2026-11-22` is a separate contract/approval issue. Proposed narrow correction remains closing-soon→closed on the Memo 990 internal notice and public projection only, preserving dates and Memo 1039. Do not apply without explicit owner approval and confirmation of `public_state` semantics. No canonical changes or runtime tests in Session 96.
+
+
+## Session 97 — owner screenshots resolve notice separation and snapshot semantics
+
+The owner supplied two screenshots from the official Purulia recruitment category page. They show three distinct notices: CMOH/Samiti/990 (05.11.2026–19.11.2026), CMOH/Samiti/1039 (19.11.2026–03.12.2026), and Memo 3158/BCW&TDP/2026 (19.11.2026–07.12.2026). The latter two are separate notices and do not extend or reopen Memo 990. Full screenshot hashes and observed fields are recorded in `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_SCREENSHOT_REVIEW_SESSION97_2026-12-01.md`.
+
+At `exported_on=2026-11-22`, Memo 990's end date (2026-11-19) was past, so `closing-soon` is stale and the snapshot value should be `closed`. Memo 1039 and Memo 3158 remain `open` for that snapshot. The validator explicitly checks end dates against `exported_on`; `build.mjs` separately derives live UI state from build date and ignores stored `public_state`. Senior recommendation: `public_state` means snapshot classification as of `exported_on`; generated UI status remains build-date-derived. This is not yet an owner-approved contract change.
+
+**Proposed patch remains NOT APPLIED:** change only Memo 990 `public_state` in the internal relations record and matching public notice projection to `closed`; regenerate notices.csv through the reviewed exporter. Keep all dates and the Memo 1039 / Memo 3158 records unchanged. Explicit owner approval is required. F16 remains PARTIALLY RESOLVED / OPEN.
