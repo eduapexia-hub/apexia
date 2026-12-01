@@ -1,3 +1,10 @@
+## Session 91 — F07 role vocabulary and edge inventory (2026-12-01)
+
+- **F07 HIGH / OPEN:** full read-only inventory reconciles 59 `exam_authority` edges across 35 exams; all 59 roles remain `conducting`. Created a documentation-only role vocabulary and complete per-exam disposition proposal at `docs/b2g/B2G-1_AUTHORITY_ROLE_VOCABULARY_AND_EDGE_DIFF_PROPOSAL_2026-12-01.md`.
+- Proposed role distinctions include exam conductor, recruiting/appointing authority, employer, issuing department, selection committee, application portal, regulator, successor/finalising authority, notice publisher and historical authority. Cycle/notice scope and exact first-party evidence are required. PSC legacy host, KPS succession, GP/PS committees, power utilities, High Court portal, HRB/WBBPE/WBSSC aliases and co-operative employer scope are individually dispositioned.
+- **No canonical edge/schema mutation is approved or applied.** Exact edge diff and contract changes still require primary evidence, consumer impact review and explicit owner approval. No runtime tests rerun.
+- B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 90 — F03/F07/F16 follow-up (2026-12-01)
 
 - **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Purulia notice index continues to list Memo 990 dates 05-11-2026–19-11-2026 and a separate Corrigendum Order. Exact searches for Memo 1018/06-11-2026 did not recover the order's primary-hosted bytes; official page retrieval remains unavailable. Secondary source reports BAMS→BHMS correction only. Actual corrigendum not inspected; do not infer whether deadline changed and do not patch canonical state.
