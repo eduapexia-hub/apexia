@@ -1,3 +1,9 @@
+## Senior Session 88 — B2G-1 F16 disposition and F03 source follow-up (2026-12-01)
+
+Read ApexJobMasterGPT.md and current project-control/archive records. F16 read-only review: official Purulia recruitment listing indexes Memo CMOH/Samiti/990 with 05-11-2026 to 19-11-2026 and a separate Corrigendum Order; Memo 1039 has its own 19-11-2026 to 03-12-2026 cycle. Dataset exported 2026-11-22 still stores Memo 990 public_state=closing-soon despite end_date=2026-11-19. Generated UI derives state from build date and ignores stored public_state; notices.csv exposes it. Narrow closed-state correction proposal documented, not applied pending original corrigendum inspection and explicit canonical-data approval. F16 PARTIALLY RESOLVED / OPEN.
+
+F03 follow-up: official PSC Indicative Advertisement 18/2024 confirms Motor Vehicle Inspector (Technical) is a distinct direct-recruitment post/cycle; PSC 2025 calendar lists MVI Non-Technical Advt 17/2024 and Technical Advt 18/2024 separately with distinct screening dates. Detailed technical advertisement/scheme still not captured. No canonical exam changes. New report and F16 disposition memo added; project-control records updated. No runtime tests (documentation-only), canonical data, DB, Supabase, deployment, Actions, billing or merge changes. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 87 — B2G-1 read-only acceptance review (2026-12-01)
 
 Read `ApexjobmasterGPT.md`, recovered repository control state and reconciled the Session 86 owner-provided runtime handover. The five Termux checks are recorded as handover-reported PASS at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`; full validator 18 checks / 7 warnings / 0 failures. Session 86 is archived as a reconstruction because its raw terminal output/report was not present in the repository index.
