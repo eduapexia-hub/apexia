@@ -427,3 +427,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md](SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md) | Sole Senior — private offline source snapshot contract | Drafts the 14-table private input bundle, repeatable-read capture, deterministic offline generation, public/private boundary, staged publication and rollback. Proposal only; owner approval required before DB access. |
+
+
+## New report — 2026-12-02 (Session 176)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-176-senior-B2G-1-Termux-test-diagnosis-and-repair.md](SESSION-2026-12-02-176-senior-B2G-1-Termux-test-diagnosis-and-repair.md) | Sole Senior — Termux test diagnosis and repair | Reconnected the detached Termux checkout to the exact PR branch head; diagnosed a false-negative non-canonical JSONL test fixture (single-key row and stale snapshot ID); corrected the synthetic test. Rerun pending; no DB access. |
