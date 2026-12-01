@@ -6,7 +6,7 @@
 **Starting HEAD:** `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`  
 **PR #15:** Open, draft and unmerged; no merge/close action  
 **Scope:** Isolated offline mechanics prototype for the proposed private JSONL source-bundle contract  
-**Disposition:** Prototype implemented; local fixture suite 22/22 PASS. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+**Disposition:** Prototype implemented; local fixture suite 24/24 PASS. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
 
 ## 1. Repository reconciliation
 
@@ -27,7 +27,7 @@ Added:
 The expected 14-table inventory and primary keys were cross-checked against the pinned schema-only migration's primary-key constraints:
 `authority`, `authority_post`, `department`, `exam`, `exam_authority`, `exam_post`, `job_notices`, `notice_vacancy`, `post`, `post_department`, `register`, `register_member`, `vacancy`, and `watch_config`.
 
-The validator checks required metadata, the exact schema-reference path and Git blob SHA-1 pin, fingerprint/hash formats, table inventory, declared columns and primary keys, per-table SHA-256, byte and row counts, canonical JSONL, null/duplicate primary keys, strict primary-key ordering, safe/expected paths, missing files and unexpected JSONL files. Capture isolation/read-only/same-connection/single-transaction fields are checked only as declarations in the manifest.
+The validator checks required metadata, exporter name/version/commit, the exact schema-reference path and Git blob SHA-1 pin, equality of reference/live schema fingerprint declarations, a snapshot ID derived from immutable metadata and sorted table hashes, table inventory, declared columns and primary keys, per-table SHA-256, byte and row counts, canonical JSONL, null/duplicate primary keys, strict primary-key ordering, safe/expected paths, missing files and unexpected JSONL files. Capture isolation/read-only/same-connection/single-transaction fields are checked only as declarations in the manifest; the fingerprints are synthetic placeholders.
 
 ## 3. Test evidence
 
@@ -41,7 +41,7 @@ node scripts/test-b2g1-source-bundle.mjs
 npm run test:b2g1-source-bundle
 ```
 
-Result: **22/22 PASS** — one valid 14-table bundle, deterministic byte-identical fixture generation, and negative tests for missing/malformed manifests, incomplete/duplicate table inventory, missing/unexpected files, schema pin/fingerprint errors, SHA-256/byte/row count mismatches, duplicate/null primary keys, unsorted keys, non-canonical JSONL, invalid capture declarations, missing metadata, credential-like database identifiers, invalid PK declarations and truncated JSONL.
+Result: **24/24 PASS** — one valid 14-table bundle, deterministic byte-identical fixture generation, and negative tests for missing/malformed manifests, incomplete/duplicate table inventory, missing/unexpected files, schema pin/fingerprint mismatches, SHA-256/byte/row count mismatches, duplicate/null primary keys, unsorted keys, non-canonical JSONL, invalid capture declarations, missing metadata, invalid exporter commit, snapshot-ID mismatch, credential-like database identifiers, invalid PK declarations and truncated JSONL.
 
 The fixture suite writes only to a temporary local directory and removes it afterward. The repository fixture factory contains synthetic test tokens only. No production records were copied.
 
@@ -78,9 +78,14 @@ The next safe engineering step is to review the prototype against the full contr
 
 ## 7. Change record
 
-Implementation commits: `733eac761b8021cc50fa50c26ac7dddd70cbcb84`, `e8de2c82727f5a2f865ed892f3e080ca3a8678f8`, `2def965197d6068fe39a73cb6a9cbf497c69de15`, `52caafe85f7a5aa3ef6a24e3172efc0d4a5f7165`, `18f61f9ffce45519c2f630097222063212d40981`.  
+Implementation commits: `733eac761b8021cc50fa50c26ac7dddd70cbcb84`, `e8de2c82727f5a2f865ed892f3e080ca3a8678f8`, `2def965197d6068fe39a73cb6a9cbf497c69de15`, `52caafe85f7a5aa3ef6a24e3172efc0d4a5f7165`, `18f61f9ffce45519c2f630097222063212d40981`, `cc85a862c89ac36834264bababe317eab1b2d2ad`, `5178c83db2cb069dca961f742c91bbc4665d76f2`, `5ab7e4fe37f88e5014feaccb93b12ef55cfa9a63`.  
 No merge or PR closure. No Cloudflare build was required because the change is isolated test tooling and package script only; it is not integrated into the build pipeline.
 
 ## 8. Final PR metadata recheck
 
 Immediately before this report addendum, GitHub PR #15 metadata reported state OPEN, draft=true, merged=false, base `senior/b2g-0-blueprint-reconciliation-2026-12-01`, head branch `senior/b2g-1-data-foundation-2026-12-01`, and head SHA `70237db9dbc3ed4428e7f3d405db0c08eafe6742`. No merge, close or deployment action was taken. The subsequent control-record commits advance the branch head while preserving the same PR state.
+
+
+## 9. Session 174 refinement recheck
+
+The prototype was tightened to require an exporter commit identity, compare the synthetic live/reference schema fingerprints, and derive/verify the snapshot ID from immutable manifest metadata plus sorted table content hashes. Two additional negative tests were added. Final local Node v22.16.0 test run: **24/24 PASS** using `npm run test:b2g1-source-bundle`. These checks remain fixture mechanics only; no live schema fingerprint or transaction property was observed.
