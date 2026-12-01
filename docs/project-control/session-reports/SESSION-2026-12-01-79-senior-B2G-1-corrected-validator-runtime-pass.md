@@ -68,3 +68,16 @@ node app/jobs/_tests/assert-b2g1-data-foundation.mjs
 3. Review the proposed data contract, evidence/trust model, compatibility and rollback plan against the B2G-1 acceptance plan.
 4. Reconcile every acceptance gate with evidence and only then prepare a B2G-1 decision record. No milestone seal is asserted by this session.
 
+
+## 8. Documentation commits on the PR branch
+
+The report and continuity updates were committed to the existing draft PR branch in this sequence:
+- Session 79 report: `9c1fe9d4bd0ef0b6721148aca45987563f2a7ba8`
+- Session archive index: `8ad76cac0a2008cb5e88a31b7727973785e86a75`
+- Offline validator runbook: `498e82aff2b1397ab8d10ab3c7d35095792799a9`
+- B2G-1 acceptance plan: `f312c444061fb8da58460e705ddcf66fd768fbb8`
+- Current state: `505d682632af19a8ba3f7ff6bb562a8d680a6aaa`
+- Blocker register: `1aa361654d25ab8396b1f2ac39833bcc2796390f`
+- Session log: `a2031f3d5154b7a204e1e748c528eac38b582708`
+
+These are documentation-only commits on the existing feature branch; PR #15 remains draft/open/unmerged. No merge, deployment or canonical-branch update was performed.
