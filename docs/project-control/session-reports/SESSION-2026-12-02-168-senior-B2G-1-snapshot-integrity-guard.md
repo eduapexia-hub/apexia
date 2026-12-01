@@ -42,3 +42,8 @@ No runtime PASS is claimed yet.
 No database, Supabase, production, secret, external credential, canonical data, or billing access/change occurred. No generation script was executed. No rollback rehearsal was performed. The integrity manifest is an immutable byte baseline, not an atomic export manifest; clean-checkout generation and restore rehearsal remain OPEN.
 
 **Next action:** obtain the exact Cloudflare preview log for the implementation commit. If the manifest checks pass, freeze application changes and proceed to a separately planned isolated-checkout rollback/recovery rehearsal. Do not claim B2G-1 acceptance until remaining data semantics, provenance, consumer, rollback, independent review and owner gates are resolved.
+
+
+## 5. Repository hygiene note
+
+A first report-file creation request omitted the target branch and briefly placed the same documentation-only report on the repository default branch. This was detected during branch verification and immediately removed using its exact blob SHA. The intended report is present on the B2G-1 working branch. No application, data, deployment, database or production configuration files were changed on the default branch; the add/delete sequence leaves no net file-content change there.
