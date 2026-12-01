@@ -245,3 +245,10 @@
 - [Session 135 — owner-run B2G-1 final-head validation](SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md) — exact-SHA Termux validation, 18 checks passed, six warnings retained; B2G-1 remains unsealed.
 
 - [Session 136 — six PSC-linked exam records bounded review](SESSION-2026-12-01-136-senior-B2G-1-six-PSC-exam-dispositions.md) — five evidence-based cycle/identity dispositions, one bounded MVI Technical source check; no canonical edits.
+
+
+## New report — 2026-12-01 (Session 137)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md](SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md) | Sole Senior — B2G-1 bounded cross-gate review | Reconciles current branch with Session 135 tested code/data SHA (documentation-only delta), confirms exporter write safeguards, and dispositions source_url, F07 and vacancy/post blockers without canonical mutation. B2G-1 remains unsealed. |
