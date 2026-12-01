@@ -1021,3 +1021,13 @@ PR #15 current observed head at time of this evidence-index update: `5b258de46d7
 ## Session 170 — isolated recovery rehearsal
 
 Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c`: ten-artifact manifest PASS on clean checkout; deliberate corruption of `public/data/jobs/authorities.json` rejected (expected blob `49b08381ec2af26409c3714860d9a094c4295b2d`, actual `150dbce5b5959b384b5d632b62a5bfd2695c18d0`); tracked-file restoration followed by manifest PASS; final disposable clone clean. Evidence proves the manifest guard detects byte changes and tracked-file restoration works. It is not atomicity or database-recovery proof. Full transcript and limits: `docs/project-control/session-reports/SESSION-2026-12-02-170-senior-B2G-1-isolated-recovery-rehearsal.md`.
+
+
+## Session 171 — generation reproducibility source audit
+
+- Exact tracked relations exporter inspected: missing external `q.q` dependency at `/home/user/apexia_kit/tools`; external default output path; separate SQL reads; unavailable transaction semantics; wall-clock export date; direct final-file write.
+- `apexia_kit/tools/gen_numbers.py` and `q.py` absent from current branch tree.
+- Parsed `docs/NUMBERS.json`: 138 entries, 11 identities; 90 DB-sourced SQL metrics, 14 historical entries, 33 file-sourced/derived entries. Multiple historical/absolute file references are absent from the current repository.
+- `app/jobs/_tests/assert-numbers.mjs` verifies identities and selected artifact counts only; it does not execute SQL or regenerate NUMBERS.
+- Historical recovered snapshot contains selected old tools but not the missing query helper or NUMBERS generator and cannot be treated as a current B2G-1 snapshot source.
+- No runtime, DB, production or canonical-file changes. Detailed source audit and proposed safe sequence: `docs/project-control/session-reports/SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md`.
