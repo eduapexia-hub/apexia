@@ -118,3 +118,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md](SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md) | Senior — WBSSC non-teaching rules audit | 2016 Clerk/Group D schemes and superseding 2025 Rules compared; score-component and post-taxonomy gaps recorded. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 115)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-115-senior-B2G-1-power-utility-cycle-and-authority-audit.md](SESSION-2026-12-01-115-senior-B2G-1-power-utility-cycle-and-authority-audit.md) | Senior — power utility cycle and authority audit | First-party WBSEDCL/WBSETCL schemes compared; power exam rows merge distinct employers; WBERC regulator/employer and missing WBSETCL relationship issues documented. No canonical changes/runtime tests. |
