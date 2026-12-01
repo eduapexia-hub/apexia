@@ -282,3 +282,13 @@ The separate external-source ledger must be reconciled against post identity and
 ## B2G-1 external-source coverage update
 
 Current separate external-source ledger verifies 16/27 internally untraced posts; 11/27 remain without external evidence. The internal corpus classification remains 321 traced / 27 untraced, and all 348 public `source_url` fields remain null. Review the external ledger and exact post identity/cycle scope before canonical updates.
+
+
+
+## Session 81 addendum — acceptance decision requirements
+
+- Close F03 with cycle-specific official source evidence for all 35 exam records and owner-approved corrections to six PSC rows.
+- Close F07 with a role taxonomy and exact owner-approved cycle-scoped authority edge diff, including WEBCSC/MSCWB and WBSSC/PSC distinctions.
+- Resolve the 11 remaining no-source post rows; disposition the four REVIEW_REQUIRED service aliases; decide the canonical source_url contract.
+- Complete vacancy/post source resolution, department/post_department reconciliation, F16 notice-state semantics, F15 exporter verification, consumer compatibility and rollback.
+- Owner-run the enhanced validator and static exporter checks; record full output before formal B2G-1 acceptance.
