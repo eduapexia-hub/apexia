@@ -4,7 +4,7 @@ Official sources establish separate WBBPE primary-school and WBCSSC 1st SLST 202
 
 ## Senior Session 81 — B2G-1 external-source and content audit (2026-12-01)
 
-Targeted PSC exam content review: six records flagged F03 HIGH / OPEN. Authority review: `coop-bank` MSCWB edge unsupported; WEBCSC statutory role evidenced for covered posts; KPS original WBSSC→PSC succession missing. External post-source ledger: 16/27 internal-untraced source records (12 exact VERIFIED, four REVIEW_REQUIRED); 11 no-source rows triaged. All 348 public post source_url fields remain null. Vacancy audit: 12 candidate edges/seven new post identities not applied; F16 notice freshness open. Enhanced validator and static CSV exporter require owner-run Termux check. See Session81 report. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+Targeted PSC exam content review: six records flagged F03 HIGH / OPEN. Authority review: `coop-bank` MSCWB edge unsupported; WEBCSC statutory role evidenced for covered posts; KPS original WBSSC→PSC succession missing. External post-source ledger: 21/27 internal-untraced rows have records (12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY); six no-source co-operative rows triaged. All 348 public post source_url fields remain null. Vacancy audit: 12 candidate edges/seven new post identities not applied; F16 notice freshness open. Enhanced validator and static CSV exporter require owner-run Termux check. See Session81 report. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
 
 ## Senior Session 80 addendum — external post-source coverage update (2026-12-01)
 
