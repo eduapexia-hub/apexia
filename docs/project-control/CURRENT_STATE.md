@@ -1,3 +1,11 @@
+## Session 179 — fixture-only status hardening (2026-12-02)
+
+Starting HEAD `383b65dc43225954ecbf3782aa02ca7763eaed7c`; code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 OPEN / DRAFT / UNMERGED.
+
+Hardened `scripts/assert-b2g1-source-bundle.mjs` to accept only `fixture-only` status; a future captured bundle requires a separately designed/approved verifier. Strengthened the existing status test to recompute snapshot ID after attempting `captured` promotion. Commits: `795c73e8dad82a11566351fb3749635ced1daf5e`, `9f06cdcf5770176ec20681b397e1ac7a59854e7f`.
+
+**Runtime validation PENDING** for exact code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; the Session 177 26/26 PASS at b5176c0 is historical and does not cover this later change. Owner Termux syntax checks and full suite required. Schema fingerprint remains HIGH/OPEN. See Session 179 report.
+
 ## Session 178 — schema fingerprint and 14-table contract review (2026-12-02)
 
 Starting HEAD: `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 OPEN / DRAFT / UNMERGED.
