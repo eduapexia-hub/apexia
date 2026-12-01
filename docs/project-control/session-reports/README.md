@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 91)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-91-senior-B2G-1-F07-role-vocabulary-and-edge-triage.md](SESSION-2026-12-01-91-senior-B2G-1-F07-role-vocabulary-and-edge-triage.md) | Senior — F07 authority role vocabulary and 59-edge triage | Reconciles all 59 current exam-authority edges across 35 exams; proposes controlled roles, cycle/notice scope and a per-exam disposition. Documentation-only; no canonical edge/schema changes or runtime rerun. |
+
 ## New report — 2026-12-01 (Session 90)
 
 | Report | Agent / task | Summary |
