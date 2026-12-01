@@ -55,3 +55,18 @@ Candidate relationship diff: add a distinct historical wb-staff-selection-commis
 ## Safety
 
 This is a review artifact only. No canonical `exams.json`, `relations.json`, generated CSV or consumer code has been changed. A general instruction to continue B2G-1 is not treated as approval to mutate canonical exam data.
+
+
+## Session 104 evidence refinement — Forest Service 2018 syllabus (2026-12-01)
+
+The full PSC-hosted four-page scheme/syllabus is now inspected: https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf. It resolves the previously open Forest Service subject/syllabus subgap. Proposed cycle-aware representation must preserve:
+- Preliminary 200-mark objective GS & Arithmetic paper (screening only), with exact 9-part subject allocation.
+- Main compulsory English, one listed Indian language, and General Studies papers (100 marks each).
+- Main optional subjects: two for WBFS, one for WBSFS, each optional comprising two 100-mark papers; list of 14 subject groups and WBFS combination restrictions.
+- Personality Test: 200 marks WBFS / 100 marks WBSFS; totals 900 / 600 respectively.
+
+The prior candidate title, stage and service-scope correction remains; this new evidence now supports a detailed cycle syllabus. Do not apply a flattened generic subjects string if the data contract cannot preserve stage/service distinctions. No canonical changes; owner approval and cycle-aware contract/consumer review still required.
+
+## Session 104 evidence refinement — Junior Engineers 09/2022 (2026-12-01)
+
+PSC's detailed Advertisement 09/2022 and scheme confirm the existing proposal: exact title **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**, branches Civil/Mechanical/Electrical, one branch-specific objective engineering paper (100 questions × 2 = 200 marks; two hours), and interview 100 marks. The scheme says Engineering subjects only; remove unsupported GK/English from any cycle-specific written-subject representation. This is evidence confirmation, not approval to mutate the canonical `sae-psc` row. Sources: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement.
