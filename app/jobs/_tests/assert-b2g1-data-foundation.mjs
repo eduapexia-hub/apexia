@@ -256,6 +256,7 @@ const relations = readJson("public/data/jobs/relations.json");
 const notices = readJson("public/data/jobs/notices.json");
 const historicalExamSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/exams.json");
 const historicalRegisterSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/registers_m1.json");
+const wbdaOfficialSource = readJson("docs/b2g/evidence/wbda-udma-source-2026-12-01.json");
 const postProvenanceCsv = csvParse(readText("docs/w2/post_provenance.csv"));
 const untracedPostsCsv = csvParse(readText("docs/w2/untraced_posts.csv"));
 if (notices.length !== relations.notices.length) fail(`notices: public projection has ${notices.length} rows; internal source has ${relations.notices.length}`);
@@ -391,13 +392,19 @@ const originalWbdaNamesMatch = originalWbdaNames.length === (wbda?.named ?? -1) 
   originalWbdaNames.every((name) => currentWbdaNames.includes(name));
 const wbdaAdded = (relations.research_added_evidence ?? []).filter((row) => (wbda?.members ?? []).includes(row.slug));
 const wbdaAddedMissingEvidence = wbdaAdded.filter((row) => !row.evidence_url).length;
+const officialWbdaNames = (wbdaOfficialSource.entries ?? []).map((row) => row.source_name);
+const officialWbdaNamesMatch = officialWbdaNames.length === 21 &&
+  currentWbdaNames.length === officialWbdaNames.length &&
+  currentWbdaNames.every((name) => officialWbdaNames.some((sourceName) => normalizeName(sourceName) === normalizeName(name)));
 const wbdaSemanticsReconciled = Boolean(wbda) && wbda.total === 21 && wbda.named === 8 &&
-  (wbda.members ?? []).length === 21 && originalWbdaNamesMatch && wbdaAdded.length === 13;
+  (wbda.members ?? []).length === 21 && originalWbdaNamesMatch && wbdaAdded.length === 13 && officialWbdaNamesMatch;
 if (wbdaSemanticsReconciled) {
-  ok("WB-DA denominator semantics: named=8 matches the original eight-name source subset; total=21 and members=21");
-  if (wbdaAddedMissingEvidence) warn(`register provenance: ${wbdaAddedMissingEvidence}/${wbdaAdded.length} research-added WB-DA members have no evidence_url; additions remain unverified`);
+  ok("WB-DA register: 21/21 member names match the official UDMA enumerated list; named=8 matches the original source subset");
+  if (wbdaAddedMissingEvidence || wbdaOfficialSource.qualification) {
+    warn(`register evidence: ${wbdaAddedMissingEvidence}/${wbdaAdded.length} research-added rows still have null canonical evidence_url; official source capture is indexed, but UDMA page count wording is qualified`);
+  }
 } else {
-  warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source semantics not fully reconciled`);
+  warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source/list reconciliation incomplete`);
 }
 
 // Missing primary-source URLs remain explicit warnings even where historical internal corpus traces exist.
