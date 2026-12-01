@@ -1,3 +1,27 @@
+## New report — 2026-12-02 (Session 174)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md](SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md) | Sole Senior — fixture-only private source-bundle validator | Adds isolated JSONL bundle validator and synthetic fixture suite; 22/22 PASS. Tests metadata claims only and do not prove database transaction behavior. B2G-1 remains unaccepted. |
+
+## New report — 2026-12-02 (Session 173)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md](SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md) | Sole Senior — private offline source snapshot contract | Drafts the 14-table private input bundle, repeatable-read capture, deterministic offline generation, public/private boundary, staged publication and rollback. Proposal only; owner approval required before DB access. |
+
+## New report — 2026-12-02 (Session 172)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md](SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md) | Sole Senior — NUMBERS query-to-table coverage map | Maps all 90 DB-labelled metrics to 14 source tables and current committed artifact coverage; identifies missing watch_config, omitted source fields and withheld relations. Query inventory subtask complete; generation remains open. |
+
+## New report — 2026-12-02 (Session 171)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md](SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md) | Sole Senior — clean-checkout generation reproducibility audit | Confirms missing external exporter/helper and NUMBERS generator dependencies, mixed ledger provenance and no proven shared snapshot transaction. Reproducibility remains open. |
+
 ## New report — 2026-12-02 (Session 168)
 
 | Report | Agent / task | Summary |
