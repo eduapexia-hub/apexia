@@ -1,3 +1,12 @@
+## Senior Session 93 addendum — ICDS Supervisor 2019 first-party scope/stage confirmation
+
+PSC first-party records now confirm the exact cycle and stages:
+- PSC Important Announcement No. 95 P.S.C./Con., 12-04-2023 identifies “I.C.D.S. Supervisor (Female only) Examination (For AWWs/CWs), 2019”, Notification 1128-SW/O/3E-16/15 dated 25-02-2019; it states candidates qualified for Viva-Voce on the basis of Written Examination results. https://psc.wb.gov.in/Download?param1=An_20230413121946_AnnICDSAWW.pdf&param2=advertisement
+- PSC Schedule of Viva-Voce Test, 03-03-2023, repeats the exact Female Only / AWW-CW title. https://psc.wb.gov.in/Download?param1=20230303124048_SCHEDULE.pdf&param2=advertisement
+- PSC Notice A-108-P.S.C.(A), 21-08-2024, identifies the cycle as Advt. 08/2019. https://psc.wb.gov.in/Download?param1=An_20240821144114_ICDS_19.pdf&param2=advertisement
+
+Proposed correction: exact title “ICDS Supervisor (Female Only) Recruitment Examination, 2019 (for AWWs/CWs)”; stages Written Examination -> Viva-Voce; retain female-only AWW/CW scope. Generic Preliminary/Mains sequence is not supported by these first-party records. Subject/syllabus remains open pending original detailed notice. Exact source assessment: docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md. No canonical change or runtime test.
+
 ## Senior Session 93 addendum — Forest Service 2018 first-party advertisement recovered
 
 PSC-hosted detailed Advertisement 14/2018 was recovered and opened:
