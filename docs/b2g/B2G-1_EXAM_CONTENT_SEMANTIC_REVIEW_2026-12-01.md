@@ -1,5 +1,10 @@
 
 
+## Senior Session 112 — municipal SAE 2023 branch-specific scheme (2026-12-01)
+
+WBMSC issuer-authored Advertisement Nos. 01/2023, 02/2023 and 05/2023 for KMC SAE Civil, Electrical and Mechanical were inspected in one PDF copy (third-party mirror; WBMSC Secretary signature/stamp visible). All three have OMR written 200 (100 MCQs × 2, 2 hours, English, −1 per wrong) + Personality Test 40; final merit is combined 240. Four times vacancies called for document verification subject to category qualifying marks; eligible three times called for Personality Test. Branch-specific syllabus is AICTE-approved Diploma Level course content: Civil (67 vacancies), Electrical (10), Mechanical (10). The advertisements do not prescribe GK. Current `municipal-sae` generic “Written Exam, Interview” and “Core Engineering Discipline, General Knowledge” is under-specified and GK is unsupported for these cycles. Source copy: https://blogmedia.testbook.com/blog/wp-content/uploads/2023/04/wbmsc-recruitment-8de961a0.pdf. First-party original URL not recovered; do not assign mirror as canonical source_url. No canonical change/runtime test.
+
+
 ## Senior Session 111 — municipal Junior Assistant cycle audit (2026-12-01)
 
 - **WBMSC Advt. 1/2022 (14-03-2022):** issuer-authored two-page notice copy for 21 Junior Assistant posts under KMC. Higher Secondary essential (with specific Madhyamik proviso for certain reserved/ex-serviceman cases); computer knowledge desirable. Notice explicitly says method of recruitment and syllabus will be notified later on WBMSC website. Thus no written/typing stage or subject list can be attributed to this cycle from the ad. Third-party copy: https://fr.scribd.com/document/567674692/emp-notice-wbmsc-web-03-direct-i-dated-14032022.
