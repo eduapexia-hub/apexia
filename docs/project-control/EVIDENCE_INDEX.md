@@ -1,3 +1,10 @@
+## Session 152 — F15 exporter safety evidence
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-01-152-senior-B2G-1-F15-exporter-safety-review.md`.
+- Exact-candidate `static-csv.mjs --check`: all five CSV projections byte-identical.
+- Source-reviewed safeguards: dual-flag write authorization, check/write mutual exclusion, confirmation-only and unknown-argument rejection, five-file write scope, and no feed-generation side effect from importing `csvText`.
+- Write mode and rollback were not executed. Rollback/recovery remains open.
+
 ## Session 151 — exact-head F03/F07 validation evidence
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-01-151-senior-B2G-1-F03-F07-exact-head-validation.md`.
