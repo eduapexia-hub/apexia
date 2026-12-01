@@ -1,3 +1,11 @@
+## Session 140 — owner-run freshness runtime evidence (2026-12-01)
+
+- Exact tested commit: `f4d16562055e4e34af0650a0fe85818d1fb4a2de`; branch `senior/b2g-1-data-foundation-2026-12-01`.
+- Exact verified blobs: build.mjs `d302eca586d3046525ccf601c8bf87ea0f47729f`; composites.mjs `00b762e531c92c011e52c42245b46d7018e05850`; freshness.mjs `62ed144fe11710c880f1ea69a4d9797941f689da`; focused test `a5ef62bc9a80af86c699c2584736e175f7104147`.
+- Owner Termux Node v24.22.3: four syntax checks passed; `node app/jobs/_tests/assert-b2g1-freshness.mjs` => `B2G-1 freshness semantics: PASS`.
+- Isolated archive extraction `~/apexia-b2g1-verify-f4d1656`; original stale checkout preserved.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-01-140-senior-B2G-1-owner-run-freshness-runtime-validation.md`. This is runtime evidence, not CI/Actions evidence; no Actions run initiated.
+
 ## Session 139 — freshness implementation evidence (2026-12-01)
 
 - Current PR branch head at Session 139 documentation completion: `8efc316d87f7e55cb8e21cbb0ff81508aab80a93`; PR #15 OPEN / DRAFT / UNMERGED.
