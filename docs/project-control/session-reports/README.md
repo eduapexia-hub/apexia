@@ -1,5 +1,3 @@
-[object Object]
-
 ## New report — 2026-12-01 (Session 98)
 
 | Report | Agent / task | Summary |
