@@ -97,3 +97,29 @@ Documentation/evidence and offline validation code only were changed on the B2G-
 7. Complete data contract approval, consumer compatibility, evidence/trust projection, exporter runtime check and rollback plan.
 8. Reconcile every B2G-1 acceptance gate; obtain a senior/owner decision before sealing or starting B2G-2.
 
+
+## 11. Vacancy/post and notice-state reconciliation addendum
+
+Reviewed all seven notice/vacancy records against official district and department pages and accessible official PDFs. The official CMOH/Samiti/1039 PDF lists four Purulia Health roles (two Medical Officer–AYUSH MIHT variants, Pharmacist–RBSK, Staff Nurse–RBSK) and identifies the District Level Selection Committee, Purulia. The official CMOH/Samiti/990 PDF lists eight AYUSH roles (three MPW variants, two Ayush Doctor variants, LDC, Accountant, Data Entry Operator) and also identifies the District Level Selection Committee, Purulia.
+
+A candidate set of **12 vacancy_post edges across five vacancies and seven candidate new post identities** is documented in `docs/b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`. No edge or post was added. `vac-003` (Purulia BCW&TDP Memo 3158) and the original Bankura AYUSH Memo 5863 referenced by cancellation `vac-005` remain unresolved because the official attachments could not be read. `vac-006` has an exact existing post-title candidate (`additional-inspector-bcw-td`); `vac-004` has existing Pharmacist/Staff Nurse candidates plus a new specific AYUSH-MIHT role; `vac-007` has existing LDC/Accountant candidates plus new AYUSH Doctor, MPW and Data Entry Operator identities. `vac-001` and `vac-002` require new Counsellor, House Father and Protection Officer identities.
+
+Two post department contexts conflict with the official notices:
+- `staff-nurse` currently points to UDMA, but the CMOH/Samiti/1039 source is a Health & Family Welfare recruitment.
+- `additional-inspector-bcw-td` currently points to Animal Resources Development, but the Bankura notice is BCW & TD.
+
+The internal `post_department` table has 238 DB rows but 0 public rows; a read-only row-level export is required before changing these assignments. No canonical change was made.
+
+## 12. F16 — notice-state freshness
+
+`relations.meta.exported_on=2026-11-22`. `vac-007` has official end date 2026-11-19 but stored `public_state=closing-soon`, already stale at export. `vac-006` has end date 2026-11-26 and `public_state=open`, valid at export but expired by the 2026-12-01 audit date. The enhanced validator now warns about notice states already stale at the dataset export date. F16 is MEDIUM / OPEN; confirm whether `public_state` means state-at-export or current state, and audit consumers before any owner-approved update.
+
+The validator now has an additional notice-state warning category. Its Session 80 enhanced version still requires owner-run Termux execution. Session 79's 14-check PASS remains limited to the prior validator version.
+
+## 13. Updated next actions
+
+1. Owner-run the read-only static CSV check and enhanced offline validator using `docs/b2g/B2G-1_SESSION80_TERMUX_HANDOVER.md`.
+2. Obtain a read-only row-level export for the 50 department rows and 238 `post_department` edges.
+3. Prepare the exact owner-approval patch for the 12 candidate vacancy_post edges and seven new post identities, after resolving department context and role semantics; leave vac-003/vac-005 unmapped until source attachments are readable.
+4. Resolve F16 `public_state` semantics and consumer usage.
+5. Continue first-party exam/post source coverage and authority-role reconciliation; then complete contract, compatibility, trust and rollback gates.
