@@ -1,3 +1,12 @@
+## Session 93 additional F03 investigation — Forest Service 2018
+
+After the KPS evidence work, a separate first-party source recovery was completed for the flagged forest-service row. PSC detailed Advertisement 14/2018 was opened and inspected:
+https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf
+
+It establishes the exact combined title “West Bengal Forest Service and West Bengal Sub-ordinate Forest Service Examination, 2018”; recruitment to both WBFS and WBSFS; Preliminary objective MCQ, Main conventional written and Personality Test; and 10 WBFS / 172 WBSFS vacancies. The current “Forest Ranger, Deputy Conservator” post labels do not match the advertisement's service-level scope. Paper-wise subjects are not enumerated in this four-page advertisement and remain unverified. Exact evidence and proposed row correction: docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md.
+
+F03 forest-service title/scope/stages evidence is resolved; subject/syllabus remains open. No canonical row or runtime change. F03 overall remains HIGH / OPEN; B2G-1 not accepted.
+
 # Senior Session 93 — B2G-1 KPS 2016 authority succession evidence
 
 Date: 2026-12-01  
