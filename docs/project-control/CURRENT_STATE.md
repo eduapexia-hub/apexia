@@ -603,3 +603,7 @@ WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 first-party notices confirm separate
 ## Session 128 — F07 WBHRB checkpoint (2026-12-01)
 
 WBHRB current first-party site is `wbhealthprotal.org`, self-labelled “Only Official Website”; Board mandate is selecting/recommending for H&FW direct recruitment. This authority identity exists but is missing from `hrb-services` relationships. `hrb.wb.gov.in` and `wbhrb.in` remain unverified domain candidates pending first-party history/redirect evidence; no fraud claim. Board archive lists distinct health-post advertisement cycles (GDMO, MO Specialist, HMO, Physiotherapist, Pharmacist, Staff Nurse); HMO/Physio originals unavailable (404), and one generic scheme is invalid. Evidence: `docs/b2g/B2G-1_F07_WBHRB_DOMAIN_AND_CYCLE_SCOPE_SESSION128_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 129 — F07 WBBPE domain checkpoint (2026-12-01)
+
+Official WBBPE migration notice replaces `wbbpe.org` and `wbbprimaryeducation.org` with `wbbpe.wb.gov.in`; differently spelled `wbbeprimary.org` is not named and lacks first-party link/redirect evidence. Keep unverified, no fraud conclusion. Official WBBPE 19-01-2026 notice identifies `wbbpeonline.com/dashboard` as call-letter portal for separate Primary Teacher Recruitment 2025, not TET 2022. Evidence: `docs/b2g/B2G-1_F07_WBBPE_DOMAIN_AND_PORTAL_SCOPE_SESSION129_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
