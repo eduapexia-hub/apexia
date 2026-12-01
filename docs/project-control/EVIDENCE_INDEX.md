@@ -1,3 +1,13 @@
+## Session 174 — offline source-bundle fixture validator evidence (2026-12-02)
+
+- `scripts/assert-b2g1-source-bundle.mjs` — isolated JSONL bundle validator; exact 14-table inventory and PK contract; schema-reference pin; per-table SHA-256, byte/row counts, canonical serialization, PK uniqueness/order, required metadata and fail-closed path/inventory checks.
+- `scripts/fixtures/b2g1-source-bundle/fixture.mjs` — synthetic-only fixture factory; no production records.
+- `scripts/test-b2g1-source-bundle.mjs` — 22 positive/negative tests; all fixtures created in and removed from a temporary directory.
+- `package.json` — `test:b2g1-source-bundle` local script.
+- Local execution: Node v22.16.0; 22/22 PASS. No DB, SQL, secrets, network, canonical data or Cloudflare build.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-02-174-senior-B2G-1-source-bundle-fixture-validator.md`.
+- Limitation: synthetic declarations do not establish live schema, atomicity, read-only capture or repeatable-read transaction behavior.
+
 ## Session 169 — exact-head Cloudflare snapshot guard validation (2026-12-02)
 
 - Owner-supplied Cloudflare log cloned exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c`.
