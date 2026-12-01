@@ -1,6 +1,6 @@
 # B2G-1 Session 83 — pinned Termux validation handover (supersedes Sessions 80–82)
 
-This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 81's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
+This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 83's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
 
 **Target local snapshot (the directory used in Session 79):**
 `$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`
