@@ -1,3 +1,9 @@
+## Session 175 — allowlist hardening; revised test run pending (2026-12-02)
+
+The source-bundle validator now enforces the 14-table column allowlists from the Session 173 contract and pins bundle status in the snapshot ID. Added two negative cases; suite is now 26 tests. **The revised 26-case suite has NOT been run** in this environment: raw GitHub source retrieval failed due DNS resolution, and no PR workflow runs exist for the latest commit. The earlier 24/24 result applies only to the earlier validator.
+
+Owner's broad engineering authorization is acknowledged for safe offline work. It does not supply the exact database environment, explicit 14-table/column capture scope, demonstrable read-only capture route, transaction proof, private local storage/retention or no-write/no-schema-change guarantees required by the proposal. No DB connection/capture was made. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
 ## Sessions 171–173 — source generation and coverage blockers (2026-12-02)
 
 - Clean-checkout generation remains NOT REPRODUCIBLE: untracked external query helper and absent NUMBERS generator.
