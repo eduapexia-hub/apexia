@@ -1,3 +1,10 @@
+## Session 149 — bounded closure status (2026-12-01)
+
+- **Closed with exact-HEAD evidence:** WB-DA 13-row identity/listing evidence_url patch (canonical commit `8c1c9da0a856ff94e99f586588088660d4101bd0`); exact-head Termux syntax/exporter/freshness/data-foundation validation (18 checks, 6 warnings, 0 failures; five CSV projections byte-identical). UDMA source supports identity/listing only; denominator and operational-status limits remain.
+- **Closed bounded research:** Session 136 six PSC-linked dispositions; do not repeat broad searches. MVI Technical remains null-preserving pending detailed first-party ad/scheme/actual occurrence.
+- **Still mandatory/open:** F03 (35 exam source URLs null; HTML consumer ignores field; family/cycle contract approval needed); F07 (59 edges still conducting, 37 unbound, role-aware consumer/validator/legacy crosswalk and additive contract needed); 336 post source_url nulls; vacancy_post zero edges, two unreadable attachments and department conflicts; 238 withheld post_department edges; snapshot atomicity; external consumer/trust; rollback/recovery; Cloudflare preview failed at `e43ade7`; independent review and owner acceptance.
+- **No waiver:** no source invention, no inferred vacancy/department edges, no blanket role conversion, no authority-homepage substitution, no production writes, no merge/deploy. B2G-1 remains NOT SEALED.
+
 ## Session 147 — F03 exam source URL/consumer blocker
 
 All 35 exam source_url values remain null. A populated source_url would currently appear in exams.csv but not in the HTML exam page, which hardcodes “no official link”. Authority homepage URLs are not exam evidence. Several canonical exam families span multiple employers/cycles; do not set a scalar family URL from one cycle notice. Required: owner-approved family-vs-cycle field semantics, cycle-level evidence for composites, and conditional HTML consumer update. See Session 147 audit. No code/canonical changes.
