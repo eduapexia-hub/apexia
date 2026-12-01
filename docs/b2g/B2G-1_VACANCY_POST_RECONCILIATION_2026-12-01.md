@@ -93,12 +93,14 @@ The candidate set contains 12 edges and seven new post identities. Before any ow
 ## 4. Stale public_state values as of 2026-12-01
 
 The source notice listing windows and current `notices.json` values show:
-- `vac-006`: official end date 26-11-2026, but `public_state=open`;
-- `vac-007`: official end date 19-11-2026, but `public_state=closing-soon`.
+- `vac-006`: official end date 26-11-2026, `public_state=open`. The dataset metadata says `exported_on=2026-11-22`, so this state was still valid at export; it has become expired by the 2026-12-01 audit date.
+- `vac-007`: official end date 19-11-2026, `public_state=closing-soon`. This was already past its end date on the dataset's own export date 2026-11-22, so its stored state was stale even at export.
+ 
+The generated `vacancies.csv` computes vacancy status separately from dates, but the static `notices.csv` projection carries the stored `public_state`. Consumer usage must be checked. Do not overwrite historical state until the owner confirms whether this field is current state or state-at-capture; preferably derive current status from `end_date` and an explicit as-of/build date.
 
-Both windows have ended by the 2026-12-01 audit date. The generated `vacancies.csv` computes vacancy status separately from dates, but the static `notices.csv` projection carries the stored `public_state`. Consumer usage must be checked. Do not overwrite historical state until the owner confirms whether this field is current state or state-at-capture; preferably derive current status from `end_date` and an explicit as-of/build date.
+The enhanced offline validator now warns when a notice `end_date` precedes `relations.meta.exported_on` but `public_state` is not closed/cancelled/panel. It should flag `vac-007`; `vac-006` is a freshness issue as of 2026-12-01, not an inconsistency at the recorded export date.
 
-Finding F16: MEDIUM / OPEN — stale `public_state` for two expired notices.
+Finding F16: MEDIUM / OPEN — notice-state freshness and snapshot semantics.
 
 ## 5. Post department-context conflicts
 
