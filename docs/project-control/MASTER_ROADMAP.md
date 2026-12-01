@@ -1,3 +1,7 @@
+## Session 179 — fixture-only validator hardening (2026-12-02)
+
+The offline prototype now rejects `captured` status even when the manifest snapshot ID is recomputed; future capture requires a separate approved verifier. Exact code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; runtime pending. Next: owner-run syntax checks and 26-case suite, then design independent canonical schema fingerprint. B2G-1 remains unaccepted.
+
 ## Session 178 — source-bundle schema trust review (2026-12-02)
 
 B2G-1 source-bundle fixture mechanics runtime gate: PASS (owner-supplied Session 177, 26/26 at exact SHA b5176c0). Read-only review confirms 14-table columns and PKs match the schema-only migration. However schema fingerprint remains HIGH/OPEN because the validator compares two manifest-supplied strings rather than computing a canonical, independently pinned schema fingerprint; snapshot digest is unkeyed and does not authenticate `captured` status. Next dependency: define canonical schema representation/fingerprint and trust model, add forged-equal-fingerprint and recomputed-status-promotion tests, then rerun full fixture suite. No live capture. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED.
