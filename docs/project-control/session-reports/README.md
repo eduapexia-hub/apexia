@@ -2,7 +2,7 @@
 
 | Evidence | Purpose / status |
 |---|---|
-| [B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md](../../../../b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md) | Seven notices checked; 12 candidate edges across five vacancies and seven new post identities; two unreadable attachments; department-context conflicts; F16 notice-state freshness. |
+| [B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md](../../b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md) | Seven notices checked; 12 candidate edges across five vacancies and seven new post identities; two unreadable attachments; department-context conflicts; F16 notice-state freshness. |
 
 ## New report — 2026-12-01 (Session 80)
 
