@@ -512,3 +512,8 @@ The clean-checkout generation gate remains **OPEN / NOT ACHIEVED**. Source audit
 ## Session 172 — DB query/source-table inventory (2026-12-02)
 
 **Subtask: PASS / COMPLETE.** All 90 DB-labelled NUMBERS SQL entries are recorded with exact query text, referenced tables and committed-artifact coverage in `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`. Eighty-nine queries reference 14 tables; one is a literal constant. This is a source-inventory deliverable only. It does not provide the missing watch_config snapshot, omitted source columns, withheld department/post_department rows, transaction snapshot, or generator. Overall clean-checkout reproducibility and atomicity remain OPEN / NOT ACHIEVED. Next gate: draft and review a private offline source-snapshot input contract; no DB access in this step.
+
+
+## Session 173 — private/offline source contract design (2026-12-02)
+
+**Design deliverable: DRAFTED / OWNER APPROVAL REQUIRED.** The proposed contract identifies 14 source tables and defines a private, local, read-only repeatable-read capture bundle, deterministic offline transforms, strict public/private separation, staged validation, one-commit publication and reviewed rollback. Schema reference is pinned to the 2026-11-28 schema-only reconstruction and must not be mistaken for a live schema verification. No database query or implementation was authorised or run. Reproducibility and atomicity remain OPEN until a fixture-tested generator and an explicitly approved read-only capture path exist.
