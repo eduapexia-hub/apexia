@@ -958,3 +958,12 @@ The six PSC-linked semantic-review records now have bounded dispositions. Five h
 ## Post-validation preview check — 2026-12-01
 
 PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c01774031d9f51a7`. Cloudflare's bot comment identifies this exact commit and reports **Build in progress**; this is not preview success. GitHub combined status and PR-triggered workflow-run queries returned no results; PR review query returned no submissions. Current-head preview and independent review remain OPEN.
+
+
+## Session 156 — Cloudflare reasoning export / parity assertion blocker
+
+- Cloudflare build at `e8051f712fae78fb3f33bfb20b5d51d67f8cf6b4` passed install, Next.js compile/type/lint, 1,300 static pages, export, R18 and gallery gate; failed only at editable reasoning parity for `/learn/reasoning.html`.
+- Diagnostic: archived first main 81,760 chars; generated first main 360 chars. Inspected `app/loading.tsx`; it returns the exact spinner/loading main. The assertion helper currently selects the first `<main>`, so this may be a false mismatch caused by a streamed global loading fallback preceding the actual page main. Full generated document has not yet been inspected; do not assume lesson content is missing.
+- Diagnostic-only commit `b6159d7964e489567a5eab0fe3a38f960e14febb` retains exact parity and reports full document length, all main lengths/openings and verbatim archived-main presence. Await Cloudflare preview/log for this exact head.
+- If archived main appears as a later rendered main, adjust only the selector to identify the actual content main while preserving exact byte equality. If absent, trace/fix application static rendering. Never bypass the parity gate or alter the preserved baseline.
+- B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED. No production, canonical data, database, billing, secrets, Actions or deployment changes.
