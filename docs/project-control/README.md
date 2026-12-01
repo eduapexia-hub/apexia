@@ -1,3 +1,7 @@
+# Current B2G-1 checkpoint — Session 174 (2026-12-02)
+
+Branch `senior/b2g-1-data-foundation-2026-12-01`; starting HEAD `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`; PR #15 remains open/draft/unmerged. Session 174 added a separate fixture-only private source-bundle validator and synthetic 22-case suite (22/22 PASS locally), with `npm run test:b2g1-source-bundle`. This does not alter canonical Jobs data or NUMBERS, and is not a database capture. Sessions 171–173 are now indexed in the report archive. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 # Current B2G-1 checkpoint — Session 147 (2026-12-01)
 
 Branch `senior/b2g-1-data-foundation-2026-12-01`; F03 source consumer audit commit `286d9e464318579e5ade49252ae7d4176da16970`; PR #15 OPEN / DRAFT / UNMERGED. All 35 exam source_url values remain null. Static CSV carries the field, but Jobs HTML ignores `e.source_url` and hardcodes no official exam link; authority-homepage candidates are not exam evidence. Composite/multi-cycle records require family-vs-cycle source semantics. Proposed conditional HTML link and cycle-scoped evidence; no code/canonical changes or runtime tests. F03/F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.
