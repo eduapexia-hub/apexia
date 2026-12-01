@@ -932,3 +932,8 @@ UDMA Order 127(Law), 03-03-2025, and issuer-authored WBMSC Ads 09/2025 (NKDA), 1
 ## Senior Session 131 — F03 MVI Technical 18/2024 source-status audit (2026-12-01)
 
 WBPSC indicative Ad 18/2024 confirms direct recruitment to MVI Technical under Transport Department and says detailed terms will follow. Official calendar updated 16-01-2025 lists a tentative 16-11-2025 screening/written/practical test date; its note says all dates are tentative. MVI Non-Technical 17/2024 is a separate cycle and its 32/2019 scheme must not be inherited. Official syllabus/results index search did not surface 18/2024 material; direct page fetch timed out. Detailed ad, eligibility, vacancies, actual test occurrence, technical scheme/syllabus and result remain open. Evidence: `docs/b2g/B2G-1_F03_MVI_TECHNICAL_18_2024_SOURCE_STATUS_SESSION131_2026-12-01.md`. No canonical changes/runtime tests.
+
+
+## Senior Session 132 — F03 WBCS scheme cancellation/effective-date reconciliation (2026-12-01)
+
+Inspected P&AR Gazette Notification 695 (17-06-2025) and PSC Notice 1/Notice 2 (14-08-2025). Notice 1 expressly cancels the prior two-paper scheme PDF; Notification 695 specifies one 200-mark GS prelim and revised mains/group structure. Notice 2 confirms WBCS 2024 remains under 2014 scheme and Notification 695 applies from WBCS 2025. Corrected prior semantic-review sentence. Evidence: `docs/b2g/B2G-1_F03_WBCS_SCHEME_CANCELLATION_EFFECTIVE_DATE_SESSION132_2026-12-01.md`. No canonical changes/runtime tests.
