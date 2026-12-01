@@ -693,3 +693,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Uploaded artifact SHA-256: `d5f877d3a3a7854b475c3e2cfad883cff76e6c2ef32fd87ef1a4c0229dc9c3b4`.
 - Supports BAMS→BHMS selection wording correction for Ayush Doctor Sl. Nos. 2 and 5; original BHMS eligibility; all other terms unchanged; original application and registration dates unchanged.
 - F16 stale public_state contract/owner approval and runtime parity remain open. No canonical mutation.
+
+
+## Session 122 — F07 59-edge inventory (2026-12-01)
+
+- Exact source snapshot: `public/data/jobs/relations.json`, `exams.json`, `authorities.json` on branch `senior/b2g-1-data-foundation-2026-12-01` at starting HEAD `e6c488162f2772574a7af41894667ef44e60886d`.
+- Reconciled denominator: 59 `exam_authority` edges / 35 exam rows / 268 authority identities; all 59 current role values are `conducting`.
+- New numbered edge inventory and preliminary dispositions: `docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md`.
+- Qualification: source-route CSV URLs are authority-level discovery candidates, not exam/edge evidence. No canonical mutation or runtime validation.
