@@ -1,6 +1,6 @@
 ## Senior Session 150 — F03/F07 additive implementation (2026-12-01)
 
-Owner-approved implementation package added to PR #15: family-level exam source HTML consumer; additive empty cycle/authority collections; controlled 11-role vocabulary; exact-primary evidence gate; role-aware site/exam/authority consumers; focused contract regression; expanded full validator. Candidate code SHA `5348791b3fbf909a9565492c19ab00d154a0437e`. All 59 legacy edges, 35 authority_slugs values and 35 null exam source URLs preserved. Exact-candidate Termux and generated HTML validation pending. Report: `docs/project-control/session-reports/SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md`. No production/DB/Actions/deployment/merge or paid action. B2G-1 remains NOT SEALED.
+Owner-approved implementation package added to PR #15: family-level exam source HTML consumer; additive empty cycle/authority collections; controlled 11-role vocabulary; exact-primary evidence gate; role-aware site/exam/authority consumers; focused contract regression; expanded full validator. Candidate code SHA `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. All 59 legacy edges, 35 authority_slugs values and 35 null exam source URLs preserved. Exact-candidate Termux and generated HTML validation pending. Report: `docs/project-control/session-reports/SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md`. No production/DB/Actions/deployment/merge or paid action. B2G-1 remains NOT SEALED.
 
 ## Senior Session 149 — bounded closure review (2026-12-01)
 
