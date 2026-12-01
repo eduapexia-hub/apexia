@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 82)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md](SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md) | Senior — B2G-1 special-education source adjudication | Official WBBPE primary-school and WBCSSC 1st SLST 2025 special-education streams distinguished; original WBCSSC notice still needed for exact level mapping. Triage updated; no canonical edits. Enhanced validator/exporter owner-run pending. B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 81)
 
 | Report | Agent / task | Summary |
