@@ -264,3 +264,9 @@ Session 79 runtime evidence applies only to the validator version executed then.
 - Obtain readable official attachments for Purulia BCW&TD Memo 3158 and Bankura AYUSH Memo 5863; no title-based inference.
 - Reconcile the two post department-context conflicts and the withheld 238-row `post_department` table via read-only evidence before mapping.
 - Resolve F16: define whether `public_state` is state-at-export or current state; derive from end_date and explicit as-of/build date or approve an exact update.
+
+
+
+## B2G-1 addendum — exam content/cycle acceptance gate (2026-12-01)
+
+Complete the six PSC-linked findings in `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md` using cycle-specific official sources. Split distinct advertisement cycles; correct exact titles, eligibility scope, stages, subjects and post lists; preserve KPS WBSSC→PSC succession; verify the full 35-exam population before acceptance. F03 remains HIGH / OPEN; no canonical correction without owner approval.
