@@ -946,3 +946,8 @@ Read the complete master operating document and revalidated the live feature bra
 ## Senior Session 135 — owner-run exact-head validation (2026-12-01)
 
 Owner fast-forwarded clean Termux checkout to exact SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8`; SHA gate passed. Syntax checks and regression fixtures passed; full offline validator reported 18 checks passed, 6 warnings, 0 failures; five static CSV projections were byte-identical. All six warning classes remain open; no warning waived and no canonical data changed. Older `75790f4...` overlay output is kept separate and is not the current-head validation. Evidence/report: `docs/project-control/session-reports/SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md`. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
+
+## Senior Session 136 — six PSC-linked exam records bounded review (2026-12-01)
+
+Completed a single-pass evidence disposition for sae-psc, mvi, icds-supervisor, kps, misc-services and forest-service. Five receive clear cycle/identity corrections; MVI Technical 18/2024 remains a distinct null-preserving cycle with one bounded optional owner check. No canonical edits or repeated broad research. Detailed source register and decisions: docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md. Continue remaining B2G-1 gates; do not block indefinitely on missing MVI scheme.
