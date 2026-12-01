@@ -455,3 +455,8 @@ The official PSC syllabus index and full two-page PDF for Miscellaneous Services
 F16: official Purulia Memo 990 corrigendum attachment URL reconfirmed; direct official link-follow timed out again. Secondary Memo 1018/BAMS→BHMS claims remain unverified. No dates, eligibility, selection wording or public_state changed. F16 PARTIALLY RESOLVED / OPEN.
 
 No canonical data/code/runtime changes. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred/open/not sealed. PR #15 confirmed OPEN; no merge/base changes.
+
+
+## Senior Session 96 — Purulia F16 corrigendum inspected (2026-12-01)
+
+Owner supplied the official five-page combined PDF. Page 1: Memo CMOH/Samiti/1018 dated 06.11.2026; pages 2–5: original Memo 990 dated 02.11.2026. Corrigendum changes the Mode of Selection word “BAMS” to “BHMS” for Ayush Doctor Sl. Nos. 2 (Mobile Medical Unit — Tribal Dominated Population) and 5 (Lymphatic Filariasis). Both original eligibility clauses already specify BHMS. All other terms remain unchanged; original application window 05.11.2026–19.11.2026 and registration deadline 18.11.2026 are not extended. Memo 1039 remains a separate notice. F16 corrigendum retrieval/interpretation subtask RESOLVED; overall F16 remains PARTIALLY RESOLVED / OPEN because stored Memo 990 public_state is stale at export date 2026-11-22 and its contract/owner approval for correction remains outstanding. Evidence note: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`. No canonical or runtime changes. B2G-1 IN_PROGRESS / NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
