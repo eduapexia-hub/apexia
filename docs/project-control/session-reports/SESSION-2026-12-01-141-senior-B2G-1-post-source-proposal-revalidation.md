@@ -48,3 +48,7 @@ No canonical JSON/CSV, application code, generated outputs, database/Supabase, p
 **Next action:** present the exact 12-row patch and source-field meaning for explicit owner approval. In parallel, continue only safe evidence-only F03/F07 and consumer/rollback work; do not apply canonical changes without the required approval.
 
 B2G-1 remains **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. B2G-2 remains **BLOCKED**. B2F G-11 remains **DEFERRED / OPEN / NOT SEALED**. M5 remains **NOT ACCEPTED**.
+
+## Project-control integrity check
+During final control-record verification, the existing WORK_REGISTER.csv was found to contain four malformed rows with unquoted commas / whitespace before quoted fields (including earlier Session 140 and pre-existing B2F/F07/Session 135/136 rows). Corrected only CSV field quoting for those four rows; no field values or statuses were changed. Parsed the resulting register with an RFC 4180-aware parser: **28 data rows, 11 fields per row, zero malformed rows**. Session 141 row remains present after the header. This is a control-register formatting repair, not canonical Jobs data mutation.
+
