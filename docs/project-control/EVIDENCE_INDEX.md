@@ -1,3 +1,12 @@
+## Session 175 — validator contract-review changes (2026-12-02)
+
+- `scripts/assert-b2g1-source-bundle.mjs` — explicit per-table allowlisted source columns added for all 14 tables; deterministic snapshot identity now includes bundle status.
+- `scripts/fixtures/b2g1-source-bundle/fixture.mjs` — synthetic PK-only rows use declared schema columns.
+- `scripts/test-b2g1-source-bundle.mjs` — 26 total cases, including unapproved-column and status-tampering rejection.
+- Commits: `c6bc9f27ef8f2bcd128f916829fdcc1d91448e72`, `c9129e7326184bdc5d7d7345f7b86941f7859e50`, `5d3f32716d564cea074b2d3e46889e53aad9484c`, `2d6c7b346fc6e09057da7c73411d18a8322b8862`.
+- Revised 26-case runtime: NOT RUN. No workflow runs found for the latest PR commit; network retrieval failed in this runtime. Previous 24/24 result only applies to the prior version.
+- No database/SQL/secrets/live capture or canonical data changes.
+
 ## Sessions 171–173 — generation and source contract evidence (2026-12-02)
 
 - `SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md` — missing untracked query helper and NUMBERS generator; direct-write exporter; transaction semantics unknown; 90 DB / 14 historical / 33 file-derived NUMBERS provenance breakdown.
