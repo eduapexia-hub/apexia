@@ -507,3 +507,8 @@ The complete four-page PSC-hosted WB Forest Service + WB Subordinate Forest Serv
 ## Senior Session 105 — Primary TET eligibility semantics (2026-12-01)
 
 WBBPE's official TET-2022 guide establishes Primary TET as a Classes I-V eligibility test: 150 MCQs/150 marks/150 minutes, five equal 30-mark sections, no negative marking; passing is not a right to recruitment/employment. The current primary-tet row incorrectly appends interview/viva and aptitude stages. The upper-primary-tet row conflates TET with SLST recruitment and assigns IX-X/XI-XII posts; WBSSC's 1st SLST 2016 merit records TET weightage as one of the recruitment score components. Separate test eligibility from appointment process. No canonical changes/runtime tests. Report: `docs/project-control/session-reports/SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 106 — Excise Constable and Warder cycle audit (2026-12-01)
+
+Official WBPRB sources verify Excise Constable 2019: qualifying Preliminary 100 (Bengali/Nepali 50 + GA/Reasoning 50), qualifying PMT/PET, Final Written 90 (GA/GK 30, English 30, Math 20, Reasoning 10), Interview 10; final merit uses final written + interview. Warder/Female Warder 2023: written 90 (GA/GK 25, English 25, Math 20, Reasoning 10, Computer Literacy 10), qualifying PMT/PET, Interview 10; merit uses written + interview. No canonical changes/runtime tests. Report: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`. F03 HIGH / OPEN.
