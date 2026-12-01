@@ -617,3 +617,8 @@ UDMA Order 127(Law), 03-03-2025, confirms WBMSC's statutory recruitment remit fo
 ## Session 131 — F03 MVI Technical 18/2024 checkpoint (2026-12-01)
 
 WBPSC first-party Indicative Advertisement 18/2024 confirms direct recruitment to MVI (Technical) under the Transport Department but defers detailed terms. Official 2025 calendar separately lists MVI Technical 18/2024 (tentative test 16-11-2025) and MVI Non-Technical 17/2024 (tentative 09-11-2025); calendar expressly states all dates are tentative. Actual test occurrence, detailed advertisement, eligibility, vacancy count, scheme, technical syllabus and result remain unverified. Do not reuse MVI Non-Technical 32/2019 scheme for Technical 18/2024. Evidence: `docs/b2g/B2G-1_F03_MVI_TECHNICAL_18_2024_SOURCE_STATUS_SESSION131_2026-12-01.md`. No canonical changes/tests. F03/F07 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Session 132 — WBCS scheme sequence corrected (2026-12-01)
+
+PSC Notice 1 dated 14-08-2025 expressly cancels the previously uploaded two-paper WBCS 2025 scheme under Notifications 361-PAR/1060-PAR due to P&AR Notification 695 dated 17-06-2025. Gazette 695 provides a one-paper GS prelim (200 MCQs/200 marks/2.5h), six compulsory main papers and group-specific optional/PT rules; PSC Notice 2 confirms WBCS 2024 remains under 2014 scheme and Notification 695 applies from 2025. The earlier semantic review's two-paper conclusion is superseded and corrected. WBCS 2024/2025 remain separate cycles. Evidence: `docs/b2g/B2G-1_F03_WBCS_SCHEME_CANCELLATION_EFFECTIVE_DATE_SESSION132_2026-12-01.md`. No canonical changes/runtime tests.
