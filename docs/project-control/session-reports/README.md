@@ -8,7 +8,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-01-80-senior-B2G-1-lineage-and-authority-semantic-audit.md](SESSION-2026-12-01-80-senior-B2G-1-lineage-and-authority-semantic-audit.md) | Senior — B2G-1 lineage and authority semantic audit | 35 exam internal source-row mappings; 321/348 post corpus traces and 27 untraced; official UDMA evidence matches 21 WB-DA names with count qualifications; department populations distinguished; 59 all-conducting authority edges audited; guarded static CSV exporter and enhanced validator added. B2G-1 remains NOT ACCEPTED; owner runtime checks pending. |
+| [SESSION-2026-12-01-80-senior-B2G-1-lineage-and-authority-semantic-audit.md](SESSION-2026-12-01-80-senior-B2G-1-lineage-and-authority-semantic-audit.md) | Senior — B2G-1 lineage and authority semantic audit | 35 exam internal source-row mappings; 321/348 post corpus traces and 27 untraced; official UDMA evidence matches 21 WB-DA names with count qualifications; department populations distinguished; 59 all-conducting authority edges audited; 12 candidate vacancy_post edges across five vacancies and seven new post identities documented but not applied; two unreadable notice attachments; F16 notice-state freshness; guarded static CSV exporter and enhanced validator added. B2G-1 remains NOT ACCEPTED; owner runtime checks pending. |
 
 ## New report — 2026-12-01 (Session 79)
 
