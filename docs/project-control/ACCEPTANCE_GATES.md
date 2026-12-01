@@ -1,3 +1,12 @@
+## Session 166 — exact-head Cloudflare/export gate PASS (2026-12-02)
+
+- **Exact SHA verified:** Cloudflare cloned `80208e30ccf74d3ba0f9bd66ac5bf0eacf9da19a`.
+- **Build/deployment PASS:** Next.js compile/lint/types, 1,300 static pages/export, R18 and gallery gates passed; Cloudflare validated and published branch assets successfully.
+- **Editable reasoning export PASS:** 88/88 URLs. 85 deep lessons verified field-by-field against editable source; three legacy/baseline routes passed exact parity with exact documented deltas. This runtime evidence closes the prior Cloudflare blocker.
+- **Audit note:** npm reported 8 advisories (1 moderate, 7 high). No forced audit fix or dependency change.
+- **Scope:** this is the senior feature-branch preview deployment, not evidence of a production-main deployment.
+- **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** This pass does not close Jobs provenance, F03/F07, department/vacancy, snapshot/reproducibility, consumer, rollback/recovery, independent-review or owner-acceptance gates. B2G-2 remains blocked.
+
 ## Session 165 — shadow lesson exact-content reconciliation (2026-12-02)
 
 - **Cloudflare result for exact head ff760ed9dd9a301e4fbe95b9d6900dff75086df4: FAILED at final reasoning parity.** Earlier build stages, including the corrected hook-count guard, passed.
