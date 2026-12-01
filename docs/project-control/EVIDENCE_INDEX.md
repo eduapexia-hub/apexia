@@ -1,3 +1,9 @@
+## Session 80 PSC exam content evidence additions — 2026-12-01
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md` | Primary-source review of 12 PSC-linked exam records; six cycle/title/stage/subject/post mismatches or omissions identified; no canonical edits. |
+
 ## Session 80 vacancy/post evidence additions — 2026-12-01
 
 | Evidence | Purpose / status |
