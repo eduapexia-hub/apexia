@@ -1,3 +1,9 @@
+## Senior Session 150 — F03/F07 implementation candidate (2026-12-01)
+
+Owner approved the bounded F03 family-source and F07 additive cycle-role plan. Application/data candidate SHA: `5348791b3fbf909a9565492c19ab00d154a0437e` (later commits in the same branch are documentation/control only). PR #15 remains OPEN / DRAFT / UNMERGED. Added `exam_cycles[]` and `exam_cycle_authority[]` as empty arrays; added controlled role/evidence/status contract helpers; updated the static HTML consumers to show family-level exam source only when `exams.source_url` is HTTPS and to show legacy authority links as role-unverified. Only exact-primary, HTTPS, scope-noted cycle authority edges can become public verified roles. All 59 legacy edges, all 35 `authority_slugs` values and all 35 null family source URLs remain unchanged.
+
+Added focused regression and expanded full validator. Owner-run exact-candidate validation and generated HTML assertions are PENDING; run the exact detached-SHA command in Session 150 report. This is not a runtime pass and not a seal. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Remaining provenance, vacancy/post, department, snapshot, trust, rollback, Cloudflare and independent review gates remain open.
+
 ## Senior Session 149 — bounded closure review (2026-12-01)
 
 Exact live PR head is `e43ade77a64ff7690ba4001f7e6f6ef3e8f2c9c6` (PR #15 OPEN / DRAFT / UNMERGED). Owner-run Termux validation at this exact SHA: three Node syntax checks PASS; `static-csv.mjs --check` confirms all five CSV projections byte-identical; focused freshness regression PASS; full data-foundation validator 18 checks PASS / 6 warnings / 0 failures. WB-DA 13-row evidence_url patch and prior 12-row post source_url patch are present and validated. No Actions workflow runs were returned; Cloudflare bot comment reports Pages build failed for `e43ade7`. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
