@@ -558,3 +558,14 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 
 
 **B1 integration:** PR #9 merged into jobs/m5-primary-recovery at 01a1cc8ea54b5064a4029565c259e919faea8e07 (reviewed PR head 874c0e6d0d4d897c3da769c9d2e791cc2dfa858b). B1 remains COMPLETE WITH QUALIFICATIONS; PC-B-001/005 remain open; G-01 remains not passed; B2 not started.
+
+## Session 94 — F16 and PSC syllabus source recovery
+
+| Evidence | Location / URL | Supports | Limitation |
+|---|---|---|---|
+| Purulia Memo 990 notice page | https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/ | Official row lists Memo 990, dates 05/11/2026–19/11/2026 and separate CORRIGENDUM ORDER link. | Link target timed out on two attempts; PDF contents not inspected. |
+| Purulia corrigendum attachment (exact linked URL) | https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17945590181881.pdf | Exact official first-party attachment location for the Memo 990 corrigendum. | Bytes not retrieved; do not infer Memo 1018 content or deadline impact. |
+| PSC syllabus index | https://psc.wb.gov.in/syllabus.jsp | Lists Miscellaneous Services Recruitment Examination 2024 (Advt. 13/2024) scheme/syllabus, uploaded 25-04-2026. | Listing is not a substitute for inspecting the linked PDF. |
+| PSC Miscellaneous 13/2024 scheme PDF | https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement | Exact first-party scheme/syllabus URL. | Link-follow timed out; contents not inspected. |
+| Session 94 evidence note | docs/b2g/B2G-1_F16_AND_MISC_SERVICES_SOURCE_RECOVERY_SESSION94_2026-12-01.md | Exact findings, retrieval attempts, limits and next actions. | Evidence-only; no canonical change. |
+| Session 94 report | docs/project-control/session-reports/SESSION-2026-12-01-94-senior-B2G-1-F16-and-Misc-Services-source-recovery.md | Session scope, inventory counts, non-changes and next actions. | No runtime validation in this session. |
