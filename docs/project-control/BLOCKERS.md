@@ -1,3 +1,11 @@
+## Session 138 — freshness and consumer compatibility (2026-12-01)
+
+- **Freshness:** OPEN. `relations.meta.exported_on=2026-11-22`, `NUMBERS.meta.generated_at=2026-11-21T06:45:56Z`; build reads committed JSON/NUMBERS snapshots, not live DB. Current stale banner displays build date, not data export date; helper comments are misleading. Exact narrow correction proposal and tests in `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`; no patch applied.
+- **Consumers:** repository-internal paths mapped; external/third-party CSV/API consumer inventory unknown and remains open. Keep v1 field names/types/IDs, CSV headers/order, serializer and relation keys stable.
+- **F15:** exporter `--check` is read-only; writes require `--write` + `--confirm-static-csv-overwrite`. The normal site build is not read-only; it rebuilds generated pages and feeds.
+- **F16:** Session 98 owner-approved snapshot semantics and Memo 990 correction remain resolved; do not reopen.
+- No canonical/app/production/DB changes. B2G-1 remains unaccepted/unsealed. See `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`.
+
 ## Session 137 — bounded cross-gate dispositions (2026-12-01)
 
 - **Validation:** Session 135 owner-run results on `24f15e7...` remain applicable: current branch compare shows 55 documentation-only changed paths and zero code/data paths. No repeat Termux run unless code/data changes.
