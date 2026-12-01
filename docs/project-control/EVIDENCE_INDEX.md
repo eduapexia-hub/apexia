@@ -1,3 +1,11 @@
+## Session 151 — exact-head F03/F07 validation evidence
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-01-151-senior-B2G-1-F03-F07-exact-head-validation.md`.
+- Candidate application/data SHA: `1ce43c36d8c7b52f312878b82c28c1714cb535ab`; later branch head at review: `532963fba8a7952658130e26e37f77b7bb81aece` (control/docs only after candidate).
+- Owner-run exact-SHA Termux: four Node syntax checks PASS; focused F03/F07 contract regression PASS; five static CSV projections byte-identical; freshness regression PASS; full data-foundation validator 20 checks PASS / 6 warnings / 0 failures; static build 688 pages PASS; five HTML assertions PASS.
+- Warnings and exact limits: see Session 151 report. No Actions CI result inferred.
+- Current PR #15 has no returned status checks, workflow runs or independent reviews. Cloudflare failure comment is for older commit `55ff70b`; no current-head preview success evidence.
+
 ## Session 150 — F03/F07 implementation evidence
 
 - Contract: `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md`.
