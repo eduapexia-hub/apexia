@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md](SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md) | Sole Senior — B2G-1 shadow/clock/facing Cloudflare source provenance | Traced the legacy route to its exact reasoning-universe tuple and source commit a40c442; confirmed it is not aliased to the separate rx-direction-lab deep lesson; added one exact count-guarded archive normalization in assertion commit 9952922. Cloudflare latest comment reports BUILD IN PROGRESS for documentation-only branch head b08ca1a (application assertion code remains 9952922); not passed; B2G-1 remains unsealed. |
+| [SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md](SESSION-2026-12-02-164-senior-B2G-1-shadow-route-provenance-reconciliation.md) | Sole Senior — B2G-1 shadow/clock/facing Cloudflare source provenance | Traced the legacy route to its exact reasoning-universe tuple and source commit a40c442; confirmed it is not aliased to the separate rx-direction-lab deep lesson; initial assertion commit 9952922 expected one archived copy; Cloudflare exact-SHA 61327d3 failure proved there are two copies inside main because universeLesson renders hook as both inShort and first Hook section. Follow-up 89434de now requires exactly two and normalizes both, retaining strict parity. New Cloudflare result pending; B2G-1 remains unsealed. |
 
 ## New report — 2026-12-01 (Session 155)
 
