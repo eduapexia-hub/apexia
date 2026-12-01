@@ -1,3 +1,10 @@
+## Session 154 — WB-DA evidence warning and latest candidate (2026-12-01)
+
+- Session 153 owner-run Termux evidence at 05658d01: contract, 20-check/6-warning validator, freshness, five CSV parity, isolated 688-page build and About assertion PASS.
+- Follow-on candidate 58a2eaf439ae357683350ba45bae23c3ee7c91ec changes only the validator test file to clarify WB-DA warning wording; exact-SHA runtime validation pending.
+- WB-DA canonical evidence pointers: 13/13 present. Source qualification remains: 21-name table vs narrative wording that may imply 22 including KMDA; source capture footer 2025-10-10; identity/listing only, no statewide denominator/current-operational proof.
+- PR #15 OPEN/DRAFT/UNMERGED; no current-head status checks, PR workflow runs or submitted reviews; current-head Cloudflare preview unverified.
+
 ## Session 153 owner-run exact-candidate validation evidence
 
 - Owner supplied Termux transcript; exact detached worktree SHA: `05658d01e058571797aa2343cf4b06d5f3fb9fab`.
