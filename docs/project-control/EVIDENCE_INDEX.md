@@ -1,3 +1,11 @@
+## Session 115 — power utility evidence (2026-12-01)
+
+- WBSETCL Employment Notification REC/2026/04, dated 23-11-2026, JE Electrical Gr-II and Office Executive schemes: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf ; official career index https://www.wbsetcl.in/career.php.
+- WBSEDCL Notification MPP/2025/04, dated 24-11-2025, JE Electrical Gr-II CBT/PI scheme: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notification%20w.r.t%20Notification%20No.%20MPP-2025-04%20Dt.%2024.11.2025_27_11.pdf.
+- WBSEDCL Notification MPP/2017/04, dated 26-04-2017, Office Executive written/CPT/viva scheme: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Advertisement.Office%20Executive.Notification%20No.-MPP-2017-04...dt...26.04.2017.pdf.
+
+All three sources are first-party utility domains. Report: `docs/project-control/session-reports/SESSION-2026-12-01-115-senior-B2G-1-power-utility-cycle-and-authority-audit.md`.
+
 ## Session 114 — WBSSC non-teaching evidence (2026-12-01)
 
 - 3rd RLST (NT) 2016, Advertisement 01/NT/2016 (third-party-hosted issuer notice): https://www.adda247.com/jobs/wp-content/uploads/sites/7/2021/06/19101126/Notification-NTRLST-2016_final_revised.pdf.
