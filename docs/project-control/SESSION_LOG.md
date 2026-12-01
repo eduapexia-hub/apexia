@@ -1,3 +1,7 @@
+## Senior Session 113 — High Court / district judiciary LDA audit (2026-12-01)
+
+Recovered first-party High Court Notification 6785-RG (2024) and official follow-ups: LDA Phase-I OMR 100/90m, Phase-II competitive written 300/3h, Phase-III viva 100; final merit Phase-II + viva, no typing test. City Civil Court 2025 official notification is a distinct district judiciary cycle: LDA two written phases + personality 30 + computer proficiency 20; Summon Bailiff written 100 + personality 30. City Civil Court 2024 notice confirms Stenographer and Group-D exam dates only; detailed scheme open. Broad hc-ldc/hc-clerical/hc-groupd rows require cycle separation. No canonical changes/runtime tests. Report: SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md. B2G-1 remains not accepted/sealed.
+
 ## Senior Session 112 — WBMSC municipal SAE 2023 scheme audit (2026-12-01)
 
 Inspected issuer-authored WBMSC Advt. 01/2023 SAE Civil (67 vacancies), 02/2023 SAE Electrical (10) and 05/2023 SAE Mechanical (10). All prescribe OMR 200 (100 MCQs, 2h, −1 wrong) + Personality Test 40; final merit 240; AICTE diploma-level branch-specific syllabus; no GK. Current municipal-sae generic interview/GK needs cycle-aware correction proposal. Third-party mirror; first-party source unresolved. No canonical changes/runtime tests. F03 HIGH / OPEN; B2G-1 not accepted/sealed; B2G-2 blocked; B2F G-11 deferred. Report: SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md.
