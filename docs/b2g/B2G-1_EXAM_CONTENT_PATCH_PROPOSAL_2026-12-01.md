@@ -1,5 +1,15 @@
 
 
+## Session 112 — municipal SAE branch-cycle proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Safeguards |
+|---|---|---|
+| `municipal-sae` | Split/represent KMC SAE Civil Advt. 01/2023 (67), Electrical Advt. 02/2023 (10) and Mechanical Advt. 05/2023 (10) as branch-specific cycles. Each: OMR written 200 (100 MCQs × 2, 2h, −1 wrong) → Personality Test 40; final merit combined 240. Syllabus: AICTE-approved diploma-level course content in the respective branch. No GK prescribed. | Keep branch-specific syllabi and vacancies. Do not use generic “Interview” if schema distinguishes Personality Test; remove GK only in an approved canonical patch after consumer review. First-party source URL remains unresolved. |
+| `wbmsc-services` | Retain as an umbrella only if it links to distinct branch/cycle rows without implying common syllabus. | Inspect joins, consumers, CSV projections and contract before canonical edits. |
+
+Evidence copy (third-party mirror of issuer-authored WBMSC signed notice): https://blogmedia.testbook.com/blog/wp-content/uploads/2023/04/wbmsc-recruitment-8de961a0.pdf. No canonical changes or runtime tests.
+
+
 ## Session 111 — Junior Assistant cycle proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led disposition | Safeguards |
