@@ -118,3 +118,12 @@ The owner supplied two screenshots from the official Purulia recruitment categor
 At `exported_on=2026-11-22`, Memo 990's end date (2026-11-19) was past, so `closing-soon` is stale and the snapshot value should be `closed`. Memo 1039 and Memo 3158 remain `open` for that snapshot. The validator explicitly checks end dates against `exported_on`; `build.mjs` separately derives live UI state from build date and ignores stored `public_state`. Senior recommendation: `public_state` means snapshot classification as of `exported_on`; generated UI status remains build-date-derived. This is not yet an owner-approved contract change.
 
 **Proposed patch remains NOT APPLIED:** change only Memo 990 `public_state` in the internal relations record and matching public notice projection to `closed`; regenerate notices.csv through the reviewed exporter. Keep all dates and the Memo 1039 / Memo 3158 records unchanged. Explicit owner approval is required. F16 remains PARTIALLY RESOLVED / OPEN.
+
+
+## Session 98 — owner-approved snapshot semantics and correction APPLIED
+
+On 2026-12-01 the owner explicitly approved the snapshot-at-export interpretation and exact narrow correction. For ordinary application-window notices, `public_state` is the classification as of `relations.meta.exported_on`; generated UI status remains independently derived from the build/view date. Explicit terminal classifications (including cancellation and panel) remain preserved; later notices do not extend earlier notices absent primary evidence.
+
+**Applied:** Memo CMOH/Samiti/990 internal notice row and matching public JSON projection changed `closing-soon` → `closed`; `notices.csv` regenerated from the seven-row public projection. Dates, deadline, notice identity and linkage unchanged. Memo 1039 remains `open` through 2026-12-03; Memo 3158/BCW&TDP/2026 remains `open` through 2026-12-07. Exact five-CSV projection parity passed (268 authorities, 35 exams, 348 posts, 7 notices, 4 registers). See `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_CORRECTION_SESSION98_2026-12-01.md`.
+
+**F16 Purulia public_state subtask: RESOLVED.** This does not close all of F16 or B2G-1. Exact-SHA Node validator/build and remaining acceptance gates are outstanding. No production, database, Supabase, deployment, merge or base-branch changes.
