@@ -9,10 +9,26 @@ export const TABLE_KEYS = Object.freeze({
 "jobs.exam_authority":["exam_slug","authority_slug","role"],"jobs.exam_post":["exam_slug","post_slug"],"jobs.job_notices":["id"],
 "jobs.notice_vacancy":["notice_slug","vacancy_slug"],"jobs.post":["id"],"jobs.post_department":["post_slug","department_slug"],
 "jobs.register":["key"],"jobs.register_member":["register_key","authority_slug"],"jobs.vacancy":["id"],"jobs.watch_config":["authority_slug"]});
+export const TABLE_COLUMNS = Object.freeze({
+"jobs.authority":["id","slug","corpus_id","name","name_bn","host","category","roles","public_label","status","origin","confidence","contact","notes","source_file","source_url","snapshot_at","contact_state","url_found_by","evidence_url","read_url"],
+"jobs.authority_post":["authority_slug","post_slug"],
+"jobs.department":["id","slug","corpus_id","name","name_bn","parent_slug","origin","source_file","source_url","snapshot_at"],
+"jobs.exam":["id","slug","corpus_id","name","name_bn","authority_slugs","stages","subjects","posts_covered","origin","source_file","source_url","snapshot_at","variants"],
+"jobs.exam_authority":["exam_slug","authority_slug","role"],
+"jobs.exam_post":["exam_slug","post_slug","evidence_file","evidence_line","evidence_text"],
+"jobs.job_notices":["id","host","item_key","kind","title","memo","href","start_date","end_date","state","stage","payload","signature","first_seen","last_seen","kind_family","deadline","validity_end","parent_key","date_flags","public_state","corpus_id","slug","origin","source_file","source_url","snapshot_at","authority_slug","parent_state"],
+"jobs.notice_vacancy":["notice_slug","vacancy_slug"],
+"jobs.post":["id","slug","corpus_id","name","name_bn","group_code","department_slug","origin","source_file","source_url","snapshot_at","qualification","selection","exam_hint","authority_label","group_source","exam_link_state"],
+"jobs.post_department":["post_slug","department_slug"],
+"jobs.register":["key","title","total","named","source"],
+"jobs.register_member":["register_key","authority_slug","ordinal"],
+"jobs.vacancy":["id","slug","corpus_id","title","authority_slug","posts","notice_ref","posted_on","deadline","selection_method","origin","source_file","source_url","snapshot_at","kind"],
+"jobs.watch_config":["authority_slug","host","cadence","listing_url","parser_family","methods","tls_profile","deep_links","district_path","requests_per_day","enabled","verified_by","verified_at","route_note"]
+});
 const fail=(m)=>{throw new Error(m)}, obj=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v), hash=(b)=>createHash("sha256").update(b).digest("hex");
 function canon(v){if(v===null||typeof v!=="object")return JSON.stringify(v);if(Array.isArray(v))return "["+v.map(canon).join(",")+"]";return "{"+Object.keys(v).sort().map(k=>JSON.stringify(k)+":"+canon(v[k])).join(",")+"}";}
 export function computeSnapshotId(m){
-const p={contract_id:m.contract_id,contract_version:m.contract_version,source_schema_reference:m.source_schema_reference,
+const p={contract_id:m.contract_id,contract_version:m.contract_version,status:m.status,source_schema_reference:m.source_schema_reference,
 source_repository_commit:m.source_repository_commit,exporter:m.exporter,capture_started_at:m.capture_started_at,
 capture_transaction_timestamp:m.capture_transaction_timestamp,transaction_isolation:m.transaction_isolation,read_only:m.read_only,
 same_connection:m.same_connection,single_transaction:m.single_transaction,database_id:m.database_id,
@@ -45,6 +61,7 @@ if(names.has(t.name))fail("duplicate table entry: "+t.name);names.add(t.name);
 const expectedPath="tables/"+t.name+".jsonl";if(t.file!==expectedPath||t.file.startsWith("/")||t.file.split("/").includes(".."))fail("invalid bundle path for "+t.name);
 if(files.has(t.file))fail("duplicate table file: "+t.file);files.add(t.file);expected.add(basename(t.file));
 if(!Array.isArray(t.columns)||!t.columns.length||t.columns.some(c=>typeof c!=="string"||!c.trim())||new Set(t.columns).size!==t.columns.length)fail(t.name+": invalid declared columns");
+if(t.columns.some(c=>!TABLE_COLUMNS[t.name].includes(c)))fail(t.name+": unapproved source column: "+t.columns.find(c=>!TABLE_COLUMNS[t.name].includes(c)));
 const pk=TABLE_KEYS[t.name];if(!Array.isArray(t.primary_key)||JSON.stringify(t.primary_key)!==JSON.stringify(pk)||pk.some(c=>!t.columns.includes(c)))fail(t.name+": primary key declaration mismatch");
 if(!Number.isSafeInteger(t.row_count)||t.row_count<0||!Number.isSafeInteger(t.byte_count)||t.byte_count<0)fail(t.name+": invalid row/byte count");
 if(!/^[a-f0-9]{64}$/.test(t.sha256||""))fail(t.name+": invalid SHA-256");
