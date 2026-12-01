@@ -11,6 +11,14 @@ export const TABLE_KEYS = Object.freeze({
 "jobs.register":["key"],"jobs.register_member":["register_key","authority_slug"],"jobs.vacancy":["id"],"jobs.watch_config":["authority_slug"]});
 const fail=(m)=>{throw new Error(m)}, obj=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v), hash=(b)=>createHash("sha256").update(b).digest("hex");
 function canon(v){if(v===null||typeof v!=="object")return JSON.stringify(v);if(Array.isArray(v))return "["+v.map(canon).join(",")+"]";return "{"+Object.keys(v).sort().map(k=>JSON.stringify(k)+":"+canon(v[k])).join(",")+"}";}
+export function computeSnapshotId(m){
+const p={contract_id:m.contract_id,contract_version:m.contract_version,source_schema_reference:m.source_schema_reference,
+source_repository_commit:m.source_repository_commit,exporter:m.exporter,capture_started_at:m.capture_started_at,
+capture_transaction_timestamp:m.capture_transaction_timestamp,transaction_isolation:m.transaction_isolation,read_only:m.read_only,
+same_connection:m.same_connection,single_transaction:m.single_transaction,database_id:m.database_id,
+tables:m.tables.map(t=>({name:t.name,file:t.file,columns:t.columns,primary_key:t.primary_key,row_count:t.row_count,byte_count:t.byte_count,sha256:t.sha256})).sort((a,b)=>a.name<b.name?-1:a.name>b.name?1:0)};
+return "sha256:"+hash(Buffer.from(canon(p),"utf8"));
+}
 function cmp(a,b,pk){for(const k of pk){const x=a[k],y=b[k],t=typeof x;if(!["string","number","boolean"].includes(t)||t!==typeof y||(t==="number"&&(!Number.isFinite(x)||!Number.isFinite(y))))fail("invalid primary-key value type: "+k);if(x<y)return -1;if(x>y)return 1;}return 0;}
 export function validateBundle(dir){
 const root=resolve(dir);let m;try{m=JSON.parse(readFileSync(join(root,"manifest.json"),"utf8"));}catch(e){fail("manifest missing or malformed: "+e.message);}
@@ -19,9 +27,11 @@ const req=["contract_id","contract_version","status","source_schema_reference","
 for(const k of req)if(!(k in m))fail("manifest missing required field: "+k);
 if(m.contract_id!=="apexia.b2g1.private-source-bundle"||m.contract_version!==1||!["fixture-only","captured"].includes(m.status))fail("unsupported contract identity/version/status");
 if(!obj(m.source_schema_reference)||m.source_schema_reference.path!==SCHEMA_REFERENCE.path||m.source_schema_reference.blob_sha1!==SCHEMA_REFERENCE.blob_sha1)fail("schema reference pin mismatch");
-if(!/^[a-f0-9]{64}$/.test(m.source_schema_reference.live_schema_fingerprint||""))fail("invalid live schema fingerprint metadata");
+if(!/^[a-f0-9]{64}$/.test(m.source_schema_reference.reference_schema_fingerprint||"")||!/^[a-f0-9]{64}$/.test(m.source_schema_reference.live_schema_fingerprint||""))fail("invalid schema fingerprint metadata");
+if(m.source_schema_reference.live_schema_fingerprint!==m.source_schema_reference.reference_schema_fingerprint)fail("schema fingerprint mismatch");
 if(!/^[a-f0-9]{40}$/.test(m.source_repository_commit||""))fail("invalid source repository commit");
 if(!obj(m.exporter)||typeof m.exporter.name!=="string"||!m.exporter.name.trim()||typeof m.exporter.version!=="string"||!m.exporter.version.trim())fail("invalid exporter identity");
+if(!/^[a-f0-9]{40}$/.test(m.exporter.commit||""))fail("invalid exporter commit");
 const iso=v=>typeof v==="string"&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?Z$/.test(v)&&Number.isFinite(Date.parse(v));
 if(!iso(m.capture_started_at)||!iso(m.capture_transaction_timestamp))fail("capture timestamps must be valid UTC ISO timestamps");
 if(m.transaction_isolation!=="REPEATABLE READ"||m.read_only!==true||m.same_connection!==true||m.single_transaction!==true)fail("declared capture claims do not meet read-only repeatable-read contract");
@@ -54,5 +64,6 @@ total+=lines.length;}
 if(names.size!==Object.keys(TABLE_KEYS).length||Object.keys(TABLE_KEYS).some(n=>!names.has(n)))fail("incomplete table inventory");
 let actual;try{actual=readdirSync(join(root,"tables")).filter(n=>n.endsWith(".jsonl"));}catch{fail("tables directory missing");}
 if(actual.length!==expected.size||actual.some(n=>!expected.has(n)))fail("unexpected or missing JSONL table file");
+if(m.snapshot_id!==computeSnapshotId(m))fail("snapshot ID does not match immutable metadata and table hashes");
 return {tables:names.size,rows:total,snapshot_id:m.snapshot_id};}
 if(process.argv[1]&&resolve(process.argv[1])===resolve(new URL(import.meta.url).pathname)){try{const r=validateBundle(process.argv[2]||fail("usage: node scripts/assert-b2g1-source-bundle.mjs <bundle-directory>"));console.log("PASS B2G-1 source bundle fixture mechanics: "+r.tables+" tables / "+r.rows+" rows ("+r.snapshot_id+")");console.log("LIMITATION: transaction fields are metadata claims only; no database capture was performed or verified");}catch(e){console.error("FAIL B2G-1 source bundle: "+e.message);process.exitCode=1;}}
