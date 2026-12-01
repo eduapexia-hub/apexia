@@ -1,3 +1,7 @@
+## Senior Session 109 — municipal FSO cycle audit (2026-12-01)
+
+Recovered complete signed WBMSC Advt. 3/2022 copy for KMC Food Safety Officer from a third-party mirror; verified written 300 (150 MCQs, 2½h, −1 wrong) → Personality Test 60, qualifying thresholds and GS/Food Science syllabus. Existing `municipal-fso` record materially misstates post/title and under-specifies scheme; cycle-aware proposal only. Original WBMSC-host PDF URL remains unverified. One-page Advt. 04/2025 Conservancy Mazdoor copy confirms a separate KMC cycle but not selection stages; do not conflate with 2020. Enumerated all 35 exam slugs. No canonical changes/runtime tests. Start SHA `478ca9d71bef1acdebcabe65eec530958debadde`; feature branch initially identical to handover SHA. PR #15 open/unmerged. End SHA is the final Session 109 documentation commit in this branch. B2G-1 remains not accepted/not sealed; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 93 addendum — ICDS Supervisor 2019 source recovery (2026-12-01)
 
 PSC first-party 2023 written-result/viva records and 2024 notice confirm the exact ICDS Supervisor (Female Only) Examination (for AWWs/CWs), 2019 / Advt. 08/2019. Written Examination results led to Viva-Voce; generic Preliminary/Mains sequence is unsupported. Subject/syllabus remains open. Added source evidence and updated F03 review/proposal, blockers, acceptance plan and evidence index. No canonical changes or runtime tests. F03 remains HIGH / OPEN.
