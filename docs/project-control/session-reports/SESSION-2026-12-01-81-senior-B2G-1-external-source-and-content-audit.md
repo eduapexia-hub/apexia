@@ -1,0 +1,83 @@
+# Senior Session 81 — B2G-1 external-source and content audit
+
+**Date:** 2026-12-01  
+**Role:** Senior / sole developer  
+**Repository:** `eduapexia-hub/apexia`  
+**Branch:** `senior/b2g-1-data-foundation-2026-12-01`  
+**PR:** #15 — OPEN / DRAFT / UNMERGED  
+**Scope:** Continue B2G-1 provenance, exam-cycle, authority-role and notice/post relationship review; update evidence and control documentation only.
+
+## 1. Context and acceptance status
+
+Recovered the existing B2G-1 state and continued the Session 80 work. B2G-1 remains IN PROGRESS / NOT ACCEPTED. Session 79's full validator PASS (14 checks, 4 warnings, 0 failures, exit 0) applies to the earlier validator version only. The enhanced Session 80/81 validator and guarded static CSV exporter still require owner-run Termux checks. B2G-0 status is unchanged. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F and M5 remain unaccepted.
+
+## 2. Exam content/cycle review
+
+Created `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. Primary-source review of 12 PSC-linked exam records identified six records needing cycle/title/scope/content correction (F03 HIGH / OPEN):
+- `sae-psc`: current Sub-Assistant Engineer title/subjects conflict with official Junior Engineers (Civil/Mechanical/Electrical) Advt. 09/2022.
+- `mvi`: current row combines 2019 Non-Technical and 2024 Technical cycles.
+- `icds-supervisor`: omits Female Only and AWW/CW scope; generic prelims/mains stages are not supported by the sources reviewed.
+- `kps`: original WBSSC role and 150-mark two-part written scheme are not represented; PSC finalized the WBSSC-conducted 2016 exam.
+- `misc-services`: official 2024 detailed advertisement lists 19 posts; current row has only partial post lists.
+- `forest-service`: official 2018 cycle title includes both West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service.
+
+Enhanced validator now reports these six known semantic review rows as a warning. No canonical exam data changed.
+
+## 3. Authority-role review
+
+Expanded `docs/b2g/B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`:
+- `coop-bank` currently points to Municipal Service Commission (`mscwb-org`), whereas the official Co-operation Department rules and High Court evidence identify the West Bengal Co-operative Service Commission (`webcsc-org`) for covered cooperative posts. Rule 105 exceptions and society-specific/group scope mean the exam must be split before any exact replacement edge.
+- `kps` was originally conducted by WBSSC and later finalized by PSC; the current role graph omits WBSSC and duplicates a legacy PSC application-domain authority.
+- Existing GP/PS, power JE/OE and High Court portal issues remain open.
+
+F07 HIGH / OPEN. No canonical relation changed.
+
+## 4. External post-source coverage
+
+Created `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` and integrated a structural check into the offline validator.
+
+The historical corpus classification remains 321/348 internally traced and 27/348 internally untraced. The external ledger has 16 records:
+- **12 exact VERIFIED**: three Child Helpline roles, four school-teaching roles, three college-service roles, one WBSETCL Junior Engineer (Electrical) Grade-II and one WBHIDCO Senior Accountant.
+- **4 REVIEW_REQUIRED**: PSC service-role aliases for West Bengal Audit and Accounts Service, WBCS Executive Group A (two alias rows), and West Bengal Legal Service; exact title/identity normalization remains required.
+- **11/27 internal-untraced posts have no external source record.** Their exact triage is in `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`: six cooperative posts without exact first-party notices; a combined teacher umbrella alias; an LDC alias; a generic special-education role spanning levels; a Sub-Divisional Officer posting/assignment; and a Machine Learning Engineer candidate (likely WBPDCL Senior Machine Learning Engineer, but official notice not retrievable).
+
+The public `posts.json.source_url` field remains null for all 348 posts. Internal corpus trace and external role evidence are not promoted into canonical source_url without exact cycle/identity scope and owner approval.
+
+## 5. Vacancy/post and notice-state review
+
+The Session 80 vacancy audit remains current:
+- 12 candidate `vacancy_post` edges across five notices and seven candidate new post identities; none applied.
+- `vac-003` Purulia BCW&TDP Memo 3158 and original Bankura AYUSH Memo 5863 referenced by cancellation `vac-005` remain unresolved due unreadable official attachments.
+- `staff-nurse` and `additional-inspector-bcw-td` have department-context conflicts; hidden `post_department` has 238 DB rows and 0 public rows.
+- F16: `vac-007` stored `public_state=closing-soon` was already stale at `exported_on=2026-11-22`; `vac-006` state=open was valid at export but expired by 2026-12-01. Validator warns for states stale at the snapshot export date.
+
+No canonical vacancy/post or notice state changed.
+
+## 6. Validator and Termux handover changes
+
+Enhanced `app/jobs/_tests/assert-b2g1-data-foundation.mjs` now:
+- checks the 16-row external post-source ledger (12 VERIFIED, four REVIEW_REQUIRED);
+- warns for six PSC exam-content/cycle rows;
+- warns for notice `public_state` already stale at `relations.meta.exported_on`;
+- preserves existing source provenance, WB-DA, authority-role and vacancy-post warnings.
+
+Updated `docs/b2g/B2G-1_SESSION80_TERMUX_HANDOVER.md` to fetch four required files, including the external post-source ledger. No runtime result is claimed for this latest enhanced version; owner run is pending.
+
+## 7. Documentation and repository updates
+
+Updated findings, source lineage, reconciliation, row-level audit, acceptance plan, offline validator guide, evidence index, current state, blockers, session log, roadmap, work register, decisions, acceptance gates, session archive and PR #15 description. Added the remaining-post triage document. The updates are documentation/evidence changes on the existing draft branch.
+
+## 8. Safety and non-actions
+
+No canonical `exams.json`, `posts.json`, `relations.json`, JSON/CSV public export, generated output, database/Supabase/production access, schema migration, secrets, Actions run, billing change, paid resource, deployment or merge was performed. No source URL, post identity, authority role or vacancy relationship was invented. PR #15 remains draft/open/unmerged.
+
+## 9. Next actions
+
+1. Owner runs the updated four-file Termux handover, including static CSV `--check`, `node --check` and the enhanced full offline validator; provide complete output and exit codes.
+2. Resolve the 11 post rows with no external source record; obtain first-party WEBCSC notices for the six cooperative roles, decide the alias/scope rows, and retrieve the original WBPDCL ML Engineer notice if applicable.
+3. Complete the full 35-exam source/cycle review; prepare exact owner-approved corrections for F03/F07 only after source and role semantics are settled.
+4. Obtain read-only row-level evidence for the 50 department rows and 238 `post_department` endpoints; keep departments withheld until reconciliation.
+5. Resolve vacancy attachment gaps and prepare a separate exact approval patch for the 12 candidate edges/seven posts; do not apply them without owner approval.
+6. Resolve F16 notice-state semantics, F15 exporter maintenance, data-contract approval, compatibility, trust/evidence and rollback gates.
+
+B2G-1 remains **IN PROGRESS / NOT ACCEPTED**. B2G-2 must not start until the B2G-1 acceptance gates are closed and a formal acceptance decision is recorded.
