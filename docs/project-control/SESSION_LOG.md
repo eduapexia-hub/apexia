@@ -1,3 +1,7 @@
+## Senior Session 80 addendum — external post-source count update (2026-12-01)
+
+Expanded the external-source ledger from 10 to 12 internally untraced post rows by adding official WBSETCL Junior Engineer (Electrical) Grade-II and WBHIDCO Senior Accountant notices. Current external coverage: 12/27 internal-untraced; 15 remain without external evidence. Internal corpus count stays 321 traced / 27 untraced; all 348 public source_url values remain null. No canonical post data changed.
+
 ## Senior Session 80 addendum — external post-source verification (2026-12-01)
 
 Added a separate official-source audit for ten posts still internally UNTRACED: three Child Helpline roles (DCRT Memo 1273/CRT), four school-teaching roles (WBBPE/WBSSC), and three college-service roles (WBCSC). Seventeen of 27 internal-untraced posts remain without external evidence; all 348 public posts still have null source_url. Enhanced validator checks the ledger; no canonical posts changed. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
