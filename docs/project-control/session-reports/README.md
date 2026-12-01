@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 90)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-90-senior-B2G-1-F03-F07-and-F16-followup.md](SESSION-2026-12-01-90-senior-B2G-1-F03-F07-and-F16-followup.md) | Senior — PSC content, authority roles and Purulia notice | Reconfirmed official PSC JE 09/2022, Miscellaneous 13/2024 and Forest Service 2018 cycle evidence; 59/59 authority edges remain conducting; Memo 1018 corrigendum still not retrieved. Docs-only; no canonical edits/runtime rerun. |
+
 ## New report — 2026-12-01 (Session 89)
 
 | Report | Agent / task | Summary |
