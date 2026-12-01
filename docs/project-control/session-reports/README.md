@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 142)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-142-senior-B2G-1-approved-post-source-patch-validation.md](SESSION-2026-12-01-142-senior-B2G-1-approved-post-source-patch-validation.md) | Sole Senior — apply approved 12-row post source_url patch and exact-SHA validation | Owner-approved 12 values applied only to posts.json and regenerated posts.csv; exact-SHA Termux syntax/exporter/validator PASS (18 checks, 6 warnings, 0 failures); 336 post URLs remain null; B2G-1 remains unsealed. |
+
 ## New report — 2026-12-01 (Session 141)
 | Report | Agent / task | Summary |
 |---|---|---|

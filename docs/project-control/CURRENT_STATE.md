@@ -1,3 +1,7 @@
+## Senior Session 142 — approved post source patch and exact-SHA validation (2026-12-01)
+
+Owner approved and applied exactly the 12-row post source_url patch and Session 141 field semantics. Data commit `54399477938b8fad95a826f5813cdffc1f35efaf` changes only posts.json and regenerated posts.csv; only the 12 approved source_url fields changed. Owner-run exact-SHA Termux validation (Node v24.22.3): three syntax checks PASS; all five static CSV projections byte-identical; enhanced validator 18 checks passed, 6 warnings, 0 failures. Twelve of 348 posts now have approved source_url values; 336 remain null. The focused freshness regression was not rerun at this SHA; Session 140's separate PASS remains evidence for unchanged code/test. PR #15 OPEN / DRAFT / UNMERGED. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. No merge/deploy/production/DB/Actions/billing/secret changes. Full report: `docs/project-control/session-reports/SESSION-2026-12-01-142-senior-B2G-1-approved-post-source-patch-validation.md`.
+
 ### Session 141 project-control integrity check
 
 WORK_REGISTER.csv formatting was repaired for four malformed legacy rows; no data/status values changed. RFC4180-aware parse now returns 28 data rows, 11 fields per row, zero malformed rows. Session 141 report records the correction.

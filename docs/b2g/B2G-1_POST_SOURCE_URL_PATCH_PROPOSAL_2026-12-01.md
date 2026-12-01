@@ -1,3 +1,17 @@
+## Session 142 — owner approval, application and exact-SHA validation (2026-12-01)
+
+Owner explicitly approved the exact 12-row `posts.json.source_url` patch and the field semantics described in Session 141. Applied on PR #15 in data commit `54399477938b8fad95a826f5813cdffc1f35efaf`; the only changed paths in that commit are `public/data/jobs/posts.json` and `public/data/jobs/posts.csv`, with 12 additions/12 deletions each. Only the 12 approved JSON `source_url` values changed; all other fields were preserved. The CSV projection was regenerated and exact-SHA checked. The 12 proposal rows are now `OWNER_APPROVED_APPLIED_PR15`.
+
+At the candidate: 348 post records; each of the 12 approved slugs occurs once with its approved URL; the other 336 records retain `source_url: null`. The CSV has the expected `slug,name,group_code,source_url` header and 348 data rows. Field meaning is one first-party source supporting post identity/scope (including a clearly labelled governing rule where appropriate); it does not assert a currently open vacancy, live monitoring or complete coverage of every recruitment cycle. Upper Primary is explicitly supported by statutory Rules 2025, not a current recruitment notice. Session 141's WBBPE direct-PDF retrieval timeout remains disclosed; official indexed PDF text was the evidence recorded there.
+
+Owner-run isolated Termux validation at exact SHA `54399477938b8fad95a826f5813cdffc1f35efaf`, Node `v24.22.3`: syntax checks passed for static-csv.mjs, assert-b2g1-data-foundation.mjs and assert-b2g1-freshness.mjs; all five static CSV projections were byte-identical (44,915; 13,298; 19,938; 2,614; 2,469 bytes respectively); enhanced offline validator returned **18 checks passed, 6 warnings, 0 failures**. The focused freshness regression command was not included in this Session 142 run; Session 140's separate focused PASS remains evidence for the unchanged freshness implementation/test.
+
+The six warnings remain open: 13/13 research-added WB-DA register rows have null canonical evidence_url; six PSC-linked exam records need cycle/content review; 59/59 exam_authority edges still use role=conducting; 35/35 exams lack first-party public source_url; 336/348 posts lack public source_url; vacancy_post remains zero. Snapshot counts: 268 authorities, 35 exams, 348 posts, 4 registers, 7 notices, 7 vacancies.
+
+GitHub compare from parent `f8176876cc88edc3356f1d43775a7f1e43f8bc6b` confirms exactly two changed paths, posts.json and posts.csv. Live PR #15 head at validation: `54399477938b8fad95a826f5813cdffc1f35efaf`, OPEN / DRAFT / UNMERGED. No merge, deployment, Cloudflare change, production/database/Supabase write, Actions run, billing change or secret operation occurred.
+
+**Disposition:** B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. Remaining 336 post provenance rows and all other acceptance gates remain open.
+
 ## Session 141 — first-party URL revalidation (2026-12-01)
 
 Rechecked all 12 exact proposal rows against current first-party endpoints. DCRT Memo 1273/CRT PDF, WBSSC recruitment page, WBCSC Ads 1/2026, 2/2024 and 1/2024, WBSETCL REC/2026/04 and WBHIDCO Memo 2396/HIDCO/Admn-4185/2023 were directly inspected (WBHIDCO PDF visually). WBBPE Memo 2141/WBBPE/2025/59R-09/2024 is confirmed by official indexed PDF text; direct PDF retrieval timed out during this recheck. Upper Primary remains supported by the Rules 2025 PDF as a statutory category source, not a current recruitment notice. Exact URLs and scope are in Session 141 report: docs/project-control/session-reports/SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md.
@@ -6,7 +20,7 @@ Rechecked all 12 exact proposal rows against current first-party endpoints. DCRT
 
 # B2G-1 — Proposed post source_url additions (owner approval required)
 
-**Status:** PROPOSAL ONLY / NOT APPLIED  
+**Status at Session 141 (superseded):** PROPOSAL ONLY / NOT APPLIED  
 **Scope:** Twelve post rows with exact official-source evidence in `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
 
 ## Proposed change

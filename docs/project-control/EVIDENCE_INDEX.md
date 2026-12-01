@@ -1,3 +1,7 @@
+## Session 142 — owner-approved 12-row post source_url patch and exact-SHA validation (2026-12-01)
+
+Owner approved the exact 12-row patch and Session 141 field semantics. Data commit `54399477938b8fad95a826f5813cdffc1f35efaf` changes only posts.json/posts.csv, 12 additions/12 deletions each; only the 12 approved JSON source_url fields changed. Exact-SHA owner Termux validation (Node v24.22.3): three syntax checks PASS; all five static CSV projections byte-identical; enhanced validator 18 checks PASS, 6 warnings, 0 failures. Twelve URLs applied; 336/348 remain null. Focused freshness regression not rerun at this SHA; Session 140 PASS remains separate evidence for unchanged code/test. Report: docs/project-control/session-reports/SESSION-2026-12-01-142-senior-B2G-1-approved-post-source-patch-validation.md. No merge/deploy/production/DB/Actions/billing/secret action.
+
 ### Session 141 — project-control register integrity
 
 - WORK_REGISTER.csv: corrected four malformed legacy rows' CSV quoting only; no field values/statuses changed. RFC4180-aware parse: 28 data rows, 11 columns, zero malformed rows.
