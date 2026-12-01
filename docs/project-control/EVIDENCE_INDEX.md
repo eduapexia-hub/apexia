@@ -1,3 +1,12 @@
+## Session 91 — F07 role vocabulary and 59-edge inventory (2026-12-01)
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| F07 role vocabulary and edge disposition proposal | `docs/b2g/B2G-1_AUTHORITY_ROLE_VOCABULARY_AND_EDGE_DIFF_PROPOSAL_2026-12-01.md` | Controlled role definitions, cycle/notice-scoped relation contract requirements, complete 35-exam / 59-edge inventory and conservative dispositions; proposal only, no canonical changes. |
+| PSC official migration announcement (01-02-2024) | https://psc.wb.gov.in/Download?param1=An_20240201164312_Announcement122024.pdf&param2=advertisement | PSC official site migration to `psc.wb.gov.in`; `wbpsc.gov.in` no longer exists. Supports alias/legacy-domain treatment, not two distinct conducting bodies. |
+| PSC official Roles and Functions | https://psc.wb.gov.in/Roles_and_Functions.jsp | Describes constitutional and statutory PSC functions, including conducting examinations and recruitment advice; general remit does not prove a specific exam-cycle edge. |
+| Session 91 report | `docs/project-control/session-reports/SESSION-2026-12-01-91-senior-B2G-1-F07-role-vocabulary-and-edge-triage.md` | Read-only parse, 59/59 finding, changes/non-changes and next steps. |
+
 ## Session 90 — official PSC evidence rechecks (2026-12-01)
 
 | Source | Evidence captured | Limitation |
