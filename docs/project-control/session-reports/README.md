@@ -176,3 +176,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md](SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md) | Sole Senior — F07 co-operative authority scope | Official Rules 104A–106 and Appendix clauses 1/6/7 establish multiple society/CCE/Group-D routes. MSCWB unsupported; WEBCSC is not a universal replacement. No canonical changes or tests. |
+
+## New report — 2026-12-01 (Session 124)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md](SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md) | Sole Senior — F07 Panchayat authority | First-party P&RD Order 5198 and 2024 notification establish district DLSCs; DLSA/WBSLSA contradicted for Panchayat recruitment. Exact district/cycle mapping open; no canonical changes/tests. |
