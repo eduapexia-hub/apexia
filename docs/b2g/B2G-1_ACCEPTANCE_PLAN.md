@@ -1,3 +1,7 @@
+## Senior Session 93 — KPS evidence gate update (2026-12-01)
+
+KPS 2016 authority succession is no longer an evidence gap: the 2017 Repealing Act section 3, WBAT O.A. 536/2018 and PSC's official final result explicitly establish WBSSC as original conducting body and PSC as successor/finalizing authority. Exact cycle-aware relationship proposal and historical authority identity are documented in `B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md`. This closes the KPS historical-succession evidence subtask only; role vocabulary, cycle-aware contract, exact owner approval and canonical implementation remain open. F03 KPS's 150-mark written structure is primary-supported; detailed Part I subject breakdown and document-verification wording remain secondary-only. All other B2G-1 gates remain in force; B2G-1 is NOT ACCEPTED / NOT SEALED.
+
 # B2G-1 Acceptance Plan
 
 B2G-1 is the data foundation reconciliation package. It is not accepted by the initial inventory alone.
