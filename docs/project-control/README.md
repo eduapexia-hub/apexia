@@ -1,10 +1,14 @@
+## Session 82 addendum — B2G-1 current status
+
+Official WBBPE and WBCSSC evidence establishes separate Special Education Teacher recruitment streams; the original WBCSSC 09-09-2025 notice remains necessary for exact level mapping. The generic special-education row remains unverified for canonical provenance. Session 82 triage and report are indexed. B2G-1 remains IN PROGRESS / NOT ACCEPTED; enhanced validator and static exporter still require owner-run Termux checks.
+
 ## Session 81 addendum — B2G-1 current status
 
 Six PSC exam content/cycle findings (F03 HIGH), co-op/KPS authority-role findings (F07 HIGH), 12 exact external post sources plus four identity-review records and 11 remaining no-source posts. Enhanced validator and static exporter require owner-run Termux checks. B2G-1 remains IN PROGRESS / NOT ACCEPTED.
  
 ## Session 80 addendum — external post source coverage update (2026-12-01)
 
-Sixteen of 27 internally untraced posts now have official external source evidence (3 Child Helpline, 4 school, 3 college, 1 WBSETCL, 1 WBHIDCO); 11 remain without external evidence. All 348 public source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+The external ledger has 16 source records for 27 internally untraced posts: 12 exact VERIFIED (3 Child Helpline, 4 school, 3 college, 1 WBSETCL, 1 WBHIDCO) and four REVIEW_REQUIRED; 11 have no external source record. All 348 public source_url fields remain null. See `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
  
 ## Session 80 addendum — external post source evidence (2026-12-01)
 
