@@ -231,3 +231,23 @@ The WBP and KP Constable 2024 schemes materially differ: WBP has one written exa
 - **ICDS Supervisor has two distinct 2019 routes.** Direct recruitment Advt. 8/2019: qualifying Prelims 100 → Mains 400 → Viva 50; final merit uses Mains + Viva. Separate AWW/Case Worker promotion selection under Notification 1128-SW/O/3E-16/15 (15-02-2019): descriptive written 400 (four 100-mark papers: English, one listed language, General Studies & Current Affairs, Arithmetic) → Viva 50; no preliminary stage shown in its scheme. Do not merge these populations or schemes. Official sources: https://psc.wb.gov.in/2019.jsp ; https://psc.wb.gov.in/Download?param1=syl_20190905130058_2707006_2019.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20200305164230_ICDS-AWW-CW.pdf&param2=advertisement.
 - **MVI Technical vs Non-Technical remains cycle-split.** PSC syllabus index identifies Non-Technical Advt. 32/2019 scheme; official indicative Advt. 18/2024 is Motor Vehicle Inspector (Technical) in Transport Department, while Non-Technical Advt. 17/2024 is separately listed. The currently inspected index does not list a Technical 18/2024 scheme; bounded observation only, not proof of non-existence. Do not transfer Non-Technical stages/subjects to Technical. Sources: https://psc.wb.gov.in/syllabus.jsp ; https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement ; https://psc.wb.gov.in/notification_announcement.jsp.
 - No canonical records changed. Full evidence and disposition: `docs/project-control/session-reports/SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md`.
+
+
+## Session 104 addendum — Forest Service 2018 syllabus and Junior Engineers 2022 (2026-12-01)
+
+### Forest Service 2018 — syllabus subgap CLOSED
+
+The full PSC-hosted four-page “West Bengal Forest Service and West Bengal Subordinate Forest Service Examination, 2018 — Scheme and Syllabus” was inspected: https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf.
+
+- Preliminary: one objective “General Studies and Arithmetic” paper, 200 MCQs / 200 marks / 2½ hours; English Composition 20, General Science 25, Current Events 25, History of India 25, World Geography 25, Indian Polity and Economy 20, Indian National Movement 20, General Mental Ability 20, Arithmetic 20. Screening only; marks excluded from final selection.
+- Main compulsory: English essay/précis/composition; one of Bengali/Hindi/Urdu/Nepali/Santhali essay/précis/composition; General Studies. Each compulsory paper is 100 marks / three hours.
+- Main optional: WBFS candidates choose two subjects; WBSFS candidates choose one. Each optional subject has two 100-mark papers. Subject list: Agriculture, Botany, Chemistry, Computer Application/Computer Science, Engineering (Agricultural/Chemical/Civil/Computer/Electrical/Electronics/Mechanical), Forestry, Geology, Horticulture, Mathematics, Physics, Statistics, Veterinary Science, Zoology and Environmental Science. WBFS subject-combination restrictions are specified.
+- Personality Test: 200 marks for WBFS and 100 for WBSFS; total marks 900 and 600 respectively.
+
+This closes the Forest Service 2018 subject/syllabus evidence subgap. Do not flatten service-specific optional choices and paper hierarchy into a generic subject string. Full extraction and source: `docs/project-control/session-reports/SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md`.
+
+### SAE-PSC / Junior Engineers 2022 — existing finding reaffirmed
+
+PSC Advertisement 09/2022 and its official scheme confirm exact title **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**, three branch-specific engineering papers, written examination 200 marks / two hours (100 objective questions × 2), and interview 100 marks. The written scheme covers Engineering subjects only; generic General Knowledge and English claims are unsupported. Existing exact patch proposal remains NOT APPLIED pending owner approval and contract/consumer review. Sources: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement.
+
+No canonical data or source_url changed. F03 remains HIGH / OPEN for complete 35-exam review and the other outstanding cycles/fields.
