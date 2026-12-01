@@ -1,3 +1,9 @@
+## Session 90 — F07 role-model checkpoint (2026-12-01)
+
+A fresh read-only parse of the branch's public `relations.json` reconfirms exactly 59 `exam_authority` edges across the 35 exam rows, with 59/59 role values still `conducting`. The existing candidate defects remain unchanged: KPS WBSSC→PSC succession and legacy-domain role; GP/PS district selection committees versus DLSA/WBSLSA; WBERC regulatory versus WBSETCL/WBSEDCL employer cycles; High Court Formflix application portal; and co-operative employer/CCE/Group-D scope.
+
+**No canonical edge has been changed.** F07 remains HIGH / OPEN pending an approved role vocabulary, cycle/notice-scoped relationship model and exact owner-approved edge diff. Do not bulk-relabel all edges or globally replace authorities.
+
 # B2G-1 — Exam/authority semantic review
 
 **Audit date:** 2026-12-01  
