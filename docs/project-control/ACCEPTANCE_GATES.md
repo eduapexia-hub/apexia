@@ -1,3 +1,12 @@
+## Session 175 — private source-bundle validator hardening (2026-12-02)
+
+- Source-column allowlists added for all 14 tables from the Session 173 proposal.
+- Fixture factory restricted to schema-allowed PK-only synthetic rows.
+- Snapshot identity now binds the `status` field.
+- Two additional negative tests added; suite count 26.
+- **Revised runtime result: NOT RUN / PENDING.** The prior 24/24 Session 174 result is not evidence for this revision. No GitHub Actions run exists for the latest commit.
+- Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. No live source snapshot, reproducibility or owner acceptance is established.
+
 ## Sessions 171–174 — source reproducibility gates (2026-12-02)
 
 - Session 171: clean-checkout relations/NUMBERS generation NOT REPRODUCIBLE; atomic snapshot NOT PROVEN.
