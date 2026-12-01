@@ -1,3 +1,8 @@
+## Session 93 — F03 ICDS Supervisor 2019 source update
+
+- **F03 ICDS title/scope/stages RESOLVED:** PSC first-party records identify the 2019 Female Only AWW/CW examination and explicitly show Written Examination results leading to Viva-Voce. Generic Preliminary/Mains sequence is unsupported. Subject/syllabus remains OPEN pending original detailed notice. Evidence: docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md.
+- F03 remains HIGH / OPEN for remaining flagged exams and full 35-exam source coverage. No canonical change or runtime test.
+
 ## Session 93 — F03 Forest Service 2018 source update
 
 - **F03 forest-service title/scope/stages RESOLVED:** PSC detailed Advertisement 14/2018 directly establishes combined WBFS + WBSFS examination, exact 2018 title, preliminary objective MCQ → main conventional written → personality test, and 10 WBFS / 172 WBSFS vacancies. Existing Forest Ranger / Deputy Conservator post labels are unsupported by this ad. Paper-wise subjects remain OPEN pending applicable rules/syllabus. Exact evidence: docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md.
