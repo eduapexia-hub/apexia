@@ -838,3 +838,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - External post-source ledger: 12 VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY, 6 no-source among 27 internally untraced; exact 12-row source_url proposal is not owner-approved.
 - Vacancy/post reconciliation: 7 notices/vacancies, 0 canonical vacancy_post edges, 12 candidate edges, 7 candidate new post identities; two attachments unreadable.
 - Evidence report: `docs/project-control/session-reports/SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md`.
+
+
+## Session 138 — freshness and consumer compatibility evidence
+
+- Data Contract v1 proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` remains not owner-approved/enforced.
+- `relations.json` snapshot metadata: `exported_on=2026-11-22`; blob `0c331758a5a079ee294236c1e0b404a16c56d2b1`.
+- `docs/NUMBERS.json` metadata: `generated_at=2026-11-21T06:45:56Z`, `database=unknown`; blob `c4611c9ce4e35dd5e24383f62a30dd05f35aaebb`.
+- Build reads committed JSON/NUMBERS snapshots and derives window status from Asia/Kolkata build date. `freshness.mjs` stale helper is passed build date, not export date; helper comments imply DB read not present in observed build source.
+- Internal consumer map and narrow correction proposal: `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`.
