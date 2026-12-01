@@ -761,3 +761,13 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Official WBBPE Notice 1082/WBBPE/2025 replaces `wbbpe.org` and `wbbprimaryeducation.org` with `wbbpe.wb.gov.in`; it does not name `wbbeprimary.org`.
 - `wbbeprimary.org` hosts Board-branded material but no first-party WBBPE link/redirect recovered; keep UNVERIFIED, do not label fraudulent or official without proof.
 - Official WBBPE 19-01-2026 notice points Primary Teacher Recruitment 2025 call letters to `wbbpeonline.com`; separate recruitment portal, not TET 2022. Original 2025 recruitment notices and exact TET cycle source still need binding.
+
+
+## Session 130 — WBMSC employer/cycle boundary
+
+- WBMSC is the Commission-level recruiter for covered ULB/Development Authority cycles; the named ULB/DA is the employer. UDMA/DLB are requisition/administrative routes, not default conducting bodies.
+- Ads 09/2025 (NKDA), 12/2025 (Changrabandha DA) and 02/2026 (13 DAs) are distinct cycles; do not transfer schemes or employer identities between them.
+- UDMA says examination is conducted “where necessary”; avoid assuming a universal written-test stage.
+- Ad 09/2025 source copy remains secondary-mirror hosted; Ads 12/2025 and 02/2026 are portal-hosted issuer-authored copies. Recover first-party mscwb.org notice URLs before treating source hosting as fully verified.
+- wbmsc.gov.in is WBMSCL (West Bengal Medical Services Corporation Ltd.), not WBMSC; no alias relationship.
+- No canonical changes until exact cycle/role contract and owner-approved before/after diff.
