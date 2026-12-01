@@ -165,3 +165,10 @@ The authority catalogue itself names `chc-formflix-org` as “Calcutta High Cour
 - F07 remains HIGH / OPEN. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-2 remains BLOCKED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
 
 **Owner approval required:** exact canonical edge removals/additions/role changes, schema evolution, authority alias changes, and public consumer changes each require explicit approval after the exact proposed diff is presented.
+
+
+## Session 143 — consumer compatibility audit (2026-12-01)
+
+The role vocabulary proposal has now been checked against its actual repository consumers. `app/jobs/_gen/build.mjs` uses all `REL.exam_authority` edges as conducting links: the conducting directory set, authority profile “Examinations run”, exam index body counts and exam detail “Run by” list all ignore `edge.role`. The data-foundation validator checks only the legacy triple/endpoints and exact parity with `exams.authority_slugs`; it does not enforce a role enum, cycle/notice scope or evidence. Therefore changing role strings alone will not correct public output, and removing an edge requires a coordinated `exams.authority_slugs` crosswalk. See `docs/b2g/B2G-1_F07_CONSUMER_COMPATIBILITY_AUDIT_SESSION143_2026-12-01.md`.
+
+Recommended design: additive `exam_cycles[]` and `exam_cycle_authority[]`, role-aware UI/validator, preserve v1 legacy graph during transition, separate authority aliases from authority identities, and do not count recruiting authority/employer/portal/regulator as exam conductor. This is still a design proposal. No owner approval, canonical change or code change is implied. F07 remains HIGH / OPEN.
