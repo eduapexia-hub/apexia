@@ -1,3 +1,12 @@
+## Session 80 vacancy/post evidence additions — 2026-12-01
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md` | All seven official notice pages; 12 candidate vacancy_post edges across five vacancies; seven possible new post identities; two unreadable attachments; post-department conflicts; stale public_state analysis. |
+| Official CMOH/Samiti/1039 PDF | Four Purulia Health posts and District Level Selection Committee: `https://hr.wbhealth.gov.in/Files/Recruitment%20Notification_2_RBSK.pdf`. |
+| Official CMOH/Samiti/990 PDF | Eight Purulia AYUSH posts and District Level Selection Committee: `https://hr.wbhealth.gov.in/Files/Recruitment%20Notice%20AYUSH%201%202026.pdf`. |
+| Official Bankura/Purulia recruitment pages | Notice titles and date windows; see vacancy reconciliation report. |
+
 ## Session 80 evidence additions — 2026-12-01
 
 | Evidence | Purpose / status |
