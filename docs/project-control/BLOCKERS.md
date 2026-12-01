@@ -1,3 +1,15 @@
+## Session 167 — exact current data-gap reconciliation (2026-12-02)
+
+This entry supersedes older blocker wording where counts or Cloudflare status have changed. Exact-head read-only inspection at `83b12ee77b2e6be957282a993c81984a500bfe47` confirms:
+- Cloudflare/export runtime is no longer pending: Session 166 owner-supplied log passed exact tested app SHA `80208e30ccf74d3ba0f9bd66ac5bf0eacf9da19a`; later commits to current head are project-control-only. Do not treat this as production deployment or B2G-1 acceptance.
+- WB-DA research-added evidence pointers are 13/13 present. Remaining warning is UDMA source qualification (identity/listing only; no statewide denominator/currentness). The broader 14-row research evidence map separately has one null URL for `ceowestbengal-wb-gov-in`.
+- The six PSC-linked exam rows have bounded Session 136 dispositions (five correction proposals; MVI Technical 18/2024 safely remains evidence-limited with unsupported fields null), but canonical rows remain unchanged. Validator wording “require review” is stale/incomplete; semantic remediation remains OPEN.
+- Post external-source ledger for the 27 untraced posts: 12 VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY, 6 without external-source rows. This is distinct from 336/348 public post source_url nulls (321 internally traced / 27 untraced).
+- 35/35 exam family source_url null; 59 legacy exam_authority edges compatibility-only and 0 verified cycle-scoped role edges; 7 vacancies and 0 vacancy_post edges; 50 departments / 238 post_department DB-counted but public arrays withheld.
+- Snapshot atomicity remains OPEN: relations exported 2026-11-22; NUMBERS generated 2026-11-21T06:45:56Z with source commit f6844f1 and database unknown; no shared manifest. Rollback/recovery remains OPEN / NOT TESTED. External consumer inventory remains UNKNOWN. Independent review and owner acceptance remain OPEN.
+
+No canonical mutation or test execution occurred in Session 167. See `SESSION-2026-12-02-167-senior-B2G-1-current-data-warning-reconciliation.md`.
+
 ## Session 155 — lesson overlay blocker disposition (2026-12-01)
 
 The former Cloudflare build blocker was traced to the intentional source-preservation guard rejecting a changed shared root-layout component. This was not a Cloudflare credits/quota/billing failure. All 88 preserved lesson URLs already have editable source routes. The frozen overlay has been removed from the build path; the archive remains read-only. A new assertion requires all 88 source-generated pages to exist and their main lesson markup to match the archived baseline, with current root-layout assets and source-owned mobile header CSS.
