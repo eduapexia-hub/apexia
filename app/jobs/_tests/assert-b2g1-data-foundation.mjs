@@ -407,6 +407,13 @@ if (wbdaSemanticsReconciled) {
   warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source/list reconciliation incomplete`);
 }
 
+// All-conducting role assignment is a semantic warning, not a structural pass.
+const examAuthorityEdges = relations.exam_authority ?? [];
+const conductingOnly = examAuthorityEdges.length > 0 && examAuthorityEdges.every((edge) => edge.role === "conducting");
+if (conductingOnly) {
+  warn(`authority semantics: all ${examAuthorityEdges.length}/${examAuthorityEdges.length} exam_authority edges use role=conducting; see the evidence-backed semantic review before public authority claims`);
+}
+
 // Missing primary-source URLs remain explicit warnings even where historical internal corpus traces exist.
 const missingExamSources = exams.filter((r) => !r.source_url).length;
 const missingPostSources = posts.filter((r) => !r.source_url).length;
