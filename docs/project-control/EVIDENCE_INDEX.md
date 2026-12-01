@@ -1,3 +1,15 @@
+## Session 80 evidence additions — 2026-12-01
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md` | 35 exam internal source-row references; 321 traced / 27 untraced post provenance; WB-DA semantics; department population distinctions; F15 status. |
+| `docs/b2g/B2G-1_EXAM_SOURCE_ROUTE_CANDIDATES_2026-12-01.csv` | 59 exam-authority edges with authority-level URL candidates; not exam-specific verification. |
+| `docs/b2g/B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md` | Primary-source review of coop-bank, gp-ps, power and High Court portal role misassignments; no canonical edge changes. |
+| `docs/b2g/evidence/wbda-udma-source-2026-12-01.json` | Official UDMA enumerated 21-name source extraction; all current WB-DA names match; count/currentness qualification preserved. |
+| `app/jobs/_gen/static-csv.mjs` | Guarded five-static-CSV exporter; read-only --check by default; owner runtime check pending. |
+| `app/jobs/_tests/assert-b2g1-data-foundation.mjs` | Enhanced internal lineage, WB-DA and all-conducting role warnings; owner runtime check pending. |
+| `docs/b2g/B2G-1_SESSION80_TERMUX_HANDOVER.md` | Minimal three-file overlay and copyable read-only Termux validation command. |
+
 ## B2G-1 Session 78 — six-download export audit (2026-12-01)
 
 | Evidence | Location | Supports |
