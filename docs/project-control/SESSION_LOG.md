@@ -1,3 +1,7 @@
+## Session 154 — exact-candidate rerun and failed current preview (2026-12-01)
+
+Owner supplied complete Termux output from detached worktree pinned to `58a2eaf439ae357683350ba45bae23c3ee7c91ec`: syntax checks (7 files), exam/cycle contract, validator 20 PASS/6 WARN/0 FAIL, freshness, five static CSV byte parity, isolated 688-page build, and generated About assertion all PASS. The six warnings remain open. GitHub compare confirms 8 documentation-only commits between this tested candidate and current PR head `550ced9fffa5b2ddcc8b2e0dd14b110fe05c6fe9`; no app/test/canonical data changed. Cloudflare bot reports **Build failed** for exact current head; no GitHub status checks, workflow runs or submitted reviews returned. Rollback, snapshot, external-consumer, independent-review and owner-acceptance gates remain open. PR #15 stays OPEN/DRAFT/UNMERGED.
+
 ## Session 154 follow-on — WB-DA validator warning correction (2026-12-01)
 
 Confirmed 13/13 WB-DA research-added canonical evidence_url pointers are populated. Warning remains because the official UDMA source qualification is nonempty: 21 enumerated names vs narrative wording that may imply 22 including KMDA, source footer 2025-10-10, and no proof of current operation/statewide completeness. Corrected validator output in 58a2eaf439ae357683350ba45bae23c3ee7c91ec; no canonical data changed. Exact-SHA validation is pending.
