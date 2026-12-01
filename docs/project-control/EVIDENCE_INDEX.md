@@ -1,3 +1,9 @@
+## Session 153 owner-run exact-candidate validation evidence
+
+- Owner supplied Termux transcript; exact detached worktree SHA: `05658d01e058571797aa2343cf4b06d5f3fb9fab`.
+- Exam/cycle contract PASS; data foundation 20 PASS / 6 WARN / 0 FAIL; freshness PASS; static CSV --check all five byte-identical; Jobs build PASS 688 pages, NUMBERS counts match and no dangling relation slugs; generated About-page assertion PASS.
+- Evidence class: owner-run local execution, not GitHub Actions CI or independent review. Six warnings remain open; see Session 153 report.
+- Current PR #15 HEAD observed `c2d576465b22d62287fec77e54337a80f81a6a66`; later commits are project-control/documentation-only, not a later application validation.
 ## Session 153 — generator, consumer and trust-boundary evidence
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md`.
