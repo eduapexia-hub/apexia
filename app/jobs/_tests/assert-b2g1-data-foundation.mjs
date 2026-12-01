@@ -455,7 +455,7 @@ if (conductingOnly) {
 const missingExamSources = exams.filter((r) => !r.source_url).length;
 const missingPostSources = posts.filter((r) => !r.source_url).length;
 if (missingExamSources) warn(`provenance: ${missingExamSources}/${exams.length} exams have no first-party source_url; historical corpus mapping is not official verification`);
-if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no first-party source_url; 321 have internal corpus traces and 27 remain untraced`);
+if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no public first-party source_url; 321 have internal corpus traces, 3/27 internal-untraced have separate official source evidence, and 24 remain without external evidence`);
 for (const r of registers) if (r.key !== "WB-DA" && typeof r.total === "number" && typeof r.named === "number" && r.total !== r.named) {
   warn(`register denominator: ${r.key} total=${r.total}, named=${r.named}, members=${(r.members ?? []).length}; semantics unresolved`);
 }
