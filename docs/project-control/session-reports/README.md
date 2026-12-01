@@ -153,3 +153,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-119-senior-B2G-1-SLST-cycle-and-authority-audit.md](SESSION-2026-12-01-119-senior-B2G-1-SLST-cycle-and-authority-audit.md) | Senior — SLST cycle and authority audit | First-party WBSSC FAQ and Gazette Rules 2025 confirm separate IX-X/XI-XII and Upper Primary schemes; 1st SLST SPL EDU/NTS are distinct; generic canonical PT/Mains labels unsupported. F07 central vs legacy-site roles proposed. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 120)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-120-senior-B2G-1-court-stenographer-cycle-audit.md](SESSION-2026-12-01-120-senior-B2G-1-court-stenographer-cycle-audit.md) | Senior — court stenographer cycle audit | High Court Appellate Side, City Civil Court and Jhargram Judgeship schemes differ materially; generic hc-steno row requires cycle/employer separation. City Civil Court employer edge missing; Jhargram court authority absent; Formflix role unproven. No canonical changes/runtime tests. |
