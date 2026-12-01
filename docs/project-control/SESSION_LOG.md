@@ -833,3 +833,8 @@ Inspected official WBPRB Excise Constable 2019 applicant information and recruit
 ## Senior Session 107 — Panchayat, co-operative and municipal cycle audit (2026-12-01)
 
 P&RD notification 27-02-2024 and DLSC order 28-08-2023 establish district-level/post-specific Panchayat recruitment; Secretary (GP) 2024–25 is a specific MCQ 85 + interview 15 scheme, not universal. WBCS Rules 2011 establish multiple society-/group-specific co-operative recruitment pathways, invalidating a generic common syllabus assumption. WBMSC Advt. 11/2020 copy states written + Personality Test + qualifying field test and syllabus deferred; 2025 original scheme not recovered. No canonical JSON/CSV/source_url/relations, app code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. F03/F07 HIGH / OPEN.
+
+
+## Senior Session 108 — Fire Operator 15/2018 scheme verification (2026-12-01)
+
+PSC-hosted written scheme inspected: 80 MCQ/80 marks/1h, English 20, GS 40, Arithmetic 20; Madhyamik standard. Original Advt. 15/2018 copy describes written → PMT → endurance → personality and 80/10/10 merit split (desirable qualifications 5+3+2); official PSC recommendation result independently confirms the marks. No canonical JSON/CSV/source_url/relations, app code, DB/Supabase, secret, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md`. F03 HIGH / OPEN.
