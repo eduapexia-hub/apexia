@@ -1,3 +1,15 @@
+## Session 151 — F03/F07 exact-candidate validation (2026-12-01)
+
+- **PASS:** owner-run Termux validation at exact application/data candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`.
+- Four Node syntax checks and focused F03/F07 contract regression passed.
+- **PASS:** all five static CSV projections byte-identical; `static-csv.mjs --check` used read-only mode.
+- **PASS:** freshness regression.
+- **PASS:** offline data-foundation validator: 20 checks passed, 6 warnings, 0 failures. Warnings remain open and are not acceptance waivers.
+- **PASS:** static site build: 688 pages; displayed counts equal `docs/NUMBERS.json`; no dangling relation slugs.
+- **PASS:** all five generated HTML assertions; exact completion marker printed.
+- F03/F07 implementation and local runtime/consumer gate are closed for this candidate. This is owner-run evidence, not Actions CI.
+- Remaining gates unchanged: provenance, vacancy/post, withheld departments, atomic snapshot provenance, external consumer/trust, rollback/recovery, current successful Cloudflare preview, independent review and owner acceptance. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
 ## Session 150 — approved F03/F07 implementation candidate (2026-12-01)
 
 - **F03 implementation:** family-only HTTPS `exams.source_url` semantics and conditional HTML source link implemented; null disclosure explicit; 35/35 values remain null. Exact-candidate runtime/HTML validation pending.
