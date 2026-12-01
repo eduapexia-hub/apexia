@@ -1,3 +1,11 @@
+## D-B2G-004 — Broad engineering authorization; database capture remains separately gated
+
+- **Date:** 2026-12-02
+- **Authority:** Owner's explicit instruction in the current session authorizing the senior developer to make necessary project decisions and changes on the owner's behalf and proceed towards B2G-1 closure.
+- **Decision:** Authorization covers safe engineering judgment, offline implementation, tests, repository/documentation changes and milestone preparation within the existing zero-budget and project governance rules. It does not waive the Session 173 source-capture safeguards. Before any live database access/capture, the exact source environment/project, 14-table and column allowlist, read-only route/connection mechanism, one-connection repeatable-read transaction evidence, private local storage/retention, no-write/no-schema-change guarantee and zero-cost operation must be explicitly specified and verified. No capture is authorized by this general instruction alone.
+- **Reason:** Preserve owner delegation while preventing ambiguous permission from becoming unbounded production data access.
+- **Status:** OWNER-APPROVED for safe engineering scope; live capture remains NOT APPROVED.
+
 ## D-B2G-001 — Adopt Jobs Grand Blueprint as product north star; preserve repository governance
 
 - **Date:** 2026-12-01
