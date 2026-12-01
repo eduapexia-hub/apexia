@@ -1,6 +1,6 @@
 # WB-DA 13-row canonical evidence_url patch proposal — Session 146
 
-**Status:** EXACT PATCH PROPOSAL / AWAITING OWNER APPROVAL / NOT APPLIED  
+**Status:** OWNER APPROVED / APPLIED TO PR #15 / EXACT-HEAD RUNTIME REVALIDATION PENDING  
 **Branch snapshot:** `senior/b2g-1-data-foundation-2026-12-01` at `8a7abc7a87dff0189c15a3c46e1517ae9a22ab04`  
 **Target file:** `public/data/jobs/relations.json`  
 **Target collection:** `research_added_evidence[]`  
@@ -37,13 +37,13 @@ The attached CSV contains exactly 13 proposed rows. Each row has:
 - proposed official source URL;
 - evidence ID and exact source location;
 - explicit identity-only scope limit;
-- `AWAITING_OWNER_APPROVAL` status.
+- `APPROVED_APPLIED_PR15` status.
 
-If approved, the implementation must:
-1. Re-fetch the exact target branch head and confirm all 13 current values remain null.
-2. Change only these 13 `evidence_url` values in `relations.json`; preserve order, every other field and every other row.
-3. Verify a JSON semantic diff of exactly 13 scalar changes and no other changes.
-4. Run the exact-SHA offline validator and any relevant read-only checks in Termux; do not use exporter write mode.
-5. Update evidence/control records and recheck PR #15. No merge, deploy, production or database write.
+Implementation record (owner approval received 2026-12-01):
+1. Re-fetched the branch at `9441c58fee374bf379f8cb136a30d45e18a1abaa` and verified all 13 target values were null.
+2. Changed only the 13 approved `research_added_evidence[].evidence_url` values.
+3. Pre-commit semantic diff: exactly 13 scalar changes, no other JSON values changed.
+4. Applied commit: `8c1c9da0a856ff94e99f586588088660d4101bd0`.
+5. Exact-head Termux validator and static CSV projection checks remain pending; exporter write mode was not used. No merge, deployment, production or database write.
 
-No changes have been made. Owner approval is required before applying the patch.
+Owner approval received for the exact patch and identity/listing-only semantics. This specific patch is applied; B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
