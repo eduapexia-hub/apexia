@@ -813,3 +813,8 @@ A WORK_REGISTER update initially omitted the feature-branch argument and briefly
 ## Senior Session 103 — ICDS and MVI cycle audit (2026-12-01)
 
 PSC first-party sources distinguish ICDS direct recruitment Advt. 8/2019 from AWW/CW promotion selection Notification 1128-SW/O/3E-16/15; the schemes differ materially. MVI Non-Technical 32/2019 and Technical 18/2024 must remain separate; current syllabus-index inspection did not surface Technical 18/2024 scheme. No canonical JSON/CSV, source_url, application code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-103-senior-B2G-1-ICDS-and-MVI-cycle-audit.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 104 — Forest Service syllabus and SAE-PSC review (2026-12-01)
+
+Inspected complete PSC-hosted WBFS/WBSFS 2018 scheme and syllabus; resolved this cycle's subject/syllabus evidence gap, recording Preliminary subject allocation, Main compulsory and optional papers, service-specific optional count and Personality Test marks. Revalidated PSC Junior Engineers Advt. 09/2022 and scheme: exact title, three engineering branches, engineering-only written paper 200 marks/2 hours and interview 100 marks; no GK/English written components. No canonical data/source_url/code/database/Supabase/Actions/billing/deployment/merge changes. No Termux/runtime tests. Report: `docs/project-control/session-reports/SESSION-2026-12-01-104-senior-B2G-1-Forest-syllabus-and-SAE-cycle-review.md`. F03 HIGH / OPEN.
