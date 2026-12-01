@@ -407,6 +407,16 @@ if (wbdaSemanticsReconciled) {
   warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source/list reconciliation incomplete`);
 }
 
+// Stored notice state must not already be stale at the dataset's own export date.
+const noticeSnapshotDate = relations.meta?.exported_on;
+const staleAtSnapshot = noticeSnapshotDate
+  ? notices.filter((row) => row.end_date && row.end_date < noticeSnapshotDate &&
+      !["closed", "cancelled", "panel"].includes(String(row.public_state ?? "").toLowerCase()))
+  : [];
+if (staleAtSnapshot.length) {
+  warn(`notice public_state: ${staleAtSnapshot.map((row) => `${row.key ?? row.slug ?? row.title} end=${row.end_date} state=${row.public_state}`).join("; ")} was already past end_date at export date ${noticeSnapshotDate}`);
+}
+
 // All-conducting role assignment is a semantic warning, not a structural pass.
 const examAuthorityEdges = relations.exam_authority ?? [];
 const conductingOnly = examAuthorityEdges.length > 0 && examAuthorityEdges.every((edge) => edge.role === "conducting");
