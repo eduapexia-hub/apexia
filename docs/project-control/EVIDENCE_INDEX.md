@@ -1031,3 +1031,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `app/jobs/_tests/assert-numbers.mjs` verifies identities and selected artifact counts only; it does not execute SQL or regenerate NUMBERS.
 - Historical recovered snapshot contains selected old tools but not the missing query helper or NUMBERS generator and cannot be treated as a current B2G-1 snapshot source.
 - No runtime, DB, production or canonical-file changes. Detailed source audit and proposed safe sequence: `docs/project-control/session-reports/SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md`.
+
+
+## Session 172 — NUMBERS query-to-table inventory
+
+- `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`: 90 DB-labelled metric rows with exact SQL, referenced tables and source-artifact coverage notes.
+- 89 queries reference 14 distinct Jobs tables; `authorities.duplicate_removed` is a constant `select 1::int as v` and has no table.
+- Missing/partial inputs identified: no `watch_config` snapshot (20 metrics); authority/post/exam omitted query columns; `exam_post.evidence_file`; department and post_department rows intentionally withheld (counts only).
+- Detailed report: `docs/project-control/session-reports/SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md`. This closes inventory only; no DB query or canonical data write.
