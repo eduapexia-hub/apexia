@@ -38,8 +38,18 @@ for (const [url] of entries) {
 
   const archived = fs.readFileSync(archivedPath, "utf8");
   const generated = fs.readFileSync(generatedPath, "utf8");
-  if (mainMarkup(archived, archivedPath) !== mainMarkup(generated, generatedPath)) {
-    throw new Error(`Rendered lesson content differs from the preserved production baseline: ${url}`);
+  const archivedMain = mainMarkup(archived, archivedPath);
+  const generatedMain = mainMarkup(generated, generatedPath);
+  if (archivedMain !== generatedMain) {
+    let offset = 0;
+    while (offset < archivedMain.length && offset < generatedMain.length && archivedMain[offset] === generatedMain[offset]) offset++;
+    const context = (value) => value.slice(Math.max(0, offset - 180), Math.min(value.length, offset + 260));
+    throw new Error([
+      `Rendered lesson content differs from the preserved production baseline: ${url}`,
+      `First differing character: ${offset}; archived length: ${archivedMain.length}; generated length: ${generatedMain.length}.`,
+      `ARCHIVED: ${JSON.stringify(context(archivedMain))}`,
+      `GENERATED: ${JSON.stringify(context(generatedMain))}`,
+    ].join("\\n"));
   }
   if (!generated.includes("apexia-mobile-wrap")) {
     throw new Error(`Reasoning page is missing its source-owned narrow-screen header treatment: ${url}`);
