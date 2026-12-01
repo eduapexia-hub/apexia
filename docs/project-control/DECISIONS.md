@@ -501,3 +501,8 @@ Ten of 27 internally UNTRACED posts now have separate official external source r
 
 The external ledger now has 16 source records for internally untraced posts: 12 exact VERIFIED and four PSC service-role aliases REVIEW_REQUIRED for identity/title normalization. Eleven internal-untraced rows remain without an external source record. Keep the internal trace ledger unchanged and do not populate public `source_url` fields until cycle/identity scope and owner-approved data contract are settled.
 
+
+## D-B2G-012 — No B2G-2 transition before B2G-1 acceptance (Senior working decision, 2026-12-01)
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies to an earlier validator version; Session 81's enhanced validator and static exporter have not yet been owner-run. F03/F07, post source gaps, department/post_department, vacancy mapping, F16/F15 and contract/compatibility/rollback gates remain open. Decision: B2G-2 must not begin until the full B2G-1 acceptance plan is satisfied and a formal acceptance decision is recorded.
+
