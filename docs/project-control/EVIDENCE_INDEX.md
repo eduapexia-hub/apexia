@@ -726,3 +726,10 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Purulia District Government Panchayat & RD page: https://purulia.gov.in/panchayat-and-rd/ — DPRO supervises appointment matters and is DLSC Member Secretary.
 - Evidence note: `docs/b2g/B2G-1_F07_PANCHAYAT_DLSC_AUTHORITY_SCOPE_SESSION124_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md`.
 - Qualification: framework evidence, not exact cycle/notice mapping; no canonical mutation or runtime validation.
+
+## Session 125 — KPS 2016 original authority and PSC succession
+
+- WBAT O.A. 536/2018 judgment, 07-09-2018: https://wbat.wb.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf — identifies West Bengal Staff Selection Commission Advt. 04/WBSSC/2016, 16-06-2017 repeal and PSC takeover (judgment pp. 2–3).
+- PSC KPS 2016 recommendation result, 06-10-2018: https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf — expressly says “conducted by erstwhile WBSSC & finalized by WBPSC”.
+- Evidence note: `docs/b2g/B2G-1_F07_KPS_WBSSC_PSC_SUCCESSION_SESSION125_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md`.
+- Distinction: former West Bengal Staff Selection Commission is not the current West Bengal Central School Service Commission. No canonical mutation or runtime validation.
