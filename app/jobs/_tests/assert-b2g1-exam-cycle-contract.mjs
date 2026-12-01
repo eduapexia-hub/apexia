@@ -7,6 +7,7 @@ import {
   isVerifiedExamCycle,
   isVerifiedCycleAuthority,
   renderFamilyExamSource,
+  renderDataCoverageDisclosure,
 } from "../_gen/exam-contract.mjs";
 
 assert.equal(EXAM_AUTHORITY_ROLES.length, 11);
