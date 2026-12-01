@@ -146,3 +146,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-118-senior-B2G-1-WBMSC-authority-advertisement-cycle-audit.md](SESSION-2026-12-01-118-senior-B2G-1-WBMSC-authority-advertisement-cycle-audit.md) | Senior — WBMSC authority and advertisement-cycle audit | First-party NKDA Ad 09/2025 and Changrabandha DA Ad 12/2025 inspected; cycle/post-specific schemes and syllabus distinctions documented; KMC Ad 14/2025 is draft only. Catch-all wbmsc-services row requires decomposition. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 119)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-119-senior-B2G-1-SLST-cycle-and-authority-audit.md](SESSION-2026-12-01-119-senior-B2G-1-SLST-cycle-and-authority-audit.md) | Senior — SLST cycle and authority audit | First-party WBSSC FAQ and Gazette Rules 2025 confirm separate IX-X/XI-XII and Upper Primary schemes; 1st SLST SPL EDU/NTS are distinct; generic canonical PT/Mains labels unsupported. F07 central vs legacy-site roles proposed. No canonical changes/runtime tests. |
