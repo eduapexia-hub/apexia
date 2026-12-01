@@ -1,3 +1,14 @@
+## Session 120 — court stenographer cycle / authority proposal (NOT APPLIED)
+
+| Record / cycle | Candidate disposition | Safeguard |
+|---|---|---|
+| `hc-steno` | Decompose into employer/notification-specific cycles. High Court Appellate Side 2024: two shorthand phases, no general paper/interview. City Civil Court 2024: English MCQ100 qualifying + dictation400 + typing100 + PT + Computer Operation. Jhargram 2024/25: dictation200 + typing100 + PT30. | Preserve distinct marks, speed standards, phase names and employer. Do not universalise GK/English. |
+| F07 High Court | High Court at Calcutta employer/recruiting authority; paper application to Registrar General for 2024 Appellate Side cycle. | Do not assign Formflix portal without cycle evidence. |
+| F07 City Civil Court | `citycivilcourtcalcutta-dcourts-gov-in` employer/recruitment committee; add to candidate cycle relationships. | Existing authority record is not linked from `hc-steno`; no edge edits yet. |
+| F07 Jhargram | Candidate new authority `jhargram-dcourts-gov-in` for District Court/Judgeship; District Judge-cum-Chairman Staff Recruitment Committee is recruiting authority. | Do not substitute `jhargram-gov-in` district administration. Create new authority only with approved evidence and schema review. |
+
+Official sources: High Court 2024 notice https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771 ; City Civil Court 2024 notice https://cdnbbsr.s3waas.gov.in/s3ec05882735cbdfd9f810814d17892ae5/uploads/2024/06/2024062176.pdf ; Jhargram 2024 notice https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2024/11/2024112224.pdf and follow-up https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2025/09/2025091221.pdf. No canonical edits.
+
 ## Session 119 — SLST cycle / authority proposal (NOT APPLIED)
 
 | Record / cycle | Candidate disposition | Safeguard |
