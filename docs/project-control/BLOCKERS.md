@@ -1,3 +1,10 @@
+## Session 154 — verified live-head disposition (2026-12-01)
+
+- Tested candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab` is 24 commits behind current PR head `d26b15e039afb9973e6ff79936e18660129183da`; GitHub compare shows exactly nine changed paths, all docs/project-control. No app/test/canonical-data paths changed, so candidate runtime results remain applicable to current app/data tree (not a test rerun at current SHA).
+- PR #15 OPEN / DRAFT / UNMERGED. No combined status checks, Actions workflow runs, or submitted reviews. Cloudflare's only returned bot result is a failure for older commit `0cf505e`; current-head preview is UNVERIFIED.
+- Six validator warnings remain open/unwaived; 238 department relationships remain withheld; `vacancy_post` remains zero; snapshot atomicity and rollback remain unproven; external consumers remain unknown.
+- Required next: bounded rollback/recovery rehearsal in a disposable local worktree (no production action); explicit snapshot provenance/atomicity disposition; close only evidence-backed warning subitems; request/obtain genuine independent review; recheck preview for exact current head without triggering Actions/deployment.
+
 ## Session 153 validation update — 2026-12-01
 
 - Exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab` owner-run Termux validation now PASS: contract, freshness, static CSV read-only parity (5/5), isolated Jobs build (688 pages, no dangling slugs, NUMBERS counts match), About disclosure assertion; data-foundation validator 20 checks / 6 warnings / 0 failures.
