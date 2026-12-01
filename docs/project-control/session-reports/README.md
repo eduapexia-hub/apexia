@@ -319,3 +319,4 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md](SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md) | Sole Senior — freshness and consumer compatibility | Maps repository-internal JSON/HTML/search/CSV/feed consumers; identifies snapshot-date vs build-date mismatch; proposes minimal copy/helper correction and rollback/test plan without changing code or canonical data. |
+- `SESSION-2026-12-01-151-senior-B2G-1-F03-F07-exact-head-validation.md` — owner-run exact-candidate syntax, focused contract, CSV parity, freshness, data-foundation, build and generated HTML validation; F03/F07 local gate PASS; B2G-1 remains unsealed.
