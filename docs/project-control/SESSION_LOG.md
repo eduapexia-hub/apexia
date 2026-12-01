@@ -1,3 +1,7 @@
+## Session 151 — F03/F07 exact-HEAD validation (2026-12-01)
+
+Owner-confirmed exact-candidate Termux validation completed at `1ce43c36d8c7b52f312878b82c28c1714cb535ab`: syntax/focused contract tests PASS; all five CSV projections byte-identical; freshness regression PASS; data-foundation validator 20 checks passed, six warnings, zero failures; static build 688 pages PASS; five generated HTML assertions PASS. This closes the F03/F07 implementation runtime/consumer gate only. Six warnings and all remaining B2G-1 acceptance gates remain open. PR #15 is OPEN/DRAFT/UNMERGED; no current-head Actions statuses/runs, independent reviews or successful Cloudflare preview verified. See Session 151 report.
+
 ## Senior Session 150 — F03/F07 additive implementation (2026-12-01)
 
 Owner-approved implementation package added to PR #15: family-level exam source HTML consumer; additive empty cycle/authority collections; controlled 11-role vocabulary; exact-primary evidence gate; role-aware site/exam/authority consumers; focused contract regression; expanded full validator. Candidate code SHA `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. All 59 legacy edges, 35 authority_slugs values and 35 null exam source URLs preserved. Exact-candidate Termux and generated HTML validation pending. Report: `docs/project-control/session-reports/SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md`. No production/DB/Actions/deployment/merge or paid action. B2G-1 remains NOT SEALED.
