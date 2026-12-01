@@ -70,3 +70,25 @@ export function renderFamilyExamSource(sourceUrl, officialLink) {
   }
   return '<p class="jb-sub">No family-level official examination source is recorded. Cycle-specific notices are listed separately below.</p>';
 }
+
+
+// Accurate, snapshot-derived public disclosures; source links do not verify unrelated fields.
+export function renderDataCoverageDisclosure({
+  examCount,
+  familySourceCount,
+  postCount,
+  postSourceCount,
+  legacyAssociationCount,
+  verifiedCycleRoleCount,
+}) {
+  const counts = [examCount, familySourceCount, postCount, postSourceCount, legacyAssociationCount, verifiedCycleRoleCount];
+  if (!counts.every((value) => Number.isSafeInteger(value) && value >= 0) ||
+      familySourceCount > examCount || postSourceCount > postCount) {
+    throw new RangeError("Invalid data-coverage disclosure counts");
+  }
+  return [
+    `<li>${familySourceCount} of ${examCount} exam families have a family-level HTTPS source link recorded. Cycle-specific sources are tracked separately.</li>`,
+    `<li>${postSourceCount} of ${postCount} posts have an HTTPS source link recorded; ${postCount - postSourceCount} do not.</li>`,
+    `<li>${verifiedCycleRoleCount} verified cycle-scoped authority roles are recorded. ${legacyAssociationCount} legacy exam-authority associations remain for compatibility and do not establish conducting or recruiting roles.</li>`,
+  ].join("\\n");
+}
