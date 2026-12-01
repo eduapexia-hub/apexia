@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 179)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-179-senior-B2G-1-fixture-only-status-hardening.md](SESSION-2026-12-02-179-senior-B2G-1-fixture-only-status-hardening.md) | Sole Senior — fixture-only status hardening | Restricts prototype validator to fixture-only status and strengthens status-promotion test by recomputing snapshot ID. Runtime validation pending at 9f06cdc; schema fingerprint remains open. |
+
 ## New reports — 2026-12-02 (Sessions 177–178)
 
 | Report | Agent / task | Summary |
