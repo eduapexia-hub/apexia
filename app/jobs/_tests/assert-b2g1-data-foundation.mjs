@@ -259,6 +259,7 @@ const historicalRegisterSource = readJson("docs/project-control/evidence/researc
 const wbdaOfficialSource = readJson("docs/b2g/evidence/wbda-udma-source-2026-12-01.json");
 const postProvenanceCsv = csvParse(readText("docs/w2/post_provenance.csv"));
 const untracedPostsCsv = csvParse(readText("docs/w2/untraced_posts.csv"));
+const externalPostSourceCsv = csvParse(readText("docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv"));
 if (notices.length !== relations.notices.length) fail(`notices: public projection has ${notices.length} rows; internal source has ${relations.notices.length}`);
 for (const [i, notice] of notices.entries()) {
   for (const field of ["start_date", "end_date"]) if (!validDate(notice[field])) fail(`notices: public row ${i + 1} has invalid ${field}: ${notice[field]}`);
@@ -369,6 +370,25 @@ const provenanceStates = provenanceRows.reduce((counts, row) => {
   return counts;
 }, {});
 const ledgerUntraced = new Set(untracedRows.map((row) => row[untracedIndex.post_slug]));
+const externalPostSourceHeader = externalPostSourceCsv[0] ?? [];
+const externalPostSourceIndex = Object.fromEntries(externalPostSourceHeader.map((field, i) => [field, i]));
+const externalPostSourceRows = externalPostSourceCsv.slice(1).filter((row) => row.length && row.some((value) => value !== ""));
+const externalPostSourceSlugs = externalPostSourceRows.map((row) => row[externalPostSourceIndex.post_slug]);
+const externalPostSourceValid =
+  ["post_slug", "source_url", "verification_status", "source_type"].every((field) => externalPostSourceIndex[field] !== undefined) &&
+  externalPostSourceRows.length > 0 &&
+  new Set(externalPostSourceSlugs).size === externalPostSourceSlugs.length &&
+  externalPostSourceRows.every((row) =>
+    ledgerUntraced.has(row[externalPostSourceIndex.post_slug]) &&
+    String(row[externalPostSourceIndex.source_url] ?? "").startsWith("https://") &&
+    row[externalPostSourceIndex.verification_status] === "VERIFIED" &&
+    row[externalPostSourceIndex.source_type] === "official-government-pdf"
+  );
+if (externalPostSourceValid) {
+  ok(`post external-source ledger: ${externalPostSourceRows.length}/${ledgerUntraced.size} internally untraced posts have an official-source record; ${ledgerUntraced.size - externalPostSourceRows.length} remain without external evidence`);
+} else {
+  fail("post external-source ledger: malformed rows, duplicate post slugs, non-HTTPS URLs or entries not present in the untraced set");
+}
 const provenanceSetMatches = provenanceRows.length === posts.length &&
   provenanceBySlug.size === posts.length &&
   posts.every((row) => provenanceBySlug.has(row.slug)) &&
