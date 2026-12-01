@@ -1,3 +1,8 @@
+## Session 153 validation update — 2026-12-01
+
+- Exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab` owner-run Termux validation now PASS: contract, freshness, static CSV read-only parity (5/5), isolated Jobs build (688 pages, no dangling slugs, NUMBERS counts match), About disclosure assertion; data-foundation validator 20 checks / 6 warnings / 0 failures.
+- This evidence is not GitHub Actions CI, not independent review, and not validation of a later application change. The six substantive warnings remain unwaived.
+- Current PR #15 head observed `c2d576465b22d62287fec77e54337a80f81a6a66`, OPEN/DRAFT/UNMERGED. Current-head Cloudflare preview success is not established. Rollback rehearsal, snapshot atomicity, third-party consumers, independent review and owner acceptance remain OPEN.
 ## Session 153 — B2G-1 residual blockers (2026-12-01)
 
 - New About-page evidence disclosure correction is implemented on candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`; focused and generated-page tests are added but NOT RUN. Session 151 PASS evidence applies only to earlier candidate `1ce43c3...`.
