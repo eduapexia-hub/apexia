@@ -798,3 +798,8 @@ Read-only GitHub review verified branch `senior/b2g-1-data-foundation-2026-12-01
 ## Senior Session 101 — police recruitment cycle reconciliation (2026-12-01)
 
 Read-only review of official WBPRB/WB Police records established material cycle conflation in `prb-constable` and `prb-si`: WBP vs KP Constable 2024 use different written-test sequences; WBP SI 2024 and KP SI/Inspectress/Sergeant 2023 are separate cycle/post scopes. Full evidence and source URLs: `docs/project-control/session-reports/SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md`. No canonical data/code, database or Supabase changes; no Termux commands or runtime tests. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked.
+
+
+## Senior Session 102 — SLST and SET cycle audit (2026-12-01)
+
+Official WBSSC recruitment FAQ and 2025 Gazette Rules inspected for 2nd SLST (AT) 2025; selection/merit structure and separation of Upper Primary route documented. Official WBCSC 27th SET (Advt. 27/SET, 2025) advertisement inspected; two-paper scheme and eligibility-test (not direct recruitment) semantics documented. No canonical JSON/CSV, app code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
