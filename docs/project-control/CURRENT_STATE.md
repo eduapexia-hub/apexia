@@ -1,3 +1,11 @@
+## Senior Session 89 — B2G-1 official notice and MVI follow-up (2026-12-01)
+
+F16: recovered original Memo CMOH/Samiti/990 PDF from the official West Bengal Health & Family Welfare Department host. It confirms application window 05-11-2026–19-11-2026 and registration deadline 18-11-2026; original notice has BHMS eligibility vs BAMS selection-score wording discrepancy. Purulia official index continues to list the same dates and separate corrigendum attachment. Corrigendum PDF itself remains uninspected; Memo 1018/BAMS→BHMS is secondary-only lead. F16 PARTIALLY RESOLVED / OPEN; no state patch.
+
+F03: official PSC confirms MVI Technical Advt. 18/2024 distinct from Non-Technical Advt. 17/2024. Further official-source search did not recover detailed Technical advertisement/scheme; absence from search results is not proof none exists. No exam changes.
+
+PR #15 independently rechecked OPEN / DRAFT / UNMERGED, base unchanged, head SHA 40dbde6291763e18505a3e863f60ef957e36ce96 at session start. Session 89 report: session-reports/SESSION-2026-12-01-89-senior-B2G-1-official-notice-and-MVI-followup.md. Docs-only updates; no runtime tests. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 88 — B2G-1 F16 and F03 follow-up (2026-12-01)
 
 F16: official Purulia recruitment listing confirms Memo CMOH/Samiti/990 date 02-11-2026, window 05-11-2026–19-11-2026 and a separate corrigendum attachment. Memo 1039 is separately listed for 19-11-2026–03-12-2026; it is not an extension of Memo 990. Internal exported_on=2026-11-22 while Memo 990 public_state remains closing-soon, stale at snapshot. Build-generated UI derives current status from date and does not consume stored public_state; notices.csv does expose the stored value. F16 PARTIALLY RESOLVED / OPEN; exact closed-state patch proposal documented, NOT APPLIED pending primary corrigendum capture and owner approval.
