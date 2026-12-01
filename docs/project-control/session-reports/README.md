@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 92)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-92-senior-B2G-1-F07-primary-source-recheck.md](SESSION-2026-12-01-92-senior-B2G-1-F07-primary-source-recheck.md) | Senior — B2G-1 F07 primary-source recheck | Official PSC migration, P&RD district selection committee order and WBSETCL 2026 recruitment notice inspected; WBERC regulatory function distinguished from recruitment; KPS succession remains unresolved. Evidence-only; no canonical changes or runtime tests. B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 91)
 
 | Report | Agent / task | Summary |
