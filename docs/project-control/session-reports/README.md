@@ -132,3 +132,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-116-senior-B2G-1-WBHRB-cycle-audit.md](SESSION-2026-12-01-116-senior-B2G-1-WBHRB-cycle-audit.md) | Senior — WBHRB cycle audit | Staff Nurse GNM 2025 CBT follow-ups and Pharmacist Grade III 2023 merit schemes documented; generic multi-post HRB row requires cycle separation. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 117)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-117-senior-B2G-1-municipal-2025-source-and-authority-reconciliation.md](SESSION-2026-12-01-117-senior-B2G-1-municipal-2025-source-and-authority-reconciliation.md) | Senior — municipal 2025 source and authority reconciliation | First-party UDMA order confirms WBMSC ULB recruitment and separate requisition routes; official WBMSC Ad 04/2025/addendum URLs located but fetch failed; one-page copy does not establish scheme. KMC employer/WBMSC conducting/portal roles proposed. No canonical changes/runtime tests. |
