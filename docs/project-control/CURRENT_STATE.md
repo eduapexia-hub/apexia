@@ -1,3 +1,7 @@
+## Senior Session 109 — B2G-1 municipal FSO cycle audit (2026-12-01)
+
+WBMSC Advertisement 3/2022 for Food Safety Officer under KMC was inspected as a complete signed issuer-authored PDF copy hosted on a third-party mirror. It establishes objective written 300 (150 MCQs, 2½h, −1 wrong) → Personality Test 60, General Studies plus detailed Food Science/Food Safety topics. Existing `municipal-fso` row has material title/post/stage/syllabus mismatch (“Food Safety Inspector”); cycle-aware proposal recorded, not applied. Original WBMSC-host PDF URL remains unverified; no canonical source_url assigned. A one-page copy of Conservancy Mazdoor Advt. 04/2025 confirms a separate KMC cycle but does not expose selection pages; 2025 scheme remains unverified and is not conflated with 2020. No canonical changes or runtime tests. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 93 addendum — ICDS Supervisor source recovery (2026-12-01)
 
 PSC first-party records confirm ICDS Supervisor (Female Only) Examination (for AWWs/CWs), 2019 / Advt. 08/2019 and Written Examination -> Viva-Voce. The generic Preliminary/Mains stages are unsupported; subject/syllabus remains open. Proposed correction documented in docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md. No canonical changes or runtime tests; F03 remains HIGH / OPEN.
