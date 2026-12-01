@@ -30,9 +30,29 @@ export const STATIC_CSV_FILES = Object.freeze({
 
 // Exact legacy m1c_exports.cell() behaviour: JSON-encode arrays/objects,
 // split multiline values, trim each line, drop blank lines, join with " | ".
+function jsonStringifyWithPythonSeparators(value) {
+  const compact = JSON.stringify(value);
+  let output = "";
+  let inString = false;
+  let escaped = false;
+  for (const character of compact) {
+    if (inString) {
+      output += character;
+      if (escaped) escaped = false;
+      else if (character === "\\\\") escaped = true;
+      else if (character === '"' ) inString = false;
+      continue;
+    }
+    if (character === '"' ) inString = true;
+    output += character;
+    if (character === "," || character === ":") output += " ";
+  }
+  return output;
+}
+
 export function legacyCsvCell(value) {
   if (value === null || value === undefined) return "";
-  if (typeof value === "object") value = JSON.stringify(value);
+  if (typeof value === "object") value = jsonStringifyWithPythonSeparators(value);
   return String(value)
     .split(/\r\n|[\n\r\v\f\x1c-\x1e\x85\u2028\u2029]/)
     .map((part) => part.trim())
