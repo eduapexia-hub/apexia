@@ -1,3 +1,7 @@
+## Senior Session 141 — B2G-1 post source proposal revalidation (2026-12-01)
+
+Revalidated the exact 12-row public post source_url proposal against current first-party sources. Eleven rows have directly inspectable issuer evidence or official announcement/index confirmation; WBBPE's official indexed PDF text confirms the Primary Assistant Teacher notice but direct PDF retrieval timed out in this recheck. Upper Primary's source is the 2025 statutory Rules, not a current recruitment advertisement. No canonical data changed. Exact 12-row patch and v1 source_url semantics require explicit owner approval; all rows remain proposal-only. See Session 141 report. B2G-1 remains NOT ACCEPTED / NOT SEALED; F03/F07, vacancy/post, snapshot, external consumer, rollback, Cloudflare preview and independent acceptance gates remain open.
+
 ## Session 83 — B2G-1 source adjudication (2026-12-01)
 
 Recovered original WBSSC Special Education Teacher notice Memo 1702/7002/CSSC/ESTT/2025 (09-09-2025), covering Upper Primary/Secondary/Higher Secondary; WBBPE primary stream is separate, so generic post remains REVIEW_REQUIRED. External ledger 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source co-op posts. Enhanced validator/exporter pinned to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner-run Termux pending. Three owner-review patch proposals prepared, none applied. B2G-1 NOT ACCEPTED; B2G-2 blocked.
