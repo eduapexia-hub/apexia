@@ -801,3 +801,11 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Cancelled prior two-paper PDF, retained only for cancellation provenance: https://psc.wb.gov.in/Download?param1=20250425162408_S_S_WBCS2025.pdf&param2=advertisement.
 - WBCS 2024 Advt. 08/2024 scheme: https://psc.wb.gov.in/Download?param1=20251114121546_SCHEME_SYLLABUS-2024_Final.pdf&param2=advertisement.
 - Evidence note: `docs/b2g/B2G-1_F03_WBCS_SCHEME_CANCELLATION_EFFECTIVE_DATE_SESSION132_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md`.
+
+
+## Senior Session 134 — B2G-1 takeover and validation evidence (2026-12-01)
+
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-01-134-senior-B2G-1-takeover-and-validation-recovery.md` — live PR/branch reconciliation, F03 Misc Services prior closure, MVI Technical 18/2024 source status, no-run verification and stale-snapshot finding.
+- Corrected owner-run validation packet: `docs/b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md` — exact seven-file manifest and authenticated GitHub CLI retrieval pinned to candidate SHA `75790f4cd816aaa147bdb4c3ebcff076e489e424`; local snapshot refresh and blob verification required before tests.
+- First-party MVI Technical sources: PSC indicative Advertisement 18/2024 (31-12-2024) and 2025 annual calendar (tentative 16-11-2025 slot). Actual examination occurrence, detailed advertisement, scheme and syllabus remain unverified. Do not infer from the tentative calendar.
+- Miscellaneous Services 13/2024 first-party scheme evidence remains recorded in Session 95; no repeat research or canonical change.
