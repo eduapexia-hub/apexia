@@ -477,3 +477,12 @@ Added `app/jobs/_gen/static-csv.mjs`; default `--check` is read-only and `--writ
 
 Evidence-backed review found all 59 edges currently role=conducting and high-risk misassignments in coop-bank, gp-ps, power-je/power-oe and High Court application portal. Decision: F07 HIGH / OPEN; no bulk edge patch. Define cycle-scoped role taxonomy and present an exact evidence-backed diff for owner approval before canonical relation changes.
 
+
+## D-B2G-008 — Vacancy/post candidates and source boundaries (Senior working decision, 2026-12-01)
+
+Evidence: official district/department pages and PDFs support 12 candidate vacancy_post edges across five of seven notices and seven candidate new post identities. Two attachments remain unreadable; two existing post department assignments conflict with notice context; hidden post_department has 238 DB rows / 0 public rows. Decision: preserve the candidate matrix as research only; do not add edges or post records until the owner approves the exact patch and department/cycle semantics. F05 remains OPEN.
+
+## D-B2G-009 — Notice public_state snapshot semantics (Senior working decision, 2026-12-01)
+
+Evidence: relations.meta.exported_on=2026-11-22; vac-007 end_date=2026-11-19 but public_state=closing-soon (stale at export); vac-006 end_date=2026-11-26 and public_state=open (valid at export, expired by audit date 2026-12-01). Decision: treat stored public_state as potentially state-at-export, audit consumers, and prefer date-derived current state with explicit as-of/build date. Do not rewrite notice rows until owner approves semantics. F16 MEDIUM / OPEN.
+
