@@ -1,3 +1,11 @@
+## Session 169 — exact-head Cloudflare snapshot guard validation (2026-12-02)
+
+- Owner-supplied Cloudflare log cloned exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c`.
+- Both pre-build and post-build `check:b2g1-snapshot` invocations passed: all ten committed artifacts match exact Git blob hashes. Both retain `NOT_PROVEN_NON_ATOMIC`.
+- Next.js 15.5.29 compile/lint/types, 1,300-page static generation/export, R18, gallery, editable reasoning 88/88, Cloudflare validation and publication passed. 2,593 files uploaded; 863 already present.
+- npm audit: 8 advisories (1 moderate, 7 high); no forced fix or dependency change.
+- Detailed validation and precise limitations: `docs/project-control/session-reports/SESSION-2026-12-02-169-senior-B2G-1-snapshot-guard-cloudflare-validation.md`.
+
 ## Session 168 — snapshot integrity implementation (2026-12-02)
 
 - `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` — exact Git blob SHA-1 baseline for ten committed public Jobs data artifacts; explicitly labels non-atomic consistency and non-reproducible historical generation.
