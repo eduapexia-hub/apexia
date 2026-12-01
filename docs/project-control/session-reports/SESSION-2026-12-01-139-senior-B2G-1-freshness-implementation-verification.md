@@ -59,7 +59,7 @@ No canonical data, production, Supabase, billing, GitHub Actions, deployment, or
 ## Next actions
 1. Run exact-current-HEAD Node syntax checks and `node app/jobs/_tests/assert-b2g1-freshness.mjs` in existing Termux. First refresh only the four pinned files with backups and verify their Git blob SHAs; stop on any mismatch.
 2. If PASS, record complete output and exact tested SHA. If FAIL, diagnose only evidence-supported defects and keep the PR open/draft.
-3. Re-run the applicable data foundation validator/projection-parity suite only after determining whether any code/data inputs changed from Session 135's tested candidate; never assume old results cover this code patch.
+3. Preserve Session 135's validator/projection-parity evidence: exact blob comparison proves the exporter, validator and all seven canonical JSON/NUMBERS inputs are unchanged. Do not rerun that full suite solely for the freshness-only patch; rerun if any of those nine blobs changes.
 4. Continue the remaining evidence-backed F03/F07, provenance, vacancy/post, consumer, snapshot-pairing, rollback and Cloudflare-preview gates.
 5. Update project-control records and prepare owner acceptance. B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 remains BLOCKED; B2F G-11 remains DEFERRED / OPEN; M5 remains NOT ACCEPTED.
 
