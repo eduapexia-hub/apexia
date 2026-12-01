@@ -298,6 +298,8 @@ endpoint(cycleRows, "exam_slug", examIds, "exam_cycles");
 for (const [i, cycle] of cycleRows.entries()) {
   if (typeof cycle.cycle_label !== "string" || !cycle.cycle_label.trim()) fail(`exam_cycles: missing cycle_label at row ${i + 1}`);
   if (typeof cycle.cycle_type !== "string" || !cycle.cycle_type.trim()) fail(`exam_cycles: missing cycle_type at row ${i + 1}`);
+  if (typeof cycle.scope_note !== "string" || !cycle.scope_note.trim()) fail(`exam_cycles: missing scope_note at row ${i + 1}`);
+  if (!Object.hasOwn(cycle, "source_url")) fail(`exam_cycles: source_url must be explicit (HTTPS or null) at row ${i + 1}`);
   if (!EXAM_EVIDENCE_GRADES.includes(cycle.evidence_grade)) fail(`exam_cycles: invalid evidence_grade at row ${i + 1}`);
   if (!EXAM_VERIFICATION_STATUSES.includes(cycle.verification_status)) fail(`exam_cycles: invalid verification_status at row ${i + 1}`);
   if (cycle.source_url !== null && cycle.source_url !== undefined && !isHttpsSource(cycle.source_url)) fail(`exam_cycles: source_url must be HTTPS or null at row ${i + 1}`);
@@ -314,6 +316,7 @@ for (const [i, edge] of cycleAuthorityRows.entries()) {
   if (!EXAM_EVIDENCE_GRADES.includes(edge.evidence_grade)) fail(`exam_cycle_authority: invalid evidence_grade at row ${i + 1}`);
   if (!EXAM_VERIFICATION_STATUSES.includes(edge.verification_status)) fail(`exam_cycle_authority: invalid verification_status at row ${i + 1}`);
   if (typeof edge.scope_note !== "string" || !edge.scope_note.trim()) fail(`exam_cycle_authority: missing scope_note at row ${i + 1}`);
+  if (!Object.hasOwn(edge, "source_url")) fail(`exam_cycle_authority: source_url must be explicit (HTTPS or null) at row ${i + 1}`);
   if (edge.source_url !== null && edge.source_url !== undefined && !isHttpsSource(edge.source_url)) fail(`exam_cycle_authority: source_url must be HTTPS or null at row ${i + 1}`);
   if (edge.verification_status === "verified" && !isVerifiedCycleAuthority(edge, cycle)) fail(`exam_cycle_authority: verified edge lacks exact primary cycle/role evidence at row ${i + 1}`);
   for (const field of ["valid_from", "valid_to"]) if (!validDate(edge[field])) fail(`exam_cycle_authority: invalid ${field} at row ${i + 1}`);
