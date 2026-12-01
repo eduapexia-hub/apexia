@@ -4,7 +4,7 @@
 - **Overlay retirement: IMPLEMENTED.** Build no longer copies archived HTML, RSC sidecars or old hashed assets over Next output. The archive and source lock are retained unchanged for provenance/comparison. The legacy apply script now fails safely.
 - **Content parity gate: IMPLEMENTED / RUNTIME PENDING.** New post-build assertion requires all 88 generated pages, exact `<main>` markup equality with the archive, current root-layout asset references and the source-owned narrow-screen header fix.
 - **Assertion syntax + synthetic 88-route fixture: PASS.** This is not a full application build.
-- **Exact-head Cloudflare preview: PENDING.** Head `d1300889b61513fddc64a885f9b42c506036e40f`; an earlier poll reported BUILD IN PROGRESS for `d1300889...`, but the latest returned bot comment reports failure for older `97aceb8`; current PR head `110a1459...` is not identified. Exact-current-head preview remains UNVERIFIED; no success claimed.
+- **Exact-head Cloudflare preview: PENDING.** Head `d1300889b61513fddc64a885f9b42c506036e40f`; latest Cloudflare bot comment reports BUILD FAILED for application commit `d1300889b61513fddc64a885f9b42c506036e40f`; current PR head `ea231ceda232481a79214c192534003d2a26116e` differs only by seven project-control paths. The failed build therefore applies to the current application tree. The exact error log is not accessible through the current connection; no preview success claimed.
 - **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Existing data/evidence, snapshot, consumer, rollback, independent-review and owner-acceptance gates remain open.
 
 ## Session 154 live-head refresh — 85a86bc (2026-12-01)
