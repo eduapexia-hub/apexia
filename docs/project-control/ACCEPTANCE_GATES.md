@@ -1,3 +1,10 @@
+## Session 179 — fixture-only guard update (2026-12-02)
+
+- **IMPLEMENTED / RUNTIME PENDING:** validator accepts only `fixture-only`; regression test attempts `captured` promotion with a recomputed snapshot ID and expects rejection.
+- Exact code/test HEAD: `9f06cdcf5770176ec20681b397e1ac7a59854e7f`. Session 177's 26/26 PASS at b5176c0 does not cover this later change.
+- **HIGH / OPEN:** independently computed canonical schema fingerprint; live schema identity; capture authenticity/approval; schema type/constraint conformance; source snapshot, reproducibility, data completeness, consumers, rollback, independent review and owner acceptance.
+- B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED; M5 NOT ACCEPTED.
+
 ## Session 178 — schema contract review (2026-12-02)
 
 - **PASS (limited):** owner-supplied 26/26 synthetic source-bundle fixture tests at exact SHA `b5176c0e4c3f6f504204ab2fb03b8efed8fe8cc8`; both syntax checks passed; final worktree clean. This is fixture mechanics only.
