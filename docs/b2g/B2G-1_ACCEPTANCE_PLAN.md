@@ -115,3 +115,8 @@ The complete PSC-hosted Forest Service 2018 scheme/syllabus is now inspected. Th
 ## Session 105 — TET eligibility and teacher recruitment separation (2026-12-01)
 
 WBBPE's official Primary TET-2022 guide establishes a 150-mark/150-minute eligibility test for Classes I-V and expressly says qualification does not itself confer appointment. The current Primary TET row incorrectly appends interview/viva and aptitude stages. The Upper Primary TET row conflates TET with SLST recruitment and includes IX-X/XI-XII posts; WBSSC's official 1st SLST 2016 merit evidence treats TET as a weighted recruitment input, not an interview stage. Separate eligibility-test and recruitment cycle entities; no canonical mutation without owner approval. Exact Upper Primary TET historical cycle/syllabus remains open. See Session 105 report.
+
+
+## Session 106 — Excise Constable and Warder cycle evidence (2026-12-01)
+
+Official WBPRB schemes now establish the exact 2019 Excise Constable preliminary/final written split, qualifying PMT/PET, 10-mark interview and final-merit basis, and the 2023 Warder/Female Warder 90-mark written scheme, qualifying PMT/PET and 10-mark interview. Current rows are broadly aligned but require cycle-aware detail and source linkage. No canonical changes; full 35-exam review, contract/consumer approval and remaining acceptance gates remain open. See Session 106 report.
