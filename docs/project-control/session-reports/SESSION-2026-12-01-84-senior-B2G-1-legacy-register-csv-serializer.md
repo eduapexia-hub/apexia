@@ -26,7 +26,7 @@ All four register rows and member values/order match. The committed CSV stores `
 - No canonical JSON, generated CSV, evidence source data, database, Supabase, production resource or deployment changed.
 
 ## Runtime verification
-**NOT RUN in this session.** Required owner-run Termux checks on the updated overlay:
+**Full repository checks NOT RUN in this session.** An isolated Node v22 test of the exact serializer helper logic passed for spaced arrays, escaped string contents and nested objects; this is not a substitute for repository syntax, exporter, fixtures or full validator checks. Required owner-run Termux checks on the updated overlay:
 1. `node --check app/jobs/_gen/static-csv.mjs`
 2. `node --check app/jobs/_tests/assert-b2g1-data-foundation.mjs`
 3. `node app/jobs/_gen/static-csv.mjs --check`
