@@ -1,0 +1,80 @@
+# B2G-1 F16 — Purulia CMOH/Samiti/990 notice-state disposition
+
+**Review date:** 2026-12-01  
+**Scope:** Read-only primary-source and consumer-path review. No canonical data, generated CSV, database or deployment changes.
+
+## 1. Exact record and date facts
+
+Internal identity is vacancy vac-007 and the matching relations.notices[] record keyed by:
+
+recruitment-notification-under-department-of-health-family-welfare-office-of-the-98584f30
+
+- Memo: CMOH/Samiti/990, dated 02-11-2026.
+- Application window: 05-11-2026 through 19-11-2026.
+- Stored end_date and deadline: 2026-11-19.
+- relations.meta.exported_on: 2026-11-22.
+- Stored public_state: closing-soon.
+- Public notices.json projection repeats public_state=closing-soon.
+
+The official Purulia recruitment category currently indexes the Memo 990 notice with the same 05/11/2026 start and 19/11/2026 end dates, and displays a separate “CORRIGENDUM ORDER” attachment. The official listing also indexes Memo CMOH/Samiti/1039 separately, with 19/11/2026–03/12/2026 dates. Memo 1039 is a separate recruitment notice and does not extend Memo 990.
+
+Official source page:
+- https://purulia.gov.in/notice_category/recruitment/
+- Notice page: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/
+
+The repository's stored original notice attachment URL is:
+- https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17938871798545.pdf
+
+The official district page search index confirms the dates and presence of the corrigendum link. The browser retrieval path could not fetch the page/PDF bytes during this review. The corrigendum's actual PDF was not independently inspected; therefore its full contents and any possible deadline effect are not certified here. Secondary reports say the corrigendum corrects BAMS to BHMS in the AYUSH Doctor selection wording, but this is retained as a discovery lead only, not primary evidence.
+
+## 2. Snapshot-state inconsistency
+
+At the dataset's own export date (2026-11-22), the recorded end date (2026-11-19) was already in the past by three calendar days. The stored closing-soon label therefore cannot accurately represent a live application window at export time.
+
+The later Memo 1039 does not cure this inconsistency: it has its own memo number, separate official PDF, and separate 19-11-2026 to 03-12-2026 window.
+
+## 3. Consumer impact and current safeguards
+
+The application currently has two distinct status paths:
+
+1. app/jobs/_gen/build.mjs defines windowState(v) using C.windowStatus(v, TODAY); comments explicitly state the display state is derived from the build date and never read from stored public_state. The homepage open-window list and vacancy detail cards use this derived state.
+2. The static notices.csv projection includes the stored public_state field. The offline B2G-1 validator compares end_date to relations.meta.exported_on and warns when a past-ended notice is not closed, cancelled or panel.
+
+Thus the stale field is not currently used to render the main application-window status in generated pages, but it remains exposed in the downloadable notices CSV and causes the F16 validator warning.
+
+Related implementation:
+- app/jobs/_gen/build.mjs — windowState / vacancy display status derived from build date.
+- app/jobs/_tests/assert-b2g1-data-foundation.mjs — snapshot stale-state warning.
+- public/data/jobs/notices.json — public eight-field projection.
+- public/data/jobs/relations.json — internal notice row and exported_on metadata.
+
+## 4. Proposed narrow correction — NOT APPLIED
+
+Subject to owner approval and verification of the original corrigendum attachment:
+
+- Keep start_date=2026-11-05, end_date=2026-11-19, and deadline=2026-11-19 unchanged unless primary corrigendum evidence proves otherwise.
+- Change only the matching Memo 990 public_state from closing-soon to closed in the canonical internal notice record and its public notice projection, maintaining parity.
+- Do not alter the separate Memo 1039 record.
+- Regenerate/verify only the declared static CSV projection through the reviewed exporter after the canonical correction is approved; do not hand-edit generated CSV.
+- Preserve the original state and correction rationale in the evidence/session history.
+
+This is the minimum patch consistent with the known date snapshot. It is not applied because the primary corrigendum bytes have not yet been inspected and canonical data mutation requires a specific approved patch.
+
+## 5. Acceptance disposition
+
+**F16: PARTIALLY RESOLVED / OPEN.**
+
+Resolved:
+- Exact notice identity and memo association.
+- Original notice dates confirmed on the official district recruitment listing.
+- Memo 1039 distinguished as a separate recruitment cycle.
+- Consumer impact traced: generated UI derives state from dates; CSV exposes stored state.
+- Narrow correction proposal prepared.
+
+Still open:
+- Inspect the official corrigendum PDF and confirm it does not amend the closing date.
+- Confirm whether the public CSV's public_state is intended as snapshot-at-export or a different editorial label.
+- Obtain explicit approval for the exact two-file canonical field correction (and resulting CSV regeneration).
+- Rerun static CSV parity and full validator on the final exact SHA.
+
+No canonical JSON/CSV, DB, Supabase, production, build output, deployment, billing or PR merge was changed in this review.
