@@ -793,3 +793,8 @@ Owner confirmed Termux is already linked to GitHub through OAuth; do not request
 ## Senior Session 100 — PSC exam-cycle evidence recheck (2026-12-01)
 
 Read-only GitHub review verified branch `senior/b2g-1-data-foundation-2026-12-01` at starting HEAD `e2d1bf4fdcf3d0937880fe69d4c7d3e54a787611` and PR #15 OPEN / DRAFT / UNMERGED. First-party PSC sources were inspected for Clerkship 2023, Food SI 2022, Judicial Service 2023/2024, WBCS 2024/2025, Audit & Accounts 2022/2024 routes, Fire Operator 15/2018 and MVI Technical/Non-Technical 17/2024–18/2024. Cycle distinctions are documented; no canonical rows, source_url fields, application code, database or Supabase content changed. No Termux command or runtime test was run. Session 100 report: `docs/project-control/session-reports/SESSION-2026-12-01-100-senior-B2G-1-PSC-exam-cycle-evidence-recheck.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 remains separate and OPEN / BLOCKED.
+
+
+## Senior Session 101 — police recruitment cycle reconciliation (2026-12-01)
+
+Read-only review of official WBPRB/WB Police records established material cycle conflation in `prb-constable` and `prb-si`: WBP vs KP Constable 2024 use different written-test sequences; WBP SI 2024 and KP SI/Inspectress/Sergeant 2023 are separate cycle/post scopes. Full evidence and source URLs: `docs/project-control/session-reports/SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md`. No canonical data/code, database or Supabase changes; no Termux commands or runtime tests. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked.
