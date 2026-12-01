@@ -1,4 +1,4 @@
-# B2G-1 Session 84 — pinned Termux validation handover (supersedes Sessions 80–83)
+# B2G-1 Session 85 — pinned Termux validation handover (supersedes Sessions 80–84)
 
 This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 83's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
 
@@ -70,3 +70,10 @@ printf 'FULL_VALIDATOR_EXIT_CODE=%s\n' "$?"
 ## 3. What to return
 
 Send the complete terminal output from the command, including all five `*_EXIT_CODE` lines. Do not run any write-mode command if the static CSV check reports a difference; preserve the output for review.
+
+
+## Session 85 addendum — statutory co-operative scope
+
+The Session 85 report and updated `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md` / `B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md` record the CCE qualification under WBCS Act Chapter XIIIA and the 09-07-2026 Calcutta High Court judgment. Six generic co-operative posts remain UNTRACED; no canonical source or group assignment was changed. Do not infer WEBCSC authority from Fifth Schedule status alone; verify the actual employer's CCE status and recruitment notice before any authority or post mutation.
+
+The pinned code SHA for the exporter/validator overlay remains `695eda0cca629964ad060b9a8d5fad247f004c83`. The current branch head includes later documentation commits; use the pinned code SHA above for the four-file overlay and preserve the existing read-only Termux command sequence.
