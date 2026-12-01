@@ -1,3 +1,9 @@
+## Session 80 addendum — PSC exam content/cycle issues (2026-12-01)
+
+- F03 HIGH / OPEN: six PSC-linked exam records require cycle/title/stage/subject/post corrections; exact first-party evidence and proposed disposition are documented. No canonical exam row edited.
+- `sae-psc` title/subject mismatch; `mvi` combines distinct technical/non-technical cycles; `icds-supervisor` omits female-only AWW/CW scope; `kps` omits original WBSSC and two-part written scheme; `misc-services` post coverage incomplete vs 19-post 2024 ad; `forest-service` omits Sub-Ordinate service.
+- Full 35-exam source and semantic audit remains open; do not assume the other 23 records are verified.
+
 ## Session 80 addendum — vacancy/post and status issues (2026-12-01)
 
 - F05 remains OPEN: 0 canonical vacancy_post edges. 12 candidate edges/7 new post identities documented, but none applied; vac-003 and vac-005 remain unresolved due unreadable official attachments.
