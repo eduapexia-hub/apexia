@@ -1,3 +1,7 @@
+## Senior Session 93 addendum — ICDS Supervisor 2019 source recovery (2026-12-01)
+
+PSC first-party 2023 written-result/viva records and 2024 notice confirm the exact ICDS Supervisor (Female Only) Examination (for AWWs/CWs), 2019 / Advt. 08/2019. Written Examination results led to Viva-Voce; generic Preliminary/Mains sequence is unsupported. Subject/syllabus remains open. Added source evidence and updated F03 review/proposal, blockers, acceptance plan and evidence index. No canonical changes or runtime tests. F03 remains HIGH / OPEN.
+
 ## Senior Session 93 addendum — F03 Forest Service source recovery (2026-12-01)
 
 Recovered and opened PSC detailed Advertisement 14/2018 for the West Bengal Forest Service and West Bengal Sub-ordinate Forest Service Examination. It confirms exact combined title, recruitment to both service cadres, Preliminary objective MCQ → Main conventional written → Personality Test, and 10 WBFS / 172 WBSFS vacancies. The current Forest Ranger / Deputy Conservator post labels are not supported by the ad; subject/syllabus remains unverified. Added evidence and updated F03 proposal, blockers, acceptance plan and evidence index. No canonical changes or runtime tests. F03 remains HIGH / OPEN; B2G-1 not accepted.
