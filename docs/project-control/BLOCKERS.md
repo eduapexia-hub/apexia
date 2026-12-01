@@ -1036,3 +1036,8 @@ The 90 DB-labelled NUMBERS queries are now inventoried in `docs/b2g/B2G-1_NUMBER
 ## Session 173 — source snapshot contract proposal
 
 A private/offline source snapshot contract has been drafted at `docs/b2g/B2G-1_OFFLINE_SOURCE_SNAPSHOT_CONTRACT_PROPOSAL_2026-12-02.md`. It pins the schema-only reference blob, lists the 14 source tables, proposes one read-only repeatable-read capture, private JSONL bundle, deterministic offline transforms, withheld-data boundary and one-commit publication/rollback. **NOT OWNER-APPROVED / NOT EXECUTABLE.** The 2026-11-28 schema reconstruction is structural evidence only, not proof of current live schema. No database access is permitted until the owner explicitly approves the capture boundary. If approved, prototype fixture-only offline generation first.
+
+
+## Session 176 — source-bundle test correction awaiting runtime confirmation
+
+The owner-run test at exact pre-fix head `6d0bd51c37e88373de9cbb05879c9d491d502750` failed in the non-canonical JSONL test after 15 prior cases passed. Root cause was a faulty test setup: it reversed a one-column object (which remains canonical) and did not recompute snapshot_id after changing the table hash. Corrected in `53333914da46bf4b3015ac98433400b9d033b0b7` to use a multi-column fixture and recompute all dependent manifest metadata. **Must rerun exact post-fix suite; no pass claimed yet.** This is a synthetic test defect, not a DB/OAuth/memory failure. No live capture or production action.
