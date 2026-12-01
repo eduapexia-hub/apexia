@@ -506,3 +506,12 @@ The external ledger now has 21/27 source records: 12 exact VERIFIED, eight REVIE
 
 B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies to an earlier validator version; Session 81's enhanced validator and static exporter have not yet been owner-run. F03/F07, post source gaps, department/post_department, vacancy mapping, F16/F15 and contract/compatibility/rollback gates remain open. Decision: B2G-2 must not begin until the full B2G-1 acceptance plan is satisfied and a formal acceptance decision is recorded.
 
+
+
+## 2026-12-01 — Senior recommendation: public_state snapshot semantics (Session 97)
+
+**Status:** RECOMMENDATION ONLY; owner decision pending.  
+**Finding:** The validator compares notice end dates to `relations.meta.exported_on`; the generated UI derives live status from build date and ignores stored `public_state`; notices.csv exposes the stored field.  
+**Recommendation:** Define `public_state` as a snapshot classification as of `exported_on`, distinct from live UI status. For the 2026-11-22 snapshot, Memo 990 should be `closed`; Memo 1039 and Memo 3158 remain `open`.  
+**Alternatives:** Treat it as a live state (inconsistent with static snapshot/export validator); or leave semantics unspecified (perpetuates stale CSV state).  
+**Owner approval required:** contract interpretation and exact canonical correction to Memo 990 only, plus exporter-generated notices.csv. Dates and later notices remain unchanged. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_SCREENSHOT_REVIEW_SESSION97_2026-12-01.md`.
