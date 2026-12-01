@@ -76,3 +76,6 @@ No exact cycle/authority rows are yet verified in the new model. Therefore the v
 
 **Implementation status:** code and schema candidate committed to PR #15; owner-run exact-HEAD runtime validation and generated HTML inspection pending.  
 **B2G-1:** IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+The existing `docs/NUMBERS.json` values `authorities.conducts` and `authorities.publishes_only` remain legacy aggregate counts from the prior corpus/edge interpretation. They are no longer used to promote authorities into the verified-conductor directory. This implementation does not rewrite those count snapshots; a future replacement count requires a separate evidence-backed snapshot update and validator review.
