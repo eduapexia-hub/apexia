@@ -128,3 +128,9 @@ New official PSC evidence strengthens the existing MVI cycle-split finding:
 - The official PSC 2025 recruitment calendar separately lists MVI (Non-Technical), Advt. 17/2024, and MVI (Technical), Advt. 18/2024, with distinct screening dates: https://www.psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement.
 
 This confirms two separate cycles/post tracks; it does not establish the detailed MVI Technical eligibility/scheme. No canonical exam record was changed. F03 remains HIGH / OPEN.
+
+## Session 89 addendum — MVI Technical detailed-source search
+
+A further targeted search of the official PSC download and notification archive did not recover a detailed advertisement or scheme for MVI Technical Advt. 18/2024. The official indicative advertisement still establishes only the distinct direct-recruitment post identity; the official calendar separately lists Advt. 17/2024 Non-Technical and Advt. 18/2024 Technical with different screening dates.
+
+This is a search limitation, not proof that no detailed notice exists. Do not infer eligibility, syllabus or stages from the indicative advertisement or third-party summaries. F03 remains HIGH / OPEN; no canonical exam row was changed.
