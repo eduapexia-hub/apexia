@@ -255,3 +255,12 @@ Required before B2G-1 can be sealed:
 8. Every finding and acceptance deliverable reviewed; senior recommendation and explicit owner acceptance recorded.
 
 Session 79 runtime evidence applies only to the validator version executed then. Session 80's enhanced checks have not yet been owner-run. No warning or unverified row may be promoted to PASS by relabelling. No canonical JSON/CSV, relation, database, schema or production edit without explicit approval. B2G-2 begins only after B2G-1 is formally accepted.
+
+
+
+## B2G-1 addendum — vacancy/post and notice-state gates (2026-12-01)
+
+- Review the 12 candidate vacancy_post edges and seven candidate new post identities in `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`; no canonical edge/post creation until exact owner approval.
+- Obtain readable official attachments for Purulia BCW&TD Memo 3158 and Bankura AYUSH Memo 5863; no title-based inference.
+- Reconcile the two post department-context conflicts and the withheld 238-row `post_department` table via read-only evidence before mapping.
+- Resolve F16: define whether `public_state` is state-at-export or current state; derive from end_date and explicit as-of/build date or approve an exact update.
