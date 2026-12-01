@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 175)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-175-senior-B2G-1-source-bundle-contract-review.md](SESSION-2026-12-02-175-senior-B2G-1-source-bundle-contract-review.md) | Sole Senior — contract review and validator hardening | Enforces 14-table source-column allowlists and pins bundle status in snapshot identity; adds two negative tests (26 total). Revised runtime NOT RUN; no DB access. |
+
 ## New report — 2026-12-02 (Session 174)
 
 | Report | Agent / task | Summary |
