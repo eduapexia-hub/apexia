@@ -135,3 +135,12 @@ A targeted primary-source review of the 12 PSC-linked exam rows found six record
 - `forest-service`: the official 2018 cycle title includes both West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service; current title omits the latter.
 
 The full evidence and proposed treatments are in `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 remains HIGH / OPEN. The enhanced validator now warns for these six PSC-linked rows. No canonical exam or relation was changed. The targeted review covers 12 PSC-linked records only; all remaining exam records still need source verification.
+
+## 15. External official-source evidence for internally untraced posts
+
+The internal corpus result remains 321/348 TRACED and 27/348 UNTRACED. A separate first-party source ledger now verifies 10 of those 27 internally untraced rows:
+- Three Child Helpline roles (Child Helpline Administrator, Project Coordinator, Counselor) from Government of West Bengal DCRT/SCPCR Memo 1273/CRT dated 04-08-2023.
+- Four school-teaching roles: Assistant Teacher Primary (WBBPE), Assistant Teacher Secondary IX-X, Higher Secondary XI-XII and Upper Primary (WBSSC).
+- Three college-service roles: Assistant Professor (WBCSC Ad 1/2026), Principal (Ad 2/2024) and Librarian (Ad 1/2024).
+
+The exact source URLs, memo/date details and scope notes are in `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`. Seventeen of the 27 internally untraced posts still lack external source evidence. All 348 public `posts.json.source_url` fields remain null; no canonical post row was edited. The enhanced validator now structurally validates the external source ledger and reports its coverage.
