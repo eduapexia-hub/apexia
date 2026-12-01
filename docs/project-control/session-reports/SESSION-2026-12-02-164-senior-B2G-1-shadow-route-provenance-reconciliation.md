@@ -40,7 +40,7 @@ Previously resolved selector, syntax, Number Series, deep-source and route-key c
 
 ## 4. Validation and Cloudflare status
 
-GitHub verified the implementation commit and exact one-file diff. The Cloudflare Pages bot then posted a comment for exact commit `9952922` stating **Build in progress**. This is not a pass. The dashboard log is available from the PR comment:
+GitHub verified the implementation commit and exact one-file diff. The Cloudflare Pages bot initially posted **Build in progress** for code commit `9952922`. The required project-control report/index/state updates then advanced the branch through four documentation-only commits to `b08ca1aabdbd1ca69f5e83b1464aba2fdca2784a`. GitHub compare confirms those four commits changed only the Session 164 report, archive README, CURRENT_STATE and SESSION_LOG; the assertion script is unchanged from blob `e6b0cc6285bd6dfde017cbabe622f37979b1f97c`. Cloudflare's latest PR comment now reports **Build in progress** for exact branch head `b08ca1a`. This is not a pass. The latest dashboard log is:
 https://dash.cloudflare.com/?to=/57b2e9329664cf6704da924f0d6eca8c/pages/view/apexiawb/6dd823b6-d427-496c-87d0-4446ad6a1d2d
 
 No local checkout/full build or Node execution was available in this session. No runtime PASS is claimed. Next action is to obtain the completed Cloudflare log for exact SHA `9952922b8788ae2e79f761d45d95fcda778c7e8c`, confirm the cloned SHA, and inspect the reasoning assertion result. If another mismatch appears, trace its exact route/source and retain narrow count-guarded checks.
