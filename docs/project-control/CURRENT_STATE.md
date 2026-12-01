@@ -1,3 +1,11 @@
+## Sessions 171–173 — generation/source contract investigation reconciliation (2026-12-02)
+
+Session 171 established that the tracked relations exporter depends on an untracked absolute-path helper, writes directly to an external destination and performs separate table reads with unverified transaction semantics. The NUMBERS generator is absent; the ledger has 138 numeric entries (90 DB-labelled, 14 historical, 33 file-derived) and cannot be regenerated from a clean checkout. Relations (2026-11-22) and NUMBERS (2026-11-21) are not bound to one proven snapshot.
+
+Session 172 mapped all 90 DB-labelled NUMBERS queries: 89 reference 14 distinct `jobs.*` tables; `authorities.duplicate_removed` is a literal constant query. `jobs.watch_config` has no committed snapshot (20 watch metrics), and authority/post/exam projections omit fields; departments and post_department remain withheld. Full mapping: `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`.
+
+Session 173 proposed a private offline JSONL bundle, schema pin/fingerprint, single read-only repeatable-read transaction, per-table hashes/counts/PKs, deterministic transformations, staged publication and rollback. It is a design proposal only, not owner-approved and not executable.
+
 ## Session 174 — fixture-only private source-bundle validator prototype (2026-12-02)
 
 Starting HEAD `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`. Added an isolated offline JSONL bundle validator, synthetic fixture factory, 22-case positive/negative test suite and `npm run test:b2g1-source-bundle`. Local Node v22.16.0 execution: 22/22 PASS. The 14-table inventory and primary keys were checked against the pinned schema-only migration. Transaction/read-only fields are metadata declarations only; no database connection or capture was made. This closes the fixture mechanics subtask only. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. Atomicity, generation reproducibility, source provenance, withheld fields, relationship semantics, external consumers, rollback, independent review and owner acceptance remain open. Session 171–173 reports are now indexed. See Session 174 report.
