@@ -1,3 +1,12 @@
+## Session 137 — bounded cross-gate dispositions (2026-12-01)
+
+- **Validation:** Session 135 owner-run results on `24f15e7...` remain applicable: current branch compare shows 55 documentation-only changed paths and zero code/data paths. No repeat Termux run unless code/data changes.
+- **F03:** Session 136's five high-confidence cycle dispositions and MVI Technical null-preserving disposition stand. No owner response to the narrow MVI index check is recorded; it is optional and non-blocking. No broad repeat research.
+- **Post provenance:** 12 VERIFIED / 8 REVIEW_REQUIRED / 1 CANDIDATE_ONLY / 6 no external source among 27 internally untraced; all 348 public source_url fields remain null. Exact 12-row patch and v1 field semantics require owner approval; no mutation.
+- **F07:** 59/59 exam_authority edges still `conducting`; proposed cycle/notice-scoped role contract is not owner-approved and consumer compatibility is not closed.
+- **Vacancy/post:** 7 vacancies/notices, 0 applied vacancy_post edges; 12 candidates across 5 vacancies, 7 new post identities. Memo 3158 and original AYUSH Memo 5863 attachments remain unreadable; two department conflicts unresolved; 238 post_department endpoints remain withheld.
+- **Acceptance:** trust/provenance projection, consumer compatibility, rollback and independent acceptance remain open. No gate waived. See `docs/project-control/session-reports/SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md`.
+
 ## Session 120 — court stenographer F03/F07 blockers
 
 - `hc-steno` merges High Court Appellate Side, City Civil Court and district judgeship cycles with different schemes. High Court 2024 has two shorthand phases only; City Civil Court 2024 has English MCQ100 qualifying + dictation400 + typing100 + PT + Computer Operation; Jhargram 2024/25 has dictation200 + typing100 + PT30.
