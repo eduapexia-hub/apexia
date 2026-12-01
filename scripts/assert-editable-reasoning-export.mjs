@@ -1,0 +1,73 @@
+#!/usr/bin/env node
+// Verify that the 88 historically preserved reasoning URLs are now generated
+// from editable Next.js source. The archive is read-only: compare rendered main
+// content, but never copy archived HTML, RSC payloads or hashed assets into out.
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const manifest = JSON.parse(fs.readFileSync(path.join(root, "preserved-production/manifest.json"), "utf8"));
+const entries = Object.entries(manifest.files).filter(([url]) => url.endsWith(".html"));
+if (manifest.lessonHtmlCount !== 88 || entries.length !== 88) {
+  throw new Error(`Expected exactly 88 archived reasoning HTML routes; manifest declares ${manifest.lessonHtmlCount}, found ${entries.length}.`);
+}
+
+const oldLayoutAssets = Object.keys(manifest.files).filter((url) =>
+  /^\/_next\/static\/chunks\/app\/layout-[^/]+\.js$/.test(url)
+);
+if (oldLayoutAssets.length !== 1) {
+  throw new Error(`Expected one archived root-layout chunk, found ${oldLayoutAssets.length}.`);
+}
+const oldLayoutAsset = oldLayoutAssets[0];
+
+function mainMarkup(html, label) {
+  const match = html.match(/<main\b[\s\S]*?<\/main>/i);
+  if (!match) throw new Error(`No main element found in ${label}.`);
+  return match[0];
+}
+
+for (const [url] of entries) {
+  if (!/^\/learn\/reasoning(?:\/|\.html$)/.test(url) || url.includes("..") || url.includes("\\\\")) {
+    throw new Error(`Unexpected archived lesson route: ${url}`);
+  }
+  const relative = url.slice(1);
+  const archivedPath = path.join(root, "preserved-production/site", relative);
+  const generatedPath = path.join(root, "out", relative);
+  if (!fs.existsSync(archivedPath)) throw new Error(`Missing archived comparison page: ${url}`);
+  if (!fs.existsSync(generatedPath)) throw new Error(`Editable source export did not generate: ${url}`);
+
+  const archived = fs.readFileSync(archivedPath, "utf8");
+  const generated = fs.readFileSync(generatedPath, "utf8");
+  if (mainMarkup(archived, archivedPath) !== mainMarkup(generated, generatedPath)) {
+    throw new Error(`Rendered lesson content differs from the preserved production baseline: ${url}`);
+  }
+  if (!generated.includes("apexia-mobile-wrap")) {
+    throw new Error(`Reasoning page is missing its source-owned narrow-screen header treatment: ${url}`);
+  }
+  if (generated.includes(oldLayoutAsset)) {
+    throw new Error(`Generated page still references the frozen root-layout bundle: ${url}`);
+  }
+  const layoutRef = generated.match(/src="([^"]*\/_next\/static\/chunks\/app\/layout-[^"]+\.js)"/);
+  if (!layoutRef) throw new Error(`Generated page has no current root-layout bundle reference: ${url}`);
+  const assetUrl = new URL(layoutRef[1], "https://apexia.invalid");
+  const assetPath = path.join(root, "out", decodeURIComponent(assetUrl.pathname).replace(/^\//, ""));
+  if (!fs.existsSync(assetPath)) throw new Error(`Current root-layout bundle is missing for ${url}: ${assetUrl.pathname}`);
+}
+
+const cssRoot = path.join(root, "out/_next/static/css");
+if (!fs.existsSync(cssRoot)) throw new Error("Next.js exported CSS directory is missing.");
+const cssFiles = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const file = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(file);
+    else if (entry.isFile() && entry.name.endsWith(".css")) cssFiles.push(file);
+  }
+}
+walk(cssRoot);
+const css = cssFiles.map((file) => fs.readFileSync(file, "utf8")).join("\n");
+if (!css.includes("apexia-mobile-wrap") || !css.includes("480px")) {
+  throw new Error("The source-owned narrow-screen header CSS was not found in the exported stylesheet.");
+}
+
+console.log("Editable reasoning export: PASS — 88/88 URLs generated; all main lesson content matches the archived baseline; current root-layout assets and source-owned mobile header fix verified.");

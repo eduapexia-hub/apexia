@@ -12,7 +12,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ subjec
   if (!s) notFound();
   return (
     <>
-      <Header />
+      <Header mobileWrap={subject === "reasoning"} />
       <main className="mx-auto max-w-6xl px-4 pt-6 pb-16">
         <Link href="/learn" className="chip">← All Subjects</Link>
         <div className="mt-4 flex items-center gap-4">
