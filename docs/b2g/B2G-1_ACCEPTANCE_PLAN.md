@@ -9,7 +9,7 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 - Register denominator reconciliation and department count investigation (50 DB / 46 NUMBERS / 47 prior handover).
 - Versioned JSON/CSV schema definitions and compatibility plan for existing static page generation (proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md`; design-only, not approved or enforced).
 - Evidence-led source/trust model and explicit uncertainty states.
-- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); executed on pinned SHA `d8cad70001b9a48d4de221022497d0d78c292a06` with Node.js v24.22.3; fixtures PASS, initial validator BLOCKED due false-positive header/raw-string parity assumptions; Sessions 77–78 corrected and expanded the validator to compare all six downloadable CSVs: five static projections using legacy cell() serialization and vacancies.csv against the pure feeds.mjs builder. Corrected runtime execution is pending; see Session 78 report.
+- Offline deterministic validation script and regression fixtures added (`app/jobs/_tests/assert-b2g1-data-foundation.mjs`); corrected six-download validator executed by owner in Termux against repository snapshot `2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`: fixtures PASS (exit 0); full validator PASS (14 checks, 4 warnings, 0 failures; exit 0). Sessions 77–78 corrected and expanded the validator to compare all six downloads. See Session 79 report. The four warnings and remaining acceptance deliverables are still open.
 - Reproducible in-repository export path or a documented freeze/maintenance decision for the five static CSVs (F15).
 - Senior review, findings disposition and rollback/implementation plan.
 - Updated project-control records and session report.
@@ -23,7 +23,7 @@ B2G-1 is the data foundation reconciliation package. It is not accepted by the i
 6. Notice/vacancy joins use stable IDs and explicit links; no fuzzy title/slug guessing.
 7. Trust tiers are derived from evidence and do not override verification status.
 8. Department data remains withheld until exact reconciliation and owner-approved publication.
-9. Validators are deterministic, offline, and run successfully without Actions or paid services.
+9. Validators are deterministic, offline, and run successfully without Actions or paid services — corrected six-download runtime verified in Session 79; warnings remain unresolved.
 10. No compatibility regression, destructive edit, production write or unapproved schema change.
 11. Implementation and rollback proposal reviewed and linked to evidence.
 
