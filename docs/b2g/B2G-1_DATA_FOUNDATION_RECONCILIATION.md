@@ -1,3 +1,7 @@
+### Exam-authority semantics — additional Session 80 finding
+
+All 59 `exam_authority` edges currently use role `conducting`. Primary-source review identified material mismatches: `coop-bank` is linked to the Municipal Service Commission despite a cooperative-service framework; `gp-ps` is linked to DLSA/WBSLSA despite P&RD's district-level selection committee framework; `power-je`/`power-oe` link to regulator WBERC while WBSETCL is missing; and the Calcutta High Court application portal is marked conducting. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`. F07 is now HIGH / OPEN. No canonical edges were edited.
+
 ## Session 80 — historical lineage, WB-DA semantics and export maintenance (2026-12-01)
 
 Read-only historical source reconciliation now distinguishes internal corpus trace from first-party verification. All 35 current exams map by normalized name to 35 historical exam records with 56 source-row references (32 in `1stSearch__CSV.pdf.txt`, 24 in `2search__CSV.txt`); current `source_url` remains null for 35/35. The 348-row post provenance ledger reconciles exactly to the public post population: 321 internally traced (263 W2-source-line, 50 M1-exact, 5 M3-token-set, 3 M2-normalised) and 27 explicitly UNTRACED (14 no matching line in the corpus; 13 alias-only). Current `source_url` remains null for 348/348. Internal corpus matches are not official-source verification. Full detail: `B2G-1_SOURCE_LINEAGE_AUDIT_2026-12-01.md`.
