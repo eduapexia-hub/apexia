@@ -475,3 +475,10 @@ Full report: [Session 72](session-reports/SESSION-2026-12-01-72-senior-G11-defer
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-96-senior-B2G-1-Purulia-F16-corrigendum-inspection.md](SESSION-2026-12-01-96-senior-B2G-1-Purulia-F16-corrigendum-inspection.md) | Senior — B2G-1 Purulia F16 corrigendum inspection | Inspected owner-uploaded original Memo 990 and official Memo 1018 corrigendum. Verified BAMS→BHMS selection wording correction for Ayush Doctor Sl. Nos. 2 and 5; all other terms and original dates unchanged. Corrigendum subtask resolved; public_state correction still awaits contract confirmation and owner approval. No canonical changes or runtime validation. |
+
+
+## New report — 2026-12-01 (Session 97)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-97-senior-B2G-1-Purulia-public-state-and-snapshot-semantics.md](SESSION-2026-12-01-97-senior-B2G-1-Purulia-public-state-and-snapshot-semantics.md) | Senior — B2G-1 Purulia public_state screenshot reconciliation | Inspected owner screenshots and live branch records; confirmed three separate notices and that Memo 990 was closed by the 22 Nov export snapshot. Validator and UI consumer paths support snapshot-at-export semantics distinct from live UI status. Documented narrow correction and owner-approval gate; no canonical changes or runtime tests. |
