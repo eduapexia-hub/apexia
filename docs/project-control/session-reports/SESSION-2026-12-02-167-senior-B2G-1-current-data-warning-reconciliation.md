@@ -54,7 +54,7 @@ No current snapshot evidence supports inferring department or vacancy/post relat
 
 ## 4. Snapshot provenance and recovery
 
-The exact current relation metadata says `exported_on=2026-11-22`; `docs/NUMBERS.json` says `generated_at=2026-11-21T06:45:56Z`, generator `apexia_kit/tools/gen_numbers.py`, source commit `f6844f1`, database `unknown`. No shared generation manifest/atomic snapshot ID binds these artifacts. The in-repository provenance of a reproducible complete relation snapshot remains unproven. Count agreement/build checks do not establish atomicity.
+The exact current relation metadata says `exported_on=2026-11-22`; `docs/NUMBERS.json` says `generated_at=2026-11-21T06:45:56Z`, generator `apexia_kit/tools/gen_numbers.py`, source commit `f6844f1`, database `unknown`. No shared generation manifest/atomic snapshot ID binds these artifacts. A legacy relation exporter does exist at `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py`, but it imports `q.q` from the external, untracked workspace path `/home/user/apexia_kit/tools`, expects credentials/workspace outside the repository, and writes the JSON directly to its destination rather than staging an atomic snapshot. The referenced `apexia_kit/tools/gen_numbers.py` is not tracked in this repository, and the current `package.json` has no reproducible Jobs snapshot-generation command. Therefore a historical exporter script exists, but a self-contained, reproducible, manifest-bound relation + NUMBERS snapshot pipeline is not established. Count agreement/build checks do not establish atomicity.
 
 Session 153's source review remains applicable: `build.mjs` deletes/recreates `public/jobs/`; feed generation and static CSV writes are sequential; CSV write mode is guarded but has not been exercised. No rollback/recovery rehearsal has been performed. Keep these gates OPEN and use only an isolated disposable checkout for any build/recovery exercise.
 
@@ -73,3 +73,10 @@ No independent reviewer has been obtained. This session is the sole senior's own
 5. Obtain genuine independent review of the complete data/provenance and consumer contract before any milestone acceptance recommendation.
 
 **Verdict:** this audit reconciles the current data warning populations and supersedes stale counts/Cloudflare-pending wording. It closes no canonical data warning, snapshot, rollback, consumer, independent-review or owner-acceptance gate. **B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 remains BLOCKED.**
+
+
+## 7. Snapshot generator source inspection addendum
+
+After the initial data reconciliation, inspected the tracked legacy relation exporter and M4 post regeneration helpers. `f2_export_relations_all_posts.py` queries the jobs schema through the untracked external `q.py` helper, uses an external workspace path by default, and writes directly to the output file. It is not safe or reproducible from a clean repository checkout without external kit/dependencies and an approved database environment. `regen_public_posts.py` likewise reads an external secrets file and directly writes multiple files in write mode; it was not run. The relation exporter applies public withholding rules after recording DB counts, but does not stage/atomically publish the relation and NUMBERS artifacts as one versioned snapshot. No secrets were requested/read and no database query was run.
+
+**Ending verified HEAD before this report finalization:** `c8882a376c9dec54dc82bf72bf002660ebca0128` (17 commits ahead of the Session 166 tested application SHA; GitHub compare showed all changed paths are project-control documents). The report-finalization commit itself is documentation-only.
