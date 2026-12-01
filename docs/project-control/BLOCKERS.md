@@ -1,3 +1,11 @@
+## Session 119 — SLST F03/F07 blockers
+
+- Current `slst` canonical stages (PT, Subject Paper, Interview) and subjects (PT GK/current affairs/English/arithmetic; Mains subject/pedagogy) do not describe 2nd SLST (AT) 2025. Official scheme is OMR 60 MCQ / 60 marks / 90m / no negative + academic 10 + experience 10 + oral interview 10 + lecture demonstration 10.
+- Official detailed subject syllabus/equivalence is still stated as forthcoming; answer-key page lists 11 IX-X and 36 XI-XII subject keys but is not a detailed syllabus.
+- Upper Primary is a distinct route under Rules 2025 (TET weightage 40; written 25; academic 10; oral 15; lecture demonstration 5; experience 5), not the 2nd SLST AT 2025 IX-X/XI-XII cycle.
+- 1st SLST SPL EDU 2025 and 1st SLST NTS 2025 are separate families. Historical 2016 cycle remains separate.
+- F07: `westbengalssc-com` conducts; `old-westbengalssc-com` notices/legacy host only, but canonical edge currently says conducting. Regional Commissions have separate verification/counselling/recommendation functions under Rules 2025. No canonical changes.
+
 ## Session 118 — WBMSC F03/F07 blockers
 
 - First-party Ad 09/2025 (NKDA): 11 post categories; written MCQ + Personality Test; marks/duration/subjects not given; syllabus expressly deferred. Do not assign generic GK/English/Arithmetic.
