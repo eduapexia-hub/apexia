@@ -1,3 +1,7 @@
+## Senior Session 112 — WBMSC municipal SAE 2023 scheme audit (2026-12-01)
+
+Inspected issuer-authored WBMSC Advt. 01/2023 SAE Civil (67 vacancies), 02/2023 SAE Electrical (10) and 05/2023 SAE Mechanical (10). All prescribe OMR 200 (100 MCQs, 2h, −1 wrong) + Personality Test 40; final merit 240; AICTE diploma-level branch-specific syllabus; no GK. Current municipal-sae generic interview/GK needs cycle-aware correction proposal. Third-party mirror; first-party source unresolved. No canonical changes/runtime tests. F03 HIGH / OPEN; B2G-1 not accepted/sealed; B2G-2 blocked; B2F G-11 deferred. Report: SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md.
+
 ## Senior Session 111 — municipal Junior Assistant audit (2026-12-01)
 
 Inspected WBMSC Advt. 1/2022 notice copy for 21 KMC Junior Assistant posts; method/syllabus expressly deferred. Separate Advt. 15/2024 secondary report identifies 200 KMC Junior Assistant posts and offline MCQ written tests on 03/02, 17/02 and 24/02/2024; typing/full scheme not confirmed. Existing municipal-ja generic typing/syllabus and broad municipal-LDC coverage remain unsupported as universal. Documentation-only; no canonical changes/runtime tests. First-party WBMSC source remains unresolved. B2G-1 not accepted/sealed; F03 open; B2G-2 blocked; B2F G-11 deferred. Report: SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md.
