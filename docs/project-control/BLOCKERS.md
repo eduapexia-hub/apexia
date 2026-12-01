@@ -801,3 +801,8 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 ## Session 135 validation disposition (2026-12-01)
 
 Owner-run offline validation now passes on exact SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8` (18 checks, 6 warnings, 0 failures; syntax/fixtures and five CSV byte-parity checks pass). This removes the owner-run execution evidence gap for this candidate, but does not resolve the six warnings: missing canonical register evidence URLs; six PSC exam-cycle semantic reviews; 59/59 generic conducting roles; missing first-party exam/post source URLs; absent vacancy_post population. F03/F07 remain HIGH / OPEN and B2G-1 remains NOT ACCEPTED / NOT SEALED. See Session 135 report.
+
+
+## Session 136 — F03 six-exam loop breaker (2026-12-01)
+
+The six PSC-linked semantic-review records now have bounded dispositions. Five have evidence-based identity/cycle decisions; only MVI Technical 18/2024 lacks detailed scheme/actual occurrence evidence. Keep unsupported fields null, do not inherit Non-Technical MVI 32/2019, and do not repeat broad searches. One optional owner check against four official PSC indexes is documented. This is not a B2G-1 acceptance waiver; remaining F03 exam/post source coverage and F07/other gates continue independently. Evidence note: docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md.
