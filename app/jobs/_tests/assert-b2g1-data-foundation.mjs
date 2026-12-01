@@ -374,6 +374,8 @@ const externalPostSourceHeader = externalPostSourceCsv[0] ?? [];
 const externalPostSourceIndex = Object.fromEntries(externalPostSourceHeader.map((field, i) => [field, i]));
 const externalPostSourceRows = externalPostSourceCsv.slice(1).filter((row) => row.length && row.some((value) => value !== ""));
 const externalPostSourceSlugs = externalPostSourceRows.map((row) => row[externalPostSourceIndex.post_slug]);
+const externalPostSourceVerifiedCount = externalPostSourceRows.filter((row) => row[externalPostSourceIndex.verification_status] === "VERIFIED").length;
+const externalPostSourceReviewCount = externalPostSourceRows.filter((row) => row[externalPostSourceIndex.verification_status] === "REVIEW_REQUIRED").length;
 const externalPostSourceValid =
   ["post_slug", "source_url", "verification_status", "source_type"].every((field) => externalPostSourceIndex[field] !== undefined) &&
   externalPostSourceRows.length > 0 &&
@@ -381,11 +383,11 @@ const externalPostSourceValid =
   externalPostSourceRows.every((row) =>
     ledgerUntraced.has(row[externalPostSourceIndex.post_slug]) &&
     String(row[externalPostSourceIndex.source_url] ?? "").startsWith("https://") &&
-    row[externalPostSourceIndex.verification_status] === "VERIFIED" &&
+    ["VERIFIED", "REVIEW_REQUIRED"].includes(row[externalPostSourceIndex.verification_status]) &&
     ["official-government-pdf", "official-government-webpage"].includes(row[externalPostSourceIndex.source_type])
   );
 if (externalPostSourceValid) {
-  ok(`post external-source ledger: ${externalPostSourceRows.length}/${ledgerUntraced.size} internally untraced posts have an official-source record; ${ledgerUntraced.size - externalPostSourceRows.length} remain without external evidence`);
+  ok(`post external-source ledger: ${externalPostSourceVerifiedCount} exact verified, ${externalPostSourceReviewCount} source-backed identity review, ${ledgerUntraced.size - externalPostSourceRows.length}/${ledgerUntraced.size} internal-untraced posts have no external source record`);
 } else {
   fail("post external-source ledger: malformed rows, duplicate post slugs, non-HTTPS URLs or entries not present in the untraced set");
 }
@@ -455,7 +457,7 @@ if (conductingOnly) {
 const missingExamSources = exams.filter((r) => !r.source_url).length;
 const missingPostSources = posts.filter((r) => !r.source_url).length;
 if (missingExamSources) warn(`provenance: ${missingExamSources}/${exams.length} exams have no first-party source_url; historical corpus mapping is not official verification`);
-if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no public first-party source_url; 321 have internal corpus traces, ${externalPostSourceRows.length}/${ledgerUntraced.size} internal-untraced have separate official source evidence, and ${ledgerUntraced.size - externalPostSourceRows.length} remain without external evidence`);
+if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no public first-party source_url; 321 have internal corpus traces, ${externalPostSourceVerifiedCount} external sources are exact-verified, ${externalPostSourceReviewCount} require identity review, and ${ledgerUntraced.size - externalPostSourceRows.length}/${ledgerUntraced.size} internal-untraced have no external source record`);
 for (const r of registers) if (r.key !== "WB-DA" && typeof r.total === "number" && typeof r.named === "number" && r.total !== r.named) {
   warn(`register denominator: ${r.key} total=${r.total}, named=${r.named}, members=${(r.members ?? []).length}; semantics unresolved`);
 }
