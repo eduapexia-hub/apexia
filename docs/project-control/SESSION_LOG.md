@@ -1,3 +1,7 @@
+## Senior Session 83 — original special-education source and pinned validation (2026-12-01)
+
+Recovered original WBSSC special-education notice Memo 1702/7002/CSSC/ESTT/2025 dated 09-09-2025; generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. External ledger remains 21/27 records: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six no-source co-operative posts. Pinned enhanced validator/static exporter four-file overlay to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner-run Termux check pending. 12-row post source_url, six-exam content and authority-role proposals remain NOT APPLIED. No canonical data changes. Report: `session-reports/SESSION-2026-12-01-83-senior-B2G-1-original-special-education-source-and-pinned-validation.md`.
+
 ## Senior Session 82 — B2G-1 special-education source adjudication (2026-12-01)
 
 Inspected official WBBPE notice index and WBCSSC follow-up PDF. Confirmed separate primary-school and 1st SLST 2025 special-education streams; original WBCSSC 09-09-2025 notice still required for exact level mapping. Updated remaining-post triage; no canonical changes. Session 79 runtime pass remains limited to the earlier validator; enhanced validator and static exporter still need owner-run checks. Report: `session-reports/SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md`.
