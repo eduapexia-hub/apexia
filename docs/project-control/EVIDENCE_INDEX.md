@@ -710,3 +710,11 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Current WBSSC recruitment portal: https://westbengalssc.com/otr/recruitment/; explicitly directs 2nd SLST(AT) 2025 notice seekers to old site. Old official notice host: https://old.westbengalssc.com/sscorg/wbssc/home/; carries active 2026 notices. Same Commission, not second conductor.
 - WBHRB current site: https://wbhealthprotal.org/ and About page https://wbhealthprotal.org/about-us; identifies itself as only official site and describes the Board's selection/recommendation role. Direct retrieval of hrb.wb.gov.in timed out; wbhrb.in failed. Third-party Memo 1902 copy is a lead only, not first-party proof.
 - Updated F07 matrix: docs/b2g/B2G-1_F07_59_EDGE_REVIEW_SESSION122_2026-12-01.md. Domain status remains qualified; no canonical mutation.
+
+## Session 123 — co-operative authority statutory scope
+
+- Primary source: Co-operation Department consolidated West Bengal Co-operative Societies Rules, 2011: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf
+- Inspected Rules 104A–106 and Appendix clauses 1, 6 and 7 (printed pp. 39–44); distinguishes Commission-reportable vacancies, society-run recruitment, CCE autonomy, selection committee composition and Group-D Board selection.
+- Evidence note: `docs/b2g/B2G-1_F07_COOPERATIVE_AUTHORITY_SCOPE_SESSION123_2026-12-01.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md`.
+- Qualification: statutory scope only; no exact employer/cycle notice binding; no universal WEBCSC mapping; no canonical mutation or runtime validation.
