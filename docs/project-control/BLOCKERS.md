@@ -712,3 +712,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - This is inventory/triage, not evidence closure: generic authority homepage candidates are explicitly not exam-specific evidence. Every edge still needs exact cycle/notice scope, first-party source location and evidence grade before acceptance.
 - Priority unresolved cases: co-op employer/CCE/group jurisdiction; district Panchayat selection committees; KPS WBSSC→PSC succession; duplicate/legacy domains; High Court vs district judiciary and Formflix portal; WBHRB/WBBPE alternate domains; WBMSC employer/cycle; WBERC regulator and missing WBSETCL; composite WBP/KP and WBSSC cycles.
 - No canonical relationship mutation. F07 remains HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 122 — domain identity blockers after primary-source recheck
+
+- WBBPE alternate authority slug wbbeprimary-org maps exactly to wbbeprimary.org. Do not confuse it with wbbpeprimary.org or the two domains discontinued by official Notice 1082/WBBPE/2025 (wbbpe.org and wbbprimaryeducation.org). Exact official status/redirect for wbbeprimary.org remains unresolved.
+- WBSSC old.westbengalssc.com is still expressly used by the current official portal for 2nd SLST(AT) 2025 notices and carries active 2026 notices. It is not a second Commission/conductor; it is a cycle-specific official notice host. Preserve this distinction in the relationship model.
+- WBHRB host identity remains unresolved: wbhealthprotal.org claims only official status; hrb.wb.gov.in timed out on direct retrieval; wbhrb.in failed direct retrieval and the purported Memo 1902 warning is available only via a third-party copy. Original Board memo/redirect evidence required before changing either edge.
