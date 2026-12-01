@@ -828,3 +828,8 @@ Inspected WBBPE official TET-2022 guidelines, official notice/event pages and WB
 ## Senior Session 106 — Excise Constable and Warder cycle audit (2026-12-01)
 
 Inspected official WBPRB Excise Constable 2019 applicant information and recruitment archive, and Warder/Female Warder 2023 applicant information. Verified stage order, written marks/subjects, negative marking, qualifying PMT/PET, interview marks and final merit calculation. No canonical JSON/CSV/source_url/relations/code/database/Supabase/Actions/billing/deployment/merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-106-senior-B2G-1-Excise-and-Warder-cycle-audit.md`. F03 HIGH / OPEN.
+
+
+## Senior Session 107 — Panchayat, co-operative and municipal cycle audit (2026-12-01)
+
+P&RD notification 27-02-2024 and DLSC order 28-08-2023 establish district-level/post-specific Panchayat recruitment; Secretary (GP) 2024–25 is a specific MCQ 85 + interview 15 scheme, not universal. WBCS Rules 2011 establish multiple society-/group-specific co-operative recruitment pathways, invalidating a generic common syllabus assumption. WBMSC Advt. 11/2020 copy states written + Personality Test + qualifying field test and syllabus deferred; 2025 original scheme not recovered. No canonical JSON/CSV/source_url/relations, app code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. F03/F07 HIGH / OPEN.
