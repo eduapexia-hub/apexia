@@ -623,3 +623,8 @@ Owner confirms Termux↔GitHub OAuth is already configured. Do not request crede
 - `coop-bank`: generic record conflates society-run, Commission-covered, credit-structure-entity and group-specific routes; employer/post/cycle not identified, so common syllabus/authority cannot be asserted.
 - `municipal-mazdoor`: 2020 notice defers syllabus to later notification; 2025 original scheme not recovered. Third-party-hosted 2020 copy has qualified provenance.
 - F03 HIGH / OPEN; F07 HIGH / OPEN. See Session 107 report. No canonical changes.
+
+
+## Session 108 — Fire Operator syllabus subgap closed (2026-12-01)
+
+PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 80 (English 20, GS 40, Arithmetic 20), Madhyamik standard. Original advertisement copy and official result support PMT/endurance/personality sequence and 80/10/10 merit split. Detailed evidence in Session 108 report. No canonical changes; F03 overall remains HIGH / OPEN.
