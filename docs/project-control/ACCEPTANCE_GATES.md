@@ -2,8 +2,8 @@
 
 - **Source provenance: VERIFIED.** Failing route `/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html` resolves through the legacy reasoning-universe tuple and LessonReader; no deep-lesson alias exists. The similar Direction Split Lab deep record is a separate key/route.
 - **Source revision: VERIFIED.** Commit `a40c442aff80212d8ad201287d76ebd37ac5ca9d` contains the exact old-to-new tuple wording change.
-- **Assertion correction: IMPLEMENTED.** Commit `9952922b8788ae2e79f761d45d95fcda778c7e8c` normalizes exactly one archived sentence on exactly this route and fails closed unless the old sentence occurs once. Strict full-main equality remains mandatory after normalization.
-- **Runtime: PENDING.** Cloudflare bot initially reported BUILD IN PROGRESS for code commit `9952922`; four later commits are project-control-only. Latest bot comment reports BUILD IN PROGRESS for branch head `b08ca1aabdbd1ca69f5e83b1464aba2fdca2784a`. Require completed log for exact latest SHA; no Cloudflare pass or local full-build pass claimed.
+- **Assertion correction: UPDATED.** Commit `9952922` first assumed one occurrence and was rejected by Cloudflare exact-SHA `61327d3`. Repository evidence confirms two intentional rendered copies: `inShort` and first Hook section. Follow-up commit `89434de834bed6dece5429a0302a4bcda3e75ac2` requires exactly two archived occurrences and normalizes both; strict full-main equality remains mandatory.
+- **Runtime: PENDING.** Require completed Cloudflare log for the exact new PR head after `89434de`; no Cloudflare pass or local full-build pass claimed.
 - **Overall B2G-1: IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Other provenance, F03/F07, departments/vacancy, snapshot/reproducibility, consumers, rollback/recovery, independent review and owner acceptance remain open.
 
 ## Session 163 — reasoning export assertion reconciliation (2026-12-02)
