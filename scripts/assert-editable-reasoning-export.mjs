@@ -27,7 +27,7 @@ function mainMarkup(html, label) {
 }
 
 for (const [url] of entries) {
-  if (!/^\/learn\/reasoning(?:\/|\.html$)/.test(url) || url.includes("..") || url.includes("\\\\")) {
+  if (!/^\/learn\/reasoning(?:\/|\.html$)/.test(url) || url.includes("..") || url.includes("\\")) {
     throw new Error(`Unexpected archived lesson route: ${url}`);
   }
   const relative = url.slice(1);
