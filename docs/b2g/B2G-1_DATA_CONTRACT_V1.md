@@ -159,3 +159,8 @@ A source URL is not, by itself, sufficient evidence for every field. Future evid
 ## 8. Approval boundary
 
 This is a proposed documentation contract only. It is not yet owner-approved, not enforced by the application, and not a migration plan approval. B2G-1 acceptance still requires exact-snapshot validator execution, evidence/source-lineage disposition, denominator and department reconciliation, consumer compatibility review, and a reviewed implementation/rollback plan.
+
+
+## Session 97 addendum — proposed meaning of public_state (owner decision required)
+
+Repository evidence indicates `public_state` is a **snapshot classification as of `relations.meta.exported_on`**, not a live field: the offline validator compares `end_date` with `exported_on`, while `app/jobs/_gen/build.mjs` derives current UI status from build date and does not read stored `public_state`. The notices CSV exposes the persisted snapshot value. Senior recommendation: document this distinction explicitly; derive application-window snapshot state from the export date and existing window-status rules, while preserving explicit cancellation/panel states. Later notices must not extend earlier notices absent primary evidence. This remains a proposal; contract status stays DESIGN ONLY / NOT OWNER-APPROVED / NOT ENFORCED pending owner decision.
