@@ -276,3 +276,9 @@ Complete the six PSC-linked findings in `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026
 ## B2G-1 addendum — external post source gate
 
 The separate external-source ledger must be reconciled against post identity and cycle scope. Ten of 27 internal-untraced posts currently have official external source records; 17 remain without external evidence. All 348 public `source_url` fields remain null. Do not promote internal corpus trace or an external role match into a canonical source_url without field-level scope and owner approval.
+
+
+
+## B2G-1 external-source coverage update
+
+Current separate external-source ledger verifies 12/27 internally untraced posts; 15/27 remain without external evidence. The internal corpus classification remains 321 traced / 27 untraced, and all 348 public `source_url` fields remain null. Review the external ledger and exact post identity/cycle scope before canonical updates.
