@@ -1,3 +1,9 @@
+## Session 115 — power utility F03/F07 blockers
+
+- `power-je` merges WBSEDCL and WBSETCL; official cycles have distinct section distribution. Current generic subjects (Core Engineering, GK, Reasoning, English) are not accurate for the examined cycles. Civil not verified by the new evidence.
+- `power-oe` merges WBSEDCL 2017 (written 100 + CPT 20 + viva 30) and WBSETCL 2026 (CBT 85 + interview 15); distinct schemes and subjects.
+- F07: exam relationships list WBERC and WBSEDCL, omit WBSETCL; WBERC is the electricity regulator but its authority record says employer. Need role-by-role diff and evidence; no canonical changes.
+
 ## Session 114 — WSSC Group C/D cycle and rules blockers
 
 - 2016 3rd RLST (NT): Clerk and Group D have different marks and components; actual 2016 syllabus PDF not recovered despite notification referring to WBSSC website.
