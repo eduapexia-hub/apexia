@@ -12,6 +12,21 @@ This is not a stylistic issue: it can cause the product to tell aspirants that a
 
 ## 2. Evidence-backed findings
 
+### 2.1A Statutory scope clarification — Co-operative Credit Structure Entities
+
+A further review of the official consolidated Act/Rules and the Calcutta High Court judgment dated 09-07-2026 requires a qualification to the shorthand above:
+
+- WBCS Act Section 94(5) gives the Commission selection jurisdiction for non-Group-D and non-promotion posts in Fifth Schedule societies. The Fifth Schedule includes apex co-operatives, central co-operatives (including DCCBs), ARDBs and primary co-operative banks.
+- Chapter XIIIA has overriding effect (Section 134A). Section 134B(1)(a) expressly includes WB State Co-operative Bank, District Central Co-operative Banks, Primary Agricultural Credit Co-operative Societies, WB State Agricultural & Rural Development Bank and Primary Co-operative ARD Banks within the Co-operative Credit Structure Entity definition.
+- In *Sk. Rajibul Islam & Ors. v. State of West Bengal & Others*, WPA 2023 of 2026 (Calcutta High Court, 09-07-2026; 2026:CHC-AS:1004), the Court held that Chapter XIIIA overrides Section 94 and that recruitment of the respondent CCE was not governed by Section 94/2011 Rules. This is a fact-specific judgment; apply it only after verifying the actual employer's CCE status and relevant legal regime.
+- Official consolidated Act PDF: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Act%202006.pdf
+- Official consolidated Rules PDF: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf
+- Judgment text: https://indiankanoon.org/doc/123413187/
+
+The Act PDF's Section 134C(2)(d) text lists "posting and compensation to staff"; the judgment discusses autonomy in personnel policy/staffing/recruitment and reaches its holding on the respondent CCE. Do not silently rewrite the statute to insert wording absent from the clause.
+
+**Revised assessment:** do not infer WEBCSC authority from Fifth Schedule status alone. Check Chapter XIIIA/CCE status first. The post row explicitly naming Central Co-operative Banks and the State Co-operative Bank names institutions within the CCE definition; it must not automatically be linked to WEBCSC. The other five post rows have no named employer and remain unclassified. Existing five Group-C codes are also unverified. The composite `coop-bank` exam has no employer/cycle granularity, so neither a global WEBCSC replacement nor a global edge deletion is authorized by this evidence alone.
+
 ### 2.1 Co-operative Bank & Society Recruitment (`coop-bank`)
 
 Current edge:
