@@ -270,3 +270,9 @@ Session 79 runtime evidence applies only to the validator version executed then.
 ## B2G-1 addendum — exam content/cycle acceptance gate (2026-12-01)
 
 Complete the six PSC-linked findings in `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md` using cycle-specific official sources. Split distinct advertisement cycles; correct exact titles, eligibility scope, stages, subjects and post lists; preserve KPS WBSSC→PSC succession; verify the full 35-exam population before acceptance. F03 remains HIGH / OPEN; no canonical correction without owner approval.
+
+
+
+## B2G-1 addendum — external post source gate
+
+The separate external-source ledger must be reconciled against post identity and cycle scope. Ten of 27 internal-untraced posts currently have official external source records; 17 remain without external evidence. All 348 public `source_url` fields remain null. Do not promote internal corpus trace or an external role match into a canonical source_url without field-level scope and owner approval.
