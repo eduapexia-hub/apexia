@@ -565,3 +565,11 @@ Owner approved snapshot-at-export semantics and the narrow correction. Memo 990 
 ## Session 99 — Termux checkout identity / OAuth continuity
 
 Owner confirms Termux↔GitHub OAuth is already configured. Do not request credentials or repeat OAuth setup. OAuth does not automatically update the extracted local checkout. Current Termux checkout root, SHA and dirty state are UNKNOWN because the owner's Git command ran from `/` and failed; owner has not run the read-only location search. Before further local checks, locate and verify the repository root, explicitly cd, then capture root/HEAD/branch/status. Reconcile local files against GitHub before repeating validator. Owner-supplied validator reports 18 PASS / 7 warnings / 0 failures and CSV parity PASS, but results are not SHA-pinned. Handover: `HANDOVER-NEXT-SENIOR-B2G-1-SESSION99-2026-12-01.md`.
+
+
+## Session 100 — F03 PSC cycle distinctions (2026-12-01)
+
+- PSC exam rows must be cycle-scoped: Judicial Service 2023 vs 2024 uses different criminal-law/evidence statutes; WBCS 2024 vs 2025 uses materially different preliminary schemes; Audit & Accounts open recruitment and limited departmental promotion are distinct routes.
+- Clerkship 2023 and Food SI 2022 stages/subjects are now directly supported by exact PSC sources. Fire Operator 15/2018 stage sequence is supported, but subjects remain unverified.
+- MVI Technical 18/2024 is separately identified from Non-Technical 17/2024; detailed Technical scheme remains unverified after bounded official-source search.
+- No canonical changes or runtime tests. F03 remains HIGH / OPEN; complete 35-exam source coverage and cycle-aware model remain open. See Session 100 report and updated semantic review.
