@@ -1,3 +1,5 @@
+Correction to Session 154 interpretation: commit 58a2eaf439ae357683350ba45bae23c3ee7c91ec changes only a validator comment; it does not change validator logic or emitted warning text. The exact-candidate output already correctly reports the UDMA source qualification. The earlier Session 154 wording that called this a validator-output/logic correction was inaccurate and is superseded. The 13/13 evidence_url pointers are present; the warning remains due solely to source qualification.
+
 # Senior Session 154 — B2G-1 live-head acceptance reconciliation
 
 **Date:** 2026-12-01  
