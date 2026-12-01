@@ -1,3 +1,10 @@
+## Session 113 — High Court / district judiciary cycle blockers
+
+- High Court LDA 2024 has first-party verified three phases: OMR screening 100 (not carried), competitive written 300, viva 100. Generic `hc-ldc` “Written + Typing” is inaccurate for this cycle.
+- City Civil Court LDA 2025 is a separate district-judiciary scheme: preliminary MCQ, descriptive English + Bengali/Hindi, Personality Test + Computer Proficiency (OS Ubuntu). Do not conflate computer proficiency with typing.
+- City Civil Court Summon Bailiff 2025 has its own 100-mark written + Personality Test 30 scheme. City Civil Court 2024 Stenographer/Group-D date notice does not establish detailed scheme.
+- Broad `hc-ldc`, `hc-clerical`, `hc-groupd` rows need cycle-/judgeship-specific split and consumer review; no canonical edits yet.
+
 ## Session 112 — municipal SAE cycle blocker
 
 KMC SAE Advt. 01/2023 Civil, 02/2023 Electrical and 05/2023 Mechanical specify 200-mark OMR + 40-mark Personality Test, branch-specific AICTE diploma-level syllabi, and no GK component. Existing `municipal-sae` generic interview + GK is unsupported for these cycles. Need cycle-aware branch records, first-party original URL and consumer/contract review before canonical changes. Source copy is third-party hosted.
