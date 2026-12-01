@@ -110,3 +110,8 @@ ICDS Supervisor 2019 has separate direct recruitment Advt. 8/2019 and AWW/CW pro
 ## Session 104 — Forest Service syllabus evidence and Junior Engineer confirmation (2026-12-01)
 
 The complete PSC-hosted Forest Service 2018 scheme/syllabus is now inspected. This closes that cycle's previously open subject/syllabus evidence subgap: Preliminary 200-mark screening paper; three 100-mark compulsory Main papers; service-specific optional-subject count (two WBFS / one WBSFS) from the 14-subject list; Personality Test 200 WBFS / 100 WBSFS. The existing SAE-PSC proposal is reaffirmed by PSC's Junior Engineers 09/2022 advertisement/scheme: 200-mark branch-specific engineering-only written paper and 100-mark interview; no GK/English in the written scheme. No canonical changes. F03 remains open pending complete 35-exam review, exact cycle-aware modelling, source attachment and owner-approved corrections. See Session 104 report.
+
+
+## Session 105 — TET eligibility and teacher recruitment separation (2026-12-01)
+
+WBBPE's official Primary TET-2022 guide establishes a 150-mark/150-minute eligibility test for Classes I-V and expressly says qualification does not itself confer appointment. The current Primary TET row incorrectly appends interview/viva and aptitude stages. The Upper Primary TET row conflates TET with SLST recruitment and includes IX-X/XI-XII posts; WBSSC's official 1st SLST 2016 merit evidence treats TET as a weighted recruitment input, not an interview stage. Separate eligibility-test and recruitment cycle entities; no canonical mutation without owner approval. Exact Upper Primary TET historical cycle/syllabus remains open. See Session 105 report.
