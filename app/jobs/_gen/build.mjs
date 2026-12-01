@@ -500,7 +500,7 @@ const examPosts = (slug) => REL.exam_post.filter((r) => r.exam_slug === slug).ma
 layout({
   file: "exams/index.html",
   title: "Examinations",
-  desc: `${E.length} West Bengal examinations in the Jobs database, with the bodies that run them.`,
+  desc: `${E.length} West Bengal examinations in the Jobs database, with verified cycle-scoped authority roles shown where recorded.`,
   h1: "Examinations",
   crumbs: [["/jobs/exams/", "Examinations"]],
   current: "/jobs/exams/",
@@ -508,7 +508,6 @@ layout({
   body: examLetterGroups([...E].sort((a, b) => a.name.localeCompare(b.name, "en")), "exam-"),
 });
 for (const e of E) {
-  const conductors = examConductors(e.slug);
   const cycleRoles = cycleRolesForExam(e.slug);
   const legacyAssociations = REL.exam_authority.filter((edge) => edge.exam_slug === e.slug);
   const posts = examPosts(e.slug);
