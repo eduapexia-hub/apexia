@@ -139,3 +139,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-117-senior-B2G-1-municipal-2025-source-and-authority-reconciliation.md](SESSION-2026-12-01-117-senior-B2G-1-municipal-2025-source-and-authority-reconciliation.md) | Senior — municipal 2025 source and authority reconciliation | First-party UDMA order confirms WBMSC ULB recruitment and separate requisition routes; official WBMSC Ad 04/2025/addendum URLs located but fetch failed; one-page copy does not establish scheme. KMC employer/WBMSC conducting/portal roles proposed. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 118)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-118-senior-B2G-1-WBMSC-authority-advertisement-cycle-audit.md](SESSION-2026-12-01-118-senior-B2G-1-WBMSC-authority-advertisement-cycle-audit.md) | Senior — WBMSC authority and advertisement-cycle audit | First-party NKDA Ad 09/2025 and Changrabandha DA Ad 12/2025 inspected; cycle/post-specific schemes and syllabus distinctions documented; KMC Ad 14/2025 is draft only. Catch-all wbmsc-services row requires decomposition. No canonical changes/runtime tests. |
