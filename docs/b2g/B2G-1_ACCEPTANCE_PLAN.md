@@ -1,3 +1,7 @@
+## Session 146 — WB-DA canonical evidence_url proposal (2026-12-01)
+
+Exact 13-row proposal is prepared at `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv`. It changes only 13 existing `relations.research_added_evidence[].evidence_url` nulls to the UDMA official identity-list page, subject to owner approval. The page's 21-row table matches all 13 names, but its narrative may imply 22 total; raw HTML is not archived and footer last updated 2025-10-10. Keep total/member/denominator unchanged. AWAITING OWNER APPROVAL / NOT APPLIED.
+
 ## Session 145 — F07 PSC/WBSSC legacy-domain evidence (2026-12-01)
 
 PSC Announcement 122/2024 supports treating `wbpsc.gov.in` as legacy-domain provenance for the same Commission, not a second authority; this evidence is recorded against 12 legacy edges. WBSSC current/old sites are the same Commission's hosts; the old site is an official notice publisher for 2nd SLST(AT) 2025, but other broad old/current host edges still need exact cycle/role binding. The 59-edge ledger now has 22 bounded identity/cycle/alias dispositions and 22 source URLs; 37 rows remain unbound. No canonical or code changes. F07 remains HIGH/OPEN.

@@ -1,3 +1,7 @@
+## Session 146 — WB-DA evidence pointer gate (2026-12-01)
+
+The WB-DA 13/13 null evidence_url gate now has an exact patch proposal, but remains OPEN until owner approval and exact-SHA implementation validation. Proposed scope is exactly 13 existing research-added WB-DA evidence rows; no denominator/member/register changes. Source limitations (2025-10-10 footer, no raw HTML archive, 21-vs-22 narrative/table wording) remain mandatory qualifications. No acceptance waiver.
+
 ## Session 145 — F07 alias/host evidence gate update (2026-12-01)
 
 Gate 13 remains OPEN. First-party domain evidence now covers 12 PSC legacy-domain rows and six WBSSC old/current host rows. Alias/host identity is not cycle-role evidence. Exact cycle binding remains open for 37/59 rows; role-aware consumers and the additive cycle contract remain mandatory. Upper Primary TET must be separated from SLST recruitment before role assignment. No owner approval or acceptance waiver.

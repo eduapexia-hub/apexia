@@ -1,3 +1,7 @@
+# Current B2G-1 checkpoint — Session 146 (2026-12-01)
+
+Branch `senior/b2g-1-data-foundation-2026-12-01`; proposal commit `106f554afe3ca00e650f2240bf94997d4594a4fa`; PR #15 OPEN / DRAFT / UNMERGED. Exact 13-row WB-DA evidence_url patch proposal prepared (13 research-added member rows, null → official UDMA identity-list URL); exact-SHA checked, no canonical relation changed. Proposal AWAITING OWNER APPROVAL / NOT APPLIED. Source limitation: page last updated 2025-10-10, raw HTML not archived, and narrative/table denominator wording remains qualified. F07 ledger has 37/59 exact cycle/notice rows unbound. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; G-11 deferred/open/not sealed; M5 not accepted.
+
 # Current B2G-1 checkpoint — Session 145 (2026-12-01)
 
 Branch `senior/b2g-1-data-foundation-2026-12-01`; final F07 ledger SHA `0eaa2f6cbb35fd6f1d4047c3d7172b8ef9672e86`; PR #15 OPEN / DRAFT / UNMERGED. PSC Announcement 122/2024 now evidence-binds 12 legacy-domain rows as aliases, not separate conductors. WBSSC current/old host evidence now covers six rows: old host is an official notice publisher for 2nd SLST(AT) 2025, other old-host rows are identity-only, current host identity is confirmed but exact cycle roles remain open. Ledger: 59 rows, 22 bounded identity/cycle/alias dispositions, 22 first-party URLs, 37 still unbound to exact cycle/notice. No canonical/code changes or runtime tests. F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED; B2G-2 BLOCKED; G-11 deferred/open/not sealed; M5 not accepted. See Session 145 report.

@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 146)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-146-senior-B2G-1-WBDA-evidence-url-patch-proposal.md](SESSION-2026-12-01-146-senior-B2G-1-WBDA-evidence-url-patch-proposal.md) | Sole Senior — exact WB-DA evidence_url patch proposal | Prepared exact 13-row null→official UDMA page proposal; source supports identity only; denominator qualified; no canonical changes. Awaiting owner approval. |
+
 ## New report — 2026-12-01 (Session 145)
 | Report | Agent / task | Summary |
 |---|---|---|

@@ -1,3 +1,7 @@
+## Session 146 — WB-DA evidence-pointer blocker
+
+The 13/13 null canonical `evidence_url` blocker now has an exact 13-row proposal: populate only those WB-DA research-added rows with the official UDMA history page. Proposal CSV/MD: `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv` and companion. Source supports exact listed identity, not operational status or statewide denominator. Raw HTML is not archived; page last updated 2025-10-10. **AWAITING OWNER APPROVAL / NOT APPLIED.** Do not modify the CEO row, 8 original-source members, WB-DA membership, register totals or any other field.
+
 ## Session 145 — F07 alias and host identity refinement
 
 PSC legacy domain `wbpsc.gov.in` is supported only as alias/legacy-host provenance by first-party Announcement 122/2024; do not count 12 relation rows as 12 independent conductors. WBSSC old and current websites are the same Commission's hosts; old site is a notice publisher for 2nd SLST(AT) 2025 and official continuing host, not a second conductor. Current site identity is supported, but three current-host legacy edges still lack exact cycle/role binding. This resolves domain identity classification only, not the underlying 59-cycle relationship problem. Remaining 37 ledger rows unbound. No canonical/code changes.

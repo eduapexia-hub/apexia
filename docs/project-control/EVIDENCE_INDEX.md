@@ -1,3 +1,12 @@
+## Session 146 — WB-DA 13-row evidence_url proposal
+
+- Proposal CSV/MD: `docs/b2g/B2G-1_WBDA_13_EVIDENCE_URL_PATCH_PROPOSAL_SESSION146_2026-12-01.csv` and companion.
+- Exact scope: 13 WB-DA research-added slugs, current null → `https://udma.wb.gov.in/bengali/history`; 8 original-source members and CEO West Bengal excluded.
+- Source: `B2G1-EV-WBDA-001`, UDMA official page, captured 2026-12-01, page footer last updated 2025-10-10; exact normalized names in table lines 246–269.
+- Source limitations: raw HTML not archived; “21 other” narrative vs 21-row table keeps statewide denominator qualified.
+- Exact proposal check: 13 rows/9 columns; all 13 current canonical values null; only proposal documents changed. AWAITING OWNER APPROVAL / NOT APPLIED.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-01-146-senior-B2G-1-WBDA-evidence-url-patch-proposal.md`.
+
 ## Session 145 — F07 legacy-domain evidence binding
 
 - PSC legacy-domain edges: #2, #4, #8, #10, #12, #26, #29, #31, #33, #39, #49, #56. First-party PSC Important Announcement 122/2024 confirms migration to psc.wb.gov.in; classify wbpsc.gov.in as alias/legacy-host provenance, not a separate authority.
