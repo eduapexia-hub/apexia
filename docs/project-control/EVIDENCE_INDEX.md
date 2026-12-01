@@ -1,3 +1,9 @@
+## Session 112 — municipal SAE 2023 evidence (2026-12-01)
+
+WBMSC issuer-authored signed notice copy dated 18-03-2023, Ads 01/2023 SAE Civil (67 KMC posts), 02/2023 SAE Electrical (10) and 05/2023 SAE Mechanical (10): OMR written 200 (100 MCQs × 2, 2h, −1 wrong) + Personality Test 40; final merit combined; AICTE-approved diploma-level branch-specific syllabus; no GK. Third-party mirror: https://blogmedia.testbook.com/blog/wp-content/uploads/2023/04/wbmsc-recruitment-8de961a0.pdf. First-party source URL not recovered; do not set canonical source_url from mirror.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md`.
+
 ## Session 111 — municipal Junior Assistant evidence (2026-12-01)
 
 - WBMSC Advt. 1/2022, KMC Junior Assistant (21 posts), issuer-authored notice copy dated 14-03-2022. Notice explicitly defers method/syllabus to later WBMSC website notice. Third-party copy: https://fr.scribd.com/document/567674692/emp-notice-wbmsc-web-03-direct-i-dated-14032022.
