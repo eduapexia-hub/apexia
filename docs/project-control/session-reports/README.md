@@ -111,3 +111,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md](SESSION-2026-12-01-113-senior-B2G-1-high-court-LDA-cycle-audit.md) | Senior — High Court / district judiciary LDA cycles | First-party High Court LDA 2024 three-phase scheme and separate City Civil Court 2025 LDA/Summon Bailiff schemes recovered; broad generic court records require cycle separation. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 114)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md](SESSION-2026-12-01-114-senior-B2G-1-WBSSC-non-teaching-rules-audit.md) | Senior — WBSSC non-teaching rules audit | 2016 Clerk/Group D schemes and superseding 2025 Rules compared; score-component and post-taxonomy gaps recorded. No canonical changes/runtime tests. |
