@@ -595,3 +595,7 @@ First-party WBAT judgment O.A. 536/2018 and PSC's KPS 2016 result confirm the fo
 ## Session 126 — F07 court authority checkpoint (2026-12-01)
 
 First-party notices distinguish High Court Appellate/Original Side recruitment from district judiciary cycles handled by named District Recruitment Committees/District Judges and City Civil Court Registrar-issued cycles. Formflix is verified as application/admit-card portal for High Court LDA 2024 only, not a generic district-court conductor/portal. Four current exam families are overbroad and require establishment/district/cycle decomposition. Evidence: `docs/b2g/B2G-1_F07_COURT_DISTRICT_JUDICIARY_AUTHORITY_SCOPE_SESSION126_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+## Session 127 — F07 power utility checkpoint (2026-12-01)
+
+WBSEDCL MPP/2025/04 and WBSETCL REC/2026/04 first-party notices confirm separate direct recruitment by each company. WBSETCL JE Electrical and Office Executive cycles are absent from current `power-je`/`power-oe` authority relationships. WBERC's statutory role is electricity regulation, not utility recruitment; its conducting edges are contradicted and its master `roles` metadata also says employer. Split by employer/company and cycle before canonical changes. Evidence: `docs/b2g/B2G-1_F07_POWER_UTILITY_AUTHORITY_SCOPE_SESSION127_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
