@@ -1,0 +1,104 @@
+# B2G-1 — Exam/authority semantic review
+
+**Audit date:** 2026-12-01  
+**Scope:** Read-only review of all 59 `exam_authority` edges, with primary-source checks for the clearest suspected misassignments.  
+**Disposition:** Confirmed semantic defects are documented; no canonical relationship or authority record was changed.
+
+## 1. Structural observation
+
+The current `relations.json` contains 59 `exam_authority` edges across 35 exam records. **All 59 edges use the same role value `conducting`.** This collapses distinct concepts—exam conductor, recruiting authority, employer, issuing department and application portal—into one role. The current model cannot accurately represent several known cases below.
+
+This is not a stylistic issue: it can cause the product to tell aspirants that a regulator, legal-services body or application portal conducts an examination.
+
+## 2. Evidence-backed findings
+
+### 2.1 Co-operative Bank & Society Recruitment (`coop-bank`)
+
+Current edge:
+- `mscwb-org` — role `conducting`.
+
+Repository evidence:
+- `webcsc-org` already exists in `authorities.json` as West Bengal Co-operative Service Commission.
+- `mscwb-org` is West Bengal Municipal Service Commission.
+
+First-party evidence:
+- The Co-operation Department, Government of West Bengal identifies the West Bengal Co-operative Service Commission as one of its statutory parastatals: https://cooperation.wb.gov.in/organizational-structure (page lines 104–107).
+- The West Bengal Co-operative Societies Rules, 2011, Rule 105, distinguishes vacancies that must be reported to the Co-operative Service Commission; Rule 105A addresses selection committees for cooperative societies and central cooperative banks: https://cooperation.wb.gov.in/assets/pdf/public/WBCS%20Rules%2C%202011.pdf (PDF extraction lines 1109–1144).
+- By contrast, the UDMA order dated 03-03-2025 defines the Municipal Service Commission's examination/recruitment remit for Urban Local Bodies, Development Authorities and organisations under UDMA: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf (lines 8–36).
+
+Assessment:
+- The existing MSCWB edge is inconsistent with the stated Co-operative Bank/Society exam scope.
+- WEBCSC is the supported candidate authority for the portion of cooperative recruitment that falls under Commission jurisdiction. Rule 105 also shows that not every cooperative vacancy is necessarily handled by WEBCSC, so the broad exam row may need to be split by cooperative type/role rather than attaching one universal conducting authority.
+- Proposed treatment: remove the unsupported `mscwb-org` edge; map only the Commission-governed cycle(s) to `webcsc-org` with a recruiting/exam-conductor role after exact cycle/advertisement scope is established. Keep the current broad record qualified until then.
+
+### 2.2 Gram Panchayat / Panchayat Samiti Recruitment (`gp-ps`)
+
+Current edges:
+- `dlsasouth24pgns-org` — role `conducting`.
+- `wbslsa-bangla-gov-in` — role `conducting`.
+
+First-party evidence:
+- Government of West Bengal, Panchayats & Rural Development Department Order No. 5198-PN/O/III/2E-12/2012 dated 28-08-2023 reconstitutes District Level Selection Committees (DLSCs) for recruitment to Gram Panchayat, Panchayat Samiti and Zilla Parishad/Mahakuma Parishad establishments: https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf (lines 0–20; hill-area committee at lines 22–35).
+- The order identifies the District Magistrate, Zilla Parishad/Mahakuma Parishad officers, SDO and District Panchayat & Rural Development Officer as committee members; it does not identify DLSA or WBSLSA as recruiting committees.
+- P&RD's 2013 order on MCQ recruitment for Gram Panchayat and Panchayat Samiti posts is available at https://prd.wb.gov.in/services/resources/Notification/80_PN_O_III_2E-135_12.pdf.
+- The 2007 Gram Panchayat recruitment rules identify the District Level Selection Committee and the relevant posts/methods: https://dppg.wb.gov.in/GovOrder/PNRD/NIRMAN_SAHYEK_RECRUITMENT.pdf.
+
+Assessment:
+- The two current legal-services authority edges are unsupported by the P&RD recruitment framework and should not be presented as conducting authorities.
+- The actual recruitment committee is district-level and may vary by district/notice. A single statewide exam row may be the wrong abstraction.
+- Proposed treatment: remove DLSA/WBSLSA from this exam's conducting edges; model P&RD as the issuing/oversight department and district DLSCs as the recruiting committees, with `wbprms-in` represented as an application/notice portal only if the exact workflow confirms it. Consider splitting the record into district/notice recruitment cycles rather than implying one statewide examination.
+
+### 2.3 Power Junior Engineer / Office Executive (`power-je`, `power-oe`)
+
+Current edges for both records:
+- `wberc-gov-in` — role `conducting`.
+- `wbsedcl-in` — role `conducting`.
+
+First-party evidence:
+- WBERC's official functions are regulatory: tariff determination, regulation of electricity procurement, licensing, standards and dispute adjudication under section 86 of the Electricity Act, 2003: https://wberc.gov.in/objectives_and_functions.
+- WBSETCL's official career page lists Employment Notification REC/2026/04 dated 25-11-2026 and links the detailed notification: https://www.wbsetcl.in/career.php (lines 73–80). The notification lists Junior Engineer (Elect.) Gr.-II and Office Executive among its posts: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf.
+- WBSEDCL's official career page separately lists recruitment under Notification MPP/2025/04 dated 24-11-2025 for Assistant Manager and Junior Engineer (Electrical) Grade-II: https://portal.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html (lines 19–24).
+
+Assessment:
+- WBERC is a regulator, not the employer/recruiting company for WBSEDCL or WBSETCL job recruitment. The WBERC edges are misassigned.
+- WBSETCL is missing from the current edges despite direct official recruitment evidence for both JE (Electrical) Grade-II and Office Executive.
+- WBSEDCL is a valid employer/recruiter for its own JE cycle; the reviewed career page does not establish an Office Executive cycle there.
+- Proposed treatment: remove WBERC from both exam edges; add WBSETCL for the 2026 WBSETCL cycle; retain WBSEDCL only for separately evidenced WBSEDCL cycles. Split the broad combined records by employer/cycle and preserve each notification as the source of truth.
+
+### 2.4 Calcutta High Court recruitment portal edges
+
+Current edges for `hc-clerical`, `hc-groupd`, `hc-ldc` and `hc-steno`:
+- `calcuttahighcourt-gov-in` — role `conducting`.
+- `chc-formflix-org` — role `conducting`.
+
+Repository identity:
+- `chc-formflix-org` is explicitly named “Calcutta High Court Recruitment Cell — application portal”; it is not a recruiting commission.
+- The edge role `conducting` is inconsistent with that identity.
+
+Proposed treatment:
+- Keep the High Court as the relevant recruiting/issuing authority, subject to each notice.
+- Change the Formflix edge to an `application_portal`-type relationship only after the allowed role vocabulary is agreed and the official notice's portal link is verified. Do not represent the portal as conducting the exam.
+
+## 3. Broader authority-role issue
+
+All 59 edges currently say `conducting`, while the underlying authority rows include employers, regulators, departments, commissions and application portals. The v1 data contract must distinguish at least:
+- recruiting/appointing authority;
+- exam-conducting body;
+- employer;
+- notice/issuing department;
+- application portal;
+- oversight/regulatory body.
+
+One authority may hold multiple roles for different cycles, but roles must be evidence-backed and scoped to a cycle/notice. A generic authority homepage is not enough to establish that it conducted a particular exam.
+
+## 4. Recommended disposition
+
+1. Treat the `coop-bank`, `gp-ps`, `power-je` and `power-oe` edge sets as **REVIEW REQUIRED / NOT TRUSTED FOR PUBLIC AUTHORITY CLAIMS**.
+2. Treat the four `chc-formflix-org` edges as portal-role misclassifications, pending official notice confirmation.
+3. Add a cycle-level authority-role relation to the v1 contract; do not patch the canonical 59 edges in bulk.
+4. Prepare an exact proposed relation diff and source ledger for owner approval before editing `relations.json`.
+5. Re-run structural validator and targeted semantic assertions after any approved relation patch.
+
+## 5. Safety and current status
+
+This review changes documentation only. No canonical `relations.json`, `authorities.json`, exam record, source URL, database, Supabase or production data was changed. The current 59-edge population is preserved. B2G-1 remains IN PROGRESS / NOT ACCEPTED until the role model, proposed edge changes, exact source records and owner approval are complete.
