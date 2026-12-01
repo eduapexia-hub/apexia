@@ -243,3 +243,5 @@
 **Continuity note:** The archive is indexed through Session 134. No Session 133 report was found in the branch; the Session 133 handover supplied by the owner remains external continuity input. The malformed leading `[object Object]` line was removed from this index.
 
 - [Session 135 — owner-run B2G-1 final-head validation](SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md) — exact-SHA Termux validation, 18 checks passed, six warnings retained; B2G-1 remains unsealed.
+
+- [Session 136 — six PSC-linked exam records bounded review](SESSION-2026-12-01-136-senior-B2G-1-six-PSC-exam-dispositions.md) — five evidence-based cycle/identity dispositions, one bounded MVI Technical source check; no canonical edits.
