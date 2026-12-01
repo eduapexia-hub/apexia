@@ -123,3 +123,15 @@ The validator now has an additional notice-state warning category. Its Session 8
 3. Prepare the exact owner-approval patch for the 12 candidate vacancy_post edges and seven new post identities, after resolving department context and role semantics; leave vac-003/vac-005 unmapped until source attachments are readable.
 4. Resolve F16 `public_state` semantics and consumer usage.
 5. Continue first-party exam/post source coverage and authority-role reconciliation; then complete contract, compatibility, trust and rollback gates.
+
+## 14. PSC exam content/cycle semantic review addendum
+
+A targeted primary-source review of the 12 PSC-linked exam rows found six records requiring correction or cycle separation:
+- `sae-psc`: current title says Sub-Assistant Engineer, but its own post list and official Advt. 09/2022 identify Junior Engineers (Civil/Mechanical/Electrical); the official written paper is engineering-only, not GK/English.
+- `mvi`: the current row combines the 2019 Motor Vehicles Inspector (Non-Technical) cycle and 2024 Motor Vehicle Inspector (Technical) cycle.
+- `icds-supervisor`: current title omits Female Only and AWW/CW scope; current generic prelims/mains sequence is not established by the primary sources reviewed.
+- `kps`: original Advt. 04/WBSSC/2016 was conducted by WBSSC; PSC later finalized it. The judgment records 150 written marks (Part I 120 MCQ, Part II 30 English précis) followed by interview; the current graph omits WBSSC and the subject variants do not capture this structure.
+- `misc-services`: the official 2024 detailed advertisement lists 19 post categories; the current row contains only two partial post lists.
+- `forest-service`: the official 2018 cycle title includes both West Bengal Forest Service and West Bengal Sub-Ordinate Forest Service; current title omits the latter.
+
+The full evidence and proposed treatments are in `docs/b2g/B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 remains HIGH / OPEN. The enhanced validator now warns for these six PSC-linked rows. No canonical exam or relation was changed. The targeted review covers 12 PSC-linked records only; all remaining exam records still need source verification.
