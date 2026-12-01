@@ -1,3 +1,17 @@
+## Senior Session 119 — WBSSC SLST cycle-specific evidence (2026-12-01)
+
+### 2nd SLST (Assistant Teacher), 2025 — first-party WBSSC portal
+https://www.westbengalssc.com/otr/recruitment/
+Scope is Assistant Teachers for Government Aided/Sponsored secondary/higher-secondary schools, Classes IX-X and XI-XII. Four components: OMR written test; academic qualification assessment; prior teaching experience assessment; oral interview and lecture demonstration. Written paper is 60 MCQ × 1 mark, 90 minutes, no negative; PH +20 minutes. Total merit for both IX-X and XI-XII: written 60 + academic 10 + prior experience 10 + oral interview 10 + lecture demonstration 10 = 100. Shortlist for interview at approx 1.6:1 of final vacancies, subject to cut-off and credential verification. FAQ states detailed syllabus/equivalence will be published separately; do not infer generic PT GK/English/Arithmetic or Mains subject/pedagogy. Official answer-key page lists keys for 11 IX-X and 36 XI-XII subjects: https://www.westbengalssc.com/otr/answerkey/.
+
+### 2025 Rules — separate Upper Primary route
+Official Gazette PDF https://www.westbengalssc.com/otr/downloads/notice/RULES_2025_FOR_APPOINTMENT_29_May_2025.pdf; Notification 764-SE/S/10M-03/2025, 29-05-2025, supersedes 2019 Rules. Schedule II: IX-X = written60 + academic10 + experience10 + oral10 + lecture demo10; XI-XII same. Upper Primary = academic10 + TET40 + written25 + oral15 + lecture demo5 + experience5. Upper Primary not in the 2nd SLST AT 2025 advertisement.
+
+### Separate official WBSSC portal families
+Current recruitment page separately lists 1st SLST (SPL EDU) 2025 (Special Educator) and 1st SLST (NTS) 2025 (non-teaching), distinct from 2nd SLST (AT) 2025. Preserve historical 1st SLST AT 2016 as a separate cycle; do not carry older 2019 scheme into the 2025 Rules framework.
+
+Current `slst` row (PT, Subject Paper, Interview; PT GK/current affairs/English/arithmetic; Mains subject/pedagogy) is unsupported for the 2nd SLST AT 2025. F07: `westbengalssc-com` Central Commission conducts; `old-westbengalssc-com` legacy notices host only; Rules 2025 distinguish Regional Commissions' document verification/counselling/recommendation duties. No canonical changes/runtime tests.
+
 ## Senior Session 118 — WBMSC multi-employer cycle evidence (2026-12-01)
 
 ### WBMSC Advertisement 09/2025 — Newtown Kolkata Development Authority (first-party portal PDF)
