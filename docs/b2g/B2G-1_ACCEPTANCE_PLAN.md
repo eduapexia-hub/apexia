@@ -95,3 +95,8 @@ Targeted first-party evidence now distinguishes Clerkship 2023, Food SI 2022, Ju
 ## Session 101 — police recruitment cycle evidence (2026-12-01)
 
 First-party WBPRB/WB Police evidence now establishes that WBP Constables 2024 and KP Constables/Lady Constables 2024 have different selection sequences, and that WBP SI 2024 and KP SI/Inspectress/Sergeant 2023 are separate recruitment cycles/post scopes. These findings reinforce the need for a cycle-aware exam model and exact source links. They do not close F03 gate 12 or authorize canonical mutation. See Session 101 report.
+
+
+## Session 102 — SLST and SET cycle evidence (2026-12-01)
+
+First-party WBSSC 2025 Rules/FAQ establish the 2nd SLST (AT) 2025 selection structure and distinguish Upper Primary from IX-X/XI-XII routes. WBCSC 27th SET (Advt. 27/SET, 2025) confirms SET is an Assistant Professor eligibility test with two objective papers, not a direct recruitment exam. These findings add to F03 evidence but do not close full 35-exam coverage or authorize canonical edits. See Session 102 report.
