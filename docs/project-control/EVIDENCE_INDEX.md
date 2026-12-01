@@ -1,3 +1,10 @@
+## Session 83 evidence additions
+
+| Evidence | Purpose / status |
+|---|---|
+| Original WBSSC Special Education Teacher notice, Memo 1702/7002/CSSC/ESTT/2025, 09-09-2025 | First-party source for Upper Primary/Secondary/Higher Secondary (Classes V-X or V-XII); generic post remains REVIEW_REQUIRED due separate WBBPE primary stream. |
+| `docs/project-control/session-reports/SESSION-2026-12-01-83-senior-B2G-1-original-special-education-source-and-pinned-validation.md` | Session 83 evidence, exact overlay pin and next actions. |
+
 ## Session 81 authority-role patch proposal
 
 | Evidence | Purpose / status |
