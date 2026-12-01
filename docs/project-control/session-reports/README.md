@@ -1,3 +1,16 @@
+## New reports — 2026-12-02 (Sessions 177–178)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-178-senior-B2G-1-schema-fingerprint-and-contract-review.md](SESSION-2026-12-02-178-senior-B2G-1-schema-fingerprint-and-contract-review.md) | Sole Senior — schema fingerprint and 14-table contract review | Confirms 14-table column/PK inventory against pinned schema-only migration; identifies self-asserted schema fingerprint and unkeyed status/authenticity gaps. No code or database changes; B2G-1 remains unaccepted. |
+| [SESSION-2026-12-02-177-senior-B2G-1-post-fix-source-bundle-runtime-validation.md](SESSION-2026-12-02-177-senior-B2G-1-post-fix-source-bundle-runtime-validation.md) | Sole Senior — owner-run post-fix fixture validation | Records owner-supplied fresh-session Termux evidence: exact HEAD b5176c0, syntax checks PASS, 26/26 synthetic fixture tests PASS, clean worktree. Does not prove live schema, capture or B2G-1 acceptance. |
+
+## Historical report — 2026-12-02 (Session 176)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-176-senior-B2G-1-Termux-test-diagnosis-and-repair.md](SESSION-2026-12-02-176-senior-B2G-1-Termux-test-diagnosis-and-repair.md) | Sole Senior — Termux test failure diagnosis and repair | Diagnoses the faulty one-column canonicalization fixture and commits the corrected multi-column regression test. Preserved unchanged; its report correctly predates the later 26/26 owner-run result. |
+
 ## New report — 2026-12-02 (Session 175)
 
 | Report | Agent / task | Summary |
