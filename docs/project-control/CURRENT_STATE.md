@@ -1,3 +1,7 @@
+## Senior Session 148 — WB-DA evidence_url patch applied (2026-12-01)
+
+Owner approved the exact 13-row Session 146 WB-DA patch. Applied only 13 existing `research_added_evidence[].evidence_url` null values to the official UDMA identity/listing URL in canonical commit `8c1c9da0a856ff94e99f586588088660d4101bd0`; pre-commit semantic diff was exactly 13 scalar changes. CEO row and eight original-source members untouched. Scope does not establish current operation, powers, employer/recruitment role, contacts or vacancies. Proposal CSV/guide and Session 148 report updated; latest branch head `90fcb8920e9beb68d0012621321bcce2771459a9`. Exact-head Termux validator and read-only static CSV parity re-run remain pending. PR #15 OPEN / DRAFT / UNMERGED. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
 ## Senior Session 147 — F03 exam source_url consumer audit (2026-12-01)
 
 Source audit: 35/35 `exams.json` source_url values remain null. Static CSV includes the field, but `build.mjs` does not consume it and hardcodes “no official link” on every exam page. Current authority-homepage route candidates are explicitly not exam evidence. Many exam records are composite/multi-cycle; family-level scalar URL must not be a single-cycle notice. Proposed family-scope-only semantics, cycle-scoped evidence and conditional HTML link; not implemented. Report: `docs/project-control/session-reports/SESSION-2026-12-01-147-senior-B2G-1-F03-exam-source-consumer-audit.md`. No canonical/code changes or runtime tests. F03/F07 HIGH/OPEN; B2G-1 NOT ACCEPTED/NOT SEALED.
