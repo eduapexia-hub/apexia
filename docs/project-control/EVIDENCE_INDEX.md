@@ -1,3 +1,10 @@
+## Session 111 — municipal Junior Assistant evidence (2026-12-01)
+
+- WBMSC Advt. 1/2022, KMC Junior Assistant (21 posts), issuer-authored notice copy dated 14-03-2022. Notice explicitly defers method/syllabus to later WBMSC website notice. Third-party copy: https://fr.scribd.com/document/567674692/emp-notice-wbmsc-web-03-direct-i-dated-14032022.
+- WBMSC Advt. 15/2024, KMC Junior Assistant (200 posts): secondary report identifies offline MCQ written tests on 03/02, 17/02 and 24/02/2024; no verified typing stage/full syllabus. https://jobsandhan.com/mscwb-junior-assistant-answer-key/.
+
+First-party original notice/scheme not recovered. No canonical source_url assigned. Report: `docs/project-control/session-reports/SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md`.
+
 ## Session 110 — municipal cycle evidence index (2026-12-01)
 
 - WBMSC Advt. 21/2018, Food Safety Officer (Food Inspector) under KMC: notice says method and syllabus to be notified later; references applicants to Advt. 12/2018 as not needing to reapply. Third-party copy: https://examfinder.in/wp-content/uploads/2016/06/Notification-Municipal-Service-Commission-WB-Food-Safety-Officer-Food-Inspector-Posts.pdf.
