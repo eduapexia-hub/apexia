@@ -1,3 +1,11 @@
+## Session 165 — shadow lesson exact-content reconciliation (2026-12-02)
+
+- **Cloudflare result for exact head ff760ed9dd9a301e4fbe95b9d6900dff75086df4: FAILED at final reasoning parity.** Earlier build stages, including the corrected hook-count guard, passed.
+- **Root cause bounded:** the archive retains four exact prior editorial strings in the shadow/clock/facing legacy lesson; current editable tuple contains the source-backed revisions. Archived counts are Hook=2, Idea=1, Golden Rule/One-Line Revision=2, Solved Example=1. The exact deltas explain the 74-character normalized-main length mismatch.
+- **Assertion correction:** commit 9c61a48 adds exact route-only replacements with per-field occurrence guards. Full-main equality remains mandatory; no section or route is waived.
+- **Runtime:** PENDING. Require completed Cloudflare build for exact new branch head; do not infer pass from preceding stages.
+- **Overall B2G-1:** IN PROGRESS / NOT ACCEPTED / NOT SEALED. All unrelated B2G-1 gates remain open.
+
 ## Session 164 — shadow/clock/facing assertion correction (2026-12-02)
 
 - **Source provenance: VERIFIED.** Failing route `/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html` resolves through the legacy reasoning-universe tuple and LessonReader; no deep-lesson alias exists. The similar Direction Split Lab deep record is a separate key/route.
