@@ -1,3 +1,14 @@
+
+
+## Session 109 — Municipal Food Safety Officer, KMC, Advertisement 3/2022
+
+An issuer-authored, signed WBMSC Advertisement No. 3 of 2022 dated 17-03-2022 was recovered and inspected as a complete three-page PDF through a third-party mirror. The document identifies Food Safety Officer under Kolkata Municipal Corporation (KMC), six vacancies and WBMSC as recruiting body. It prescribes objective OMR Written Test (150 MCQs × 2 = 300 marks; 2½ hours; English; −1 for each wrong answer) followed by Personality Test (60 marks). About three times the vacancies are called subject to minimum qualifying percentages: General 45%, OBC-A/B 40%, SC/ST/PH 35%.
+
+The written paper contains General Studies (GK, current events, general science, Madhyamik-standard mathematics, elementary Indian history/geography, Constitution and polity) plus Food Science/Food Safety topics: Food Chemistry; chemical constituents of foods; Food Microbiology; basal energy metabolism; storage requirements/structures; beverages; fluid milk; food-processing technology; food laws/organisations; hygiene/sanitation; public and occupational health/nutrition; and principles of food spoilage/preservation. Statutory training is a pre-appointment qualification, not a selection stage.
+
+Current `municipal-fso` canonical record is materially generic and labels the covered post “Food Safety Inspector”; it does not express the KMC FSO 2022 title, detailed stages/marks or syllabus. Candidate correction is recorded in the patch proposal only. **Provenance qualification:** the inspected PDF is hosted on a third-party mirror; its issuer identity/signature and internal reference to mscwb.org are visible, but the first-party original URL remains unverified. Do not assign a canonical public source_url on this basis. Source copy: https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf.
+
+Related lead: an accessible one-page copy of WBMSC Advt. 04/2025 identifies Conservancy Mazdoor under KMC, dated 14-08-2025, 675 vacancies and read/write qualification. It does not contain the selection/syllabus pages. Keep 2025 separate from Advt. 11/2020; 2025 selection method remains unverified. Source copy: https://www.scribd.com/document/905697537/A. No canonical changes or runtime tests.
 ## Senior Session 93 addendum — ICDS Supervisor 2019 first-party scope/stage confirmation
 
 PSC first-party records now confirm the exact cycle and stages:
