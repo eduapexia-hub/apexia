@@ -1,3 +1,7 @@
+## Session 152 — F15 exporter safety review (2026-12-01)
+
+Owner-run exact-candidate `static-csv.mjs --check` passed with all five static CSV projections byte-identical. Source review confirms dual-flag write authorization and constrained five-file write scope; write mode was not run. Normal site build remains non-read-only. Rollback/recovery remains untested and open. See Session 152 report. B2G-1 remains not accepted/not sealed.
+
 ## Session 151 — F03/F07 exact-HEAD validation (2026-12-01)
 
 Owner-confirmed exact-candidate Termux validation completed at `1ce43c36d8c7b52f312878b82c28c1714cb535ab`: syntax/focused contract tests PASS; all five CSV projections byte-identical; freshness regression PASS; data-foundation validator 20 checks passed, six warnings, zero failures; static build 688 pages PASS; five generated HTML assertions PASS. This closes the F03/F07 implementation runtime/consumer gate only. Six warnings and all remaining B2G-1 acceptance gates remain open. PR #15 is OPEN/DRAFT/UNMERGED; no current-head Actions statuses/runs, independent reviews or successful Cloudflare preview verified. See Session 151 report.
