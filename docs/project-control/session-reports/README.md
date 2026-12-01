@@ -1,3 +1,10 @@
+## New reports — 2026-12-01 (Sessions 86–87)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-87-senior-B2G-1-readonly-acceptance-review.md](SESSION-2026-12-01-87-senior-B2G-1-readonly-acceptance-review.md) | Senior — B2G-1 read-only acceptance review | Reconciled Session 86 runtime handover; verified F16 Purulia Memo 990 freshness discrepancy; reviewed six F03 PSC records and F07 authority roles; matched 13 WB-DA research-added identities to official UDMA register. No canonical mutations; B2G-1 NOT ACCEPTED. |
+| [SESSION-2026-12-01-86-senior-B2G-1-runtime-validation-and-followup.md](SESSION-2026-12-01-86-senior-B2G-1-runtime-validation-and-followup.md) | Senior — B2G-1 runtime validation (reconstructed handover) | Preserves owner-provided report of five successful Termux checks, 18 validator checks, 7 warnings and 0 failures at code SHA 695eda0. Reconstructed from handover, not a verbatim transcript. |
+
 ## New report — 2026-12-01 (Session 85)
 
 | Report | Agent / task | Summary |
