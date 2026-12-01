@@ -2,7 +2,7 @@
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md](SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md) | Sole Senior — live-head and acceptance reconciliation | Verified live-head docs-only delta; corrected WB-DA warning interpretation (13/13 evidence pointers present, source qualification remains) and validator output at 58a2eaf; exact-SHA rerun pending. CI/review/current-head preview and rollback/snapshot/consumer gates remain open. B2G-1 remains unsealed. |
+| [SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md](SESSION-2026-12-01-154-senior-B2G-1-live-head-acceptance-reconciliation.md) | Sole Senior — live-head and acceptance reconciliation | Owner reran exact candidate 58a2eaf: syntax, contract, 20 validator checks/6 warnings, freshness, five CSV parity, isolated 688-page build and About assertion PASS. Current-head Cloudflare build FAILED; no CI/reviews. WB-DA 13/13 evidence pointers present, qualification warning retained. Rollback/snapshot/consumer/independent review and owner acceptance remain open; B2G-1 unsealed. |
 
 ## New report — 2026-12-01 (Session 153)
 
