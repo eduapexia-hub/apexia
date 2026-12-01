@@ -1,3 +1,10 @@
+## Sessions 171–173 — generation and source contract evidence (2026-12-02)
+
+- `SESSION-2026-12-02-171-senior-B2G-1-generation-reproducibility-audit.md` — missing untracked query helper and NUMBERS generator; direct-write exporter; transaction semantics unknown; 90 DB / 14 historical / 33 file-derived NUMBERS provenance breakdown.
+- `SESSION-2026-12-02-172-senior-B2G-1-numbers-query-table-coverage-map.md` and `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv` — all 90 query texts and table/representation limitations; 89 queries touch 14 Jobs tables; watch_config absent.
+- `docs/b2g/B2G-1_OFFLINE_SOURCE_SNAPSHOT_CONTRACT_PROPOSAL_2026-12-02.md` and `SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md` — design-only private JSONL bundle proposal; not owner-approved.
+- These investigations do not establish a live database snapshot or authorize capture.
+
 ## Session 174 — offline source-bundle fixture validator evidence (2026-12-02)
 
 - `scripts/assert-b2g1-source-bundle.mjs` — isolated JSONL bundle validator; exact 14-table inventory and PK contract; schema-reference pin; per-table SHA-256, byte/row counts, canonical serialization, PK uniqueness/order, required metadata and fail-closed path/inventory checks.
