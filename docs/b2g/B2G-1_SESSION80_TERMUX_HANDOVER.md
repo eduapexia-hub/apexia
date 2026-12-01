@@ -65,7 +65,7 @@ printf 'FULL_VALIDATOR_EXIT_CODE=%s\n' "$?"
 - The validator is offline/read-only. It reads the snapshot and historical evidence only.
 - Only the four listed code/evidence files are overlaid into the local extracted snapshot. The JSON/CSV datasets are not edited.
 - This does not commit anything to GitHub. The repository branch already contains the committed source files.
-- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 81's enhanced version and the static CSV exporter require this new run on the pinned SHA above.
+- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 83's enhanced version and the static CSV exporter require this new run on the pinned SHA above.
 
 ## 3. What to return
 
