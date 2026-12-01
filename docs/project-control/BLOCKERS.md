@@ -1,3 +1,10 @@
+## Session 93 — KPS succession evidence update (2026-12-01)
+
+- **F07 KPS evidence subtask RESOLVED:** 2017 Repealing Act section 3 transfers WBSSC selection/appointment processes to PSC; WBAT O.A. 536/2018 confirms original WBSSC Advertisement 04/2016 and PSC taking charge; official PSC result 06-10-2018 explicitly says conducted by erstwhile WBSSC and finalized by WBPSC. Candidate cycle-aware relation proposal is documented. Canonical model/edge application remains blocked on role vocabulary, cycle-aware contract and exact owner approval.
+- **F03 KPS evidence subtask PARTIALLY RESOLVED:** 150-mark written scheme (120 MCQ + 30 English précis) and exact 2016 cycle are primary-source supported. Part I subject breakdown and document-verification stage are only corroborated by a third-party copy of the detailed notice; do not publish as primary verified until official copy recovered.
+- Historical WB Staff Selection Commission has no distinct authority row in current authorities.json. Do not reuse westbengalssc.com / wbsschelpdesk.com; those identify the separate Central School Service Commission.
+- Other F03/F07 issues and all B2G-1 acceptance gates remain open. No canonical changes or runtime tests. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 92 — F07 first-party source recheck (2026-12-01)
 
 - PSC migration: official 01-02-2024 notice supports one PSC authority identity; legacy wbpsc.gov.in is host history, not a second Commission.
