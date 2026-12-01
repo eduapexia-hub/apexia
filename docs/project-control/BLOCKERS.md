@@ -1,3 +1,11 @@
+## Sessions 171–173 — source generation and coverage blockers (2026-12-02)
+
+- Clean-checkout generation remains NOT REPRODUCIBLE: untracked external query helper and absent NUMBERS generator.
+- Atomicity remains NOT PROVEN: multiple source reads have no demonstrable shared transaction; relations and NUMBERS timestamps differ.
+- The 90 DB-labelled metric queries are inventoried, not re-executed. 20 watch_config metrics have no committed source rows; authority/post/exam snapshots omit query-relevant fields; departments/post_department are withheld.
+- Historical and file-derived NUMBERS metrics retain provenance gaps.
+- Session 173's private bundle is design-only and not owner-approved. Session 174 validates synthetic bundle mechanics only; it does not reduce any live source-data blocker.
+
 ## Session 174 — fixture validator added; substantive data blockers unchanged (2026-12-02)
 
 Fixture-only private source-bundle validator and synthetic suite are implemented; local result 22/22 PASS. This proves only offline validator mechanics. The schema fingerprint and repeatable-read/read-only/single-transaction metadata in fixtures are synthetic declarations, not observed database facts.
