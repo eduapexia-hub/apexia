@@ -254,6 +254,10 @@ const posts = readJson("public/data/jobs/posts.json");
 const registers = readJson("public/data/jobs/registers.json");
 const relations = readJson("public/data/jobs/relations.json");
 const notices = readJson("public/data/jobs/notices.json");
+const historicalExamSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/exams.json");
+const historicalRegisterSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/registers_m1.json");
+const postProvenanceCsv = csvParse(readText("docs/w2/post_provenance.csv"));
+const untracedPostsCsv = csvParse(readText("docs/w2/untraced_posts.csv"));
 if (notices.length !== relations.notices.length) fail(`notices: public projection has ${notices.length} rows; internal source has ${relations.notices.length}`);
 for (const [i, notice] of notices.entries()) {
   for (const field of ["start_date", "end_date"]) if (!validDate(notice[field])) fail(`notices: public row ${i + 1} has invalid ${field}: ${notice[field]}`);
@@ -336,12 +340,72 @@ if (expectedVacanciesCsv === committedVacanciesCsv) {
   fail("vacancies.csv: committed file differs from pure feeds projection of relations.json and authorities.json");
 }
 
-// Missing provenance and unresolved denominators are explicit warnings, never silently promoted to PASS.
+// Historical corpus lineage is checked separately from first-party source verification.
+const normalizeName = (value) => String(value ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const historicalExams = historicalExamSource.exams ?? [];
+const historicalExamByName = new Map(historicalExams.map((row) => [normalizeName(row.name), row]));
+const examLineageRows = exams.map((row) => historicalExamByName.get(normalizeName(row.name)));
+const examSourceRefs = examLineageRows.reduce((n, row) => n + (row?.sourceRows?.length ?? 0), 0);
+const examLineageComplete = exams.length === historicalExams.length &&
+  examLineageRows.every((row) => row && Array.isArray(row.sourceRows) && row.sourceRows.length > 0) &&
+  (historicalExamSource.unmappedRows ?? []).length === 0;
+if (examLineageComplete) {
+  ok(`exam corpus lineage: ${exams.length}/${exams.length} names map to ${examSourceRefs} historical source-row references; internal discovery evidence only`);
+} else {
+  fail(`exam corpus lineage: incomplete historical source-row mapping (${examLineageRows.filter(Boolean).length}/${exams.length} names matched)`);
+}
+
+const provenanceHeader = postProvenanceCsv[0] ?? [];
+const provenanceRows = postProvenanceCsv.slice(1).filter((row) => row.length && row.some((value) => value !== ""));
+const untracedHeader = untracedPostsCsv[0] ?? [];
+const untracedRows = untracedPostsCsv.slice(1).filter((row) => row.length && row.some((value) => value !== ""));
+const provenanceIndex = Object.fromEntries(provenanceHeader.map((field, i) => [field, i]));
+const untracedIndex = Object.fromEntries(untracedHeader.map((field, i) => [field, i]));
+const provenanceBySlug = new Map(provenanceRows.map((row) => [row[provenanceIndex.post_slug], row]));
+const provenanceStates = provenanceRows.reduce((counts, row) => {
+  const state = row[provenanceIndex.provenance_state] || "UNTRACED";
+  counts[state] = (counts[state] ?? 0) + 1;
+  return counts;
+}, {});
+const ledgerUntraced = new Set(untracedRows.map((row) => row[untracedIndex.post_slug]));
+const provenanceSetMatches = provenanceRows.length === posts.length &&
+  provenanceBySlug.size === posts.length &&
+  posts.every((row) => provenanceBySlug.has(row.slug)) &&
+  provenanceRows.every((row) => postIds.has(row[provenanceIndex.post_slug])) &&
+  provenanceStates.TRACED === 321 && provenanceStates.UNTRACED === 27 &&
+  ledgerUntraced.size === 27 &&
+  [...ledgerUntraced].every((slug) => provenanceBySlug.get(slug)?.[provenanceIndex.provenance_state] === "UNTRACED");
+if (provenanceSetMatches) {
+  ok(`post corpus lineage: ${provenanceStates.TRACED}/${posts.length} internally traced; ${provenanceStates.UNTRACED} remain explicitly untraced`);
+} else {
+  fail(`post corpus lineage: provenance ledger does not reconcile to the ${posts.length}-row public post population`);
+}
+
+// WB-DA's "named" is the original eight-name source subset, not the full member count.
+// The current 21-member list contains 13 research-added identities; missing evidence URLs remain a warning.
+const wbda = registers.find((row) => row.key === "WB-DA");
+const originalWbdaNames = historicalRegisterSource.registers?.["WB-DA"]?.members ?? [];
+const authorityBySlug = new Map(authorities.map((row) => [row.slug, row]));
+const currentWbdaNames = (wbda?.members ?? []).map((slug) => authorityBySlug.get(slug)?.name).filter(Boolean);
+const originalWbdaNamesMatch = originalWbdaNames.length === (wbda?.named ?? -1) &&
+  originalWbdaNames.every((name) => currentWbdaNames.includes(name));
+const wbdaAdded = (relations.research_added_evidence ?? []).filter((row) => (wbda?.members ?? []).includes(row.slug));
+const wbdaAddedMissingEvidence = wbdaAdded.filter((row) => !row.evidence_url).length;
+const wbdaSemanticsReconciled = Boolean(wbda) && wbda.total === 21 && wbda.named === 8 &&
+  (wbda.members ?? []).length === 21 && originalWbdaNamesMatch && wbdaAdded.length === 13;
+if (wbdaSemanticsReconciled) {
+  ok("WB-DA denominator semantics: named=8 matches the original eight-name source subset; total=21 and members=21");
+  if (wbdaAddedMissingEvidence) warn(`register provenance: ${wbdaAddedMissingEvidence}/${wbdaAdded.length} research-added WB-DA members have no evidence_url; additions remain unverified`);
+} else {
+  warn(`register denominator: WB-DA total=${wbda?.total}, named=${wbda?.named}, members=${(wbda?.members ?? []).length}; source semantics not fully reconciled`);
+}
+
+// Missing primary-source URLs remain explicit warnings even where historical internal corpus traces exist.
 const missingExamSources = exams.filter((r) => !r.source_url).length;
 const missingPostSources = posts.filter((r) => !r.source_url).length;
-if (missingExamSources) warn(`provenance: ${missingExamSources}/${exams.length} exams have no source_url; remain unverified`);
-if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no source_url; remain unverified`);
-for (const r of registers) if (typeof r.total === "number" && typeof r.named === "number" && r.total !== r.named) {
+if (missingExamSources) warn(`provenance: ${missingExamSources}/${exams.length} exams have no first-party source_url; historical corpus mapping is not official verification`);
+if (missingPostSources) warn(`provenance: ${missingPostSources}/${posts.length} posts have no first-party source_url; 321 have internal corpus traces and 27 remain untraced`);
+for (const r of registers) if (r.key !== "WB-DA" && typeof r.total === "number" && typeof r.named === "number" && r.total !== r.named) {
   warn(`register denominator: ${r.key} total=${r.total}, named=${r.named}, members=${(r.members ?? []).length}; semantics unresolved`);
 }
 if (relations.vacancy.every((v) => !(v.posts ?? []).length) && relations.vacancy_post.length === 0) {
