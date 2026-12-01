@@ -1,3 +1,9 @@
+## Senior Session 89 — B2G-1 official notice and MVI source follow-up (2026-12-01)
+
+Recovered the original Purulia Memo CMOH/Samiti/990 PDF from the official West Bengal Health & Family Welfare Department file host. It confirms 05-11-2026–19-11-2026 applications and 18-11-2026 registration deadline; it also contains a BHMS eligibility vs BAMS selection-score wording inconsistency. The official Purulia district index lists a separate corrigendum attachment and retains the same dates, but the actual corrigendum PDF was not retrieved. Memo 1018 and BAMS→BHMS correction remain secondary-only leads. F16 stays PARTIALLY RESOLVED / OPEN; no canonical state change.
+
+Further official PSC search confirms MVI Technical 18/2024 vs Non-Technical 17/2024 distinction but did not recover the detailed Technical scheme/ad. F03 remains HIGH / OPEN. PR #15 independently rechecked OPEN / DRAFT / UNMERGED at unchanged base/head. No runtime checks rerun. Docs-only continuity update; no canonical data, application code, database, Supabase, deployment, Actions, billing or merge changes. Report: session-reports/SESSION-2026-12-01-89-senior-B2G-1-official-notice-and-MVI-followup.md.
+
 ## Senior Session 88 — B2G-1 F16 disposition and F03 source follow-up (2026-12-01)
 
 Read ApexJobMasterGPT.md and current project-control/archive records. F16 read-only review: official Purulia recruitment listing indexes Memo CMOH/Samiti/990 with 05-11-2026 to 19-11-2026 and a separate Corrigendum Order; Memo 1039 has its own 19-11-2026 to 03-12-2026 cycle. Dataset exported 2026-11-22 still stores Memo 990 public_state=closing-soon despite end_date=2026-11-19. Generated UI derives state from build date and ignores stored public_state; notices.csv exposes it. Narrow closed-state correction proposal documented, not applied pending original corrigendum inspection and explicit canonical-data approval. F16 PARTIALLY RESOLVED / OPEN.
