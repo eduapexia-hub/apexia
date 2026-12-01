@@ -69,3 +69,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md](SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md) | Senior — Panchayat, co-operative and municipal audit | Documents DLSC/post-specific Panchayat recruitment, statutory co-operative pathways and WBMSC Mazdoor 2020 scheme/syllabus gap. No canonical changes. |
+
+
+## New report — 2026-12-01 (Session 108)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md](SESSION-2026-12-01-108-senior-B2G-1-Fire-Operator-scheme-verification.md) | Senior — Fire Operator 2018 scheme | PSC-hosted written syllabus recovered; marks, topic scope, PMT/endurance and merit split verified. Evidence proposal only. |
