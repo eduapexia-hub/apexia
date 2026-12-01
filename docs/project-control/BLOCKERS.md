@@ -1,3 +1,10 @@
+## Session 118 — WBMSC F03/F07 blockers
+
+- First-party Ad 09/2025 (NKDA): 11 post categories; written MCQ + Personality Test; marks/duration/subjects not given; syllabus expressly deferred. Do not assign generic GK/English/Arithmetic.
+- First-party Ad 12/2025 (Changrabandha Development Authority): written OMR 200 (100×2, −1 wrong, 90m) + Personality Test 40; post-specific syllabi differ for AE Civil, SAE Civil and Draftsman. Not automatically within KMC/municipal SAE scope.
+- Draft Ad 14/2025 KMC AE Mechanical is marked DRAFT and undated; not accepted as final recruitment scheme.
+- `wbmsc-services` is a catch-all record, not a universal WBMSC exam/syllabus. Split by employer/advertisement/post/cycle after contract and consumer review. F07 role candidates: NKDA/Changrabandha employer, WBMSC conducts, ApplyThruNet portal, UDMA requisition context. No canonical changes.
+
 ## Session 117 — municipal F03/F07 blockers
 
 - WBMSC Ad 04/2025 official notification and addendum direct download endpoints identified, but browser retrieval failed (cache miss); WBMSC root returned HTTP 406. One-page issuer-authored mirror contains only identity/vacancy/eligibility/duties, not selection scheme or syllabus. Scheme remains unresolved; conflicting secondary closing dates/stage summaries are not accepted as proof.
