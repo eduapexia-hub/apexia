@@ -607,3 +607,8 @@ WBHRB current first-party site is `wbhealthprotal.org`, self-labelled “Only Of
 ## Session 129 — F07 WBBPE domain checkpoint (2026-12-01)
 
 Official WBBPE migration notice replaces `wbbpe.org` and `wbbprimaryeducation.org` with `wbbpe.wb.gov.in`; differently spelled `wbbeprimary.org` is not named and lacks first-party link/redirect evidence. Keep unverified, no fraud conclusion. Official WBBPE 19-01-2026 notice identifies `wbbpeonline.com/dashboard` as call-letter portal for separate Primary Teacher Recruitment 2025, not TET 2022. Evidence: `docs/b2g/B2G-1_F07_WBBPE_DOMAIN_AND_PORTAL_SCOPE_SESSION129_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Session 130 — F07 WBMSC employer/cycle boundary checkpoint (2026-12-01)
+
+UDMA Order 127(Law), 03-03-2025, confirms WBMSC's statutory recruitment remit for covered ULB/Development Authority establishments and separate requisition paths via DLB or UDMA. Ads 09/2025 (NKDA), 12/2025 (Changrabandha DA) and 02/2026 (13 DAs) demonstrate that WBMSC is the Commission-level recruiter while the named ULB/DA is employer; schemes remain advertisement/post-specific. The order says examinations are held “where necessary,” not that every cycle has a written test. wbmsc.gov.in identifies WBMSCL, a different medical-services company; do not alias it to WBMSC (mscwb.org). Ad 09 copy is mirror-hosted; Ads 12/02 copies are portal-hosted; first-party mscwb.org source recovery remains open. Evidence: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`. No canonical changes/tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
