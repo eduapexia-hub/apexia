@@ -118,3 +118,13 @@ Assessment:
 6. Extend semantic validation to detect known cycle/content mismatches after the approved patch.
 
 This is a targeted review of PSC-linked records only; the remaining PSC and non-PSC exam records still require source verification. No canonical exam, authority, relation or CSV data was edited.
+
+
+## Session 88 addendum — MVI Technical primary-source confirmation (2026-12-01)
+
+New official PSC evidence strengthens the existing MVI cycle-split finding:
+
+- Indicative Advertisement 18/2024, dated 31-12-2024, explicitly invites direct recruitment to **Motor Vehicle Inspector (Technical)** in the Transport Department: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement.
+- The official PSC 2025 recruitment calendar separately lists MVI (Non-Technical), Advt. 17/2024, and MVI (Technical), Advt. 18/2024, with distinct screening dates: https://www.psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement.
+
+This confirms two separate cycles/post tracks; it does not establish the detailed MVI Technical eligibility/scheme. No canonical exam record was changed. F03 remains HIGH / OPEN.
