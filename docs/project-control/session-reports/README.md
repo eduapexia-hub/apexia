@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 140)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-140-senior-B2G-1-owner-run-freshness-runtime-validation.md](SESSION-2026-12-01-140-senior-B2G-1-owner-run-freshness-runtime-validation.md) | Sole Senior — owner-run exact-SHA freshness runtime validation | Isolated Termux archive checkout; four blob hashes exact, four Node syntax checks pass, focused freshness regression PASS; original checkout preserved. Closes freshness runtime evidence gap only; B2G-1 remains unsealed. |
+
 ## New report — 2026-12-01 (Session 139)
 | Report | Agent / task | Summary |
 |---|---|---|
