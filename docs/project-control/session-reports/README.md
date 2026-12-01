@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 84)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-84-senior-B2G-1-legacy-register-csv-serializer.md](SESSION-2026-12-01-84-senior-B2G-1-legacy-register-csv-serializer.md) | Senior — B2G-1 legacy register CSV serializer correction | Reproduced legacy Python JSON spacing in the exporter; validator enforces exact cell serialization with a spaced-array regression assertion. Code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`; Termux checks pending. B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 83)
 
 | Report | Agent / task | Summary |
