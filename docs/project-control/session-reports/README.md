@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 79)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-79-senior-B2G-1-corrected-validator-runtime-pass.md](SESSION-2026-12-01-79-senior-B2G-1-corrected-validator-runtime-pass.md) | Senior — B2G-1 corrected validator runtime pass | Owner-run Termux fixtures PASS and corrected full validator PASS (14 checks, 4 warnings, 0 failures; exit 0). Six CSV checks pass; provenance, register denominator, vacancy-post and other findings remain open. B2G-1 NOT ACCEPTED. |
+
 ## New report — 2026-12-01 (Session 78)
 
 | Report | Agent / task | Summary |
