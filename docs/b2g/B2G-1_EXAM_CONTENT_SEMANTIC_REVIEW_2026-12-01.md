@@ -1,3 +1,17 @@
+## Senior Session 93 addendum — KPS authority succession and primary evidence (2026-12-01)
+
+The previous KPS limitation is superseded. Three primary records were opened and inspected:
+
+1. **West Bengal Act XXIII of 2017**, The West Bengal Staff Selection Commission (Repealing) Act, 2017, Kolkata Gazette dated 16-06-2017. Section 3 transfers all selection/appointment processes undertaken or initiated by WBSSC to PSC West Bengal and directs PSC to execute the remaining process. Notification No. 1125-PAR(Genl)/G8P-33/2014 in the same Gazette sets commencement as 01-09-2017. https://wbpar.gov.in/writereaddata/WB%20SC-247_b.pdf
+2. **WBAT O.A. 536/2018**, judgment dated 07-09-2018. Lines 92–110 identify Advertisement 04/WBSSC/2016 and its 150-mark written structure (120-mark MCQ + 30-mark English précis); lines 119–127 identify the 18-12-2016 written examination and PSC taking charge; lines 188–190 record that SSC had evaluated the answer scripts earlier. https://www.wbat.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf
+3. **PSC final result No. A-131-P.S.C.(A), 06-10-2018** explicitly states KPS Recruitment Examination 2016 was conducted by erstwhile WBSSC and finalized by WBPSC. https://pscwbapplication.in/pdf18/RECOMMENDED-CANDIDATES-RESULTS-OF-KRISHI-PRAYUKTI-SAHAYAK-RECTT-EXAM16.pdf
+
+**F07 disposition:** KPS historical authority identity, statutory handoff and PSC finalization evidence are RESOLVED. Candidate model: distinct historical West Bengal Staff Selection Commission entity, WBSSC recruiting/conducting roles for KPS 2016, PSC successor_finalising_authority; remove duplicate wbpsc.gov.in edge. No current authorities.json entity for the repealed Staff Selection Commission exists. Do not reuse wbsschelpdesk.com or westbengalssc.org: those refer to the distinct Central School Service Commission.
+
+**F03 qualification:** cycle and written structure are primary-source supported. A third-party reproduction of the original detailed advertisement gives the 40/40/40 Part I subject split and 15-mark interview after document verification, but the detailed advertisement was not recovered from a first-party host. Treat that subject breakdown and document-verification stage as secondary corroboration only. Agriculture Science subject variant and Agricultural Assistant post alias remain unsupported by primary records inspected.
+
+Exact proposed KPS edge diff and candidate authority identity are recorded in B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md. No canonical data changed; no runtime test was run. KPS does not close all F03/F07 work.
+
 ## Session 90 addendum — official PSC source rechecks
 
 Further official PSC retrieval confirms:
