@@ -125,16 +125,18 @@ for (const [url] of entries) {
 
     // The shadow/clock/facing legacy lesson received an exact, source-backed
     // editorial revision in a40c442aff80212d8ad201287d76ebd37ac5ca9d.
-    // Preserve strict parity by normalizing only its one archived sentence;
-    // fail closed if the preserved baseline is missing or duplicated.
+    // reasoningUniverse's universeLesson() intentionally renders its hook in
+    // BOTH inShort and the first "The Hook" section. Therefore the archived
+    // main must contain exactly two copies; normalize both, not one. The
+    // subsequent strict full-main equality verifies both generated positions.
     const documentedShadowFacingEdit = [
       "Morning shadows fall west, evening east — free marks if the compass is already in your head.",
       "If the horizontal light-source direction is stated, the shadow points in the opposite direction under the idealised model.",
     ];
     if (url === "/learn/reasoning/rx-blood-direction/shadow-clock-facing-puzzles-r4.html") {
       const occurrences = comparableArchivedMain.split(documentedShadowFacingEdit[0]).length - 1;
-      if (occurrences !== 1) throw new Error("Expected exactly one archived occurrence of the source-backed shadow/facing revision on " + url + "; found " + occurrences + ".");
-      comparableArchivedMain = comparableArchivedMain.replace(documentedShadowFacingEdit[0], documentedShadowFacingEdit[1]);
+      if (occurrences !== 2) throw new Error("Expected exactly two archived occurrences (inShort + Hook section) of the source-backed shadow/facing revision on " + url + "; found " + occurrences + ".");
+      comparableArchivedMain = comparableArchivedMain.split(documentedShadowFacingEdit[0]).join(documentedShadowFacingEdit[1]);
     }
 
     // The subject index has one known additive lesson absent from the archive.
