@@ -1,3 +1,7 @@
+## Session 180 — fixture-only hardening runtime validation (2026-12-02)
+
+Owner supplied exact-head Termux evidence at `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0`: both Node syntax checks PASS; `npm run test:b2g1-source-bundle` **26/26 PASS**, including rejection of `captured` status even after recomputing snapshot ID; final worktree clean and aligned with origin. This closes Session 179 runtime validation for synthetic local mechanics only. No live DB/capture, production schema, atomicity, source authenticity, full reproducibility, Cloudflare, CI or B2G-1 acceptance is proven. See Session 180 report.
+
 ## Session 179 — fixture-only status hardening (2026-12-02)
 
 Starting HEAD `383b65dc43225954ecbf3782aa02ca7763eaed7c`; code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 OPEN / DRAFT / UNMERGED.
