@@ -1,3 +1,7 @@
+## Senior Session 83 — original special-education source and pinned validation (2026-12-01)
+
+Recovered original WBSSC Memo 1702/7002/CSSC/ESTT/2025 (09-09-2025) for Special Education Teachers in Upper Primary/Secondary/Higher Secondary (Classes V-X or V-XII); WBBPE has a separate primary-school special-education stream. Generic post slug remains REVIEW_REQUIRED pending split/identity decision. External ledger: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six/27 no-source (co-op roles); 321/348 internal traces and 0/348 public source_url unchanged. Session83 Termux overlay pinned to `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`; owner run pending. Post source_url, exam content and authority-role proposals prepared, none applied. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
+
 ## Senior Session 82 — B2G-1 special-education source adjudication (2026-12-01)
 
 Official sources establish separate WBBPE primary-school and WBCSSC 1st SLST 2025 special-education recruitment streams. The original WBCSSC 09-09-2025 notice remains to be retrieved for exact level mapping. The generic special-education post remains UNVERIFIED; triage updated, no canonical data changed. B2G-1 remains IN PROGRESS / NOT ACCEPTED; B2G-2 blocked. Enhanced validator and static exporter owner-run checks remain pending. Report: `session-reports/SESSION-2026-12-01-82-senior-B2G-1-special-education-source-adjudication.md`.
