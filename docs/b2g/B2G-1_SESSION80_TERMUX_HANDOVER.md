@@ -34,7 +34,8 @@ mkdir -p "$ROOT/app/jobs/_gen" "$ROOT/docs/b2g/evidence" || exit 1
 
 fetch_file "$BASE/app/jobs/_gen/static-csv.mjs" "$ROOT/app/jobs/_gen/static-csv.mjs" || exit 1
 fetch_file "$BASE/app/jobs/_tests/assert-b2g1-data-foundation.mjs" "$ROOT/app/jobs/_tests/assert-b2g1-data-foundation.mjs" || exit 1
-fetch_file "$BASE/docs/b2g/evidence/wbda-udma-source-2026-12-01.json" "$ROOT/docs/b2g/evidence/wbda-udma-source-2026-12-01.json" || exit 1\nfetch_file "$BASE/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" "$ROOT/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" || exit 1
+fetch_file "$BASE/docs/b2g/evidence/wbda-udma-source-2026-12-01.json" "$ROOT/docs/b2g/evidence/wbda-udma-source-2026-12-01.json" || exit 1
+fetch_file "$BASE/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" "$ROOT/docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv" || exit 1
 
 cd "$ROOT" || exit 1
 
@@ -58,7 +59,7 @@ printf 'FULL_VALIDATOR_EXIT_CODE=%s\n' "$?"
 
 - `static-csv.mjs --check` is read-only. Do not add `--write` or `--confirm-static-csv-overwrite`.
 - The validator is offline/read-only. It reads the snapshot and historical evidence only.
-- Only the three listed code/evidence files are overlaid into the local extracted snapshot. The JSON/CSV datasets are not edited.
+- Only the four listed code/evidence files are overlaid into the local extracted snapshot. The JSON/CSV datasets are not edited.
 - This does not commit anything to GitHub. The repository branch already contains the committed source files.
 - The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 80's enhanced version requires this new run.
 
