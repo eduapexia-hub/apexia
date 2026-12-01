@@ -1,3 +1,16 @@
+## Session 167 — current canonical data and provenance recheck (2026-12-02)
+
+- **Read-only exact-head audit:** PASS as an inspection only at `83b12ee77b2e6be957282a993c81984a500bfe47`; no Node validator, CSV parity, build or rollback test was run.
+- **Counts:** authorities 268; exams 35; posts 348; vacancies 7; notices 7.
+- **OPEN:** 0/35 exam family sources; 12/348 post sources (336 null); post lineage 321 traced / 27 untraced; external-source ledger for untraced posts 12 verified / 8 review-required / 1 candidate-only / 6 no external row.
+- **OPEN:** 59 legacy exam-authority associations remain compatibility-only; zero cycle rows and zero verified cycle-authority roles.
+- **OPEN:** 7 vacancies / 0 vacancy_post; 50 departments and 238 post_department DB counts remain withheld from public arrays.
+- **WB-DA:** 13/13 research-added evidence_url pointers are populated; source qualification still limits the claim to identity/listing, not statewide denominator/current operation. One separate null URL remains in the broader 14-row research-evidence map (ceowestbengal-wb-gov-in).
+- **F03:** Session 136 bounded disposition exists for all six PSC-linked records; five have correction proposals, MVI Technical 18/2024 remains null-preserving. Canonical rows unchanged; semantic gate not accepted. Validator wording should be corrected only with exact test evidence, not by suppressing warning.
+- **Snapshot / recovery:** relations exported 2026-11-22 vs NUMBERS generated 2026-11-21; no shared atomic manifest. Rollback/recovery rehearsal not tested. External consumers unknown.
+- **Cloudflare/export gate:** PASS per Session 166 exact-SHA log; not production and not overall milestone acceptance.
+- **Overall:** B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED.
+
 ## Session 166 — exact-head Cloudflare/export gate PASS (2026-12-02)
 
 - **Exact SHA verified:** Cloudflare cloned `80208e30ccf74d3ba0f9bd66ac5bf0eacf9da19a`.
