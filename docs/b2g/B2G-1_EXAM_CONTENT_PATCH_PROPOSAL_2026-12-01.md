@@ -97,3 +97,12 @@ Evidence-backed refinements only; proposal not applied. No canonical JSON/CSV or
 | `municipal-mazdoor` | Split 2020 and 2025 cycles. 2020 Advt. 11/2020 says written + Personality Test, then qualifying field test; syllabus to follow later, so no subject list verified. 2025 Advt. 04/2025 original scheme not yet recovered. |
 
 Sources and retrieval qualifications: `docs/project-control/session-reports/SESSION-2026-12-01-107-senior-B2G-1-Panchayat-Cooperative-and-Municipal-cycle-audit.md`. No canonical changes. Requires cycle-aware contract, stable alias/consumer review and exact owner approval before application.
+
+
+## Session 108 — Fire Operator 15/2018 detailed scheme
+
+| Current row | Evidence-led proposal (NOT APPLIED) |
+|---|---|
+| `fire-operator` | Cycle 15/2018: written 80 MCQs/1h (English 20, GS 40, Arithmetic 20; Madhyamik standard); qualifying PMT then endurance test (four of six events), then Personality Test. Merit allocation is written 80 + desirable qualifications 10 + PT 10. Desirable qualification components are experience 5, specified ITI 3, swimming 2; they are not a separate examination stage. Detailed topic syllabus is recorded in Session 108 report. |
+
+Sources: official PSC-hosted scheme `https://pscwbapplication.in/pdf18/SCHEME%26SYL-WRITTEN-EXAM-FIRE-OPERATOR.pdf`; official recommendation result `https://www.psc.wb.gov.in/Download?param1=20210903165235_Fire.pdf&param2=advertisement`; archive-hosted copy of original Advt. 15/2018 noted with provenance qualification. No canonical changes; owner approval and cycle-aware contract remain prerequisites.
