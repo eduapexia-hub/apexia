@@ -1,3 +1,13 @@
+## Session 81 — remaining B2G-1 acceptance blockers (2026-12-01)
+
+- F03 HIGH: six PSC exam cycle/content rows require source-backed corrections; full 35-exam audit still open.
+- F07 HIGH: all 59 exam_authority edges use conducting; coop-bank→MSCWB and KPS WBSSC→PSC succession require cycle-level role correction; GP/PS, power and High Court portal issues remain.
+- Post provenance: 16 external source records (12 exact VERIFIED, four REVIEW_REQUIRED); 11/27 internal-untraced rows have no external source record; all 348 public source_url fields null.
+- F04/F10: department context conflicts and hidden 238-row post_department population remain unreconciled; departments withheld.
+- F05: 12 candidate vacancy_post edges and seven candidate new post identities not applied; two source attachments unreadable.
+- F16: stale notice public_state semantics unresolved.
+- F15 and enhanced validator/static exporter require owner-run Termux checks; contract, compatibility, trust and rollback gates remain.
+
 ## Session 80 addendum — external post-source count update (2026-12-01)
 
 Sixteen of 27 historical internal-untraced posts now have separate official external source records (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1); 11/27 remain without external evidence. The internal trace classification and 348 null public source_url values are unchanged. Owner-run enhanced validator remains pending.
