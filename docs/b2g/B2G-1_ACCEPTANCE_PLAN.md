@@ -100,3 +100,8 @@ First-party WBPRB/WB Police evidence now establishes that WBP Constables 2024 an
 ## Session 102 — SLST and SET cycle evidence (2026-12-01)
 
 First-party WBSSC 2025 Rules/FAQ establish the 2nd SLST (AT) 2025 selection structure and distinguish Upper Primary from IX-X/XI-XII routes. WBCSC 27th SET (Advt. 27/SET, 2025) confirms SET is an Assistant Professor eligibility test with two objective papers, not a direct recruitment exam. These findings add to F03 evidence but do not close full 35-exam coverage or authorize canonical edits. See Session 102 report.
+
+
+## Session 103 — ICDS and MVI cycle evidence (2026-12-01)
+
+ICDS Supervisor 2019 has separate direct recruitment Advt. 8/2019 and AWW/CW promotion-selection routes, with different written-stage structures; MVI Non-Technical and Technical advertisements/schemes must remain distinct. Technical 18/2024 scheme is not verified by the currently inspected PSC syllabus index. These are evidence subtask updates only; cycle-aware modelling, full 35-exam coverage and owner-approved canonical diffs remain open. See Session 103 report.
