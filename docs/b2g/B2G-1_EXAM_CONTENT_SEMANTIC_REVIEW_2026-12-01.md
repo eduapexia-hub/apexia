@@ -1,5 +1,16 @@
 
 
+## Senior Session 114 — WBSSC Group C / Group D non-teaching rules (2026-12-01)
+
+### 3rd RLST (Non-Teaching) 2016 — Advt. 01/NT/2016
+Clerk and Group-D recruitment in recognised non-government aided/sponsored/Junior High/Secondary/Higher Secondary schools (except Hill Region). Clerk: MCQ written 60 marks (1h, 1 mark/question, no negative) + academic qualification 10 + personality 5 + computer typing/computer proficiency 25 = 100. Group D: MCQ written 45 (1h, 1 mark/question, no negative) + personality 5 = 50. 2016 notice says syllabuses were published on WBSSC site, but the actual syllabus document was not recovered; canonical subjects remain unverified. Notice lists Group D Peon, Laboratory Attendant, Night Guard, Matron, Helper; 2016 amendment also refers to Cook. Third-party copies: https://www.adda247.com/jobs/wp-content/uploads/sites/7/2021/06/19101126/Notification-NTRLST-2016_final_revised.pdf ; Gazette amendment 727-SE(S) 02-06-2016 https://www.wbsschelpdesk.com/info/downloads/rulesNT/NT_Rules_Amendments.pdf. Supreme Court judgment 2025 INSC 437 corroborates 2016 Group C/Group D selection and historical post counts: https://www.sci.gov.in/sci-get-pdf/?diary_no=188222024&from=latest_judgements_order&order_date=2025-04-03&type=j.
+
+### New Non-Teaching Staff Rules 2025
+Gazette Notification 1127-SL/5S/241/2025 dated 04-08-2025 supersedes prior rules/orders/directions. Schedule II: Clerk = OMR written 60 + academic 10 + similar experience 5 + oral interview 10 + typing/computer proficiency 15 = 100; Group D = OMR written 40 + similar experience 5 + oral interview 5 = 50. The Rules leave subject syllabus and duration to the Central Commission; do not infer the 2016 subject list or cycle scheme. Third-party-hosted Gazette copy: https://govtexamupdate.com/wp-content/uploads/2025/08/WBSSC-Group-C-and-D-Official-Gazette-2025-PDF.pdf. First-party Gazette URL not recovered.
+
+Current `wssc-group-cd` generic stage/subject/post coverage is not cycle-accurate: it omits Clerk academic/typing/computer scoring and does not distinguish the 2016 scheme from 2025 rules. Group D post taxonomy needs review. No canonical changes/runtime tests.
+
+
 ## Senior Session 113 — High Court / district judiciary LDA cycle separation (2026-12-01)
 
 ### High Court at Calcutta LDA 2024 — first-party evidence
