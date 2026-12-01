@@ -718,3 +718,11 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Evidence note: `docs/b2g/B2G-1_F07_COOPERATIVE_AUTHORITY_SCOPE_SESSION123_2026-12-01.md`.
 - Session report: `docs/project-control/session-reports/SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md`.
 - Qualification: statutory scope only; no exact employer/cycle notice binding; no universal WEBCSC mapping; no canonical mutation or runtime validation.
+
+## Session 124 — Panchayat DLSC authority framework
+
+- P&RD Order 5198-PN/O/III/2E-12/2012, 28-08-2023: https://prd.wb.gov.in/services/resources/orders/5198_0002_638290708229250744.pdf — district DLSCs for three-tier Panchayat recruitment; direct PDF open timed out, official indexed text inspected.
+- P&RD Notification I/488949/2024-PRD-30011/85/2023-PRI, 27-02-2024: https://pnrdblob.blob.core.windows.net/public/PNRD_HRMS_PROD/BULLETINBOARD_IMG/f71af53b-09f1-4906-b5c8-357c96565feb-Order%20Copy.pdf — directs DLSCs to recruit 6,652 identified Panchayat vacancies.
+- Purulia District Government Panchayat & RD page: https://purulia.gov.in/panchayat-and-rd/ — DPRO supervises appointment matters and is DLSC Member Secretary.
+- Evidence note: `docs/b2g/B2G-1_F07_PANCHAYAT_DLSC_AUTHORITY_SCOPE_SESSION124_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-124-senior-B2G-1-F07-Panchayat-DLSC-authority-audit.md`.
+- Qualification: framework evidence, not exact cycle/notice mapping; no canonical mutation or runtime validation.
