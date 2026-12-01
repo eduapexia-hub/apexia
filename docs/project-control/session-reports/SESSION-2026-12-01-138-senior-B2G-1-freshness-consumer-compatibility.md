@@ -71,3 +71,16 @@ No wording patch is applied in this session. This is a UI trust/freshness semant
 
 ## Non-actions
 No canonical JSON/CSV, app code, generated artifacts, database/Supabase, production, secrets, billing, Actions, deployment, PR review/merge or branch changes beyond this documentation report and project controls.
+
+
+## 6. Snapshot pairing / trust boundary refinement
+
+The two inputs do not currently carry a shared snapshot identifier or manifest:
+- Relations and notice/vacancy data: exported 2026-11-22.
+- NUMBERS count snapshot: generated 2026-11-21T06:45:56Z; its metadata says database=`unknown`.
+
+The build checks the committed values/counts against each other, which is useful consistency evidence, but the repository does not prove that both files came from one atomic database snapshot or the same export transaction. A date-only display for relations must not imply that the count snapshot has the same timestamp. A future export bundle should include one manifest with source database identity (non-secret), transaction/snapshot ID where available, per-file generation time, row counts and hashes; do not inject this into canonical records without owner-approved contract changes.
+
+Trust wording is conservative in the current generated About page: “Official” is explicitly the corpus's declaration, and the page says Apexia has not checked each site for accuracy. This helps avoid a false verification badge. Keep that limitation visible while 35 exams and 348 posts lack first-party source_url values.
+
+Additional code observation: `build.mjs` imports `FRESHNESS` but does not use it; `FRESHNESS.listed` and `FRESHNESS.watched_live` are not consumed by the current composite helpers. This is non-functional dead configuration, not evidence of live monitoring.
