@@ -5,7 +5,7 @@
 - Snapshot atomicity/provenance remains OPEN: relations exported 2026-11-22; NUMBERS generated 2026-11-21; no shared manifest or reproducible in-repository complete snapshot generator established.
 - External/third-party consumers remain UNKNOWN. Internal JSON/HTML/search/CSV/RSS/sitemap consumers are mapped in Session 153.
 - `build.mjs` deletes/recreates `public/jobs/`; the committed `.gitignore` does not ignore the whole tree. Use only a disposable/clean checkout for build validation.
-- Current-head Cloudflare preview success, independent review and owner acceptance remain OPEN. Available bot comments refer to older commits, not the current candidate.
+- Current-head Cloudflare preview success, independent review and owner acceptance remain OPEN. After the Session 153 project-control sync, Cloudflare bot reported a preview build IN PROGRESS for branch HEAD `a013e7e6384bde3c9460b28c7fd7d7b72241574c`; no successful result is recorded.
 - Six Session 151 data warnings remain substantive and unwaived; 238 post_department relationships remain withheld; vacancy_post remains 0.
 
 No source, relationship, vacancy, department or denominator invention; no waiver; no production/database write, deployment, Actions run or merge.
