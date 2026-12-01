@@ -542,3 +542,11 @@ G-11 is DEFERRED / OPEN / NOT SEALED at owner direction because the available Po
 - **F03 remains HIGH / OPEN:** this closes only the PDF retrieval gap for the 2024 Miscellaneous cycle; full 35-exam first-party source coverage and cycle-normalisation remain open. Do not patch the undated umbrella row.
 - **F16 remains MEDIUM / OPEN:** official Purulia Memo 990 corrigendum URL is known but the official PDF still times out. Memo 1018/BAMS→BHMS is secondary-only; no canonical change.
 - No canonical mutations or runtime tests in Session 95.
+
+
+## Session 96 — Purulia F16 corrigendum primary evidence closed
+
+- **RESOLVED (bounded):** owner-uploaded official five-page PDF inspected. Page 1 is Memo CMOH/Samiti/1018 dated 06.11.2026; pages 2–5 are original Memo 990 dated 02.11.2026. It directs BAMS→BHMS under Mode of Selection for Ayush Doctor Sl. Nos. 2 (Mobile Medical Unit — Tribal Dominated Population) and 5 (Lymphatic Filariasis). Both original eligibility clauses already require BHMS. All other terms remain unchanged; no application/registration date extension is stated.
+- Original application dates 05.11.2026–19.11.2026 and registration deadline 18.11.2026 remain. Memo 1039 is separate. Evidence: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`.
+- **F16 overall remains MEDIUM / PARTIALLY RESOLVED / OPEN:** stale Memo 990 `public_state=closing-soon` at export date 2026-11-22 is a separate contract/approval issue. Proposed narrow correction to `closed` remains unapplied pending owner approval and contract confirmation. No canonical changes or runtime tests.
+- F03/F07/provenance/vacancy/department/contract/compatibility/trust/rollback/runtime blockers remain. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
