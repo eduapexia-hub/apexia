@@ -502,3 +502,8 @@ The Cloudflare failure at `e8051f7` is currently an unresolved assertion-selecti
 ## Session 170 — rollback/recovery evidence addendum (2026-12-02)
 
 The narrow disposable-checkout rehearsal is now **PASS** at exact manifest-guard SHA `2e694e281915941b1afcb5e1fda5f452c238538c`: clean manifest verification, intentional single-artifact tamper rejection, tracked-file restoration, second manifest PASS, and clean final worktree. This closes the previously open isolated manifest integrity/recovery rehearsal. It does not satisfy atomic source snapshot, reproducible data generation, historical database recovery, provenance, external-consumer compatibility, independent review, or owner acceptance. Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 171 — generation reproducibility gate reassessment (2026-12-02)
+
+The clean-checkout generation gate remains **OPEN / NOT ACHIEVED**. Source audit found the relations exporter depends on an untracked external query helper and absolute workspace paths, lacks inspectable transaction semantics, embeds wall-clock metadata and writes directly to its final file. The NUMBERS generator is absent; the 138-entry ledger has 90 DB-sourced SQL metrics, 14 historical metrics and 33 file-sourced/derived metrics, including missing historical inputs. Existing build assertions are consistency checks, not regeneration. No implementation or canonical data changes are justified without a complete source-query inventory and an owner-controlled read-only snapshot. Next action is the 90-query/table mapping; no DB access is needed. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
