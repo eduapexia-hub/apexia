@@ -829,3 +829,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - WBFS/WBSFS 2018 PSC-hosted scheme distinguishes optional-subject count and PT marks by service. https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf
 - MVI Technical 18/2024 official indicative ad confirms post/cycle only; 2025 calendar slot tentative; scheme/actual occurrence remain unverified. https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement
 - Consolidated evidence note: docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md. No canonical data edits; broad research on these six is closed unless new first-party evidence is supplied.
+
+
+## Session 137 — bounded cross-gate review
+
+- Current branch HEAD `2020ffe7d5af0d3c2cc77056191cf21f4a575448`; compare with owner-run SHA `24f15e7...` returns 55 documentation-only changed paths and zero code/data paths. Session 135 owner-run validation therefore remains applicable to the unchanged implementation/data tree.
+- Official PSC MVI Technical 18/2024 indicative ad: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement. Official 2025 calendar is tentative: https://psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement. Official notification and syllabus indexes: https://psc.wb.gov.in/notification_announcement.jsp ; https://psc.wb.gov.in/syllabus.jsp. No detailed Technical scheme or actual occurrence is established; preserve nulls.
+- External post-source ledger: 12 VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY, 6 no-source among 27 internally untraced; exact 12-row source_url proposal is not owner-approved.
+- Vacancy/post reconciliation: 7 notices/vacancies, 0 canonical vacancy_post edges, 12 candidate edges, 7 candidate new post identities; two attachments unreadable.
+- Evidence report: `docs/project-control/session-reports/SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md`.
