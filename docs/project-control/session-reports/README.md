@@ -456,3 +456,9 @@ Newest reports appear first.
 Owner elected to defer G-11 because no available PostgreSQL 17 export/restore route is sufficiently mobile-friendly and verified at $0. Status is DEFERRED / OPEN / NOT SEALED; no acceptance criterion is waived. Preserved evidence remains in GitHub: repository migrations/source, production catalog metadata inventory, export-scope proposal, restore design, function/source hashes, cron schedule metadata, security/policy/trigger metadata and synthetic Neon PG17.12 snapshot rehearsal. Box private vault remains documentation-only; a non-sensitive preservation register is added. No production row data, Auth values, Storage bytes, secrets or database binary were copied. No export, encryption, checksum, data upload, DB write, restore, rollback, Actions run, billing/resource change, merge or deployment. B2F NOT SEALED; M5 NOT ACCEPTED. The next-stage reference “M2-G” needs owner clarification because current sequence names B2G.
 
 Full report: [Session 72](session-reports/SESSION-2026-12-01-72-senior-G11-deferral-safe-preservation-and-next-stage-handover.md).
+
+## Next-session handover — 2026-12-01
+
+| File | Purpose |
+|---|---|
+| [HANDOVER-NEXT-SENIOR-B2G-1-SEALING-2026-12-01.md](HANDOVER-NEXT-SENIOR-B2G-1-SEALING-2026-12-01.md) | Short operational takeover for the next senior: exact starting point, first-read order, remaining work sequence, evidence gaps, zero-cost/approval boundaries and sealing criteria. |
