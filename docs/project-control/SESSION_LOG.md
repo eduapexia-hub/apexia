@@ -894,3 +894,7 @@ Recovered ApexJobMasterGPT.md, Session 120 archive, live branch/PR and current B
 
 
 Session 122 domain recheck addendum: PSC's official 2024 migration notice resolves wbpsc.gov.in as legacy host; WBBPE's 2025 notice discontinues wbbpe.org/wbbprimaryeducation.org but does not mention exact canonical host wbbeprimary.org; current WBSSC portal explicitly routes 2nd SLST(AT) 2025 notices to old.westbengalssc.com (same Commission, official cycle notice host); WBHRB's current site says wbhealthprotal.org only official while hrb.wb.gov.in timed out and wbhrb.in failed direct retrieval. F07 matrix and evidence/control records updated. No canonical changes/tests.
+
+## Senior Session 123 — F07 co-operative authority scope audit (2026-12-01)
+
+Inspected the Co-operation Department's official consolidated West Bengal Co-operative Societies Rules, 2011, Rules 104A–106 and Appendix clauses 1, 6 and 7. Rule 105 distinguishes Commission-reportable vacancies from society-notified recruitment; Rule 104A(3) and Rule 106 exclude CCEs from the general regime; Rule 105A and Appendix clauses distinguish selection committees and Group-D treatment. The current MSCWB edge is unsupported for the co-operative scope, but WEBCSC cannot be assigned universally. Employer, CCE status, post group and cycle-specific reportability remain required. Evidence note: `docs/b2g/B2G-1_F07_COOPERATIVE_AUTHORITY_SCOPE_SESSION123_2026-12-01.md`. No canonical changes or runtime/Termux tests. F07/F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
