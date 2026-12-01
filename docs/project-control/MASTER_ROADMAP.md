@@ -1,6 +1,6 @@
 ## B2G-1 Session 80 addendum — external post-source count update (2026-12-01)
 
-External official-source ledger now verifies 12/27 internal-untraced post rows (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1); 15/27 remain without external evidence. All 348 public source_url fields remain null; no canonical post edits. Enhanced validator check pending owner run.
+External official-source ledger now verifies 16/27 internal-untraced post rows (Child Helpline 3, school 4, college 3, WBSETCL 1, WBHIDCO 1); 11/27 remain without external evidence. All 348 public source_url fields remain null; no canonical post edits. Enhanced validator check pending owner run.
 
 ## B2G-1 Session 80 addendum — external post-source coverage (2026-12-01)
 
