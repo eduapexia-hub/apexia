@@ -1,3 +1,15 @@
+## Session 87 — B2G-1 acceptance review (2026-12-01)
+
+- **Runtime:** Session 86 owner-provided handover reports five PASS commands; full validator 18 checks / 7 warnings / 0 failures at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`. Session 86 report is reconstructed from handover; raw terminal output is not archived. Runtime PASS does not equal acceptance.
+- **F16 MEDIUM / OPEN:** official Purulia Memo CMOH/Samiti/990 end date 2026-11-19; stored `closing-soon` was already stale at export date 2026-11-22. Memo 1039 is a separate recruitment cycle. `public_state` snapshot/current semantics and official corrigendum capture remain open. No mutation.
+- **F03 HIGH / OPEN:** six PSC exam rows independently rechecked; cycle/title/scope corrections remain proposal-only. Full 35-exam audit, KPS original scheme and MVI 2024 technical detailed source still required.
+- **F07 HIGH / OPEN:** 59/59 `exam_authority` edges remain `conducting`; candidate role vocabulary and cycle/notice scope require owner approval. No bulk edge patch.
+- **WB-DA evidence:** official UDMA Development Authority Information page matches all 13 research-added WB-DA identities. All 13 canonical `evidence_url` values remain null; prepare exact source-link patch. Preserve total=21, named=8 and 21 members. Separate CEO record is outside WB-DA.
+- **Provenance:** 35/35 exam and 348/348 post `source_url` fields remain null; 321/348 posts internally traced, 27/348 untraced. External post ledger: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six without external source record.
+- **F04/F10:** 50 department-table rows, 46 authority-category rows, 53 IGOD observations and 40 corpus blocks remain distinct; hidden `post_department` population 238 DB rows / 0 public rows remains withheld.
+- **F05:** zero vacancy_post edges; 12 candidate edges/seven candidate new post identities not applied; two attachments unreadable; two department-context conflicts remain.
+- Public data contract, consumer compatibility, evidence/trust linkage and rollback assessment remain open. B2G-1 NOT ACCEPTED; B2G-2 blocked. B2F G-11 deferred.
+
 ## Session 85 — co-operative recruitment source/scope blocker (2026-12-01)
 
 - Six co-operative post rows remain UNTRACED; all have `source_url: null`. Five are currently tagged Group C without first-party cadre proof; officer-cadre row has no group code.
