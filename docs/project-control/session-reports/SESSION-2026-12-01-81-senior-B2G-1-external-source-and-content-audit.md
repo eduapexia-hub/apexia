@@ -102,3 +102,7 @@ Created `docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md` and its CS
 ## 12. Six PSC exam content patch proposal prepared
 
 Created `docs/b2g/B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md` with exact source-backed proposed treatments for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services` and `forest-service`. The proposal distinguishes safe title/content corrections from cycle splits, unresolved original notices and authority-role vocabulary. It is **NOT APPLIED** pending owner approval; no canonical `exams.json` or `relations.json` data changed.
+
+## 13. Authority-role patch proposal prepared
+
+Created `docs/b2g/B2G-1_AUTHORITY_ROLE_PATCH_PROPOSAL_2026-12-01.md` covering the five high-risk exam groups: co-operative bank, KPS, GP/PS, Power JE/OE and Calcutta High Court portal edges. It proposes a controlled role vocabulary and cycle-scoped relation dispositions. It is **NOT APPLIED** pending owner approval of the role vocabulary, cycle model and exact edge diff. No canonical `relations.json` or `authorities.json` data changed.
