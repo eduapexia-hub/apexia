@@ -850,6 +850,8 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Evidence report: `docs/project-control/session-reports/SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md`.
 
 
+- Session 135 applicability recheck: exporter, validator, authorities, exams, posts, notices, registers, relations and NUMBERS blobs are all unchanged from tested SHA `24f15e7ee7ce4db6ca18cd8aae09c33543810ab8`; Session 135's 18-check/six-warning validator and five-projection parity results remain applicable to those inputs. The new freshness test remains unexecuted. Full comparison is in Session 139 report.
+
 ## Session 138 — freshness and consumer compatibility evidence
 
 - Data Contract v1 proposal: `docs/b2g/B2G-1_DATA_CONTRACT_V1.md` remains not owner-approved/enforced.
