@@ -788,3 +788,12 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Gazette Notification 695 sets one 200-mark/200-MCQ/2.5h preliminary paper; PSC Notice 2 confirms this notification applies from WBCS 2025, while WBCS 2024 remains under 2014 scheme.
 - Do not treat the cancelled April two-paper PDF as the active WBCS 2025 scheme. Semantic review corrected in Session 132.
 - Cycle-level source mapping and full F03 acceptance remain open; no canonical changes.
+
+
+## Session 134 — B2G-1 takeover and validation blockers (2026-12-01)
+
+- **F03 HIGH / OPEN:** Miscellaneous Services 13/2024 scheme evidence is already complete in Session 95; do not repeat. MVI Technical 18/2024 remains unresolved: official indicative ad only; calendar's 16-11-2025 slot is tentative, not proof of occurrence; detailed advertisement/scheme/result not recovered. Current `mvi` canonical row still combines Technical and Non-Technical; no edit authorized/applied.
+- **F07 HIGH / OPEN:** all 59 current `exam_authority` edges still use `conducting`; cycle-specific role taxonomy and exact edge diff remain proposals, not applied.
+- **Runtime gate OPEN:** no owner-run validation for the enhanced candidate is recorded. Old local snapshot 2d99 is stale for approved Session 98 `relations.json`, `notices.json`, `notices.csv`; use the seven-file exact-SHA overlay in `docs/b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md`. It requires existing authenticated `gh` CLI and stops safely if unavailable. No tokens, package installs or Actions.
+- Supplied Session 133 handover is not represented by a Session 133 report in the repository archive (indexed through 132); reconcile only when an actual report is supplied/recovered.
+- B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 remains BLOCKED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED.
