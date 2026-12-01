@@ -92,3 +92,11 @@ https://purulia.gov.in/notice_category/recruitment/
 The linked corrigendum PDF itself has not been retrieved or inspected. Secondary reports identify Memo CMOH/Samiti/1018 dated 06-11-2026 and describe a BAMS-to-BHMS wording correction, but this is not accepted as primary evidence. No primary evidence yet certifies that the corrigendum leaves the deadline unchanged.
 
 **Updated disposition:** F16 remains PARTIALLY RESOLVED / OPEN. Original notice dates now have official Health Department PDF support. Do not apply the proposed public_state correction until the actual corrigendum is inspected, the field contract is confirmed and the owner approves the exact canonical patch.
+
+## Session 94 — exact official corrigendum URL recovered, bytes still unavailable
+
+The official Purulia notice page was opened and its “CORRIGENDUM ORDER” link followed. It resolves to:
+
+`https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17945590181881.pdf`
+
+The official attachment timed out on two fetch attempts. Its contents, memo identity and any effect on eligibility, selection wording or dates remain uninspected. The secondary claim that Memo CMOH/Samiti/1018 changes BAMS to BHMS is not accepted as primary evidence. No canonical `public_state`, date or eligibility changes are applied. F16 remains PARTIALLY RESOLVED / OPEN. Full Session 94 note: `docs/b2g/B2G-1_F16_AND_MISC_SERVICES_SOURCE_RECOVERY_SESSION94_2026-12-01.md`.
