@@ -97,3 +97,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md](SESSION-2026-12-01-111-senior-B2G-1-municipal-junior-assistant-cycle-audit.md) | Senior — WBMSC Junior Assistant cycle audit | Advt. 1/2022 expressly defers method/syllabus; separate Advt. 15/2024 written MCQ cycle identified; generic typing/post scope not verified. No canonical changes/runtime tests. |
+
+
+## New report — 2026-12-01 (Session 112)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md](SESSION-2026-12-01-112-senior-B2G-1-municipal-SAE-2023-scheme-audit.md) | Senior — WBMSC municipal SAE scheme audit | Civil/Electrical/Mechanical KMC 2023 schemes verified: 200 OMR + 40 Personality, branch-specific AICTE diploma syllabus, no GK. No canonical changes/runtime tests. |
