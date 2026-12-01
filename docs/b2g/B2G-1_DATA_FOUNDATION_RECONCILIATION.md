@@ -1,3 +1,11 @@
+### Vacancy/post reconciliation and notice freshness — Session 80
+
+All seven vacancy notices were reviewed against official district/department pages. The official CMOH/Samiti/1039 PDF lists four Purulia Health roles and names the District Level Selection Committee; CMOH/Samiti/990 lists eight AYUSH roles and also names the District Level Selection Committee. The official Bankura and Purulia notice pages confirm the other notice titles/date windows. A candidate matrix proposes 12 vacancy_post edges across five vacancies and seven new post identities, but no canonical edge or post was added. vac-003's 2 MB attachment and the original Bankura Memo 5863 PDF could not be read; no mapping is inferred. Full details: `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
+
+Two existing post rows have department context conflicts: `staff-nurse` points to UDMA while the Purulia CMOH notice is Health & Family Welfare; `additional-inspector-bcw-td` points to Animal Resources Development while the Bankura notice is BCW & TD. The hidden DB `post_department` table has 238 rows but public export has 0, preventing safe reconciliation.
+
+Notice-state freshness: `relations.meta.exported_on=2026-11-22`; `vac-007` end date 2026-11-19 but stored `public_state=closing-soon`, stale at export; `vac-006` end date 2026-11-26 and state=open was valid at export but is expired as of 2026-12-01. F16 MEDIUM / OPEN. The enhanced validator now warns on stale state at export date.
+
 ### Exam-authority semantics — additional Session 80 finding
 
 All 59 `exam_authority` edges currently use role `conducting`. Primary-source review identified material mismatches: `coop-bank` is linked to the Municipal Service Commission despite a cooperative-service framework; `gp-ps` is linked to DLSA/WBSLSA despite P&RD's district-level selection committee framework; `power-je`/`power-oe` link to regulator WBERC while WBSETCL is missing; and the Calcutta High Court application portal is marked conducting. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`. F07 is now HIGH / OPEN. No canonical edges were edited.
