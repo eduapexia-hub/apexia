@@ -989,3 +989,10 @@ PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c0177403
 - Diagnostic-only commit `b6159d7964e489567a5eab0fe3a38f960e14febb` retains exact parity and reports full document length, all main lengths/openings and verbatim archived-main presence. Await Cloudflare preview/log for this exact head.
 - If archived main appears as a later rendered main, adjust only the selector to identify the actual content main while preserving exact byte equality. If absent, trace/fix application static rendering. Never bypass the parity gate or alter the preserved baseline.
 - B2G-1 remains NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED. No production, canonical data, database, billing, secrets, Actions or deployment changes.
+
+
+## Session 170 — recovery rehearsal disposition
+
+- **Isolated manifest/tamper/restore rehearsal: PASS** at exact tested SHA `2e694e281915941b1afcb5e1fda5f452c238538c`. Ten-artifact clean check passed; intentional `authorities.json` corruption failed closed with exact expected/actual Git blob hashes; restoring the tracked artifact returned the manifest check to PASS; disposable checkout ended clean.
+- This verifies artifact-integrity detection and tracked-file restoration in a disposable clone. It does **not** test historical DB restore, atomic snapshot generation, or clean-checkout exporter reproducibility.
+- Atomicity and reproducible generation remain OPEN; no change to canonical data or production state. B2G-1 remains NOT ACCEPTED / NOT SEALED.
