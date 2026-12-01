@@ -1,3 +1,7 @@
+## Session 80 PSC exam content/cycle addendum (2026-12-01)
+
+Primary-source review of 12 PSC-linked exam records found six requiring cycle/title/content correction: `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, `forest-service`. The official PSC sources identify a Junior Engineers 2022 exam rather than “Sub-Assistant Engineer”, separate MVI Technical/Non-Technical cycles, ICDS Supervisor Female Only for AWWs/CWs, KPS as originally WBSSC-conducted then PSC-finalized, 19 Miscellaneous Services 2024 post categories, and the combined Forest/Sub-Ordinate Forest Service 2018 exam. See `B2G-1_EXAM_CONTENT_SEMANTIC_REVIEW_2026-12-01.md`. F03 HIGH / OPEN; no canonical changes.
+
 ## Session 80 vacancy/post and notice-state addendum (2026-12-01)
 
 All seven notice records were checked against official district/department pages and accessible official PDFs. Twelve candidate `vacancy_post` edges across five notices and seven candidate new post identities are documented, but no canonical edges or posts were added. Two official attachments remain unreadable (`vac-003` Purulia BCW&TDP Memo 3158 and original Bankura AYUSH Memo 5863 for cancellation `vac-005`). See `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
