@@ -515,3 +515,11 @@ B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies 
 **Recommendation:** Define `public_state` as a snapshot classification as of `exported_on`, distinct from live UI status. For the 2026-11-22 snapshot, Memo 990 should be `closed`; Memo 1039 and Memo 3158 remain `open`.  
 **Alternatives:** Treat it as a live state (inconsistent with static snapshot/export validator); or leave semantics unspecified (perpetuates stale CSV state).  
 **Owner approval required:** contract interpretation and exact canonical correction to Memo 990 only, plus exporter-generated notices.csv. Dates and later notices remain unchanged. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_SCREENSHOT_REVIEW_SESSION97_2026-12-01.md`.
+
+
+## 2026-12-01 — Owner-approved public_state snapshot semantics and Memo 990 correction (Session 98)
+
+**Status:** APPROVED by owner in chat; implemented on B2G-1 working branch.  
+**Decision:** For ordinary application-window notices, `public_state` is the state as of `relations.meta.exported_on`, not a live state. Generated UI status remains separately derived from build/view date. Explicit terminal classifications remain preserved; distinct later notices do not extend earlier notices without primary evidence.  
+**Applied:** Memo CMOH/Samiti/990 `closing-soon → closed` in internal relations and matching public notice projection; regenerated notices.csv. Dates and separate Memo 1039 / Memo 3158 records unchanged. Five static CSV projection parity checks passed. Approval applies to this field semantic and exact patch only, not blanket approval of the full proposed data contract or remaining B2G-1 changes.  
+**Evidence:** `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_CORRECTION_SESSION98_2026-12-01.md`.
