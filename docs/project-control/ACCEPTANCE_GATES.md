@@ -298,3 +298,9 @@ Current separate external-source ledger has 21/27 internal-untraced records: 12 
 ## B2G-1 post source_url owner-approval gate
 
 A 12-row proposal is prepared in `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md/.csv`. It is NOT APPLIED. Before canonical changes, the owner must explicitly approve these exact 12 fields and approve the v1 `source_url` semantics; the eight REVIEW_REQUIRED, one CANDIDATE_ONLY and six no-source rows are excluded.
+
+
+
+## Session 83 source adjudication addendum
+
+The original WBSSC Special Education Teacher notice (Memo 1702/7002/CSSC/ESTT/2025, 09-09-2025) is now recovered. It covers Upper Primary/Secondary/Higher Secondary; WBBPE primary recruitment is separate. The generic post remains REVIEW_REQUIRED until the owner approves a split/canonical identity. External ledger counts: 12 VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY, six no-source co-operative roles. No canonical source_url has been populated.
