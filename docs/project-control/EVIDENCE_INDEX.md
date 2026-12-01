@@ -1,3 +1,13 @@
+## Session 88 — new primary-source evidence (2026-12-01)
+
+| Source | Evidence captured | Limitation |
+|---|---|---|
+| Purulia District official recruitment index: https://purulia.gov.in/notice_category/recruitment/ | Memo CMOH/Samiti/990 dates 05-11-2026 to 19-11-2026; separate Corrigendum Order attachment; Memo 1039 separately listed 19-11-2026 to 03-12-2026. | Indexed page content available; original PDF/corrigendum bytes not retrieved in browser. Do not infer full corrigendum content. |
+| Purulia official notice page: https://purulia.gov.in/notice/recruitment-notification-under-department-of-health-family-welfare-office-of-the-chief-medical-officer-of-health-purulia/ | Memo 990 notice identity. | Direct page fetch failed during this session. |
+| PSC official Indicative Advertisement 18/2024: https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement | Explicit direct recruitment to Motor Vehicle Inspector (Technical), Transport Department, date 31-12-2024. | Indicative ad only; detailed eligibility/scheme not established. |
+| PSC official 2025 recruitment calendar: https://www.psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement | Separately lists MVI Non-Technical Advt 17/2024 and MVI Technical Advt 18/2024 with different screening dates. | Calendar does not replace detailed advertisement/scheme. |
+| Session 88 report and F16 disposition | Record exact review, consumer impact and un-applied correction proposal. | F16 remains open; no canonical mutation. |
+
 ## Session 87 — F16, F03, F07 and WB-DA evidence additions
 
 | Evidence | What it establishes | Limitation |
