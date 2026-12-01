@@ -170,3 +170,9 @@
 
 
 **Session 122 evidence addendum:** The F07 matrix was subsequently refined with first-party PSC/WBBPE migration notices, current/old WBSSC portal cross-links, and a qualified WBHRB domain-conflict review. See the Session 122 report and updated F07 edge-review artifact.
+
+## New report — 2026-12-01 (Session 123)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md](SESSION-2026-12-01-123-senior-B2G-1-F07-cooperative-authority-scope-audit.md) | Sole Senior — F07 co-operative authority scope | Official Rules 104A–106 and Appendix clauses 1/6/7 establish multiple society/CCE/Group-D routes. MSCWB unsupported; WEBCSC is not a universal replacement. No canonical changes or tests. |
