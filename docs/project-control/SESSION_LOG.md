@@ -803,3 +803,8 @@ Read-only review of official WBPRB/WB Police records established material cycle 
 ## Senior Session 102 — SLST and SET cycle audit (2026-12-01)
 
 Official WBSSC recruitment FAQ and 2025 Gazette Rules inspected for 2nd SLST (AT) 2025; selection/merit structure and separation of Upper Primary route documented. Official WBCSC 27th SET (Advt. 27/SET, 2025) advertisement inspected; two-paper scheme and eligibility-test (not direct recruitment) semantics documented. No canonical JSON/CSV, app code, DB/Supabase, secrets, Actions, billing, deployment or merge changes. No Termux/runtime test. Report: `docs/project-control/session-reports/SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+### Session 102 repository-routing correction
+
+A WORK_REGISTER update initially omitted the feature-branch argument and briefly created that file on default branch `main`. The error was detected immediately and fully reversed by commit `61ed1cda078a942ee586802a542f4a5adc4b24df`; a fresh read confirmed `docs/project-control/WORK_REGISTER.csv` is absent from `main` again. The intended update is committed only on the B2G-1 feature branch at `8358d9b6df6e02ca046790848b59eeb8afeff0d0`. The Session 102 report records this correction. No lasting content change on `main`.
