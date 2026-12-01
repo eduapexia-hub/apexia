@@ -252,3 +252,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md](SESSION-2026-12-01-137-senior-B2G-1-bounded-cross-gate-review.md) | Sole Senior — B2G-1 bounded cross-gate review | Reconciles current branch with Session 135 tested code/data SHA (documentation-only delta), confirms exporter write safeguards, and dispositions source_url, F07 and vacancy/post blockers without canonical mutation. B2G-1 remains unsealed. |
+
+
+## New report — 2026-12-01 (Session 138)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md](SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md) | Sole Senior — freshness and consumer compatibility | Maps repository-internal JSON/HTML/search/CSV/feed consumers; identifies snapshot-date vs build-date mismatch; proposes minimal copy/helper correction and rollback/test plan without changing code or canonical data. |
