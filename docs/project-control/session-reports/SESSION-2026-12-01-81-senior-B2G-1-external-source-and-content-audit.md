@@ -81,3 +81,15 @@ No canonical `exams.json`, `posts.json`, `relations.json`, JSON/CSV public expor
 6. Resolve F16 notice-state semantics, F15 exporter maintenance, data-contract approval, compatibility, trust/evidence and rollback gates.
 
 B2G-1 remains **IN PROGRESS / NOT ACCEPTED**. B2G-2 must not start until the B2G-1 acceptance gates are closed and a formal acceptance decision is recorded.
+
+## 10. Project protocol and exact-run pin verification
+
+Read the `ApexjobmasterGPT.md` project protocol from the user's Library and reviewed the session archive index, Sessions 80–81, current state, blockers, work register, acceptance gates, B2G-1 runbook and acceptance plan. Continued as the sole senior; no junior assignments or production/canonical changes.
+
+The Termux overlay is pinned to commit `99c6583e4511652af963812b861621f2e8443110`. The four downloaded file blob SHAs at that pin were compared with the branch head at audit time `7f23e9fbec654e25d60f70056fba3d4e2d5ad945` and were identical:
+- `app/jobs/_gen/static-csv.mjs`: `fc368607b4a66c220451d201847507f924ae9fc3`
+- `app/jobs/_tests/assert-b2g1-data-foundation.mjs`: `09978dc4fe4cde6a9949139d09b100997f53bf43`
+- `docs/b2g/evidence/wbda-udma-source-2026-12-01.json`: `85b55e8896bbab718e9945231d12a61d1d9e1b0a`
+- `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`: `043ac58e9183bab44cae0395c310f18bf738b06e`
+
+This makes the four-file overlay reproducible even though documentation-only commits have advanced the branch head since the pin. Owner-run validation is still pending.
