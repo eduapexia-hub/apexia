@@ -21,9 +21,12 @@ if (oldLayoutAssets.length !== 1) {
 const oldLayoutAsset = oldLayoutAssets[0];
 
 function mainMarkup(html, label) {
-  const match = html.match(/<main\b[\s\S]*?<\/main>/i);
-  if (!match) throw new Error(`No main element found in ${label}.`);
-  return match[0];
+  const mains = [...html.matchAll(/<main\\b[\\s\\S]*?<\\/main>/gi)].map((match) => match[0]);
+  // The root app/loading.tsx fallback is also a <main>. Compare the actual
+  // subject-page landmark, not that transient loading shell.
+  const lessonMain = mains.find((main) => main.startsWith('<main class="mx-auto max-w-6xl px-4 pt-6 pb-16">'));
+  if (!lessonMain) throw new Error(`No subject lesson main element found in ${label}; found ${mains.length} main element(s).`);
+  return lessonMain;
 }
 
 for (const [url] of entries) {
