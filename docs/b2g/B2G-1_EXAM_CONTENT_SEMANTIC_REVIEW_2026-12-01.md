@@ -251,3 +251,18 @@ This closes the Forest Service 2018 subject/syllabus evidence subgap. Do not fla
 PSC Advertisement 09/2022 and its official scheme confirm exact title **Junior Engineers (Civil/Mechanical/Electrical) Recruitment Examination, 2022**, three branch-specific engineering papers, written examination 200 marks / two hours (100 objective questions × 2), and interview 100 marks. The written scheme covers Engineering subjects only; generic General Knowledge and English claims are unsupported. Existing exact patch proposal remains NOT APPLIED pending owner approval and contract/consumer review. Sources: https://psc.wb.gov.in/Download?param1=Cur_20221115120312_Advertisement_PDF_compressed.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement.
 
 No canonical data or source_url changed. F03 remains HIGH / OPEN for complete 35-exam review and the other outstanding cycles/fields.
+
+
+## Session 105 addendum — Primary TET and Upper Primary/SLST semantics (2026-12-01)
+
+### Primary TET 2022
+
+WBBPE's official TET-2022 guide explicitly scopes the test to Classes I-V (Primary), conducted by WBBPE. It is a single MCQ eligibility test: 150 questions/150 marks/150 minutes, no negative marking, with 30 marks each for Child Development & Pedagogy, Language I, Language II (English), Mathematics and Environmental Studies. The guide expressly says passing TET does not confer a right to recruitment/employment; it is one eligibility criterion for appointment. It states lifetime certificate validity. Official sources: https://wbbpe.wb.gov.in/file/InformationandGuidelineforTET-2022_K_26102022.pdf ; https://wbbpe.wb.gov.in/notice.html ; https://wbbpe.wb.gov.in/pages/event_details.html.
+
+**Disposition:** Current `primary-tet` row's “Written Exam (TET) -> Interview / Viva-Voce -> Aptitude Test” conflates eligibility certification with a separate teacher recruitment process. Interview/viva and aptitude are not stages of the TET-2022 examination itself.
+
+### Upper Primary TET / SLST conflation
+
+Current `upper-primary-tet` row mixes TET with SLST subject-specific recruitment and assigns Upper Primary, IX-X and XI-XII post scopes together. WBSSC's official 1st SLST (AT), 2016 Upper Primary merit evidence records TET weightage 40, academic marks 50 and Personality Test 10; this is a recruitment merit process using TET as one input, not an interview stage of TET. WBSSC's 2025 recruitment page separately describes its rule-defined Upper Primary, IX-X and XI-XII selection process. Sources: https://old.westbengalssc.com/sscorg/wbssc/download/notice/WAITING_PANEL_SLST1_UPLEVEL_EMARKSHEET__26_September_2024.pdf ; https://www.westbengalssc.com/otr/recruitment/.
+
+**Disposition:** Separate eligibility-test entity from SLST recruitment cycle(s); do not attach IX-X/XI-XII posts to an Upper Primary TET record. Exact historical Upper Primary TET cycle/syllabus remains unresolved. No canonical data changed. Full report: `docs/project-control/session-reports/SESSION-2026-12-01-105-senior-B2G-1-Primary-TET-eligibility-semantics.md`.
