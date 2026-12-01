@@ -497,3 +497,8 @@ The original WBSSC Special Education Teacher notice (Memo 1702/7002/CSSC/ESTT/20
 ## Session 156 — editable reasoning export parity clarification
 
 The Cloudflare failure at `e8051f7` is currently an unresolved assertion-selection vs application-rendering question. The 360-character generated first `<main>` is the exact global `app/loading.tsx` fallback; archived main is 81,760 characters. Do not waive the 88-route exact-content parity gate. On exact candidate `b6159d7964e489567a5eab0fe3a38f960e14febb`, inspect full generated-document diagnostics. If the archived main is present as a later rendered main, update the assertion to select the actual content main and retain exact equality for all 88 pages. If absent, correct the app's static rendering source. No B2G-1 acceptance until the exact candidate Cloudflare preview and all other required gates pass.
+
+
+## Session 170 — rollback/recovery evidence addendum (2026-12-02)
+
+The narrow disposable-checkout rehearsal is now **PASS** at exact manifest-guard SHA `2e694e281915941b1afcb5e1fda5f452c238538c`: clean manifest verification, intentional single-artifact tamper rejection, tracked-file restoration, second manifest PASS, and clean final worktree. This closes the previously open isolated manifest integrity/recovery rehearsal. It does not satisfy atomic source snapshot, reproducible data generation, historical database recovery, provenance, external-consumer compatibility, independent review, or owner acceptance. Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
