@@ -507,3 +507,8 @@ The narrow disposable-checkout rehearsal is now **PASS** at exact manifest-guard
 ## Session 171 — generation reproducibility gate reassessment (2026-12-02)
 
 The clean-checkout generation gate remains **OPEN / NOT ACHIEVED**. Source audit found the relations exporter depends on an untracked external query helper and absolute workspace paths, lacks inspectable transaction semantics, embeds wall-clock metadata and writes directly to its final file. The NUMBERS generator is absent; the 138-entry ledger has 90 DB-sourced SQL metrics, 14 historical metrics and 33 file-sourced/derived metrics, including missing historical inputs. Existing build assertions are consistency checks, not regeneration. No implementation or canonical data changes are justified without a complete source-query inventory and an owner-controlled read-only snapshot. Next action is the 90-query/table mapping; no DB access is needed. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 172 — DB query/source-table inventory (2026-12-02)
+
+**Subtask: PASS / COMPLETE.** All 90 DB-labelled NUMBERS SQL entries are recorded with exact query text, referenced tables and committed-artifact coverage in `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`. Eighty-nine queries reference 14 tables; one is a literal constant. This is a source-inventory deliverable only. It does not provide the missing watch_config snapshot, omitted source columns, withheld department/post_department rows, transaction snapshot, or generator. Overall clean-checkout reproducibility and atomicity remain OPEN / NOT ACHIEVED. Next gate: draft and review a private offline source-snapshot input contract; no DB access in this step.
