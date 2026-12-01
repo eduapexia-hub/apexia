@@ -534,3 +534,11 @@ G-11 is DEFERRED / OPEN / NOT SEALED at owner direction because the available Po
 - F03 Miscellaneous 13/2024: official PSC syllabus index lists scheme/syllabus uploaded 25-04-2026 and exact PDF URL `https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement`; link-follow timed out. Cycle-specific paper contents remain unverified.
 - F03 MVI Technical 18/2024: not present in the inspected PSC syllabus index listing; this bounded absence does not prove no detailed ad/syllabus exists elsewhere.
 - All other F03/F07/provenance/vacancy/department/contract/compatibility/trust/rollback/runtime blockers remain open. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
+
+## Session 95 — F03 Miscellaneous Services 13/2024 PDF retrieval blocker closed for this cycle
+
+- **RESOLVED (bounded):** official PSC syllabus index and full two-page Advt. 13/2024 scheme/syllabus PDF inspected. Extracted stages, marks, papers and syllabus are recorded in docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md.
+- **F03 remains HIGH / OPEN:** this closes only the PDF retrieval gap for the 2024 Miscellaneous cycle; full 35-exam first-party source coverage and cycle-normalisation remain open. Do not patch the undated umbrella row.
+- **F16 remains MEDIUM / OPEN:** official Purulia Memo 990 corrigendum URL is known but the official PDF still times out. Memo 1018/BAMS→BHMS is secondary-only; no canonical change.
+- No canonical mutations or runtime tests in Session 95.
