@@ -1,3 +1,7 @@
+## Senior Session 116 — WBHRB cycle audit (2026-12-01)
+
+Staff Nurse GNM Advt. 7/2025 initial 75 academic + 10 experience + 15 interview; subsequent notices confirm CBT held 31-12-2025/01-01-2026, marks raw /100 normalized/pro-rated to 85 and interview shortlist. Bengali/Nepali dictation gate. Pharmacist Grade III Advt. 10/2023 base academic 75 + experience 10 + interview 15, preliminary test only conditional; marks distribution can change if held. Current hrb-services generic scheme/subjects not universal; Medical Officer/Homoeopathic MO/Physiotherapist remain unreviewed. Third-party copies only; no canonical changes/runtime tests. Report: SESSION-2026-12-01-116-senior-B2G-1-WBHRB-cycle-audit.md.
+
 ## Senior Session 115 — power utility cycle/authority audit (2026-12-01)
 
 Verified first-party WBSETCL REC/2026/04 JE Electrical and Office Executive schemes, WBSEDCL MPP/2025/04 JE Electrical scheme, and WBSEDCL MPP/2017/04 Office Executive scheme. The two utilities have materially different subject/stage structures; generic power-je/power-oe records cannot be treated as universal. F07: WBERC is a regulator, not evidenced as employer for these jobs; WBSETCL employer is missing from exam authority_slugs. Documentation-only proposal; no canonical changes/runtime tests. Report: SESSION-2026-12-01-115-senior-B2G-1-power-utility-cycle-and-authority-audit.md.
