@@ -1,19 +1,23 @@
 # F07 59-edge cycle/evidence ledger — Session 144
 
-**Snapshot:** branch `senior/b2g-1-data-foundation-2026-12-01`; initial matrix/canonical snapshot reconciled at `d599c576f3fd8c68e4d5f44a7e95db3189beff56`.  
+**Snapshot:** branch `senior/b2g-1-data-foundation-2026-12-01`; ledger crosswalk began from the Session 122 matrix and canonical relation population.  
 **Purpose:** machine-readable tracking overlay for the 59 existing `exam_authority` edges. This is not canonical data and is not owner-approved for migration.
 
 ## Reconciliation
 - 59 rows in the source matrix; 59 canonical `exam_authority` rows; one-to-one match verified by `(exam_slug, authority_slug, role)`.
 - 35 exam families and 17 distinct authority identities; all 59 current roles remain `conducting`.
-- Five legacy rows now carry bounded cycle/alias dispositions; four have exact first-party source URLs and one is alias-only:
-  - Edges 13–14: P&RD 6,652 Panchayat-vacancy / DLSC 2024 scope; primary evidence supports a contradiction of the current DLSA/WBSLSA assignments, not a direct relationship to those legal-services authorities.
-  - Edge 30: KPS 2016; PSC's official final result supports PSC as successor/finalising authority, not the original conductor.
-  - Edge 31: KPS 2016 PSC legacy-domain row is marked alias-only, not a separate authority relationship.
-  - Edge 41: WBSEDCL MPP/2025/04 Junior Engineer (Electrical) Grade-II; exact employer/recruiting scope is supported within the overbroad power-je family.
-- The remaining 54 rows are still UNBOUND to an exact cycle/notice in this ledger. The five bounded rows are not all accepted relationship assignments: two are contradiction evidence, one is a successor/finalisation relationship, one is alias-only, and one is a partial employer/recruiter scope within a composite family.
-- `cycle_id` values are evidence-tracking identifiers, not approved canonical IDs. The ledger's candidate roles and next actions are review guidance only.
-- The exact-source URL column is blank where no URL directly supports the specific relation/role. Generic homepages and secondary-hosted copies are not promoted to first-party evidence.
+- **22 rows now have bounded identity/cycle/alias evidence dispositions**, but these are not 22 approved relationship assignments:
+  - PSC legacy-domain edges 2, 4, 8, 10, 12, 26, 29, 31, 33, 39, 49 and 56: PSC Important Announcement 122/2024 confirms the official site migrated to psc.wb.gov.in and wbpsc.gov.in is legacy-domain provenance, not a second Commission. These are alias dispositions, not cycle-bound conducting roles.
+  - Edges 13–14: P&RD 6,652 Panchayat vacancy / DLSC 2024 scope; official source supports contradiction of current DLSA/WBSLSA edges.
+  - Edge 30: KPS 2016; PSC official result supports PSC as successor/finalising authority, not original conductor.
+  - Edge 31 remains included in the PSC alias set above; KPS cycle provenance is preserved in its source note but not a separate PSC relationship.
+  - Edge 41: WBSEDCL MPP/2025/04 JE Electrical Grade-II; exact employer/recruiting scope is supported within the composite power-je family.
+  - Edge 51: old WBSSC site is confirmed as an official notice host for 2nd SLST(AT) 2025; it is not a second Commission/conductor.
+  - Edges 53 and 58: official old WBSSC host identity is confirmed, but exact notice/cycle binding remains open.
+  - Edges 52, 54 and 59: current Central Commission website identity is confirmed, but exact cycle and role remain unbound; Upper Primary TET additionally needs eligibility-vs-recruitment separation.
+- **37 rows remain fully unbound** to exact cycle/notice in this ledger. Of the 22 bounded rows, 12 are PSC alias dispositions, two are Panchayat contradiction evidence, one KPS successor/finalisation, one WBSEDCL partial cycle scope, one exact WBSSC legacy notice-host cycle, two other old-host identity-only, and three current Commission identity-only.
+- Four rows have exact first-party URLs from the earlier exact cycle evidence (P&RD, PSC KPS result, WBSEDCL); 18 additional PSC/WBSSC rows now carry first-party domain/host identity sources. These URLs do not all prove a specific exam role.
+- `cycle_id` values are evidence-tracking candidates only, not approved canonical IDs. Candidate role notes are review guidance only.
 
 ## Field rules
 - `edge_key` is a working crosswalk key only; do not treat it as a permanent public ID.
