@@ -1,5 +1,19 @@
 
 
+## Senior Session 115 — power utility cycles (2026-12-01)
+
+### WBSETCL REC/2026/04 (23-11-2026), first-party
+100 Junior Engineer (Electrical) Gr-II and 20 Office Executive posts. Technical posts: CBT 85 (90m, 85 MCQ, −0.33 wrong): Domain Knowledge 50 (qualifying 20), Bengali/Nepali 10 (qualifying 4), General English 10, General Aptitude 15; interview 15; category aggregate minima UR/EWS 40%, OBC 35%, SC 35%, ST 30%, PwBD 30%; medical/certificate checks. OE: CBT 85 (90m, −0.33): Bengali/Nepali 10 (qualifying 4), English 10, Arithmetic 20, Reasoning 15, GK 10, MS Office 20 (qualifying 8); interview 15. Official PDF https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf; career index https://www.wbsetcl.in/career.php.
+
+### WBSEDCL Office Executive MPP/2017/04 (first-party)
+Written 100 (2h) + CPT 20 (MS Word/Excel/PowerPoint, 30m) + Viva 30 = 150. Written: General Awareness 15, Reasoning 15, Quant Aptitude 20, English Grammar/Comprehension 20, Data Analysis/Interpretation/Sufficiency 20, Computer Awareness 10. Official PDF https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Advertisement.Office%20Executive.Notification%20No.-MPP-2017-04...dt...26.04.2017.pdf.
+
+### WBSEDCL Junior Engineer Electrical Gr-II MPP/2025/04 (first-party)
+CBT 85 + Personal Interview 15; 90m, −0.33 wrong; Domain Knowledge 50 (qualifying 20), English 5, Quantitative Aptitude 10, MS Office Computer Proficiency 10, Bengali/Nepali 10 (qualifying 4); aggregate qualifying UR/EWS 40%, SC 35%, ST 30%, OBC-A/B 35%, PwBD 30%. Official PDF https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notification%20w.r.t%20Notification%20No.%20MPP-2025-04%20Dt.%2024.11.2025_27_11.pdf.
+
+Current `power-je` and `power-oe` rows merge both utilities, genericise schemes, include no source_url and list WBERC + WBSEDCL, while omitting WBSETCL. `authorities.json` labels WBERC as employer although WBERC is the regulator; WBSETCL is present as an employer/notice authority but missing from the exam relationships. Cycle-specific, employer-specific relationship proposal only. No canonical changes/runtime tests.
+
+
 ## Senior Session 114 — WBSSC Group C / Group D non-teaching rules (2026-12-01)
 
 ### 3rd RLST (Non-Teaching) 2016 — Advt. 01/NT/2016
