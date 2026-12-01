@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 141)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md](SESSION-2026-12-01-141-senior-B2G-1-post-source-proposal-revalidation.md) | Sole Senior — revalidate 12-row post source_url proposal | Rechecked all 12 proposed source URLs against issuer sources; records WBBPE direct-fetch timeout and Upper Primary Rules-vs-recruitment scope; no canonical mutation. Exact 12-field patch and v1 field semantics still require owner approval. |
+
 ## New report — 2026-12-01 (Session 140)
 | Report | Agent / task | Summary |
 |---|---|---|
