@@ -4,7 +4,7 @@ Inspected official WBBPE notice index and WBCSSC follow-up PDF. Confirmed separa
 
 ## Senior Session 81 — B2G-1 external-source and content audit (2026-12-01)
 
-Six PSC-linked exam content/cycle findings recorded (F03 HIGH); co-op authority misassignment and KPS WBSSC→PSC succession added to authority review (F07 HIGH). External post-source ledger expanded to 16 records: 12 exact VERIFIED, four REVIEW_REQUIRED; 11 internal-untraced posts still have no source record and are triaged. Added stale notice state validator warning; 12 candidate vacancy_post edges/seven new posts remain unapplied. Updated control docs and PR #15; no canonical data changes. Enhanced validator/static exporter owner-run pending. Report: `session-reports/SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md`.
+Six PSC-linked exam content/cycle findings recorded (F03 HIGH); co-op authority misassignment and KPS WBSSC→PSC succession added to authority review (F07 HIGH). External post-source ledger expanded to 21 records: 12 exact VERIFIED, eight REVIEW_REQUIRED and one CANDIDATE_ONLY; six internal-untraced co-operative posts still have no source record. Added stale notice state validator warning; 12 candidate vacancy_post edges/seven new posts remain unapplied. Updated control docs and PR #15; no canonical data changes. Enhanced validator/static exporter owner-run pending. Report: `session-reports/SESSION-2026-12-01-81-senior-B2G-1-external-source-and-content-audit.md`.
 
 ## Senior Session 80 addendum — external post-source count update (2026-12-01)
 
