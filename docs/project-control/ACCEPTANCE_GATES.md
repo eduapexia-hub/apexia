@@ -561,3 +561,8 @@ The clean-checkout generation gate remains **OPEN / NOT ACHIEVED**. Source audit
 ## Session 173 — private/offline source contract design (2026-12-02)
 
 **Design deliverable: DRAFTED / OWNER APPROVAL REQUIRED.** The proposed contract identifies 14 source tables and defines a private, local, read-only repeatable-read capture bundle, deterministic offline transforms, strict public/private separation, staged validation, one-commit publication and reviewed rollback. Schema reference is pinned to the 2026-11-28 schema-only reconstruction and must not be mistaken for a live schema verification. No database query or implementation was authorised or run. Reproducibility and atomicity remain OPEN until a fixture-tested generator and an explicitly approved read-only capture path exist.
+
+
+## Session 180 evidence update
+
+Session 179 fixture-only hardening runtime gate: PASS at exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0`; 26/26 synthetic tests and clean worktree. This closes only the local fixture mechanics gate. Canonical schema fingerprint, live capture, provenance, reproducibility, data semantics, rollback/recovery, independent review and owner acceptance remain open. B2G-1 NOT ACCEPTED / NOT SEALED.
