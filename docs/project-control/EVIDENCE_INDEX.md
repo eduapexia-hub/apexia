@@ -770,3 +770,14 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Disputed host: https://wbbeprimary.org/ — Board-branded archive observed, but no first-party WBBPE link/redirect recovered; retain unverified.
 - Evidence note: `docs/b2g/B2G-1_F07_WBBPE_DOMAIN_AND_PORTAL_SCOPE_SESSION129_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-129-senior-B2G-1-F07-WBBPE-domain-portal-audit.md`.
 - Qualification: WBBPE 2025 recruitment portal is distinct from TET 2022; no canonical mutation or runtime validation.
+
+
+## Session 130 — WBMSC employer/cycle boundary
+
+- UDMA Order 127(Law)/UDMA-15011(16)/191/2024-LS-MA, 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf — WBMSC remit and separate DLB/UDMA requisition routes; lines 8–19 and 23–36.
+- WBMSC Advertisement 09/2025 (NKDA): https://www.westbengalcareers.com/wp-content/uploads/2025/09/WBMSC-Recruitment-2025-Apply-for-15-Engineer-Accountant-Posts.pdf — issuer-authored copy on secondary mirror; 11 post categories under NKDA; source-host qualification retained.
+- WBMSC Advertisement 12/2025 (Changrabandha DA): https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf — issuer-authored application-portal copy; OMR 200 + Personality Test 40, post-specific syllabus.
+- WBMSC Advertisement 02/2026 (13 Development Authorities): https://mscwbonline.applythrunet.co.in/ApplicationDoc/02of2026.pdf — issuer-authored portal copy; Computer Assistant recruitment across 13 named DAs.
+- Entity disambiguation: https://www.wbmsc.gov.in/recruitment-notice.php — identifies West Bengal Medical Services Corporation Ltd. (WBMSCL), not Municipal Service Commission.
+- Evidence note: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-130-senior-B2G-1-F07-WBMSC-employer-cycle-boundary-audit.md`.
+- Qualification: no canonical mutation or runtime validation; first-party mscwb.org source recovery remains open.
