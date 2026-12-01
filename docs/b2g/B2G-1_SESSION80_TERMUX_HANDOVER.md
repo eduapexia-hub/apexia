@@ -20,7 +20,7 @@ It then runs syntax checks, the read-only five-file CSV byte-parity check, fixtu
 
 ```sh
 ROOT="$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231"
-SOURCE_SHA="9e98809a854d0c9755f5518e7c3b01c9fa2c14ee"
+SOURCE_SHA="695eda0cca629964ad060b9a8d5fad247f004c83"
 BASE="https://raw.githubusercontent.com/eduapexia-hub/apexia/$SOURCE_SHA"
 
 if command -v curl >/dev/null 2>&1; then
