@@ -1,3 +1,12 @@
+## Session 149 — exact-head validation and bounded closure decision (2026-12-01)
+
+- **PASS:** exact owner-run Termux checks at `e43ade77a64ff7690ba4001f7e6f6ef3e8f2c9c6`: syntax checks; five static CSV byte-parity projections; focused freshness regression; full data-foundation validator (18 checks, 6 warnings, 0 failures). No GitHub Actions run is claimed.
+- **PASS with source qualification:** WB-DA 13-row evidence_url patch is applied and validated; UDMA page supports identity/listing only, not operational status, recruitment role or denominator.
+- **F03 HIGH / OPEN:** 35/35 exam source_url null; HTML consumer does not use field; family-vs-cycle semantics and conditional link consumer remain unapproved/unimplemented.
+- **F07 HIGH / OPEN:** 59/59 legacy edges still conducting; 37 lack exact cycle/notice binding; role-aware UI/validator, additive cycle contract, alias treatment and legacy crosswalk remain unimplemented/unapproved.
+- **Other OPEN:** 336 post source_url null; vacancy_post zero and attachments/conflicts; 238 department edges withheld; snapshot pairing non-atomic; external consumer/trust, rollback/recovery, Cloudflare successful preview and independent review absent.
+- **Decision:** no acceptance criteria waived. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 ## Session 147 — F03 acceptance gate refinement
 
 F03 acceptance must verify both data and presentation: (a) family-scope `exams.source_url` semantics are explicit; (b) no authority homepage is misused as exam evidence; (c) composite/multi-cycle families retain cycle-specific sources separately; (d) HTML consumer renders a verified family source link when populated and an accurate null disclosure otherwise; (e) exams.csv parity and generated HTML are checked on exact SHA. Owner approval required before shared schema or code changes. 35/35 current values remain null.
