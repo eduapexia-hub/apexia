@@ -927,3 +927,8 @@ WBBPE Notice 1082/WBBPE/2025 (23-05-2025) expressly discontinues `wbbpe.org` and
 ## Senior Session 130 — F07 WBMSC employer/cycle boundary (2026-12-01)
 
 UDMA Order 127(Law), 03-03-2025, and issuer-authored WBMSC Ads 09/2025 (NKDA), 12/2025 (Changrabandha DA) and 02/2026 (13 Development Authorities) were compared. They establish WBMSC as Commission-level recruiter for covered cycles, named ULB/DA as employer, and DLB/UDMA as distinct requisition routes. The order says examination occurs “where necessary”; no universal written scheme is inferred. Ad 09 copy is secondary-mirror hosted; Ads 12/02 are portal-hosted copies; first-party mscwb.org source recovery remains open. wbmsc.gov.in is WBMSCL, not WBMSC. Evidence: `docs/b2g/B2G-1_F07_WBMSC_EMPLOYER_CYCLE_BOUNDARY_SESSION130_2026-12-01.md`. No canonical changes/runtime tests.
+
+
+## Senior Session 131 — F03 MVI Technical 18/2024 source-status audit (2026-12-01)
+
+WBPSC indicative Ad 18/2024 confirms direct recruitment to MVI Technical under Transport Department and says detailed terms will follow. Official calendar updated 16-01-2025 lists a tentative 16-11-2025 screening/written/practical test date; its note says all dates are tentative. MVI Non-Technical 17/2024 is a separate cycle and its 32/2019 scheme must not be inherited. Official syllabus/results index search did not surface 18/2024 material; direct page fetch timed out. Detailed ad, eligibility, vacancies, actual test occurrence, technical scheme/syllabus and result remain open. Evidence: `docs/b2g/B2G-1_F03_MVI_TECHNICAL_18_2024_SOURCE_STATUS_SESSION131_2026-12-01.md`. No canonical changes/runtime tests.
