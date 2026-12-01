@@ -1,3 +1,9 @@
+## Session 88 — F16 and F03 update (2026-12-01)
+
+- **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Purulia recruitment listing confirms Memo 990 window 05-11-2026–19-11-2026 and a separate Corrigendum Order attachment. Memo 1039 is a separate 19-11-2026–03-12-2026 cycle. Exported snapshot date is 2026-11-22; Memo 990 still has public_state=closing-soon although its end_date was 2026-11-19. Generated UI derives status from date; notices.csv exposes stored public_state. Exact narrow proposal is closing-soon→closed in both internal/public notice projections, preserving dates, but do not apply until official corrigendum PDF is inspected and owner approves the exact canonical correction. See B2G-1_F16_NOTICE_STATE_DISPOSITION_2026-12-01.md.
+- **F03 HIGH / OPEN:** official PSC indicative Advertisement 18/2024 proves MVI Technical is a distinct direct-recruitment post/cycle; official 2025 calendar separately lists MVI Non-Technical Advt 17/2024 and Technical Advt 18/2024 with distinct test dates. Detailed MVI Technical advertisement/scheme still required; no canonical exam changes. See exam semantic review and Session 88 report.
+- All prior F07, provenance, department, vacancy, contract, compatibility, trust/evidence and rollback blockers remain open. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 87 — B2G-1 acceptance review (2026-12-01)
 
 - **Runtime:** Session 86 owner-provided handover reports five PASS commands; full validator 18 checks / 7 warnings / 0 failures at code SHA `695eda0cca629964ad060b9a8d5fad247f004c83`. Session 86 report is reconstructed from handover; raw terminal output is not archived. Runtime PASS does not equal acceptance.
