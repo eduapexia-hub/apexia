@@ -1,3 +1,12 @@
+## Session 151 — exact-HEAD validation update (2026-12-01)
+
+- **F03/F07 implementation validation: CLOSED / PASS** for candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. Owner-run syntax, focused contract, five CSV parity, freshness, full validator (20 pass / 6 warnings / 0 failures), 688-page build and five generated HTML assertions all passed. See Session 151 report.
+- Session 150's pending-validation statement is superseded by this later evidence; historical Session 150 report is not rewritten.
+- Six validator warnings remain substantive: UDMA denominator/status qualification; six PSC-linked content reviews; 59 legacy exam-authority edges remain compatibility-only and zero verified cycle-role edges; 35 exam source_url nulls; 336 post source_url nulls with unresolved ledger groups; zero vacancy_post edges.
+- Additional open blockers: 238 withheld post_department relationships; no atomic relations/NUMBERS snapshot manifest; external consumer/trust inventory unknown; rollback/recovery evidence incomplete; no current-head Cloudflare preview success; no independent review; no owner acceptance.
+- PR #15 OPEN / DRAFT / UNMERGED. No Actions statuses/runs or independent reviews on the current head. Latest bot failure refers to older commit `55ff70b`; current preview result remains unverified.
+- No gate waiver, source invention, production/DB write, Actions run, deployment, merge or PR closure. B2G-1 NOT SEALED.
+
 ## Session 150 — F03/F07 implementation status (2026-12-01)
 
 - **Implementation candidate created:** `1ce43c36d8c7b52f312878b82c28c1714cb535ab`; owner-run exact-SHA validation pending.
