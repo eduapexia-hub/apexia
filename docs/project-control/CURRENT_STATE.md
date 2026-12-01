@@ -1,3 +1,13 @@
+## Senior Session 90 — B2G-1 F03/F07/F16 follow-up (2026-12-01)
+
+F16: official Purulia page still lists Memo 990 dates 05-11-2026–19-11-2026 and a separate Corrigendum Order. Exact primary Memo 1018 PDF still not retrieved; secondary report says BAMS→BHMS only. Corrigendum not inspected; no canonical public_state/date change.
+
+F03: fresh PSC official source checks reconfirm exact JE 09/2022 cycle title, Miscellaneous Services 13/2024 19 post categories/three-stage scheme, and combined Forest + Sub-Ordinate Forest Service 2018 title. MVI Technical detailed scheme and Forest original detailed advertisement remain missing. Full 35-exam source audit remains open.
+
+F07: 59/59 exam_authority edges still role=conducting. Role vocabulary and cycle-scoped edge diff require approval; no edge mutation.
+
+PR #15 OPEN / DRAFT / UNMERGED, base unchanged. Session 90 report: session-reports/SESSION-2026-12-01-90-senior-B2G-1-F03-F07-and-F16-followup.md. Docs-only; no runtime tests. B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Senior Session 89 — B2G-1 official notice and MVI follow-up (2026-12-01)
 
 F16: recovered original Memo CMOH/Samiti/990 PDF from the official West Bengal Health & Family Welfare Department host. It confirms application window 05-11-2026–19-11-2026 and registration deadline 18-11-2026; original notice has BHMS eligibility vs BAMS selection-score wording discrepancy. Purulia official index continues to list the same dates and separate corrigendum attachment. Corrigendum PDF itself remains uninspected; Memo 1018/BAMS→BHMS is secondary-only lead. F16 PARTIALLY RESOLVED / OPEN; no state patch.
