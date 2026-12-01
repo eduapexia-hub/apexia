@@ -1,3 +1,7 @@
+## Senior Session 115 — power utility cycle and authority audit (2026-12-01)
+
+First-party schemes recovered: WBSETCL REC/2026/04 JE Electrical Gr-II (100 posts) and Office Executive (20): technical CBT 85 + PI 15; OE CBT 85 + PI 15, each with separate subjects. WBSEDCL MPP/2025/04 JE Electrical Gr-II: CBT 85 + PI 15 with different component distribution. WBSEDCL MPP/2017/04 Office Executive: written 100 + CPT 20 + Viva 30. Current `power-je`/`power-oe` combine both utilities and genericise schemes. F07 issue: current exam authority slugs list WBERC + WBSEDCL, omit WBSETCL; WBERC authority row labels regulator as employer. Candidate role correction only; no canonical changes/runtime tests.
+
 ## Senior Session 114 — WBSSC non-teaching recruitment rules audit (2026-12-01)
 
 3rd RLST (NT) 2016 Advt. 01/NT/2016: Clerk written 60 + academic 10 + personality 5 + typing/computer 25 = 100; Group D written 45 + personality 5 = 50. Both written tests 1h MCQ, no negative. 2016 syllabus was said to be on WBSSC site but was not recovered. 2025 Non-Teaching Staff Rules supersede prior rules: Clerk OMR 60 + academic 10 + similar experience 5 + oral interview 10 + typing/computer 15 = 100; Group D OMR 40 + experience 5 + interview 5 = 50. Subject syllabus/duration determined by Commission. Existing wssc-group-cd generic row omits score components and cycle differences; post taxonomy needs review. Third-party copies of issuer/Gazette texts; no canonical changes/runtime tests.
