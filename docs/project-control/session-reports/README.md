@@ -1,3 +1,8 @@
+## New report — 2026-12-01 (Session 150)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md](SESSION-2026-12-01-150-senior-B2G-1-F03-F07-implementation.md) | Sole Senior — F03/F07 additive implementation | Implements family-level exam source consumer, additive cycle-scoped authority model, controlled role/evidence rules, role-aware HTML consumers and validators. Legacy 59 edges and 35 null exam sources unchanged. Exact-HEAD runtime validation pending; no seal claimed. |
+
 ## New report — 2026-12-01 (Session 149)
 | Report | Agent / task | Summary |
 |---|---|---|
