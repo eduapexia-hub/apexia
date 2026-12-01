@@ -1,3 +1,7 @@
+### Remaining post provenance triage — Session 80
+
+The 11 rows still lacking accepted external source evidence are explicitly triaged in `B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`: six co-operative posts without exact first-party notices; composite/alias or scope issues for combined assistant-teacher, LDC, special-education and SDO rows; and one Machine Learning Engineer with no official source found. No canonical post edits.
+
 ### External official post-source verification — Session 80
 
 The historical corpus remains 321/348 internally traced and 27/348 internally untraced. A separate official-source audit now verifies 10 of those 27 internal-untraced rows: three Child Helpline posts (DCRT Memo 1273/CRT), four school-teaching posts (WBBPE/WBSSC), and three college-service posts (WBCSC). Eleven internal-untraced posts still lack external source records. The public `posts.json` `source_url` remains null for all 348 rows; no canonical post data changed. See `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
