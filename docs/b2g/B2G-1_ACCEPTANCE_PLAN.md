@@ -1,3 +1,7 @@
+## Session 111 — Junior Assistant acceptance update
+
+Municipal Junior Assistant evidence distinguishes Advt. 1/2022 (21 KMC posts; method/syllabus explicitly deferred) from Advt. 15/2024 (200 KMC posts; secondary reporting confirms offline MCQ written tests on three dates, but not typing/full syllabus). Existing generic typing and subject labels remain unsupported as universal. First-party sources and cycle-aware consumer representation unresolved. F03 remains OPEN; no canonical changes or runtime tests.
+
 ## Session 110 — municipal evidence and identity acceptance update
 
 Municipal F03 evidence now distinguishes FSO Advt. 21/2018 (method/syllabus deferred) from FSO Advt. 3/2022 (detailed 300 OMR + 60 Personality Test); Mazdoor Advt. 11/2020, Advt. 4/2022 (Read & Write + Field Test), and Advt. 04/2025 (scheme unresolved); and separate Paribesh Bandhu Advt. 05/2025. Current `municipal-mazdoor` post coverage includes Paribesh Bandhu and needs contract/consumer review. Evidence copies remain third-party hosted; first-party WBMSC source URLs unresolved. F03 remains OPEN; no canonical patch, no runtime tests. Acceptance gates unchanged.
