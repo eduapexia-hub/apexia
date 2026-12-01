@@ -1,3 +1,12 @@
+## Senior Session 93 — ICDS Supervisor 2019 first-party sources
+
+| Evidence | Location / URL | Supports |
+|---|---|---|
+| PSC Important Announcement No. 95 P.S.C./Con. (12-04-2023) | https://psc.wb.gov.in/Download?param1=An_20230413121946_AnnICDSAWW.pdf&param2=advertisement | Female-only AWW/CW 2019 cycle; written examination results qualify candidates for viva-voce |
+| PSC Viva-Voce schedule (03-03-2023) | https://psc.wb.gov.in/Download?param1=20230303124048_SCHEDULE.pdf&param2=advertisement | Exact title and viva-voce stage |
+| PSC Notice A-108-P.S.C.(A) (21-08-2024) | https://psc.wb.gov.in/Download?param1=An_20240821144114_ICDS_19.pdf&param2=advertisement | Advt. 08/2019 cycle identity |
+| Session 93 ICDS source recheck | docs/b2g/B2G-1_F03_ICDS_SUPERVISOR_2019_SOURCE_RECHECK_SESSION93_2026-12-01.md | Proposed title/scope/stage correction; subject-syllabus limitation |
+
 ## Senior Session 93 — Forest Service 2018 first-party source
 
 | Evidence | Location / URL | Supports |
