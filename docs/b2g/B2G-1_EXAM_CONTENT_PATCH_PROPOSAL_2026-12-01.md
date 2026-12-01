@@ -1,5 +1,17 @@
 
 
+## Session 110 — municipal cycle identity and post-scope proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Required safeguards |
+|---|---|---|
+| `municipal-fso` | Separate/relate Food Safety Officer (Food Inspector) Advt. 21/2018 (related to Advt. 12/2018; method/syllabus expressly deferred) from Food Safety Officer Advt. 3/2022 (KMC; 300-mark OMR + 60-mark Personality Test; detailed syllabus). | Do not inherit 2022 scheme for 2018. Preserve original 12/2018→21/2018 lineage pending first-party notice. First-party PDF/source_url unresolved. |
+| `municipal-mazdoor` | Separate Conservancy Mazdoor Advt. 11/2020 (Written + Personality + qualifying Field Test; syllabus deferred), Advt. 4/2022 (Read & Write + time-based Field Test), and Advt. 04/2025 (675 KMC posts; selection scheme unresolved). | No common stage/subject template. 2025 aggregator-only screening/interview claims are not accepted as verified. First-party sources unresolved. |
+| `municipal-mazdoor.posts_covered` | Remove Paribesh Bandhu from Mazdoor coverage in a future approved change; WBMSC Advt. 05/2025 identifies a separate KMC Paribesh Bandhu recruitment (64 posts, distinct outdoor/public-toilet/street-cleaning duties). | Preserve Paribesh Bandhu as distinct post/cycle; assess new exam entity and `wbmsc-services` umbrella relationship, avoiding duplicate or ambiguous joins. |
+| `wbmsc-services` | Retain only as a clearly labelled umbrella/family index if consumer contract permits; specific exam rows must carry cycle/post identity. | Check all consumers, IDs, references, static CSV exports and provenance model before any canonical edit. |
+
+Evidence copies (all third-party hosted): FSO 2018 https://examfinder.in/wp-content/uploads/2016/06/Notification-Municipal-Service-Commission-WB-Food-Safety-Officer-Food-Inspector-Posts.pdf ; FSO 2022 https://blogmedia.testbook.com/blog/wp-content/uploads/2022/03/emp_notice_wbmsc_web_5_direct-i_dated-17032022-1-d7f88b0b.pdf ; Mazdoor 2022 https://www.mysarkarinaukri.com/find/municipal-service-commission-jobs/109176 ; Mazdoor 2025 https://www.scribd.com/document/905697537/A ; Paribesh Bandhu 2025 https://www.scribd.com/document/1044803165/emp-notice-paribesh-bandhu-advt-no-05-of-2025. Do not place mirror URLs in canonical source_url. No canonical change or owner approval sought/applied in this session.
+
+
 ## Session 109 — municipal FSO 2022 cycle proposal (NOT APPLIED)
 
 | Current row | Evidence-led candidate disposition |
