@@ -128,3 +128,8 @@ Official WBPRB schemes now establish the exact 2019 Excise Constable preliminary
 - `coop-bank`: statutory rules demonstrate multiple recruitment pathways and society-specific methods; generic single-exam/syllabus abstraction is invalid without employer/post/cycle identity.
 - `municipal-mazdoor`: 2020 notice copy confirms written + personality + qualifying field test and explicitly defers syllabus to later notice; 2025 original scheme remains unverified.
 - These evidence subtasks narrow F03/F07 but do not close either. No canonical changes; all acceptance gates remain.
+
+
+## Session 108 — Fire Operator 15/2018 syllabus evidence
+
+PSC-hosted scheme recovered: written 80 MCQ marks/1h (English 20, GS 40, Arithmetic 20; Madhyamik standard). Original advertisement copy and official recommendation result corroborate written → PMT → endurance → Personality Test and 80/10/10 written/desirable/PT merit allocation. Four of six endurance events are required. This closes the Fire Operator 2018 syllabus subgap only; F03 remains open. No canonical changes.
