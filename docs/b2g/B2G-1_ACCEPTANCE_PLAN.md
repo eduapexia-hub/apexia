@@ -1,3 +1,9 @@
+## Senior Session 93 — F03 source closure updates (2026-12-01)
+
+- KPS 2016 authority succession evidence is resolved by the 2017 Repealing Act, WBAT O.A. 536/2018 and PSC's official final result; cycle-aware role/model and canonical application remain pending approval.
+- Forest Service Examination 2018 title, WBFS/WBSFS scope and Preliminary/Main/Personality Test stages are now established by PSC's detailed Advertisement 14/2018. Paper-wise subject/syllabus verification remains open.
+- These are subtask closures only. F03 remains HIGH / OPEN; all remaining exam source coverage and the other B2G-1 acceptance gates still apply. No canonical rows changed.
+
 ## Senior Session 93 — KPS evidence gate update (2026-12-01)
 
 KPS 2016 authority succession is no longer an evidence gap: the 2017 Repealing Act section 3, WBAT O.A. 536/2018 and PSC's official final result explicitly establish WBSSC as original conducting body and PSC as successor/finalizing authority. Exact cycle-aware relationship proposal and historical authority identity are documented in `B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md`. This closes the KPS historical-succession evidence subtask only; role vocabulary, cycle-aware contract, exact owner approval and canonical implementation remain open. F03 KPS's 150-mark written structure is primary-supported; detailed Part I subject breakdown and document-verification wording remain secondary-only. All other B2G-1 gates remain in force; B2G-1 is NOT ACCEPTED / NOT SEALED.
