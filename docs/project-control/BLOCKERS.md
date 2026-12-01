@@ -725,3 +725,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Current MSCWB relationship is unsupported for co-operative recruitment; WEBCSC is not a universal replacement.
 - Exact employer, CCE status, post group, notice and Commission reportability remain unverified for the generic composite row. Six co-operative post rows still lack external source records.
 - Do not delete/replace the canonical edge until cycle-level evidence, approved role contract, exact diff, consumer review and explicit approval exist. F07 HIGH / OPEN; no canonical changes.
+
+## Session 124 — Panchayat authority contradiction confirmed
+
+- P&RD Order 5198 (28-08-2023) and Notification I/488949/2024 (27-02-2024) establish district DLSCs for covered Panchayat recruitment.
+- DLSA South 24 Parganas and WBSLSA are not those selection committees; current graph relationships are contradicted for the stated `gp-ps` scope.
+- Need district/post/cycle-specific employer and DLSC mapping; do not globally assign P&RD or WBPRMS as exam conductor. No canonical changes; F07 HIGH / OPEN.
