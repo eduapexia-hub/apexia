@@ -1,3 +1,12 @@
+## Senior Session 93 addendum — Forest Service 2018 first-party advertisement recovered
+
+PSC-hosted detailed Advertisement 14/2018 was recovered and opened:
+https://pscwbapplication.in/pdf18/ad-Recruit-WB-FOREST-SERVICE%26WB-SUB-ORDINATE-FOREST-SERVICE-EXAM18.pdf
+
+The four-page advertisement establishes the exact combined cycle title **West Bengal Forest Service and West Bengal Sub-ordinate Forest Service Examination, 2018**, recruitment to posts in both WBFS and WBSFS, and the sequence Preliminary (objective MCQ) → Main (conventional written) → Personality Test. It records 10 WBFS and 172 WBSFS vacancies. The current row's “Forest Ranger, Deputy Conservator” does not match the advertisement's service-level post scope; replace only after approval with the two service categories. The advertisement does not enumerate paper-wise subjects, so the current subjects remain unverified pending the applicable rules/syllabus.
+
+F03 disposition: title, cycle, service scope and stages RESOLVED from first-party evidence; subjects remain OPEN. Exact proposed row and source detail: docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md. No canonical row changed and no runtime test run.
+
 ## Senior Session 93 addendum — KPS authority succession and primary evidence (2026-12-01)
 
 The previous KPS limitation is superseded. Three primary records were opened and inspected:
