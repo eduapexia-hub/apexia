@@ -206,3 +206,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md](SESSION-2026-12-01-128-senior-B2G-1-F07-WBHRB-domain-cycle-audit.md) | Sole Senior — F07 WBHRB | Current WBHRB site self-identifies wbhealthprotal.org as its only official website; alternate domains remain unverified. Official archive proves separate health-post ads/cycles, not one universal scheme. No canonical changes/tests. |
+
+## New report — 2026-12-01 (Session 129)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-129-senior-B2G-1-F07-WBBPE-domain-portal-audit.md](SESSION-2026-12-01-129-senior-B2G-1-F07-WBBPE-domain-portal-audit.md) | Sole Senior — F07 WBBPE | Official migration confirms wbbpe.wb.gov.in replacing wbbpe.org/wbbprimaryeducation.org; wbbeprimary.org remains unverified. Official 2026 notice confirms wbbpeonline.com portal for Primary Teacher Recruitment 2025 only. No canonical changes/tests. |
