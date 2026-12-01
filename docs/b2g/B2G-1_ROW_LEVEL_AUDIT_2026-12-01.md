@@ -1,3 +1,11 @@
+## Session 80 vacancy/post and notice-state addendum (2026-12-01)
+
+All seven notice records were checked against official district/department pages and accessible official PDFs. Twelve candidate `vacancy_post` edges across five notices and seven candidate new post identities are documented, but no canonical edges or posts were added. Two official attachments remain unreadable (`vac-003` Purulia BCW&TDP Memo 3158 and original Bankura AYUSH Memo 5863 for cancellation `vac-005`). See `B2G-1_VACANCY_POST_RECONCILIATION_2026-12-01.md`.
+
+The official CMOH/Samiti/1039 and 990 PDFs list four and eight Purulia Health/AYUSH roles respectively and name the District Level Selection Committee, Purulia. Existing `staff-nurse` and `additional-inspector-bcw-td` department_slug values conflict with the respective Health and BCW & TD notice contexts. The hidden `post_department` DB table has 238 rows but public export has zero, so row-level reconciliation remains required.
+
+Notice freshness: `relations.meta.exported_on=2026-11-22`; `vac-007` ended 2026-11-19 but remains `closing-soon` at export; `vac-006` was open at export (end 2026-11-26) but expired by audit date 2026-12-01. F16 MEDIUM / OPEN. Enhanced validator warns on states already stale at export.
+
 ## Session 80 addendum — historical source lineage and denominator reconciliation (2026-12-01)
 
 - Exams: 35/35 current records map to 35 historical internal exam records and 56 source-row references; none has a first-party `source_url`.
