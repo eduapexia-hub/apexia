@@ -1,6 +1,6 @@
 ## Senior Session 80 addendum — external post-source coverage update (2026-12-01)
 
-The external-source ledger now verifies 12/27 historical internal-untraced post rows: three Child Helpline, four school-teaching, three college-service, one WBSETCL Junior Engineer Electrical Grade-II and one WBHIDCO Senior Accountant. Fifteen still lack external source evidence. The internal corpus classification remains 321/348 traced and 27/348 untraced; all 348 public `posts.json.source_url` fields remain null pending scope/owner review. Validator checks the 12-row external ledger.
+The external-source ledger now verifies 16/27 historical internal-untraced post rows: three Child Helpline, four school-teaching, three college-service, one WBSETCL Junior Engineer Electrical Grade-II and one WBHIDCO Senior Accountant. Fifteen still lack external source evidence. The internal corpus classification remains 321/348 traced and 27/348 untraced; all 348 public `posts.json.source_url` fields remain null pending scope/owner review. Validator checks the 12-row external ledger.
 
 ## Senior Session 80 addendum — external post-source coverage (2026-12-01)
 
