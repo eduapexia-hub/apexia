@@ -487,3 +487,8 @@ Targeted first-party review established cycle-specific distinctions for Clerkshi
 ## Senior Session 101 — police recruitment cycle reconciliation (2026-12-01)
 
 Official WBPRB/WB Police records establish that `prb-constable` currently combines WBP Constables 2024 (one written exam → PMT/PET → interview) and Kolkata Police Constables/Lady Constables 2024 (qualifying preliminary → PMT/PET → final written → interview). `prb-si` combines WBP SI UB/AB 2024 and KP SI/Inspectress/Sergeant 2023, distinct recruitment cycles/post scopes. Evidence and official sources are archived in `docs/project-control/session-reports/SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md`. No canonical data/code or runtime test changed. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 remains separate and OPEN / BLOCKED.
+
+
+## Senior Session 102 — SLST and SET cycle audit (2026-12-01)
+
+Official WBSSC evidence establishes that 2nd SLST (AT) 2025 uses OMR written test 60 + academic score 10 + prior teaching experience 10 + oral interview 10 + lecture demonstration 10 for IX-X/XI-XII; the 2025 Rules define a separate Upper Primary route with TET weighting. Current generic SLST PT/subject-paper labels and generic subject list are not verified for this cycle. Official WBCSC 27th SET (Advt. 27/SET, 2025) confirms SET is eligibility for Assistant Professor (not direct recruitment), with objective Paper I 100 marks and Paper II 200 marks. No canonical changes or runtime tests. Full evidence: `docs/project-control/session-reports/SESSION-2026-12-01-102-senior-B2G-1-SLST-and-SET-cycle-audit.md`. F03 HIGH / OPEN; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked.
