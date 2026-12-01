@@ -1,3 +1,9 @@
+## Session 174 — fixture validator added; substantive data blockers unchanged (2026-12-02)
+
+Fixture-only private source-bundle validator and synthetic suite are implemented; local result 22/22 PASS. This proves only offline validator mechanics. The schema fingerprint and repeatable-read/read-only/single-transaction metadata in fixtures are synthetic declarations, not observed database facts.
+
+**No blocker is closed by this test:** atomic source snapshot remains NOT PROVEN; clean-checkout generation remains NOT REPRODUCIBLE; owner-approved capture remains NOT APPROVED; watch_config and omitted authority/post/exam fields remain incomplete; departments/post_department remain withheld; historical/file-derived NUMBERS provenance, exam/post provenance, F03/F07 semantics, vacancy_post, external consumers, rollback/recovery, independent review and owner acceptance remain OPEN. Do not connect to Supabase/PostgreSQL, run SQL, inspect credentials or capture data without the exact explicit owner approval described in Session 173. B2G-1 NOT ACCEPTED / NOT SEALED.
+
 ## Session 169 — exact-head Cloudflare and snapshot guard PASS (2026-12-02)
 
 Owner-supplied Cloudflare log cloned exact HEAD `2e694e281915941b1afcb5e1fda5f452c238538c`. Both pre-build and post-build manifest checks PASS for all ten committed artifacts. Next.js compile/lint/types, 1,300 static pages/export, R18, gallery, editable reasoning export 88/88, asset validation and branch preview publication all PASS. Cloudflare reports deployment success. This supersedes Session 168's runtime-pending status.
