@@ -20,7 +20,7 @@ It then runs syntax checks, a read-only CSV projection check, fixtures-only test
 
 ```sh
 ROOT="$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231"
-SOURCE_SHA="8dd415c58a41ea694b0d27fd2c2aaf4c874a6b9d"
+SOURCE_SHA="9e98809a854d0c9755f5518e7c3b01c9fa2c14ee"
 BASE="https://raw.githubusercontent.com/eduapexia-hub/apexia/$SOURCE_SHA"
 
 if command -v curl >/dev/null 2>&1; then
