@@ -1,3 +1,10 @@
+## Session 90 — F03/F07/F16 follow-up (2026-12-01)
+
+- **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Purulia notice index continues to list Memo 990 dates 05-11-2026–19-11-2026 and a separate Corrigendum Order. Exact searches for Memo 1018/06-11-2026 did not recover the order's primary-hosted bytes; official page retrieval remains unavailable. Secondary source reports BAMS→BHMS correction only. Actual corrigendum not inspected; do not infer whether deadline changed and do not patch canonical state.
+- **F03 HIGH / OPEN:** official PSC detailed sources reconfirm JE Advt. 09/2022 title, Miscellaneous Services Advt. 13/2024 19 post categories/three-stage scheme, and combined Forest + Sub-Ordinate Forest Service 2018 title. MVI Technical detailed scheme and Forest original advertisement still needed; full 35-exam source coverage not complete.
+- **F07 HIGH / OPEN:** read-only branch parse reconfirms 59/59 exam_authority roles are `conducting`. Need approved role vocabulary and cycle-scoped edge diff; no canonical edge patch.
+- PR #15 remains OPEN / DRAFT / UNMERGED at unchanged base; no runtime tests rerun. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 89 — F16 and F03 follow-up (2026-12-01)
 
 - **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Health Department original Memo 990 PDF recovered; confirms 05-11-2026–19-11-2026 application dates and 18-11-2026 registration deadline. Original notice has BHMS qualification vs BAMS selection-score wording discrepancy. Official Purulia index lists separate corrigendum attachment and still shows original dates. Actual corrigendum PDF remains uninspected; Memo 1018/BAMS→BHMS is secondary-only. Do not apply public_state correction until primary corrigendum review, contract confirmation and exact owner approval.
