@@ -446,3 +446,12 @@ Owner-directed disposition: G-11 is DEFERRED / OPEN / NOT SEALED due to the lack
 ## Senior Session 94 — F16 corrigendum and PSC syllabus source recovery (2026-12-01)
 
 The official Purulia Memo 990 page's separate Corrigendum Order link was followed and its exact first-party PDF URL recovered, but the host timed out twice before returning bytes. Memo 1018/BAMS→BHMS remains secondary-only; F16 stays PARTIALLY RESOLVED / OPEN and no dates/state were changed. PSC's official syllabus index lists Miscellaneous Services 13/2024 scheme/syllabus uploaded 25-04-2026; exact PDF URL recovered but PDF retrieval timed out. MVI Technical 18/2024 is not listed in the visible PSC syllabus index; this is not proof no detailed source exists elsewhere. 35/35 exams and 348/348 posts still have null public source_url; 59/59 exam_authority roles remain conducting; 0 vacancy_post edges and 238 withheld post_department edges remain. Session 94 report and evidence note added. No canonical/runtime changes. B2G-1 NOT ACCEPTED/NOT SEALED; B2G-2 blocked; B2F G-11 deferred.
+
+
+## Senior Session 95 — PSC Miscellaneous 13/2024 scheme inspected (2026-12-01)
+
+The official PSC syllabus index and full two-page PDF for Miscellaneous Services Recruitment Examination 2024, Advt. 13/2024, were opened and inspected. Verified scheme: Preliminary 200 (100 MCQs; GS 150 + Arithmetic 50); Final written 450 (English 150, one selected language 150, GS/Arithmetic 150 split 100/50); Personality Test 100. Preliminary is screening-only and excluded from final merit. Official syllabus details and page-level assessment are in docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md. This closes the exact PDF retrieval gap for this cycle only; the 35-exam F03 review remains open. Do not mutate the undated misc-services umbrella row or merge cycles.
+
+F16: official Purulia Memo 990 corrigendum attachment URL reconfirmed; direct official link-follow timed out again. Secondary Memo 1018/BAMS→BHMS claims remain unverified. No dates, eligibility, selection wording or public_state changed. F16 PARTIALLY RESOLVED / OPEN.
+
+No canonical data/code/runtime changes. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred/open/not sealed. PR #15 confirmed OPEN; no merge/base changes.
