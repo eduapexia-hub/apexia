@@ -1,3 +1,12 @@
+## Session 150 — F03/F07 implementation status (2026-12-01)
+
+- **Implementation candidate created:** `5348791b3fbf909a9565492c19ab00d154a0437e`; owner-run exact-SHA validation pending.
+- **F03:** family-level HTTPS source consumer implemented; null disclosure implemented; all 35 source_url values remain null. No cycle notice or authority homepage was substituted.
+- **F07:** additive `exam_cycles[]` / `exam_cycle_authority[]` contract implemented as empty arrays; 11 controlled roles and exact-primary verification threshold added. Legacy 59 `exam_authority` rows and parallel `authority_slugs` unchanged; UI labels them role-unverified. No cycle/authority rows populated without exact evidence.
+- **Runtime blocker:** Termux syntax, focused contract test, exporter parity, freshness test, full validator, static build and generated HTML assertions still need to pass at exact candidate SHA.
+- Other mandatory gates remain open: 336 post source gaps; vacancy_post zero and unreadable attachments/conflicts; 238 withheld post_department edges; snapshot atomicity; trust/external consumer inventory; rollback/recovery; Cloudflare successful preview; independent review and owner acceptance.
+- No waiver, source invention, production write, DB/Supabase action, Actions run, deployment, merge or PR closure. B2G-1 NOT SEALED.
+
 ## Session 149 — bounded closure status (2026-12-01)
 
 - **Closed with exact-HEAD evidence:** WB-DA 13-row identity/listing evidence_url patch (canonical commit `8c1c9da0a856ff94e99f586588088660d4101bd0`); exact-head Termux syntax/exporter/freshness/data-foundation validation (18 checks, 6 warnings, 0 failures; five CSV projections byte-identical). UDMA source supports identity/listing only; denominator and operational-status limits remain.
