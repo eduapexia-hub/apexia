@@ -1,3 +1,14 @@
+## Session 118 — WBMSC catch-all and development-authority cycle proposal (NOT APPLIED)
+
+| Record / cycle | Evidence-led disposition | Safeguard |
+|---|---|---|
+| `wbmsc-services` | Treat as WBMSC recruitment-family/authority index, not one universal examination. Decompose into employer + advertisement + post + cycle records; retain unresolved records until source/syllabus recovered. | Do not apply common GK/English/Arithmetic or universal stages. Consumer and contract compatibility must be assessed before canonical split. |
+| NKDA Ad 09/2025 | Written objective MCQ -> Personality Test; combined merit; no marks/duration/subjects in ad; syllabus expressly later. | Keep post-wise syllabus unknown until later official syllabus notice. |
+| Changrabandha DA Ad 12/2025 | Written OMR 200 (100 MCQ, −1, 90m) + PT 40; post-specific AE Civil/SAE Civil/Draftsman syllabi. | Development Authority employer; don't merge into KMC/municipal SAE without explicit cycle taxonomy. |
+| KMC AE Mechanical Ad 14/2025 | Draft-only; draft scheme 200 written + 40 PT, AICTE degree Mechanical syllabus. | Not final evidence; obtain final signed advertisement or cancellation/disposition. |
+
+First-party portal sources: https://mscwbonline.applythrunet.co.in/ApplicationDoc/09of2025.pdf ; https://mscwbonline.applythrunet.co.in/ApplicationDoc/12of2025.pdf ; draft only https://mscwbonline.applythrunet.co.in/ApplicationDoc/14of2025.pdf. F07 candidate roles: NKDA/Changrabandha DA employer, WBMSC conducts, ApplyThruNet application portal, UDMA approval/requisition context. No canonical edits.
+
 ## Session 117 — municipal cycle / F07 proposal (NOT APPLIED)
 
 | Record / cycle | Candidate disposition | Evidence / safeguard |
