@@ -1,3 +1,16 @@
+## Senior Session 120 — court stenographer cycle-specific evidence (2026-12-01)
+
+### High Court at Calcutta, Appellate Side PA/Stenographer Grade-C, 2024
+Employment Notice No. 2026-RG, 22-02-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771. 25 vacancies; HS; shorthand120wpm/type30wpm/basic computer. Phase I shorthand120wpm for 5m + handwritten transcription45m. Phase II further shorthand120wpm + direct computer transcription30wpm, 10m outline verification. No general English/GK written paper or interview in notice. Notification 10774-R(R&M), 27-11-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12813 confirms Phase-I on 01-12-2024 and full marks600; no submark breakdown or Phase-II marks stated.
+
+### City Civil Court, Calcutta, English Stenographer Group-B, Employment Notification 01-2024, 18-06-2024
+Official issuer notice: https://cdnbbsr.s3waas.gov.in/s3ec05882735cbdfd9f810814d17892ae5/uploads/2024/06/2024062176.pdf. Paper I General English100 (100 MCQ, 90m, qualifying); Paper II dictation/transcription400 (6m at80wpm + handwritten transcription60m); Paper III typing100 (30wpm,10m); successful Paper II/III candidates called for Personality Test and Computer Operation; final panel based on Paper II+III+PT+Computer Operation. PT/computer operation marks not specified. Employer/recruitment committee is City Civil Court, not High Court Appellate Side.
+
+### Jhargram Judgeship, English Stenographer Grade-II/III, Notification 01/RC-24, 22-11-2024
+Official notice: https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2024/11/2024112224.pdf. Grade-II shorthand100wpm/typing40; Grade-III shorthand80wpm/typing30. Paper I dictation/transcription200 (5m dictation, 45m handwritten transcription, 10m outline check); Paper II computer typing100 (10m, plus 2m practice); Personality Test30; final panel based on all three. Follow-up 03/RC-24, 11-09-2025: https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2025/09/2025091221.pdf confirms exam 02-11-2025. Official recruitment archive https://jhargram.dcourts.gov.in/notice-category/recruitments/ lists typing test Feb 2026, Personality Test June 2026 and final result June 2026.
+
+Current `hc-steno` generic Written Exam + Skill Test and English/GK/Shorthand/Typing subjects do not fit these cycles. F07: `citycivilcourtcalcutta-dcourts-gov-in` is employer but omitted from row; Jhargram court-specific authority record absent; High Court paper application does not prove Formflix portal role. Proposal only; no canonical changes/runtime tests.
+
 ## Senior Session 119 — WBSSC SLST cycle-specific evidence (2026-12-01)
 
 ### 2nd SLST (Assistant Teacher), 2025 — first-party WBSSC portal
