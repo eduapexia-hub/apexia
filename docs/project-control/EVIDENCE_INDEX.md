@@ -818,3 +818,14 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Static CSV read-only parity: all five projections byte-identical (authorities 44,915; exams 13,298; posts 19,155; notices 2,614; registers 2,469 bytes).
 - Snapshot: 268 authorities, 35 exams, 348 posts, 4 registers, 7 notices, 7 vacancies. Six warning classes and their exact scope are preserved in the Session 135 report; no waiver or canonical change.
 - Evidence report: `docs/project-control/session-reports/SESSION-2026-12-01-135-senior-B2G-1-owner-run-final-head-validation.md`.
+
+
+## Session 136 — six PSC-linked exam records bounded disposition
+
+- Official PSC Junior Engineers 09/2022 scheme identifies branch-specific 200-mark engineering MCQ (2h) + interview 100; no generic GK/English paper. https://psc.wb.gov.in/Download?param1=20221205164746_09_2022SYBwithAdden.pdf&param2=advertisement
+- Official ICDS Supervisor 08/2019 ad: female-only; prelim 100 MCQ, written 400, viva 50; final merit written + viva; detailed ad says syllabus announcement later. https://psc.wb.gov.in/Download?param1=Ad_20190904171139_8-2019.pdf&param2=advertisement
+- WBAT O.A. 536/2018 confirms KPS 2016 WBSSC Advt. 04/WBSSC/2016, written 150 (120 MCQ + 30 précis) and PSC takeover after repeal. https://wbat.wb.gov.in/judgement/OA-536%20%20of%202018_070918%20JUDGMENT.pdf
+- Miscellaneous Services 13/2024 detailed advertisement and scheme establish a distinct 19-post cycle and prelim 200 / final written 450 / PT 100. https://psc.wb.gov.in/Download?param1=Ad_20260425125928_Detailed_Advt_13_2024.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement
+- WBFS/WBSFS 2018 PSC-hosted scheme distinguishes optional-subject count and PT marks by service. https://pscwbapplication.in/pdf18/SCHEME-SYLLABUS-WBFS-WBSFS.pdf
+- MVI Technical 18/2024 official indicative ad confirms post/cycle only; 2025 calendar slot tentative; scheme/actual occurrence remain unverified. https://psc.wb.gov.in/Download?param1=An_20241231185107_18_24_Indicative-MVI%28Tech%29.pdf&param2=advertisement ; https://psc.wb.gov.in/Download?param1=An_20250116121053_WBPSC_Calender_2025_updated.pdf&param2=advertisement
+- Consolidated evidence note: docs/b2g/B2G-1_F03_SIX_PSC_EXAM_RECORDS_BOUNDED_DISPOSITION_SESSION136_2026-12-01.md. No canonical data edits; broad research on these six is closed unless new first-party evidence is supplied.
