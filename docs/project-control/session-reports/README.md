@@ -20,3 +20,10 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-100-senior-B2G-1-PSC-exam-cycle-evidence-recheck.md](SESSION-2026-12-01-100-senior-B2G-1-PSC-exam-cycle-evidence-recheck.md) | Senior — PSC exam-cycle evidence recheck | First-party cycle distinctions for Clerkship, Food SI, Judicial Service, WBCS, Audit & Accounts, Fire Operator and MVI; no canonical changes or runtime tests. F03 remains HIGH / OPEN. |
+
+
+## New report — 2026-12-01 (Session 101)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md](SESSION-2026-12-01-101-senior-B2G-1-police-exam-cycle-reconciliation.md) | Senior — police recruitment cycle reconciliation | Primary WBPRB evidence distinguishes WBP/KP constable 2024 schemes and WBP SI 2024 vs KP SI 2023. Canonical rows unchanged; F03 remains open. |
