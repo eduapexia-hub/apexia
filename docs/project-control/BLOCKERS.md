@@ -1006,3 +1006,8 @@ PR #15 remains OPEN / DRAFT / UNMERGED at head `b12479118c78f0aa001546d0c0177403
 - **Build assertion scope:** `assert-numbers.mjs` validates arithmetic identities and selected committed-file counts; it does not regenerate the 138 entries or query the DB.
 - **No safe source snapshot:** single-transaction semantics, full reproducibility and atomic publication are not established. Do not recreate missing helpers by guesswork or run historical seed scripts.
 - Next bounded step: map all 90 DB-backed metric IDs and SQL to exact source tables, identify which tables are absent from current public snapshots, then draft a versioned offline input contract. No DB credentials or production access required for that mapping.
+
+
+## Session 172 — DB metric source coverage
+
+The 90 DB-labelled NUMBERS queries are now inventoried in `docs/b2g/B2G-1_NUMBERS_DB_QUERY_INVENTORY_2026-12-02.csv`. They reference 14 unique `jobs.*` tables; one metric is a literal constant query with no table. The largest uncovered area is `jobs.watch_config` (20 metrics; no committed row snapshot). Other partial coverage: authority query columns `url_found_by`, `confidence`, `read_url`; post `source_file` / `exam_link_state`; exam `variants`; exam_post `evidence_file`; departments (50) and post_department (238) remain intentionally withheld as rows. Their relation metadata carries counts only. Do not expose withheld data or infer fields. Next: design a private offline input contract that can carry the required fields without publishing withheld rows.
