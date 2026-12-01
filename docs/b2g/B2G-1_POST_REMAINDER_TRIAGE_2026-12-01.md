@@ -1,6 +1,6 @@
 # B2G-1 — Remaining post provenance triage (2026-12-01)
 
-**Current counts:** 321/348 internally traced; 27/348 internally untraced. A separate external-source ledger verifies 16/27 internal-untraced rows; **11 remain without an accepted external source record**. All 348 public `posts.json.source_url` fields remain null. This triage preserves the difference between internal corpus lineage, external role evidence and canonical source_url.
+**Current counts:** 321/348 internally traced; 27/348 internally untraced. A separate external-source ledger contains 16/27 internal-untraced rows: **12 exact VERIFIED and four REVIEW_REQUIRED for identity/title normalization; 11 remain without an external source record**. All 348 public `posts.json.source_url` fields remain null. This triage preserves the difference between internal corpus lineage, external role evidence and canonical source_url.
 
 ## Remaining 11 rows
 
@@ -22,7 +22,7 @@
 
 - WEBCSC: the official Co-operation Department Rules 2011 establish the Co-operative Service Commission's role and Rule 105's exceptions; a 2026 Calcutta High Court judgment clarifies Commission selection for covered posts other than Group D. These sources support the authority correction for `coop-bank`, but do not prove each of the six post titles above. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
 - School teaching: official WBBPE/WBSSC pages support primary, secondary, higher-secondary and upper-primary roles. The combined IX-X/XI-XII row is a composite; the generic special-education row spans separate levels.
-- The 16-row external source ledger is `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+- The 16-row external source ledger (12 VERIFIED, four REVIEW_REQUIRED) is `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
 
 ## Disposition
 
