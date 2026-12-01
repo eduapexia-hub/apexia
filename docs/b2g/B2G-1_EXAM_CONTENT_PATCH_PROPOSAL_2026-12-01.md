@@ -1,5 +1,16 @@
 
 
+## Session 116 — WBHRB cycle-specific proposal (NOT APPLIED)
+
+| Canonical record | Evidence-led candidate disposition | Safeguards |
+|---|---|---|
+| `hrb-services` | Separate Staff Nurse GNM 2025 cycle: initial academic 75 + experience 10 + interview 15, but ad allowed later CBT and subsequent notices confirm CBT held; normalized score out of 85 and interview shortlisting. Bengali/Nepali dictation is a gate on interview day. | Do not encode as generic written-if-high-applications; retain dated follow-up notices and scorecard semantics. |
+| `hrb-services` | Separate Pharmacist Grade III 2023: academic 75 + A-category pharmacist experience 10 + interview 15; preliminary exam only conditional for shortlisting, marks distribution may change if held. | Do not assume written test actually held unless cycle follow-up confirms. |
+| `hrb-services` | Medical Officer, Homoeopathic MO and Physiotherapist need independent cycle evidence; no inherited scheme or “GK” subject. | Maintain as unresolved until source/cycle identified; umbrella record cannot be treated as a canonical examination scheme. |
+
+Sources (third-party copies of issuer-authored notices): Staff Nurse 2025 https://examfinder.in/wp-content/uploads/2025/08/download-wbhrb-5018-staff-nurse-grade-ii-gnm-recruitment-2025-notification.pdf ; Memo 179 https://cdn.testbook.com/1769841346977-notice_697cc3e9844bb.pdf/1769841349.pdf ; Memo 278 https://www.scribd.com/document/1005944080/notice-6992bf38772f5 ; Pharmacist 2023 https://pharmastuff.org.in/wp-content/uploads/2023/03/WPHRB-Pharmacist-Grade-III-recruitment-Notification.pdf. Do not set canonical source_url to third-party mirror; recover official archive. No canonical changes/runtime tests.
+
+
 ## Session 115 — power utility cycle and authority-role proposal (NOT APPLIED)
 
 | Canonical record | Evidence-led candidate disposition | Safeguards |
