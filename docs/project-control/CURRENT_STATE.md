@@ -1,3 +1,7 @@
+## Senior Session 91 — B2G-1 F07 role vocabulary and edge triage (2026-12-01)
+
+Created `docs/b2g/B2G-1_AUTHORITY_ROLE_VOCABULARY_AND_EDGE_DIFF_PROPOSAL_2026-12-01.md`. Re-parsed the live branch relationships and mapped all 59 `exam_authority` edges across 35 exams; 59/59 remain `conducting`. Proposal defines a controlled role vocabulary, cycle/notice-scoped relationship requirements and dispositions for every current exam edge set. PSC legacy host duplication, KPS WBSSC→PSC succession, GP/PS DLSC framework, power regulator/employer split, High Court Formflix portal and co-operative employer scope are explicitly qualified. Documentation-only; no canonical changes and no runtime tests. PR #15 OPEN / DRAFT / UNMERGED; B2G-1 NOT ACCEPTED / NOT SEALED; B2G-2 blocked; B2F G-11 deferred. Session 91 report: `session-reports/SESSION-2026-12-01-91-senior-B2G-1-F07-role-vocabulary-and-edge-triage.md`.
+
 ## Senior Session 90 — B2G-1 F03/F07/F16 follow-up (2026-12-01)
 
 F16: official Purulia page still lists Memo 990 dates 05-11-2026–19-11-2026 and a separate Corrigendum Order. Exact primary Memo 1018 PDF still not retrieved; secondary report says BAMS→BHMS only. Corrigendum not inspected; no canonical public_state/date change.
