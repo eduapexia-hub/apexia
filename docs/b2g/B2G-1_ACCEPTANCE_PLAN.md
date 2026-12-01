@@ -1,3 +1,7 @@
+## Session 110 — municipal evidence and identity acceptance update
+
+Municipal F03 evidence now distinguishes FSO Advt. 21/2018 (method/syllabus deferred) from FSO Advt. 3/2022 (detailed 300 OMR + 60 Personality Test); Mazdoor Advt. 11/2020, Advt. 4/2022 (Read & Write + Field Test), and Advt. 04/2025 (scheme unresolved); and separate Paribesh Bandhu Advt. 05/2025. Current `municipal-mazdoor` post coverage includes Paribesh Bandhu and needs contract/consumer review. Evidence copies remain third-party hosted; first-party WBMSC source URLs unresolved. F03 remains OPEN; no canonical patch, no runtime tests. Acceptance gates unchanged.
+
 ## Session 109 — municipal FSO cycle evidence update
 
 WBMSC KMC Food Safety Officer Advt. 3/2022 now has a detailed issuer-authored signed scheme copy inspected (third-party mirror): written 300 (150 MCQs, 2½ hours, −1 wrong) → Personality Test 60; detailed GS and Food Science/Food Safety syllabus. This identifies a material title/post/stage/syllabus mismatch in `municipal-fso`. F03 subtask is **PARTIALLY EVIDENCED / OPEN** pending first-party original PDF and cycle-aware contract/consumer representation. Do not assign mirror URL as canonical source_url.
