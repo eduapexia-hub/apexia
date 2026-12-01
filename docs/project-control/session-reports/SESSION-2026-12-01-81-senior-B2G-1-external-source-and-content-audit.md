@@ -36,10 +36,11 @@ F07 HIGH / OPEN. No canonical relation changed.
 
 Created `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` and integrated a structural check into the offline validator.
 
-The historical corpus classification remains 321/348 internally traced and 27/348 internally untraced. The external ledger has 16 records:
+The historical corpus classification remains 321/348 internally traced and 27/348 internally untraced. The external ledger has 21 records:
 - **12 exact VERIFIED**: three Child Helpline roles, four school-teaching roles, three college-service roles, one WBSETCL Junior Engineer (Electrical) Grade-II and one WBHIDCO Senior Accountant.
-- **4 REVIEW_REQUIRED**: PSC service-role aliases for West Bengal Audit and Accounts Service, WBCS Executive Group A (two alias rows), and West Bengal Legal Service; exact title/identity normalization remains required.
-- **11/27 internal-untraced posts have no external source record.** Their exact triage is in `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`: six cooperative posts without exact first-party notices; a combined teacher umbrella alias; an LDC alias; a generic special-education role spanning levels; a Sub-Divisional Officer posting/assignment; and a Machine Learning Engineer candidate (likely WBPDCL Senior Machine Learning Engineer, but official notice not retrievable).
+- **8 REVIEW_REQUIRED**: four PSC service-role aliases plus the combined teacher umbrella, LDC alias, generic special-education role and SDO posting/assignment; identity/scope normalization remains required.
+- **1 CANDIDATE_ONLY**: a likely WBPDCL Senior Machine Learning Engineer lead; the official page/notice was not retrievable.
+- **6/27 internal-untraced posts have no external source record**: the six cooperative roles without exact first-party notices. Full triage is in `docs/b2g/B2G-1_POST_REMAINDER_TRIAGE_2026-12-01.md`.
 
 The public `posts.json.source_url` field remains null for all 348 posts. Internal corpus trace and external role evidence are not promoted into canonical source_url without exact cycle/identity scope and owner approval.
 
