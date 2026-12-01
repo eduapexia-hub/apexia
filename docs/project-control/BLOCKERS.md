@@ -1,3 +1,9 @@
+## Session 116 — WBHRB cycle blockers
+
+- Staff Nurse GNM 2025: initial academic/experience/interview scheme but subsequent official-notice copies confirm CBT held and score normalized to 85 before interview shortlisting; Bengali/Nepali dictation gate. Need official archive originals/final marks rule.
+- Pharmacist Grade III 2023: academic 75 + experience 10 + interview 15; preliminary exam conditional only. Do not assume it was held.
+- Current `hrb-services` merges multiple medical/nursing/pharmacy posts and adds generic GK. Medical Officer, Homoeopathic MO and Physiotherapist need separate cycle evidence. No common scheme supported.
+
 ## Session 115 — power utility F03/F07 blockers
 
 - `power-je` merges WBSEDCL and WBSETCL; official cycles have distinct section distribution. Current generic subjects (Core Engineering, GK, Reasoning, English) are not accurate for the examined cycles. Civil not verified by the new evidence.
