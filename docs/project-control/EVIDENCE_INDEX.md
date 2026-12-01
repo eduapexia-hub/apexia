@@ -1,3 +1,13 @@
+## Session 117 — WBMSC municipal evidence (2026-12-01)
+
+- First-party UDMA Order 127(Law), 03-03-2025: https://udma.wb.gov.in/public/uploads/circular_pdf/127%28Law%29-UDMA-3_Mar_25.pdf. States ULB recruitments are through WBMSC; municipalities/NAAs route requisitions via Director of Local Bodies; municipal corporations/development authorities via UDMA.
+- WBMSC Conservancy Mazdoor Advt. 04/2025 official download locator (linked from secondary notice page): https://www.mscwb.org/home/download/Y0Fvd1N6NHRWYk51M3lFeDh3MFRhaGVqTmlCZ1hjekliWitqSmZTK1dTYWtXdU1SZ2F3MzdHdUNMZ3lLR0svcWtScXBKNmZiblYwbTMzdGdaV2d0WjJhYlplOUZGRk9mNHo0NGw0VkJMQkJtQ2pyc2trWU04dlE0dUFucnl0Skk%3D . Browser fetch returned cache miss; URL locator only.
+- WBMSC Ad 04/2025 addendum official locator: https://www.mscwb.org/home/download/ZmtRbWdsY1k1UFVWcWxsbWxlWFY1Y2hsbnp1SG9ZaHhsYWduMVoxU2cvenlMaGJhcUs0YmhCK0p1c3BETGYrWVBJYS9pK082eldkRG9vNWZpOWVkZTZCOG00aXVWNzFTcjQ5cko2QjV5T28rZUJVcGpxWDZsVzQ1MzJtUmdCUW0%3D . Browser fetch returned cache miss; URL locator only.
+- One-page issuer-authored Ad 04/2025 copy (third-party mirror): https://www.scribd.com/document/905697537/A. Confirms KMC, 675 Conservancy Mazdoor posts, Read and Write qualification, age 18–40, Level 1 ROPA 2019 and duties; no selection stages/marks/syllabus.
+- Link index exposing official notice and addendum links: https://www.schools360.in/wbmsc-conservancy-mazdoor-recruitment/.
+
+Secondary closing-date/stage summaries conflict; no final deadline or selection scheme accepted. Report: `docs/project-control/session-reports/SESSION-2026-12-01-117-senior-B2G-1-municipal-2025-source-and-authority-reconciliation.md`.
+
 ## Session 116 — WBHRB evidence (2026-12-01)
 
 - WBHRB Staff Nurse Grade-II GNM Advt. R/Staff Nurses, Gr. II/GNM/7/2025 (07-08-2025), issuer-authored notice copy: https://examfinder.in/wp-content/uploads/2025/08/download-wbhrb-5018-staff-nurse-grade-ii-gnm-recruitment-2025-notification.pdf.
