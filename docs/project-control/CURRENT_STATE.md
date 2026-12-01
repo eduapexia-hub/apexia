@@ -1,3 +1,9 @@
+## Senior Session 152 — F15 exporter safety review (2026-12-01)
+
+F15's read-only static CSV parity gate is PASS for candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`: owner-run `static-csv.mjs --check` confirmed all five projections byte-identical. Source review confirms `--write` requires the additional `--confirm-static-csv-overwrite` flag, check/write are mutually exclusive, confirmation-only and unknown flags are rejected, and only the five named CSVs are written in write mode. The pure `csvText` import does not execute feed generation. Write mode was not run; no regeneration permission is implied. See Session 152 report.
+
+Rollback/recovery remains OPEN / NOT TESTED; PR #15 remains unmerged, and keeping it unmerged is the current safety control. Snapshot atomicity, external consumer/trust inventory, current-head Cloudflare preview, independent review and owner acceptance remain open. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
 ## Senior Session 151 — F03/F07 exact-HEAD validation (2026-12-01)
 
 Owner-run Termux validation is now confirmed PASS against exact application/data candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`. Four Node syntax checks, focused F03/F07 contract regression, read-only five-file static CSV parity, freshness regression, full data-foundation validator (**20 checks passed, 6 warnings, 0 failures**), 688-page static build, and all five generated HTML assertions passed. This supersedes Session 150's pending-validation wording; Session 150 remains historically accurate at its creation time. Exact results and remaining warnings are in `docs/project-control/session-reports/SESSION-2026-12-01-151-senior-B2G-1-F03-F07-exact-head-validation.md`.
