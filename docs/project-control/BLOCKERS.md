@@ -550,3 +550,8 @@ G-11 is DEFERRED / OPEN / NOT SEALED at owner direction because the available Po
 - Original application dates 05.11.2026–19.11.2026 and registration deadline 18.11.2026 remain. Memo 1039 is separate. Evidence: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`.
 - **F16 overall remains MEDIUM / PARTIALLY RESOLVED / OPEN:** stale Memo 990 `public_state=closing-soon` at export date 2026-11-22 is a separate contract/approval issue. Proposed narrow correction to `closed` remains unapplied pending owner approval and contract confirmation. No canonical changes or runtime tests.
 - F03/F07/provenance/vacancy/department/contract/compatibility/trust/rollback/runtime blockers remain. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
+
+## Session 97 update — F16 public_state
+
+The owner screenshots resolve the apparent Purulia date conflict: Memo 990, Memo 1039 and Memo 3158 are separate notices with 19 Nov, 3 Dec and 7 Dec end dates respectively. At the 22 Nov export, only Memo 990 had ended; its `closing-soon` snapshot value should be `closed`. Existing validator behaviour supports snapshot-at-export semantics; live UI status is derived separately at build time. Remaining blocker is owner approval for the proposed contract interpretation and exact Memo 990 two-JSON-field correction plus generated CSV update. Evidence: `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_SCREENSHOT_REVIEW_SESSION97_2026-12-01.md`. No canonical change made.
