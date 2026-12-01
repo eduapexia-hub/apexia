@@ -1,3 +1,7 @@
+## Session 139 — freshness implementation status (2026-12-01)
+
+The narrow freshness correction is now present on PR #15 current head: rendered metadata separately labels relations export date, NUMBERS generation timestamp and static site build date; copy states that the static site does not query the live Jobs database or monitor source sites and that a rebuild does not refresh snapshots. Application-window status remains derived from build date and notice deadline. Focused regression source is `app/jobs/_tests/assert-b2g1-freshness.mjs`. **Acceptance remains OPEN until exact-current-HEAD Node syntax checks and this test are executed in the owner's Termux environment and complete output is recorded.** Source inspection is not runtime proof. Snapshot atomicity, external consumers, F03/F07, provenance, vacancy/post, rollback and independent acceptance gates remain open. No canonical changes. See Session 139 report.
+
 ## Session 120 — court stenographer acceptance update
 
 First-party sources confirm three distinct cycles and employers under the broad hc-steno slug: High Court Appellate Side PA/Stenographer Grade-C 2024 (two shorthand phases); City Civil Court English Stenographer Group-B 2024 (English qualifying paper, dictation, typing, PT, computer operation); Jhargram Judgeship Grade-II/III 2024/25 (dictation, typing, PT, grade-specific speeds). Canonical generic written/skill and subject labels are not universal. F07 roles/authority gaps remain; no canonical changes/runtime tests.
