@@ -15,7 +15,7 @@ The command downloads only:
 - `app/jobs/_gen/static-csv.mjs` — new guarded exporter;
 - `app/jobs/_tests/assert-b2g1-data-foundation.mjs` — enhanced read-only validator;
 - `docs/b2g/evidence/wbda-udma-source-2026-12-01.json` — checked-in official UDMA source extraction used by the validator;
-- `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` — official source records for 16/27 internally untraced posts (12 exact VERIFIED, four REVIEW_REQUIRED) (Child Helpline, school teaching and college service).
+- `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` — official source records for 21/27 internally untraced posts (12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY) (Child Helpline, school teaching and college service).
 
 It then runs syntax checks, a read-only CSV projection check, fixtures-only tests and the full offline validator. It does **not** run write mode, build, Actions, database, Supabase or production operations.
 
