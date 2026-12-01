@@ -1,3 +1,9 @@
+## Session 153 exact-candidate validation update — 2026-12-01
+
+- **PASS (owner-run local evidence at exact candidate `05658d01e058571797aa2343cf4b06d5f3fb9fab`):** exam/cycle contract; freshness regression; static CSV --check for all five projections; isolated Jobs build (688 pages, NUMBERS counts match, no dangling slugs); generated About-page disclosure assertion.
+- **PASS WITH WARNINGS:** data-foundation validator, 20 checks / 6 warnings / 0 failures. The six warnings are substantive and remain OPEN/unwaived; details are in the Session 153 report.
+- Evidence is not GitHub Actions CI, independent review, or a preview success. Current PR #15 head `c2d576465b22d62287fec77e54337a80f81a6a66` is later than application/test candidate; subsequent commits are project-control/documentation-only.
+- **Still OPEN:** rollback/recovery rehearsal; snapshot atomicity/provenance; third-party consumer inventory; current-head Cloudflare preview; independent review; explicit owner acceptance. B2G-1 remains NOT ACCEPTED / NOT SEALED.
 ## Session 153 — generator, consumer and disclosure gates (2026-12-01)
 
 - **Source-review finding:** internal consumer chain mapped; third-party consumers remain UNKNOWN.
