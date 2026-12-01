@@ -1,8 +1,11 @@
-# B2G-1 — Remaining post provenance triage (2026-12-01)
+# B2G-1 — Remaining post provenance and identity triage (2026-12-01)
 
-**Current counts:** 321/348 internally traced; 27/348 internally untraced. A separate external-source ledger contains 16/27 internal-untraced rows: **12 exact VERIFIED and four REVIEW_REQUIRED for identity/title normalization; 11 remain without an external source record**. All 348 public `posts.json.source_url` fields remain null. This triage preserves the difference between internal corpus lineage, external role evidence and canonical source_url.
+**Internal corpus:** 321/348 posts traced; 27/348 internally untraced.  
+**External-source ledger:** 21/27 source records — 12 exact VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY.  
+**No external source record:** 6/27, all co-operative roles below.  
+**Public data:** all 348 `posts.json.source_url` fields remain null. This ledger separates internal corpus trace, external source evidence, identity/scope review and canonical source_url.
 
-## Remaining 11 rows
+## 1. Six posts with no external source record
 
 | Post slug | Current raw designation | Triage | Required disposition |
 |---|---|---|---|
@@ -12,18 +15,32 @@
 | `junior-assistant-co-operative-co-operative` | Junior Assistant (Co-operative) | Same WEBCSC archive gap; exact first-party notice not recovered. | Obtain original notice and verify society/grade. |
 | `manager-co-operative-bank-co-operative` | Manager (Co-operative Bank) | Same WEBCSC archive gap; could be a distinct society-level managerial role. | Obtain original notice and verify whether WEBCSC or society-direct recruitment. |
 | `officer-cadre-in-central-co-operative-banks-state-co-operative-bank` | Officer cadre in Central Co-operative Banks and State Co-operative Bank | Internal corpus match was alias-only; Rule 105 and the 2011 Rules provide authority context, not the exact advertisement. | Obtain exact WEBCSC/Bank notice; determine the covered bank and group. |
-| `assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii` | Assistant Teacher for Secondary (IX-X) and Higher Secondary (XI-XII) | Composite umbrella alias; separate `assistant-teacher-secondary-school` and `assistant-teacher-higher-secondary-school` rows now have official source evidence. | Decide whether to remove as duplicate, retain as an umbrella category, or split; do not count as a distinct recruitment post without a cycle. |
-| `clerk-lower-division-clerk` | Clerk / Lower Division Clerk | Alias-only internal trace and overlaps existing `lower-division-clerk-ldc`. | Resolve canonical alias/duplicate mapping; preserve one stable identity and historical aliases. |
-| `machine-learning-engineer` | Machine Learning Engineer | Likely discovery lead: WBPDCL recruited one **Senior Machine Learning Engineer** on contract for a 12-03-2026 walk-in; secondary mirrors reproduce the notice and point to the official WBPDCL careers page, but the official page timed out and no first-party PDF was retrievable. Current row omits “Senior” and the employer. | Keep UNVERIFIED; obtain the original WBPDCL notice from the official careers archive and confirm exact title/employer before matching or updating. |
-| `special-education-teacher-school` | Special Education Teacher School | Official first-party evidence establishes at least two distinct special-education recruitment streams: WBBPE's notice index lists direct recruitment of Special Education Teachers in Primary Schools (15-09-2025) and a later verification/interview notice (12-03-2026); the WBCSSC's official 30-10-2026 notice confirms a separate 1st SLST, 2025 Special Education Teachers recruitment and cites its original Memo 1702/7002/CSSC/ESTT/2025 dated 09-09-2025. Sources: https://wbbpe.wb.gov.in/pages/notice.aspx and https://old.westbengalssc.com/sscorg/wbssc/download/notice/Notice_Special_Education_Teacher_2_November_2026.pdf. The original WBCSSC 09-09-2025 advertisement has not yet been independently retrieved, so its exact level breakdown and canonical post mapping remain unresolved; the generic slug must not be promoted or split without that source and owner-approved identity treatment. | Split into level/cycle-specific post identities and link the matching official notice; do not use one generic source. |
-| `sub-divisional-officer-various` | Sub-Divisional Officer (various) | Appears to be a WBCS Executive posting/assignment rather than a distinct direct-entry recruitment post. No separate advertisement found. | Model as a service posting/role attribute under WBCS, or provide a distinct direct-entry source if one exists. |
 
-## Evidence boundary
+## 2. Eight source-backed rows requiring identity/scope review
 
-- WEBCSC: the official Co-operation Department Rules 2011 establish the Co-operative Service Commission's role and Rule 105's exceptions; a 2026 Calcutta High Court judgment clarifies Commission selection for covered posts other than Group D. These sources support the authority correction for `coop-bank`, but do not prove each of the six post titles above. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
-- School teaching: official WBBPE/WBSSC pages support primary, secondary, higher-secondary and upper-primary roles. The combined IX-X/XI-XII row is a composite; the generic special-education row spans separate levels.
-- The 16-row external source ledger (12 VERIFIED, four REVIEW_REQUIRED) is `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`.
+These rows have official source records in `B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv`, but are not exact canonical post matches yet.
 
-## Disposition
+| Post slug | Why review is required |
+|---|---|
+| `west-bengal-audit-service-officer` | Official PSC ad confirms West Bengal Audit and Accounts Service; current “Audit Service Officer” label needs normalization to exact service/post title. |
+| `west-bengal-civil-service-executive-group-a` | Official WBCS source confirms the Group A service family; alias identity and canonical deduplication remain. |
+| `wbcs-executive-various-group-a-posts` | Generic WBCS Executive Group A alias overlaps the preceding WBCS service row; deduplicate or preserve as a non-post grouping. |
+| `west-bengal-legal-service-officer` | Official PSC result confirms West Bengal Legal Service; normalize the current “Officer” label to the exact official service/post name. |
+| `assistant-teacher-for-secondary-ix-x-and-higher-secondary-xi-xii` | Official WBSSC source confirms IX-X and XI-XII streams separately; current row is a combined umbrella alias and should be split or deduplicated against level-specific rows. |
+| `clerk-lower-division-clerk` | Official PSC Clerkship 2023 ad confirms LDA/LDC; current row overlaps existing `lower-division-clerk-ldc` and needs canonical alias/deduplication. |
+| `special-education-teacher-school` | Official WBBPE and WBSSC sources show separate primary vs secondary/higher-secondary streams; generic row must be split by level/cycle. |
+| `sub-divisional-officer-various` | WBCS source confirms the Executive service family, but SDO appears to be a posting/assignment rather than a distinct direct-entry post; model as assignment or provide a separate recruitment source. |
 
-All 11 remain UNVERIFIED / REVIEW REQUIRED for canonical provenance purposes. No post row was added, removed, merged or rewritten. Do not populate `posts.json.source_url` or alter the post catalogue until exact cycle/employer scope is established and owner approval is obtained.
+## 3. One candidate-only source
+
+- `machine-learning-engineer`: secondary discovery sources report a WBPDCL **Senior Machine Learning Engineer** walk-in on 12-03-2026 and point to the official WBPDCL careers page. The official page/notice could not be retrieved. The current row omits “Senior” and the employer. Status remains CANDIDATE_ONLY; obtain the original WBPDCL notice before matching or updating.
+
+## 4. Evidence boundary
+
+- WEBCSC: the official Co-operation Department Rules 2011 establish the Co-operative Service Commission's role and Rule 105 exceptions; a 2026 Calcutta High Court judgment clarifies Commission selection for covered posts other than Group D. These sources support the authority correction for `coop-bank`, but do not prove each of the six post titles above. See `B2G-1_EXAM_AUTHORITY_SEMANTIC_REVIEW_2026-12-01.md`.
+- School teaching: official WBBPE/WBSSC sources support primary, secondary, higher-secondary and upper-primary roles. Combined and special-education records remain scope-review items.
+- The external-source ledger contains 21 records (12 VERIFIED, 8 REVIEW_REQUIRED, 1 CANDIDATE_ONLY).
+
+## 5. Disposition
+
+Only the six co-operative posts currently have no external source record. The eight review-required rows and one candidate-only row must not be promoted to exact verified post identities until their scope is resolved. The 321/348 internal trace classification remains unchanged. No post row was added, removed, merged or rewritten; no public `source_url` was populated.
