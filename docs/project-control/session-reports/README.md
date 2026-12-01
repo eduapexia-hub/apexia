@@ -233,3 +233,13 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md](SESSION-2026-12-01-132-senior-B2G-1-F03-WBCS-scheme-cancellation-audit.md) | Sole Senior — F03 WBCS effective-date reconciliation | PSC Notice 1 cancels the earlier two-paper scheme; Gazette Notification 695 sets one 200-mark prelim for 2025; WBCS 2024 remains old 2014 scheme. Corrected semantic review; no canonical changes/tests. |
+
+
+## New report and validation overlay — 2026-12-01 (Session 134)
+
+| Report / artifact | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-134-senior-B2G-1-takeover-and-validation-recovery.md](SESSION-2026-12-01-134-senior-B2G-1-takeover-and-validation-recovery.md) | Senior — B2G-1 takeover and continuity reconciliation | Reconciled live PR #15 (877 ahead / 118 changed files), identified Session 95 Misc Services completion, rechecked MVI Technical 18/2024, and documented stale local snapshot/runtime blockers. |
+| [B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md](../../b2g/B2G-1_SESSION134_TERMUX_VALIDATION_OVERLAY.md) | Senior — exact-SHA owner-run validation | Seven-file overlay pinned to 75790f4; uses authenticated GitHub CLI API, refreshes approved Session 98 data changes, verifies Git blob SHAs, then runs offline checks. Not yet executed. |
+
+**Continuity note:** The archive is indexed through Session 134. No Session 133 report was found in the branch; the Session 133 handover supplied by the owner remains external continuity input. The malformed leading `[object Object]` line was removed from this index.
