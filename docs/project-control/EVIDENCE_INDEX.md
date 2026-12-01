@@ -1,3 +1,12 @@
+## Session 120 — court stenographer evidence (2026-12-01)
+
+- High Court at Calcutta Appellate Side PA/Stenographer Grade-C Employment Notice 2026-RG, 22-02-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/10771. Two shorthand phases; 120wpm, 5m dictation + 45m handwritten transcription; Phase II 120wpm + computer transcription30wpm. Follow-up Notification 10774-R(R&M), 27-11-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12813 confirms Phase-I full marks600 and 01-12-2024 exam.
+- City Civil Court Calcutta English Stenographer Group-B Employment Notification 01-2024, 18-06-2024: https://cdnbbsr.s3waas.gov.in/s3ec05882735cbdfd9f810814d17892ae5/uploads/2024/06/2024062176.pdf. English MCQ100 qualifying + dictation/transcription400 + typing100 + PT + computer operation.
+- Jhargram Judgeship Employment Notification 01/RC-24, 22-11-2024: https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2024/11/2024112224.pdf. Grade-II dictation200/typing100/PT30, speeds100/40; Grade-III same marks, speeds80/30.
+- Jhargram follow-up Notification 03/RC-24, 11-09-2025: https://cdnbbsr.s3waas.gov.in/s3ec05943aa0fcda4ee2901a7de9321663/uploads/2025/09/2025091221.pdf confirms exam 02-11-2025. Official archive: https://jhargram.dcourts.gov.in/notice-category/recruitments/.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-01-120-senior-B2G-1-court-stenographer-cycle-audit.md`.
+
 ## Session 119 — WBSSC SLST evidence (2026-12-01)
 
 - Official WBSSC recruitment FAQ / 2nd SLST (AT) 2025: https://www.westbengalssc.com/otr/recruitment/ . OMR 60 MCQ, 60 marks, 90 minutes, no negative; academic10 + experience10 + oral interview10 + lecture demonstration10; IX-X and XI-XII only; syllabus/equivalence separately forthcoming.
