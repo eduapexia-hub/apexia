@@ -1,0 +1,60 @@
+exam_slug,exam_name,authority_slug,authority_name,relation_role,authority_source_url_candidate,candidate_status
+audit-accounts,West Bengal Audit and Accounts Service Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+audit-accounts,West Bengal Audit and Accounts Service Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+clerkship,Clerkship Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+clerkship,Clerkship Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+coop-bank,Co-operative Bank & Society Recruitment,mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+excise-constable,Excise Constable Examination,prb-wb-gov-in,West Bengal Police Recruitment Board,conducting,https://prb.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+fire-operator,Fire Operator Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+fire-operator,Fire Operator Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+food-si,Sub-Inspector in Subordinate Food & Supplies Service (Food SI),psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+food-si,Sub-Inspector in Subordinate Food & Supplies Service (Food SI),wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+forest-service,West Bengal Forest Service Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+forest-service,West Bengal Forest Service Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+gp-ps,Gram Panchayat and Panchayat Samiti Recruitment,dlsasouth24pgns-org,"District Legal Services Authority, South 24 Parganas",conducting,https://dlsasouth24pgns.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+gp-ps,Gram Panchayat and Panchayat Samiti Recruitment,wbslsa-bangla-gov-in,West Bengal State Legal Services Authority,conducting,https://www.wbslsa.bangla.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-clerical,Judicial Clerical & Group D Recruitment (High Court & District Courts),calcuttahighcourt-gov-in,High Court at Calcutta,conducting,https://calcuttahighcourt.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-clerical,Judicial Clerical & Group D Recruitment (High Court & District Courts),chc-formflix-org,Calcutta High Court Recruitment Cell — application portal,conducting,,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-groupd,Group D / Process Server (High Court & District Courts),calcuttahighcourt-gov-in,High Court at Calcutta,conducting,https://calcuttahighcourt.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-groupd,Group D / Process Server (High Court & District Courts),chc-formflix-org,Calcutta High Court Recruitment Cell — application portal,conducting,,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-ldc,LDC / Typist (High Court & District Courts),calcuttahighcourt-gov-in,High Court at Calcutta,conducting,https://calcuttahighcourt.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-ldc,LDC / Typist (High Court & District Courts),chc-formflix-org,Calcutta High Court Recruitment Cell — application portal,conducting,,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-steno,Stenographer (High Court & District Courts),calcuttahighcourt-gov-in,High Court at Calcutta,conducting,https://calcuttahighcourt.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hc-steno,Stenographer (High Court & District Courts),chc-formflix-org,Calcutta High Court Recruitment Cell — application portal,conducting,,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hrb-services,Health Services Recruitment (Competitive Exams & Merit),hrb-wb-gov-in,West Bengal Health Recruitment Board,conducting,https://www.hrb.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+hrb-services,Health Services Recruitment (Competitive Exams & Merit),wbhrb-in,West Bengal Health Recruitment Board (alternate domain),conducting,https://wbhrb.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+icds-supervisor,ICDS Supervisor Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+icds-supervisor,ICDS Supervisor Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+jail-warder,Jail Warder Examination,prb-wb-gov-in,West Bengal Police Recruitment Board,conducting,https://prb.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+judicial-service,West Bengal Judicial Service Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+judicial-service,West Bengal Judicial Service Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+kps,Krishi Prayukti Sahayak (KPS),psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+kps,Krishi Prayukti Sahayak (KPS),wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+misc-services,Miscellaneous Services Recruitment Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+misc-services,Miscellaneous Services Recruitment Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+municipal-fso,Food Safety Officer (Municipalities),mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+municipal-ja,Junior Assistant / LDC (Municipalities),mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+municipal-mazdoor,Conservancy Mazdoor (Municipalities),mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+municipal-sae,Sub-Assistant Engineer (Municipalities / KMC),mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+mvi,Motor Vehicles Inspector Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+mvi,Motor Vehicles Inspector Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+power-je,Junior Engineer (WBSEDCL / WBSETCL),wberc-gov-in,West Bengal Electricity Regulatory Commission,conducting,https://wberc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+power-je,Junior Engineer (WBSEDCL / WBSETCL),wbsedcl-in,West Bengal State Electricity Distribution Company Ltd,conducting,https://www.wbsedcl.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+power-oe,Office Executive (WBSEDCL / WBSETCL),wberc-gov-in,West Bengal Electricity Regulatory Commission,conducting,https://wberc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+power-oe,Office Executive (WBSEDCL / WBSETCL),wbsedcl-in,West Bengal State Electricity Distribution Company Ltd,conducting,https://www.wbsedcl.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+prb-constable,WBP / KP Constable Examination,prb-wb-gov-in,West Bengal Police Recruitment Board,conducting,https://prb.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+prb-si,WBP / KP Sub-Inspector Examination,prb-wb-gov-in,West Bengal Police Recruitment Board,conducting,https://prb.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+primary-tet,WB Primary Teacher Eligibility Test (TET),wbbeprimary-org,West Bengal Board of Primary Education (alternate domain),conducting,https://wbbeprimary.org/Recruitment,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+primary-tet,WB Primary Teacher Eligibility Test (TET),wbbpe-wb-gov-in,West Bengal Board of Primary Education,conducting,https://wbbpe.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+sae-psc,Sub-Assistant Engineer Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+sae-psc,Sub-Assistant Engineer Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+set,State Eligibility Test (SET),wbcsc-org-in,West Bengal College Service Commission,conducting,https://wbcsc.org.in/wbcsc/Default.aspx,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+slst,SLST (State Level Selection Test),old-westbengalssc-com,West Bengal Central School Service Commission (old site),conducting,https://old.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+slst,SLST (State Level Selection Test),westbengalssc-com,West Bengal Central School Service Commission,conducting,https://www.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+upper-primary-tet,Upper Primary TET,old-westbengalssc-com,West Bengal Central School Service Commission (old site),conducting,https://old.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+upper-primary-tet,Upper Primary TET,westbengalssc-com,West Bengal Central School Service Commission,conducting,https://www.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+wbcs,WBCS (Executive) Examination,psc-wb-gov-in,"Public Service Commission, West Bengal",conducting,https://psc.wb.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+wbcs,WBCS (Executive) Examination,wbpsc-gov-in,"Public Service Commission, West Bengal (legacy domain)",conducting,http://wbpsc.gov.in/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+wbmsc-services,Municipal Services Recruitment (WBMSC),mscwb-org,West Bengal Municipal Service Commission,conducting,https://www.mscwb.org/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+wssc-group-cd,Group C and Group D Recruitment (Schools),old-westbengalssc-com,West Bengal Central School Service Commission (old site),conducting,https://old.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
+wssc-group-cd,Group C and Group D Recruitment (Schools),westbengalssc-com,West Bengal Central School Service Commission,conducting,https://www.westbengalssc.com/,AUTHORITY_LEVEL_CANDIDATE_ONLY_NOT_EXAM_EVIDENCE
