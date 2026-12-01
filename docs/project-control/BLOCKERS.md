@@ -1,3 +1,9 @@
+## Session 93 — F03 Forest Service 2018 source update
+
+- **F03 forest-service title/scope/stages RESOLVED:** PSC detailed Advertisement 14/2018 directly establishes combined WBFS + WBSFS examination, exact 2018 title, preliminary objective MCQ → main conventional written → personality test, and 10 WBFS / 172 WBSFS vacancies. Existing Forest Ranger / Deputy Conservator post labels are unsupported by this ad. Paper-wise subjects remain OPEN pending applicable rules/syllabus. Exact evidence: docs/b2g/B2G-1_F03_FOREST_SERVICE_2018_SOURCE_RECHECK_SESSION93_2026-12-01.md.
+- KPS F03 written structure and authority succession subfindings remain as previously recorded; KPS subject split/DV stage secondary-only.
+- F03 as a whole remains HIGH / OPEN because other flagged exams and full 35-exam source coverage remain incomplete. No canonical change or runtime test.
+
 ## Session 93 — KPS succession evidence update (2026-12-01)
 
 - **F07 KPS evidence subtask RESOLVED:** 2017 Repealing Act section 3 transfers WBSSC selection/appointment processes to PSC; WBAT O.A. 536/2018 confirms original WBSSC Advertisement 04/2016 and PSC taking charge; official PSC result 06-10-2018 explicitly says conducted by erstwhile WBSSC and finalized by WBPSC. Candidate cycle-aware relation proposal is documented. Canonical model/edge application remains blocked on role vocabulary, cycle-aware contract and exact owner approval.
