@@ -75,3 +75,8 @@ No production Supabase read/write requiring credentials, no schema migration, no
 ## Session 95 — PSC Miscellaneous Services 13/2024 scheme inspected
 
 The full official two-page PSC scheme/syllabus PDF for Advt. 13/2024 is now inspected. Verified cycle-specific stages and marks: Preliminary 200 (screening only), Final written 450 across three conventional papers, Personality Test 100. Full paper/syllabus extraction is recorded in docs/b2g/B2G-1_F03_MISC_SERVICES_13_2024_SYLLABUS_INSPECTION_SESSION95_2026-12-01.md. This closes one source-retrieval subtask only. F03 remains HIGH / OPEN; the undated umbrella exam row must not be silently changed or conflated with the 2024 cycle. No canonical mutation or runtime validation was performed.
+
+
+## Session 96 — F16 corrigendum evidence closure
+
+Official Memo 1018 (06.11.2026) inspected from the owner-uploaded PDF. It corrects “BAMS” to “BHMS” in Mode of Selection for Ayush Doctor Sl. Nos. 2 and 5; original BHMS eligibility was already explicit. It preserves all other terms and does not extend the original application window (05.11.2026–19.11.2026) or registration deadline (18.11.2026). This resolves the corrigendum source/interpretation subtask only. F16 acceptance gate remains open pending `public_state` contract confirmation, exact owner-approved narrow canonical correction, CSV parity and exact-SHA runtime validation. See `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`. No canonical mutation performed.
