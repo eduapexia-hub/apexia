@@ -740,7 +740,7 @@ layout({
   <li>No syllabus topics. Subjects are shown as the corpus states them.</li>
 </ul>
 <h2>Freshness</h2>
-<p>This static site reads committed JSON and count snapshots; it does not query the live Jobs database or check recruitment sites live. The relations export date and count-generation timestamp are recorded separately above. The static site build date is also separate: rebuilding the site does not refresh either snapshot. Application-window labels are calculated from the build date and the deadline recorded in the notice, not from a live check.</p>
+<p>This static site reads committed JSON and count snapshots; it does not query the live Jobs database or check recruitment sites live. Snapshot metadata — relations exported: ${esc(REL.meta.exported_on)}; counts generated: ${esc(rd("docs/NUMBERS.json").meta.generated_at)}. Static site built: ${esc(TODAY)}. Rebuilding the site does not refresh either snapshot. Application-window labels are calculated from the build date and the deadline recorded in the notice, not from a live check.</p>
 `,
 });
 
