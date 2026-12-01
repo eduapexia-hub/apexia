@@ -98,3 +98,7 @@ This makes the four-file overlay reproducible even though documentation-only com
 ## 11. Exact 12-row post source_url proposal prepared
 
 Created `docs/b2g/B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md` and its CSV. The proposal contains only the 12 external-ledger rows marked VERIFIED and maps each post slug to its official source URL. It is **NOT APPLIED**. It requires explicit owner approval of the exact 12-field patch and approval of the v1 `source_url` contract semantics. Eight REVIEW_REQUIRED, one CANDIDATE_ONLY and six no-source rows are excluded. No canonical `posts.json` field changed.
+
+## 12. Six PSC exam content patch proposal prepared
+
+Created `docs/b2g/B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md` with exact source-backed proposed treatments for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services` and `forest-service`. The proposal distinguishes safe title/content corrections from cycle splits, unresolved original notices and authority-role vocabulary. It is **NOT APPLIED** pending owner approval; no canonical `exams.json` or `relations.json` data changed.
