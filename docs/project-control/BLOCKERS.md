@@ -1,3 +1,5 @@
+
+- **Snapshot pairing:** relation data export (`2026-11-22`) and count snapshot (`2026-11-21T06:45:56Z`, database metadata unknown) have no shared manifest/snapshot ID. Build-time count checks do not prove an atomic source snapshot. A future export-bundle manifest is required before claiming atomic snapshot provenance; no canonical metadata added.
 ## Session 138 — freshness and consumer compatibility (2026-12-01)
 
 - **Freshness:** OPEN. `relations.meta.exported_on=2026-11-22`, `NUMBERS.meta.generated_at=2026-11-21T06:45:56Z`; build reads committed JSON/NUMBERS snapshots, not live DB. Current stale banner displays build date, not data export date; helper comments are misleading. Exact narrow correction proposal and tests in `docs/project-control/session-reports/SESSION-2026-12-01-138-senior-B2G-1-freshness-consumer-compatibility.md`; no patch applied.
