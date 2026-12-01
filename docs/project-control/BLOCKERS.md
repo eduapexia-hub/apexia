@@ -755,3 +755,9 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Current WBHRB first-party website `wbhealthprotal.org` self-identifies as “Only Official Website”; existing authority identity is not linked to `hrb-services` exam row.
 - `hrb.wb.gov.in` and `wbhrb.in` lack recovered first-party migration/redirect evidence; keep UNVERIFIED, do not call fraudulent or count as separate conductors.
 - Board archive lists distinct GDMO, MO Specialist, HMO, Physiotherapist, Pharmacist and Staff Nurse advertisements. HMO/Physio source PDFs currently 404; exact schemes remain open. Split exam by advertisement/cycle.
+
+## Session 129 — WBBPE alternate host and recruitment portal
+
+- Official WBBPE Notice 1082/WBBPE/2025 replaces `wbbpe.org` and `wbbprimaryeducation.org` with `wbbpe.wb.gov.in`; it does not name `wbbeprimary.org`.
+- `wbbeprimary.org` hosts Board-branded material but no first-party WBBPE link/redirect recovered; keep UNVERIFIED, do not label fraudulent or official without proof.
+- Official WBBPE 19-01-2026 notice points Primary Teacher Recruitment 2025 call letters to `wbbpeonline.com`; separate recruitment portal, not TET 2022. Original 2025 recruitment notices and exact TET cycle source still need binding.
