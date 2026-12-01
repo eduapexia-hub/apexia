@@ -1,6 +1,6 @@
 # Current B2G-1 checkpoint — Session 174 (2026-12-02)
 
-Branch `senior/b2g-1-data-foundation-2026-12-01`; starting HEAD `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`; PR #15 remains open/draft/unmerged. Session 174 added a separate fixture-only private source-bundle validator and synthetic 22-case suite (22/22 PASS locally), with `npm run test:b2g1-source-bundle`. This does not alter canonical Jobs data or NUMBERS, and is not a database capture. Sessions 171–173 are now indexed in the report archive. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+Branch `senior/b2g-1-data-foundation-2026-12-01`; starting HEAD `f39b1e82cfb79b21980f6eb8237e4c5c394053c9`; PR #15 remains open/draft/unmerged. Session 174 added a separate fixture-only private source-bundle validator and synthetic 24-case suite (24/24 PASS locally), with `npm run test:b2g1-source-bundle`. This does not alter canonical Jobs data or NUMBERS, and is not a database capture. Sessions 171–173 are now indexed in the report archive. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
 
 # Current B2G-1 checkpoint — Session 147 (2026-12-01)
 
