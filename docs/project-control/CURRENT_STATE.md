@@ -11,6 +11,8 @@ Session 87 read-only review:
 
 No canonical JSON/CSV, generated outputs, DB, Supabase production, secrets, deployment, billing or merge changes. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 blocked. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. See Session 87 report and updated blockers.
 
+Session 87 repository-record update: reconstructed Session 86 and Session 87 reports plus SESSION_LOG, CURRENT_STATE, BLOCKERS, EVIDENCE_INDEX, archive README and WORK_REGISTER were committed as documentation-only changes. The last confirmed documentation commit before this current-state refresh was `96af1489358af53506af05c8de0591f210062ba2`; comparison from code SHA `695eda0` shows only documentation/project-control paths changed. Application code and canonical data remain unchanged.
+
 ## Senior Session 85 — co-operative recruitment statutory scope (2026-12-01)
 
 Read-only review of official WBCS Act/Rules and 09-07-2026 Calcutta High Court CCE judgment. Section 94(5) general Commission selection scope must be qualified by Chapter XIIIA/CCE status; the Court held that Chapter XIIIA overrides Section 94 for the respondent CCE's recruitment. Six co-operative post rows remain UNTRACED; five group_code C values remain unverified; no canonical mutation. Authority review and post triage updated. Session 84 exporter code SHA remains `695eda0cca629964ad060b9a8d5fad247f004c83`; Termux runtime checks still pending. B2G-1 IN PROGRESS / NOT ACCEPTED; B2G-2 blocked.
