@@ -1,3 +1,9 @@
+## Session 114 — WSSC Group C/D cycle and rules blockers
+
+- 2016 3rd RLST (NT): Clerk and Group D have different marks and components; actual 2016 syllabus PDF not recovered despite notification referring to WBSSC website.
+- 2025 Non-Teaching Staff Rules supersede prior rules and change score structure; do not treat them as proof of a completed 2025 recruitment cycle. 2025 syllabus is determined by Central Commission and is not contained in rules.
+- Existing `wssc-group-cd` generic row omits Clerk academic score and typing/computer component, does not distinguish 2016/2025, and has incomplete Group D post taxonomy. First-party original notice/Gazette URLs not recovered.
+
 ## Session 113 — High Court / district judiciary cycle blockers
 
 - High Court LDA 2024 has first-party verified three phases: OMR screening 100 (not carried), competitive written 300, viva 100. Generic `hc-ldc` “Written + Typing” is inaccurate for this cycle.
