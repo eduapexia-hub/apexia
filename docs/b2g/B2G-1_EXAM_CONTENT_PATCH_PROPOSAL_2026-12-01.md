@@ -1,3 +1,9 @@
+## Session 93 KPS evidence update — 2026-12-01
+
+The KPS 2016 cycle and authority succession are now supported by the official 2017 Repealing Act, WBAT O.A. 536/2018 and PSC's 06-10-2018 final result. The original WBSSC advertisement is identified as 04/WBSSC/2016; the PSC result explicitly says conducted by erstwhile WBSSC and finalized by WBPSC. The Act's section 3 transfers the continuing process to PSC. The written scheme is 150 marks (120-mark MCQ + 30-mark English précis); the exact Part I subject split and document-verification wording are only corroborated by a third-party reproduction of the original advertisement and remain qualified.
+
+Candidate relationship diff: add a distinct historical wb-staff-selection-commission-2011 authority with recruiting_authority and exam_conducting_body roles; retain canonical psc-wb-gov-in as successor_finalising_authority; remove wbpsc-gov-in as a duplicate hostname edge. Do not reuse wbsschelpdesk.com or westbengalssc.org, which refer to the distinct Central School Service Commission. This is cycle-aware proposal only; no canonical mutation until role vocabulary/data-contract approval and exact owner approval. See B2G-1_KPS_2016_AUTHORITY_SUCCESSION_SESSION93_2026-12-01.md.
+
 # B2G-1 — Exam content and cycle patch proposal
 
 **Status:** PROPOSAL ONLY / NOT APPLIED  
