@@ -1,3 +1,7 @@
+## Senior Session 90 — B2G-1 F03/F07/F16 follow-up (2026-12-01)
+
+Fresh official PSC checks reconfirmed Junior Engineers Advt. 09/2022 exact cycle title, Miscellaneous Services Advt. 13/2024's 19 post categories and three stages, and the combined Forest + Sub-Ordinate Forest Service 2018 title. MVI Technical detailed scheme and Forest original advertisement remain outstanding. F07 read-only parse reconfirms 59/59 exam_authority edges use `conducting`; cycle-scoped role vocabulary/diff remains required. F16 exact official Memo 1018 corrigendum remains unretrieved; official page shows separate attachment, secondary report says BAMS→BHMS only. No canonical changes. PR #15 open/draft/unmerged; no runtime tests rerun. Docs-only update. Report: session-reports/SESSION-2026-12-01-90-senior-B2G-1-F03-F07-and-F16-followup.md.
+
 ## Senior Session 89 — B2G-1 official notice and MVI source follow-up (2026-12-01)
 
 Recovered the original Purulia Memo CMOH/Samiti/990 PDF from the official West Bengal Health & Family Welfare Department file host. It confirms 05-11-2026–19-11-2026 applications and 18-11-2026 registration deadline; it also contains a BHMS eligibility vs BAMS selection-score wording inconsistency. The official Purulia district index lists a separate corrigendum attachment and retains the same dates, but the actual corrigendum PDF was not retrieved. Memo 1018 and BAMS→BHMS correction remain secondary-only leads. F16 stays PARTIALLY RESOLVED / OPEN; no canonical state change.
