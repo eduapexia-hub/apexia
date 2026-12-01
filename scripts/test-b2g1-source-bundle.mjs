@@ -12,6 +12,7 @@ const fresh=(name)=>{const d=join(root,name);createFixtureBundle(d);return d;};
 const manifest=(d)=>JSON.parse(readFileSync(join(d,"manifest.json"),"utf8"));
 const save=(d,m)=>writeFileSync(join(d,"manifest.json"),JSON.stringify(m,null,2)+"\n");
 const digest=(b)=>createHash("sha256").update(b).digest("hex");
+const canon=(v)=>{if(v===null||typeof v!=="object")return JSON.stringify(v);if(Array.isArray(v))return "["+v.map(canon).join(",")+"]";return "{"+Object.keys(v).sort().map(k=>JSON.stringify(k)+":"+canon(v[k])).join(",")+"}";};
 try{
 test("accepts complete 14-table synthetic bundle",()=>{const d=fresh("valid");assert.equal(validateBundle(d).tables,14);assert.equal(validateBundle(d).rows,28);});
 test("produces byte-identical fixture bundles from identical inputs",()=>{const a=fresh("det-a"),b=fresh("det-b");assert.equal(readFileSync(join(a,"manifest.json"),"utf8"),readFileSync(join(b,"manifest.json"),"utf8"));for(const t of manifest(a).tables)assert.deepEqual(readFileSync(join(a,t.file)),readFileSync(join(b,t.file)));});
