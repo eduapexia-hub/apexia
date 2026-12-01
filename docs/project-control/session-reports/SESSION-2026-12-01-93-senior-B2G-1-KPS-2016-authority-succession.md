@@ -4,6 +4,7 @@ Date: 2026-12-01
 Branch: senior/b2g-1-data-foundation-2026-12-01  
 Starting HEAD: 9e0bcadaa4ee96b91dc562d9f5cb73997702ece1  
 Evidence document commit: 9292a04da943f152e33b76cf4e060699ff7b8f9b
+Substantive documentation/control updates verified through HEAD: 8832de607a1ce956b08ad96594f5e65264f52359
 
 ## Work performed
 
