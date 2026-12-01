@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 85)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-85-senior-B2G-1-cooperative-recruitment-statutory-scope.md](SESSION-2026-12-01-85-senior-B2G-1-cooperative-recruitment-statutory-scope.md) | Senior — co-operative recruitment statutory scope | Reviewed WBCS Act/Rules and 09-07-2026 Calcutta High Court CCE ruling. Qualified WEBCSC assumptions; six generic posts remain UNTRACED; no canonical mutation. | 
+
 ## New report — 2026-12-01 (Session 84)
 
 | Report | Agent / task | Summary |
