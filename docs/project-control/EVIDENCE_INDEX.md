@@ -743,3 +743,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - High Court Formflix instructions (Notification 6785-RG, 01-08-2024): https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/11994; admit-card notice 8310-R(R&M), 13-09-2024: https://www.calcuttahighcourt.gov.in/Notice-Files/recruiment-notice/12338.
 - Evidence note: `docs/b2g/B2G-1_F07_COURT_DISTRICT_JUDICIARY_AUTHORITY_SCOPE_SESSION126_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md`.
 - Qualification: proves selected cycles/roles; exhaustive district cycle decomposition remains open. No canonical mutation or runtime validation.
+
+## Session 127 — power utility recruitment authority
+
+- WBSEDCL Notification MPP/2025/04, 24-11-2025: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Careers/Website%20Notification%20w.r.t%20Notification%20No.%20MPP-2025-04%20Dt.%2024.11.2025_27_11.pdf — direct recruitment under WBSEDCL, including JE Electrical Grade-II.
+- WBSETCL Employment Notification REC/2026/04, 25-11-2026: https://www.wbsetcl.in/career/REC_2026_04_Empl._Notification_2026_11_23.pdf — direct recruitment by WBSETCL, including JE Electrical Grade-II and Office Executive.
+- WBSETCL career page: https://www.wbsetcl.in/career.php — identifies REC/2026/04 and company career notices.
+- WBERC Functions of the Commission: https://wberc.gov.in/objectives_and_functions — Electricity Act section 86 regulatory functions. WBERC RTI: https://www.wberc.gov.in/rti — State Commission statutory identity.
+- Evidence note: `docs/b2g/B2G-1_F07_POWER_UTILITY_AUTHORITY_SCOPE_SESSION127_2026-12-01.md`; report: `docs/project-control/session-reports/SESSION-2026-12-01-127-senior-B2G-1-F07-power-utility-authority-audit.md`.
+- Qualification: exact cycles only; no canonical mutation or runtime validation.
