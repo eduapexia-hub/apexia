@@ -292,3 +292,9 @@ Current separate external-source ledger has 21/27 internal-untraced records: 12 
 - Obtain first-party notices for the six co-operative posts with no external source record; disposition the eight REVIEW_REQUIRED identity/scope rows and one CANDIDATE_ONLY WBPDCL lead; decide the canonical source_url contract.
 - Complete vacancy/post source resolution, department/post_department reconciliation, F16 notice-state semantics, F15 exporter verification, consumer compatibility and rollback.
 - Owner-run the enhanced validator and static exporter checks; record full output before formal B2G-1 acceptance.
+
+
+
+## B2G-1 post source_url owner-approval gate
+
+A 12-row proposal is prepared in `B2G-1_POST_SOURCE_URL_PATCH_PROPOSAL_2026-12-01.md/.csv`. It is NOT APPLIED. Before canonical changes, the owner must explicitly approve these exact 12 fields and approve the v1 `source_url` semantics; the eight REVIEW_REQUIRED, one CANDIDATE_ONLY and six no-source rows are excluded.
