@@ -1,3 +1,9 @@
+## Session 81 exam content patch proposal
+
+| Evidence | Purpose / status |
+|---|---|
+| `docs/b2g/B2G-1_EXAM_CONTENT_PATCH_PROPOSAL_2026-12-01.md` | Exact evidence-backed proposal for six PSC exam content/cycle corrections (F03 HIGH); NOT APPLIED pending owner approval, cycle model and authority-role vocabulary. |
+
 ## Session 81 post source_url proposal
 
 | Evidence | Purpose / status |
