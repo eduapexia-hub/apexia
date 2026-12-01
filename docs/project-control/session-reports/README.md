@@ -1,3 +1,9 @@
+## New report — 2026-12-01 (Session 153)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md](SESSION-2026-12-01-153-senior-B2G-1-rollback-snapshot-consumer-disclosure.md) | Sole Senior — Batch A/B and About disclosure correction | Inspected generator write scope, snapshot atomicity, internal consumers and trust boundaries; corrected stale About-page counts/authority wording, added focused and generated-page assertions, and retained rollback/snapshot/preview/independent-review blockers. Exact-SHA runtime validation pending; B2G-1 remains unsealed. |
+
 ## New report — 2026-12-01 (Session 150)
 | Report | Agent / task | Summary |
 |---|---|---|
