@@ -1,3 +1,7 @@
+## Session 116 — WBHRB acceptance update
+
+WBHRB evidence distinguishes Staff Nurse GNM 2025 (later CBT actually held, normalized to 85, interview shortlist, dictation gate) from Pharmacist Grade III 2023 (academic/experience/interview base; conditional preliminary test only). Current `hrb-services` broad multi-post scheme/subjects remain unsupported as universal. Medical Officer, Homoeopathic MO and Physiotherapist still need separate review; first-party originals and contract/consumer representation unresolved. No canonical changes/runtime tests.
+
 ## Session 115 — power utility acceptance update
 
 Power utility schemes now have first-party cycle-specific evidence: WBSETCL 2026 JE/OE, WBSEDCL 2025 JE Electrical, WBSEDCL 2017 OE. Current generic power-je/power-oe merges employers and incompatible schemes. F07 relationship gap: WBERC regulator role vs employer and omitted WBSETCL edge. Consumer, provenance, and full edge-by-edge review remain open; no canonical changes/runtime tests.
