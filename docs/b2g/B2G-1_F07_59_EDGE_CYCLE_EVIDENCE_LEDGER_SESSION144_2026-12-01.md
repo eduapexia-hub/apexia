@@ -1,15 +1,19 @@
 # F07 59-edge cycle/evidence ledger — Session 144
 
-**Snapshot:** branch `senior/b2g-1-data-foundation-2026-12-01` at `d599c576f3fd8c68e4d5f44a7e95db3189beff56`.  
-**Purpose:** machine-readable tracking overlay for the 59 existing `exam_authority` edges. This is not a canonical data file and is not owner-approved for migration.
+**Snapshot:** branch `senior/b2g-1-data-foundation-2026-12-01`; initial matrix/canonical snapshot reconciled at `d599c576f3fd8c68e4d5f44a7e95db3189beff56`.  
+**Purpose:** machine-readable tracking overlay for the 59 existing `exam_authority` edges. This is not canonical data and is not owner-approved for migration.
 
 ## Reconciliation
 - 59 rows in the source matrix; 59 canonical `exam_authority` rows; one-to-one match verified by `(exam_slug, authority_slug, role)`.
-- 35 exam families and 17 distinct authority identities.
-- All 59 current roles remain `conducting`.
-- The ledger deliberately leaves `cycle_id`, `notice_or_advertisement_id` and `first_party_source_url` blank. The source artifacts contain findings and some cycle-level URLs, but those are not yet bound to each specific legacy relation row. Filling them requires exact cycle/notice adjudication, not copying generic homepages.
-- `cycle_binding_status=UNBOUND_TO_EXACT_CYCLE_OR_NOTICE` on all 59 rows. This is an explicit gap, not a claim that no evidence exists.
-- `candidate_role_note` and `next_action` are review guidance only; they are not approved role assignments or canonical changes.
+- 35 exam families and 17 distinct authority identities; all 59 current roles remain `conducting`.
+- Four legacy rows now carry bounded exact-cycle evidence pointers:
+  - Edges 13–14: P&RD 6,652 Panchayat-vacancy / DLSC 2024 scope; primary evidence supports a contradiction of the current DLSA/WBSLSA assignments, not a direct relationship to those legal-services authorities.
+  - Edge 30: KPS 2016; PSC's official final result supports PSC as successor/finalising authority, not the original conductor.
+  - Edge 31: KPS 2016 PSC legacy-domain row is marked alias-only, not a separate authority relationship.
+  - Edge 41: WBSEDCL MPP/2025/04 Junior Engineer (Electrical) Grade-II; exact employer/recruiting scope is supported within the overbroad power-je family.
+- The remaining 55 rows still have no exact cycle/notice binding in this ledger. The four bounded rows are not all accepted relationship assignments; two are contradiction evidence and one is alias-only.
+- `cycle_id` values are evidence-tracking identifiers, not approved canonical IDs. The ledger's candidate roles and next actions are review guidance only.
+- The exact-source URL column is blank where no URL directly supports the specific relation/role. Generic homepages and secondary-hosted copies are not promoted to first-party evidence.
 
 ## Field rules
 - `edge_key` is a working crosswalk key only; do not treat it as a permanent public ID.
