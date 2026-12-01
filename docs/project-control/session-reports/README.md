@@ -188,3 +188,9 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md](SESSION-2026-12-01-125-senior-B2G-1-F07-KPS-WBSSC-PSC-succession-audit.md) | Sole Senior — F07 KPS authority succession | WBAT judgment and PSC result confirm former West Bengal Staff Selection Commission conducted KPS 2016; PSC finalized it. Distinguishes former Staff Selection Commission from current Central School Service Commission. No canonical changes/tests. |
+
+## New report — 2026-12-01 (Session 126)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md](SESSION-2026-12-01-126-senior-B2G-1-F07-court-district-judiciary-audit.md) | Sole Senior — F07 court authority | First-party notices distinguish High Court establishment, district DRCs and City Civil Court Registrar; Formflix is verified only for High Court LDA 2024. Composite exam families remain cycle-split blockers; no canonical changes/tests. |
