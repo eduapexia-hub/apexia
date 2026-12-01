@@ -578,3 +578,12 @@ The recursive development tree after PR #7 was complete (not truncated), with th
 - Official full PDF (2 pages inspected): https://psc.wb.gov.in/Download?param1=20260425210212_SCHEME_SYLLABUS_13_2024.pdf&param2=advertisement
 - Supports: exact cycle identity, Preliminary/Final/Personality Test stages, marks, papers and syllabus detail. Does not by itself close F03 or authorize canonical cycle changes.
 - F16 official corrigendum route: https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/11/17945590181881.pdf — repeated timeout; contents NOT INSPECTED.
+
+
+## Session 96 — Purulia Memo 1018 corrigendum
+
+- Evidence note: `docs/b2g/B2G-1_F16_PURULIA_CORRIGENDUM_INSPECTION_SESSION96_2026-12-01.md`
+- Owner-uploaded five-page PDF: page 1 corrigendum Memo CMOH/Samiti/1018 (06.11.2026); pages 2–5 original Memo CMOH/Samiti/990 (02.11.2026).
+- Uploaded artifact SHA-256: `d5f877d3a3a7854b475c3e2cfad883cff76e6c2ef32fd87ef1a4c0229dc9c3b4`.
+- Supports BAMS→BHMS selection wording correction for Ayush Doctor Sl. Nos. 2 and 5; original BHMS eligibility; all other terms unchanged; original application and registration dates unchanged.
+- F16 stale public_state contract/owner approval and runtime parity remain open. No canonical mutation.
