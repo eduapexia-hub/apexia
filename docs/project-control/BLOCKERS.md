@@ -780,3 +780,11 @@ PSC-hosted Fire Operator 15/2018 scheme recovered and fully extracted; written 8
 - Separate MVI Non-Technical 17/2024; do not inherit the 32/2019 Non-Technical scheme.
 - Detailed ad, eligibility, vacancies, actual test notice/occurrence, technical scheme/syllabus and result remain open. Official index searches did not surface them; direct index fetch timed out.
 - No canonical changes. F03 remains HIGH / OPEN.
+
+
+## Session 132 — WBCS source conflict resolved
+
+- PSC Notice 1 (14-08-2025) expressly cancels the April 2025 two-paper scheme PDF due to P&AR Notification 695 (17-06-2025).
+- Gazette Notification 695 sets one 200-mark/200-MCQ/2.5h preliminary paper; PSC Notice 2 confirms this notification applies from WBCS 2025, while WBCS 2024 remains under 2014 scheme.
+- Do not treat the cancelled April two-paper PDF as the active WBCS 2025 scheme. Semantic review corrected in Session 132.
+- Cycle-level source mapping and full F03 acceptance remain open; no canonical changes.
