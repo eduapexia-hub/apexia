@@ -1,3 +1,7 @@
+## Session 112 — municipal SAE cycle blocker
+
+KMC SAE Advt. 01/2023 Civil, 02/2023 Electrical and 05/2023 Mechanical specify 200-mark OMR + 40-mark Personality Test, branch-specific AICTE diploma-level syllabi, and no GK component. Existing `municipal-sae` generic interview + GK is unsupported for these cycles. Need cycle-aware branch records, first-party original URL and consumer/contract review before canonical changes. Source copy is third-party hosted.
+
 ## Session 111 — municipal Junior Assistant blocker
 
 - Advt. 1/2022 KMC Junior Assistant (21 posts) explicitly defers method/syllabus; generic Written Exam + Typing Test and GK/English/Arithmetic are not evidenced for that cycle.
