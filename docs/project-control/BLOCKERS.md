@@ -1,3 +1,9 @@
+## Session 179 — fixture-only prototype guard; runtime pending (2026-12-02)
+
+The prototype validator now rejects every status except `fixture-only`, including `captured` even when the unkeyed snapshot ID is recomputed. The regression test was strengthened accordingly. This prevents the current mechanics validator from being mistaken for a capture verifier.
+
+**Runtime validation PENDING** at exact code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; previous 26/26 evidence at b5176c0 does not cover this change. Schema fingerprint remains HIGH/OPEN and must be independently defined/computed. No database capture.
+
 ## Session 178 — schema trust and fingerprint blockers (2026-12-02)
 
 - **HIGH / OPEN — schema fingerprint is not independently computed.** The validator only compares two 64-hex values supplied by the manifest. No canonical schema representation, independently pinned expected fingerprint, migration-derived fingerprint or live catalog fingerprint computation exists. The pinned migration blob SHA identifies the file, not the current live schema.
