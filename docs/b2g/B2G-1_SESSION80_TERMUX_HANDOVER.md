@@ -1,4 +1,4 @@
-# B2G-1 Session 83 — pinned Termux validation handover (supersedes Sessions 80–82)
+# B2G-1 Session 84 — pinned Termux validation handover (supersedes Sessions 80–83)
 
 This handover updates the existing Session 79 extracted snapshot with only the four new/changed files required for Session 83's enhanced checks. It avoids downloading the full repository archive on mobile data and pins all downloads to one exact candidate commit.
 
@@ -6,7 +6,7 @@ This handover updates the existing Session 79 extracted snapshot with only the f
 `$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231`
 
 **Source branch:** `senior/b2g-1-data-foundation-2026-12-01`  
-**Pinned source commit for the four-file overlay:** `9e98809a854d0c9755f5518e7c3b01c9fa2c14ee`  
+**Pinned source commit for the four-file overlay:** `695eda0cca629964ad060b9a8d5fad247f004c83`  
 
 ## 1. Copy-paste Termux command
 
@@ -16,7 +16,7 @@ The command downloads only:
 - `docs/b2g/evidence/wbda-udma-source-2026-12-01.json` — checked-in official UDMA source extraction used by the validator;
 - `docs/b2g/B2G-1_POST_EXTERNAL_SOURCE_AUDIT_2026-12-01.csv` — 21 external source records for 27 internally untraced posts: 12 exact VERIFIED, eight REVIEW_REQUIRED, one CANDIDATE_ONLY; six co-operative posts have no external source record.
 
-It then runs syntax checks, a read-only CSV projection check, fixtures-only tests and the full offline validator. It does **not** run write mode, build, Actions, database, Supabase or production operations.
+It then runs syntax checks, the read-only five-file CSV byte-parity check, fixtures-only tests and the full offline validator. The corrected exporter reproduces legacy Python JSON spacing for register member arrays; the validator enforces exact cell serialization with a spaced-array regression assertion. It does **not** run write mode, build, Actions, database, Supabase or production operations.
 
 ```sh
 ROOT="$HOME/apexia-b2g1-verify/current-2d99a2d/apexia-2d99a2d9607f6d31f8e29af0a4d99e2aa9756231"
@@ -65,7 +65,7 @@ printf 'FULL_VALIDATOR_EXIT_CODE=%s\n' "$?"
 - The validator is offline/read-only. It reads the snapshot and historical evidence only.
 - Only the four listed code/evidence files are overlaid into the local extracted snapshot. The JSON/CSV datasets are not edited.
 - This does not commit anything to GitHub. The repository branch already contains the committed source files.
-- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 83's enhanced version and the static CSV exporter require this new run on the pinned SHA above.
+- The Session 79 full validator result (14 checks, 4 warnings, 0 failures) belongs to the earlier validator version. Session 84's corrected exporter/validator and enhanced evidence checks require this new run on the pinned SHA above. Do not carry any prior PASS forward to this exact version.
 
 ## 3. What to return
 
