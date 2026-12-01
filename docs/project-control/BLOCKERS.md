@@ -1,3 +1,9 @@
+## Session 89 — F16 and F03 follow-up (2026-12-01)
+
+- **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Health Department original Memo 990 PDF recovered; confirms 05-11-2026–19-11-2026 application dates and 18-11-2026 registration deadline. Original notice has BHMS qualification vs BAMS selection-score wording discrepancy. Official Purulia index lists separate corrigendum attachment and still shows original dates. Actual corrigendum PDF remains uninspected; Memo 1018/BAMS→BHMS is secondary-only. Do not apply public_state correction until primary corrigendum review, contract confirmation and exact owner approval.
+- **F03 HIGH / OPEN:** MVI Technical 18/2024 vs Non-Technical 17/2024 distinction confirmed by PSC; detailed Technical advertisement/scheme not recovered in official-source search. No canonical exam changes.
+- PR #15 verified OPEN / DRAFT / UNMERGED at head 40dbde6291763e18505a3e863f60ef957e36ce96 at Session 89 start. Runtime validation not rerun. B2G-1 NOT ACCEPTED; B2G-2 blocked; B2F G-11 deferred.
+
 ## Session 88 — F16 and F03 update (2026-12-01)
 
 - **F16 MEDIUM / PARTIALLY RESOLVED / OPEN:** official Purulia recruitment listing confirms Memo 990 window 05-11-2026–19-11-2026 and a separate Corrigendum Order attachment. Memo 1039 is a separate 19-11-2026–03-12-2026 cycle. Exported snapshot date is 2026-11-22; Memo 990 still has public_state=closing-soon although its end_date was 2026-11-19. Generated UI derives status from date; notices.csv exposes stored public_state. Exact narrow proposal is closing-soon→closed in both internal/public notice projections, preserving dates, but do not apply until official corrigendum PDF is inspected and owner approves the exact canonical correction. See B2G-1_F16_NOTICE_STATE_DISPOSITION_2026-12-01.md.
