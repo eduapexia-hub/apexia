@@ -150,7 +150,7 @@ A source URL is not, by itself, sufficient evidence for every field. Future evid
 ## 7. Open conformance blockers
 
 - Original exporter implementation `apexia_kit/tools/m1c_exports.py` is not present in the current repository; the M4 post-regeneration script preserves the `cell()` serializer and posts projection, but authorities/exams CSV regeneration is not currently reproducible from an in-repository generator.
-- 35/35 exams and 348/348 public posts currently have null `source_url`.
+- 35/35 exam families currently have null family-level `source_url`; 12/348 public posts have recorded HTTPS `source_url` values and 336 remain null (Session 142 exact 12-row patch; Session 151 exact-candidate validation).
 - 27 historical post identities remain marked untraced in the reconciliation artifact.
 - WB-DA `total=21`, `named=8`, `members=21`; denominator semantics unresolved.
 - Department counts remain 50 DB / 46 `NUMBERS.json` / 47 prior handover; public department data withheld.
