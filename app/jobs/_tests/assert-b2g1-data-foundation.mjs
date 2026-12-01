@@ -446,7 +446,7 @@ if (provenanceSetMatches) {
 }
 
 // WB-DA's "named" is the original eight-name source subset, not the full member count.
-// The current 21-member list contains 13 research-added identities; missing evidence URLs remain a warning.
+// The current 21-member list contains 13 research-added identities; missing pointers and source-scope qualifications remain distinct warnings.
 const wbda = registers.find((row) => row.key === "WB-DA");
 const originalWbdaNames = historicalRegisterSource.registers?.["WB-DA"]?.members ?? [];
 const authorityBySlug = new Map(authorities.map((row) => [row.slug, row]));
