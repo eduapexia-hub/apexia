@@ -78,3 +78,11 @@ PSC's detailed Advertisement 09/2022 and scheme confirm the existing proposal: e
 - `upper-primary-tet`: current row conflates TET eligibility with SLST recruitment and includes IX-X/XI-XII posts. Official WBSSC 1st SLST 2016 Upper Primary merit evidence shows TET 40 + academic 50 + Personality Test 10; 2025 WBSSC route is rule-defined and separately scoped. Candidate correction: separate TET and SLST cycle entities; do not include IX-X/XI-XII posts in Upper Primary TET. Exact historical Upper Primary TET cycle/syllabus remains open. Sources: https://old.westbengalssc.com/sscorg/wbssc/download/notice/WAITING_PANEL_SLST1_UPLEVEL_EMARKSHEET__26_September_2024.pdf ; https://www.westbengalssc.com/otr/recruitment/.
 
 Proposal only. No canonical row/relationship/source_url changed. Cycle-aware contract and owner approval remain prerequisites.
+
+
+## Session 106 — Excise Constable and Warder cycle evidence (2026-12-01)
+
+- `excise-constable`: exact 2019 WBPRB scheme verified. Preliminary 100 marks (Bengali/Nepali 50; General Awareness & Reasoning 50), qualifying only; PMT/PET qualifying; Final Written 90 (GA/GK 30, English 30, Elementary Mathematics 20, Reasoning 10); Interview 10; final merit = final written + interview. Separate preliminary vs final subjects. Source: https://wbpolice.gov.in/writereaddata/wbp/Information%20to%20applicanats%20Online%20for%20Excise%20Constable-2019.pdf.
+- `jail-warder`: exact Warder/Female Warder 2023 WBPRB scheme verified. Written 90 (GA/GK 25, English 25, Elementary Mathematics 20, Reasoning 10, Computer Literacy 10); PMT/PET qualifying; Interview 10; final merit = written + interview. Preserve 2023 cycle title and service scope. Source: https://prb.wb.gov.in/uploads/recruitment/169095868831738.pdf.
+
+Evidence-backed refinements only; proposal not applied. No canonical JSON/CSV or source_url changed.
