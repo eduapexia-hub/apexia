@@ -167,3 +167,6 @@
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md](SESSION-2026-12-01-122-senior-B2G-1-takeover-and-F07-59-edge-audit.md) | Sole Senior — takeover and F07 audit | Recovered operating prompt, live branch/PR and Session 120 trail; parsed all 59 authority edges and added a numbered evidence-led disposition matrix. Documentation-only; F07/F03 remain open, no canonical changes or runtime tests. |
+
+
+**Session 122 evidence addendum:** The F07 matrix was subsequently refined with first-party PSC/WBBPE migration notices, current/old WBSSC portal cross-links, and a qualified WBHRB domain-conflict review. See the Session 122 report and updated F07 edge-review artifact.
