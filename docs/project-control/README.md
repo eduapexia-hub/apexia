@@ -230,3 +230,7 @@ For every senior-agent/session takeover, read these in order before making chang
 7. `docs/project-control/EVIDENCE_INDEX.md`, then relevant source/evidence artifacts.
 
 Before action, verify actual branch, HEAD, PR state, worktree and current control-file contents. Treat the newest explicit owner decision as authoritative. Do not rely on chat summaries or stale status statements where repository evidence can be checked. Do not begin B2G-2 implementation before completing B2G-2.1's audit/reuse map. One senior owns all work; no junior delegation. Zero-cost and all existing approval gates remain binding.
+
+## Relay update — Senior Session 203 (2026-12-02)
+
+B2G-2.1 source/repository audit is complete and indexed in `session-reports/README.md`. Read `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md` before B2G-2.2. Canonical Jobs is generated static HTML; reuse existing tokens, primitives and progressive enhancement. Preserve frozen B2G-1 data, no-JavaScript contract, zero-cost and owner-approval gates. Session 203 was source inspection only; no local worktree, browser or runtime test is claimed.
