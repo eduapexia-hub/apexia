@@ -1,3 +1,7 @@
+## Session 182 — fixture-only schema fingerprint runtime gate
+
+**PASS / CLOSED for the fixture-only validator mechanics.** Owner-run exact-head Termux evidence at `e266b68c9154192012b815f9637a7c15dd5f5bba`: four Node syntax checks and 28/28 source-bundle synthetic tests PASS; clean worktree. The canonical descriptor independently pins the 14 NUMBERS source tables' column definitions and PKs against the pinned schema-only migration. **Not closed:** live database schema comparison, full database object conformance, capture authenticity, actual read-only/repeatable-read transaction proof, source completeness, reproducibility, atomicity, rollback/restore, independent review or overall B2G-1 acceptance. Descriptor exclusions are recorded in Session 181/182 reports. No DB capture is approved. B2G-1 remains NOT ACCEPTED / NOT SEALED.
+
 ## Session 179 — fixture-only guard update (2026-12-02)
 
 - **IMPLEMENTED / RUNTIME PENDING:** validator accepts only `fixture-only`; regression test attempts `captured` promotion with a recomputed snapshot ID and expects rejection.
