@@ -9,7 +9,8 @@
     "check:bundle": "node scripts/check-bundle.mjs",
     "check:routes": "node scripts/check-routes.mjs",
     "test:b2g1-source-bundle": "node scripts/test-b2g1-source-bundle.mjs",
-    "check:b2g1-snapshot": "node scripts/assert-b2g1-snapshot-manifest.mjs"
+    "check:b2g1-snapshot": "node scripts/assert-b2g1-snapshot-manifest.mjs",
+    "check:b2g2-tokens": "node scripts/assert-b2g2-design-tokens.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",
