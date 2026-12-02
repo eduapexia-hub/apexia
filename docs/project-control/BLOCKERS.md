@@ -1141,3 +1141,13 @@ Implemented a focused addition to `app/jobs/_tests/assert-b2g1-data-foundation.m
 The public JSON/CSV data were not changed. Existing posts CSV remains a deliberately narrower declared projection and does not gain department_slug; this decision preserves the JSON post metadata contract, not an expansion of the CSV download schema. No department entity or relation is materialized. The code was reviewed from the committed source and brace-balanced; **Node syntax, fixture execution and full validator have NOT RUN on this exact head**. Owner Termux validation is still required before claiming PASS. No database, credentials, capture, deployment, billing, Actions or merge was used.
 
 Disposition: owner policy resolved; regression implementation committed; exact-head runtime validation pending. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 189 — primary JSON export lineage remains open (2026-12-02)
+
+Tracked historical source recovery did not close current primary JSON export lineage:
+- Historic `gen_authorities.py` emits a 214-row corpus artifact with a different schema; it is not the current 268-row public DB projection.
+- Historic `exams.py` research output provides 35 identities/56 source-row references but not the current DB JSONB/text/array serializer.
+- Historic M1 registers document four corpus registers/members; M5 `build_register.py` writes family assignments, not public `registers.json`.
+
+**HIGH / OPEN:** exact current DB-to-public mappings remain unresolved for `authorities.json`, `exams.json`, and `registers.json`, including contact JSON path/contact_source, role and authority_slugs serialization, exam JSONB-to-text formatting, and register member grouping/order. Do not implement a generator using inferred mappings. Continue tracked-tree/commit-history recovery; if no exact exporter exists, create an explicit owner-reviewable deterministic projection contract before implementation. No DB or capture is authorized.
