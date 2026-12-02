@@ -1,4 +1,15 @@
-## Session 200 — approved frozen-snapshot scope; one remaining seal gate (2026-12-02)
+## Current blockers and next gates — Session 207 (2026-12-02)
+
+- **B2G-2.5:** complete with validation qualification. Eight Node tests and the opt-in runner are committed; Node execution is deferred to B2G-2.8 exact-SHA validation. No implementation defect was identified in the two-pass source/data review.
+- **B2G-2.6:** next task — accessibility and responsive hardening, including source/keyboard/landmark/contrast/reduced-motion review and device/browser evidence where available.
+- **B2G-2.7:** generated-output integration is a known hard integration task. Current `public/jobs/**` is stale relative to the frozen data/current generator/2.4 source shell. Run only in a clean/disposable checkout; inspect all generated routes/assets and verify canonical data byte identity. No manual generated HTML edits.
+- **B2G-2.8:** run the token, core component + break-it, layout and domain Node commands on one exact clean-checkout SHA; perform one focused correction/recheck round only if a failure is found.
+- **B2G-1:** sealed with qualifications under D-B2G-006 / Session 201. Its independent-review waiver is not transferable to other milestones.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED.
+
+---
+
+## Historical Session 200 — pre-Session-201 seal checkpoint (superseded)
 
 Owner approved D-B2G-005. B2G-1 is now the immutable, integrity-pinned static Jobs snapshot plus its validated static consumers. The following are **removed from B2G-1 blockers and transferred to B2G-2 as hard prerequisites before any future refresh/replacement**: complete clean-checkout generator; source-approved same-transaction relations + NUMBERS capture; deterministic staging/atomic publication/rollback; database-level restore rehearsal.
 
