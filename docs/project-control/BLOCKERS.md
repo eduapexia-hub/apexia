@@ -1074,3 +1074,8 @@ Session 179 runtime validation is now PASS at exact HEAD `d7b74b12da077cb020a48d
 ## Session 181 blocker update
 
 The manifest-supplied-equal-fingerprint weakness has a fixture-validator mitigation committed: independently pinned descriptor and exact fingerprint comparison. Runtime validation is pending. A separate live-schema comparison, actual capture verifier, transaction proof, schema constraints beyond the descriptor's declared scope, and owner-approved capture route remain OPEN. Do not mark the live-schema gate closed.
+
+
+## Session 184 — fixture runtime gap closed; full generation projection remains open
+
+Owner-supplied exact-head Termux validation at `93c76136fe04c1dd52b6bd22f24baa11fc612d45`: four syntax checks PASS; source-bundle fixture suite **29/29 PASS**; final worktree clean. This closes only the Session 183 minimum NUMBERS projection validator runtime gap. Still open: full relations/public artifact source projection, deterministic generator, live schema comparison, approved capture boundary, transaction proof, provenance, relationship semantics, withheld department/post_department handling, atomic publication, rollback/recovery and independent review. Capture proposal remains NOT OWNER-APPROVED / NOT EXECUTABLE. Do not use live DB/SQL or expose withheld rows.
