@@ -1,3 +1,13 @@
+## Session 208 — B2G-2.6 accessibility and responsive hardening (2026-12-02)
+
+- `docs/project-control/session-reports/SESSION-2026-12-02-208-senior-B2G2-6-accessibility-responsive-hardening.md` — source audit, touch-target correction, nine tests, two-pass evidence and validation qualifications.
+- `docs/b2g/B2G-2.6_ACCESSIBILITY_RESPONSIVE_CONTRACT.md` — accessible layout, focus, target sizing, reduced motion, Bengali wrapping, responsive breakpoints, search states and runtime qualifications.
+- `app/jobs/pages/jobs.css` — `.jb-chips a.chip` now uses `min-height: var(--tap)` (44px); prior blob `a911aa32dc1a79f139601e8fef68c1e835e51cd7`, updated blob `54f1edb578737ee25e46e6459537638604138409`.
+- `app/jobs/_tests/b2g2/accessibility-responsive.test.mjs` — nine dependency-free source-contract tests; `npm run test:b2g2-accessibility`.
+- `package.json` — opt-in accessibility test command; main build chain unchanged.
+- Session 208 tool-runtime cross-check: 10 PASS / 0 FAIL. Historical M4 axe baseline: 22 samples / 11 paths / widths 360 and 1280 / zero recorded violations; no-JS baseline: 661 pages / zero recorded failures. Historical evidence only, not a current B2G-2.6 browser run.
+- No generated output or canonical data changed. Runtime Node/browser/Android/screen-reader/zoom checks remain for B2G-2.8.
+
 ## Session 207 — B2G-2.5 domain components and two-pass verification (2026-12-02)
 
 - `docs/project-control/session-reports/SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md` — recovery, two-pass verification, exact findings, qualifications and next action.
