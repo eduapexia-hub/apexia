@@ -641,3 +641,8 @@ Implemented a focused addition to `app/jobs/_tests/assert-b2g1-data-foundation.m
 The public JSON/CSV data were not changed. Existing posts CSV remains a deliberately narrower declared projection and does not gain department_slug; this decision preserves the JSON post metadata contract, not an expansion of the CSV download schema. No department entity or relation is materialized. The code was reviewed from the committed source and brace-balanced; **Node syntax, fixture execution and full validator have NOT RUN on this exact head**. Owner Termux validation is still required before claiming PASS. No database, credentials, capture, deployment, billing, Actions or merge was used.
 
 Disposition: owner policy resolved; regression implementation committed; exact-head runtime validation pending. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 189 — primary JSON lineage gate (2026-12-02)
+
+**OPEN / NOT SATISFIED.** Historical authority/exam/register corpus sources were recovered, but none is the exact exporter for current public DB JSON. The 214-row authority generator schema differs from the current 268-row projection; the exam corpus build does not establish current JSONB/text serialization; M1 register artifacts and the M5 family assignment builder do not establish current `jobs.register` / `register_member` export semantics. Exact source mapping and deterministic transforms must be documented and independently reviewed before a fixture-only generator is implemented. No capture is authorized. See Session 189 report and projection-contract addendum.
