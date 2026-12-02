@@ -1,3 +1,14 @@
+
+
+## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
+
+Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
+
+**B2G-3 sequence:** 3.1 existing hub/search audit and UX contract; 3.2 shelf data/view-model contracts; 3.3 three-shelf Jobs hub; 3.4 unified grouped search and progressive enhancement; 3.5 integration/accessibility/responsive/performance; 3.6 exact-candidate validation, documentation and owner-qualified seal.
+
+**B2G-4 sequence:** 4.1 detail-route inventory/contract; 4.2 vacancy/notice details; 4.3 authority profiles; 4.4 exam/post details with family-vs-cycle separation; 4.5 shared policy/empty/conflict/not-found/saved-state behavior (no false persistence/offline claims); 4.6 cross-route exact-SHA validation, documentation and owner-qualified seal.
+
+B2G-3.1 is the sole immediate next task. Audit and document existing routes, templates, generated assets, readers, index/aliases, navigation, no-JS behavior and tests before implementation. The plan is a delivery contract, not blanket authorization for implementation outside each gate or for paid services, Actions, DB/schema/data changes, production, Cloudflare, deployment, push/merge or branch-ref changes. Frozen B2G-1 artifacts and `docs/NUMBERS.json` remain protected. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain NOT ACCEPTED. B2G-3/4 seals require explicit owner acceptance.
 ## Senior Session 211 — B2G-2 sealed; next B2G-3 (2026-12-03)
 
 Owner explicitly accepted B2G-2.7, B2G-2.8 and B2G-2.9 with qualifications. B2G-2 is **SEALED WITH QUALIFICATIONS**. Exact local application candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311` passed owner-run snapshot integrity (10/10, atomicity still NOT_PROVEN_NON_ATOMIC), 23 Jobs tests and 189 Life tests (212 total). Combined Jobs-then-Life generation passed: 688 Jobs pages, 38 Life pages, 30 rules, eight windows, 732 sitemap URLs, seven vacancy feed rows; frozen canonical data/NUMBERS unchanged. Browser/device/keyboard/screen-reader/zoom/offline/axe/performance checks remain unrun; preserve qualification.
