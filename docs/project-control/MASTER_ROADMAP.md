@@ -1,5 +1,9 @@
 
 
+## Senior Session 213 — B2G-3.1 audit complete with qualifications (2026-12-03)
+
+B2G-3.1 is COMPLETE WITH QUALIFICATIONS (source audit only). See `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. The audit found existing generated-static Jobs hub/search, and a material source/output mismatch: generator's cycle-verified conductor set is 0 while committed generated pages still show 28. The next step is B2G-3.2 contracts and fixtures; B2G-3.3 UI work remains gated. No runtime checks are claimed.
+
 ## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
 
 Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
