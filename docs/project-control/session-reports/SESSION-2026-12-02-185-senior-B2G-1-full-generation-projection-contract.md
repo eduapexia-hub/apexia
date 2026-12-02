@@ -90,3 +90,7 @@ Next session should:
 7. Only then begin a fixture-only generator and adversarial tests.
 
 **Owner communication:** no new owner decision was required to perform this safe offline investigation. The full generation contract remains a design gate; no database capture approval is inferred.
+
+## Final repository checkpoint
+
+The complete Session 185 contract and project-control/archive update set was committed atomically at `cd0be9500cf5931189883489f3ed2ea14cfcf0cb` on `senior/b2g-1-data-foundation-2026-12-01`. This is the session's recorded ending checkpoint; it includes this report and its archive index entry. PR #15 was rechecked at that exact SHA and remained OPEN / DRAFT / UNMERGED. No application code, canonical data or runtime behavior changed in this documentation-only checkpoint.
