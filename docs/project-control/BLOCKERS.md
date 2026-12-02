@@ -1,3 +1,17 @@
+## Current blockers and next gates — Session 211 (2026-12-03)
+
+- **B2G-2.7 / 2.8 / 2.9:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. No further B2G-2 implementation gate remains open. Do not repeat checks absent new evidence or a defined trigger.
+- **Application commit:** `ca55c2920b526ee00169d4dfcadb90a8950bc311` is local-only and unpushed. Do not claim the remote branch contains integrated application output.
+- **Branch reconciliation:** Session 211 docs publication is based on remote history, while the owner's local branch contains the application commit. After docs publication, refs diverge. Next senior must fetch and inspect the graph; do not merge/cherry-pick/rebase/push/force-push without deliberate review and required approval.
+- **Snapshot atomicity:** NOT_PROVEN_NON_ATOMIC. Ten Git blob hashes match, but same-transaction atomic generation is not proven. No future snapshot refresh until complete generator, coherent source capture, deterministic staging/atomic publication/rollback and DB restore rehearsal are completed and approved.
+- **Browser/accessibility/performance:** Playwright/Chromium checks NOT RUN: a11y tree, keyboard, responsive overflow, offline and axe/performance. Physical Android, screen-reader and 200% zoom remain open. Do not claim WCAG 2.2 AA or p95 performance.
+- **Next planned work:** B2G-3 Jobs hub and search; begin with blueprint/roadmap audit and scoped plan.
+- PR #15 remains OPEN / DRAFT / UNMERGED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED.
+- Zero paid spend; no Termux-Ubuntu route; no production/DB/secrets/Actions/deploy/merge/PR-close or application push without separate owner approval.
+- Full evidence/handover: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+
+---
+
 ## Current blockers and next gates — Session 209 (2026-12-02)
 
 - **B2G-2.7 IN PROGRESS / NOT ACCEPTED.** Owner-run Jobs generator succeeded in disposable detached worktree at e821b999efd825ac90ac65908fd5cf27367e3012: 688 pages, no dangling relation slugs, counts match NUMBERS. Canonical public/data/jobs/** and docs/NUMBERS.json unchanged.
