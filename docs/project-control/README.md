@@ -1,3 +1,11 @@
+## Session 200 — current project checkpoint (2026-12-02)
+
+Owner-approved decision D-B2G-005 freezes B2G-1 as the integrity-pinned static Jobs snapshot. All ten manifest artifact hashes match the current branch; Session 195 offline validator passed 22 checks / 6 warnings / 0 failures with CSV parity/freshness/vacancy checks; F03/F07 closed; Sessions 169, 170 and 197 close their bounded preview, file-recovery and restricted-capture subgates. External consumers remain unknown, with public artifact paths/schema/bytes unchanged. Full generator, same-transaction capture, atomic publication/rollback and database restore move to B2G-2 as hard prerequisites before any future refresh.
+
+**Only remaining B2G-1 seal gate: independent review of PR #15.** Current review count and thread count are both zero. Do not count the sole senior's self-review as independent. B2G-1 is not yet sealed; B2G-2 remains blocked pending that review and formal seal. See Session 200 report and D-B2G-005.
+
+---
+
 ## Session 175 — source-bundle contract review and allowlist hardening (2026-12-02)
 
 Starting HEAD `217d14111f8402585078e7143da10589e8920c5b`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR #15 remains open/draft/unmerged.
