@@ -1,3 +1,9 @@
+## Relay archive — Session 200 (2026-12-02)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md](SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md) | Sole Senior — owner-approved frozen-snapshot acceptance | Records D-B2G-005, verifies all ten snapshot artifact hashes, reconciles runtime/build/recovery/source-capture evidence, accepts explicit residual data limitations and external-consumer uncertainty with qualification, transfers generator/atomicity/DB restore to B2G-2, and identifies independent review as the sole remaining seal gate. |
+
 ## Relay archive — Session 199 (2026-12-02)
 
 | Report | Agent / task | Summary |
