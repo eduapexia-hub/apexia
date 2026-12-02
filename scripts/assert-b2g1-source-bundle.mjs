@@ -10,6 +10,25 @@ export const TABLE_KEYS = Object.freeze({
 "jobs.exam_authority":["exam_slug","authority_slug","role"],"jobs.exam_post":["exam_slug","post_slug"],"jobs.job_notices":["id"],
 "jobs.notice_vacancy":["notice_slug","vacancy_slug"],"jobs.post":["id"],"jobs.post_department":["post_slug","department_slug"],
 "jobs.register":["key"],"jobs.register_member":["register_key","authority_slug"],"jobs.vacancy":["id"],"jobs.watch_config":["authority_slug"]});
+// Minimum source projection required to recompute the 90 DB-labelled NUMBERS SQL metrics.
+// Primary-key columns are independently mandatory through TABLE_KEYS. This is not the
+// complete transformation/publication projection; those requirements need separate review.
+export const NUMBERS_REQUIRED_COLUMNS = Object.freeze({
+"jobs.authority":["category","confidence","contact_state","host","origin","read_url","roles","slug","url_found_by"],
+"jobs.authority_post":[],
+"jobs.department":[],
+"jobs.exam":["variants"],
+"jobs.exam_authority":[],
+"jobs.exam_post":["evidence_file"],
+"jobs.job_notices":[],
+"jobs.notice_vacancy":[],
+"jobs.post":["exam_link_state","slug","source_file"],
+"jobs.post_department":[],
+"jobs.register":[],
+"jobs.register_member":[],
+"jobs.vacancy":["kind"],
+"jobs.watch_config":["cadence","listing_url","methods"]
+});
 export const TABLE_COLUMNS = Object.freeze({
 "jobs.authority":["id","slug","corpus_id","name","name_bn","host","category","roles","public_label","status","origin","confidence","contact","notes","source_file","source_url","snapshot_at","contact_state","url_found_by","evidence_url","read_url"],
 "jobs.authority_post":["authority_slug","post_slug"],
@@ -64,6 +83,7 @@ const expectedPath="tables/"+t.name+".jsonl";if(t.file!==expectedPath||t.file.st
 if(files.has(t.file))fail("duplicate table file: "+t.file);files.add(t.file);expected.add(basename(t.file));
 if(!Array.isArray(t.columns)||!t.columns.length||t.columns.some(c=>typeof c!=="string"||!c.trim())||new Set(t.columns).size!==t.columns.length)fail(t.name+": invalid declared columns");
 if(t.columns.some(c=>!TABLE_COLUMNS[t.name].includes(c)))fail(t.name+": unapproved source column: "+t.columns.find(c=>!TABLE_COLUMNS[t.name].includes(c)));
+const requiredColumns=NUMBERS_REQUIRED_COLUMNS[t.name]||[];if(requiredColumns.some(c=>!t.columns.includes(c)))fail(t.name+": missing NUMBERS-required source column: "+requiredColumns.find(c=>!t.columns.includes(c)));
 const pk=TABLE_KEYS[t.name];if(!Array.isArray(t.primary_key)||JSON.stringify(t.primary_key)!==JSON.stringify(pk)||pk.some(c=>!t.columns.includes(c)))fail(t.name+": primary key declaration mismatch");
 if(!Number.isSafeInteger(t.row_count)||t.row_count<0||!Number.isSafeInteger(t.byte_count)||t.byte_count<0)fail(t.name+": invalid row/byte count");
 if(!/^[a-f0-9]{64}$/.test(t.sha256||""))fail(t.name+": invalid SHA-256");
