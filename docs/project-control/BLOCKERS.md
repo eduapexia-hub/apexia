@@ -1,3 +1,18 @@
+## Session 199 — F03/F07 removed from active blockers; true remaining gates isolated (2026-12-02)
+
+**CLOSED:** F03 family-source semantics/HTML consumer and F07 cycle-scoped role model/consumers. Session 150 contract + Session 151 exact candidate runtime/HTML evidence, Session 169 Cloudflare-tested application tree, Session 195 exact-head validator and current exact-head Cloudflare success support closure. Current source fields remain intentionally null where family-wide or exact-cycle first-party evidence is absent. The 59 legacy associations remain compatibility-only; no blanket conversion is required. Session 196 closes the bounded six-PSC semantic triage. Do not repeat broad F03/F07 research absent new first-party evidence or concrete contradiction.
+
+**Still genuine B2G-1 blockers under the original plan:**
+1. Full clean-checkout source generator and complete primary field lineage are not established (external untracked q.py dependency; NUMBERS generator absent; some authority/exam/register transforms unresolved).
+2. Cross-artifact atomicity is not established: Session 197's 15-table capture is coherent within one statement, but committed relations and NUMBERS are not proven to derive from that same transaction.
+3. Database-level restore/recovery has not been rehearsed; Session 170 is only a committed-file manifest corruption/restoration test.
+4. Independent review is absent (PR #15 has no submitted review/review threads).
+5. Third-party consumer/trust inventory is not established; residual register/post/vacancy provenance remains explicitly limited.
+
+**Senior recommendation / OWNER DECISION REQUIRED:** approve a frozen-static-snapshot scope for B2G-1 and move full reproducible generator, shared-transaction publication and DB restore rehearsal to B2G-2 as a hard prerequisite before any future source refresh. Do not silently waive the original acceptance plan. See Session 199 report. B2G-1 remains NOT ACCEPTED / NOT SEALED until the owner chooses this scope or retains the original gates.
+
+---
+
 ## Session 196 — bounded PSC six-record triage closed; residuals retained (2026-12-02)
 
 The finite research/triage pass for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, and `forest-service` is now COMPLETE based on existing Session 93–147 evidence. Do not treat this as canonical correction or F03 closure. Residuals remain: MVI Technical detailed scheme/actual result unknown; ICDS syllabus unknown; Forest Service subject/post labels partially unsupported; cycle-level representation and family-scope exam source_url contract not approved; F07 exact role/cycle diff and consumer migration open. Preserve explicit nulls; no broad repeat research. The six validator warnings should be interpreted as semantic/canonical residuals, not absence of a bounded review. See Session 196 report.
