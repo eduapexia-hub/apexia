@@ -1139,3 +1139,10 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Decision: D-B2G-013 in `docs/project-control/DECISIONS.md`.
 - Owner approval: explicit approval in ChatGPT on 2026-12-02. Approval covers the plan/governance, not blanket authorization for production, database, paid, security-sensitive, deployment or merge actions.
 - Next execution evidence to add: B2G-2.1 audit report and repository inventory.
+
+## Session 203 — B2G-2.1 existing Jobs UI/repository audit
+
+- `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md` — exact-head source inventory, route counts, static generator/CSS/token/component map, build/test workflow, historical M4 evidence, gap map and reuse-first plan.
+- Source anchors at `1627a30a94e3e5072d78b35653ba086cfb28fa2d`: `app/jobs/_gen/build.mjs` 9a3754c; `app/jobs/_shared/tokens.css` 191e03d; `primitives.css` df9581e; `app/jobs/pages/jobs.css` bcd539a; `jobs.js` b6c891d; `search.js` 28e6b6a; `package.json` c0c2ebe; `public/jobs/build-report.json` 4a4c9bc.
+- Historical M4 evidence: `NOJS_AUDIT.json` (661 pages / 0 failures), `AXE_JOBS.json` (22 route/viewport checks / 0 recorded violations), `M4_EXIT_REPORT.md` (13,111 internal links / 0 broken / 0 missing fragments in earlier run).
+- Evidence class: source inspection and historical reports only; no Session 203 runtime validation.
