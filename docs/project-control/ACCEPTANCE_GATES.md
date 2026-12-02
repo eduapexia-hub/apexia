@@ -789,3 +789,11 @@ Qualification: Node tests not run in local checkout. Source/data checks passed. 
 | B2G-2.5 Jobs-domain components | **PASS WITH VALIDATION QUALIFICATION** | `B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md`; eight fixture-based Node tests; `npm run test:b2g2-domain`; Session 207 two-pass source/data verification 17 PASS / 0 FAIL |
 
 Qualification: existing domain factories were reused; no new dependency or data/schema change. Node test execution was not available in the remote-only session and remains a mandatory exact-SHA B2G-2.8 check. Existing generated HTML/CSS is stale relative to the current source/data and corrected layout; controlled generation and route/data/output diff review remain B2G-2.7. Next: B2G-2.6 accessibility/responsive hardening.
+
+## Senior Session 208 — B2G-2.6 accessibility/responsive gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.6 accessibility and responsive hardening | **PASS WITH VALIDATION QUALIFICATION** | `B2G-2.6_ACCESSIBILITY_RESPONSIVE_CONTRACT.md`; nine Node source-contract tests; `npm run test:b2g2-accessibility`; Session 208 two-pass source check 10 PASS / 0 FAIL |
+
+Qualification: Node runner and actual browser, Android, keyboard-only, screen-reader, 200% zoom and viewport rendering were not executed. Historical M4 axe/no-JS results are baseline only. B2G-2.8 exact-SHA/runtime validation remains mandatory. Next: B2G-2.7 controlled integration; no generated-output regeneration before a clean/disposable checkout.
