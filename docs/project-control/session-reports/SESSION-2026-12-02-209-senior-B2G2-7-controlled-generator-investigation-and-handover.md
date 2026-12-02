@@ -157,9 +157,11 @@ Precise next command: in the existing $HOME/apexia-b2g2-7-sandbox, run node app/
 
 ## Session close
 - Start SHA: e821b999efd825ac90ac65908fd5cf27367e3012.
-- End SHA: e821b999efd825ac90ac65908fd5cf27367e3012; no repository writes this session.
+- Sandbox base SHA: e821b999efd825ac90ac65908fd5cf27367e3012 (detached; preserve).
+- Final remote branch HEAD after documentation-only relay commits: 3c666026230df08e13f98c5b5db3d167e0d4ed9b.
+- Documentation commits: 34c869c3eb455b6e52d050a35bbc04d26094e4b7 (Session 209 report); 90eba72659d9d2b7451fb8d11705897f0b94f45a (archive index); 766997a663864867307af55afaaa197bb491c2ee (CURRENT_STATE); 8565e44adbc8e14a785342e46f3d04dee0492f70 (BLOCKERS); 4adc0f381201bcd8b7b47e693e27acc977de7a21 (EVIDENCE_INDEX); 2510397006639e8654c222ff67e88ea7ab3e1e09 (SESSION_LOG); 36d7348e989caf8bf0b25aec716bdc2135c7c647 (MASTER_ROADMAP); 875e15a7ef1c1d9a7da4445a024ccad5db3c0386 (WORK_REGISTER); 3c666026230df08e13f98c5b5db3d167e0d4ed9b (project-control README).
 - Branch: senior/b2g-1-data-foundation-2026-12-01.
 - Sandbox: $HOME/apexia-b2g2-7-sandbox, detached at expected SHA, dirty from first Jobs-only generation; preserve.
 - Main checkout: $HOME/apexia-b2g1-work, reported clean and untouched.
-- Tests run in this session: none. Prior owner-run Jobs generator result recorded above; Life generator and combined validation pending.
+- Tests run in this session: none. Prior owner-run Jobs generator result recorded above; Life generator and combined validation pending. Documentation-only project-control updates are committed; no application or canonical-data changes.
 - Outcome: investigation PASS; B2G-2.7 acceptance NOT YET DETERMINED.
