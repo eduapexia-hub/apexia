@@ -543,3 +543,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 | [SESSION-2026-12-02-192-senior-B2G-1-jobs-table-public-coverage.md](SESSION-2026-12-02-192-senior-B2G-1-jobs-table-public-coverage.md) | Sole Senior — pinned 19-table Jobs coverage | Maps every jobs schema table to public, withheld or internal-only disposition; inventory complete but export lineage and safety gates remain open |
+
+
+| [SESSION-2026-12-02-193-senior-B2G-1-schema-public-view-lineage.md](SESSION-2026-12-02-193-senior-B2G-1-schema-public-view-lineage.md) | Sole Senior — schema public-view lineage | Reviews pinned public view definitions and build consumers; narrows source-column uncertainty but leaves serializers and capture safety open |
