@@ -10,7 +10,8 @@
     "check:routes": "node scripts/check-routes.mjs",
     "test:b2g1-source-bundle": "node scripts/test-b2g1-source-bundle.mjs",
     "check:b2g1-snapshot": "node scripts/assert-b2g1-snapshot-manifest.mjs",
-    "check:b2g2-tokens": "node scripts/assert-b2g2-design-tokens.mjs"
+    "check:b2g2-tokens": "node scripts/assert-b2g2-design-tokens.mjs",
+    "test:b2g2-components": "node --test app/jobs/_tests/b2g2/core-components.test.mjs && node app/jobs/_tests/m2b/composites.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.109.0",
