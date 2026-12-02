@@ -1,3 +1,17 @@
+## Session 211 — B2G-2.7/2.8 exact candidate and qualified seal (2026-12-03)
+
+- Full relay/acceptance record: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+- Owner local application commit: `ca55c2920b526ee00169d4dfcadb90a8950bc311`; 696 files, 3,727 insertions / 3,436 deletions; author Apexia <edu.apexia@gmail.com>; local-only/unpushed.
+- Pre-commit diff fingerprint: SHA-256 `47e04c33e071915391ffdcb72858e93d62f357d2dc45dd8c92350c327db00438`, relative to `92eda0e043daac9a286b38313cccb19229172495`; fingerprint is not a commit SHA.
+- Owner-supplied exact-candidate run: clean working tree; `git diff HEAD^ HEAD --check` PASS; snapshot manifest PASS, 10/10 exact Git blob hashes; limitation NOT_PROVEN_NON_ATOMIC.
+- Owner-supplied tests: Jobs feed/sitemap 23/23 PASS; Life 189/189 PASS; total 212 PASS / 0 FAIL.
+- Owner-supplied combined generation: Jobs 688 pages; Life 38 pages / 30 rules / 8 windows; sitemap 732 URLs; seven vacancy feed rows; no dangling relation slugs; frozen canonical data and NUMBERS unchanged. Jobs must run before Life because Jobs clears `public/jobs/**`.
+- Generator optional Website/Conducts-exams indentation correction removed earlier 28 generated authority-page whitespace warnings; diff check passed.
+- Browser Playwright/Chromium checks NOT RUN (a11y tree, keyboard, responsive overflow, offline, axe/performance); Playwright import failed and no dependency install due zero budget. Physical Android, screen-reader and 200% zoom remain outstanding.
+- Owner approved B2G-2.7 and 2.8 qualified acceptance and B2G-2.9 seal. B2G-2 overall SEALED WITH QUALIFICATIONS.
+- PR #15 verified OPEN / DRAFT / UNMERGED. Remote branch before docs publication `92eda0e043daac9a286b38313cccb19229172495`; application commit remains local and excluded from docs-only publication.
+- Next planned workstream B2G-3 Jobs hub/search. Preserve qualifications and reopen only for defined triggers.
+
 ## Session 209 — B2G-2.7 controlled generator investigation
 
 - docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md — full session report, source investigation, exact sandbox/base SHA, manifest protected set, findings and next-session instructions.
