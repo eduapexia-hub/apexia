@@ -368,3 +368,7 @@ B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllab
 ## Senior Session 204 — B2G-2.2 exit (2026-12-02)
 
 **B2G-2.2 COMPLETE WITH VALIDATION QUALIFICATION.** Token contract: `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md`; report: Session 204. Existing Jobs tokens normalized, source CSS mapped to semantic colour/font-weight variables, colour provenance corrected, and a dependency-free validator plus opt-in npm check added. Focused source validation PASS at candidate SHA `ad06935e98f6f7e13815924a5da1db75d28b9448`. The Node command was not run in a local checkout; equivalent source checks ran in the tool runtime. Generated public CSS is intentionally deferred to B2G-2.7. Next: B2G-2.3 core reusable components.
+
+## Senior Session 205 — B2G-2.3 exit (2026-12-02)
+
+**B2G-2.3 COMPLETE WITH VALIDATION QUALIFICATION.** Component contract: `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md`; report: Session 205. Reused the existing 29-export HTML factory and CSS primitive layer; added neutral unknown/not-published status rendering, corrected stale component/test contracts, and added 12 focused Node tests plus the 33-case break-it suite command. Source-level alignment checks pass; Node tests not run locally. Next: B2G-2.4 shared layout/navigation.
