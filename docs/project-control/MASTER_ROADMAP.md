@@ -312,3 +312,8 @@ G-11 backup/restore execution is deferred by the owner because the available Pos
 ## Session 181 — schema descriptor implementation
 
 A pinned, versioned 14-table structural descriptor and manifest fingerprint guard have been implemented on the existing B2G-1 branch. Static table/column/PK parity is 14/14. Runtime validation is required before the implementation gate can be closed. No live schema or capture proof; B2G-1 acceptance remains blocked.
+
+
+## Session 184 — B2G-1 source-bundle runtime checkpoint
+
+Session 183's minimum NUMBERS source projection is owner-runtime-validated at exact HEAD `93c76136fe04c1dd52b6bd22f24baa11fc612d45` (four syntax checks and 29/29 synthetic fixture tests PASS; clean worktree). The next bounded work item is the offline full-generation projection contract for public Jobs artifacts and relations. Preserve departments/post_department withholding and all source/provenance qualifications. No capture or DB access without separate explicit owner approval. Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
