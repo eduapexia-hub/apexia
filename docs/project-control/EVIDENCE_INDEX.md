@@ -1,3 +1,12 @@
+## Session 209 — B2G-2.7 controlled generator investigation
+
+- docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md — full session report, source investigation, exact sandbox/base SHA, manifest protected set, findings and next-session instructions.
+- Owner-supplied terminal transcript turn59file0 — Jobs generator run in detached disposable worktree: exit 0, 688 pages, no dangling relation slugs, counts matched NUMBERS; canonical public/data/jobs/** and docs/NUMBERS.json unchanged; 734 files changed / 3,427 insertions / 6,724 deletions; git diff --check whitespace warnings in 28 generated authority pages.
+- app/jobs/_gen/build.mjs line 89 recursively removes public/jobs/**; app/jobs/life/_gen/build-life.mjs explicitly documents it runs after Jobs generator and rebuilds public/jobs/life/** and public/jobs/assets/life*.{js,mjs,css}. Separate Life source/engine/client/styles and test suite confirmed; 80 generated Life files tracked.
+- docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json — exact ten protected artifacts enumerated in Session 209 report; manifest consistency remains NOT_PROVEN_NON_ATOMIC.
+- Next evidence required: Life generator output in same sandbox; npm run check:b2g1-snapshot; individual manifest hash check; full combined route/assets/feed/sitemap diff; whitespace source investigation; two-pass review.
+- No code/data/DB/production/deployment/PR changes in Session 209. Branch start/end SHA e821b999efd825ac90ac65908fd5cf27367e3012.
+
 ## Session 208 — B2G-2.6 accessibility and responsive hardening (2026-12-02)
 
 - `docs/project-control/session-reports/SESSION-2026-12-02-208-senior-B2G2-6-accessibility-responsive-hardening.md` — source audit, touch-target correction, nine tests, two-pass evidence and validation qualifications.
