@@ -1161,3 +1161,7 @@ Tracked historical trees/path history inspected so far contain no primary JSON e
 ## Session 191 — unresolved field transformations remain a generator blocker
 
 The field-level matrix classifies authority contact JSONB paths and contact_source as UNKNOWN; exam JSONB-to-string rules and null/empty handling as UNKNOWN; authority role array delimiter/order as unproven; and register grouping as SNAPSHOT-CONSISTENT only. No inferred transform may be treated as verified. The exact field matrix is in the Session 191 report and projection contract. Do not implement the generator until these are either evidenced or covered by an explicit owner-approved deterministic contract.
+
+## Session 192 — table inventory closed; projection implementation still blocked
+
+All 19 pinned jobs tables now have a documented public/withheld/internal disposition. This does not close export lineage: authority/exam/register primary JSON transforms remain unresolved, relation exporter capture remains unsafe/unapproved, and internal tables must not be published without a separate owner decision. See Session 192 coverage matrix.
