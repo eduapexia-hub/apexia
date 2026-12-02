@@ -67,7 +67,7 @@ test("post listings remain listings, not vacancy claims or source-verification c
   assert.match(html, /\/jobs\/post\//);
   assert.doesNotMatch(html, /deadline|application window|open vacancy|verified/i);
   assert.match(postsPage, /A post on this list is a listing, not an open vacancy/);
-  assert.match(about, /A post on this list is a listing, not an open vacancy/);
+  assert.match(about, /A post is a listing in the corpus\. It is not an open vacancy/);
   assert.match(about, /No post has a source link of its own/);
 });
 
@@ -128,7 +128,7 @@ test("source and verification language remains qualified", () => {
   assert.match(official, /target="_blank"/);
   assert.match(official, /opens in a new tab/);
   assert.match(about, /Apexia has not checked each site for accuracy/);
-  assert.match(about, /The site does not check sites live/);
+  assert.match(about, /does not query the live Jobs database or check recruitment sites live/);
   assert.match(sitesPage, /Check each notice on the official site/);
 });
 
