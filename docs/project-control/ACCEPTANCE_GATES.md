@@ -757,3 +757,11 @@ Qualification: source inspection only. No browser/build/test execution or local 
 | B2G-2.2 design foundations and tokens | **PASS WITH QUALIFICATION** | Token contract; exact candidate source validation (65 tokens, 10 status pairs, minimum contrast 8.45:1, no raw component colour literals/numeric font weights); Session 204 report |
 
 Qualifications: Node validator committed but not run locally due remote-only session; equivalent source checks passed in tool runtime. Generated `public/jobs/assets/jobs.css` is deliberately not regenerated until 2.7. No visual/browser validation is implied; 2.6/2.8 remain mandatory.
+
+## Senior Session 205 — B2G-2.3 component gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.3 core reusable components | **PASS WITH VALIDATION QUALIFICATION** | Component contract; 29 exports; 12 focused tests; 33/33 break-it mutation anchors present; Session 205 report |
+
+Qualification: tests and break-it runner are committed but not executed by Node in this remote-only session. Source-level references and mutation anchors were checked. No browser/visual evidence is implied. Continue to B2G-2.4; full exact-SHA runtime validation remains in 2.8.
