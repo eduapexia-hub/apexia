@@ -646,3 +646,8 @@ Disposition: owner policy resolved; regression implementation committed; exact-h
 ## Session 189 — primary JSON lineage gate (2026-12-02)
 
 **OPEN / NOT SATISFIED.** Historical authority/exam/register corpus sources were recovered, but none is the exact exporter for current public DB JSON. The 214-row authority generator schema differs from the current 268-row projection; the exam corpus build does not establish current JSONB/text serialization; M1 register artifacts and the M5 family assignment builder do not establish current `jobs.register` / `register_member` export semantics. Exact source mapping and deterministic transforms must be documented and independently reviewed before a fixture-only generator is implemented. No capture is authorized. See Session 189 report and projection-contract addendum.
+
+
+## Session 190 — primary JSON mapping gate remains OPEN
+
+Snapshot consistency evidence is not exporter provenance: all four register member arrays align with ordered register_member rows; all 35 exam authority_slugs sets align with exam_authority sets. Exact current SQL, serialization, null/empty behavior, contact_source derivation and capture provenance remain unverified. No guessed generator. This gate is NOT SATISFIED until each field mapping is evidenced or separately owner-approved as a new deterministic contract.
