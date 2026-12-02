@@ -720,3 +720,12 @@ Snapshot consistency evidence is not exporter provenance: all four register memb
 **Access/capture subgate: COMPLETE for this one-time run.** The Supabase runner was identified as BYPASSRLS, so direct base-table reads through it were avoided. A temporary NOLOGIN/NOBYPASSRLS role with SELECT-only grants and explicit RLS policies on 15 named Jobs tables owned a fixed allowlist read function. A single read-only SQL statement captured all 15 tables under one statement-level snapshot. Counts and canonical parity are documented in Session 197. The temporary role, schema, function, grants, policies and memberships were removed; final metadata checks returned zero leftovers.
 
 This does not close full F03/F07, provenance, vacancy/post, withheld department relationships, reproducible clean-checkout generation, cross-source atomic publication, rollback/restore, exact-head Cloudflare or independent owner acceptance. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 201 — B2G-1 final disposition and bounded review policy (2026-12-02)
+
+**B2G-1: SEALED WITH QUALIFICATIONS.** D-B2G-006 records the owner's milestone-specific waiver of independent-review sign-off. No independent GitHub review was submitted for PR #15 at the time of seal; do not imply otherwise. The technical evidence and residual qualifications are enumerated in Session 200 and Session 201 reports. Six warnings remain disclosed; no unsupported data or known failing technical check is waived.
+
+**B2G-2: UNBLOCKED / READY TO START.** Start its design-system workstream under its own acceptance gates. The following remain mandatory before any future frozen Jobs snapshot refresh/replacement: (1) clean-checkout generator for Jobs JSON/CSV and NUMBERS, (2) coherent source-approved same-transaction relation + NUMBERS capture, (3) deterministic staging with whole-set validation, atomic publication and rollback, and (4) database-level restore rehearsal. Do not treat file restoration as DB restore.
+
+**Review-loop control:** each bounded milestone defines its review scope and exit criteria in advance. Normally allow one substantive review and one focused correction/recheck round. Once criteria pass, close and proceed. Reopen only for new first-party evidence, reproducible regression, material security/data-integrity concern, changed scope or scheduled independent audit. This rule prevents both unchecked implementation and repetitive no-new-evidence review loops. It does not prevent fixing a concrete defect when found.
