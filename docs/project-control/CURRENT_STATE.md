@@ -1,3 +1,16 @@
+## Current checkpoint — Senior Session 210 (2026-12-02)
+
+**B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201; independent-review waiver is B2G-1-only and no independent GitHub review is claimed.
+
+**B2G-2: IN PROGRESS.** 2.1 complete; 2.2–2.6 complete with validation qualifications; 2.7 controlled Jobs + Life integration remains IN PROGRESS / NOT ACCEPTED. Session 210 recovered Session 209, inspected the live PR documentation head and confirmed the Life generator's required sequence after the Jobs generator. No local generator or tests were run in Session 210; the owner's Termux sandbox state is carried forward from Session 209 and has not been independently reverified here.
+
+**Precise next step:** in the existing $HOME/apexia-b2g2-7-sandbox, verify it is detached at e821b999efd825ac90ac65908fd5cf27367e3012, then run node app/jobs/life/_gen/build-life.mjs. Preserve the sandbox; do not reset/clean/delete it or run generators in the main checkout. If the preflight fails, stop. After successful Life generation, run npm run check:b2g1-snapshot, verify all ten manifest artifacts, inspect the full combined Jobs + Life routes/assets/feeds/sitemap, investigate or qualify the 28 whitespace warnings at source, and complete two bounded review passes.
+
+B2G-2.8 exact-SHA validation and B2G-2.9 docs/owner acceptance remain future gates. PR #15 OPEN / DRAFT / UNMERGED; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED. Zero-cost and no production/DB/secrets/deploy/merge boundaries unchanged.
+
+Latest report: docs/project-control/session-reports/SESSION-2026-12-02-210-senior-B2G2-7-relay-recovery-and-continuation.md.
+Observed PR head: 9deb96770c73536c5f1a4e1b50d55ff3cdb09d1b; sandbox base: e821b999efd825ac90ac65908fd5cf27367e3012.
+---
 ## Current checkpoint — Senior Session 209 (2026-12-02)
 
 **B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201; independent-review waiver is B2G-1-only and no independent GitHub review is claimed.
