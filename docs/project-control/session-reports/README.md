@@ -599,3 +599,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-205-senior-B2G2-3-core-reusable-components.md](SESSION-2026-12-02-205-senior-B2G2-3-core-reusable-components.md) | Sole Senior — B2G-2.3 core reusable components | Documents the existing 29 HTML factory exports and CSS primitive variants, neutral unknown-status fallback, corrected stale switcher/contact comments, aligned the snapshotState break-it, and adds 12 focused Node tests. Source-level checks pass; Node execution remains qualified. |
+
+## New report — 2026-12-02 (Session 206)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-206-senior-B2G2-4-shared-layout-navigation.md](SESSION-2026-12-02-206-senior-B2G2-4-shared-layout-navigation.md) | Sole Senior — B2G-2.4 shared layout/navigation | Moves the generated site footer outside main, adds active home/footer states, improves mobile wrapping and adds six shared-layout tests. Source/sample-route checks pass; Node/browser execution remains qualified. |
