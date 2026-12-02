@@ -1061,3 +1061,8 @@ The owner-run test at exact pre-fix head `6d0bd51c37e88373de9cbb05879c9d491d5027
 ## Session 180 update
 
 Session 179 runtime validation is now PASS at exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0` (26/26 synthetic tests; clean worktree). The fixture-only status hardening is validated. HIGH schema-fingerprint design gap remains open; no capture/authenticity or production schema proof. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 181 blocker update
+
+The manifest-supplied-equal-fingerprint weakness has a fixture-validator mitigation committed: independently pinned descriptor and exact fingerprint comparison. Runtime validation is pending. A separate live-schema comparison, actual capture verifier, transaction proof, schema constraints beyond the descriptor's declared scope, and owner-approved capture route remain OPEN. Do not mark the live-schema gate closed.
