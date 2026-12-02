@@ -7,6 +7,17 @@
 - **Limits:** This decision does not claim the historical snapshot was generated atomically or reproducibly; does not waive independent review; does not authorize production changes, database writes, paid resources, PR merge or production deployment. F03/F07 remain closed unless new first-party evidence or a concrete regression appears.
 - **Status:** OWNER-APPROVED. Technical frozen-snapshot checks pass with qualifications; B2G-1 remains NOT SEALED until the independent-review gate is satisfied.
 
+## D-B2G-006 — Owner-authorized B2G-1 independent-review waiver and qualified seal
+
+- **Date:** 2026-12-02
+- **Authority:** Owner's explicit instruction in the 2026-12-02 conversation: for this sub-milestone only, seal B2G-1 because sufficient reviews/checks have already occurred and proceed; do not continue repetitive review loops. The owner asked for the senior's honest opinion and accepted the risk explanation before giving this direction.
+- **Decision:** Waive the remaining independent-review sign-off solely for B2G-1 frozen-static-snapshot acceptance. Seal B2G-1 as **SEALED WITH QUALIFICATIONS** and release B2G-2 to start. This is not a claim that an independent reviewer reviewed PR #15; GitHub showed zero submitted reviews at the Session 201 check. Prior review/validation sessions are substantial but are not represented as multiple independently identified reviewers.
+- **Reason:** Balance bounded assurance with delivery discipline: retain recorded technical evidence and explicit limitations, stop repeating the same checks absent a material trigger, and proceed to the next bounded workstream.
+- **Controls:** Reopen B2G-1 only for new first-party evidence, reproducible regression, material security/data-integrity issue, changed scope, or scheduled independent audit. Future milestones use a finite review plan (normally one substantive review plus one focused correction/recheck round); do not repeat broad reviews without a trigger. Unsupported facts remain null/unverified.
+- **Qualifications:** Independent review waived; six Session 195 warnings remain disclosed; historical snapshot atomicity/reproducibility is not proven; external consumer absence is not claimed; source/provenance and data gaps remain as listed in Session 201. No known failing technical check is waived.
+- **Limits:** No PR merge/closure, production deployment/write, database migration, canonical data expansion, secret/billing change, paid resource or GitHub Actions run is authorized. Future snapshot refresh is prohibited until generator, coherent source capture, atomic publication/rollback and database restore prerequisites pass.
+- **Status:** OWNER-APPROVED; B2G-1 SEALED WITH QUALIFICATIONS; B2G-2 UNBLOCKED / READY TO START.
+
 ## D-B2G-004 — Broad engineering authorization; database capture remains separately gated
 
 - **Date:** 2026-12-02
