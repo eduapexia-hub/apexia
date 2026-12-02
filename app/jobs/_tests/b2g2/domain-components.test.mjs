@@ -128,7 +128,7 @@ test("source and verification language remains qualified", () => {
   assert.match(official, /target="_blank"/);
   assert.match(official, /opens in a new tab/);
   assert.match(about, /Apexia has not checked each site for accuracy/);
-  assert.match(about, /does not query the live Jobs database or check recruitment sites live/);
+  assert.match(about, /It does not check sites live, so a status can be out of date/);
   assert.match(sitesPage, /Check each notice on the official site/);
 });
 
