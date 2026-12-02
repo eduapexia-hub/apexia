@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 209)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md](SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md) | Sole Senior — B2G-2.7 generator investigation and relay | Reviews the owner-supplied Jobs-only generator run, confirms the separate Life Engine must be rebuilt immediately afterwards, records the exact ten-file snapshot protection set, preserves the dirty disposable worktree, and specifies the next combined-generation/acceptance sequence. B2G-2.7 remains in progress. |
+
 ## New report — 2026-12-02 (Session 208)
 
 | Report | Agent / task | Summary |
