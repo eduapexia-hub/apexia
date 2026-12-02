@@ -576,3 +576,8 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 ## Relay archive — Session 201 (2026-12-02)
 | [SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md](SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md) | Sole Senior — B2G-1 qualified seal and B2G-2 release | Records owner-authorized independent-review waiver for B2G-1 only, explicitly discloses no independent GitHub review occurred, seals the frozen snapshot with qualifications, defines finite review rounds/reopen triggers and releases B2G-2 while retaining mandatory future-refresh pipeline/DB-restore prerequisites. |
+
+
+## Relay archive — Session 202 (2026-12-02)
+
+| [SESSION-2026-12-02-202-senior-owner-approved-B2G2-plan-and-agent-relay.md](SESSION-2026-12-02-202-senior-owner-approved-B2G2-plan-and-agent-relay.md) | Sole Senior — owner-approved B2G-2 plan and agent relay | Publishes the nine sub-milestones, binding cross-cutting rules, B2G sequence, future snapshot-refresh hard gates and overall B2/M5 exit conditions; next step B2G-2.1 audit only. |
