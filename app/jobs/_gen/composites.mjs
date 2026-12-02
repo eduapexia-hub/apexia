@@ -62,8 +62,9 @@ export function authorityRow({ slug, name, category, host, roles, sourceUrl, rol
   return `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(slug)}/">${esc(name)}</a>
   <div class="jb-meta"><span>${esc(category)}</span>${host ? `<span>${esc(host)}</span>` : `<span class="jb-sub">no website in the corpus</span>`}${roles.map((r) => tag(roleLabels[r] ?? r)).join("")}${officialLinkHtml(sourceUrl)}</div></li>`;
 }
+/** Exam row count is verified cycle-scoped conducting bodies only, never legacy associations. */
 export function examRow({ slug, name, bodies }) {
-  return `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(slug)}/">${esc(name)}</a><div class="jb-meta"><span>${orNotPublished(bodies)} ${bodies === 1 ? "body" : "bodies"}</span></div></li>`;
+  return `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(slug)}/">${esc(name)}</a><div class="jb-meta"><span>Verified conducting bodies: ${orNotPublished(bodies)}</span></div></li>`;
 }
 /** Post row. group undefined → no group line (the page heading already names the group). */
 export function postRow({ slug, name, group }) {
