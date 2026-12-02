@@ -1,3 +1,14 @@
+## Current blockers and next gates — Session 208 (2026-12-02)
+
+- **B2G-2.6:** complete with validation qualification. Source-level category-chip target corrected to 44px; nine regression tests committed; two-pass source check 10 PASS / 0 FAIL. Browser/Android/keyboard/screen-reader/200% zoom runtime is not run and remains for 2.8.
+- **B2G-2.7:** next hard task. Generated `public/jobs/**` output is stale relative to current generator/data and corrected 2.4 shell. Generator removes/recreates the output tree. Require exact clean worktree and disposable checkout before running; compare every route and asset; prove canonical JSON/CSV/NUMBERS/relations are byte-identical. Do not hand-edit generated HTML.
+- **B2G-2.8:** run token, core component + break-it, layout, domain and accessibility test commands on one exact clean-checkout SHA; perform one focused correction/recheck round only if needed; include browser/device validation where available.
+- **B2G-2.9:** documentation and explicit owner acceptance remain after validation.
+- **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; waiver is B2G-1-only.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED.
+
+---
+
 ## Current blockers and next gates — Session 207 (2026-12-02)
 
 - **B2G-2.5:** complete with validation qualification. Eight Node tests and the opt-in runner are committed; Node execution is deferred to B2G-2.8 exact-SHA validation. No implementation defect was identified in the two-pass source/data review.
