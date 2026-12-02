@@ -1,3 +1,23 @@
+## Session 211 — owner-approved B2G-2 qualified seal (2026-12-03)
+
+B2G-2.7, B2G-2.8 and B2G-2.9 are OWNER-ACCEPTED; B2G-2 is **SEALED WITH QUALIFICATIONS**.
+
+| Gate | Session 211 disposition |
+|---|---|
+| Combined Jobs + Life generation | PASS — 688 Jobs pages, 38 Life pages, 30 rules, 8 windows; no dangling relation slugs |
+| Generated feeds/sitemap | PASS — seven vacancy rows; sitemap 732 URLs |
+| Frozen snapshot integrity | PASS — 10/10 Git blob hashes |
+| Snapshot atomicity | NOT PROVEN — NOT_PROVEN_NON_ATOMIC |
+| Jobs feed/sitemap tests | PASS — 23/23 |
+| Life tests | PASS — 189/189 |
+| Browser a11y tree / keyboard / responsive / offline / axe-performance | NOT RUN — Playwright/Chromium unavailable; no dependency install under zero-budget rule |
+| Physical Android / screen reader / 200% zoom | NOT RUN |
+| Independent GitHub review | Not claimed; D-B2G-006 waiver is B2G-1-only |
+
+Owner approval is recorded in D-B2G-014. Exact local candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311` is not pushed. See Session 211 full report: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`. B2G-3 Jobs hub/search is next planned workstream. PR #15 remains OPEN / DRAFT / UNMERGED.
+
+---
+
 ## Session 200 — owner-approved frozen-snapshot acceptance gates (2026-12-02)
 
 D-B2G-005 is OWNER-APPROVED. This supersedes Session 199's pending scope decision. B2G-1 acceptance is the frozen, integrity-pinned static snapshot and its validated consumers; no live refresh/regeneration or canonical mutation is part of this milestone.
