@@ -587,3 +587,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-203-senior-B2G2-1-existing-jobs-ui-repository-audit.md](../../b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md) | Sole Senior — B2G-2.1 existing Jobs UI/repository audit | Inventories static Jobs output, 268/35/348/7 detail routes, existing token/primitive/page CSS foundation, generator/build/test workflow and historical M4 evidence; records reuse-first map and gaps. Source inspection only; no runtime tests or implementation. |
+
+## New report — 2026-12-02 (Session 204)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-204-senior-B2G2-2-design-tokens-and-validation.md](SESSION-2026-12-02-204-senior-B2G2-2-design-tokens-and-validation.md) | Sole Senior — B2G-2.2 design foundations/tokens | Normalizes Jobs semantic tokens and font weights, maps component CSS to tokens, updates colour provenance, adds a dependency-free validator and opt-in npm command. Source-level validation PASS; Node execution and generated bundle integration are explicitly qualified. |
