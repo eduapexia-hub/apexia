@@ -1224,3 +1224,8 @@ Implemented a focused addition to `app/jobs/_tests/assert-b2g1-data-foundation.m
 The public JSON/CSV data were not changed. Existing posts CSV remains a deliberately narrower declared projection and does not gain department_slug; this decision preserves the JSON post metadata contract, not an expansion of the CSV download schema. No department entity or relation is materialized. The code was reviewed from the committed source and brace-balanced; **Node syntax, fixture execution and full validator have NOT RUN on this exact head**. Owner Termux validation is still required before claiming PASS. No database, credentials, capture, deployment, billing, Actions or merge was used.
 
 Disposition: owner policy resolved; regression implementation committed; exact-head runtime validation pending. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 189 — primary JSON lineage recovery (2026-12-02)
+
+Recovered historical authority corpus generator (214-row legacy schema), exam research corpus output (35 exams / 56 source-row references), and M1 register corpus artifacts. These do not establish the current DB-to-public JSON exporters for 268 authorities, 35 exams or four registers. The M5 register builder is for family assignments, not public registers.json. Current contact/roles, exam JSONB/text and register grouping transforms remain unresolved. Contract addendum and HIGH blocker recorded; no generator or tests run. No DB, credentials, capture, canonical data, production, Actions, Cloudflare, deployment, billing, merge or PR-close action. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
