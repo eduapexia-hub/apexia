@@ -1,3 +1,17 @@
+## Session 200 — owner-approved frozen-snapshot scope and acceptance (2026-12-02)
+
+**OWNER-APPROVED: D-B2G-005.** This supersedes Session 199's scope recommendation/pending approval. B2G-1 is the existing integrity-pinned static Jobs snapshot and validated static consumers. The ten artifacts in `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` are frozen; no live refresh, regeneration, canonical data mutation or database write is allowed within B2G-1.
+
+**PASS with qualifications:** current branch manifest comparison 10/10 exact Git blob hashes; Session 195 owner-run validator 22 PASS / 6 WARN / 0 FAIL, five static CSV parity, freshness and vacancy projection parity; F03/F07 CLOSED; Session 169 Cloudflare build and 2accc2c exact preview success with no application/package/test/canonical changes after that preview; Session 170 file-integrity restoration; Session 197 restricted capture, parity and cleanup. Data limitations remain explicit nulls/unverified fields, compatibility-only authority edges and withheld departments/relationships. External third-party consumers are unknown; the public artifact bytes/schema/path remain unchanged, so this is dispositioned as a qualified frozen-baseline risk, not proof that no external consumers exist.
+
+**Transferred to B2G-2 — hard prerequisite before any future refresh/replacement:** clean-checkout complete generator; source-approved same-transaction relations + NUMBERS capture; deterministic staging, atomic publication and rollback; database-level recovery rehearsal. The historical exporter/missing helper and NUMBERS generator are not represented as solved.
+
+**ONLY REMAINING B2G-1 SEAL GATE: independent review.** PR #15 has zero submitted reviews and zero review threads. A sole-senior self-review is not independent. B2G-1 remains IN_PROGRESS / NOT SEALED until one independent reviewer submits approval or a documented findings disposition. Do not reopen F03/F07 or move transferred pipeline work back into B2G-1.
+
+See Session 200 report and decision D-B2G-005.
+
+---
+
 ## Session 199 — F03/F07 implementation gate closed; acceptance scope reset proposed (2026-12-02)
 
 F03 and F07 are **CLOSED**. Session 150's owner-approved contract establishes family-only `exams.source_url`, explicit null disclosure, additive cycle records, an 11-role vocabulary, exact-primary public assertion threshold and legacy compatibility behavior. Session 151 exact-candidate owner validation passed focused F03/F07 regression, all five static CSV projections, freshness, 20-check data validator and generated HTML assertions. Session 169 Cloudflare validation includes the same F03/F07 application implementation. Session 195 validator passed 22 checks / 6 warnings / 0 failures. Current PR head 2accc2c has a successful Cloudflare preview. No canonical migration is required to close these gates: 35 family URLs remain null; cycle arrays remain empty; 59 legacy edges remain compatibility-only; unsupported PSC details remain null following Session 196.
