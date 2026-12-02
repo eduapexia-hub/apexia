@@ -81,7 +81,7 @@ Updated project-control records and this session archive in the same documentati
 B2G-1 remains **IN PROGRESS / NOT ACCEPTED / NOT SEALED**. B2G-2 remains **BLOCKED**. B2F G-11 remains **DEFERRED / OPEN / NOT SEALED**. M5 remains **NOT ACCEPTED**.
 
 Next session should:
-1. Recover or independently reconstruct the missing historic relations exporter SQL from tracked history/evidence; verify every source mapping rather than treating the inferred matrix as proof.
+1. Review the recovered tracked relation exporter SQL against the pinned schema; replace its external q.py dependency with a separately reviewed offline fixture interface, and fix the missing vacancy_post query without running the credential-dependent script.
 2. Resolve `posts.department_slug` against the explicit withheld-department ruling.
 3. Establish the supplemental-source policy for exam cycles and cycle-authority edges.
 4. Resolve notice `kind`, `notice_key`, `notice_slug` and duplicate-slug handling.
@@ -93,7 +93,7 @@ Next session should:
 
 ## Final repository checkpoint
 
-The complete Session 185 contract and project-control/archive update set was committed atomically at `cd0be9500cf5931189883489f3ed2ea14cfcf0cb` on `senior/b2g-1-data-foundation-2026-12-01`. This is the session's recorded ending checkpoint; it includes this report and its archive index entry. PR #15 was rechecked at that exact SHA and remained OPEN / DRAFT / UNMERGED. No application code, canonical data or runtime behavior changed in this documentation-only checkpoint.
+The Session 185 contract and project-control/archive updates were committed at `777f7a68cbb438a129d429dcd7f82f9790554519` on `senior/b2g-1-data-foundation-2026-12-01`. This is the session's latest substantive source-recovery checkpoint. A subsequent documentation-only correction updates the report wording/checkpoint. PR #15 was rechecked at this SHA and remained OPEN / DRAFT / UNMERGED. No application code, canonical data or runtime behavior changed.
 
 
 ## Session 185 follow-up — historical exporter recovered (2026-12-02)

@@ -14,7 +14,7 @@ The repository evidence establishes:
 - The six checked-in JSON inputs and their exact current shapes.
 - The pinned schema-only migration contains 19 `jobs.*` tables.
 - `app/jobs/_gen/build.mjs`, `exam-contract.mjs`, `static-csv.mjs` and `feeds.mjs` consume the checked-in data.
-- The historical relation query helper is not tracked and the NUMBERS generator is absent. Therefore, no source query implementation is available to prove every DB-column-to-output transformation.
+- A tracked historical relation exporter exists at docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py and contains SQL for most relation arrays. Its imported q.py helper is external/untracked; its vacancy_post handling is defective and it omits cycle arrays. The NUMBERS generator remains absent. The recovered script improves relation lineage evidence but does not establish safe executable capture or transaction semantics.
 
 Accordingly, **artifact shape and consumer use are VERIFIED; most DB lineage/transform mappings are INFERRED from the pinned schema and matching fields, not verified against the missing exporter query**. Any unresolved mapping must remain unresolved in a future implementation until the original query or equivalent approved derivation is recovered and independently checked.
 
@@ -131,7 +131,7 @@ The standalone `register_member` relation is also emitted separately. The duplic
 | Output field | Candidate source | Transform / null behavior | Public status |
 |---|---|---|---|
 | `host` | `job_notices.host` | Direct. | Public |
-| `kind` | `job_notices.kind` or `kind_family` | Exact selected column is unresolved; do not conflate parser kind with public notice family. | Public; unresolved source choice |
+| `kind` | `job_notices.kind` | Direct SQL projection in the recovered relation exporter; do not substitute `kind_family`. | Public; historical source mapping verified |
 | `title` | `job_notices.title` | Direct. | Public |
 | `memo` | `job_notices.memo` | Preserve null. | Public |
 | `href` | `job_notices.href` | Direct. | Public URL |
@@ -163,9 +163,9 @@ All 14 arrays must be present in the output, including empty arrays. Sorting mus
 | `exam_authority` | 59 | `jobs.exam_authority(exam_slug, authority_slug, role)` | Direct compatibility projection. All current `conducting` values remain legacy/compatibility-only; no cycle role may be inferred. |
 | `register_member` | 70 | `jobs.register_member(register_key, authority_slug, ordinal)` | Direct edge projection; validate endpoints and deterministic ordinal/key ordering. |
 | `vacancy` | 7 | `jobs.vacancy` | Candidate direct projection of slug/title/authority_slug/posts/notice_ref/posted_on/deadline/kind/source_url/selection_method. Validate field allow-list and authority endpoint. |
-| `notices` | 7 | `jobs.job_notices` | Candidate projection; includes slug, kind, title, memo, href, start_date, end_date, deadline, public_state and notice_key. Exact `kind` source and notice-key lineage need proof. |
-| `notice_vacancy` | 7 | `jobs.notice_vacancy(notice_slug, vacancy_slug)` plus notice lookup | Source table has no `notice_key`; current public edge includes it. Derive only through a unique, validated notice-slug lookup. Slug collisions make ambiguous joins fail closed; exact current mapping remains unresolved. |
-| `vacancy_post` | 0 | `jobs.vacancy_post(vacancy_slug, post_slug)` | Required source table even when output is empty. Validate both endpoints. `build.mjs` uses it to connect exam posts to notices; do not infer edges from `vacancy.posts` or text. |
+| `notices` | 7 | `jobs.job_notices` | Historical exporter explicitly selects slug, kind, title, memo, href, start_date, end_date, deadline and public_state; notice_key is derived by the collision rule in §9. |
+| `notice_vacancy` | 7 | `jobs.notice_vacancy(notice_slug, vacancy_slug)` plus notice lookup | Source table has no `notice_key`; the historical exporter derives notice_key from unique/colliding notice slugs, derives memo-based pairs, and requires exact equality with DB notice_vacancy pairs. |
+| `vacancy_post` | 0 | `jobs.vacancy_post(vacancy_slug, post_slug)` | Required source table even when output is empty. The recovered exporter references `data['vacancy_post']` without initializing or querying it (KeyError); its current zero rows are not proven by that script. `build.mjs` consumes this relation. |
 | `departments` | 0 | `jobs.department` | **WITHHELD**. Always emit `[]`; private source may be used only for separately approved validation. |
 | `post_department` | 0 | `jobs.post_department(post_slug, department_slug)` | **WITHHELD**. Always emit `[]`; do not expose through joins, post fields, pages, CSV, search or nested objects without separate approval. |
 | `authority_contact` | 268 | `jobs.authority.slug` + `jobs.authority.contact_state` | Derived projection; no separate `authority_contact` table exists in the pinned schema. |
@@ -209,10 +209,10 @@ The six JSON files are not the whole public output surface.
 
 ## 7. Open questions / blockers (not resolved by this contract)
 
-1. Recover the exact historic relation exporter/query or independently prove equivalent SQL for each field and edge. The helper is absent from the tracked repository; current mapping cannot be called verified lineage.
+1. The tracked relation exporter contains most historical SQL, but q.py is external/untracked and vacancy_post is not queried. Verify its SQL against the pinned schema and define a safe offline replacement without using the external credential path.
 2. Resolve authority contact JSON paths and `contact_source` origin.
 3. Resolve exam JSONB-to-text serialization and array-to-string rules, including ordering.
-4. Resolve `job_notices.kind` versus `kind_family` and the exact `notice_key` / `notice_slug` mapping, including duplicate-slug handling.
+4. Verify that current committed notice_key/notice_vacancy rows conform to the historical collision and memo-join algorithm; retain fail-closed duplicate handling.
 5. Resolve the explicit owner ruling for 215 populated `posts.department_slug` values while departments and post_department remain withheld.
 6. Determine the authoritative supplemental input format and acceptance lifecycle for `exam_cycles` and `exam_cycle_authority`; current schema has no matching tables.
 7. Define whether private department rows and watch_config rows are needed in a future capture bundle and exactly which columns are necessary; do not expand allow-lists by assumption.
@@ -222,7 +222,7 @@ The six JSON files are not the whole public output surface.
 
 ## 8. Disposition and next implementation gate
 
-**This is a source-reviewed design checkpoint, not a completed or accepted generation contract.** Field lineage remains partly inferred because the source query implementation is missing. The generator must not be started until the unresolved mappings above are either evidenced or explicitly marked as preserved legacy behavior with an approved decision.
+**This is a source-reviewed design checkpoint, not a completed or accepted generation contract.** Relation lineage is historically verified for the SELECTs present in the tracked exporter; authority/exam/register JSON lineage and runtime/live-currentness remain partly inferred or unresolved. The generator must not be started until the unresolved mappings above are either evidenced or explicitly marked as preserved legacy behavior with an approved decision.
 
 Next:
 1. Inspect the exact historic export/query artifacts and evidence archive for recoverable source query definitions.
