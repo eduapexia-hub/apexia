@@ -343,3 +343,10 @@ A pinned, versioned 14-table structural descriptor and manifest fingerprint guar
 ## Session 184 — B2G-1 source-bundle runtime checkpoint
 
 Session 183's minimum NUMBERS source projection is owner-runtime-validated at exact HEAD `93c76136fe04c1dd52b6bd22f24baa11fc612d45` (four syntax checks and 29/29 synthetic fixture tests PASS; clean worktree). The next bounded work item is the offline full-generation projection contract for public Jobs artifacts and relations. Preserve departments/post_department withholding and all source/provenance qualifications. No capture or DB access without separate explicit owner approval. Overall B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 201 — B2G-1 sealed; B2G-2 released (2026-12-02)
+
+B2G-1 is **SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006. The independent-review sign-off was waived for this sub-milestone only; no independent GitHub review occurred (PR #15 had zero submitted reviews at the Session 201 check). The seal is based on the owner-approved frozen snapshot scope and accumulated evidence documented in Sessions 195, 199, 200 and 201. Six validator warnings and all source/provenance limitations remain disclosed. No claim of complete external consumer inventory or atomic/reproducible historical capture is made.
+
+B2G-2 is **UNBLOCKED / READY TO START** for its design-system workstream. Before any future frozen snapshot refresh/replacement, require: complete clean-checkout Jobs JSON/CSV + NUMBERS generator; approved coherent same-transaction relation + NUMBERS capture; deterministic staging, whole-set validation, atomic publication and rollback; and database-level restore rehearsal. No future refresh before all four pass. B2F G-11 remains deferred/open/not sealed; M5 remains not accepted.
