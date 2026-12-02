@@ -531,3 +531,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | [SESSION-2026-12-02-187-owner-ruling-post-department-metadata.md](SESSION-2026-12-02-187-owner-ruling-post-department-metadata.md) | Sole Senior — owner ruling on direct post department metadata | Records approval to preserve posts.department_slug while keeping departments and post_department withheld; defines strict projection boundaries and regression expectations |
 
 | [SESSION-2026-12-02-188-post-department-policy-regression.md](SESSION-2026-12-02-188-post-department-policy-regression.md) | Sole Senior — regression gate for owner-approved post department metadata | Adds fixture and snapshot assertions preserving posts.department_slug while enforcing empty withheld department collections; exact-head runtime still pending |
+
+
+| [SESSION-2026-12-02-189-senior-B2G-1-primary-json-lineage-recovery.md](SESSION-2026-12-02-189-senior-B2G-1-primary-json-lineage-recovery.md) | Sole Senior — primary JSON lineage recovery | Recovers historic authority/exam/register corpus sources and distinguishes them from current DB exporters; confirms exact current primary JSON mappings remain open; no generator/tests run |
