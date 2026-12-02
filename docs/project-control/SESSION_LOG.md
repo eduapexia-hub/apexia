@@ -1234,3 +1234,8 @@ Recovered historical authority corpus generator (214-row legacy schema), exam re
 ## Session 190 — projection cross-check and historical exporter search (2026-12-02)
 
 No tracked primary JSON exporter found in relevant historical trees/path history for authorities, exams or registers. Snapshot-only checks: 4/4 register arrays match ordered register_member; 35/35 exam authority sets match exam_authority. Authority contact JSON path/contact_source, exam JSONB stringification and null/empty semantics remain unknown. These findings added to full generation contract; no generator/tests/DB/capture/canonical write. B2G-1 remains in progress.
+
+
+## Session 191 — field-level primary projection matrix (2026-12-02)
+
+Documented candidate source fields and evidence status for authorities, exams, posts and registers. Authority contact/contact_source and exam JSONB serialization remain UNKNOWN; exam authority sets match relations 35/35; register arrays match grouped relations 4/4 (70 edges), snapshot consistency only; post fields have historical query evidence. No generator/tests/DB/capture/canonical writes. B2G-1 remains in progress.
