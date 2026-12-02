@@ -90,7 +90,7 @@ p { margin: 0 0 var(--s-3); max-width: var(--measure); }
 
 /* chips */
 .jb-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-3) 0; padding: 0; list-style: none; }
-.jb-chips a.chip { text-decoration: none; }
+.jb-chips a.chip { min-height: var(--tap); text-decoration: none; }
 
 /* details / folders */
 details.jb-fold { border: 1px solid var(--rule); border-radius: var(--r-md); background: var(--paper-2); margin: var(--s-2) 0; }
