@@ -765,3 +765,11 @@ Qualifications: Node validator committed but not run locally due remote-only ses
 | B2G-2.3 core reusable components | **PASS WITH VALIDATION QUALIFICATION** | Component contract; 29 exports; 12 focused tests; 33/33 break-it mutation anchors present; Session 205 report |
 
 Qualification: tests and break-it runner are committed but not executed by Node in this remote-only session. Source-level references and mutation anchors were checked. No browser/visual evidence is implied. Continue to B2G-2.4; full exact-SHA runtime validation remains in 2.8.
+
+## Senior Session 206 — B2G-2.4 layout gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.4 shared layout and navigation | **PASS WITH VALIDATION QUALIFICATION** | Layout contract; six Node tests; source/sample route checks; Session 206 report |
+
+Qualification: Node command and browser/mobile overflow tests were not run in this remote-only session. Generated HTML/CSS remains at its previous snapshot until 2.7; source template is corrected. No route destination changes. B2G-2.6/2.8 device and exact-SHA validation remain mandatory.
