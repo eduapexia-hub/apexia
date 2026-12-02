@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { validateBundle, computeSnapshotId } from "./assert-b2g1-source-bundle.mjs";
 import { createFixtureBundle } from "./fixtures/b2g1-source-bundle/fixture.mjs";
+import { CANONICAL_SCHEMA_DESCRIPTOR, EXPECTED_SCHEMA_DESCRIPTOR_ID, EXPECTED_SCHEMA_DESCRIPTOR_VERSION, EXPECTED_SCHEMA_FINGERPRINT } from "./b2g1-source-schema-contract.mjs";
 const root=mkdtempSync(join(tmpdir(),"b2g1-source-fixture-"));let passed=0;
 const test=(name,fn)=>{try{fn();passed++;console.log("PASS "+name);}catch(e){console.error("FAIL "+name+": "+e.message);throw e;}};
 const fresh=(name)=>{const d=join(root,name);createFixtureBundle(d);return d;};
@@ -24,6 +25,8 @@ test("rejects missing table file",()=>{const d=fresh("missing-file"),m=manifest(
 test("rejects unexpected JSONL file",()=>{const d=fresh("extra-file");writeFileSync(join(d,"tables","unexpected.jsonl"),"{}\n");assert.throws(()=>validateBundle(d),/unexpected or missing JSONL/);});
 test("rejects schema-reference pin mismatch",()=>{const d=fresh("schema-pin"),m=manifest(d);m.source_schema_reference.blob_sha1="0".repeat(40);save(d,m);assert.throws(()=>validateBundle(d),/schema reference pin mismatch/);});
 test("rejects schema fingerprint mismatch",()=>{const d=fresh("schema-fingerprint"),m=manifest(d);m.source_schema_reference.live_schema_fingerprint="b".repeat(64);save(d,m);assert.throws(()=>validateBundle(d),/schema fingerprint mismatch/);});
+test("pins the canonical 14-table schema descriptor independently",()=>{assert.equal(CANONICAL_SCHEMA_DESCRIPTOR.descriptor_id,EXPECTED_SCHEMA_DESCRIPTOR_ID);assert.equal(CANONICAL_SCHEMA_DESCRIPTOR.descriptor_version,EXPECTED_SCHEMA_DESCRIPTOR_VERSION);assert.equal(Object.keys(CANONICAL_SCHEMA_DESCRIPTOR.tables).length,14);assert.equal(CANONICAL_SCHEMA_DESCRIPTOR.source_schema_reference.blob_sha1,"b5cf29aae63cc21d15372d62198e318718a2d7b0");assert.match(EXPECTED_SCHEMA_FINGERPRINT,/^[a-f0-9]{64}$/);});
+test("rejects forged equal schema fingerprints even when snapshot ID is recomputed",()=>{const d=fresh("forged-equal-schema-fingerprints"),m=manifest(d),forged="c".repeat(64);m.source_schema_reference.reference_schema_fingerprint=forged;m.source_schema_reference.live_schema_fingerprint=forged;m.snapshot_id=computeSnapshotId(m);save(d,m);assert.throws(()=>validateBundle(d),/schema fingerprint mismatch/);});
 test("rejects SHA-256 mismatch",()=>{const d=fresh("hash-mismatch"),m=manifest(d);m.tables[0].sha256="0".repeat(64);save(d,m);assert.throws(()=>validateBundle(d),/SHA-256 mismatch/);});
 test("rejects byte-count mismatch",()=>{const d=fresh("byte-mismatch"),m=manifest(d);m.tables[0].byte_count++;save(d,m);assert.throws(()=>validateBundle(d),/byte count mismatch/);});
 test("rejects row-count mismatch",()=>{const d=fresh("row-mismatch"),m=manifest(d);m.tables[0].row_count++;save(d,m);assert.throws(()=>validateBundle(d),/row count mismatch/);});
