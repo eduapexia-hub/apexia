@@ -1073,3 +1073,28 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Pins structural schema reference `supabase/migrations/20261128183255_b2f_schema_only_reconstruction_20261128.sql`, blob `b5cf29aae63cc21d15372d62198e318718a2d7b0`; reference is schema-only, captured 2026-11-28, no data and not a historical migration chain.
 - Specifies 14 source tables, private local JSONL bundle, read-only repeatable-read capture metadata, deterministic transforms, withheld department/post_department public boundary, staging and single-commit publication/rollback.
 - Status: NOT OWNER-APPROVED / NOT EXECUTABLE. No database/production access or canonical changes. Session report: `docs/project-control/session-reports/SESSION-2026-12-02-173-senior-B2G-1-offline-source-snapshot-contract-proposal.md`.
+
+
+## Session 197 — restricted live Jobs source capture and canonical parity
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-02-197-senior-restricted-source-capture-and-canonical-parity.md`.
+- One-statement read-only capture: 15 allowlisted Jobs tables; 590,243-byte payload; capture timestamp 2026-12-02 10:54:43.317824+00; comparison fingerprint `b1fed77ed2b9df3f15194dbd99047998` (MD5 comparison fingerprint only, not an authenticity/security proof).
+- Table populations: authority 268; department 50; exam 35; post 348; vacancy 7; exam_authority 59; exam_post 145; post_department 238; authority_post 380; vacancy_post 0; notice_vacancy 7; vacancy_supersedes 0; register 4; register_member 70; job_notices 7.
+- Audit notebooks are linked in the Session 197 report: restricted role/policy/function validation, three bounded table-capture batches, and final single-statement reconciliation.
+- Temporary `b2g1_capture_reader` role, schema/function, table policies/grants and memberships were removed and metadata-verified absent. No source rows or canonical JSON/CSV were changed.
+- Live/canonical differences: preserve 12 researched Session 141 post source_url enrichments absent from DB; public departments and post_department remain withheld; live exam cycle tables are empty in the captured snapshot.
+
+## Session 196 — bounded six-record PSC exam triage
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-02-196-senior-F03-six-PSC-record-bounded-disposition-reconciliation.md`.
+- Reconciles existing source evidence for sae-psc, mvi, icds-supervisor, kps, misc-services and forest-service. Bounded triage is complete; MVI Technical scheme/result, ICDS syllabus, Forest Service subject/post facts and cycle/consumer representation remain unresolved. No canonical mutation or new source retrieval.
+
+## Session 195 — exact-head offline validation
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-02-195-senior-B2G-1-exact-head-validation-and-closure-decision.md`.
+- Owner-run exact SHA `8b086f63574873249a3ed8b23dfd503e7dc371ee`: three Node syntax checks; five static CSV projections byte-identical; freshness regression PASS; data-foundation validator 22 checks PASS / 6 warnings / 0 failures; clean worktree. Six warnings remain unwaived; this is not B2G-1 acceptance.
+
+## Session 198 — bootstrap and continuity audit
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-02-198-senior-bootstrap-continuity-audit-and-B2G1-next-step-plan.md`.
+- Verified current PR #15 head `221efe12c25b5b0f5aae0ab2ae7fd734bc04186f`, archive-index omission of Sessions 195–197, and corrected the stale Session 197 WB-DA residual: current relations.json has 13/13 WB-DA evidence_url pointers populated; one separate null belongs to ceowestbengal-wb-gov-in. B2G-1 remains open.
