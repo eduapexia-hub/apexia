@@ -260,7 +260,7 @@ ${headExtra}
 <body class="apexia-design">
 <a class="jb-skip" href="#main">Skip to content</a>
 <header class="jb-top"><div class="jb-wrap">
-  <a class="jb-brand" href="/jobs/">Apexia Jobs<small>West Bengal</small></a>
+  <a class="jb-brand" href="/jobs/"${current === "/jobs/" ? ' aria-current="page"' : ""}>Apexia Jobs<small>West Bengal</small></a>
   <nav class="jb-nav" aria-label="Jobs sections">${NAV.map(([h, l]) => `<a href="${h}"${current === h ? ' aria-current="page"' : ""}>${esc(l)}</a>`).join("")}</nav>
 </div></header>
 <main id="main" class="jb-wrap">
@@ -268,13 +268,13 @@ ${crumbHtml}
 <h1>${esc(h1)}</h1>
 ${lead ? `<p class="jb-lead">${lead}</p>` : ""}
 ${body}
-<footer class="jb-foot">
+</main>
+<footer class="jb-foot"><div class="jb-wrap">
   <nav aria-label="Footer">
-    <a href="/jobs/">Jobs home</a>${DEPTS_PUBLISHED ? '<a href="/jobs/departments/">Departments</a>' : ""}<a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/">About this data</a>
+    <a href="/jobs/"${current === "/jobs/" ? ' aria-current="page"' : ""}>Jobs home</a>${DEPTS_PUBLISHED ? `<a href="/jobs/departments/"${current === "/jobs/departments/" ? ' aria-current="page"' : ""}>Departments</a>` : ""}<a href="/jobs/registers/"${current === "/jobs/registers/" ? ' aria-current="page"' : ""}>Registers</a><a href="/jobs/downloads/"${current === "/jobs/downloads/" ? ' aria-current="page"' : ""}>Downloads (CSV)</a><a href="/jobs/about/"${current === "/jobs/about/" ? ' aria-current="page"' : ""}>About this data</a>
   </nav>
   <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the committed NUMBERS snapshot and are checked against committed data at build time. Apexia additions are labelled as additions.</p>
-</footer>
-</main>
+</div></footer>
 ${js ? '<script src="/jobs/assets/search.js" defer></script>' : ""}${enh ? '<script src="/jobs/assets/jobs.js" defer></script>' : ""}
 </body>
 </html>
@@ -749,6 +749,7 @@ layout({
   desc: "CSV downloads of the Jobs database tables.",
   h1: "Downloads (CSV)",
   crumbs: [["/jobs/downloads/", "Downloads"]],
+  current: "/jobs/downloads/",
   lead: "Each file is a plain CSV with a header row. Rows match the pages on this site.",
   body: `<ul class="jb-list">${CSV.map(([name, label, n]) => `<li class="jb-row"><a class="jb-name" href="/data/jobs/${esc(name)}" download>${esc(label)}</a> <div class="jb-meta"><span>${n} rows</span><span>${esc(name)}</span></div></li>`).join("")}<li class="jb-row"><a class="jb-name" href="/jobs/rss.xml">RSS feed: notices, windows and panels</a> <div class="jb-meta"><span>Feed</span><span>rss.xml</span></div></li></ul>
 <p class="jb-sub">In vacancies.csv, a blank cell means the record does not state that value. Status (open, closing soon, closed) is not stored in the file; it is worked out from the date of viewing.</p>`,
@@ -769,6 +770,7 @@ layout({
   desc: "How the Jobs section reads its data: what Official means, how counts are stated, and what the database does not hold.",
   h1: "About this data",
   crumbs: [["/jobs/about/", "About"]],
+  current: "/jobs/about/",
   body: `
 <h2>What “Official” means here</h2>
 <p>Every body listed is shown as an official body, as the corpus declares it. Apexia has not checked each site for accuracy. If a site cannot be read from here, the page says so and links the official site.</p>
