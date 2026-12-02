@@ -1223,3 +1223,12 @@ No approved least-privilege read-only capture identity exists. Historical archiv
 ## Session 198 — correction to Session 197 WB-DA residual (2026-12-02)
 
 Session 197's report lists 13 WB-DA evidence URLs as still null. This is stale: owner-approved Session 148 applied the exact 13-row patch, Session 149 validated it, Session 167 reconciled it, and the current PR-branch `public/data/jobs/relations.json` independently contains 13/13 populated WB-DA `research_added_evidence[].evidence_url` values. The remaining WB-DA blocker is source qualification only: UDMA supports identity/listing, not statewide denominator/current operation. The one separate null in the 14-row research-added evidence array is `ceowestbengal-wb-gov-in`, outside WB-DA. Preserve Session 197 as historical; this addendum supersedes only that residual claim. No canonical change.
+
+
+## Session 201 disposition — B2G-1 seal blockers (2026-12-02)
+
+The independent-review sign-off is **waived by owner decision D-B2G-006 for B2G-1 only**; it is no longer a blocker to the frozen-snapshot seal. Do not state that an independent review occurred. B2G-1 is SEALED WITH QUALIFICATIONS; B2G-2 is UNBLOCKED / READY TO START.
+
+The following are retained as explicit qualifications or future-refresh prerequisites, not reasons to reopen the sealed frozen-snapshot scope: six Session 195 warnings; unproven historical atomicity/reproducibility; unknown exhaustive external consumer inventory; null/unverified source and cycle fields; legacy compatibility-only authority edges; withheld department data; zero vacancy_post in the dated snapshot; unreadable attachments; and WB-DA/PSC evidence limits. They must not be silently upgraded to verified.
+
+Before any future snapshot refresh/replacement: complete clean-checkout generator, coherent approved same-transaction relations + NUMBERS capture, deterministic staged atomic publication/rollback, and database-level restore rehearsal. Keep these mandatory. Reopen B2G-1 only on new first-party evidence, reproducible regression, material security/data-integrity issue, scope change or scheduled independent audit. No repetitive broad re-review absent such a trigger.
