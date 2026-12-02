@@ -1156,3 +1156,8 @@ Tracked historical source recovery did not close current primary JSON export lin
 ## Session 190 — no primary JSON exporter recovered; snapshot matches are not lineage
 
 Tracked historical trees/path history inspected so far contain no primary JSON exporter for authorities, exams or registers. Cross-artifact consistency: 4/4 register arrays match register_member ordering and 35/35 exam authority sets match exam_authority sets, but neither proves the original export transform. Authority contact JSON extraction/contact_source derivation, exam JSONB rendering and null/empty rules remain UNKNOWN. Keep generator implementation on hold; do not promote inferred transforms. See Session 190 report.
+
+
+## Session 191 — unresolved field transformations remain a generator blocker
+
+The field-level matrix classifies authority contact JSONB paths and contact_source as UNKNOWN; exam JSONB-to-string rules and null/empty handling as UNKNOWN; authority role array delimiter/order as unproven; and register grouping as SNAPSHOT-CONSISTENT only. No inferred transform may be treated as verified. The exact field matrix is in the Session 191 report and projection contract. Do not implement the generator until these are either evidenced or covered by an explicit owner-approved deterministic contract.
