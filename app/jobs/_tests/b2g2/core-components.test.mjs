@@ -24,7 +24,7 @@ test("known, unknown and unpublished status labels are semantically distinct", (
   assert.doesNotMatch(C.statusPill(C.NOT_PUBLISHED), /pill--closed/);
 });
 
-test("judge strip preserves zero and renders null as Not published", () => {
+test("judge strip and exam row preserve zero and render null as Not published", () => {
   const html = C.judgeStrip([{ value: 0, label: "zero" }, { value: null, label: "unknown" }]);
   assert.match(html, /<b>0<\/b>/);
   assert.match(html, /<b>Not published<\/b>/);
