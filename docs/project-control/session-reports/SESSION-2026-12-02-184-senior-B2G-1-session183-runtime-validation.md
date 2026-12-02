@@ -53,3 +53,15 @@ The new contract must be reviewed before implementing a fixture-only determinist
 ## 5. Evidence provenance
 
 This report records the exact owner-supplied Termux output in the conversation. No independent execution by the assistant environment is claimed.
+
+
+## Initial next-step reconnaissance — full generation projection boundary
+
+Read-only inspection of the tracked Jobs build/export code, the five public JSON inputs, `relations.json`, the source-bundle descriptor and the pinned schema-only migration established these constraints for the next task:
+
+- Current public JSON populations/field sets: authorities 268 (14 fields), exams 35 (7), posts 348 (5), notices 7 (8), registers 4 (5).
+- Current public relation arrays include authority_post 380, exam_post 145, exam_authority 59, register_member 70, vacancy 7, notices 7, notice_vacancy 7, vacancy_post 0, authority_contact 268 and research_added_evidence 14. Their observed output fields are explicitly limited in the checked-in artifact. The `departments` and `post_department` arrays remain empty while metadata records DB counts 50 and 238 and declares both withheld.
+- `relations.json` also has empty `exam_cycles` and `exam_cycle_authority` arrays, while `app/jobs/_gen/build.mjs` consumes these keys for the additive cycle-scoped authority presentation. Their population/source contract therefore needs explicit resolution; do not silently infer that empty arrays are complete source data.
+- The pinned schema-only migration defines **19 `jobs.*` tables**, whereas the current source-bundle schema descriptor covers 14 NUMBERS tables. The five additional tables are `jobs.job_sources`, `jobs.jobs_audit`, `jobs.jobs_live_version`, `jobs.vacancy_post` and `jobs.vacancy_supersedes`. This does not mean all five must be captured; each must be classified against actual output/consumer requirements before the full source allow-list is fixed.
+
+Consequently, the 14-table NUMBERS projection is not a sufficient basis for claiming complete public-artifact regeneration. Next design must inventory all 19 Jobs tables, map each public artifact/relation field to an exact source column or deterministic derivation, classify tables as required / conditionally required / not required with evidence, and preserve withheld/private-only fields. This is reconnaissance, not a completed projection contract or an approval to capture.
