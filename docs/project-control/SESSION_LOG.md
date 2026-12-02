@@ -1151,3 +1151,8 @@ Owner-run Termux recovery successfully switched from detached `1ce43c36` to the 
 ## Session 180 — 2026-12-02
 
 Owner-supplied Termux validation confirms exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0`, both Node syntax checks PASS, `npm run test:b2g1-source-bundle` 26/26 PASS (including recomputed-ID captured-status rejection), and clean worktree. Scope is synthetic/local only. See Session 180 report.
+
+
+## Session 181 — 2026-12-02
+
+Implemented the versioned 14-table canonical structural descriptor and hardened fixture validation against forged equal manifest fingerprints, with snapshot-ID recomputation. Static descriptor/allow-list parity is 14/14. Runtime tests pending. No live DB/capture or production action. See Session 181 report.
