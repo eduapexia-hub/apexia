@@ -344,3 +344,18 @@ Session 192 report maps every pinned `jobs` table to a public artifact or explic
 - Derived arrays, not tables: authority_contact and research_added_evidence are projections from jobs.authority; exam_cycles and exam_cycle_authority remain explicit empty because no corresponding table exists in the pinned schema and no supplemental source is evidenced; notice_key is derived to disambiguate collisions; registers.members is grouped from register_member but only snapshot-consistent.
 
 This closes the inventory of all 19 schema tables, not the export lineage or acceptance gates. Internal/not-public does not mean source table empty. No scope expansion to internal tables is approved. Primary JSON field mappings for authorities/exams/registers remain unresolved; relation SQL remains historical evidence only and no capture is authorized. See Session 192 report.
+
+
+## Session 193 addendum — pinned schema public views and consumer contract (2026-12-02)
+
+The pinned schema-only migration defines explicit Jobs public views; these materially strengthen source-column lineage but do not prove live schema identity or that committed JSON was captured from the views:
+
+- `jobs.authority_public`: slug, name, name_bn, host, category, roles, public_label, status, origin, contact, notes, source_url; filter `status <> 'retired' OR host IS NOT NULL`. The view exposes one JSONB `contact`, not split public phone/email/address/contact_source fields. Row filter parity and contact expansion remain open.
+- `jobs.exam_public`: slug, name, name_bn, authority_slugs, stages, subjects, posts_covered, source_url. JSONB fields still require a documented serializer; output omits name_bn and renders stages/subjects/posts_covered as strings.
+- `jobs.post_public`: slug, name, name_bn, group_code, department_slug, source_url. Confirms direct department_slug metadata source; output omits name_bn; Session 187 ruling remains controlling.
+- `jobs.register_public`: key/title/total/named and members from array_agg(authority_slug ORDER BY ordinal), filter non-null, COALESCE empty text array. This is explicit aggregation evidence, but has no secondary tie-breaker for duplicate ordinals.
+- `jobs.notice_public` and `jobs.vacancy_public` expose public-safe candidate fields; `source_public` and `watch_public` remain internal operational configuration and are not approved for publication.
+
+Tracked consumer `app/jobs/_gen/build.mjs` confirms roles are consumed as comma-delimited strings; authority contact renderer consumes phone/email/address/contact_source plus contact_state from relations; legacy exam_authority remains compatibility-only; cycle-scoped verified roles require explicit cycle arrays; vacancy_post must remain empty for current post-page wording; departments remain withheld. Consumer expectations are not proof of original DB serializer.
+
+Evidence status updated: authority scalar/exam/post source columns and register aggregation are VIEW-DEFINED in pinned schema; authority contact expansion, roles join exactness, exam JSONB serializer and authority row-filter parity remain UNKNOWN. No guessed generator. See Session 193 report.
