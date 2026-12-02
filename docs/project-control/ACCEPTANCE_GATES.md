@@ -781,3 +781,11 @@ Qualification: Node command and browser/mobile overflow tests were not run in th
 | B2G-2.5 Jobs-domain components/data contracts | **PASS WITH VALIDATION QUALIFICATION** | Domain component contract; 8 fixture-based tests; 7/7 notice joins; Session 207 report |
 
 Qualification: Node tests not run in local checkout. Source/data checks passed. B2G-2.7 has a required generated-output reconciliation: stale authority grouping (28/240 vs 0 verified cycle edges), stale notice date/status (2026-11-23 build; 2026-11-26 still Closing soon vs 2026-12-02 → Closed), and pending 2.2–2.4 generated shell/style integration. Do not manually edit generated files or promote legacy evidence.
+
+## Senior Session 207 — B2G-2.5 domain component gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.5 Jobs-domain components | **PASS WITH VALIDATION QUALIFICATION** | `B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md`; eight fixture-based Node tests; `npm run test:b2g2-domain`; Session 207 two-pass source/data verification 17 PASS / 0 FAIL |
+
+Qualification: existing domain factories were reused; no new dependency or data/schema change. Node test execution was not available in the remote-only session and remains a mandatory exact-SHA B2G-2.8 check. Existing generated HTML/CSS is stale relative to the current source/data and corrected layout; controlled generation and route/data/output diff review remain B2G-2.7. Next: B2G-2.6 accessibility/responsive hardening.
