@@ -537,3 +537,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 | [SESSION-2026-12-02-190-senior-B2G-1-projection-crosscheck-and-history-search.md](SESSION-2026-12-02-190-senior-B2G-1-projection-crosscheck-and-history-search.md) | Sole Senior — current JSON projection cross-check | Searches tracked exporter history and compares current register/exam JSON to relations; snapshot-consistency evidence only; primary exporter lineage remains open |
+
+
+| [SESSION-2026-12-02-191-senior-B2G-1-field-projection-matrix.md](SESSION-2026-12-02-191-senior-B2G-1-field-projection-matrix.md) | Sole Senior — field-by-field primary projection matrix | Classifies each public JSON field by schema, historical query and snapshot evidence; unknown transformations remain explicit blockers |
