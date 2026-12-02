@@ -1165,3 +1165,7 @@ The field-level matrix classifies authority contact JSONB paths and contact_sour
 ## Session 192 — table inventory closed; projection implementation still blocked
 
 All 19 pinned jobs tables now have a documented public/withheld/internal disposition. This does not close export lineage: authority/exam/register primary JSON transforms remain unresolved, relation exporter capture remains unsafe/unapproved, and internal tables must not be published without a separate owner decision. See Session 192 coverage matrix.
+
+## Session 193 — public-view evidence narrows, but does not close, source mapping blockers
+
+Pinned schema defines authority_public, exam_public, post_public, register_public, notice_public and vacancy_public. This provides source-column/view lineage only within the pinned schema reconstruction. It does not prove live view parity or artifact capture. Remaining unknowns: authority JSONB contact expansion to four public strings, roles array join exactness, authority view row-filter parity, exam JSONB-to-string serialization, and safe capture/provenance. register_public's aggregation lacks a secondary stable tie-breaker. See Session 193 report.
