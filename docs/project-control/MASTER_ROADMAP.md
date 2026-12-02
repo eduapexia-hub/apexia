@@ -1,3 +1,7 @@
+## Session 183 — NUMBERS minimum source projection (2026-12-02)
+
+Static mapping of all 90 DB-labelled NUMBERS entries is now enforced by the offline fixture validator: required metric fields are pinned for authority, exam, exam_post, post, vacancy and watch_config; PKs remain mandatory for all 14 tables. Synthetic omission regression and projection/allow-list parity assertion added. **Runtime validation pending**; expected suite is 29/29. See Session 183 report and minimum projection matrix. This projection is only sufficient for the currently inventoried NUMBERS metrics, not the full relations/public artifact generator. Next after runtime validation: map the exact full transform/public projection fields and test deterministic offline generation against fixtures, without DB access. Capture remains unapproved; B2G-1 NOT ACCEPTED / NOT SEALED.
+
 ## Session 179 — fixture-only validator hardening (2026-12-02)
 
 The offline prototype now rejects `captured` status even when the manifest snapshot ID is recomputed; future capture requires a separate approved verifier. Exact code/test HEAD `9f06cdcf5770176ec20681b397e1ac7a59854e7f`; runtime pending. Next: owner-run syntax checks and 26-case suite, then design independent canonical schema fingerprint. B2G-1 remains unaccepted.
