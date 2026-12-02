@@ -1123,3 +1123,10 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 
 - Report: `docs/project-control/session-reports/SESSION-2026-12-02-198-senior-bootstrap-continuity-audit-and-B2G1-next-step-plan.md`.
 - Verified current PR #15 head `221efe12c25b5b0f5aae0ab2ae7fd734bc04186f`, archive-index omission of Sessions 195–197, and corrected the stale Session 197 WB-DA residual: current relations.json has 13/13 WB-DA evidence_url pointers populated; one separate null belongs to ceowestbengal-wb-gov-in. B2G-1 remains open.
+
+
+## Session 201 — qualified B2G-1 seal evidence (2026-12-02)
+
+- `docs/project-control/session-reports/SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md` — frozen snapshot scope, 10/10 manifest blob-hash match, prior runtime/CSV/freshness/vacancy/Cloudflare/file-restore/restricted-capture evidence and external-consumer qualification.
+- `docs/project-control/session-reports/SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md` — owner-approved independent-review waiver, qualified seal, honest assurance gap, bounded review-loop policy and B2G-2 release.
+- Independent review: waived by D-B2G-006; PR #15 review count was zero at seal. Do not cite prior senior sessions as independent reviewers.
