@@ -1,3 +1,15 @@
+## Session 199 — F03/F07 closed; stale gate wording corrected (2026-12-02)
+
+**F03 CLOSED — implementation, consumer and validation gate. F07 CLOSED — additive cycle-role model, role-aware consumers and validation gate.** Session 150's owner-approved family-vs-cycle and cycle-authority contract was implemented; Session 151 exact-candidate owner validation passed focused contract tests, five static CSV projections, freshness, the full data validator and generated HTML assertions. Session 169's Cloudflare-tested application tree contains the same `build.mjs` and `exam-contract.mjs` implementation; Session 195 exact-head validator passed 22 checks / 6 warnings / 0 failures. Compare 8b086f6 to current 2accc2c shows documentation-only changes. Current PR Cloudflare bot reports **Deploy successful** for exact head `2accc2c`.
+
+The 35 family source URLs remain null by design; the 59 legacy authority associations remain compatibility-only; new cycle arrays are empty because no edge meets exact-primary public assertion threshold. Session 196 completes the bounded six-PSC review with unsupported details left null. These are explicit data dispositions, not open F03/F07 implementation gates. Do not reopen without new first-party evidence or a concrete regression. See Session 199 report.
+
+**B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.** Separate unresolved gates: complete clean-checkout source generation/lineage; cross-artifact atomicity (Session 197 capture is coherent for 15 tables but not proven to be the source transaction for committed relations + NUMBERS); database-level recovery; external consumer/trust inventory; independent review; documented residual provenance. Session 170 file-integrity restoration and Session 197 restricted capture are closed only within their stated scope.
+
+Senior recommendation: owner decision on a bounded scope split — freeze the integrity-pinned static snapshot for B2G-1 and move the full generator, shared-transaction publication and database restore rehearsal to B2G-2 as a hard prerequisite before any future refresh. This changes the earlier gate scope and must not be applied without owner approval. Full analysis: `docs/project-control/session-reports/SESSION-2026-12-02-199-senior-B2G1-F03-F07-closure-and-gate-reset.md`.
+
+---
+
 ## Session 196 — F03 bounded six-record review disposition (2026-12-02)
 
 **Subtask COMPLETE — bounded semantic triage for six PSC-linked records.** Existing first-party/corroborating source artifacts and prior session reviews were reconciled for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, and `forest-service`. Supported cycle/identity/stage facts are recorded; unsupported fields remain null/unverified. This closes only the bounded research/disposition pass. It does not close F03 overall, update canonical rows, populate family-level source_url, approve cycle IDs, or close F07 role/consumer work. MVI Technical scheme/result, ICDS syllabus, Forest Service subjects/post labels, and cycle-aware representation remain open. See Session 196 report.
