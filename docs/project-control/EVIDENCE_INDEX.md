@@ -1162,3 +1162,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `app/jobs/_tests/m2b/composites.mjs` — 33 break-it cases; static check confirms 33/33 mutation anchors exist in current `composites.mjs`; obsolete `staleState` reference aligned to `snapshotState`.
 - `npm run test:b2g2-components` — opt-in command for both test sets; committed, not executed in this remote-only session.
 - Neutral unknown/not-published pill mapping and dashed-ring CSS source added. Public generated CSS intentionally unchanged until B2G-2.7.
+
+## Session 206 — B2G-2.4 shared layout/navigation
+
+- `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md` — shared shell, landmarks, header/footer current-page semantics, breadcrumbs, mobile wrapping and 44px target contract.
+- `app/jobs/_gen/build.mjs` — footer moved outside main; brand/footer `aria-current`; Downloads/About current routes.
+- `app/jobs/pages/jobs.css` — full-width mobile wrapping nav below 560px, active home/footer styles.
+- `app/jobs/_tests/b2g2/shared-layout.test.mjs` — six Node tests; `npm run test:b2g2-layout`.
+- Source/sample validation at candidate SHA `ae171d7c3bfb4d10648f50d662ea5dbc78fd7552`: footer sibling order, six nav destinations, active routes, sample generated pages, 44px targets and no-sticky rules pass. Node/browser tests not run; public output intentionally unchanged until 2.7.
