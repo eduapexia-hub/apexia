@@ -1,3 +1,7 @@
+## Session 182 — canonical schema fingerprint runtime validation (2026-12-02)
+
+Owner supplied Termux output for exact HEAD `e266b68c9154192012b815f9637a7c15dd5f5bba` on `senior/b2g-1-data-foundation-2026-12-01`: fast-forward succeeded; all four Node syntax checks passed; `npm run test:b2g1-source-bundle` returned **28/28 PASS**, including independent canonical descriptor pinning and rejection of forged equal fingerprint values with recomputed snapshot ID; final worktree clean and aligned with origin. This closes Session 181's fixture-only runtime validation gap. Evidence is synthetic local mechanics only, not live schema, capture, transaction, authenticity, reproducibility, atomicity or B2G-1 acceptance. PR #15 rechecked OPEN / DRAFT / UNMERGED at the same head. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. See Session 182 report.
+
 ## Session 181 update
 
 B2G-1 source-bundle fixture hardening now includes a committed canonical structural descriptor for the 14 NUMBERS source tables. Validator requires manifest reference/live fingerprints to equal the descriptor-derived SHA-256 and checks descriptor identity/version. Static inventory parity: 14/14 tables and columns. New adversarial tests are committed; runtime validation is PENDING. The descriptor is not a live or complete database-schema proof. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
