@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { validateBundle, computeSnapshotId, TABLE_COLUMNS, TABLE_KEYS } from "./assert-b2g1-source-bundle.mjs";
+import { validateBundle, computeSnapshotId, TABLE_COLUMNS, TABLE_KEYS, NUMBERS_REQUIRED_COLUMNS } from "./assert-b2g1-source-bundle.mjs";
 import { createFixtureBundle } from "./fixtures/b2g1-source-bundle/fixture.mjs";
 import { CANONICAL_SCHEMA_DESCRIPTOR, EXPECTED_SCHEMA_DESCRIPTOR_ID, EXPECTED_SCHEMA_DESCRIPTOR_VERSION, EXPECTED_SCHEMA_FINGERPRINT } from "./b2g1-source-schema-contract.mjs";
 const root=mkdtempSync(join(tmpdir(),"b2g1-source-fixture-"));let passed=0;
@@ -37,6 +37,7 @@ test("rejects non-repeatable-read or writable metadata claim",()=>{const d=fresh
 test("rejects incomplete metadata",()=>{const d=fresh("missing-meta"),m=manifest(d);delete m.exporter;save(d,m);assert.throws(()=>validateBundle(d),/missing required field: exporter/);});
 test("rejects invalid exporter commit identity",()=>{const d=fresh("bad-exporter-commit"),m=manifest(d);m.exporter.commit="bad";save(d,m);assert.throws(()=>validateBundle(d),/invalid exporter commit/);});
 test("rejects snapshot id mismatch",()=>{const d=fresh("bad-snapshot-id"),m=manifest(d);m.snapshot_id="sha256:"+"0".repeat(64);save(d,m);assert.throws(()=>validateBundle(d),/snapshot ID does not match/);});
+test("pins minimum NUMBERS query projection columns and rejects a self-consistent omission",()=>{assert.deepEqual(NUMBERS_REQUIRED_COLUMNS["jobs.authority"],["category","confidence","contact_state","host","origin","read_url","roles","slug","url_found_by"]);assert.deepEqual(NUMBERS_REQUIRED_COLUMNS["jobs.watch_config"],["cadence","listing_url","methods"]);const d=fresh("missing-numbers-column"),m=manifest(d),e=m.tables.find(t=>t.name==="jobs.authority"),p=join(d,e.file);e.columns=e.columns.filter(c=>c!=="confidence");const rows=readFileSync(p,"utf8").trimEnd().split("\\n").map(JSON.parse).map(r=>{delete r.confidence;return r;});const b=Buffer.from(rows.map(canon).join("\\n")+"\\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);m.snapshot_id=computeSnapshotId(m);save(d,m);assert.throws(()=>validateBundle(d),/missing NUMBERS-required source column: confidence/);});
 test("rejects unapproved source column",()=>{const d=fresh("unapproved-column"),m=manifest(d),e=m.tables[0],p=join(d,e.file);e.columns.push("credential_blob");const rows=readFileSync(p,"utf8").trimEnd().split("\n").map(JSON.parse).map(r=>({...r,credential_blob:"synthetic-secret"}));const b=Buffer.from(rows.map(canon).join("\n")+"\n");writeFileSync(p,b);e.byte_count=b.length;e.sha256=digest(b);save(d,m);assert.throws(()=>validateBundle(d),/unapproved source column/);});
 test("rejects captured status even when snapshot ID is recomputed",()=>{const d=fresh("status-bound"),m=manifest(d);m.status="captured";m.snapshot_id=computeSnapshotId(m);save(d,m);assert.throws(()=>validateBundle(d),/fixture-only bundles only/);});
 test("rejects credential-bearing database identifier",()=>{const d=fresh("secret-id"),m=manifest(d);m.database_id="postgresql://user:password@host/db";save(d,m);assert.throws(()=>validateBundle(d),/non-secret identifier/);});
