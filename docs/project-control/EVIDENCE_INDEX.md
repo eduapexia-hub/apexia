@@ -1,3 +1,15 @@
+## Session 200 — frozen-snapshot acceptance evidence (2026-12-02)
+
+- `docs/project-control/session-reports/SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md` — owner-approved D-B2G-005, ten-file integrity check, frozen-snapshot acceptance and single remaining independent-review gate.
+- `docs/b2g/B2G-1_SNAPSHOT_MANIFEST_2026-12-02.json` — manifest identity `apexia-b2g1-snapshot-2026-12-02`; all ten listed artifact Git blob SHAs independently match current branch.
+- `scripts/assert-b2g1-snapshot-manifest.mjs` — pre/post build integrity guard; explicitly preserves `NOT_PROVEN_NON_ATOMIC`.
+- Session 195 report — owner-run exact-head validator 22 PASS / 6 WARN / 0 FAIL, five static CSV projections byte-identical, freshness and vacancy projection parity.
+- Session 169 report and PR #15 Cloudflare bot — exact tested preview `2accc2c` deployed successfully; current `a57beb9` differs by project-control documentation only.
+- Session 170 report — isolated artifact corruption rejection and tracked-file restoration PASS.
+- Session 197 report — one-statement restricted 15-table capture, canonical parity and complete temporary access cleanup.
+- PR #15 review query at Session 200: zero submitted reviews and zero review threads; independent review remains the only B2G-1 seal gate.
+- D-B2G-005 in `docs/project-control/DECISIONS.md` — owner-approved frozen snapshot scope split; B2G-2 prerequisites listed before any future refresh.
+
 ## Session 199 — F03/F07 closure and exact-head preview evidence (2026-12-02)
 
 - `docs/project-control/session-reports/SESSION-2026-12-02-199-senior-B2G1-F03-F07-closure-and-gate-reset.md` — closure decision and remaining B2G-1 gate separation.
