@@ -1281,3 +1281,14 @@ No blocker to proceeding. Qualifications:
 - Mobile nav is intentionally visible and wrapping, not hidden behind a hamburger; preserves no-JS operation.
 
 Next: B2G-2.5 Jobs-domain component/data-contract reconciliation. No new cost, data, security or production blocker.
+
+## Session 207 — B2G-2.7 generated-output integration gate (2026-12-02)
+
+**Required before B2G-2.7 acceptance:**
+- Current `public/jobs/sites/index.html` is stale: it reports 28 conducting examinations and 240 publishing jobs, while frozen `relations.json` currently has 0 `exam_cycle_authority` edges; current generator source uses verified cycle-scoped edges only.
+- Current `public/jobs/notices/index.html` is built on 2026-11-23 and labels the 2026-11-26 deadline “Closing soon”; current Asia/Kolkata build date 2026-12-02 must derive it as Closed.
+- Generated public HTML still nests footer inside main and lacks B2G-2.2 token, B2G-2.3 unknown-status and B2G-2.4 layout/nav changes.
+- Do not hand-edit `public/jobs/**`, promote 59 legacy `exam_authority` edges to verified, or change canonical data to make old output appear consistent.
+- Use a clean candidate; run the generator once after confirming its destructive output behavior; review every generated route/count/status/source/canonical/search/RSS/asset diff; verify B2G-1 JSON/CSV/NUMBERS/relations unchanged; run no-JS/link/route/accessibility checks.
+
+This is a planned integration gate, not a blocker to B2G-2.6. Keep current generated output explicitly labelled stale until 2.7 reconciliation.
