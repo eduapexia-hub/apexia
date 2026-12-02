@@ -98,6 +98,11 @@ This is an explicit **B2G-2.7 integration blocker**, not a reason to hand-edit g
 
 Proceed to **B2G-2.6 — accessibility and responsive hardening**. Define and run bounded source-level checks for semantic landmarks, heading hierarchy, labels, focus, keyboard semantics, touch targets, contrast, reduced motion and responsive layout; retain actual browser/Android/zoom/screen-reader validation for the available environment and B2G-2.8. Do not regenerate public output until 2.7. At 2.8, run all opt-in B2G-2 tests on one exact clean-checkout SHA, including tokens, components, layout and domain tests, then perform the single focused correction/recheck round if needed.
 
-## 8. Session boundary
+## 8. Session boundary and durable record reconciliation
 
-No application source or canonical data was changed in this recovery session. The only proposed repository writes are this report and the corresponding project-control/archive indexing. The resolved branch-tip SHA was not exposed by the available read connector; the report records the exact known anchor and the limitation rather than inventing a SHA.
+- No application source, tests, generated output or canonical data were changed in this recovery session.
+- Created this report and synchronized `README.md`, `CURRENT_STATE.md`, `MASTER_ROADMAP.md`, `WORK_REGISTER.csv`, `ACCEPTANCE_GATES.md`, `BLOCKERS.md`, `EVIDENCE_INDEX.md`, `SESSION_LOG.md` and the session archive README.
+- An existing `B2G2-5-207` work-register row was found during read-back. The new duplicate was removed and the existing row was reconciled in place; exactly one row with that ID remains.
+- The project-control reconciliation checkpoint before final report/log indexing is commit `70186dc182023cd486f04b53a86bd783baa1b87d`.
+- At session bootstrap, the GitHub read connector did not expose the resolved branch-tip SHA; branch comparison showed 21 commits beyond the Session 206 anchor and eight descendants after the domain-test introduction commit. The known exact anchors are recorded above; no unknown SHA is invented.
+- No database, schema, secrets, Cloudflare, Actions, billing, deployment, production, PR merge/close or paid-resource action occurred.
