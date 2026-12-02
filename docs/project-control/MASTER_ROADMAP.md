@@ -304,3 +304,7 @@ The phase seal does not waive PC-B-001 (26 IGOD rows not exposed, incomplete Pan
 ## Senior Session 72 — owner-directed G-11 deferral (2026-12-01)
 
 G-11 backup/restore execution is deferred by the owner because the available PostgreSQL 17 export/restore options are not practical on the Android-only workflow. Preserve the current repository-based recovery evidence and Box documentation register; do not claim production records have been backed up. G-11 remains OPEN / NOT SEALED and all acceptance criteria remain. B2F remains NOT SEALED; M5 NOT ACCEPTED. Any next stage formally dependent on B2F/M5 acceptance remains gated. The owner's next-stage label “M2-G” requires clarification against the current B2G sequence before work is activated.
+
+## Session 181 — schema descriptor implementation
+
+A pinned, versioned 14-table structural descriptor and manifest fingerprint guard have been implemented on the existing B2G-1 branch. Static table/column/PK parity is 14/14. Runtime validation is required before the implementation gate can be closed. No live schema or capture proof; B2G-1 acceptance remains blocked.
