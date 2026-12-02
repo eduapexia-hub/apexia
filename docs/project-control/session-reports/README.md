@@ -581,3 +581,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 ## Relay archive — Session 202 (2026-12-02)
 
 | [SESSION-2026-12-02-202-senior-owner-approved-B2G2-plan-and-agent-relay.md](SESSION-2026-12-02-202-senior-owner-approved-B2G2-plan-and-agent-relay.md) | Sole Senior — owner-approved B2G-2 plan and agent relay | Publishes the nine sub-milestones, binding cross-cutting rules, B2G sequence, future snapshot-refresh hard gates and overall B2/M5 exit conditions; next step B2G-2.1 audit only. |
+
+## New report — 2026-12-02 (Session 203)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-203-senior-B2G2-1-existing-jobs-ui-repository-audit.md](../../b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md) | Sole Senior — B2G-2.1 existing Jobs UI/repository audit | Inventories static Jobs output, 268/35/348/7 detail routes, existing token/primitive/page CSS foundation, generator/build/test workflow and historical M4 evidence; records reuse-first map and gaps. Source inspection only; no runtime tests or implementation. |
