@@ -1243,3 +1243,7 @@ Documented candidate source fields and evidence status for authorities, exams, p
 ## Session 192 — pinned 19-table Jobs coverage matrix (2026-12-02)
 
 Completed table-to-artifact/disposition inventory for all 19 jobs schema tables. Explicitly documented withheld departments/post_department; internal job_sources/jobs_audit/jobs_live_version/vacancy_supersedes/watch_config; derived authority_contact/research_added_evidence; and empty exam cycle arrays without schema source. Primary JSON lineage and safe capture remain open. No tests/DB/capture/canonical writes.
+
+## Session 193 — schema public-view lineage and consumer contract (2026-12-02)
+
+Inspected all pinned Jobs public view definitions and tracked build consumer. Found authority_public/exam_public/post_public/register_public plus notice/vacancy/source/watch views. Register view confirms array_agg ordered ordinal, null filter and empty array fallback (no stable tie-break). Consumer confirms roles comma-delimited, contact fields, legacy exam authority caution, cycle arrays, empty vacancy_post wording and withheld departments. Contact expansion, roles join, exam JSONB serializer, authority filter parity and live schema identity remain unknown. No DB/tests/capture/canonical writes.
