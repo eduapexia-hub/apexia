@@ -664,3 +664,7 @@ Snapshot consistency evidence is not exporter provenance: all four register memb
 ## Session 193 — schema-view lineage gate update
 
 **PARTIAL EVIDENCE ADDED; GATE OPEN.** Pinned schema view definitions establish candidate source column sets and register aggregation. Exact public serializer, authority row filter parity, contact extraction, role join, exam JSONB stringification, live schema identity and safe capture remain unverified. Consumer inspection clarifies required runtime field formats but is not export provenance.
+
+## Session 194 — capture security and authorization gate
+
+**CLOSED / NOT AUTHORIZED.** No live capture identity or owner approval is established. Historical validation SQL is not production deployment approval; historical production view exposure prevents treating legacy public views as safe. Before capture, verify live ACL/RLS/view definitions, create/review least-privilege read-only scope, bind rows/counts/timestamp to one snapshot, validate serializers and provenance, and rehearse atomic publish/rollback. No DB access occurred.
