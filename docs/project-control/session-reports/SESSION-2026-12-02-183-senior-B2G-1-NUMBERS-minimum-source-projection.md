@@ -48,3 +48,7 @@ This is a static mapping of the committed SQL inventory and synthetic validator 
 ## Disposition
 
 The minimum NUMBERS source-column requirement is implemented but runtime pending. The capture proposal remains NOT OWNER-APPROVED / NOT EXECUTABLE. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED. PR #15 must remain OPEN / DRAFT / UNMERGED.
+
+## Documentation synchronization
+
+Session 183 report, projection matrix, source-snapshot proposal addendum, roadmap and project-control records were committed after implementation checkpoint `764bb5393d0641fe62a02f31cb2e3febaba45e4e`. The work register rows for Sessions 180–183 were normalized to the 11-column header and blank separator lines removed. Final PR head after these documentation-only updates is pending final metadata recheck; no source/test code changed after the implementation checkpoint.
