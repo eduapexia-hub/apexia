@@ -729,3 +729,15 @@ This does not close full F03/F07, provenance, vacancy/post, withheld department 
 **B2G-2: UNBLOCKED / READY TO START.** Start its design-system workstream under its own acceptance gates. The following remain mandatory before any future frozen Jobs snapshot refresh/replacement: (1) clean-checkout generator for Jobs JSON/CSV and NUMBERS, (2) coherent source-approved same-transaction relation + NUMBERS capture, (3) deterministic staging with whole-set validation, atomic publication and rollback, and (4) database-level restore rehearsal. Do not treat file restoration as DB restore.
 
 **Review-loop control:** each bounded milestone defines its review scope and exit criteria in advance. Normally allow one substantive review and one focused correction/recheck round. Once criteria pass, close and proceed. Reopen only for new first-party evidence, reproducible regression, material security/data-integrity concern, changed scope or scheduled independent audit. This rule prevents both unchecked implementation and repetitive no-new-evidence review loops. It does not prevent fixing a concrete defect when found.
+
+
+
+## Senior Session 202 — B2G-2 owner-approved acceptance gates (2026-12-02)
+
+Canonical, binding checklist: `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` (D-B2G-013). B2G-2 must close all nine gates with evidence: (2.1) existing UI/repository audit and reuse map; (2.2) centralized semantic design tokens; (2.3) documented/tested reusable component APIs and states; (2.4) responsive shared layout/navigation with route preservation; (2.5) Jobs-domain components bound only to supported fields and null/empty states; (2.6) accessibility/responsive checklist; (2.7) integrated in-scope Jobs surfaces without data/route/functional regressions; (2.8) exact-candidate-SHA focused tests/build/visual/keyboard checks and honest warnings; (2.9) documentation, control-record updates and explicit owner acceptance.
+
+**Global B2G-2 gates:** zero-cost; no production/database/canonical data/schema/secret/Actions/deployment/merge actions without separate explicit owner approval; preserve frozen B2G-1 artifacts; no invented or promoted data; security/privacy review for new dependencies/integrations; exact-SHA evidence; no junior delegation; bounded review loop; scope boundaries between B2G-2 and B2G-3–9. The plan itself is not blanket implementation approval for gated actions.
+
+**Future refresh hard gate:** no frozen snapshot refresh/replacement until clean-checkout Jobs JSON/CSV + NUMBERS generator, approved coherent same-transaction relation + NUMBERS capture, deterministic staged whole-set validation/atomic publication/rollback, and database-level restore rehearsal are all completed and accepted. These are separate from visual acceptance; do not imply completion.
+
+**Overall B2 gate:** B2G-1–9 completion is insufficient by itself. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; reconcile all applicable B2/M5 gates and obtain explicit owner acceptance before marking B2 or M5 complete.
