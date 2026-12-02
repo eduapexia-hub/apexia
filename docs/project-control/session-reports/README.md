@@ -593,3 +593,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-204-senior-B2G2-2-design-tokens-and-validation.md](SESSION-2026-12-02-204-senior-B2G2-2-design-tokens-and-validation.md) | Sole Senior — B2G-2.2 design foundations/tokens | Normalizes Jobs semantic tokens and font weights, maps component CSS to tokens, updates colour provenance, adds a dependency-free validator and opt-in npm command. Source-level validation PASS; Node execution and generated bundle integration are explicitly qualified. |
+
+## New report — 2026-12-02 (Session 205)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-205-senior-B2G2-3-core-reusable-components.md](SESSION-2026-12-02-205-senior-B2G2-3-core-reusable-components.md) | Sole Senior — B2G-2.3 core reusable components | Documents the existing 29 HTML factory exports and CSS primitive variants, neutral unknown-status fallback, corrected stale switcher/contact comments, aligned the snapshotState break-it, and adds 12 focused Node tests. Source-level checks pass; Node execution remains qualified. |
