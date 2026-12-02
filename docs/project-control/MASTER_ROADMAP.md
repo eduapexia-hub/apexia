@@ -1,3 +1,15 @@
+## Senior Session 211 — B2G-2 sealed; next B2G-3 (2026-12-03)
+
+Owner explicitly accepted B2G-2.7, B2G-2.8 and B2G-2.9 with qualifications. B2G-2 is **SEALED WITH QUALIFICATIONS**. Exact local application candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311` passed owner-run snapshot integrity (10/10, atomicity still NOT_PROVEN_NON_ATOMIC), 23 Jobs tests and 189 Life tests (212 total). Combined Jobs-then-Life generation passed: 688 Jobs pages, 38 Life pages, 30 rules, eight windows, 732 sitemap URLs, seven vacancy feed rows; frozen canonical data/NUMBERS unchanged. Browser/device/keyboard/screen-reader/zoom/offline/axe/performance checks remain unrun; preserve qualification.
+
+The application commit is local-only/unpushed. Session 211 remote publication is documentation-only and does not include the application commit. Local and remote refs diverge; inspect before reconciliation.
+
+**Next planned workstream: B2G-3 Jobs hub and search.** Begin with master operating agreement, Grand Blueprint and roadmap review; inspect existing hub/search routes, generator, search index, progressive enhancement and no-JS behavior; write a bounded reuse-first plan and acceptance criteria before implementation. Preserve B2G-2 contracts and frozen data rules. No greenfield rewrite, unsupported data inference, paid dependencies or repeated broad review loops.
+
+Full handover: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+
+---
+
 ## Senior Session 209 — B2G-2.7 controlled integration continuation (2026-12-02)
 
 B2G-2.7 remains IN PROGRESS / NOT ACCEPTED. Owner-supplied first generator run succeeded in a disposable detached worktree at e821b999efd825ac90ac65908fd5cf27367e3012: 688 Jobs pages, no dangling relation slugs, counts matched NUMBERS, canonical public/data/jobs/** and docs/NUMBERS.json unchanged. The apparent Life Engine deletion is an expected intermediate state: Jobs generator clears public/jobs/**; the separate app/jobs/life/_gen/build-life.mjs source explicitly requires running immediately afterwards and rebuilds Life pages/assets. The first Jobs-only run also surfaced 28 generated authority-page trailing whitespace warnings (cause unverified). Preserve the dirty sandbox at $HOME/apexia-b2g2-7-sandbox; next run Life generator there, then manifest validator, complete route/asset/feed/sitemap diff and two-pass bounded review. No generated HTML hand-edits. Full instructions: docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md.
