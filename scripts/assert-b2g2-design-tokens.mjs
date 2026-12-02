@@ -10,7 +10,9 @@ const primitives = read("app/jobs/_shared/primitives.css");
 const pages = read("app/jobs/pages/jobs.css");
 const stripComments = (s) => s.replace(/\/\*[\s\S]*?\*\//g, "");
 const cleanTokens = stripComments(tokens);
-const declarations = [...cleanTokens.matchAll(/--([a-z0-9-]+)\s*:\s*([^;]+);/gi)];
+const rootBlock = cleanTokens.match(/:root\s*\{([\s\S]*?)\}/);
+assert.ok(rootBlock, "base :root token block");
+const declarations = [...rootBlock[1].matchAll(/--([a-z0-9-]+)\s*:\s*([^;]+);/gi)];
 const vars = new Map();
 for (const [, name, value] of declarations) {
   assert.equal(vars.has(name), false, `duplicate token --${name}`);
@@ -32,6 +34,7 @@ const required = [
 for (const name of required) assert.ok(vars.has(name), `missing token --${name}`);
 token("gold","#FFC400"); token("cream","#FFFDF5"); token("ink","#451A03"); token("amber800","#92400E");
 token("surface-input","#FFFFFF");\ntoken("ink-on-gold","var(--ink)"); token("ink-inverse","var(--cream)");
+token("ink-on-gold","var(--ink)"); token("ink-inverse","var(--cream)");
 token("fw-regular","400"); token("fw-medium","500"); token("fw-semibold","600");
 token("fw-demibold","650"); token("fw-bold","700");
 token("tap","44px"); token("measure","68ch"); token("maxw","1120px"); token("header-h","56px");
@@ -58,6 +61,7 @@ const status=[
 ];
 let minStatus=Infinity;
 for (const [name,fg,bg] of status) {
+  token("st-"+name,"#"+fg); token("st-"+name+"-bg","#"+bg);
   const own=contrast("#"+fg,"#"+bg), onCream=contrast("#"+fg,cream);
   minStatus=Math.min(minStatus,own,onCream);
   assert.ok(own>=4.5,`status ${name} contrast on own background: ${own.toFixed(2)}`);
