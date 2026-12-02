@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 207)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md](SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md) | Sole Senior — B2G-2.5 recovery and two-pass verification | Recovers the committed domain component contract/eight tests; independently cross-checks 17 source/data assertions (17 PASS / 0 FAIL); records B2G-2.5 complete with Node-runtime qualification and stale generated-output integration gate for 2.7. Next: B2G-2.6. |
+
 ## Relay archive — Session 200 (2026-12-02)
 
 | Report | Agent / task | Summary |
