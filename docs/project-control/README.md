@@ -1,3 +1,14 @@
+## Current project checkpoint — Senior Session 209 (2026-12-02)
+
+- **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; no independent GitHub review is claimed; waiver is B2G-1-only.
+- **B2G-2:** IN PROGRESS. 2.1 complete; 2.2–2.6 complete with validation qualifications. 2.7 controlled Jobs + Life output integration remains IN PROGRESS / NOT ACCEPTED.
+- **B2G-2.7 immediate next step:** preserve $HOME/apexia-b2g2-7-sandbox and run node app/jobs/life/_gen/build-life.mjs there. Jobs generator has already completed in that sandbox (688 pages, no dangling relation slugs); it clears public/jobs/**, so Life generator is required immediately afterwards. Then run manifest validator and full combined route/assets review.
+- First run left 28 generated authority-page whitespace warnings to investigate at source; canonical public/data/jobs/** and docs/NUMBERS.json were unchanged.
+- **Continuity:** latest report docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md; archive README indexes Session 209.
+- **Preserved boundaries:** PR #15 OPEN / DRAFT / UNMERGED; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; zero paid resources and no production writes.
+
+---
+
 ## Current project checkpoint — Senior Session 208 (2026-12-02)
 
 - **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; no independent GitHub review is claimed; waiver limited to B2G-1.
