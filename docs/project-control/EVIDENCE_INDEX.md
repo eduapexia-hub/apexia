@@ -1,3 +1,16 @@
+## Session 199 — F03/F07 closure and exact-head preview evidence (2026-12-02)
+
+- `docs/project-control/session-reports/SESSION-2026-12-02-199-senior-B2G1-F03-F07-closure-and-gate-reset.md` — closure decision and remaining B2G-1 gate separation.
+- `docs/b2g/B2G-1_EXAM_SOURCE_AND_CYCLE_AUTHORITY_CONTRACT_SESSION150_2026-12-01.md` — owner-approved F03/F07 contract: family-only exam source pointer, additive cycle/authority schema, 11 roles, exact-primary public assertion threshold and legacy compatibility behavior.
+- `app/jobs/_gen/exam-contract.mjs` (current blob `53863cf78cda16d79158d3929c10476f2271aa8a`) and `app/jobs/_gen/build.mjs` (current blob `9a3754cff7f6d02178dced5c8b88cb0888d22c44`) — current F03/F07 source implementation.
+- Session 151 owner-run exact candidate `1ce43c36d8c7b52f312878b82c28c1714cb535ab`: focused F03/F07 contract, 5 static CSV parity, freshness, data validator 20 PASS / 6 WARN / 0 FAIL, 688-page static build and 5 HTML assertions PASS.
+- Session 169 exact Cloudflare SHA `2e694e281915941b1afcb5e1fda5f452c238538c` includes same `build.mjs` and `exam-contract.mjs` as later Session 195 candidate `8b086f63574873249a3ed8b23dfd503e7dc371ee`; compare shows no changes to these F03/F07 application files.
+- Session 195 exact-head validator `8b086f6...`: 22 checks PASS / 6 WARN / 0 FAIL; 5 CSV projections byte-identical; freshness PASS.
+- Current PR #15 Cloudflare bot comment: deployment successful for exact current head `2accc2c`, preview `https://9766dbe2.apexiawb.pages.dev`.
+- GitHub compare `8b086f6...` → `2accc2c...`: 22 commits, documentation/control paths only; no application/test/canonical data changes.
+- Current PR #15 review list and review-thread list are empty; independent review remains open.
+- Session 197 restricted capture and Session 170 file restoration close only their bounded subgates; they do not prove full generator, cross-artifact atomicity or DB restore.
+
 ## Session 175 — validator contract-review changes (2026-12-02)
 
 - `scripts/assert-b2g1-source-bundle.mjs` — explicit per-table allowlisted source columns added for all 14 tables; deterministic snapshot identity now includes bundle status.
