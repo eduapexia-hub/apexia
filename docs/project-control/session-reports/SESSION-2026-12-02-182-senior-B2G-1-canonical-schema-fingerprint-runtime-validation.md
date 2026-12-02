@@ -57,3 +57,7 @@ B2G-1 source bundle fixture tests: 28/28 PASS
 SCOPE: synthetic local mechanics only; no database, SQL, credentials, network or production data
 ## senior/b2g-1-data-foundation-2026-12-01...origin/senior/b2g-1-data-foundation-2026-12-01
 ```
+
+## Documentation follow-up
+
+The Session 182 report and project-control index updates were committed after the owner validation. The final PR head therefore advanced from the validated code/test SHA `e266b68c9154192012b815f9637a7c15dd5f5bba` through documentation-only commits to `258fd1e2e07241df27182feb1aa1edfe1af53407` (subsequently advanced by the work-register correction). These follow-up commits do not change the validated source/test files. PR #15 remains OPEN / DRAFT / UNMERGED.
