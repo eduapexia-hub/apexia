@@ -52,3 +52,8 @@ The minimum NUMBERS source-column requirement is implemented but runtime pending
 ## Documentation synchronization
 
 Session 183 report, projection matrix, source-snapshot proposal addendum, roadmap and project-control records were committed after implementation checkpoint `764bb5393d0641fe62a02f31cb2e3febaba45e4e`. The work register rows for Sessions 180–183 were normalized to the 11-column header and blank separator lines removed. Final metadata recheck confirmed PR #15 OPEN / DRAFT / UNMERGED at head `b52b990461300eec7d14984601fa8b713cd9cda0`. This report correction itself is documentation-only; no source/test code changed after the implementation checkpoint.
+
+
+## Session 184 validation addendum — 2026-12-02
+
+The owner subsequently supplied Termux output for exact HEAD `93c76136fe04c1dd52b6bd22f24baa11fc612d45`. All four Node syntax checks passed; `npm run test:b2g1-source-bundle` returned **29/29 PASS**, including the required-column omission attack with recomputed hashes/snapshot ID and 14-table projection-map parity. Final worktree was clean and aligned with origin. Session 183's runtime status is therefore **PASS for synthetic local fixture mechanics**; this does not establish live schema/capture, full artifact generation, atomicity, or B2G-1 acceptance. See Session 184 report.
