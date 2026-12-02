@@ -282,3 +282,12 @@ Repository-internal consumers have been mapped. Build-time HTML is generated fro
 ## Session 197 — one-time restricted source capture reconciled
 
 The one-time live source access/capture subgate is COMPLETE. A restricted NOLOGIN/NOBYPASSRLS role and fixed allowlist function captured 15 approved Jobs tables in one read-only SQL statement. The exact-head comparison confirmed row-set parity for authorities (268), exams (35), posts (348), registers (4), core relations and seven notices. Twelve post source_url values remain canonical researched enrichments absent from the source DB; preserve them. The live 50 departments and 238 post_department links remain withheld; exam cycle arrays remain empty in both source and canonical snapshot. Temporary DB role/schema/function/grants/policies were removed and verified absent. Full B2G-1 remains NOT ACCEPTED / NOT SEALED; see Session 197 report for capture fingerprint, notebook evidence and residual gates.
+
+
+## Final disposition — Session 201 (2026-12-02)
+
+B2G-1 is **SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006. The owner expressly waived the remaining independent-review sign-off for this sub-milestone only, based on the accumulated bounded reviews and runtime/integrity/security evidence. PR #15 had zero submitted reviews at the time of seal; the waiver is not described as an independent review. See Session 200 and Session 201 reports for evidence and exact qualifications.
+
+This seal covers only the integrity-pinned frozen static snapshot and validated static consumers. It does not prove historical atomic generation/reproducibility, enumerate every external consumer, or resolve every null/unverified source field. Six Session 195 warnings remain disclosed. Preserve all existing nulls and withheld datasets. No known failing technical check is waived.
+
+B2G-2 is **UNBLOCKED / READY TO START**. No refresh/replacement of the frozen snapshot is allowed until the complete clean-checkout generator, approved coherent same-transaction relations + NUMBERS capture, deterministic staging/atomic publication/rollback, and database-level restore rehearsal are completed and accepted. No PR merge or production deployment is implied.
