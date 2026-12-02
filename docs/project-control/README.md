@@ -246,3 +246,7 @@ B2G-2.3 core component contract is complete with a runtime-test qualification. R
 ## Relay update — Senior Session 206 (2026-12-02)
 
 B2G-2.4 shared layout/navigation is complete with a runtime/device qualification. Read `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md` and Session 206 report before B2G-2.5. The static Jobs footer now sits outside main; home/footer current states and mobile wrapping navigation are defined. Run `npm run test:b2g2-layout` in a local checkout and verify no overflow on real Android widths during 2.6/2.8. Generated output remains unchanged until 2.7. Preserve no-JS, route and B2G-1 data contracts.
+
+## Relay update — Senior Session 207 (2026-12-02)
+
+B2G-2.5 domain components are complete with runtime-test qualification. Read `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md` and Session 207 report before B2G-2.6. Run `npm run test:b2g2-domain` in a local checkout. Important: current generated output is stale vs current data/source (sites 28 conduct/240 publish vs 0 verified cycle edges; notices build 2026-11-23 still shows a 2026-11-26 deadline as Closing soon). Do not edit generated pages manually or promote legacy associations. Reconcile all output in B2G-2.7 using a clean candidate.
