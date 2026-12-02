@@ -1,3 +1,14 @@
+## Relay archive reconciliation — Sessions 195–198 (2026-12-02)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-198-senior-bootstrap-continuity-audit-and-B2G1-next-step-plan.md](SESSION-2026-12-02-198-senior-bootstrap-continuity-audit-and-B2G1-next-step-plan.md) | Sole Senior — bootstrap and relay continuity audit | Verifies current PR head, Sessions 195–197, corrects the stale WB-DA residual, identifies missing archive/evidence index entries, and sets the safe B2G-1 continuation order. No application/data changes. |
+| [SESSION-2026-12-02-197-senior-restricted-source-capture-and-canonical-parity.md](SESSION-2026-12-02-197-senior-restricted-source-capture-and-canonical-parity.md) | Sole Senior — restricted live source capture | One-time least-privilege 15-table read-only snapshot and canonical parity; temporary DB access objects removed. B2G-1 remains unsealed. |
+| [SESSION-2026-12-02-196-senior-F03-six-PSC-record-bounded-disposition-reconciliation.md](SESSION-2026-12-02-196-senior-F03-six-PSC-record-bounded-disposition-reconciliation.md) | Sole Senior — bounded PSC exam triage | Completes finite six-record semantic triage; unsupported cycle/syllabus/post facts remain null; F03/F07 overall remain open. |
+| [SESSION-2026-12-02-195-senior-B2G-1-exact-head-validation-and-closure-decision.md](SESSION-2026-12-02-195-senior-B2G-1-exact-head-validation-and-closure-decision.md) | Sole Senior — exact-head validation and closure decision | Owner-run syntax, CSV parity, freshness and 22-check validation pass with six unwaived warnings; B2G-1 not accepted. |
+
+---
+
 ## New report — 2026-12-02 (Session 183)
 
 | Report | Agent / task | Summary |
