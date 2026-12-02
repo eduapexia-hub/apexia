@@ -1,3 +1,7 @@
+## Session 182 — fixture validator runtime passed; live capture still blocked (2026-12-02)
+
+Owner-run exact-HEAD Termux evidence at `e266b68c9154192012b815f9637a7c15dd5f5bba`: four Node syntax checks PASS; source-bundle suite **28/28 PASS**; final worktree clean. The fixture-only validator now checks manifest fingerprints against an independently pinned canonical descriptor for the 14 NUMBERS source tables. This closes the fixture mechanics runtime gap only. The descriptor is not a live or complete database-schema fingerprint: it excludes FKs, indexes, policies, triggers, functions, grants, independent sequences, extensions and other DB objects. Current live schema, actual read-only/repeatable-read capture, transaction proof, authenticity, complete source coverage, reproducibility and atomicity remain OPEN. Capture contract remains NOT OWNER-APPROVED / NOT EXECUTABLE; no DB connection or capture. See Session 182 report.
+
 ## Session 179 — fixture-only prototype guard; runtime pending (2026-12-02)
 
 The prototype validator now rejects every status except `fixture-only`, including `captured` even when the unkeyed snapshot ID is recomputed. The regression test was strengthened accordingly. This prevents the current mechanics validator from being mistaken for a capture verifier.
