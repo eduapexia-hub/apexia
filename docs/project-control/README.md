@@ -234,3 +234,7 @@ Before action, verify actual branch, HEAD, PR state, worktree and current contro
 ## Relay update — Senior Session 203 (2026-12-02)
 
 B2G-2.1 source/repository audit is complete and indexed in `session-reports/README.md`. Read `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md` before B2G-2.2. Canonical Jobs is generated static HTML; reuse existing tokens, primitives and progressive enhancement. Preserve frozen B2G-1 data, no-JavaScript contract, zero-cost and owner-approval gates. Session 203 was source inspection only; no local worktree, browser or runtime test is claimed.
+
+## Relay update — Senior Session 204 (2026-12-02)
+
+B2G-2.2 design-token foundation is complete with a validation qualification. Read `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md` and Session 204 report before B2G-2.3. Use `app/jobs/_shared/tokens.css` as the Jobs token source; component/page CSS now consumes semantic colour and font-weight tokens. Run `npm run check:b2g2-tokens` in the next available local checkout. The generated public Jobs CSS remains unchanged until B2G-2.7 integration. Preserve the locked brand palette, B2G-1 data freeze, zero-cost and production approval boundaries.
