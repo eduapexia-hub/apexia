@@ -1,3 +1,17 @@
+## Current checkpoint — Senior Session 208 (2026-12-02)
+
+**B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201. The independent-review waiver is B2G-1-only; no independent GitHub review occurred.
+
+**B2G-2: IN PROGRESS.** B2G-2.1 COMPLETE; 2.2–2.6 COMPLETE WITH VALIDATION QUALIFICATIONS. Current next sub-milestone: **B2G-2.7 controlled integration into existing Jobs surfaces**. Session 208 corrected category navigation chip links to the shared 44px touch target, added nine accessibility/responsive Node tests and an opt-in runner, and passed 10 source-level checks with zero failures. Node/browser/Android/screen-reader/zoom runtime remains pending for B2G-2.8.
+
+**B2G-2.7 safety warning:** generated `public/jobs/**` output remains stale relative to current generator/data and the corrected 2.4 shell. The generator removes/recreates this tree. Run only in a verified clean/disposable checkout, compare every route/output, and prove canonical JSON/CSV/NUMBERS remain byte-identical. No hand-edits to generated HTML.
+
+PR #15 remains OPEN / DRAFT / UNMERGED. Branch: `senior/b2g-1-data-foundation-2026-12-01`. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. B2F and M5 remain NOT ACCEPTED.
+
+Latest report: `docs/project-control/session-reports/SESSION-2026-12-02-208-senior-B2G2-6-accessibility-responsive-hardening.md`.
+
+---
+
 ## Current checkpoint — Senior Session 207 (2026-12-02)
 
 **B2G-1: SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006 / Session 201. The independent-review waiver is limited to B2G-1; no independent GitHub review occurred. Preserve all six data qualifications and future snapshot-refresh hard gates.
