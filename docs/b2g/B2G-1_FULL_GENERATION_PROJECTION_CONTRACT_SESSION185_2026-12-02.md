@@ -332,3 +332,15 @@ Key dispositions:
 - **Registers:** key/title/total/named are SCHEMA-COMPATIBLE. Members are SNAPSHOT-CONSISTENT: all 4 arrays / 70 edges align when grouped by register_key and ordered ordinal then authority_slug. Original JSON exporter absent; future stable transform must add authority_slug tie-breaker.
 
 No guessed generator. One source snapshot must bind rows/counts/exported_on; null/empty/Unicode/JSONB rules and atomic write/rollback must be specified before implementation. See Session 191 report.
+
+
+## Session 192 addendum — pinned 19-table Jobs coverage matrix (2026-12-02)
+
+Session 192 report maps every pinned `jobs` table to a public artifact or explicit withheld/internal disposition:
+
+- Public entity/edge projections: authority → authorities.json plus authority_contact/research_added_evidence; authority_post; exam → exams.json; exam_authority; exam_post; job_notices → relations.notices; notice_vacancy; post → posts.json; post_department withheld; register → registers.json; register_member → relation plus grouped members; vacancy → relation plus derived feeds; vacancy_post.
+- Explicitly withheld: department and post_department.
+- Internal/not public: job_sources, jobs_audit, jobs_live_version, vacancy_supersedes, watch_config.
+- Derived arrays, not tables: authority_contact and research_added_evidence are projections from jobs.authority; exam_cycles and exam_cycle_authority remain explicit empty because no corresponding table exists in the pinned schema and no supplemental source is evidenced; notice_key is derived to disambiguate collisions; registers.members is grouped from register_member but only snapshot-consistent.
+
+This closes the inventory of all 19 schema tables, not the export lineage or acceptance gates. Internal/not-public does not mean source table empty. No scope expansion to internal tables is approved. Primary JSON field mappings for authorities/exams/registers remain unresolved; relation SQL remains historical evidence only and no capture is authorized. See Session 192 report.
