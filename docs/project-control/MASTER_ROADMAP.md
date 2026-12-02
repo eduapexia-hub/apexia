@@ -1,3 +1,11 @@
+## Session 200 — owner-approved B2G-1 frozen snapshot; B2G-2 pipeline prerequisites (2026-12-02)
+
+Owner approved D-B2G-005. B2G-1 is limited to the ten-artifact integrity-pinned static Jobs snapshot and validated static consumers. Frozen-snapshot technical acceptance checks pass with qualifications; F03/F07 are closed; all ten artifact blob hashes match the manifest; Session 195 offline validation, Session 169/2accc2 preview, Session 170 file restoration and Session 197 restricted capture/cleanup evidence are recorded. **B2G-1 remains NOT SEALED solely pending one independent review of PR #15** (zero submitted reviews / zero threads as of Session 200); self-review does not satisfy this gate.
+
+B2G-2 remains blocked until B2G-1 is sealed. Once opened, its first hard prerequisites before any future data refresh are: (1) complete clean-checkout generator for Jobs JSON/CSV + NUMBERS, (2) source-approved coherent same-transaction relations + NUMBERS capture, (3) deterministic staging and atomic publication/rollback, (4) database-level restore rehearsal. No future refresh or replacement of the frozen snapshot until all four pass. Do not restart F03/F07 research absent new first-party evidence or concrete regression. Full Session 200 report and D-B2G-005 control the updated boundary.
+
+---
+
 ## Session 185 follow-up — historical exporter recovered (2026-12-02)
 
 A recursive search of the tracked Git tree located `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py` (blob SHA-1 `40bdb46b93f9c536c012fc140768993ff9d66ed2`). This supersedes the initial statement that the relation exporter script itself was absent. The script is tracked, but imports `q.q` from the external, untracked absolute path `/home/user/apexia_kit/tools`; the helper is not in the repository. No attempt was made to execute it or access its credentials/database.
