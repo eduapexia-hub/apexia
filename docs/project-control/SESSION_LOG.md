@@ -1247,3 +1247,7 @@ Completed table-to-artifact/disposition inventory for all 19 jobs schema tables.
 ## Session 193 — schema public-view lineage and consumer contract (2026-12-02)
 
 Inspected all pinned Jobs public view definitions and tracked build consumer. Found authority_public/exam_public/post_public/register_public plus notice/vacancy/source/watch views. Register view confirms array_agg ordered ordinal, null filter and empty array fallback (no stable tie-break). Consumer confirms roles comma-delimited, contact fields, legacy exam authority caution, cycle arrays, empty vacancy_post wording and withheld departments. Contact expansion, roles join, exam JSONB serializer, authority filter parity and live schema identity remain unknown. No DB/tests/capture/canonical writes.
+
+## Session 194 — capture security boundary and historical ACL evidence (2026-12-02)
+
+Reviewed validation-only Jobs security migration and B2F recovery archive. Validation v2 views reduce columns and omit contact JSONB; historical production archive warns legacy public views were SECURITY DEFINER and broadly granted. Set explicit no-capture boundary until owner authorization, live ACL/RLS review and least-privilege SELECT-only principal. Service_role not default. No live DB, credentials, capture, tests or canonical writes.
