@@ -1,5 +1,9 @@
 
 
+## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
+
+B2G-3.2 contract specification is recorded in `docs/b2g/B2G-3.2_SHELF_DATA_CONTRACTS_AND_VIEW_MODEL_BOUNDARY.md`. Adapter/fixture implementation and execution remain required; do not seal B2G-3.2 or begin B2G-3.3 yet. See Session 214 report for exact next action.
+
 ## Senior Session 213 — B2G-3.1 audit complete with qualifications (2026-12-03)
 
 B2G-3.1 is COMPLETE WITH QUALIFICATIONS (source audit only). See `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. The audit found existing generated-static Jobs hub/search, and a material source/output mismatch: generator's cycle-verified conductor set is 0 while committed generated pages still show 28. The next step is B2G-3.2 contracts and fixtures; B2G-3.3 UI work remains gated. No runtime checks are claimed.
