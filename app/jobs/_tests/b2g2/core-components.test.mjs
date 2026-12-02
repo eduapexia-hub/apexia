@@ -28,6 +28,8 @@ test("judge strip preserves zero and renders null as Not published", () => {
   const html = C.judgeStrip([{ value: 0, label: "zero" }, { value: null, label: "unknown" }]);
   assert.match(html, /<b>0<\/b>/);
   assert.match(html, /<b>Not published<\/b>/);
+  assert.match(C.examRow({ slug: "e", name: "Exam", bodies: 0 }), /Verified conducting bodies: 0/);
+  assert.match(C.examRow({ slug: "e", name: "Exam", bodies: null }), /Verified conducting bodies: Not published/);
 });
 
 test("shelf cards escape attributes and text; null count stays explicit", () => {
