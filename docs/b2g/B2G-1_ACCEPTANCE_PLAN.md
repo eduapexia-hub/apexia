@@ -1,3 +1,9 @@
+## Session 196 — bounded six PSC exam disposition reconciled
+
+The finite Session 136 review pass for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, and `forest-service` has been re-read and reconciled against its source-specific Session 93–147 artifacts. **The bounded six-record triage/research subtask is COMPLETE**: supported identity/cycle/stage facts and explicit null-preserving unknowns are documented. This does not mean the six canonical family rows are corrected. MVI Technical 18/2024 scheme/result remains unknown; ICDS detailed syllabus remains unverified; Forest Service subject/post labels remain partially unsupported; cycle-aware family representation, exam source_url scope, F07 authority roles, canonical diffs and consumer migration remain open/unapproved. Do not reopen broad research absent new first-party evidence or a concrete contradiction. See `docs/project-control/session-reports/SESSION-2026-12-02-196-senior-F03-six-PSC-record-bounded-disposition-reconciliation.md`.
+
+---
+
 ## Session 147 — F03 exam source_url consumer audit (2026-12-01)
 
 All 35 exam source_url values remain null. The static CSV projection includes the field, but the Jobs HTML renderer does not read it and hardcodes the “no official examination link” statement. Authority-homepage candidates are not exam evidence. Composite/multi-cycle families require a family-scope-only scalar URL policy and cycle-scoped evidence for individual notices/schemes. Conditional HTML link rendering and field semantics are proposed but not implemented; owner approval required. See `docs/b2g/B2G-1_F03_EXAM_SOURCE_URL_CONSUMER_COMPATIBILITY_SESSION147_2026-12-01.md`. No canonical/code changes.
