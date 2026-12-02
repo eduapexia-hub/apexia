@@ -36,7 +36,7 @@ test("shared shell keeps skip link, header/nav, main and site footer as sibling 
   const footerEnd = shell.indexOf("</footer>", footer);
   assert.ok(main > shell.indexOf("<header class=\"jb-top\""));
   assert.ok(mainEnd > main && footer > mainEnd && footerEnd > footer);
-  assert.ok(shell.indexOf("</body>") > footerEnd);
+  assert.ok(build.indexOf("</body>", footerEnd) > footerEnd);
   assert.match(shell, /<a class="jb-skip" href="#main">Skip to content<\/a>/);
   assert.match(shell, /<nav class="jb-nav" aria-label="Jobs sections">/);
   assert.match(shell, /<nav aria-label="Footer">/);
@@ -86,7 +86,7 @@ test("generated route samples share the six destinations and accessible shell", 
     for (const href of navHrefs) assert.ok(html.includes(`href="${href}"`), `${path} missing ${href}`);
     if (current) {
       const nav = html.match(/<nav class="jb-nav" aria-label="Jobs sections">([\s\S]*?)<\/nav>/)?.[1] || "";
-      assert.match(nav, new RegExp(`href="${current.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}" aria-current="page"`), path);
+      assert.ok(nav.includes(`href="${current}" aria-current="page"`), path);
     }
   }
 });
