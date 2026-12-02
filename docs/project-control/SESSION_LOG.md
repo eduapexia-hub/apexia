@@ -1,3 +1,7 @@
+## Senior Session 183 — NUMBERS minimum source projection hardening (2026-12-02)
+
+Reviewed all 90 DB-labelled NUMBERS inventory entries (89 SQL statements reference 14 Jobs tables; one is a literal constant). Added `NUMBERS_REQUIRED_COLUMNS` to the fixture validator, enforced required fields per table, expanded synthetic fixture rows, and added a self-consistent missing-field adversarial regression plus allow-list parity assertion. Added `docs/b2g/B2G-1_NUMBERS_MINIMUM_SOURCE_PROJECTION_2026-12-02.md` and Session 183 report; source snapshot proposal updated. Runtime validation PENDING; expected suite 29 tests. No DB/SQL/credentials/production data/Cloudflare/Actions/deployment/billing action. Capture proposal remains NOT OWNER-APPROVED / NOT EXECUTABLE. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
 ## Senior Session 182 — canonical schema fingerprint runtime validation (2026-12-02)
 
 Owner supplied complete Termux output at exact HEAD `e266b68c9154192012b815f9637a7c15dd5f5bba`: branch fast-forwarded from d7b74b12; four Node syntax checks PASS; `npm run test:b2g1-source-bundle` **28/28 PASS**; final worktree clean and tracking origin. This validates synthetic local fixture mechanics and the pinned 14-table descriptor only. PR #15 rechecked OPEN / DRAFT / UNMERGED at the same head. Session 182 report created and indexed; control docs updated. No DB/SQL/credentials/production data/Cloudflare/Actions/deployment/billing/merge/PR-close action. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
