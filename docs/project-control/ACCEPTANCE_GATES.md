@@ -1,3 +1,7 @@
+## Session 183 — NUMBERS source projection gate (runtime pending)
+
+**IMPLEMENTED / RUNTIME PENDING:** static mapping of all 90 DB-labelled NUMBERS inventory entries to minimum source fields; validator enforces required columns and tests a self-consistent omission. This closes no live data or capture gate until owner-run exact-head syntax and full regression validation pass. The projection is only a metric-recomputation floor, not complete relations/public-artifact generation coverage. Live schema, actual capture/transaction proof, authenticity, source completeness, deterministic generation, atomicity, rollback/recovery and owner approval remain OPEN. See Session 183 report and projection matrix.
+
 ## Session 182 — fixture-only schema fingerprint runtime gate
 
 **PASS / CLOSED for the fixture-only validator mechanics.** Owner-run exact-head Termux evidence at `e266b68c9154192012b815f9637a7c15dd5f5bba`: four Node syntax checks and 28/28 source-bundle synthetic tests PASS; clean worktree. The canonical descriptor independently pins the 14 NUMBERS source tables' column definitions and PKs against the pinned schema-only migration. **Not closed:** live database schema comparison, full database object conformance, capture authenticity, actual read-only/repeatable-read transaction proof, source completeness, reproducibility, atomicity, rollback/restore, independent review or overall B2G-1 acceptance. Descriptor exclusions are recorded in Session 181/182 reports. No DB capture is approved. B2G-1 remains NOT ACCEPTED / NOT SEALED.
