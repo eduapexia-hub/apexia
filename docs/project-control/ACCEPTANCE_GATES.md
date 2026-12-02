@@ -1,5 +1,9 @@
 
 
+## Senior Session 214 — B2G-3.2 status (2026-12-03)
+
+**Contract definition COMPLETE; B2G-3.2 NOT SEALED.** Contract: `docs/b2g/B2G-3.2_SHELF_DATA_CONTRACTS_AND_VIEW_MODEL_BOUNDARY.md`. Fixture/adapter implementation and test execution remain open exit criteria. No app/canonical/generated files changed. Do not start B2G-3.3 until exact-candidate fixtures pass and owner accepts the qualified seal.
+
 ## Senior Session 213 — B2G-3.1 disposition (2026-12-03)
 
 **B2G-3.1: COMPLETE WITH QUALIFICATIONS — source audit only.** Evidence: `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. Architecture, routes, data/search contracts, no-JS behavior, reuse map and acceptance matrix documented. Runtime/build/browser/device checks NOT RUN. Critical generated-output mismatch: current source computes zero verified cycle-specific conducting bodies; committed HTML still shows 28. B2G-3.2 is next; 3.3 implementation is gated on 3.2.
