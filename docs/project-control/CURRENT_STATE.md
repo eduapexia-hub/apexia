@@ -1068,3 +1068,11 @@ Qualifications remain: independent review waived; six Session 195 warnings discl
 **Current next step:** B2G-2.1 only — inspect existing Jobs UI/routes/components/styles/dependencies/tests and record a reuse-first inventory/gap map. No broad implementation before the audit. Owner approval is for the plan and B2G-2 scope; it is not blanket approval for paid resources, production/database writes, canonical data changes, secrets, migrations, deployments, Actions or PR merge.
 
 **State preserved:** B2G-1 SEALED WITH QUALIFICATIONS; B2G-2 UNBLOCKED / READY; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; PR #15 OPEN / DRAFT / UNMERGED. Frozen B2G-1 public artifact bytes/schema/paths remain unchanged. The four future-refresh prerequisites remain hard gates before any snapshot refresh/replacement. B2G-3–B2G-9 remain separate future workstreams.
+
+## Senior Session 203 — B2G-2.1 audit complete (2026-12-02)
+
+B2G-2.1 source/repository audit is COMPLETE. Starting HEAD `1627a30a94e3e5072d78b35653ba086cfb28fa2d`; PR #15 OPEN / DRAFT / UNMERGED. Canonical Jobs is generated static HTML under `public/jobs/**`, produced by `app/jobs/_gen/build.mjs`; no Next App Router `app/jobs/page.tsx` exists. Inventory: 268 authority, 35 exam, 348 post and 7 vacancy detail routes; 688 generated pages in the committed build report; 661-page historical no-JS baseline.
+
+A mature reuse-first foundation exists: `app/jobs/_shared/tokens.css`, `primitives.css`, `app/jobs/pages/jobs.css`, generator composites and vanilla progressive enhancement. Root `app/globals.css` is a separate Tailwind theme; `public/jobs-skeleton.html` is a separate legacy artifact. The standard `npm run build` does not explicitly invoke the Jobs generator. Full audit and gap map: `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md`.
+
+No application/data changes or tests/builds were run. Local worktree status unavailable. Next: B2G-2.2 token contract using existing Jobs tokens. B2G-1 remains SEALED WITH QUALIFICATIONS; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
