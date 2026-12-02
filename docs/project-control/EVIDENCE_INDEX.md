@@ -1170,3 +1170,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `app/jobs/pages/jobs.css` — full-width mobile wrapping nav below 560px, active home/footer styles.
 - `app/jobs/_tests/b2g2/shared-layout.test.mjs` — six Node tests; `npm run test:b2g2-layout`.
 - Source/sample validation at candidate SHA `ae171d7c3bfb4d10648f50d662ea5dbc78fd7552`: footer sibling order, six nav destinations, active routes, sample generated pages, 44px targets and no-sticky rules pass. Node/browser tests not run; public output intentionally unchanged until 2.7.
+
+## Session 207 — B2G-2.5 Jobs-domain component evidence
+
+- `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md` — authority/exam/post/notice/contact/search/filter/count/load-more contracts and stale-output reconciliation.
+- `app/jobs/_gen/composites.mjs` — exam row now labels its count “Verified conducting bodies: N”; no legacy exam associations are counted as verified.
+- `app/jobs/_tests/b2g2/domain-components.test.mjs` — eight fixture-based Node tests; `npm run test:b2g2-domain`.
+- Frozen fixture checks: 268 authorities (226 with source URL, 42 without); 35 exams (0 exam-level source URLs; 0 verified cycle edges; 59 legacy edges); 348 posts; 7/7 notice/vacancy joins unique with source URL equality; all four X7 contact states; fixed-clock status counts 2 panel / 2 closing soon / 1 cancellation / 2 closed.
+- **2.7 drift evidence:** current generated sites output says 28 conduct examinations/240 publish jobs vs 0 verified cycle edges in current relations; notices output built 2026-11-23 still shows 2026-11-26 as Closing soon, although 2026-12-02 build clock derives Closed. Generated output remains unchanged and stale pending 2.7.
