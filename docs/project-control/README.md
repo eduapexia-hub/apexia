@@ -242,3 +242,7 @@ B2G-2.2 design-token foundation is complete with a validation qualification. Rea
 ## Relay update — Senior Session 205 (2026-12-02)
 
 B2G-2.3 core component contract is complete with a runtime-test qualification. Read `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md` and Session 205 report before B2G-2.4. Existing Jobs primitives and pure HTML factories are reused; no framework/dependency added. Unknown/not-published status is neutral, not Closed. Run `npm run test:b2g2-components` in the next available local checkout. Public generated CSS remains unchanged until 2.7. Preserve static routes, frozen B2G-1 data and all safety boundaries.
+
+## Relay update — Senior Session 206 (2026-12-02)
+
+B2G-2.4 shared layout/navigation is complete with a runtime/device qualification. Read `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md` and Session 206 report before B2G-2.5. The static Jobs footer now sits outside main; home/footer current states and mobile wrapping navigation are defined. Run `npm run test:b2g2-layout` in a local checkout and verify no overflow on real Android widths during 2.6/2.8. Generated output remains unchanged until 2.7. Preserve no-JS, route and B2G-1 data contracts.
