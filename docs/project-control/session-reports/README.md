@@ -480,3 +480,10 @@
 ## Session 184
 
 - [SESSION-2026-12-02-184-senior-B2G-1-session183-runtime-validation.md](SESSION-2026-12-02-184-senior-B2G-1-session183-runtime-validation.md) — owner-supplied exact-head Termux validation: four Node syntax checks and 29/29 source-bundle fixture tests PASS; clean worktree. Synthetic mechanics only; next step is offline full generation projection mapping.
+
+## New report — 2026-12-02 (Session 185)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-185-senior-B2G-1-full-generation-projection-contract.md](SESSION-2026-12-02-185-senior-B2G-1-full-generation-projection-contract.md) | Sole Senior — full Jobs generation projection investigation | Maps all 19 Jobs tables, six public JSON artifacts, 14 relation arrays and downstream consumers. Flags inferred DB lineage, missing exam-cycle source tables, 215 populated post.department_slug references under the withheld-department ruling, notice-key lookup ambiguity and vacancy_post dependency. Documentation-only; no generator or capture. |
+

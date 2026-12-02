@@ -1,3 +1,14 @@
+## Session 185 — full generation projection blockers (2026-12-02)
+
+- **HIGH / OPEN — source lineage not fully verifiable:** the historic relation exporter/query helper is absent from tracked source and the NUMBERS generator is absent. The new field map is a source-reviewed candidate matrix; most DB-column-to-public-field transformations remain inferred. Do not implement a captured-data generator or claim verified lineage until exact SQL or equivalent independently reviewed derivations are recovered.
+- **HIGH / OPEN — withheld department reference exposure:** 215/348 public post records contain non-null `department_slug` while `departments` and `post_department` arrays remain withheld. No canonical change made. Resolve explicitly before regeneration/publication.
+- **HIGH / OPEN — exam-cycle source contract:** pinned 19-table schema has no cycle or cycle-authority tables, while renderer consumes both arrays. Empty arrays do not prove source completeness. Require separately versioned evidence-backed supplemental source or explicit no-population disposition.
+- **MEDIUM / OPEN — notice edge identity:** `notice_vacancy` table has `notice_slug` / `vacancy_slug`; public relation also carries `notice_key`. Define unique lookup and fail closed on slug collision.
+- **MEDIUM / OPEN — projection transforms:** contact_source path, exam JSONB-to-text conversion, authority role/authority_slugs array serialization, notice kind vs kind_family, register ordinal tie handling and relation sort/deduplication are not proven against the missing exporter.
+- **Scope note:** the 14-table NUMBERS descriptor and required-column validator remain unchanged. No mechanical expansion to 19 tables. `watch_config` is a separate NUMBERS dependency; `vacancy_post` is required for the public relation even when empty.
+
+No database/capture approval is implied. Existing B2G-1 data/provenance, F03/F07, atomicity, reproducibility, rollback/recovery, live schema, external consumer and acceptance blockers remain open.
+
 ## Session 183 — minimum NUMBERS projection added; runtime pending (2026-12-02)
 
 The source-bundle validator now requires the minimum additional columns referenced by the 90-entry DB-labelled NUMBERS SQL inventory (89 table-query statements plus one literal constant). The map is `NUMBERS_REQUIRED_COLUMNS`; a self-consistent omission test removes `jobs.authority.confidence` and recomputes dependent hashes/snapshot ID. Static query-to-column mapping and its limitations are documented in `docs/b2g/B2G-1_NUMBERS_MINIMUM_SOURCE_PROJECTION_2026-12-02.md`. **Runtime validation PENDING** at the Session 183 implementation checkpoint. This is only a minimum NUMBERS metric projection, not the full relations/public artifact source projection. Do not claim capture readiness or run DB access. Existing live schema, source completeness, transaction, authenticity, reproducibility, atomicity and owner-approved capture blockers remain OPEN.

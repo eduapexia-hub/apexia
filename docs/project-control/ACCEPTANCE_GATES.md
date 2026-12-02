@@ -1,3 +1,9 @@
+## Session 185 — full generation projection design gate (2026-12-02)
+
+**PARTIAL / OPEN — design inventory created, not accepted.** The new contract maps six public JSON artifacts, 14 relation arrays and all 19 Jobs tables, and records downstream consumers and withheld fields. Source artifact shapes and consumer references are verified. Most DB source lineage remains inferred because the historical exporter query is absent. The contract must not be treated as complete source provenance or capture readiness.
+
+Required before generator implementation: recover/prove source SQL; resolve the 215 populated posts.department_slug values against the department withholding ruling; define an evidence-backed supplemental source for cycle arrays; resolve notice_key mapping; specify deterministic sorting/deduplication/null rules; independent review. No database capture is approved. See Session 185 report and projection contract.
+
 ## Session 183 — NUMBERS source projection gate (runtime pending)
 
 **IMPLEMENTED / RUNTIME PENDING:** static mapping of all 90 DB-labelled NUMBERS inventory entries to minimum source fields; validator enforces required columns and tests a self-consistent omission. This closes no live data or capture gate until owner-run exact-head syntax and full regression validation pass. The projection is only a metric-recomputation floor, not complete relations/public-artifact generation coverage. Live schema, actual capture/transaction proof, authenticity, source completeness, deterministic generation, atomicity, rollback/recovery and owner approval remain OPEN. See Session 183 report and projection matrix.

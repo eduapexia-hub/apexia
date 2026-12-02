@@ -1,3 +1,11 @@
+## Session 185 — full generation projection investigation (2026-12-02)
+
+Added `docs/b2g/B2G-1_FULL_GENERATION_PROJECTION_CONTRACT_SESSION185_2026-12-02.md`. Read-only review mapped the six checked-in public Jobs JSON inputs, all 14 relation arrays, tracked consumers and all 19 Jobs tables in the pinned schema-only migration. The 14-table NUMBERS scope remains distinct and unchanged. Artifact shapes and consumer use are verified; most DB-to-output mappings remain inferred because the historic relation exporter/query helper is absent from tracked source. No generator or canonical data change was made.
+
+New material gaps: no source tables for `exam_cycles` / `exam_cycle_authority`; 215/348 `posts.json` rows have non-null `department_slug` despite the withheld departments/post_department ruling; `notice_vacancy` public `notice_key` requires a unique deterministic lookup; `vacancy_post` remains a required relation source despite zero current rows. See Session 185 report.
+
+Next: recover/prove source query lineage, resolve department_slug and cycle supplemental-source policy, complete notice-key and ordering semantics, then independent contract review. Fixture-only generator work must wait until the source contract is sufficiently evidenced. No DB/SQL/capture, canonical mutation, Cloudflare, CI/Actions, deployment, billing, merge or PR-close action. B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
 ## Session 184 — Session 183 runtime validation PASS; next projection-design step (2026-12-02)
 
 Owner supplied exact-head Termux evidence for `93c76136fe04c1dd52b6bd22f24baa11fc612d45`: four Node syntax checks completed without errors; `npm run test:b2g1-source-bundle` **29/29 PASS**; final worktree clean and aligned with origin. This closes Session 183's minimum NUMBERS source-projection validator runtime gap for synthetic local fixtures only. The Session 183 report's earlier pending status is superseded by the Session 184 validation addendum/report. No live database, schema, capture, transaction, authenticity, full artifact generation, atomicity or B2G-1 acceptance is proven.
