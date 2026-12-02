@@ -372,3 +372,7 @@ B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllab
 ## Senior Session 205 — B2G-2.3 exit (2026-12-02)
 
 **B2G-2.3 COMPLETE WITH VALIDATION QUALIFICATION.** Component contract: `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md`; report: Session 205. Reused the existing 29-export HTML factory and CSS primitive layer; added neutral unknown/not-published status rendering, corrected stale component/test contracts, and added 12 focused Node tests plus the 33-case break-it suite command. Source-level alignment checks pass; Node tests not run locally. Next: B2G-2.4 shared layout/navigation.
+
+## Senior Session 206 — B2G-2.4 exit (2026-12-02)
+
+**B2G-2.4 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md`; report: Session 206. Shared static shell now has sibling main/footer landmarks, active home/footer states and a full-width wrapping mobile nav row below 560px. Existing six nav destinations and URLs preserved. Six Node tests and opt-in command added; source/sample-route checks pass. Node/browser checks remain unrun; generated output integration is 2.7. Next: B2G-2.5 Jobs-domain components.
