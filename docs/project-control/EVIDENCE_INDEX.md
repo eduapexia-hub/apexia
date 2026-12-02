@@ -1146,3 +1146,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Source anchors at `1627a30a94e3e5072d78b35653ba086cfb28fa2d`: `app/jobs/_gen/build.mjs` 9a3754c; `app/jobs/_shared/tokens.css` 191e03d; `primitives.css` df9581e; `app/jobs/pages/jobs.css` bcd539a; `jobs.js` b6c891d; `search.js` 28e6b6a; `package.json` c0c2ebe; `public/jobs/build-report.json` 4a4c9bc.
 - Historical M4 evidence: `NOJS_AUDIT.json` (661 pages / 0 failures), `AXE_JOBS.json` (22 route/viewport checks / 0 recorded violations), `M4_EXIT_REPORT.md` (13,111 internal links / 0 broken / 0 missing fragments in earlier run).
 - Evidence class: source inspection and historical reports only; no Session 203 runtime validation.
+
+## Session 204 — B2G-2.2 design token foundation
+
+- `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md` — semantic Jobs token roles, typography/weights, spacing, radii, borders, elevation, motion, focus, layout and breakpoint usage.
+- `scripts/assert-b2g2-design-tokens.mjs` and `npm run check:b2g2-tokens` — dependency-free focused source validator (committed; not executed via Node in local checkout).
+- Source validation at candidate SHA `ad06935e98f6f7e13815924a5da1db75d28b9448`: 65 required tokens, 10 status pairs, minimum contrast 8.45:1, ink/cream 14.71:1, ink/gold 9.38:1, no raw colour literals/numeric font weights in component CSS; motion/print/focus/breakpoints present.
+- Updated `docs/COLOUR_PROVENANCE.md`; normalized `tokens.css`, `primitives.css`, `jobs.css`; package check added without changing the main build command.
+- Generated `public/jobs/assets/jobs.css` unchanged by design; integration is B2G-2.7. No frozen data/public artifact mutation.
