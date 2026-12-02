@@ -1,3 +1,25 @@
+## Session 200 — owner-approved frozen-snapshot acceptance gates (2026-12-02)
+
+D-B2G-005 is OWNER-APPROVED. This supersedes Session 199's pending scope decision. B2G-1 acceptance is the frozen, integrity-pinned static snapshot and its validated consumers; no live refresh/regeneration or canonical mutation is part of this milestone.
+
+| Gate | Frozen B2G-1 disposition |
+|---|---|
+| Ten public artifact identities / byte integrity | PASS — 10/10 current Git blob SHAs match manifest |
+| Data structure, IDs, endpoints, declared relations and schema validator | PASS — Session 195: 22 PASS / 6 WARN / 0 FAIL |
+| Five static CSV projections and vacancy projection | PASS — exact parity in Session 195 |
+| Freshness semantics | PASS — Session 195 |
+| F03 family-source semantics and HTML consumer | CLOSED |
+| F07 cycle-role contract, validation and consumers | CLOSED |
+| Static build / exact preview | PASS — Session 169 and exact 2accc2c preview; current HEAD differs only by docs |
+| File-integrity corruption detection and restoration | PASS — Session 170 |
+| Restricted live source capture/access, row parity and cleanup | PASS — Session 197, bounded one-time subgate |
+| Residual evidence / nulls / withholding policy | PASS WITH QUALIFICATIONS — explicitly preserved; no false promotion |
+| External consumer inventory | DISPOSITIONED WITH QUALIFICATION — external direct consumers unknown; public artifacts unchanged byte-for-byte and no API shape change |
+| Full clean-checkout generator, shared-transaction capture, atomic publication/rollback, database restore | TRANSFERRED TO B2G-2 — hard prerequisites before any future refresh/replacement |
+| Independent review | OPEN — one independent reviewer approval/findings disposition required |
+
+**B2G-1 is NOT SEALED until the independent review gate is satisfied.** The senior cannot count their own review as independent. PR #15 remains OPEN / DRAFT / UNMERGED. No production deployment, PR merge, database write, paid resource or canonical refresh is authorized.
+
 ## Session 199 — F03/F07 closed; stale gate wording corrected (2026-12-02)
 
 **F03 CLOSED — implementation, consumer and validation gate. F07 CLOSED — additive cycle-role model, role-aware consumers and validation gate.** Session 150's owner-approved family-vs-cycle and cycle-authority contract was implemented; Session 151 exact-candidate owner validation passed focused contract tests, five static CSV projections, freshness, the full data validator and generated HTML assertions. Session 169's Cloudflare-tested application tree contains the same `build.mjs` and `exam-contract.mjs` implementation; Session 195 exact-head validator passed 22 checks / 6 warnings / 0 failures. Compare 8b086f6 to current 2accc2c shows documentation-only changes. Current PR Cloudflare bot reports **Deploy successful** for exact head `2accc2c`.
