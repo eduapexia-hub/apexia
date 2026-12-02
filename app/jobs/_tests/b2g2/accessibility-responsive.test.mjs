@@ -21,6 +21,7 @@ function rule(source, selector) {
 }
 
 test("standalone interactive Jobs controls meet the shared 44px target", () => {
+  assert.match(tokensCss, /--tap:\\s*44px/);
   const selectors = [
     [jobsCss, ".jb-brand"],
     [jobsCss, ".jb-nav a"],
@@ -93,4 +94,9 @@ test("search has an accessible name, live status, busy/error/offline states and 
   assert.match(searchHtml, /role="alert"/);
   assert.match(searchHtml, /role="status"/);
   assert.match(searchHtml, /<noscript>[\s\S]*?You can still browse/);
+});
+
+test("viewport configuration permits user zoom and responsive reflow", () => {
+  assert.match(build, /<meta name="viewport" content="width=device-width, initial-scale=1">/);
+  assert.doesNotMatch(build, /maximum-scale\s*=\s*1|user-scalable\s*=\s*no/i);
 });
