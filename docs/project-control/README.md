@@ -215,3 +215,18 @@ Session 34 supersedes Session 33's initial broad-revocation recommendation. The 
 ## B2F continuity update — 2026-11-29
 
 The owner-directed B2F security/runtime/persistence track is active on the stacked draft PR #12. Its latest verified session-33 head is `fabbc50d32071003bdd7a1a1e6ce42c9229b1d24`; it is not yet integrated into the canonical development branch. Validation persistence is implemented and partially tested; production security, real JWT/REST integration, backup/restore and final-SHA regression remain open. Canonical B2 identity reconciliation remains a separate open work package; B3 is not started.
+
+
+
+## Mandatory agent bootstrap — read before any work
+
+For every senior-agent/session takeover, read these in order before making changes:
+1. Repository copy of `ApexjobmasterGPT.md` (the user's governing operating manual; locate its current tracked path if not at repository root).
+2. `docs/project-control/CURRENT_STATE.md`.
+3. `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` whenever B2G-2 is active.
+4. `docs/project-control/MASTER_ROADMAP.md`.
+5. `docs/project-control/ACCEPTANCE_GATES.md` and `docs/project-control/BLOCKERS.md`.
+6. Latest session report in `docs/project-control/session-reports/README.md` and its linked report.
+7. `docs/project-control/EVIDENCE_INDEX.md`, then relevant source/evidence artifacts.
+
+Before action, verify actual branch, HEAD, PR state, worktree and current control-file contents. Treat the newest explicit owner decision as authoritative. Do not rely on chat summaries or stale status statements where repository evidence can be checked. Do not begin B2G-2 implementation before completing B2G-2.1's audit/reuse map. One senior owns all work; no junior delegation. Zero-cost and all existing approval gates remain binding.
