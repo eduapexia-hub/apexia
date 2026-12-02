@@ -302,3 +302,20 @@ Updated lineage status:
 The Session 187 owner ruling and Session 188 regression implementation remain unchanged: preserve nullable `posts.department_slug` as direct post metadata; keep `departments` and `post_department` public collections empty. Session 188 exact-head runtime remains pending.
 
 **Session 189 disposition:** full generation contract remains PARTIALLY MAPPED / NOT IMPLEMENTED / NOT CAPTURE-AUTHORISED. No generator, test, database, SQL, credential, canonical-data, deployment, Actions, billing, merge or PR-close action occurred. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 190 addendum — current snapshot cross-check and historical exporter search (2026-12-02)
+
+### History search result
+
+Recursive tracked trees at M1b initial data commit `dab028c1a04bbfcf51ca3ceec5be45cc7654ebaa`, M1 refresh `58b86a08e1336d82459f6042c228810762dbb987`, and later authority/register snapshot `85e2a7ec6d81576126cbf5ec7519b3ec4a90a2d0` contain the public JSON/CSV files but no tracked primary JSON exporter or original `m1c_exports.py`. Current path history likewise shows no exporter for exams.json, authorities.json or registers.json. The tracked `app/jobs/_gen/build.mjs` consumes JSON as page-generation input; it is not a DB exporter. This is a bounded tracked-repository finding, not proof no copy exists outside Git.
+
+### Snapshot cross-checks (not source lineage)
+
+- **Registers:** all four public register member arrays (WB-DA 21, WB-MUN 7, WB-REC 11, WB-UNI 31) exactly equal their `relations.register_member` groups ordered by `ordinal ASC, authority_slug ASC` (70/70 edges). Candidate transform: group by `register_key`, select `authority_slug`, order by ordinal then authority slug. The original register exporter is absent; this remains SNAPSHOT-CONSISTENT, not VERIFIED. Future contract must add authority_slug tie-breaker; historical relation SQL only ordered by register_key and ordinal.
+- **Exams:** all 35 public `authority_slugs` string values, parsed by comma and trimmed, match the authority-slug sets in 59 `exam_authority` relation rows grouped by exam. SNAPSHOT-CONSISTENT only; exact string serializer, role semantics and source order remain unknown. Pinned schema stores `authority_slugs text[]` and `stages/subjects/posts_covered jsonb`, while public output stores those four fields as strings; JSONB formatting and null/empty behavior remain UNKNOWN.
+- **Authorities:** 268 public rows; 268 `authority_contact` relation entries with contact_state counts NOT-YET-READ 121, PUBLISHED 72, PAGE-READ-NONE-FOUND 25, NAMED-NO-URL 50. Public `phone/email/address/contact_source` are strings; `name_bn` is null throughout; host/source_url nullable. Pinned schema has `contact jsonb`, `roles text[]`, `contact_state text`, but no `contact_source` column. Exact JSONB extraction, contact_source derivation, role delimiter and null normalization remain UNKNOWN.
+
+CSV is a narrower public download projection; it is not the structured JSON source. Do not infer the JSON transformation from CSV parity.
+
+**Disposition:** register and exam cross-representation checks are snapshot-consistent only; authority contact and all primary JSON serialization remain partly/fully unknown. No inferred mapping promoted to VERIFIED. No generator or capture authorized. See Session 190 report.
