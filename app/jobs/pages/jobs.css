@@ -135,6 +135,12 @@ dl.jb-facts dd a { display: inline-flex; align-items: center; min-height: 24px; 
 /* the 10 status pills come from primitives.css; this only spaces them */
 .jb-pills { display: inline-flex; flex-wrap: wrap; gap: var(--s-1); }
 
+@media (max-width: 559px) {
+  .jb-top .jb-wrap { align-items: flex-start; }
+  .jb-nav { flex: 1 1 100%; margin-left: 0; }
+  .jb-nav a { flex: 1 1 auto; justify-content: center; padding-inline: var(--s-1); }
+}
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 @media print {
   .jb-top, .jb-foot, .jb-crumbs, .jb-search, .jb-links { display: none !important; }
