@@ -1,3 +1,9 @@
+## Session 196 — F03 bounded six-record review disposition (2026-12-02)
+
+**Subtask COMPLETE — bounded semantic triage for six PSC-linked records.** Existing first-party/corroborating source artifacts and prior session reviews were reconciled for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, and `forest-service`. Supported cycle/identity/stage facts are recorded; unsupported fields remain null/unverified. This closes only the bounded research/disposition pass. It does not close F03 overall, update canonical rows, populate family-level source_url, approve cycle IDs, or close F07 role/consumer work. MVI Technical scheme/result, ICDS syllabus, Forest Service subjects/post labels, and cycle-aware representation remain open. See Session 196 report.
+
+---
+
 ## Session 195 — owner-run exact-head offline validation (2026-12-02)
 
 **PASS — exact-head offline runtime evidence only.** Owner supplied Termux output at `8b086f63574873249a3ed8b23dfd503e7dc371ee`; three Node syntax checks passed, five static CSV projections were byte-identical, freshness semantics passed, and the data-foundation validator reported 22 checks PASS / 6 warnings / 0 failures. Final worktree clean. This closes the owner-run exact-head offline validation gate for this candidate. It does **not** close overall B2G-1 acceptance. Six warnings remain open and unwaived (register denominator/currentness; six PSC exam semantic reviews; 59 legacy authority edges without cycle-scoped role proof; 35/35 exams without first-party source_url; 336/348 posts without public first-party source_url; vacancy_post zero-row snapshot). Live capture security, source lineage, reproducible full generation, snapshot consistency, atomic publish, rollback/restore, external consumers, independent review and Cloudflare build proof remain separate acceptance gates. B2G-1 NOT ACCEPTED / NOT SEALED. See Session 195 report.
