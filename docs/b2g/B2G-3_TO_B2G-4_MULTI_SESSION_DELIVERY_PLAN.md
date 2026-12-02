@@ -70,6 +70,8 @@ Exit gate:
 ### B2G-3.2 — Shelf data contracts and view-model boundary
 **Goal:** define deterministic, presentation-safe inputs for the three shelves and search.
 
+**Session 214 status:** Contract specification COMPLETE; B2G-3.2 NOT SEALED. See `docs/b2g/B2G-3.2_SHELF_DATA_CONTRACTS_AND_VIEW_MODEL_BOUNDARY.md` and `docs/project-control/session-reports/SESSION-2026-12-03-214-senior-B2G3-2-shelf-data-contracts.md`. Fixture/adapter implementation and execution remain required before exit.
+
 Scope:
 - Reuse existing JSON readers and schemas; create only the minimum view-model/adapter needed.
 - Define stable IDs, canonical hrefs, source/provenance display, explicit unknown/null states, sort order and grouping.
