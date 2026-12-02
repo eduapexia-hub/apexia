@@ -1,3 +1,15 @@
+## Current project checkpoint — Senior Session 208 (2026-12-02)
+
+- **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; no independent GitHub review is claimed; waiver limited to B2G-1.
+- **B2G-2:** IN PROGRESS. 2.1 complete; 2.2–2.6 complete with validation qualifications. Next: B2G-2.7 controlled Jobs output integration.
+- **B2G-2.5:** eight fixture-based domain tests committed; two-pass source/data checks 17 PASS / 0 FAIL; Node runtime pending 2.8.
+- **B2G-2.6:** fixed category-chip target from 36px to 44px; nine accessibility/responsive tests; two-pass source checks 10 PASS / 0 FAIL. Browser/Android/screen-reader/zoom execution pending 2.8.
+- **B2G-2.7:** generated public HTML/CSS is stale. Generator deletes/recreates `public/jobs`; run only in a clean/disposable checkout and verify frozen data byte identity. Never hand-edit generated output.
+- **Continuity:** latest report `docs/project-control/session-reports/SESSION-2026-12-02-208-senior-B2G2-6-accessibility-responsive-hardening.md`.
+- **Preserved boundaries:** PR #15 OPEN / DRAFT / UNMERGED; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; zero paid resources and no production writes.
+
+---
+
 ## Current project checkpoint — Senior Session 207 (2026-12-02)
 
 - **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201. Independent-review waiver is B2G-1-only; no independent GitHub review is claimed.
