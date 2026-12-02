@@ -551,3 +551,15 @@ B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies 
 **Decision:** For ordinary application-window notices, `public_state` is the state as of `relations.meta.exported_on`, not a live state. Generated UI status remains separately derived from build/view date. Explicit terminal classifications remain preserved; distinct later notices do not extend earlier notices without primary evidence.  
 **Applied:** Memo CMOH/Samiti/990 `closing-soon → closed` in internal relations and matching public notice projection; regenerated notices.csv. Dates and separate Memo 1039 / Memo 3158 records unchanged. Five static CSV projection parity checks passed. Approval applies to this field semantic and exact patch only, not blanket approval of the full proposed data contract or remaining B2G-1 changes.  
 **Evidence:** `docs/b2g/B2G-1_F16_PURULIA_PUBLIC_STATE_CORRECTION_SESSION98_2026-12-01.md`.
+
+
+
+## D-B2G-013 — Owner-approved B2G-2 design-system plan and execution governance (2026-12-02)
+
+- **Authority:** Explicit owner approval in ChatGPT on 2026-12-02 of the complete B2G-2 decomposition, nine sub-milestones, cross-cutting rules/policies and subsequent B2G sequence.
+- **Decision:** Adopt `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` as the canonical, owner-approved B2G-2 acceptance plan. B2G-2 comprises 2.1 existing UI/repository audit; 2.2 design tokens/foundations; 2.3 core reusable components; 2.4 shared layout/navigation; 2.5 Jobs-domain components; 2.6 accessibility/responsive hardening; 2.7 integration; 2.8 exact-SHA final validation and bounded correction; 2.9 documentation and owner acceptance.
+- **Governance:** Zero-cost only; preserve production and frozen B2G-1 artifacts; no canonical data/schema/secret/deployment/merge changes without separate explicit approval; no junior delegation; evidence-backed claims; mobile-first/minimal owner intervention; reuse-first; bounded review policy (one substantive review plus one focused correction/recheck by default; reopen only for specified material triggers).
+- **Scope:** B2G-2 is the design-system foundation. B2G-3 through B2G-9 remain separate workstreams. The four clean-checkout generator / same-transaction capture / atomic staging-publication-rollback / database-restore requirements remain mandatory before any future frozen snapshot refresh/replacement; they are not blanket authorization to perform such work.
+- **Overall exit:** B2G track completion does not alone close B2. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; overall B2 and M5 require consolidated gate reconciliation and explicit owner acceptance.
+- **Initial next action:** B2G-2.1 audit only; no implementation before inventory/reuse plan is recorded.
+- **Plan approval is not blanket approval** for future production, database, security-sensitive, paid, infrastructure or deployment actions.
