@@ -1,3 +1,9 @@
+## Session 195 — exact-head validation; six warnings retained (2026-12-02)
+
+Owner-run exact-head validation at `8b086f63574873249a3ed8b23dfd503e7dc371ee` passed 22 checks with 6 warnings and 0 failures; all five static CSV projections were byte-identical, freshness semantics passed, and the final worktree was clean. This closes only the offline exact-head validation task. The following six substantive warnings remain OPEN and unwaived: (1) UDMA register evidence proves identity/listing only, not denominator/currentness; (2) six PSC-linked exam semantic reviews remain; (3) 59 legacy exam_authority edges remain compatibility-only with no exact cycle-scoped role evidence; (4) 35/35 exams lack first-party source_url; (5) 336/348 posts lack public first-party source_url, with 8 review, 1 candidate-only and 6/27 internally untraced without external source records; (6) vacancy_post has zero edges in the checked snapshot, not proof of live/current absence. Other source-capture security, lineage, reproducibility, atomicity/rollback, consumer, independent-review and Cloudflare acceptance gates remain separate and open unless independently evidenced closed. No warning or gate is waived. See Session 195 report.
+
+---
+
 ## Session 185 follow-up — historical exporter recovered (2026-12-02)
 
 A recursive search of the tracked Git tree located `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py` (blob SHA-1 `40bdb46b93f9c536c012fc140768993ff9d66ed2`). This supersedes the initial statement that the relation exporter script itself was absent. The script is tracked, but imports `q.q` from the external, untracked absolute path `/home/user/apexia_kit/tools`; the helper is not in the repository. No attempt was made to execute it or access its credentials/database.
