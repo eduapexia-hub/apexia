@@ -1,4 +1,18 @@
-## Senior Session 200 — owner-approved frozen snapshot acceptance (2026-12-02)
+## Current checkpoint — Senior Session 207 (2026-12-02)
+
+**B2G-1: SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006 / Session 201. The independent-review waiver is limited to B2G-1; no independent GitHub review occurred. Preserve all six data qualifications and future snapshot-refresh hard gates.
+
+**B2G-2: IN PROGRESS.** B2G-2.1 COMPLETE; B2G-2.2, 2.3, 2.4 and 2.5 COMPLETE WITH VALIDATION QUALIFICATIONS. Current next sub-milestone: **B2G-2.6 accessibility and responsive hardening**. Session 207 recovered the existing 2.5 domain contract and eight-test suite, and independently cross-checked 17 source/data assertions (17 PASS / 0 FAIL). The Node test runner remains pending for exact-SHA validation in 2.8.
+
+**B2G-2.7 integration warning:** generated `public/jobs/**` output remains stale relative to current generator/frozen data and the corrected 2.4 shell. Do not hand-edit or regenerate it early. Run the generator only in a verified clean/disposable checkout during 2.7, compare all routes/output, and prove canonical JSON/CSV/NUMBERS remain byte-identical.
+
+PR #15 remains OPEN / DRAFT / UNMERGED. The branch ref is `senior/b2g-1-data-foundation-2026-12-01`; the GitHub read connector did not expose its resolved tip SHA in Session 207, so no tip SHA is inferred. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. B2F and M5 remain NOT ACCEPTED.
+
+Full Session 207 report: `docs/project-control/session-reports/SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md`.
+
+---
+
+## Historical Session 200 — pre-seal frozen snapshot acceptance (superseded by Session 201)
 
 **Owner decision D-B2G-005 APPROVED.** B2G-1 scope is now the frozen, integrity-pinned static Jobs snapshot and its validated static consumers. Full clean-checkout generation, coherent same-transaction relations + NUMBERS capture, deterministic staging/atomic publication/rollback and database-level recovery are transferred to B2G-2 as hard prerequisites before any future refresh/replacement.
 
