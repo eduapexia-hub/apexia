@@ -148,12 +148,12 @@ a:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offse
 .link-external::after { content: " ↗"; font-size: 0.85em; color: var(--ink-3); }
 
 /* =================================================================== pills
-   Ten states. Each has a DISTINCT SHAPE as well as its own colour, so the
-   state survives greyscale, colour blindness and a black-and-white print.
+   Ten source states plus one neutral unknown state. Distinct shapes are intended to
+   remain identifiable in greyscale; rendered proof is tracked in B2G-2.6.
    shape key:  open = solid bar left · closing = double bar · awaited = dashed
                closed = flat rectangle · cancelled = strike · panel = tab
                reported = dot · extended = arrow · corrigendum = notch
-               postponed = bracket
+               postponed = bracket · unknown = dashed ring
    ========================================================================= */
 .pill {
   display: inline-flex; align-items: center; gap: 6px;
@@ -201,6 +201,10 @@ a:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offse
 .pill--postponed { color: var(--st-postponed); background: var(--st-postponed-bg); }
 .pill--postponed::before { border-left: 3px solid var(--st-postponed);
                            border-right: 3px solid var(--st-postponed); width: 10px; }
+
+/* Unknown / Not published is neutral, never styled as Closed. */
+.pill--unknown { color: var(--ink-2); background: var(--paper-3); }
+.pill--unknown::before { background: transparent; border: 2px dashed var(--ink-2); border-radius: 50%; }
 
 /* ================================================================= badges
    Role, "Retired domain", source health IN WORDS. Never a trust or tier
