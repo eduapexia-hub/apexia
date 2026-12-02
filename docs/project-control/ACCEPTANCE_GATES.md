@@ -1,5 +1,9 @@
 
 
+## Senior Session 213 — B2G-3.1 disposition (2026-12-03)
+
+**B2G-3.1: COMPLETE WITH QUALIFICATIONS — source audit only.** Evidence: `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. Architecture, routes, data/search contracts, no-JS behavior, reuse map and acceptance matrix documented. Runtime/build/browser/device checks NOT RUN. Critical generated-output mismatch: current source computes zero verified cycle-specific conducting bodies; committed HTML still shows 28. B2G-3.2 is next; 3.3 implementation is gated on 3.2.
+
 ## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
 
 Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
