@@ -12,14 +12,14 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 400 var(--t-md)/var(--lh-body) var(--font-body);
+  font: var(--fw-regular) var(--t-md)/var(--lh-body) var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, h3, h4 { font-family: var(--font-ui); line-height: var(--lh-tight);
                  letter-spacing: var(--tracking-tight); margin: 0 0 var(--s-3); }
-h1 { font-size: var(--t-3xl); font-weight: 700; }
-h2 { font-size: var(--t-2xl); font-weight: 650; }
-h3 { font-size: var(--t-xl); font-weight: 600; }
+h1 { font-size: var(--t-3xl); font-weight: var(--fw-bold); }
+h2 { font-size: var(--t-2xl); font-weight: var(--fw-demibold); }
+h3 { font-size: var(--t-xl); font-weight: var(--fw-semibold); }
 p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
 
 /* ------------------------------------------------------- focus, anywhere */
@@ -43,7 +43,7 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
   border: 1px solid var(--btn-bd);
   background: var(--btn-bg);
   color: var(--btn-fg);
-  font: 600 var(--t-sm)/1 var(--font-ui);
+  font: var(--fw-semibold) var(--t-sm)/1 var(--font-ui);
   letter-spacing: 0.01em;
   cursor: pointer;
   text-decoration: none;
@@ -52,8 +52,8 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
               box-shadow var(--d-fast) var(--ease-out);
   -webkit-tap-highlight-color: transparent;
 }
-.btn:hover { background: color-mix(in srgb, var(--gold) 85%, white); transform: translateY(-1px); } /* derived from --gold (F2 task 2) */
-.btn:active { background: color-mix(in srgb, var(--gold) 85%, black); transform: translateY(0); box-shadow: var(--shadow-1); }
+.btn:hover { background: color-mix(in srgb, var(--gold) 85%, var(--cream)); transform: translateY(-1px); } /* derived from --gold (F2 task 2) */
+.btn:active { background: color-mix(in srgb, var(--gold) 85%, var(--ink)); transform: translateY(0); box-shadow: var(--shadow-1); }
 .btn:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offset); }
 .btn[disabled], .btn[aria-disabled="true"] {
   background: var(--paper-3); border-color: var(--rule-strong); color: var(--ink-3);
@@ -93,7 +93,7 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
   min-height: 36px; padding: 6px var(--s-3);
   border: 1px solid var(--rule); border-radius: var(--r-pill);
   background: var(--paper-2); color: var(--ink);
-  font: 500 var(--t-sm)/1.2 var(--font-ui);
+  font: var(--fw-medium) var(--t-sm)/1.2 var(--font-ui);
   text-decoration: none; white-space: nowrap;
 }
 .chip:hover { border-color: var(--rule-strong); background: var(--paper-3); }
@@ -107,7 +107,7 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
   display: inline-flex; align-items: center; gap: 6px;
   padding: 2px var(--s-2); border-radius: var(--r-sm);
   background: var(--paper-3); color: var(--ink-2);
-  font: 500 var(--t-xs)/1.6 var(--font-ui);
+  font: var(--fw-medium) var(--t-xs)/1.6 var(--font-ui);
   letter-spacing: 0.02em; text-transform: none;
 }
 
@@ -115,9 +115,9 @@ p  { margin: 0 0 var(--s-3); max-width: var(--measure); }
 .input, input[type="search"], input[type="text"], select, textarea {
   display: block; width: 100%;
   min-height: var(--tap); padding: var(--s-2) var(--s-3);
-  background: #FFFFFF; color: var(--ink);
+  background: var(--surface-input); color: var(--ink);
   border: 1px solid var(--rule-strong); border-radius: var(--r-md);
-  font: 400 var(--t-md)/1.4 var(--font-body);
+  font: var(--fw-regular) var(--t-md)/1.4 var(--font-body);
 }
 .input::placeholder { color: var(--ink-3); opacity: 1; }
 .input:hover { border-color: var(--amber800); }
@@ -159,7 +159,7 @@ a:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offse
   display: inline-flex; align-items: center; gap: 6px;
   min-height: 24px; padding: 2px var(--s-2) 2px 6px;
   border-radius: var(--r-sm);
-  font: 600 var(--t-xs)/1.5 var(--font-ui);
+  font: var(--fw-semibold) var(--t-xs)/1.5 var(--font-ui);
   letter-spacing: 0.02em;
   border: 1px solid transparent;
   position: relative;
@@ -210,8 +210,8 @@ a:focus-visible { outline: var(--focus-style); outline-offset: var(--focus-offse
   display: inline-flex; align-items: center; gap: 6px;
   padding: 1px var(--s-2); border-radius: var(--r-pill);
   border: 1px solid var(--rule-strong);
-  font: 500 var(--t-xs)/1.6 var(--font-ui);
-  color: var(--ink-2); background: #FFFFFF;
+  font: var(--fw-medium) var(--t-xs)/1.6 var(--font-ui);
+  color: var(--ink-2); background: var(--surface-input);
 }
 .badge--role { border-style: solid; }
 .badge--retired { border-style: dashed; color: var(--ink-3); }
