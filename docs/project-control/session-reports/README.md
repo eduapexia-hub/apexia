@@ -572,3 +572,7 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 | [SESSION-2026-12-02-194-senior-B2G-1-capture-security-boundary.md](SESSION-2026-12-02-194-senior-B2G-1-capture-security-boundary.md) | Sole Senior — capture security boundary | Reviews validation-only Jobs ACL/view hardening and historical production exposure; live capture remains unauthorized pending least-privilege review |
+
+
+## Relay archive — Session 201 (2026-12-02)
+| [SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md](SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md) | Sole Senior — B2G-1 qualified seal and B2G-2 release | Records owner-authorized independent-review waiver for B2G-1 only, explicitly discloses no independent GitHub review occurred, seals the frozen snapshot with qualifications, defines finite review rounds/reopen triggers and releases B2G-2 while retaining mandatory future-refresh pipeline/DB-restore prerequisites. |
