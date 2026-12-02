@@ -1,3 +1,12 @@
+## Session 207 — B2G-2.5 domain components and two-pass verification (2026-12-02)
+
+- `docs/project-control/session-reports/SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md` — recovery, two-pass verification, exact findings, qualifications and next action.
+- `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md` — existing domain factory reuse, field semantics, vacancy/notice join rule, date-derived status, contact contract, search/count/load-more mapping and B2G-2.7 generated-output drift.
+- `app/jobs/_tests/b2g2/domain-components.test.mjs` — eight fixture-based Node tests; `npm run test:b2g2-domain`; runtime pending for B2G-2.8.
+- `app/jobs/_gen/composites.mjs`, `app/jobs/_gen/build.mjs`, `app/jobs/pages/search.js`, frozen `public/data/jobs/*.json` and representative `public/jobs/**` pages — source/data inputs inspected in two passes.
+- Session 207 independent tool-runtime source/data cross-check: 17 PASS / 0 FAIL; seven unique vacancy/notice joins and URL parity; 2/2/1/2 fixed-clock status distribution; X7 contact states; 226/268 authority source URLs populated, all HTTP(S).
+- No canonical data, generated output, database, production, deployment or dependency changes. Current generated output remains stale; controlled regeneration belongs to 2.7.
+
 ## Session 200 — frozen-snapshot acceptance evidence (2026-12-02)
 
 - `docs/project-control/session-reports/SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md` — owner-approved D-B2G-005, ten-file integrity check, frozen-snapshot acceptance and single remaining independent-review gate.
