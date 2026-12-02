@@ -773,3 +773,11 @@ Qualification: tests and break-it runner are committed but not executed by Node 
 | B2G-2.4 shared layout and navigation | **PASS WITH VALIDATION QUALIFICATION** | Layout contract; six Node tests; source/sample route checks; Session 206 report |
 
 Qualification: Node command and browser/mobile overflow tests were not run in this remote-only session. Generated HTML/CSS remains at its previous snapshot until 2.7; source template is corrected. No route destination changes. B2G-2.6/2.8 device and exact-SHA validation remain mandatory.
+
+## Senior Session 207 — B2G-2.5 domain component gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.5 Jobs-domain components/data contracts | **PASS WITH VALIDATION QUALIFICATION** | Domain component contract; 8 fixture-based tests; 7/7 notice joins; Session 207 report |
+
+Qualification: Node tests not run in local checkout. Source/data checks passed. B2G-2.7 has a required generated-output reconciliation: stale authority grouping (28/240 vs 0 verified cycle edges), stale notice date/status (2026-11-23 build; 2026-11-26 still Closing soon vs 2026-12-02 → Closed), and pending 2.2–2.4 generated shell/style integration. Do not manually edit generated files or promote legacy evidence.
