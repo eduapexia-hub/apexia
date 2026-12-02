@@ -651,3 +651,8 @@ Disposition: owner policy resolved; regression implementation committed; exact-h
 ## Session 190 — primary JSON mapping gate remains OPEN
 
 Snapshot consistency evidence is not exporter provenance: all four register member arrays align with ordered register_member rows; all 35 exam authority_slugs sets align with exam_authority sets. Exact current SQL, serialization, null/empty behavior, contact_source derivation and capture provenance remain unverified. No guessed generator. This gate is NOT SATISFIED until each field mapping is evidenced or separately owner-approved as a new deterministic contract.
+
+
+## Session 191 — field-level transform gate
+
+**OPEN / NOT SATISFIED.** Each primary JSON output field must have a verified source path and deterministic transform or explicit owner-approved new contract. In particular, authority contact JSONB/contact_source, roles serialization, exam JSONB stringification, null/empty semantics and stable register tie-breakers remain unresolved or snapshot-consistent only. See Session 191 matrix.
