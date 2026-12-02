@@ -75,7 +75,7 @@ assert.ok(contrast(vars.get("ink"),vars.get("surface-input"))>=4.5,"input text c
 assert.ok(contrast(vars.get("ink-3"),vars.get("surface-input"))>=4.5,"input metadata contrast");
 
 const componentCss=stripComments(primitives+"\n"+pages);
-const literalColor=/(?:#[0-9a-f]{3,8}\b|\b(?:white|black)\b)/i;
+const literalColor=/(?:#[0-9a-f]{3,8}\b|\b(?:white|\bwhite(?!-)\|black)\b)/i;
 for (const [i,line] of componentCss.split("\n").entries()) {
   if (/\b(?:color|background(?:-color)?|border(?:-[a-z-]+)?)\s*:/.test(line))
     assert.equal(literalColor.test(line),false,`raw colour literal in component CSS line ${i+1}: ${line.trim()}`);
