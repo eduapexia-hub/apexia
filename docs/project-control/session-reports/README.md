@@ -1,3 +1,9 @@
+## New report — 2026-12-03 (Session 211)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md](SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md) | Sole Senior — exact-candidate validation, owner-approved qualified B2G-2 seal and full relay | Records local-only application commit `ca55c292...`, exact-SHA snapshot + 212-test pass, owner-approved B2G-2.7/2.8/2.9 seal, browser/device qualifications, PR #15 boundary and B2G-3 continuation plan. |
+
 ## New report — 2026-12-02 (Session 210)
 
 | Report | Agent / task | Summary |
