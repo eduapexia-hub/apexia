@@ -321,3 +321,8 @@ The generator must never run against the owner's ordinary working tree and must 
 ## 10. Current decision
 
 This proposal is **not approved or executable**. No database access is requested in this step. The next implementation decision must wait for owner approval of the source-capture boundary and a read-only snapshot route. The zero-budget constraint is preserved: use existing repository tooling and a local/offline bundle only; do not add paid infrastructure or require a payment method.
+
+
+## Session 181 implementation addendum
+
+The fixture-validator implementation now uses `scripts/b2g1-source-schema-contract.mjs`, a versioned descriptor for the 14 NUMBERS source tables. It includes column SQL definitions and primary keys derived from the pinned schema-only migration blob, with a canonical SHA-256 computed independently of manifest values. The validator requires both manifest fingerprint fields to match this pinned descriptor and checks descriptor identity/version. The descriptor scope explicitly excludes foreign keys, indexes, policies, triggers, functions and other database objects; it is not a complete schema fingerprint and does not prove live schema equality. Static parity against validator allow-lists is 14/14. New forged-equal-fingerprint and descriptor-parity tests are committed; runtime validation remains pending. The capture proposal remains NOT OWNER-APPROVED / NOT EXECUTABLE.
