@@ -86,6 +86,31 @@ function validDate(value) {
   return date.getUTCFullYear() === y && date.getUTCMonth() === m - 1 && date.getUTCDate() === d;
 }
 
+function postDepartmentPolicyErrors(postRows, relationData) {
+  const errors = [];
+  for (const [i, post] of postRows.entries()) {
+    if (!Object.hasOwn(post ?? {}, "department_slug")) {
+      errors.push(`posts: department_slug field is missing on row ${i + 1}`);
+      continue;
+    }
+    const value = post.department_slug;
+    if (value !== null && (typeof value !== "string" || !value.trim())) {
+      errors.push(`posts: department_slug must be a non-empty string or null on row ${i + 1}`);
+    }
+  }
+  for (const name of ["departments", "post_department"]) {
+    if (!Array.isArray(relationData?.[name])) errors.push(`departments: withheld ${name} collection must remain an explicit array`);
+    else if (relationData[name].length !== 0) errors.push(`departments: withheld ${name} collection must remain empty`);
+    if (!relationData?.meta?.withheld_from_public?.includes(name)) {
+      errors.push(`departments: ${name} withholding flag is missing`);
+    }
+    if (relationData?.meta?.public_counts?.[name] !== 0) {
+      errors.push(`departments: public count for withheld ${name} must remain zero`);
+    }
+  }
+  return errors;
+}
+
 function compareCsvJson(jsonRows, csvText, idKey, label, expectedHeaders) {
   const parsed = csvParse(csvText);
   if (!parsed.length) { fail(`${label}: CSV is empty`); return; }
@@ -217,6 +242,22 @@ function runRegressionFixtures() {
   const wrongFlattening = projection.csv.replace(projection.multilineCsv, projection.flattenedCsv);
   assert.equal(compareParityForFixture(projection.json, wrongFlattening, projection.headers), false,
     "uncontracted newline flattening is rejected");
+  const departmentPolicyFixture = {
+    departments: [],
+    post_department: [],
+    meta: { withheld_from_public: ["departments", "post_department"], public_counts: { departments: 0, post_department: 0 } },
+  };
+  assert.deepEqual(postDepartmentPolicyErrors([
+    { slug: "post-a", department_slug: "department-a" },
+    { slug: "post-b", department_slug: null },
+  ], departmentPolicyFixture), [], "direct nullable post department metadata is preserved while department datasets remain withheld");
+  assert.ok(postDepartmentPolicyErrors([{ slug: "post-a" }], departmentPolicyFixture).some((e) => e.includes("department_slug field is missing")),
+    "missing direct post department metadata is rejected");
+  assert.ok(postDepartmentPolicyErrors([{ slug: "post-a", department_slug: "department-a" }], {
+    ...departmentPolicyFixture, post_department: [{ post_slug: "post-a", department_slug: "department-a" }],
+  }).some((e) => e.includes("post_department collection must remain empty")),
+    "publishing a withheld department edge is rejected");
+  ok("department policy fixtures: direct nullable post metadata retained; department entities/edges remain withheld");
   ok("regression fixtures: RFC-4180 quoting, multiline parsing, projection headers, legacy cell() encoding and strict calendar dates PASS");
 }
 
@@ -254,6 +295,11 @@ const posts = readJson("public/data/jobs/posts.json");
 const registers = readJson("public/data/jobs/registers.json");
 const relations = readJson("public/data/jobs/relations.json");
 const notices = readJson("public/data/jobs/notices.json");
+const departmentPolicyErrors = postDepartmentPolicyErrors(posts, relations);
+for (const error of departmentPolicyErrors) fail(error);
+if (!departmentPolicyErrors.length) {
+  ok(`department policy: ${posts.length} post rows retain nullable department_slug metadata; departments and post_department remain withheld and empty`);
+}
 const historicalExamSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/exams.json");
 const historicalRegisterSource = readJson("docs/project-control/evidence/research-recovery-20261124/01_B0_historical_recovery/recovered_snapshot/apexia_synthesis/data/registers_m1.json");
 const wbdaOfficialSource = readJson("docs/b2g/evidence/wbda-udma-source-2026-12-01.json");
