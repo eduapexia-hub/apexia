@@ -1261,3 +1261,13 @@ No new blocker to proceeding. Retained qualifications:
 - Browser/screen-reader/physical Android validation remains for 2.6/2.8.
 
 Next: B2G-2.3 component API/variant inventory. No cost, production, data, security or dependency blocker encountered.
+
+## Senior Session 205 — B2G-2.3 disposition (2026-12-02)
+
+No blocker to continuing. Qualifications:
+- `npm run test:b2g2-components` is committed but not executed in a local Node checkout.
+- Generated `public/jobs/assets/jobs.css` remains unchanged until B2G-2.7 integration; new unknown-status style is source-only at present.
+- Greyscale status-shape rendering remains a B2G-2.6 visual/accessibility follow-up.
+- Trusted raw HTML slots (`folder.body`, `bottomSheet.body`, generator-owned `authorityRow.officialLinkHtml`) must remain generator-controlled and must never receive untrusted HTML.
+
+Next: B2G-2.4 shared layout/navigation. No new cost, production, data or dependency blocker.
