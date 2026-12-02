@@ -1,3 +1,9 @@
+## Session 195 — owner-run exact-head offline validation (2026-12-02)
+
+**PASS — exact-head offline runtime evidence only.** Owner supplied Termux output at `8b086f63574873249a3ed8b23dfd503e7dc371ee`; three Node syntax checks passed, five static CSV projections were byte-identical, freshness semantics passed, and the data-foundation validator reported 22 checks PASS / 6 warnings / 0 failures. Final worktree clean. This closes the owner-run exact-head offline validation gate for this candidate. It does **not** close overall B2G-1 acceptance. Six warnings remain open and unwaived (register denominator/currentness; six PSC exam semantic reviews; 59 legacy authority edges without cycle-scoped role proof; 35/35 exams without first-party source_url; 336/348 posts without public first-party source_url; vacancy_post zero-row snapshot). Live capture security, source lineage, reproducible full generation, snapshot consistency, atomic publish, rollback/restore, external consumers, independent review and Cloudflare build proof remain separate acceptance gates. B2G-1 NOT ACCEPTED / NOT SEALED. See Session 195 report.
+
+---
+
 ## Session 185 follow-up — historical exporter recovered (2026-12-02)
 
 A recursive search of the tracked Git tree located `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py` (blob SHA-1 `40bdb46b93f9c536c012fc140768993ff9d66ed2`). This supersedes the initial statement that the relation exporter script itself was absent. The script is tracked, but imports `q.q` from the external, untracked absolute path `/home/user/apexia_kit/tools`; the helper is not in the repository. No attempt was made to execute it or access its credentials/database.
