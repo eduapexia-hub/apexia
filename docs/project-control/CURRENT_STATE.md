@@ -1,5 +1,9 @@
 
 
+## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
+
+Owner approved B2G-3.2. Canonical contract: `docs/b2g/B2G-3.2_SHELF_DATA_CONTRACTS_AND_VIEW_MODEL_BOUNDARY.md`; session report: `docs/project-control/session-reports/SESSION-2026-12-03-214-senior-B2G3-2-shelf-data-contracts.md`. Defines source-to-display maps, stable IDs/hrefs, null/provenance behavior, vacancy↔notice unique join, deadline-derived states, authority origin labels, exact cycle-conductor proof, exam/post separation, search schema/deduplication and fixture matrix. **Status: contract definition complete; adapter/fixture implementation and test execution not yet done; B2G-3.2 NOT SEALED; B2G-3.3 remains blocked.** Next: inspect owner's Termux branch/worktree/divergence without reset/force-sync, then implement minimal pure adapters/fixtures and run focused tests. No app/canonical/generated data changed.
+
 ## Senior Session 213 — B2G-3.1 audit complete with qualifications (2026-12-03)
 
 B2G-3.1 source/repository audit is COMPLETE WITH QUALIFICATIONS. The full evidence-linked report is `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. It documents the existing generated-static Jobs architecture, route families, three-shelf gap, search index/runtime/aliases, no-JS browse fallback, data/relationship semantics, M4 test assets and bounded B2G-3.2 allowlist. Critical finding: current generator derives verified cycle-specific conductor authorities from exact first-party cycle edges (currently 0), but committed generated HTML still displays legacy count 28. This must be reconciled in a safe disposable generation; never revive the old 28 metric or hand-edit generated HTML. Runtime/build/browser/device tests were NOT RUN. Next: B2G-3.2 shelf/search data contracts and deterministic fixtures; no B2G-3.3 UI implementation until 3.2 is recorded.
