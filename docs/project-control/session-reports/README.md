@@ -458,3 +458,8 @@
 ## Session 180
 
 - [SESSION-2026-12-02-180-senior-B2G-1-fixture-only-hardening-runtime-validation.md](SESSION-2026-12-02-180-senior-B2G-1-fixture-only-hardening-runtime-validation.md) — owner-run exact-head validation: both Node syntax checks PASS; source-bundle fixture suite 26/26 PASS; clean worktree. Fixture-only scope; B2G-1 remains unaccepted.
+
+
+## Session 181
+
+- [SESSION-2026-12-02-181-senior-B2G-1-canonical-schema-fingerprint-design.md](SESSION-2026-12-02-181-senior-B2G-1-canonical-schema-fingerprint-design.md) — versioned 14-table descriptor, pinned manifest fingerprint guard, forged-equal-fingerprint regression; runtime validation pending.
