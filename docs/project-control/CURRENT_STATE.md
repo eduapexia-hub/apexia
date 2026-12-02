@@ -1,3 +1,16 @@
+## Current checkpoint — Senior Session 209 (2026-12-02)
+
+**B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201; independent-review waiver is B2G-1-only and no independent GitHub review is claimed.
+
+**B2G-2: IN PROGRESS.** 2.1 complete; 2.2–2.6 complete with validation qualifications; 2.7 controlled integration is IN PROGRESS / NOT ACCEPTED. Session 209 reviewed the owner-run Jobs generator output and inspected the separate Life Engine build. The apparent 80-file Life deletion is an expected intermediate effect: app/jobs/_gen/build.mjs clears public/jobs/**, and app/jobs/life/_gen/build-life.mjs is explicitly documented to run immediately afterwards. The first generator run completed (688 Jobs pages; no dangling relation slugs); canonical public/data/jobs/** and docs/NUMBERS.json were unchanged. The disposable sandbox is preserved dirty; the main checkout remains untouched as reported.
+
+**Precise next step:** in the existing $HOME/apexia-b2g2-7-sandbox, run node app/jobs/life/_gen/build-life.mjs. Then run npm run check:b2g1-snapshot, verify the ten pinned files, inspect full combined Jobs + Life route/assets diff, resolve or qualify the 28 generated authority-page whitespace warnings at source, and perform two bounded review passes. Do not rerun Jobs generator in main checkout or hand-edit generated HTML.
+
+B2G-2.8 exact-SHA validation and B2G-2.9 docs/owner acceptance remain future gates. PR #15 OPEN / DRAFT / UNMERGED; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED. Zero-cost and no production/DB/secrets/deploy/merge boundaries unchanged.
+
+Latest report: docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md.
+Sandbox base SHA: e821b999efd825ac90ac65908fd5cf27367e3012.
+---
 ## Current checkpoint — Senior Session 208 (2026-12-02)
 
 **B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201. The independent-review waiver is B2G-1-only; no independent GitHub review occurred.
