@@ -364,3 +364,7 @@ B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllab
 ## Senior Session 203 — B2G-2.1 exit (2026-12-02)
 
 **B2G-2.1 COMPLETE — audit/reuse-map deliverable recorded.** Report: `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md`. Existing Jobs is a generated static section with 688 pages and a 661-page historical no-JS baseline; semantic tokens, primitives, page composites and progressive enhancement already exist. Next: B2G-2.2 formalize the Jobs token contract before styling edits. No code implementation or runtime tests were performed in 2.1.
+
+## Senior Session 204 — B2G-2.2 exit (2026-12-02)
+
+**B2G-2.2 COMPLETE WITH VALIDATION QUALIFICATION.** Token contract: `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md`; report: Session 204. Existing Jobs tokens normalized, source CSS mapped to semantic colour/font-weight variables, colour provenance corrected, and a dependency-free validator plus opt-in npm check added. Focused source validation PASS at candidate SHA `ad06935e98f6f7e13815924a5da1db75d28b9448`. The Node command was not run in a local checkout; equivalent source checks ran in the tool runtime. Generated public CSS is intentionally deferred to B2G-2.7. Next: B2G-2.3 core reusable components.
