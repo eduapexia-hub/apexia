@@ -376,3 +376,9 @@ B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllab
 ## Senior Session 206 — B2G-2.4 exit (2026-12-02)
 
 **B2G-2.4 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.4_SHARED_LAYOUT_NAVIGATION_CONTRACT.md`; report: Session 206. Shared static shell now has sibling main/footer landmarks, active home/footer states and a full-width wrapping mobile nav row below 560px. Existing six nav destinations and URLs preserved. Six Node tests and opt-in command added; source/sample-route checks pass. Node/browser checks remain unrun; generated output integration is 2.7. Next: B2G-2.5 Jobs-domain components.
+
+## Senior Session 207 — B2G-2.5 exit and 2.7 output drift (2026-12-02)
+
+**B2G-2.5 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md`; report: Session 207. Existing domain factories and local search/filter/count/load-more mechanisms are sufficient. Exam row now labels its count as verified cycle-scoped conducting bodies. Eight fixture-based Node tests and opt-in command added; source/data checks pass; Node execution pending.
+
+**B2G-2.7 must reconcile generated-output drift:** current committed `public/jobs/sites/index.html` reports 28 conducting examinations/240 publishing jobs, while current relations contain 0 verified cycle-authority edges and generator source counts only verified edges. Current `public/jobs/notices/index.html` is built 2026-11-23 and still calls the 2026-11-26 deadline Closing soon; current build date 2026-12-02 derives Closed. The 2.2–2.4 source changes are also not in generated output. Never patch generated files manually or promote legacy edges. Proceed to 2.6; full clean generation and diff review remains 2.7.
