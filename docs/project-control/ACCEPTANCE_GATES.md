@@ -566,3 +566,8 @@ The clean-checkout generation gate remains **OPEN / NOT ACHIEVED**. Source audit
 ## Session 180 evidence update
 
 Session 179 fixture-only hardening runtime gate: PASS at exact HEAD `d7b74b12da077cb020a48dc5fdf0c5ed558e94b0`; 26/26 synthetic tests and clean worktree. This closes only the local fixture mechanics gate. Canonical schema fingerprint, live capture, provenance, reproducibility, data semantics, rollback/recovery, independent review and owner acceptance remain open. B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Session 181 acceptance-gate update
+
+Fixture-only schema-fingerprint integrity mitigation: IMPLEMENTED / RUNTIME PENDING. Live schema comparison: NOT PROVEN. Descriptor scope is 14 source tables' column definitions and primary keys only; FKs/indexes/policies/triggers/functions and other database objects are excluded. Capture authenticity, transaction proof and owner-approved capture remain OPEN. B2G-1 NOT ACCEPTED / NOT SEALED.
