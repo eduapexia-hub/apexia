@@ -1,10 +1,10 @@
 /* ============================================================================
-   APEXIA · JOBS · DESIGN TOKENS (M2a)
-   The palette is LOCKED by the owner: --gold #FFC400, --cream #FFFDF5,
-   --ink #451A03, --amber800 #92400E. Nothing in this file changes them.
-   Every other colour is derived from those four and is logged as an
-   AGENT DECISION in M2A_DESIGN_SYSTEM.md with its contrast ratio.
-   ========================================================================= */
+   APEXIA · JOBS · DESIGN TOKENS (M2a, normalized in B2G-2.2)
+   Locked brand anchors: --gold #FFC400, --cream #FFFDF5,
+   --ink #451A03, --amber800 #92400E. Do not alter without owner approval.
+   Semantic status colours are named, explicit exceptions with measured contrast.
+   Contract and usage rules: docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md.
+   ============================================================================ */
 
 :root {
   /* ---- locked palette ---------------------------------------------------- */
@@ -15,15 +15,16 @@
 
   /* ---- derived surfaces (owner palette, mixed, never invented hues) ------ */
   --paper: var(--cream);                 /* page                                */
+  --surface-input: #FFFFFF;              /* existing neutral form surface       */
   --paper-2: #FFF8E1;                    /* raised card, gold 8% on cream       */
-  --paper-3: #FDF1CF;                    /* pressed / inset                      */
+  --paper-3: #FDF1CF;                    /* pressed / inset surface              */
   --rule: #EADFC0;                       /* hairline 1px                         */
-  --rule-strong: #D7C48C;                /* focus ring base                      */
+  --rule-strong: #D7C48C;                /* stronger neutral border              */
 
   /* ---- derived inks ------------------------------------------------------ */
-  --ink-2: #6B3410;                      /* secondary text   (ink 78% on cream)  */
-  --ink-3: #8A5A2B;                      /* tertiary / meta                      */
-  --ink-on-gold: var(--ink);             /* never white on gold: 1.9:1           */
+  --ink-2: #6B3410;                      /* secondary text; 9.71:1 on cream      */
+  --ink-3: #8A5A2B;                      /* tertiary/meta; 5.76:1 on cream        */
+  --ink-on-gold: var(--ink);             /* ink/gold 9.38:1; white/gold only 1.60 */
   --ink-inverse: var(--cream);
 
   /* ---- derived status colours (all logged, all AA on --paper) ------------ */
@@ -46,6 +47,13 @@
   --font-ui: var(--font-en);
   --font-body: var(--font-en);
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ---- font weights: use these instead of repeating numeric values ------ */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-demibold: 650;
+  --fw-bold: 700;
 
   --t-xs: 0.75rem;     /* 12px — never smaller on mobile */
   --t-sm: 0.875rem;    /* 14 */
@@ -103,8 +111,9 @@
   --header-h: 56px;
 }
 
-/* breakpoints, documented as tokens: 360 / 390 / 768 / 1024 / 1280
-   usage: @media (min-width: 768px) — the numbers are in this list on purpose */
+/* Responsive contract: CSS breakpoints are 560px and 768px in jobs.css.
+   Validation viewports are 320 / 360 / 390 / 768 / 1024 / 1280px.
+   Media-query breakpoints stay literal; CSS custom properties are not valid there. */
 
 /* ---- Bengali text ------------------------------------------------------- */
 :lang(bn), .bn {
