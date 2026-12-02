@@ -1130,3 +1130,12 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `docs/project-control/session-reports/SESSION-2026-12-02-200-senior-B2G1-frozen-snapshot-acceptance-review.md` — frozen snapshot scope, 10/10 manifest blob-hash match, prior runtime/CSV/freshness/vacancy/Cloudflare/file-restore/restricted-capture evidence and external-consumer qualification.
 - `docs/project-control/session-reports/SESSION-2026-12-02-201-senior-B2G1-qualified-seal-and-B2G2-release.md` — owner-approved independent-review waiver, qualified seal, honest assurance gap, bounded review-loop policy and B2G-2 release.
 - Independent review: waived by D-B2G-006; PR #15 review count was zero at seal. Do not cite prior senior sessions as independent reviewers.
+
+
+
+## Session 202 — B2G-2 owner-approved plan
+
+- Canonical plan: `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` — nine small acceptance gates, cross-cutting safety/governance rules, later B2G sequence, future snapshot-refresh prerequisites and overall B2/M5 closure conditions.
+- Decision: D-B2G-013 in `docs/project-control/DECISIONS.md`.
+- Owner approval: explicit approval in ChatGPT on 2026-12-02. Approval covers the plan/governance, not blanket authorization for production, database, paid, security-sensitive, deployment or merge actions.
+- Next execution evidence to add: B2G-2.1 audit report and repository inventory.
