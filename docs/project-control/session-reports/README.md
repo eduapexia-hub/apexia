@@ -1,3 +1,9 @@
+## Relay archive — Session 199 (2026-12-02)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-199-senior-B2G1-F03-F07-closure-and-gate-reset.md](SESSION-2026-12-02-199-senior-B2G1-F03-F07-closure-and-gate-reset.md) | Sole Senior — F03/F07 closure and B2G-1 gate reset | Reconciles Sessions 150/151/169/195/196 with current exact-head Cloudflare success; closes F03/F07, stops stale reopens, isolates true remaining B2G-1 blockers and recommends a frozen-snapshot scope decision. |
+
 ## Relay archive reconciliation — Sessions 195–198 (2026-12-02)
 
 | Report | Agent / task | Summary |
