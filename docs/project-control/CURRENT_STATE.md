@@ -1076,3 +1076,9 @@ B2G-2.1 source/repository audit is COMPLETE. Starting HEAD `1627a30a94e3e5072d78
 A mature reuse-first foundation exists: `app/jobs/_shared/tokens.css`, `primitives.css`, `app/jobs/pages/jobs.css`, generator composites and vanilla progressive enhancement. Root `app/globals.css` is a separate Tailwind theme; `public/jobs-skeleton.html` is a separate legacy artifact. The standard `npm run build` does not explicitly invoke the Jobs generator. Full audit and gap map: `docs/b2g/B2G-2.1_EXISTING_JOBS_UI_REPOSITORY_AUDIT_SESSION203_2026-12-02.md`.
 
 No application/data changes or tests/builds were run. Local worktree status unavailable. Next: B2G-2.2 token contract using existing Jobs tokens. B2G-1 remains SEALED WITH QUALIFICATIONS; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+
+## Senior Session 204 — B2G-2.2 design foundations complete (2026-12-02)
+
+B2G-2.2 is **COMPLETE WITH VALIDATION QUALIFICATION**. Exact source validation candidate: `ad06935e98f6f7e13815924a5da1db75d28b9448`; final session report: `docs/project-control/session-reports/SESSION-2026-12-02-204-senior-B2G2-2-design-tokens-and-validation.md`. Existing Jobs token foundation was normalized without changing the four locked brand anchors. Added input-surface and font-weight tokens; mapped primitive/page CSS to variables; updated colour provenance; added `scripts/assert-b2g2-design-tokens.mjs` and opt-in `npm run check:b2g2-tokens`.
+
+Focused source validation PASS: 65 required tokens; 10/10 status pairs; minimum status contrast 8.45:1; ink/cream 14.71:1; ink/gold 9.38:1; zero raw component CSS colour literals and numeric font-weight literals; reduced-motion, print, focus and 560/768px breakpoints present. The Node script was not executed locally; equivalent source checks were run in the tool runtime. Generated `public/jobs/assets/jobs.css` intentionally remains unchanged until B2G-2.7 integration. No public data artifact changed. Next: B2G-2.3 core reusable components.
