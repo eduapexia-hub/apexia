@@ -741,3 +741,11 @@ Canonical, binding checklist: `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` 
 **Future refresh hard gate:** no frozen snapshot refresh/replacement until clean-checkout Jobs JSON/CSV + NUMBERS generator, approved coherent same-transaction relation + NUMBERS capture, deterministic staged whole-set validation/atomic publication/rollback, and database-level restore rehearsal are all completed and accepted. These are separate from visual acceptance; do not imply completion.
 
 **Overall B2 gate:** B2G-1–9 completion is insufficient by itself. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; reconcile all applicable B2/M5 gates and obtain explicit owner acceptance before marking B2 or M5 complete.
+
+## Senior Session 203 — B2G-2.1 audit gate (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.1 existing UI/repository audit | **PASS — source audit complete** | Session 203 report; route/component/style/dependency/test inventory; evidence-linked gap map and reuse-first map |
+
+Qualification: source inspection only. No browser/build/test execution or local worktree inspection was available. This is not a B2G-2.8 validation result. Proceed to B2G-2.2; retain exact-SHA runtime validation for later gates.
