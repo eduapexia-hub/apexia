@@ -319,3 +319,16 @@ Recursive tracked trees at M1b initial data commit `dab028c1a04bbfcf51ca3ceec5be
 CSV is a narrower public download projection; it is not the structured JSON source. Do not infer the JSON transformation from CSV parity.
 
 **Disposition:** register and exam cross-representation checks are snapshot-consistent only; authority contact and all primary JSON serialization remain partly/fully unknown. No inferred mapping promoted to VERIFIED. No generator or capture authorized. See Session 190 report.
+
+
+## Session 191 addendum — field-by-field primary projection matrix (2026-12-02)
+
+The Session 191 report provides a full field matrix with explicit status vocabulary: SCHEMA-COMPATIBLE, SNAPSHOT-CONSISTENT, HISTORIC QUERY, UNKNOWN, WITHHELD/EMPTY. Schema-compatible candidates are not promoted to verified lineage.
+
+Key dispositions:
+- **Authorities:** scalar fields are only SCHEMA-COMPATIBLE; `roles text[]` to comma-space string serialization is unproven. Public phone/email/address appear to come from `contact jsonb`, but exact paths/fallbacks are UNKNOWN. `contact_source` has no same-named column and remains UNKNOWN; do not derive it from `contact_state`. Current nonempty counts: phone 47, email 46, address 30, contact_source 97; `name_bn` null 268/268; host null 50; source_url null 42.
+- **Exams:** `authority_slugs` sets are SNAPSHOT-CONSISTENT with all 35 exam groups in `exam_authority` (59 edges), but join delimiter/order and role semantics remain unknown. `stages`, `subjects`, `posts_covered` are JSONB in schema and strings in public JSON; exact JSONB-to-string rule is UNKNOWN. source_url null 35/35.
+- **Posts:** all five output fields have HISTORIC QUERY evidence from `regen_public_posts.py`; Session 187 direct `department_slug` preservation policy remains controlling. Current department_slug: 215 non-null / 133 null; withheld department arrays remain empty.
+- **Registers:** key/title/total/named are SCHEMA-COMPATIBLE. Members are SNAPSHOT-CONSISTENT: all 4 arrays / 70 edges align when grouped by register_key and ordered ordinal then authority_slug. Original JSON exporter absent; future stable transform must add authority_slug tie-breaker.
+
+No guessed generator. One source snapshot must bind rows/counts/exported_on; null/empty/Unicode/JSONB rules and atomic write/rollback must be specified before implementation. See Session 191 report.
