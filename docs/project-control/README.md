@@ -238,3 +238,7 @@ B2G-2.1 source/repository audit is complete and indexed in `session-reports/READ
 ## Relay update — Senior Session 204 (2026-12-02)
 
 B2G-2.2 design-token foundation is complete with a validation qualification. Read `docs/b2g/B2G-2.2_DESIGN_TOKENS_CONTRACT.md` and Session 204 report before B2G-2.3. Use `app/jobs/_shared/tokens.css` as the Jobs token source; component/page CSS now consumes semantic colour and font-weight tokens. Run `npm run check:b2g2-tokens` in the next available local checkout. The generated public Jobs CSS remains unchanged until B2G-2.7 integration. Preserve the locked brand palette, B2G-1 data freeze, zero-cost and production approval boundaries.
+
+## Relay update — Senior Session 205 (2026-12-02)
+
+B2G-2.3 core component contract is complete with a runtime-test qualification. Read `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md` and Session 205 report before B2G-2.4. Existing Jobs primitives and pure HTML factories are reused; no framework/dependency added. Unknown/not-published status is neutral, not Closed. Run `npm run test:b2g2-components` in the next available local checkout. Public generated CSS remains unchanged until 2.7. Preserve static routes, frozen B2G-1 data and all safety boundaries.
