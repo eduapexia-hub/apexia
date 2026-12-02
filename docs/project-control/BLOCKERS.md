@@ -1169,3 +1169,7 @@ All 19 pinned jobs tables now have a documented public/withheld/internal disposi
 ## Session 193 — public-view evidence narrows, but does not close, source mapping blockers
 
 Pinned schema defines authority_public, exam_public, post_public, register_public, notice_public and vacancy_public. This provides source-column/view lineage only within the pinned schema reconstruction. It does not prove live view parity or artifact capture. Remaining unknowns: authority JSONB contact expansion to four public strings, roles array join exactness, authority view row-filter parity, exam JSONB-to-string serialization, and safe capture/provenance. register_public's aggregation lacks a secondary stable tie-breaker. See Session 193 report.
+
+## Session 194 — live capture security gate remains CLOSED
+
+No approved least-privilege read-only capture identity exists. Historical archive warns that production legacy Jobs views were SECURITY DEFINER and broadly granted; validation-only security remediation uses reduced v2 views that omit contact JSONB. Do not use anon/authenticated or service_role as an assumed safe export path. Require owner authorization, live ACL/RLS/view verification, SELECT-only principal, consistent snapshot, approved field transforms, provenance, atomic staging/rollback and independent review. No live status inferred from historical evidence.
