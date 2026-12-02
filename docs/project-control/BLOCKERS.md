@@ -1271,3 +1271,13 @@ No blocker to continuing. Qualifications:
 - Trusted raw HTML slots (`folder.body`, `bottomSheet.body`, generator-owned `authorityRow.officialLinkHtml`) must remain generator-controlled and must never receive untrusted HTML.
 
 Next: B2G-2.4 shared layout/navigation. No new cost, production, data or dependency blocker.
+
+## Senior Session 206 — B2G-2.4 disposition (2026-12-02)
+
+No blocker to proceeding. Qualifications:
+- `npm run test:b2g2-layout` is committed but not executed via Node in a local checkout.
+- Generated public Jobs pages/CSS have not yet been regenerated; source shell changes will be integrated in B2G-2.7.
+- Actual no-horizontal-overflow behavior at 320/360/390px and screen-reader landmark behavior remain B2G-2.6/2.8 checks.
+- Mobile nav is intentionally visible and wrapping, not hidden behind a hamburger; preserves no-JS operation.
+
+Next: B2G-2.5 Jobs-domain component/data-contract reconciliation. No new cost, data, security or production blocker.
