@@ -1,3 +1,14 @@
+
+
+## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
+
+Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
+
+**B2G-3 sequence:** 3.1 existing hub/search audit and UX contract; 3.2 shelf data/view-model contracts; 3.3 three-shelf Jobs hub; 3.4 unified grouped search and progressive enhancement; 3.5 integration/accessibility/responsive/performance; 3.6 exact-candidate validation, documentation and owner-qualified seal.
+
+**B2G-4 sequence:** 4.1 detail-route inventory/contract; 4.2 vacancy/notice details; 4.3 authority profiles; 4.4 exam/post details with family-vs-cycle separation; 4.5 shared policy/empty/conflict/not-found/saved-state behavior (no false persistence/offline claims); 4.6 cross-route exact-SHA validation, documentation and owner-qualified seal.
+
+B2G-3.1 is the sole immediate next task. Audit and document existing routes, templates, generated assets, readers, index/aliases, navigation, no-JS behavior and tests before implementation. The plan is a delivery contract, not blanket authorization for implementation outside each gate or for paid services, Actions, DB/schema/data changes, production, Cloudflare, deployment, push/merge or branch-ref changes. Frozen B2G-1 artifacts and `docs/NUMBERS.json` remain protected. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain NOT ACCEPTED. B2G-3/4 seals require explicit owner acceptance.
 ## Current checkpoint — Senior Session 211 (2026-12-03)
 
 **B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201. Independent-review waiver is B2G-1-only; no independent GitHub review is claimed.
