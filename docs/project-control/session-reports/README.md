@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 183)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-183-senior-B2G-1-NUMBERS-minimum-source-projection.md](SESSION-2026-12-02-183-senior-B2G-1-NUMBERS-minimum-source-projection.md) | Sole Senior — NUMBERS source projection hardening | Mapped the 90 DB-labelled NUMBERS entries into required source columns; validator rejects self-consistent bundles omitting metric fields. Runtime validation pending; capture remains unapproved. |
+
 ## New report — 2026-12-02 (Session 182)
 
 | Report | Agent / task | Summary |
