@@ -28,6 +28,7 @@ p { margin: 0 0 var(--s-3); max-width: var(--measure); }
 .jb-top .jb-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s-3); padding-bottom: 0; }
 .jb-brand { font-weight: var(--fw-bold); text-decoration: none; min-height: var(--tap); display: inline-flex; align-items: center; color: var(--ink); }
 .jb-brand small { font-weight: var(--fw-medium); color: var(--ink-3); margin-left: var(--s-1); }
+.jb-brand[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--gold); }
 .jb-nav { display: flex; flex-wrap: wrap; gap: 0; margin-left: auto; }
 .jb-nav a { min-height: var(--tap); min-width: var(--tap); display: inline-flex; align-items: center; padding: 0 var(--s-2); color: var(--ink-2); text-decoration: none; border-radius: var(--r-sm); }
 .jb-nav a[aria-current="page"] { color: var(--ink); font-weight: var(--fw-semibold); box-shadow: inset 0 -3px 0 var(--gold); }
@@ -129,6 +130,7 @@ dl.jb-facts dd a { display: inline-flex; align-items: center; min-height: 24px; 
 .jb-foot { margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid var(--rule); color: var(--ink-3); font-size: var(--t-sm); }
 .jb-foot nav { display: flex; flex-wrap: wrap; gap: 0 var(--s-2); margin-bottom: var(--s-3); }
 .jb-foot a { min-height: var(--tap); display: inline-flex; align-items: center; color: var(--ink-2); }
+.jb-foot a[aria-current="page"] { color: var(--ink); font-weight: var(--fw-semibold); box-shadow: inset 0 -3px 0 var(--gold); }
 
 /* the 10 status pills come from primitives.css; this only spaces them */
 .jb-pills { display: inline-flex; flex-wrap: wrap; gap: var(--s-1); }
