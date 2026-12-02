@@ -1,3 +1,15 @@
+## Session 200 — approved frozen-snapshot scope; one remaining seal gate (2026-12-02)
+
+Owner approved D-B2G-005. B2G-1 is now the immutable, integrity-pinned static Jobs snapshot plus its validated static consumers. The following are **removed from B2G-1 blockers and transferred to B2G-2 as hard prerequisites before any future refresh/replacement**: complete clean-checkout generator; source-approved same-transaction relations + NUMBERS capture; deterministic staging/atomic publication/rollback; database-level restore rehearsal.
+
+**Closed/verified for frozen B2G-1:** F03; F07; ten-file manifest integrity (10/10 current branch blob hashes); Session 195 exact-head offline validator (22 PASS / 6 WARN / 0 FAIL), five static CSV parity, freshness and vacancy projection parity; Session 169/PR preview build evidence with unchanged application tree through current docs-only HEAD; Session 170 file-integrity tamper/restore; Session 197 restricted source capture, row-set parity and cleanup.
+
+Data warnings are accepted as explicit null/unverified dispositions, not promoted to facts: register denominator/currentness; 35 exam family URLs null; 59 legacy authority edges compatibility-only; unresolved PSC details null; 336/348 post URLs null (12 enrichments preserved); vacancy_post zero only in frozen snapshot; 50 departments/238 post_department edges withheld. External third-party consumers cannot be enumerated; no public artifact path, schema or byte changes were made, and no claim is made that external consumers do not exist.
+
+**ONLY REMAINING B2G-1 SEAL BLOCKER: independent review.** PR #15 review count 0; review-thread count 0. Self-review is not independent. Obtain one independent reviewer approval or a documented findings disposition. Do not reopen F03/F07 or the transferred generator/recovery work for B2G-1. See Session 200 report.
+
+---
+
 ## Session 199 — F03/F07 removed from active blockers; true remaining gates isolated (2026-12-02)
 
 **CLOSED:** F03 family-source semantics/HTML consumer and F07 cycle-scoped role model/consumers. Session 150 contract + Session 151 exact candidate runtime/HTML evidence, Session 169 Cloudflare-tested application tree, Session 195 exact-head validator and current exact-head Cloudflare success support closure. Current source fields remain intentionally null where family-wide or exact-cycle first-party evidence is absent. The 59 legacy associations remain compatibility-only; no blanket conversion is required. Session 196 closes the bounded six-PSC semantic triage. Do not repeat broad F03/F07 research absent new first-party evidence or concrete contradiction.
