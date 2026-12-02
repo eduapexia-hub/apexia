@@ -1154,3 +1154,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Source validation at candidate SHA `ad06935e98f6f7e13815924a5da1db75d28b9448`: 65 required tokens, 10 status pairs, minimum contrast 8.45:1, ink/cream 14.71:1, ink/gold 9.38:1, no raw colour literals/numeric font weights in component CSS; motion/print/focus/breakpoints present.
 - Updated `docs/COLOUR_PROVENANCE.md`; normalized `tokens.css`, `primitives.css`, `jobs.css`; package check added without changing the main build command.
 - Generated `public/jobs/assets/jobs.css` unchanged by design; integration is B2G-2.7. No frozen data/public artifact mutation.
+
+## Session 205 — B2G-2.3 core reusable components
+
+- `docs/b2g/B2G-2.3_CORE_COMPONENTS_CONTRACT.md` — 29 HTML factory exports, CSS primitive variants/states, null/zero semantics, trusted HTML slots, X7 contact contract and component usage boundaries.
+- `app/jobs/_tests/b2g2/core-components.test.mjs` — 12 Node built-in component contract tests.
+- `app/jobs/_tests/m2b/composites.mjs` — 33 break-it cases; static check confirms 33/33 mutation anchors exist in current `composites.mjs`; obsolete `staleState` reference aligned to `snapshotState`.
+- `npm run test:b2g2-components` — opt-in command for both test sets; committed, not executed in this remote-only session.
+- Neutral unknown/not-published pill mapping and dashed-ring CSS source added. Public generated CSS intentionally unchanged until B2G-2.7.
