@@ -350,3 +350,13 @@ Session 183's minimum NUMBERS source projection is owner-runtime-validated at ex
 B2G-1 is **SEALED WITH QUALIFICATIONS** under owner decision D-B2G-006. The independent-review sign-off was waived for this sub-milestone only; no independent GitHub review occurred (PR #15 had zero submitted reviews at the Session 201 check). The seal is based on the owner-approved frozen snapshot scope and accumulated evidence documented in Sessions 195, 199, 200 and 201. Six validator warnings and all source/provenance limitations remain disclosed. No claim of complete external consumer inventory or atomic/reproducible historical capture is made.
 
 B2G-2 is **UNBLOCKED / READY TO START** for its design-system workstream. Before any future frozen snapshot refresh/replacement, require: complete clean-checkout Jobs JSON/CSV + NUMBERS generator; approved coherent same-transaction relation + NUMBERS capture; deterministic staging, whole-set validation, atomic publication and rollback; and database-level restore rehearsal. No future refresh before all four pass. B2F G-11 remains deferred/open/not sealed; M5 remains not accepted.
+
+
+
+## Senior Session 202 — B2G-2 detailed plan owner-approved (2026-12-02)
+
+Owner explicitly approved the nine-part B2G-2 plan and its rules/policies. The canonical task-by-task acceptance contract is `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` (decision D-B2G-013). B2G-2 is **UNBLOCKED / READY TO EXECUTE**. Start with B2G-2.1 audit only; do not begin design-system implementation until the existing Jobs UI/routes/components/styles/dependencies/tests are inventoried and a reuse-first gap map is recorded.
+
+The nine gates are: 2.1 existing UI audit; 2.2 design tokens/foundations; 2.3 core reusable components; 2.4 shared layout/navigation; 2.5 Jobs-domain components; 2.6 accessibility/responsive hardening; 2.7 integration into existing Jobs surfaces; 2.8 exact-SHA validation and bounded correction; 2.9 documentation and explicit owner acceptance. All are governed by zero-cost, production/frozen-data protection, truthful data rendering, reuse-first, security/privacy, evidence discipline, Android-minimal owner intervention, sole-senior ownership and bounded review rules in the plan.
+
+B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllabus handoff, B2G-8 PWA/offline and B2G-9 final QA remain distinct work packages. The four generator/capture/atomic-publication/database-restore requirements remain hard prerequisites before any future snapshot refresh/replacement, not permission to refresh now. B2F G-11 remains deferred/open/not sealed; B2G-9 does not by itself close overall B2 or M5.
