@@ -475,3 +475,8 @@
 ## Session 181
 
 - [SESSION-2026-12-02-181-senior-B2G-1-canonical-schema-fingerprint-design.md](SESSION-2026-12-02-181-senior-B2G-1-canonical-schema-fingerprint-design.md) — versioned 14-table descriptor, pinned manifest fingerprint guard, forged-equal-fingerprint regression; runtime validation pending.
+
+
+## Session 184
+
+- [SESSION-2026-12-02-184-senior-B2G-1-session183-runtime-validation.md](SESSION-2026-12-02-184-senior-B2G-1-session183-runtime-validation.md) — owner-supplied exact-head Termux validation: four Node syntax checks and 29/29 source-bundle fixture tests PASS; clean worktree. Synthetic mechanics only; next step is offline full generation projection mapping.
