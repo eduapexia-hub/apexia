@@ -1058,3 +1058,13 @@ Owner decision D-B2G-006 waives the independent-review sign-off for B2G-1 only. 
 B2G-2 is **UNBLOCKED / READY TO START**. Begin its design-system scope under its own acceptance plan. Before any future frozen-snapshot refresh/replacement, require a complete clean-checkout Jobs JSON/CSV + NUMBERS generator, coherent source-approved same-transaction relations + NUMBERS capture, deterministic staging/atomic publication/rollback, and a database-level restore rehearsal. Session 170 file restore is not a DB restore. No refresh until those prerequisites pass.
 
 Qualifications remain: independent review waived; six Session 195 warnings disclosed; historical snapshot atomicity/reproducibility not proven; external consumer absence not claimed; 336/348 post URLs null, 35/35 exam family URLs null, 59 legacy authority edges compatibility-only, cycle arrays empty, departments/238 post_department edges withheld, vacancy_post snapshot zero, two unreadable attachments, WB-DA evidence is identity/listing only, and PSC unknowns remain null/unverified. No known failing technical check is waived. PR #15 remains OPEN / DRAFT / UNMERGED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 remain NOT ACCEPTED. Zero-cost and no-production-change constraints remain binding.
+
+
+
+## Senior Session 202 — owner-approved B2G-2 plan published (2026-12-02)
+
+**B2G-2 plan is OWNER-APPROVED / READY TO EXECUTE.** Canonical plan: `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md`; decision: D-B2G-013. It defines nine small gates (2.1 UI audit; 2.2 tokens; 2.3 core components; 2.4 layout/navigation; 2.5 Jobs components; 2.6 accessibility/responsive; 2.7 integration; 2.8 exact-SHA validation; 2.9 documentation/owner seal), cross-cutting rules, acceptance evidence, bounded review policy, later B2G sequence and overall B2/M5 exit boundary.
+
+**Current next step:** B2G-2.1 only — inspect existing Jobs UI/routes/components/styles/dependencies/tests and record a reuse-first inventory/gap map. No broad implementation before the audit. Owner approval is for the plan and B2G-2 scope; it is not blanket approval for paid resources, production/database writes, canonical data changes, secrets, migrations, deployments, Actions or PR merge.
+
+**State preserved:** B2G-1 SEALED WITH QUALIFICATIONS; B2G-2 UNBLOCKED / READY; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; PR #15 OPEN / DRAFT / UNMERGED. Frozen B2G-1 public artifact bytes/schema/paths remain unchanged. The four future-refresh prerequisites remain hard gates before any snapshot refresh/replacement. B2G-3–B2G-9 remain separate future workstreams.
