@@ -1229,3 +1229,8 @@ Disposition: owner policy resolved; regression implementation committed; exact-h
 ## Session 189 — primary JSON lineage recovery (2026-12-02)
 
 Recovered historical authority corpus generator (214-row legacy schema), exam research corpus output (35 exams / 56 source-row references), and M1 register corpus artifacts. These do not establish the current DB-to-public JSON exporters for 268 authorities, 35 exams or four registers. The M5 register builder is for family assignments, not public registers.json. Current contact/roles, exam JSONB/text and register grouping transforms remain unresolved. Contract addendum and HIGH blocker recorded; no generator or tests run. No DB, credentials, capture, canonical data, production, Actions, Cloudflare, deployment, billing, merge or PR-close action. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 190 — projection cross-check and historical exporter search (2026-12-02)
+
+No tracked primary JSON exporter found in relevant historical trees/path history for authorities, exams or registers. Snapshot-only checks: 4/4 register arrays match ordered register_member; 35/35 exam authority sets match exam_authority. Authority contact JSON path/contact_source, exam JSONB stringification and null/empty semantics remain unknown. These findings added to full generation contract; no generator/tests/DB/capture/canonical write. B2G-1 remains in progress.
