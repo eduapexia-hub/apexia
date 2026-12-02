@@ -975,3 +975,12 @@ Implemented a focused addition to `app/jobs/_tests/assert-b2g1-data-foundation.m
 The public JSON/CSV data were not changed. Existing posts CSV remains a deliberately narrower declared projection and does not gain department_slug; this decision preserves the JSON post metadata contract, not an expansion of the CSV download schema. No department entity or relation is materialized. The code was reviewed from the committed source and brace-balanced; **Node syntax, fixture execution and full validator have NOT RUN on this exact head**. Owner Termux validation is still required before claiming PASS. No database, credentials, capture, deployment, billing, Actions or merge was used.
 
 Disposition: owner policy resolved; regression implementation committed; exact-head runtime validation pending. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+## Session 189 — primary JSON lineage recovery (2026-12-02)
+
+Recovered the historical authority generator `gen_authorities.py` (blob `6319ee01cbdcc5083c66a5f644957b1299aaa662`), historical 35-exam corpus output (56 source-row references), and M1 register source artifacts. These are useful corpus lineage evidence but do not prove the current DB-to-public projections: the old authority generator emits a materially different 214-row schema, the exam source is a research-corpus build rather than the current DB JSONB/text serializer, and the register source documents corpus membership rather than current `jobs.register` / `jobs.register_member` export/grouping. M5 `build_register.py` writes family assignments, not public `registers.json`.
+
+Accordingly, primary current DB lineage for `authorities.json`, `exams.json`, and `registers.json` remains OPEN. Do not implement a generator by guessing contact paths, roles serialization, exam JSONB/text serialization or register member ordering. The posts and relation historical SQL evidence remains as previously recorded, with unsafe external helper/credential dependencies and no capture authorization. See Session 189 report and contract addendum.
+
+No tests were run and no generator, canonical data, DB, credentials, capture, production, Cloudflare, Actions, deployment, billing or merge action occurred. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED; B2G-2 BLOCKED; B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
