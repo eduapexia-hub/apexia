@@ -1,5 +1,9 @@
 
 
+## Senior Session 213 — B2G-3.1 audit complete with qualifications (2026-12-03)
+
+B2G-3.1 source/repository audit is COMPLETE WITH QUALIFICATIONS. The full evidence-linked report is `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`. It documents the existing generated-static Jobs architecture, route families, three-shelf gap, search index/runtime/aliases, no-JS browse fallback, data/relationship semantics, M4 test assets and bounded B2G-3.2 allowlist. Critical finding: current generator derives verified cycle-specific conductor authorities from exact first-party cycle edges (currently 0), but committed generated HTML still displays legacy count 28. This must be reconciled in a safe disposable generation; never revive the old 28 metric or hand-edit generated HTML. Runtime/build/browser/device tests were NOT RUN. Next: B2G-3.2 shelf/search data contracts and deterministic fixtures; no B2G-3.3 UI implementation until 3.2 is recorded.
+
 ## Senior Session 212 — B2G-3/B2G-4 multi-session plan established (2026-12-03)
 
 Owner directed creation of a durable sub-milestone plan through B2G-4 so multiple senior sessions can execute continuously. Canonical plan: `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md`.
