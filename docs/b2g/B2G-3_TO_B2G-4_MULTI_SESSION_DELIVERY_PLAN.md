@@ -2,7 +2,9 @@
 
 **Prepared:** 2026-12-03  
 **Authority:** Owner instruction in Senior Session 212  
-**Status:** PLAN ESTABLISHED — B2G-3.1 is the next work item; no implementation gate is implied complete.  
+**Status:** PLAN ESTABLISHED. B2G-3.1 source audit is COMPLETE WITH QUALIFICATIONS (Session 213); B2G-3.2 is the next work item. No B2G-3 implementation gate is implied complete.
+
+**Latest execution record:** `docs/b2g/B2G-3.1_EXISTING_JOBS_HUB_SEARCH_AUDIT_SESSION213_2026-12-03.md`.  
 **Track:** Additive B2G-0…B2G-9 Jobs product track. These IDs do not replace B0…B11, R0…R11, M5 gates, or blueprint M1…M9.
 
 ## 1. Current authoritative position
