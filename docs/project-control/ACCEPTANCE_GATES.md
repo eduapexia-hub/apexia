@@ -579,3 +579,8 @@ Session 179 fixture-only hardening runtime gate: PASS at exact HEAD `d7b74b12da0
 ## Session 181 acceptance-gate update
 
 Fixture-only schema-fingerprint integrity mitigation: IMPLEMENTED / RUNTIME PENDING. Live schema comparison: NOT PROVEN. Descriptor scope is 14 source tables' column definitions and primary keys only; FKs/indexes/policies/triggers/functions and other database objects are excluded. Capture authenticity, transaction proof and owner-approved capture remain OPEN. B2G-1 NOT ACCEPTED / NOT SEALED.
+
+
+## Session 184 — source-bundle projection fixture runtime gate PASS
+
+The owner-run exact-head syntax checks and 29/29 source-bundle fixture tests PASS at `93c76136fe04c1dd52b6bd22f24baa11fc612d45`. This closes the runtime gate for Session 183's minimum NUMBERS projection enforcement only. Full relations/public-artifact projection and deterministic regeneration remain OPEN; live schema/capture/transaction/authenticity, source semantics, withholding, atomicity, rollback/recovery and independent acceptance remain OPEN. B2G-1 NOT ACCEPTED / NOT SEALED.
