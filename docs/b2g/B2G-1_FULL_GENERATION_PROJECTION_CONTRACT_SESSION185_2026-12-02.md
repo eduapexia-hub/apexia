@@ -1,0 +1,234 @@
+# B2G-1 Full Deterministic Generation Projection Contract — Session 185
+
+**Date:** 2026-12-02  
+**Branch:** `senior/b2g-1-data-foundation-2026-12-01`  
+**PR:** #15 — OPEN / DRAFT / UNMERGED  
+**Design status:** SOURCE-REVIEWED / PARTIALLY MAPPED / NOT IMPLEMENTED / NOT CAPTURE-AUTHORISED  
+**Evidence boundary:** committed source, schema-only migration, public JSON snapshots and tracked consumers only. No database, SQL, credentials, network capture, canonical-data mutation or deployment.
+
+## 1. Purpose and evidence standard
+
+This contract maps the current public Jobs data shape and its tracked consumers to candidate source fields. It is the prerequisite design for a future fixture-only generator; it is not a generator, capture specification approval, proof of live data, or acceptance of the B2G-1 data foundation.
+
+The repository evidence establishes:
+- The six checked-in JSON inputs and their exact current shapes.
+- The pinned schema-only migration contains 19 `jobs.*` tables.
+- `app/jobs/_gen/build.mjs`, `exam-contract.mjs`, `static-csv.mjs` and `feeds.mjs` consume the checked-in data.
+- The historical relation query helper is not tracked and the NUMBERS generator is absent. Therefore, no source query implementation is available to prove every DB-column-to-output transformation.
+
+Accordingly, **artifact shape and consumer use are VERIFIED; most DB lineage/transform mappings are INFERRED from the pinned schema and matching fields, not verified against the missing exporter query**. Any unresolved mapping must remain unresolved in a future implementation until the original query or equivalent approved derivation is recovered and independently checked.
+
+### Current checked-in populations
+
+| Input | Rows | Output fields |
+|---|---:|---:|
+| `authorities.json` | 268 | 14 |
+| `exams.json` | 35 | 7 |
+| `posts.json` | 348 | 5 |
+| `notices.json` | 7 | 8 |
+| `registers.json` | 4 | 5 |
+| `relations.json` | varies | metadata + 14 arrays |
+
+These are committed snapshot counts, not live database counts. The current relation arrays are inventoried in §4.
+
+## 2. Classification of all 19 schema tables
+
+The schema reference is `supabase/migrations/20261128183255_b2f_schema_only_reconstruction_20261128.sql`, blob SHA-1 `b5cf29aae63cc21d15372d62198e318718a2d7b0`. It is a 2026-11-28 schema-only reconstruction, not a current live-schema check or historical migration chain.
+
+| Table | Classification | Current use / rationale |
+|---|---|---|
+| `jobs.authority` | **REQUIRED** | Candidate source for authority records and the derived `authority_contact` / `research_added_evidence` projections. Contains identity, contact and provenance columns; only approved output fields may be emitted. |
+| `jobs.authority_post` | **REQUIRED** | Direct source candidate for the `authority_post` relation (380 checked-in edges). |
+| `jobs.department` | **WITHHELD / PRIVATE** | 50 rows are recorded in relation metadata, but the public `departments` array is deliberately empty. Private-only use may be needed for count/reconciliation; never emit rows, names, labels, joined data or derived department artifacts without a separate owner ruling. |
+| `jobs.exam` | **REQUIRED** | Candidate source for the 35 exam-family records and their descriptive fields. Cycle-level semantics are not supplied by this table alone. |
+| `jobs.exam_authority` | **REQUIRED** | Direct compatibility source candidate for `exam_authority` (59 edges). Its current `conducting` role values are compatibility-only, not verified cycle-scoped conducting proof. |
+| `jobs.exam_post` | **REQUIRED** | Direct source candidate for `exam_post` (145 public edges). Evidence columns exist but are not included in the current public relation projection; retain privately for provenance/review. |
+| `jobs.job_notices` | **REQUIRED** | Candidate source for notice records and the `notices` relation array. Only approved public notice fields may be emitted; internal payload/signature/first-seen/last-seen fields are not public. |
+| `jobs.job_sources` | **NOT REQUIRED** | No current tracked Jobs JSON or build consumer reads it. It is a source/monitoring registry-like table, not evidence that an authority or notice field can be inferred. Reclassify only if a concrete artifact/consumer dependency is added. |
+| `jobs.jobs_audit` | **WITHHELD / PRIVATE** | Operational audit log; no current public artifact/consumer. Actor/detail and event history must never be exported as public Jobs content. |
+| `jobs.jobs_live_version` | **CONDITIONALLY REQUIRED** | Not a current artifact source. May be considered only as a capture/concurrency fence if a future, reviewed capture protocol proves its semantics. It is not a substitute for a repeatable-read transaction or snapshot authenticity. |
+| `jobs.notice_vacancy` | **REQUIRED** | Candidate source for `notice_vacancy` relation edges. The current public relation also contains a `notice_key` field not present in this table; its lookup/derivation needs explicit deterministic proof. |
+| `jobs.post` | **REQUIRED** | Candidate source for the 348 post records. The existing `department_slug` field is populated on 215 public post rows; see the withheld-department conflict in §6. |
+| `jobs.post_department` | **WITHHELD / PRIVATE** | 238 DB edges are recorded in metadata while the public array is deliberately empty. Private-only reconciliation/count use may be needed. No public join, nested field, secondary artifact or derived page may disclose these edges or department identities without separate owner approval. |
+| `jobs.register` | **REQUIRED** | Candidate source for register identity/title/total/named fields. |
+| `jobs.register_member` | **REQUIRED** | Candidate source for the 70 `register_member` edges and ordered `registers[].members` projection. |
+| `jobs.vacancy` | **REQUIRED** | Candidate source for the seven notice/window/panel/cancellation records. |
+| `jobs.vacancy_post` | **REQUIRED** | Required to reproduce the explicit `vacancy_post` relation array (currently zero rows) and the exam-to-notice consumer path in `build.mjs`. An empty array is a data result, not proof that the source table can be omitted. |
+| `jobs.vacancy_supersedes` | **NOT REQUIRED** | No current public artifact or tracked Jobs build consumer reads supersession edges. Do not infer cancellation/successor semantics from title/date similarity. Reclassify if a future approved consumer is introduced. |
+| `jobs.watch_config` | **CONDITIONALLY REQUIRED** | Required for the separate 90-query NUMBERS metric projection (including 20 watch-config metrics), but not currently used to populate the six public Jobs JSON inputs. Keep the NUMBERS metric projection distinct from this public-artifact contract. |
+
+**Classification notes**
+- “Required” means needed to reproduce a current public artifact/relation or its deterministic consumer behavior, not permission to capture every column.
+- “Withheld / private” is an output restriction, not a statement that the source table is irrelevant. A future private bundle may need narrowly selected fields for reconciliation, but the public projection must remain empty for these arrays.
+- The 14-table NUMBERS validator scope remains unchanged. It is not expanded mechanically to 19 tables by this document.
+- No table classification establishes that the live database still matches this migration.
+
+## 3. Public JSON field projection
+
+In the mappings below, **schema candidate** identifies the plausible source column. Unless otherwise stated, mapping status is **INFERRED — exporter SQL is unavailable**. Output field presence and current consumer use are verified from committed artifacts and code. No value is verified as current/live.
+
+### 3.1 `authorities.json` — 268 rows
+
+| Output field | Candidate source | Transform / null behavior | Public status |
+|---|---|---|---|
+| `slug` | `authority.slug` | Direct identity; required/non-empty. | Public |
+| `name` | `authority.name` | Direct; required/non-empty. | Public |
+| `name_bn` | `authority.name_bn` | Preserve null. | Public |
+| `host` | `authority.host` | Preserve null; do not synthesize from URL. | Public |
+| `category` | `authority.category` | Direct; required. | Public |
+| `roles` | `authority.roles` | DB is `text[]`, JSON currently stores comma-delimited text; exact join/escaping/order rule must be verified. | Public; semantics remain corpus/compatibility, not verified recruitment role |
+| `public_label` | `authority.public_label` | Direct. | Public |
+| `status` | `authority.status` | Direct. | Public |
+| `origin` | `authority.origin` | Direct. | Public |
+| `source_url` | `authority.source_url` | Direct; a URL does not validate unrelated record fields or prove currentness. | Public |
+| `phone` | `authority.contact` JSON | Candidate nested key `phone`; missing/null/empty normalization unverified. | Public field in current snapshot; source extraction unresolved |
+| `email` | `authority.contact` JSON | Candidate nested key `email`; normalization unverified. | Public field in current snapshot; source extraction unresolved |
+| `address` | `authority.contact` JSON | Candidate nested key `address`; normalization unverified. | Public field in current snapshot; source extraction unresolved |
+| `contact_source` | `authority.contact` JSON or other source field | Exact key/path is not established by the schema or current artifact shape. | **UNRESOLVED** |
+
+The separate `authority_contact` relation appears to project `authority.slug` + `authority.contact_state`; see §4. Contact provenance must not be silently merged into contact values.
+
+### 3.2 `exams.json` — 35 rows
+
+| Output field | Candidate source | Transform / null behavior | Public status |
+|---|---|---|---|
+| `slug` | `exam.slug` | Direct identity. | Public |
+| `name` | `exam.name` | Direct. | Public |
+| `authority_slugs` | `exam.authority_slugs` | DB is `text[]`, public output is comma-delimited text; exact order/escaping and relationship parity rule unverified. | Public; does not prove authority roles |
+| `stages` | `exam.stages` | DB JSONB, output text; exact legacy serialization/normalization is unresolved. | Public corpus description |
+| `subjects` | `exam.subjects` | DB JSONB, output text; exact legacy serialization/normalization is unresolved. | Public corpus description, not verified official syllabus |
+| `posts_covered` | `exam.posts_covered` | DB JSONB, output text; exact legacy serialization/normalization is unresolved. | Public corpus description |
+| `source_url` | `exam.source_url` | Direct; current checked-in population is 0/35 non-null. | Public; do not fill from authority homepages or unverified cycle sources |
+
+The 59-row `exam_authority` relation remains a separate legacy compatibility graph. It must not be used to upgrade the `authority_slugs` list into cycle-scoped role evidence.
+
+### 3.3 `posts.json` — 348 rows
+
+| Output field | Candidate source | Transform / null behavior | Public status |
+|---|---|---|---|
+| `slug` | `post.slug` | Direct identity. | Public |
+| `name` | `post.name` | Direct. | Public |
+| `group_code` | `post.group_code` | Preserve null. | Public |
+| `department_slug` | `post.department_slug` | Direct candidate; 215/348 current rows are non-null. | **WITHHELD-DEPARTMENT CONFLICT — unresolved; do not expand or derive this field** |
+| `source_url` | `post.source_url` | Direct; current checked-in population is 12/348 non-null. | Public; provenance status remains separately governed |
+
+The current JSON's `department_slug` values are a potential indirect publication of withheld department relationships even though `relations.departments` and `relations.post_department` are empty and `DEPTS_PUBLISHED=false` in the renderer. This contract does not remove or rewrite the existing canonical field. Before any regenerated snapshot is approved, the owner ruling must explicitly determine whether these 215 references are permitted, must be nulled, or require another approved treatment. Until then, this field is **not cleared as public-safe**.
+
+### 3.4 `registers.json` — 4 rows
+
+| Output field | Candidate source | Transform / null behavior | Public status |
+|---|---|---|---|
+| `key` | `register.key` | Direct identity. | Public |
+| `title` | `register.title` | Direct. | Public |
+| `total` | `register.total` | Direct integer. | Public |
+| `named` | `register.named` | Direct integer. | Public |
+| `members` | `register_member.register_key`, `authority_slug`, `ordinal` | Group by register key; project authority slugs; deterministic order by ordinal, with tie handling still to be specified. | Public; relation join must be referentially validated |
+
+The standalone `register_member` relation is also emitted separately. The duplicated member list must match it exactly after the approved ordering rule.
+
+### 3.5 `notices.json` — 7 rows
+
+| Output field | Candidate source | Transform / null behavior | Public status |
+|---|---|---|---|
+| `host` | `job_notices.host` | Direct. | Public |
+| `kind` | `job_notices.kind` or `kind_family` | Exact selected column is unresolved; do not conflate parser kind with public notice family. | Public; unresolved source choice |
+| `title` | `job_notices.title` | Direct. | Public |
+| `memo` | `job_notices.memo` | Preserve null. | Public |
+| `href` | `job_notices.href` | Direct. | Public URL |
+| `start_date` | `job_notices.start_date` | Preserve date/null; no inferred date. | Public |
+| `end_date` | `job_notices.end_date` | Preserve date/null; no inferred date. | Public |
+| `public_state` | `job_notices.public_state` | Direct candidate; F16 state semantics/freshness remain separately governed. | Public with open semantic gate |
+
+### 3.6 `relations.json` metadata
+
+| Field | Candidate derivation | Status / rule |
+|---|---|---|
+| `meta.source` | Static contract label | Keep truthful; do not imply current live read unless actually captured. |
+| `meta.exported_on` | Explicit capture/export date | Must be tied to the source bundle, not machine-local date. |
+| `meta.note` | Static contract text | Must describe the actual output and limitations. |
+| `meta.withheld_from_public` | Static owner ruling | Must include `departments` and `post_department`. |
+| `meta.db_counts` | Counts from the same source snapshot | Must include source row counts; never copy stale counts as current. |
+| `meta.public_counts` | Counts in emitted arrays | Departments and post_department remain zero. |
+| `meta.internal_only_posts_excluded` | Explicitly defined filtering result | Current value 0; do not assume it remains 0 without a defined source/filter. |
+| `meta.rule` | Static contract text | Preserve the current distinction between corpus listing and provenance. |
+
+## 4. All relation arrays and source mapping
+
+All 14 arrays must be present in the output, including empty arrays. Sorting must be deterministic and specified by stable keys before implementation. The current checked-in row counts below are regression observations only.
+
+| Array | Current rows | Candidate source / derivation | Mapping and semantic status |
+|---|---:|---|---|
+| `authority_post` | 380 | `jobs.authority_post(authority_slug, post_slug)` | Direct edge projection; validate both endpoints. |
+| `exam_post` | 145 | `jobs.exam_post(exam_slug, post_slug)` | Public projection contains endpoints only. Evidence file/line/text remain private provenance inputs unless separately approved. |
+| `exam_authority` | 59 | `jobs.exam_authority(exam_slug, authority_slug, role)` | Direct compatibility projection. All current `conducting` values remain legacy/compatibility-only; no cycle role may be inferred. |
+| `register_member` | 70 | `jobs.register_member(register_key, authority_slug, ordinal)` | Direct edge projection; validate endpoints and deterministic ordinal/key ordering. |
+| `vacancy` | 7 | `jobs.vacancy` | Candidate direct projection of slug/title/authority_slug/posts/notice_ref/posted_on/deadline/kind/source_url/selection_method. Validate field allow-list and authority endpoint. |
+| `notices` | 7 | `jobs.job_notices` | Candidate projection; includes slug, kind, title, memo, href, start_date, end_date, deadline, public_state and notice_key. Exact `kind` source and notice-key lineage need proof. |
+| `notice_vacancy` | 7 | `jobs.notice_vacancy(notice_slug, vacancy_slug)` plus notice lookup | Source table has no `notice_key`; current public edge includes it. Derive only through a unique, validated notice-slug lookup. Slug collisions make ambiguous joins fail closed; exact current mapping remains unresolved. |
+| `vacancy_post` | 0 | `jobs.vacancy_post(vacancy_slug, post_slug)` | Required source table even when output is empty. Validate both endpoints. `build.mjs` uses it to connect exam posts to notices; do not infer edges from `vacancy.posts` or text. |
+| `departments` | 0 | `jobs.department` | **WITHHELD**. Always emit `[]`; private source may be used only for separately approved validation. |
+| `post_department` | 0 | `jobs.post_department(post_slug, department_slug)` | **WITHHELD**. Always emit `[]`; do not expose through joins, post fields, pages, CSV, search or nested objects without separate approval. |
+| `authority_contact` | 268 | `jobs.authority.slug` + `jobs.authority.contact_state` | Derived projection; no separate `authority_contact` table exists in the pinned schema. |
+| `research_added_evidence` | 14 | `jobs.authority.slug` + `jobs.authority.evidence_url` | Derived projection; no separate table exists. Keep evidence URL distinct from authority homepage `source_url`. |
+| `exam_cycles` | 0 | **No corresponding table** in the 19-table migration | Current build treats missing property as `[]`. No source table is established. Populate only from a separately versioned, evidence-backed supplemental input after semantic approval; otherwise emit explicit `[]`. |
+| `exam_cycle_authority` | 0 | **No corresponding table** in the 19-table migration | Current build treats missing property as `[]`. Evidence-ledger files are review evidence, not an approved canonical row source. Populate only from a separately versioned, evidence-backed supplemental input with exact cycle/role/source scope; never convert the 59 legacy edges wholesale. |
+
+### Empty versus absent
+
+- The tracked build normalizes absent `exam_cycles` and `exam_cycle_authority` properties to empty arrays.
+- For a canonical generated `relations.json`, emit both keys explicitly as arrays even when no approved supplemental rows exist. This keeps the public shape stable.
+- An empty array means “zero rows are included in this committed projection”; it does **not** prove that the source concept has no real-world records or that the source inventory is complete.
+- A missing property is tolerated by the current renderer, but must be rejected or normalized explicitly by the future generator with a recorded warning/status. Do not silently treat absence as evidence of completeness.
+
+## 5. Deterministic transform and safety requirements
+
+Before implementation, the contract must specify and test:
+1. Exact source allow-list per table; no `SELECT *` and no accidental private-column export.
+2. Stable sort keys: PK order for source capture; explicit output keys for every array; `ordinal` then stable authority key for register members; deterministic tie rejection or handling.
+3. Duplicate identity/edge rejection, including duplicate composite keys and slug collisions.
+4. FK/orphan validation for every relationship.
+5. Canonical JSON/JSONL serialization, UTF-8, newline convention, null handling and byte-identical repeated generation.
+6. Exact legacy string transforms for `roles`, `authority_slugs`, `stages`, `subjects`, `posts_covered`, contact fields and register members. These are currently inferred, not proven.
+7. Strict allow-listed output fields and private-field denial tests.
+8. `departments` and `post_department` arrays permanently empty unless separately approved; also resolve `posts.department_slug` before any regeneration.
+9. Cycle arrays always explicit; no fabricated cycle/authority data.
+10. Staged output only. Never run the current destructive `build.mjs` against the owner's normal worktree; it recursively removes `public/jobs`.
+11. Full candidate validation before a single reviewed publication commit. Preserve previous commit as rollback target; rollback is a new reviewed revert, not reset/force-push.
+12. The fixture generator must have no database, network, credentials, environment-specific path or wall-clock dependency.
+
+## 6. Cross-artifact and consumer dependencies
+
+The six JSON files are not the whole public output surface.
+
+- `static-csv.mjs` derives five downloadable CSVs from the five corresponding JSON inputs using fixed header projections. Preserve its exact `STATIC_CSV_PROJECTIONS` and legacy cell/newline behavior; byte parity is a separate regression gate.
+- `build.mjs` consumes all six JSON inputs plus `docs/NUMBERS.json`, `app/jobs/_data/x8-search-aliases.json`, CSS, and other tracked presentation inputs. It checks population counts, relation endpoints, notice-key uniqueness and memo-based vacancy-to-notice matching.
+- `feeds.mjs` derives `vacancies.csv`, `rss.xml` and the application sitemap from relations, authorities and generated HTML. The vacancy-to-notice join is by normalized memo, or by title only when memo is absent; it must yield exactly one match.
+- The Jobs renderer uses `vacancy_post` for exam-to-notice paths, `exam_cycles` / `exam_cycle_authority` for verified cycle-scoped roles, and keeps legacy `exam_authority` associations visibly compatibility-only.
+- The build explicitly sets `DEPTS_PUBLISHED = false`; the existing public JSON `posts.department_slug` field is nevertheless populated on 215 rows and is an unresolved indirect-publication concern (§3.3).
+- `docs/NUMBERS.json` is a separate 138-entry ledger. Its 90 DB-labelled entries (89 SQL statements over 14 tables plus one literal constant) have a minimum projection documented in `B2G-1_NUMBERS_MINIMUM_SOURCE_PROJECTION_2026-12-02.md`. That minimum metric projection must not be conflated with this artifact/relations contract.
+
+## 7. Open questions / blockers (not resolved by this contract)
+
+1. Recover the exact historic relation exporter/query or independently prove equivalent SQL for each field and edge. The helper is absent from the tracked repository; current mapping cannot be called verified lineage.
+2. Resolve authority contact JSON paths and `contact_source` origin.
+3. Resolve exam JSONB-to-text serialization and array-to-string rules, including ordering.
+4. Resolve `job_notices.kind` versus `kind_family` and the exact `notice_key` / `notice_slug` mapping, including duplicate-slug handling.
+5. Resolve the explicit owner ruling for 215 populated `posts.department_slug` values while departments and post_department remain withheld.
+6. Determine the authoritative supplemental input format and acceptance lifecycle for `exam_cycles` and `exam_cycle_authority`; current schema has no matching tables.
+7. Define whether private department rows and watch_config rows are needed in a future capture bundle and exactly which columns are necessary; do not expand allow-lists by assumption.
+8. Confirm whether `jobs_live_version` has a safe, documented role in a capture consistency protocol; it is not a substitute for transaction isolation.
+9. Define exact deterministic sorting/deduplication for every relation and tie cases.
+10. Keep the 14-table NUMBERS validator and its required-column checks unchanged pending separate reviewed updates.
+
+## 8. Disposition and next implementation gate
+
+**This is a source-reviewed design checkpoint, not a completed or accepted generation contract.** Field lineage remains partly inferred because the source query implementation is missing. The generator must not be started until the unresolved mappings above are either evidenced or explicitly marked as preserved legacy behavior with an approved decision.
+
+Next:
+1. Inspect the exact historic export/query artifacts and evidence archive for recoverable source query definitions.
+2. Complete relation-level key/ordering and notice-key mapping.
+3. Resolve the department_slug withholding conflict and cycle supplemental-source policy.
+4. Independently review this contract against every consumer and all 19 schema tables.
+5. Only then implement a fixture-only generator and adversarial tests; no database capture or production action is part of that work.
+
+B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED. B2G-2 remains BLOCKED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED.
