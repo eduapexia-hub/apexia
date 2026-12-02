@@ -1,3 +1,16 @@
+## Current blockers and next gates — Session 209 (2026-12-02)
+
+- **B2G-2.7 IN PROGRESS / NOT ACCEPTED.** Owner-run Jobs generator succeeded in disposable detached worktree at e821b999efd825ac90ac65908fd5cf27367e3012: 688 pages, no dangling relation slugs, counts match NUMBERS. Canonical public/data/jobs/** and docs/NUMBERS.json unchanged.
+- The first Jobs-only generator run removed the existing public/jobs/life/** subtree and Life assets. Investigation proves this is an expected intermediate effect, not retirement: Jobs generator recursively clears public/jobs; app/jobs/life/_gen/build-life.mjs explicitly must run after it and rebuilds Life routes/assets. **Immediate next command in same preserved sandbox:** node app/jobs/life/_gen/build-life.mjs.
+- Preserve $HOME/apexia-b2g2-7-sandbox; it is dirty and contains the useful first-run diff. Main checkout $HOME/apexia-b2g1-work was reported clean and untouched. Never reset/clean/delete sandbox or run generator in main checkout.
+- After Life generation: run npm run check:b2g1-snapshot; verify all ten manifest artifacts, canonical data bytes, feeds/sitemap, shared assets, Jobs/Life links, full route inventory and generated output. No hand edits to generated HTML.
+- First run git diff --check found trailing whitespace at line 34 in 28 generated authority pages. Cause not yet established; inspect source template and fix narrowly only if justified, otherwise record bounded warning.
+- **B2G-2.8:** exact-SHA runtime suite and browser/device/keyboard/screen-reader/200% zoom validation still pending.
+- **B2G-2.9:** docs and explicit owner acceptance required before B2G-2 seal.
+- B2G-1 remains sealed with qualifications under D-B2G-006; waiver B2G-1-only. B2F G-11 DEFERRED / OPEN / NOT SEALED; M5 NOT ACCEPTED.
+- Full handover/evidence: docs/project-control/session-reports/SESSION-2026-12-02-209-senior-B2G2-7-controlled-generator-investigation-and-handover.md.
+
+---
 ## Current blockers and next gates — Session 208 (2026-12-02)
 
 - **B2G-2.6:** complete with validation qualification. Source-level category-chip target corrected to 44px; nine regression tests committed; two-pass source check 10 PASS / 0 FAIL. Browser/Android/keyboard/screen-reader/200% zoom runtime is not run and remains for 2.8.
