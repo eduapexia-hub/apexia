@@ -1,3 +1,9 @@
+## Senior Session 195 — exact-head validation and B2G-1 closure decision (2026-12-02)
+
+Owner supplied final Termux output at exact HEAD `8b086f63574873249a3ed8b23dfd503e7dc371ee` on `senior/b2g-1-data-foundation-2026-12-01`. Three Node syntax checks passed; all five static CSV projections were byte-identical (authorities 44,915 B; exams 13,298 B; posts 19,938 B; notices 2,614 B; registers 2,469 B); freshness semantics PASS; data-foundation validator 22 checks PASS / 6 warnings / 0 failures. Snapshot counts: 268 authorities, 35 exams, 348 posts, 4 registers, 7 notices, 7 vacancies. Final branch tracks origin and `git status --short` is empty. Six warning classes remain open and unwaived: register denominator/currentness qualification; six PSC-linked exam semantic reviews; 59 legacy exam_authority edges compatibility-only; 35/35 exams lack first-party source_url; 336/348 posts lack public first-party source_url; zero vacancy_post edges in the checked snapshot only. Senior decision: exact-head offline validation task COMPLETE, overall B2G-1 IN PROGRESS / NOT ACCEPTED / NOT SEALED. No gate waived; no live DB/capture, SQL, canonical mutation, deployment, Actions, billing, merge or PR-close action. PR #15 OPEN/DRAFT/UNMERGED. See Session 195 report.
+
+---
+
 ## Session 185 follow-up — historical exporter recovered (2026-12-02)
 
 A recursive search of the tracked Git tree located `docs/m4/evidence/reconciliation/f2_export_relations_all_posts.py` (blob SHA-1 `40bdb46b93f9c536c012fc140768993ff9d66ed2`). This supersedes the initial statement that the relation exporter script itself was absent. The script is tracked, but imports `q.q` from the external, untracked absolute path `/home/user/apexia_kit/tools`; the helper is not in the repository. No attempt was made to execute it or access its credentials/database.
