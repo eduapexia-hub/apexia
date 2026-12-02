@@ -1151,3 +1151,8 @@ Tracked historical source recovery did not close current primary JSON export lin
 - Historic M1 registers document four corpus registers/members; M5 `build_register.py` writes family assignments, not public `registers.json`.
 
 **HIGH / OPEN:** exact current DB-to-public mappings remain unresolved for `authorities.json`, `exams.json`, and `registers.json`, including contact JSON path/contact_source, role and authority_slugs serialization, exam JSONB-to-text formatting, and register member grouping/order. Do not implement a generator using inferred mappings. Continue tracked-tree/commit-history recovery; if no exact exporter exists, create an explicit owner-reviewable deterministic projection contract before implementation. No DB or capture is authorized.
+
+
+## Session 190 — no primary JSON exporter recovered; snapshot matches are not lineage
+
+Tracked historical trees/path history inspected so far contain no primary JSON exporter for authorities, exams or registers. Cross-artifact consistency: 4/4 register arrays match register_member ordering and 35/35 exam authority sets match exam_authority sets, but neither proves the original export transform. Authority contact JSON extraction/contact_source derivation, exam JSONB rendering and null/empty rules remain UNKNOWN. Keep generator implementation on hold; do not promote inferred transforms. See Session 190 report.
