@@ -1,3 +1,23 @@
+## Current checkpoint — Senior Session 211 (2026-12-03)
+
+**B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201. Independent-review waiver is B2G-1-only; no independent GitHub review is claimed.
+
+**B2G-2: SEALED WITH QUALIFICATIONS — OWNER APPROVED.**
+- 2.1–2.6: complete with previously recorded validation qualifications.
+- 2.7: owner accepted/sealed with qualifications; combined Jobs + Life generation completed in required order.
+- 2.8: exact local candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311`; snapshot manifest 10/10; 212 Node tests pass (23 Jobs + 189 Life); exact SHA and clean worktree confirmed by owner.
+- 2.9: explicit owner acceptance received; B2G-2 overall sealed with qualifications.
+
+**Critical branch distinction:** application commit `ca55c292...` is local-only and unpushed. Remote branch was `92eda0e043daac9a286b38313cccb19229172495` before the docs-only Session 211 publication. Documentation commits do not contain the application commit. Local and remote histories are separate/divergent; inspect and reconcile carefully; never force-push or push application commit without separate approval.
+
+**Qualifications:** snapshot integrity is proven but atomic generation remains NOT_PROVEN_NON_ATOMIC. Five Playwright/Chromium tests (a11y tree, keyboard, responsive overflow, offline, axe/performance) were NOT RUN. Physical Android, screen-reader and 200% zoom remain outstanding. WCAG 2.2 AA and performance p95 are not established.
+
+**Next:** B2G-3 Jobs hub and search is the next planned workstream. Bootstrap with Library ApexjobmasterGPT.md, Session 211 report, blueprint and roadmap; audit existing routes/search before implementation. Do not reopen B2G-2 absent a defined trigger.
+
+PR #15 remains OPEN / DRAFT / UNMERGED. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED. Zero-cost and no production/DB/secrets/Actions/Cloudflare/deploy/merge boundaries remain. Full report: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+
+---
+
 ## Current checkpoint — Senior Session 210 (2026-12-02)
 
 **B2G-1: SEALED WITH QUALIFICATIONS** under D-B2G-006 / Session 201; independent-review waiver is B2G-1-only and no independent GitHub review is claimed.
