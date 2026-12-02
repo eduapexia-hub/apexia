@@ -1,3 +1,7 @@
+> **Session 211 status addendum (2026-12-03):** Owner explicitly accepted B2G-2.7, B2G-2.8 and B2G-2.9 with qualifications. B2G-2 is now **SEALED WITH QUALIFICATIONS** under D-B2G-014. Exact local application candidate `ca55c2920b526ee00169d4dfcadb90a8950bc311` passed owner-run exact-SHA snapshot integrity (10/10), 23 Jobs tests and 189 Life tests (212 total). Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC; Playwright/Chromium, physical Android, screen-reader and 200% zoom checks remain outstanding. Application commit remains local-only/unpushed. Next planned workstream: B2G-3 Jobs hub and search. See `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md` and D-B2G-014.
+
+---
+
 # B2G-2 — Design System and Jobs UI Foundation Acceptance Plan
 
 **Status:** OWNER-APPROVED PLAN — READY TO EXECUTE  
