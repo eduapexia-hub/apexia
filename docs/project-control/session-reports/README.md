@@ -1,3 +1,9 @@
+## New report — 2026-12-02 (Session 210)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-02-210-senior-B2G2-7-relay-recovery-and-continuation.md](SESSION-2026-12-02-210-senior-B2G2-7-relay-recovery-and-continuation.md) | Sole Senior — B2G-2.7 relay recovery | Reads the master operating agreement and Session 209 handover, verifies the latest PR documentation head, confirms the separate Life generator contract and protected snapshot validator, records that local Termux state is not independently accessible, and provides the exact safe continuation command. B2G-2.7 remains in progress. |
+
 ## New report — 2026-12-02 (Session 209)
 
 | Report | Agent / task | Summary |
