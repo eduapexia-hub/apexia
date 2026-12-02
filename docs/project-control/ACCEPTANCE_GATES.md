@@ -749,3 +749,11 @@ Canonical, binding checklist: `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md` 
 | B2G-2.1 existing UI/repository audit | **PASS — source audit complete** | Session 203 report; route/component/style/dependency/test inventory; evidence-linked gap map and reuse-first map |
 
 Qualification: source inspection only. No browser/build/test execution or local worktree inspection was available. This is not a B2G-2.8 validation result. Proceed to B2G-2.2; retain exact-SHA runtime validation for later gates.
+
+## Senior Session 204 — B2G-2.2 token acceptance (2026-12-02)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| B2G-2.2 design foundations and tokens | **PASS WITH QUALIFICATION** | Token contract; exact candidate source validation (65 tokens, 10 status pairs, minimum contrast 8.45:1, no raw component colour literals/numeric font weights); Session 204 report |
+
+Qualifications: Node validator committed but not run locally due remote-only session; equivalent source checks passed in tool runtime. Generated `public/jobs/assets/jobs.css` is deliberately not regenerated until 2.7. No visual/browser validation is implied; 2.6/2.8 remain mandatory.
