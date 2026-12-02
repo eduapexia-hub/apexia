@@ -1,3 +1,12 @@
+## D-B2G-005 — Owner-approved B2G-1 frozen-static-snapshot scope split
+
+- **Date:** 2026-12-02
+- **Authority:** Owner's explicit approval in the current ChatGPT conversation: “I approve the proposed B2G-1 frozen-static-snapshot scope split. Proceed with the remaining acceptance checks and close B2G-1 when they pass.”
+- **Decision:** B2G-1 is limited to the existing integrity-pinned static Jobs snapshot, its committed public artifact compatibility, validated static consumers, documented evidence qualifications and frozen publication state. No refresh, regeneration, canonical mutation or live database write is part of B2G-1. Move the complete clean-checkout generator, source-approved same-transaction relations + NUMBERS capture, deterministic staging/atomic publication/rollback, and database-level recovery rehearsal to B2G-2 as mandatory prerequisites before any future snapshot refresh/replacement.
+- **Reason:** Stop repeatedly reopening already validated F03/F07 implementation work and separate the frozen artifact baseline from the future data-pipeline engineering work.
+- **Limits:** This decision does not claim the historical snapshot was generated atomically or reproducibly; does not waive independent review; does not authorize production changes, database writes, paid resources, PR merge or production deployment. F03/F07 remain closed unless new first-party evidence or a concrete regression appears.
+- **Status:** OWNER-APPROVED. Technical frozen-snapshot checks pass with qualifications; B2G-1 remains NOT SEALED until the independent-review gate is satisfied.
+
 ## D-B2G-004 — Broad engineering authorization; database capture remains separately gated
 
 - **Date:** 2026-12-02
