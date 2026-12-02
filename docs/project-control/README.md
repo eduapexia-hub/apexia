@@ -1,4 +1,17 @@
-## Session 200 — current project checkpoint (2026-12-02)
+## Current project checkpoint — Senior Session 207 (2026-12-02)
+
+- **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201. Independent-review waiver is B2G-1-only; no independent GitHub review is claimed.
+- **B2G-2:** IN PROGRESS. 2.1 complete; 2.2–2.5 complete with validation qualifications. Current next action: B2G-2.6 accessibility/responsive hardening.
+- **B2G-2.5:** existing domain components reused; eight Node fixture tests committed; two-pass source/data verification 17 PASS / 0 FAIL. Node execution remains pending for 2.8.
+- **B2G-2.7:** generated public HTML/CSS is stale relative to current data/generator/layout source. Regenerate only in a clean/disposable checkout during 2.7; never hand-edit generated output.
+- **Continuity:** latest report `docs/project-control/session-reports/SESSION-2026-12-02-207-senior-B2G2-5-domain-components-recovery-and-verification.md`; archive README is the report index.
+- **Preserved boundaries:** PR #15 OPEN / DRAFT / UNMERGED; B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; no paid resources, production writes or snapshot refresh.
+
+---
+
+## Historical Session 200 — pre-Session-201 checkpoint (superseded)
+
+> Session 200's independent-review blocker and B2G-2 blocked status were superseded by owner-approved D-B2G-006 / Session 201. B2G-1 is SEALED WITH QUALIFICATIONS; the waiver applies only to B2G-1 and no independent GitHub review occurred.
 
 Owner-approved decision D-B2G-005 freezes B2G-1 as the integrity-pinned static Jobs snapshot. All ten manifest artifact hashes match the current branch; Session 195 offline validator passed 22 checks / 6 warnings / 0 failures with CSV parity/freshness/vacancy checks; F03/F07 closed; Sessions 169, 170 and 197 close their bounded preview, file-recovery and restricted-capture subgates. External consumers remain unknown, with public artifact paths/schema/bytes unchanged. Full generator, same-transaction capture, atomic publication/rollback and database restore move to B2G-2 as hard prerequisites before any future refresh.
 
