@@ -546,3 +546,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 | [SESSION-2026-12-02-193-senior-B2G-1-schema-public-view-lineage.md](SESSION-2026-12-02-193-senior-B2G-1-schema-public-view-lineage.md) | Sole Senior — schema public-view lineage | Reviews pinned public view definitions and build consumers; narrows source-column uncertainty but leaves serializers and capture safety open |
+
+
+| [SESSION-2026-12-02-194-senior-B2G-1-capture-security-boundary.md](SESSION-2026-12-02-194-senior-B2G-1-capture-security-boundary.md) | Sole Senior — capture security boundary | Reviews validation-only Jobs ACL/view hardening and historical production exposure; live capture remains unauthorized pending least-privilege review |
