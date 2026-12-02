@@ -1,3 +1,16 @@
+## Current project checkpoint — Senior Session 211 (2026-12-03)
+
+- **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; independent-review waiver B2G-1-only; no independent GitHub review claimed.
+- **B2G-2:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2G-2.7 and 2.8 accepted with qualifications; B2G-2.9 owner-approved.
+- **Exact application candidate:** `ca55c2920b526ee00169d4dfcadb90a8950bc311`, local-only/unpushed. Owner supplied exact-SHA evidence: snapshot 10/10 hashes, 23 Jobs + 189 Life tests pass, clean local worktree.
+- **Qualifications:** snapshot atomicity NOT_PROVEN_NON_ATOMIC; browser Playwright/Chromium tests not run; Android/screen-reader/200% zoom remain outstanding.
+- **Branch boundary:** Session 211 remote docs-only updates do not include the application commit. Local/remote refs diverge; inspect graph before any reconciliation. PR #15 OPEN / DRAFT / UNMERGED.
+- **Next:** B2G-3 Jobs hub and search; read blueprint/roadmap and audit existing implementation before planning/code.
+- **Preserved boundaries:** B2F G-11 DEFERRED / OPEN / NOT SEALED; B2F/M5 NOT ACCEPTED; zero paid resources; no production/DB/secrets/deploy/Actions/merge/app-push without separate approval.
+- **Full handover:** `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
+
+---
+
 ## Current project checkpoint — Senior Session 209 (2026-12-02)
 
 - **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; no independent GitHub review is claimed; waiver is B2G-1-only.
