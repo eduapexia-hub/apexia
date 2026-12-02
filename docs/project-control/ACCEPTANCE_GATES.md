@@ -660,3 +660,7 @@ Snapshot consistency evidence is not exporter provenance: all four register memb
 ## Session 192 — 19-table coverage inventory
 
 **PASS — inventory only.** Every table in the pinned 19-table jobs schema has a documented public artifact or explicit withheld/internal-only disposition. This does not satisfy source-lineage, deterministic serialization, capture safety, provenance, atomicity, rollback, runtime or owner-acceptance gates. No publication scope expansion is approved.
+
+## Session 193 — schema-view lineage gate update
+
+**PARTIAL EVIDENCE ADDED; GATE OPEN.** Pinned schema view definitions establish candidate source column sets and register aggregation. Exact public serializer, authority row filter parity, contact extraction, role join, exam JSONB stringification, live schema identity and safe capture remain unverified. Consumer inspection clarifies required runtime field formats but is not export provenance.
