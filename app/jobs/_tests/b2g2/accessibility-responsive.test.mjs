@@ -38,7 +38,7 @@ test("standalone interactive Jobs controls meet the shared 44px target", () => {
     [jobsCss, ".jb-search input[type=\"search\"]"],
     [jobsCss, ".jb-search button"],
     [primitiveCss, ".btn"],
-    [primitiveCss, "input[type=\"search\""]
+    [primitiveCss, ".input, input[type=\"search\"], input[type=\"text\"], select, textarea"]
   ];
   for (const [source, selector] of selectors) {
     assert.match(rule(source, selector), /min-height:\s*var\(--tap\)/, `${selector} must use the 44px tap token`);
