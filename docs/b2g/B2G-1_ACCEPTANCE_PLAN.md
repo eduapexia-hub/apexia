@@ -1,3 +1,15 @@
+## Session 199 — F03/F07 implementation gate closed; acceptance scope reset proposed (2026-12-02)
+
+F03 and F07 are **CLOSED**. Session 150's owner-approved contract establishes family-only `exams.source_url`, explicit null disclosure, additive cycle records, an 11-role vocabulary, exact-primary public assertion threshold and legacy compatibility behavior. Session 151 exact-candidate owner validation passed focused F03/F07 regression, all five static CSV projections, freshness, 20-check data validator and generated HTML assertions. Session 169 Cloudflare validation includes the same F03/F07 application implementation. Session 195 validator passed 22 checks / 6 warnings / 0 failures. Current PR head 2accc2c has a successful Cloudflare preview. No canonical migration is required to close these gates: 35 family URLs remain null; cycle arrays remain empty; 59 legacy edges remain compatibility-only; unsupported PSC details remain null following Session 196.
+
+Do not reopen F03/F07 as generic open research. Reopen only for new first-party evidence or a specific code/consumer regression. The 59-row F07 ledger remains a research crosswalk; unbound rows are not permission to infer cycle IDs or roles.
+
+**B2G-1 still not sealed under the original plan:** full clean-checkout generation and some primary field lineage remain unresolved; relations + NUMBERS shared-transaction atomicity is not proven; DB restore has not been rehearsed; independent review and external consumer/trust inventory remain outstanding. Session 197's 15-table one-statement capture closes only the restricted capture/access subgate; Session 170 closes file-manifest restoration only.
+
+**Senior recommendation — owner decision required:** freeze the integrity-pinned static snapshot for B2G-1; prohibit live refresh/regeneration until a separate pipeline exists; move full clean-checkout generator, same-transaction relations+NUMBERS publication and DB-level recovery rehearsal to B2G-2 as hard prerequisites before any future source refresh. This is a scope change from the original plan and is not applied without owner approval. See Session 199 report.
+
+---
+
 ## Session 196 — bounded six PSC exam disposition reconciled
 
 The finite Session 136 review pass for `sae-psc`, `mvi`, `icds-supervisor`, `kps`, `misc-services`, and `forest-service` has been re-read and reconciled against its source-specific Session 93–147 artifacts. **The bounded six-record triage/research subtask is COMPLETE**: supported identity/cycle/stage facts and explicit null-preserving unknowns are documented. This does not mean the six canonical family rows are corrected. MVI Technical 18/2024 scheme/result remains unknown; ICDS detailed syllabus remains unverified; Forest Service subject/post labels remain partially unsupported; cycle-aware family representation, exam source_url scope, F07 authority roles, canonical diffs and consumer migration remain open/unapproved. Do not reopen broad research absent new first-party evidence or a concrete contradiction. See `docs/project-control/session-reports/SESSION-2026-12-02-196-senior-F03-six-PSC-record-bounded-disposition-reconciliation.md`.
