@@ -1239,3 +1239,7 @@ No tracked primary JSON exporter found in relevant historical trees/path history
 ## Session 191 — field-level primary projection matrix (2026-12-02)
 
 Documented candidate source fields and evidence status for authorities, exams, posts and registers. Authority contact/contact_source and exam JSONB serialization remain UNKNOWN; exam authority sets match relations 35/35; register arrays match grouped relations 4/4 (70 edges), snapshot consistency only; post fields have historical query evidence. No generator/tests/DB/capture/canonical writes. B2G-1 remains in progress.
+
+## Session 192 — pinned 19-table Jobs coverage matrix (2026-12-02)
+
+Completed table-to-artifact/disposition inventory for all 19 jobs schema tables. Explicitly documented withheld departments/post_department; internal job_sources/jobs_audit/jobs_live_version/vacancy_supersedes/watch_config; derived authority_contact/research_added_evidence; and empty exam cycle arrays without schema source. Primary JSON lineage and safe capture remain open. No tests/DB/capture/canonical writes.
