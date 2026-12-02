@@ -1,3 +1,14 @@
+## D-B2G-014 — Owner-approved B2G-2 qualified acceptance and seal
+
+- **Date:** 2026-12-03
+- **Authority:** Owner explicitly approved the qualified acceptance and sealing of B2G-2.7, B2G-2.8 and B2G-2.9 in the 2026-12-03 conversation.
+- **Decision:** Accept B2G-2.7 controlled Jobs + Life integration and B2G-2.8 exact-candidate validation with qualifications; accept B2G-2.9 owner gate; mark B2G-2 **SEALED WITH QUALIFICATIONS**. B2G-2.1–2.6 retain their previously recorded completion/qualification status.
+- **Evidence:** Local application commit `ca55c2920b526ee00169d4dfcadb90a8950bc311`; owner-run exact-SHA validation; ten snapshot manifest Git blob hashes match; 23 Jobs feed/sitemap tests and 189 Life tests pass (212 total); combined Jobs + Life generation and output inventory recorded in Session 211.
+- **Qualifications:** snapshot atomicity remains NOT_PROVEN_NON_ATOMIC; five Playwright/Chromium tests were not run; physical Android, screen-reader and 200% zoom remain outstanding; no WCAG 2.2 AA or performance p95 claim; application commit is local-only/unpushed; no independent GitHub review is claimed.
+- **Limits:** This decision does not authorize pushing the application commit, merging/closing PR #15, deployment, production/database changes, paid services, billing, secrets, Actions or schema migration. Session 211 documentation-only publication is separately owner-approved. B2G-1 independent-review waiver remains B2G-1-only.
+- **Next:** B2G-3 Jobs hub and search; begin with blueprint/roadmap and existing implementation audit. B2F G-11 remains deferred/open/not sealed.
+- **Status:** OWNER-APPROVED; B2G-2 SEALED WITH QUALIFICATIONS.
+
 ## D-B2G-005 — Owner-approved B2G-1 frozen-static-snapshot scope split
 
 - **Date:** 2026-12-02
