@@ -680,3 +680,9 @@ Snapshot consistency evidence is not exporter provenance: all four register memb
 ## Session 194 — capture security and authorization gate
 
 **CLOSED / NOT AUTHORIZED.** No live capture identity or owner approval is established. Historical validation SQL is not production deployment approval; historical production view exposure prevents treating legacy public views as safe. Before capture, verify live ACL/RLS/view definitions, create/review least-privilege read-only scope, bind rows/counts/timestamp to one snapshot, validate serializers and provenance, and rehearse atomic publish/rollback. No DB access occurred.
+
+## Session 197 — source access and one-statement capture evidence (2026-12-02)
+
+**Access/capture subgate: COMPLETE for this one-time run.** The Supabase runner was identified as BYPASSRLS, so direct base-table reads through it were avoided. A temporary NOLOGIN/NOBYPASSRLS role with SELECT-only grants and explicit RLS policies on 15 named Jobs tables owned a fixed allowlist read function. A single read-only SQL statement captured all 15 tables under one statement-level snapshot. Counts and canonical parity are documented in Session 197. The temporary role, schema, function, grants, policies and memberships were removed; final metadata checks returned zero leftovers.
+
+This does not close full F03/F07, provenance, vacancy/post, withheld department relationships, reproducible clean-checkout generation, cross-source atomic publication, rollback/restore, exact-head Cloudflare or independent owner acceptance. B2G-1 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
