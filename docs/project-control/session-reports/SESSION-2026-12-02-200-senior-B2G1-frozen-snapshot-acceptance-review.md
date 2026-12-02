@@ -113,3 +113,7 @@ Documentation-only acceptance update. No application code, test code, package fi
 - B2F G-11: **DEFERRED / OPEN / NOT SEALED**.
 - M5: **NOT ACCEPTED**.
 
+
+## Repository write verification
+
+Session 200 report and synchronized project-control records are committed on the B2G-1 branch. Ending HEAD: `9fc86702fce871993bae17c44492a8bbab2a2bfc`. The branch compare confirms this exact HEAD. These Session 200 commits modify documentation/project-control records only; no application, tests, package, canonical snapshot or generator files changed. PR #15 remains OPEN / DRAFT / UNMERGED.
