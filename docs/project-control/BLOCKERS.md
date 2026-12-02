@@ -1240,3 +1240,14 @@ Before any future snapshot refresh/replacement: complete clean-checkout generato
 B2G-2 is **UNBLOCKED / READY TO EXECUTE** under owner-approved D-B2G-013 and `docs/b2g/B2G-2_DESIGN_SYSTEM_ACCEPTANCE_PLAN.md`. No B2G-2 implementation blocker is currently established because implementation has not started; the first bounded task is 2.1 UI/repository audit. Record actual blockers only when evidenced during that audit or later gates.
 
 Unchanged independent gates: B2F G-11 remains DEFERRED / OPEN / NOT SEALED and prevents overall B2/M5 acceptance under the current project governance. No frozen B2G-1 snapshot refresh/replacement until all four generator, coherent capture, atomic staging/publication/rollback and database restore prerequisites pass. Preserve zero-cost and no-production-change boundaries.
+
+## Senior Session 203 — B2G-2.1 findings and next gate (2026-12-02)
+
+B2G-2.1 found no blocker to continuing. Later gates must account for:
+- canonical Jobs is generated static HTML; preserve routes and no-JS contracts;
+- existing Jobs tokens/primitives/page CSS should be reused; root Tailwind and legacy skeleton styles are separate;
+- standard package build does not explicitly run the Jobs generator; establish a controlled source→output workflow before CSS edits;
+- M4 accessibility/responsive evidence is historical; no current candidate browser tests were run; Playwright/axe are not declared in package dependencies;
+- no local worktree/browser environment was available.
+
+Next: B2G-2.2 token contract and semantic usage map. Preserve frozen B2G-1 artifacts and four future-refresh hard prerequisites.
