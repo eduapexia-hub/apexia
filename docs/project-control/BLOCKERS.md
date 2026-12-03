@@ -1,3 +1,12 @@
+## Session 221 — current continuity and operating blockers (2026-12-03)
+
+1. **Local/remote history reconciliation — OPEN / P0.** GitHub B2G branch is `0b37e1875dae3db7f472d18a196b7264a9e73fdd`; owner-provided local B2G-3.6 candidate is `beb2ccece9317144f545821bbe1872333f8aabe2`. Session 219/220 reports are not yet on GitHub. Obtain exact local branch/worktree status and diff/ancestry; preserve dirty worktrees/backups; no reset/clean/force-push or blind sync.
+2. **Cloudflare preview controls — VERIFY BEFORE NON-MAIN PUSH.** Owner reports production remains on main and attempted preview change did not take effect. This does not establish that previews are disabled. Verify controls before a branch push that could create a preview; no production/main change.
+3. **Zero-cost cloud CI design — NOT IMPLEMENTED.** Keep Actions unused until the repo's current package scripts/lockfile and test strategy are inspected and a non-deploying workflow is designed. Private Free allowance finite; no paid usage/payment method.
+4. **B2G-4.1 — READY / AUTHORIZED.** Read-only route inventory/contracts only. B2G-4.2+ remains gated.
+
+Existing B2F G-11 DEFERRED/OPEN/NOT SEALED remains unchanged.
+
 ## Current blockers and next gates — Session 211 (2026-12-03)
 
 - **B2G-2.7 / 2.8 / 2.9:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. No further B2G-2 implementation gate remains open. Do not repeat checks absent new evidence or a defined trigger.
