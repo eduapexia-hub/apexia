@@ -61,3 +61,13 @@ This is an implementation checkpoint, not technical PASS or B2G-4.2 seal.
 
 ## 6. Safety
 Zero budget. No Actions, paid service, billing, payment method, database/schema/API/auth/RLS/secrets, production, Cloudflare configuration, merge, main update or deployment. Do not force push, rebase, cherry-pick, clean/reset the dirty archive or claim its uncommitted work is integrated. Account for possible automatic Cloudflare branch-preview side effects; current preview status not checked after the new commits.
+
+
+## Validation addendum — focused helper/fixture runtime (2026-12-04)
+
+The exact committed helper and fixture-test file contents were copied from the live GitHub branch into a temporary isolated local validation directory (not a full repository checkout). Local Node v22.16.0:
+- `node --check` helper: PASS
+- `node --check` fixture test: PASS
+- `node app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs`: **PASS, 10 assertions**
+
+Scope limitation: this verifies the helper/test files as copied from the remote branch, not the complete generator integration in a full clean repository. `app/jobs/_gen/build.mjs` syntax, existing suites, full Jobs generator, Life generator, route/sitemap/link output and frozen artifact hashes remain NOT RUN. No Cloudflare preview result is claimed. Continue exact-candidate validation before treating B2G-4.2 as technical PASS.
