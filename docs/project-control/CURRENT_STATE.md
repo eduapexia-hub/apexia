@@ -1,3 +1,7 @@
+## GitHub cloud execution status — Session 221
+
+GitHub-first execution/testing procedure is documented in `docs/project-control/GITHUB_EXECUTION_AND_TESTING.md`. GitHub Actions is the planned ephemeral runner for Node/npm/Python commands, not yet implemented or run. `npm run build` is generator/mutation-capable and must run in an isolated checkout with generated-diff review. No root `bot.js` exists at inspected GitHub B2G SHA; verify actual path before any bot execution. Existing `apexia-probe.yml` remains disabled. Do not claim cloud CI operational until a dedicated non-deploying workflow is reviewed, created and verified.
+
 ## Senior Session 221 — GitHub-first operating decision and B2G-4.1 relay (2026-12-03)
 
 **Owner decision:** repository remains PRIVATE; no public switch is planned. Owner reports Cloudflare production remains on `main`; attempted preview-branch setting change did not take effect. This Cloudflare statement is owner-reported, not provider-verified here.
