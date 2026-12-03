@@ -63,3 +63,7 @@ This is source inspection, not rendered HTML, browser or PDF-content validation.
 No main/production change, canonical data edit, DB/schema/auth/secrets change, paid service, billing, Actions dispatch, deployment, PR merge/closure or recovery archive mutation occurred.
 
 **B2G-4.2 remains IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED.** The new isolated 10-assertion PASS is useful bounded evidence but does not close the full candidate/runtime/output acceptance gates.
+
+
+## Documentation publication addendum
+Session 224 report and relay records were committed in this sequence: report `6a3418c9848b4caa71312219d33263b51e2b6c98`; report index `b9613a6e72285459c3364628c2f50c6d8a51eed5`; CURRENT_STATE `6110b3e4b0003e8e4b3046365219d1f87cdef914`; SESSION_LOG `ef49e10638829bc4ab88a5357267c4358b8205f4`; EVIDENCE_INDEX `7ffd8f6558fa7683a5b300f4dc5ef011db22ae31`; BLOCKERS `87b5c14539ab7c310de8c127d98ee3363dd5e4f1`. Latest documentation HEAD at this checkpoint: `87b5c14539ab7c310de8c127d98ee3363dd5e4f1`. All commits are project-control documentation only; no application/data changes.
