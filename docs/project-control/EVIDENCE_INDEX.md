@@ -1,3 +1,12 @@
+## Session 222 — B2G-4.2 vacancy/notice detail first implementation (2026-12-04)
+
+- Report and next validation commands: `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`.
+- Helper `app/jobs/_gen/vacancy-notice-detail.mjs`: valid HTTPS source projection, deduplication, credential/unsafe URL rejection, raw notice public_state accessor.
+- Generator integration `app/jobs/_gen/build.mjs`: both vacancy and paired notice source links, recorded notice state separated from derived window status, committed snapshot/non-live disclosure.
+- Fixture `app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs`: ten assertions, authored but NOT RUN.
+- Exact commits: `6a637a14b578afecf90729cb4f881643aade40cd`, `f58ac14dc23bbfc8d8d9dc6c08668df0dcb219fa`, `74f5f3715f059dd9274abf51e64cd8eae60469be`, `423d831830d34dc740a90d46c8fabb66f37639b6`.
+- Validation remains pending: syntax, fixture runtime, full regressions, Jobs/Life generation, route/sitemap/link output, browser/device/accessibility/live deployment.
+
 ## Session 221 — B2G-4.1 qualified closure and B2G-4.2 authorization (2026-12-04)
 
 - Session report / detailed route contract, tests, qualifications, recovery archive identity, live GitHub reconciliation and next actions: `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`.
