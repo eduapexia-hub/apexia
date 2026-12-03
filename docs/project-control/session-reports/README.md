@@ -1,3 +1,9 @@
+## New report — 2026-12-03 (Session 224)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-03-224-senior-B2G4-1-route-coverage-validation-matrix.md](SESSION-2026-12-03-224-senior-B2G4-1-route-coverage-validation-matrix.md) | Sole Senior — B2G-4.1 route coverage and validation matrix | Maps canonical Jobs detail routes, notice index/search fragments, relation and identity guardrails, existing M4 tests and their limitations, plus closure checks and deferred scope. GitHub source inspection only; no runtime checks; local dirty candidate not reconciled. |
+
 ## New report — 2026-12-03 (Session 223)
 
 | Report | Agent / task | Summary |
