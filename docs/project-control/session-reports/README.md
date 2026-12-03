@@ -1,3 +1,15 @@
+## New report — 2026-12-04 (Session 222)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md](SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md) | Sole Senior — B2G-4.2 first implementation and focused fixtures | Adds safe HTTPS source-link projection for vacancy and linked notice records, separate raw recorded notice state, committed-snapshot/non-live disclosure and ten fixture assertions. Copied-file Node v22.16.0 syntax + 10 assertions PASS; full repository/generator validation remains pending. |
+
+## New report — 2026-12-04 (Session 221)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md](SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md) | Sole Senior — B2G-4.1 qualified closure and 4.2 authorization | Records owner-accepted route inventory (658 detail routes + 7 notice fragments), exact relationship/identity rules, reported 59/59 regression evidence, all unrun browser/device/accessibility/live checks, recovery archive hash/dirty worktree preservation, remote chronology discrepancy and owner authorization to continue into 4.2. |
+
 ## New report — 2026-12-03 (Session 211)
 
 | Report | Agent / task | Summary |
