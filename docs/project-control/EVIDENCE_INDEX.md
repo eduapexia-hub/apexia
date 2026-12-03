@@ -1257,3 +1257,10 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Exact helper/test source copied from recorded candidate `79be8ac22d2d3a67b57bdd90f2cd071aab16c09d` into temporary isolated runtime; Node v22.16.0, both syntax checks PASS, 10 fixture assertions PASS.
 - Generator source inspection confirms safe escaped HTTPS source links, dedupe, separate recorded notice state/date-derived status and committed-snapshot/non-live disclosure.
 - Evidence is bounded: full repository, Jobs/Life generation, generated route/output, frozen-data parity and browser/device/preview remain NOT RUN/NOT VERIFIED.
+
+## Session 225 — acceptance-path audit
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-04-225-senior-B2G4-2-acceptance-path-and-live-head.md`.
+- Live PR #15 head `c49623ac62904566b8f89c4ab64c516147b5cd5a`, OPEN/DRAFT/UNMERGED; aggregate PR stats are not this session's diff. No workflow runs returned for latest head.
+- Standard npm build does not invoke standalone Jobs or Life Engine generators; explicit Jobs→Life generation and output/data parity remain required.
+- Full exact candidate runtime/generation remains NOT RUN; Session 224 isolated helper/test syntax and 10 assertions PASS only.
