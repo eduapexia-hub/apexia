@@ -1,3 +1,12 @@
+## Session 221 — B2G-4.1 qualified closure and B2G-4.2 authorization (2026-12-04)
+
+- Session report / detailed route contract, tests, qualifications, recovery archive identity, live GitHub reconciliation and next actions: `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`.
+- Route inventory evidence: 268 authority, 35 exam, 348 post, 7 vacancy detail routes (658 total); 7 notice-fragment aliases.
+- Reported validation: 59/59 focused tests; Jobs 688; Life 38; 14,637 Jobs links zero broken; 478 Life targets zero missing; 688 route reconciliation; 7/7 fragments; frozen canonical data/NUMBERS unchanged; diff-check PASS.
+- Qualifications: no browser/Playwright, screenshots, Android, accessibility, live HTTP/unknown-route, live Cloudflare or snapshot atomicity proof. Memo-based notice join and slug collision retained.
+- Recovery archive SHA256 `58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2`; embedded HEAD `beb2ccece9317144f545821bbe1872333f8aabe2`; dirty candidate must be preserved and selectively reconciled.
+- Live remote PR #15 head at bootstrap `0b37e1875dae3db7f472d18a196b7264a9e73fdd`; OPEN/DRAFT/UNMERGED. Session 221 documentation-only reconciliation commit `a04f85d5a54347749742cbdf849c2d8d53f85721`.
+
 ## Session 211 — B2G-2.7/2.8 exact candidate and qualified seal (2026-12-03)
 
 - Full relay/acceptance record: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
