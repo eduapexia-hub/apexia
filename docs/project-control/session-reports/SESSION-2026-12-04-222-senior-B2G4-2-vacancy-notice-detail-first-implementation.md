@@ -80,3 +80,17 @@ Scope limitation: this verifies the helper/test files as copied from the remote 
 - Latest application-code commit in this session: `854e6fe1148bc05b0245a561f56fcf73d86d81a5` (description wording correction). Focused helper/test source is recorded as copied-file Node v22.16.0 PASS/10 assertions; full repo validation pending.
 - No manual GitHub Actions run. Current Cloudflare preview/deployment state after these new branch commits was not verified; no deployment claim is made.
 - Next senior must start by fetching current PR head and checking preview/build side effects, then validate exact candidate in a safe checkout before further code or any seal request.
+
+
+## Live canonical-data inspection addendum — Session 223 continuation (2026-12-04)
+
+Read the exact live branch snapshot public/data/jobs/relations.json at blob 15126f62c5949d16818bf230d8bd8d9212abd0c1 through GitHub file retrieval and performed read-only in-memory checks (no repository data writes):
+
+- 7 vacancy records and 7 notice records are present.
+- Existing generator join rule (memo/reference match, fallback title only when memo is absent) resolves all 7 vacancy records to exactly one notice.
+- Every paired notice has a recorded HTTPS href; every vacancy has a recorded HTTPS source_url. Across the seven pairs, vacancy and notice source URLs are the same document per pair, so the new projection deduplicates to one safe link each on current canonical data (not two different files).
+- Two distinct notice records share the same truncated slug recruitment-notification-under-department-of-health-family-welfare-office-of-the; they remain distinct source records and are correctly distinguished by their separate vacancy memo references and separate PDF hrefs. Do not invent a new notice-detail route or silently change either slug during 4.2.
+- Notice public_state values remain raw record values (panel, open, cancelled, closed) and are separate from vacancy-kind/build-date status.
+- The seven paired source links and recorded state values are data evidence only; the source PDFs were not opened in this check and their content was not independently verified.
+
+This confirms current data-level pairing/source coverage, not full generated HTML route proof. Exact full repository checkout, build, generated route/sitemap/link checks, existing Jobs regression suites, Life Engine regeneration, browser/Android/accessibility and Cloudflare preview remain NOT RUN. GitHub Actions workflow runs and combined status checks queried for previously recorded candidate commits returned no results. B2G-4.2 remains IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED until exact-candidate runtime validation and the remaining exit gate evidence are completed.
