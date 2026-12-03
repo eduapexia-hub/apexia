@@ -1,0 +1,123 @@
+name: B2G-4.1 recovery archive inspection
+
+on:
+  push:
+    branches:
+      - recovery/b2g41-archive-inspection
+    paths:
+      - .github/workflows/recovery-archive-inspection.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2g41-recovery-archive-inspection
+  cancel-in-progress: false
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Download the existing private draft-release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p recovery-output
+          curl --fail --location --silent --show-error \
+            --retry 3 \
+            -H "Accept: application/octet-stream" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/eduapexia-hub/apexia/releases/assets/828769765" \
+            --output recovery-output/apexia-termux-recovery.tar.gz
+          echo "Downloaded archive bytes:"
+          wc -c < recovery-output/apexia-termux-recovery.tar.gz
+          echo "Verifying SHA-256..."
+          echo "58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2  recovery-output/apexia-termux-recovery.tar.gz" | sha256sum --check -
+
+      - name: Inspect and safely extract without executing archive contents
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, tarfile, hashlib, subprocess, os
+          archive = pathlib.Path("recovery-output/apexia-termux-recovery.tar.gz")
+          root = pathlib.Path("recovery-output/extracted").resolve()
+          root.mkdir(parents=True, exist_ok=True)
+          manifest = []
+          total = 0
+          max_total = 5 * 1024**3
+          max_files = 100000
+          with tarfile.open(archive, "r:gz") as tf:
+              members = tf.getmembers()
+              if len(members) > max_files:
+                  raise SystemExit(f"Refusing archive with {len(members)} entries (limit {max_files})")
+              for m in members:
+                  p = pathlib.PurePosixPath(m.name)
+                  if p.is_absolute() or ".." in p.parts:
+                      raise SystemExit(f"Unsafe archive path rejected: {m.name!r}")
+                  target = (root / pathlib.Path(*p.parts)).resolve()
+                  if target != root and root not in target.parents:
+                      raise SystemExit(f"Archive path escapes extraction root: {m.name!r}")
+                  if m.isdir():
+                      target.mkdir(parents=True, exist_ok=True)
+                      manifest.append({"path": m.name, "type": "directory"})
+                  elif m.isfile():
+                      total += m.size
+                      if total > max_total:
+                          raise SystemExit(f"Expanded archive exceeds {max_total} byte safety limit")
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      src = tf.extractfile(m)
+                      if src is None:
+                          raise SystemExit(f"Could not read archive member: {m.name}")
+                      h = hashlib.sha256()
+                      with src, target.open("wb") as dst:
+                          while True:
+                              chunk = src.read(1024 * 1024)
+                              if not chunk: break
+                              dst.write(chunk); h.update(chunk)
+                      manifest.append({"path": m.name, "type": "file", "size": m.size, "sha256": h.hexdigest()})
+                  else:
+                      manifest.append({"path": m.name, "type": "skipped_non_regular", "link_or_special": True})
+          (pathlib.Path("recovery-output") / "manifest.json").write_text(json.dumps({
+              "archive": archive.name, "entries": len(manifest), "regular_file_bytes": total,
+              "members": manifest
+          }, indent=2))
+          # Locate embedded Git worktrees and record metadata only; never run project scripts.
+          repos = []
+          for gitdir in root.rglob(".git"):
+              if gitdir.is_dir():
+                  repo = gitdir.parent
+                  def git(*args):
+                      return subprocess.run(["git", "-C", str(repo), *args], text=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=30).stdout.strip()
+                  repos.append({
+                      "path": str(repo.relative_to(root)),
+                      "branch": git("branch", "--show-current"),
+                      "head": git("rev-parse", "HEAD"),
+                      "status": git("status", "--short", "--branch"),
+                      "last_commit": git("log", "-1", "--format=%H%n%cs%n%s")
+                  })
+          (pathlib.Path("recovery-output") / "git-repositories.json").write_text(json.dumps(repos, indent=2))
+          summary = [
+              f"archive={archive.name}", f"archive_bytes={archive.stat().st_size}",
+              f"expanded_regular_file_bytes={total}", f"entries={len(manifest)}",
+              f"embedded_git_repositories={len(repos)}",
+              "Archive contents were not executed. Symlinks and special files were not extracted."
+          ]
+          (pathlib.Path("recovery-output") / "INSPECTION_SUMMARY.txt").write_text("\n".join(summary) + "\n")
+          print("\n".join(summary))
+          for r in repos: print(json.dumps(r))
+          PY
+
+      - name: Upload recovery copy and inspection report
+        uses: actions/upload-artifact@v4
+        with:
+          name: b2g41-recovery-inspection
+          path: recovery-output/
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
