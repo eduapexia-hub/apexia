@@ -1,3 +1,10 @@
+## GitHub execution and testing procedure — Session 221
+
+- `docs/project-control/GITHUB_EXECUTION_AND_TESTING.md` documents GitHub Actions as the intended ephemeral cloud runner for Node/npm/Python commands, exact-SHA checkout, `npm ci`, safe test sequencing, build side effects, artifacts/logs and zero-cost/deployment guardrails.
+- Inspected package manifest/lockfile at B2G branch SHA `0b37e187...`: Next 15.5.29; lockfile v3; `npm run build` invokes snapshot checks and generators, so it is mutation-capable and must run in isolated checkout with diff review.
+- No root `bot.js` found in that commit tree. Verify actual path before executing any bot script; no command assumed.
+- No CI workflow created or run. Existing `apexia-probe.yml` remains disabled and must not be repurposed. Dedicated `ci.yml` remains planned pending script/side-effect audit and cost/preview safeguards.
+
 ## Session 221 — operating model and current GitHub state (2026-12-03)
 
 - Live repo metadata verified private; default branch `main`; main SHA `c212bc10180ee01ed427044681122bd5b5ba28fa`.
