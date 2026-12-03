@@ -1,3 +1,15 @@
+## D-OPS-001 — Keep repository private (2026-12-03)
+
+**Decision:** Keep `eduapexia-hub/apexia` PRIVATE. Do not change visibility to public now. Public visibility may be reconsidered only after explicit owner request and security review. **Approver:** owner. **Status:** active.
+
+## D-OPS-002 — GitHub-first, zero-budget operating model (2026-12-03)
+
+**Decision:** GitHub is canonical for source/control records; use isolated branches and focused commits. GitHub Actions may be considered as an ephemeral, non-deploying test runner only after scripts/lockfile/workflow inspection and quota/cost guardrails. Termux is backup/mirror and optional verification, not primary development; do not revive Ubuntu-in-Termux. No paid service, payment method, billing activation, production/DB/secrets/deploy/merge/destructive Git action without separate approval. See `GITHUB_FIRST_CLOUD_WORKFLOW.md`. **Approver:** owner. **Status:** active.
+
+## D-OPS-003 — Cloudflare production remains on main (2026-12-03)
+
+**Decision/context:** Owner reports production deployment remains attached to `main`; attempted preview-branch setting change did not take effect. No Cloudflare configuration or deployment action authorized. Verify preview controls before future non-main branch push; never infer previews disabled from production remaining on main. **Approver:** owner supplied current-state update. **Status:** active context.
+
 ## D-B2G-014 — Owner-approved B2G-2 qualified acceptance and seal
 
 - **Date:** 2026-12-03
