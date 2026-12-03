@@ -35,7 +35,7 @@ Existing vacancy pages were already generated at `/jobs/vacancy/<slug>/`; 4.2 do
 - Helper: `6a637a14b578afecf90729cb4f881643aade40cd`
 - Fixture test: `f58ac14dc23bbfc8d8d9dc6c08668df0dcb219fa`
 - Generator integration: `74f5f3715f059dd9274abf51e64cd8eae60469be`
-- Fixture assertion-count correction: `423d831830d34dc740a90d46c8fabb66f37639b6`
+- Fixture assertion-count correction: `423d831830d34dc740a90d46c8fabb66f37639b6, 854e6fe1148bc05b0245a561f56fcf73d86d81a5 (source description wording correction)`
 - Project-control closure/reconciliation commits precede these in branch history; latest report commit is to follow.
 
 Live PR #15 remains OPEN / DRAFT / UNMERGED. Latest head observed during this report: `04b1168890148f8114fd04ad71a40ef8a02c4a99` before this report/control update. Compare from bootstrap head `0b37e1875dae3db7f472d18a196b7264a9e73fdd` showed 12 commits ahead, zero behind, and changes limited to Session 221 docs plus B2G-4.2 helper/test/build integration. No merge/main/production deployment occurred.
