@@ -1,3 +1,13 @@
+## Current project checkpoint — Senior Session 221 (2026-12-04)
+
+- **B2G-4.1:** OWNER-ACCEPTED / QUALIFIED CLOSURE. 658 detail routes (268 authority, 35 exam, 348 post, 7 vacancy) plus 7 notice-fragment aliases; reported 59/59 focused regressions and route/build/link validation as detailed in Session 221 report.
+- **B2G-4.2:** OWNER-AUTHORIZED / IN PROGRESS / NOT SEALED. Vacancy/notice details: sourced values only, explicit missing/unknown/conflict states, no inferred eligibility/deadlines or unsupported links.
+- **Continuity report:** `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`.
+- **Reconciliation gap:** older remote Session 214 docs still report B2G-3.2 implementation pending/B2G-4 not started. Session 221 recovery archive contains dirty worktree and its application integration to remote HEAD is not established. Preserve and inspect; do not reset/clean or claim integrated.
+- **Remote state:** PR #15 OPEN/DRAFT/UNMERGED; observed head 0b37e18; main unchanged; no merge/deploy.
+- **Qualifications:** browser/device/accessibility/live HTTP/Cloudflare/snapshot atomicity not verified; known notice slug collision and memo join retained.
+- **Zero budget and privileged-action limits remain.**
+
 ## Current project checkpoint — Senior Session 211 (2026-12-03)
 
 - **B2G-1:** SEALED WITH QUALIFICATIONS under D-B2G-006 / Session 201; independent-review waiver B2G-1-only; no independent GitHub review claimed.
