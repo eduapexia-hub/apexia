@@ -1,3 +1,9 @@
+## New report — 2026-12-03 (Session 223)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-03-223-senior-B2G4-1-exact-source-review-and-vacancy-post-decision.md](SESSION-2026-12-03-223-senior-B2G4-1-exact-source-review-and-vacancy-post-decision.md) | Sole Senior — exact B2G-4.1 source review and vacancy/post link decision | Confirms static detail routes and existing M4 tests; vacancy_post snapshot is empty and generator asserts zero, so linked-post UI is deferred rather than fabricated or implemented by weakening frozen-data checks. Source-only review; tests/runtime not executed; separate dirty local candidate not reconciled. |
+
 ## New report — 2026-12-03 (Session 211)
 
 | Report | Agent / task | Summary |
