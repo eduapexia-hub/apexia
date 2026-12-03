@@ -55,3 +55,7 @@ The package also has separate scripts for bundle/routes, B2G-1 source bundle, B2
 No PR merge/closure, main/production mutation, Actions dispatch, deployment, paid service, billing, database/schema/auth/secrets, canonical data edit or recovery archive mutation occurred.
 
 **Verdict: B2G-4.2 continues IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED.**
+
+
+## Documentation publication addendum
+Session 225 report commit: `324a166c0cff30a84ce85d2cce890b2f7a224098`; index commit: `9d2a12837332498c21328b800cdcc8e2eaaf175f`; CURRENT_STATE: `35528072a9cb864098a4d79d2ed09c946484d5db`; SESSION_LOG: `e269b19249db0dd718ac9173c544e88de26a8cde`; EVIDENCE_INDEX: `eed4856eebd69c26d7249bc3a589682d92967997`; BLOCKERS: `0b5da89e9f08119b806482645adaf6488933106c`. Latest documentation HEAD at this checkpoint: `0b5da89e9f08119b806482645adaf6488933106c`. All commits are project-control/report updates only.
