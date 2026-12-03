@@ -1360,3 +1360,7 @@ Next: B2G-2.5 Jobs-domain component/data-contract reconciliation. No new cost, d
 - Use a clean candidate; run the generator once after confirming its destructive output behavior; review every generated route/count/status/source/canonical/search/RSS/asset diff; verify B2G-1 JSON/CSV/NUMBERS/relations unchanged; run no-JS/link/route/accessibility checks.
 
 This is a planned integration gate, not a blocker to B2G-2.6. Keep current generated output explicitly labelled stale until 2.7 reconciliation.
+
+
+### B2G-4.2 validation blocker update — Session 223 (2026-12-04)
+Live data pairing/source-link coverage is confirmed for all seven vacancy records, but exact full repository candidate runtime validation remains outstanding: helper/build syntax, focused and existing Jobs regressions, Jobs generator followed immediately by Life Engine generator, generated route/metadata/sitemap/link checks, frozen data/NUMBERS comparison, exact SHA/clean-worktree/full-diff review. Browser/Android/accessibility/Cloudflare preview remain unrun. GitHub Actions runs/status queried for recorded candidate SHAs returned none. Do not seal B2G-4.2 or claim technical PASS until these are evidenced. Session 222 report contains current scope.
