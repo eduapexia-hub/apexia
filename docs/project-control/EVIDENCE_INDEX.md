@@ -1249,3 +1249,11 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Live branch file: public/data/jobs/relations.json, Git blob 15126f62c5949d16818bf230d8bd8d9212abd0c1.
 - Read-only in-memory inspection: 7/7 vacancy→notice matches unique under current memo/reference join; 7/7 paired notice source hrefs and vacancy source_url values present and HTTPS; each pair points to same PDF, yielding one deduped source link. Two notice records share a truncated slug but remain distinct by memo and href. No PDF content inspection.
 - Scope is data-pairing/source presence only; does not prove generated page HTML, route/sitemap, accessibility or source-content accuracy. See Session 222 report addendum. B2G-4.2 not accepted/sealed.
+
+
+## Session 224 — B2G-4.2 isolated helper runtime and template review
+
+- Report: `docs/project-control/session-reports/SESSION-2026-12-04-224-senior-B2G4-2-isolated-runtime-and-template-review.md`.
+- Exact helper/test source copied from recorded candidate `79be8ac22d2d3a67b57bdd90f2cd071aab16c09d` into temporary isolated runtime; Node v22.16.0, both syntax checks PASS, 10 fixture assertions PASS.
+- Generator source inspection confirms safe escaped HTTPS source links, dedupe, separate recorded notice state/date-derived status and committed-snapshot/non-live disclosure.
+- Evidence is bounded: full repository, Jobs/Life generation, generated route/output, frozen-data parity and browser/device/preview remain NOT RUN/NOT VERIFIED.
