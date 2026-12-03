@@ -1,3 +1,7 @@
+## Session 222 validation addendum — focused helper fixture PASS (2026-12-04)
+
+Node v22.16.0 run on exact helper/test file contents copied from remote GitHub branch into isolated temporary directory: both syntax checks PASS; fixture suite 10 assertions PASS. Full repo checkout/build integration and Jobs/Life generation/output checks remain NOT RUN; this is not B2G-4.2 technical acceptance. See Session 222 report addendum.
+
 ## Senior Session 222 — B2G-4.2 vacancy/notice detail first implementation (2026-12-04)
 
 Inspected current generator, composites, feeds, data-foundation tests, committed relations/vacancies and B2G-3.2/4 delivery contracts. Existing vacancy detail routes already generated; improvement target: current page used vacancy source_url alone and omitted paired notice href and separately labelled recorded notice public_state. Added HTTPS-only/deduplicated source link helper, exposed raw recorded notice state without interpreting it as live status, integrated both into vacancy detail and disclosed committed snapshots/no live recruitment checks. Added ten fixture assertions. Exact commits/report in Evidence Index and Session 222 report. Fixture, syntax, generator and regression runtime NOT RUN; no technical PASS/seal. Next exact candidate safe runtime validation and complete Jobs+Life output checks. PR #15 remains open/draft/unmerged; no main/production/database/billing/Actions/deploy change.
