@@ -1,3 +1,12 @@
+## Session 221 operating and B2G-4.1 gates (2026-12-03)
+
+- **Repository privacy:** PRIVATE is owner-confirmed; visibility change prohibited absent fresh explicit approval.
+- **Cloudflare:** production `main` status is owner-reported. Before any non-main push, verify preview branch controls or pause publication. No production deployment or main merge without separate approval.
+- **Cloud CI:** no Actions run authorized/started. Any future workflow must be zero-cost, non-deploying, standard runner only, least privilege, bounded, no secrets/deploy steps, and separately approved if it could consume quota.
+- **B2G-3:** owner-reported SEALED WITH QUALIFICATIONS (Sessions 219/220); retain browser/device/keyboard/screen-reader/200%-reflow/offline/axe/performance qualifications and `NOT_PROVEN_NON_ATOMIC` caveat. GitHub evidence reconciliation remains outstanding.
+- **B2G-4.1:** AUTHORIZED; read-only route inventory/contracts and reuse map. Exit requires route inventory, source-field/provenance/relationship map, empty/conflict/not-found behavior, compatibility/risk matrix, acceptance tests and two bounded reviews.
+- **B2G-4.2–4.6:** not yet authorized. B2G-4 overall seal requires explicit owner acceptance.
+
 
 
 ## Senior Session 214 — B2G-3.2 status (2026-12-03)
