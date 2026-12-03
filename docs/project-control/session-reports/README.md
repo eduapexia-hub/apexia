@@ -1,3 +1,9 @@
+## New report — 2026-12-03 (Session 221)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-03-221-senior-GitHub-first-operating-update-and-B2G4-1-handover.md](SESSION-2026-12-03-221-senior-GitHub-first-operating-update-and-B2G4-1-handover.md) | Sole Senior — GitHub-first operating decision, repo-state reconciliation and B2G-4.1 relay | Records owner decision to keep repository private, Cloudflare main deployment update, verified GitHub/PR/workflow state, Session 219/220 local-vs-remote discrepancy, zero-cost GitHub-first operating addendum and exact next B2G-4.1 task. |
+
 ## New report — 2026-12-03 (Session 211)
 
 | Report | Agent / task | Summary |
