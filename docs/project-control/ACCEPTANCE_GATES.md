@@ -1,3 +1,7 @@
+## Session 222 validation addendum (2026-12-04)
+
+Focused helper/test copied from exact remote source contents into isolated local validation workspace; Node v22.16.0 syntax checks for both files PASS; fixture suite 10/10 PASS. Full repo checkout/generator integration not validated: build.mjs syntax, Jobs/Life generation, output/routes/sitemap/links, frozen hashes and broader regressions remain NOT RUN. This is a bounded fixture PASS only, not B2G-4.2 technical acceptance. Report addendum in Session 222.
+
 ## Senior Session 222 — B2G-4.2 implementation checkpoint (2026-12-04)
 
 **B2G-4.2: IN PROGRESS / NOT SEALED.** First implementation now projects safe HTTPS source links from vacancy and paired notice records, suppresses duplicate URLs, exposes recorded notice state separately from build-date-derived window status, and adds explicit snapshot/non-live disclosure. Ten fixture assertions are authored but NOT RUN. Syntax, existing regression suites, Jobs generator, combined Jobs/Life output, route/sitemap/link checks, browser/device/accessibility and live deployment checks remain NOT RUN. Exact report: `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`. Next acceptance step is safe exact-candidate runtime validation and full generated output review; no technical pass or owner seal claimed.
