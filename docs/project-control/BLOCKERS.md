@@ -1,3 +1,10 @@
+## Senior Session 222 — B2G-4.2 validation blocker (2026-12-04)
+
+- First implementation committed to PR #15 branch: helper for HTTPS source-link projection and recorded notice state; vacancy detail template uses paired notice href fallback and separates recorded state from derived status; ten fixture assertions added.
+- **BLOCKER:** Node runtime, fixture test, syntax, Jobs generator, Life generator, full regression, route/sitemap/link/output review have not yet been run against exact candidate. No technical PASS/seal claim.
+- **Safe validation required:** clean/disposable checkout; Jobs generator clears `public/jobs`, so run Life Engine generator immediately after; compare frozen data/NUMBERS and all output.
+- Browser/device/accessibility/live HTTP/Cloudflare evidence remains outstanding; current preview after commits not checked.
+
 ## Senior Session 221 — current B2G-4 status (2026-12-04)
 
 - **B2G-4.1:** OWNER-ACCEPTED / QUALIFIED CLOSURE. Session 221 route inventory and contract evidence recorded in `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`.
