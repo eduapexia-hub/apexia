@@ -1,3 +1,7 @@
+## Session 222 validation update (2026-12-04)
+
+Focused source/helper fixture now PASS: copied exact remote helper/test files in isolated local directory; Node v22.16.0 syntax checks both PASS; 10 assertions PASS. **Remaining blocker:** no full repository checkout validation; generator integration/build.mjs syntax, Jobs then Life generation, route/sitemap/link/output and frozen data/NUMBERS checks remain NOT RUN. Do not seal B2G-4.2 yet.
+
 ## Senior Session 222 — B2G-4.2 validation blocker (2026-12-04)
 
 - First implementation committed to PR #15 branch: helper for HTTPS source-link projection and recorded notice state; vacancy detail template uses paired notice href fallback and separates recorded state from derived status; ten fixture assertions added.
