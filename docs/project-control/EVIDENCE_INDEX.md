@@ -1,3 +1,12 @@
+## Session 221 — operating model and current GitHub state (2026-12-03)
+
+- Live repo metadata verified private; default branch `main`; main SHA `c212bc10180ee01ed427044681122bd5b5ba28fa`.
+- B2G development branch SHA `0b37e1875dae3db7f472d18a196b7264a9e73fdd`; PR #15 OPEN/DRAFT/UNMERGED, same head, base B2G-0.
+- Workflow inventory on main: `.github/workflows/apexia-probe.yml` only; historical disabled job-level `if: false`, no Actions run performed; do not repurpose.
+- Owner-provided Session 219/220 evidence and local candidate `beb2ccece9317144f545821bbe1872333f8aabe2` remain not yet reconciled against GitHub. Preserve as owner-reported/local-only until exact report and tree are checked.
+- Owner-reported Cloudflare production remains on `main`; preview setting change did not take effect. Provider-side state not independently verified in this session.
+- Full operating policy: `docs/project-control/GITHUB_FIRST_CLOUD_WORKFLOW.md`; session report: `session-reports/SESSION-2026-12-03-221-senior-GitHub-first-operating-update-and-B2G4-1-handover.md`.
+
 ## Session 211 — B2G-2.7/2.8 exact candidate and qualified seal (2026-12-03)
 
 - Full relay/acceptance record: `docs/project-control/session-reports/SESSION-2026-12-03-211-senior-B2G2-7-exact-candidate-validation-qualified-seal-and-full-handover.md`.
