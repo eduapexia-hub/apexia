@@ -687,7 +687,7 @@ for (const v of REL.vacancy) {
   layout({
     file: `vacancy/${v.slug}/index.html`,
     title,
-    desc: `Notice record: ${KIND_LABEL[v.kind] ?? v.kind} from ${auth.name}, with its dates, status and official source, as stated in the Jobs database.`,
+    desc: `Notice record: ${KIND_LABEL[v.kind] ?? v.kind} from ${auth.name}, with its dates, status and recorded source document, as stated in the Jobs database.`,
     h1: title,
     crumbs: [["/jobs/notices/", "Notices"], [`/jobs/vacancy/${v.slug}/`, "Notice record"]],
     current: "/jobs/notices/",
