@@ -23,4 +23,4 @@ assert.equal(recordedNoticeState({}), null);
 
 // Source-record state remains a separate raw fact; helper never derives a deadline status from it.
 assert.equal(recordedNoticeState({ public_state: "open" }), "open");
-console.log("B2G-4.2 vacancy/notice detail fixtures: PASS (9 assertions)");
+console.log("B2G-4.2 vacancy/notice detail fixtures: PASS (10 assertions)");
