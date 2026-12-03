@@ -1,3 +1,5 @@
+> **Session 221 live update (2026-12-03):** Owner reports B2G-3 SEALED WITH QUALIFICATIONS (Sessions 219/220) and authorizes B2G-4.1 only. GitHub control branch still shows Session 214; Session 219/220 local reports/candidate have not yet been reconciled to GitHub. Do not treat the local candidate as remote or overwrite either history. B2G-4.1 is read-only route inventory/contracts; 4.2–4.6 remain gated. See Session 221 report and `docs/project-control/GITHUB_FIRST_CLOUD_WORKFLOW.md`.
+
 # B2G-3 and B2G-4 Delivery Plan — Multi-session Execution Contract
 
 **Prepared:** 2026-12-03  
