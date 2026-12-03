@@ -1,3 +1,7 @@
+## Senior Session 221 — B2G-4.1 qualified closure; B2G-4.2 authorized (2026-12-04)
+
+Owner accepted B2G-4.1 Route Inventory and Contract Review for qualified closure and directed continuation into B2G-4.2 and onwards. Session 221 record: `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`. Reported inventory: 268 authority, 35 exam, 348 post, 7 vacancy detail routes (658 total), plus 7 notice-fragment aliases. Preserved contracts: notice identity `notice_key` (slug collision remains); memo-based vacancy/notice join is fragile but seven current matches unique; no inferred vacancy_post or verified cycle-authority edges; post pages are listings; current detail pages `noindex,nofollow,noarchive`. Reported tests: 59/59 focused, Jobs 688, Life 38, links 14,637 zero broken, Life targets 478 zero missing, route reconciliation 688 expected/generated/sitemap, notice fragments 7/7, canonical data/NUMBERS unchanged, diff-check pass. Browser/device/accessibility/live HTTP/Cloudflare/snapshot atomicity remain unrun/unproven. B2G-4.2 now IN PROGRESS / AUTHORIZED, not sealed; follow plan section B2G-4.2. Remote record chronology gap: earlier Session 214 control docs still show B2G-3.2 pending/B2G-4 not started; reconcile without rewriting history or claiming archive candidate integrated. PR #15 remains OPEN/DRAFT/UNMERGED; main/production unchanged. Zero-budget and safety limits remain.
+
 
 
 ## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
