@@ -1,3 +1,7 @@
+## Session 221 roadmap checkpoint — 2026-12-03
+
+Owner-reported B2G-3 overall SEALED WITH QUALIFICATIONS; next authorized task is **B2G-4.1 read-only route inventory and detail contracts**. This does not imply B2F G-11 closure or B2F/M5 acceptance. B2G-4.1 must map existing vacancy/notice, authority, exam and post routes, canonical hrefs, static generation, source fields, provenance, exact relationships, empty/conflict/not-found behavior and reuse opportunities before any implementation. 4.2 vacancy/notice details, 4.3 authority profiles, 4.4 exam/post details, 4.5 shared states, 4.6 integration/validation/seal remain sequenced but not yet authorized. See `docs/b2g/B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md` and Session 221 report.
+
 
 
 ## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
