@@ -71,3 +71,12 @@ The exact committed helper and fixture-test file contents were copied from the l
 - `node app/jobs/_tests/assert-b2g42-vacancy-notice-details.mjs`: **PASS, 10 assertions**
 
 Scope limitation: this verifies the helper/test files as copied from the remote branch, not the complete generator integration in a full clean repository. `app/jobs/_gen/build.mjs` syntax, existing suites, full Jobs generator, Life generator, route/sitemap/link output and frozen artifact hashes remain NOT RUN. No Cloudflare preview result is claimed. Continue exact-candidate validation before treating B2G-4.2 as technical PASS.
+
+
+## End-of-session GitHub reconciliation
+
+- PR #15 live metadata rechecked: **OPEN / DRAFT / UNMERGED**; head observed `51829516a82394889a02fec5e44cea5104a064bd` at end-of-session reconciliation; base `senior/b2g-0-blueprint-reconciliation-2026-12-01`.
+- Compare from the bootstrap PR head `0b37e1875dae3db7f472d18a196b7264a9e73fdd`: 31 commits ahead, zero behind; 14 changed files, limited to `app/jobs/_gen/build.mjs`, new helper/test, and Session 221/222 project-control records/checkpoints/indexes. No main branch update, PR merge or production deployment.
+- Latest application-code commit in this session: `854e6fe1148bc05b0245a561f56fcf73d86d81a5` (description wording correction). Focused helper/test source is recorded as copied-file Node v22.16.0 PASS/10 assertions; full repo validation pending.
+- No manual GitHub Actions run. Current Cloudflare preview/deployment state after these new branch commits was not verified; no deployment claim is made.
+- Next senior must start by fetching current PR head and checking preview/build side effects, then validate exact candidate in a safe checkout before further code or any seal request.
