@@ -641,3 +641,10 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-02-207-senior-B2G2-5-domain-components.md](SESSION-2026-12-02-207-senior-B2G2-5-domain-components.md) | Sole Senior — B2G-2.5 domain components | Reconciles domain components to frozen fixtures; clarifies verified exam-conductor count; adds eight fixture-based tests. Identifies stale generated authority grouping and notice status output that must be reconciled in B2G-2.7. |
+
+
+## New report — 2026-12-03 (Session 222)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-03-222-senior-B2G4-1-route-inventory-contract-and-docs-only-publication.md](SESSION-2026-12-03-222-senior-B2G4-1-route-inventory-contract-and-docs-only-publication.md) | Sole Senior — B2G-4.1 route inventory and compatibility contract | Source-level inventory of vacancy/authority/exam/post detail routes, notice index fragments and canonical vacancy detail navigation, record identities, explicit relation linking, collisions, legacy role labels and existing M4 validation assets. Docs-only branch; exact local candidate/runtime tests remain unverified. |
