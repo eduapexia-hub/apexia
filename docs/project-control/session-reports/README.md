@@ -655,3 +655,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | [SESSION-2026-12-02-207-senior-B2G2-5-domain-components.md](SESSION-2026-12-02-207-senior-B2G2-5-domain-components.md) | Sole Senior — B2G-2.5 domain components | Reconciles domain components to frozen fixtures; clarifies verified exam-conductor count; adds eight fixture-based tests. Identifies stale generated authority grouping and notice status output that must be reconciled in B2G-2.7. |
 
 - [Session 223 — B2G-4.2 live data and implementation review (2026-12-04)](SESSION-2026-12-04-223-senior-B2G4-2-live-data-and-implementation-review.md): exact branch canonical pairing/source-link coverage, implementation review, bounded validation verdict and next gates. B2G-4.2 remains IN PROGRESS / NOT ACCEPTED / NOT SEALED.
+
+
+- [Session 224 — B2G-4.2 isolated runtime and template review (2026-12-04)](SESSION-2026-12-04-224-senior-B2G4-2-isolated-runtime-and-template-review.md): re-runs exact helper/test source in isolated Node v22.16.0 (syntax PASS, 10 fixtures PASS), inspects generated vacancy detail source for safe escaped links and honest status disclosure; full generator/repo/output acceptance remains NOT RUN.
