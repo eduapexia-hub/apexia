@@ -1,3 +1,11 @@
+## Senior Session 221 — current B2G-4 status (2026-12-04)
+
+- **B2G-4.1:** OWNER-ACCEPTED / QUALIFIED CLOSURE. Session 221 route inventory and contract evidence recorded in `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`.
+- **B2G-4.2:** OWNER-AUTHORIZED / IN PROGRESS / NOT SEALED. Implement sourced vacancy/notice details only; retain explicit missing/unknown/conflicting semantics and validated links; no inferred eligibility/deadline/post relationships.
+- **Candidate/source blocker:** Remote project-control history still has an older Session 214 checkpoint reporting B2G-3.2 implementation pending and B2G-4 not started. The Session 221 archive has a dirty recovery candidate not proven integrated to remote HEAD. Reconcile exact source/candidate before modifying app files; preserve archive dirty worktree.
+- **Evidence qualifications:** browser/device/accessibility/live HTTP/Cloudflare and snapshot atomicity unverified. Do not claim them PASS.
+- PR #15 remains OPEN/DRAFT/UNMERGED; main and production unchanged. Zero budget; no Actions, paid resources, DB/schema/auth/secrets/billing or deployment/merge actions.
+
 ## Current blockers and next gates — Session 211 (2026-12-03)
 
 - **B2G-2.7 / 2.8 / 2.9:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. No further B2G-2 implementation gate remains open. Do not repeat checks absent new evidence or a defined trigger.
