@@ -1,7 +1,7 @@
 ## Current project checkpoint — Senior Session 222 (2026-12-04)
 
 - **B2G-4.1:** owner-accepted qualified closure (Session 221).
-- **B2G-4.2:** IN PROGRESS / NOT SEALED. First increment adds safe source link projection from vacancy and paired notice records, recorded notice-state separation and snapshot/live-status disclosure. Ten fixture assertions authored, NOT RUN.
+- **B2G-4.2:** IN PROGRESS / NOT SEALED. First increment adds safe source link projection from vacancy and paired notice records, recorded notice-state separation and snapshot/live-status disclosure. Ten fixture assertions PASS in copied-file isolated Node v22.16.0 validation; full repo/generator validation pending.
 - **Immediate next:** exact-candidate syntax + fixture run, existing regressions, safe Jobs generator then Life Engine generator, compare full output and frozen data/NUMBERS, route/sitemap/link review.
 - **Report:** `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`.
 - PR #15 OPEN/DRAFT/UNMERGED; no main/production changes. Zero budget and all safety boundaries remain.
