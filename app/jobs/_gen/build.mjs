@@ -22,6 +22,7 @@ import {
   renderFamilyExamSource,
   renderDataCoverageDisclosure,
 } from "./exam-contract.mjs";
+import { vacancyNoticeSourceLinks, recordedNoticeState } from "./vacancy-notice-detail.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -678,9 +679,11 @@ for (const v of REL.vacancy) {
   else if (v.kind === "panel") statusHtml = pill("panel");
   else statusHtml = pill("cancelled");
   const linkedPosts = REL.vacancy_post.filter((r) => r.vacancy_slug === v.slug);
-  const src = v.source_url && /^https:\/\//.test(v.source_url)
-    ? `<p>${officialLink(v.source_url, "Official notice document")}</p>`
-    : `<p>No official source link is recorded for this notice.</p>`;
+  const sourceLinks = vacancyNoticeSourceLinks(v, n);
+  const src = sourceLinks.length
+    ? `<ul class="jb-list">${sourceLinks.map((source) => `<li>${officialLink(source.href, source.label)}</li>`).join("")}</ul>`
+    : `<p>No valid HTTPS source document is recorded for this notice.</p>`;
+  const noticeState = recordedNoticeState(n);
   layout({
     file: `vacancy/${v.slug}/index.html`,
     title,
@@ -700,12 +703,14 @@ for (const v of REL.vacancy) {
 <dt>Notice dates (from the linked notice)</dt><dd>Starts: ${orNot(n?.start_date, "Not published")} · Ends: ${orNot(n?.end_date, "Not published")}</dd>
 <dt>Notice reference</dt><dd>${orNot(v.notice_ref)}</dd>
 <dt>Memo</dt><dd>${orNot(n?.memo)}</dd>
+<dt>Recorded notice state (from the committed notice record)</dt><dd>${orNot(noticeState, "Not published in the linked notice record")}</dd>
 <dt>Selection method</dt><dd>${orNot(v.selection_method)}</dd>
 </dl></section>
 <section aria-labelledby="posts-h"><h2 id="posts-h">Posts</h2>
 <p>${linkedPosts.length ? "This notice is linked to posts in the database." : "No post is linked to this notice in the database."}</p></section>
-<section aria-labelledby="src-h"><h2 id="src-h">Official source</h2>
+<section aria-labelledby="src-h"><h2 id="src-h">Source documents</h2>
 ${src}
+<p class="jb-sub">This page reads committed data snapshots and does not check recruitment sites live. Application-window status is calculated from the build date and recorded deadline; the linked notice's recorded state is shown separately and is not a live status check.</p>
 <p><a href="/jobs/notices/">All notices, windows, panels and cancellations</a></p></section>
 `,
   });
