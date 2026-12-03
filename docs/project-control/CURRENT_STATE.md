@@ -1,3 +1,14 @@
+## Senior Session 221 — GitHub-first operating decision and B2G-4.1 relay (2026-12-03)
+
+**Owner decision:** repository remains PRIVATE; no public switch is planned. Owner reports Cloudflare production remains on `main`; attempted preview-branch setting change did not take effect. This Cloudflare statement is owner-reported, not provider-verified here.
+
+**Verified GitHub state:** `main` = `c212bc10180ee01ed427044681122bd5b5ba28fa`; development branch `senior/b2g-1-data-foundation-2026-12-01` = `0b37e1875dae3db7f472d18a196b7264a9e73fdd`; PR #15 OPEN / DRAFT / UNMERGED with the same head SHA and base `senior/b2g-0-blueprint-reconciliation-2026-12-01`. Repo visibility confirmed private.
+
+**Continuity gap:** GitHub branch control records end at Session 214. Owner-provided Sessions 219/220 and B2G-3 qualified seal are newer local evidence, with local candidate reported as `beb2ccece9317144f545821bbe1872333f8aabe2`; not yet reconciled/published to this GitHub branch. Preserve both histories. Do not force-sync or assume local app commits are remote.
+
+**Owner-reported milestone position:** B2G-3 overall SEALED WITH QUALIFICATIONS; B2G-4.1 AUTHORIZED TO BEGIN; 4.2+ not authorized. See Session 221 report and operating addendum. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; do not infer B2F/M5 acceptance from B2G seals.
+
+**Next:** B2G-4.1 read-only detail-route inventory and contracts after deliberate local/remote reconciliation. No app implementation until 4.1 is documented. Preserve zero-budget, private-repo, no Actions/deploy/merge/DB/secrets/destructive-Git boundaries.
 
 
 ## Senior Session 214 — B2G-3.2 contract defined; validation pending (2026-12-03)
