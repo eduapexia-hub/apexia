@@ -21,99 +21,107 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Download the existing private draft-release asset
+      - name: Diagnose and download the private draft-release asset
+        id: download
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set -euo pipefail
+          set -u
           mkdir -p recovery-output
-          curl --fail --location --silent --show-error \
-            --retry 3 \
-            -H "Accept: application/octet-stream" \
+          API_URL="https://api.github.com/repos/eduapexia-hub/apexia/releases/assets/828769765"
+          BROWSER_URL="https://github.com/eduapexia-hub/apexia/releases/download/untagged-c24bc5ccb34ce6961911/apexia-termux-recovery.tar.gz"
+          diagnose() {
+            label="$1"; url="$2"; shift 2
+            code=$(curl --silent --show-error --location --max-redirs 5 "$@" \
+              --output "recovery-output/${label}.body" \
+              --write-out '%{http_code}' "$url" 2>"recovery-output/${label}.stderr" || true)
+            printf '%s HTTP %s\n' "$label" "${code:-curl_error}" | tee -a recovery-output/DOWNLOAD_DIAGNOSTICS.txt
+            if [ -s "recovery-output/${label}.stderr" ]; then
+              sed -n '1,8p' "recovery-output/${label}.stderr" >> recovery-output/DOWNLOAD_DIAGNOSTICS.txt
+            fi
+            if [ -f "recovery-output/${label}.body" ]; then
+              printf '%s response preview:\n' "$label" >> recovery-output/DOWNLOAD_DIAGNOSTICS.txt
+              head -c 1800 "recovery-output/${label}.body" >> recovery-output/DOWNLOAD_DIAGNOSTICS.txt
+              printf '\n\n' >> recovery-output/DOWNLOAD_DIAGNOSTICS.txt
+            fi
+            printf '%s' "$code"
+          }
+          API_CODE=$(diagnose api-asset "$API_URL" \
+            -H 'Accept: application/octet-stream' \
             -H "Authorization: Bearer ${GH_TOKEN}" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            "https://api.github.com/repos/eduapexia-hub/apexia/releases/assets/828769765" \
-            --output recovery-output/apexia-termux-recovery.tar.gz
-          echo "Downloaded archive bytes:"
-          wc -c < recovery-output/apexia-termux-recovery.tar.gz
-          echo "Verifying SHA-256..."
-          echo "58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2  recovery-output/apexia-termux-recovery.tar.gz" | sha256sum --check -
+            -H 'X-GitHub-Api-Version: 2022-11-28')
+          if [ "$API_CODE" = "200" ] && file recovery-output/api-asset.body | grep -qi 'gzip\|compressed'; then
+            mv recovery-output/api-asset.body recovery-output/apexia-termux-recovery.tar.gz
+          else
+            BROWSER_CODE=$(diagnose browser-download "$BROWSER_URL" \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H 'X-GitHub-Api-Version: 2022-11-28')
+            if [ "$BROWSER_CODE" = "200" ] && file recovery-output/browser-download.body | grep -qi 'gzip\|compressed'; then
+              mv recovery-output/browser-download.body recovery-output/apexia-termux-recovery.tar.gz
+            fi
+          fi
+          if [ -f recovery-output/apexia-termux-recovery.tar.gz ]; then
+            echo 'Archive download succeeded; verifying expected SHA-256.'
+            wc -c < recovery-output/apexia-termux-recovery.tar.gz
+            echo '58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2  recovery-output/apexia-termux-recovery.tar.gz' | sha256sum --check - || true
+          else
+            echo 'Archive download did not succeed; diagnostics retained for inspection.'
+          fi
 
       - name: Inspect and safely extract without executing archive contents
+        if: ${{ hashFiles('recovery-output/apexia-termux-recovery.tar.gz') != '' }}
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import json, pathlib, tarfile, hashlib, subprocess, os
+          import json, pathlib, tarfile, hashlib, subprocess
           archive = pathlib.Path("recovery-output/apexia-termux-recovery.tar.gz")
+          expected = "58d28b3452f6383899415942d21eceb44b9fbcfb1c6c56a610d7ac60ea3a21b2"
+          h = hashlib.sha256()
+          with archive.open("rb") as f:
+              for chunk in iter(lambda: f.read(1024 * 1024), b""): h.update(chunk)
+          if h.hexdigest() != expected: raise SystemExit("Archive SHA-256 mismatch; refusing extraction")
           root = pathlib.Path("recovery-output/extracted").resolve()
           root.mkdir(parents=True, exist_ok=True)
-          manifest = []
-          total = 0
-          max_total = 5 * 1024**3
-          max_files = 100000
+          manifest, total = [], 0
+          max_total, max_files = 5 * 1024**3, 100000
           with tarfile.open(archive, "r:gz") as tf:
               members = tf.getmembers()
-              if len(members) > max_files:
-                  raise SystemExit(f"Refusing archive with {len(members)} entries (limit {max_files})")
+              if len(members) > max_files: raise SystemExit("Archive entry-count safety limit exceeded")
               for m in members:
                   p = pathlib.PurePosixPath(m.name)
-                  if p.is_absolute() or ".." in p.parts:
-                      raise SystemExit(f"Unsafe archive path rejected: {m.name!r}")
+                  if p.is_absolute() or ".." in p.parts: raise SystemExit(f"Unsafe path: {m.name!r}")
                   target = (root / pathlib.Path(*p.parts)).resolve()
-                  if target != root and root not in target.parents:
-                      raise SystemExit(f"Archive path escapes extraction root: {m.name!r}")
+                  if target != root and root not in target.parents: raise SystemExit(f"Path escape: {m.name!r}")
                   if m.isdir():
-                      target.mkdir(parents=True, exist_ok=True)
-                      manifest.append({"path": m.name, "type": "directory"})
+                      target.mkdir(parents=True, exist_ok=True); manifest.append({"path":m.name,"type":"directory"})
                   elif m.isfile():
                       total += m.size
-                      if total > max_total:
-                          raise SystemExit(f"Expanded archive exceeds {max_total} byte safety limit")
+                      if total > max_total: raise SystemExit("Expanded-size safety limit exceeded")
                       target.parent.mkdir(parents=True, exist_ok=True)
                       src = tf.extractfile(m)
-                      if src is None:
-                          raise SystemExit(f"Could not read archive member: {m.name}")
-                      h = hashlib.sha256()
+                      if src is None: raise SystemExit(f"Unreadable member: {m.name}")
+                      digest = hashlib.sha256()
                       with src, target.open("wb") as dst:
-                          while True:
-                              chunk = src.read(1024 * 1024)
-                              if not chunk: break
-                              dst.write(chunk); h.update(chunk)
-                      manifest.append({"path": m.name, "type": "file", "size": m.size, "sha256": h.hexdigest()})
-                  else:
-                      manifest.append({"path": m.name, "type": "skipped_non_regular", "link_or_special": True})
-          (pathlib.Path("recovery-output") / "manifest.json").write_text(json.dumps({
-              "archive": archive.name, "entries": len(manifest), "regular_file_bytes": total,
-              "members": manifest
-          }, indent=2))
-          # Locate embedded Git worktrees and record metadata only; never run project scripts.
-          repos = []
+                          for chunk in iter(lambda: src.read(1024 * 1024), b""):
+                              dst.write(chunk); digest.update(chunk)
+                      manifest.append({"path":m.name,"type":"file","size":m.size,"sha256":digest.hexdigest()})
+                  else: manifest.append({"path":m.name,"type":"skipped_non_regular"})
+          (pathlib.Path("recovery-output/manifest.json")).write_text(json.dumps({"entries":len(manifest),"regular_file_bytes":total,"members":manifest},indent=2))
+          repos=[]
           for gitdir in root.rglob(".git"):
               if gitdir.is_dir():
-                  repo = gitdir.parent
+                  repo=gitdir.parent
                   def git(*args):
-                      return subprocess.run(["git", "-C", str(repo), *args], text=True,
-                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=30).stdout.strip()
-                  repos.append({
-                      "path": str(repo.relative_to(root)),
-                      "branch": git("branch", "--show-current"),
-                      "head": git("rev-parse", "HEAD"),
-                      "status": git("status", "--short", "--branch"),
-                      "last_commit": git("log", "-1", "--format=%H%n%cs%n%s")
-                  })
-          (pathlib.Path("recovery-output") / "git-repositories.json").write_text(json.dumps(repos, indent=2))
-          summary = [
-              f"archive={archive.name}", f"archive_bytes={archive.stat().st_size}",
-              f"expanded_regular_file_bytes={total}", f"entries={len(manifest)}",
-              f"embedded_git_repositories={len(repos)}",
-              "Archive contents were not executed. Symlinks and special files were not extracted."
-          ]
-          (pathlib.Path("recovery-output") / "INSPECTION_SUMMARY.txt").write_text("\n".join(summary) + "\n")
-          print("\n".join(summary))
+                      return subprocess.run(["git","-C",str(repo),*args],text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=30).stdout.strip()
+                  repos.append({"path":str(repo.relative_to(root)),"branch":git("branch","--show-current"),"head":git("rev-parse","HEAD"),"status":git("status","--short","--branch"),"last_commit":git("log","-1","--format=%H%n%cs%n%s")})
+          pathlib.Path("recovery-output/git-repositories.json").write_text(json.dumps(repos,indent=2))
+          pathlib.Path("recovery-output/INSPECTION_SUMMARY.txt").write_text("\n".join([f"archive_bytes={archive.stat().st_size}",f"expanded_regular_file_bytes={total}",f"entries={len(manifest)}",f"embedded_git_repositories={len(repos)}","Archive contents were not executed; symlinks and special files were not extracted."])+"\n")
+          print(pathlib.Path("recovery-output/INSPECTION_SUMMARY.txt").read_text())
           for r in repos: print(json.dumps(r))
           PY
 
-      - name: Upload recovery copy and inspection report
+      - name: Upload diagnostics and any recovered inspection output
+        if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
           name: b2g41-recovery-inspection
@@ -121,3 +129,9 @@ jobs:
           if-no-files-found: error
           retention-days: 1
           compression-level: 0
+
+      - name: Mark download failure after preserving diagnostics
+        if: ${{ always() && hashFiles('recovery-output/apexia-termux-recovery.tar.gz') == '' }}
+        run: |
+          echo 'Archive was not downloaded. Review the retained diagnostic artifact.'
+          exit 1
