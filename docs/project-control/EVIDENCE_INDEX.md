@@ -1,3 +1,8 @@
+## Session 222 focused runtime addendum
+
+- Exact remote helper and fixture test contents copied to isolated temporary validation directory; Node v22.16.0; helper/test syntax checks PASS; focused fixture suite 10 assertions PASS.
+- Limitation: not a full repository checkout; generator integration, build.mjs syntax, full regressions, Jobs/Life generation, output routes/sitemap/links and frozen artifact checks remain NOT RUN. See Session 222 report addendum.
+
 ## Session 222 — B2G-4.2 vacancy/notice detail first implementation (2026-12-04)
 
 - Report and next validation commands: `docs/project-control/session-reports/SESSION-2026-12-04-222-senior-B2G4-2-vacancy-notice-detail-first-implementation.md`.
