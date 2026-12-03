@@ -1,3 +1,7 @@
+## Senior Session 221 — B2G-4.1 accepted qualified closure; B2G-4.2 released (2026-12-04)
+
+**B2G-4.1: OWNER-ACCEPTED / QUALIFIED CLOSURE. B2G-4.2: AUTHORIZED / IN PROGRESS / NOT SEALED.** Route inventory evidence: 268 authority + 35 exam + 348 post + 7 vacancy detail routes = 658, with 7 notice-fragment aliases. Focused regressions 59/59; Jobs 688; Life 38; internal links 14,637 zero broken; Life targets 478 zero missing; route reconciliation 688 expected/generated/sitemap; fragments 7/7; frozen canonical data and NUMBERS unchanged; diff-check pass. All evidence is inherited from Session 221 handover and not newly rerun here. Qualifications: no browser/Playwright, screenshot, Android, keyboard/screen-reader/zoom/reflow, live Cloudflare, HTTP/unknown-route or snapshot atomicity proof. Identity collision, memo join and listed data semantics remain documented. Full report: `docs/project-control/session-reports/SESSION-2026-12-04-221-senior-B2G4-1-qualified-closure-and-B2G4-2-continuation.md`. Proceed within B2G-4.2 plan; do not seal until technical exit and owner acceptance. Remote history still needs reconciliation with older Session 214 B2G-3.2 checkpoint; no app archive integration is claimed.
+
 
 
 ## Senior Session 214 — B2G-3.2 status (2026-12-03)
