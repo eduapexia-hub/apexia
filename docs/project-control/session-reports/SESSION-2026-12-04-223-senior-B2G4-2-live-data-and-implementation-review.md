@@ -66,7 +66,7 @@ Added this Session 223 report and appended the data-check scope/status to:
 - `docs/project-control/BLOCKERS.md`
 - Session 222 report addendum
 
-Latest documentation commit at time of report: `1531b064494dbcdb32dc818f1e1c3118ca61549f`.
+Session 223 report and index were subsequently committed at `3daeec6f605932f7644fc612b8f9de6349f67619` and `f53867199c8faeeb6d34a6e52fb0f09a84eda7d9`. The report's latest recorded branch head is `f53867199c8faeeb6d34a6e52fb0f09a84eda7d9`.
 
 ## 7. Next exact work
 
