@@ -90,3 +90,8 @@ Before editing, inspect exact current generator/templates, route map, source rec
 
 ## Safety boundary
 Zero-budget; no paid services/payment method/billing activation/future charges. No production, database, schema, API/auth/RLS, secrets, GitHub Actions, Cloudflare configuration, deployment, PR merge/closure, main update or branch-ref rewrite without separate explicit authorization. Do not revive abandoned Termux-Ubuntu development. Preserve all dirty recovery work.
+
+
+## Reconciliation note — original Session 221 archive report
+
+The original Library report `SESSION-2026-12-04-221-senior-B2G4-1-route-inventory-recovery-and-date-regression-fix.md` additionally records a local archive correction to render linked notice start/end dates in the three-shelf open-window/archive metadata and to update stale M4 test expectations. It was explicitly not committed/pushed from the archive checkout. During this session, the live remote `app/jobs/_gen/build.mjs` was independently inspected and already contains the shelf `Starts:`/`Ends:` display from its linked notice, so the rendering behavior is present in remote source at current branch; however the dirty archive's exact test/candidate diff has not been compared or selectively integrated. Preserve the original report and do not claim all archive edits were published.
