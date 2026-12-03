@@ -1243,3 +1243,9 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - `app/jobs/_tests/b2g2/domain-components.test.mjs` — eight fixture-based Node tests; `npm run test:b2g2-domain`.
 - Frozen fixture checks: 268 authorities (226 with source URL, 42 without); 35 exams (0 exam-level source URLs; 0 verified cycle edges; 59 legacy edges); 348 posts; 7/7 notice/vacancy joins unique with source URL equality; all four X7 contact states; fixed-clock status counts 2 panel / 2 closing soon / 1 cancellation / 2 closed.
 - **2.7 drift evidence:** current generated sites output says 28 conduct examinations/240 publish jobs vs 0 verified cycle edges in current relations; notices output built 2026-11-23 still shows 2026-11-26 as Closing soon, although 2026-12-02 build clock derives Closed. Generated output remains unchanged and stale pending 2.7.
+
+
+### B2G-4.2 Session 223 live data evidence (2026-12-04)
+- Live branch file: public/data/jobs/relations.json, Git blob 15126f62c5949d16818bf230d8bd8d9212abd0c1.
+- Read-only in-memory inspection: 7/7 vacancy→notice matches unique under current memo/reference join; 7/7 paired notice source hrefs and vacancy source_url values present and HTTPS; each pair points to same PDF, yielding one deduped source link. Two notice records share a truncated slug but remain distinct by memo and href. No PDF content inspection.
+- Scope is data-pairing/source presence only; does not prove generated page HTML, route/sitemap, accessibility or source-content accuracy. See Session 222 report addendum. B2G-4.2 not accepted/sealed.
