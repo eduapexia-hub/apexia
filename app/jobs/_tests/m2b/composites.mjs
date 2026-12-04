@@ -45,7 +45,7 @@ const CASES = [
   ["authorityRow: no website reads as stated", (m) => m.authorityRow({ slug: "s", name: "n", category: "c", host: null, roles: [], sourceUrl: null, roleLabels: {}, officialLinkHtml: () => "" }).includes("no website in the corpus"),
     ["<span class=\"jb-sub\">no website in the corpus</span>", "<span></span>"]],
   ["examRow: unknown body count reads Not published", (m) => m.examRow({ slug: "s", name: "n", bodies: null }).includes("Not published"),
-    ["<span>${orNotPublished(bodies)} ${bodies === 1", "<span>${bodies ?? 0} ${bodies === 1"]],
+    ["Verified conducting bodies: ${orNotPublished(bodies)}", "Verified conducting bodies: ${bodies ?? 0}"]],
   ["postRow: no group line when group is not given", (m) => !m.postRow({ slug: "s", name: "n", group: undefined }).includes("jb-meta"),
     ["${group === undefined ? \"\" :", "${false ? \"\" :"]],
   ["vacancyRow: deadline only for application windows", (m) => !m.vacancyRow({ slug: "s", title: "t", state: { label: "Panel" }, deadline: TODAY, kind: "panel", authorityName: "a", authorityHref: "/a" }).includes("Deadline"),
