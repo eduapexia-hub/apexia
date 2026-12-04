@@ -669,3 +669,5 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 - [Session 228 — B2G-4.2 exact-head script audit and runtime blocker (2026-12-04)](SESSION-2026-12-04-228-senior-B2G4-2-exact-head-script-and-runtime-blocker.md): reconciles current PR head and empty Actions/status evidence, confirms standard npm build omits Jobs/Life generators and full suites, pins acceptance tests, and records container DNS/full-checkout runtime limitation. No full generator/test run; B2G-4.2 remains open/not accepted.
+
+- [Session 229 — B2G-4.2 current-head and package acceptance audit (2026-12-04)](SESSION-2026-12-04-229-senior-B2G4-2-current-head-and-package-acceptance-audit.md): corrects the current live PR head, audits package/generator scripts, pins the acceptance test map, and records the continuing full-checkout DNS/runtime limitation. No full test/generator execution; B2G-4.2 remains open.
