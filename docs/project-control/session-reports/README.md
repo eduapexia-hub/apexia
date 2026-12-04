@@ -1,3 +1,6 @@
+
+
+- [Session 231 — B2G-4.2 acceptance gate attempt and exact-head blocker (2026-12-04)](SESSION-2026-12-04-231-senior-B2G4-2-acceptance-gate-attempt-and-exact-head-blocker.md): records owner approval, refreshed live PR exact head, empty CI/status evidence, failed disposable clone due GitHub DNS, the full acceptance checklist and safe owner-run next step. Full runtime remains blocked; B2G-4.2 stays IN PROGRESS / NOT ACCEPTED / NOT SEALED.
 ## New report — 2026-12-04 (Session 230)
 
 | Report | Agent / task | Summary |
