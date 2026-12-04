@@ -666,3 +666,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 - [Session 227 — B2G-4.2 generator and regression map (2026-12-04)](SESSION-2026-12-04-227-senior-B2G4-2-generator-and-regression-map.md): exact Life Engine generator discovered; Jobs→Life sequence and pinned M4/detail, link, route and Life tests identified. No full runtime executed.
+
+
+- [Session 228 — B2G-4.2 exact-head script audit and runtime blocker (2026-12-04)](SESSION-2026-12-04-228-senior-B2G4-2-exact-head-script-and-runtime-blocker.md): reconciles current PR head and empty Actions/status evidence, confirms standard npm build omits Jobs/Life generators and full suites, pins acceptance tests, and records container DNS/full-checkout runtime limitation. No full generator/test run; B2G-4.2 remains open/not accepted.
