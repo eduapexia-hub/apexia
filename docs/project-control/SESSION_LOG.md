@@ -1381,3 +1381,8 @@ Inspected live PR #15 candidate `c49623ac62904566b8f89c4ab64c516147b5cd5a` packa
 ## Senior Session 227 — generator and regression map
 
 Exact candidate `0892e2edc14ff0e03f178c19a706fef675dd90ed`; full repository tree returned 4,305 entries. Life generator is `app/jobs/life/_gen/build-life.mjs` blob `16ace1edb2aa0c69b8271c7f40e9853d4e08480c`; header confirms it follows Jobs generator, which clears `public/jobs`; it writes life routes/assets there. M4 vacancy-detail suite, Jobs route reconciliation, internal link checker, B2G42 10-fixture helper and Life Engine unit suite have exact paths/blobs pinned in report 227. No runtime execution possible via GitHub connector; earlier container git DNS failure. Next run safe exact-head clean checkout tests/generators/data hash parity/output route checks. B2G-4.2 remains open and unsealed; no CI, merge, deploy or data/production/archive mutation.
+
+
+## Senior Session 228 — exact-head acceptance gate and runtime attempt (2026-12-04)
+
+Reconciled PR #15 head 25af0145f838c28f423bd7672011087214d0d027; exact-head Actions runs/status = 0/0, no dispatch. Inspected package scripts and generator source: standard npm build omits Jobs/Life generators and B2G-2.2–2.6 suites; Jobs clears public/jobs, Life generator must follow immediately. Pinned focused helper, M4 vacancy, route, internal-link and Life unit tests. Fresh git ls-remote failed on container github.com DNS; connector cannot provide full local runtime checkout. No full generator/test run. B2G-4.2 remains open/not accepted/not sealed. Report SESSION-2026-12-04-228-senior-B2G4-2-exact-head-script-and-runtime-blocker.md. No main/production/merge/deploy/Actions/billing/data/archive mutation.
