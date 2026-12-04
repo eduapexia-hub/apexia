@@ -663,3 +663,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 
 - [Session 226 — B2G-4.2 grouped acceptance-path review (2026-12-04)](SESSION-2026-12-04-226-senior-B2G4-2-grouped-acceptance-path-review.md): live candidate package/generator review, exact SHA CI/status lookup, destructive Jobs output scope and concise next acceptance batches. Full runtime remains blocked; B2G-4.2 stays open.
+
+
+- [Session 227 — B2G-4.2 generator and regression map (2026-12-04)](SESSION-2026-12-04-227-senior-B2G4-2-generator-and-regression-map.md): exact Life Engine generator discovered; Jobs→Life sequence and pinned M4/detail, link, route and Life tests identified. No full runtime executed.
