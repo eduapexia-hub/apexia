@@ -660,3 +660,6 @@ Current committed arrays are sorted by the historical query keys for authority_p
 - [Session 224 — B2G-4.2 isolated runtime and template review (2026-12-04)](SESSION-2026-12-04-224-senior-B2G4-2-isolated-runtime-and-template-review.md): re-runs exact helper/test source in isolated Node v22.16.0 (syntax PASS, 10 fixtures PASS), inspects generated vacancy detail source for safe escaped links and honest status disclosure; full generator/repo/output acceptance remains NOT RUN.
 
 - [Session 225 — B2G-4.2 acceptance-path and live PR-head reconciliation (2026-12-04)](SESSION-2026-12-04-225-senior-B2G4-2-acceptance-path-and-live-head.md): reconciles exact live PR head/status and audits package scripts; confirms standard npm build omits standalone Jobs and Life Engine generators, so dedicated Jobs→Life sequence and output/data parity remain required.
+
+
+- [Session 226 — B2G-4.2 grouped acceptance-path review (2026-12-04)](SESSION-2026-12-04-226-senior-B2G4-2-grouped-acceptance-path-review.md): live candidate package/generator review, exact SHA CI/status lookup, destructive Jobs output scope and concise next acceptance batches. Full runtime remains blocked; B2G-4.2 stays open.
