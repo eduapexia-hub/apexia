@@ -40,7 +40,7 @@ test("authority cards link only to a supplied source URL", () => {
     slug: a.slug, name: a.name, category: a.category, host: a.host,
     roles: String(a.roles ?? "").split(",").map((x) => x.trim()).filter(Boolean),
     sourceUrl: a.source_url, roleLabels: {},
-    officialLinkHtml: (url) => `<a class="jb-meta" href="${C.esc(url)}" rel="noopener noreferrer" target="_blank">Official site</a>`
+    officialLinkHtml: (url) => url ? `<a class="jb-meta" href="${C.esc(url)}" rel="noopener noreferrer" target="_blank">Official site</a>` : ""
   });
   assert.match(render(withUrl), /target="_blank"/);
   assert.match(render(withUrl), /rel="noopener noreferrer"/);
@@ -58,7 +58,7 @@ test("exam rows say verified conducting bodies, not unqualified bodies", () => {
   }
   assert.match(build, /Legacy authority associations — role not verified/);
   assert.match(build, /No verified cycle-scoped authority role is recorded for this examination/);
-  assert.match(about, /No official link for an examination itself/);
+  assert.match(about, /0 of 35 exam families have a family-level HTTPS source link recorded\. Cycle-specific sources are tracked separately\./);
 });
 
 test("post listings remain listings, not vacancy claims or source-verification claims", () => {
@@ -68,7 +68,7 @@ test("post listings remain listings, not vacancy claims or source-verification c
   assert.doesNotMatch(html, /deadline|application window|open vacancy|verified/i);
   assert.match(postsPage, /A post on this list is a listing, not an open vacancy/);
   assert.match(about, /A <strong>post<\/strong> is a listing in the corpus\. It is not an open vacancy/);
-  assert.match(about, /No post has a source link of its own/);
+  assert.match(about, /12 of 348 posts have an HTTPS source link recorded; 336 do not\./);
 });
 
 test("each vacancy joins to exactly one notice by memo/title, not truncated slug", () => {
@@ -128,7 +128,7 @@ test("source and verification language remains qualified", () => {
   assert.match(official, /target="_blank"/);
   assert.match(official, /opens in a new tab/);
   assert.match(about, /Apexia has not checked each site for accuracy/);
-  assert.match(about, /It does not check sites live, so a status can be out of date/);
+  assert.match(about, /does not query the live Jobs database or check recruitment sites live/);
   assert.match(sitesPage, /Check each notice on the official site/);
 });
 
