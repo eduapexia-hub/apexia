@@ -71,7 +71,7 @@ const CASES = [
   ["offlineState: text from the closed freshness set", (m) => m.offlineState().includes("You appear to be offline"),
     ["${esc(FRESHNESS.offline)}", "offline"]],
   ["snapshotState: the build date is inserted", (m) => m.snapshotState({ relationsExportedOn: "2026-11-01", numbersGeneratedAt: "2026-11-02", buildDate: "2026-11-19" }).includes("Static site built: 2026-11-19"),
-    [".replace(\"{buildDate}\", buildDate)", ""]]],
+    [".replace(\"{buildDate}\", buildDate)", ""]],
   ["skeletonState: announced as busy", (m) => m.skeletonState("l").includes('aria-busy="true"'),
     ["aria-busy=\"true\" aria-label", "aria-label"]],
   ["emptyState: escapes its message", (m) => m.emptyState("<b>x</b>").includes("&lt;b&gt;"),
