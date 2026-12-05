@@ -1,3 +1,11 @@
+## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+**B2G-4.2: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner explicitly accepted the technical completion on 2026-12-06 and requested closure only; B2G-4.3 is deferred to a new session/agent. Final Actions run 47552213792 SUCCESS; source candidate 428fb4da5daa911955c3baafae6b2853f24a5936; generated-output commit f47f5267702384ff6f11c21b4faf26d9928b8271. Evidence: 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; token contract 65/10/min contrast 8.45:1; 13,843 links zero broken/missing fragments; 688 route/sitemap parity; seven notice fragments; frozen snapshot before/after; protected canonical inputs unchanged; diff-check PASS. Jobs then Life generation order preserved. Full acceptance evidence: Session 233 report.
+
+Qualifications remain: physical Android/browser/keyboard/screen-reader/200% zoom/reflow and live HTTP/unknown-route checks were not run; snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. PR #15 OPEN/DRAFT/UNMERGED; repo private. No merge, production deployment, main change, DB/data/secrets/billing or paid resource.
+
+**Next:** no B2G-4.3 work in Session 234. New agent should bootstrap from ApexjobmasterGPT.md, current project-control docs, B2G-3_TO_B2G-4_MULTI_SESSION_DELIVERY_PLAN.md and Session 234 report; verify live PR head, then begin B2G-4.3 only. Do not close overall B2G-4 or start B2G-5 until 4.3–4.6 and owner acceptance.
+
 ## Senior Session 233 — B2G-4.2 GitHub-hosted technical acceptance (2026-12-05)
 
 **B2G-4.2: TECHNICAL PASS — OWNER ACCEPTANCE PENDING.** PR #15 OPEN / DRAFT / UNMERGED. Source candidate tested: 428fb4da5daa911955c3baafae6b2853f24a5936. Generated-output publication advanced the PR head to f47f5267702384ff6f11c21b4faf26d9928b8271.
