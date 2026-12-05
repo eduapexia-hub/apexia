@@ -1,3 +1,14 @@
+## Session 240 — B2G-5 runtime implementation blockers (2026-12-06)
+
+B2G-5 remains design-only. Runtime implementation is blocked by:
+1. **Scope hierarchy conflict:** B2G-0 Tier 1 proposal includes Worker/Cron; M5 v2 baseline explicitly moves scheduling/Worker/Cron out of M5 to M6/M7. No runtime decision may silently override M5 v2.
+2. **Persistence atomicity:** current `persistence.py` uses sequential Stage 1 and Stage 2 REST requests. It is retryable per key but not an all-or-nothing batch transaction; partial persisted rows can remain after later failures.
+3. **Transport security:** source capture safeguards differ across readers; shared SSRF/DNS/private-IP/redirect/scheme/size/content-type/rate limits are not yet demonstrated end-to-end.
+4. **Cost feasibility:** Cloudflare Worker CPU/subrequest and Supabase storage/egress usage for representative workload are unmeasured; account-specific plan/project/quota headroom is not verified. Free-tier verdict NOT ESTABLISHED.
+5. **Publication lifecycle:** stable business notice identity, dedupe/correction/supersession, human review and publish state are outside the current M5 reader/persistence contract.
+
+No Worker/Cron/Supabase resource/schema/write/secret/deployment/paid service/Actions dispatch until gates and separate approval. B2F G-11 remains deferred. See Session 240 and `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`.
+
 ## Session 239 — B2G-4 qualified acceptance; B2G-5 constraints (2026-12-06)
 
 B2G-4 no longer has an owner-acceptance blocker. It is OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. The five unresolved limitations remain visible: physical Android/browser; manual keyboard/screen-reader; 200% zoom/reflow; live HTTP/Cloudflare preview; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
