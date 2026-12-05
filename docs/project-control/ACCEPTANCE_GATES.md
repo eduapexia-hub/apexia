@@ -1,3 +1,20 @@
+## Current B2G-5 acceptance status — Session 247 (2026-12-06)
+
+| Gate | Status | Evidence / limitation |
+|---|---|---|
+| 5.1 Scope/architecture | IN PROGRESS; runtime BLOCKED | M5 v2 Worker/Cron M6/M7 boundary vs B2G-0 proposal; owner direction unresolved |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47571371947, 37/37 combined Python tests |
+| 5.3 Secure transport | POLICY PROTOTYPE ONLY | No actual HTTP transport, DNS pinning or peer validation |
+| 5.4 Snapshot diff | OFFLINE CONTRACT PASS | Incomplete fail-closed; missing candidate only; unknown prior states rejected |
+| 5.5 Batch manifest/recovery | OFFLINE MODEL PASS | In-memory staging/commit/replay/crash recovery only; DB atomicity NOT PROVEN |
+| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | Explicit human approval; no auth, durable audit or publication integration |
+| 5.7 Zero-cost feasibility | DOCUMENTARY BASELINE; ACCOUNT HEADROOM NOT ESTABLISHED | Official published quotas recorded; actual account usage and source workload unknown |
+| 5.8 End-to-end integration/seal | NOT STARTED | Requires all preceding gates, exact-SHA integration and explicit owner acceptance |
+
+Actions run **47571371947** on tested candidate `55f535642b3e2f1a36b3d07e8b1d96417a91d220`: SUCCESS; 37/37 Python tests and all B2G-4.6 acceptance steps PASS; generated output commit `7a84a2a12c317e074977495ec3c86be061c2669f`; artifact `15953593006`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
+
+---
+
 ## Session 244 — B2G-5 prototype offline tests / exact-candidate Actions (2026-12-06)
 
 | Gate | Disposition | Evidence |
