@@ -1,3 +1,9 @@
+## B2G-5 acceptance update — Session 251 (2026-12-06)
+
+5.3 offline transport-policy hardening: multiply encoded dot-segments, slash separators and backslashes are now rejected in requested paths and configured path prefixes after bounded repeated decoding. Adversarial regressions pass on exact candidate `f585de57d72af9937770db1b1d6f71b1685db77c`; Actions run **47577027460** / run 95 **SUCCESS**, **75/75 Python tests**, all full B2G-4.6 workflow steps PASS. Generated output `582e1981b127cf71e030394914a12ae8e0c25366`; artifact `15956651171`.
+
+This remains an offline policy helper. No DNS/socket/peer pinning/HTTP client, streaming/decompression limit or production SSRF defense is established. 5.1 scope direction, 5.5 live batch atomicity, 5.7 account headroom and broader 5.8 integration remain open. PR #15 OPEN/DRAFT/UNMERGED; B2G-5 not sealed; M5 not accepted; G6/M6 not started.
+
 ## B2G-5 acceptance update — Session 250 (2026-12-06)
 
 | Gate | Current evidence / disposition |
