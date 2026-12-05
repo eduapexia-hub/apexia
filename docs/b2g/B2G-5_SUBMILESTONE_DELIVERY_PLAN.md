@@ -148,3 +148,10 @@ Exact candidate `e632c808bde641c1e61bf0665cb7aa883ddc3294`; Actions run `4757589
 ### Session 248 addendum — 5.5 persistence atomicity finding
 
 Existing M5 persistence failure analysis: `docs/b2g/B2G-5.5_EXISTING_PERSISTENCE_FAILURE_ANALYSIS_2026-12-06.md`. Fake-REST injection against the real persister shows all Stage 1 rows and only a subset of Stage 2 rows can remain after a failed Stage 2 response; retry completes idempotently, but no batch commit marker or transaction exists. COMPLETE_EMPTY currently persists no durable poll record. Live persistence remains blocked pending an explicitly approved transactional RPC or fully integrated committed-manifest/read-visibility protocol.
+
+
+### Session 248 addendum — correction revision canonicalization
+
+The review lifecycle now rejects proposed correction revision hashes with leading/trailing whitespace so the pending revision cannot diverge from the normalized audit event. Added a regression verifying the invalid transition leaves the published candidate unchanged.
+
+Exact candidate `bd2a5daca723a70e2de4769fa7441b53412c8e31`; Actions run `47576342976` / run 90 **SUCCESS**, 74/74 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `c54a75d2e24695ee2259aa27ac07db66407e5fcb`; artifact `15956323104`.
