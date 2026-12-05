@@ -63,7 +63,7 @@ has(renderAuthorityIdentity({ authority: { origin: "unknown" } }), /Origin not c
 const notRead = renderAuthorityContacts({ state: "NOT-YET-READ" });
 has(notRead, /has not yet been reviewed/, "unreviewed contact state is not hidden");
 has(renderAuthorityContacts({ state: "PAGE-READ-NONE-FOUND" }), /No contact details were found on the reviewed page/, "reviewed-empty state is explicit");
-has(renderAuthorityContacts({ state: "NAMED-NO-URL", name: "Sample Body" }), /No current authority website URL is recorded/, "named-no-URL contact state is explicit");
+has(renderAuthorityContacts({ state: "NAMED-NO-URL", name: "Sample Body" }), /The contact review record has no authority web address recorded/, "named-no-URL contact state is explicit");
 const published = renderAuthorityContacts({
   state: "PUBLISHED", phone: "12345", email: "jobs@example.gov.in",
   address: "Office address", source: "https://example.gov.in/contact",
@@ -119,7 +119,7 @@ const byContactState = (state) => {
 };
 has(byContactState("NOT-YET-READ").html, /has not yet been reviewed/, "generated unreviewed contact state is visible");
 has(byContactState("PAGE-READ-NONE-FOUND").html, /No contact details were found on the reviewed page/, "generated reviewed-empty contact state is visible");
-has(byContactState("NAMED-NO-URL").html, /No current authority website URL is recorded/, "generated named-no-URL contact state is visible");
+has(byContactState("NAMED-NO-URL").html, /The contact review record has no authority web address recorded/, "generated named-no-URL contact state is visible");
 has(byContactState("PUBLISHED").html, /Contact source page/, "generated published contact source is visible");
 
 if (relations.exam_cycle_authority.length === 0) {
