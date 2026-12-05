@@ -1,3 +1,14 @@
+## Session 239 — B2G-4 owner acceptance and B2G-5 entry (2026-12-06)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| Overall B2G-4 closure | **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** | Explicit owner decision in Session 239. Five limitations retained: physical Android/browser not tested; manual keyboard/screen-reader not tested; 200% zoom/reflow not tested; live HTTP/Cloudflare preview not validated; snapshot atomicity NOT_PROVEN_NON_ATOMIC. |
+| B2G-4.6 technical gate | **PASS WITH QUALIFICATIONS** | Session 238 Actions run 47562112030 SUCCESS; 7,727 assertions; 658 detail routes; 662 search results; 732 sitemap paths; 688 route parity; 13,843 zero-broken links; ten frozen hashes unchanged. Historical evidence, not rerun in Session 239. |
+| B2G-5 entry | **AUTHORIZED — ARCHITECTURE/SECURITY/ZERO-COST REVIEW ONLY** | Owner authorizes proceed to B2G-5; blueprint requires mapping existing watchdog/M5 persistence first and cost/security review before live resources. |
+| B2G-5 live Worker/cron/DB/schema/write/secret/deployment | **NOT AUTHORIZED** | Requires separate explicit owner approval; zero-budget boundary remains. |
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md`.
+
 ## Session 238 — B2G-4.6 cross-route integration technical pass (2026-12-06)
 
 | Gate | Disposition | Evidence |
