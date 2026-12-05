@@ -21,6 +21,7 @@ import {
   isVerifiedCycleAuthority,
   renderFamilyExamSource,
   renderDataCoverageDisclosure,
+  isHttpsSource,
 } from "./exam-contract.mjs";
 import { vacancyNoticeSourceLinks, recordedNoticeState } from "./vacancy-notice-detail.mjs";
 import { renderAuthorityIdentity, renderAuthorityContacts, renderAuthorityRecordStatus, AUTHORITY_PROFILE_ROLE_LABELS } from "./authority-profile.mjs";
@@ -293,7 +294,7 @@ const examNotices = (slug) => {
   const vs = new Set(REL.vacancy_post.filter((r) => posts.has(r.post_slug)).map((r) => r.vacancy_slug));
   return REL.vacancy.filter((v) => vs.has(v.slug)).sort((a, b) => String(a.deadline ?? "9999").localeCompare(String(b.deadline ?? "9999")));
 };
-const LIFE_LINK = (slug, name) => `<a href="/jobs/life/exam/${esc(slug)}/">Check your eligibility for ${esc(name)} in the Life Engine</a>`;
+const LIFE_LINK = (slug, name) => `<a href="/jobs/life/exam/${esc(slug)}/">View recorded cycle-specific coverage and source status for ${esc(name)}</a>`;
 // ---------------------------------------------------------------- row components
 function authRow(a) {
   const sourceLabel = String(a.source_url ?? "").includes("web.archive.org/web/") ? "Historical source snapshot" : "Recorded website/source";
@@ -462,6 +463,7 @@ ${legacyExamAssociations.length ? `<h2>Legacy exam associations — role not ver
 ${regs.length ? `<h2>Registers (${regs.length})</h2><ul class="jb-list">${regs.map((t) => `<li class="jb-row">${esc(t)}</li>`).join("")}</ul>` : ""}
 ${vacs.length ? `<h2>Notices and windows (${vacs.length})</h2>${vacs.map((v) => vacCard(v)).join("")}` : ""}
 <h2>Posts linked in the database (${posts.length})</h2>
+<p class="jb-sub">These are exam-family associations from the committed relation data; they do not indicate a current vacancy.</p>
 ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a class="jb-name" href="/jobs/post/${esc(p.slug)}/">${esc(p.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No post in the database is linked to this body.</p>`}
 `;
   layout({
@@ -497,11 +499,11 @@ const examPosts = (slug) => REL.exam_post.filter((r) => r.exam_slug === slug).ma
 layout({
   file: "exams/index.html",
   title: "Examinations",
-  desc: `${E.length} West Bengal examinations in the Jobs database, with verified cycle-scoped authority roles shown where recorded.`,
+  desc: `${E.length} exam-family records in the Jobs database; cycle-specific evidence and eligibility coverage are shown separately where recorded.`,
   h1: "Examinations",
   crumbs: [["/jobs/exams/", "Examinations"]],
   current: "/jobs/exams/",
-  lead: `${E.length} examinations, A to Z. Each page shows its stages and subjects as the corpus states them.`,
+  lead: `${E.length} exam-family records, A to Z. Each detail page separates corpus stages and subjects from cycle-specific evidence.`,
   body: examLetterGroups([...E].sort((a, b) => a.name.localeCompare(b.name, "en")), "exam-"),
 });
 for (const e of E) {
@@ -522,11 +524,14 @@ for (const e of E) {
 <h2>Verified cycle-scoped authority roles</h2>
 ${cycleRoles.length ? `<ul class="jb-list">${cycleRoles.map((edge) => { const cycle = CYCLE_BY_ID.get(edge.cycle_id); const authority = authBy.get(edge.authority_slug); return `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(authority.slug)}/">${esc(authority.name)}</a> — ${esc(EXAM_AUTHORITY_ROLE_LABELS[edge.role])} — ${esc(cycle.cycle_label)} ${officialLink(edge.source_url, "Evidence source")}</li>`; }).join("")}</ul>` : `<p class="jb-empty">No verified cycle-scoped authority role is recorded for this examination.</p>`}
 ${legacyAssociations.length ? `<h2>Legacy authority associations — role not verified</h2><p class="jb-sub">These compatibility links do not establish that each listed organisation conducted or recruited for this examination.</p><ul class="jb-list">${legacyAssociations.map((edge) => { const authority = authBy.get(edge.authority_slug); return `<li class="jb-row">${authLink(authority.slug, authority.name)}</li>`; }).join("")}</ul>` : ""}
-<h2>Stages, subjects and posts</h2>
+<section class="jb-note" aria-labelledby="exam-family-record"><h2 id="exam-family-record">Exam-family information</h2><p>Stages, subjects and post coverage below are recorded at exam-family level in the source corpus. They are not the dates, eligibility, scheme, result, vacancies or conducting authority for a particular recruitment cycle.</p></section>
+<h2>Stages, subjects and posts (exam-family record)</h2>
 ${variants}
 ${renderFamilyExamSource(e.source_url, officialLink)}
-<h2>Eligibility and preparation</h2>
-<p>${LIFE_LINK(e.slug, e.name)}. The Life Engine works out eligibility from the official rules recorded for the current recruitment cycle, using only the profile you keep on this device.</p>
+<h2>Topic-level syllabus mapping</h2>
+<p class="jb-empty">Not published in this Jobs exam-family record. The Life Engine may show cycle-specific source coverage and available official preparation documents, but it does not establish a complete topic-level syllabus. Deeper syllabus and learning handoff is tracked separately.</p>
+<h2>Cycle-specific eligibility coverage</h2>
+<p>${LIFE_LINK(e.slug, e.name)}. The Life Engine shows recorded cycle labels, rule coverage, verification status and source references. Some examinations have no mapped rule or only partial/conflicting evidence; this family page does not imply a current recruitment cycle or a complete eligibility determination.</p>
 <h2>Recruitment notices and application windows</h2>
 ${examNotices(e.slug).length ? `<ul class="jb-list">${examNotices(e.slug).map((v) => `<li class="jb-row"><a class="jb-name" href="/jobs/vacancy/${esc(v.slug)}/">${esc(v.title)}</a> ${C.statusPill(C.windowStatus(v, TODAY).label)}</li>`).join("")}</ul>` : `<p class="jb-empty">No recruitment notice is linked to this examination in the database, so none is shown against it. Published notices are on <a href="/jobs/notices/">the notices page</a>.</p>`}
 <h2>Posts linked in the database (${posts.length})</h2>
@@ -535,7 +540,7 @@ ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a 
   layout({
     file: `exam/${e.slug}/index.html`,
     title: e.name,
-    desc: `${e.name}: verified cycle-scoped authority roles, stages and subjects as stated in the corpus, and linked posts.`,
+    desc: `${e.name}: exam-family stages, subjects and post associations as recorded; cycle-specific evidence and coverage are separate.`,
     h1: e.name,
     crumbs: [["/jobs/exams/", "Examinations"], [`/jobs/exam/${e.slug}/`, e.name]],
     current: "/jobs/exams/",
@@ -544,22 +549,22 @@ ${posts.length ? `<ul class="jb-list">${posts.map((p) => `<li class="jb-row"><a 
 }
 
 // ---------------------------------------------------------------- POSTS
-const GROUP_LABEL = { A: "Group A", B: "Group B", C: "Group C" };
+const GROUP_LABEL = { A: "Group A", B: "Group B", C: "Group C", D: "Group D" };
 const postDept = new Map();
 for (const r of REL.post_department) postDept.set(r.post_slug, r.department_slug);
 const postAuths = (slug) => REL.authority_post.filter((r) => r.post_slug === slug).map((r) => authBy.get(r.authority_slug)).sort(byName);
 const postExams = (slug) => REL.exam_post.filter((r) => r.post_slug === slug).map((r) => examBy.get(r.exam_slug)).sort(byName);
 const groupKey = (p) => (p.group_code && GROUP_LABEL[p.group_code] ? p.group_code : "none");
-const postGroups = ["A", "B", "C", "none"];
-const groupTitle = { A: "Group A", B: "Group B", C: "Group C", none: "Group not stated in the corpus" };
+const postGroups = ["A", "B", "C", "D", "none"];
+const groupTitle = { A: "Group A", B: "Group B", C: "Group C", D: "Group D", none: "Group not stated in the corpus" };
 layout({
   file: "posts/index.html",
   title: "Posts",
-  desc: `${P.length} posts listed in the corpus, grouped by group and department. A post listed here is not an open vacancy.`,
+  desc: `${P.length} posts listed in the corpus, grouped by stated group. Department mappings are withheld pending reconciliation; a post listing is not an open vacancy.`,
   h1: "Posts",
   crumbs: [["/jobs/posts/", "Posts"]],
   current: "/jobs/posts/",
-  lead: `${P.length} posts listed in the corpus. A post on this list is a listing, not an open vacancy. Open application windows are on <a href="/jobs/notices/">the notices page</a>.`,
+  lead: `${P.length} posts listed in the corpus by stated group. Department mappings are not published pending reconciliation. A post on this list is a listing, not an open vacancy. Open application windows are on <a href="/jobs/notices/">the notices page</a>.`,
   body: (() => {
     let index = 0;
     const PAGE = 60;
@@ -578,22 +583,32 @@ layout({
 for (const p of P) {
   const auths = postAuths(p.slug), exams = postExams(p.slug);
   const dept = postDept.get(p.slug);
+  const departmentField = DEPTS_PUBLISHED
+    ? `<dt>Department</dt><dd>${dept ? deptLink(dept) : "Not stated in the corpus"}</dd>`
+    : `<dt>Department mapping</dt><dd>Not published — department/post relationships remain withheld pending reconciliation.</dd>`;
+  const sourceField = p.source_url
+    ? (isHttpsSource(p.source_url) ? officialLink(p.source_url, "Recorded source reference") : "Recorded source URL not displayed; an HTTPS source is required.")
+    : "No source URL recorded in this data snapshot.";
   const body = `
 <p><button type="button" class="jb-btn" data-copy-path="/jobs/post/${esc(p.slug)}/">Copy link to this post</button></p>${C.toast("copy-toast")}
 <dl class="jb-facts">
   <dt>Group</dt><dd>${p.group_code && GROUP_LABEL[p.group_code] ? esc(GROUP_LABEL[p.group_code]) + " (as stated in the corpus)" : "Not stated in the corpus"}</dd>
-  ${DEPTS_PUBLISHED ? `<dt>Department</dt><dd>${dept ? deptLink(dept) : "Not stated in the corpus"}</dd>` : ""}
+  ${departmentField}
+  <dt>Source reference</dt><dd>${sourceField}</dd>
 </dl>
+<p class="jb-sub">A recorded source reference is not proof that a vacancy is currently open. Current application windows are shown only where a supported vacancy relationship exists.</p>
 <div class="jb-note"><p><strong>Listing, not a vacancy.</strong> This post is in the corpus. No recruitment window is linked to this post in the database. Open windows and their deadlines are on <a href="/jobs/notices/">the notices page</a>.</p></div>
-<h2>Bodies (${auths.length})</h2>
-${auths.length ? `<ul class="jb-list">${auths.map((a) => `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(a.slug)}/">${esc(a.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No body is linked to this post in the database.</p>`}
-<h2>Examinations (${exams.length})</h2>
-${exams.length ? `<ul class="jb-list">${exams.map((e) => `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(e.slug)}/">${esc(e.name)}</a> · ${LIFE_LINK(e.slug, e.name)}</li>`).join("")}</ul>` : `<p class="jb-empty">No examination is linked to this post in the database, so no eligibility check is offered for it.</p>`}
+<h2>Authorities linked in the database (${auths.length})</h2>
+<p class="jb-sub">These explicit database associations do not establish current recruiting or appointing responsibility for this post.</p>
+${auths.length ? `<ul class="jb-list">${auths.map((a) => `<li class="jb-row"><a class="jb-name" href="/jobs/authority/${esc(a.slug)}/">${esc(a.name)}</a></li>`).join("")}</ul>` : `<p class="jb-empty">No authority is linked to this post in the database.</p>`}
+<h2>Examinations linked in the database (${exams.length})</h2>
+<p class="jb-sub">These are exam-family associations; they do not establish a current recruitment cycle or a vacancy.</p>
+${exams.length ? `<ul class="jb-list">${exams.map((e) => `<li class="jb-row"><a class="jb-name" href="/jobs/exam/${esc(e.slug)}/">${esc(e.name)}</a> · ${LIFE_LINK(e.slug, e.name)}</li>`).join("")}</ul>` : `<p class="jb-empty">No examination is linked to this post in the database.</p>`}
 `;
   layout({
     file: `post/${p.slug}/index.html`,
     title: p.name,
-    desc: `${p.name}: group, department, bodies and examinations listed in the Jobs database.`,
+    desc: `${p.name}: post identity, recorded source reference and database-linked authorities and exam families; a listing, not a vacancy.`,
     h1: p.name,
     crumbs: [["/jobs/posts/", "Posts"], [`/jobs/post/${p.slug}/`, p.name]],
     current: "/jobs/posts/",
