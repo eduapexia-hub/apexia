@@ -72,6 +72,7 @@ class TransportPolicyTests(unittest.TestCase):
                 SourcePolicy("source", "jobs.example.org", (prefix,))
 
     def test_destination_rejects_encoded_traversal_separators_and_backslashes(self):
+        # Includes a six-layer encoding that must fail closed after the decoder bound.
         for url in (
             "https://jobs.example.org/career/../admin",
             "https://jobs.example.org/career/%2e%2e/admin",
