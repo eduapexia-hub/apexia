@@ -1,3 +1,9 @@
+## Senior Session 236 — B2G-4.4 technical pass; B2G-4.5 in progress (2026-12-06)
+
+B2G-4.4 TECHNICAL PASS. Actions run 47559031311 SUCCESS on source candidate aaef783f772295e2b1c301867fae5015756ab8f8; generated output head at acceptance f82d3c9d31e7b40f01bf2435ed69bb0a3dea144f. PR #15 OPEN/DRAFT/UNMERGED. B2G-4.4 suite: 6,531 assertions across 35 exam-family and 348 post routes; B2G-4.3 regression 2,419 assertions; 124 Node tests + 33 M2B + 10 B2G-4.2 fixtures; token contract 65 tokens/10 status pairs/min contrast 8.45:1; Jobs 688 pages; Life 38 pages/30 rules/8 windows; 13,843 links zero broken/missing; 688 expected/generated/sitemap routes; seven notice fragments; ten frozen snapshot artifacts exact before/after; protected canonical inputs unchanged; diff-check PASS. Artifact 15948774199, SHA-256 206e2a5b526f3279e44fa4548ea854dcc589b2e30a05fda998459a327fbd4afb. Full report: docs/project-control/session-reports/SESSION-2026-12-06-236-senior-B2G4-4-exam-post-detail-technical-pass-and-B2G4-5-handover.md.
+
+B2G-4.5 is active. B2G-4.6 remains mandatory; explicit owner acceptance is required before overall B2G-4 closure and B2G-5. Carry forward manual browser/device/accessibility/live HTTP qualifications and NOT_PROVEN_NON_ATOMIC snapshot qualification.
+
 ## Senior Session 235 — B2G-4.3 technical pass; B2G-4.4 in progress (2026-12-06)
 
 **B2G-4.3: TECHNICAL PASS.** GitHub Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated-output commit/current application head at acceptance `938cfb432a37c0977dac341443a36e18d65904ad`. PR #15 OPEN/DRAFT/UNMERGED.
