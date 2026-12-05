@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from enum import Enum
 from hashlib import sha256
 import json
+import threading
 
 
 class BatchError(ValueError):
@@ -100,6 +101,7 @@ class InMemoryBatchLedger:
     def __init__(self):
         self._prepared = {}
         self._committed = {}
+        self._lock = threading.RLock()
 
     @staticmethod
     def _verify(manifest, records):
@@ -136,58 +138,62 @@ class InMemoryBatchLedger:
         return normalized
 
     def prepare(self, manifest, records):
-        """Stage privately; readers still see the prior committed snapshot only."""
-        normalized = self._verify(manifest, records)
-        existing = self._committed.get(manifest.batch_id)
-        if existing is not None:
-            if existing[0] != manifest:
-                raise BatchError("idempotency conflict: committed poll has different content")
-            return BatchState.COMMITTED
-        staged = self._prepared.get(manifest.batch_id)
-        if staged is not None:
-            if staged[0] != manifest:
-                raise BatchError("idempotency conflict: prepared poll has different content")
+        """Stage privately; serialize same-process callers under a re-entrant lock."""
+        with self._lock:
+            normalized = self._verify(manifest, records)
+            existing = self._committed.get(manifest.batch_id)
+            if existing is not None:
+                if existing[0] != manifest:
+                    raise BatchError("idempotency conflict: committed poll has different content")
+                return BatchState.COMMITTED
+            staged = self._prepared.get(manifest.batch_id)
+            if staged is not None:
+                if staged[0] != manifest:
+                    raise BatchError("idempotency conflict: prepared poll has different content")
+                return BatchState.PREPARED
+            self._prepared[manifest.batch_id] = (manifest, normalized)
             return BatchState.PREPARED
-        self._prepared[manifest.batch_id] = (manifest, normalized)
-        return BatchState.PREPARED
 
     def commit(self, batch_id, *, fail_before_visibility=False):
-        """Publish the entire staged batch at one in-memory assignment (simulation only)."""
-        if batch_id in self._committed:
+        """Publish one batch at a serialized in-memory visibility point (simulation only)."""
+        with self._lock:
+            if batch_id in self._committed:
+                return BatchState.COMMITTED
+            staged = self._prepared.get(batch_id)
+            if staged is None:
+                raise BatchError("no prepared batch for commit")
+            if fail_before_visibility:
+                raise SimulatedCrash("injected crash before commit visibility point")
+            # Single assignment is the model's visibility point; no partial rows are exposed.
+            self._committed[batch_id] = staged
+            del self._prepared[batch_id]
             return BatchState.COMMITTED
-        staged = self._prepared.get(batch_id)
-        if staged is None:
-            raise BatchError("no prepared batch for commit")
-        if fail_before_visibility:
-            raise SimulatedCrash("injected crash before commit visibility point")
-        # Single assignment is the model's visibility point; no partial rows are exposed.
-        self._committed[batch_id] = staged
-        del self._prepared[batch_id]
-        return BatchState.COMMITTED
 
     def recover(self, *, fail_before_batch_id=None):
-        """Idempotently finish prepared batches; optional fault injection models interruption."""
-        recovered = []
-        for batch_id in sorted(tuple(self._prepared)):
-            if batch_id == fail_before_batch_id:
-                raise SimulatedCrash("injected recovery interruption before selected batch")
-            self.commit(batch_id)
-            recovered.append(batch_id)
-        return tuple(recovered)
+        """Idempotently finish prepared batches; fault injection models interrupted recovery."""
+        with self._lock:
+            recovered = []
+            for batch_id in sorted(tuple(self._prepared)):
+                if batch_id == fail_before_batch_id:
+                    raise SimulatedCrash("injected recovery interruption before selected batch")
+                self.commit(batch_id)
+                recovered.append(batch_id)
+            return tuple(recovered)
 
     def visible_records(self, source_id=None):
-        """Return records from committed batches only, deterministically ordered."""
-        rows = []
-        for manifest, records in self._committed.values():
-            if source_id is None or manifest.source_id == source_id:
-                rows.extend(records)
-        ordered = sorted(rows, key=lambda item: (item.get("identity", ""), item.get("revision_hash", "")))
-        # Do not expose mutable references to the ledger's internal committed records.
-        return tuple(json.loads(_canonical(row)) for row in ordered)
+        """Return defensive copies from committed batches only."""
+        with self._lock:
+            rows = []
+            for manifest, records in self._committed.values():
+                if source_id is None or manifest.source_id == source_id:
+                    rows.extend(records)
+            ordered = sorted(rows, key=lambda item: (item.get("identity", ""), item.get("revision_hash", "")))
+            return tuple(json.loads(_canonical(row)) for row in ordered)
 
     def batch_state(self, batch_id):
-        if batch_id in self._committed:
-            return BatchState.COMMITTED
-        if batch_id in self._prepared:
-            return BatchState.PREPARED
-        return None
+        with self._lock:
+            if batch_id in self._committed:
+                return BatchState.COMMITTED
+            if batch_id in self._prepared:
+                return BatchState.PREPARED
+            return None
