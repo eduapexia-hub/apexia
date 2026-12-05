@@ -1,0 +1,111 @@
+# Senior Session 248 — B2G-5 offline transport/recovery hardening (2026-12-06)
+
+**Role:** Sole Senior Project Controller / Developer  
+**Scope:** Continue B2G-5 offline-only work; harden transport-policy input validation, batch recovery and review audit validation; add a cross-contract vertical slice; synchronize durable handover.
+
+## Verified repository state
+
+- PR #15: **OPEN / DRAFT / UNMERGED**.
+- Branch: `senior/b2g-1-data-foundation-2026-12-01`.
+- Tested exact code/test candidate: `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120`.
+- Actions run **47572825137**, run 69: **COMPLETED / SUCCESS**.
+- Generated Jobs/Life output commit: `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.
+- Live PR head at final verification: `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.
+- Artifact: `15954822626`, 1.49 MB, SHA-256 `5e8516681bc25db518ac245cc2ffe66fe54f6a898ebd1161c6990cb787bab34d`.
+
+## Implementation
+
+### B2G-5.3 — offline transport policy and threat model
+
+Hardened `app/jobs/_watch/transport_policy.py`:
+- Canonical IDNA hostname allowlist; reject malformed hostnames, IP-literal allowlist entries, URL syntax, whitespace and port-like host input.
+- HTTPS exact-host policy; reject userinfo, fragments, encoded authority, backslashes and non-default ports.
+- Reject source path prefixes with dot-segment traversal; reject decoded dot segments and encoded slash/backslash before path-scope checks.
+- Require DNS-answer input to be a nonempty ordered list/tuple; reject any non-global address.
+- Require ordered redirect hops; enforce configured hop count and reject loops.
+- Reject invalid body types, already-buffered over-limit bodies, MIME types outside allowlist and control characters in Content-Type.
+
+Added adversarial fixtures for malformed policies, IDNA/default-port canonicalization, path traversal, encoded separators, private/mixed DNS, invalid DNS argument shape, redirect loops/limits, body bounds and MIME/header controls.
+
+Added `docs/b2g/B2G-5.3_SOURCE_TRANSPORT_THREAT_MODEL_2026-12-06.md`, which explicitly lists production enforcement gaps and required gates.
+
+**Qualification:** no actual HTTP client, DNS resolution, socket, peer validation, DNS pinning, proxy policy, timeouts, streamed/decompressed body caps, robots/rate control or credential isolation exists. Helper checks supplied values only. 5.3 remains POLICY PROTOTYPE ONLY / NOT PRODUCTION SAFE.
+
+### B2G-5.5 — batch manifest and recovery
+
+Hardened `batch_manifest.py`:
+- Reject malformed source/poll IDs, noncanonical identity/revision values, bool-as-record-count, invalid digest format and inconsistent manifest fields.
+- Defensive copies returned from the in-memory ledger prevent callers mutating committed internal records.
+- Added deterministic multi-batch recovery interruption injection; retry resumes still-prepared batches.
+
+Added tests for manifest tampering, boolean counts, noncanonical revision, interrupted recovery and defensive read isolation.
+
+**Qualification:** still an in-memory, single-process simulation. No DB transaction, external atomicity, durable journal, inter-process concurrency or production persistence proof.
+
+### B2G-5.6 — review lifecycle
+
+- Audit timestamps must parse as ISO-8601 and include explicit timezone/offset.
+- Candidate/source/item/revision IDs must be nonempty and canonical (no surrounding whitespace).
+- Supplied evidence references must be nonempty strings.
+- Added invalid timestamp, evidence type and identity tests.
+
+**Qualification:** pure state machine only; no authentication, identity provider, reviewer permission enforcement, durable audit store or publication UI/API.
+
+### B2G-5.8 — offline vertical integration
+
+Added `app/jobs/_tests/m5/test_offline_pipeline.py` and integrated it into the existing acceptance workflow:
+- Source/item identity → complete snapshot baseline → deterministic batch manifest → PREPARED invisibility → COMMITTED visibility → explicit review/approval → publication state.
+- Incomplete poll produces no item events and cannot create a batch.
+- Missing-from-complete produces a review candidate only; it does not withdraw or mutate review lifecycle automatically.
+- Changed content produces a correction candidate; republication requires correction review and approval.
+
+This is an offline vertical slice, not a deployed pipeline. 5.8 remains IN PROGRESS.
+
+## Exact acceptance and correction chronology
+
+1. Initial expanded candidate run **47572584873** failed in 48 Python tests due to a missing `datetime` import and empty candidate IDs passing validation. Both defects were corrected.
+2. Corrected candidate run **47572697494** passed the Python gate and downstream regression/generation checks, but its final generated-output push was rejected because control-record commits had advanced the branch while the job was running. No force-push.
+3. Added explicit missing/changed snapshot integration tests and triggered the final exact candidate.
+4. Run **47572825137** on `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120` completed **SUCCESS**:
+   - Offline Python suites: **50/50 PASS**.
+   - npm locked install and syntax checks PASS.
+   - B2G-2 design-token, component, layout, domain and accessibility regressions PASS.
+   - B2G-4.2 fixture and B2G-4.3/4.4/4.5/4.6 route contracts PASS.
+   - Life Engine unit tests and Jobs→Life generation PASS.
+   - Frozen snapshot input checks PASS.
+   - Vacancy detail/feed tests PASS.
+   - Internal links, route/sitemap reconciliation and whitespace checks PASS.
+   - Generated Jobs/Life output push **SUCCESS**, commit `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.
+   - Artifact `15954822626`.
+
+The previous Session 244/Session 248 non-fast-forward push blocker is resolved for this exact acceptance run. Cross-run generated-output reproducibility is not independently proven; retain as a qualification.
+
+## Updated B2G-5 status
+
+| Sub-milestone | Session 248 status |
+|---|---|
+| 5.1 Scope/architecture | IN PROGRESS; owner direction unresolved; scheduled runtime BLOCKED |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT IMPLEMENTED; combined suite PASS |
+| 5.3 Secure transport | Offline policy hardened + threat model; NOT PRODUCTION SAFE |
+| 5.4 Snapshot diff | Hardened offline prototype; combined suite PASS |
+| 5.5 Batch manifest/recovery | In-memory prototype + failure/recovery tests PASS; live persistence blocked |
+| 5.6 Human review lifecycle | In-memory prototype + audit-input validation tests PASS; auth/storage/publishing integration open |
+| 5.7 Zero-cost feasibility | Published-limits matrix recorded; account-specific headroom NOT ESTABLISHED |
+| 5.8 End-to-end integration | Offline vertical slice added; 50-test exact-SHA acceptance PASS; full workflow PASS; broader integration/seal open |
+
+## Safety and scope
+
+No source network fetch, DNS lookup, HTTP request, Worker/Cron activation, live database/Supabase schema/write, secret access, deployment, billing/payment method, paid resource or PR merge occurred. Existing M5 v2 vs B2G-0 scope conflict remains unresolved. Published free-tier quotas do not prove account headroom. PR #15 remains OPEN/DRAFT/UNMERGED.
+
+B2G-4 remains owner-accepted SEALED WITH QUALIFICATIONS (all five retained). B2F G-11 remains DEFERRED / OPEN / NOT SEALED. M5 remains NOT ACCEPTED. G6/M6 not started.
+
+## Next senior actions
+
+1. Review transport policy implementation against the threat model; add local fake-DNS/HTTP fixtures only if they can remain entirely offline and do not imply real transport security.
+2. Extend 5.8 with correction/recovery replay and complete-empty integration scenarios; keep all external effects mocked.
+3. Reconcile source identity/provenance and review evidence fields with existing M5 contracts without changing canonical source data.
+4. Keep 5.1 scope and 5.7 account headroom blocked pending owner direction/evidence.
+5. Finish the control-centre synchronization and prepare a concise next-session handover. No G5 seal without all gates and explicit owner acceptance.
+
+---
+End Session 248.
