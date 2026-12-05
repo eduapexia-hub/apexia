@@ -273,3 +273,14 @@ Added:
 - `app/jobs/_tests/m5/test_snapshot_diff.py`: fixtures for first baseline, unchanged/changed/new/missing item events, incomplete current/previous polls, duplicate/invalid identities, complete-state consistency and unknown states.
 
 The engine is a prototype over already-identified items and hashes. It does not derive publisher identity, read persisted history, validate capture completeness, or write events. Missing-from-complete is only a review candidate, not withdrawal/deletion. Python execution remains **NOT RUN**; no PASS claim. Exact test command: `python -m unittest app.jobs._tests.m5.test_snapshot_diff app.jobs._tests.m5.test_transport_policy -v` from repository root in a verified disposable checkout.
+
+
+## 16. Session 244 — exact-candidate test integration (2026-12-06)
+
+Confirmed the B2G-4.6 historical technical PASS and overall B2G-4 owner-accepted qualified seal from Sessions 238–239; this work does not reopen 4.6.
+
+Added a Python unittest step to `.github/workflows/b2g42-acceptance.yml` to run both B2G-5 offline suites on the exact branch candidate before the existing Node/generator acceptance sequence:
+`python -m unittest app.jobs._tests.m5.test_transport_policy app.jobs._tests.m5.test_snapshot_diff -v`.
+
+Workflow change committed at `18ef99a4ecf3e3d895815214880e0ac9aaa04358`. Fetch of Actions runs associated with that commit and event `push` returned an empty list at this check. Therefore the workflow/test execution is **NOT CONFIRMED / NOT RUN**, not PASS. Recheck the Actions run status before claiming validation. Existing workflow still includes generated-output commit/push behavior on the development PR branch; no production branch or deploy is intended.
+
