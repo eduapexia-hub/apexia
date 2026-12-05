@@ -2,7 +2,7 @@
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
-**PR #15:** OPEN / DRAFT / UNMERGED. Tested exact-SHA candidate `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120`; latest verified PR head after generated-output commit `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `656a1a0eda6a5bfb8f35d49150cad5d596974f63`; latest generated-output commit at verification `785a632d10f74b4f75aa9b75e1af5066405f96d4`. Verify live PR head before next edit.  
 **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
 
 | Gate | Current disposition |
@@ -11,16 +11,17 @@
 | 5.2 Identity/provenance/completeness | Offline contract implemented; combined acceptance PASS |
 | 5.3 Secure transport | Offline URL/redirect policy hardened + threat model; no actual transport; NOT PRODUCTION SAFE |
 | 5.4 Snapshot diff | Hardened offline prototype; incomplete fail-closed; missing candidate only |
-| 5.5 Batch manifest/recovery | Hardened in-memory model; tamper/recovery tests PASS; DB atomicity NOT PROVEN |
-| 5.6 Human review lifecycle | In-memory state machine; ISO-8601/timezone/evidence validation; no auth/storage/publishing integration |
+| 5.5 Batch manifest/recovery | In-memory model; metadata tamper, defensive reads, interruption recovery and replay tests PASS; DB atomicity NOT PROVEN |
+| 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; no auth/storage/publishing integration |
 | 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
-| 5.8 End-to-end integration | Offline vertical slice added; exact-SHA acceptance PASS; broader integration/seal open |
+| 5.8 End-to-end integration | Offline vertical slice includes crash recovery/idempotent replay; exact-SHA acceptance PASS; broader integration/seal open |
 
-**Latest combined acceptance:** GitHub Actions run `47572825137` (run 69) SUCCESS on tested SHA `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120`; 50/50 offline Python tests and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`; artifact `15954822626`. Prior failed run 47572697494's generated-output push was caused by concurrent control-record commits; the final isolated run fast-forward-pushed successfully. Cross-run reproducibility remains unproven.
+**Latest combined acceptance:** GitHub Actions run `47573230257` (run 70) SUCCESS on tested SHA `656a1a0eda6a5bfb8f35d49150cad5d596974f63`; 50/50 offline Python tests and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `785a632d10f74b4f75aa9b75e1af5066405f96d4`; artifact `15953914632`. Earlier run 47572825137 also passed; two consecutive exact-SHA runs now passed, including generated-output fast-forward pushes. Cross-run reproducibility beyond these two observations remains unproven.
 
 **Safety:** $0 budget; no paid services/billing/payment method/paid compute. No source network polling, DNS/socket/HTTP, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Continue offline-only. Owner scope direction, live transaction proof, real transport security and account headroom are separate blockers.
 
 ---
+
 
 
 ## Session 244 validation addendum — Actions run 47567825180 (2026-12-06)
