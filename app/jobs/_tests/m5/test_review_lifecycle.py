@@ -35,6 +35,15 @@ class ReviewLifecycleTests(unittest.TestCase):
         self.assertEqual(flow.state, ReviewState.PUBLISHED)
         self.assertEqual(len(flow.audit_trail()), 4)
 
+    def test_approval_and_publication_audit_bind_exact_revision(self):
+        flow = lifecycle()
+        move(flow, ReviewState.READY_FOR_REVIEW)
+        move(flow, ReviewState.IN_REVIEW)
+        approval = move(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/1")
+        publication = move(flow, ReviewState.PUBLISHED, actor="publisher-1")
+        self.assertEqual(approval.revision_hash, "revision-a")
+        self.assertEqual(publication.revision_hash, "revision-a")
+
     def test_missing_actor_reason_or_timestamp_rejected(self):
         flow = lifecycle()
         for kwargs in ({"actor": "", "reason": "ok", "occurred_at": "t"},
@@ -84,8 +93,12 @@ class ReviewLifecycleTests(unittest.TestCase):
         with self.assertRaises(ReviewError):
             move(flow, ReviewState.CORRECTION_REVIEW)
         move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-b")
-        move(flow, ReviewState.CORRECTION_APPROVED, evidence_ref="evidence://correction/1")
-        move(flow, ReviewState.PUBLISHED, reason="publish reviewed correction")
+        correction_approval = move(flow, ReviewState.CORRECTION_APPROVED,
+                                   evidence_ref="evidence://correction/1")
+        correction_publication = move(flow, ReviewState.PUBLISHED,
+                                      reason="publish reviewed correction")
+        self.assertEqual(correction_approval.revision_hash, "revision-b")
+        self.assertEqual(correction_publication.revision_hash, "revision-b")
         self.assertEqual(flow.original_revision_hash, "revision-b")
         self.assertEqual(flow.state, ReviewState.PUBLISHED)
 
@@ -116,7 +129,8 @@ class ReviewLifecycleTests(unittest.TestCase):
         approve_for_publish(flow)
         move(flow, ReviewState.PUBLISHED)
         move(flow, ReviewState.CORRECTION_REVIEW, revision_hash="revision-b")
-        move(flow, ReviewState.REJECTED, reason="correction unsupported")
+        rejection = move(flow, ReviewState.REJECTED, reason="correction unsupported")
+        self.assertEqual(rejection.revision_hash, "revision-b")
         self.assertEqual(flow.original_revision_hash, "revision-a")
         self.assertEqual(flow.state, ReviewState.REJECTED)
 
