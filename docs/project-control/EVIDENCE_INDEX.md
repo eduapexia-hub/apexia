@@ -1436,3 +1436,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 70/70 Python tests; full B2G-4.6 workflow PASS; generated output `45975b7a9a23e85790b32a057e119db218ff76c1`.
 - Artifact `15955183555`, SHA-256 `2510de783cb942ed0bcfb7ab7c9aeec11ec9d19141682c9a9bf433bb1cd7326f`.
 - Existing family_reader COMPLETE_EMPTY_LISTING now passes through explicit COMPLETE_EMPTY poll validation and an empty committed manifest with no item rows; incomplete polls remain distinct and cannot infer withdrawal.
+
+
+### Session 248 addendum — family-reader poll-state adapter
+- Exact candidate `83073c2edb2c0ac3f232d8fff245c4eb31d699f7`; Actions run `47575522035` / run 86 SUCCESS.
+- 70/70 Python tests; full B2G-4.6 workflow PASS; generated output `8d4ed98476423b016ad5b467e5fe315d211b9e6d`.
+- Artifact `15955278342`, SHA-256 `b055a64cf992cde03c7acfce343f4631c53b149ac62c426ad54709a1197b6510`.
+- family_reader terminal-state adapter maps only validated ITEMS and EMPTY results to complete poll states; PARTIAL stays partial; unknown/inconsistent results and bool counts become MALFORMED.
