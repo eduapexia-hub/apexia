@@ -13,6 +13,7 @@ const read = (path) => readFileSync(resolve(root, path), "utf8");
 const authorities = JSON.parse(read("public/data/jobs/authorities.json"));
 const relations = JSON.parse(read("public/data/jobs/relations.json"));
 const build = read("app/jobs/_gen/build.mjs");
+const sitesPage = read("public/jobs/sites/index.html");
 let checks = 0;
 const ok = (condition, message) => { assert.ok(condition, message); checks += 1; };
 const has = (value, pattern, message) => { assert.match(value, pattern, message); checks += 1; };
@@ -89,6 +90,8 @@ has(build, /renderAuthorityIdentity/, "generator uses identity renderer");
 has(build, /renderAuthorityContacts/, "generator uses explicit contact-state renderer");
 has(build, /Roles in the source record/, "profile roles are identified as corpus/source-record roles");
 has(build, /Legacy exam associations — role not verified/, "legacy exam associations remain qualified");
+has(build, /Historical source snapshot/, "authority directory source labels distinguish archive URLs");
+has(sitesPage, /Historical source snapshot/, "generated authority directory labels archive links as historical snapshots");
 
 const pages = authorities.map((authority) => {
   const path = `public/jobs/authority/${authority.slug}/index.html`;
