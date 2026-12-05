@@ -1,3 +1,9 @@
+## Senior Session 238 — B2G-4.6 technical pass; owner acceptance pending (2026-12-06)
+
+B2G-4.6 cross-route integration passed its exact-candidate technical gate. Actions run 47562112030 (run #35) SUCCESS on source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current branch HEAD `71008b781c8cf5ff33c050db32268fd39a07b303`. The suite passed 7,727 assertions across 658 detail routes, 662 search results and 732 sitemap paths. Route reconciliation passed 688 expected/generated/sitemap routes and seven notice fragments; 13,843 internal links had zero broken/missing. Existing regressions, Jobs→Life generation, ten frozen snapshot hashes, protected inputs and diff-check passed. See Session 238 report.
+
+**B2G-4.6 TECHNICAL PASS WITH QUALIFICATIONS — OWNER ACCEPTANCE PENDING.** Overall B2G-4 remains open until explicit owner acceptance. Manual browser/device/keyboard/screen-reader/200% zoom/live HTTP/Cloudflare checks remain unrun; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. If accepted, seal B2G-4 with qualifications and proceed to B2G-5. B2F G-11 remains deferred.
+
 ## Senior Session 237 — B2G-4.5 technical pass; B2G-4.6 next (2026-12-06)
 
 B2G-4.5 shared detail states passed its automated exact-candidate technical gate. Actions run 47560950846 SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. The seven-state renderer and freshness disclosure are covered by 4,640 assertions across 658 detail routes. Full regression, Jobs/Life generation, route/link and frozen-input checks passed. See Session 237 report.
