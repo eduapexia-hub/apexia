@@ -82,3 +82,9 @@ Next:
 7. Only then request any separate live resource/database/secret/cron/deployment approval.
 
 **End-of-session state:** B2G-5 architecture design advanced; not technically complete, not runtime-enabled, not zero-cost-proven. B2F G-11 deferred.
+
+## 7. End-of-session repository verification
+
+- All new/updated Session 241 files and project-control records were fetched back successfully from GitHub after commit.
+- The final GitHub commit that writes this report is the session's end-of-session commit; the live PR head is independently checked in the accompanying owner handover.
+- PR #15 remains OPEN / DRAFT / UNMERGED. No deployment or merge occurred.
