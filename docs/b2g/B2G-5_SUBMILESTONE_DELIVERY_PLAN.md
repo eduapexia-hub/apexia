@@ -84,3 +84,8 @@ Created `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md` 
 - Tested candidate SHA `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120`; PR #15 live head after generated output `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.
 - Session report and control-centre records synchronized; PR remains OPEN/DRAFT/UNMERGED.
 - 5.8 has an offline vertical slice but is not sealed; 5.1 and 5.7 remain blocked; 5.3 is not production safe; 5.5/5.6 remain simulation-only.
+
+
+### Session 248 addendum — recovery replay vertical slice exact acceptance
+
+Extended the B2G-5.8 offline pipeline to inject a pre-visibility crash, verify PREPARED/no visible rows, recover, then verify idempotent prepare/commit before human review/publication. Final exact candidate `656a1a0eda6a5bfb8f35d49150cad5d596974f63`; Actions run `47573230257` / run 70 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `785a632d10f74b4f75aa9b75e1af5066405f96d4`; artifact `15953914632`. PR #15 remains OPEN/DRAFT/UNMERGED. Offline/in-memory only; no live transaction, transport, auth, publication API, Worker/Cron or account headroom proof.
