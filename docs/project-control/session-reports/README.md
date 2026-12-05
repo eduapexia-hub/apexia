@@ -1,3 +1,21 @@
+## New report — 2026-12-06 (Session 235)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-235-senior-B2G4-3-authority-profiles-technical-pass-and-B2G4-4-handover.md](SESSION-2026-12-06-235-senior-B2G4-3-authority-profiles-technical-pass-and-B2G4-4-handover.md) | Sole Senior — B2G-4.3 Authority Profiles technical pass and B2G-4.4 handover | Records 2,419 exact-candidate profile assertions across 268 routes, all 72 published contact sources, 14 research-added identities, 380 authority-post edges, 70 register memberships, seven vacancy records, 124 Node tests, 33 M2B assertions, Jobs/Life generation, 13,843-link/688-route parity, frozen snapshot checks and the next B2G-4.4 sequence. |
+
+## New report — 2026-12-06 (Session 234)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-234-senior-B2G4-2-owner-accepted-qualified-closure.md](SESSION-2026-12-06-234-senior-B2G4-2-owner-accepted-qualified-closure.md) | Sole Senior — B2G-4.2 owner-accepted qualified closure | Records explicit owner acceptance and B2G-4.2 SEALED WITH QUALIFICATIONS; preserves physical browser/device/live HTTP and snapshot atomicity qualifications; B2G-4.3 authorized as the next milestone. |
+
+## New report — 2026-12-05 (Session 233)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md](SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md) | Sole Senior — B2G-4.2 GitHub Actions acceptance and generated output | Records the approved zero-cost GitHub Actions workflow, 124 Node tests, 33 M2B assertions, ten B2G-4.2 fixtures, 688 route/sitemap parity, 13,843 zero-broken internal links and generated output publication; owner acceptance was completed in Session 234. |
+
 
 
 - [Session 231 — B2G-4.2 acceptance gate attempt and exact-head blocker (2026-12-04)](SESSION-2026-12-04-231-senior-B2G4-2-acceptance-gate-attempt-and-exact-head-blocker.md): records owner approval, refreshed live PR exact head, empty CI/status evidence, failed disposable clone due GitHub DNS, the full acceptance checklist and safe owner-run next step. Full runtime remains blocked; B2G-4.2 stays IN PROGRESS / NOT ACCEPTED / NOT SEALED.
