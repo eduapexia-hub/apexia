@@ -9,8 +9,10 @@ import unittest
 WATCH = pathlib.Path(__file__).resolve().parents[2] / "_watch"
 sys.path.insert(0, str(WATCH))
 
-from identity_contract import (PollState, capture_identity, item_identity, revision_hash, source_identity, validate_poll)
+from identity_contract import (PollState, capture_identity_from_record, item_identity, revision_hash, source_identity, validate_poll)
 from snapshot_diff import SnapshotItem, compare_snapshots
+from source_capture import build_capture_record
+from contract import build_stage1, build_stage2, verify_stage1
 from batch_manifest import BatchState, InMemoryBatchLedger, SimulatedCrash, build_batch_manifest
 from review_lifecycle import ReviewLifecycle, ReviewState
 
@@ -29,13 +31,35 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
     def test_complete_snapshot_to_committed_batch_then_human_publication(self):
         source = source_identity("registry:authority-a", "jobs.example.org")
         item = item_identity(source.value, detail_url="https://jobs.example.org/career/notice-1")
-        card = {"title": "Junior Engineer", "closing_date": "2027-01-15"}
-        revision = revision_hash(card)
-        poll_state = validate_poll(PollState.COMPLETE_ITEMS, 1)
-        capture_id = capture_identity(
-            source.value, "https://jobs.example.org/career/list",
-            "2026-12-06T00:00:00Z", "b" * 64,
+        listing_url = "https://jobs.example.org/career/list"
+        capture_record = build_capture_record(
+            listing_url, 200, {"Content-Type": "text/html"}, b"<html>listing</html>",
+            captured_at="2026-12-06T00:00:00Z", final_url=listing_url,
         )
+        capture_id = capture_identity_from_record(source.value, capture_record)
+        source_item = {
+            "title": "Junior Engineer",
+            "description": "Recruitment notice",
+            "start_raw": None,
+            "start_date": None,
+            "end_raw": "15 January 2027",
+            "end_date": "2027-01-15",
+            "attachments": [],
+            "source_url": "https://jobs.example.org/career/notice-1",
+        }
+        stage1 = build_stage1(
+            source_item,
+            authority_slug="authority-a",
+            host="jobs.example.org",
+            source_url=source_item["source_url"],
+            listing_url=listing_url,
+            capture=capture_record,
+            origin="fixture",
+        )
+        self.assertTrue(verify_stage1(stage1))
+        stage2 = build_stage2(stage1)
+        revision = revision_hash(stage1)
+        poll_state = validate_poll(PollState.COMPLETE_ITEMS, 1)
 
         diff = compare_snapshots(
             None, (), "COMPLETE_ITEMS",
@@ -47,7 +71,7 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         manifest, records = build_batch_manifest(
             source.value, "poll:2026-12-06T00:00:00Z", poll_state.value,
             [{"identity": item.value, "revision_hash": revision,
-              "capture_id": capture_id, "card": card}],
+              "capture_id": capture_id, "stage1_card": stage1, "stage2": stage2}],
         )
         ledger = InMemoryBatchLedger()
         self.assertEqual(ledger.prepare(manifest, records), BatchState.PREPARED)
@@ -107,10 +131,12 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         transition(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/old")
         transition(flow, ReviewState.PUBLISHED, actor="publisher-1")
         transition(flow, ReviewState.CORRECTION_REVIEW, revision_hash=new_hash)
-        correction_capture = capture_identity(
-            source.value, "https://jobs.example.org/career/list",
-            "2026-12-06T00:05:00Z", "c" * 64,
+        correction_capture_record = build_capture_record(
+            "https://jobs.example.org/career/list", 200,
+            {"Content-Type": "text/html"}, b"<html>corrected listing</html>",
+            captured_at="2026-12-06T00:05:00Z",
         )
+        correction_capture = capture_identity_from_record(source.value, correction_capture_record)
         correction_event = transition(
             flow, ReviewState.CORRECTION_APPROVED,
             evidence_ref=f"evidence://capture/{correction_capture}",
