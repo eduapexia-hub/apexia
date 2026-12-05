@@ -1484,3 +1484,8 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 ## Senior Session 248 — B2G-5 offline transport/recovery hardening (2026-12-06)
 
 Start PR #15 head after Session 247 control records; PR OPEN/DRAFT/UNMERGED. Hardened offline transport URL/path/redirect/DNS-answer policy and added threat model; hardened in-memory batch manifest metadata validation, defensive reads and interrupted recovery; added timezone-aware review audit timestamp/evidence validation; added offline identity→snapshot→batch→review/publication vertical slice plus incomplete-poll, missing-notice and correction scenarios. Initial run 47572584873 exposed missing datetime import and empty candidate validation; corrected. Run 47572697494 passed tests but generated-output push raced with documentation commits and failed non-fast-forward; no force-push. Final run **47572825137** on exact SHA **30747f7ecdb753b28ff7d0a393a1c6a6fea4b120** passed **50/50 Python tests** and all B2G-4.6 acceptance steps; generated output pushed successfully at **b583a8c6a5e20ba7c35223ad2a2dad555f170d88**; artifact **15954822626**. Runtime/DB/network/security/account-headroom gates remain blocked. See Session 248 report.
+
+
+### Session 248 addendum — recovery replay exact acceptance
+
+Added crash-before-visibility and idempotent recovery/replay to the end-to-end offline vertical slice. Actions run **47573230257** on candidate SHA **656a1a0eda6a5bfb8f35d49150cad5d596974f63** completed **SUCCESS**: 50/50 Python tests and all B2G-4.6 acceptance steps PASS; generated output fast-forward pushed at **785a632d10f74b4f75aa9b75e1af5066405f96d4**; artifact **15953914632**. PR #15 remains OPEN/DRAFT/UNMERGED. See Session 248 report.
