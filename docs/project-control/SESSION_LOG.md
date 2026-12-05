@@ -1453,3 +1453,8 @@ Start candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`; application-source r
 
 ## Session 245 — B2G-5 sub-milestone plan (2026-12-06)
 Created eight dependency-gated sub-milestones and synchronized project-control records. PR #15 verified OPEN/DRAFT/UNMERGED at cdd92e5439d471f525b8b439a3c65d03d48a6fa6. Session 244 Actions run 47567825180 offline Python tests and validation through generated output PASS; overall workflow final generated-output push failed non-fast-forward; artifact 15953091620; three Life files differ in runner. No runtime/resource changes. Next: 5.1 scope decision memo, offline 5.2/5.4, reconcile generated-output drift.
+
+
+## Senior Session 246 — B2G-5.1 scope reconciliation and identity contract (2026-12-06)
+
+Start SHA `0e5fbad348f026791a2a4e8c3784d2fb4b9d8123`; PR #15 OPEN/DRAFT/UNMERGED; branch `senior/b2g-1-data-foundation-2026-12-01`. Read operating agreement, Session 245, B2G-5 plan, architecture review, B2G-0 and M5 v2/persistence authority records. Created scope reconciliation memo; M5 v2 scheduling/Worker/Cron is M6/M7, B2G-0 Tier 1 runtime remains proposal-only. Added offline `identity_contract.py` and 7-case `test_identity_contract.py`, and included suite in existing acceptance workflow with transport/diff tests. No local test or runtime execution. Actions run 47570362874 (run 45) queued at last check, not yet PASS. Report: Session 246. Next: check run/logs, then continue offline identity/completeness/diff and batch recovery work. Runtime remains blocked pending scope/security/atomicity/zero-cost gates; no live resource/DB/schema/write/secret/deploy/paid service. B2F G-11 deferred; M5 not accepted.
