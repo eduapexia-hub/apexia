@@ -39,6 +39,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: B2G-5 offline transport and snapshot-diff policy tests
+        run: python -m unittest app.jobs._tests.m5.test_transport_policy app.jobs._tests.m5.test_snapshot_diff -v
       - name: Install locked dependencies
         run: npm ci
       - name: Syntax checks
