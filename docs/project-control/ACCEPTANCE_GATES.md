@@ -3,17 +3,18 @@
 | Gate | Status | Evidence / limitation |
 |---|---|---|
 | 5.1 Scope/architecture | IN PROGRESS; runtime BLOCKED | M5 v2 Worker/Cron M6/M7 boundary vs B2G-0 proposal; owner direction unresolved |
-| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47573556142, 50/50 combined Python tests |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47573804016, 50/50 combined Python tests |
 | 5.3 Secure transport | POLICY HARDENED; NOT PRODUCTION SAFE | IDNA/host/path/redirect/DNS-answer/response metadata checks and threat model; no actual DNS, socket, peer pinning or HTTP client |
 | 5.4 Snapshot diff | OFFLINE CONTRACT PASS | Incomplete fail-closed; missing candidate only; unknown prior states rejected |
 | 5.5 Batch manifest/recovery | OFFLINE MODEL PASS | Metadata tamper checks, defensive reads, injected interruption/recovery and idempotent replay; in-memory only; DB atomicity NOT PROVEN |
-| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | ISO-8601 timezone-aware audit timestamps and typed evidence; no auth, durable audit or publication integration |
+| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | ISO-8601 timezone-aware audit timestamps, typed evidence and capture-linked reference assertions; no auth, durable evidence/audit or publication integration |
 | 5.7 Zero-cost feasibility | DOCUMENTARY BASELINE; ACCOUNT HEADROOM NOT ESTABLISHED | Official published quotas recorded; actual account usage and source workload unknown |
-| 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION OPEN | Source/item identity → poll/capture provenance → snapshot → batch prepare/crash/recovery/replay → human approval/correction/publication; no runtime |
+| 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION OPEN | Source/item identity → poll/capture provenance → snapshot → batch prepare/crash/recovery/replay → capture-linked human approval/correction/publication; no runtime |
 
-Actions run **47573556142** (run 71) on tested candidate `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`: **SUCCESS**; **50/50 Python tests** and all full B2G-4.6 acceptance steps PASS; generated output commit `e185fbc946b15e3c19ebc19649c72fd98a29b82d`; artifact `15954968070`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
+Actions run **47573804016** (run 72) on tested candidate `61e6bbaf704e2a02206dceac791e574476c26263`: **SUCCESS**; **50/50 Python tests** and all full B2G-4.6 acceptance steps PASS; generated output commit `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`; artifact `15955028291`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
 
 ---
+
 
 
 
