@@ -106,3 +106,10 @@ Approval and correction-approval events in the offline vertical slice now refere
 Added capture_identity_from_record adapter for the existing source_capture record shape, requiring requested URL, capture timestamp and lowercase SHA-256 body digest. The vertical slice now builds/verifies a Stage 1 card with the existing contract, derives Stage 2 enrichment, uses the Stage 1 card revision hash in snapshot diff and batch staging, and links approval/correction evidence references to capture IDs. Existing test_source_capture suite added to the workflow.
 
 Exact candidate `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; Actions run `47574165059` / run 76 **SUCCESS**, 58/58 Python tests (including existing source_capture tests) and full B2G-4.6 acceptance PASS. Generated-output commit `8dc0a816cee3807a6032c1314fe3d9f30891956d`; artifact `15954994251`. Offline fixture only; no network or persistence.
+
+
+### Session 248 addendum — existing M5 family-reader publication gate
+
+The B2G-5.8 vertical slice now uses existing `family_reader.build_cards` to create Stage 1/Stage 2 output. A complete paginated reader fixture emits one verified card/enrichment; an incomplete-pagination fixture remains PARTIAL with zero emitted cards. The workflow includes existing `test_family_reader` and `test_source_capture` suites.
+
+Exact candidate `1a81b4507cf524015fb9d85248b63d22ae34f941`; Actions run `47574501264` / run 78 **SUCCESS**, 68/68 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `a67066350231f79dd71fd87a6be5814c872c3fcd`; artifact `15955079694`. This is offline reuse of the existing M5 publication gate, not scheduled transport, persistence or public publishing.
