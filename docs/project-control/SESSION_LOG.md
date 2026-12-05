@@ -1533,3 +1533,7 @@ Added fake-REST tests around M5SupabasePersister. Failure after the first Stage 
 
 ### Session 248 addendum — correction revision canonicalization
 ReviewLifecycle now rejects correction revision hashes with surrounding whitespace; regression verifies invalid transition leaves the published candidate unchanged. Actions run **47576342976** on candidate **bd2a5daca723a70e2de4769fa7441b53412c8e31** completed SUCCESS: 74/74 Python tests and full B2G-4.6 acceptance PASS; generated output **c54a75d2e24695ee2259aa27ac07db66407e5fcb**; artifact **15956323104**.
+
+
+### Session 248 addendum — review audit binds exact revision
+Review approval/publication events now retain the exact approved revision hash; correction review/approval/publication bind to the proposed revision; correction rejection records the rejected revision while preserving the current published hash. Actions run **47576704621** on candidate **71990f4227372f33162af0111cc81643931798d8** completed SUCCESS: 75/75 Python tests and full B2G-4.6 acceptance PASS; generated output **02bba010d17fa3087e9bf9f7e3925e8a67db76e1**; artifact **15956239275**. Actor auth and durable audit remain blocked.
