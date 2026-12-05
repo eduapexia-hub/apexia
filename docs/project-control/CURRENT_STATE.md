@@ -2,7 +2,7 @@
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
-**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`; latest generated-output commit at verification `e185fbc946b15e3c19ebc19649c72fd98a29b82d`. Verify live PR head before next edit.  
+**PR #15:** OPEN / DRAFT / UNMERGED. Latest exact tested candidate `61e6bbaf704e2a02206dceac791e574476c26263`; latest generated-output commit at verification `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`. Verify live PR head before next edit.  
 **B2F G-11:** DEFERRED / OPEN / NOT SEALED. **M5:** NOT ACCEPTED. **G6/M6:** NOT STARTED.
 
 | Gate | Current disposition |
@@ -12,15 +12,16 @@
 | 5.3 Secure transport | Offline URL/redirect policy hardened + threat model; no actual transport; NOT PRODUCTION SAFE |
 | 5.4 Snapshot diff | Hardened offline prototype; incomplete fail-closed; missing candidate only |
 | 5.5 Batch manifest/recovery | In-memory model; metadata tamper, defensive reads, interruption recovery and replay tests PASS; DB atomicity NOT PROVEN |
-| 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; no auth/storage/publishing integration |
+| 5.6 Human review lifecycle | In-memory state machine; timezone-aware audit/evidence validation; capture-linked approval references; no auth/storage/publishing integration |
 | 5.7 Zero-cost feasibility | Published-limits matrix recorded; account headroom NOT ESTABLISHED |
-| 5.8 End-to-end integration | Offline vertical slice includes capture provenance, poll completeness, crash recovery/idempotent replay, review/correction/publication; exact-SHA acceptance PASS; broader integration/seal open |
+| 5.8 End-to-end integration | Offline vertical slice includes capture provenance, capture-linked review evidence, poll completeness, crash recovery/idempotent replay; exact-SHA acceptance PASS; broader integration/seal open |
 
-**Latest combined acceptance:** GitHub Actions run `47573556142` (run 71) SUCCESS on tested SHA `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`; 50/50 offline Python tests and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `e185fbc946b15e3c19ebc19649c72fd98a29b82d`; artifact `15954968070`. Three successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
+**Latest combined acceptance:** GitHub Actions run `47573804016` (run 72) SUCCESS on tested SHA `61e6bbaf704e2a02206dceac791e574476c26263`; 50/50 offline Python tests and all full B2G-4.6 acceptance steps PASS. Generated-output push succeeded at `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`; artifact `15955028291`. Four successive exact-SHA acceptance runs (47572825137, 47573230257, 47573556142, 47573804016) passed with generated-output fast-forward pushes. Cross-run reproducibility beyond these observations remains unproven.
 
 **Safety:** $0 budget; no paid services/billing/payment method/paid compute. No source network polling, DNS/socket/HTTP, Worker/Cron activation, live DB/schema/write, secrets, deployment, PR merge or production change. Continue offline-only. Owner scope direction, live transaction proof, real transport security and account headroom are separate blockers.
 
 ---
+
 
 
 
