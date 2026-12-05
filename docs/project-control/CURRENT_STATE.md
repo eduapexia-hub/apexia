@@ -1,3 +1,9 @@
+## Senior Session 243 — B2G-5 pure snapshot-diff prototype (2026-12-06)
+
+Added `app/jobs/_watch/snapshot_diff.py` and `app/jobs/_tests/m5/test_snapshot_diff.py` for deterministic complete-snapshot comparison. It emits baseline/unchanged/changed/first-seen/missing-from-complete candidates; incomplete current polls produce no item events; duplicate/invalid identity and complete-state inconsistencies fail closed. Tests NOT RUN. Session report indexed: `docs/project-control/session-reports/SESSION-2026-12-06-243-senior-B2G5-snapshot-diff-engine-prototype.md`.
+
+Next: run combined offline tests in a verified disposable checkout, inspect exact branch diff and fix any issues; continue source identity mapping and batch recovery design. No runtime or persistence integration. B2G-0 Worker/Cron vs M5 v2/M6 scope conflict remains unresolved; free-tier workload/account headroom NOT ESTABLISHED. B2G-4 owner-accepted sealed with qualifications; B2F G-11 deferred/open/not sealed.
+
 ## Senior Session 242 — B2G-5 offline transport policy prototype (2026-12-06)
 
 B2G-5 remains IN PROGRESS / DESIGN REVIEW; no runtime implementation or test PASS claimed. Added `app/jobs/_watch/transport_policy.py` and adversarial fixtures `app/jobs/_tests/m5/test_transport_policy.py` for offline HTTPS/source-host/path/redirect/DNS-address/MIME/body-size policy validation. Tests are NOT RUN. This is not a network transport; connection-time DNS pinning, peer validation, streamed/decompressed bounds, TLS/proxy, robots and rate enforcement remain absent. Session report indexed: `docs/project-control/session-reports/SESSION-2026-12-06-242-senior-B2G5-offline-transport-policy-prototype.md`.
