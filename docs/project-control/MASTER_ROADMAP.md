@@ -486,3 +486,20 @@ B2G-3 Jobs hub/search, B2G-4 detail routes, B2G-5/6 watchdog tiers, B2G-7 syllab
 ## Senior Session 208 — B2G-2.6 exit (2026-12-02)
 
 **B2G-2.6 COMPLETE WITH VALIDATION QUALIFICATION.** Contract: `docs/b2g/B2G-2.6_ACCESSIBILITY_RESPONSIVE_CONTRACT.md`; report: Session 208. Corrected standalone category chip anchors to the shared 44px tap token; added nine Node source-contract tests and `npm run test:b2g2-accessibility`. Two-pass source-level verification: 10 PASS / 0 FAIL across touch targets, focus/skip, reduced motion, Bengali wrapping, responsive reflow, semantic landmarks, search states and zoom-safe viewport. The 24px inline fact-link exception remains documented. Node/browser/Android/screen-reader/zoom runtime is not claimed; B2G-2.8 remains mandatory. Next: B2G-2.7 controlled integration.
+
+
+## B2G-5 sub-milestone sequencing — Session 245
+## Session 245 — B2G-5 eight sub-milestones
+Canonical detailed plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
+
+1. **5.1 Scope/source inventory/architecture reconciliation** — IN PROGRESS; scheduled runtime BLOCKED pending B2G-0 Worker/Cron vs M5 v2/M6/M7 boundary.
+2. **5.2 Stable identity, provenance and poll completeness** — PLANNED; offline contract work allowed.
+3. **5.3 Secure bounded transport** — policy prototype only, NOT production safe; real DNS pinning/peer validation, redirect, timeout, streamed/decompressed caps, MIME/TLS/proxy/rate/robots tests required.
+4. **5.4 Deterministic snapshot diff** — pure offline prototype + tests PASS; integration remains open; incomplete poll emits no item events; missing-from-complete is review candidate only.
+5. **5.5 Batch manifest, persistence atomicity, idempotency and recovery** — PLANNED; existing sequential REST adapter lacks whole-batch atomicity proof.
+6. **5.6 Human review, correction/supersession and publication lifecycle** — PLANNED; no auto-publish/delete.
+7. **5.7 Security, operational and zero-cost feasibility** — BLOCKED / NOT ESTABLISHED; workload/account headroom required.
+8. **5.8 End-to-end offline integration, exact-SHA acceptance and qualified seal** — NOT STARTED; all gates and owner acceptance required.
+
+Dependencies and exit gates are in the plan. No live network fetch, DB/schema/write, secret, Worker/Cron, deployment or paid service authorized.
+5.1 decision precedes runtime; 5.2 informs 5.3–5.6; 5.3/5.4 feed 5.5; 5.5 feeds 5.6; 5.1–5.6 feed 5.7; all gates feed 5.8. Offline work may continue while runtime blocked. This is not B2G-5 completion, M5 acceptance or M6 authorization.

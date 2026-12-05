@@ -754,3 +754,9 @@ Current committed arrays are sorted by the historical query keys for authority_p
 - [Session 229 — B2G-4.2 current-head and package acceptance audit (2026-12-04)](SESSION-2026-12-04-229-senior-B2G4-2-current-head-and-package-acceptance-audit.md): corrects the current live PR head, audits package/generator scripts, pins the acceptance test map, and records the continuing full-checkout DNS/runtime limitation. No full test/generator execution; B2G-4.2 remains open.
 
 - [Session 232 — B2G-4.2 harness repairs and acceptance continuation (2026-12-05)](SESSION-2026-12-05-232-senior-B2G4-2-harness-repairs-and-acceptance-continuation.md): fixes the design-token test's literal escaped-newline syntax defect and moves M2B mutation tests from hardcoded `/tmp` to OS-managed temp space. Exact ending SHA `2f21224f3e1131088af5ec56a6e38a389cca61c4`; source verified remotely, but Node/runtime/generator acceptance is still NOT RUN. B2G-4.2 remains open/not accepted/not sealed.
+
+
+## New report — 2026-12-06 (Session 245)
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-245-senior-B2G5-submilestone-control-centre-plan.md](SESSION-2026-12-06-245-senior-B2G5-submilestone-control-centre-plan.md) | Sole Senior — B2G-5 decomposition and control-centre sync | Defines eight gates 5.1–5.8, dependencies/status/exit criteria and handover; updates roadmap/current state/work register/decisions/blockers/acceptance/evidence/architecture records; corrects Session 244 Actions evidence. No runtime/resources. |

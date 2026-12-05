@@ -367,3 +367,7 @@ B2G-2.4 shared layout/navigation is complete with a runtime/device qualification
 ## Relay update — Senior Session 207 (2026-12-02)
 
 B2G-2.5 domain components are complete with runtime-test qualification. Read `docs/b2g/B2G-2.5_DOMAIN_COMPONENTS_CONTRACT.md` and Session 207 report before B2G-2.6. Run `npm run test:b2g2-domain` in a local checkout. Important: current generated output is stale vs current data/source (sites 28 conduct/240 publish vs 0 verified cycle edges; notices build 2026-11-23 still shows a 2026-11-26 deadline as Closing soon). Do not edit generated pages manually or promote legacy associations. Reconcile all output in B2G-2.7 using a clean candidate.
+
+
+## B2G-5 sub-milestone delivery plan (Session 245)
+B2G-5 has gates 5.1–5.8. Read [B2G-5_SUBMILESTONE_DELIVERY_PLAN.md](../b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md) for status/dependencies/exit criteria/handover and [Watchdog Tier 1 architecture review](../b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md) for design background. B2G-5 remains offline/design only; runtime gates unresolved.

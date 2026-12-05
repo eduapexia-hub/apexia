@@ -1462,3 +1462,12 @@ Current PR #15 head is 892ceee7b27cae7d88ec528ad2062227ab352113, not the prior S
 ## B2G-4.2 Session 232 — test-harness repairs, runtime gate still open (2026-12-05)
 At candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`, found and repaired (1) a literal escaped newline in `scripts/assert-b2g2-design-tokens.mjs` causing JS syntax failure, removing duplicate assertions, and (2) hardcoded `/tmp/m2b-comp` in M2B break-it runner, replaced with `mkdtempSync(join(tmpdir(), ...))` plus cleanup. Changes are at exact head `2f21224f3e1131088af5ec56a6e38a389cca61c4`; report Session 232.
 **Source retrieval/updated blobs verified; no Node runtime tests or generators executed.** Full acceptance still requires disposable exact-head Termux checkout; frozen JSON/CSV/NUMBERS hashes; changed-script syntax and focused/previous regression suites; Jobs generator immediately followed by Life Engine; route/sitemap/internal-link/detail/output inspection; frozen data parity; full diff/clean status. Browser/device/accessibility/HTTP/Cloudflare remain unverified. Snapshot atomicity remains NOT PROVEN. B2G-4.2 IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED. PR #15 OPEN/DRAFT/UNMERGED; no main/production/data/DB/secrets/Actions/deploy/merge mutation. See Session 232 report.
+
+
+## Session 245 — B2G-5 blockers
+- **B2G5-B01 Scope hierarchy — OPEN/BLOCKS SCHEDULED RUNTIME:** B2G-0 Worker/Cron proposal conflicts with M5 v2 M6/M7 scheduling boundary; reconcile before runtime.
+- **B2G5-B02 Batch atomicity — OPEN/BLOCKS LIVE PERSISTENCE:** sequential REST requests; no whole-batch transaction/visibility/recovery proof.
+- **B2G5-B03 Secure transport — OPEN/BLOCKS NETWORK RUNTIME:** policy helper lacks actual DNS pinning/peer checks and complete streamed/decompressed transport safeguards.
+- **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** official quotas do not establish owner account/workload headroom.
+- **B2G5-B05 Generated-output drift — OPEN/BLOCKS SAFE PUSH:** Actions run 47567825180 final push non-fast-forward; three Life files differed in runner; reconcile head/build date/determinism, never force push.
+Plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. No live resource/DB/schema/write/secret/network/deploy/paid service authorized.

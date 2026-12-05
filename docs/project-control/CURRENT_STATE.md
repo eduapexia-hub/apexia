@@ -1355,3 +1355,21 @@ Fresh PR #15 metadata now reports head 892ceee7b27cae7d88ec528ad2062227ab352113 
 
 ## Senior Session 232 — B2G-4.2 harness repair checkpoint (2026-12-05)
 PR #15 candidate advanced from `ca038a735c568f1c9b8def82eacb0336b9e9ca34` through two narrow source repairs to `2f21224f3e1131088af5ec56a6e38a389cca61c4`, then control records/session report were added. Design-token assertion literal escaped-newline syntax defect fixed; duplicate assertions removed. M2B hardcoded `/tmp/m2b-comp` replaced by Node OS-managed unique temp directory and cleanup. Updated source blobs verified by GitHub retrieval. No Node/runtime/test/generator run by this session. B2G-4.2 remains IN PROGRESS / NOT TECHNICALLY ACCEPTED / NOT SEALED; PR #15 OPEN/DRAFT/UNMERGED; B2F G-11 deferred/open/not sealed; M5 not accepted. Next: owner-run disposable exact-head checkout, frozen data/NUMBERS hashes, focused+regression suites, Jobs generator then Life generator, output/route/sitemap/link/data parity, full diff and clean status. Snapshot atomicity remains NOT PROVEN. Session 232 report and archive index added. No production/main/data/DB/secrets/Actions/deploy/merge action.
+
+
+## Session 245 — B2G-5 sub-milestone decomposition (2026-12-06)
+B2G-4 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; do not reopen. B2G-5 is split into eight gates in `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`:
+## Session 245 — B2G-5 eight sub-milestones
+Canonical detailed plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`.
+
+1. **5.1 Scope/source inventory/architecture reconciliation** — IN PROGRESS; scheduled runtime BLOCKED pending B2G-0 Worker/Cron vs M5 v2/M6/M7 boundary.
+2. **5.2 Stable identity, provenance and poll completeness** — PLANNED; offline contract work allowed.
+3. **5.3 Secure bounded transport** — policy prototype only, NOT production safe; real DNS pinning/peer validation, redirect, timeout, streamed/decompressed caps, MIME/TLS/proxy/rate/robots tests required.
+4. **5.4 Deterministic snapshot diff** — pure offline prototype + tests PASS; integration remains open; incomplete poll emits no item events; missing-from-complete is review candidate only.
+5. **5.5 Batch manifest, persistence atomicity, idempotency and recovery** — PLANNED; existing sequential REST adapter lacks whole-batch atomicity proof.
+6. **5.6 Human review, correction/supersession and publication lifecycle** — PLANNED; no auto-publish/delete.
+7. **5.7 Security, operational and zero-cost feasibility** — BLOCKED / NOT ESTABLISHED; workload/account headroom required.
+8. **5.8 End-to-end offline integration, exact-SHA acceptance and qualified seal** — NOT STARTED; all gates and owner acceptance required.
+
+Dependencies and exit gates are in the plan. No live network fetch, DB/schema/write, secret, Worker/Cron, deployment or paid service authorized.
+Session 244 Actions run 47567825180 Python 3.12 offline suites PASS; validation through Jobs/Life generation, route/link/frozen-input/diff checks succeeded. Overall workflow failed only final generated-output push non-fast-forward; artifact 15953091620. Three Life output files differed in runner; remote outputs untouched. Do not force push; reconcile head/build date. PR #15 OPEN/DRAFT/UNMERGED, verified head cdd92e5439d471f525b8b439a3c65d03d48a6fa6. Immediate next: B2G-5.1 scope memo + offline 5.2/5.4 refinement.

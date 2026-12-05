@@ -284,3 +284,7 @@ Added a Python unittest step to `.github/workflows/b2g42-acceptance.yml` to run 
 
 Workflow change committed at `18ef99a4ecf3e3d895815214880e0ac9aaa04358`. Exact Actions run **47567825180** completed the Python 3.12 B2G-5 unittest step successfully; transport-policy and snapshot-diff tests **PASS**. Existing full acceptance steps through Jobs/Life generation, route/link/frozen-input checks also succeeded. Overall workflow failed only at generated-output push due remote non-fast-forward; artifact **15953091620** uploaded. Three Life output files differed in runner; remote was not updated by failed push. No force push.
 
+
+
+## Session 245 — B2G-5 sub-milestone sequencing
+Operational sequencing authority: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md` (5.1–5.8). 5.1 scope hierarchy is IN PROGRESS/runtime BLOCKED; 5.3 transport is policy prototype only; 5.4 pure diff + offline tests PASS; 5.2 and 5.5–5.8 open/planned. Session 244 run 47567825180 tests and validation through generated output PASS; final push failed non-fast-forward; artifact 15953091620; three Life generated files differ in runner. Reconcile before rerun/push. Next: 5.1 scope decision memo, offline 5.2/5.4 refinement. No live network, persistence, Worker/Cron or deployment.

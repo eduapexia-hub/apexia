@@ -614,3 +614,7 @@ B2G-1 remains IN PROGRESS / NOT ACCEPTED. The Session 79 validator pass applies 
 - **Overall exit:** B2G track completion does not alone close B2. B2F G-11 remains DEFERRED / OPEN / NOT SEALED; overall B2 and M5 require consolidated gate reconciliation and explicit owner acceptance.
 - **Initial next action:** B2G-2.1 audit only; no implementation before inventory/reuse plan is recorded.
 - **Plan approval is not blanket approval** for future production, database, security-sensitive, paid, infrastructure or deployment actions.
+
+
+## D-B2G-019 — B2G-5 sub-milestone decomposition (2026-12-06)
+Decision: split B2G-5 into gates 5.1 scope/architecture; 5.2 identity/provenance/completeness; 5.3 secure transport; 5.4 snapshot diff; 5.5 atomic batch/idempotency/recovery; 5.6 human review/publication; 5.7 security/zero-cost feasibility; 5.8 integration/exact-SHA acceptance. Canonical details: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. Rationale: dependency-aware work and explicit high-risk runtime gates. Senior planning within owner-authorized architecture/offline scope; NOT owner acceptance or runtime authorization. No B2G-4/M5/M6 scope change.

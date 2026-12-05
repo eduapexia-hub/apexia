@@ -1449,3 +1449,7 @@ Fresh PR #15 metadata reconciled current head to 892ceee7b27cae7d88ec528ad206222
 
 ## Session 232 — B2G-4.2 harness repairs and acceptance continuation (2026-12-05)
 Start candidate `ca038a735c568f1c9b8def82eacb0336b9e9ca34`; application-source repair commits ended at `2f21224f3e1131088af5ec56a6e38a389cca61c4`; project-control/report commits followed. Fixed design-token assertion syntax defect and portable M2B temp directory/cleanup. Updated source blob hashes verified; Node/runtime/generator suites not run. Exact candidate full acceptance remains open; B2G-4.2 IN PROGRESS / NOT ACCEPTED / NOT SEALED. Report: `docs/project-control/session-reports/SESSION-2026-12-05-232-senior-B2G4-2-harness-repairs-and-acceptance-continuation.md`. Next: owner Termux exact-head acceptance batch in disposable checkout; do not seal before real output and explicit owner acceptance.
+
+
+## Session 245 — B2G-5 sub-milestone plan (2026-12-06)
+Created eight dependency-gated sub-milestones and synchronized project-control records. PR #15 verified OPEN/DRAFT/UNMERGED at cdd92e5439d471f525b8b439a3c65d03d48a6fa6. Session 244 Actions run 47567825180 offline Python tests and validation through generated output PASS; overall workflow final generated-output push failed non-fast-forward; artifact 15953091620; three Life files differ in runner. No runtime/resource changes. Next: 5.1 scope decision memo, offline 5.2/5.4, reconcile generated-output drift.

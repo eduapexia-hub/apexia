@@ -995,3 +995,18 @@ Qualification: Node runner and actual browser, Android, keyboard-only, screen-re
 | Snapshot atomicity | **NOT PROVEN** | Remains separate architecture/data governance prerequisite; no snapshot refresh attempted |
 
 Candidate head at end of Session 232: `2f21224f3e1131088af5ec56a6e38a389cca61c4`. Source checks via GitHub fetch confirm changed files and hashes only; no Node/runtime/build/generator PASS is claimed. Do not seal B2G-4.2 or start G5 until exact-head technical gate, explicit qualifications and owner acceptance are recorded.
+
+
+## Session 245 — B2G-5 sub-milestone gates
+| Gate | Status | Exit evidence |
+|---|---|---|
+| 5.1 Scope/architecture reconciliation | IN PROGRESS; runtime BLOCKED | Resolve B2G-0 Worker/Cron vs M5 v2/M6/M7 and map reuse |
+| 5.2 Identity/provenance/completeness | PLANNED | Stable IDs/hashes, explicit poll states and fixtures |
+| 5.3 Secure transport | Policy prototype only | Real DNS pinning/peer validation, redirects, bounds, MIME/TLS/time/rate/robots adversarial tests |
+| 5.4 Snapshot diff | Offline prototype + test PASS | Incomplete fail-closed, candidate-only missing events, exact-SHA integration |
+| 5.5 Batch atomicity/idempotency/recovery | PLANNED / live writes blocked | Atomic visibility or tested replay/commit, failure injection, owner approval |
+| 5.6 Review/publication lifecycle | PLANNED | Human approval, provenance/audit, correction/withdrawal review, no auto-publish |
+| 5.7 Security/zero-cost feasibility | NOT ESTABLISHED | Workload, quota and owner account headroom without provisioning |
+| 5.8 Exact-SHA integration/seal | NOT STARTED | Full gates, regression, review and explicit owner acceptance |
+
+Run 47567825180 Python tests and acceptance checks through output validation PASS; workflow failed only non-fast-forward generated-output push. Artifact 15953091620. B2G-5 not sealed.

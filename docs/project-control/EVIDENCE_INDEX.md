@@ -1345,3 +1345,8 @@ Owner-run Termux evidence at exact SHA `2e694e281915941b1afcb5e1fda5f452c238538c
 - Live PR #15 head `c49623ac62904566b8f89c4ab64c516147b5cd5a`, OPEN/DRAFT/UNMERGED; aggregate PR stats are not this session's diff. No workflow runs returned for latest head.
 - Standard npm build does not invoke standalone Jobs or Life Engine generators; explicit Jobs→Life generation and output/data parity remain required.
 - Full exact candidate runtime/generation remains NOT RUN; Session 224 isolated helper/test syntax and 10 assertions PASS only.
+
+## Session 245 — B2G-5 sub-milestone plan and Actions evidence
+- `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`: canonical 5.1–5.8 sequence, dependencies, status, exit criteria and next-senior handover. Planning, not runtime acceptance.
+- Actions run 47567825180: Python 3.12 transport-policy/snapshot-diff offline unittest PASS; validation through regressions, Jobs→Life generation, route/link/frozen-input/diff checks passed; overall workflow failed only final non-fast-forward generated-output push. Artifact 15953091620; three Life generated files differ in runner; remote unchanged. Reconcile before push.
+- Sessions 242–243 modules remain offline prototypes. No network client, DNS pinning, persistence atomicity, Worker/Cron or publication runtime proof.
