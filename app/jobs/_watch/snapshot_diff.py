@@ -8,6 +8,7 @@ INCOMPLETE_STATES = {
     "PARTIAL", "BLOCKED_ROBOTS", "BLOCKED_POLICY", "FETCH_ERROR",
     "RATE_LIMITED", "UNRECOGNISED", "MALFORMED",
 }
+KNOWN_STATES = COMPLETE_STATES | INCOMPLETE_STATES
 
 
 class SnapshotError(ValueError):
@@ -39,8 +40,11 @@ class DiffResult:
 def _index(items: Iterable[SnapshotItem]) -> dict[str, str]:
     indexed = {}
     for item in items:
-        if not item.identity or not item.card_sha256:
-            raise SnapshotError("identity and content hash are required")
+        if not isinstance(item, SnapshotItem):
+            raise SnapshotError("snapshot entries must be SnapshotItem records")
+        if (not isinstance(item.identity, str) or not item.identity.strip()
+                or not isinstance(item.card_sha256, str) or not item.card_sha256.strip()):
+            raise SnapshotError("identity and content hash are required strings")
         if item.identity in indexed:
             raise SnapshotError("duplicate identity in complete snapshot")
         indexed[item.identity] = item.card_sha256
@@ -52,25 +56,32 @@ def compare_snapshots(previous_state: str | None,
                       current_state: str,
                       current_items: Iterable[SnapshotItem]) -> DiffResult:
     """Compare only complete snapshots; incomplete current polls emit no item events."""
-    if current_state not in COMPLETE_STATES:
-        if current_state not in INCOMPLETE_STATES:
-            raise SnapshotError("unknown poll state")
+    if current_state not in KNOWN_STATES:
+        raise SnapshotError("unknown current poll state")
+    if previous_state is not None and previous_state not in KNOWN_STATES:
+        raise SnapshotError("unknown previous poll state")
+    if current_state in INCOMPLETE_STATES:
+        # Partial rows may be retained separately as diagnostics, but never enter this diff.
         return DiffResult(current_state, False, (), "current poll is not a complete baseline")
+
     current = _index(current_items)
     if current_state == "COMPLETE_EMPTY" and current:
         raise SnapshotError("COMPLETE_EMPTY snapshot contains items")
     if current_state == "COMPLETE_ITEMS" and not current:
         raise SnapshotError("COMPLETE_ITEMS snapshot is empty")
     if previous_state is None:
+        if list(previous_items):
+            raise SnapshotError("previous items supplied without a previous poll state")
         return DiffResult(current_state, True, tuple(
             DiffEvent("BASELINE_OBSERVED", key, None, current[key])
             for key in sorted(current)
         ))
-    if previous_state not in COMPLETE_STATES:
+    if previous_state in INCOMPLETE_STATES:
         return DiffResult(current_state, True, tuple(
             DiffEvent("BASELINE_OBSERVED", key, None, current[key])
             for key in sorted(current)
         ), "previous poll was incomplete; current complete poll establishes baseline")
+
     previous = _index(previous_items)
     if previous_state == "COMPLETE_EMPTY" and previous:
         raise SnapshotError("previous COMPLETE_EMPTY snapshot contains items")
