@@ -1,3 +1,12 @@
+## Current project checkpoint — Senior Session 240 (2026-12-06)
+
+- **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained under D-B2G-018 / Session 239.
+- **B2G-5:** IN PROGRESS — architecture/security/zero-cost review only; runtime implementation BLOCKED pending scope reconciliation, threat model, workload benchmark and account-specific free-tier evidence.
+- **Key scope conflict:** B2G-0 Tier 1 proposal mentions Worker/Cron; M5 v2 baseline places scheduling/Worker/Cron in M6/M7 and marks old M5 Tier 1 runtime wording superseded. No silent override.
+- **B2F G-11:** DEFERRED / OPEN / NOT SEALED. PR #15 OPEN/DRAFT/UNMERGED.
+- **Architecture draft:** [B2G-5 Watchdog Tier 1 review](../b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md).
+- **Report:** [Session 240](session-reports/SESSION-2026-12-06-240-senior-B2G5-watchdog-tier1-source-and-cost-review.md).
+
 ## Current project checkpoint — Senior Session 239 (2026-12-06)
 
 - **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS by explicit owner decision in Session 239; all five limitations retained: no physical Android/browser test; no manual keyboard/screen-reader test; no 200% zoom/reflow test; no live HTTP/Cloudflare preview validation; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
