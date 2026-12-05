@@ -1,4 +1,4 @@
-name: B2G-4.4 exam-post detail acceptance
+name: B2G-4.5 shared detail-state acceptance
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/b2g42-acceptance.yml"
       - "app/jobs/**"
+      - "app/not-found.tsx"
       - "scripts/assert-b2g2-design-tokens.mjs"
       - "docs/NUMBERS.json"
       - "docs/m3/rules/**"
@@ -18,12 +19,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: b2g44-acceptance
+  group: b2g45-acceptance
   cancel-in-progress: true
 
 jobs:
   exact-candidate:
-    name: B2G-4.4 exam/post details and Jobs regressions
+    name: B2G-4.5 shared detail states and Jobs regressions
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -48,6 +49,8 @@ jobs:
           node --check app/jobs/_gen/authority-profile.mjs
           node --check app/jobs/_tests/assert-b2g43-authority-profiles.mjs
           node --check app/jobs/_tests/assert-b2g44-exam-post-details.mjs
+          node --check app/jobs/_gen/detail-state.mjs
+          node --check app/jobs/_tests/assert-b2g45-detail-states.mjs
       - name: B2G-2 design-token contract
         run: npm run check:b2g2-tokens
       # B2G-4.2 is sealed; its fixture remains a regression-only guard for shared route behavior.
@@ -71,6 +74,8 @@ jobs:
         run: node app/jobs/_tests/assert-b2g43-authority-profiles.mjs
       - name: B2G-4.4 exam/post detail contract and generated routes
         run: node app/jobs/_tests/assert-b2g44-exam-post-details.mjs
+      - name: B2G-4.5 shared detail states and route contracts
+        run: node app/jobs/_tests/assert-b2g45-detail-states.mjs
       - name: B2G-2 domain regressions against generated output
         run: npm run test:b2g2-domain
       - name: B2G-2 accessibility and responsive contracts against generated output
@@ -126,7 +131,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: b2g44-exam-post-detail-acceptance
+          name: b2g45-shared-detail-state-acceptance
           path: |
             b2g42-route-audit.json
             public/jobs/

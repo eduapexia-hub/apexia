@@ -10,6 +10,7 @@ export default function NotFound() {
       <div className="mt-6 flex flex-col gap-2.5">
         <Link href="/" className="btn-gold w-full">🏠 Back to Home</Link>
         <Link href="/exams" className="btn-cream w-full">🏛️ Browse Exams</Link>
+        <Link href="/jobs/" className="btn-cream w-full">📋 Browse Jobs</Link>
         <Link href="/daily-quiz" className="btn-cream w-full">⚡ Today&apos;s Quiz</Link>
       </div>
     </div>

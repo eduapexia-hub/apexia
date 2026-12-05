@@ -25,6 +25,7 @@ import {
 } from "./exam-contract.mjs";
 import { vacancyNoticeSourceLinks, recordedNoticeState } from "./vacancy-notice-detail.mjs";
 import { renderAuthorityIdentity, renderAuthorityContacts, renderAuthorityRecordStatus, AUTHORITY_PROFILE_ROLE_LABELS } from "./authority-profile.mjs";
+import { renderDetailState } from "./detail-state.mjs";
 
 // TEST-ONLY hook (M2-T8): APEXIA_BUILD_ROOT builds the same templates from another root (a fixture).
 // Unset in production, where ROOT is the repository. Nothing in production data is read from it.
@@ -246,6 +247,14 @@ function layout({ file, title, desc, crumbs = [], h1, lead = "", body, js = fals
     ? `<nav class="jb-crumbs" aria-label="Breadcrumb"><ol>${[["/jobs/", "Jobs"], ...crumbs].map(([h, l], i, arr) =>
         i === arr.length - 1 ? `<li aria-current="page">${esc(l)}</li>` : `<li><a href="${esc(h)}">${esc(l)}</a></li>`).join("")}</ol></nav>`
     : "";
+  const isDetailRoute = /^(authority|exam|post|vacancy)\/[^/]+\/index\.html$/.test(file);
+  const detailStateHtml = isDetailRoute
+    ? renderDetailState("stale-source", {
+        relationsExportedOn: REL.meta.exported_on,
+        numbersGeneratedAt: rd("docs/NUMBERS.json").meta.generated_at,
+        buildDate: TODAY,
+      })
+    : "";
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -270,6 +279,7 @@ ${headExtra}
 ${crumbHtml}
 <h1>${esc(h1)}</h1>
 ${lead ? `<p class="jb-lead">${lead}</p>` : ""}
+${detailStateHtml}
 ${body}
 </main>
 <footer class="jb-foot"><div class="jb-wrap">
