@@ -1,6 +1,9 @@
 """Adversarial offline tests for B2G-5 transport policy primitives."""
+import pathlib
+import sys
 import unittest
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "_watch"))
 from transport_policy import (
     PolicyError, SourcePolicy, validate_destination, validate_resolved_addresses,
     validate_redirect_chain, validate_response,
