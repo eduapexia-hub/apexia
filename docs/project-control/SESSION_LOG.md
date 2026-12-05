@@ -1513,3 +1513,7 @@ Added an RLock around in-memory batch ledger prepare/commit/recover/read operati
 
 ### Session 248 addendum — complete-empty family-reader path
 Added an offline complete EMPTY result through existing family_reader.build_cards, validated COMPLETE_EMPTY with zero items, staged/committed an explicit empty manifest and verified no visible item rows. Actions run **47575104888** on candidate **93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4** completed SUCCESS: 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output **45975b7a9a23e85790b32a057e119db218ff76c1**; artifact **15955183555**. No deletion/withdrawal inferred.
+
+
+### Session 248 addendum — family-reader poll completeness adapter
+Added poll_state_from_family_reader to map verified M5 reader outputs to COMPLETE_ITEMS/COMPLETE_EMPTY, preserve PARTIAL and reject malformed/unknown output including bool counts. First run 47575409114 caught a misplaced test fixture assertion; fixed before final acceptance. Actions run **47575522035** on candidate **83073c2edb2c0ac3f232d8fff245c4eb31d699f7** completed SUCCESS: 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output **8d4ed98476423b016ad5b467e5fe315d211b9e6d**; artifact **15955278342**.
