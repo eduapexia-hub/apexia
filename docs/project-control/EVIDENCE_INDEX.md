@@ -1422,3 +1422,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 68/68 Python tests including existing source_capture and family_reader suites; full B2G-4.6 workflow PASS; generated output `a67066350231f79dd71fd87a6be5814c872c3fcd`.
 - Artifact `15955079694`, SHA-256 `a002496fcb0507c4bc44e6046d9ce3d608972b445d8148c3fff7d8c90adca6fc`.
 - Offline vertical slice invokes family_reader.build_cards; complete pagination emits verified Stage 1/Stage 2, incomplete pagination emits no cards.
+
+
+### Session 248 addendum — in-memory same-process batch concurrency
+- Exact candidate `21550c7bba8f33f6f34f15b39afe77f56828eab8`; Actions run `47574816241` / run 80 SUCCESS.
+- 69/69 Python tests; full B2G-4.6 workflow PASS; generated output `2e0eaf5003c706de0ec9993dee89c314702ee41d`.
+- Artifact `15955298730`, SHA-256 `06a6029b2a0a79a39ff249e4d36da34538e9305ed5431d242d5d98333b1cea7a`.
+- In-memory ledger serializes operations under RLock; 32-worker same-process prepare/commit replay converges to one committed batch. Not a distributed lock or DB concurrency proof.
