@@ -24,9 +24,13 @@ Created `docs/b2g/B2G-5.1_SCOPE_HIERARCHY_RECONCILIATION_2026-12-06.md`, detaili
 
 **Recommendation:** keep B2G-5 under M5 offline/design/contracts/prototypes only; scheduled Worker/Cron remains M6/M7 unless the owner explicitly amends the scope hierarchy. This is a recommendation, not owner approval or runtime authorization. B2G-5.1 remains IN PROGRESS / runtime BLOCKED pending direction. Continue safe offline B2G-5.2/5.4 work.
 
+## Offline implementation added
+
+Added `app/jobs/_watch/identity_contract.py` with conservative URL canonicalization, registry-key+host source IDs, source-scoped detail-URL/listing-key item IDs, explicit provisional title/date fallback quality, JSON revision hashes, capture-observation IDs and strict complete/incomplete poll validation. Added `app/jobs/_tests/m5/test_identity_contract.py` covering determinism, query preservation, source separation, weak identity disclosure, payload hashing, capture timestamp/hash, and malformed/incomplete poll states. Updated `.github/workflows/b2g42-acceptance.yml` so its existing Python offline test step includes this new suite alongside transport-policy and snapshot-diff tests.
+
 ## Tests and limitations
 
-No tests, runtime, network fetching, Worker/Cron, DB/schema/write, secrets, deployment, Actions dispatch, paid resource or billing action was performed in this session. No claims of test PASS or runtime acceptance. Session 244 Actions run 47567825180 remains historical evidence: offline Python tests and checks through generated output passed; final push failed non-fast-forward; three Life output files differed in runner; remote generated output unchanged. Do not force-push; reconcile before any rerun/push.
+GitHub Actions run **47570362874 (run 45)** was observed QUEUED for push commit `f8609902b8a68af2c56fcd67ae545345ac712430`; it had not completed at the last check. Therefore the new identity tests are **NOT YET CONFIRMED PASS**. No local runtime tests, network fetching, Worker/Cron, DB/schema/write, secrets, deployment, paid resource or billing action was performed in this session. No runtime acceptance claim. Session 244 Actions run 47567825180 remains historical evidence: offline Python tests and checks through generated output passed; final push failed non-fast-forward; three Life output files differed in runner; remote generated output unchanged. Do not force-push; reconcile before any rerun/push.
 
 ## Status and boundaries
 
