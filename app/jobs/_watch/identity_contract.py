@@ -6,6 +6,7 @@ These identifiers are observation keys, not proof of legal/business notice ident
 from dataclasses import dataclass
 from enum import Enum
 from hashlib import sha256
+import ipaddress
 import json
 from urllib.parse import urlsplit, urlunsplit
 
@@ -36,6 +37,41 @@ class IdentityResult:
     confidence: str
 
 
+def _canonical_host(host: str) -> str:
+    """Normalize a hostname/IP literal without accepting URL paths, credentials or ports."""
+    if not isinstance(host, str) or not host.strip():
+        raise IdentityError("official host required")
+    raw = host.strip()
+    if any(ch in raw for ch in "/?#@") or "://" in raw:
+        raise IdentityError("official host must be a hostname or IP literal only")
+    try:
+        parsed = urlsplit("//" + raw)
+        hostname = parsed.hostname
+        if parsed.port is not None:
+            raise IdentityError("official host must not include a port")
+    except ValueError as exc:
+        raise IdentityError("malformed official host") from exc
+    if not hostname or parsed.path or parsed.query or parsed.fragment or parsed.username is not None:
+        raise IdentityError("malformed official host")
+    hostname = hostname.rstrip(".").lower()
+    try:
+        address = ipaddress.ip_address(hostname)
+        return f"[{address.compressed}]" if address.version == 6 else address.compressed
+    except ValueError:
+        try:
+            ascii_host = hostname.encode("idna").decode("ascii")
+        except UnicodeError as exc:
+            raise IdentityError("invalid internationalized hostname") from exc
+        labels = ascii_host.split(".")
+        if (not ascii_host or len(ascii_host) > 253
+                or any(not label or len(label) > 63
+                       or label.startswith("-") or label.endswith("-")
+                       or not all(ch.isalnum() or ch == "-" for ch in label)
+                       for label in labels)):
+            raise IdentityError("invalid DNS hostname")
+        return ascii_host
+
+
 def canonical_source_url(url: str) -> str:
     """Conservative URL canonicalization; preserve path/query semantics and original separately."""
     if not isinstance(url, str) or not url.strip():
@@ -45,21 +81,20 @@ def canonical_source_url(url: str) -> str:
         port = p.port
     except ValueError as exc:
         raise IdentityError("malformed URL authority/port") from exc
-    if p.scheme.lower() not in ("http", "https") or not p.hostname:
+    scheme = p.scheme.lower()
+    if scheme not in ("http", "https") or not p.hostname:
         raise IdentityError("absolute HTTP(S) URL required")
     if p.username is not None or p.password is not None:
         raise IdentityError("userinfo is prohibited in source identity URL")
-    host = p.hostname.lower().rstrip(".")
-    if not host:
-        raise IdentityError("hostname required")
-    if port and not ((p.scheme.lower() == "http" and port == 80)
-                      or (p.scheme.lower() == "https" and port == 443)):
-        authority = f"{host}:{port}"
+    host = _canonical_host(p.hostname)
+    if port is not None and not ((scheme == "http" and port == 80)
+                                 or (scheme == "https" and port == 443)):
+        authority = f"{host}:{port}" if not host.startswith("[") else f"{host}:{port}"
     else:
         authority = host
     path = p.path or "/"
     # Fragment is client-side and excluded from fetch identity; query ordering/content retained.
-    return urlunsplit((p.scheme.lower(), authority, path, p.query, ""))
+    return urlunsplit((scheme, authority, path, p.query, ""))
 
 
 def _stable_hash(kind: str, payload: dict) -> str:
@@ -72,10 +107,9 @@ def source_identity(source_key: str, official_host: str) -> IdentityResult:
     """Require a controlled registry key; host is descriptive and cannot alone collapse sources."""
     if not isinstance(source_key, str) or not source_key.strip():
         raise IdentityError("stable source registry key required")
-    if not isinstance(official_host, str) or not official_host.strip():
-        raise IdentityError("official host required")
+    host = _canonical_host(official_host)
     return IdentityResult("src_" + _stable_hash("source", {
-        "registry_key": source_key.strip(), "host": official_host.lower().rstrip(".")
+        "registry_key": source_key.strip(), "host": host
     }), "registry-key+host", "registry")
 
 
@@ -83,20 +117,30 @@ def item_identity(source_id: str, *, detail_url: str | None = None,
                   listing_url: str | None = None, source_item_key: str | None = None,
                   title: str | None = None, date_label: str | None = None) -> IdentityResult:
     """Choose a deterministic key and disclose fallback confidence; never hide weak identity."""
-    if not source_id:
+    if not isinstance(source_id, str) or not source_id.strip():
         raise IdentityError("source identity required")
+    if detail_url is not None and (not isinstance(detail_url, str) or not detail_url.strip()):
+        raise IdentityError("detail URL must be a nonempty string")
     if detail_url:
         return IdentityResult("item_" + _stable_hash("detail-url", {
-            "source_id": source_id, "detail_url": canonical_source_url(detail_url)
+            "source_id": source_id.strip(), "detail_url": canonical_source_url(detail_url)
         }), "source+detail-url", "strong")
+    if listing_url is not None and (not isinstance(listing_url, str) or not listing_url.strip()):
+        raise IdentityError("listing URL must be a nonempty string")
+    if source_item_key is not None and (not isinstance(source_item_key, str) or not source_item_key.strip()):
+        raise IdentityError("source item key must be a nonempty string")
     if listing_url and source_item_key:
         return IdentityResult("item_" + _stable_hash("listing-key", {
-            "source_id": source_id, "listing_url": canonical_source_url(listing_url),
+            "source_id": source_id.strip(), "listing_url": canonical_source_url(listing_url),
             "source_item_key": source_item_key.strip()
         }), "source+listing-url+item-key", "strong")
+    if title is not None and not isinstance(title, str):
+        raise IdentityError("title fallback must be a string")
     if title and title.strip():
+        if date_label is not None and not isinstance(date_label, str):
+            raise IdentityError("date label must be a string")
         return IdentityResult("item_" + _stable_hash("title-date-fallback", {
-            "source_id": source_id, "title": " ".join(title.split()),
+            "source_id": source_id.strip(), "title": " ".join(title.split()),
             "date_label": (date_label or "").strip()
         }), "source+normalized-title+date-label", "provisional")
     raise IdentityError("detail URL, listing item key, or nonempty title fallback required")
@@ -121,8 +165,8 @@ def capture_identity(source_id: str, requested_url: str, captured_at: str,
                for v in (source_id, requested_url, captured_at, response_hash)):
         raise IdentityError("capture identity requires source, URL, timestamp and response hash")
     return "cap_" + _stable_hash("capture", {
-        "source_id": source_id, "requested_url": canonical_source_url(requested_url),
-        "captured_at": captured_at.strip(), "response_hash": response_hash
+        "source_id": source_id.strip(), "requested_url": canonical_source_url(requested_url),
+        "captured_at": captured_at.strip(), "response_hash": response_hash.strip()
     })
 
 
@@ -130,9 +174,9 @@ def validate_poll(state: PollState | str, item_count: int) -> PollState:
     """Enforce explicit poll completeness; caller must not map errors/partial to empty."""
     try:
         value = PollState(state)
-    except ValueError as exc:
+    except (ValueError, TypeError) as exc:
         raise IdentityError("unknown poll state") from exc
-    if not isinstance(item_count, int) or item_count < 0:
+    if isinstance(item_count, bool) or not isinstance(item_count, int) or item_count < 0:
         raise IdentityError("item count must be a nonnegative integer")
     if value == PollState.COMPLETE_ITEMS and item_count == 0:
         raise IdentityError("COMPLETE_ITEMS requires one or more validated items")
