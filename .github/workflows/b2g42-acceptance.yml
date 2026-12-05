@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: b2g42-acceptance
@@ -103,6 +103,17 @@ jobs:
           git diff --check
           git status --short
           git diff --stat -- public/jobs
+      - name: Commit validated generated Jobs and Life pages to the PR branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/jobs
+          if git diff --cached --quiet; then
+            echo "Generated Jobs/Life output already matches the candidate branch."
+          else
+            git commit -m "Publish validated Jobs and Life generated pages"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
       - name: Preserve acceptance evidence
         if: always()
         uses: actions/upload-artifact@v4
