@@ -173,3 +173,13 @@ Independent review found that the offline transport policy decoded requested URL
 - Artifact: `15956651171`.
 
 This is offline policy validation only. It does not provide a real HTTP client, DNS resolution/peer pinning, streaming/decompression caps or production SSRF defense. B2G-5.3 remains NOT PRODUCTION SAFE; 5.1 scope, 5.5 live atomicity, 5.7 account headroom and broader 5.8 closure remain open.
+
+
+### Session 251 follow-up — reject residual nested path escapes
+
+Extended the repeated-decoding guard to reject any residual percent-encoded octet after the five-round bound, not only encoded slash/backslash. Added a six-layer nested dot-segment regression for destination paths and configured path prefixes.
+
+- Candidate: `4461fa0609b91992b60b987a867d46db3a01f851`.
+- Actions run **47577387231** / run 97: Python **75/75 PASS**; all validation steps passed; overall workflow **FAILED only at generated-output push** due concurrent branch advancement. Artifact `15957475265`.
+- No force-push; run 95 remains the latest full workflow SUCCESS.
+
