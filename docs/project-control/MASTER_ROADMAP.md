@@ -1,3 +1,11 @@
+## Senior Session 239 — B2G-4 qualified seal and B2G-5 kickoff (2026-12-06)
+
+B2G-4 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** by explicit owner decision. Preserve all five limitations (physical Android/browser; manual keyboard/screen-reader; 200% zoom/reflow; live HTTP/Cloudflare preview; snapshot atomicity NOT_PROVEN_NON_ATOMIC). They remain unresolved qualifications, not waived test requirements.
+
+B2G-5 Watchdog Tier 1 is now **IN PROGRESS — architecture/security/zero-cost feasibility review only**. Entry order: map existing `app/jobs/_watch/` and M5 persistence; review the adopted Tier 1 proposal (Worker cron, source diffing, append-only notice store, publication gate); threat-model source fetching and storage; assess free-tier feasibility without creating resources; draft an acceptance contract. Implementation/live resources require separate explicit approval. B2G-6 remains distinct; Actions prohibition unchanged. B2F G-11 remains deferred.
+
+Report: `docs/project-control/session-reports/SESSION-2026-12-06-239-senior-B2G4-owner-acceptance-and-B2G5-watchdog-tier1-bootstrap.md`; bootstrap branch head `bd7310510663e51278aa9db4fdc4e5eb013ecf61`.
+
 ## Senior Session 238 — B2G-4.6 technical pass; owner acceptance pending (2026-12-06)
 
 B2G-4.6 cross-route integration passed its exact-candidate technical gate. Actions run 47562112030 (run #35) SUCCESS on source candidate `4fd62816115788a4e20cbd353144bf002e9b3916`; generated-output/current branch HEAD `71008b781c8cf5ff33c050db32268fd39a07b303`. The suite passed 7,727 assertions across 658 detail routes, 662 search results and 732 sitemap paths. Route reconciliation passed 688 expected/generated/sitemap routes and seven notice fragments; 13,843 internal links had zero broken/missing. Existing regressions, Jobs→Life generation, ten frozen snapshot hashes, protected inputs and diff-check passed. See Session 238 report.
