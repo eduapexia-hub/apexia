@@ -191,8 +191,10 @@ def poll_state_from_family_reader(result: dict) -> PollState:
         except IdentityError:
             return PollState.MALFORMED
     if state == "EMPTY":
+        empty_count = result.get("emitted_count")
         if (result.get("reason_code") != "COMPLETE_EMPTY_LISTING"
-                or result.get("emitted_count") != 0
+                or isinstance(empty_count, bool) or not isinstance(empty_count, int)
+                or empty_count != 0
                 or result.get("stage1_cards") != []
                 or result.get("stage2_records") != []):
             return PollState.MALFORMED
