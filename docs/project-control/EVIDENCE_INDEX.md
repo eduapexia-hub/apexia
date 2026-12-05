@@ -1374,3 +1374,14 @@ Limitations: 5.5 is an in-memory simulation, not DB atomicity proof; 5.6 has no 
 Official Cloudflare, Supabase and GitHub free-tier documentation has been summarized in `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Published ceilings are documented, including Workers 100,000 requests/day, 10 ms CPU, 50 subrequests/request and five Cron triggers/account; Supabase Free two active projects, 500 MB DB/project, 1 GB storage, 500,000 Edge Function invocations and inactivity pausing; and GitHub Actions public/private allowance distinctions.
 
 **B2G-5.7 remains BLOCKED / NOT ESTABLISHED.** These are published limits, not the user's account usage/headroom. Source polling frequency, pagination, retries, capture bytes, retention, actual project usage, shared quotas and applicable Supabase egress meter remain unverified. No account access, usage query, billing/setting change, provisioning, network poll or runtime action.
+
+
+## Senior Session 248 — B2G-5 offline transport, recovery and vertical-slice hardening (2026-12-06)
+
+- Tested code/test SHA: `30747f7ecdb753b28ff7d0a393a1c6a6fea4b120`; PR #15 latest verified head after generated output: `b583a8c6a5e20ba7c35223ad2a2dad555f170d88`.
+- Actions run `47572825137` / run 69: SUCCESS; 50/50 Python tests; full B2G-4.6 acceptance workflow PASS; generated output fast-forward push successful.
+- Artifact `15954822626` (1.49 MB), SHA-256 `5e8516681bc25db518ac245cc2ffe66fe54f6a898ebd1161c6990cb787bab34d`.
+- New offline vertical-slice test: `app/jobs/_tests/m5/test_offline_pipeline.py`; transport-policy adversarial fixtures expanded; batch manifest tamper/recovery and review timestamp/evidence validation tests expanded.
+- Transport threat model: `docs/b2g/B2G-5.3_SOURCE_TRANSPORT_THREAT_MODEL_2026-12-06.md`.
+- Session report: `docs/project-control/session-reports/SESSION-2026-12-06-248-senior-B2G5-offline-transport-recovery-hardening.md`.
+- No network/DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secrets, deployment, billing or paid resources. 5.1/5.7 remain blocked; 5.3 policy-only; 5.5/5.6 simulations; 5.8 broader integration open.
