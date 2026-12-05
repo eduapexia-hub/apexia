@@ -120,3 +120,10 @@ Exact candidate `1a81b4507cf524015fb9d85248b63d22ae34f941`; Actions run `4757450
 The in-memory ledger now serializes prepare/commit/recover/visibility/state operations with a re-entrant lock. A 32-worker same-process prepare/commit replay test verifies convergence to one committed batch and one visible record set. This is not cross-process or DB concurrency proof.
 
 Exact candidate `21550c7bba8f33f6f34f15b39afe77f56828eab8`; Actions run `47574816241` / run 80 **SUCCESS**, 69/69 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `2e0eaf5003c706de0ec9993dee89c314702ee41d`; artifact `15955298730`. PR #15 remains OPEN/DRAFT/UNMERGED.
+
+
+### Session 248 addendum — complete-empty reader/batch scenario
+
+Added a B2G-5.8 offline scenario using existing family_reader.build_cards for a complete EMPTY result, validating COMPLETE_EMPTY poll semantics, staging/committing an explicit empty batch manifest and confirming no item rows become visible. This is distinct from partial/error polls and does not infer withdrawal.
+
+Exact candidate `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`; Actions run `47575104888` / run 81 **SUCCESS**, 70/70 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `45975b7a9a23e85790b32a057e119db218ff76c1`; artifact `15955183555`. PR #15 remains OPEN/DRAFT/UNMERGED.
