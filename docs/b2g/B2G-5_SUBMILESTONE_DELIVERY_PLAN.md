@@ -94,3 +94,8 @@ Extended the B2G-5.8 offline pipeline to inject a pre-visibility crash, verify P
 ### Session 248 addendum — capture provenance vertical slice exact acceptance
 
 The B2G-5.8 offline pipeline now also validates complete/incomplete poll states and derives a deterministic capture identity from source ID, requested URL, timestamp and response hash; the capture ID is included in the committed record. FETCH_ERROR with a publishable item count is rejected. Exact candidate `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`; Actions run `47573556142` / run 71 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `e185fbc946b15e3c19ebc19649c72fd98a29b82d`; artifact `15954968070`. PR #15 remains OPEN/DRAFT/UNMERGED. Offline/in-memory only.
+
+
+### Session 248 addendum — capture-linked review audit exact acceptance
+
+Approval and correction-approval events in the offline vertical slice now reference the exact deterministic capture identity supporting the reviewed revision; assertions verify that the evidence reference is preserved in the audit event. Exact candidate `61e6bbaf704e2a02206dceac791e574476c26263`; Actions run `47573804016` / run 72 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`; artifact `15955028291`. This is still a pure in-memory model; evidence URIs do not prove durable evidence storage or reviewer authorization.
