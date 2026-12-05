@@ -89,3 +89,8 @@ M5 v2 continues to place scheduling/Worker/Cron in M6/M7; B2G-0 Tier 1 runtime i
 
 ---
 End Session 247.
+
+
+## Session 247 addendum — B2G-5.7 documentary feasibility review
+
+Created `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md` from current official Cloudflare, Supabase and GitHub docs. It records published free-tier ceilings, distinct Apexia source denominators, workload formulas and the owner-accessible evidence needed before runtime. **5.7 remains BLOCKED / NOT ESTABLISHED** because current account usage/headroom, source fetch frequency/pagination/retries, payload/retention and applicable Supabase egress meter are not established. No account access, setting change, billing, provisioning, network polling or runtime action.
