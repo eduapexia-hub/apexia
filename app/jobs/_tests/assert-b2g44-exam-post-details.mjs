@@ -13,6 +13,7 @@ const rulesDoc = JSON.parse(read("docs/m3/rules/rules.json"));
 const windowsDoc = JSON.parse(read("docs/m3/rules/windows.json"));
 const syllabusCsv = read("docs/f1/syllabus_completeness.csv");
 const build = read("app/jobs/_gen/build.mjs");
+// coverage.rule_ids is only a subset of coverage states; empty IDs do not erase directory/source coverage.
 const coverage = coverageDoc.exams;
 const rules = rulesDoc.rules;
 const windows = windowsDoc.windows;
