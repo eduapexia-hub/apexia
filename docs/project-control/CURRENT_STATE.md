@@ -1,4 +1,9 @@
-# Current Project State — verified Session 248 handover (2026-12-06)
+
+
+## Session 250 — exact revision-bound review/publication acceptance
+
+The review lifecycle and offline vertical-slice tests now assert that approval events carry the exact approved revision hash, publication events carry the same hash, correction review/approval/publication bind to the proposed corrected revision, and rejected correction preserves the previous published revision. Actions run 47576704621 on exact candidate 71990f4227372f33162af0111cc81643931798d8 completed SUCCESS: 75/75 Python tests and full B2G-4.6 workflow PASS; generated-output commit 02bba010d17fa3087e9bf9f7e3925e8a67db76e1; artifact 15956239275. PR #15 remains OPEN/DRAFT/UNMERGED. This is offline/in-memory only; authentication, durable evidence/audit and publication integration remain open.
+# Current Project State — verified Session 250 handover (2026-12-06)
 
 **B2G-4:** OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; all five limitations retained.  
 **B2G-5:** IN PROGRESS — offline contracts, policy checks, simulations and vertical-slice tests only. No scheduled runtime or live persistence.  
