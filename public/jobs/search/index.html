@@ -35,13 +35,13 @@
 <template id="jb-tpl-offline"><div class="jb-offline" role="status"><p>You appear to be offline. The list shown is the last one loaded in this tab.</p></div></template>
 <noscript><div class="jb-note"><p>Search needs JavaScript. You can still browse the <a href="/jobs/sites/">job websites</a>, <a href="/jobs/exams/">examinations</a>, <a href="/jobs/posts/">posts</a> and <a href="/jobs/notices/">notices</a>.</p></div></noscript>
 
-<footer class="jb-foot">
+</main>
+<footer class="jb-foot"><div class="jb-wrap">
   <nav aria-label="Footer">
     <a href="/jobs/">Jobs home</a><a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/">About this data</a>
   </nav>
-  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the Jobs database and are checked at build time. Apexia additions are labelled as additions.</p>
-</footer>
-</main>
+  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the committed NUMBERS snapshot and are checked against committed data at build time. Apexia additions are labelled as additions.</p>
+</div></footer>
 <script src="/jobs/assets/search.js" defer></script>
 </body>
 </html>

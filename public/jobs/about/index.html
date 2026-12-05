@@ -29,23 +29,25 @@
 <p>Counts read “N from the corpus + M added by Apexia”. Apexia additions are kept apart from corpus counts and labelled on each record.</p>
 <h2>Posts, windows, panels and cancellations</h2>
 <p>A <strong>post</strong> is a listing in the corpus. It is not an open vacancy. An <strong>application window</strong> is a notice that takes applications until its deadline. A <strong>panel</strong> is a list of people approved for a post. A <strong>cancellation</strong> withdraws a notice. These are shown in separate places.</p>
-<h2>What the database does not hold</h2>
+<h2>Examination, post and authority evidence</h2>
 <ul>
-  <li>No official link for an examination itself. The body that runs it is linked instead.</li>
-  <li>No post has a source link of its own.</li>
+  <li>0 of 35 exam families have a family-level HTTPS source link recorded. Cycle-specific sources are tracked separately.</li>
+<li>12 of 348 posts have an HTTPS source link recorded; 336 do not.</li>
+<li>0 verified cycle-scoped authority roles are recorded. 59 legacy exam-authority associations remain for compatibility and do not establish conducting or recruiting roles.</li>
+  <li>Source links do not independently verify every other field on a record.</li>
   <li>No Bengali names for bodies or examinations, because none is in the corpus.</li>
   <li>No syllabus topics. Subjects are shown as the corpus states them.</li>
 </ul>
 <h2>Freshness</h2>
-<p>This section shows the records as stored in the database when the site was built. It does not check sites live, so a status can be out of date. The site build date is not a data update date.</p>
+<p>This static site reads committed JSON and count snapshots; it does not query the live Jobs database or check recruitment sites live. Snapshot metadata — relations exported: 2026-11-22; counts generated: 2026-11-21T06:45:56Z. Static site built: 2026-12-05. Rebuilding the site does not refresh either snapshot. Application-window labels are calculated from the build date and the deadline recorded in the notice, not from a live check.</p>
 
-<footer class="jb-foot">
-  <nav aria-label="Footer">
-    <a href="/jobs/">Jobs home</a><a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/">About this data</a>
-  </nav>
-  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the Jobs database and are checked at build time. Apexia additions are labelled as additions.</p>
-</footer>
 </main>
+<footer class="jb-foot"><div class="jb-wrap">
+  <nav aria-label="Footer">
+    <a href="/jobs/">Jobs home</a><a href="/jobs/registers/">Registers</a><a href="/jobs/downloads/">Downloads (CSV)</a><a href="/jobs/about/" aria-current="page">About this data</a>
+  </nav>
+  <p>Every organisation listed is shown as an official body, as the corpus declares it. Counts come from the committed NUMBERS snapshot and are checked against committed data at build time. Apexia additions are labelled as additions.</p>
+</div></footer>
 
 </body>
 </html>
