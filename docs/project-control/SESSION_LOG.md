@@ -1,3 +1,12 @@
+## Senior Session 235 — B2G-4.3 technical pass and B2G-4.4 continuation (2026-12-06)
+
+B2G-4.3 technical exit gate passed on exact Actions run 47556941873 (source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`). The approved workflow checked 2,419 authority-profile assertions across 268 routes; 124 Node tests, 33 M2B assertions, ten B2G-4.2 regression fixtures; Jobs 688 pages; Life 38 pages/30 rules/8 windows; 13,843 links zero broken/missing; 688 route/sitemap parity; seven notice fragments; ten frozen snapshot hashes before/after; protected inputs unchanged; diff-check PASS. Generated output advanced PR #15 to `938cfb432a37c0977dac341443a36e18d65904ad`. PR remains OPEN/DRAFT/UNMERGED. Full report: `docs/project-control/session-reports/SESSION-2026-12-06-235-senior-B2G4-3-authority-profiles-technical-pass-and-B2G4-4-handover.md`.
+
+Implementation covers origin/URL/evidence separation, historical archive labelling, explicit contact-review states, corpus-role qualifications, legacy exam associations, 6 legacy-domain and 1 merger-pending warning, and all explicit post/register/vacancy relationships. No canonical data changed.
+
+B2G-4.2 remains owner-accepted/sealed with qualifications. B2G-4.4 is next; 4.5 and 4.6 remain mandatory before overall B2G-4 closure and owner acceptance. B2F G-11 remains deferred. No merge/deploy/DB/data/secrets/billing/paid service/main/visibility change. Device/manual accessibility/live HTTP checks remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+
+
 ## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
 
 Owner explicitly accepted B2G-4.2 technical completion. Recorded **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** for B2G-4.2 only. Acceptance relies on Session 233's successful Actions run 47552213792 and documented evidence. Qualifications remain: no physical Android/browser/keyboard/screen-reader/200% zoom/reflow or live HTTP/unknown-route checks; snapshot atomicity NOT_PROVEN_NON_ATOMIC. PR #15 remains OPEN/DRAFT/UNMERGED. No merge/deploy/DB/data/secrets/billing/paid resource. Owner expressly requested no B2G-4.3 work in this session; next agent may begin 4.3 after bootstrap and live-head verification. Full record: docs/project-control/session-reports/SESSION-2026-12-06-234-senior-B2G4-2-owner-accepted-qualified-closure.md.
