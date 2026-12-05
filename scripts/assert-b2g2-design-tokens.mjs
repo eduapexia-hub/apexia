@@ -33,7 +33,7 @@ const required = [
 ];
 for (const name of required) assert.ok(vars.has(name), `missing token --${name}`);
 token("gold","#FFC400"); token("cream","#FFFDF5"); token("ink","#451A03"); token("amber800","#92400E");
-token("surface-input","#FFFFFF");\ntoken("ink-on-gold","var(--ink)"); token("ink-inverse","var(--cream)");
+token("surface-input","#FFFFFF");
 token("ink-on-gold","var(--ink)"); token("ink-inverse","var(--cream)");
 token("fw-regular","400"); token("fw-medium","500"); token("fw-semibold","600");
 token("fw-demibold","650"); token("fw-bold","700");
