@@ -71,6 +71,9 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         poll_state = poll_state_from_family_reader(reader_batch)
         self.assertEqual(poll_state, PollState.COMPLETE_ITEMS)
         self.assertEqual(validate_poll(poll_state, reader_batch["emitted_count"]), PollState.COMPLETE_ITEMS)
+        malformed_reader_batch = dict(reader_batch)
+        malformed_reader_batch["emitted_count"] = True
+        self.assertEqual(poll_state_from_family_reader(malformed_reader_batch), PollState.MALFORMED)
 
         diff = compare_snapshots(
             None, (), "COMPLETE_ITEMS",
@@ -221,9 +224,6 @@ class B2G5OfflinePipelineTests(unittest.TestCase):
         self.assertEqual(rejected_reader_batch["stage1_cards"], [])
         self.assertEqual(rejected_reader_batch["reason_code"], "PAGINATION_NOT_COMPLETE")
         self.assertEqual(poll_state_from_family_reader(rejected_reader_batch), PollState.PARTIAL)
-        malformed_reader_batch = dict(reader_batch)
-        malformed_reader_batch["emitted_count"] = True
-        self.assertEqual(poll_state_from_family_reader(malformed_reader_batch), PollState.MALFORMED)
 
 
 if __name__ == "__main__":
