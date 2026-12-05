@@ -51,7 +51,7 @@ The B2G-5 plan's ordered status table has been advanced through Session 248, but
 - No application code, canonical data or workflow changes were made.
 - This report and its archive index entry are the durable record of this session.
 - Starting SHA: `d2ccab1218cd6ba09b881e91a68839704d8e697b`.
-- Ending SHA: the commit that adds this report and updates the handover/control records; verify the final commit SHA in GitHub before relying on this handover.
+- Report creation commit: `47d56e3ab001f88987775013ddc140bb03214c15`. Archive index commit: `3340d97878139cfde41f6d7c58b49cee7508c708`; session log entry commit: `0396868a6b92af166accf14d7af0c1b0cc3dc2a6`. Later control-centre synchronization continued in Sessions 250–251.
 
 ## Next action
 
