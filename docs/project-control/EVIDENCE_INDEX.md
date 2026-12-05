@@ -1401,3 +1401,10 @@ Official Cloudflare, Supabase and GitHub free-tier documentation has been summar
 - 50/50 Python tests; full B2G-4.6 workflow PASS; generated output `e185fbc946b15e3c19ebc19649c72fd98a29b82d`.
 - Artifact `15954968070`, SHA-256 `6379549d6d46881c7a6d29b33120972c1f99c6a0ce3e55a105cb7ab029b89118`.
 - Offline pipeline now includes deterministic capture identity and poll-state validation; incomplete FETCH_ERROR with item count is rejected.
+
+
+### Session 248 addendum — capture-linked review audit
+- Exact candidate `61e6bbaf704e2a02206dceac791e574476c26263`; Actions run `47573804016` / run 72 SUCCESS.
+- 50/50 Python tests; full B2G-4.6 workflow PASS; generated output `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`.
+- Artifact `15955028291`, SHA-256 `437f471dd55f8de03d74893b9727748c4f6233803ea79434e88e65d759eb6614`.
+- Review approval and correction-approval audit events now retain evidence references linked to deterministic capture identities. These remain in-memory references, not durable evidence objects.
