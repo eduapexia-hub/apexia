@@ -89,3 +89,8 @@ Created `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md` 
 ### Session 248 addendum — recovery replay vertical slice exact acceptance
 
 Extended the B2G-5.8 offline pipeline to inject a pre-visibility crash, verify PREPARED/no visible rows, recover, then verify idempotent prepare/commit before human review/publication. Final exact candidate `656a1a0eda6a5bfb8f35d49150cad5d596974f63`; Actions run `47573230257` / run 70 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `785a632d10f74b4f75aa9b75e1af5066405f96d4`; artifact `15953914632`. PR #15 remains OPEN/DRAFT/UNMERGED. Offline/in-memory only; no live transaction, transport, auth, publication API, Worker/Cron or account headroom proof.
+
+
+### Session 248 addendum — capture provenance vertical slice exact acceptance
+
+The B2G-5.8 offline pipeline now also validates complete/incomplete poll states and derives a deterministic capture identity from source ID, requested URL, timestamp and response hash; the capture ID is included in the committed record. FETCH_ERROR with a publishable item count is rejected. Exact candidate `bb6b9e8b157adfeb1e19a43fe1272a6886c3560c`; Actions run `47573556142` / run 71 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `e185fbc946b15e3c19ebc19649c72fd98a29b82d`; artifact `15954968070`. PR #15 remains OPEN/DRAFT/UNMERGED. Offline/in-memory only.
