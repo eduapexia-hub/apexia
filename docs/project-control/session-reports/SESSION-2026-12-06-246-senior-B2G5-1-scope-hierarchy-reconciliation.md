@@ -42,3 +42,10 @@ Proceed with offline B2G-5.2 stable identity/provenance/poll-completeness contra
 
 ---
 End Session 246.
+
+
+## Acceptance workflow failure and correction — exact evidence
+
+Actions run `47570362874` / run 45 on commit `f8609902b8a68af2c56fcd67ae545345ac712430` completed **FAIL** at the new combined offline Python unittest step. Existing transport-policy and snapshot-diff cases passed; identity suite had one failure: test expected `FETCH_ERROR` with zero items to raise, but zero items is a valid incomplete/error poll state and should be recorded as failed, not converted into a complete-empty state. This was a fixture expectation defect, not a contract code defect. Corrected `test_identity_contract.py` to accept empty `FETCH_ERROR`/`BLOCKED_ROBOTS` states and keep malformed state/item combinations rejected; correction commit `8ed6721d0722e1eeaab74f311872a6b7322c3f56`. A new Actions run for that exact commit was not returned at last lookup; rerun/test confirmation remains pending. Do not claim suite PASS yet.
+
+Latest verified PR #15 head at this report update: `8ed6721d0722e1eeaab74f311872a6b7322c3f56`; OPEN/DRAFT/UNMERGED. No generated-output or production changes claimed.
