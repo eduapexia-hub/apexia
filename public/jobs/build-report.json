@@ -1,9 +1,9 @@
 {
  "pages": 688,
- "html_raw_bytes": 2953041,
+ "html_raw_bytes": 3238643,
  "html_max_gz": {
   "file": "sites/index.html",
-  "bytes": 10813,
+  "bytes": 10815,
   "budget_bytes": 25600
  },
  "css_raw": 24692,
