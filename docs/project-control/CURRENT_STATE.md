@@ -1,3 +1,13 @@
+## Senior Session 240 — B2G-5 Watchdog Tier 1 architecture/security/zero-cost review (2026-12-06)
+
+**B2G-5: IN PROGRESS — ARCHITECTURE REVIEW ONLY; RUNTIME IMPLEMENTATION BLOCKED.** Reviewed all 14 `app/jobs/_watch/` modules, key M5 tests, M5 v2 baseline, Stage 1/2 persistence proposal, validation-only migration and B2G-0 blueprint. Existing reader stack is substantial; reuse it. The current server-only persistence adapter makes sequential REST requests and cannot guarantee atomicity across a complete batch. Its validation migration is not production-state proof. Some capture probes have bounded safeguards, but transport/SSRF/redirect/response limits are not a uniform shared contract.
+
+**Scope conflict:** B2G-0 describes Tier 1 Worker/Cron, while `docs/m5/M5_BASELINE.md` says scheduling/Worker/Cron are outside M5 v2 and belong to M6/M7; the Stage 1/2 proposal also excludes scheduling, lifecycle, dedupe, correction/supersession and auto-publishing. Do not implement scheduled runtime until hierarchy is reconciled.
+
+Official free-tier documentation checked 2026-12-06: Cloudflare Workers Free 100k requests/day, 10ms CPU/invocation, 50 subrequests/request, 5 Cron triggers/account; Supabase Free 500MB DB, 5GB uncached + 5GB cached egress, 1GB storage, 2 active projects and low-activity pause after a week. Workload/account headroom unverified; verdict NOT ESTABLISHED. No resources, DB, secrets, tests, Actions, deploy or billing changes.
+
+B2G-4 remains OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS. B2F G-11 remains deferred. Architecture: `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`; report: `docs/project-control/session-reports/SESSION-2026-12-06-240-senior-B2G5-watchdog-tier1-source-and-cost-review.md`.
+
 ## Senior Session 239 — B2G-4 owner acceptance; B2G-5 Tier 1 architecture kickoff (2026-12-06)
 
 **B2G-4 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** The owner explicitly accepted overall B2G-4 and all five qualifications: physical Android/browser testing not performed; manual keyboard/screen-reader testing not performed; 200% zoom/reflow not performed; live HTTP/Cloudflare preview validation not performed; snapshot atomicity remains NOT_PROVEN_NON_ATOMIC. This acceptance supersedes Session 238's pending-owner-acceptance status; it does not resolve or waive the limitations.
