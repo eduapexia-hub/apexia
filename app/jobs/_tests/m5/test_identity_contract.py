@@ -18,16 +18,22 @@ class IdentityContractTests(unittest.TestCase):
         self.assertEqual(a.confidence, "registry")
         with self.assertRaises(IdentityError):
             source_identity("", "wbpsc.gov.in")
+        for bad_host in ("https://wbpsc.gov.in/path", "wbpsc.gov.in:443", "user@host.gov.in", "bad host"):
+            with self.subTest(host=bad_host), self.assertRaises(IdentityError):
+                source_identity("wbpsc-notice-feed", bad_host)
 
     def test_url_canonicalization_is_conservative_and_stable(self):
         self.assertEqual(canonical_source_url("HTTPS://Example.org:443/path?q=2#section"),
                          "https://example.org/path?q=2")
         self.assertNotEqual(canonical_source_url("https://example.org/path?q=1"),
                             canonical_source_url("https://example.org/path?q=2"))
-        with self.assertRaises(IdentityError):
-            canonical_source_url("https://user:pw@example.org/a")
-        with self.assertRaises(IdentityError):
-            canonical_source_url("/relative/path")
+        self.assertEqual(canonical_source_url("https://[2001:0db8::1]:443/a"),
+                         "https://[2001:db8::1]/a")
+        self.assertEqual(canonical_source_url("https://example.org:0/a"),
+                         "https://example.org:0/a")
+        for bad in ("https://user:pw@example.org/a", "/relative/path", "https://example.org:bad/a"):
+            with self.subTest(url=bad), self.assertRaises(IdentityError):
+                canonical_source_url(bad)
 
     def test_detail_url_item_identity_stable_but_source_scoped(self):
         source = source_identity("source-a", "a.example").value
@@ -50,6 +56,11 @@ class IdentityContractTests(unittest.TestCase):
                                                   date_label="12/12/2026").value)
         with self.assertRaises(IdentityError):
             item_identity(source)
+        for kwargs in ({"listing_url": "https://a.example/list", "source_item_key": "  "},
+                       {"listing_url": " ", "source_item_key": "x"},
+                       {"title": 12}):
+            with self.subTest(kwargs=kwargs), self.assertRaises(IdentityError):
+                item_identity(source, **kwargs)
 
     def test_revision_hash_deterministic_and_sensitive_to_payload(self):
         self.assertEqual(revision_hash({"title": "x", "url": "u"}),
@@ -73,7 +84,8 @@ class IdentityContractTests(unittest.TestCase):
         self.assertEqual(validate_poll(PollState.FETCH_ERROR, 0), PollState.FETCH_ERROR)
         self.assertEqual(validate_poll(PollState.BLOCKED_ROBOTS, 0), PollState.BLOCKED_ROBOTS)
         for state, count in ((PollState.COMPLETE_ITEMS, 0), (PollState.COMPLETE_EMPTY, 1),
-                             (PollState.PARTIAL, 1), ("UNKNOWN", 0), (PollState.PARTIAL, -1)):
+                             (PollState.PARTIAL, 1), ("UNKNOWN", 0), (PollState.PARTIAL, -1),
+                             (PollState.PARTIAL, True), ([], 0)):
             with self.subTest(state=state, count=count), self.assertRaises(IdentityError):
                 validate_poll(state, count)
 
