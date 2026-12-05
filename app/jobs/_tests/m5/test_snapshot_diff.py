@@ -43,8 +43,14 @@ class SnapshotDiffTests(unittest.TestCase):
         self.assertTrue(result.baseline)
         self.assertEqual([e.kind for e in result.events], ["BASELINE_OBSERVED"])
 
+    def test_unknown_previous_state_and_orphan_previous_items_rejected(self):
+        with self.assertRaises(SnapshotError):
+            compare_snapshots("MAYBE", [], "COMPLETE_ITEMS", items(("a", "h1")))
+        with self.assertRaises(SnapshotError):
+            compare_snapshots(None, items(("orphan", "h1")), "COMPLETE_ITEMS", items(("a", "h1")))
+
     def test_duplicate_or_invalid_complete_item_quarantines(self):
-        for rows in (items(("a", "h1"), ("a", "h2")), items(("", "h1")), items(("a", ""))):
+        for rows in (items(("a", "h1"), ("a", "h2")), items(("", "h1")), items(("a", "")), [("a", "h1")]):
             with self.subTest(rows=rows), self.assertRaises(SnapshotError):
                 compare_snapshots(None, [], "COMPLETE_ITEMS", rows)
 
