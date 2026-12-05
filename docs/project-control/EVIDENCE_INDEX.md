@@ -1,3 +1,11 @@
+## Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+- Owner explicitly accepted the Session 233 technical pass; B2G-4.2 is **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS**.
+- Evidence: Actions run 47552213792 SUCCESS; 124 Node tests + 33 M2B assertions + 10 B2G-4.2 fixtures; 13,843 internal links zero broken/missing fragments; 688 expected/generated/sitemap routes; seven notice fragments; frozen snapshot before/after; protected inputs unchanged; diff-check PASS.
+- Qualifications retained: physical Android/browser/keyboard/screen-reader/200% zoom/reflow and live HTTP/unknown-route checks not run; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
+- PR #15 remains OPEN/DRAFT/UNMERGED. Scope is B2G-4.2 only; B2G-4.3 is deferred to the next session/agent.
+- Full report: docs/project-control/session-reports/SESSION-2026-12-06-234-senior-B2G4-2-owner-accepted-qualified-closure.md.
+
 ## Session 233 — B2G-4.2 GitHub-hosted acceptance and generated output (2026-12-05)
 
 - Full report: docs/project-control/session-reports/SESSION-2026-12-05-233-senior-B2G4-2-GitHub-Actions-acceptance-and-generated-output.md.
