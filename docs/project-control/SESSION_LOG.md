@@ -1,3 +1,7 @@
+## Senior Session 241 — B2G-5 fetch security, source diff and review contract (2026-12-06)
+
+Start PR #15 head `1abaaca91114347efa98ec366846281831b83490`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR OPEN/DRAFT/UNMERGED. Static review of discovery, WordPress/custom capture, REST, source provenance, persistence, Stage1/2 and M5 tests. Added shared SSRF/DNS-rebinding-safe transport requirements, stable identity and complete-snapshot diff contract, append-only review/publication lifecycle, and batch commit/recovery specification. No tests/network/DB/runtime/resource/secret/Actions/deployment/billing changes. See Session 241 report.
+
 ## Senior Session 240 — B2G-5 Watchdog Tier 1 architecture/security/zero-cost review (2026-12-06)
 
 Start PR #15 head `be8239c42041f6205b85fdbaa7171041b3122080`; branch `senior/b2g-1-data-foundation-2026-12-01`; PR OPEN/DRAFT/UNMERGED. Reviewed all 14 existing watcher modules, key M5 tests, B2G-0 blueprint, M5 v2/persistence records, validation-only migration and current official free-tier docs. Found scope conflict B2G-0 Worker/Cron vs M5 v2 M6/M7 boundary; current REST persistence is not atomic as a whole batch; free-tier workload/account headroom NOT ESTABLISHED. Created B2G-5 architecture review draft. No tests, runtime, Actions, resources, DB, secrets, deployment or billing changes. See Session 240 report.
