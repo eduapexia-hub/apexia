@@ -1509,3 +1509,7 @@ The offline vertical slice now invokes existing family_reader.build_cards; compl
 
 ### Session 248 addendum — in-memory batch concurrency
 Added an RLock around in-memory batch ledger prepare/commit/recover/read operations and a 32-worker same-process replay test. Actions run **47574816241** on candidate **21550c7bba8f33f6f34f15b39afe77f56828eab8** completed SUCCESS: 69/69 Python tests and full B2G-4.6 acceptance PASS; generated output **2e0eaf5003c706de0ec9993dee89c314702ee41d**; artifact **15955298730**. This is not distributed or DB concurrency evidence.
+
+
+### Session 248 addendum — complete-empty family-reader path
+Added an offline complete EMPTY result through existing family_reader.build_cards, validated COMPLETE_EMPTY with zero items, staged/committed an explicit empty manifest and verified no visible item rows. Actions run **47575104888** on candidate **93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4** completed SUCCESS: 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output **45975b7a9a23e85790b32a057e119db218ff76c1**; artifact **15955183555**. No deletion/withdrawal inferred.
