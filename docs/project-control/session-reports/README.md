@@ -772,3 +772,7 @@ Current committed arrays are sorted by the historical query keys for authority_p
 | Report | Agent / task | Summary |
 |---|---|---|
 | [SESSION-2026-12-06-247-senior-B2G5-offline-contract-integration.md](SESSION-2026-12-06-247-senior-B2G5-offline-contract-integration.md) | Sole Senior — B2G-5 offline contract integration | Hardens identity/provenance and snapshot-diff semantics; adds offline batch manifest/recovery and human review lifecycle prototypes. Actions run 47571371947: 37/37 Python tests and full B2G-4.6 acceptance workflow PASS; generated-output commit 7a84a2a. Runtime/DB/Worker-Cron remain blocked. |
+
+
+### Session 247 addendum — B2G-5.7 capacity review
+The published free-tier workload matrix is also recorded at `docs/b2g/B2G-5.7_ZERO_COST_CAPACITY_AND_WORKLOAD_MATRIX_2026-12-06.md`. Account-specific headroom remains NOT ESTABLISHED; no runtime approval inferred.
