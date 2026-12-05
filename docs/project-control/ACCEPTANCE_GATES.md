@@ -1,3 +1,7 @@
+## B2G-5.3 follow-up — deeper nested URL encoding (Session 251)
+
+The offline path validator now rejects residual percent-encoded octets after bounded repeated decoding; tests include a six-layer nested dot-segment in requested paths and configured path prefixes. Candidate `4461fa0609b91992b60b987a867d46db3a01f851`: Python **75/75 PASS** and all validation steps passed in Actions run **47577387231** / run 97, but the overall workflow **FAILED only at the generated-output push** because the branch advanced concurrently. Artifact `15957475265`. Do not count run 97 as full workflow acceptance; no force-push. Latest full SUCCESS remains run 95 on candidate `f585de5...`, with generated-output commit `582e198...`.
+
 ## B2G-5 acceptance update — Session 251 (2026-12-06)
 
 5.3 offline transport-policy hardening: multiply encoded dot-segments, slash separators and backslashes are now rejected in requested paths and configured path prefixes after bounded repeated decoding. Adversarial regressions pass on exact candidate `f585de57d72af9937770db1b1d6f71b1685db77c`; Actions run **47577027460** / run 95 **SUCCESS**, **75/75 Python tests**, all full B2G-4.6 workflow steps PASS. Generated output `582e1981b127cf71e030394914a12ae8e0c25366`; artifact `15956651171`.
