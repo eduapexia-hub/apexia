@@ -1,3 +1,11 @@
+## Session 241 — exact-source fetch security and lifecycle design (2026-12-06)
+
+- Exact reviewed SHA: `1abaaca91114347efa98ec366846281831b83490` (PR #15 head at session start).
+- Source files: `app/jobs/_watch/{discovery,wp_capture_probe,wp_rest,custom_host_capture_probe,source_capture,persistence,contract,family_reader}.py`; tests inspected: `app/jobs/_tests/m5/test_persistence.py`, `test_family_reader.py`.
+- Static review only; no tests or network/database calls run. Detailed confirmed strengths and gaps in Session 241 report.
+- Architecture update: shared SSRF/DNS-rebinding-safe transport, stable identity, safe complete-snapshot diff, append-only observation/review/publication, batch commit/recovery contract in `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`.
+- Report: `docs/project-control/session-reports/SESSION-2026-12-06-241-senior-B2G5-fetch-security-diff-and-review-contract.md`.
+
 ## Session 240 — B2G-5 Watchdog Tier 1 source/security/cost evidence (2026-12-06)
 
 - Architecture review: `docs/b2g/B2G-5_WATCHDOG_TIER1_ARCHITECTURE_REVIEW.md`.
