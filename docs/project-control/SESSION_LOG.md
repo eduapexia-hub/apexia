@@ -1,3 +1,7 @@
+## Senior Session 251 — B2G-5 multiply encoded path traversal hardening (2026-12-06)
+
+Independent review found the offline transport URL policy decoded path segments only once, leaving a multiply encoded traversal edge case. Hardened source-prefix and destination-path validation with bounded repeated decoding; added adversarial double-encoded dot-segment, slash and backslash tests. Implementation commit **03f4a0219029385f1e115c749cca2d913b107889**; exact test candidate **f585de57d72af9937770db1b1d6f71b1685db77c**. Actions run **47577027460** / run 95 completed SUCCESS: **75/75 Python tests**, full B2G-4.6 workflow PASS, generated output **582e1981b127cf71e030394914a12ae8e0c25366**, artifact **15956651171**. This remains offline policy validation, not production transport security. See Session 251 report.
+
 ## Senior Session 250 — B2G-5 review/publication revision binding (2026-12-06)
 
 PR #15 was OPEN/DRAFT/UNMERGED. Exact source/test candidate `71990f4227372f33162af0111cc81643931798d8`; Actions run **47576704621** / run 93 completed SUCCESS with **75/75 Python offline tests** and all full B2G-4.6 acceptance steps PASS. Added exact revision-hash assertions for initial approval/publication and correction approval/republication. Generated-output commit **02bba010d17fa3087e9bf9f7e3925e8a67db76e1**; artifact **15956239275**. See Session 250 report. Runtime, whole-batch atomicity, 5.1 scope and 5.7 account headroom remain blocked.
