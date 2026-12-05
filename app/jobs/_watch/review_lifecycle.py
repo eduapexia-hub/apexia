@@ -97,8 +97,9 @@ class ReviewLifecycle:
                 not isinstance(evidence_ref, str) or not evidence_ref.strip()):
             raise ReviewError("evidence_ref must be a nonempty string when supplied")
         if target == ReviewState.CORRECTION_REVIEW:
-            if not isinstance(revision_hash, str) or not revision_hash.strip():
-                raise ReviewError("correction review requires the proposed revision hash")
+            if (not isinstance(revision_hash, str) or not revision_hash.strip()
+                    or revision_hash != revision_hash.strip()):
+                raise ReviewError("correction review requires a canonical proposed revision hash")
             if revision_hash == self.original_revision_hash:
                 raise ReviewError("correction must identify a different revision")
             self.pending_revision_hash = revision_hash
