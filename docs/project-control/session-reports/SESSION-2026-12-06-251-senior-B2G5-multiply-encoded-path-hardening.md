@@ -11,7 +11,7 @@
 - Python offline suite: **75/75 PASS** (existing test count retained; new adversarial cases are subtests).
 - Full B2G-4.6 acceptance workflow: all steps **SUCCESS**.
 - Generated-output fast-forward commit: `582e1981b127cf71e030394914a12ae8e0c25366`.
-- Artifact: `b2g46-cross-route-integration-acceptance`, ID not re-read in this session; latest artifact from prior successful run is not reused as evidence for this run. Query run 47577027460 if artifact ID is needed.
+- Artifact: `b2g46-cross-route-integration-acceptance`, ID `15956651171` (1,489,756 bytes).
 - An intermediate workflow run **47577015414** on implementation-only commit `03f4a021...` was cancelled after the test commit arrived. Do not count it as a failure or acceptance.
 
 ## Defect and correction
