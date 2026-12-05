@@ -139,3 +139,18 @@ Extended the offline pipeline test to validate a complete poll, derive a determi
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `e185fbc946b15e3c19ebc19649c72fd98a29b82d`.
 
 The vertical slice now exercises source identity, item identity, poll completeness, capture provenance, complete snapshot baseline/diff, batch manifest, injected crash/recovery/idempotent replay, explicit review/correction and publication-state transitions. Still offline/in-memory only; no real network, DB, authentication or production publication.
+
+
+## Session 248 addendum — review decisions linked to capture provenance
+
+The vertical-slice approval and correction-approval events now reference the deterministic capture identity that supports the reviewed revision (rather than generic fixture evidence). Assertions verify that the exact capture reference is retained in the immutable review audit events.
+
+- Final tested candidate SHA: `61e6bbaf704e2a02206dceac791e574476c26263`.
+- Actions run **47573804016** / run 72: **SUCCESS**.
+- Python offline suite: **50/50 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`.
+- Artifact: `15955028291` (1.49 MB), SHA-256 `437f471dd55f8de03d74893b9727748c4f6233803ea79434e88e65d759eb6614`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`.
+
+The review/audit vertical slice now connects approval and correction evidence to the exact capture identity. This remains a pure in-memory test model: the evidence URI is a reference string, not proof that a durable evidence object exists or that reviewer permissions are enforced.
