@@ -1,3 +1,7 @@
+## Session 239 — B2G-4 owner acceptance and B2G-5 release (2026-12-06)
+
+The owner explicitly accepted overall B2G-4 as **SEALED WITH QUALIFICATIONS**, retaining all five limitations: physical Android/browser testing not performed; manual keyboard/screen-reader testing not performed; 200% zoom/reflow testing not performed; live HTTP/Cloudflare preview validation not performed; snapshot atomicity remains `NOT_PROVEN_NON_ATOMIC`. This acceptance supersedes Session 238's pending-acceptance status. Proceed to B2G-5 Watchdog Tier 1. B2G-5 entry is architecture/security/zero-cost feasibility review only: map existing `app/jobs/_watch/` and M5 persistence, avoid duplicate infrastructure, and do not provision a Worker/cron/Supabase resource or make writes absent separate explicit approval. B2F G-11 remains deferred. See Session 239 report.
+
 ## Session 237 status update — 2026-12-06
 
 B2G-4.5 Shared Detail States, Policy, Saved and Not-Found behavior passed its automated technical exit gate. Actions run 47560950846 SUCCESS on source candidate `5db72a31ae19b700d1a991e4f90c381f154a909f`; generated output head `b68e6161f9a5644575e17182abc6cb6795d1f6ca`. The seven-state renderer and shared freshness disclosure are covered by 4,640 assertions across 658 detail routes; no unsupported save/offline affordance is exposed. Full regressions, Jobs/Life generation, route/link and frozen-input checks passed. Manual browser/device/keyboard/screen-reader/200% zoom/live HTTP checks remain unrun; snapshot atomicity NOT_PROVEN_NON_ATOMIC.
