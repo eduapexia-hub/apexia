@@ -1,16 +1,17 @@
 # Current B2G-5 blockers — Session 248
 
 - **B2G5-B01 Scope hierarchy — OPEN / BLOCKS SCHEDULED RUNTIME:** M5 v2 places Worker/Cron scheduling in M6/M7; B2G-0 Tier 1 runtime remains a proposal. Owner scope direction unresolved.
-- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** in-memory manifest/recovery and crash-replay model pass; no DB transaction, durable journal, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
+- **B2G5-B02 Batch atomicity — OPEN / BLOCKS LIVE PERSISTENCE:** in-memory manifest/recovery and 32-worker same-process replay model pass; no DB transaction, durable journal, distributed lock, cross-process concurrency or whole-batch visibility proof. No live DB/schema/write.
 - **B2G5-B03 Secure transport — OPEN / BLOCKS NETWORK RUNTIME:** offline URL/path/redirect/DNS-answer policy hardened and threat model documented; no HTTP client, DNS resolution, socket pinning, peer validation, streamed caps, timeout, robots or rate enforcement.
 - **B2G5-B04 Zero-cost capacity — NOT ESTABLISHED:** published free-tier matrix exists; owner account usage/headroom and source workload inputs remain unknown.
-- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUNS 47572825137, 47573230257, 47573556142, 47573804016, 47574165059 AND 47574501264:** six exact-SHA runs fast-forward-pushed generated output; no force-push. Six successes do not prove indefinite cross-run determinism.
+- **B2G5-B05 Generated-output push drift — RESOLVED FOR RUNS 47572825137, 47573230257, 47573556142, 47573804016, 47574165059, 47574501264 AND 47574816241:** seven exact-SHA runs fast-forward-pushed generated output; no force-push. Seven successes do not prove indefinite cross-run determinism.
 - **B2G5-B06 Durable review/publication integration — OPEN:** in-memory state machine has timezone-aware audit input validation and capture-linked evidence-reference assertions; authentication, reviewer permissions, durable evidence/audit and publication UI/API remain unimplemented.
-- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice reuses existing M5 source_capture, family_reader and Stage 1/Stage 2 publication gate; complete pagination emits verified cards while incomplete pagination emits none. It also covers source/item identity, poll completeness, capture provenance, snapshot diff, batch prepare/crash/recovery/idempotent replay and capture-linked review evidence. No production integration.
+- **B2G5-B07 End-to-end pipeline — IN PROGRESS:** offline vertical slice reuses existing M5 source_capture, family_reader and Stage 1/Stage 2 publication gate; complete pagination emits verified cards while incomplete pagination emits none. Covers source/item identity, poll completeness, capture provenance, snapshot diff, batch prepare/crash/recovery/idempotent replay and capture-linked review evidence. No production integration.
 
-Latest combined evidence: Actions run **47574501264** SUCCESS on tested SHA **1a81b4507cf524015fb9d85248b63d22ae34f941**; **68/68 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **a67066350231f79dd71fd87a6be5814c872c3fcd**; artifact **15955079694**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
+Latest combined evidence: Actions run **47574816241** SUCCESS on tested SHA **21550c7bba8f33f6f34f15b39afe77f56828eab8**; **69/69 Python tests**; full B2G-4.6 acceptance workflow PASS; generated output commit **2e0eaf5003c706de0ec9993dee89c314702ee41d**; artifact **15955298730**. PR #15 OPEN/DRAFT/UNMERGED. No network polling, DNS/socket/HTTP, Worker/Cron, live DB/schema/write, secret, deployment, billing or paid resource.
 
 ---
+
 
 
 
