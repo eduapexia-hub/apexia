@@ -1,3 +1,29 @@
+## Session 235 — B2G-4.3 technical acceptance (2026-12-06)
+
+**Disposition: TECHNICAL PASS.** Actions run 47556941873 SUCCESS; exact source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated output advanced PR #15 to `938cfb432a37c0977dac341443a36e18d65904ad`. PR remains OPEN/DRAFT/UNMERGED.
+
+| Gate | Result |
+|---|---|
+| Authority profile contract | PASS — 2,419 assertions across 268 routes |
+| Research-added/source/URL semantics | PASS — all 14 research-added identities; archive URLs distinct from recorded website/source URLs |
+| Contact states | PASS — all 268 states explicit; all 72 published contact sources checked |
+| Relationship provenance | PASS — legacy associations qualified; 380 authority-post, 70 register-member and seven vacancy relations checked |
+| Legacy/merger status | PASS — six legacy-domain records and one merger-pending record carry explicit warnings |
+| B2G-2 core/layout/Life | PASS — 12/12; 6/6; 58/58 |
+| M2B composites | PASS — 33/33 |
+| B2G-4.2 fixture regression | PASS — 10 assertions; regression only, 4.2 remains sealed |
+| Domain/accessibility/vacancy/feed | PASS — 8/8; 9/9; 8/8; 23/23 |
+| Total Node tests | PASS — 124/124 |
+| Jobs then Life generation | PASS — 688 Jobs pages; 38 Life pages / 30 rules / 8 windows |
+| Links and routes | PASS — 13,843 links, zero broken/missing; 688 expected/generated/sitemap; seven notice fragments |
+| Frozen snapshot/protected inputs | PASS — ten exact blob hashes before/after; protected canonical inputs unchanged |
+| Diff check | PASS |
+
+Artifact `b2g43-authority-profile-acceptance` ID 15948107816. Full evidence: Session 235 report. Manual device/browser/keyboard/screen-reader/200% zoom/live HTTP and Cloudflare preview remain unrun. Snapshot atomicity remains NOT_PROVEN_NON_ATOMIC.
+
+**Next gate: B2G-4.4**; 4.5 and 4.6 remain mandatory. Overall B2G-4 seal and B2G-5 are not authorized until 4.6 and explicit owner acceptance.
+
+
 ## Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
 
 **Disposition: OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS.** Owner explicitly accepted the Session 233 technical pass. Scope closed is B2G-4.2 only. B2G-4.3 is intentionally deferred to a new session/agent.
