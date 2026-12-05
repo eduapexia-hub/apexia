@@ -43,6 +43,16 @@ class ReviewLifecycleTests(unittest.TestCase):
             with self.subTest(kwargs=kwargs), self.assertRaises(ReviewError):
                 move(flow, ReviewState.READY_FOR_REVIEW, **kwargs)
 
+    def test_correction_revision_hash_must_be_canonical(self):
+        flow = lifecycle()
+        move(flow, ReviewState.READY_FOR_REVIEW)
+        move(flow, ReviewState.IN_REVIEW)
+        move(flow, ReviewState.APPROVED, evidence_ref="evidence://approval/1")
+        move(flow, ReviewState.PUBLISHED)
+        with self.assertRaises(ReviewError):
+            move(flow, ReviewState.CORRECTION_REVIEW, revision_hash=" new-revision ")
+        self.assertEqual(flow.state, ReviewState.PUBLISHED)
+
     def test_timestamp_requires_iso8601_timezone_and_evidence_is_typed(self):
         flow = lifecycle()
         for timestamp in ("not-a-time", "2026-12-06T00:00:00"):
