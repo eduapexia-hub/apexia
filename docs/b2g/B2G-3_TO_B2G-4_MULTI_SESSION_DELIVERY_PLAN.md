@@ -294,3 +294,10 @@ Every senior session must:
 ## 9. Immediate next action
 
 **Start B2G-3.1 only:** inspect and document the existing Jobs hub/search implementation and its dependencies. Do not implement hub/search changes until the B2G-3.1 audit, route/data contracts and acceptance matrix are recorded. No tests/generators/production operations are required merely to create this plan.
+
+
+## Session 235 status update — 2026-12-06
+
+B2G-4.3 Authority Profiles has passed its defined technical exit gate. The implementation and exact-candidate evidence are recorded in `docs/b2g/B2G-4.3_AUTHORITY_PROFILE_CONTRACT.md` and Session 235 report. Final Actions run 47556941873 SUCCESS on source candidate `6159ff6f85ddf1abf49a73e833bb6976b6877eb5`; generated output advanced PR #15 to `938cfb432a37c0977dac341443a36e18d65904ad`. The 2,419 profile assertions cover 268 routes and all specified identity/contact/relationship populations. Full regressions, Jobs/Life generation, 13,843-link/688-route parity, frozen-input and diff checks passed.
+
+Current sequence: B2G-4.1 qualified closure; B2G-4.2 OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS; B2G-4.3 TECHNICAL PASS; **B2G-4.4 IN PROGRESS**; B2G-4.5 and B2G-4.6 remain NOT STARTED. Overall B2G-4 is not closed. B2G-4.6 still requires explicit owner acceptance before the overall B2G-4 seal and B2G-5. B2F G-11 remains DEFERRED / OPEN / NOT SEALED. Carry forward Session 234's browser/device/live HTTP and snapshot atomicity qualifications.
