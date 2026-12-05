@@ -99,3 +99,10 @@ The B2G-5.8 offline pipeline now also validates complete/incomplete poll states 
 ### Session 248 addendum — capture-linked review audit exact acceptance
 
 Approval and correction-approval events in the offline vertical slice now reference the exact deterministic capture identity supporting the reviewed revision; assertions verify that the evidence reference is preserved in the audit event. Exact candidate `61e6bbaf704e2a02206dceac791e574476c26263`; Actions run `47573804016` / run 72 **SUCCESS**, 50/50 Python tests and full B2G-4.6 acceptance PASS. Generated-output commit `397c5e2607f7ca5900ed7fbc68d18bbf088af6e9`; artifact `15955028291`. This is still a pure in-memory model; evidence URIs do not prove durable evidence storage or reviewer authorization.
+
+
+### Session 248 addendum — reuse existing M5 capture and Stage 1/2 contracts
+
+Added capture_identity_from_record adapter for the existing source_capture record shape, requiring requested URL, capture timestamp and lowercase SHA-256 body digest. The vertical slice now builds/verifies a Stage 1 card with the existing contract, derives Stage 2 enrichment, uses the Stage 1 card revision hash in snapshot diff and batch staging, and links approval/correction evidence references to capture IDs. Existing test_source_capture suite added to the workflow.
+
+Exact candidate `2a8a9102b11c5487e8b3c9dcaa0133410e756105`; Actions run `47574165059` / run 76 **SUCCESS**, 58/58 Python tests (including existing source_capture tests) and full B2G-4.6 acceptance PASS. Generated-output commit `8dc0a816cee3807a6032c1314fe3d9f30891956d`; artifact `15954994251`. Offline fixture only; no network or persistence.
