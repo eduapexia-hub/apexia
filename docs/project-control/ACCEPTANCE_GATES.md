@@ -1010,3 +1010,10 @@ Candidate head at end of Session 232: `2f21224f3e1131088af5ec56a6e38a389cca61c4`
 | 5.8 Exact-SHA integration/seal | NOT STARTED | Full gates, regression, review and explicit owner acceptance |
 
 Run 47567825180 Python tests and acceptance checks through output validation PASS; workflow failed only non-fast-forward generated-output push. Artifact 15953091620. B2G-5 not sealed.
+
+
+## B2G-5 Session 246 update
+
+- **5.1 Scope hierarchy:** IN PROGRESS / runtime BLOCKED. Memo compares M5 v2 (scheduling/Worker/Cron M6/M7) with B2G-0 Tier 1 proposal; owner scope direction remains unresolved. No runtime authorization inferred.
+- **5.2 Identity/provenance/completeness:** offline contract and seven tests authored; source/item/capture IDs, conservative URL normalization, provisional fallback quality, revision hash and poll-state invariants. Actions run 47570362874 queued at last check; exact-candidate test PASS pending.
+- **5.3–5.8:** prior plan statuses unchanged. No live fetch, Worker/Cron, DB/schema/write, secret, deployment or paid resource. G5 not sealed; M5 not accepted; G6/M6 not started.
