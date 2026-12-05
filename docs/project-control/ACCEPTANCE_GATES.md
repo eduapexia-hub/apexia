@@ -1,3 +1,15 @@
+## Session 241 — B2G-5 design gates (2026-12-06)
+
+| Gate | Disposition | Evidence |
+|---|---|---|
+| Exact source security review | **PASS — STATIC REVIEW ONLY** | Session 241; confirmed safeguards and concrete gaps; no runtime claims |
+| Shared SSRF-safe transport contract | **SPECIFIED — NOT IMPLEMENTED** | Architecture review §9; DNS/private-IP/redirect/MIME/body/rate requirements |
+| Stable identity and snapshot diff contract | **SPECIFIED — NOT IMPLEMENTED** | Architecture review §10; incomplete polls cannot cause disappearance events |
+| Append-only observation/review/publication lifecycle | **SPECIFIED — NOT IMPLEMENTED** | Architecture review §10/12; human review and no auto-publish |
+| Atomic batch/recovery contract | **SPECIFIED — NOT IMPLEMENTED** | Architecture review §11; batch manifest, transaction/commit visibility, failure injection |
+| Scope reconciliation | **BLOCKED** | B2G-0 Worker/Cron proposal vs M5 v2 M6/M7 scheduling boundary |
+| Runtime/free-tier proof | **BLOCKED / NOT ESTABLISHED** | No representative benchmark or account-specific quota verification |
+
 ## Session 240 — B2G-5 Tier 1 entry and architecture gates (2026-12-06)
 
 | Gate | Disposition | Evidence |
