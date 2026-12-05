@@ -199,3 +199,18 @@ The in-memory batch ledger now serializes prepare, commit, recovery, visibility 
 - PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `2e0eaf5003c706de0ec9993dee89c314702ee41d`.
 
 No production DB transaction, distributed lock, cross-process concurrency or live write is claimed.
+
+
+## Session 248 addendum — complete-empty family-reader and batch integration
+
+Added a vertical-slice scenario for a complete EMPTY result from the existing family_reader gate. It verifies the explicit COMPLETE_EMPTY_LISTING state, validates zero-item completeness, stages/commits an empty batch manifest and confirms no item rows become visible. This distinguishes a verified complete-empty poll from PARTIAL/FETCH_ERROR and does not infer notice withdrawal.
+
+- Final tested candidate SHA: `93f7bbc18a6b8b8ad7777ef496a71bb91b0414c4`.
+- Actions run **47575104888** / run 81: **SUCCESS**.
+- Python offline suite: **70/70 PASS**.
+- Full B2G-4.6 acceptance workflow: all steps PASS.
+- Generated output fast-forward push: `45975b7a9a23e85790b32a057e119db218ff76c1`.
+- Artifact: `15955183555` (1.49 MB), SHA-256 `2510de783cb942ed0bcfb7ab7c9aeec11ec9d19141682c9a9bf433bb1cd7326f`.
+- PR #15 rechecked OPEN/DRAFT/UNMERGED; live head at this verification: `45975b7a9a23e85790b32a057e119db218ff76c1`.
+
+The offline vertical slice now distinguishes complete-empty from incomplete and proves that a complete-empty poll is recorded as an empty batch without publishing rows or auto-withdrawing existing notices.
