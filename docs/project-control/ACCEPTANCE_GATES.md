@@ -3,17 +3,18 @@
 | Gate | Status | Evidence / limitation |
 |---|---|---|
 | 5.1 Scope/architecture | IN PROGRESS; runtime BLOCKED | M5 v2 Worker/Cron M6/M7 boundary vs B2G-0 proposal; owner direction unresolved |
-| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47575898265, 73/73 combined Python tests; source_capture adapter and family-reader terminal-state mapping |
+| 5.2 Identity/provenance/completeness | OFFLINE CONTRACT PASS | Actions 47576342976, 74/74 combined Python tests; source_capture adapter and family-reader terminal-state mapping |
 | 5.3 Secure transport | POLICY HARDENED; NOT PRODUCTION SAFE | IDNA/host/path/redirect/DNS-answer/response metadata checks and threat model; no actual DNS, socket, peer pinning or HTTP client |
 | 5.4 Snapshot diff | OFFLINE CONTRACT PASS | Incomplete fail-closed; missing candidate only; unknown prior states rejected |
 | 5.5 Batch manifest/recovery | OFFLINE MODEL PASS; LIVE ATOMICITY CONFIRMED UNPROVEN | Metadata tamper checks, defensive reads, injected recovery, idempotent replay and 32-worker same-process serialization; fake-REST failure simulation proves existing sequential persister can leave partial Stage1/Stage2 rows; no transaction/commit marker |
-| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | ISO-8601 timezone-aware audit timestamps, typed evidence and capture-linked reference assertions; no auth, durable evidence/audit or publication integration |
+| 5.6 Review/publication lifecycle | OFFLINE MODEL PASS | ISO-8601 timezone-aware audit timestamps, canonical correction hashes, typed evidence and capture-linked references; no auth, durable evidence/audit or publication integration |
 | 5.7 Zero-cost feasibility | DOCUMENTARY BASELINE; ACCOUNT HEADROOM NOT ESTABLISHED | Official published quotas recorded; actual account usage and source workload unknown |
 | 5.8 End-to-end integration | OFFLINE VERTICAL SLICE PASS; BROADER INTEGRATION OPEN | Existing source_capture + family_reader + Stage 1/2 → identity/poll/capture → ITEMS/EMPTY/PARTIAL/MALFORMED → snapshot → batch prepare/crash/recovery/replay → capture-linked review; no runtime |
 
-Actions run **47575898265** (run 88) on tested candidate `e632c808bde641c1e61bf0665cb7aa883ddc3294`: **SUCCESS**; **73/73 Python tests** including fake-REST persistence failure/retry, existing source_capture/family_reader and same-process concurrency tests, and all full B2G-4.6 acceptance steps PASS; generated output commit `d6cf8c68e28c52abba916a1cbddc505a4af3c5dd`; artifact `15955618233`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
+Actions run **47576342976** (run 90) on tested candidate `bd2a5daca723a70e2de4769fa7441b53412c8e31`: **SUCCESS**; **74/74 Python tests** including fake-REST persistence failure/retry, existing source_capture/family_reader and same-process concurrency tests, and all full B2G-4.6 acceptance steps PASS; generated output commit `c54a75d2e24695ee2259aa27ac07db66407e5fcb`; artifact `15956323104`. PR #15 OPEN/DRAFT/UNMERGED. B2G-5 is not sealed; M5 not accepted; G6/M6 not started.
 
 ---
+
 
 
 
