@@ -1,3 +1,7 @@
+## Senior Session 234 — B2G-4.2 owner-accepted qualified closure (2026-12-06)
+
+Owner explicitly accepted B2G-4.2 technical completion. Recorded **OWNER-ACCEPTED / SEALED WITH QUALIFICATIONS** for B2G-4.2 only. Acceptance relies on Session 233's successful Actions run 47552213792 and documented evidence. Qualifications remain: no physical Android/browser/keyboard/screen-reader/200% zoom/reflow or live HTTP/unknown-route checks; snapshot atomicity NOT_PROVEN_NON_ATOMIC. PR #15 remains OPEN/DRAFT/UNMERGED. No merge/deploy/DB/data/secrets/billing/paid resource. Owner expressly requested no B2G-4.3 work in this session; next agent may begin 4.3 after bootstrap and live-head verification. Full record: docs/project-control/session-reports/SESSION-2026-12-06-234-senior-B2G4-2-owner-accepted-qualified-closure.md.
+
 ## Senior Session 233 — B2G-4.2 GitHub Actions acceptance and generated-output publication (2026-12-05)
 
 Owner explicitly authorized GitHub Actions as the normal repository development/testing environment; Termux is no longer required for routine validation. Added .github/workflows/b2g42-acceptance.yml and corrected the design-token false positive, generated authority-page whitespace and generated-dependent test ordering. Added B2G-4.2 generated-output assertions to the M4 vacancy-detail suite.
