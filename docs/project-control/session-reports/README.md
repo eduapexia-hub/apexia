@@ -814,3 +814,7 @@ Actions run 47575104888 on candidate 93f7bbc completed SUCCESS with 70/70 Python
 
 ### Session 248 addendum — family-reader poll-state adapter
 Actions run 47575522035 on candidate 83073c2 completed SUCCESS with 70/70 Python tests and full B2G-4.6 acceptance PASS; generated output commit 8d4ed98. Verified family-reader ITEMS/EMPTY/PARTIAL/MALFORMED mapping now feeds completeness before diff/batch. See Session 248 report.
+
+
+### Session 248 addendum — existing M5 persistence failure characterization
+Actions run 47575898265 on candidate e632c80 completed SUCCESS with 73/73 Python tests and full B2G-4.6 acceptance PASS; generated output commit d6cf8c6. Fake-REST failure injection documents sequential Stage 1/Stage 2 partial-write risk and idempotent retry. See B2G-5.5 analysis and Session 248 report.
