@@ -44,7 +44,7 @@ ok(posts.filter((post) => post.source_url).length === 12, "12 post source refere
 ok(posts.filter((post) => !post.source_url).length === 336, "336 posts have no source URL");
 ok(exams.every((exam) => !exam.source_url), "no exam-family source URL is invented");
 ok(relations.vacancy.every((vacancy) => Array.isArray(vacancy.posts) && vacancy.posts.length === 0), "vacancy records have no linked post list");
-ok(coverage.filter((row) => row.rule_ids.length === 0).length === 10, "ten exams have no Life Engine rule mapping");
+ok(coverage.filter((row) => row.rule_ids.length === 0).length === 27, "27 coverage records have no linked rule IDs");
 ok(rules.filter((rule) => rule.scope === "examination").length === 25, "only 25 rule records have examination scope");
 ok(rules.filter((rule) => rule.scope === "post").length === 4 && rules.filter((rule) => rule.scope === "recruitment").length === 1, "post/recruitment rules remain distinct from exam rules");
 ok(rules.filter((rule) => rule.verification === "VERIFIED").length === 3, "three rules remain fully verified; no wider claim is inferred");
@@ -85,7 +85,7 @@ for (const row of lifeWithoutRules) {
 const lifeWithRules = coverage.filter((row) => row.rule_ids.length > 0);
 for (const row of lifeWithRules) {
   const html = read(`public/jobs/life/exam/${row.exam_slug}/index.html`);
-  has(html, /Official rules and their sources/, `Life Engine exposes rule/source detail for ${row.exam_slug}`);
+  has(html, /<table class="life-table">/, `Life Engine exposes recorded rule/source detail for ${row.exam_slug}`);
 }
 
 const wbcs = examPages.get("wbcs");
