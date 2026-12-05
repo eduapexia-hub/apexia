@@ -765,4 +765,4 @@ Current committed arrays are sorted by the historical query keys for authority_p
 
 | Report | Agent / task | Summary |
 |---|---|---|
-| [SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md](SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md) | Sole Senior — B2G-5.1 scope hierarchy reconciliation | Verifies Session 245/live PR continuity, maps M5 v2 vs B2G-0 Worker/Cron scope conflict and existing watcher/persistence components, recommends offline B2G-5 contract/prototype work pending owner scope direction. Runtime remains blocked; no tests/resources. |
+| [SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md](SESSION-2026-12-06-246-senior-B2G5-1-scope-hierarchy-reconciliation.md) | Sole Senior — B2G-5.1 scope hierarchy reconciliation | Verifies Session 245/live PR continuity, maps M5 v2 vs B2G-0 Worker/Cron scope conflict and existing watcher/persistence components; adds offline identity/provenance/poll contract and fixtures plus workflow coverage. Actions run 47570362874 queued at report update; test PASS pending. Runtime remains blocked. |
