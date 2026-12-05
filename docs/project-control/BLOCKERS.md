@@ -1476,3 +1476,8 @@ Plan: `docs/b2g/B2G-5_SUBMILESTONE_DELIVERY_PLAN.md`. No live resource/DB/schema
 ## Session 246 — scope boundary and new offline contract test status
 
 B2G-5.1 scope conflict remains unresolved at owner-decision level: M5 v2 says scheduling/Worker/Cron belong to M6/M7; B2G-0 presents Tier 1 runtime as a proposal. Scope memo recommends offline contract/prototype work under G5 and no scheduled runtime until explicit scope direction. No runtime authorization inferred. New identity contract suite was added to workflow; Actions run 47570362874 was QUEUED at last check, so test result is pending. Existing B2G5-B02 atomicity, B03 real transport security, B04 owner account/workload headroom and B05 generated-output drift blockers remain open.
+
+
+### Session 246 offline test fixture correction
+
+Actions run `47570362874` failed one identity test because it expected a zero-item `FETCH_ERROR` poll to raise. Contract correctly permits zero items for an incomplete/error state; the poll remains non-complete and cannot imply no notices. Test corrected at `8ed6721d0722e1eeaab74f311872a6b7322c3f56`. Re-run exact candidate; test PASS pending. No application/runtime defect confirmed from this failure.
