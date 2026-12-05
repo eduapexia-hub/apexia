@@ -1,3 +1,9 @@
+## New report — 2026-12-06 (Session 240)
+
+| Report | Agent / task | Summary |
+|---|---|---|
+| [SESSION-2026-12-06-240-senior-B2G5-watchdog-tier1-source-and-cost-review.md](SESSION-2026-12-06-240-senior-B2G5-watchdog-tier1-source-and-cost-review.md) | Sole Senior — B2G-5 Watchdog Tier 1 source/security/zero-cost review | Inventories all existing watcher modules and M5 persistence, identifies the Worker/Cron vs M5 v2/M6 scope conflict, documents partial-batch persistence and transport risks, and records current free-tier constraints. Runtime remains blocked. |
+
 ## New report — 2026-12-06 (Session 239)
 
 | Report | Agent / task | Summary |
